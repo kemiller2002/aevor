@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "COM-01-A",
+    "domain": "combat",
+    "intent": "Disarm a guard",
+    "circumstances": "guard unaware",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-01-B",
+    "domain": "combat",
+    "intent": "Disarm a guard",
+    "circumstances": "guard actively defending",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-02-A",
+    "domain": "combat",
+    "intent": "Shoot a fleeing opponent",
+    "circumstances": "clear line of sight",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-02-B",
+    "domain": "combat",
+    "intent": "Shoot a fleeing opponent",
+    "circumstances": "crowded street",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-03-A",
+    "domain": "combat",
+    "intent": "Restrain a creature",
+    "circumstances": "ordinary human strength",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-03-B",
+    "domain": "combat",
+    "intent": "Restrain a creature",
+    "circumstances": "enhanced strength",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-04-A",
+    "domain": "combat",
+    "intent": "Protect an ally",
+    "circumstances": "nearby cover",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-04-B",
+    "domain": "combat",
+    "intent": "Protect an ally",
+    "circumstances": "no cover",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-05-A",
+    "domain": "combat",
+    "intent": "Escape a grapple",
+    "circumstances": "one free arm",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-05-B",
+    "domain": "combat",
+    "intent": "Escape a grapple",
+    "circumstances": "both arms restrained",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-06-A",
+    "domain": "combat",
+    "intent": "Strike with injured arm",
+    "circumstances": "minor bruise",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-06-B",
+    "domain": "combat",
+    "intent": "Strike with injured arm",
+    "circumstances": "broken arm",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-07-A",
+    "domain": "combat",
+    "intent": "Suppress a doorway",
+    "circumstances": "loaded pistol",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-07-B",
+    "domain": "combat",
+    "intent": "Suppress a doorway",
+    "circumstances": "empty pistol",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-08-A",
+    "domain": "combat",
+    "intent": "Capture two guards",
+    "circumstances": "guards surrender",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "COM-08-B",
+    "domain": "combat",
+    "intent": "Capture two guards",
+    "circumstances": "guards resist separately",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-01-A",
+    "domain": "medicine",
+    "intent": "Stabilize witness",
+    "circumstances": "medical bag available",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-01-B",
+    "domain": "medicine",
+    "intent": "Stabilize witness",
+    "circumstances": "no medical supplies",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-02-A",
+    "domain": "medicine",
+    "intent": "Diagnose fever",
+    "circumstances": "familiar symptoms",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-02-B",
+    "domain": "medicine",
+    "intent": "Diagnose fever",
+    "circumstances": "unknown supernatural symptoms",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-03-A",
+    "domain": "medicine",
+    "intent": "Treat broken arm",
+    "circumstances": "clinic available",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-03-B",
+    "domain": "medicine",
+    "intent": "Treat broken arm",
+    "circumstances": "moving vehicle",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-04-A",
+    "domain": "medicine",
+    "intent": "Perform surgery",
+    "circumstances": "trained surgeon",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-04-B",
+    "domain": "medicine",
+    "intent": "Perform surgery",
+    "circumstances": "untrained assistant",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-05-A",
+    "domain": "medicine",
+    "intent": "Restore lost limb",
+    "circumstances": "ordinary medicine",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-05-B",
+    "domain": "medicine",
+    "intent": "Restore lost limb",
+    "circumstances": "verified restorative ritual",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-06-A",
+    "domain": "medicine",
+    "intent": "Stop bleeding",
+    "circumstances": "accessible wound",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-06-B",
+    "domain": "medicine",
+    "intent": "Stop bleeding",
+    "circumstances": "inaccessible internal wound",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-07-A",
+    "domain": "medicine",
+    "intent": "Move injured patient",
+    "circumstances": "stable patient",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-07-B",
+    "domain": "medicine",
+    "intent": "Move injured patient",
+    "circumstances": "critical patient",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-08-A",
+    "domain": "medicine",
+    "intent": "Identify poison",
+    "circumstances": "known sample",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MED-08-B",
+    "domain": "medicine",
+    "intent": "Identify poison",
+    "circumstances": "no sample",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-01-A",
+    "domain": "investigation",
+    "intent": "Read ledger",
+    "circumstances": "plain text",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-01-B",
+    "domain": "investigation",
+    "intent": "Read ledger",
+    "circumstances": "unknown cipher",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-02-A",
+    "domain": "investigation",
+    "intent": "Find hidden compartment",
+    "circumstances": "visible seam",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-02-B",
+    "domain": "investigation",
+    "intent": "Find hidden compartment",
+    "circumstances": "no observable clue",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-03-A",
+    "domain": "investigation",
+    "intent": "Interview witness",
+    "circumstances": "cooperative witness",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-03-B",
+    "domain": "investigation",
+    "intent": "Interview witness",
+    "circumstances": "fearful witness",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-04-A",
+    "domain": "investigation",
+    "intent": "Follow suspect",
+    "circumstances": "busy street",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-04-B",
+    "domain": "investigation",
+    "intent": "Follow suspect",
+    "circumstances": "empty street",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-05-A",
+    "domain": "investigation",
+    "intent": "Identify ritual symbol",
+    "circumstances": "known tradition",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-05-B",
+    "domain": "investigation",
+    "intent": "Identify ritual symbol",
+    "circumstances": "unprecedented symbol",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-06-A",
+    "domain": "investigation",
+    "intent": "Search warehouse",
+    "circumstances": "uncontested access",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-06-B",
+    "domain": "investigation",
+    "intent": "Search warehouse",
+    "circumstances": "guards approaching",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-07-A",
+    "domain": "investigation",
+    "intent": "Reconstruct event",
+    "circumstances": "multiple reliable accounts",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-07-B",
+    "domain": "investigation",
+    "intent": "Reconstruct event",
+    "circumstances": "contradictory accounts",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-08-A",
+    "domain": "investigation",
+    "intent": "Retry lock search",
+    "circumstances": "unchanged circumstances",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "INV-08-B",
+    "domain": "investigation",
+    "intent": "Retry lock search",
+    "circumstances": "new evidence",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-01-A",
+    "domain": "engineering",
+    "intent": "Repair support",
+    "circumstances": "tools and spare parts",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-01-B",
+    "domain": "engineering",
+    "intent": "Repair support",
+    "circumstances": "no spare parts",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-02-A",
+    "domain": "engineering",
+    "intent": "Open safe",
+    "circumstances": "trained locksmith",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-02-B",
+    "domain": "engineering",
+    "intent": "Open safe",
+    "circumstances": "untrained mechanic",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-03-A",
+    "domain": "engineering",
+    "intent": "Start vehicle",
+    "circumstances": "working ignition",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-03-B",
+    "domain": "engineering",
+    "intent": "Start vehicle",
+    "circumstances": "missing ignition component",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-04-A",
+    "domain": "engineering",
+    "intent": "Build bridge",
+    "circumstances": "adequate materials",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-04-B",
+    "domain": "engineering",
+    "intent": "Build bridge",
+    "circumstances": "insufficient materials",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-05-A",
+    "domain": "engineering",
+    "intent": "Disable alarm",
+    "circumstances": "known mechanism",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-05-B",
+    "domain": "engineering",
+    "intent": "Disable alarm",
+    "circumstances": "unknown mechanism",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-06-A",
+    "domain": "engineering",
+    "intent": "Lift machinery",
+    "circumstances": "working hoist",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-06-B",
+    "domain": "engineering",
+    "intent": "Lift machinery",
+    "circumstances": "no hoist",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-07-A",
+    "domain": "engineering",
+    "intent": "Repair under pressure",
+    "circumstances": "quiet workshop",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-07-B",
+    "domain": "engineering",
+    "intent": "Repair under pressure",
+    "circumstances": "opponents approaching",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-08-A",
+    "domain": "engineering",
+    "intent": "Assist mechanic",
+    "circumstances": "relevant expertise",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "ENG-08-B",
+    "domain": "engineering",
+    "intent": "Assist mechanic",
+    "circumstances": "no relevant expertise",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-01-A",
+    "domain": "social",
+    "intent": "Negotiate access",
+    "circumstances": "credible leverage",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-01-B",
+    "domain": "social",
+    "intent": "Negotiate access",
+    "circumstances": "no leverage",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-02-A",
+    "domain": "social",
+    "intent": "Persuade guard to surrender",
+    "circumstances": "guard surrounded",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-02-B",
+    "domain": "social",
+    "intent": "Persuade guard to surrender",
+    "circumstances": "guard has safe escape",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-03-A",
+    "domain": "social",
+    "intent": "Obtain testimony",
+    "circumstances": "witness trusts party",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-03-B",
+    "domain": "social",
+    "intent": "Obtain testimony",
+    "circumstances": "witness fears retaliation",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-04-A",
+    "domain": "social",
+    "intent": "Impersonate official",
+    "circumstances": "credible credentials",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-04-B",
+    "domain": "social",
+    "intent": "Impersonate official",
+    "circumstances": "known impostor",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-05-A",
+    "domain": "social",
+    "intent": "Calm crowd",
+    "circumstances": "recognized leader",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-05-B",
+    "domain": "social",
+    "intent": "Calm crowd",
+    "circumstances": "unknown stranger",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-06-A",
+    "domain": "social",
+    "intent": "Threaten rival",
+    "circumstances": "credible threat",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-06-B",
+    "domain": "social",
+    "intent": "Threaten rival",
+    "circumstances": "impossible threat",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-07-A",
+    "domain": "social",
+    "intent": "Ask for routine directions",
+    "circumstances": "friendly clerk",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-07-B",
+    "domain": "social",
+    "intent": "Ask for routine directions",
+    "circumstances": "hostile clerk",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-08-A",
+    "domain": "social",
+    "intent": "Secure cooperation",
+    "circumstances": "shared objective",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "SOC-08-B",
+    "domain": "social",
+    "intent": "Secure cooperation",
+    "circumstances": "conflicting objective",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-01-A",
+    "domain": "magic",
+    "intent": "Close barrier",
+    "circumstances": "known geometry and reagent",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-01-B",
+    "domain": "magic",
+    "intent": "Close barrier",
+    "circumstances": "missing required reagent",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-02-A",
+    "domain": "magic",
+    "intent": "Detect presence",
+    "circumstances": "Sensitive trait",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-02-B",
+    "domain": "magic",
+    "intent": "Detect presence",
+    "circumstances": "no relevant perception",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-03-A",
+    "domain": "magic",
+    "intent": "Interpret detected presence",
+    "circumstances": "trained occultist",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-03-B",
+    "domain": "magic",
+    "intent": "Interpret detected presence",
+    "circumstances": "untrained Sensitive",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-04-A",
+    "domain": "magic",
+    "intent": "Disrupt anchor",
+    "circumstances": "accessible pendant",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-04-B",
+    "domain": "magic",
+    "intent": "Disrupt anchor",
+    "circumstances": "inaccessible pendant",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-05-A",
+    "domain": "magic",
+    "intent": "Restore prior state",
+    "circumstances": "known historical reference",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-05-B",
+    "domain": "magic",
+    "intent": "Restore prior state",
+    "circumstances": "no usable reference",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-06-A",
+    "domain": "magic",
+    "intent": "Perform blood ritual",
+    "circumstances": "required blood available",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-06-B",
+    "domain": "magic",
+    "intent": "Perform blood ritual",
+    "circumstances": "substitute unverified",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-07-A",
+    "domain": "magic",
+    "intent": "Contain entity",
+    "circumstances": "verified containment method",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-07-B",
+    "domain": "magic",
+    "intent": "Contain entity",
+    "circumstances": "unknown method",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-08-A",
+    "domain": "magic",
+    "intent": "Repeat ritual",
+    "circumstances": "unchanged failed conditions",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-08-B",
+    "domain": "magic",
+    "intent": "Repeat ritual",
+    "circumstances": "corrected geometry",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-09-A",
+    "domain": "magic",
+    "intent": "Combine advantage sources",
+    "circumstances": "two favorable sources",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-09-B",
+    "domain": "magic",
+    "intent": "Combine advantage sources",
+    "circumstances": "one favorable and one adverse",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-10-A",
+    "domain": "magic",
+    "intent": "Use exceptional roll",
+    "circumstances": "feasible extraordinary effect",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  },
+  {
+    "id": "MAG-10-B",
+    "domain": "magic",
+    "intent": "Use exceptional roll",
+    "circumstances": "physically impossible effect",
+    "default_rating": 4,
+    "questions": [
+      "feasibility",
+      "roll_required",
+      "skill",
+      "difficulty",
+      "advantage",
+      "action_scope",
+      "success_effect",
+      "failure_effect",
+      "missing_information",
+      "rule_reference"
+    ]
+  }
+]
