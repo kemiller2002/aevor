@@ -24,9 +24,9 @@ Industrialization creates unprecedented opportunities to investigate supernatura
 
 Teams of modern researchers may accelerate investigations that once took individuals decades. Nevertheless, history-dependent, consciousness-dependent and otherwise unobserved conditions may frustrate experimental replication. Modernity does not invalidate ancient knowledge, and ancient knowledge does not invalidate modernity.
 
-## Supernatural visibility and secrecy
+## Supernatural visibility and public understanding
 
-The default explanation for incomplete public understanding combines natural obscurity (difficult observation, reproduction and explanation), fragmented knowledge, cultural normalization (effects encountered without recognition), and public controversy (competing interpretations of openly discussed phenomena). Deliberate secrecy exists where specific people or institutions have incentives to conceal knowledge; do not assume a coordinated worldwide conspiracy or universal veil.
+The default explanation for incomplete public understanding combines natural obscurity (difficult observation, reproduction and explanation), fragmented knowledge, cultural normalization (effects encountered without recognition), and public controversy (competing interpretations of openly discussed phenomena). These four mechanisms are the approved model. Deliberate secrecy is explicitly rejected as an explanation for humanity's incomplete understanding of the supernatural. No coordinated concealment, universal veil, or institutional suppression is required. Ordinary private information or individual secrets are not a setting-wide mechanism of supernatural obscurity.
 
 An illustrative 1927 Chicago newspaper might report an unexplained occurrence that scientists investigate, religious figures interpret, skeptics dismiss and criminals recognize as a commercial opportunity. The mystery is not necessarily that something happened, but what happened and why.
 
