@@ -1,0 +1,12 @@
+# Aevor adjudication benchmark
+Use frozen design/playtest/aevor-0.1.md and cases-100.json. Fixtures are deliberately sparse; missing information is a legitimate finding, not permission to invent facts. Default rating is illustrative only, not proof of relevant skill. 
+## Independent execution
+Launch three independent fresh-context agents (or human GMs) with only baseline and cases. No shared answers, no discussion, no prior reports. Each returns one JSON record per case: id, feasibility (certain/possible/impossible/underdetermined), roll_required (yes/no/underdetermined), skill, difficulty (7/9/11/13/other/null), advantage (normal/advantage/disadvantage/underdetermined), action_scope, success_effect, failure_effect, missing_information, rule_reference, assumptions. Distinguish explicit rule from inference. Do not change baseline. Save each output separately. 
+## Comparison
+Validate all 100 unique IDs per reviewer. Report pairwise exact agreement and unanimous agreement by categorical field, including underdetermined; separately report missing information frequency and agreement conditional on determinate responses. Compare difficulty only when both require rolls; report absolute difference and denominator. Compare paired A/B direction, not just exact answers. Review narrative effects for semantic compatibility with a blinded fourth reviewer; do not treat wording differences as defects. Report disagreement by domain and case, with rule references. No claim of independent human validation from AI agents. 
+## Provisional targets
+Feasibility and roll requirement >=90% pairwise agreement; advantage >=90%; difficulty within 2 >=90% on comparable cases; no explicit rule contradictions. Targets are proposals, not established standards. High agreement on underdetermined is not success; enrich fixtures and rerun separately. 
+## Deliverables
+Raw reviewer JSON, comparison script, reproducible report, ranked ambiguity register, minimal proposed changes in separate draft. Preserve 0.1 unchanged. Commit all artifacts and report blockers. No fabricated runs. 
+## Status
+100 unique fixtures validated locally, 16 each combat/medicine/investigation/engineering/social and 20 magic. Independent reviewer execution not yet performed. Additional adversarial fixtures for card farming and Resolve timing needed; these are not covered comprehensively by the 100 cases.
