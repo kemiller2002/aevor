@@ -1,0 +1,28 @@
+# Research pass 12: Luggage and regional trade
+2026-12-01. Read pass 11 and material-culture/luggage-and-travel-equipment-plan.md from default branch. Both regional README paths returned 404; searches for luggage and Chicago 1927 returned no matches. Full prior corpus not audited. This pass addresses the explicit unresolved luggage price and maker gap, not a claim of globally optimal priority.
+
+## Dated price register
+Primary source: The New Yorker, December 31 1927, printed p5, PDF p7, Macy's advertisement, https://upload.wikimedia.org/wikipedia/commons/c/cd/TheNewYorker31Dec1927.pdf#page=7 . Extracted text consulted, original page image not independently inspected. New York retail offers, not Chicago prices or evidence of ownership prevalence. Late December only; do not backdate exact offers.
+| ID | Item | USD | Features |
+|---|---|---:|---|
+| L01 | Oshkosh Chief wardrobe trunk | 159 | Full size, canvas exterior, rollers |
+| L02 | Divided pigskin case | 69.50 | Imported, 28 inches, opens flat |
+| L03 | Cowhide kit bag | 74.50 | Imported, russet, cloth lining, 26 inches |
+| L04 | Mustang leather weekend case | 34.50 | Matching hatbox available, moire lining |
+| L05 | Matching square hatbox | 29.50 | Moire lining |
+Matching pair $64. At illustrative $40 weekly gross wage, trunk 3.975 weeks; pair 1.6 weeks. Premium selection not representative of all travelers. Advertising emphasized both appearance and surviving rough baggage handling; north/south holiday travel including Miami and Montreal. No inferred baggage fees.
+
+## Rural Illinois locality: Chatsworth
+Primary source: Chatsworth Plaindealer July 7 1927, PDF p5, Garrity & Baldwin clearance advertisement, https://www.chatswortharealibraryil.org/files/0c3d202e7/1927-07-07.pdf#page=5 . Extracted text. Trunks, suitcases and club bags offered at 10% discount, no base price. Copy explicitly contrasts borrowing with buying. Evidence of local retail access and marketing, not actual borrowing prevalence. Livingston County is an extended rural catchment rather than core northeastern Illinois. Clothing and luggage sold together. Retailer profile: name and town verified by ad; street address, ownership and hours unresolved.
+
+## Regional faction dossiers and relationship register
+- WI-LUG-01 Hartmann Trunk Company, Racine. Historical baseline from History of Racine County (1916), printed p482, PDF p171 https://usgenealogyresearch.atwebpages.com/Wisconsin/Racine/bios_racinebellecity_1916-312-621.pdf#page=171 and transcription https://wisconsingenealogy.net/racine/hartmann-trunk.htm . Reports approximately 300 employees, Chicago wholesale office 207 W Jackson Boulevard, retail stores 626 S Michigan and 119 N Wabash, New York wholesale office 16 W 33rd, twelve traveling salesmen, Rite-Hite upright and Berth-High steamer wardrobe products. All are 1916 baseline, not verified 1927 addresses or staffing. Factory manager Wheary mentioned; verify full name and 1927 role before use. Promotional biographical account, not independent labor assessment.
+- WI-LUG-02 Oshkosh Trunk Company. Wisconsin Historical Society corporation index https://www.wisconsinhistory.org/record/corporations/CI56335/oshkosh-trunk-co-the , file O 000656, box 0656. Index only; underlying incorporation and merger records explicitly unavailable online. Oshkosh Chief product advertised by Macy's in 1927 (L01); no verified factory ownership or distribution route.
+- WI-LUG-03 Schmit Brothers Trunk Company. WHS corporate index https://www.wisconsinhistory.org/record/corporations/CI64654/schmit-brothers-trunk-co-ltd ; letterhead https://www.wisconsinhistory.org/record/image/W01353D , PH 4908.11, 14 x 6 cm, catalog marks NO COPYRIGHT - UNITED STATES. Letterhead depicts reinforced trunk, straps and clasps; date unspecified, collection range not artifact date. Catalog description only, image not independently inspected. Corporate index not proof of 1927 operation. Secondary lead https://billheads.blogspot.com/2011/03/billhead-of-month-schmit-bros-trunks.html reports 1926 Belber acquisition; unverified, do not canonize until corporate records or trade press corroboration.
+- CHI-LUG-01 Sears Roebuck: Henry Ford artifact 510864, object 2020.0.1.56, spring/summer 1927 catalog https://www.thehenryford.org/collections/explore/artifact/510864 . Catalog record verified; luggage pages not examined. Nearby-year comparator https://oldcatalogs.com/sears-1926-fw/page/450/ , fall/winter 1926 p450, OCR unreliable; shows leather and fiber cases, pockets, frames, gendered sizing. Do not extract uncertain prices or label as 1927.
+## Chronology
+1916 Hartmann Racine–Chicago–NY sales network documented; 1926 Sears luggage catalog comparator and unverified Schmit acquisition lead; spring/summer 1927 Sears catalog artifact; July 7 Chatsworth sale; December 31 Macy's premium luggage offers. No inferred continuity of earlier addresses.
+## Fictional overlays (not history)
+A luggage repairer or traveling salesperson can identify materials, repairs and maker marks; a rural retailer can provide ordinary knowledge of local customers subject to plausible access. Matching cases may establish a lead but never prove identity. Skilled ordinary people remain useful independently of supernatural abilities. No real company accused of occult or criminal conduct.
+## Gaps and next steps
+Locate Chicago 1927 city directories and local retail advertisements to verify Hartmann addresses and budget prices; verify Belber corporate relationships; find Indiana and South Bend retailers, actual railway baggage allowances, automobile fitted cases and item-level interiors. No original scan images independently inspected. No new mechanics approved.
