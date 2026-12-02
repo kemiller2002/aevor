@@ -1,0 +1,2753 @@
+{
+  "version": 1,
+  "policy": "docs/website/original-artwork-policy.md",
+  "scope": "Proposed production targets; not publication approvals",
+  "assets": [
+    {
+      "id": "AEV-ART-CHR-0001",
+      "title": "Eleanor Voss: facial portrait",
+      "priority": 1,
+      "status": "in_revision",
+      "brief": "Independently depict Eleanor Voss: facial portrait using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-CHR-0001-V001",
+        "AEV-ART-CHR-0001-V002",
+        "AEV-ART-CHR-0001-V003"
+      ],
+      "next": "V004 isolated costume study; no unapproved image input"
+    },
+    {
+      "id": "AEV-ART-CHR-0002",
+      "title": "Eleanor Voss: everyday full body",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Eleanor Voss: everyday full body using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0001"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0003",
+      "title": "Eleanor Voss: professional clothing",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Eleanor Voss: professional clothing using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0001"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0004",
+      "title": "Eleanor Voss: expression and orientation study",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Eleanor Voss: expression and orientation study using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0001"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0005",
+      "title": "Eleanor Voss: professional action",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Eleanor Voss: professional action using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0001"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0006",
+      "title": "Jack Mercer: facial portrait",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Jack Mercer: facial portrait using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0007",
+      "title": "Jack Mercer: everyday full body",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Jack Mercer: everyday full body using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0006"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0008",
+      "title": "Jack Mercer: professional clothing",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Jack Mercer: professional clothing using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0006"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0009",
+      "title": "Jack Mercer: expression and orientation study",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Jack Mercer: expression and orientation study using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0006"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0010",
+      "title": "Jack Mercer: professional action",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Jack Mercer: professional action using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0006"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0011",
+      "title": "Isaiah Brooks: facial portrait",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Isaiah Brooks: facial portrait using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0012",
+      "title": "Isaiah Brooks: everyday full body",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Isaiah Brooks: everyday full body using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0011"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0013",
+      "title": "Isaiah Brooks: professional clothing",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Isaiah Brooks: professional clothing using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0011"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0014",
+      "title": "Isaiah Brooks: expression and orientation study",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Isaiah Brooks: expression and orientation study using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0011"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0015",
+      "title": "Isaiah Brooks: professional action",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Isaiah Brooks: professional action using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0011"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0016",
+      "title": "Clara Whitmore: facial portrait",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Clara Whitmore: facial portrait using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0017",
+      "title": "Clara Whitmore: everyday full body",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Clara Whitmore: everyday full body using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0016"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0018",
+      "title": "Clara Whitmore: professional clothing",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Clara Whitmore: professional clothing using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0016"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0019",
+      "title": "Clara Whitmore: expression and orientation study",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Clara Whitmore: expression and orientation study using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0016"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0020",
+      "title": "Clara Whitmore: professional action",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Clara Whitmore: professional action using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0016"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0021",
+      "title": "Protector (identity pending): facial portrait",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Protector (identity pending): facial portrait using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0022",
+      "title": "Protector (identity pending): everyday full body",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Protector (identity pending): everyday full body using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0021"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0023",
+      "title": "Protector (identity pending): professional clothing",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Protector (identity pending): professional clothing using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0021"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0024",
+      "title": "Protector (identity pending): expression and orientation study",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Protector (identity pending): expression and orientation study using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0021"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CHR-0025",
+      "title": "Protector (identity pending): professional action",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Protector (identity pending): professional action using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-CHR-0021"
+      ],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0001",
+      "title": "Chicago street daylight",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Chicago street daylight using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0002",
+      "title": "Chicago street night",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Chicago street night using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0003",
+      "title": "Chicago skyline",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Chicago skyline using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0004",
+      "title": "Chicago river",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Chicago river using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0005",
+      "title": "Jazz club",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Jazz club using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0006",
+      "title": "Speakeasy",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Speakeasy using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0007",
+      "title": "Grand hotel ballroom",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Grand hotel ballroom using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0008",
+      "title": "University",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict University using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0009",
+      "title": "Research laboratory",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Research laboratory using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0010",
+      "title": "Library",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Library using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0011",
+      "title": "Private study",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Private study using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0012",
+      "title": "Railroad station",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Railroad station using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0013",
+      "title": "Passenger train",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Passenger train using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0014",
+      "title": "Industrial district",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Industrial district using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0015",
+      "title": "Warehouse",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Warehouse using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0016",
+      "title": "Residential neighborhood",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Residential neighborhood using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0017",
+      "title": "Great Lakes waterfront",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Great Lakes waterfront using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ENV-0018",
+      "title": "Airfield",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Airfield using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0001",
+      "title": "Warehouse confrontation",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Warehouse confrontation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0002",
+      "title": "Automobile pursuit",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Automobile pursuit using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0003",
+      "title": "Train pursuit",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Train pursuit using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0004",
+      "title": "Criminal negotiation",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Criminal negotiation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0005",
+      "title": "Crime scene investigation",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Crime scene investigation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0006",
+      "title": "Private gathering infiltration",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Private gathering infiltration using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0007",
+      "title": "Structural collapse rescue",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Structural collapse rescue using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0008",
+      "title": "Supernatural confrontation",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Supernatural confrontation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0009",
+      "title": "Civilian protection",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Civilian protection using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0010",
+      "title": "Emergency magical intervention",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Emergency magical intervention using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0011",
+      "title": "Unfamiliar terrain expedition",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Unfamiliar terrain expedition using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0012",
+      "title": "Dangerous boundary crossing",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Dangerous boundary crossing using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0013",
+      "title": "Hidden civilization discovery",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Hidden civilization discovery using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0014",
+      "title": "Expedition return",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Expedition return using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ACT-0015",
+      "title": "Victory celebration",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Victory celebration using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0001",
+      "title": "Copper Window apparatus",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Copper Window apparatus using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0002",
+      "title": "Copper Window operation",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Copper Window operation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0003",
+      "title": "Copper Window result",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Copper Window result using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0004",
+      "title": "Hidden Seam apparatus",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Hidden Seam apparatus using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0005",
+      "title": "Hidden Seam result",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Hidden Seam result using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0006",
+      "title": "Quiet Steel operation",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Quiet Steel operation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0007",
+      "title": "Quiet Steel result",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Quiet Steel result using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0008",
+      "title": "Object Provenance operation",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Object Provenance operation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0009",
+      "title": "Object Provenance result",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Object Provenance result using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0010",
+      "title": "Stable Interface operation",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Stable Interface operation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0011",
+      "title": "Stable Interface result",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Stable Interface result using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0012",
+      "title": "Return Beacon apparatus",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Return Beacon apparatus using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0013",
+      "title": "Return Beacon operation",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Return Beacon operation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0014",
+      "title": "Controlled experiment setup",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Controlled experiment setup using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0015",
+      "title": "Controlled experiment observation",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Controlled experiment observation using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0016",
+      "title": "Apprenticeship",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Apprenticeship using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0017",
+      "title": "Research notebook",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Research notebook using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-MAG-0018",
+      "title": "Failed experiment consequences",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Failed experiment consequences using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0001",
+      "title": "Spatial impossibility interior",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Spatial impossibility interior using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0002",
+      "title": "Spatial impossibility exterior",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Spatial impossibility exterior using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0003",
+      "title": "Overlapping realities interior",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Overlapping realities interior using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0004",
+      "title": "Overlapping realities landscape",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Overlapping realities landscape using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0005",
+      "title": "Unfamiliar natural environment A",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Unfamiliar natural environment A using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0006",
+      "title": "Unfamiliar natural environment B",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Unfamiliar natural environment B using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0007",
+      "title": "Extraplanar civilization A",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Extraplanar civilization A using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0008",
+      "title": "Extraplanar civilization B",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Extraplanar civilization B using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0009",
+      "title": "Temporal relationships",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Temporal relationships using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0010",
+      "title": "Constructed plane",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Constructed plane using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0011",
+      "title": "Extraordinary natural phenomenon",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Extraordinary natural phenomenon using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-COS-0012",
+      "title": "Beyond reality expedition",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Beyond reality expedition using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0001",
+      "title": "Primordials",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Primordials using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0002",
+      "title": "Extraplanar beings",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Extraplanar beings using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0003",
+      "title": "Humanity",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Humanity using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0004",
+      "title": "Altered humanity",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Altered humanity using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0005",
+      "title": "Animals",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Animals using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0006",
+      "title": "Enhanced creatures",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Enhanced creatures using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0007",
+      "title": "Aberrations",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Aberrations using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0008",
+      "title": "Undead",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Undead using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0009",
+      "title": "Ghosts",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Ghosts using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0010",
+      "title": "Echoes",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Echoes using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0011",
+      "title": "Living artifacts",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Living artifacts using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-ECO-0012",
+      "title": "Constructs",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Constructs using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0001",
+      "title": "They Have Noticed",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict They Have Noticed using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0002",
+      "title": "Fortune Smiles",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Fortune Smiles using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0003",
+      "title": "The Missing Piece",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict The Missing Piece using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0004",
+      "title": "World catalog selection 4",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World catalog selection 4 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0005",
+      "title": "World catalog selection 5",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World catalog selection 5 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0006",
+      "title": "World catalog selection 6",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World catalog selection 6 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0007",
+      "title": "World catalog selection 7",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World catalog selection 7 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0008",
+      "title": "World catalog selection 8",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World catalog selection 8 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0009",
+      "title": "World catalog selection 9",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World catalog selection 9 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0010",
+      "title": "World catalog selection 10",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World catalog selection 10 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0011",
+      "title": "World catalog selection 11",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World catalog selection 11 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0012",
+      "title": "World catalog selection 12",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World catalog selection 12 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0013",
+      "title": "Against the Odds",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Against the Odds using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0014",
+      "title": "Just What I Needed",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Just What I Needed using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0015",
+      "title": "A Moment of Clarity",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict A Moment of Clarity using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0016",
+      "title": "Agency catalog selection 4",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency catalog selection 4 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0017",
+      "title": "Agency catalog selection 5",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency catalog selection 5 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0018",
+      "title": "Agency catalog selection 6",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency catalog selection 6 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0019",
+      "title": "Agency catalog selection 7",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency catalog selection 7 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0020",
+      "title": "Agency catalog selection 8",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency catalog selection 8 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0021",
+      "title": "Agency catalog selection 9",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency catalog selection 9 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0022",
+      "title": "Agency catalog selection 10",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency catalog selection 10 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0023",
+      "title": "Agency catalog selection 11",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency catalog selection 11 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-CARD-0024",
+      "title": "Agency catalog selection 12",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency catalog selection 12 using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0001",
+      "title": "Period camera",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Period camera using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0002",
+      "title": "Investigator equipment",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Investigator equipment using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0003",
+      "title": "Electrical engineer toolkit",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Electrical engineer toolkit using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0004",
+      "title": "Aviator equipment",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Aviator equipment using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0005",
+      "title": "Expedition equipment",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Expedition equipment using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0006",
+      "title": "Medical equipment",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Medical equipment using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0007",
+      "title": "Planar observation instrument",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Planar observation instrument using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0008",
+      "title": "Spatial detection instrument",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Spatial detection instrument using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0009",
+      "title": "Experimental focus",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Experimental focus using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0010",
+      "title": "Return Beacon apparatus",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Return Beacon apparatus using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0011",
+      "title": "Unidentified historical artifact",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Unidentified historical artifact using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-EQ-0012",
+      "title": "Magical research apparatus",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Magical research apparatus using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0001",
+      "title": "Impossible geometry logo",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Impossible geometry logo using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0002",
+      "title": "Scholarly seal logo",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Scholarly seal logo using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0003",
+      "title": "Architectural monogram",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Architectural monogram using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0004",
+      "title": "Adventure hero",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Adventure hero using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0005",
+      "title": "Mystery hero",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Mystery hero using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0006",
+      "title": "Character hero",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Independently depict Character hero using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0007",
+      "title": "Character ensemble",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Character ensemble using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0008",
+      "title": "Core rulebook cover",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Core rulebook cover using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0009",
+      "title": "Starter adventure cover",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Starter adventure cover using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0010",
+      "title": "Social discovery",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Social discovery using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0011",
+      "title": "Social action",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Social action using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0012",
+      "title": "Social character",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Social character using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0013",
+      "title": "World card back",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict World card back using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    },
+    {
+      "id": "AEV-ART-BRAND-0014",
+      "title": "Agency card back",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Independently depict Agency card back using original text-only Aevor brief; expand before generation.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "format-specific",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null
+    }
+  ]
+}
