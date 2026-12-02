@@ -668,7 +668,7 @@
       "id": "AEV-ART-ENV-0009",
       "title": "Research laboratory",
       "priority": 1,
-      "status": "planned",
+      "status": "claimed",
       "brief": "Independently depict Research laboratory using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -680,7 +680,15 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "claim": {
+        "worker": "codex-lab-triptych-1202",
+        "records": [
+          "AEV-ART-ENV-0009-V001",
+          "AEV-ART-ENV-0009-V002",
+          "AEV-ART-ENV-0009-V003"
+        ]
+      }
     },
     {
       "id": "AEV-ART-ENV-0010",
