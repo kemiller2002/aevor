@@ -12,7 +12,56 @@
       "binaryTransferred": false,
       "status": "candidate",
       "lineage": "unverified"
+    },
+    {
+      "id": "AEV-ART-ENV-0001-V001",
+      "record": "production/AEV-ART-ENV-0001-V001.md",
+      "filename": "AEV-ART-ENV-0001-V001.png",
+      "sha256": "db6306a6b73001d357b73ef6a8db0a35ff9ff93e89da21c384f000985d318afe",
+      "width": 1536,
+      "height": 1024,
+      "storage": "AEV-ART-ENV-0001-V001-master.zip (private owner archive; member AEV-ART-ENV-0001-V001.png)",
+      "binaryTransferred": false,
+      "privateArchiveVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Original text-only generation; no visual inputs."
+    },
+    {
+      "id": "AEV-ART-CHR-0001-V001",
+      "record": "production/AEV-ART-CHR-0001-V001.md",
+      "filename": "a_detailed_painted_character_sheet_illustration_on.png",
+      "sha256": "16080c1e3bc37ebefec6d46930af21491b610cdc9a4ab409943c0d8cfc9c0c5e",
+      "width": 1536,
+      "height": 1024,
+      "storage": "Generating conversation per existing production record; current bytes not independently reverified.",
+      "binaryTransferred": false,
+      "status": "candidate",
+      "lineage": "See original production record; continuity and publication require owner review."
+    },
+    {
+      "id": "AEV-ART-CHR-0001-V002",
+      "record": "production/AEV-ART-CHR-0001-V002.md",
+      "filename": "a_highly_detailed_painted_character_continuity_she.png",
+      "sha256": "d50c17be806ab125641d9995dd9d1f7cd919ac0965e2117d35396dbbdde5b1ad",
+      "width": 1536,
+      "height": 1024,
+      "storage": "Generating conversation per existing production record; current bytes not independently reverified.",
+      "binaryTransferred": false,
+      "status": "candidate",
+      "lineage": "See original production record; continuity and publication require owner review."
+    },
+    {
+      "id": "AEV-ART-CHR-0001-V004",
+      "record": "production/AEV-ART-CHR-0001-V004.md",
+      "filename": "a_painterly_oil_style_portrait_figure_painting_on.png",
+      "sha256": "b3a087162ae50f974d42967995646c58d7bba736c588387c8c60725e1d8aca82",
+      "width": 1024,
+      "height": 1536,
+      "storage": "Generating conversation per existing production record; current bytes not independently reverified.",
+      "binaryTransferred": false,
+      "status": "candidate",
+      "lineage": "See original production record; continuity and publication require owner review."
     }
   ],
-  "note": "Reconcile V001/V002 records before claiming complete manifest."
+  "note": "Existing Eleanor entries transcribed from production records; see per-entry verification status."
 }

@@ -23,9 +23,10 @@
       "records": [
         "AEV-ART-CHR-0001-V001",
         "AEV-ART-CHR-0001-V002",
-        "AEV-ART-CHR-0001-V003"
+        "AEV-ART-CHR-0001-V003",
+        "AEV-ART-CHR-0001-V004"
       ],
-      "next": "V004 isolated costume study in clean text-only context; current image-bearing session cannot certify exclusion of prior candidates",
+      "next": "V004 candidate exists. Reconcile existing worker claim before releasing; owner review pending.",
       "claim": {
         "worker": "chat-art-2026-12-02-1039",
         "record": "AEV-ART-CHR-0001-V004"
@@ -507,27 +508,27 @@
       "id": "AEV-ART-ENV-0001",
       "title": "Chicago street daylight",
       "priority": 1,
-      "status": "claimed",
+      "status": "awaiting_review",
       "brief": "Independently depict Chicago street daylight using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
-      "file": null,
-      "sha256": null,
+      "file": "AEV-ART-ENV-0001-V001.png",
+      "sha256": "db6306a6b73001d357b73ef6a8db0a35ff9ff93e89da21c384f000985d318afe",
       "records": [
-        "production/AEV-ART-ENV-0001-brief.md"
+        "production/AEV-ART-ENV-0001-brief.md",
+        "production/AEV-ART-ENV-0001-V001.md"
       ],
-      "next": "Generate in clean text-only context; no prior image inputs",
-      "claim": {
-        "worker": "codex-d7c63ee3d6ae",
-        "record": "AEV-ART-ENV-0001-V001"
-      }
+      "next": "Owner creative review; retain full-height 3:2 framing. Private original verified."
     },
     {
       "id": "AEV-ART-ENV-0002",

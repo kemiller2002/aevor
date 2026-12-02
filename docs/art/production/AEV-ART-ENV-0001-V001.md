@@ -1,0 +1,19 @@
+# AEV-ART-ENV-0001-V001 | Chicago street, daylight
+
+2026-12-02. Candidate awaiting owner creative review. For Aevor web and print editorial use. Fictional composite block; no recurring identities or canonical location established.
+
+## Submitted written brief
+
+Create one original landscape editorial painting, 3:2, 1536 × 1024 target. Aevor, Chicago early autumn 1927. From the shadow of a sidewalk corner look obliquely across a pair of straight streetcar tracks to a sunlit brick commercial block, recessed doorways, cream stone lintels and modest canvas awnings, a clear quiet expanse of sky upper left for later web copy. A burgundy and cream single electric streetcar approaches in middle distance, wheels aligned to its rails, one slender trolley pole trailing back and touching the wire above its track. An older open touring automobile parked by the far curb and an upright closed sedan, both narrow wheels and separate fenders. The human center of interest is a delivery worker steadying a tilted wooden box of pears as a shopper catches one loose pear. Natural understated gestures and anatomy; other passersby small. Anonymous people, cloche and simple straight skirt just below knee, cloth cap and chambray work shirt. Civilization in ordinary good working order. Cool petrol shadows, green awnings, golden brick, airy light, painterly editorial realism, legible masses and expressive economical brushwork. Frame action within center two thirds; prioritize the pear exchange over vehicle detailing. No typography, signage lettering, logos, titles, fantasy effects, signature or border. Fictional composite block. Use only this written description. No visual references or creator imitation.
+
+## Original and sources
+
+OpenAI image generation, new raster from text only. No images retrieved or supplied, no parent, no edit, no layers or postprocessing. Output execution identifier 442f7fba-a81a-4c97-9fff-bc34aa5435a0; separate model generation identifier unavailable. Original output name exec-442f7fba-a81a-4c97-9fff-bc34aa5435a0.png. RGB PNG 1536 × 1024, 3,046,489 bytes. SHA-256 db6306a6b73001d357b73ef6a8db0a35ff9ff93e89da21c384f000985d318afe. AEV-ART-ENV-0001-V001-master.zip (private owner archive; member AEV-ART-ENV-0001-V001.png). Reopened the saved archive and verified original member digest. Archive SHA-256 5fa6031f9917fdce2386181470009b56a773b6d10436aa65105c47646d84b27c. Public repository holds metadata only. No additional binary transfer required for creative review.
+
+Sources: existing daylight scene brief in this directory; research/history/great-lakes-1927/research-pass-08-transportation.md, research-pass-09-automobiles.md and research-pass-13-clothing-retail.md. Aevor original artwork policy and sophisticated occult direction. Owner supplied design direction; agent developed pear exchange and staging from the existing brief. No external image or visual similarity search used.
+
+## Review
+
+Alt text: A shopper reaches for a fallen pear as a delivery worker steadies a crate. Behind them, a red streetcar passes sunlit brick shops and parked automobiles.
+
+The gesture, faces and crate read clearly. Subtle background figures and the two vehicle silhouettes support the date. Trolley pole meets wire; exact rolling stock and livery unverified. No prominent readable marks or recognizable fictional characters observed. No supernatural operation or rules implied. Warm brick and cool shadows separate foreground from traffic. At 300 ppi native size is 5.12 × 3.41 inches. Preserve the lower edge around the pear; 16:9 center crops lose it. Upper-left sky is interrupted by foliage and wire; use adjacent web text or test a dedicated crop. Physical print proof, independent rights review and owner publication approval outstanding. First candidate, no revisions. Next independent environment: check night street against existing unregistered work before generating, then skyline. Recheck live queues first.
