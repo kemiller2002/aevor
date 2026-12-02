@@ -570,27 +570,27 @@
       "id": "AEV-ART-ENV-0004",
       "title": "Chicago river",
       "priority": 1,
-      "status": "claimed",
+      "status": "awaiting_review",
       "brief": "Independently depict Chicago river using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
-      "file": null,
-      "sha256": null,
+      "file": "AEV-ART-ENV-0004-V001.png",
+      "sha256": "4e3bbf71b8267c96d8a9b66d2378f8d6b1ea157ccb25ece937175936ab3f8efb",
       "records": [
-        "production/AEV-ART-ENV-0004-brief.md"
+        "production/AEV-ART-ENV-0004-brief.md",
+        "production/AEV-ART-ENV-0004-V001.md"
       ],
-      "next": "Generate from the researched written brief in a fresh text-only execution. No character or continuity dependency.",
-      "claim": {
-        "worker": "codex-d7c63ee3d6ae-river",
-        "record": "AEV-ART-ENV-0004-V001"
-      }
+      "next": "Owner creative review of downtown composition and degree of implied menace."
     },
     {
       "id": "AEV-ART-ENV-0005",
