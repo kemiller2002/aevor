@@ -116,19 +116,26 @@
       "id": "AEV-ART-CHR-0006",
       "title": "Jack Mercer: facial portrait",
       "priority": 1,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Jack Mercer: facial portrait using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "portrait",
-      "dimensions": null,
+      "dimensions": [
+        1024,
+        1536
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "81d0692714daa116034c2dff49610c0654f732ec30ae26008f5c7ac5d7fc3fdf",
+      "records": [
+        "AEV-ART-CHR-0006-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-CHR-0007",
@@ -534,37 +541,51 @@
       "id": "AEV-ART-ENV-0002",
       "title": "Chicago street night",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Chicago street night using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "45e1697ef7d81d417743728bf02c85445bd1825c1392b960d62a4a325722a8ea",
+      "records": [
+        "AEV-ART-ENV-0002-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ENV-0003",
       "title": "Chicago skyline",
       "priority": 2,
-      "status": "planned",
+      "status": "in_revision",
       "brief": "Independently depict Chicago skyline using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1672,
+        941
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "aca01abcf29da334e1367d86919cce22356ea3aba587480d4f987f9cd3508bc5",
+      "records": [
+        "AEV-ART-ENV-0003-V001"
+      ],
+      "next": "Recover the historical target and revise only after review; a saved attempt already exists."
     },
     {
       "id": "AEV-ART-ENV-0004",
@@ -596,7 +617,7 @@
       "id": "AEV-ART-ENV-0005",
       "title": "Jazz club",
       "priority": 2,
-      "status": "planned",
+      "status": "blocked",
       "brief": "Independently depict Jazz club using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -608,13 +629,14 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "next": "The checkpoint records prior jazz club work. The available pianist and club scenes may be tied to character or other scene requests; resolve the original task and file before regenerating."
     },
     {
       "id": "AEV-ART-ENV-0006",
       "title": "Speakeasy",
       "priority": 2,
-      "status": "planned",
+      "status": "blocked",
       "brief": "Independently depict Speakeasy using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -626,43 +648,58 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "next": "The checkpoint records prior speakeasy work. Multiple speakeasy files also belong to other briefs; identify the intended environment candidate before regenerating."
     },
     {
       "id": "AEV-ART-ENV-0007",
       "title": "Grand hotel ballroom",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Grand hotel ballroom using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "7b7695d3a3d5bf7ec8e67fe36ccb3d76d70a4381bdfbeeae72ef7049b9a4652f",
+      "records": [
+        "AEV-ART-ENV-0007-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ENV-0008",
       "title": "University",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict University using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "0785c375310ed2be817193834066f53449ab080ea71971be1c69d17bd7c2d6e0",
+      "records": [
+        "AEV-ART-ENV-0008-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ENV-0009",
@@ -693,79 +730,107 @@
       "id": "AEV-ART-ENV-0010",
       "title": "Library",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Library using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "539b7cb82138451a7a6304ba7e717f2923084311057284afc4b1239d3ccfc05b",
+      "records": [
+        "AEV-ART-ENV-0010-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ENV-0011",
       "title": "Private study",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Private study using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "f077609890d51dd9f6c00a931d26bb565f4fcdd744e75822be3bdaa5d0003838",
+      "records": [
+        "AEV-ART-ENV-0011-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ENV-0012",
       "title": "Railroad station",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Railroad station using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "fba57bf2838f247efe2cbf04991fb5b207a2bf9890ad64946627d7ac8a1c59ab",
+      "records": [
+        "AEV-ART-ENV-0012-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ENV-0013",
       "title": "Passenger train",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Passenger train using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "c3664c73df8f0e02511f3477ccdc740c7e7000a34ec67dbeb3a8bae951f2dbf7",
+      "records": [
+        "AEV-ART-ENV-0013-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ENV-0014",
       "title": "Industrial district",
       "priority": 2,
-      "status": "planned",
+      "status": "blocked",
       "brief": "Independently depict Industrial district using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -777,7 +842,8 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "next": "The checkpoint records prior industrial district work. No unambiguous industrial district candidate was found. Check the production conversation and off-brief attempts before regenerating."
     },
     {
       "id": "AEV-ART-ENV-0015",
@@ -808,7 +874,7 @@
       "id": "AEV-ART-ENV-0016",
       "title": "Residential neighborhood",
       "priority": 2,
-      "status": "planned",
+      "status": "blocked",
       "brief": "Independently depict Residential neighborhood using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -820,223 +886,314 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "next": "The checkpoint records prior residential neighborhood work. No unambiguous residential neighborhood candidate was found. Check the production conversation and off-brief attempts before regenerating."
     },
     {
       "id": "AEV-ART-ENV-0017",
       "title": "Great Lakes waterfront",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Great Lakes waterfront using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1672,
+        941
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "532e6f63263f95932f51b3218662e3f3f8a8c538a6ca6e94a961430b472748ed",
+      "records": [
+        "AEV-ART-ENV-0017-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ENV-0018",
       "title": "Airfield",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Airfield using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1672,
+        941
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "35596ca6bace501ae764e1895709d919d57fdd6f70e0ad434c88f88a6408a25e",
+      "records": [
+        "AEV-ART-ENV-0018-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0001",
       "title": "Warehouse confrontation",
       "priority": 1,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Warehouse confrontation using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1672,
+        941
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "ab944aa635bdaedf38ba06793108cc4a1acdf79fb1fb76fd5b9352e068837e8f",
+      "records": [
+        "AEV-ART-ACT-0001-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0002",
       "title": "Automobile pursuit",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Automobile pursuit using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1671,
+        941
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "f5934d38c0b6cf8b76aac95c0958d8294fea91ff4a1c6780a396d1df613457a2",
+      "records": [
+        "AEV-ART-ACT-0002-V001",
+        "AEV-ART-ACT-0002-V002"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0003",
       "title": "Train pursuit",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Train pursuit using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1672,
+        941
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "c9d5bbbfdab9f0dcee61e4be194fc279a9c39d09aa9e5521ea01e304647028c8",
+      "records": [
+        "AEV-ART-ACT-0003-V001",
+        "AEV-ART-ACT-0003-V002"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0004",
       "title": "Criminal negotiation",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Criminal negotiation using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1671,
+        941
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "f3bfe5b353e1c1815286bd9c5435d02243f83892536575671502fdba64d92895",
+      "records": [
+        "AEV-ART-ACT-0004-V001",
+        "AEV-ART-ACT-0004-V002"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0005",
       "title": "Crime scene investigation",
       "priority": 1,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Crime scene investigation using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1670,
+        941
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "ad0ed815508de44afdd5eb0ecc1bf3dc2d14fe3d6489b2834d4742706b9c21d7",
+      "records": [
+        "AEV-ART-ACT-0005-V001",
+        "AEV-ART-ACT-0005-V002"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0006",
       "title": "Private gathering infiltration",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Private gathering infiltration using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1670,
+        942
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "15b8ca403cab4ee3c83509dcba471f6c0dbb10724efd48a6f37052861d7776cb",
+      "records": [
+        "AEV-ART-ACT-0006-V001",
+        "AEV-ART-ACT-0006-V002",
+        "AEV-ART-ACT-0006-V003"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0007",
       "title": "Structural collapse rescue",
       "priority": 1,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Structural collapse rescue using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1670,
+        942
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "456195971ecaea4fd65e7c8c5472e899a4a6cbbba7e471c8b8f3652cc0565d3a",
+      "records": [
+        "AEV-ART-ACT-0007-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0008",
       "title": "Supernatural confrontation",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Supernatural confrontation using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1672,
+        941
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "2d0d3c479bf4116d2182ce626ecf1efccfbccb61ac6c5fc6be6a0f9585632905",
+      "records": [
+        "AEV-ART-ACT-0008-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0009",
       "title": "Civilian protection",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Civilian protection using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1671,
+        941
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "1a4b57fe4fdb425df9ad9039669c61c54f944e92b914c5156b12c2d4a449b9b9",
+      "records": [
+        "AEV-ART-ACT-0009-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0010",
       "title": "Emergency magical intervention",
       "priority": 1,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Emergency magical intervention using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1672,
+        941
+      ],
       "dependencies": [],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": "26e8ff1c2af94ddda45c562fa3dc11bc0e8125cc7e937b25456f07b479e4261d",
+      "records": [
+        "AEV-ART-ACT-0010-V001"
+      ],
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
     },
     {
       "id": "AEV-ART-ACT-0011",
@@ -2784,5 +2941,6 @@
       "file": null,
       "sha256": null
     }
-  ]
+  ],
+  "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md"
 }
