@@ -570,7 +570,7 @@
       "id": "AEV-ART-ENV-0004",
       "title": "Chicago river",
       "priority": 1,
-      "status": "claimed",
+      "status": "brief_ready",
       "brief": "Independently depict Chicago river using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -583,10 +583,10 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "claim": {
-        "worker": "codex-d7c63ee3d6ae",
-        "record": "AEV-ART-ENV-0004-brief"
-      }
+      "records": [
+        "production/AEV-ART-ENV-0004-brief.md"
+      ],
+      "next": "Generate from the researched written brief in a fresh text-only execution. No character or continuity dependency."
     },
     {
       "id": "AEV-ART-ENV-0005",
