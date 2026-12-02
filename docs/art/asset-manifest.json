@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "AEV-ART-CHR-0001-V003",
+      "record": "production/AEV-ART-CHR-0001-V003.md",
+      "filename": "a_detailed_painted_character_continuity_sheet_in_a.png",
+      "sha256": "9a3dd1077ca866a8d317c17cd35256c5c9694bd3fefde60189f7dcae325ef548",
+      "width": 1536,
+      "height": 1024,
+      "storage": "conversation storage per production record; not independently reverified",
+      "binaryTransferred": false,
+      "status": "candidate",
+      "lineage": "unverified"
+    }
+  ],
+  "note": "Reconcile V001/V002 records before claiming complete manifest."
+}
