@@ -776,7 +776,7 @@
       "id": "AEV-ART-ENV-0015",
       "title": "Warehouse",
       "priority": 1,
-      "status": "planned",
+      "status": "claimed",
       "brief": "Independently depict Warehouse using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -788,7 +788,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "claim": {
+        "worker": "d7c63ee3-warehouse",
+        "record": "AEV-ART-ENV-0015-V001"
+      }
     },
     {
       "id": "AEV-ART-ENV-0016",
