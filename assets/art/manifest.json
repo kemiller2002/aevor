@@ -1,0 +1,118 @@
+{
+  "schema": "aevor-art-manifest/1",
+  "updated": "2026-12-02",
+  "policy": "docs/website/original-artwork-policy.md",
+  "notes": "Inventory of Aevor production visuals. Status values are factual records, not aspirations. Only the owner can approve; no entry below is approved. Hashes are SHA-256 of original bytes. 'binary_in_repository: false' means the bytes are not stored here and the recorded hash comes from the cited record.",
+  "statuses": {
+    "candidate": "Created and preserved; awaiting owner review. Not approved for continuity input or publication.",
+    "candidate-lineage-unknown": "Candidate whose input lineage cannot be established (ART-ORIG-004/005). Cannot be approved; may not be used as a continuity input.",
+    "quarantined": "Earlier prototype held under ART-ORIG-005 pending lineage and distinctiveness review.",
+    "prototype-unreviewed": "Pre-policy repository prototype; provenance and review not yet recorded.",
+    "approved": "Owner-approved after all reviews passed. Requires a completed approval block.",
+    "rejected": "Reviewed and rejected; preserved for the record."
+  },
+  "assets": [
+    {
+      "id": "AEV-ART-CHR-0001-V001",
+      "title": "Eleanor Voss continuity sheet, candidate 1",
+      "subject": "character:eleanor-voss",
+      "status": "candidate-lineage-unknown",
+      "record": "docs/art/production/AEV-ART-CHR-0001-V001.md",
+      "creation": {"method": "OpenAI image generation in another conversation", "generation_id": "cd109ec5-0b06-46cc-a87a-44e7a74a9c6d"},
+      "inputs": [],
+      "lineage": "unknown",
+      "lineage_note": "No images knowingly supplied, but automatic context lineage and exact prompt not exposed.",
+      "binary_in_repository": false,
+      "files": [{"role": "master-raster", "path": null, "original_name": "a_detailed_painted_character_sheet_illustration_on.png", "sha256": "16080c1e3bc37ebefec6d46930af21491b610cdc9a4ab409943c0d8cfc9c0c5e", "bytes": 1749682, "mime": "image/png", "width": 1536, "height": 1024}],
+      "reviews": {"originality": "pending", "historical": "pending", "rights": "pending", "quality": "assistant-reviewed-defects"},
+      "approval": {"owner_approved": false, "approved_by": null, "date": null},
+      "publishable": false
+    },
+    {
+      "id": "AEV-ART-CHR-0001-V002",
+      "title": "Eleanor Voss continuity sheet, candidate 2",
+      "subject": "character:eleanor-voss",
+      "status": "candidate-lineage-unknown",
+      "record": "docs/art/production/AEV-ART-CHR-0001-V002.md",
+      "creation": {"method": "OpenAI image generation in another conversation", "generation_id": "91e814b6-db5e-462a-a82c-e0cb42730d13"},
+      "inputs": [],
+      "lineage": "unknown",
+      "lineage_note": "Automatic context lineage not exposed.",
+      "binary_in_repository": false,
+      "files": [{"role": "master-raster", "path": null, "original_name": "a_highly_detailed_painted_character_continuity_she.png", "sha256": "d50c17be806ab125641d9995dd9d1f7cd919ac0965e2117d35396dbbdde5b1ad", "bytes": 2092766, "mime": "image/png", "width": 1536, "height": 1024}],
+      "reviews": {"originality": "pending", "historical": "pending", "rights": "pending", "quality": "assistant-reviewed-defects"},
+      "approval": {"owner_approved": false, "approved_by": null, "date": null},
+      "publishable": false
+    },
+    {
+      "id": "AEV-ART-CHR-0001-V003",
+      "title": "Eleanor Voss continuity sheet, candidate 3",
+      "subject": "character:eleanor-voss",
+      "status": "candidate-lineage-unknown",
+      "record": "docs/art/production/AEV-ART-CHR-0001-V003.md",
+      "creation": {"method": "OpenAI image generation in another conversation", "generation_id": "9ab65676-9d13-4ce3-92ef-4e743cf0b5c4"},
+      "inputs": [],
+      "lineage": "unknown",
+      "lineage_note": "Automatic context lineage not exposed.",
+      "binary_in_repository": false,
+      "files": [{"role": "master-raster", "path": null, "original_name": "a_detailed_painted_character_continuity_sheet_in_a.png", "sha256": "9a3dd1077ca866a8d317c17cd35256c5c9694bd3fefde60189f7dcae325ef548", "bytes": 2117784, "mime": "image/png", "width": 1536, "height": 1024}],
+      "reviews": {"originality": "pending", "historical": "pending", "rights": "pending", "quality": "assistant-reviewed-defects"},
+      "approval": {"owner_approved": false, "approved_by": null, "date": null},
+      "publishable": false
+    },
+    {
+      "id": "AEV-ART-CHR-0001-V004",
+      "title": "Eleanor Voss continuity sheet, candidate 4 (hand-authored procedural painting)",
+      "subject": "character:eleanor-voss",
+      "status": "candidate",
+      "record": "docs/art/production/AEV-ART-CHR-0001-V004.md",
+      "creation": {
+        "method": "Hand-authored procedural painting: geometry, colours and brushwork typed as numbers in source code, rendered to SVG and rasterised. No generative image model.",
+        "generation_id": null,
+        "author": "Claude (AI assistant) in a Claude Code session, at owner request",
+        "generator": [
+          {"path": "scripts/art/figure3d.py", "sha256": "a02cdd7f7fc8a7065c74a78671779034a28bedcb6e54e442e640f6c1a599b94e"},
+          {"path": "scripts/art/aev_art_chr_0001_v004.py", "sha256": "b59ebe409c28de20c1576d99cb0012453549782da3d85a6966d6f36385e9e700"},
+          {"path": "scripts/art/render_svg.js", "sha256": "91f06c635d800c001c9737530b353b58a062145c89dc22fb2394da4a680d03d5"}
+        ],
+        "toolchain": "Python 3.13.18; Playwright 1.63.0; Chromium 158.0.8127.36",
+        "deterministic": true
+      },
+      "inputs": [],
+      "lineage": "text-only",
+      "lineage_note": "No image of any kind was retrieved, viewed or supplied. V001-V003 were never available to this session and were not viewed.",
+      "binary_in_repository": true,
+      "files": [
+        {"role": "editable-source", "path": "assets/art/characters/AEV-ART-CHR-0001/V004/AEV-ART-CHR-0001-V004.svg", "sha256": "0ebe91fa42745196cff710988372c9206dedbacd08408bfd12837c540b1e4e35", "bytes": 7334830, "mime": "image/svg+xml", "width": 3400, "height": 2200},
+        {"role": "master-raster", "path": "assets/art/characters/AEV-ART-CHR-0001/V004/AEV-ART-CHR-0001-V004.png", "sha256": "d2b838c188cb928c6d53a171d8fb7588c8d8decf7cc691d0932cf04e175b74a6", "bytes": 10747944, "mime": "image/png", "width": 3400, "height": 2200}
+      ],
+      "reviews": {"originality": "pending-independent", "historical": "pending", "rights": "pending", "quality": "assistant-self-reviewed"},
+      "approval": {"owner_approved": false, "approved_by": null, "date": null},
+      "publishable": false,
+      "alt_text": "Painted character continuity sheet for Eleanor Voss, a young 1927 electrical engineer with a chestnut side-parted bob, shown front, three-quarter, profile and back in a charcoal hip-length jacket, ivory blouse with oxblood tie, deep teal straight skirt, seamed stockings and brown oxfords, with three expression studies, a leather instrument case, test meter, notebook and pen, felt cloche and colour swatches."
+    },
+    {"id": "AEVOR-ART-01", "title": "Adventure Hero prototype", "status": "quarantined", "record": "docs/website/asset-recovery-register.md", "inputs": [], "lineage": "unknown", "binary_in_repository": false,
+     "files": [{"role": "master-raster", "path": null, "sha256": "4745be85face0abf0de53d13344511d4ab5498bb87712d6f93ad1dea2cccb3c1"}],
+     "reviews": {"originality": "pending", "historical": "pending", "rights": "pending", "quality": "pending"}, "approval": {"owner_approved": false, "approved_by": null, "date": null}, "publishable": false},
+    {"id": "AEVOR-ART-02", "title": "Mystery Library prototype", "status": "quarantined", "record": "docs/website/asset-recovery-register.md", "inputs": [], "lineage": "unknown", "binary_in_repository": false,
+     "files": [{"role": "master-raster", "path": null, "sha256": "21c95c3217e729f941aadf440702663465a6aa0108f2d4e84239bda92ad19c14"}],
+     "reviews": {"originality": "pending", "historical": "pending", "rights": "pending", "quality": "pending"}, "approval": {"owner_approved": false, "approved_by": null, "date": null}, "publishable": false},
+    {"id": "AEVOR-ART-03", "title": "World Exploration prototype", "status": "quarantined", "record": "docs/website/asset-recovery-register.md", "inputs": [], "lineage": "unknown", "binary_in_repository": false,
+     "files": [{"role": "master-raster", "path": null, "sha256": "bbd184d4fb96d076e938a54af9e7a4fa6a9608d24634378b421facd39912c626"}],
+     "reviews": {"originality": "pending", "historical": "pending", "rights": "pending", "quality": "pending"}, "approval": {"owner_approved": false, "approved_by": null, "date": null}, "publishable": false},
+    {"id": "AEVOR-ART-04", "title": "Card Prototypes image", "status": "quarantined", "record": "docs/website/asset-recovery-register.md", "inputs": [], "lineage": "unknown", "binary_in_repository": false,
+     "files": [{"role": "master-raster", "path": null, "sha256": "bbe2399a7458e060dbf43e112b3b48434e0ccc4a320c7d56186b01c903c30fb2"}],
+     "reviews": {"originality": "pending", "historical": "pending", "rights": "pending", "quality": "pending"}, "approval": {"owner_approved": false, "approved_by": null, "date": null}, "publishable": false},
+    {"id": "AEV-CARD-PROTO-SET", "title": "SVG card prototypes and template (pre-policy, generated by scripts/generate-cards.fsx)", "status": "prototype-unreviewed", "record": "docs/website/asset-recovery-register.md", "inputs": [], "lineage": "text-only", "lineage_note": "Generated from assets/cards/definitions/prototypes.json and the SVG template; authorship and review not yet recorded.", "binary_in_repository": true,
+     "files": [
+       {"role": "editable-source", "path": "assets/cards/prototypes/a-moment-of-clarity.svg", "sha256": "75d2a97e18d84021b8153cd880fadaa85ddb905f7017d4a249f1ddef8f61d3cb", "bytes": 1510, "mime": "image/svg+xml"},
+       {"role": "editable-source", "path": "assets/cards/prototypes/against-the-odds.svg", "sha256": "1c5a20cf848d8c85e82d7195f9eab0c6a7886a12eec407a4796803a45aa9b8b2", "bytes": 1337, "mime": "image/svg+xml"},
+       {"role": "editable-source", "path": "assets/cards/prototypes/fortune-smiles.svg", "sha256": "8ac6d718f90da6ea5aadd2e3589c293e50301b800840cec048b1ee222d46bc0b", "bytes": 1840, "mime": "image/svg+xml"},
+       {"role": "editable-source", "path": "assets/cards/prototypes/just-what-i-needed.svg", "sha256": "37219a1340d19d7f6d84dd4d15b99e72222a2787d643f9028e020d6e5a6030aa", "bytes": 1582, "mime": "image/svg+xml"},
+       {"role": "editable-source", "path": "assets/cards/prototypes/the-missing-piece.svg", "sha256": "f6e36ad7c2aa520a0e6acef18ce45cb6adf7f9978684d4ecb0d97002fc15a444", "bytes": 1991, "mime": "image/svg+xml"},
+       {"role": "editable-source", "path": "assets/cards/prototypes/they-have-noticed.svg", "sha256": "7967db63dd45762775036ca5a4ccba7c6e6641a94fa4b7bf36caa0be41abd635", "bytes": 1898, "mime": "image/svg+xml"},
+       {"role": "editable-source", "path": "assets/cards/templates/prototype.svg", "sha256": "22f1a7b02de5144a10baed7533d63ebc0f2c585458f4fabd4ea79535370d0acc", "bytes": 1122, "mime": "image/svg+xml"}
+     ],
+     "reviews": {"originality": "pending", "historical": "n/a", "rights": "pending", "quality": "pending"}, "approval": {"owner_approved": false, "approved_by": null, "date": null}, "publishable": false}
+  ]
+}
