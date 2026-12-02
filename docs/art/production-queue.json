@@ -7,7 +7,7 @@
       "id": "AEV-ART-CHR-0001",
       "title": "Eleanor Voss: facial portrait",
       "priority": 1,
-      "status": "in_revision",
+      "status": "claimed",
       "brief": "Independently depict Eleanor Voss: facial portrait using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -25,7 +25,11 @@
         "AEV-ART-CHR-0001-V002",
         "AEV-ART-CHR-0001-V003"
       ],
-      "next": "V004 isolated costume study in clean text-only context; current image-bearing session cannot certify exclusion of prior candidates"
+      "next": "V004 isolated costume study in clean text-only context; current image-bearing session cannot certify exclusion of prior candidates",
+      "claim": {
+        "worker": "chat-art-2026-12-02-1039",
+        "record": "AEV-ART-CHR-0001-V004"
+      }
     },
     {
       "id": "AEV-ART-CHR-0002",
