@@ -1,0 +1,15 @@
+# Original artwork policy
+Owner directive, 2026-12-02. Mandatory for all Aevor commercial production. Supersedes conflicting reference-use permissions in the art bible and earlier website specifications.
+
+- ART-ORIG-001 All published visual assets must be independently created for Aevor, including illustrations, maps, logos, diagrams, icons, card art, decorative elements and marketing artwork. No third-party reference images as production assets.
+- ART-ORIG-002 Generate from original written briefs grounded in Aevor lore and factual historical research. Do not supply third-party images to generation or editing tools, trace them, recreate their distinctive compositions, or imitate recognizable creator or franchise styles. Historical facts may inform original designs.
+- ART-ORIG-003 Exclude REF-001–051 from production inputs, public outputs and production asset directories. Preserve only separately restricted audit records where appropriate; do not redistribute. Earlier art-bible reference assignments are superseded.
+- ART-ORIG-004 Only approved independently created Aevor assets may serve as visual continuity inputs. Record all input asset IDs and provenance. Unknown input lineage blocks approval.
+- ART-ORIG-005 Quarantine earlier generated prototypes, including the four newly generated illustrations, until their input lineage and distinctiveness are reviewed. Regenerate from text-only briefs if lineage cannot be established. Do not assume generation alone establishes independence.
+- ART-ORIG-006 Record stable ID, written brief, creation method, generation identifier if available, tool, input lineage, original file hash, revisions, human contributions, rights/terms review, reviewer and approval. Preserve original bytes and editable sources where available.
+- ART-ORIG-007 Independently review recognizable characters, composition, silhouettes, props, marks and distinctive visual expression for concerning similarities. Use similarity searches where appropriate as screening, not proof. Reject and regenerate questionable assets; cosmetic alterations are insufficient.
+- ART-ORIG-008 Review historical plausibility, visual quality and Aevor continuity separately from originality. Document corrections and re-review.
+- ART-ORIG-009 Build validation must reject missing provenance, unapproved assets, prohibited reference IDs and unknown lineage. Inspect actual rendered pages and release packages for unauthorized assets. Reconcile all website and publishing requirements with this policy.
+- ART-ORIG-010 No claim of guaranteed uniqueness, copyright protection or legal clearance based solely on AI generation or similarity checks. Obtain appropriate rights review before commercial release. Owner approval required for final publication.
+
+Acceptance: inventory every production visual; document lineage and independent review; remove prohibited inputs; regenerate unresolved assets; verify build gates and rendered outputs. This policy does not itself establish that existing artwork has passed review or that implementation is complete.
