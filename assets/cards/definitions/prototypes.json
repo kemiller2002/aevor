@@ -1,0 +1,56 @@
+[
+  {
+    "id": "they-have-noticed",
+    "title": "They Have Noticed",
+    "deck": "World",
+    "effects": "Encounter: +3 detecting concealed observers. Reward: Discover, Deceive. Resonance: Capable intelligence becomes aware. Legacy: Existing observer renews interest.",
+    "art": "<path d=\"M25 145V25H165V145 M95 25V145 M25 85H165\"/><path d=\"M40 145Q45 100 65 100Q85 100 90 145 M52 85Q65 65 78 85L85 92H45Z M110 145Q115 105 135 105Q155 105 160 145 M120 90L135 70L150 90Z\"/>",
+    "status": "prototype",
+    "rulesVersion": "2026-11-30-prototype"
+  },
+  {
+    "id": "fortune-smiles",
+    "title": "Fortune Smiles",
+    "deck": "World",
+    "effects": "Encounter: +3 exploiting existing opportunity. Reward: Exploit, Support. Resonance: Unexpected beneficial opportunity. Legacy: Earlier accomplishment bears fruit.",
+    "art": "<path d=\"M20 145V65Q95 -20 170 65V145 M40 145V70Q95 5 150 70V145 M65 145V78Q95 35 125 78V145 M95 75V145 M65 145L20 155 M125 145L170 155\"/>",
+    "status": "prototype",
+    "rulesVersion": "2026-11-30-prototype"
+  },
+  {
+    "id": "the-missing-piece",
+    "title": "The Missing Piece",
+    "deck": "World",
+    "effects": "Encounter: +3 investigating existing uncertainty. Reward: Discover, Exploit. Resonance: Unexpected phenomenon reveals useful information. Legacy: Independent research provides insight.",
+    "art": "<circle cx=\"95\" cy=\"80\" r=\"55\"/><ellipse cx=\"95\" cy=\"80\" rx=\"24\" ry=\"55\" transform=\"rotate(40 95 80)\"/><ellipse cx=\"95\" cy=\"80\" rx=\"24\" ry=\"55\" transform=\"rotate(-40 95 80)\"/><path d=\"M20 80H170 M95 10V150\"/><circle cx=\"95\" cy=\"80\" r=\"8\"/>",
+    "status": "prototype",
+    "rulesVersion": "2026-11-30-prototype"
+  },
+  {
+    "id": "against-the-odds",
+    "title": "Against the Odds",
+    "deck": "Agency",
+    "effects": "Effect: +5 after unsuccessful result.",
+    "art": "<path d=\"M25 145H165 M45 145V110H145V145 M110 110V40L145 25L165 65H110 M40 110L60 75L95 95L80 110 M50 70Q45 40 70 35Q95 40 90 70Q70 95 50 70Z\"/>",
+    "status": "prototype",
+    "rulesVersion": "2026-11-30-prototype"
+  },
+  {
+    "id": "just-what-i-needed",
+    "title": "Just What I Needed",
+    "deck": "Agency",
+    "effects": "Effect: Establish possession of a plausible ordinary item, not a unique or rare item.",
+    "art": "<rect x=\"20\" y=\"35\" width=\"150\" height=\"110\" rx=\"8\"/><rect x=\"30\" y=\"45\" width=\"130\" height=\"90\"/><circle cx=\"65\" cy=\"75\" r=\"20\"/><path d=\"M79 89L110 120 M110 55H150V100H110Z M115 60H145 M115 68H145\"/>",
+    "status": "prototype",
+    "rulesVersion": "2026-11-30-prototype"
+  },
+  {
+    "id": "a-moment-of-clarity",
+    "title": "A Moment of Clarity",
+    "deck": "Agency",
+    "effects": "Effect: Recognize a relevant overlooked connection.",
+    "art": "<path d=\"M25 30L145 20L165 135L45 150Z M35 45L140 35 M40 55L100 49 M50 125L150 115\"/><circle cx=\"75\" cy=\"85\" r=\"12\"/><circle cx=\"125\" cy=\"70\" r=\"12\"/><circle cx=\"120\" cy=\"105\" r=\"12\"/><path d=\"M87 82L113 73 M85 94L109 101 M125 82L121 93\"/>",
+    "status": "prototype",
+    "rulesVersion": "2026-11-30-prototype"
+  }
+]
