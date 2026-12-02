@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "asset": "AEV-ART-CHR-0001",
+      "record": "AEV-ART-CHR-0001-V003",
+      "type": "creative_direction",
+      "decision": "Retain facial identity and painterly style; refine 1927 clothing",
+      "continuityApproved": false,
+      "publicationApproved": false
+    }
+  ]
+}
