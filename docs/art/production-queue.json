@@ -25,7 +25,7 @@
         "AEV-ART-CHR-0001-V002",
         "AEV-ART-CHR-0001-V003"
       ],
-      "next": "V004 isolated costume study; no unapproved image input"
+      "next": "V004 isolated costume study in clean text-only context; current image-bearing session cannot certify exclusion of prior candidates"
     },
     {
       "id": "AEV-ART-CHR-0002",
@@ -503,7 +503,7 @@
       "id": "AEV-ART-ENV-0001",
       "title": "Chicago street daylight",
       "priority": 1,
-      "status": "claimed",
+      "status": "brief_ready",
       "brief": "Independently depict Chicago street daylight using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -516,7 +516,10 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "worker": "chat-2026-12-02-0953"
+      "records": [
+        "production/AEV-ART-ENV-0001-brief.md"
+      ],
+      "next": "Generate in clean text-only context; no prior image inputs"
     },
     {
       "id": "AEV-ART-ENV-0002",
