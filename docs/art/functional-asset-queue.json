@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "AEV-FUNC-0001",
+      "title": "Starter warehouse floor plan",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0002",
+      "title": "Chicago scenario location map",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0003",
+      "title": "Evidence relationship diagram",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0004",
+      "title": "Copper Window operational diagram",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0005",
+      "title": "Hidden Seam operational diagram",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0006",
+      "title": "Planar topology diagram",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0007",
+      "title": "Combat exchange diagram",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0008",
+      "title": "Resolve roll flow",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0009",
+      "title": "World and Agency card flow",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0010",
+      "title": "Character sheet screen template",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0011",
+      "title": "Character sheet print template",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0012",
+      "title": "GM encounter reference",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0013",
+      "title": "Starter ledger handout",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0014",
+      "title": "Witness handout",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0015",
+      "title": "Research notebook handout",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0016",
+      "title": "Starter quick reference",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0017",
+      "title": "Card layout templates",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    },
+    {
+      "id": "AEV-FUNC-0018",
+      "title": "Accessible icon system",
+      "status": "planned",
+      "requirements": "Editable source, canonical data/rules, original artwork policy, accessibility and print verification"
+    }
+  ]
+}
