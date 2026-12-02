@@ -87,6 +87,45 @@
       "privateArchiveVerified": true,
       "status": "awaiting_review",
       "lineage": "Text-only generator request; no visual references supplied."
+    },
+    {
+      "id": "AEV-ART-ENV-0009-V001",
+      "record": "production/AEV-ART-ENV-0009-V001.md",
+      "filename": "AEV-ART-ENV-0009-V001.png",
+      "sha256": "6f3d7253a9be33ef55f39551440e65de615e47b587f81b7c30d59da85400ab53",
+      "width": 1536,
+      "height": 1024,
+      "storage": "AEV-ART-ENV-0009-direction-masters.zip (private owner archive)",
+      "privateArchiveVerified": true,
+      "binaryTransferred": false,
+      "status": "awaiting_review",
+      "lineage": "Independent text-only generation; no reference images supplied."
+    },
+    {
+      "id": "AEV-ART-ENV-0009-V002",
+      "record": "production/AEV-ART-ENV-0009-V002.md",
+      "filename": "AEV-ART-ENV-0009-V002.png",
+      "sha256": "13a8176599bf922d1a65897fe01164d3007291c79d520164c619235ad52f6087",
+      "width": 1536,
+      "height": 1024,
+      "storage": "AEV-ART-ENV-0009-direction-masters.zip (private owner archive)",
+      "privateArchiveVerified": true,
+      "binaryTransferred": false,
+      "status": "awaiting_review",
+      "lineage": "Independent text-only generation; no reference images supplied."
+    },
+    {
+      "id": "AEV-ART-ENV-0009-V003",
+      "record": "production/AEV-ART-ENV-0009-V003.md",
+      "filename": "AEV-ART-ENV-0009-V003.png",
+      "sha256": "f12ec156b90b6497621e6c9c2f2134aea65db16d3ce871d6981959a303f082d6",
+      "width": 1536,
+      "height": 1024,
+      "storage": "AEV-ART-ENV-0009-direction-masters.zip (private owner archive)",
+      "privateArchiveVerified": true,
+      "binaryTransferred": false,
+      "status": "awaiting_review",
+      "lineage": "Independent text-only generation; no reference images supplied."
     }
   ],
   "note": "Existing Eleanor entries transcribed from production records; see per-entry verification status."

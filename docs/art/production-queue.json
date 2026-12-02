@@ -668,7 +668,7 @@
       "id": "AEV-ART-ENV-0009",
       "title": "Research laboratory",
       "priority": 1,
-      "status": "claimed",
+      "status": "awaiting_review",
       "brief": "Independently depict Research laboratory using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -681,14 +681,13 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "claim": {
-        "worker": "codex-lab-triptych-1202",
-        "records": [
-          "AEV-ART-ENV-0009-V001",
-          "AEV-ART-ENV-0009-V002",
-          "AEV-ART-ENV-0009-V003"
-        ]
-      }
+      "records": [
+        "production/AEV-ART-ENV-0009-V001.md",
+        "production/AEV-ART-ENV-0009-V002.md",
+        "production/AEV-ART-ENV-0009-V003.md"
+      ],
+      "comparison": "docs/art/production/AEV-ART-ENV-0009-direction-trial.md",
+      "next": "Owner compare three parallel compositions before queue-wide adoption; no master selected."
     },
     {
       "id": "AEV-ART-ENV-0010",
