@@ -8,6 +8,39 @@
       "decision": "Retain facial identity and painterly style; refine 1927 clothing",
       "continuityApproved": false,
       "publicationApproved": false
+    },
+    {
+      "asset": "AEV-ART-CHR-0001",
+      "record": "AEV-ART-CHR-0001-V001",
+      "type": "creative_direction",
+      "decision": "Accepted initial character development study",
+      "ownerApproved": true,
+      "date": "2026-12-02",
+      "scope": "Facial appearance, hair, physical characteristics, personality and painterly style approved; clothing refinement outstanding",
+      "continuityApproved": false,
+      "publicationApproved": false
+    },
+    {
+      "asset": "AEV-ART-CHR-0001",
+      "record": "AEV-ART-CHR-0001-V002",
+      "type": "creative_direction",
+      "decision": "Accepted expanded continuity study",
+      "ownerApproved": true,
+      "date": "2026-12-02",
+      "scope": "Facial appearance, hair, physical characteristics, personality and painterly style approved; clothing refinement outstanding",
+      "continuityApproved": false,
+      "publicationApproved": false
+    },
+    {
+      "asset": "AEV-ART-CHR-0001",
+      "record": "AEV-ART-CHR-0001-V003",
+      "type": "creative_direction",
+      "decision": "Preferred character design candidate",
+      "ownerApproved": true,
+      "date": "2026-12-02",
+      "scope": "Facial appearance, hair, physical characteristics, personality and painterly style approved; clothing refinement outstanding",
+      "continuityApproved": false,
+      "publicationApproved": false
     }
   ]
 }
