@@ -507,7 +507,7 @@
       "id": "AEV-ART-ENV-0001",
       "title": "Chicago street daylight",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "claimed",
       "brief": "Independently depict Chicago street daylight using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -523,7 +523,11 @@
       "records": [
         "production/AEV-ART-ENV-0001-brief.md"
       ],
-      "next": "Generate in clean text-only context; no prior image inputs"
+      "next": "Generate in clean text-only context; no prior image inputs",
+      "claim": {
+        "worker": "codex-d7c63ee3d6ae",
+        "record": "AEV-ART-ENV-0001-V001"
+      }
     },
     {
       "id": "AEV-ART-ENV-0002",
