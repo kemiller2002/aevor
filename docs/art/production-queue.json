@@ -503,7 +503,7 @@
       "id": "AEV-ART-ENV-0001",
       "title": "Chicago street daylight",
       "priority": 1,
-      "status": "planned",
+      "status": "claimed",
       "brief": "Independently depict Chicago street daylight using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -515,7 +515,8 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "worker": "chat-2026-12-02-0953"
     },
     {
       "id": "AEV-ART-ENV-0002",
