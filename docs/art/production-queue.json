@@ -776,23 +776,26 @@
       "id": "AEV-ART-ENV-0015",
       "title": "Warehouse",
       "priority": 1,
-      "status": "claimed",
+      "status": "awaiting_review",
       "brief": "Independently depict Warehouse using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
         "publishing"
       ],
       "orientation": "landscape",
-      "dimensions": null,
+      "dimensions": [
+        1536,
+        1024
+      ],
       "dependencies": [],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
-      "file": null,
-      "sha256": null,
-      "claim": {
-        "worker": "d7c63ee3-warehouse",
-        "record": "AEV-ART-ENV-0015-V001"
-      }
+      "file": "AEV-ART-ENV-0015-V001.png",
+      "sha256": "80858390bfbddcdd615e6268fbfb7a93224484de6b112661d229a50a83180d08",
+      "records": [
+        "production/AEV-ART-ENV-0015-V001.md"
+      ],
+      "next": "Owner creative review."
     },
     {
       "id": "AEV-ART-ENV-0016",

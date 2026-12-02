@@ -74,6 +74,19 @@
       "privateArchiveVerified": true,
       "status": "awaiting_review",
       "lineage": "New generation with text-only request; no references or prior images selected."
+    },
+    {
+      "id": "AEV-ART-ENV-0015-V001",
+      "record": "production/AEV-ART-ENV-0015-V001.md",
+      "filename": "AEV-ART-ENV-0015-V001.png",
+      "sha256": "80858390bfbddcdd615e6268fbfb7a93224484de6b112661d229a50a83180d08",
+      "width": 1536,
+      "height": 1024,
+      "storage": "AEV-ART-ENV-0015-V001-master.zip (verified private owner archive)",
+      "binaryTransferred": false,
+      "privateArchiveVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Text-only generator request; no visual references supplied."
     }
   ],
   "note": "Existing Eleanor entries transcribed from production records; see per-entry verification status."
