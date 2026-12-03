@@ -70,7 +70,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0035",
+          "variant": "AEV-ART-CHR-0003-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-CHR-0004",
@@ -110,7 +119,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0121",
+          "variant": "AEV-ART-CHR-0005-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-CHR-0006",
@@ -175,7 +193,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0012",
+          "variant": "AEV-ART-CHR-0008-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-CHR-0009",
@@ -273,7 +300,23 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0095",
+          "variant": "AEV-ART-CHR-0013-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0119",
+          "variant": "AEV-ART-CHR-0013-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-CHR-0014",
@@ -371,7 +414,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0020",
+          "variant": "AEV-ART-CHR-0018-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-CHR-0019",
@@ -535,7 +587,23 @@
         "production/AEV-ART-ENV-0001-brief.md",
         "production/AEV-ART-ENV-0001-V001.md"
       ],
-      "next": "Owner creative review; retain full-height 3:2 framing. Private original verified."
+      "next": "Owner creative review; retain full-height 3:2 framing. Private original verified.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0082",
+          "variant": "AEV-ART-ENV-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0106",
+          "variant": "AEV-ART-ENV-0001-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0002",
@@ -560,7 +628,37 @@
       "records": [
         "AEV-ART-ENV-0002-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0079",
+          "variant": "AEV-ART-ENV-0002-PV03",
+          "confidence": "High",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0015",
+          "variant": "AEV-ART-ENV-0002-PV01",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0039",
+          "variant": "AEV-ART-ENV-0002-PV02",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0105",
+          "variant": "AEV-ART-ENV-0002-PV04",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0003",
@@ -611,7 +709,23 @@
         "production/AEV-ART-ENV-0004-brief.md",
         "production/AEV-ART-ENV-0004-V001.md"
       ],
-      "next": "Owner creative review of downtown composition and degree of implied menace."
+      "next": "Owner creative review of downtown composition and degree of implied menace.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0008",
+          "variant": "AEV-ART-ENV-0004-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0049",
+          "variant": "AEV-ART-ENV-0004-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0005",
@@ -630,7 +744,16 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior jazz club work. The available pianist and club scenes may be tied to character or other scene requests; resolve the original task and file before regenerating."
+      "next": "The checkpoint records prior jazz club work. The available pianist and club scenes may be tied to character or other scene requests; resolve the original task and file before regenerating.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0060",
+          "variant": "AEV-ART-ENV-0005-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0006",
@@ -649,7 +772,16 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior speakeasy work. Multiple speakeasy files also belong to other briefs; identify the intended environment candidate before regenerating."
+      "next": "The checkpoint records prior speakeasy work. Multiple speakeasy files also belong to other briefs; identify the intended environment candidate before regenerating.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0030",
+          "variant": "AEV-ART-ENV-0006-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0007",
@@ -674,7 +806,23 @@
       "records": [
         "AEV-ART-ENV-0007-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0052",
+          "variant": "AEV-ART-ENV-0007-PV01",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0103",
+          "variant": "AEV-ART-ENV-0007-PV02",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0008",
@@ -749,7 +897,16 @@
       "records": [
         "AEV-ART-ENV-0010-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0016",
+          "variant": "AEV-ART-ENV-0010-PV01",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0011",
@@ -774,7 +931,16 @@
       "records": [
         "AEV-ART-ENV-0011-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0055",
+          "variant": "AEV-ART-ENV-0011-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0012",
@@ -799,7 +965,23 @@
       "records": [
         "AEV-ART-ENV-0012-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0057",
+          "variant": "AEV-ART-ENV-0012-PV01",
+          "confidence": "Medium",
+          "relationship": "failed_attempt",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0090",
+          "variant": "AEV-ART-ENV-0012-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0013",
@@ -824,7 +1006,23 @@
       "records": [
         "AEV-ART-ENV-0013-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0006",
+          "variant": "AEV-ART-ENV-0013-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0110",
+          "variant": "AEV-ART-ENV-0013-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0014",
@@ -868,7 +1066,23 @@
       "records": [
         "production/AEV-ART-ENV-0015-V001.md"
       ],
-      "next": "Owner creative review."
+      "next": "Owner creative review.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0048",
+          "variant": "AEV-ART-ENV-0015-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0112",
+          "variant": "AEV-ART-ENV-0015-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0016",
@@ -887,7 +1101,16 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior residential neighborhood work. No unambiguous residential neighborhood candidate was found. Check the production conversation and off-brief attempts before regenerating."
+      "next": "The checkpoint records prior residential neighborhood work. No unambiguous residential neighborhood candidate was found. Check the production conversation and off-brief attempts before regenerating.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0037",
+          "variant": "AEV-ART-ENV-0016-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0017",
@@ -962,7 +1185,16 @@
       "records": [
         "AEV-ART-ACT-0001-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0001",
+          "variant": "AEV-ART-ACT-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ACT-0002",
@@ -1040,7 +1272,30 @@
         "AEV-ART-ACT-0004-V001",
         "AEV-ART-ACT-0004-V002"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0080",
+          "variant": "AEV-ART-ACT-0004-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0101",
+          "variant": "AEV-ART-ACT-0004-PV02",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0107",
+          "variant": "AEV-ART-ACT-0004-PV03",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ACT-0005",
@@ -1066,7 +1321,16 @@
         "AEV-ART-ACT-0005-V001",
         "AEV-ART-ACT-0005-V002"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0071",
+          "variant": "AEV-ART-ACT-0005-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ACT-0006",
@@ -1093,7 +1357,30 @@
         "AEV-ART-ACT-0006-V002",
         "AEV-ART-ACT-0006-V003"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0014",
+          "variant": "AEV-ART-ACT-0006-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0026",
+          "variant": "AEV-ART-ACT-0006-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0088",
+          "variant": "AEV-ART-ACT-0006-PV03",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ACT-0007",
@@ -1211,7 +1498,37 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0028",
+          "variant": "AEV-ART-ACT-0011-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0009",
+          "variant": "AEV-ART-ACT-0011-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0067",
+          "variant": "AEV-ART-ACT-0011-PV03",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0073",
+          "variant": "AEV-ART-ACT-0011-PV04",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ACT-0012",
@@ -1229,7 +1546,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0109",
+          "variant": "AEV-ART-ACT-0012-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ACT-0013",
@@ -1247,7 +1573,30 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0010",
+          "variant": "AEV-ART-ACT-0013-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0065",
+          "variant": "AEV-ART-ACT-0013-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0066",
+          "variant": "AEV-ART-ACT-0013-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R3"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ACT-0014",
@@ -1265,7 +1614,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0062",
+          "variant": "AEV-ART-ACT-0014-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ACT-0015",
@@ -1283,7 +1641,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0022",
+          "variant": "AEV-ART-ACT-0015-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0001",
@@ -1301,7 +1668,30 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0056",
+          "variant": "AEV-ART-MAG-0001-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0013",
+          "variant": "AEV-ART-MAG-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0040",
+          "variant": "AEV-ART-MAG-0001-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0002",
@@ -1319,7 +1709,23 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0003",
+          "variant": "AEV-ART-MAG-0002-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0005",
+          "variant": "AEV-ART-MAG-0002-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0003",
@@ -1391,7 +1797,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0074",
+          "variant": "AEV-ART-MAG-0006-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0007",
@@ -1409,7 +1824,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0042",
+          "variant": "AEV-ART-MAG-0007-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0008",
@@ -1445,7 +1869,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0078",
+          "variant": "AEV-ART-MAG-0009-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0010",
@@ -1517,7 +1950,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0075",
+          "variant": "AEV-ART-MAG-0013-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0014",
@@ -1535,7 +1977,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0069",
+          "variant": "AEV-ART-MAG-0014-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0015",
@@ -1553,7 +2004,30 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0024",
+          "variant": "AEV-ART-MAG-0015-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0100",
+          "variant": "AEV-ART-MAG-0015-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0021",
+          "variant": "AEV-ART-MAG-0015-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0016",
@@ -1571,7 +2045,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0038",
+          "variant": "AEV-ART-MAG-0016-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0017",
@@ -1589,7 +2072,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0047",
+          "variant": "AEV-ART-MAG-0017-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0018",
@@ -1607,7 +2099,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0117",
+          "variant": "AEV-ART-MAG-0018-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0001",
@@ -1625,7 +2126,23 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0091",
+          "variant": "AEV-ART-COS-0001-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0041",
+          "variant": "AEV-ART-COS-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0002",
@@ -1643,7 +2160,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0046",
+          "variant": "AEV-ART-COS-0002-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0003",
@@ -1661,7 +2187,30 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0081",
+          "variant": "AEV-ART-COS-0003-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0096",
+          "variant": "AEV-ART-COS-0003-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0094",
+          "variant": "AEV-ART-COS-0003-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0004",
@@ -1679,7 +2228,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0018",
+          "variant": "AEV-ART-COS-0004-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0005",
@@ -1733,7 +2291,23 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0072",
+          "variant": "AEV-ART-COS-0007-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0099",
+          "variant": "AEV-ART-COS-0007-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0008",
@@ -1841,7 +2415,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0034",
+          "variant": "AEV-ART-ECO-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0002",
@@ -1895,7 +2478,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0118",
+          "variant": "AEV-ART-ECO-0004-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0005",
@@ -1913,7 +2505,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0033",
+          "variant": "AEV-ART-ECO-0005-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0006",
@@ -1931,7 +2532,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0017",
+          "variant": "AEV-ART-ECO-0006-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0007",
@@ -1985,7 +2595,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0111",
+          "variant": "AEV-ART-ECO-0009-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0010",
@@ -2003,7 +2622,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0059",
+          "variant": "AEV-ART-ECO-0010-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0011",
@@ -2043,7 +2671,16 @@
       "records": [
         "production/AEV-ART-ECO-0012-brief.md"
       ],
-      "next": "Generate in clean text-only context; no candidate yet. Verify current recovery cursor and claim before generation."
+      "next": "Generate in clean text-only context; no candidate yet. Verify current recovery cursor and claim before generation.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0122",
+          "variant": "AEV-ART-ECO-0012-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-CARD-0001",
@@ -2061,7 +2698,23 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0087",
+          "variant": "AEV-ART-CARD-0001-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0036",
+          "variant": "AEV-ART-CARD-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-CARD-0002",
@@ -2097,7 +2750,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0054",
+          "variant": "AEV-ART-CARD-0003-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-CARD-0004",
@@ -2493,7 +3155,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0083",
+          "variant": "AEV-ART-EQ-0001-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0002",
@@ -2511,7 +3182,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0044",
+          "variant": "AEV-ART-EQ-0002-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0003",
@@ -2529,7 +3209,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0086",
+          "variant": "AEV-ART-EQ-0003-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0004",
@@ -2547,7 +3236,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0011",
+          "variant": "AEV-ART-EQ-0004-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0005",
@@ -2565,7 +3263,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0050",
+          "variant": "AEV-ART-EQ-0005-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0006",
@@ -2583,7 +3290,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0114",
+          "variant": "AEV-ART-EQ-0006-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0007",
@@ -2601,7 +3317,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0025",
+          "variant": "AEV-ART-EQ-0007-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0008",
@@ -2619,7 +3344,23 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0092",
+          "variant": "AEV-ART-EQ-0008-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0019",
+          "variant": "AEV-ART-EQ-0008-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0009",
@@ -2637,7 +3378,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0098",
+          "variant": "AEV-ART-EQ-0009-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0010",
@@ -2655,7 +3405,23 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0029",
+          "variant": "AEV-ART-EQ-0010-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0102",
+          "variant": "AEV-ART-EQ-0010-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0011",
@@ -2673,7 +3439,37 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0115",
+          "variant": "AEV-ART-EQ-0011-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0002",
+          "variant": "AEV-ART-EQ-0011-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0004",
+          "variant": "AEV-ART-EQ-0011-PV02",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0116",
+          "variant": "AEV-ART-EQ-0011-PV04",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-EQ-0012",
@@ -2691,7 +3487,16 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0084",
+          "variant": "AEV-ART-EQ-0012-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-BRAND-0001",
@@ -2709,7 +3514,30 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0007",
+          "variant": "AEV-ART-BRAND-0001-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0023",
+          "variant": "AEV-ART-BRAND-0001-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0085",
+          "variant": "AEV-ART-BRAND-0001-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        }
+      ]
     },
     {
       "id": "AEV-ART-BRAND-0002",
@@ -2745,7 +3573,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0089",
+          "variant": "AEV-ART-BRAND-0003-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        }
+      ]
     },
     {
       "id": "AEV-ART-BRAND-0004",
@@ -2781,7 +3618,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0077",
+          "variant": "AEV-ART-BRAND-0005-PV01",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1"
+        }
+      ]
     },
     {
       "id": "AEV-ART-BRAND-0006",
@@ -2817,7 +3663,44 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0061",
+          "variant": "AEV-ART-BRAND-0007-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0063",
+          "variant": "AEV-ART-BRAND-0007-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0064",
+          "variant": "AEV-ART-BRAND-0007-PV03",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0097",
+          "variant": "AEV-ART-BRAND-0007-PV04",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0108",
+          "variant": "AEV-ART-BRAND-0007-PV05",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ]
     },
     {
       "id": "AEV-ART-BRAND-0008",
@@ -2925,7 +3808,16 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0045",
+          "variant": "AEV-ART-BRAND-0013-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        }
+      ]
     },
     {
       "id": "AEV-ART-BRAND-0014",
@@ -2943,9 +3835,19 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0120",
+          "variant": "AEV-ART-BRAND-0014-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R5"
+        }
+      ]
     }
   ],
   "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md",
-  "sessionCheckpoint": "session-checkpoint-2026-12-02-ecology.md"
+  "sessionCheckpoint": "session-checkpoint-2026-12-02-ecology.md",
+  "intakeReconciliation": "reconciliation/artwork-reconciliation-report.md"
 }

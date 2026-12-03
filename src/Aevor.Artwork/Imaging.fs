@@ -63,22 +63,29 @@ let perceptualHashes (r: Raster) =
       dct = gray 32 32 |> Hashing.perceptualHash }
 
 /// Flags a flat, uniform band at the bottom, a common symptom of a truncated or incomplete render.
-/// A band that matches an equally flat top band is treated as a deliberate solid background.
+/// A bottom band that matches an equally flat top, left or right edge band is a deliberate solid background.
 let truncationWarnings (r: Raster) =
     let plane = luminance r
     let band = max 2 (r.height / 40)
-    let rowStats y =
-        let row = plane[y * r.width .. (y + 1) * r.width - 1]
-        let mean = Array.average row
-        mean, sqrt (row |> Array.averageBy (fun v -> (v - mean) ** 2.0))
-    let isFlatBand (rows: int list) =
-        let stats = rows |> List.map rowStats
+    let flatStats (values: float[]) =
+        let mean = Array.average values
+        mean, sqrt (values |> Array.averageBy (fun v -> (v - mean) ** 2.0))
+    let row y = plane[y * r.width .. (y + 1) * r.width - 1]
+    let column x = Array.init r.height (fun y -> plane[y * r.width + x])
+    let isFlat (lines: float[] list) =
+        let stats = lines |> List.map flatStats
         let means = stats |> List.map fst
         (stats |> List.forall (fun (_, sd) -> sd < 1.0)) && (List.max means - List.min means) < 1.0, List.average means
-    let bottomFlat, bottomMean = isFlatBand [ r.height - band .. r.height - 1 ]
-    let topFlat, topMean = isFlatBand [ 0 .. band - 1 ]
-    if bottomFlat && not (topFlat && abs (topMean - bottomMean) < 2.0) then
-        [ sprintf "bottom %d rows are a flat uniform band unlike the top edge (possible incomplete render)" band ]
+    let bottomFlat, bottomMean = isFlat [ for y in r.height - band .. r.height - 1 -> row y ]
+    let sideBand = max 2 (r.width / 40)
+    let matchingEdge =
+        [ [ for y in 0 .. band - 1 -> row y ]
+          [ for x in 0 .. sideBand - 1 -> column x ]
+          [ for x in r.width - sideBand .. r.width - 1 -> column x ] ]
+        |> List.map isFlat
+        |> List.exists (fun (flat, mean) -> flat && abs (mean - bottomMean) < 2.0)
+    if bottomFlat && not matchingEdge then
+        [ sprintf "bottom %d rows are a flat uniform band unlike the other edges (possible incomplete render)" band ]
     else
         []
 

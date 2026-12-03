@@ -2987,10 +2987,8 @@
         "dHash": "70d4b23379ccd471",
         "pHash": "d16c26930f4cb93b"
       },
-      "integrity": "decoded-with-warnings",
-      "integrityWarnings": [
-        "bottom 31 rows are a flat uniform band unlike the top edge (possible incomplete render)"
-      ]
+      "integrity": "decoded",
+      "integrityWarnings": []
     },
     {
       "path": "artwork/incoming/B5F21193-3534-4588-ABF4-31E2EBB49809.webp",
