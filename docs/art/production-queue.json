@@ -2027,7 +2027,7 @@
       "id": "AEV-ART-ECO-0012",
       "title": "Constructs",
       "priority": 2,
-      "status": "planned",
+      "status": "claimed",
       "brief": "Independently depict Constructs using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -2039,7 +2039,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "claim": {
+        "worker": "art-review-2026-12-03",
+        "scope": "text-only brief; checkpoint cursor"
+      }
     },
     {
       "id": "AEV-ART-CARD-0001",
