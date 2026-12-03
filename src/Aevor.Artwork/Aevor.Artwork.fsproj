@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>aevor-artwork</AssemblyName>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Formats.fs" />
+    <Compile Include="Hashing.fs" />
+    <Compile Include="Imaging.fs" />
+    <Compile Include="Json.fs" />
+    <Compile Include="Inventory.fs" />
+    <Compile Include="Variants.fs" />
+    <Compile Include="Registry.fs" />
+    <Compile Include="Reports.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Magick.NET-Q8-AnyCPU" Version="14.17.2" />
+  </ItemGroup>
+</Project>
