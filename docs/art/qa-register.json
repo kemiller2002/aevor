@@ -1688,9 +1688,9 @@
       ],
       "assignment": {
         "originalAssignment": "AEV-ART-ACT-0005",
-        "currentAssignment": "AEV-ART-ACT-0005",
+        "currentAssignment": "AEV-ART-EQ-0011",
         "confidence": "Verified",
-        "relationship": "failed_attempt",
+        "relationship": "owner_reassigned",
         "candidateTasks": [
           "AEV-ART-EQ-0011",
           "AEV-ART-ACT-0005",
@@ -1715,7 +1715,7 @@
         ],
         "recommendedUse": "Reassign as artifact-discovery mood image or reference; regenerate ACT-0005 with explicit crime-scene cues",
         "registeredCheck": "Registered as AEV-ART-ACT-0005-V001 (Crime scene investigation). Weak fit: no victim, police, evidence markers or disturbed scene; it is an artifact examination outdoors. Record alt text says 'faintly glowing object on a worktable' - partially matches (glowing object, crate as table).",
-        "note": null
+        "note": "Owner decision OR-07 (2026-12-03): It shows investigators examining an unidentified carved disc, which fits the unidentified historical artifact slot; it has no crime-scene cues."
       },
       "intendedUsage": [
         "social",
@@ -2797,7 +2797,7 @@
         ],
         "recommendedUse": "Composition reference for an ACT-0008 regeneration",
         "registeredCheck": "Registered as AEV-ART-ACT-0008 'Supernatural confrontation'. Literal content matches (group confronting a supernatural opening), but the tentacle vortex violates the brand's 'avoid tentacles' rule, so it does not satisfy the assignment as intended.",
-        "note": null
+        "note": "Owner decision OR-07 (2026-12-03): rejected for this slot; no other slot works because of brand-wide tentacle exclusion."
       },
       "intendedUsage": [],
       "defects": [
@@ -3605,9 +3605,9 @@
       "textTranscribed": [],
       "assignment": {
         "originalAssignment": "AEV-ART-CHR-0001",
-        "currentAssignment": "AEV-ART-CHR-0001",
+        "currentAssignment": "AEV-ART-CHR-0002",
         "confidence": "Verified",
-        "relationship": "useful_alternate",
+        "relationship": "owner_reassigned",
         "candidateTasks": [
           "AEV-ART-CHR-0002",
           "AEV-ART-CHR-0001",
@@ -3632,7 +3632,7 @@
         ],
         "recommendedUse": "Character continuity reference; website character page; rulebook character intro",
         "registeredCheck": "Registered as AEV-ART-CHR-0001-V004 'Eleanor Voss: facial portrait'. Image matches Eleanor's written description very closely, but it is a full-length figure, not a facial portrait; it satisfies CHR-0002 (everyday full body) better.",
-        "note": null
+        "note": "Owner decision OR-07 (2026-12-03): It is a full-length figure, which fits the everyday full-body slot."
       },
       "intendedUsage": [
         "card_art",
@@ -14661,8 +14661,8 @@
       "assignment": {
         "originalAssignment": null,
         "currentAssignment": "AEV-ART-ENV-0006",
-        "confidence": "Medium",
-        "relationship": "ambiguous",
+        "confidence": "High",
+        "relationship": "owner_confirmed_attempt",
         "candidateTasks": [
           "AEV-ART-ENV-0006",
           "AEV-ART-ENV-0005",
@@ -14687,7 +14687,7 @@
         ],
         "recommendedUse": "Website section for investigation gameplay; interior chapter opener",
         "registeredCheck": null,
-        "note": null
+        "note": "Owner confirmed 2026-12-03 (OR-06)."
       },
       "intendedUsage": [
         "interior_print",
@@ -16479,7 +16479,7 @@
         "originalAssignment": null,
         "currentAssignment": "AEV-ART-ENV-0016",
         "confidence": "High",
-        "relationship": "strong_probable",
+        "relationship": "owner_confirmed_attempt",
         "candidateTasks": [
           "AEV-ART-ENV-0016",
           "AEV-ART-ENV-0001"
@@ -16498,7 +16498,7 @@
         ],
         "recommendedUse": "Website section / interior for residential neighbourhood (ENV-0016 is currently blocked - coordinator to check)",
         "registeredCheck": null,
-        "note": null
+        "note": "Owner confirmed 2026-12-03 (OR-06)."
       },
       "intendedUsage": [
         "interior_print",
@@ -23203,8 +23203,8 @@
       "assignment": {
         "originalAssignment": null,
         "currentAssignment": "AEV-ART-ENV-0005",
-        "confidence": "Medium",
-        "relationship": "ambiguous",
+        "confidence": "High",
+        "relationship": "owner_confirmed_attempt",
         "candidateTasks": [
           "AEV-ART-ENV-0005",
           "AEV-ART-ENV-0006",
@@ -23229,7 +23229,7 @@
         ],
         "recommendedUse": "Website section/interior setting art for Chicago nightlife after text fix.",
         "registeredCheck": null,
-        "note": null
+        "note": "Owner confirmed 2026-12-03 (OR-06)."
       },
       "intendedUsage": [
         "interior_print",

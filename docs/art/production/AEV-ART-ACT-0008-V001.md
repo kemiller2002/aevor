@@ -8,3 +8,4 @@ Recovered on December 2, 2026; `candidate`. This is a production record, not a c
 - **Review evidence:** Matches the confrontation slot and subject; the owner liked the retry and advanced. This is creative feedback, not formal approval.
 - **Alt text:** Investigators face a large supernatural opening over damaged stonework.
 - **Next gate:** Verify generator input lineage, any applicable recurring-character continuity, period and lore accuracy, visual quality, and rights before approval. Do not use as a continuity input or publish.
+- **Owner decision:** Owner decision OR-07 (2026-12-03): the tentacle imagery fits no slot under the brand rules, so this image is rejected for ACT-0008. The file is preserved unchanged. ACT-0008 returns to planned.

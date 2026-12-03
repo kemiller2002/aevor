@@ -75,7 +75,10 @@
       "qaSummary": {
         "recommendedRemediation": "R4",
         "assignmentCheck": "useful_alternate"
-      }
+      },
+      "reassignedFrom": "AEV-ART-CHR-0001",
+      "reassignedTo": "AEV-ART-CHR-0002",
+      "ownerDecision": "OR-07 (2026-12-03): moved from AEV-ART-CHR-0001 to AEV-ART-CHR-0002. It is a full-length figure, which fits the everyday full-body slot."
     },
     {
       "id": "AEV-ART-ENV-0004-V001",
@@ -596,7 +599,10 @@
       "qaSummary": {
         "recommendedRemediation": "R4",
         "assignmentCheck": "failed_attempt"
-      }
+      },
+      "reassignedFrom": "AEV-ART-ACT-0005",
+      "reassignedTo": "AEV-ART-EQ-0011",
+      "ownerDecision": "OR-07 (2026-12-03): moved from AEV-ART-ACT-0005 to AEV-ART-EQ-0011. It shows investigators examining an unidentified carved disc, which fits the unidentified historical artifact slot; it has no crime-scene cues."
     },
     {
       "id": "AEV-ART-ACT-0005-V002",
@@ -710,7 +716,7 @@
       "storage": "Original saved in the owner's private Aevor Library. SHA-256 verified against those bytes; no GitHub binary transfer.",
       "binaryTransferred": true,
       "privateArchiveVerified": true,
-      "status": "candidate",
+      "status": "rejected",
       "lineage": "Unverified; ChatGPT-generated Library item. Not approved for reuse.",
       "repositoryPath": "artwork/originals/AEV-ART-ACT-0008-V001.webp",
       "gitBlob": "7a97d796a6a425a0e2acc99b50cf4b56e01b1ad8",
@@ -721,7 +727,8 @@
       "qaSummary": {
         "recommendedRemediation": "R3",
         "assignmentCheck": "failed_attempt"
-      }
+      },
+      "ownerDecision": "OR-07 (2026-12-03): no slot works, because tentacle imagery is excluded brand-wide. Rejected for ACT-0008; the file is preserved unchanged as a composition reference."
     },
     {
       "id": "AEV-ART-ACT-0009-V001",
@@ -734,7 +741,7 @@
       "storage": "Original saved in the owner's private Aevor Library. SHA-256 verified against those bytes; no GitHub binary transfer.",
       "binaryTransferred": true,
       "privateArchiveVerified": true,
-      "status": "candidate",
+      "status": "in_revision",
       "lineage": "Unverified; ChatGPT-generated Library item. Not approved for reuse.",
       "repositoryPath": "artwork/originals/AEV-ART-ACT-0009-V001.webp",
       "gitBlob": "66758b1722107024f3a30880a6df6a96c326618d",
@@ -745,7 +752,8 @@
       "qaSummary": {
         "recommendedRemediation": "R2",
         "assignmentCheck": "failed_attempt"
-      }
+      },
+      "ownerDecision": "OR-07 (2026-12-03): no better slot. It stays in ACT-0009 for R2 revision that repaints the ribbon creature (ART-ORIG-012), or for regeneration."
     },
     {
       "id": "AEV-ART-ACT-0010-V001",
@@ -1905,7 +1913,7 @@
         "task": "AEV-ART-ENV-0006",
         "variantId": "AEV-ART-ENV-0006-PV01",
         "confidence": "Medium",
-        "relationship": "ambiguous",
+        "relationship": "owner_confirmed_attempt",
         "candidateTasks": [
           "AEV-ART-ENV-0006",
           "AEV-ART-ENV-0005",
@@ -1920,7 +1928,8 @@
         "assignmentCheck": "ambiguous"
       },
       "publicationEligibility": "not eligible",
-      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)"
+      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)",
+      "ownerDecision": "OR-06 (2026-12-03): confirmed as the attempt for AEV-ART-ENV-0006"
     },
     {
       "id": "AEV-ART-INC-0031",
@@ -2174,7 +2183,7 @@
         "task": "AEV-ART-ENV-0016",
         "variantId": "AEV-ART-ENV-0016-PV01",
         "confidence": "High",
-        "relationship": "strong_probable",
+        "relationship": "owner_confirmed_attempt",
         "candidateTasks": [
           "AEV-ART-ENV-0016",
           "AEV-ART-ENV-0001"
@@ -2188,7 +2197,8 @@
         "assignmentCheck": "strong_probable"
       },
       "publicationEligibility": "not eligible",
-      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)"
+      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)",
+      "ownerDecision": "OR-06 (2026-12-03): confirmed as the attempt for AEV-ART-ENV-0016"
     },
     {
       "id": "AEV-ART-INC-0038",
@@ -3044,7 +3054,7 @@
         "task": "AEV-ART-ENV-0005",
         "variantId": "AEV-ART-ENV-0005-PV01",
         "confidence": "Medium",
-        "relationship": "ambiguous",
+        "relationship": "owner_confirmed_attempt",
         "candidateTasks": [
           "AEV-ART-ENV-0005",
           "AEV-ART-ENV-0006",
@@ -3059,7 +3069,8 @@
         "assignmentCheck": "ambiguous"
       },
       "publicationEligibility": "not eligible",
-      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)"
+      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)",
+      "ownerDecision": "OR-06 (2026-12-03): confirmed as the attempt for AEV-ART-ENV-0005"
     },
     {
       "id": "AEV-ART-INC-0061",

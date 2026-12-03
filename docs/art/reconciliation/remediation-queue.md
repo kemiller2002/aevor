@@ -247,7 +247,7 @@ Entries requiring work: 143.
 - **Variant:** AEV-ART-CHR-0001-V004
 - **Source file:** `artwork/originals/AEV-ART-CHR-0001-V004.webp` (original filename `35E9E75C-AC6B-45F6-820E-D516A69ED3F2.webp`)
 - **Source SHA-256:** `b3a087162ae50f974d42967995646c58d7bba736c588387c8c60725e1d8aca82`
-- **Original / current assignment:** AEV-ART-CHR-0001 / AEV-ART-CHR-0001 (confidence Verified)
+- **Original / current assignment:** AEV-ART-CHR-0001 / AEV-ART-CHR-0002 (confidence Verified)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R4 — Reassignment. Keep the file and record it against the recommended use. Commission or regenerate separate artwork for the original assignment.
 
@@ -2434,7 +2434,7 @@ Entries requiring work: 143.
 - **Variant:** AEV-ART-ACT-0005-V001
 - **Source file:** `artwork/originals/AEV-ART-ACT-0005-V001.webp` (original filename `5DCBA57A-1C3A-4185-BC9B-51FDF1E8EBC5.webp`)
 - **Source SHA-256:** `ed22136045b3f6dceefa42d9a50c1af44bcce3ee567b5409c75d69f5d603469a`
-- **Original / current assignment:** AEV-ART-ACT-0005 / AEV-ART-ACT-0005 (confidence Verified)
+- **Original / current assignment:** AEV-ART-ACT-0005 / AEV-ART-EQ-0011 (confidence Verified)
 - **Intended usage:** social, website_section
 - **Recommended remediation:** R4 — Reassignment. Keep the file and record it against the recommended use. Commission or regenerate separate artwork for the original assignment.
 
@@ -3613,7 +3613,7 @@ Entries requiring work: 143.
 - **Variant:** AEV-ART-ENV-0006-PV01
 - **Source file:** `artwork/originals/AEV-ART-INC-0030.webp` (original filename `497EC098-499D-4644-94C2-458B24FD91F7.webp`)
 - **Source SHA-256:** `4645f72e08168f982cdca9a45a61a8ec4214d5061d14ca7510f80a4b8944eaec`
-- **Original / current assignment:** none recorded / AEV-ART-ENV-0006 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0006 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
@@ -3708,7 +3708,7 @@ Entries requiring work: 143.
 - **Variant:** AEV-ART-ENV-0005-PV01
 - **Source file:** `artwork/originals/AEV-ART-INC-0060.webp` (original filename `77BD4E80-ADE5-400A-B689-881BCEF0EED8.webp`)
 - **Source SHA-256:** `a369394e41b3ea3703eb924344908af628d899f34718978f63a0ab8dc8f398ad`
-- **Original / current assignment:** none recorded / AEV-ART-ENV-0005 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0005 (confidence High)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 

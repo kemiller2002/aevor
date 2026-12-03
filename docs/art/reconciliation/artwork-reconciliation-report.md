@@ -72,7 +72,7 @@ All distinct generation variants are preserved, and none was discarded.
   - ACT-0008-V001: tentacle rift, a Critical brand defect.
   - ACT-0009-V001: tentacle-like monster.
   - ACT-0004-V001: no visible criminal counterpart.
-  - CHR-0001-V004 ("facial portrait") is a full-length figure; recommend reassignment to CHR-0002, pending owner decision OR-07.
+  - CHR-0001-V004 ("facial portrait") is a full-length figure; moved to CHR-0002 by owner decision OR-07.
 - **Blocked reconciliation holds** (from `review-reconciliation-2026-12-02.md`). Candidates are now identified for owner confirmation:
 
 | Hold | Candidate | Note |
@@ -82,10 +82,10 @@ All distinct generation variants are preserved, and none was discarded.
 | ENV-0016 residential neighbourhood | AEV-ART-INC-0037 | |
 | ENV-0014 industrial district | none found | |
 
-  The holds were not lifted (OR-06).
+  The owner lifted the holds for ENV-0005, ENV-0006 and ENV-0016 (OR-06); those slots are now candidates. ENV-0014 still has no candidate.
 - **Manifest records without repository bytes (12):** AEV-ART-CHR-0001-V001, AEV-ART-CHR-0001-V002, AEV-ART-CHR-0001-V003, AEV-ART-ENV-0001-V001, AEV-ART-ENV-0004-V001, AEV-ART-ENV-0015-V001, AEV-ART-ENV-0009-V001, AEV-ART-ENV-0009-V002, AEV-ART-ENV-0009-V003, AEV-ART-ACT-0003-V002, AEV-ART-ACT-0006-V002, AEV-ART-ACT-0007-V001. Their originals remain in the owner's private library or archives. The only one found in the repository is the probable ENV-0004-V001 re-save.
 - **Previously unassigned library images:** 25 of the 27 saved images listed in the 2026-12-02 reconciliation are present and are now registered with their library titles. Two are absent: "Vintage-Inspired Woman in Teal Skirt" and "1920s Chicago Investigation Desk".
-- **Missing artwork:** 67 of 150 queue tasks have no candidate in the registry or repository. 10 of those (AEV-ART-COS-0008, AEV-ART-COS-0009, AEV-ART-COS-0010, AEV-ART-COS-0011, AEV-ART-COS-0012, AEV-ART-ECO-0002, AEV-ART-ECO-0003, AEV-ART-ECO-0007, AEV-ART-ECO-0008, AEV-ART-ECO-0011) have private-archive recovery references in `recovery-crosswalk-2026-12-02.md` that are not in this repository. The rest are mostly card art (21 of 24 card slots), protector and secondary character portraits, and brand hero and social items.
+- **Missing artwork:** 66 of 150 queue tasks have no candidate in the registry or repository. 10 of those (AEV-ART-COS-0008, AEV-ART-COS-0009, AEV-ART-COS-0010, AEV-ART-COS-0011, AEV-ART-COS-0012, AEV-ART-ECO-0002, AEV-ART-ECO-0003, AEV-ART-ECO-0007, AEV-ART-ECO-0008, AEV-ART-ECO-0011) have private-archive recovery references in `recovery-crosswalk-2026-12-02.md` that are not in this repository. The rest are mostly card art (21 of 24 card slots), protector and secondary character portraits, and brand hero and social items.
 
 ## Quality assurance findings (highlights)
 

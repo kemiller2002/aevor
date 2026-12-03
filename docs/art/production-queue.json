@@ -23,10 +23,9 @@
       "records": [
         "AEV-ART-CHR-0001-V001",
         "AEV-ART-CHR-0001-V002",
-        "AEV-ART-CHR-0001-V003",
-        "AEV-ART-CHR-0001-V004"
+        "AEV-ART-CHR-0001-V003"
       ],
-      "next": "V004 candidate exists. Reconcile existing worker claim before releasing; owner review pending.",
+      "next": "V004 moved to CHR-0002 by owner decision OR-07 (2026-12-03). A true facial portrait is still needed: run brief R-01 in docs/art/regeneration-briefs-2026-12-03.md. The existing worker claim is unverified; confirm or release it before generating.",
       "claim": {
         "worker": "chat-art-2026-12-02-1039",
         "record": "AEV-ART-CHR-0001-V004"
@@ -36,7 +35,7 @@
       "id": "AEV-ART-CHR-0002",
       "title": "Eleanor Voss: everyday full body",
       "priority": 1,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Eleanor Voss: everyday full body using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -50,7 +49,10 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "records": [
+        "AEV-ART-CHR-0001-V004"
+      ]
     },
     {
       "id": "AEV-ART-CHR-0003",
@@ -731,7 +733,7 @@
       "id": "AEV-ART-ENV-0005",
       "title": "Jazz club",
       "priority": 2,
-      "status": "blocked",
+      "status": "candidate",
       "brief": "Independently depict Jazz club using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -744,7 +746,7 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior jazz club work. The available pianist and club scenes may be tied to character or other scene requests; resolve the original task and file before regenerating.",
+      "next": "Hold lifted by owner 2026-12-03 (OR-06): AEV-ART-INC-0060 confirmed as the attempt for this slot. Production version is regenerated from a text-only brief (OR-11), using AEV-ART-INC-0060 as a design study; apply ART-ORIG-015 to any signage or landmark.",
       "intakeCandidates": [
         {
           "asset": "AEV-ART-INC-0060",
@@ -753,13 +755,16 @@
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
         }
+      ],
+      "records": [
+        "AEV-ART-INC-0060"
       ]
     },
     {
       "id": "AEV-ART-ENV-0006",
       "title": "Speakeasy",
       "priority": 2,
-      "status": "blocked",
+      "status": "candidate",
       "brief": "Independently depict Speakeasy using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -772,7 +777,7 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior speakeasy work. Multiple speakeasy files also belong to other briefs; identify the intended environment candidate before regenerating.",
+      "next": "Hold lifted by owner 2026-12-03 (OR-06): AEV-ART-INC-0030 confirmed as the attempt for this slot. Production version is regenerated from a text-only brief (OR-11), using AEV-ART-INC-0030 as a design study; apply ART-ORIG-015 to any signage or landmark.",
       "intakeCandidates": [
         {
           "asset": "AEV-ART-INC-0030",
@@ -781,6 +786,9 @@
           "relationship": "ambiguous",
           "recommendedRemediation": "R1"
         }
+      ],
+      "records": [
+        "AEV-ART-INC-0030"
       ]
     },
     {
@@ -1088,7 +1096,7 @@
       "id": "AEV-ART-ENV-0016",
       "title": "Residential neighborhood",
       "priority": 2,
-      "status": "blocked",
+      "status": "candidate",
       "brief": "Independently depict Residential neighborhood using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -1101,7 +1109,7 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior residential neighborhood work. No unambiguous residential neighborhood candidate was found. Check the production conversation and off-brief attempts before regenerating.",
+      "next": "Hold lifted by owner 2026-12-03 (OR-06): AEV-ART-INC-0037 confirmed as the attempt for this slot. Production version is regenerated from a text-only brief (OR-11), using AEV-ART-INC-0037 as a design study; apply ART-ORIG-015 to any signage or landmark.",
       "intakeCandidates": [
         {
           "asset": "AEV-ART-INC-0037",
@@ -1110,6 +1118,9 @@
           "relationship": "strong_probable",
           "recommendedRemediation": "R5"
         }
+      ],
+      "records": [
+        "AEV-ART-INC-0037"
       ]
     },
     {
@@ -1318,10 +1329,9 @@
       "file": null,
       "sha256": "ad0ed815508de44afdd5eb0ecc1bf3dc2d14fe3d6489b2834d4742706b9c21d7",
       "records": [
-        "AEV-ART-ACT-0005-V001",
         "AEV-ART-ACT-0005-V002"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "next": "V001 moved to EQ-0011 (OR-07, 2026-12-03). Regenerate the crime scene from a text-only brief with explicit crime-scene cues; V002 remains a candidate.",
       "intakeCandidates": [
         {
           "asset": "AEV-ART-INC-0071",
@@ -1411,7 +1421,7 @@
       "id": "AEV-ART-ACT-0008",
       "title": "Supernatural confrontation",
       "priority": 2,
-      "status": "candidate",
+      "status": "planned",
       "brief": "Independently depict Supernatural confrontation using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -1430,13 +1440,13 @@
       "records": [
         "AEV-ART-ACT-0008-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "V001 rejected for this slot (OR-07, 2026-12-03; tentacles). Regenerate from the R3 brief in qa-register.json (regenerationBrief) with a non-tentacle phenomenon."
     },
     {
       "id": "AEV-ART-ACT-0009",
       "title": "Civilian protection",
       "priority": 2,
-      "status": "candidate",
+      "status": "in_revision",
       "brief": "Independently depict Civilian protection using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -1455,7 +1465,7 @@
       "records": [
         "AEV-ART-ACT-0009-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Owner decision OR-07 (2026-12-03): keep V001 for revision. Replace the tentacle-like ribbons with a non-tentacle manifestation (masked, text-only) or regenerate; the protection staging is kept."
     },
     {
       "id": "AEV-ART-ACT-0010",
@@ -3427,7 +3437,7 @@
       "id": "AEV-ART-EQ-0011",
       "title": "Unidentified historical artifact",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Unidentified historical artifact using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -3469,6 +3479,9 @@
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
         }
+      ],
+      "records": [
+        "AEV-ART-ACT-0005-V001"
       ]
     },
     {

@@ -14,19 +14,14 @@ This queue lists only decisions that need the owner's judgement. Each open entry
 | OR-11 Provenance path | "regenerate if you feel that's the better" | ART-ORIG-013; `docs/art/regeneration-briefs-2026-12-03.md` | Regenerate. There are 12 text-only briefs: seven character sheets, the ensemble, and four Spatial Dissonance scenes. The card-back vectors count as independent works. No image was generated, because this environment cannot generate images. |
 | OR-05 Real names | "Swap out with fictional names etc. we don't want to get caught up in something" | ART-ORIG-015; `docs/art/in-world-names.md` | No real names, mastheads, logos, vehicle badges, real people or identifiable landmark buildings in artwork. A fictional glossary replaces them: The Lakefront Clarion, The Evening Lantern, The Ashgrove, Calder University, The Aurelian, the Clarion Tower. Affected images carry the rule as a brief dependency, and the regeneration briefs use the glossary. Invented names need a clearance search before prominent commercial use. |
 | OR-13 Proposed names and details | "Names look good, confirm OR-13" | Bible (status line, per-character paragraphs) and `in-world-names.md` | Professor Edmund Hale and Rory Fenwick are confirmed, along with the ages (Isaiah 38, Lillian 31, Hale 62, Rory 37), signature marks, hobbies and tells. The in-world names are approved, subject to a clearance search before prominent commercial use. |
+| OR-06 Reconciliation holds | "lift location holds" | Manifest `ownerDecision`; production queue | INC-0060 is the ENV-0005 jazz club candidate, INC-0030 the ENV-0006 speakeasy and INC-0037 the ENV-0016 residential neighbourhood. The three slots move to `candidate`; their R1–R2 defects still need repair or regeneration before approval. ENV-0014 industrial district still has no candidate. |
+| OR-07 Reassignments | "Move to other slots if they work" | Manifest `reassignedFrom`/`reassignedTo`, `ownerDecision` | CHR-0001-V004 moves to CHR-0002 (everyday full body); CHR-0001 still needs a true facial portrait (brief R-01), and the old worker claim is unverified. ACT-0005-V001 moves to EQ-0011 (unidentified historical artifact). ACT-0008-V001 fits no slot because of its tentacles, so it is rejected for ACT-0008 and kept as a file; ACT-0008 returns to `planned`. ACT-0009-V001 stays in its slot as `in_revision` for an R2 repaint of the ribbon creature. |
+| OR-10 Print strategy | "well worry about that next" (read as "we'll") | Deferred | No print or cover use until decided. ART-ORIG-012 still allows deterministic resampling only for labelled derivatives. |
 | OR-12 Curly-haired man | "13 create one" (read as OR-12; OR-13 did not exist yet) | Bible RC-11 | New profile: Rory Fenwick, a former illusionist who now exposes fake mediums. |
 
-## OR-06 — Lift reconciliation holds?
-
-The candidates are INC-0060 for ENV-0005 jazz club, INC-0030 for ENV-0006 speakeasy and INC-0037 for ENV-0016 residential. Confirm that these were the intended attempts (they carry R1–R2 defects), or authorize text-only regeneration. ENV-0014 industrial district still has no candidate.
-
-## OR-07 — Reassignments
-
-1. CHR-0001-V004 is a full-length figure. Move it to CHR-0002 (everyday full body) and commission a true facial portrait? The record has an active worker claim, which must be reconciled first.
-2. ACT-0005-V001 fails the crime-scene brief. Reassign it to an alternate artifact-investigation use (R4)?
-3. ACT-0008-V001 and ACT-0009-V001 use tentacle imagery that the brand forbids. Reject them for those slots and regenerate?
-
 ## OR-08 — Shortlist for priority production
+
+The owner asked to see options (2026-12-03), and was shown a comparison board of the four logo directions (A INC-0007, B INC-0085, C INC-0023, D INC-0089). Awaiting a pick.
 
 Logo directions: INC-0007 for BRAND-0001, INC-0085 for BRAND-0002, INC-0023 and INC-0089 for BRAND-0003. Pick the directions to reconstruct (R5); logos were not reconstructed because the direction is your choice. Card backs: vector candidates AEV-ART-INC-0045-VR01 and AEV-ART-INC-0120-VR01 are in `artwork/vector/` for review. The World back replaces the concept's three-fold figure with a woven square so the back is orientation-neutral and avoids a hexagram.
 
@@ -44,9 +39,5 @@ Choose which to take forward. Under OR-11 the production versions are regenerate
 
 ## OR-09 — Cultural sensitivity
 
-Several images show non-European objects styled as trophies: ENV-0011-V001 and INC-0070 (African mask and figurine), INC-0094 and its JPEG copy (Aztec Sun Stone-like discs), INC-0115 (implied Indigenous site) and INC-0062 (idol in a display case). Should these be revised before any use?
-
-## OR-10 — Print strategy
-
-No file supports print or cover use. Choose either native high-resolution regeneration for print, or an approved upscale pipeline. ART-ORIG-012 allows deterministic resampling only for labelled derivatives, never as native resolution; generative upscaling needs this decision first.
+The owner asked for a plain explanation (2026-12-03); it was given, and the decision is open. Several images show non-European objects styled as trophies: ENV-0011-V001 and INC-0070 (African mask and figurine), INC-0094 and its JPEG copy (Aztec Sun Stone-like discs), INC-0115 (implied Indigenous site) and INC-0062 (idol in a display case). Should these be revised before any use?
 
