@@ -15,6 +15,15 @@ These briefs are ready to run. No image was generated in this session, because t
 4. Inspect it at 100% against the brief's acceptance checks. Then request owner review. Creative, continuity and publication approvals stay separate.
 5. Run in this order: character sheets first (R-01 to R-07). Their approved faces become the continuity baseline (ART-ORIG-004) for the scenes, but the scene briefs still describe faces in words only.
 
+## Scene priority (OR-08b, 2026-12-03)
+
+After the character sheets, run the Spatial Dissonance scenes in this order:
+
+1. R-09, the crystal with a human shadow (MAG-0015). This is the clearest single image of the brand's premise.
+2. R-10, the hotel floor reflecting an inverted city (COS-0001).
+3. R-12, the wrong shadow (CARD-0001 "They Have Noticed"). The six-fingered shadow is the moment the characters realize something is aware of them.
+4. R-11, the street curling upward (CARD-0003 "The Missing Piece").
+
 ## Shared style (already included in every prompt below)
 
 Editorial painterly realism, Chicago 1927. The palette is midnight ink, deep petrol and ivory parchment, with aged brass and oxblood as accents. Lighting is warm and practical. Faces are distinct and specific, with natural anatomy and five fingers on each hand. There is no readable text, logo or signage. The image avoids tentacles, skulls, pentagrams, hexagrams, glowing runes, steampunk gadgets and excessive glow. Each figure appears once. The images follow the striking, living-character direction in `recurring-character-bible.md`.
@@ -97,11 +106,11 @@ Acceptance: the hotel is fictional and of original design, with no lettering. Ey
 
 Acceptance: there is no magic-glow cliché. Hands are correct. The image is legible at card size.
 
-### R-12 — The wrong shadow (placement for the owner to decide; study AEV-ART-INC-0068)
+### R-12 — The wrong shadow (queue AEV-ART-CARD-0001 "They Have Noticed"; study AEV-ART-INC-0068)
 > Editorial painterly realism, a 1927 physician's examination room, frosted window with a low brick Chicago skyline of the period, original buildings only, no recognizable landmarks or skyscrapers, anatomical charts without legible text. Dr. Lillian Chen holds up a patient's hand to the lamp; on the wall, the hand's shadow has six fingers while the hand has five. Isaiah Brooks, the patient, round wire spectacles, sleeve rolled, watches the shadow with professional calm and a raised eyebrow. Palette midnight ink, deep petrol, ivory, aged brass. No skeleton or skull, no readable text, natural anatomy, five fingers on every real hand.
 
 Acceptance: the skyline has no Empire State Building or other post-1927 tower. There is no skeleton. Every real hand has five fingers, and only the shadow is wrong.
 
 ## Not covered here
 
-The R3 briefs already written in `qa-register.json` (`remediationBrief.regenerationBrief`) stay valid. Run them through the same process. Logos wait for the owner's choice of direction (OR-08). The card backs are original vector works under ART-ORIG-013 and do not need regeneration.
+The R3 briefs already written in `qa-register.json` (`remediationBrief.regenerationBrief`) stay valid. Run them through the same process. The logo (direction D, OR-08a) and the card backs are original vector works under ART-ORIG-013 and do not need regeneration. Briefs whose study images show real cultures' sacred objects follow ART-ORIG-016: use the invented artifacts in `in-world-names.md`.

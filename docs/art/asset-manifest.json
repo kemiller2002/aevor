@@ -321,7 +321,8 @@
       "qaSummary": {
         "recommendedRemediation": "R1",
         "assignmentCheck": "exact_match"
-      }
+      },
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-ENV-0012-V001",
@@ -855,7 +856,8 @@
         "assignmentCheck": "ambiguous"
       },
       "publicationEligibility": "not eligible",
-      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)"
+      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)",
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-INC-0003",
@@ -2613,7 +2615,8 @@
         "assignmentCheck": "ambiguous"
       },
       "publicationEligibility": "not eligible",
-      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)"
+      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)",
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-INC-0049",
@@ -3144,7 +3147,8 @@
         "recommendedRemediation": "R1",
         "assignmentCheck": "strong_probable"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-INC-0063",
@@ -3446,7 +3450,8 @@
         "recommendedRemediation": "R0",
         "assignmentCheck": "derivative"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-INC-0071",
@@ -3485,7 +3490,8 @@
         "recommendedRemediation": "R2",
         "assignmentCheck": "ambiguous"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-INC-0072",
@@ -4318,7 +4324,8 @@
         "recommendedRemediation": "R0",
         "assignmentCheck": "derivative"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-INC-0094",
@@ -4356,7 +4363,8 @@
         "recommendedRemediation": "R2",
         "assignmentCheck": "ambiguous"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-INC-0095",
@@ -5154,7 +5162,8 @@
         "recommendedRemediation": "R1",
         "assignmentCheck": "strong_probable"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-INC-0116",
@@ -5193,7 +5202,8 @@
         "assignmentCheck": "ambiguous"
       },
       "publicationEligibility": "not eligible",
-      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)"
+      "libraryTitleSource": "review-reconciliation-2026-12-02.md (unassigned saved images table)",
+      "ownerDecision": "OR-09 (2026-12-03): real-culture objects are replaced by invented Aevor artifacts (ART-ORIG-016) in any production version. The file is preserved unchanged."
     },
     {
       "id": "AEV-ART-INC-0117",
@@ -5616,7 +5626,8 @@
         "recommendedRemediation": "pending re-review",
         "assignmentCheck": "strong_probable"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-08b (2026-12-03): shortlisted as the world card back direction."
     },
     {
       "id": "AEV-ART-INC-0120-VR01",
@@ -5654,7 +5665,8 @@
         "recommendedRemediation": "pending re-review",
         "assignmentCheck": "ambiguous"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-08b (2026-12-03): shortlisted as the agency card back direction."
     },
     {
       "id": "AEV-ART-INC-0089-VR01",
@@ -5692,7 +5704,8 @@
         "recommendedRemediation": "pending re-review",
         "assignmentCheck": "strong_probable"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-08a (2026-12-03): owner chose logo direction D."
     },
     {
       "id": "AEV-ART-INC-0089-VR02",
@@ -5730,7 +5743,8 @@
         "recommendedRemediation": "pending re-review",
         "assignmentCheck": "strong_probable"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-08a (2026-12-03): owner chose logo direction D."
     },
     {
       "id": "AEV-ART-INC-0089-VR03",
@@ -5768,7 +5782,8 @@
         "recommendedRemediation": "pending re-review",
         "assignmentCheck": "strong_probable"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-08a (2026-12-03): owner chose logo direction D."
     },
     {
       "id": "AEV-ART-INC-0089-VR04",
@@ -5806,7 +5821,8 @@
         "recommendedRemediation": "pending re-review",
         "assignmentCheck": "strong_probable"
       },
-      "publicationEligibility": "not eligible"
+      "publicationEligibility": "not eligible",
+      "ownerDecision": "OR-08a (2026-12-03): owner chose logo direction D."
     }
   ],
   "note": "Existing and recovered production versions; see each entry for private storage, verification, and approval status. Verified bytes do not establish input lineage or approval. Intake records AEV-ART-INC-#### (2026-12-03) are owner-committed repository files of unknown lineage, registered with provisional assignments from visual review; see docs/art/reconciliation/artwork-reconciliation-report.md.",

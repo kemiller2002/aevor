@@ -1995,7 +1995,7 @@
       "id": "AEV-ART-MAG-0015",
       "title": "Controlled experiment observation",
       "priority": 2,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict Controlled experiment observation using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -2030,7 +2030,8 @@
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
         }
-      ]
+      ],
+      "next": "Scene shortlist priority 1 of 4 (2026-12-03, OR-08b): run text-only brief R-09 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0100 and AEV-ART-INC-0021 (not an input)."
     },
     {
       "id": "AEV-ART-MAG-0016",
@@ -2117,7 +2118,7 @@
       "id": "AEV-ART-COS-0001",
       "title": "Spatial impossibility interior",
       "priority": 2,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict Spatial impossibility interior using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -2145,7 +2146,8 @@
           "relationship": "ambiguous",
           "recommendedRemediation": "R1"
         }
-      ]
+      ],
+      "next": "Scene shortlist priority 2 of 4 (2026-12-03, OR-08b): run text-only brief R-10 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0041 (not an input)."
     },
     {
       "id": "AEV-ART-COS-0002",
@@ -2689,7 +2691,7 @@
       "id": "AEV-ART-CARD-0001",
       "title": "They Have Noticed",
       "priority": 1,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict They Have Noticed using original text-only Aevor brief; expand before generation.",
       "usage": [
         "cards",
@@ -2717,7 +2719,8 @@
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
         }
-      ]
+      ],
+      "next": "Scene shortlist priority 3 of 4 (2026-12-03, OR-08b): run text-only brief R-12 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0068 (not an input)."
     },
     {
       "id": "AEV-ART-CARD-0002",
@@ -2741,7 +2744,7 @@
       "id": "AEV-ART-CARD-0003",
       "title": "The Missing Piece",
       "priority": 1,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict The Missing Piece using original text-only Aevor brief; expand before generation.",
       "usage": [
         "cards",
@@ -2762,7 +2765,8 @@
           "relationship": "strong_probable",
           "recommendedRemediation": "R2"
         }
-      ]
+      ],
+      "next": "Scene shortlist priority 4 of 4 (2026-12-03, OR-08b): run text-only brief R-11 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0054 (not an input)."
     },
     {
       "id": "AEV-ART-CARD-0004",
@@ -3536,7 +3540,8 @@
           "relationship": "strong_probable",
           "recommendedRemediation": "R5"
         }
-      ]
+      ],
+      "next": "Owner chose logo direction D for the primary mark (2026-12-03, OR-08a; AEV-ART-BRAND-0003). This slot is not pursued unless the owner asks for an alternate mark; its concepts stay preserved."
     },
     {
       "id": "AEV-ART-BRAND-0002",
@@ -3563,13 +3568,14 @@
           "relationship": "ambiguous",
           "recommendedRemediation": "R5"
         }
-      ]
+      ],
+      "next": "Owner chose logo direction D for the primary mark (2026-12-03, OR-08a; AEV-ART-BRAND-0003). This slot is not pursued unless the owner asks for an alternate mark; its concepts stay preserved."
     },
     {
       "id": "AEV-ART-BRAND-0003",
       "title": "Architectural monogram",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Architectural monogram using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -3597,7 +3603,14 @@
           "relationship": "ambiguous",
           "recommendedRemediation": "R5"
         }
-      ]
+      ],
+      "records": [
+        "AEV-ART-INC-0089-VR01",
+        "AEV-ART-INC-0089-VR02",
+        "AEV-ART-INC-0089-VR03",
+        "AEV-ART-INC-0089-VR04"
+      ],
+      "next": "Owner chose direction D (2026-12-03, OR-08a). Vector candidates AEV-ART-INC-0089-VR01, AEV-ART-INC-0089-VR02, AEV-ART-INC-0089-VR03, AEV-ART-INC-0089-VR04 (full colour, two colour, one colour, app icon) need design review, a trademark image search and print and small-size proofs before approval."
     },
     {
       "id": "AEV-ART-BRAND-0004",
@@ -3804,7 +3817,7 @@
       "id": "AEV-ART-BRAND-0013",
       "title": "World card back",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict World card back using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -3825,13 +3838,17 @@
           "relationship": "strong_probable",
           "recommendedRemediation": "R5"
         }
-      ]
+      ],
+      "records": [
+        "AEV-ART-INC-0045-VR01"
+      ],
+      "next": "Shortlisted (2026-12-03, OR-08b): AEV-ART-INC-0045-VR01 is the card-back direction. It needs independent design review and a printed proof at 63 x 88 mm before approval."
     },
     {
       "id": "AEV-ART-BRAND-0014",
       "title": "Agency card back",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Agency card back using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -3852,7 +3869,11 @@
           "relationship": "ambiguous",
           "recommendedRemediation": "R5"
         }
-      ]
+      ],
+      "records": [
+        "AEV-ART-INC-0120-VR01"
+      ],
+      "next": "Shortlisted (2026-12-03, OR-08b): AEV-ART-INC-0120-VR01 is the card-back direction. It needs independent design review and a printed proof at 63 x 88 mm before approval."
     }
   ],
   "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md",

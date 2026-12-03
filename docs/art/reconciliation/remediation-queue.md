@@ -785,7 +785,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props
 
 ### 23. AEV-ART-INC-0003 — Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city
 
@@ -1894,6 +1896,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props
   - Historical research items listed as R6 must be resolved first
 
 ### 53. AEV-ART-INC-0116 — A broken bronze amulet in four pieces, decorated with serpent reliefs and a dark central cabochon, laid on red
@@ -1930,6 +1933,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props
   - Historical research items listed as R6 must be resolved first
 
 ### 54. AEV-ART-INC-0021 — A woman researcher records observations while a light beam passes through a crystal on an optical bench
@@ -3040,6 +3044,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props
   - Historical research items listed as R6 must be resolved first
 
 ### 84. AEV-ART-INC-0073 — Expedition party at a cave mouth overlooking an impossible landscape
@@ -3393,6 +3398,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:** ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props
 
 ### 94. AEV-ART-ENV-0017-V001 — A busy sunlit harbour boardwalk with a couple in the foreground and a passenger steamer docked
 
@@ -3663,6 +3669,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props
   - Historical research items listed as R6 must be resolved first
 
 ### 102. AEV-ART-INC-0052 — Grand 1920s hotel lobby with guests, reception desk and a bellhop pushing a luggage cart
@@ -3772,6 +3779,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props
   - Historical research items listed as R6 must be resolved first
 
 ### 105. AEV-ART-INC-0065 — Six-person 1920s expedition on an ivy-covered stone balcony looking out over a vast hidden city of towers, aqu
@@ -4593,7 +4601,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props
 
 ### 130. AEV-ART-INC-0099 — Six human investigators meet tall, crested, scaled humanoid beings and examine a crystalline glowing leaf toge
 

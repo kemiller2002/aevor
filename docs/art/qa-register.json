@@ -5499,7 +5499,9 @@
           "Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008)."
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
-        "dependencies": [],
+        "dependencies": [
+          "ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props"
+        ],
         "regenerationBrief": null
       },
       "audit": [
@@ -7049,7 +7051,8 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props"
         ],
         "regenerationBrief": null
       },
@@ -20054,6 +20057,7 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -23942,6 +23946,7 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -26645,6 +26650,7 @@
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -33251,7 +33257,8 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props"
         ],
         "regenerationBrief": null
       },
@@ -38728,6 +38735,7 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -38980,6 +38988,7 @@
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null

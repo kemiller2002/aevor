@@ -19,6 +19,19 @@ The owner approved these names on 2026-12-03 ("Names look good"). These names ar
 | Empire State Building, Willis/Sears Tower | Remove. Both are wrong era or wrong city. | Use only a low, period skyline. |
 | Ford Model T and other identifiable vehicles | Generic 1920s sedans, trucks and taxis with no badges, marque emblems or signature grilles | Applies to every vehicle. |
 
+## Invented artifacts (ART-ORIG-016)
+
+Owner decision OR-09 (2026-12-03): real cultures' sacred objects are not used as trophies or occult props. Use these invented objects instead. Their forms come from Aevor's own geometry, not from any real culture's motifs. None of them adds lore: each is a prop until the owner's story documents give it meaning.
+
+| Replaces | Invented object | Look |
+|---|---|---|
+| African mask and figurine on a collector's shelf | **The Hale orrery** | A walnut-and-brass orrery with one ring that passes through another without touching. |
+| Egyptian tomb statuary, crowned busts | **Seam-cast bronze** | A small bronze casting split by a polished seam; the two halves reflect slightly different rooms. |
+| Calendar-stone discs | **Ring tablets** | Grey stone discs carved with concentric rings and a single offset groove; no faces, glyphs or animals. |
+| Carved idols in crates or display cases | **The Calder fragment** | A fist-sized piece of pale stone with an impossible joint: two faces meet at an angle that changes as you walk round it. |
+| Photographs implying removal from an Indigenous site | **Survey plates** | Glass photographic plates of Great Lakes quarries, shorelines and city excavations. |
+| Serpent-relief amulets | **Lantern-glass pendant** | A small faceted glass pendant in a brass cage; the light inside falls the wrong way. |
+
 ## Rules for lettering
 
 - Generated images carry no readable text. Where lettering is needed, add it afterwards by non-generative hand lettering (ART-ORIG-012 (a)), using the names above.

@@ -16,27 +16,13 @@ This queue lists only decisions that need the owner's judgement. Each open entry
 | OR-13 Proposed names and details | "Names look good, confirm OR-13" | Bible (status line, per-character paragraphs) and `in-world-names.md` | Professor Edmund Hale and Rory Fenwick are confirmed, along with the ages (Isaiah 38, Lillian 31, Hale 62, Rory 37), signature marks, hobbies and tells. The in-world names are approved, subject to a clearance search before prominent commercial use. |
 | OR-06 Reconciliation holds | "lift location holds" | Manifest `ownerDecision`; production queue | INC-0060 is the ENV-0005 jazz club candidate, INC-0030 the ENV-0006 speakeasy and INC-0037 the ENV-0016 residential neighbourhood. The three slots move to `candidate`; their R1–R2 defects still need repair or regeneration before approval. ENV-0014 industrial district still has no candidate. |
 | OR-07 Reassignments | "Move to other slots if they work" | Manifest `reassignedFrom`/`reassignedTo`, `ownerDecision` | CHR-0001-V004 moves to CHR-0002 (everyday full body); CHR-0001 still needs a true facial portrait (brief R-01), and the old worker claim is unverified. ACT-0005-V001 moves to EQ-0011 (unidentified historical artifact). ACT-0008-V001 fits no slot because of its tentacles, so it is rejected for ACT-0008 and kept as a file; ACT-0008 returns to `planned`. ACT-0009-V001 stays in its slot as `in_revision` for an R2 repaint of the ribbon creature. |
+| OR-08b Card backs and scenes | "do which ones you think are best" | Production queue `next` notes; `regeneration-briefs-2026-12-03.md` (scene priority) | Card backs: AEV-ART-INC-0045-VR01 (World) and AEV-ART-INC-0120-VR01 (Agency) are the shortlisted directions for BRAND-0013 and BRAND-0014. Scenes, in priority order: R-09 crystal with a human shadow (MAG-0015), R-10 hotel floor reflecting an inverted city (COS-0001), R-12 wrong shadow (placed on CARD-0001 "They Have Noticed"), R-11 street curling upward (CARD-0003). Logo slots BRAND-0001 and BRAND-0002 are not pursued, because direction D is the primary mark. |
+| OR-09 Real cultures' objects | Asked for a plain explanation, then "do which ones you think are best" | ART-ORIG-016; "Invented artifacts" in `docs/art/in-world-names.md` | Sacred or ceremonial objects of real cultures are not shown as trophies, curios or occult props. Invented artifacts replace them: the Hale orrery, seam-cast bronze, ring tablets, the Calder fragment, survey plates and the lantern-glass pendant. Ten affected candidates are preserved unchanged and carry the rule as a brief dependency. |
 | OR-10 Print strategy | "well worry about that next" (read as "we'll") | Deferred | No print or cover use until decided. ART-ORIG-012 still allows deterministic resampling only for labelled derivatives. |
 | OR-08a Logo direction | Shown four options; asked which is least over-used; then "Do D" | `artwork/vector/AEV-ART-INC-0089-VR01`–`VR04.svg` (`src/Aevor.Artwork/Logo.fs`) | Direction D, the woven "A" over a setback tower, was rebuilt as vector candidates: full colour, two colour, one colour and an app icon. The inner stroke is now one crossbar in a clear impossible weave, the apex is an open crossing, the tower has four setbacks and a lantern crown. The candidates need design review and a trademark image search before commercial use. Directions A, B and C stay as unused concepts. |
 | OR-12 Curly-haired man | "13 create one" (read as OR-12; OR-13 did not exist yet) | Bible RC-11 | New profile: Rory Fenwick, a former illusionist who now exposes fake mediums. |
 
-## OR-08 — Shortlist for priority production
+## Open
 
-The logo direction is decided (OR-08a above). Still open: the card backs and the scene shortlist. Card backs: vector candidates AEV-ART-INC-0045-VR01 and AEV-ART-INC-0120-VR01 are in `artwork/vector/` for review. The World back replaces the concept's three-fold figure with a woven square so the back is orientation-neutral and avoids a hexagram.
-
-The strongest on-brand Spatial Dissonance scenes, all R1, are:
-
-| Asset | Scene |
-|---|---|
-| INC-0021 | crystal casting the wrong shadow |
-| INC-0100 | crystal with a human-silhouette shadow |
-| INC-0041 | hotel floor reflecting an inverted city |
-| INC-0068 | hand with a mismatched shadow |
-| INC-0054 | street curling upward |
-
-Choose which to take forward. Under OR-11 the production versions are regenerated: briefs R-09 to R-12 in `docs/art/regeneration-briefs-2026-12-03.md` cover INC-0100/0021, INC-0041, INC-0054 and INC-0068. Despeckled variants exist for INC-0021, INC-0041, INC-0054 and INC-0068 (`artwork/variants/`); INC-0100 has no speckle defect.
-
-## OR-09 — Cultural sensitivity
-
-The owner asked for a plain explanation (2026-12-03); it was given, and the decision is open. Several images show non-European objects styled as trophies: ENV-0011-V001 and INC-0070 (African mask and figurine), INC-0094 and its JPEG copy (Aztec Sun Stone-like discs), INC-0115 (implied Indigenous site) and INC-0062 (idol in a display case). Should these be revised before any use?
+No owner decisions are open. The remaining gates are reviews, not choices: independent design review of the vector candidates, a trademark image search for the logo, clearance searches for the in-world names, and running the regeneration briefs.
 
