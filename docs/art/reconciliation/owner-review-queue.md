@@ -1,44 +1,26 @@
 # Owner review queue — artwork reconciliation 2026-12-03
 
-This queue lists only decisions that need the owner's judgement. Each entry has a recommendation. Nothing here has been decided. Asset IDs refer to `docs/art/asset-manifest.json`; images are at the repository paths recorded there.
+This queue lists only decisions that need the owner's judgement. Each open entry has a recommendation. Decisions the owner has made are recorded first. Asset IDs refer to `docs/art/asset-manifest.json`; images are at the repository paths recorded there.
 
-## OR-01 — Unapproved originals in a public repository (Critical)
+## Decided by the owner on 2026-12-03
 
-- **Facts:** commit `94af033` placed 147 unapproved images in `artwork/incoming/` of the **public** repository `kemiller2002/aevor`. Policy says unapproved masters belong "in verified private storage, never public preview or public repo" (`spatial-dissonance-and-living-worlds.md`), and `production-workflow.md` says to "store unresolved assets privately". Assets ART-ORIG-005 quarantines are now publicly downloadable.
-- **Options:**
-  - (a) Make the repository private.
-  - (b) Keep it public and record an explicit policy exception.
-  - (c) Move originals to private storage and rewrite history. This is destructive and needs coordination.
-- **Recommendation:** (a) now, then decide on (c). The agent removed nothing and moved nothing. Removing files in a new commit would not remove them from history.
+| Item | Owner answer | Recorded as | Effect |
+|---|---|---|---|
+| OR-01 Public repository | "we need to keep public" | ART-ORIG-011 in `docs/website/original-artwork-policy.md` | The repository stays public, and unapproved candidates may be stored in it; storage is not approval. Conflicting clauses in `production-workflow.md` and `spatial-dissonance-and-living-worlds.md` are annotated. The 147 originals were moved from `artwork/incoming/` to `artwork/originals/` and `artwork/derivatives/lossy/` by byte-identical git renames (`organization-plan.json`). |
+| OR-02 Editing inputs | "change the policy and do what you need to do" | ART-ORIG-012 | Non-generative retouching, masked text-only inpainting and vector reconstruction from a written specification are allowed. Each result is a new variant and needs independent re-review. Work done under it: despeckle variants AEV-ART-INC-0021/0041/0054/0068-RT01 and vector card backs AEV-ART-INC-0045-VR01 (World) and AEV-ART-INC-0120-VR01 (Agency). All are candidates. |
+| OR-03 Lineage recovery | "I don't think I can" | ART-ORIG-013; manifest `lineage` of every AEV-ART-INC record | Intake images stay quarantined design studies (ART-ORIG-005). Approval needs text-only regeneration or a separate owner provenance decision (OR-11). |
+| OR-04 Unnamed figures | Unnamed cast are extras; the Asian woman, the Hispanic figure, the white woman, two white men and the Black man need profiles | ART-ORIG-014; `docs/art/character-profiles/` | Six draft visual profiles (AEV-PROF-ENS-001 to 006). Extras get no profile and no use beyond appearing in scenes. Items 2 to 6 of the original OR-04 (named-character face references) stay open below as OR-04b. |
 
-## OR-02 — Policy conflict: may existing Aevor candidates be used as editing inputs?
-
-- **Facts:** most defects are localized (R1/R2): speckle, misspelled signs, a skyline tower, hands. ART-ORIG-004 allows only *approved* Aevor assets as visual inputs, and ART-ORIG-005 quarantines prototypes of unknown lineage. Fixing them with generative inpainting would use an unapproved image as input.
-- **Proposed narrowly scoped decision:**
-  1. Allow non-generative retouching (manual paint-over, cloning, hand lettering, global denoise) of a candidate's own pixels, recorded as a new variant with its parent ID.
-  2. Allow generative inpainting only inside a recorded mask, with a text-only prompt, no other images, the parent ID and mask stored, and independent re-review.
-  3. Allow vector logo and card-back reconstruction from a written geometric specification without tracing.
-- **Until decided:** R1/R2/R5 briefs that would need these methods are blocked. R3 text-only regeneration is unaffected.
-
-## OR-03 — Lineage of 122 intake images
-
-- **Facts:** no generation ID, prompt or tool record exists for the AEV-ART-INC images. The recovery crosswalk mapped generation IDs only for private-archive PNG names, and none of those names are in this batch.
-- **Decision:**
-  - Can you recover generation IDs from the generating conversations?
-  - If not, accept that intake images serve as design studies and brief inputs only, with production art regenerated text-only (ART-ORIG-005).
-- **Recommendation:** recover IDs for the shortlisted images in OR-08 first.
-
-## OR-04 — Character continuity
+## OR-04b — Named-character references (still open)
 
 Evidence is in `character-continuity-report.md`. Decide:
 
-1. Is the **recurring cloche woman** (dark ringlets, oxblood cloche, fur collar, in dozens of scenes) a named character, an NPC, or to be phased out? She is effectively an unapproved protagonist, and her face is close to Eleanor's.
-2. **Eleanor:** approve CHR-0001-V004 (`35E9E75C…webp`) with INC-0035 and INC-0121 as face references? Are the curly or updo variants acceptable drift?
-3. **Jack:** adopt CHR-0006-V001 with INC-0012 (same face)? If so, the older fedora man needs his own identity, or those scenes need rework.
-4. **Isaiah:** adopt INC-0119 and INC-0095 (the pianist and the composer, same person)? The recurring bespectacled man (about 35–45) is not Isaiah.
-5. **Clara:** INC-0020 (library title "Clara Whitmore Beside a Vintage Biplane") is the only candidate.
-6. Promote the consistent **Lillian Chen** and **Isabel Reyes** designs beyond development personas, or keep them anonymous?
-7. Who is the curly-haired man? INC-0022 shows him twice at one table.
+1. **Eleanor:** approve CHR-0001-V004 with INC-0035 and INC-0121 as face references? Are the curly or updo variants acceptable drift?
+2. **Jack:** adopt CHR-0006-V001 with INC-0012 (same face)? The fedora man (AEV-PROF-ENS-004) is about ten years older and must stay visibly distinct.
+3. **Isaiah:** adopt INC-0119 and INC-0095 (the pianist and the composer, same person)? The Black man in tweed (AEV-PROF-ENS-006) is not Isaiah.
+4. **Clara:** INC-0020 (library title "Clara Whitmore Beside a Vintage Biplane") is the only candidate.
+5. Confirm that the East Asian woman (ENS-001) is **Dr. Lillian Chen** and the Latina woman (ENS-002) is **Isabel Reyes**. Name the cloche woman, fedora man, bearded elder and Black man in tweed (ENS-003 to 006), or leave them unnamed for now.
+6. Choose one canonical reading where a profile records two: the cloche woman's dark ringlets or auburn curls, and the Black man's glasses with stubble or moustache without glasses.
 
 ## OR-05 — Real names and trademarks in artwork
 
@@ -67,7 +49,7 @@ The candidates are INC-0060 for ENV-0005 jazz club, INC-0030 for ENV-0006 speake
 
 ## OR-08 — Shortlist for priority production
 
-Logo directions: INC-0007 for BRAND-0001, INC-0085 for BRAND-0002, INC-0023 and INC-0089 for BRAND-0003. Card backs: INC-0045 and INC-0120. Pick the directions to reconstruct (R5).
+Logo directions: INC-0007 for BRAND-0001, INC-0085 for BRAND-0002, INC-0023 and INC-0089 for BRAND-0003. Pick the directions to reconstruct (R5); logos were not reconstructed because the direction is your choice. Card backs: vector candidates AEV-ART-INC-0045-VR01 and AEV-ART-INC-0120-VR01 are in `artwork/vector/` for review. The World back replaces the concept's three-fold figure with a woven square so the back is orientation-neutral and avoids a hexagram.
 
 The strongest on-brand Spatial Dissonance scenes, all R1, are:
 
@@ -79,7 +61,7 @@ The strongest on-brand Spatial Dissonance scenes, all R1, are:
 | INC-0068 | hand with a mismatched shadow |
 | INC-0054 | street curling upward |
 
-Choose which to take forward; all still need provenance (OR-03).
+Choose which to take forward. They still need provenance (ART-ORIG-013). Despeckled variants exist for INC-0021, INC-0041, INC-0054 and INC-0068 (`artwork/variants/`); INC-0100 has no speckle defect.
 
 ## OR-09 — Cultural sensitivity
 
@@ -87,4 +69,19 @@ Several images show non-European objects styled as trophies: ENV-0011-V001 and I
 
 ## OR-10 — Print strategy
 
-No file supports print or cover use. Choose either native high-resolution regeneration for print, or an approved upscale pipeline. Upscaling needs OR-02.
+No file supports print or cover use. Choose either native high-resolution regeneration for print, or an approved upscale pipeline. ART-ORIG-012 allows deterministic resampling only for labelled derivatives, never as native resolution; generative upscaling needs this decision first.
+
+## OR-11 — Provenance path for intake images (new)
+
+- **Facts:** generation IDs cannot be recovered (OR-03). Under ART-ORIG-013 no intake image or variant of one can be approved as it stands.
+- **Options:**
+  - (a) Regenerate the shortlisted images from text-only briefs. This is the policy default.
+  - (b) Make a written owner provenance attestation: who generated each image, with which tool, from text-only prompts, without third-party image inputs. The agent cannot make or assume such a statement.
+- **Also decide:** do vector reconstructions whose parent raster informed only the written specification (the two card backs) inherit the parent's lineage block?
+- **Recommendation:** (a) for hero and cover art; (b) only where you can state the facts yourself. Treat the card backs as new works if you accept that no pixels were used.
+
+## OR-12 — Confirm the profile interpretation (new)
+
+- **Facts:** no recurring Hispanic **man** appears in the scenes. The recurring Hispanic figure is the Latina woman (ENS-002). She appears with the other five profiled figures in INC-0061, INC-0099 and INC-0108. The two white men in those scenes are the fedora man and the bearded elder.
+- **Consequence:** the sandy curly-haired man from earlier images (about nine appearances; cloned twice in INC-0022) is classed as an **extra**.
+- **Decide:** confirm, or name the figure you meant.

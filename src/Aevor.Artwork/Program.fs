@@ -54,12 +54,67 @@ let report root check =
           emit check (artPath root "reconciliation/quality-assurance-register.md") (Reports.qaRegister qa) ]
         |> List.forall id
 
+/// Writes bytes only when they differ, so repeated runs leave files untouched.
+let private emitBytes check (path: string) (bytes: byte[]) =
+    let same = File.Exists path && File.ReadAllBytes path = bytes
+    if check then
+        (if same then printfn "up to date: %s" path else eprintfn "out of date: %s" path)
+        same
+    else
+        if not same then
+            Directory.CreateDirectory(Path.GetDirectoryName path) |> ignore
+            File.WriteAllBytes(path, bytes)
+        printfn "%s: %s" (if same then "unchanged" else "written") path
+        true
+
+let cardBacks root check =
+    CardBacks.designs
+    |> List.map (fun d ->
+        let path = Path.Combine(root, "artwork", "vector", d.id + ".svg")
+        emit check path (CardBacks.toSvg d))
+    |> List.forall id
+
+let private option (name: string) (args: string list) =
+    args |> List.pairwise |> List.tryFind (fst >> (=) name) |> Option.map snd
+
+/// despeckle <input> <output>: non-generative impulse-noise removal into a NEW lossless file.
+let despeckle root check (args: string list) =
+    match args with
+    | _ :: input :: output :: rest when not (input.StartsWith "--") && not (output.StartsWith "--") ->
+        let full (p: string) = if Path.IsPathRooted p then p else Path.Combine(root, p)
+        let inputPath, outputPath = full input, full output
+        if Path.GetFullPath inputPath = Path.GetFullPath outputPath then
+            eprintfn "refusing to overwrite the input image"
+            false
+        else
+            let settings =
+                { Retouch.defaultDespeckle with
+                    window = option "--window" rest |> Option.map int |> Option.defaultValue Retouch.defaultDespeckle.window
+                    threshold = option "--threshold" rest |> Option.map float |> Option.defaultValue Retouch.defaultDespeckle.threshold }
+            match File.ReadAllBytes inputPath |> Imaging.decodeRaster with
+            | Error e ->
+                eprintfn "cannot decode %s: %s" input e
+                false
+            | Ok raster ->
+                let result = Retouch.despeckle settings raster
+                let png = Retouch.encodePng result.raster
+                printfn "parent sha256 %s" (Hashing.sha256 (File.ReadAllBytes inputPath))
+                printfn "replaced %d of %d pixels (window %d, threshold %g)" result.replacedPixels result.totalPixels settings.window settings.threshold
+                let ok = emitBytes check outputPath png
+                printfn "output sha256 %s" (Hashing.sha256 png)
+                ok
+    | _ ->
+        eprintfn "usage: aevor-artwork despeckle <input> <output.png> [--window 5] [--threshold 18]"
+        false
+
 let usage () =
-    eprintfn "usage: aevor-artwork (inventory|variants|validate|report|all) [--root PATH] [--check]"
+    eprintfn "usage: aevor-artwork (inventory|variants|validate|report|cardbacks|despeckle|all) [--root PATH] [--check]"
     eprintfn "  inventory  scan the repository and write docs/art/artwork-inventory.json"
     eprintfn "  variants   detect duplicates/derivatives and write docs/art/artwork-variants.json"
     eprintfn "  validate   validate manifest, queue, approvals, QA register and inventory coverage"
     eprintfn "  report     render reconciliation markdown from docs/art/qa-register.json"
+    eprintfn "  cardbacks  write vector card-back reconstructions to artwork/vector/"
+    eprintfn "  despeckle  <input> <output.png> non-generative speckle removal into a new file"
     eprintfn "  all        inventory, variants, report, then validate"
     eprintfn "  --check    do not write; exit non-zero when generated files are out of date"
     2
@@ -88,6 +143,8 @@ let main argv =
         | "variants" :: _ -> Some(variants root check)
         | "validate" :: _ -> Some(validate root)
         | "report" :: _ -> Some(report root check)
+        | "cardbacks" :: _ -> Some(cardBacks root check)
+        | "despeckle" :: _ -> Some(despeckle root check (args |> List.filter (fun a -> a <> "--check")))
         | "all" :: _ ->
             [ (fun () -> inventory root check); (fun () -> variants root check); (fun () -> report root check); (fun () -> validate root) ]
             |> List.map (fun step -> step ())

@@ -194,7 +194,7 @@ All rasters are 1.0–1.7 MP. At 300 dpi the largest prints about 5.6 × 3.1 in,
 
 ## Card backs (BRAND-0013/0014)
 
-AEV-ART-INC-0045 (World) and AEV-ART-INC-0120 (Agency) are not 180° rotationally symmetric; the audit confirmed this. Under rotation the orientation is identifiable, which is unacceptable for a playing-card back. Both need vector reconstruction (R5) to an exact symmetry specification. Raster concepts are not completed vector artwork.
+AEV-ART-INC-0045 (World) and AEV-ART-INC-0120 (Agency) are not 180° rotationally symmetric; the audit confirmed this. Under rotation the orientation is identifiable, which is unacceptable for a playing-card back. Both need vector reconstruction (R5) to an exact symmetry specification. Raster concepts are not completed vector artwork. Vector reconstruction candidates now exist: AEV-ART-INC-0045-VR01 (World, oxblood #783B40) and AEV-ART-INC-0120-VR01 (Agency, deep petrol #23494D), in `artwork/vector/`. Exact symmetry is test-verified, with 3 mm bleed and safe zone. They still need design review, a print proof, one- and two-colour versions and an OR-11 provenance ruling before approval.
 
 ## Logos (BRAND-0001/0002/0003)
 

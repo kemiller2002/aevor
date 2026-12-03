@@ -15,6 +15,8 @@ dotnet run --project src/Aevor.Artwork -- report      # renders docs/art/reconci
 dotnet run --project src/Aevor.Artwork -- validate    # checks manifest, queue, approvals, QA register and coverage; exits 1 on errors
 dotnet run --project src/Aevor.Artwork -- all         # all of the above
 dotnet run --project src/Aevor.Artwork -- all --check # verify generated files are current without writing
+dotnet run --project src/Aevor.Artwork -- cardbacks   # writes vector card-back candidates to artwork/vector/
+dotnet run --project src/Aevor.Artwork -- despeckle <input> artwork/variants/<ID>-RTnn-despeckle.png [--window 5] [--threshold 18]
 dotnet test tests/Aevor.Artwork.Tests
 ```
 
@@ -42,10 +44,16 @@ Exact duplicates come from matching bytes, and lossless conversions from matchin
 
 The tool writes no timestamps and sorts all output by path. A file is rewritten only when its content changes, so a second run against unchanged inputs changes nothing. `--check` exits non-zero if any generated file is stale.
 
+## Corrections (ART-ORIG-012)
+
+- `despeckle` is non-generative impulse-noise removal using only the image's own pixels. It writes a new lossless PNG and refuses to overwrite its input. It can soften deliberate fine highlights, so the output must be re-reviewed. Register the result as a new manifest record and QA entry with `derivativeOf` set to the parent.
+- `cardbacks` renders the card backs from the written geometry in `CardBacks.fs`. Each layer is built to be closed under 180-degree rotation, and `CardBackTests` verifies this together with the safe zone and the deck colours.
+
 ## Processing a new batch of artwork
 
 1. Add the files under `artwork/incoming/`. Do not rename or re-encode them.
 2. Run `inventory` and `variants`, then `validate`. New images appear as `I001` warnings.
 3. Visually inspect every new unique image, at full resolution and with crops. Add a `qa-register.json` entry and an `asset-manifest.json` record (status `candidate`, with an intake ID and provisional assignment) for each one.
 4. Run `report`, then `validate`. Missing QA coverage (`R006`) must be zero.
-5. Approvals are recorded only in `approval-register.json` and only from documented owner decisions.
+5. Move reconciled files to `artwork/originals/<ID>.<ext>` with `git mv` (see `artwork/README.md`), keep the original filename in the manifest, and re-run `inventory`.
+6. Approvals are recorded only in `approval-register.json` and only from documented owner decisions.

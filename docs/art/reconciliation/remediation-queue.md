@@ -10,11 +10,11 @@ Entries requiring work: 143.
 
 - **Priority:** P2 (major defect) (category 1, Core brand identity and logo)
 - **Variant:** AEV-ART-BRAND-0001-PV01
-- **Source file:** `artwork/incoming/1336961D-0166-4D60-A14E-F9EA263E3A3C.webp` (original filename `1336961D-0166-4D60-A14E-F9EA263E3A3C.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0007.webp` (original filename `1336961D-0166-4D60-A14E-F9EA263E3A3C.webp`)
 - **Source SHA-256:** `3839ff1557f208e71921c60b06810503416b41093a250a73a592f53247a350ad`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0001 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -33,20 +33,19 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 2. AEV-ART-INC-0023 — Art Deco logo mark: impossible-geometry letter 'A' in brushed brass on near-black textured ground
 
 - **Priority:** P2 (major defect) (category 1, Core brand identity and logo)
 - **Variant:** AEV-ART-BRAND-0003-PV01
-- **Source file:** `artwork/incoming/3EE89AAE-2966-462B-8069-255858C01C09.webp` (original filename `3EE89AAE-2966-462B-8069-255858C01C09.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0023.webp` (original filename `3EE89AAE-2966-462B-8069-255858C01C09.webp`)
 - **Source SHA-256:** `1e312f2594ebff1cf62216c6c1a94bdf9757ae1e25ab47f77cab53fe25ad04fc`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0003 (confidence Medium)
 - **Intended usage:** social
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -67,19 +66,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 3. AEV-ART-INC-0085 — Gold-on-navy emblem: impossible-triangle 'A' above an open book inside a compass-like circle
 
 - **Priority:** P2 (major defect) (category 1, Core brand identity and logo)
 - **Variant:** AEV-ART-BRAND-0002-PV01
-- **Source file:** `artwork/incoming/B533F1CE-C58D-4B3E-916B-4A1B9A078532.webp` (original filename `B533F1CE-C58D-4B3E-916B-4A1B9A078532.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0085.webp` (original filename `B533F1CE-C58D-4B3E-916B-4A1B9A078532.webp`)
 - **Source SHA-256:** `e55cf086e487623829865733d253c0a2f3e4addae9a0c15012f738b29a65ec6a`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0002 (confidence Medium)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -108,19 +105,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 4. AEV-ART-INC-0089 — Art Deco brass 'A' monogram with interlaced impossible strokes and skyscraper-like stepped bars
 
 - **Priority:** P2 (major defect) (category 1, Core brand identity and logo)
 - **Variant:** AEV-ART-BRAND-0003-PV02
-- **Source file:** `artwork/incoming/B997AF68-3238-44B9-8E19-8F18F162C33F.webp` (original filename `B997AF68-3238-44B9-8E19-8F18F162C33F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0089.webp` (original filename `B997AF68-3238-44B9-8E19-8F18F162C33F.webp`)
 - **Source SHA-256:** `63a7d06d5c025c06ac62655b41104cec4993c83c94bdc0d6dc74fc9a59e2395f`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0003 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -140,19 +135,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 5. AEV-ART-INC-0108 — Group of six investigators react to a spatial rupture showing an inverted city overhead
 
 - **Priority:** P2 (major defect) (category 3, Core rulebook cover)
 - **Variant:** AEV-ART-BRAND-0008-PV01
-- **Source file:** `artwork/incoming/DCDCA094-CF89-441C-AE7B-9E1DEB3868FB.webp` (original filename `DCDCA094-CF89-441C-AE7B-9E1DEB3868FB.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0108.webp` (original filename `DCDCA094-CF89-441C-AE7B-9E1DEB3868FB.webp`)
 - **Source SHA-256:** `ca0253f0bcec7f7287273c7e12ef780a5d3da0ced9a1dc858f8daf4fd4c7d066`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0008 (confidence Medium)
 - **Intended usage:** cover, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -179,19 +172,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 6. AEV-ART-INC-0045 — Art Deco card back: gold impossible-geometry figure over a celestial/world-map field on navy
 
 - **Priority:** P2 (major defect) (category 5, World and Agency card backs)
 - **Variant:** AEV-ART-BRAND-0013-PV01
-- **Source file:** `artwork/incoming/6248005A-3DE3-4114-B8E7-B5066443AF86.webp` (original filename `6248005A-3DE3-4114-B8E7-B5066443AF86.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0045.webp` (original filename `6248005A-3DE3-4114-B8E7-B5066443AF86.webp`)
 - **Source SHA-256:** `dc3b7e751001b4b59b11cfb5ba0e7fa12e1817d35eafe945aa4b0d817a1e3cad`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0013 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -215,19 +206,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 7. AEV-ART-INC-0120 — Card back design with Art Deco gold geometry on oxblood leather
 
 - **Priority:** P2 (major defect) (category 5, World and Agency card backs)
 - **Variant:** AEV-ART-BRAND-0014-PV01
-- **Source file:** `artwork/incoming/F7E1C94C-5E62-4704-A943-60AA0C59CB1C.webp` (original filename `F7E1C94C-5E62-4704-A943-60AA0C59CB1C.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0120.webp` (original filename `F7E1C94C-5E62-4704-A943-60AA0C59CB1C.webp`)
 - **Source SHA-256:** `47f1464779774b61dd74f149318cdbc83681104f21bb54b0eb221f969865cefd`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0014 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -250,15 +239,13 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 8. AEV-ART-CHR-0001-V004 — Full-length standing portrait of a young woman in charcoal jacket, ivory blouse, deep teal below-knee skirt an
 
 - **Priority:** P2 (major defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0001-V004
-- **Source file:** `artwork/incoming/35E9E75C-AC6B-45F6-820E-D516A69ED3F2.webp` (original filename `35E9E75C-AC6B-45F6-820E-D516A69ED3F2.webp`)
+- **Source file:** `artwork/originals/AEV-ART-CHR-0001-V004.webp` (original filename `35E9E75C-AC6B-45F6-820E-D516A69ED3F2.webp`)
 - **Source SHA-256:** `b3a087162ae50f974d42967995646c58d7bba736c588387c8c60725e1d8aca82`
 - **Original / current assignment:** AEV-ART-CHR-0001 / AEV-ART-CHR-0001 (confidence Verified)
 - **Intended usage:** card_art, interior_print, social, website_section
@@ -284,19 +271,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 9. AEV-ART-INC-0012 — Young investigator in tweed suit at a cluttered office desk with notebook and pen
 
 - **Priority:** P2 (major defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0008-PV01
-- **Source file:** `artwork/incoming/2504145C-3364-48B2-864E-17764B1D6A9A.webp` (original filename `2504145C-3364-48B2-864E-17764B1D6A9A.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0012.webp` (original filename `2504145C-3364-48B2-864E-17764B1D6A9A.webp`)
 - **Source SHA-256:** `16872d7a3bb8c5db8e83672ff698de0fa9fc595736cf3ed13bf72c6cc90bb54b`
 - **Original / current assignment:** none recorded / AEV-ART-CHR-0008 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -323,19 +308,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 10. AEV-ART-INC-0032 — Young woman researcher leaning over architectural plans, photographs and documents at a library desk
 
 - **Priority:** P2 (major defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/4BCF4BEB-42C4-4C98-9687-4D8BE8A1CAF3.webp` (original filename `4BCF4BEB-42C4-4C98-9687-4D8BE8A1CAF3.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0032.webp` (original filename `4BCF4BEB-42C4-4C98-9687-4D8BE8A1CAF3.webp`)
 - **Source SHA-256:** `a5bd6b45f118194d68a82ca7ba77a8c20ecf2471f8216bdb13cc685f38d7a326`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -360,19 +344,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 11. AEV-ART-INC-0063 — Six-person team studying architectural plans at an outdoor table in a festive 1927 Chicago plaza
 
 - **Priority:** P2 (major defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-BRAND-0007-PV02
-- **Source file:** `artwork/incoming/81C73AD4-4EF6-4A81-82E3-8DC877D06391.webp` (original filename `81C73AD4-4EF6-4A81-82E3-8DC877D06391.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0063.webp` (original filename `81C73AD4-4EF6-4A81-82E3-8DC877D06391.webp`)
 - **Source SHA-256:** `466cc4c48b802aa1bc95408276d18c01216c180a33a73d13fc9a378d41cb2e48`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -398,21 +381,20 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 12. AEV-ART-INC-0020 — Female aviator in leather jacket and goggles leaning against an aircraft in a hangar
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0018-PV01
-- **Source file:** `artwork/incoming/337A529A-9E2D-423C-B32E-E1FA58DCFAF1.webp` (original filename `337A529A-9E2D-423C-B32E-E1FA58DCFAF1.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0020.webp` (original filename `337A529A-9E2D-423C-B32E-E1FA58DCFAF1.webp`)
 - **Source SHA-256:** `54330109da5d817a050882b83ec0cce1643edef3e912cd6909ae5e0a9bdbba28`
 - **Original / current assignment:** none recorded / AEV-ART-CHR-0018 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -441,20 +423,19 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 13. AEV-ART-INC-0035 — Three-quarter-length portrait of a young woman leaning against a curio-shop window on a rainy Chicago street a
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0003-PV01
-- **Source file:** `artwork/incoming/50A73F86-A2FF-4C6A-9197-F97089196EB4.webp` (original filename `50A73F86-A2FF-4C6A-9197-F97089196EB4.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0035.webp` (original filename `50A73F86-A2FF-4C6A-9197-F97089196EB4.webp`)
 - **Source SHA-256:** `b8f8284d6907f9a3d1de6f38f553197a766e276c5f4028a05ebd08919d117848`
 - **Original / current assignment:** none recorded / AEV-ART-CHR-0003 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -478,19 +459,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 14. AEV-ART-INC-0061 — Six-person investigator ensemble posed on an autumn sidewalk before a stone building
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-BRAND-0007-PV01
-- **Source file:** `artwork/incoming/7D0CCD6D-2578-4C92-8B8F-91B50E257153.webp` (original filename `7D0CCD6D-2578-4C92-8B8F-91B50E257153.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0061.webp` (original filename `7D0CCD6D-2578-4C92-8B8F-91B50E257153.webp`)
 - **Source SHA-256:** `62131b363f9895a66133b9bed920535215c248ab2f597332b1924630c0b0f63f`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -523,20 +503,19 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 15. AEV-ART-INC-0064 — Six investigators confer over maps, photographs and a gold amulet at a table in a glamorous jazz club
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-BRAND-0007-PV03
-- **Source file:** `artwork/incoming/81EF58D3-507A-47FA-ABC0-FF7314899050.webp` (original filename `81EF58D3-507A-47FA-ABC0-FF7314899050.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0064.webp` (original filename `81EF58D3-507A-47FA-ABC0-FF7314899050.webp`)
 - **Source SHA-256:** `e09795afdf80e12b96bf481fec6a18f0586a6c303d2b8faf80d9ae5823b06fde`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -558,19 +537,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 16. AEV-ART-INC-0097 — Six researchers gathered around a table examining a gilded engraved dodecahedron
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-BRAND-0007-PV04
-- **Source file:** `artwork/incoming/C48ADA9F-5266-459C-B757-954CA0B47A1F.webp` (original filename `C48ADA9F-5266-459C-B757-954CA0B47A1F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0097.webp` (original filename `C48ADA9F-5266-459C-B757-954CA0B47A1F.webp`)
 - **Source SHA-256:** `28395e12995a91f0cb500d6416f9cf40da5e667233a0517737207f949c4c687a`
 - **Original / current assignment:** none recorded / AEV-ART-BRAND-0007 (confidence Medium)
 - **Intended usage:** card_art, cover, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -595,19 +572,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 17. AEV-ART-INC-0119 — Young Black man in a charcoal three-piece suit seated at a piano in a jazz club, smiling at the viewer
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0013-PV02
-- **Source file:** `artwork/incoming/F6F3748D-E04F-47A4-876E-C9B5835C1F41.webp` (original filename `F6F3748D-E04F-47A4-876E-C9B5835C1F41.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0119.webp` (original filename `F6F3748D-E04F-47A4-876E-C9B5835C1F41.webp`)
 - **Source SHA-256:** `688d091c4e35657855ffbb28e8465dbcdafefbc9b463e2449ceb6eca9f58d59b`
 - **Original / current assignment:** none recorded / AEV-ART-CHR-0013 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -630,19 +605,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 18. AEV-ART-INC-0121 — A woman engineer at a lab bench holds an old photograph of a stone archway, hand on a schematic
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0005-PV01
-- **Source file:** `artwork/incoming/F93847C2-0AF4-4014-871A-CDECEAAC35E5.webp` (original filename `F93847C2-0AF4-4014-871A-CDECEAAC35E5.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0121.webp` (original filename `F93847C2-0AF4-4014-871A-CDECEAAC35E5.webp`)
 - **Source SHA-256:** `6b26904110ce44655ed6e2d364772729d9740e73ce6e2e232c9c0ecac6cc52c5`
 - **Original / current assignment:** none recorded / AEV-ART-CHR-0005 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -673,20 +647,19 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 19. AEV-ART-CHR-0006-V001 — Three-quarter-length painted portrait of a young man holding a notebook and pen, fedora in hand
 
 - **Priority:** P4 (minor defects) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0006-V001
-- **Source file:** `artwork/incoming/F96E1B18-E110-4399-AFB5-244B9F757950.webp` (original filename `F96E1B18-E110-4399-AFB5-244B9F757950.webp`)
+- **Source file:** `artwork/originals/AEV-ART-CHR-0006-V001.webp` (original filename `F96E1B18-E110-4399-AFB5-244B9F757950.webp`)
 - **Source SHA-256:** `81d0692714daa116034c2dff49610c0654f732ec30ae26008f5c7ac5d7fc3fdf`
 - **Original / current assignment:** AEV-ART-CHR-0006 / AEV-ART-CHR-0006 (confidence Verified)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -706,20 +679,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 20. AEV-ART-INC-0095 — Three-quarter portrait of a young Black man in a tweed suit holding a folio of sheet music
 
 - **Priority:** P4 (minor defects) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0013-PV01
-- **Source file:** `artwork/incoming/C24A1133-1372-4E7B-A0FA-D3900354C056.webp` (original filename `C24A1133-1372-4E7B-A0FA-D3900354C056.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0095.webp` (original filename `C24A1133-1372-4E7B-A0FA-D3900354C056.webp`)
 - **Source SHA-256:** `afd599bee5407939665a4589b899088738840036cb41f4b8b02c9d79268e3cff`
 - **Original / current assignment:** none recorded / AEV-ART-CHR-0013 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -740,19 +710,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 21. AEV-ART-INC-0025 — Brass-and-iron optical apparatus with prisms whose large lens shows an impossible landscape instead of the roo
 
 - **Priority:** P1 (critical defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0007-PV01
-- **Source file:** `artwork/incoming/42B6F118-0A83-43B0-A74D-F3F53DE535B0.webp` (original filename `42B6F118-0A83-43B0-A74D-F3F53DE535B0.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0025.webp` (original filename `42B6F118-0A83-43B0-A74D-F3F53DE535B0.webp`)
 - **Source SHA-256:** `b8330a0c5059a0e0e1216e56e8dfb991298510b25e001d370378049c03e75f7f`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0007 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -778,19 +747,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 22. AEV-ART-INC-0002 — Woman examining an engraved gold amulet on a chain, surrounded by four men in a grand library
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0011-PV01
-- **Source file:** `artwork/incoming/031159F9-6FEC-43F6-A41B-3B4B49F1DCFA.webp` (original filename `031159F9-6FEC-43F6-A41B-3B4B49F1DCFA.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0002.webp` (original filename `031159F9-6FEC-43F6-A41B-3B4B49F1DCFA.webp`)
 - **Source SHA-256:** `1376f44c5f6e4a62bc61dd4e35fbfe016e7ec5f76d524b4d35e916b9e73dceaa`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0011 (confidence Medium)
 - **Intended usage:** social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -815,15 +782,13 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 23. AEV-ART-INC-0003 — Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0002-PV01
-- **Source file:** `artwork/incoming/0A424B28-9CE9-4D58-BF5D-37D9454A7C2F.webp` (original filename `0A424B28-9CE9-4D58-BF5D-37D9454A7C2F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0003.webp` (original filename `0A424B28-9CE9-4D58-BF5D-37D9454A7C2F.webp`)
 - **Source SHA-256:** `37f2432cc711c1fc3afe9f5807c8247948eaafa9694fce547b31b3ce8ea32287`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0002 (confidence Medium)
 - **Intended usage:** social
@@ -862,7 +827,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-MAG-0002 (Copper Window operation). Editorial painterly realism, historically grounded 1927 setting. Subject: Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city. Setting: Private laboratory/study with bookshelves, window overlooking a gothic-tower skyline. Action: A researcher tunes a large ring-shaped device that opens a luminous window onto another world while two colleagues watch.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Excessive steampunk brass/copper machinery (pistons, rivets, coils) and a glowing violet vortex - both explicitly on the brand avoid list; Portal content is a Disney-like fairy-tale castle with waterfall - generic fantasy; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -871,11 +836,11 @@ Entries requiring work: 143.
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0002-PV02
-- **Source file:** `artwork/incoming/1027F04D-E32C-4BB5-BBDA-A69F8654F670.webp` (original filename `1027F04D-E32C-4BB5-BBDA-A69F8654F670.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0005.webp` (original filename `1027F04D-E32C-4BB5-BBDA-A69F8654F670.webp`)
 - **Source SHA-256:** `1abb2779922b84cb3e1f06b7f8d9e714d243ae2b9766d7002377d924c39497ce`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0002 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -909,19 +874,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 25. AEV-ART-INC-0013 — A large copper ring apparatus on twin cast pedestals whose circular aperture shows a distant fantastical lands
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0001-PV01
-- **Source file:** `artwork/incoming/29B20D75-B3BB-4328-91C5-67C088D518DC.webp` (original filename `29B20D75-B3BB-4328-91C5-67C088D518DC.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0013.webp` (original filename `29B20D75-B3BB-4328-91C5-67C088D518DC.webp`)
 - **Source SHA-256:** `38fb8753510d4428ac823e0458225974dacd339ac4498aa76171faf275e36079`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0001 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -950,19 +913,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 26. AEV-ART-INC-0019 — Leather-and-brass cased instrument with twin copper coils, gauge and large compass-rose dial
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0008-PV01
-- **Source file:** `artwork/incoming/30F154E7-ECD2-4105-A58F-3851041C1522.webp` (original filename `30F154E7-ECD2-4105-A58F-3851041C1522.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0019.webp` (original filename `30F154E7-ECD2-4105-A58F-3851041C1522.webp`)
 - **Source SHA-256:** `0702cd057d05c546a386cd790cb4222162e9ec3a252f680f31ccd7192fef3db0`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0008 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -993,19 +955,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 27. AEV-ART-INC-0038 — Young man using tweezers to hold a crystal over a small lit brass dish apparatus while an older bearded mentor
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0016-PV01
-- **Source file:** `artwork/incoming/57C4848A-4D29-48EC-983F-967C2AF2ECE2.webp` (original filename `57C4848A-4D29-48EC-983F-967C2AF2ECE2.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0038.webp` (original filename `57C4848A-4D29-48EC-983F-967C2AF2ECE2.webp`)
 - **Source SHA-256:** `98e3e5468e7fb41f181b817e7558585b4f56578a766049a46f93b401a031ffc6`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0016 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1033,19 +994,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 28. AEV-ART-INC-0050 — Still life of 1920s expedition gear on a rustic table before alpine mountains
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0005-PV01
-- **Source file:** `artwork/incoming/6AA1A5B2-4479-4175-8343-16FD1E4FE4FD.webp` (original filename `6AA1A5B2-4479-4175-8343-16FD1E4FE4FD.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0050.webp` (original filename `6AA1A5B2-4479-4175-8343-16FD1E4FE4FD.webp`)
 - **Source SHA-256:** `2c56f47601b753309b88fbc6ce3ad9fce2b0586782e2e512f9723663b0abb86b`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0005 (confidence High)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1068,19 +1027,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 29. AEV-ART-INC-0053 — Man and woman operating a portable suitcase apparatus aimed at an iridescent shimmering veil inside a ruined s
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/71A180CF-7E2D-4243-B920-74F50CCB608F.webp` (original filename `71A180CF-7E2D-4243-B920-74F50CCB608F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0053.webp` (original filename `71A180CF-7E2D-4243-B920-74F50CCB608F.webp`)
 - **Source SHA-256:** `d1ad3cf72bac9e587611d6d243b6b42d86a783e44a89ed2adc275a1ef2a45be1`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1113,19 +1071,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 30. AEV-ART-INC-0056 — Large copper ring apparatus on pedestals framing an iridescent, rippling window-like disc in a laboratory
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0001-PV02
-- **Source file:** `artwork/incoming/74E0319D-BB38-402A-BA93-2B165C0E8D94.webp` (original filename `74E0319D-BB38-402A-BA93-2B165C0E8D94.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0056.webp` (original filename `74E0319D-BB38-402A-BA93-2B165C0E8D94.webp`)
 - **Source SHA-256:** `54167dd37295d70bc59496e80592ff9043cc19c7e7eb0804fcea6d4773e3f0d3`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0001 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1150,19 +1107,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 31. AEV-ART-INC-0075 — Four explorers operating a wooden instrument box with loop antenna and copper coil in an alien landscape
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0013-PV01
-- **Source file:** `artwork/incoming/9CF051A0-CC1E-42B2-8099-B86CE5A05D12.webp` (original filename `9CF051A0-CC1E-42B2-8099-B86CE5A05D12.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0075.webp` (original filename `9CF051A0-CC1E-42B2-8099-B86CE5A05D12.webp`)
 - **Source SHA-256:** `d23c9a71b2fb58ab5270247deae98b26d25742ea20b38d6c84ab9050ca7361a5`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0013 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1189,19 +1144,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 32. AEV-ART-INC-0083 — Still life of a folding camera on a desk
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0001-PV01
-- **Source file:** `artwork/incoming/AE6F7180-F887-4F59-A103-1D661F117913.webp` (original filename `AE6F7180-F887-4F59-A103-1D661F117913.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0083.webp` (original filename `AE6F7180-F887-4F59-A103-1D661F117913.webp`)
 - **Source SHA-256:** `8558fac2d69e75e68575e7cc436edff8ef5e42573a3365fe672f20d49ffbb274`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0001 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1230,19 +1184,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 33. AEV-ART-INC-0084 — Open leather instrument case containing a gimballed crystal lens, analogue meter, knobs and glowing valve tube
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0012-PV01
-- **Source file:** `artwork/incoming/B2C3CC39-A3FC-498E-960D-2F1EF32BA533.webp` (original filename `B2C3CC39-A3FC-498E-960D-2F1EF32BA533.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0084.webp` (original filename `B2C3CC39-A3FC-498E-960D-2F1EF32BA533.webp`)
 - **Source SHA-256:** `afe47b203ce11253dcfba8379b8ab8449b7f2d64d458cfa4ffc188f5214b768c`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0012 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1265,19 +1217,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 34. AEV-ART-INC-0117 — Bespectacled female physician bandaging a bleeding forearm of an older man amid broken glassware in a laborato
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0018-PV01
-- **Source file:** `artwork/incoming/EB354066-F2C6-4518-A1B6-69C4829D911D.webp` (original filename `EB354066-F2C6-4518-A1B6-69C4829D911D.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0117.webp` (original filename `EB354066-F2C6-4518-A1B6-69C4829D911D.webp`)
 - **Source SHA-256:** `2aadc8b628da12ca970f7dc95a0199ebaf970252f78aa8710af7702c1d00f037`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0018 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1301,19 +1251,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 35. AEV-ART-INC-0004 — An ornate open gold pocket watch or astrolabe whose case shows a glowing starfield, examined on a star-chart-c
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0011-PV02
-- **Source file:** `artwork/incoming/0C0D07A4-B6EE-41DB-A351-523175790695.webp` (original filename `0C0D07A4-B6EE-41DB-A351-523175790695.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0004.webp` (original filename `0C0D07A4-B6EE-41DB-A351-523175790695.webp`)
 - **Source SHA-256:** `f9187a0640439513c913937ac6f81fad9b8ef9bc25bf740941ab2a831fa40a6a`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0011 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1344,19 +1293,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 36. AEV-ART-INC-0011 — Aviator's kit still life: leather flying helmet with goggles, shearling-collared leather jacket, gauntlets, sc
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0004-PV01
-- **Source file:** `artwork/incoming/249799AB-89BA-49FA-BF2D-EEC44372717F.webp` (original filename `249799AB-89BA-49FA-BF2D-EEC44372717F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0011.webp` (original filename `249799AB-89BA-49FA-BF2D-EEC44372717F.webp`)
 - **Source SHA-256:** `ae04f78423e9567e701cec3b8aa72d57adb94a41ad7988b2440cd8744a375306`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0004 (confidence High)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1386,19 +1333,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 37. AEV-ART-INC-0029 — A precision crystal instrument: quartz point held in graduated gimbal rings above a hexagonal enamel-and-nicke
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0010-PV01
-- **Source file:** `artwork/incoming/448931EF-80C0-456B-9C8C-A3EED97940DA.webp` (original filename `448931EF-80C0-456B-9C8C-A3EED97940DA.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0029.webp` (original filename `448931EF-80C0-456B-9C8C-A3EED97940DA.webp`)
 - **Source SHA-256:** `62b397c0da82de672ddeb86a0c44054cf089d8eff5e07f993902eeba7d52db30`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0010 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1420,19 +1366,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 38. AEV-ART-INC-0036 — Young man in fedora and tweed overcoat with satchel glancing warily over his shoulder on a train platform
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-CARD-0001-PV01
-- **Source file:** `artwork/incoming/516B73A4-F3A3-4870-B651-CBFD3154926D.webp` (original filename `516B73A4-F3A3-4870-B651-CBFD3154926D.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0036.webp` (original filename `516B73A4-F3A3-4870-B651-CBFD3154926D.webp`)
 - **Source SHA-256:** `2f00a8eba5b25779379a0a1eb7c9571de070fc40050b1d5876020d3f8df68065`
 - **Original / current assignment:** none recorded / AEV-ART-CARD-0001 (confidence Medium)
 - **Intended usage:** card_art, cover, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1459,20 +1403,19 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 39. AEV-ART-INC-0040 — Optical apparatus on a laboratory bench whose round lens shows an impossible landscape
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0007-PV02
-- **Source file:** `artwork/incoming/5BA5E7E6-71F5-4E19-8C59-A25B03DAAD5F.webp` (original filename `5BA5E7E6-71F5-4E19-8C59-A25B03DAAD5F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0040.webp` (original filename `5BA5E7E6-71F5-4E19-8C59-A25B03DAAD5F.webp`)
 - **Source SHA-256:** `66d86a2269c13e1b4c05e54e11fa4803870288352bbe926ac7235696b0e0c493`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1499,19 +1442,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 40. AEV-ART-INC-0042 — A woman researcher examines a treated iridescent steel bar next to an untreated control with a magnifying glas
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0007-PV01
-- **Source file:** `artwork/incoming/5F7EA5DD-6212-45F1-9C7D-C74A59E9C512.webp` (original filename `5F7EA5DD-6212-45F1-9C7D-C74A59E9C512.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0042.webp` (original filename `5F7EA5DD-6212-45F1-9C7D-C74A59E9C512.webp`)
 - **Source SHA-256:** `032083f8b50f00d3b213ce7d90dd5b113c16196ffb01bf653f543224f4f6e90a`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0007 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1537,19 +1478,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 41. AEV-ART-INC-0047 — Open research notebook titled 'Field Notes – Spatial Geometry' with sketches of an impossible ring form, appar
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0017-PV01
-- **Source file:** `artwork/incoming/62FD12EE-CFED-4A34-A55B-0F33A7B57213.webp` (original filename `62FD12EE-CFED-4A34-A55B-0F33A7B57213.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0047.webp` (original filename `62FD12EE-CFED-4A34-A55B-0F33A7B57213.webp`)
 - **Source SHA-256:** `cd44ea489153b93c4a0af334463390aa51055042f5faadd7508ab41b7c7bbeb7`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0017 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1569,19 +1508,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 42. AEV-ART-INC-0054 — Investigators gathered around fragments of a glowing metal artifact on a velvet-covered desk
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-CARD-0003-PV01
-- **Source file:** `artwork/incoming/726BDD90-3319-4775-9379-1C31F6CE9F11.webp` (original filename `726BDD90-3319-4775-9379-1C31F6CE9F11.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0054.webp` (original filename `726BDD90-3319-4775-9379-1C31F6CE9F11.webp`)
 - **Source SHA-256:** `a5425a285ce8f2522339c84d468ecf6ee2f8081f5e72f45b054c9a24d408240d`
 - **Original / current assignment:** none recorded / AEV-ART-CARD-0003 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1606,19 +1543,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 43. AEV-ART-INC-0069 — A woman scientist in a lab coat dispensing liquid with a dropper into a rack of vials
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0014-PV01
-- **Source file:** `artwork/incoming/8FB4B0F2-773E-4137-8D30-B3F739572AE1.webp` (original filename `8FB4B0F2-773E-4137-8D30-B3F739572AE1.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0069.webp` (original filename `8FB4B0F2-773E-4137-8D30-B3F739572AE1.webp`)
 - **Source SHA-256:** `963e547dae79eaca3ce69ef048df4da304486da6c37f338fe2c9a31b9726c886`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0014 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1647,19 +1582,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 44. AEV-ART-INC-0074 — Woman in goggles drops liquid from tweezers onto a clamped metal blade, producing an iridescent ripple, while 
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0006-PV01
-- **Source file:** `artwork/incoming/9819C492-9E03-4976-B910-35FA29F5A058.webp` (original filename `9819C492-9E03-4976-B910-35FA29F5A058.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0074.webp` (original filename `9819C492-9E03-4976-B910-35FA29F5A058.webp`)
 - **Source SHA-256:** `467e417f31a06bf8ab860185731e3adac574cd66d1b3feac87285a14f4cccf6e`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0006 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1685,19 +1618,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 45. AEV-ART-INC-0086 — Open leather electrician's tool case with tools, wire, insulators and a voltmeter
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0003-PV01
-- **Source file:** `artwork/incoming/B5F21193-3534-4588-ABF4-31E2EBB49809.webp` (original filename `B5F21193-3534-4588-ABF4-31E2EBB49809.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0086.webp` (original filename `B5F21193-3534-4588-ABF4-31E2EBB49809.webp`)
 - **Source SHA-256:** `66aaabd7756ce080ddb7fbf035cc41c85caf24a06a65818e014d036dbebd1237`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0003 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1720,19 +1651,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 46. AEV-ART-INC-0087 — A man on a train platform glances back over his shoulder as hidden watchers observe him
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-CARD-0001-PV02
-- **Source file:** `artwork/incoming/B683834F-A5C9-48CD-B91F-019DC8EDC408.webp` (original filename `B683834F-A5C9-48CD-B91F-019DC8EDC408.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0087.webp` (original filename `B683834F-A5C9-48CD-B91F-019DC8EDC408.webp`)
 - **Source SHA-256:** `4afe067c3123c57ddccc1459eaf035c9772bca53b718a5824fe69e822b67d748`
 - **Original / current assignment:** none recorded / AEV-ART-CARD-0001 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1753,19 +1682,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 47. AEV-ART-INC-0092 — Spatial Detection Apparatus field case on a desk
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0008-PV02
-- **Source file:** `artwork/incoming/C0DE1D79-63B9-4B07-97AC-236DD3E71B5F.webp` (original filename `C0DE1D79-63B9-4B07-97AC-236DD3E71B5F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0092.webp` (original filename `C0DE1D79-63B9-4B07-97AC-236DD3E71B5F.webp`)
 - **Source SHA-256:** `ec664dee62a098092105cb3a9293391ab32acfa02a30f0350e693c97b67b367b`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0008 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1794,19 +1721,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 48. AEV-ART-INC-0098 — Laboratory apparatus clamping a pale green crystal in a steel tripod frame above a graduated rotary base
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0009-PV01
-- **Source file:** `artwork/incoming/C52C5CCB-47A5-478D-9D15-886798C36330.webp` (original filename `C52C5CCB-47A5-478D-9D15-886798C36330.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0098.webp` (original filename `C52C5CCB-47A5-478D-9D15-886798C36330.webp`)
 - **Source SHA-256:** `4fc317ea7dd6c7db9e1f1829ee9f46fbaf032c9bdbcc5e2c50a6006d6c7e39fd`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0009 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1826,19 +1751,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 49. AEV-ART-INC-0100 — Laboratory experiment: a woman writes observations while a crystal on a turntable, lit by an optical bench bea
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0015-PV03
-- **Source file:** `artwork/incoming/C71414E7-33B8-4129-BA9C-6C88226A2BB9.webp` (original filename `C71414E7-33B8-4129-BA9C-6C88226A2BB9.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0100.webp` (original filename `C71414E7-33B8-4129-BA9C-6C88226A2BB9.webp`)
 - **Source SHA-256:** `b7a1f48bc0aa13ae0b68806b1c120f7d428f223ef0dddb45cedc7c3f0b9401ae`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0015 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1861,15 +1784,13 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 50. AEV-ART-INC-0102 — Wooden instrument box with copper coil, ring antenna and three dials on a desk by a skyline window
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0010-PV02
-- **Source file:** `artwork/incoming/CA00A2E4-59AD-4BEA-810B-7F3577BD136D.webp` (original filename `CA00A2E4-59AD-4BEA-810B-7F3577BD136D.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0102.webp` (original filename `CA00A2E4-59AD-4BEA-810B-7F3577BD136D.webp`)
 - **Source SHA-256:** `d8569ce50c767d77eb702ad44515209b15963836ebb95539fb14dc5ecadd6b46`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0010 (confidence Medium)
 - **Intended usage:** social, website_section
@@ -1900,8 +1821,8 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-EQ-0010 (Return Beacon apparatus). Editorial painterly realism, historically grounded 1927 setting. Subject: Wooden instrument box with copper coil, ring antenna and three dials on a desk by a skyline window. Setting: Laboratory/study overlooking skyscrapers. Action: none. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: the failures listed above; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -1910,11 +1831,11 @@ Entries requiring work: 143.
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0006-PV01
-- **Source file:** `artwork/incoming/E71826AA-6025-426F-996D-46FF7E3FC19E.webp` (original filename `E71826AA-6025-426F-996D-46FF7E3FC19E.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0114.webp` (original filename `E71826AA-6025-426F-996D-46FF7E3FC19E.webp`)
 - **Source SHA-256:** `1eb212f2c1857f1bb9129437ce74b3175abaadc2bec153483db711680f0a4dde`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0006 (confidence High)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1932,19 +1853,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 52. AEV-ART-INC-0115 — Green stone polyhedral artifact with interlocking curved cut-outs resting on a striped cloth
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0011-PV03
-- **Source file:** `artwork/incoming/E7542D0C-5BD0-414B-9831-E6137C3B2F68.webp` (original filename `E7542D0C-5BD0-414B-9831-E6137C3B2F68.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0115.webp` (original filename `E7542D0C-5BD0-414B-9831-E6137C3B2F68.webp`)
 - **Source SHA-256:** `bfb0f8b12c332d68014a7e2fc4c3a0813ed088988491d913243e19a1dab46df2`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0011 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1962,19 +1881,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 53. AEV-ART-INC-0116 — A broken bronze amulet in four pieces, decorated with serpent reliefs and a dark central cabochon, laid on red
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0011-PV04
-- **Source file:** `artwork/incoming/E9E9D599-45B0-4540-919C-435FCA5FF7FA.webp` (original filename `E9E9D599-45B0-4540-919C-435FCA5FF7FA.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0116.webp` (original filename `E9E9D599-45B0-4540-919C-435FCA5FF7FA.webp`)
 - **Source SHA-256:** `6328eb666bbb00842d3049f997aa62fc9ad239e687c948106013aba11cd4670d`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0011 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -1999,19 +1917,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 54. AEV-ART-INC-0021 — A woman researcher records observations while a light beam passes through a crystal on an optical bench
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0015-PV01
-- **Source file:** `artwork/incoming/34E7F48E-0A22-4DD6-B8C4-B3775E87CDA0.webp` (original filename `34E7F48E-0A22-4DD6-B8C4-B3775E87CDA0.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0021.webp` (original filename `34E7F48E-0A22-4DD6-B8C4-B3775E87CDA0.webp`)
 - **Source SHA-256:** `2348e3c1cbada8229e655571079a883cfcad6dbbca94ffa234241102da5b57b9`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0015 (confidence Medium)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2032,19 +1949,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 55. AEV-ART-INC-0024 — Two researchers comparing a normal seedling with a fractal-branching altered plant under bell jars
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0015-PV02
-- **Source file:** `artwork/incoming/42965516-2845-4ADF-AEFF-8F64C7FE0DA0.webp` (original filename `42965516-2845-4ADF-AEFF-8F64C7FE0DA0.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0024.webp` (original filename `42965516-2845-4ADF-AEFF-8F64C7FE0DA0.webp`)
 - **Source SHA-256:** `16ff70ff957f97d73451ef43f1f82c9f3f8876deb94d358efa7a1a02ab4c8abb`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0015 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2064,19 +1980,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 56. AEV-ART-INC-0031 — Young woman scholar seated at a cluttered desk, writing in a notebook and looking at the viewer
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/4A418E2B-91D5-4F34-8C79-4F2760625A6E.webp` (original filename `4A418E2B-91D5-4F34-8C79-4F2760625A6E.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0031.webp` (original filename `4A418E2B-91D5-4F34-8C79-4F2760625A6E.webp`)
 - **Source SHA-256:** `a70000dcfdffe991762f473654f629f2101fd5ff43095a2b73aed6954fe06c80`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2099,19 +2013,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 57. AEV-ART-INC-0044 — Open leather investigator's case fitted with detective tools
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0002-PV01
-- **Source file:** `artwork/incoming/62065093-3CDC-47B3-8D60-6E3C7C91229B.webp` (original filename `62065093-3CDC-47B3-8D60-6E3C7C91229B.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0044.webp` (original filename `62065093-3CDC-47B3-8D60-6E3C7C91229B.webp`)
 - **Source SHA-256:** `47f8dfe6f53741ce8183feaeb443ec23217fd54f8ea7c12b6100a27399963ae3`
 - **Original / current assignment:** none recorded / AEV-ART-EQ-0002 (confidence High)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2135,19 +2047,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 58. AEV-ART-INC-0051 — Portrait of a bespectacled woman physician-researcher at her desk
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/6E1BE97D-CF0C-4ADE-8B97-B0BADB00AE8E.webp` (original filename `6E1BE97D-CF0C-4ADE-8B97-B0BADB00AE8E.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0051.webp` (original filename `6E1BE97D-CF0C-4ADE-8B97-B0BADB00AE8E.webp`)
 - **Source SHA-256:** `f82e2d07426e7133cfec7e496801ba82c335b20ee40a320c7ee69de8b7be1a74`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2168,19 +2079,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 59. AEV-ART-INC-0078 — A woman inspects an open pocket watch whose dial shows a moving street scene
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0009-PV01
-- **Source file:** `artwork/incoming/A2F03B18-EFEF-4BC8-887D-DD20BD08CAAA.webp` (original filename `A2F03B18-EFEF-4BC8-887D-DD20BD08CAAA.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0078.webp` (original filename `A2F03B18-EFEF-4BC8-887D-DD20BD08CAAA.webp`)
 - **Source SHA-256:** `64df9ecec74c2b725de1f28da69861206d81ec6b2728f6af95f3d100de646cf8`
 - **Original / current assignment:** none recorded / AEV-ART-MAG-0009 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2205,19 +2115,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 60. AEV-ART-INC-0104 — A smiling woman in a green cloche meets the gaze of a man in a fedora on a sunlit train platform
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/D4C1349C-C9C7-49E7-ADD8-FCF1825F14CB.webp` (original filename `D4C1349C-C9C7-49E7-ADD8-FCF1825F14CB.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0104.webp` (original filename `D4C1349C-C9C7-49E7-ADD8-FCF1825F14CB.webp`)
 - **Source SHA-256:** `af47a38ed3693a587983eace7ecd45905035d2fe5c467674a3c05f8b7718d71f`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2237,15 +2146,13 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 61. AEV-ART-ACT-0008-V001 — Four investigators react to a vast rift of coiling dark tentacle-like tendrils tearing through an industrial h
 
 - **Priority:** P1 (critical defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0008-V001
-- **Source file:** `artwork/incoming/1877D1D6-DF54-4E7E-BDF6-63C933454E54.webp` (original filename `1877D1D6-DF54-4E7E-BDF6-63C933454E54.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0008-V001.webp` (original filename `1877D1D6-DF54-4E7E-BDF6-63C933454E54.webp`)
 - **Source SHA-256:** `2d0d3c479bf4116d2182ce626ecf1efccfbccb61ac6c5fc6be6a0f9585632905`
 - **Original / current assignment:** AEV-ART-ACT-0008 / AEV-ART-ACT-0008 (confidence Verified)
 - **Intended usage:** 
@@ -2279,7 +2186,6 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** OR-01: repository visibility and storage of unapproved originals
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ACT-0008 (Supernatural confrontation). Editorial painterly realism, historically grounded 1927 setting. Subject: Four investigators react to a vast rift of coiling dark tentacle-like tendrils tearing through an industrial hall. Setting: Industrial hall/workshop with iron framing, chains, gears and arched skylights, opening into a supernatural rift. Action: Group braces and gestures toward an opening rift; one member reaches out as if to intervene. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Supernatural phenomenon depicted as a mass of coiling tentacles - an explicit brand 'avoid' item (cosmic-horror cliché); Background masonry dissolves into blocky mosaic/pixel-like fragments that read as AI artifacting rather than painted debris; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -2288,11 +2194,11 @@ Entries requiring work: 143.
 
 - **Priority:** P1 (critical defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0018-V001
-- **Source file:** `artwork/incoming/5676F800-CBD3-4322-B222-0F793073F86E.webp` (original filename `5676F800-CBD3-4322-B222-0F793073F86E.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0018-V001.webp` (original filename `5676F800-CBD3-4322-B222-0F793073F86E.webp`)
 - **Source SHA-256:** `35596ca6bace501ae764e1895709d919d57fdd6f70e0ad434c88f88a6408a25e`
 - **Original / current assignment:** AEV-ART-ENV-0018 / AEV-ART-ENV-0018 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2314,20 +2220,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** Historical research items listed as R6 must be resolved first
 
 ### 63. AEV-ART-INC-0082 — Rainy-bright Chicago street: a couple reads a newspaper headline at a bookstall beneath the Chicago Theatre si
 
 - **Priority:** P1 (critical defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0001-PV01
-- **Source file:** `artwork/incoming/A86A5FBF-6A6F-4C32-9F97-DB8226660CF1.webp` (original filename `A86A5FBF-6A6F-4C32-9F97-DB8226660CF1.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0082.webp` (original filename `A86A5FBF-6A6F-4C32-9F97-DB8226660CF1.webp`)
 - **Source SHA-256:** `2ffdab4ede7abc0c3ef9b16f6440cba1c68ec89e49249f53b1f2cca31a064f80`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0001 (confidence Medium)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2353,20 +2256,19 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 64. AEV-ART-ACT-0002-V001 — 1920s car chase under Chicago elevated tracks: a gunman fires from the pursuing car
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0002-V001
-- **Source file:** `artwork/incoming/79AD20BF-9DCC-4187-BB6D-F48331F3AB8B.webp` (original filename `79AD20BF-9DCC-4187-BB6D-F48331F3AB8B.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0002-V001.webp` (original filename `79AD20BF-9DCC-4187-BB6D-F48331F3AB8B.webp`)
 - **Source SHA-256:** `fd725c3d88bb62768838f2f221423adf82063a39c04a8479e602aa8493cb6adc`
 - **Original / current assignment:** AEV-ART-ACT-0002 / AEV-ART-ACT-0002 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2394,20 +2296,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** Historical research items listed as R6 must be resolved first
 
 ### 65. AEV-ART-ACT-0002-V002 — Rain-soaked car chase under the elevated tracks, with a gunman firing from the foreground car at a sedan marke
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0002-V002
-- **Source file:** `artwork/incoming/6FBD829D-8B67-4CE2-8D03-6BF66F5240C8.webp` (original filename `6FBD829D-8B67-4CE2-8D03-6BF66F5240C8.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0002-V002.webp` (original filename `6FBD829D-8B67-4CE2-8D03-6BF66F5240C8.webp`)
 - **Source SHA-256:** `f5934d38c0b6cf8b76aac95c0958d8294fea91ff4a1c6780a396d1df613457a2`
 - **Original / current assignment:** AEV-ART-ACT-0002 / AEV-ART-ACT-0002 (confidence Verified)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2438,20 +2337,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** Historical research items listed as R6 must be resolved first
 
 ### 66. AEV-ART-ACT-0003-V001 — Four investigators clinging to the roof/windows of a moving steam passenger train, watching a fleeing man run 
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0003-V001
-- **Source file:** `artwork/incoming/14569285-7D18-48E1-B729-EDAC35831408.webp` (original filename `14569285-7D18-48E1-B729-EDAC35831408.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0003-V001.webp` (original filename `14569285-7D18-48E1-B729-EDAC35831408.webp`)
 - **Source SHA-256:** `7cdec1595d7b24a2a1250c3b3c01b6fe6ede514d171d435fead46ae1f706bfb8`
 - **Original / current assignment:** AEV-ART-ACT-0003 / AEV-ART-ACT-0003 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2477,20 +2373,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** Historical research items listed as R6 must be resolved first
 
 ### 67. AEV-ART-ACT-0004-V002 — Group negotiation at a speakeasy table
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-V002
-- **Source file:** `artwork/incoming/18547496-F86E-48A7-809A-45E07D98D04D.webp` (original filename `18547496-F86E-48A7-809A-45E07D98D04D.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0004-V002.webp` (original filename `18547496-F86E-48A7-809A-45E07D98D04D.webp`)
 - **Source SHA-256:** `f3bfe5b353e1c1815286bd9c5435d02243f83892536575671502fdba64d92895`
 - **Original / current assignment:** AEV-ART-ACT-0004 / AEV-ART-ACT-0004 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2515,15 +2408,12 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 68. AEV-ART-ACT-0005-V001 — Three investigators examining a glowing carved stone disc by lantern light on a rainy riverside at night
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0005-V001
-- **Source file:** `artwork/incoming/5DCBA57A-1C3A-4185-BC9B-51FDF1E8EBC5.webp` (original filename `5DCBA57A-1C3A-4185-BC9B-51FDF1E8EBC5.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0005-V001.webp` (original filename `5DCBA57A-1C3A-4185-BC9B-51FDF1E8EBC5.webp`)
 - **Source SHA-256:** `ed22136045b3f6dceefa42d9a50c1af44bcce3ee567b5409c75d69f5d603469a`
 - **Original / current assignment:** AEV-ART-ACT-0005 / AEV-ART-ACT-0005 (confidence Verified)
 - **Intended usage:** social, website_section
@@ -2558,19 +2448,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** Historical research items listed as R6 must be resolved first
 
 ### 69. AEV-ART-ACT-0006-V003 — Three guests at a lavish 1920s reception covertly watching a back-room meeting
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-V003
-- **Source file:** `artwork/incoming/2FF97B51-F606-40CA-BA30-69822A46FDDB.webp` (original filename `2FF97B51-F606-40CA-BA30-69822A46FDDB.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0006-V003.webp` (original filename `2FF97B51-F606-40CA-BA30-69822A46FDDB.webp`)
 - **Source SHA-256:** `15b8ca403cab4ee3c83509dcba471f6c0dbb10724efd48a6f37052861d7776cb`
 - **Original / current assignment:** AEV-ART-ACT-0006 / AEV-ART-ACT-0006 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2595,19 +2483,16 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 70. AEV-ART-ACT-0009-V001 — Investigators shield fleeing market crowds from an iridescent ribbon-wrapped humanoid entity on a Chicago stre
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0009-V001
-- **Source file:** `artwork/incoming/F45612B9-7F97-4891-A73F-80DBF300B7DC.webp` (original filename `F45612B9-7F97-4891-A73F-80DBF300B7DC.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0009-V001.webp` (original filename `F45612B9-7F97-4891-A73F-80DBF300B7DC.webp`)
 - **Source SHA-256:** `1a4b57fe4fdb425df9ad9039669c61c54f944e92b914c5156b12c2d4a449b9b9`
 - **Original / current assignment:** AEV-ART-ACT-0009 / AEV-ART-ACT-0009 (confidence Verified)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2643,20 +2528,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** Historical research items listed as R6 must be resolved first
 
 ### 71. AEV-ART-ACT-0010-V001 — Investigators react to an iridescent spatial vortex in a laboratory
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0010-V001
-- **Source file:** `artwork/incoming/88A3763C-9D96-4904-A628-943C15F0382E.webp` (original filename `88A3763C-9D96-4904-A628-943C15F0382E.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0010-V001.webp` (original filename `88A3763C-9D96-4904-A628-943C15F0382E.webp`)
 - **Source SHA-256:** `26e8ff1c2af94ddda45c562fa3dc11bc0e8125cc7e937b25456f07b479e4261d`
 - **Original / current assignment:** AEV-ART-ACT-0010 / AEV-ART-ACT-0010 (confidence Verified)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2683,19 +2565,16 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 72. AEV-ART-ENV-0003-V001 — Chicago skyline seen from the water: Tribune Tower, Wrigley Building and Michigan Avenue bridge
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0003-V001
-- **Source file:** `artwork/incoming/C36FD46B-EA02-40BA-8685-4F936A8DD8EF.webp` (original filename `C36FD46B-EA02-40BA-8685-4F936A8DD8EF.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0003-V001.webp` (original filename `C36FD46B-EA02-40BA-8685-4F936A8DD8EF.webp`)
 - **Source SHA-256:** `aca01abcf29da334e1367d86919cce22356ea3aba587480d4f987f9cd3508bc5`
 - **Original / current assignment:** AEV-ART-ENV-0003 / AEV-ART-ENV-0003 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2724,16 +2603,14 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 73. AEV-ART-INC-0001 — Two investigators hiding behind rusted machinery watching a huge pale insectile creature in a derelict factory
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0001-PV01
-- **Source file:** `artwork/incoming/024C5E2D-E791-437A-8FB4-A37EECB9F782.webp` (original filename `024C5E2D-E791-437A-8FB4-A37EECB9F782.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0001.webp` (original filename `024C5E2D-E791-437A-8FB4-A37EECB9F782.webp`)
 - **Source SHA-256:** `e65fdb0c450d8b020cc463b40143ca4d5afb1bc0bf5d2d7b628d969428133002`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0001 (confidence Medium)
 - **Intended usage:** 
@@ -2762,7 +2639,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ACT-0001 (Warehouse confrontation). Editorial painterly realism, historically grounded 1927 setting. Subject: Two investigators hiding behind rusted machinery watching a huge pale insectile creature in a derelict factory hall. Setting: Abandoned industrial factory/warehouse hall with skylight, brick walls and iron columns. Action: Hiding and watching a large creature prowling the hall. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Overt giant insectile/alien monster dominates the scene; generic creature-feature horror rather than restrained, coherent supernatural anomaly; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -2771,11 +2648,11 @@ Entries requiring work: 143.
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0013-PV01
-- **Source file:** `artwork/incoming/1D61B462-4CD7-42FB-89F6-DEFC9319E766.webp` (original filename `1D61B462-4CD7-42FB-89F6-DEFC9319E766.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0010.webp` (original filename `1D61B462-4CD7-42FB-89F6-DEFC9319E766.webp`)
 - **Source SHA-256:** `257dd4b3d07ed6b8c8c61a4b75edca8edabe3cb9121df4a645d1ec1df1259d84`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0013 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2796,19 +2673,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 75. AEV-ART-INC-0022 — Four friends toast with champagne coupes at a supper-club table
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0015-PV01
-- **Source file:** `artwork/incoming/3C297073-DBEC-41EA-9017-C44D6FECF880.webp` (original filename `3C297073-DBEC-41EA-9017-C44D6FECF880.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0022.webp` (original filename `3C297073-DBEC-41EA-9017-C44D6FECF880.webp`)
 - **Source SHA-256:** `21f07821a9ed0743ff6b50dd6eb1cf663b01773d1b2e5a80053f2334d833338b`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0015 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2833,19 +2708,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 76. AEV-ART-INC-0028 — Expedition party observing an alien landscape of iridescent giant plants, rock arches and waterfalls
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0011-PV02
-- **Source file:** `artwork/incoming/4476818D-12F2-459E-9F2C-2F542AF5E58B.webp` (original filename `4476818D-12F2-459E-9F2C-2F542AF5E58B.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0028.webp` (original filename `4476818D-12F2-459E-9F2C-2F542AF5E58B.webp`)
 - **Source SHA-256:** `e7f661d3adf8bc397fb1ee8e99e9c1eb9f9c04592fc1df439fca902e8f0d0715`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0011 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2866,19 +2739,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 77. AEV-ART-INC-0037 — Sunny autumn residential street with brownstone stoops, neighbours and 1920s traffic
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0016-PV01
-- **Source file:** `artwork/incoming/534CAE8C-A013-48E8-99CF-A43CA447966F.webp` (original filename `534CAE8C-A013-48E8-99CF-A43CA447966F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0037.webp` (original filename `534CAE8C-A013-48E8-99CF-A43CA447966F.webp`)
 - **Source SHA-256:** `f36e6a398026ebedcc7208b531784c9ba6bab8706aed8a20d7ebe926189a793a`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0016 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2899,19 +2770,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 78. AEV-ART-INC-0039 — Couple on a State Street sidewalk at dusk beneath the CHICAGO theatre marquee
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0002-PV02
-- **Source file:** `artwork/incoming/5B56FC11-5158-43F0-87F2-15F7718C0A81.webp` (original filename `5B56FC11-5158-43F0-87F2-15F7718C0A81.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0039.webp` (original filename `5B56FC11-5158-43F0-87F2-15F7718C0A81.webp`)
 - **Source SHA-256:** `656714851a304f84f3c512d13187fda7ffdf10d39817fa83221f039bd776c271`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0002 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2938,19 +2807,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 79. AEV-ART-INC-0055 — An unoccupied wood-panelled private study with a desk full of investigation materials and a broken golden disc
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0011-PV01
-- **Source file:** `artwork/incoming/73A05651-1DE6-460D-9E86-DE3463D8852A.webp` (original filename `73A05651-1DE6-460D-9E86-DE3463D8852A.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0055.webp` (original filename `73A05651-1DE6-460D-9E86-DE3463D8852A.webp`)
 - **Source SHA-256:** `544f1f0c3200f6300f881cdfd4d7fd1ef6ea06ae5aa3e97e42f12bf49243edf3`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0011 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -2978,19 +2846,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 80. AEV-ART-INC-0057 — Two women look up in a vast iron-and-glass railroad station
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0012-PV01
-- **Source file:** `artwork/incoming/764DAA62-ACF1-45B7-9EC6-19E160DF7C16.webp` (original filename `764DAA62-ACF1-45B7-9EC6-19E160DF7C16.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0057.webp` (original filename `764DAA62-ACF1-45B7-9EC6-19E160DF7C16.webp`)
 - **Source SHA-256:** `c166419a962a61d503031026649f067944c6cc7b9a69bb4347a7704717434080`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0012 (confidence Medium)
 - **Intended usage:** social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3027,15 +2894,13 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 81. AEV-ART-INC-0066 — 1920s expedition party encountering a vast subterranean crystal-lit city with a robed grey-skinned humanoid gu
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0013-PV03
-- **Source file:** `artwork/incoming/8BEC1E31-0C58-4C4E-94CE-A28AE2DAEA95.webp` (original filename `8BEC1E31-0C58-4C4E-94CE-A28AE2DAEA95.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0066.webp` (original filename `8BEC1E31-0C58-4C4E-94CE-A28AE2DAEA95.webp`)
 - **Source SHA-256:** `fa3910560db3bcbadd47cc2d520b8d52be57e9f191a429ee5c2b1113a3264bf4`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0013 (confidence High)
 - **Intended usage:** social, website_section
@@ -3070,8 +2935,8 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ACT-0013 (Hidden civilization discovery). Editorial painterly realism, historically grounded 1927 setting. Subject: 1920s expedition party encountering a vast subterranean crystal-lit city with a robed grey-skinned humanoid guide. Setting: Enormous cavern city with crystal formations, canals, bridges. Action: Guide presents city; explorers observe, take notes, scan with binoculars. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Pervasive glitter/speckle and crackle noise (bright gold flecks and mottled 'crazed' texture) over skin, clothing, paper and backgrounds; reads as a generation/upscale artifact, not intentional texture; Glowing teal/violet crystals, banners and fantasy architecture read as generic fantasy and gratuitous magical glow, contrary to brand; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -3080,7 +2945,7 @@ Entries requiring work: 143.
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0011-PV03
-- **Source file:** `artwork/incoming/8CE7203E-2E8C-41AB-A7C8-E93301CF4E03.webp` (original filename `8CE7203E-2E8C-41AB-A7C8-E93301CF4E03.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0067.webp` (original filename `8CE7203E-2E8C-41AB-A7C8-E93301CF4E03.webp`)
 - **Source SHA-256:** `7d9d5404cc7738fb2e260db5ab9a329e4608685cc1226521ad1071a4930ca906`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0011 (confidence Medium)
 - **Intended usage:** social
@@ -3106,7 +2971,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ACT-0011 (Unfamiliar terrain expedition). Editorial painterly realism, historically grounded 1927 setting. Subject: Expedition party on a crystalline ridge overlooking an alien valley with turquoise pools and a giant planet in the sky. Setting: Alien/extraplanar landscape of crystal spires, terraced pools, natural arches. Action: An expedition pauses on a ridge to survey an unfamiliar world.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Low-poly triangular faceting texture overlays everything, including clothing, faces and sky - reads as filter artifact; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -3115,11 +2980,11 @@ Entries requiring work: 143.
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0005-PV01
-- **Source file:** `artwork/incoming/938BF4FC-FCBE-4FD5-AA45-2D3566E4032F.webp` (original filename `938BF4FC-FCBE-4FD5-AA45-2D3566E4032F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0071.webp` (original filename `938BF4FC-FCBE-4FD5-AA45-2D3566E4032F.webp`)
 - **Source SHA-256:** `cd58343c64c8648a1386e41b69fb2e4a6705352ab435cedb0854950b6116683d`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0005 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3147,19 +3012,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 84. AEV-ART-INC-0073 — Expedition party at a cave mouth overlooking an impossible landscape
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0011-PV04
-- **Source file:** `artwork/incoming/97FF9642-ECF3-4DFC-AA29-F94F2C96F29C.webp` (original filename `97FF9642-ECF3-4DFC-AA29-F94F2C96F29C.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0073.webp` (original filename `97FF9642-ECF3-4DFC-AA29-F94F2C96F29C.webp`)
 - **Source SHA-256:** `51d28e2ff13215f94994963e2b3e570f32d7a5a66f60eba3e76711e1855ad714`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0011 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3184,15 +3048,13 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 85. AEV-ART-INC-0076 — Lounge/speakeasy interior with flapper, smoking patron and band, skyline through window
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/A19FA263-C45A-4089-A24C-CCC0BE06390C.webp` (original filename `A19FA263-C45A-4089-A24C-CCC0BE06390C.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0076.webp` (original filename `A19FA263-C45A-4089-A24C-CCC0BE06390C.webp`)
 - **Source SHA-256:** `f0547f55ed2fe239e928d8a7ce7ea098c4c6c972285a2cb0358803792232d0bc`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** 
@@ -3225,7 +3087,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ENV-0005 (Jazz club). Editorial painterly realism, historically grounded 1927 setting. Subject: Lounge/speakeasy interior with flapper, smoking patron and band, skyline through window. Setting: Upscale Chicago nightclub with window to a night skyline. Action: Patrons relax in a club while a band plays.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Cigar smoke rendered as a glassy liquid stream pouring from the cigar into the mouth; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -3234,11 +3096,11 @@ Entries requiring work: 143.
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0001-PV02
-- **Source file:** `artwork/incoming/D981CF83-1B20-4E75-BCAD-403D445C1134.webp` (original filename `D981CF83-1B20-4E75-BCAD-403D445C1134.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0106.webp` (original filename `D981CF83-1B20-4E75-BCAD-403D445C1134.webp`)
 - **Source SHA-256:** `d83c9bbab16bac5bd00b7c409d8bb66b6f64856e628e1a2a401efbb6f5e6192a`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0001 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3265,19 +3127,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 87. AEV-ART-INC-0110 — Seven investigators in a luxurious train lounge car studying a sealed letter, plans and a carved artifact
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0013-PV02
-- **Source file:** `artwork/incoming/E0329BEB-D383-4205-ACF7-71FA2F2AD5C0.webp` (original filename `E0329BEB-D383-4205-ACF7-71FA2F2AD5C0.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0110.webp` (original filename `E0329BEB-D383-4205-ACF7-71FA2F2AD5C0.webp`)
 - **Source SHA-256:** `f09cdafdd983791eef7d287e203fdf5e4f3fd161501ef9d23a75683032718f32`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0013 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3304,19 +3165,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 88. AEV-ART-INC-0113 — A busy 1920s newspaper newsroom labelled 'Chicago Tribune', with a woman reporter reading a typed sheet
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/E662D864-F6A6-4C92-A43E-207F42588F06.webp` (original filename `E662D864-F6A6-4C92-A43E-207F42588F06.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0113.webp` (original filename `E662D864-F6A6-4C92-A43E-207F42588F06.webp`)
 - **Source SHA-256:** `09e191cc8b674aeb715c5e3ddc25647cf4dee1e8055d1dd6b281cca3c6990315`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3342,20 +3202,19 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 89. AEV-ART-ACT-0001-V001 — Warehouse confrontation: an investigator aims a pistol at approaching thugs while a woman shields an injured m
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0001-V001
-- **Source file:** `artwork/incoming/FEF0689D-C0D3-43CB-A473-50ED844C5092.webp` (original filename `FEF0689D-C0D3-43CB-A473-50ED844C5092.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0001-V001.webp` (original filename `FEF0689D-C0D3-43CB-A473-50ED844C5092.webp`)
 - **Source SHA-256:** `ab944aa635bdaedf38ba06793108cc4a1acdf79fb1fb76fd5b9352e068837e8f`
 - **Original / current assignment:** AEV-ART-ACT-0001 / AEV-ART-ACT-0001 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3376,19 +3235,16 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 90. AEV-ART-ACT-0004-V001 — Three people negotiate over a photograph at a lamplit table in a crowded jazz club
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-V001
-- **Source file:** `artwork/incoming/C814152F-1AD8-49C5-9DAB-D12DE17B8DBE.webp` (original filename `C814152F-1AD8-49C5-9DAB-D12DE17B8DBE.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0004-V001.webp` (original filename `C814152F-1AD8-49C5-9DAB-D12DE17B8DBE.webp`)
 - **Source SHA-256:** `fc2ab0488ece0229d9d55ade0ae8d4903ebff75dc46934c05e4e355b905dddc5`
 - **Original / current assignment:** AEV-ART-ACT-0004 / AEV-ART-ACT-0004 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3414,19 +3270,16 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 91. AEV-ART-ENV-0007-V001 — Grand hotel ballroom with dancing couples
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0007-V001
-- **Source file:** `artwork/incoming/49A754C3-D340-4056-AAF6-D062EAB4291C.webp` (original filename `49A754C3-D340-4056-AAF6-D062EAB4291C.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0007-V001.webp` (original filename `49A754C3-D340-4056-AAF6-D062EAB4291C.webp`)
 - **Source SHA-256:** `7b7695d3a3d5bf7ec8e67fe36ccb3d76d70a4381bdfbeeae72ef7049b9a4652f`
 - **Original / current assignment:** AEV-ART-ENV-0007 / AEV-ART-ENV-0007 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3446,19 +3299,16 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 92. AEV-ART-ENV-0008-V001 — Autumn Gothic university quadrangle with students and faculty; a lecture notice board
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0008-V001
-- **Source file:** `artwork/incoming/0AE458DD-DB02-48F3-AE7B-92CE1CE45D04.webp` (original filename `0AE458DD-DB02-48F3-AE7B-92CE1CE45D04.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0008-V001.webp` (original filename `0AE458DD-DB02-48F3-AE7B-92CE1CE45D04.webp`)
 - **Source SHA-256:** `0785c375310ed2be817193834066f53449ab080ea71971be1c69d17bd7c2d6e0`
 - **Original / current assignment:** AEV-ART-ENV-0008 / AEV-ART-ENV-0008 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3481,20 +3331,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 93. AEV-ART-ENV-0011-V001 — Lamplit private study with desk, maps and city view at night
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0011-V001
-- **Source file:** `artwork/incoming/90C7AEAA-D1B9-44EF-96D1-BAF0934D27FE.webp` (original filename `90C7AEAA-D1B9-44EF-96D1-BAF0934D27FE.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0011-V001.webp` (original filename `90C7AEAA-D1B9-44EF-96D1-BAF0934D27FE.webp`)
 - **Source SHA-256:** `f077609890d51dd9f6c00a931d26bb565f4fcdd744e75822be3bdaa5d0003838`
 - **Original / current assignment:** AEV-ART-ENV-0011 / AEV-ART-ENV-0011 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3517,19 +3365,16 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 94. AEV-ART-ENV-0017-V001 — A busy sunlit harbour boardwalk with a couple in the foreground and a passenger steamer docked
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0017-V001
-- **Source file:** `artwork/incoming/1F64A32F-FC0F-40D9-81C9-74CA0D02E8B7.webp` (original filename `1F64A32F-FC0F-40D9-81C9-74CA0D02E8B7.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0017-V001.webp` (original filename `1F64A32F-FC0F-40D9-81C9-74CA0D02E8B7.webp`)
 - **Source SHA-256:** `532e6f63263f95932f51b3218662e3f3f8a8c538a6ca6e94a961430b472748ed`
 - **Original / current assignment:** AEV-ART-ENV-0017 / AEV-ART-ENV-0017 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3554,19 +3399,16 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 95. AEV-ART-INC-0006 — Ensemble of six investigators examining a letter, map and crystals in a luxury railway parlour car
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0013-PV01
-- **Source file:** `artwork/incoming/11EA868C-AC51-4A6B-94C4-EBA5BE51E437.webp` (original filename `11EA868C-AC51-4A6B-94C4-EBA5BE51E437.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0006.webp` (original filename `11EA868C-AC51-4A6B-94C4-EBA5BE51E437.webp`)
 - **Source SHA-256:** `d95f71543a0cb37633f266d91861492a6caa17ca0037bfe92b15ef3f5a689d95`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0013 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3595,19 +3437,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 96. AEV-ART-INC-0009 — Expedition party observing an impossible landscape where ribbons of sea water arc through the sky
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0011-PV01
-- **Source file:** `artwork/incoming/1C7D9F73-FC36-4409-9D62-06FE3A06F574.webp` (original filename `1C7D9F73-FC36-4409-9D62-06FE3A06F574.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0009.webp` (original filename `1C7D9F73-FC36-4409-9D62-06FE3A06F574.webp`)
 - **Source SHA-256:** `a62b38c50626812fabc13dd2bbfddd781906062b2f98564cc157fe55bbfd2fad`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0011 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3633,19 +3473,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 97. AEV-ART-INC-0014 — Elegant 1920s evening reception in a grand hotel hall; a woman in a burgundy cloche converses while a sealed e
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-PV01
-- **Source file:** `artwork/incoming/2B5CF567-3B5C-4E95-A349-CA5DA7755118.webp` (original filename `2B5CF567-3B5C-4E95-A349-CA5DA7755118.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0014.webp` (original filename `2B5CF567-3B5C-4E95-A349-CA5DA7755118.webp`)
 - **Source SHA-256:** `2174260c0c42ab4295f17c2304d0608e24b9861a7d20e76a83a9c5e2a709f25e`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0006 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3670,19 +3508,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 98. AEV-ART-INC-0015 — Couple outside The Drake hotel entrance on a rainy night
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0002-PV01
-- **Source file:** `artwork/incoming/2C074736-6CE1-4115-BAB9-14EA53198380.webp` (original filename `2C074736-6CE1-4115-BAB9-14EA53198380.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0015.webp` (original filename `2C074736-6CE1-4115-BAB9-14EA53198380.webp`)
 - **Source SHA-256:** `9e15f526946dadf23d051c25b2bb0f6747e6bc15df5bc78ddffefe4e3d6c1d1a`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0002 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3706,20 +3542,19 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 99. AEV-ART-INC-0026 — Three investigators crouched behind an open car door outside a theatre marquee on a rainy night
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-PV02
-- **Source file:** `artwork/incoming/42FEAB06-7795-4F35-AA37-ED8B27A29ACB.webp` (original filename `42FEAB06-7795-4F35-AA37-ED8B27A29ACB.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0026.webp` (original filename `42FEAB06-7795-4F35-AA37-ED8B27A29ACB.webp`)
 - **Source SHA-256:** `593860dfaa64d0bd3aab6b3edbe3360668ad022ee9fb8f6497077f52f2622bd2`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0006 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3740,19 +3575,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 100. AEV-ART-INC-0030 — Five investigators gathered at a marble table in a lavish jazz club/speakeasy, studying photographs and a map 
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0006-PV01
-- **Source file:** `artwork/incoming/497EC098-499D-4644-94C2-458B24FD91F7.webp` (original filename `497EC098-499D-4644-94C2-458B24FD91F7.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0030.webp` (original filename `497EC098-499D-4644-94C2-458B24FD91F7.webp`)
 - **Source SHA-256:** `4645f72e08168f982cdca9a45a61a8ec4214d5061d14ca7510f80a4b8944eaec`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0006 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3770,19 +3603,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 101. AEV-ART-INC-0048 — Investigators examine a carved effigy in an opened crate at a lakefront warehouse
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0015-PV01
-- **Source file:** `artwork/incoming/6876F002-4DA1-495E-97E2-E610CAE922F6.webp` (original filename `6876F002-4DA1-495E-97E2-E610CAE922F6.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0048.webp` (original filename `6876F002-4DA1-495E-97E2-E610CAE922F6.webp`)
 - **Source SHA-256:** `f551e8eb6ebb54a72d8e464c05dc32c5f3c8466751eb224bd61557abc2041488`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0015 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3801,19 +3632,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 102. AEV-ART-INC-0052 — Grand 1920s hotel lobby with guests, reception desk and a bellhop pushing a luggage cart
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0007-PV01
-- **Source file:** `artwork/incoming/6E5A5432-1DE6-4637-A217-99705C01ED49.webp` (original filename `6E5A5432-1DE6-4637-A217-99705C01ED49.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0052.webp` (original filename `6E5A5432-1DE6-4637-A217-99705C01ED49.webp`)
 - **Source SHA-256:** `168d603375c85481e624cb83b072410eb6df878cacf806b3ca2f247f97046e43`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3839,19 +3669,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 103. AEV-ART-INC-0060 — Crowded 1920s jazz speakeasy with a band on stage
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0005-PV01
-- **Source file:** `artwork/incoming/77BD4E80-ADE5-400A-B689-881BCEF0EED8.webp` (original filename `77BD4E80-ADE5-400A-B689-881BCEF0EED8.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0060.webp` (original filename `77BD4E80-ADE5-400A-B689-881BCEF0EED8.webp`)
 - **Source SHA-256:** `a369394e41b3ea3703eb924344908af628d899f34718978f63a0ab8dc8f398ad`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0005 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3879,19 +3708,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 104. AEV-ART-INC-0062 — Joyful reunion at Chicago Union Station as an expedition party returns
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0014-PV01
-- **Source file:** `artwork/incoming/816E7056-A98B-4713-8F37-D38202687F3B.webp` (original filename `816E7056-A98B-4713-8F37-D38202687F3B.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0062.webp` (original filename `816E7056-A98B-4713-8F37-D38202687F3B.webp`)
 - **Source SHA-256:** `a40aa5357eeca98a31dd44a5fa5c20cb83e24a4c5b2f4a3eaf87c6db1bff790f`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0014 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3914,19 +3741,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 105. AEV-ART-INC-0065 — Six-person 1920s expedition on an ivy-covered stone balcony looking out over a vast hidden city of towers, aqu
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0013-PV02
-- **Source file:** `artwork/incoming/83549391-3C37-437E-92C2-719B7F659618.webp` (original filename `83549391-3C37-437E-92C2-719B7F659618.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0065.webp` (original filename `83549391-3C37-437E-92C2-719B7F659618.webp`)
 - **Source SHA-256:** `c9a71e8585c4106ddde5f73f4dbf5da933f82b2ead77086f94ed2ea7e9616214`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0013 (confidence High)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3949,19 +3775,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 106. AEV-ART-INC-0077 — Three investigators study a city map with red string, photographs and notes
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/A2C5C835-E354-48CA-B8B7-3CE0BE7D7065.webp` (original filename `A2C5C835-E354-48CA-B8B7-3CE0BE7D7065.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0077.webp` (original filename `A2C5C835-E354-48CA-B8B7-3CE0BE7D7065.webp`)
 - **Source SHA-256:** `30c32ccdfad0f3065f57064c02644034d6a68295636341682adaa78e2f8d0cf2`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -3982,19 +3806,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 107. AEV-ART-INC-0079 — Couple walking arm-in-arm on a rainy Chicago theatre street at night
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0002-PV03
-- **Source file:** `artwork/incoming/A469BDFB-3D69-4527-AC46-30509226FB7E.webp` (original filename `A469BDFB-3D69-4527-AC46-30509226FB7E.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0079.webp` (original filename `A469BDFB-3D69-4527-AC46-30509226FB7E.webp`)
 - **Source SHA-256:** `0129a881f922e44174ceb022e672d6e2f69b299973b3a9831c44b0d63d878b03`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0002 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4021,20 +3844,19 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 108. AEV-ART-INC-0080 — Tense meeting at a speakeasy table: a gloved woman points at a city map while a cigar-smoking boss listens
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-PV01
-- **Source file:** `artwork/incoming/A4DF755C-2353-4652-854D-AFE7AC87371D.webp` (original filename `A4DF755C-2353-4652-854D-AFE7AC87371D.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0080.webp` (original filename `A4DF755C-2353-4652-854D-AFE7AC87371D.webp`)
 - **Source SHA-256:** `30b1f2e761cb435b9c179debdfad3c7ed64d5b2540b9fa4d0841e1cda2b81b57`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0004 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4055,19 +3877,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 109. AEV-ART-INC-0088 — Chaos at a grand auction as a glass display case levitates and tilts while a man steals a golden disc
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-PV03
-- **Source file:** `artwork/incoming/B95055F9-7860-4728-A395-B4AE4E4BC642.webp` (original filename `B95055F9-7860-4728-A395-B4AE4E4BC642.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0088.webp` (original filename `B95055F9-7860-4728-A395-B4AE4E4BC642.webp`)
 - **Source SHA-256:** `c1f61de32483ee3b8610a12587855b12e1479a56dbe8ad51a85d4e9e865521f9`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0006 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4093,19 +3914,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 110. AEV-ART-INC-0090 — A woman in a burgundy cloche and fur-collared coat, holding a wax-sealed envelope and leather portfolio, glanc
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0012-PV02
-- **Source file:** `artwork/incoming/B9A06E69-553C-4020-9429-1E3503AA851D.webp` (original filename `B9A06E69-553C-4020-9429-1E3503AA851D.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0090.webp` (original filename `B9A06E69-553C-4020-9429-1E3503AA851D.webp`)
 - **Source SHA-256:** `96fab6f46df40852969716999fd03d7160f016f1053d2a7ff4ea8f53877f698d`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0012 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4129,19 +3949,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 111. AEV-ART-INC-0101 — Negotiation at a jazz-club table over a photograph and map
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-PV02
-- **Source file:** `artwork/incoming/C80839F1-EDD2-4992-B815-63913BBE16EC.webp` (original filename `C80839F1-EDD2-4992-B815-63913BBE16EC.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0101.webp` (original filename `C80839F1-EDD2-4992-B815-63913BBE16EC.webp`)
 - **Source SHA-256:** `e8372f90aea3e43f2e8f48704cfe22c6eaa897e33a462e37be029dfbe6080dc7`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0004 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4166,19 +3985,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 112. AEV-ART-INC-0103 — Opulent 1920s grand hotel lobby with frescoed ceiling and guests
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0007-PV02
-- **Source file:** `artwork/incoming/CAB23E2B-1CA3-4C72-9D31-E841B42F4650.webp` (original filename `CAB23E2B-1CA3-4C72-9D31-E841B42F4650.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0103.webp` (original filename `CAB23E2B-1CA3-4C72-9D31-E841B42F4650.webp`)
 - **Source SHA-256:** `7dd9acfa3d1475bf6f67a31627fd206d22f269a39cd6611e5d69f8d1c54df009`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4197,19 +4015,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 113. AEV-ART-INC-0105 — Three companions on an elevated walkway above a rain-wet Chicago street at dusk, watched by men in fedoras
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0002-PV04
-- **Source file:** `artwork/incoming/D7B59B0F-F546-47C9-887D-9A438CEAF06F.webp` (original filename `D7B59B0F-F546-47C9-887D-9A438CEAF06F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0105.webp` (original filename `D7B59B0F-F546-47C9-887D-9A438CEAF06F.webp`)
 - **Source SHA-256:** `55f21e27104bb699da28c3ae8b4067a8354d488a550c8160a96b84e7dfb5e463`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0002 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4230,19 +4046,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 114. AEV-ART-INC-0107 — Corpse-pale, gaunt older man in pinstripe suit lounging in a leather club chair, gesturing as he talks to an i
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-PV03
-- **Source file:** `artwork/incoming/DB6A1012-D5FD-456A-8820-C37B88500CE1.webp` (original filename `DB6A1012-D5FD-456A-8820-C37B88500CE1.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0107.webp` (original filename `DB6A1012-D5FD-456A-8820-C37B88500CE1.webp`)
 - **Source SHA-256:** `569aeea592fe81aaf9360a56e4b982aa6de731d2425f54fa1983e079c0f2c378`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0004 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4263,19 +4077,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 115. AEV-ART-INC-0109 — Six-person expedition climbs a natural rock bridge in an otherworldly landscape of floating islands and waterf
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0012-PV01
-- **Source file:** `artwork/incoming/DD5AFAFE-0B52-489A-A0A2-0388B4E8B6C1.webp` (original filename `DD5AFAFE-0B52-489A-A0A2-0388B4E8B6C1.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0109.webp` (original filename `DD5AFAFE-0B52-489A-A0A2-0388B4E8B6C1.webp`)
 - **Source SHA-256:** `59ac6e31b180a37f91b6be51edaf59dbd2e0941d8042451e9d51c3b01cdd879b`
 - **Original / current assignment:** none recorded / AEV-ART-ACT-0012 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4298,19 +4110,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 116. AEV-ART-INC-0112 — Three investigators in a parked car at night watch a dockside warehouse where a glowing sigil-like pattern sho
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0015-PV02
-- **Source file:** `artwork/incoming/E3C5F364-F18D-4BD7-9D8E-9F8E5130D9AC.webp` (original filename `E3C5F364-F18D-4BD7-9D8E-9F8E5130D9AC.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0112.webp` (original filename `E3C5F364-F18D-4BD7-9D8E-9F8E5130D9AC.webp`)
 - **Source SHA-256:** `ef2b6cdeeaf0d230586fabaaa97c59c62d7b10b3036eb1f8eedc155d5ad98fed`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0015 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4339,19 +4149,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 117. AEV-ART-ACT-0005-V002 — Four investigators examine glowing footprints on the floor of a lamplit parlour at night
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0005-V002
-- **Source file:** `artwork/incoming/AFB584CA-11F5-4221-A4FD-CFD0AEA9E399.webp` (original filename `AFB584CA-11F5-4221-A4FD-CFD0AEA9E399.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0005-V002.webp` (original filename `AFB584CA-11F5-4221-A4FD-CFD0AEA9E399.webp`)
 - **Source SHA-256:** `ad0ed815508de44afdd5eb0ecc1bf3dc2d14fe3d6489b2834d4742706b9c21d7`
 - **Original / current assignment:** AEV-ART-ACT-0005 / AEV-ART-ACT-0005 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4373,20 +4182,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** Historical research items listed as R6 must be resolved first
 
 ### 118. AEV-ART-ACT-0006-V001 — Three guests at a lavish reception covertly watch a group of men conferring in a back room
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-V001
-- **Source file:** `artwork/incoming/CE1EEA79-1A7E-474A-8437-81FACB06DC9A.webp` (original filename `CE1EEA79-1A7E-474A-8437-81FACB06DC9A.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ACT-0006-V001.webp` (original filename `CE1EEA79-1A7E-474A-8437-81FACB06DC9A.webp`)
 - **Source SHA-256:** `77587812fd7b974854f69f24b97e8d508728ec8463438ffd883282b92e8fcbce`
 - **Original / current assignment:** AEV-ART-ACT-0006 / AEV-ART-ACT-0006 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4404,19 +4210,16 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 119. AEV-ART-ENV-0002-V001 — Elegant couple on a busy Chicago street at night beneath theatre and hotel signs and an elevated train
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0002-V001
-- **Source file:** `artwork/incoming/8BA4D8DA-4445-4947-A5A1-7B0A67FD565F.webp` (original filename `8BA4D8DA-4445-4947-A5A1-7B0A67FD565F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0002-V001.webp` (original filename `8BA4D8DA-4445-4947-A5A1-7B0A67FD565F.webp`)
 - **Source SHA-256:** `45e1697ef7d81d417743728bf02c85445bd1825c1392b960d62a4a325722a8ea`
 - **Original / current assignment:** AEV-ART-ENV-0002 / AEV-ART-ENV-0002 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4440,20 +4243,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** Historical research items listed as R6 must be resolved first
 
 ### 120. AEV-ART-ENV-0010-V001 — Large Gothic library reading room with readers
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0010-V001
-- **Source file:** `artwork/incoming/3A749AA4-EF87-4319-B85C-5254CF4E8BB2.webp` (original filename `3A749AA4-EF87-4319-B85C-5254CF4E8BB2.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0010-V001.webp` (original filename `3A749AA4-EF87-4319-B85C-5254CF4E8BB2.webp`)
 - **Source SHA-256:** `539b7cb82138451a7a6304ba7e717f2923084311057284afc4b1239d3ccfc05b`
 - **Original / current assignment:** AEV-ART-ENV-0010 / AEV-ART-ENV-0010 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4473,19 +4273,16 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 121. AEV-ART-ENV-0012-V001 — Interior of Chicago Union Station's grand waiting hall with travellers
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0012-V001
-- **Source file:** `artwork/incoming/30B904B2-342A-4E5B-BD42-FB8FF96A42B8.webp` (original filename `30B904B2-342A-4E5B-BD42-FB8FF96A42B8.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0012-V001.webp` (original filename `30B904B2-342A-4E5B-BD42-FB8FF96A42B8.webp`)
 - **Source SHA-256:** `fba57bf2838f247efe2cbf04991fb5b207a2bf9890ad64946627d7ac8a1c59ab`
 - **Original / current assignment:** AEV-ART-ENV-0012 / AEV-ART-ENV-0012 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4509,20 +4306,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** Historical research items listed as R6 must be resolved first
 
 ### 122. AEV-ART-ENV-0013-V001 — Luxurious parlor railcar with passengers in warm afternoon light
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0013-V001
-- **Source file:** `artwork/incoming/D50747B2-9915-42CA-9529-CEC5B21A5422.webp` (original filename `D50747B2-9915-42CA-9529-CEC5B21A5422.webp`)
+- **Source file:** `artwork/originals/AEV-ART-ENV-0013-V001.webp` (original filename `D50747B2-9915-42CA-9529-CEC5B21A5422.webp`)
 - **Source SHA-256:** `c3664c73df8f0e02511f3477ccdc740c7e7000a34ec67dbeb3a8bae951f2dbf7`
 - **Original / current assignment:** AEV-ART-ENV-0013 / AEV-ART-ENV-0013 (confidence Verified)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4540,20 +4334,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 123. AEV-ART-INC-0008 — Chicago River embankment with double-deck stone riverfront roadway (Wacker Drive style) on a rainy day
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0004-PV01
-- **Source file:** `artwork/incoming/197D045F-F1B8-48CB-A833-0071B8FA7AC0.png` (original filename `197D045F-F1B8-48CB-A833-0071B8FA7AC0.png`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0008.png` (original filename `197D045F-F1B8-48CB-A833-0071B8FA7AC0.png`)
 - **Source SHA-256:** `af9f3dfac42bb35f0e1eed3ce102bf3b2ad8d61f9115518307419afd75db7e24`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0004 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4571,19 +4363,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 124. AEV-ART-INC-0016 — Three investigators study a circular chart with a magnifying glass in a Gothic library
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0010-PV01
-- **Source file:** `artwork/incoming/2F8E274E-CE09-4A0D-B2D0-F5F786BAF5D4.webp` (original filename `2F8E274E-CE09-4A0D-B2D0-F5F786BAF5D4.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0016.webp` (original filename `2F8E274E-CE09-4A0D-B2D0-F5F786BAF5D4.webp`)
 - **Source SHA-256:** `0e17c51833354e647584d69fdb5f4da8453d3ddf148fba2d5dcc25ea3c8ec781`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0010 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4609,19 +4400,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 125. AEV-ART-INC-0049 — Couple on a Chicago River wharf at sunset watching a tug push a freight barge
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0004-PV02
-- **Source file:** `artwork/incoming/697DDD8D-B5FA-40D0-BE2A-519E9F8873D0.webp` (original filename `697DDD8D-B5FA-40D0-BE2A-519E9F8873D0.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0049.webp` (original filename `697DDD8D-B5FA-40D0-BE2A-519E9F8873D0.webp`)
 - **Source SHA-256:** `328b8bfb3ef20c7bf83ea800c8a57e4f8874ffa1fbc25af913cdf304cee19ca8`
 - **Original / current assignment:** none recorded / AEV-ART-ENV-0004 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4641,19 +4431,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 126. AEV-ART-INC-0058 — Portrait of a bespectacled East Asian man seated at a study desk
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/772C9337-BC39-4766-A6EA-E41947CB90DC.webp` (original filename `772C9337-BC39-4766-A6EA-E41947CB90DC.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0058.webp` (original filename `772C9337-BC39-4766-A6EA-E41947CB90DC.webp`)
 - **Source SHA-256:** `045d992a975c8a3649da283fe36347cd465974adb93de6e1b9c41499c9abab0e`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4675,15 +4463,13 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 127. AEV-ART-INC-0034 — Six-person expedition watching a colossal crystalline dragon-shaped landform or creature with waterfalls pouri
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0001-PV01
-- **Source file:** `artwork/incoming/4F6EEB5D-8041-4DAB-A977-52B1ADDA7745.webp` (original filename `4F6EEB5D-8041-4DAB-A977-52B1ADDA7745.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0034.webp` (original filename `4F6EEB5D-8041-4DAB-A977-52B1ADDA7745.webp`)
 - **Source SHA-256:** `b309d0184ea0ea0ac470a66d2475d47f42fe3deb56fc7e3ba3a1db1e68eed5f3`
 - **Original / current assignment:** none recorded / AEV-ART-ECO-0001 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
@@ -4708,7 +4494,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ECO-0001 (Primordials). Editorial painterly realism, historically grounded 1927 setting. Subject: Six-person expedition watching a colossal crystalline dragon-shaped landform or creature with waterfalls pouring from it. Setting: Unfamiliar extraplanar wilderness: rocky lakeshore, terraced cliffs, sunset. Action: Observing and documenting a colossal being or landform from cover. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: The central subject is a dragon, a generic-fantasy cliché the brand avoids; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -4717,7 +4503,7 @@ Entries requiring work: 143.
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0007-PV01
-- **Source file:** `artwork/incoming/978A4E1A-6449-40C6-A01F-069D6BBCE867.webp` (original filename `978A4E1A-6449-40C6-A01F-069D6BBCE867.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0072.webp` (original filename `978A4E1A-6449-40C6-A01F-069D6BBCE867.webp`)
 - **Source SHA-256:** `d28ae43a839e156b431fb746ed4493066eae8e51139e148843acb62d80cda125`
 - **Original / current assignment:** none recorded / AEV-ART-COS-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
@@ -4744,7 +4530,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-COS-0007 (Extraplanar civilization A). Editorial painterly realism, historically grounded 1927 setting. Subject: 1920s explorers meeting tall grey-skinned crested humanoid beings at a market stall in a luminous extraplanar city. Setting: Sunlit marketplace in a fantastical city with arches and domes. Action: Peaceful exchange/conversation with alien merchants. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Grey-skinned crested aliens and floating airship read as stock sci-fi/fantasy; brand calls for restrained impossibility; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -4753,11 +4539,11 @@ Entries requiring work: 143.
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0003-PV02
-- **Source file:** `artwork/incoming/C0FC5587-8F97-4C21-B492-32B25DFC7A49.webp` (original filename `C0FC5587-8F97-4C21-B492-32B25DFC7A49.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0094.webp` (original filename `C0FC5587-8F97-4C21-B492-32B25DFC7A49.webp`)
 - **Source SHA-256:** `ab3515dabd8bfcde294017af7c20a939a0c054eb587845cc0874d4d9f3b4dc0d`
 - **Original / current assignment:** none recorded / AEV-ART-COS-0003 (confidence Medium)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4777,15 +4563,13 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 130. AEV-ART-INC-0099 — Six human investigators meet tall, crested, scaled humanoid beings and examine a crystalline glowing leaf toge
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0007-PV02
-- **Source file:** `artwork/incoming/C69BAC26-6E17-44B1-8BE7-13C2860F483F.webp` (original filename `C69BAC26-6E17-44B1-8BE7-13C2860F483F.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0099.webp` (original filename `C69BAC26-6E17-44B1-8BE7-13C2860F483F.webp`)
 - **Source SHA-256:** `d819f5ca9bb557c041d4772148645104b96518c13f125ad0d8f2ab2f73c91565`
 - **Original / current assignment:** none recorded / AEV-ART-COS-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
@@ -4812,7 +4596,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-COS-0007 (Extraplanar civilization A). Editorial painterly realism, historically grounded 1927 setting. Subject: Six human investigators meet tall, crested, scaled humanoid beings and examine a crystalline glowing leaf together. Setting: Otherworldly arboreal hall with Gothic tree-arch columns and lanterns. Action: Investigators and beings jointly study a crystal leaf: a peaceful exchange of knowledge. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: The beings are a generic 'elegant alien' design (crested fish-like heads, almond eyes, iridescent scales) that reads as stock sci-fi/fantasy rather than Aevor-specific; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -4821,11 +4605,11 @@ Entries requiring work: 143.
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0004-PV01
-- **Source file:** `artwork/incoming/F145BCEB-B0C1-474F-B0E1-3C27E9CF0E93.webp` (original filename `F145BCEB-B0C1-474F-B0E1-3C27E9CF0E93.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0118.webp` (original filename `F145BCEB-B0C1-474F-B0E1-3C27E9CF0E93.webp`)
 - **Source SHA-256:** `76b72c3fd985fa117690bf885babfa12af9a4504ae174b851d05b65859711ebf`
 - **Original / current assignment:** none recorded / AEV-ART-ECO-0004 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4853,19 +4637,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 132. AEV-ART-INC-0017 — Large grey wolf with blade-like spiked mane standing on a snowy rock
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0006-PV01
-- **Source file:** `artwork/incoming/302747B1-BDAA-48B2-8162-0B11A26296A0.webp` (original filename `302747B1-BDAA-48B2-8162-0B11A26296A0.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0017.webp` (original filename `302747B1-BDAA-48B2-8162-0B11A26296A0.webp`)
 - **Source SHA-256:** `aa24e6f617a4f21baff4c8be84ae61f16f22ba7ddaaef0dd3a2a7b77664fec1d`
 - **Original / current assignment:** none recorded / AEV-ART-ECO-0006 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4890,19 +4673,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 133. AEV-ART-INC-0018 — Expedition party on the Lake Michigan shore watching an impossible landscape (giant planet, colossal stone arc
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0004-PV01
-- **Source file:** `artwork/incoming/3055E0FC-D7E3-4B0B-B242-75907560491C.webp` (original filename `3055E0FC-D7E3-4B0B-B242-75907560491C.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0018.webp` (original filename `3055E0FC-D7E3-4B0B-B242-75907560491C.webp`)
 - **Source SHA-256:** `d34bd679f024a875388e3af94a832bcf0da846f616b2e280577a54d159f68ca9`
 - **Original / current assignment:** none recorded / AEV-ART-COS-0004 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4923,19 +4704,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 134. AEV-ART-INC-0033 — Naturalist sketching a stag beside a tableau of autumn wildlife
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0005-PV01
-- **Source file:** `artwork/incoming/4C4C68B5-F7E5-4758-BAC6-A19D7C58AF8C.webp` (original filename `4C4C68B5-F7E5-4758-BAC6-A19D7C58AF8C.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0033.webp` (original filename `4C4C68B5-F7E5-4758-BAC6-A19D7C58AF8C.webp`)
 - **Source SHA-256:** `403a4d17142f3d98065caec1d1e37756a969d83c81b76766744f61d9d3dc3c10`
 - **Original / current assignment:** none recorded / AEV-ART-ECO-0005 (confidence High)
 - **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4957,19 +4736,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 135. AEV-ART-INC-0059 — Woman in a decayed room watching a translucent, glowing 1920s ballroom dance through a doorway
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0010-PV01
-- **Source file:** `artwork/incoming/779DAF9D-8240-4F95-9A7E-D1754E233FDC.webp` (original filename `779DAF9D-8240-4F95-9A7E-D1754E233FDC.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0059.webp` (original filename `779DAF9D-8240-4F95-9A7E-D1754E233FDC.webp`)
 - **Source SHA-256:** `1a7723cfaa66aea443852d42972d1aad3ace1e585f71768a9dbaff541b349e4a`
 - **Original / current assignment:** none recorded / AEV-ART-ECO-0010 (confidence Medium)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -4994,19 +4771,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
   - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
 
 ### 136. AEV-ART-INC-0068 — A woman physician examines a patient's outstretched hand with a small flashlight; the hand's shadow on the she
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** unknown
-- **Source file:** `artwork/incoming/8F8DAE67-50DC-4E4D-AFFA-05B97081AF6D.webp` (original filename `8F8DAE67-50DC-4E4D-AFFA-05B97081AF6D.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0068.webp` (original filename `8F8DAE67-50DC-4E4D-AFFA-05B97081AF6D.webp`)
 - **Source SHA-256:** `d27a0de076e2b3fa77ad320224e41a52162b4b0713f86d71f7267e3839363583`
 - **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -5035,19 +4811,18 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
+  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 137. AEV-ART-INC-0081 — Inside a sunlit conservatory-laboratory, the polished floor turns into a mossy riverbank of an impossible land
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0003-PV01
-- **Source file:** `artwork/incoming/A826C349-7F43-4150-B9D1-5B8E04EF153D.webp` (original filename `A826C349-7F43-4150-B9D1-5B8E04EF153D.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0081.webp` (original filename `A826C349-7F43-4150-B9D1-5B8E04EF153D.webp`)
 - **Source SHA-256:** `8714490c445bbcb47f222f3b8404a9301b076634ea9beee923aa80406a803134`
 - **Original / current assignment:** none recorded / AEV-ART-COS-0003 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -5067,19 +4842,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 138. AEV-ART-INC-0096 — Two researchers at a large inscribed slate table that merges into an alien rocky landscape with a stone arch o
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0003-PV03
-- **Source file:** `artwork/incoming/C46D8BF9-A777-47A9-8944-E61A401F165C.webp` (original filename `C46D8BF9-A777-47A9-8944-E61A401F165C.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0096.webp` (original filename `C46D8BF9-A777-47A9-8944-E61A401F165C.webp`)
 - **Source SHA-256:** `fd1eb9b4cf92bdf88049f81e8e5bfeaf9a0649ebc3f05af753d243be1696e9d1`
 - **Original / current assignment:** none recorded / AEV-ART-COS-0003 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -5103,19 +4876,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 139. AEV-ART-INC-0041 — Hotel lobby whose polished marble floor reflects an inverted gothic city and a moon in a ring instead of the r
 
 - **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0001-PV01
-- **Source file:** `artwork/incoming/5DD33132-ACC0-4A00-ABFA-C0989C7576A5.webp` (original filename `5DD33132-ACC0-4A00-ABFA-C0989C7576A5.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0041.webp` (original filename `5DD33132-ACC0-4A00-ABFA-C0989C7576A5.webp`)
 - **Source SHA-256:** `d0b570cdc37c51931a8d7aef98d8c632ca29028ede6038583f2df26216726470`
 - **Original / current assignment:** none recorded / AEV-ART-COS-0001 (confidence Medium)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -5137,19 +4908,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 140. AEV-ART-INC-0046 — Three expedition members on a forested ridge gaze at colossal interlocking stone rings rising above waterfalls
 
 - **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0002-PV01
-- **Source file:** `artwork/incoming/62604E8D-0D46-44A9-ACFD-00C9B539CD1B.webp` (original filename `62604E8D-0D46-44A9-ACFD-00C9B539CD1B.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0046.webp` (original filename `62604E8D-0D46-44A9-ACFD-00C9B539CD1B.webp`)
 - **Source SHA-256:** `d2d876b0ea2ff2c34f4c54b339007f9afea30831aa4ed56a37182616ec7e0a33`
 - **Original / current assignment:** none recorded / AEV-ART-COS-0002 (confidence Medium)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -5169,19 +4938,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 141. AEV-ART-INC-0091 — Curly-haired woman with an open sketchbook looking up in a marble hall of impossible interlocking Escher-like 
 
 - **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0001-PV02
-- **Source file:** `artwork/incoming/BA2CEF04-EB5F-49F4-B1F5-EBCC27699604.webp` (original filename `BA2CEF04-EB5F-49F4-B1F5-EBCC27699604.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0091.webp` (original filename `BA2CEF04-EB5F-49F4-B1F5-EBCC27699604.webp`)
 - **Source SHA-256:** `ceda6f8e67c0d480809d99272a37a2bd77effef41ed514fa3478b59947958a10`
 - **Original / current assignment:** none recorded / AEV-ART-COS-0001 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -5200,19 +4967,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 142. AEV-ART-INC-0111 — Woman in oxblood cloche conversing with a translucent Edwardian ghost in a parlour
 
 - **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0009-PV01
-- **Source file:** `artwork/incoming/E202D86D-7A0A-4B1A-8A6A-DB44D6500A27.webp` (original filename `E202D86D-7A0A-4B1A-8A6A-DB44D6500A27.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0111.webp` (original filename `E202D86D-7A0A-4B1A-8A6A-DB44D6500A27.webp`)
 - **Source SHA-256:** `b933f39e05a3cfa86f8eb8f6c408048e0084db110c15996a5b565e7978b9a200`
 - **Original / current assignment:** none recorded / AEV-ART-ECO-0009 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -5232,19 +4997,17 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
 
 ### 143. AEV-ART-INC-0122 — Ceramic-and-wood humanoid construct lifting a carved stone relief while three researchers watch
 
 - **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0012-PV01
-- **Source file:** `artwork/incoming/F98D0149-B2C2-42D4-AF65-F7D9729D433E.webp` (original filename `F98D0149-B2C2-42D4-AF65-F7D9729D433E.webp`)
+- **Source file:** `artwork/originals/AEV-ART-INC-0122.webp` (original filename `F98D0149-B2C2-42D4-AF65-F7D9729D433E.webp`)
 - **Source SHA-256:** `b3cc8e8514b801806241e0707a2a943db48edd91e4c248696f25ed2bfba22f1e`
 - **Original / current assignment:** none recorded / AEV-ART-ECO-0012 (confidence High)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
@@ -5264,6 +5027,4 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
+- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)

@@ -1,6 +1,6 @@
 # Artwork reconciliation report — 2026-12-03
 
-Scope: every image file in the repository at commit `94af033` ("add artwork"). That covers the 147 files the owner committed to `artwork/incoming/` and 7 prototype card SVGs. Tooling: `src/Aevor.Artwork` (F#). This report is a reconciliation, **not a publication approval**. No image file was moved, renamed, re-encoded, edited, generated or deleted.
+Scope: every image file in the repository at commit `94af033` ("add artwork"). That covers the 147 files the owner committed to `artwork/incoming/` and 7 prototype card SVGs. Tooling: `src/Aevor.Artwork` (F#). This report is a reconciliation, **not a publication approval**. No original image was re-encoded, edited or deleted. After owner decision OR-01 the originals were moved by byte-identical git renames (see Organization). Six new variants were created under ART-ORIG-012 (see Owner decisions).
 
 ## Executive summary
 
@@ -16,17 +16,17 @@ Scope: every image file in the repository at commit `94af033` ("add artwork"). T
 
 | Measure | Value |
 |---|---|
-| Image files in repository | 154 |
-| Artwork files under `artwork/incoming/` | 147 |
+| Image files in repository | 160 |
+| Artwork files committed in `94af033` (now in `artwork/originals/` and `artwork/derivatives/lossy/`) | 147 |
 | Prototype card SVGs (`assets/cards/`, exempt from the artwork registry) | 7 |
-| Formats from content | jpeg 4, png 1, svg 7, webp 142 |
-| Compression | jpeg-estimated-quality-94 4, png-lossless-truecolor-8bit 1, vector 7, webp-lossless 142 |
-| Extension mismatches | 4 (JPEG data in `.webp` files) |
+| Formats from content | jpeg 4, png 5, svg 9, webp 142 |
+| Compression | jpeg-estimated-quality-94 4, png-lossless-truecolor-8bit 1, png-lossless-truecoloralpha-8bit 4, vector 9, webp-lossless 142 |
+| Extension mismatches | 0 (JPEG data in `.webp` files) |
 | Decode failures / integrity warnings | 0 / 0 |
 | Embedded colour profiles | 0 (all raster files untagged; assume sRGB) |
 | Transparency | none |
 | Files with EXIF | 5 (the 4 JPEG copies and the PNG, all written by iOS) |
-| Dimensions | 1024x1536 7, 1060x1484 2, 1086x1448 4, 1199x1312 5, 1216x1293 1, 1254x1254 2, 1536x1024 43, 1670x941 19, 1670x942 10, 1671x941 22, 1672x941 32 |
+| Dimensions | 1024x1536 8, 1060x1484 2, 1086x1448 4, 1199x1312 6, 1216x1293 1, 1254x1254 2, 1536x1024 44, 1670x941 19, 1670x942 10, 1671x941 22, 1672x941 33 |
 
 Every raster is between 1.0 and 1.7 megapixels. At 300 dpi the long edge prints at most about 5.6 inches, so **no file is a print master** (see the [publication readiness report](publication-readiness-report.md)).
 
@@ -126,19 +126,19 @@ No approval was inferred or created. `approval-register.json` and `continuity-re
 
 ## Repository organization and storage
 
-The proposed layout separates incoming, originals, variants, masters, derivatives (web, print, lossy), vector, archive and unassigned. Status lives in the manifest, not in directories. All 147 moves are mapped with their hashes in `organization-plan.json`. **The moves were not executed**, pending OR-01, because moving files inside a public repository does not reduce exposure and Git history keeps the old paths.
+The layout (`artwork/README.md`) separates incoming, originals, variants, masters, derivatives (web, print, lossy), vector, archive and unassigned. Status lives in the manifest, not in directories. All 147 moves are mapped with their hashes in `organization-plan.json`. The moves were executed on 2026-12-03 after OR-01: 147 git renames with identical bytes (verified as 100% similarity renames). Original filenames remain in the manifest and in `organization-plan.json`.
 
-Git LFS evaluation: the `.git` pack is 274 MiB, and 143 blobs are over 1 MB, all from one commit. That is within GitHub's limits: no file approaches 100 MB, and 1 GB is the recommended repository size. Future batches would grow history permanently. Recommendation: put unapproved originals in private storage outside Git, and use Git LFS only for approved masters and derivatives that must be versioned with the site. Moving existing blobs out of history requires a history rewrite, which is destructive and owner-only, so it was not done.
+Git LFS evaluation: the `.git` pack is 274 MiB, and 143 blobs are over 1 MB, all from one commit. That is within GitHub's limits: no file approaches 100 MB, and 1 GB is the recommended repository size. Future batches would grow history permanently. The owner decided to keep unapproved originals in the public repository (ART-ORIG-011). Recommendation: use Git LFS only for approved masters and derivatives that must be versioned with the site. Moving existing blobs out of history requires a history rewrite, which is destructive and owner-only, so it was not done.
 
 ## Tooling
 
-See `src/Aevor.Artwork/README.md`. Running `dotnet run --project src/Aevor.Artwork -- all` inventories, screens variants, renders the reports and validates. `--check` verifies idempotency. There are 26 automated tests (`dotnet test tests/Aevor.Artwork.Tests`). A second run against unchanged inputs writes nothing.
+See `src/Aevor.Artwork/README.md`. Running `dotnet run --project src/Aevor.Artwork -- all` inventories, screens variants, renders the reports and validates. `--check` verifies idempotency. Commands `cardbacks` and `despeckle` produce the ART-ORIG-012 variants. There are 36 automated tests (`dotnet test tests/Aevor.Artwork.Tests`). A second run against unchanged inputs writes nothing.
 
 ## Completion gates
 
 | Gate | Status |
 |---|---|
-| Every available image inventoried | Met (154) |
+| Every available image inventoried | Met (160: 154 committed files plus 6 new variants) |
 | Every image has a verified SHA-256 | Met |
 | Exact duplicates and probable variants identified | Met (screening plus visual review) |
 | Every unique illustration visually inspected or marked blocked | Met (143 inspected; 4 JPEG copies inspected and classified as derivatives) |
@@ -147,9 +147,29 @@ See `src/Aevor.Artwork/README.md`. Running `dotnet run --project src/Aevor.Artwo
 | Required corrections have actionable briefs | Met (143 briefs) |
 | Provenance gaps documented | Met |
 | Existing approval records preserved | Met (unchanged) |
-| No original artwork lost | Met (no file modified; `git diff 94af033 -- artwork` is empty) |
+| No original artwork lost | Met (every original keeps its bytes; the 147 moves are 100% similarity renames) |
 | Registry references valid | Met (`validate`: 0 errors) |
-| Automated tests pass | Met (26/26) |
+| Automated tests pass | Met (36/36) |
 | Independent audit completed | Met |
+
+## Owner decisions of 2026-12-03
+
+The owner answered OR-01 to OR-04. The answers are recorded as ART-ORIG-011 to 014 in `docs/website/original-artwork-policy.md` and summarised at the top of the [owner review queue](owner-review-queue.md).
+
+- **OR-01:** the repository stays public. The originals were reorganized by renames.
+- **OR-02:** six variants were created under the new correction rule. They are listed below; none is approved.
+- **OR-03:** lineage is unrecoverable and is recorded on every intake record.
+- **OR-04:** six draft character profiles are in `docs/art/character-profiles/`, and the remaining unnamed figures are extras.
+
+| Variant | Parent | Method | Location |
+|---|---|---|---|
+| AEV-ART-INC-0021-RT01 | AEV-ART-INC-0021 | despeckle (non-generative) | `artwork/variants/` |
+| AEV-ART-INC-0041-RT01 | AEV-ART-INC-0041 | despeckle (non-generative) | `artwork/variants/` |
+| AEV-ART-INC-0054-RT01 | AEV-ART-INC-0054 | despeckle (non-generative) | `artwork/variants/` |
+| AEV-ART-INC-0068-RT01 | AEV-ART-INC-0068 | despeckle (non-generative) | `artwork/variants/` |
+| AEV-ART-INC-0045-VR01 | AEV-ART-INC-0045 (concept only) | vector from written specification, World deck | `artwork/vector/` |
+| AEV-ART-INC-0120-VR01 | AEV-ART-INC-0120 (concept only) | vector from written specification, Agency deck | `artwork/vector/` |
+
+Despeckling removes the speckle defect but can soften deliberate fine highlights; each variant carries that as an observation for re-review. No generative editing was done: this environment has no image-generation capability.
 
 Reconciliation completion does not mean publication approval.

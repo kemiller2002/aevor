@@ -12,6 +12,8 @@
     <Compile Include="InventoryTests.fs" />
     <Compile Include="VariantTests.fs" />
     <Compile Include="RegistryTests.fs" />
+    <Compile Include="RetouchTests.fs" />
+    <Compile Include="CardBackTests.fs" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />

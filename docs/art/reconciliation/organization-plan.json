@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "proposed, not executed",
-  "reason": "Moves are deferred until owner decision OR-01 (public repository exposure of unapproved originals). A git mv keeps blobs, so it would not duplicate binaries. It would also not change exposure, because history keeps the old paths.",
+  "status": "executed 2026-12-03 after owner decision OR-01 (repository stays public); every move is a git rename with identical bytes",
+  "reason": "OR-01 was the only blocker. A git mv keeps blobs, so no binary was duplicated or altered; history keeps the old paths.",
   "proposedLayout": {
     "artwork/incoming/": "Owner uploads awaiting inventory (keep empty once reconciled)",
     "artwork/originals/": "Preserved original bytes named by stable artwork ID; never overwritten",

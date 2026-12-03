@@ -16,6 +16,8 @@
     <Compile Include="Variants.fs" />
     <Compile Include="Registry.fs" />
     <Compile Include="Reports.fs" />
+    <Compile Include="Retouch.fs" />
+    <Compile Include="CardBacks.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
   <ItemGroup>
