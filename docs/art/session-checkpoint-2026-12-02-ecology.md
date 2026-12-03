@@ -1,0 +1,11 @@
+# Artwork recovery checkpoint — 2026-12-02 evening
+Supersedes the session cursor in session-checkpoint-2026-12-02-cosmology.md, not its unresolved findings. Primary queue cursor: AEV-ART-ECO-0012 Constructs (position 100 of 150); generation blocked by usage limit. 50 entries follow, starting CARD-0001. Separate functional queue has 18 planned entries.
+Recovered 111 distinct image files from the conversation runtime, hashed and archived unchanged with inventory; ZIP integrity verified. Owner-facing archive aevor-recovery-masters.zip and inventory aevor-recovery-inventory.json delivered in conversation; no durable private storage or GitHub binary transfer claimed.
+## Session evidence
+ACT-0011 through MAG-0018: reconcile against recovered files and earlier checkpoint; do not assume completion.
+COS-0001, 0003–0009, 0011–0012: conversation candidates; identify exact versions and verify provenance. COS-0002 off-brief spatial contradiction insufficient; COS-0010 generated speakeasy instead of constructed plane. Keep both open.
+ECO-0001–0010: generated conversation candidates; ECO-0011 generated enchanted pocket watch rather than clearly intelligent artifact; keep open. ECO-0012 no generated candidate.
+Explicit positive creative feedback observed for COS-0001, COS-0004 revised ensemble, COS-0005, COS-0007, COS-0008, COS-0009, COS-0011, ECO-0008; scope is conversational creative feedback only, not publication or continuity approval. COS-0009 feedback “Looking good” accompanied request to advance. Do not infer approval for other items.
+ECO-0004 patient differs from written male brief; ECO-0010 remembered celebration depicts 1920s rather than 1890s; review historical/narrative fit. ECO-0002 beings more humanoid than brief. Persona continuity and lineage not cleared.
+## Recovery hold
+Before regenerating ACT-0011 through ECO-0011, identify recovered candidates, match hashes to existing manifest, review lineage and map exact versions. Explicitly open off-brief items may be revised after checking existing attempts. Preserve original queue statuses until evidence supports transitions. Do not publish or use unapproved continuity inputs. Existing reconciliation holds remain active. Resume new generation at ECO-0012 when available and dependencies permit; unrelated eligible work may proceed.
