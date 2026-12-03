@@ -198,7 +198,7 @@ let pinwheelBar s width extension k : Point list =
     let at t off = cx + nx * off + dx * t, cy + ny * off + dy * t
     [ at t0 (s - width / 2.0); at t1 (s - width / 2.0); at t1 (s + width / 2.0); at t0 (s + width / 2.0) ]
 
-let private onEdgeOf (poly: Point list) ((px, py): Point) =
+let onEdgeOf (poly: Point list) ((px, py): Point) =
     List.pairwise (poly @ [ poly.Head ])
     |> List.exists (fun ((ax, ay), (bx, by)) ->
         let len = sqrt ((bx - ax) ** 2.0 + (by - ay) ** 2.0)
@@ -323,23 +323,23 @@ let designs = [ world; agency ]
 
 // ---- SVG rendering ----
 
-let private num (v: float) = v.ToString("0.##", CultureInfo.InvariantCulture)
+let num (v: float) = v.ToString("0.##", CultureInfo.InvariantCulture)
 
-let private paintAttrs =
+let paintAttrs =
     function
     | Fill c -> sprintf "fill=\"%s\"" c
     | Stroke(c, w) -> sprintf "fill=\"none\" stroke=\"%s\" stroke-width=\"%s\" stroke-linejoin=\"round\" stroke-linecap=\"round\"" c (num w)
     | FillStroke(f, s, w) -> sprintf "fill=\"%s\" stroke=\"%s\" stroke-width=\"%s\" stroke-linejoin=\"round\"" f s (num w)
 
-let private points ps = ps |> List.map (fun (x, y) -> num x + "," + num y) |> String.concat " "
+let points ps = ps |> List.map (fun (x, y) -> num x + "," + num y) |> String.concat " "
 
-let private elementSvg (e: Element) =
+let elementSvg (e: Element) =
     match e.shape with
     | Polygon ps -> sprintf "<polygon points=\"%s\" %s/>" (points ps) (paintAttrs e.paint)
     | Polyline ps -> sprintf "<polyline points=\"%s\" %s/>" (points ps) (paintAttrs e.paint)
     | Circle((x, y), r) -> sprintf "<circle cx=\"%s\" cy=\"%s\" r=\"%s\" %s/>" (num x) (num y) (num r) (paintAttrs e.paint)
 
-let private escape (s: string) = s.Replace("&", "&amp;").Replace("<", "&lt;").Replace(">", "&gt;")
+let escape (s: string) = s.Replace("&", "&amp;").Replace("<", "&lt;").Replace(">", "&gt;")
 
 /// Deterministic SVG: 63 x 88 mm trim plus 3 mm bleed on every side.
 let toSvg (d: Design) =

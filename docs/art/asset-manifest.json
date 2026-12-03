@@ -5655,6 +5655,158 @@
         "assignmentCheck": "ambiguous"
       },
       "publicationEligibility": "not eligible"
+    },
+    {
+      "id": "AEV-ART-INC-0089-VR01",
+      "filename": "AEV-ART-INC-0089-VR01.svg",
+      "repositoryPath": "artwork/vector/AEV-ART-INC-0089-VR01.svg",
+      "sha256": "b2bab732965e6ab8e8a57fe34e28af4d87978a01738e76e8f4dc35ec210dd510",
+      "gitBlob": "f81a0b8e4b018ef79580d77d7f20bb5c71be028d",
+      "width": null,
+      "height": null,
+      "format": "svg",
+      "compression": null,
+      "perceptualHash": null,
+      "storage": "GitHub repository (public), created by the reconciliation tooling on 2026-12-03 (ART-ORIG-011)",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Original vector geometry written in code. The parent AEV-ART-INC-0089 (unknown lineage) informed the written concept only; no image input. Owner decision OR-11 (2026-12-03): counts as an independently created work; the parent lineage block does not apply (ART-ORIG-013).",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Vector reconstruction under ART-ORIG-012 (c): written geometric specification in src/Aevor.Artwork/Logo.fs, rendered by `aevor-artwork logo`. No tracing and no raster input; the parent raster informed the written specification only. The impossible weave cycle, mirror symmetry, setback count, colour counts and canvas margins are verified by tests/Aevor.Artwork.Tests/LogoTests.fs. Direction D chosen by the owner on 2026-12-03 (OR-08).",
+      "derivativeOf": "AEV-ART-INC-0089",
+      "provisionalAssignment": {
+        "task": "AEV-ART-BRAND-0003",
+        "variantId": "AEV-ART-BRAND-0003-PV02",
+        "confidence": "High",
+        "relationship": "strong_probable",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0003",
+          "AEV-ART-BRAND-0001"
+        ]
+      },
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "pending re-review",
+        "assignmentCheck": "strong_probable"
+      },
+      "publicationEligibility": "not eligible"
+    },
+    {
+      "id": "AEV-ART-INC-0089-VR02",
+      "filename": "AEV-ART-INC-0089-VR02.svg",
+      "repositoryPath": "artwork/vector/AEV-ART-INC-0089-VR02.svg",
+      "sha256": "b8d0abd31db0b90c40cd3790cde0f9727ec8a424ea5011b4a90ea87ef85be6d6",
+      "gitBlob": "600276f588122ad734e7ad08f0184bd90946356d",
+      "width": null,
+      "height": null,
+      "format": "svg",
+      "compression": null,
+      "perceptualHash": null,
+      "storage": "GitHub repository (public), created by the reconciliation tooling on 2026-12-03 (ART-ORIG-011)",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Original vector geometry written in code. The parent AEV-ART-INC-0089 (unknown lineage) informed the written concept only; no image input. Owner decision OR-11 (2026-12-03): counts as an independently created work; the parent lineage block does not apply (ART-ORIG-013).",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Vector reconstruction under ART-ORIG-012 (c): written geometric specification in src/Aevor.Artwork/Logo.fs, rendered by `aevor-artwork logo`. No tracing and no raster input; the parent raster informed the written specification only. The impossible weave cycle, mirror symmetry, setback count, colour counts and canvas margins are verified by tests/Aevor.Artwork.Tests/LogoTests.fs. Direction D chosen by the owner on 2026-12-03 (OR-08).",
+      "derivativeOf": "AEV-ART-INC-0089",
+      "provisionalAssignment": {
+        "task": "AEV-ART-BRAND-0003",
+        "variantId": "AEV-ART-BRAND-0003-PV02",
+        "confidence": "High",
+        "relationship": "strong_probable",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0003",
+          "AEV-ART-BRAND-0001"
+        ]
+      },
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "pending re-review",
+        "assignmentCheck": "strong_probable"
+      },
+      "publicationEligibility": "not eligible"
+    },
+    {
+      "id": "AEV-ART-INC-0089-VR03",
+      "filename": "AEV-ART-INC-0089-VR03.svg",
+      "repositoryPath": "artwork/vector/AEV-ART-INC-0089-VR03.svg",
+      "sha256": "74121965a67f0d2725f42bd896f1793657ced86f685757ab734da6cd5c537fd5",
+      "gitBlob": "7c3b4f59685aa48a2e9242527491984ec4b04bf0",
+      "width": null,
+      "height": null,
+      "format": "svg",
+      "compression": null,
+      "perceptualHash": null,
+      "storage": "GitHub repository (public), created by the reconciliation tooling on 2026-12-03 (ART-ORIG-011)",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Original vector geometry written in code. The parent AEV-ART-INC-0089 (unknown lineage) informed the written concept only; no image input. Owner decision OR-11 (2026-12-03): counts as an independently created work; the parent lineage block does not apply (ART-ORIG-013).",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Vector reconstruction under ART-ORIG-012 (c): written geometric specification in src/Aevor.Artwork/Logo.fs, rendered by `aevor-artwork logo`. No tracing and no raster input; the parent raster informed the written specification only. The impossible weave cycle, mirror symmetry, setback count, colour counts and canvas margins are verified by tests/Aevor.Artwork.Tests/LogoTests.fs. Direction D chosen by the owner on 2026-12-03 (OR-08).",
+      "derivativeOf": "AEV-ART-INC-0089",
+      "provisionalAssignment": {
+        "task": "AEV-ART-BRAND-0003",
+        "variantId": "AEV-ART-BRAND-0003-PV02",
+        "confidence": "High",
+        "relationship": "strong_probable",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0003",
+          "AEV-ART-BRAND-0001"
+        ]
+      },
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "pending re-review",
+        "assignmentCheck": "strong_probable"
+      },
+      "publicationEligibility": "not eligible"
+    },
+    {
+      "id": "AEV-ART-INC-0089-VR04",
+      "filename": "AEV-ART-INC-0089-VR04.svg",
+      "repositoryPath": "artwork/vector/AEV-ART-INC-0089-VR04.svg",
+      "sha256": "b5d2d1ca7a0e221cc679bb65100f0375eb859dcef0d0500b657b95d18f1b045b",
+      "gitBlob": "31b1b5910e2df8180ab10fc5500cffd8a76c6ce9",
+      "width": null,
+      "height": null,
+      "format": "svg",
+      "compression": null,
+      "perceptualHash": null,
+      "storage": "GitHub repository (public), created by the reconciliation tooling on 2026-12-03 (ART-ORIG-011)",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Original vector geometry written in code. The parent AEV-ART-INC-0089 (unknown lineage) informed the written concept only; no image input. Owner decision OR-11 (2026-12-03): counts as an independently created work; the parent lineage block does not apply (ART-ORIG-013).",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Vector reconstruction under ART-ORIG-012 (c): written geometric specification in src/Aevor.Artwork/Logo.fs, rendered by `aevor-artwork logo`. No tracing and no raster input; the parent raster informed the written specification only. The impossible weave cycle, mirror symmetry, setback count, colour counts and canvas margins are verified by tests/Aevor.Artwork.Tests/LogoTests.fs. Direction D chosen by the owner on 2026-12-03 (OR-08).",
+      "derivativeOf": "AEV-ART-INC-0089",
+      "provisionalAssignment": {
+        "task": "AEV-ART-BRAND-0003",
+        "variantId": "AEV-ART-BRAND-0003-PV02",
+        "confidence": "High",
+        "relationship": "strong_probable",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0003",
+          "AEV-ART-BRAND-0001"
+        ]
+      },
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "pending re-review",
+        "assignmentCheck": "strong_probable"
+      },
+      "publicationEligibility": "not eligible"
     }
   ],
   "note": "Existing and recovered production versions; see each entry for private storage, verification, and approval status. Verified bytes do not establish input lineage or approval. Intake records AEV-ART-INC-#### (2026-12-03) are owner-committed repository files of unknown lineage, registered with provisional assignments from visual review; see docs/art/reconciliation/artwork-reconciliation-report.md.",

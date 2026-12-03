@@ -16,11 +16,11 @@ Scope: every image file in the repository at commit `94af033` ("add artwork"). T
 
 | Measure | Value |
 |---|---|
-| Image files in repository | 160 |
+| Image files in repository | 164 |
 | Artwork files committed in `94af033` (now in `artwork/originals/` and `artwork/derivatives/lossy/`) | 147 |
 | Prototype card SVGs (`assets/cards/`, exempt from the artwork registry) | 7 |
-| Formats from content | jpeg 4, png 5, svg 9, webp 142 |
-| Compression | jpeg-estimated-quality-94 4, png-lossless-truecolor-8bit 1, png-lossless-truecoloralpha-8bit 4, vector 9, webp-lossless 142 |
+| Formats from content | jpeg 4, png 5, svg 13, webp 142 |
+| Compression | jpeg-estimated-quality-94 4, png-lossless-truecolor-8bit 1, png-lossless-truecoloralpha-8bit 4, vector 13, webp-lossless 142 |
 | Extension mismatches | 0 (JPEG data in `.webp` files) |
 | Decode failures / integrity warnings | 0 / 0 |
 | Embedded colour profiles | 0 (all raster files untagged; assume sRGB) |

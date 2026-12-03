@@ -74,6 +74,11 @@ let cardBacks root check =
         emit check path (CardBacks.toSvg d))
     |> List.forall id
 
+let logos root check =
+    Logo.variants
+    |> List.map (fun v -> emit check (Path.Combine(root, "artwork", "vector", v.id + ".svg")) (Logo.toSvg v))
+    |> List.forall id
+
 let private option (name: string) (args: string list) =
     args |> List.pairwise |> List.tryFind (fst >> (=) name) |> Option.map snd
 
@@ -108,12 +113,13 @@ let despeckle root check (args: string list) =
         false
 
 let usage () =
-    eprintfn "usage: aevor-artwork (inventory|variants|validate|report|cardbacks|despeckle|all) [--root PATH] [--check]"
+    eprintfn "usage: aevor-artwork (inventory|variants|validate|report|cardbacks|logo|despeckle|all) [--root PATH] [--check]"
     eprintfn "  inventory  scan the repository and write docs/art/artwork-inventory.json"
     eprintfn "  variants   detect duplicates/derivatives and write docs/art/artwork-variants.json"
     eprintfn "  validate   validate manifest, queue, approvals, QA register and inventory coverage"
     eprintfn "  report     render reconciliation markdown from docs/art/qa-register.json"
     eprintfn "  cardbacks  write vector card-back reconstructions to artwork/vector/"
+    eprintfn "  logo       write vector logo reconstructions (direction D) to artwork/vector/"
     eprintfn "  despeckle  <input> <output.png> non-generative speckle removal into a new file"
     eprintfn "  all        inventory, variants, report, then validate"
     eprintfn "  --check    do not write; exit non-zero when generated files are out of date"
@@ -144,6 +150,7 @@ let main argv =
         | "validate" :: _ -> Some(validate root)
         | "report" :: _ -> Some(report root check)
         | "cardbacks" :: _ -> Some(cardBacks root check)
+        | "logo" :: _ -> Some(logos root check)
         | "despeckle" :: _ -> Some(despeckle root check (args |> List.filter (fun a -> a <> "--check")))
         | "all" :: _ ->
             [ (fun () -> inventory root check); (fun () -> variants root check); (fun () -> report root check); (fun () -> validate root) ]

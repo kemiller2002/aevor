@@ -31486,6 +31486,510 @@
       "publicationEligibility": "not eligible: unapproved candidate; provenance and lineage unverified"
     },
     {
+      "assetId": "AEV-ART-INC-0089-VR01",
+      "variantId": "AEV-ART-INC-0089-VR01",
+      "sha256": "b2bab732965e6ab8e8a57fe34e28af4d87978a01738e76e8f4dc35ec210dd510",
+      "path": "artwork/vector/AEV-ART-INC-0089-VR01.svg",
+      "originalFilename": null,
+      "reviewId": null,
+      "inspection": {
+        "status": "pending_re_review",
+        "method": "Coordinator before/after inspection of crops only; independent re-review required (ART-ORIG-012).",
+        "batch": "2026-12-03"
+      },
+      "priorityCategory": 1,
+      "priorityLabel": "Core brand identity and logo",
+      "classification": {
+        "primary_subject": "Art Deco brass 'A' monogram with interlaced impossible strokes and skyscraper-like stepped bars",
+        "secondary_subjects": [
+          "vertical stepped bars",
+          "horizontal speed lines",
+          "dark textured background"
+        ],
+        "setting": "Graphic logo",
+        "period": "Art Deco styling",
+        "scene_type": "logo/monogram",
+        "narrative_activity": "n/a",
+        "composition": "3:2; centred symmetrical mark",
+        "style": "3D brushed-brass render on black"
+      },
+      "supernatural": {
+        "present": true,
+        "description": "Crossbars interweave through the A legs in a Penrose-like impossible interlock",
+        "deliberate_coherent": true
+      },
+      "figures": [],
+      "textTranscribed": [],
+      "assignment": {
+        "originalAssignment": null,
+        "currentAssignment": "AEV-ART-BRAND-0003",
+        "confidence": "High",
+        "relationship": "strong_probable",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0003",
+          "AEV-ART-BRAND-0001"
+        ],
+        "candidateDetail": [
+          {
+            "id": "AEV-ART-BRAND-0003",
+            "confidence": "High",
+            "rationale": "Architectural monogram - skyscraper setbacks + A"
+          },
+          {
+            "id": "AEV-ART-BRAND-0001",
+            "confidence": "Medium",
+            "rationale": "Impossible geometry logo"
+          }
+        ],
+        "recommendedUse": "Logo concept; reconstruct as vector",
+        "registeredCheck": null,
+        "note": null
+      },
+      "intendedUsage": [
+        "card_art",
+        "cover",
+        "interior_print",
+        "social",
+        "website_hero",
+        "website_section"
+      ],
+      "defects": [
+        {
+          "id": "AEV-ART-INC-0089-VR01-D01",
+          "category": "artistic",
+          "severity": "Observation",
+          "remediation": "R1",
+          "bbox": null,
+          "location": "whole design",
+          "description": "Vector logo candidate (full colour). It needs independent design review, a trademark image search before commercial use (ART-ORIG-015), and print and small-size proofs. Changes from the concept: the ambiguous inner stroke became one crossbar in a clear impossible weave, the apex became an open crossing, the tower was simplified to four setbacks, and a lantern crown was added.",
+          "correction": "Review; adjust the written specification if needed and regenerate.",
+          "keepUnchanged": ""
+        }
+      ],
+      "historical": [],
+      "identityNotes": [],
+      "publication": {
+        "website_hero": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "website_section": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "social": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "interior_print": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "cover": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "card_art": {
+          "rating": "not_applicable",
+          "reason": ""
+        }
+      },
+      "overallQuality": null,
+      "recommendedRemediation": "R1",
+      "summary": "Vector logo reconstruction of AEV-ART-INC-0089 (direction D), full colour version.",
+      "altText": "Woven Art Deco letter A in brass: three strips in an impossible over-under cycle, before a stepped bronze tower with four setbacks and a lantern crown, on ink.",
+      "related": [
+        "AEV-ART-INC-0089"
+      ],
+      "derivativeOf": "AEV-ART-INC-0089",
+      "probableDerivativeOf": null,
+      "reviewNotes": [
+        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved."
+      ],
+      "remediationBrief": null,
+      "audit": [],
+      "continuity": [],
+      "publicationEligibility": "not eligible: unreviewed candidate; needs design review and owner approval"
+    },
+    {
+      "assetId": "AEV-ART-INC-0089-VR02",
+      "variantId": "AEV-ART-INC-0089-VR02",
+      "sha256": "b8d0abd31db0b90c40cd3790cde0f9727ec8a424ea5011b4a90ea87ef85be6d6",
+      "path": "artwork/vector/AEV-ART-INC-0089-VR02.svg",
+      "originalFilename": null,
+      "reviewId": null,
+      "inspection": {
+        "status": "pending_re_review",
+        "method": "Coordinator before/after inspection of crops only; independent re-review required (ART-ORIG-012).",
+        "batch": "2026-12-03"
+      },
+      "priorityCategory": 1,
+      "priorityLabel": "Core brand identity and logo",
+      "classification": {
+        "primary_subject": "Art Deco brass 'A' monogram with interlaced impossible strokes and skyscraper-like stepped bars",
+        "secondary_subjects": [
+          "vertical stepped bars",
+          "horizontal speed lines",
+          "dark textured background"
+        ],
+        "setting": "Graphic logo",
+        "period": "Art Deco styling",
+        "scene_type": "logo/monogram",
+        "narrative_activity": "n/a",
+        "composition": "3:2; centred symmetrical mark",
+        "style": "3D brushed-brass render on black"
+      },
+      "supernatural": {
+        "present": true,
+        "description": "Crossbars interweave through the A legs in a Penrose-like impossible interlock",
+        "deliberate_coherent": true
+      },
+      "figures": [],
+      "textTranscribed": [],
+      "assignment": {
+        "originalAssignment": null,
+        "currentAssignment": "AEV-ART-BRAND-0003",
+        "confidence": "High",
+        "relationship": "strong_probable",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0003",
+          "AEV-ART-BRAND-0001"
+        ],
+        "candidateDetail": [
+          {
+            "id": "AEV-ART-BRAND-0003",
+            "confidence": "High",
+            "rationale": "Architectural monogram - skyscraper setbacks + A"
+          },
+          {
+            "id": "AEV-ART-BRAND-0001",
+            "confidence": "Medium",
+            "rationale": "Impossible geometry logo"
+          }
+        ],
+        "recommendedUse": "Logo concept; reconstruct as vector",
+        "registeredCheck": null,
+        "note": null
+      },
+      "intendedUsage": [
+        "card_art",
+        "cover",
+        "interior_print",
+        "social",
+        "website_hero",
+        "website_section"
+      ],
+      "defects": [
+        {
+          "id": "AEV-ART-INC-0089-VR02-D01",
+          "category": "artistic",
+          "severity": "Observation",
+          "remediation": "R1",
+          "bbox": null,
+          "location": "whole design",
+          "description": "Vector logo candidate (two colour). It needs independent design review, a trademark image search before commercial use (ART-ORIG-015), and print and small-size proofs. Changes from the concept: the ambiguous inner stroke became one crossbar in a clear impossible weave, the apex became an open crossing, the tower was simplified to four setbacks, and a lantern crown was added.",
+          "correction": "Review; adjust the written specification if needed and regenerate.",
+          "keepUnchanged": ""
+        }
+      ],
+      "historical": [],
+      "identityNotes": [],
+      "publication": {
+        "website_hero": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "website_section": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "social": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "interior_print": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "cover": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "card_art": {
+          "rating": "not_applicable",
+          "reason": ""
+        }
+      },
+      "overallQuality": null,
+      "recommendedRemediation": "R1",
+      "summary": "Vector logo reconstruction of AEV-ART-INC-0089 (direction D), two colour version.",
+      "altText": "Woven Art Deco letter A with a stepped tower and lantern crown, in brass line work on ink.",
+      "related": [
+        "AEV-ART-INC-0089"
+      ],
+      "derivativeOf": "AEV-ART-INC-0089",
+      "probableDerivativeOf": null,
+      "reviewNotes": [
+        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved."
+      ],
+      "remediationBrief": null,
+      "audit": [],
+      "continuity": [],
+      "publicationEligibility": "not eligible: unreviewed candidate; needs design review and owner approval"
+    },
+    {
+      "assetId": "AEV-ART-INC-0089-VR03",
+      "variantId": "AEV-ART-INC-0089-VR03",
+      "sha256": "74121965a67f0d2725f42bd896f1793657ced86f685757ab734da6cd5c537fd5",
+      "path": "artwork/vector/AEV-ART-INC-0089-VR03.svg",
+      "originalFilename": null,
+      "reviewId": null,
+      "inspection": {
+        "status": "pending_re_review",
+        "method": "Coordinator before/after inspection of crops only; independent re-review required (ART-ORIG-012).",
+        "batch": "2026-12-03"
+      },
+      "priorityCategory": 1,
+      "priorityLabel": "Core brand identity and logo",
+      "classification": {
+        "primary_subject": "Art Deco brass 'A' monogram with interlaced impossible strokes and skyscraper-like stepped bars",
+        "secondary_subjects": [
+          "vertical stepped bars",
+          "horizontal speed lines",
+          "dark textured background"
+        ],
+        "setting": "Graphic logo",
+        "period": "Art Deco styling",
+        "scene_type": "logo/monogram",
+        "narrative_activity": "n/a",
+        "composition": "3:2; centred symmetrical mark",
+        "style": "3D brushed-brass render on black"
+      },
+      "supernatural": {
+        "present": true,
+        "description": "Crossbars interweave through the A legs in a Penrose-like impossible interlock",
+        "deliberate_coherent": true
+      },
+      "figures": [],
+      "textTranscribed": [],
+      "assignment": {
+        "originalAssignment": null,
+        "currentAssignment": "AEV-ART-BRAND-0003",
+        "confidence": "High",
+        "relationship": "strong_probable",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0003",
+          "AEV-ART-BRAND-0001"
+        ],
+        "candidateDetail": [
+          {
+            "id": "AEV-ART-BRAND-0003",
+            "confidence": "High",
+            "rationale": "Architectural monogram - skyscraper setbacks + A"
+          },
+          {
+            "id": "AEV-ART-BRAND-0001",
+            "confidence": "Medium",
+            "rationale": "Impossible geometry logo"
+          }
+        ],
+        "recommendedUse": "Logo concept; reconstruct as vector",
+        "registeredCheck": null,
+        "note": null
+      },
+      "intendedUsage": [
+        "card_art",
+        "cover",
+        "interior_print",
+        "social",
+        "website_hero",
+        "website_section"
+      ],
+      "defects": [
+        {
+          "id": "AEV-ART-INC-0089-VR03-D01",
+          "category": "artistic",
+          "severity": "Observation",
+          "remediation": "R1",
+          "bbox": null,
+          "location": "whole design",
+          "description": "Vector logo candidate (one colour). It needs independent design review, a trademark image search before commercial use (ART-ORIG-015), and print and small-size proofs. Changes from the concept: the ambiguous inner stroke became one crossbar in a clear impossible weave, the apex became an open crossing, the tower was simplified to four setbacks, and a lantern crown was added.",
+          "correction": "Review; adjust the written specification if needed and regenerate.",
+          "keepUnchanged": ""
+        }
+      ],
+      "historical": [],
+      "identityNotes": [],
+      "publication": {
+        "website_hero": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "website_section": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "social": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "interior_print": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "cover": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "card_art": {
+          "rating": "not_applicable",
+          "reason": ""
+        }
+      },
+      "overallQuality": null,
+      "recommendedRemediation": "R1",
+      "summary": "Vector logo reconstruction of AEV-ART-INC-0089 (direction D), one colour version.",
+      "altText": "Woven Art Deco letter A with a stepped tower and lantern crown, in ink on paper.",
+      "related": [
+        "AEV-ART-INC-0089"
+      ],
+      "derivativeOf": "AEV-ART-INC-0089",
+      "probableDerivativeOf": null,
+      "reviewNotes": [
+        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved."
+      ],
+      "remediationBrief": null,
+      "audit": [],
+      "continuity": [],
+      "publicationEligibility": "not eligible: unreviewed candidate; needs design review and owner approval"
+    },
+    {
+      "assetId": "AEV-ART-INC-0089-VR04",
+      "variantId": "AEV-ART-INC-0089-VR04",
+      "sha256": "b5d2d1ca7a0e221cc679bb65100f0375eb859dcef0d0500b657b95d18f1b045b",
+      "path": "artwork/vector/AEV-ART-INC-0089-VR04.svg",
+      "originalFilename": null,
+      "reviewId": null,
+      "inspection": {
+        "status": "pending_re_review",
+        "method": "Coordinator before/after inspection of crops only; independent re-review required (ART-ORIG-012).",
+        "batch": "2026-12-03"
+      },
+      "priorityCategory": 1,
+      "priorityLabel": "Core brand identity and logo",
+      "classification": {
+        "primary_subject": "Art Deco brass 'A' monogram with interlaced impossible strokes and skyscraper-like stepped bars",
+        "secondary_subjects": [
+          "vertical stepped bars",
+          "horizontal speed lines",
+          "dark textured background"
+        ],
+        "setting": "Graphic logo",
+        "period": "Art Deco styling",
+        "scene_type": "logo/monogram",
+        "narrative_activity": "n/a",
+        "composition": "3:2; centred symmetrical mark",
+        "style": "3D brushed-brass render on black"
+      },
+      "supernatural": {
+        "present": true,
+        "description": "Crossbars interweave through the A legs in a Penrose-like impossible interlock",
+        "deliberate_coherent": true
+      },
+      "figures": [],
+      "textTranscribed": [],
+      "assignment": {
+        "originalAssignment": null,
+        "currentAssignment": "AEV-ART-BRAND-0003",
+        "confidence": "High",
+        "relationship": "strong_probable",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0003",
+          "AEV-ART-BRAND-0001"
+        ],
+        "candidateDetail": [
+          {
+            "id": "AEV-ART-BRAND-0003",
+            "confidence": "High",
+            "rationale": "Architectural monogram - skyscraper setbacks + A"
+          },
+          {
+            "id": "AEV-ART-BRAND-0001",
+            "confidence": "Medium",
+            "rationale": "Impossible geometry logo"
+          }
+        ],
+        "recommendedUse": "Logo concept; reconstruct as vector",
+        "registeredCheck": null,
+        "note": null
+      },
+      "intendedUsage": [
+        "card_art",
+        "cover",
+        "interior_print",
+        "social",
+        "website_hero",
+        "website_section"
+      ],
+      "defects": [
+        {
+          "id": "AEV-ART-INC-0089-VR04-D01",
+          "category": "artistic",
+          "severity": "Observation",
+          "remediation": "R1",
+          "bbox": null,
+          "location": "whole design",
+          "description": "Vector logo candidate (app icon). It needs independent design review, a trademark image search before commercial use (ART-ORIG-015), and print and small-size proofs. Changes from the concept: the ambiguous inner stroke became one crossbar in a clear impossible weave, the apex became an open crossing, the tower was simplified to four setbacks, and a lantern crown was added.",
+          "correction": "Review; adjust the written specification if needed and regenerate.",
+          "keepUnchanged": ""
+        }
+      ],
+      "historical": [],
+      "identityNotes": [],
+      "publication": {
+        "website_hero": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "website_section": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "social": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "interior_print": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "cover": {
+          "rating": "suitable_after_correction",
+          "reason": "logo candidate pending review and trademark search"
+        },
+        "card_art": {
+          "rating": "not_applicable",
+          "reason": ""
+        }
+      },
+      "overallQuality": null,
+      "recommendedRemediation": "R1",
+      "summary": "Vector logo reconstruction of AEV-ART-INC-0089 (direction D), app icon version.",
+      "altText": "Woven Art Deco letter A in brass on an ink rounded square.",
+      "related": [
+        "AEV-ART-INC-0089"
+      ],
+      "derivativeOf": "AEV-ART-INC-0089",
+      "probableDerivativeOf": null,
+      "reviewNotes": [
+        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved."
+      ],
+      "remediationBrief": null,
+      "audit": [],
+      "continuity": [],
+      "publicationEligibility": "not eligible: unreviewed candidate; needs design review and owner approval"
+    },
+    {
       "assetId": "AEV-ART-INC-0090",
       "variantId": "AEV-ART-ENV-0012-PV02",
       "sha256": "96fab6f46df40852969716999fd03d7160f016f1053d2a7ff4ea8f53877f698d",

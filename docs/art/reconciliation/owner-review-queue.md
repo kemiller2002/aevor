@@ -17,13 +17,12 @@ This queue lists only decisions that need the owner's judgement. Each open entry
 | OR-06 Reconciliation holds | "lift location holds" | Manifest `ownerDecision`; production queue | INC-0060 is the ENV-0005 jazz club candidate, INC-0030 the ENV-0006 speakeasy and INC-0037 the ENV-0016 residential neighbourhood. The three slots move to `candidate`; their R1–R2 defects still need repair or regeneration before approval. ENV-0014 industrial district still has no candidate. |
 | OR-07 Reassignments | "Move to other slots if they work" | Manifest `reassignedFrom`/`reassignedTo`, `ownerDecision` | CHR-0001-V004 moves to CHR-0002 (everyday full body); CHR-0001 still needs a true facial portrait (brief R-01), and the old worker claim is unverified. ACT-0005-V001 moves to EQ-0011 (unidentified historical artifact). ACT-0008-V001 fits no slot because of its tentacles, so it is rejected for ACT-0008 and kept as a file; ACT-0008 returns to `planned`. ACT-0009-V001 stays in its slot as `in_revision` for an R2 repaint of the ribbon creature. |
 | OR-10 Print strategy | "well worry about that next" (read as "we'll") | Deferred | No print or cover use until decided. ART-ORIG-012 still allows deterministic resampling only for labelled derivatives. |
+| OR-08a Logo direction | Shown four options; asked which is least over-used; then "Do D" | `artwork/vector/AEV-ART-INC-0089-VR01`–`VR04.svg` (`src/Aevor.Artwork/Logo.fs`) | Direction D, the woven "A" over a setback tower, was rebuilt as vector candidates: full colour, two colour, one colour and an app icon. The inner stroke is now one crossbar in a clear impossible weave, the apex is an open crossing, the tower has four setbacks and a lantern crown. The candidates need design review and a trademark image search before commercial use. Directions A, B and C stay as unused concepts. |
 | OR-12 Curly-haired man | "13 create one" (read as OR-12; OR-13 did not exist yet) | Bible RC-11 | New profile: Rory Fenwick, a former illusionist who now exposes fake mediums. |
 
 ## OR-08 — Shortlist for priority production
 
-The owner asked to see options (2026-12-03), and was shown a comparison board of the four logo directions (A INC-0007, B INC-0085, C INC-0023, D INC-0089). Awaiting a pick.
-
-Logo directions: INC-0007 for BRAND-0001, INC-0085 for BRAND-0002, INC-0023 and INC-0089 for BRAND-0003. Pick the directions to reconstruct (R5); logos were not reconstructed because the direction is your choice. Card backs: vector candidates AEV-ART-INC-0045-VR01 and AEV-ART-INC-0120-VR01 are in `artwork/vector/` for review. The World back replaces the concept's three-fold figure with a woven square so the back is orientation-neutral and avoids a hexagram.
+The logo direction is decided (OR-08a above). Still open: the card backs and the scene shortlist. Card backs: vector candidates AEV-ART-INC-0045-VR01 and AEV-ART-INC-0120-VR01 are in `artwork/vector/` for review. The World back replaces the concept's three-fold figure with a woven square so the back is orientation-neutral and avoids a hexagram.
 
 The strongest on-brand Spatial Dissonance scenes, all R1, are:
 

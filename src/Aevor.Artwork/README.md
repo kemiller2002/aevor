@@ -16,6 +16,7 @@ dotnet run --project src/Aevor.Artwork -- validate    # checks manifest, queue, 
 dotnet run --project src/Aevor.Artwork -- all         # all of the above
 dotnet run --project src/Aevor.Artwork -- all --check # verify generated files are current without writing
 dotnet run --project src/Aevor.Artwork -- cardbacks   # writes vector card-back candidates to artwork/vector/
+dotnet run --project src/Aevor.Artwork -- logo        # writes the direction D logo candidates to artwork/vector/
 dotnet run --project src/Aevor.Artwork -- despeckle <input> artwork/variants/<ID>-RTnn-despeckle.png [--window 5] [--threshold 18]
 dotnet test tests/Aevor.Artwork.Tests
 ```
@@ -48,6 +49,7 @@ The tool writes no timestamps and sorts all output by path. A file is rewritten 
 
 - `despeckle` is non-generative impulse-noise removal using only the image's own pixels. It writes a new lossless PNG and refuses to overwrite its input. It can soften deliberate fine highlights, so the output must be re-reviewed. Register the result as a new manifest record and QA entry with `derivativeOf` set to the parent.
 - `cardbacks` renders the card backs from the written geometry in `CardBacks.fs`. Each layer is built to be closed under 180-degree rotation, and `CardBackTests` verifies this together with the safe zone and the deck colours.
+- `logo` renders logo direction D (parent concept AEV-ART-INC-0089) from the written geometry in `Logo.fs`: full colour (VR01), two colour (VR02), one colour (VR03) and an app icon (VR04). The three strips of the A cross in an impossible cycle; `LogoTests` verifies the cycle, the mirror symmetry, the four setbacks, the colour counts and the canvas margin.
 
 ## Processing a new batch of artwork
 
