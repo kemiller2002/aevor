@@ -8,3 +8,4 @@ Recovered on December 2, 2026; `in_revision`. This is a production record, not a
 - **Review evidence:** The owner requested another take. This is creative feedback, not formal approval.
 - **Alt text:** Investigators examine a faintly glowing object on a worktable.
 - **Next gate:** Verify generator input lineage, any applicable recurring-character continuity, period and lore accuracy, visual quality, and rights before approval. Do not use as a continuity input or publish.
+- **Owner decision:** Owner decision OR-07 (2026-12-03): fails the crime-scene brief, so it moves to AEV-ART-EQ-0011 (unidentified historical artifact). ACT-0005 still needs its own image.

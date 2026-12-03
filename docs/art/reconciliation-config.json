@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "description": "Configuration for src/Aevor.Artwork validation.",
+  "unregisteredExemptions": [
+    {
+      "pathPrefix": "assets/cards/",
+      "reason": "Prototype card SVGs rendered by scripts/generate-cards.fsx from assets/cards/definitions; functional layouts, not illustrations. Tracked by the card definitions, not the artwork manifest."
+    }
+  ]
+}

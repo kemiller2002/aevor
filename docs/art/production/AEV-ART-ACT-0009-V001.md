@@ -8,3 +8,4 @@ Recovered on December 2, 2026; `candidate`. This is a production record, not a c
 - **Review evidence:** Matches the civilian protection slot and subject; the owner liked the retry and advanced. This is creative feedback, not formal approval.
 - **Alt text:** A person reaches toward bystanders amid a disturbance in a street market.
 - **Next gate:** Verify generator input lineage, any applicable recurring-character continuity, period and lore accuracy, visual quality, and rights before approval. Do not use as a continuity input or publish.
+- **Owner decision:** Owner decision OR-07 (2026-12-03): kept in this slot as in_revision for an R2 repaint that removes the tentacle-like reading of the ribbon creature. The original stays unchanged; the repaint will be a new variant.

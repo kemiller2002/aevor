@@ -15,7 +15,9 @@
       ],
       "orientation": "portrait",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0001"
+      ],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
@@ -23,20 +25,24 @@
       "records": [
         "AEV-ART-CHR-0001-V001",
         "AEV-ART-CHR-0001-V002",
-        "AEV-ART-CHR-0001-V003",
-        "AEV-ART-CHR-0001-V004"
+        "AEV-ART-CHR-0001-V003"
       ],
-      "next": "V004 candidate exists. Reconcile existing worker claim before releasing; owner review pending.",
+      "next": "V004 moved to CHR-0002 by owner decision OR-07 (2026-12-03). A true facial portrait is still needed: run brief R-01 in docs/art/regeneration-briefs-2026-12-03.md. The existing worker claim is unverified; confirm or release it before generating.",
       "claim": {
         "worker": "chat-art-2026-12-02-1039",
         "record": "AEV-ART-CHR-0001-V004"
-      }
+      },
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
+      "sequence": 7
     },
     {
       "id": "AEV-ART-CHR-0002",
       "title": "Eleanor Voss: everyday full body",
       "priority": 1,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Eleanor Voss: everyday full body using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -50,7 +56,14 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "records": [
+        "AEV-ART-CHR-0001-V004"
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-CHR-0003",
@@ -70,7 +83,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0035",
+          "variant": "AEV-ART-CHR-0003-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-CHR-0004",
@@ -90,7 +116,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0005",
@@ -110,7 +140,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0121",
+          "variant": "AEV-ART-CHR-0005-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-CHR-0006",
@@ -135,7 +178,12 @@
       "records": [
         "AEV-ART-CHR-0006-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned. Run text-only brief R-02 in docs/art/regeneration-briefs-2026-12-03.md.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
+      "sequence": 8
     },
     {
       "id": "AEV-ART-CHR-0007",
@@ -155,7 +203,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0008",
@@ -175,7 +227,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0012",
+          "variant": "AEV-ART-CHR-0008-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-CHR-0009",
@@ -195,7 +260,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0010",
@@ -215,7 +284,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0011",
@@ -233,7 +306,13 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "sequence": 9,
+      "next": "Run text-only brief R-03 in docs/art/regeneration-briefs-2026-12-03.md."
     },
     {
       "id": "AEV-ART-CHR-0012",
@@ -253,7 +332,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0013",
@@ -273,7 +356,27 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0095",
+          "variant": "AEV-ART-CHR-0013-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0119",
+          "variant": "AEV-ART-CHR-0013-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-CHR-0014",
@@ -293,7 +396,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0015",
@@ -313,7 +420,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0016",
@@ -331,7 +442,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0017",
@@ -351,7 +466,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0018",
@@ -371,7 +490,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0020",
+          "variant": "AEV-ART-CHR-0018-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-CHR-0019",
@@ -391,7 +523,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0020",
@@ -411,7 +547,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0021",
@@ -429,7 +569,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0022",
@@ -449,7 +593,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0023",
@@ -469,7 +617,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0024",
@@ -489,7 +641,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CHR-0025",
@@ -509,7 +665,11 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-ENV-0001",
@@ -535,7 +695,27 @@
         "production/AEV-ART-ENV-0001-brief.md",
         "production/AEV-ART-ENV-0001-V001.md"
       ],
-      "next": "Owner creative review; retain full-height 3:2 framing. Private original verified."
+      "next": "Owner creative review; retain full-height 3:2 framing. Private original verified.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0082",
+          "variant": "AEV-ART-ENV-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0106",
+          "variant": "AEV-ART-ENV-0001-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0002",
@@ -560,7 +740,41 @@
       "records": [
         "AEV-ART-ENV-0002-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0079",
+          "variant": "AEV-ART-ENV-0002-PV03",
+          "confidence": "High",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0015",
+          "variant": "AEV-ART-ENV-0002-PV01",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0039",
+          "variant": "AEV-ART-ENV-0002-PV02",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0105",
+          "variant": "AEV-ART-ENV-0002-PV04",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0003",
@@ -585,7 +799,11 @@
       "records": [
         "AEV-ART-ENV-0003-V001"
       ],
-      "next": "Recover the historical target and revise only after review; a saved attempt already exists."
+      "next": "Recover the historical target and revise only after review; a saved attempt already exists.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0004",
@@ -611,13 +829,33 @@
         "production/AEV-ART-ENV-0004-brief.md",
         "production/AEV-ART-ENV-0004-V001.md"
       ],
-      "next": "Owner creative review of downtown composition and degree of implied menace."
+      "next": "Owner creative review of downtown composition and degree of implied menace.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0008",
+          "variant": "AEV-ART-ENV-0004-PV01",
+          "confidence": "High",
+          "relationship": "derivative",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0049",
+          "variant": "AEV-ART-ENV-0004-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0005",
       "title": "Jazz club",
       "priority": 2,
-      "status": "blocked",
+      "status": "candidate",
       "brief": "Independently depict Jazz club using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -630,13 +868,29 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior jazz club work. The available pianist and club scenes may be tied to character or other scene requests; resolve the original task and file before regenerating."
+      "next": "Hold lifted by owner 2026-12-03 (OR-06): AEV-ART-INC-0060 confirmed as the attempt for this slot. Production version is regenerated from a text-only brief (OR-11), using AEV-ART-INC-0060 as a design study; apply ART-ORIG-015 to any signage or landmark.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0060",
+          "variant": "AEV-ART-ENV-0005-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "records": [
+        "AEV-ART-INC-0060"
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0006",
       "title": "Speakeasy",
       "priority": 2,
-      "status": "blocked",
+      "status": "candidate",
       "brief": "Independently depict Speakeasy using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -649,7 +903,23 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior speakeasy work. Multiple speakeasy files also belong to other briefs; identify the intended environment candidate before regenerating."
+      "next": "Hold lifted by owner 2026-12-03 (OR-06): AEV-ART-INC-0030 confirmed as the attempt for this slot. Production version is regenerated from a text-only brief (OR-11), using AEV-ART-INC-0030 as a design study; apply ART-ORIG-015 to any signage or landmark.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0030",
+          "variant": "AEV-ART-ENV-0006-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "records": [
+        "AEV-ART-INC-0030"
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0007",
@@ -674,7 +944,27 @@
       "records": [
         "AEV-ART-ENV-0007-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0052",
+          "variant": "AEV-ART-ENV-0007-PV01",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0103",
+          "variant": "AEV-ART-ENV-0007-PV02",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0008",
@@ -699,7 +989,11 @@
       "records": [
         "AEV-ART-ENV-0008-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0009",
@@ -724,7 +1018,11 @@
         "production/AEV-ART-ENV-0009-V003.md"
       ],
       "comparison": "docs/art/production/AEV-ART-ENV-0009-direction-trial.md",
-      "next": "Owner compare three parallel compositions before queue-wide adoption; no master selected."
+      "next": "Owner compare three parallel compositions before queue-wide adoption; no master selected.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0010",
@@ -749,7 +1047,20 @@
       "records": [
         "AEV-ART-ENV-0010-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0016",
+          "variant": "AEV-ART-ENV-0010-PV01",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0011",
@@ -774,7 +1085,20 @@
       "records": [
         "AEV-ART-ENV-0011-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0055",
+          "variant": "AEV-ART-ENV-0011-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0012",
@@ -799,7 +1123,27 @@
       "records": [
         "AEV-ART-ENV-0012-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0057",
+          "variant": "AEV-ART-ENV-0012-PV01",
+          "confidence": "Medium",
+          "relationship": "failed_attempt",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0090",
+          "variant": "AEV-ART-ENV-0012-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0013",
@@ -824,7 +1168,27 @@
       "records": [
         "AEV-ART-ENV-0013-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0006",
+          "variant": "AEV-ART-ENV-0013-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0110",
+          "variant": "AEV-ART-ENV-0013-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0014",
@@ -843,7 +1207,11 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior industrial district work. No unambiguous industrial district candidate was found. Check the production conversation and off-brief attempts before regenerating."
+      "next": "The checkpoint records prior industrial district work. No unambiguous industrial district candidate was found. Check the production conversation and off-brief attempts before regenerating.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-ENV-0015",
@@ -868,13 +1236,33 @@
       "records": [
         "production/AEV-ART-ENV-0015-V001.md"
       ],
-      "next": "Owner creative review."
+      "next": "Owner creative review.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0048",
+          "variant": "AEV-ART-ENV-0015-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0112",
+          "variant": "AEV-ART-ENV-0015-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0016",
       "title": "Residential neighborhood",
       "priority": 2,
-      "status": "blocked",
+      "status": "candidate",
       "brief": "Independently depict Residential neighborhood using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -887,7 +1275,23 @@
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "next": "The checkpoint records prior residential neighborhood work. No unambiguous residential neighborhood candidate was found. Check the production conversation and off-brief attempts before regenerating."
+      "next": "Hold lifted by owner 2026-12-03 (OR-06): AEV-ART-INC-0037 confirmed as the attempt for this slot. Production version is regenerated from a text-only brief (OR-11), using AEV-ART-INC-0037 as a design study; apply ART-ORIG-015 to any signage or landmark.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0037",
+          "variant": "AEV-ART-ENV-0016-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        }
+      ],
+      "records": [
+        "AEV-ART-INC-0037"
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0017",
@@ -912,7 +1316,11 @@
       "records": [
         "AEV-ART-ENV-0017-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ENV-0018",
@@ -937,7 +1345,11 @@
       "records": [
         "AEV-ART-ENV-0018-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ACT-0001",
@@ -962,7 +1374,20 @@
       "records": [
         "AEV-ART-ACT-0001-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0001",
+          "variant": "AEV-ART-ACT-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ACT-0002",
@@ -988,7 +1413,11 @@
         "AEV-ART-ACT-0002-V001",
         "AEV-ART-ACT-0002-V002"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ACT-0003",
@@ -1014,7 +1443,11 @@
         "AEV-ART-ACT-0003-V001",
         "AEV-ART-ACT-0003-V002"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ACT-0004",
@@ -1040,7 +1473,34 @@
         "AEV-ART-ACT-0004-V001",
         "AEV-ART-ACT-0004-V002"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0080",
+          "variant": "AEV-ART-ACT-0004-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0101",
+          "variant": "AEV-ART-ACT-0004-PV02",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0107",
+          "variant": "AEV-ART-ACT-0004-PV03",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ACT-0005",
@@ -1063,10 +1523,22 @@
       "file": null,
       "sha256": "ad0ed815508de44afdd5eb0ecc1bf3dc2d14fe3d6489b2834d4742706b9c21d7",
       "records": [
-        "AEV-ART-ACT-0005-V001",
         "AEV-ART-ACT-0005-V002"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "V001 moved to EQ-0011 (OR-07, 2026-12-03). Regenerate the crime scene from a text-only brief with explicit crime-scene cues; V002 remains a candidate.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0071",
+          "variant": "AEV-ART-ACT-0005-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ACT-0006",
@@ -1093,7 +1565,34 @@
         "AEV-ART-ACT-0006-V002",
         "AEV-ART-ACT-0006-V003"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0014",
+          "variant": "AEV-ART-ACT-0006-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0026",
+          "variant": "AEV-ART-ACT-0006-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0088",
+          "variant": "AEV-ART-ACT-0006-PV03",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ACT-0007",
@@ -1118,13 +1617,17 @@
       "records": [
         "AEV-ART-ACT-0007-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ACT-0008",
       "title": "Supernatural confrontation",
       "priority": 2,
-      "status": "candidate",
+      "status": "planned",
       "brief": "Independently depict Supernatural confrontation using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -1143,13 +1646,17 @@
       "records": [
         "AEV-ART-ACT-0008-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "V001 rejected for this slot (OR-07, 2026-12-03; tentacles). Regenerate from the R3 brief in qa-register.json (regenerationBrief) with a non-tentacle phenomenon.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-ACT-0009",
       "title": "Civilian protection",
       "priority": 2,
-      "status": "candidate",
+      "status": "in_revision",
       "brief": "Independently depict Civilian protection using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -1168,7 +1675,12 @@
       "records": [
         "AEV-ART-ACT-0009-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Owner decision OR-07 (2026-12-03): keep V001 for revision. Replace the tentacle-like ribbons with a non-tentacle manifestation (masked, text-only) or regenerate; the protection staging is kept.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
+      "sequence": 19
     },
     {
       "id": "AEV-ART-ACT-0010",
@@ -1193,7 +1705,11 @@
       "records": [
         "AEV-ART-ACT-0010-V001"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned."
+      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-ACT-0011",
@@ -1211,7 +1727,41 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0028",
+          "variant": "AEV-ART-ACT-0011-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0009",
+          "variant": "AEV-ART-ACT-0011-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0067",
+          "variant": "AEV-ART-ACT-0011-PV03",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0073",
+          "variant": "AEV-ART-ACT-0011-PV04",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ACT-0012",
@@ -1229,7 +1779,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0109",
+          "variant": "AEV-ART-ACT-0012-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ACT-0013",
@@ -1247,7 +1810,34 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0010",
+          "variant": "AEV-ART-ACT-0013-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0065",
+          "variant": "AEV-ART-ACT-0013-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0066",
+          "variant": "AEV-ART-ACT-0013-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R3"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ACT-0014",
@@ -1265,7 +1855,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0062",
+          "variant": "AEV-ART-ACT-0014-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ACT-0015",
@@ -1283,7 +1886,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0022",
+          "variant": "AEV-ART-ACT-0015-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0001",
@@ -1301,7 +1917,27 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0056",
+          "variant": "AEV-ART-MAG-0001-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0013",
+          "variant": "AEV-ART-MAG-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0002",
@@ -1319,7 +1955,27 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0003",
+          "variant": "AEV-ART-MAG-0002-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0005",
+          "variant": "AEV-ART-MAG-0002-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0003",
@@ -1337,7 +1993,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-MAG-0004",
@@ -1355,7 +2015,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-MAG-0005",
@@ -1373,7 +2037,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-MAG-0006",
@@ -1391,7 +2059,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0074",
+          "variant": "AEV-ART-MAG-0006-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0007",
@@ -1409,7 +2090,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0042",
+          "variant": "AEV-ART-MAG-0007-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0008",
@@ -1427,7 +2121,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-MAG-0009",
@@ -1445,7 +2143,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0078",
+          "variant": "AEV-ART-MAG-0009-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0010",
@@ -1463,7 +2174,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-MAG-0011",
@@ -1481,7 +2196,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-MAG-0012",
@@ -1499,7 +2218,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-MAG-0013",
@@ -1517,7 +2240,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0075",
+          "variant": "AEV-ART-MAG-0013-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0014",
@@ -1535,13 +2271,26 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0069",
+          "variant": "AEV-ART-MAG-0014-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0015",
       "title": "Controlled experiment observation",
       "priority": 2,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict Controlled experiment observation using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -1549,11 +2298,42 @@
       ],
       "orientation": "landscape",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0008"
+      ],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0024",
+          "variant": "AEV-ART-MAG-0015-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0100",
+          "variant": "AEV-ART-MAG-0015-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0021",
+          "variant": "AEV-ART-MAG-0015-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "next": "Scene shortlist priority 1 of 4 (2026-12-03, OR-08b): run text-only brief R-09 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0100 and AEV-ART-INC-0021 (not an input).",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
+      "sequence": 15
     },
     {
       "id": "AEV-ART-MAG-0016",
@@ -1571,7 +2351,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0038",
+          "variant": "AEV-ART-MAG-0016-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0017",
@@ -1589,7 +2382,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0047",
+          "variant": "AEV-ART-MAG-0017-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-MAG-0018",
@@ -1607,13 +2413,26 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0117",
+          "variant": "AEV-ART-MAG-0018-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-COS-0001",
       "title": "Spatial impossibility interior",
       "priority": 2,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict Spatial impossibility interior using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -1621,11 +2440,35 @@
       ],
       "orientation": "landscape",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0007"
+      ],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0091",
+          "variant": "AEV-ART-COS-0001-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0041",
+          "variant": "AEV-ART-COS-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "next": "Scene shortlist priority 2 of 4 (2026-12-03, OR-08b): run text-only brief R-10 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0041 (not an input).",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
+      "sequence": 16
     },
     {
       "id": "AEV-ART-COS-0002",
@@ -1643,7 +2486,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0046",
+          "variant": "AEV-ART-COS-0002-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-COS-0003",
@@ -1661,7 +2517,34 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0081",
+          "variant": "AEV-ART-COS-0003-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0096",
+          "variant": "AEV-ART-COS-0003-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0094",
+          "variant": "AEV-ART-COS-0003-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-COS-0004",
@@ -1679,7 +2562,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0018",
+          "variant": "AEV-ART-COS-0004-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-COS-0005",
@@ -1697,7 +2593,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-COS-0006",
@@ -1715,7 +2615,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-COS-0007",
@@ -1733,7 +2637,27 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0072",
+          "variant": "AEV-ART-COS-0007-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0099",
+          "variant": "AEV-ART-COS-0007-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-COS-0008",
@@ -1751,7 +2675,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-COS-0009",
@@ -1769,7 +2697,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-COS-0010",
@@ -1787,7 +2719,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-COS-0011",
@@ -1805,7 +2741,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-COS-0012",
@@ -1823,7 +2763,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-ECO-0001",
@@ -1841,7 +2785,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0034",
+          "variant": "AEV-ART-ECO-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ECO-0002",
@@ -1859,7 +2816,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-ECO-0003",
@@ -1877,7 +2838,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-ECO-0004",
@@ -1895,7 +2860,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0118",
+          "variant": "AEV-ART-ECO-0004-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ECO-0005",
@@ -1913,7 +2891,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0033",
+          "variant": "AEV-ART-ECO-0005-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ECO-0006",
@@ -1931,7 +2922,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0017",
+          "variant": "AEV-ART-ECO-0006-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ECO-0007",
@@ -1949,7 +2953,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-ECO-0008",
@@ -1967,7 +2975,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-ECO-0009",
@@ -1985,7 +2997,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0111",
+          "variant": "AEV-ART-ECO-0009-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ECO-0010",
@@ -2003,7 +3028,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0059",
+          "variant": "AEV-ART-ECO-0010-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-ECO-0011",
@@ -2021,7 +3059,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-ECO-0012",
@@ -2043,13 +3085,26 @@
       "records": [
         "production/AEV-ART-ECO-0012-brief.md"
       ],
-      "next": "Generate in clean text-only context; no candidate yet. Verify current recovery cursor and claim before generation."
+      "next": "Generate in clean text-only context; no candidate yet. Verify current recovery cursor and claim before generation.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0122",
+          "variant": "AEV-ART-ECO-0012-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-CARD-0001",
       "title": "They Have Noticed",
       "priority": 1,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict They Have Noticed using original text-only Aevor brief; expand before generation.",
       "usage": [
         "cards",
@@ -2057,11 +3112,36 @@
       ],
       "orientation": "portrait",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-CHR-0011",
+        "AEV-ART-FU-0008"
+      ],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0087",
+          "variant": "AEV-ART-CARD-0001-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0036",
+          "variant": "AEV-ART-CARD-0001-PV01",
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "next": "Scene shortlist priority 3 of 4 (2026-12-03, OR-08b): run text-only brief R-12 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0068 (not an input).",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
+      "sequence": 17
     },
     {
       "id": "AEV-ART-CARD-0002",
@@ -2079,13 +3159,17 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0003",
       "title": "The Missing Piece",
       "priority": 1,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict The Missing Piece using original text-only Aevor brief; expand before generation.",
       "usage": [
         "cards",
@@ -2093,11 +3177,30 @@
       ],
       "orientation": "portrait",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0007",
+        "AEV-ART-FU-0009",
+        "AEV-ART-FU-0010"
+      ],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0054",
+          "variant": "AEV-ART-CARD-0003-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "next": "Scene shortlist priority 4 of 4 (2026-12-03, OR-08b): run text-only brief R-11 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0054 (not an input).",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
+      "sequence": 18
     },
     {
       "id": "AEV-ART-CARD-0004",
@@ -2115,7 +3218,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0005",
@@ -2133,7 +3240,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0006",
@@ -2151,7 +3262,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0007",
@@ -2169,7 +3284,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0008",
@@ -2187,7 +3306,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0009",
@@ -2205,7 +3328,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0010",
@@ -2223,7 +3350,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0011",
@@ -2241,7 +3372,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0012",
@@ -2259,7 +3394,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0013",
@@ -2277,7 +3416,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0014",
@@ -2295,7 +3438,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0015",
@@ -2313,7 +3460,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0016",
@@ -2331,7 +3482,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0017",
@@ -2349,7 +3504,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0018",
@@ -2367,7 +3526,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0019",
@@ -2385,7 +3548,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0020",
@@ -2403,7 +3570,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0021",
@@ -2421,7 +3592,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0022",
@@ -2439,7 +3614,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0023",
@@ -2457,7 +3636,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-CARD-0024",
@@ -2475,7 +3658,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-EQ-0001",
@@ -2493,7 +3680,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0083",
+          "variant": "AEV-ART-EQ-0001-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0002",
@@ -2511,7 +3711,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0044",
+          "variant": "AEV-ART-EQ-0002-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0003",
@@ -2529,7 +3742,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0086",
+          "variant": "AEV-ART-EQ-0003-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0004",
@@ -2547,7 +3773,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0011",
+          "variant": "AEV-ART-EQ-0004-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0005",
@@ -2565,7 +3804,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0050",
+          "variant": "AEV-ART-EQ-0005-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0006",
@@ -2583,7 +3835,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0114",
+          "variant": "AEV-ART-EQ-0006-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0007",
@@ -2601,7 +3866,27 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0025",
+          "variant": "AEV-ART-EQ-0007-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0040",
+          "variant": "AEV-ART-EQ-0007-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0008",
@@ -2619,7 +3904,27 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0092",
+          "variant": "AEV-ART-EQ-0008-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0019",
+          "variant": "AEV-ART-EQ-0008-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0009",
@@ -2637,7 +3942,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0098",
+          "variant": "AEV-ART-EQ-0009-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0010",
@@ -2655,13 +3973,33 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0029",
+          "variant": "AEV-ART-EQ-0010-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0102",
+          "variant": "AEV-ART-EQ-0010-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-EQ-0011",
       "title": "Unidentified historical artifact",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Unidentified historical artifact using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -2673,7 +4011,44 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0115",
+          "variant": "AEV-ART-EQ-0011-PV03",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0002",
+          "variant": "AEV-ART-EQ-0011-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0004",
+          "variant": "AEV-ART-EQ-0011-PV02",
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0116",
+          "variant": "AEV-ART-EQ-0011-PV04",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "records": [
+        "AEV-ART-ACT-0005-V001"
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-EQ-0012",
@@ -2691,7 +4066,20 @@
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0084",
+          "variant": "AEV-ART-EQ-0012-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-BRAND-0001",
@@ -2709,7 +4097,21 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0007",
+          "variant": "AEV-ART-BRAND-0001-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        }
+      ],
+      "next": "Owner chose logo direction D for the primary mark (2026-12-03, OR-08a; AEV-ART-BRAND-0003). This slot is not pursued unless the owner asks for an alternate mark; its concepts stay preserved.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-BRAND-0002",
@@ -2727,13 +4129,27 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0085",
+          "variant": "AEV-ART-BRAND-0002-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R5"
+        }
+      ],
+      "next": "Owner chose logo direction D for the primary mark (2026-12-03, OR-08a; AEV-ART-BRAND-0003). This slot is not pursued unless the owner asks for an alternate mark; its concepts stay preserved.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-BRAND-0003",
       "title": "Architectural monogram",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Architectural monogram using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -2745,7 +4161,34 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0089",
+          "variant": "AEV-ART-BRAND-0003-PV02",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0023",
+          "variant": "AEV-ART-BRAND-0003-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R5"
+        }
+      ],
+      "records": [
+        "AEV-ART-INC-0089-VR01",
+        "AEV-ART-INC-0089-VR02",
+        "AEV-ART-INC-0089-VR03",
+        "AEV-ART-INC-0089-VR04"
+      ],
+      "next": "Owner chose direction D (2026-12-03, OR-08a). Vector candidates AEV-ART-INC-0089-VR01, AEV-ART-INC-0089-VR02, AEV-ART-INC-0089-VR03, AEV-ART-INC-0089-VR04 (full colour, two colour, one colour, app icon) need design review, a trademark image search and print and small-size proofs before approval.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-BRAND-0004",
@@ -2763,7 +4206,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-BRAND-0005",
@@ -2781,7 +4228,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-BRAND-0006",
@@ -2799,7 +4250,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-BRAND-0007",
@@ -2813,11 +4268,55 @@
       ],
       "orientation": "format-specific",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-CHR-0001",
+        "AEV-ART-CHR-0006",
+        "AEV-ART-CHR-0011",
+        "AEV-ART-FU-0007",
+        "AEV-ART-FU-0008",
+        "AEV-ART-FU-0009",
+        "AEV-ART-FU-0010"
+      ],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0061",
+          "variant": "AEV-ART-BRAND-0007-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0063",
+          "variant": "AEV-ART-BRAND-0007-PV02",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0064",
+          "variant": "AEV-ART-BRAND-0007-PV03",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0097",
+          "variant": "AEV-ART-BRAND-0007-PV04",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
+      "sequence": 14,
+      "next": "Run text-only brief R-08 in docs/art/regeneration-briefs-2026-12-03.md."
     },
     {
       "id": "AEV-ART-BRAND-0008",
@@ -2835,7 +4334,20 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0108",
+          "variant": "AEV-ART-BRAND-0008-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2"
+        }
+      ],
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013)."
     },
     {
       "id": "AEV-ART-BRAND-0009",
@@ -2853,7 +4365,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-BRAND-0010",
@@ -2871,7 +4387,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-BRAND-0011",
@@ -2889,7 +4409,11 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-BRAND-0012",
@@ -2907,13 +4431,17 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
     },
     {
       "id": "AEV-ART-BRAND-0013",
       "title": "World card back",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict World card back using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -2925,13 +4453,30 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0045",
+          "variant": "AEV-ART-BRAND-0013-PV01",
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5"
+        }
+      ],
+      "records": [
+        "AEV-ART-INC-0045-VR01"
+      ],
+      "next": "Shortlisted (2026-12-03, OR-08b): AEV-ART-INC-0045-VR01 is the card-back direction. It needs independent design review and a printed proof at 63 x 88 mm before approval.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
     },
     {
       "id": "AEV-ART-BRAND-0014",
       "title": "Agency card back",
       "priority": 2,
-      "status": "planned",
+      "status": "candidate",
       "brief": "Independently depict Agency card back using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -2943,9 +4488,300 @@
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
-      "sha256": null
+      "sha256": null,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0120",
+          "variant": "AEV-ART-BRAND-0014-PV01",
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R5"
+        }
+      ],
+      "records": [
+        "AEV-ART-INC-0120-VR01"
+      ],
+      "next": "Shortlisted (2026-12-03, OR-08b): AEV-ART-INC-0120-VR01 is the card-back direction. It needs independent design review and a printed proof at 63 x 88 mm before approval.",
+      "queueBatch": "baseline-2026-12-02",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-03",
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
+    },
+    {
+      "id": "AEV-ART-FU-0001",
+      "title": "Resolve the stale worker claim on Eleanor Voss facial portrait",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Confirm or release the claim by chat-art-2026-12-02-1039 on AEV-ART-CHR-0001. Its record V004 was moved to CHR-0002 (OR-07). Release the claim if that worker is inactive.",
+      "usage": [
+        "internal"
+      ],
+      "orientation": "n/a",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "AEV-ART-CHR-0001 has no stale claim, and the decision is recorded in the task",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 1
+    },
+    {
+      "id": "AEV-ART-FU-0002",
+      "title": "Independent design review of the logo direction D vector candidates",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Review AEV-ART-INC-0089-VR01 to VR04 against visual-identity-requirements.md (WEB-ID-006/007, WEB-VIS-017): weave legibility, balance, and legibility at 16, 32 and 64 px. Change the written geometry in src/Aevor.Artwork/Logo.fs if needed and regenerate with `aevor-artwork logo`; never edit the SVGs by hand.",
+      "usage": [
+        "internal"
+      ],
+      "orientation": "n/a",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Review recorded in qa-register.json for each variant; any change made in Logo.fs with tests passing",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0089-VR01",
+        "AEV-ART-INC-0089-VR02",
+        "AEV-ART-INC-0089-VR03",
+        "AEV-ART-INC-0089-VR04"
+      ],
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 2
+    },
+    {
+      "id": "AEV-ART-FU-0003",
+      "title": "Trademark image search for the logo",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Search the reviewed logo for confusingly similar registered marks, for example by USPTO design codes for stylized letter A and towers, or by an attorney. Record the scope, date and result. Not legal advice; the owner decides.",
+      "usage": [
+        "internal"
+      ],
+      "orientation": "n/a",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-FU-0002"
+      ],
+      "research": "n/a",
+      "acceptance": "Search scope, date and result recorded; owner decision on any conflict",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0089-VR01",
+        "AEV-ART-INC-0089-VR02",
+        "AEV-ART-INC-0089-VR03",
+        "AEV-ART-INC-0089-VR04"
+      ],
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 3
+    },
+    {
+      "id": "AEV-ART-FU-0004",
+      "title": "Design review and print proof of the vector card backs",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Review AEV-ART-INC-0045-VR01 (World) and AEV-ART-INC-0120-VR01 (Agency) for BRAND-0013 and BRAND-0014. Print at 63 x 88 mm with 3 mm bleed; check the borders, line weights, colour and 180-degree symmetry on paper.",
+      "usage": [
+        "cards"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Print proof inspected and recorded; any change made in CardBacks.fs with tests passing",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0045-VR01",
+        "AEV-ART-INC-0120-VR01"
+      ],
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 4
+    },
+    {
+      "id": "AEV-ART-FU-0005",
+      "title": "Clearance search for the in-world names",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Search every name in docs/art/in-world-names.md (The Lakefront Clarion, The Evening Lantern, The Ashgrove, Calder University, The Aurelian, The Midnight Canary, Lew Ardmore, Vox-Lumen, the Clarion Tower) for existing trademarks or prominent uses. Replace any name in use and update the glossary. Not legal advice.",
+      "usage": [
+        "internal"
+      ],
+      "orientation": "n/a",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Result recorded for every name; glossary updated",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 5
+    },
+    {
+      "id": "AEV-ART-FU-0006",
+      "title": "Re-review the despeckled variants",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Compare each RT01 variant with its parent at 100%: confirm the speckle is gone and no deliberate highlight (beading, glints, fleck-weave) was lost. Record the result in qa-register.json.",
+      "usage": [
+        "internal"
+      ],
+      "orientation": "n/a",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Inspection status changed from pending_re_review, with evidence",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0021-RT01",
+        "AEV-ART-INC-0041-RT01",
+        "AEV-ART-INC-0054-RT01",
+        "AEV-ART-INC-0068-RT01"
+      ],
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 6
+    },
+    {
+      "id": "AEV-ART-FU-0007",
+      "title": "Isabel Reyes: character reference sheet",
+      "priority": 1,
+      "status": "brief_ready",
+      "brief": "Run text-only brief R-04 (RC-04) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
+      "usage": [
+        "website",
+        "publishing",
+        "continuity"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Matches the recurring-character-bible.md entry, including signature mark, age and accent colour; five fingers per hand; no text; Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 10
+    },
+    {
+      "id": "AEV-ART-FU-0008",
+      "title": "Dr. Lillian Chen: character reference sheet",
+      "priority": 1,
+      "status": "brief_ready",
+      "brief": "Run text-only brief R-05 (RC-05) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
+      "usage": [
+        "website",
+        "publishing",
+        "continuity"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Matches the recurring-character-bible.md entry, including signature mark, age and accent colour; five fingers per hand; no text; Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 11
+    },
+    {
+      "id": "AEV-ART-FU-0009",
+      "title": "Professor Edmund Hale: character reference sheet",
+      "priority": 1,
+      "status": "brief_ready",
+      "brief": "Run text-only brief R-06 (RC-06) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
+      "usage": [
+        "website",
+        "publishing",
+        "continuity"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Matches the recurring-character-bible.md entry, including signature mark, age and accent colour; five fingers per hand; no text; Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 12
+    },
+    {
+      "id": "AEV-ART-FU-0010",
+      "title": "Rory Fenwick: character reference sheet",
+      "priority": 1,
+      "status": "brief_ready",
+      "brief": "Run text-only brief R-07 (RC-11) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
+      "usage": [
+        "website",
+        "publishing",
+        "continuity"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Matches the recurring-character-bible.md entry, including signature mark, age and accent colour; five fingers per hand; no text; Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 13
+    },
+    {
+      "id": "AEV-ART-FU-0011",
+      "title": "Logo export set",
+      "priority": 2,
+      "status": "planned",
+      "brief": "After the trademark search and owner approval, export from the approved SVG: PNG at 16, 32, 48, 64, 180, 192, 512 and 1024 px, favicon.ico and a monochrome SVG. Record every export as a derivative of its SVG.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "n/a",
+      "dimensions": null,
+      "dependencies": [
+        "AEV-ART-FU-0003"
+      ],
+      "research": "n/a",
+      "acceptance": "Exports registered as derivatives with hashes; no export replaces the SVG master",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-03",
+      "sequence": 20
+    },
+    {
+      "id": "AEV-ART-FU-0012",
+      "title": "Print strategy (owner deferred)",
+      "priority": 3,
+      "status": "blocked",
+      "brief": "Choose native high-resolution regeneration for print, or an approved upscale pipeline (ART-ORIG-012). The owner deferred this on 2026-12-03 (\"well worry about that next\").",
+      "usage": [
+        "internal"
+      ],
+      "orientation": "n/a",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Owner decision recorded",
+      "file": null,
+      "sha256": null,
+      "next": "Blocked: wait for the owner. Do not upscale anything for print until this is decided.",
+      "queueBatch": "followup-2026-12-03"
     }
   ],
   "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md",
-  "sessionCheckpoint": "session-checkpoint-2026-12-02-ecology.md"
+  "sessionCheckpoint": "session-checkpoint-2026-12-02-ecology.md",
+  "intakeReconciliation": "reconciliation/artwork-reconciliation-report.md",
+  "agentStart": {
+    "updated": "2026-12-03",
+    "readFirst": "docs/art/reconciliation/work-queue.md",
+    "rule": "Work tasks in ascending `sequence` order, skipping any whose dependencies are not yet approved or whose status is blocked. After the sequenced tasks, take the remaining tasks by `priority`.",
+    "batches": {
+      "baseline-2026-12-02": "The original queue. Every one of these tasks was reconciled on 2026-12-03 (`reconciliation: done`): existing images were matched, holds were lifted and briefs were written. Reconciled does not mean produced or approved. See `reconciliationOutcome` and `status` for what is still needed.",
+      "followup-2026-12-03": "New tasks added on 2026-12-03 for work the reconciliation found: reviews, searches, the character sheets that had no slot, exports and the deferred print decision."
+    },
+    "neverDone": "No task is approved yet. Approval comes only from the owner and is recorded in approval-register.json; never infer it."
+  }
 }
