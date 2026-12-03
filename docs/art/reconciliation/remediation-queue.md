@@ -34,7 +34,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
-  - OR-05: owner decision on real institution and trademark names in artwork
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 2. AEV-ART-INC-0023 — Art Deco logo mark: impossible-geometry letter 'A' in brushed brass on near-black textured ground
@@ -383,7 +383,7 @@ Entries requiring work: 143.
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
-  - OR-05: owner decision on real institution and trademark names in artwork
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 12. AEV-ART-INC-0020 — Female aviator in leather jacket and goggles leaning against an aircraft in a hangar
@@ -461,6 +461,7 @@ Entries requiring work: 143.
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 14. AEV-ART-INC-0061 — Six-person investigator ensemble posed on an autumn sidewalk before a stone building
 
@@ -747,7 +748,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 22. AEV-ART-INC-0002 — Woman examining an engraved gold amulet on a chain, surrounded by four men in a grand library
 
@@ -914,6 +917,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 26. AEV-ART-INC-0019 — Leather-and-brass cased instrument with twin copper coils, gauge and large compass-rose dial
@@ -1072,6 +1076,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 30. AEV-ART-INC-0056 — Large copper ring apparatus on pedestals framing an iridescent, rippling window-like disc in a laboratory
@@ -1184,7 +1189,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 33. AEV-ART-INC-0084 — Open leather instrument case containing a gimballed crystal lens, analogue meter, knobs and glowing valve tube
 
@@ -1651,7 +1658,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 46. AEV-ART-INC-0087 — A man on a train platform glances back over his shoulder as hidden watchers observe him
 
@@ -1721,7 +1730,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 48. AEV-ART-INC-0098 — Laboratory apparatus clamping a pale green crystal in a steel tripod frame above a graduated rotary base
 
@@ -1822,6 +1833,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 - **Self-contained regeneration brief (text only, no image inputs):**
 
@@ -1950,6 +1962,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 55. AEV-ART-INC-0024 — Two researchers comparing a normal seedling with a fractal-branching altered plant under bell jars
@@ -2220,7 +2233,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** Historical research items listed as R6 must be resolved first
+- **Dependencies:**
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
+  - Historical research items listed as R6 must be resolved first
 
 ### 63. AEV-ART-INC-0082 — Rainy-bright Chicago street: a couple reads a newspaper headline at a bookstall beneath the Chicago Theatre si
 
@@ -2257,7 +2272,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
-  - OR-05: owner decision on real institution and trademark names in artwork
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 64. AEV-ART-ACT-0002-V001 — 1920s car chase under Chicago elevated tracks: a gunman fires from the pursuing car
@@ -2296,7 +2311,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** Historical research items listed as R6 must be resolved first
+- **Dependencies:**
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
+  - Historical research items listed as R6 must be resolved first
 
 ### 65. AEV-ART-ACT-0002-V002 — Rain-soaked car chase under the elevated tracks, with a gunman firing from the foreground car at a sedan marke
 
@@ -2337,7 +2354,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** Historical research items listed as R6 must be resolved first
+- **Dependencies:**
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
+  - Historical research items listed as R6 must be resolved first
 
 ### 66. AEV-ART-ACT-0003-V001 — Four investigators clinging to the roof/windows of a moving steam passenger train, watching a fleeing man run 
 
@@ -2528,7 +2547,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** Historical research items listed as R6 must be resolved first
+- **Dependencies:**
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
+  - Historical research items listed as R6 must be resolved first
 
 ### 71. AEV-ART-ACT-0010-V001 — Investigators react to an iridescent spatial vortex in a laboratory
 
@@ -2603,7 +2624,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-05: owner decision on real institution and trademark names in artwork
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 73. AEV-ART-INC-0001 — Two investigators hiding behind rusted machinery watching a huge pale insectile creature in a derelict factory
@@ -2708,7 +2729,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 76. AEV-ART-INC-0028 — Expedition party observing an alien landscape of iridescent giant plants, rock arches and waterfalls
 
@@ -2770,7 +2793,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 78. AEV-ART-INC-0039 — Couple on a State Street sidewalk at dusk beneath the CHICAGO theatre marquee
 
@@ -2808,6 +2833,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 79. AEV-ART-INC-0055 — An unoccupied wood-panelled private study with a desk full of investigation materials and a broken golden disc
@@ -2847,6 +2873,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 80. AEV-ART-INC-0057 — Two women look up in a vast iron-and-glass railroad station
@@ -3128,6 +3155,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 87. AEV-ART-INC-0110 — Seven investigators in a luxurious train lounge car studying a sealed letter, plans and a carved artifact
@@ -3203,7 +3231,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
-  - OR-05: owner decision on real institution and trademark names in artwork
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 89. AEV-ART-ACT-0001-V001 — Warehouse confrontation: an investigator aims a pistol at approaching thugs while a woman shields an injured m
@@ -3331,7 +3359,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-05: owner decision on real institution and trademark names in artwork
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 93. AEV-ART-ENV-0011-V001 — Lamplit private study with desk, maps and city view at night
@@ -3543,7 +3571,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
-  - OR-05: owner decision on real institution and trademark names in artwork
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 99. AEV-ART-INC-0026 — Three investigators crouched behind an open car door outside a theatre marquee on a rainy night
@@ -3575,7 +3603,9 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 100. AEV-ART-INC-0030 — Five investigators gathered at a marble table in a lavish jazz club/speakeasy, studying photographs and a map 
 
@@ -3845,7 +3875,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
-  - OR-05: owner decision on real institution and trademark names in artwork
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 108. AEV-ART-INC-0080 — Tense meeting at a speakeasy table: a gloved woman points at a city map while a cigar-smoking boss listens
@@ -4334,7 +4364,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - OR-05: owner decision on real institution and trademark names in artwork
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
 ### 123. AEV-ART-INC-0008 — Chicago River embankment with double-deck stone riverfront roadway (Wacker Drive style) on a rainy day
@@ -4813,6 +4843,7 @@ Entries requiring work: 143.
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 137. AEV-ART-INC-0081 — Inside a sunlit conservatory-laboratory, the polished floor turns into a mossy riverbank of an impossible land
 

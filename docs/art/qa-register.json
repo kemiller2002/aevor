@@ -559,6 +559,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -834,6 +835,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -3283,6 +3285,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -4519,7 +4522,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "OR-05: owner decision on real institution and trademark names in artwork",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -5029,7 +5032,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "OR-05: owner decision on real institution and trademark names in artwork",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -5991,7 +5994,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "OR-05: owner decision on real institution and trademark names in artwork",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -6531,6 +6534,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -8445,7 +8449,7 @@
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
-          "OR-05: owner decision on real institution and trademark names in artwork",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -10069,6 +10073,7 @@
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -10581,7 +10586,7 @@
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
-          "OR-05: owner decision on real institution and trademark names in artwork",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -12255,6 +12260,7 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -12814,7 +12820,8 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only"
         ],
         "regenerationBrief": null
       },
@@ -13548,7 +13555,8 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only"
         ],
         "regenerationBrief": null
       },
@@ -13816,7 +13824,8 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only"
         ],
         "regenerationBrief": null
       },
@@ -16075,7 +16084,8 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
-          "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
+          "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only"
         ],
         "regenerationBrief": null
       },
@@ -16619,7 +16629,8 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only"
         ],
         "regenerationBrief": null
       },
@@ -17244,6 +17255,7 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -21248,6 +21260,7 @@
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -22040,6 +22053,7 @@
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -24215,7 +24229,7 @@
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/",
-          "OR-05: owner decision on real institution and trademark names in artwork",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -25586,7 +25600,8 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
-          "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
+          "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only"
         ],
         "regenerationBrief": null
       },
@@ -28804,7 +28819,7 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
-          "OR-05: owner decision on real institution and trademark names in artwork",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -29649,7 +29664,7 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
-          "OR-05: owner decision on real institution and trademark names in artwork",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -29932,7 +29947,8 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only"
         ],
         "regenerationBrief": null
       },
@@ -30684,7 +30700,8 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only"
         ],
         "regenerationBrief": null
       },
@@ -32286,7 +32303,8 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only"
         ],
         "regenerationBrief": null
       },
@@ -34765,6 +34783,7 @@
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-EQ-0010 (Return Beacon apparatus). Editorial painterly realism, historically grounded 1927 setting. Subject: Wooden instrument box with copper coil, ring antenna and three dials on a desk by a skyline window. Setting: Laboratory/study overlooking skyscrapers. Action: none. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: the failures listed above; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
@@ -35830,6 +35849,7 @@
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -37721,7 +37741,7 @@
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
           "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
-          "OR-05: owner decision on real institution and trademark names in artwork",
+          "ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null

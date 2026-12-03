@@ -19,6 +19,10 @@ These briefs are ready to run. No image was generated in this session, because t
 
 Editorial painterly realism, Chicago 1927. The palette is midnight ink, deep petrol and ivory parchment, with aged brass and oxblood as accents. Lighting is warm and practical. Faces are distinct and specific, with natural anatomy and five fingers on each hand. There is no readable text, logo or signage. The image avoids tentacles, skulls, pentagrams, hexagrams, glowing runes, steampunk gadgets and excessive glow. Each figure appears once. The images follow the striking, living-character direction in `recurring-character-bible.md`.
 
+## Names, signs and landmarks (ART-ORIG-015)
+
+None of these briefs may show real business names, logos, vehicle badges or identifiable landmark buildings. Where a scene needs a newspaper, hotel, theatre or skyline, use the fictional equivalents in `in-world-names.md`: *The Lakefront Clarion*, *The Ashgrove*, *The Aurelian*, the Clarion Tower and the others. Describe them in words; for example, "a stepped limestone newspaper tower with a bronze lantern crown". Any lettering is added afterwards by hand.
+
 ## Character reference sheets
 
 Each sheet shows the same person three times on a plain warm-grey studio background: a head-and-shoulders portrait, a three-quarter full-length view in their everyday clothes, and one small "living moment" vignette. Every face description below is fixed. Clothing may vary between the three views.
@@ -84,9 +88,9 @@ These scenes are rebuilt in writing from the strongest intake studies. Each brie
 Acceptance: the shadow anomaly is the only impossibility. The board carries no pseudo-text. The instruments date from 1927 or earlier.
 
 ### R-10 — Spatial impossibility interior (queue AEV-ART-COS-0001; study AEV-ART-INC-0041)
-> Editorial painterly realism, the lobby of a grand 1927 Chicago hotel, marble floor polished to a mirror, potted palms, brass lamps, a few guests in evening clothes. The floor's reflection shows not the lobby but an inverted gothic city under a full moon, stretching downward. Isabel Reyes, 26, pinned curly hair, gold earrings, olive jacket, kneels with a folding ruler at the reflection's edge, measuring. Jack Mercer, 24, fedora tipped back, stands behind her looking down, uneasy. The guests have not noticed. Palette midnight ink, deep petrol, ivory, aged brass and oxblood accents. No readable signage, no recognisable real hotel, natural anatomy, five fingers per hand, eye lines toward the reflection.
+> Editorial painterly realism, the lobby of The Ashgrove, a fictional grand 1927 Chicago lakefront hotel of original design, marble floor polished to a mirror, potted palms, brass lamps, a few guests in evening clothes. The floor's reflection shows not the lobby but an inverted gothic city under a full moon, stretching downward. Isabel Reyes, 26, pinned curly hair, gold earrings, olive jacket, kneels with a folding ruler at the reflection's edge, measuring. Jack Mercer, 24, fedora tipped back, stands behind her looking down, uneasy. The guests have not noticed. Palette midnight ink, deep petrol, ivory, aged brass and oxblood accents. No readable signage, no recognisable real hotel, natural anatomy, five fingers per hand, eye lines toward the reflection.
 
-Acceptance: the hotel is fictional. Eye lines are correct. The reflection reads as impossible, not as a rendering error.
+Acceptance: the hotel is fictional and of original design, with no lettering. Eye lines are correct. The reflection reads as impossible, not as a rendering error.
 
 ### R-11 — The Missing Piece (queue AEV-ART-CARD-0003; study AEV-ART-INC-0054)
 > Editorial painterly realism, portrait orientation for a playing card, a 1927 workroom table where three investigators fit the last fragment into a reassembled bronze artifact: Isabel Reyes holds a calliper, Rory Fenwick steadies the base with rolled sleeves, and Professor Hale watches over his half-moon glasses. Through the window behind them the street outside curls upward like a page turning. No sparks and no glow at the join; the moment is quiet and exact. Palette midnight ink, deep petrol, ivory, aged brass. No readable text, natural anatomy, five fingers per hand.
@@ -94,7 +98,7 @@ Acceptance: the hotel is fictional. Eye lines are correct. The reflection reads 
 Acceptance: there is no magic-glow cliché. Hands are correct. The image is legible at card size.
 
 ### R-12 — The wrong shadow (placement for the owner to decide; study AEV-ART-INC-0068)
-> Editorial painterly realism, a 1927 physician's examination room, frosted window with a low brick Chicago skyline of the period (no skyscraper silhouettes), anatomical charts without legible text. Dr. Lillian Chen holds up a patient's hand to the lamp; on the wall, the hand's shadow has six fingers while the hand has five. Isaiah Brooks, the patient, round wire spectacles, sleeve rolled, watches the shadow with professional calm and a raised eyebrow. Palette midnight ink, deep petrol, ivory, aged brass. No skeleton or skull, no readable text, natural anatomy, five fingers on every real hand.
+> Editorial painterly realism, a 1927 physician's examination room, frosted window with a low brick Chicago skyline of the period, original buildings only, no recognizable landmarks or skyscrapers, anatomical charts without legible text. Dr. Lillian Chen holds up a patient's hand to the lamp; on the wall, the hand's shadow has six fingers while the hand has five. Isaiah Brooks, the patient, round wire spectacles, sleeve rolled, watches the shadow with professional calm and a raised eyebrow. Palette midnight ink, deep petrol, ivory, aged brass. No skeleton or skull, no readable text, natural anatomy, five fingers on every real hand.
 
 Acceptance: the skyline has no Empire State Building or other post-1927 tower. There is no skeleton. Every real hand has five fingers, and only the shadow is wrong.
 

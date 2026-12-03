@@ -12,22 +12,8 @@ This queue lists only decisions that need the owner's judgement. Each open entry
 | OR-04 Unnamed figures | Unnamed cast are extras; the recurring core figures need profiles. The owner then wrote `docs/art/recurring-character-bible.md` (RC-01 to RC-10), then said "do what you recommend" | ART-ORIG-014; image evidence in `docs/art/character-profiles/` | The bible is authoritative. The six evidence notes (RC-01 to RC-06) list each figure's images and drift from the bible's baseline. Figures matching no RC profile are extras. Faces were decided in the second round (OR-04b). |
 | OR-04b Faces | "we want an older gentleman, a black man, and do what you can think is best"; overall rule "striking and engaging", and characters are not static | `recurring-character-bible.md` (direction section and per-character "Decided" and "Living character" paragraphs) | Eleanor keeps the CHR-0001-V004 face and her bob, so the ringlets are corrected. Jack stays 24, so the older fedora figures are corrected. Isaiah is the recurring Black man, about 38, in round spectacles. The older gentleman is Professor Edmund Hale (working name). Each character has a signature mark, an accent colour, hobbies and a tell. Details are marked proposed until the owner confirms them. |
 | OR-11 Provenance path | "regenerate if you feel that's the better" | ART-ORIG-013; `docs/art/regeneration-briefs-2026-12-03.md` | Regenerate. There are 12 text-only briefs: seven character sheets, the ensemble, and four Spatial Dissonance scenes. The card-back vectors count as independent works. No image was generated, because this environment cannot generate images. |
+| OR-05 Real names | "Swap out with fictional names etc. we don't want to get caught up in something" | ART-ORIG-015; `docs/art/in-world-names.md` | No real names, mastheads, logos, vehicle badges, real people or identifiable landmark buildings in artwork. A fictional glossary replaces them: The Lakefront Clarion, The Evening Lantern, The Ashgrove, Calder University, The Aurelian, the Clarion Tower. Affected images carry the rule as a brief dependency, and the regeneration briefs use the glossary. Invented names need a clearance search before prominent commercial use. |
 | OR-12 Curly-haired man | "create one" (read as OR-12; there is no OR-13) | Bible RC-11 | New profile: Rory Fenwick (working name), a former illusionist who now exposes fake mediums. |
-
-## OR-05 — Real names and trademarks in artwork
-
-Real names appear as follows:
-
-| Name | Where |
-|---|---|
-| "Chicago Tribune" masthead or sign | INC-0113 (newsroom), INC-0082, INC-0079, ENV-0013-V001 |
-| "The Chicago Daily News" | INC-0106 |
-| "The Drake" | INC-0015 |
-| "THE UNIVERSITY OF CHICAGO" | ENV-0008-V001 |
-| Chicago Theatre-style vertical sign | INC-0082, INC-0039, INC-0035, INC-0105, INC-0106, INC-0026, ACT-0002-V001 |
-| "The Jazz Singer / Al Jolson / Vitaphone" | INC-0082, INC-0106 |
-
-**Recommendation:** use fictional names for newspapers and businesses, and allow public landmarks only after rights review (ART-ORIG-010).
 
 ## OR-06 — Lift reconciliation holds?
 
