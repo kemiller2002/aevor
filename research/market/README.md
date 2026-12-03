@@ -2,7 +2,7 @@
 
 Supporting research for the [decision memo](../../docs/publication/decision-memo-2026-12.md) and the [90-day validation plan](../../docs/publication/90-day-validation-plan.md). The research asks one question: what is the most credible way for a prospective player to discover Aevor, get a group to try it, and create a sale, and what can be tested cheaply before committing substantial money or production time?
 
-**Status:** proposed research, compiled 2026-12-03. It changes no approved design decision. Nobody was contacted, no ad was bought, nothing was published, and no relationship with any person or organisation named here exists or is implied.
+**Status:** proposed research, compiled 2026-12-03 and **revised the same day** after the owner confirmed that Aevor is designed for long-running campaigns. The audience, offer, positioning and validation plan now target groups choosing their next campaign and measure retention; files that predate the correction carry a dated revision note. It changes no approved design decision. Nobody was contacted, no ad was bought, nothing was published, and no relationship with any person or organisation named here exists or is implied.
 
 ## Files
 

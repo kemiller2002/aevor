@@ -92,11 +92,29 @@ For crowdfunding the relevant conversion is **pre-launch follower to backer**. T
 
 **Tables, not just sales.** If each sale is one GM who runs the game for four players, break-even in the digital base case means about 866 activated tables, roughly 4,300 players. The 90-day plan measures how many of these tables a given number of prospects actually produces.
 
+### Campaign retention (added 2026-12-03)
+
+Aevor is designed for long-running campaigns, so a table that keeps playing can buy again, and a table that stops after one session never buys. The model's `campaign` view (Python only; inputs in `assumptions.json` under `campaign`) treats the free starter arc as chapter 1 and the first paid chapter as chapter 2, bought once per continuing table by the GM. **The retention rates are assumed for testing, not forecasts or other publishers' data.**
+
+| Retention to the next paid chapter | Tables that must start the free arc for Chapter 2 to break even (downside / base / upside) | Expected paid chapters per started table (4-chapter horizon) | Contribution per started table (base) |
+|---|---|---|---|
+| 30% | 7,843 / **2,862** / 386 | 0.43 | $2.46 |
+| 50% | 4,706 / **1,717** / 232 | 0.94 | $5.43 |
+| 70% | 3,361 / **1,227** / 165 | 1.77 | $10.26 |
+
+Formulas: tables to start = chapter break-even sales ÷ retention; expected paid chapters = r + r² + r³ + r⁴ (ARITH).
+
+What this shows:
+- **Retention is the largest lever after conversion.** Going from 30% to 70% cuts the tables needed by 57% and quadruples what each started table is worth. It is cheap to measure: count who comes back for sessions 2 and 3.
+- **Loyalty does not lower a single chapter's break-even.** At base costs every $8 chapter still needs about 860 buyers. A serialised campaign works only if each chapter after the first is much cheaper to make, reusing characters, cards, layout and art. Model later chapters with a lower `creative_costs` override when that is decided.
+- **Not modelled:** players buying their own copies, a core book sold to continuing tables, and retention that varies by chapter. Each would raise the value of a retained table; none has evidence yet.
+
 ## 4. The variables that most change the recommendation
 
 | Variable | Range tested | Effect | How to test cheaply |
 |---|---|---|---|
 | **Prospect-to-purchase conversion** (unknown) | 0.5–5% | A 10× swing in the audience needed | Funnel measurement in the 90-day plan: discovery → sample → scheduled → completed → purchase intent |
+| **Campaign retention** (unknown) | 30–70% to the next paid chapter | Tables needed for a chapter to break even: 2,862 → 1,227 (base) | Count returns for sessions 2 and 3 in the hosted arcs and GM cold starts |
 | **Creative cash, especially illustration** | Art $1,700–$11,000; total $4,600–$24,780 | Removing the $4,300 base art budget cuts digital break-even from 866 to 566 sales; the downside art budget raises it to 1,333 | Founder decision on art (see §5). Test a typographic / public-domain cover in the fiction-led test |
 | **PDF price** | $10–$30 | Break-even 1,744 → 576 sales | Offer the same paid adventure at two price points later; not in the first 90 days |
 | **Print run size** (crowdfunding) | 250–2,000 units | At 300 backers, cash result goes from −$9,155 (250) to −$37,041 (2,000) | Avoid committing to a run until pre-orders exist; POD first |
@@ -104,7 +122,7 @@ For crowdfunding the relevant conversion is **pre-launch follower to backer**. T
 | **Postage per physical backer** | $10–$22 | At 300 backers, −$12,033 → −$14,236; less sensitive than run size | Charge shipping in a pledge manager at actual zone rates |
 | **Retail channel** | — | $1.27 base contribution per unit, negative in the downside | Not viable unless the landed cost falls well below a fifth of MSRP (the 5× rule of thumb) |
 
-**Which assumption would flip the recommendation?** Measured conversion. If the 90-day tests show high completion and purchase intent among strangers, the audience needed falls and the full digital or POD product becomes worth funding. Crowdfunding becomes viable only with a pre-launch following in the low thousands. Nothing in the current evidence supports that within a year.
+**Which assumption would flip the recommendation?** Measured conversion and retention. If the 90-day tests show strangers returning for sessions 2 and 3, asking to continue, and stating purchase intent, the audience needed falls and the full digital or POD product becomes worth funding. Crowdfunding becomes viable only with a pre-launch following in the low thousands. Nothing in the current evidence supports that within a year.
 
 ## 5. Cards: required, optional, printable or deferred
 

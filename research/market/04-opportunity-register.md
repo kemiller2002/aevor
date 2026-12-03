@@ -7,6 +7,8 @@ Research only. Nobody was contacted, nothing was submitted, and no accounts were
 
 **Access limits in this session.** reddit.com (all subdomains), dicebreaker.com, rpg.net forum pages and YouTube channel pages could not be fetched. Some hosts did not resolve (theigdn.com, miskatonicuniversitypodcast.com, cthulhubreakfastclub.com). Entries that depend on those sites rely on third-party summaries and are marked as such. Check them by hand before acting.
 
+**Revised 2026-12-03:** Aevor is designed for long-running campaigns. Entries below that offer "the one-shot" (conventions, Games on Demand, one-shot podcasts, library and local one-shot events) are now **discovery** routes: run session 1 there and invite players to the online three-session arc. Entries that reach campaign players (StartPlaying, r/lfg, campaign actual plays such as Eldritch Horror Squad) gain weight. The rankings in §4 were not re-scored; [03-routes-to-market.md](03-routes-to-market.md) §3 holds the ranking used by the plan.
+
 **Contact details.** Contact is given as page URLs only. Where a venue publishes only a personal email address, the note says "email listed on page" instead of copying it.
 
 ---

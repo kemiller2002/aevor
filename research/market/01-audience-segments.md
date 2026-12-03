@@ -9,6 +9,12 @@ Research date: 2026-12-03. All sources were accessed 2026-12-03 unless noted. Th
 - **[COMM]**: community discussion. These are anecdotes, used for buyer language, not as statistics.
 - **[INF]**: my inference.
 
+> **Revision 2026-12-03 (owner correction).** Aevor is designed for **long-running campaigns, not occasional play**. The segment verdicts below were written for a one-shot-led entry and are re-ranked as follows; the underlying evidence is unchanged.
+> - **Primary: GMs choosing their next campaign.** This combines the "between campaigns" occasion in segment 1, the 5e groups in segment 3 (changing genre and system together), the investigative-horror GMs in segment 4 who want investigators to survive and grow, and the online and paid campaign GMs in 6a (70–80% of StartPlaying bookings are campaigns).
+> - **One-shot-only GMs (segment 1 as written) become a discovery channel**, not the target. The CoC installed-to-most-played ratio (about 6:1) suggests many keep CoC for occasional play, which is the opposite of the habit Aevor needs.
+> - **The trial format is a short, bounded arc** (at least two sessions, ideally three, ending at a section boundary), following Sly Flourish's "at least two sessions" and "fixed 6–8 session run" advice and the "one shots are terrible for group buy-in" objection.
+> - **Section D (second-session barriers) is now central**, because retention, not one completed session, decides the business.
+
 ## Access limits (read first)
 - **Reddit could not be reached.** That includes reddit.com, old.reddit.com, and search restricted to reddit.com; the tool returned "unable to fetch" or a 400 "domain not accessible" error. I could not quote r/rpg, r/DMAcademy or r/callofcthulhu. EN World threads stand in for them; their audience is older and more D&D-heavy, so treat the buyer language with that bias in mind.
 - **Dakka Dakka** blocked the fetch with an anti-scraper challenge. I did not answer the challenge.
@@ -73,7 +79,7 @@ Research date: 2026-12-03. All sources were accessed 2026-12-03 unless noted. Th
 - Chaosium's own convention spec is a 3.5–4 hour maximum for up to 6 players, with pregenerated characters ([Chaosium](https://chaosium.com/blog/cult-of-chaos-convention-scenario-competition-2018)) [PUB].
 - Run times overrun: "designed as a one hour convention game… most groups… closer to 2-3 hours" (Lightless Beacon GM) [COMM].
 
-**Verdict: SUPPORTED as primary**, provided the product is a run-ready one-shot. This is where the buyer and the learner are the same person, and the occasion recurs.
+**Verdict (original): SUPPORTED as primary**, provided the product is a run-ready one-shot. *Revised: the between-campaigns occasion stays primary; one-shot-only GMs become discovery (see the revision note at the top).* This is where the buyer and the learner are the same person, and the occasion recurs.
 
 ---
 

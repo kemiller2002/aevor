@@ -162,6 +162,28 @@ def prospects_required(sales: float | None, conversion_rates: Sequence[float]) -
     return MappingProxyType({f"{r:.1%}": (None if sales is None else sales / r) for r in conversion_rates})
 
 
+def tables_to_start(paid_sales: float | None, retention: float) -> float | None:
+    """Tables that must start the free starter arc so that `paid_sales` of them buy the first paid chapter."""
+    return None if paid_sales is None or retention <= 0 else paid_sales / retention
+
+
+def expected_paid_chapters(retention: float, chapters: int) -> float:
+    """Expected paid chapters bought per started table when each chapter keeps `retention` of the tables before it."""
+    return sum(retention ** k for k in range(1, chapters + 1))
+
+
+def campaign_view(a: Mapping, staged: Mapping) -> Mapping:
+    """Retention-based view of the staged path: tables to start, and contribution per started table."""
+    c = a["campaign"]
+    return MappingProxyType({
+        f"{r:.0%}": MappingProxyType({
+            "tables_to_start_for_chapter_2_break_even": tables_to_start(staged["break_even_sales"], r),
+            "expected_paid_chapters_per_started_table": expected_paid_chapters(r, c["paid_chapters_in_horizon"]),
+            "contribution_per_started_table": expected_paid_chapters(r, c["paid_chapters_in_horizon"]) * staged["contribution_per_sale"],
+        })
+        for r in c["retention_to_next_paid_chapter_to_test"]})
+
+
 def digital_path(a: Mapping, case: str) -> Mapping:
     p = a["paths"]["digital_first"]
     contribs = channel_contributions(a, case)
@@ -366,6 +388,7 @@ def run(a: Mapping) -> Mapping:
             c: tuple(crowdfunding_campaign(a, c, b) for b in a["paths"]["crowdfunding_physical"]["backer_scenarios"])
             for c in CASES}),
         "sensitivity": sensitivities(a),
+        "campaign": MappingProxyType({c: campaign_view(a, staged_zine_path(a, c)) for c in CASES}),
     })
 
 
@@ -386,6 +409,12 @@ def markdown(a: Mapping, r: Mapping) -> str:
             p = r["paths"][name][c]
             add(f"| {name} | {c} | {fmt(p['contribution_per_sale'])} | {fmt(p['fixed_cash'])} | {fmt(p['founder_hours'])} | "
                 f"{fmt(p['break_even_sales'])} | {fmt(p['break_even_sales_incl_founder_labor'])} | " + " / ".join(fmt(v) for v in p["prospects_required"].values()) + " |")
+    add("\n## Campaign retention view of the staged path (rates assumed for testing)\n")
+    add(f"Chapter 1 is the free starter arc; chapter 2 is the first paid chapter. Horizon: {a['campaign']['paid_chapters_in_horizon']} paid chapters, each assumed to have the staged path's contribution per sale.\n")
+    add("| Case | Retention to next paid chapter | Tables that must start chapter 1 for chapter 2 to break even | Expected paid chapters per started table | Contribution per started table |\n|---|---|---|---|---|")
+    for c in CASES:
+        for rate, v in r["campaign"][c].items():
+            add(f"| {c} | {rate} | {fmt(v['tables_to_start_for_chapter_2_break_even'])} | {v['expected_paid_chapters_per_started_table']:.2f} | {fmt(v['contribution_per_started_table'])} |")
     add("\n## Crowdfunding with physical book and cards\n")
     add("| Case | Funding goal | Backers to hit goal | Cash result if exactly funded | Break-even backers | Cash needed before funds | Prospects needed at " +
         " / ".join(f"{x:.1%}" for x in a["conversion_rates_to_test"]) + " |\n|---|---|---|---|---|---|---|")

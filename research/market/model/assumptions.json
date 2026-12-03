@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "2026-12-03.1",
+    "version": "2026-12-03.2",
     "as_of": "2026-12-03",
     "currency": "USD",
     "product_scope": "One commercial product for comparison across paths: Aevor rules plus Chicago starter content, about 160 pages and 60,000 words, plus one shared 60-card table set (24 World + 36 Agency, matching the current two-pile prototype). A free quickstart is assumed in every path and earns no revenue.",
@@ -19,6 +19,15 @@
     0.02,
     0.05
   ],
+  "campaign": {
+    "_label": "Campaign retention (added 2026-12-03 after the owner confirmed Aevor is designed for long-running campaigns). Rates are ASSUMED FOR TESTING, not forecasts or other publishers' data; the 90-day plan measures Aevor's own. In the staged path the free starter arc is chapter 1 and the first paid product is chapter 2, bought once per continuing table (the GM).",
+    "retention_to_next_paid_chapter_to_test": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "paid_chapters_in_horizon": 4
+  },
   "prices": {
     "core_pdf": {
       "downside": 15,
