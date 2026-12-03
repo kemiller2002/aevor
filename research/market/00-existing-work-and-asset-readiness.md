@@ -19,9 +19,9 @@ The repository has no earlier publication, pricing, sales-channel or economics r
 **Findings worth retaining.** (1) The playable demo comes before any signup or payment. (2) Supernatural adventure is the frame, with Chicago 1927 as the first setting. (3) No fabricated social proof. (4) Commerce is deliberately deferred. (5) Research consent is kept separate from marketing. This research keeps all five.
 
 **Stale or unexamined assumptions.**
-- The homepage specification's main audience is "newcomers including teenagers" (the owner's 17-year-old son). That is a reasonable informal test audience, but no evidence shows that teenagers new to RPGs choose or buy RPGs. Section 2 of [01-audience-segments.md](01-audience-segments.md) finds that a GM usually chooses the game. The homepage should serve the GM first and give the newcomer path second place.
+- The homepage specification's main audience is "newcomers including teenagers" (the owner's 17-year-old son). That is a reasonable informal test audience, but no evidence shows that teenagers new to RPGs choose or buy RPGs. Segment 1 of [01-audience-segments.md](01-audience-segments.md) finds that a GM usually chooses the game. The homepage should serve the GM first and give the newcomer path second place.
 - The website specifications assume a large first release: identity, guide, sample characters, starter, demo, GM hub. The question of how a stranger *finds* the site is never addressed. The specifications contain no acquisition channel beyond search and sharing.
-- The specifications treat cards as a homepage showcase item (WEB-HOME-006). They never ask what a buyer infers about cost and components. That question is open (see [01-audience-segments.md](01-audience-segments.md) §Cards).
+- The specifications treat cards as a homepage showcase item (WEB-HOME-006). They never ask what a buyer infers about cost and components. That question is open (see [01-audience-segments.md](01-audience-segments.md) §A "Cards").
 
 **Unanswered questions this pass addresses.** Who chooses the game; which channel reaches them; what to sell, in what format and at what price; whether cards are physical; what to test first.
 
@@ -42,7 +42,7 @@ Status vocabulary: **Approved** (owner decision recorded), **Proposed** (written
 - **No human playtest is recorded anywhere.** Every playtest and experiment document ends with a variant of "Human playtest not performed" or "No claims of human enjoyment from synthetic runs." This is the largest gap: every acquisition route below assumes a table can enjoy the game in its first session, and nothing yet shows that.
 - **The most complete playable scenario is *The Warehouse That Remembered*** (`design/mechanics/playtests/integrated-01.md`): four scenes, five pregenerated roles, 24 World and 36 Agency card texts, and difficulty numbers. It is an outline that a designer could run, not a document a stranger could run. *The Bell Beneath the City* is written for the superseded 2d6 baseline.
 - **Card count in the current prototype:** 24 World + 36 Agency = 60 cards, drawn from **two shared piles** (`integrated-01.md`), not per-player decks. This matters commercially: one 60-card set per table is a very different product from one set per player (see the economics model).
-- **AI-generated art is a commercial constraint, not only a style question.** The owner's policy already forbids claims of copyright protection from AI generation and requires rights review before commercial release. [01-audience-segments.md](01-audience-segments.md) §AI art records how storefronts, crowdfunding platforms, awards and communities currently treat AI art.
+- **AI-generated art is a commercial constraint, not only a style question.** The owner's policy already forbids claims of copyright protection from AI generation and requires rights review before commercial release. [01-audience-segments.md](01-audience-segments.md) §B "AI art" records how storefronts, crowdfunding platforms, awards and communities currently treat AI art.
 
 ## 3. What can demonstrate Aevor today versus what must be finished
 

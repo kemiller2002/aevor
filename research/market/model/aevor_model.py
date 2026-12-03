@@ -48,12 +48,26 @@ def total(values: Iterable[float]) -> float:
     return reduce(lambda acc, v: acc + v, values, 0.0)
 
 
+def line_items(items: Mapping) -> tuple:
+    """Cost line items; keys starting with '_' are documentation."""
+    return tuple(v for k, v in items.items() if not k.startswith("_"))
+
+
 def fixed_cost(items: Mapping, case: str) -> float:
-    return total(pick(item["cost"], case) for item in items.values())
+    return total(pick(item["cost"], case) for item in line_items(items))
 
 
 def founder_hours(items: Mapping, case: str) -> float:
-    return total(pick(item.get("founder_hours", 0), case) for item in items.values())
+    return total(pick(item.get("founder_hours", 0), case) for item in line_items(items))
+
+
+def path_fixed(a: Mapping, extra: Mapping, case: str) -> float:
+    """Shared creative scope (identical across paths, for comparability) plus path-specific fixed items."""
+    return fixed_cost(a["creative_costs"], case) + fixed_cost(extra, case)
+
+
+def path_hours(a: Mapping, extra: Mapping, case: str) -> float:
+    return founder_hours(a["creative_costs"], case) + founder_hours(extra, case)
 
 
 # ---------------------------------------------------------------------------
@@ -92,7 +106,7 @@ def channel_contributions(a: Mapping, case: str) -> Mapping[str, float]:
         "drivethrurpg_pdf": digital_contribution(pdf_price, ch["drivethrurpg"]["platform_share"], 0.0, 0.0),
         "itch_pdf": digital_contribution(pdf_price, ch["itch"]["platform_share"],
                                          ch["itch"]["processing_pct"], ch["itch"]["processing_fixed"]),
-        "direct_pdf": digital_contribution(pdf_price, 0.0, ch["direct"]["processing_pct"],
+        "direct_pdf": digital_contribution(pdf_price, ch["direct"]["platform_share"], ch["direct"]["processing_pct"],
                                            ch["direct"]["processing_fixed"]),
         "pod_book": pod_contribution(pick(a["prices"]["pod_book"], case), pick(a["pod"]["book_print_cost"], case),
                                      ch["drivethrurpg"]["pod_share_of_margin"]),
@@ -122,7 +136,8 @@ def unit_print_cost(a: Mapping, case: str, quantity: float) -> float:
 
 def landed_unit_cost(a: Mapping, case: str, quantity: float) -> float:
     m = a["manufacturing"]
-    return unit_print_cost(a, case, quantity) + pick(m["freight_per_unit"], case) + pick(m["duties_and_warehousing_per_unit"], case)
+    return (unit_print_cost(a, case, quantity) + pick(m["packaging_per_unit"], case)
+            + pick(m["freight_per_unit"], case) + pick(m["duties_and_warehousing_per_unit"], case))
 
 
 def manufacturing_fixed(a: Mapping, case: str) -> float:
@@ -151,14 +166,16 @@ def digital_path(a: Mapping, case: str) -> Mapping:
     p = a["paths"]["digital_first"]
     contribs = channel_contributions(a, case)
     unit = blended(contribs, p["channel_mix"])
-    fixed = fixed_cost(p["fixed_costs"], case)
+    fixed = path_fixed(a, p["extra_fixed_costs"], case)
     be = break_even_units(fixed, unit)
     return MappingProxyType({
         "path": "digital_first", "case": case,
         "contribution_per_sale": unit, "fixed_cash": fixed,
         "cash_before_revenue": fixed,
-        "founder_hours": founder_hours(p["fixed_costs"], case),
+        "founder_hours": path_hours(a, p["extra_fixed_costs"], case),
         "break_even_sales": be,
+        "break_even_sales_incl_founder_labor": break_even_units(
+            fixed + path_hours(a, p["extra_fixed_costs"], case) * pick(a["founder_hour_value"], case), unit),
         "prospects_required": prospects_required(be, a["conversion_rates_to_test"]),
     })
 
@@ -167,14 +184,16 @@ def pod_hybrid_path(a: Mapping, case: str) -> Mapping:
     p = a["paths"]["pod_hybrid"]
     contribs = channel_contributions(a, case)
     unit = blended(contribs, p["channel_mix"])
-    fixed = fixed_cost(p["fixed_costs"], case)
+    fixed = path_fixed(a, p["extra_fixed_costs"], case)
     be = break_even_units(fixed, unit)
     return MappingProxyType({
         "path": "pod_hybrid", "case": case,
         "contribution_per_sale": unit, "fixed_cash": fixed,
         "cash_before_revenue": fixed,
-        "founder_hours": founder_hours(p["fixed_costs"], case),
+        "founder_hours": path_hours(a, p["extra_fixed_costs"], case),
         "break_even_sales": be,
+        "break_even_sales_incl_founder_labor": break_even_units(
+            fixed + path_hours(a, p["extra_fixed_costs"], case) * pick(a["founder_hour_value"], case), unit),
         "prospects_required": prospects_required(be, a["conversion_rates_to_test"]),
     })
 
@@ -191,9 +210,11 @@ def crowdfunding_campaign(a: Mapping, case: str, backers: float) -> Mapping:
     pledges = physical_backers * pledge_physical + digital_backers * pledge_digital
     shipping_collected = physical_backers * pick(c["shipping_collected_per_physical_backer"], case)
     gross = pledges + shipping_collected
-    fees = gross * (c["platform_fee_pct"] + c["processing_pct"]) + backers * c["processing_fixed_per_pledge"]
+    fees = pledges * (pick(c["platform_fee_pct"], case) + pick(c["processing_pct"], case)) \
+        + backers * pick(c["processing_fixed_per_pledge"], case)
     failed_payments = pledges * pick(c["dropped_pledge_rate"], case)
-    pledge_manager = gross * c["pledge_manager_pct"]
+    # Shipping is collected after the campaign in a pledge manager, which charges its own fee and processing.
+    pledge_manager = shipping_collected * pick(c["pledge_manager_pct_on_collected"], case)
     net_funds = gross - fees - failed_payments - pledge_manager
 
     run_qty = max(pick(a["manufacturing"]["run_quantity"], case), physical_backers * (1 + pick(c["overage_rate"], case)))
@@ -201,7 +222,7 @@ def crowdfunding_campaign(a: Mapping, case: str, backers: float) -> Mapping:
     manufacturing = run_qty * landed + manufacturing_fixed(a, case)
     fulfilment = physical_backers * (pick(a["shipping"]["pick_pack"], case) + pick(c["postage_blended_per_physical_backer"], case))
     replacements = physical_backers * pick(a["shipping"]["replacement_rate"], case) * (landed + pick(a["shipping"]["pick_pack"], case) + pick(c["postage_blended_per_physical_backer"], case))
-    creative_fixed = fixed_cost(c["fixed_costs"], case)
+    creative_fixed = path_fixed(a, c["extra_fixed_costs"], case)
     campaign_costs = fixed_cost(c["campaign_costs"], case)
     support = backers * pick(c["support_cost_per_backer"], case)
     total_costs = manufacturing + fulfilment + replacements + creative_fixed + campaign_costs + support
@@ -238,7 +259,42 @@ def crowdfunding_path(a: Mapping, case: str) -> Mapping:
         "cash_result_if_exactly_funded": at_goal["cash_result"],
         "at_goal": at_goal,
         "cash_before_revenue": at_goal["cash_needed_before_campaign_funds"],
-        "founder_hours": founder_hours(c["fixed_costs"], case) + founder_hours(c["campaign_costs"], case),
+        "founder_hours": path_hours(a, c["extra_fixed_costs"], case) + founder_hours(c["campaign_costs"], case),
+        "cash_result_at_break_even_less_founder_labor": None if be is None else
+            crowdfunding_campaign(a, case, be)["cash_result"]
+            - (path_hours(a, c["extra_fixed_costs"], case) + founder_hours(c["campaign_costs"], case)) * pick(a["founder_hour_value"], case),
+        "prospects_required": prospects_required(be, a["conversion_rates_to_test"]),
+    })
+
+
+def staged_assumptions(a: Mapping) -> Mapping:
+    """Assumptions as seen by the staged zine path: its own smaller product, prices and print cost."""
+    z = a["paths"]["staged_zine"]
+    overrides = (
+        (("prices", "core_pdf"), z["prices"]["zine_pdf"]),
+        (("prices", "pod_book"), z["prices"]["pod_zine"]),
+        (("pod", "book_print_cost"), z["pod_zine_print_cost"]),
+        (("creative_costs",), z["creative_costs"]),
+    )
+    return reduce(lambda acc, kv: with_override(acc, kv[0], kv[1]), overrides, a)
+
+
+def staged_zine_path(a: Mapping, case: str) -> Mapping:
+    """Small paid adventure (zine scale) after a free quickstart; same channel maths as the POD hybrid."""
+    z = staged_assumptions(a)
+    p = z["paths"]["staged_zine"]
+    contribs = channel_contributions(z, case)
+    unit = blended(contribs, p["channel_mix"])
+    fixed = path_fixed(z, p["extra_fixed_costs"], case)
+    be = break_even_units(fixed, unit)
+    return MappingProxyType({
+        "path": "staged_zine", "case": case,
+        "contribution_per_sale": unit, "fixed_cash": fixed,
+        "cash_before_revenue": fixed,
+        "founder_hours": path_hours(z, p["extra_fixed_costs"], case),
+        "break_even_sales": be,
+        "break_even_sales_incl_founder_labor": break_even_units(
+            fixed + path_hours(z, p["extra_fixed_costs"], case) * pick(a["founder_hour_value"], case), unit),
         "prospects_required": prospects_required(be, a["conversion_rates_to_test"]),
     })
 
@@ -246,6 +302,7 @@ def crowdfunding_path(a: Mapping, case: str) -> Mapping:
 PATHS: Mapping[str, Callable[[Mapping, str], Mapping]] = MappingProxyType({
     "digital_first": digital_path,
     "pod_hybrid": pod_hybrid_path,
+    "staged_zine": staged_zine_path,
     "crowdfunding_physical": crowdfunding_path,
 })
 
@@ -321,14 +378,14 @@ def markdown(a: Mapping, r: Mapping) -> str:
     add("| Channel | " + " | ".join(CASES) + " |\n|---|" + "---|" * len(CASES))
     for ch in r["channels"]["base"]:
         add(f"| {ch} | " + " | ".join(fmt(r["channels"][c][ch]) for c in CASES) + " |")
-    add("\n## Digital-first and POD hybrid paths\n")
-    add("| Path | Case | Contribution/sale | Fixed cash | Founder hours | Break-even sales | Prospects needed at " +
-        " / ".join(f"{x:.1%}" for x in a["conversion_rates_to_test"]) + " |\n|---|---|---|---|---|---|---|")
-    for name in ("digital_first", "pod_hybrid"):
+    add("\n## Digital-first, POD hybrid and staged zine paths\n")
+    add("| Path | Case | Contribution/sale | Fixed cash | Founder hours | Break-even sales | Break-even incl. founder labor | Prospects needed at " +
+        " / ".join(f"{x:.1%}" for x in a["conversion_rates_to_test"]) + " |\n|---|---|---|---|---|---|---|---|")
+    for name in ("digital_first", "pod_hybrid", "staged_zine"):
         for c in CASES:
             p = r["paths"][name][c]
             add(f"| {name} | {c} | {fmt(p['contribution_per_sale'])} | {fmt(p['fixed_cash'])} | {fmt(p['founder_hours'])} | "
-                f"{fmt(p['break_even_sales'])} | " + " / ".join(fmt(v) for v in p["prospects_required"].values()) + " |")
+                f"{fmt(p['break_even_sales'])} | {fmt(p['break_even_sales_incl_founder_labor'])} | " + " / ".join(fmt(v) for v in p["prospects_required"].values()) + " |")
     add("\n## Crowdfunding with physical book and cards\n")
     add("| Case | Funding goal | Backers to hit goal | Cash result if exactly funded | Break-even backers | Cash needed before funds | Prospects needed at " +
         " / ".join(f"{x:.1%}" for x in a["conversion_rates_to_test"]) + " |\n|---|---|---|---|---|---|---|")
