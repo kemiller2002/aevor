@@ -58,7 +58,7 @@ let private briefMarkdown (index: int) (e: JsonNode) =
       sprintf "- **Variant:** %s" (text e "variantId")
       sprintf "- **Source file:** `%s` (original filename `%s`)" (text e "path") (text e "originalFilename")
       sprintf "- **Source SHA-256:** `%s`" (text e "sha256")
-      sprintf "- **Original / current assignment:** %s / %s (confidence %s)" (text assignment "originalAssignment") (text assignment "currentAssignment") (text assignment "confidence")
+      sprintf "- **Original / current assignment:** %s / %s (confidence %s)" (tryString assignment "originalAssignment" |> Option.defaultValue "none recorded") (tryString assignment "currentAssignment" |> Option.defaultValue "unassigned") (text assignment "confidence")
       sprintf "- **Intended usage:** %s" (strings e "intendedUsage" |> String.concat ", ")
       sprintf "- **Recommended remediation:** %s — %s" (text e "recommendedRemediation") (text b "method")
       "" ]

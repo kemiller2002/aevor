@@ -1061,7 +1061,7 @@
         "task": "AEV-ART-ENV-0004",
         "variantId": "AEV-ART-ENV-0004-PV01",
         "confidence": "High",
-        "relationship": "strong_probable",
+        "relationship": "derivative",
         "candidateTasks": [
           "AEV-ART-ENV-0004",
           "AEV-ART-ENV-0001",
@@ -1073,7 +1073,7 @@
       "qaRegister": "qa-register.json",
       "qaSummary": {
         "recommendedRemediation": "R1",
-        "assignmentCheck": "strong_probable"
+        "assignmentCheck": "derivative"
       },
       "publicationEligibility": "not eligible"
     },
@@ -1634,10 +1634,10 @@
       "generationId": null,
       "generationDate": null,
       "provisionalAssignment": {
-        "task": "AEV-ART-BRAND-0001",
-        "variantId": "AEV-ART-BRAND-0001-PV02",
-        "confidence": "High",
-        "relationship": "strong_probable",
+        "task": "AEV-ART-BRAND-0003",
+        "variantId": "AEV-ART-BRAND-0003-PV01",
+        "confidence": "Medium",
+        "relationship": "ambiguous",
         "candidateTasks": [
           "AEV-ART-BRAND-0001",
           "AEV-ART-BRAND-0003"
@@ -1648,7 +1648,7 @@
       "qaRegister": "qa-register.json",
       "qaSummary": {
         "recommendedRemediation": "R5",
-        "assignmentCheck": "strong_probable"
+        "assignmentCheck": "ambiguous"
       },
       "publicationEligibility": "not eligible"
     },
@@ -2284,8 +2284,8 @@
       "generationId": null,
       "generationDate": null,
       "provisionalAssignment": {
-        "task": "AEV-ART-MAG-0001",
-        "variantId": "AEV-ART-MAG-0001-PV02",
+        "task": "AEV-ART-EQ-0007",
+        "variantId": "AEV-ART-EQ-0007-PV02",
         "confidence": "Medium",
         "relationship": "ambiguous",
         "candidateTasks": [
@@ -2891,7 +2891,7 @@
       "generationDate": null,
       "provisionalAssignment": {
         "task": "AEV-ART-MAG-0001",
-        "variantId": "AEV-ART-MAG-0001-PV03",
+        "variantId": "AEV-ART-MAG-0001-PV02",
         "confidence": "High",
         "relationship": "strong_probable",
         "candidateTasks": [
@@ -3686,9 +3686,9 @@
       "generationId": null,
       "generationDate": null,
       "provisionalAssignment": {
-        "task": "AEV-ART-BRAND-0005",
-        "variantId": "AEV-ART-BRAND-0005-PV01",
-        "confidence": "Medium",
+        "task": null,
+        "variantId": null,
+        "confidence": "Low",
         "relationship": "useful_alternate",
         "candidateTasks": [
           "AEV-ART-BRAND-0005",
@@ -3992,10 +3992,10 @@
       "generationId": null,
       "generationDate": null,
       "provisionalAssignment": {
-        "task": "AEV-ART-BRAND-0001",
-        "variantId": "AEV-ART-BRAND-0001-PV03",
-        "confidence": "High",
-        "relationship": "strong_probable",
+        "task": "AEV-ART-BRAND-0002",
+        "variantId": "AEV-ART-BRAND-0002-PV01",
+        "confidence": "Medium",
+        "relationship": "ambiguous",
         "candidateTasks": [
           "AEV-ART-BRAND-0001",
           "AEV-ART-BRAND-0002"
@@ -4006,7 +4006,7 @@
       "qaRegister": "qa-register.json",
       "qaSummary": {
         "recommendedRemediation": "R5",
-        "assignmentCheck": "strong_probable"
+        "assignmentCheck": "ambiguous"
       },
       "publicationEligibility": "not eligible"
     },
@@ -4143,7 +4143,7 @@
       "generationDate": null,
       "provisionalAssignment": {
         "task": "AEV-ART-BRAND-0003",
-        "variantId": "AEV-ART-BRAND-0003-PV01",
+        "variantId": "AEV-ART-BRAND-0003-PV02",
         "confidence": "High",
         "relationship": "strong_probable",
         "candidateTasks": [
@@ -4482,8 +4482,8 @@
       "provisionalAssignment": {
         "task": "AEV-ART-EQ-0009",
         "variantId": "AEV-ART-EQ-0009-PV01",
-        "confidence": "Medium",
-        "relationship": "ambiguous",
+        "confidence": "High",
+        "relationship": "strong_probable",
         "candidateTasks": [
           "AEV-ART-EQ-0009",
           "AEV-ART-MAG-0014",
@@ -4496,7 +4496,7 @@
       "qaRegister": "qa-register.json",
       "qaSummary": {
         "recommendedRemediation": "R1",
-        "assignmentCheck": "ambiguous"
+        "assignmentCheck": "strong_probable"
       },
       "publicationEligibility": "not eligible"
     },
@@ -4860,8 +4860,8 @@
       "generationId": null,
       "generationDate": null,
       "provisionalAssignment": {
-        "task": "AEV-ART-BRAND-0007",
-        "variantId": "AEV-ART-BRAND-0007-PV05",
+        "task": "AEV-ART-BRAND-0008",
+        "variantId": "AEV-ART-BRAND-0008-PV01",
         "confidence": "Medium",
         "relationship": "ambiguous",
         "candidateTasks": [

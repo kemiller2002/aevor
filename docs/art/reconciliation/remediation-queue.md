@@ -12,7 +12,7 @@ Entries requiring work: 143.
 - **Variant:** AEV-ART-BRAND-0001-PV01
 - **Source file:** `artwork/incoming/1336961D-0166-4D60-A14E-F9EA263E3A3C.webp` (original filename `1336961D-0166-4D60-A14E-F9EA263E3A3C.webp`)
 - **Source SHA-256:** `3839ff1557f208e71921c60b06810503416b41093a250a73a592f53247a350ad`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0001 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0001 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_section
 - **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
 
@@ -24,8 +24,8 @@ Entries requiring work: 143.
 
 - **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
 - **Must remain unchanged:** Overall concept: impossible triangle in rings, deco line ornaments, brass and gunmetal palette
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Historical requirements:** Not a period scene: no 1927 material-culture requirement. Avoid conventional occult iconography and assign no canonical meaning to the emblem (sophisticated-occult-direction.md).
+- **Artistic requirements:** Distinctive original mark; one-colour, two-colour and full-colour versions; legible at 16, 32 and 64 px; editable SVG master preserved with rejected concepts (WEB-ID-006/007, WEB-VIS-017).
 - **Acceptance criteria:**
   - AEV-ART-INC-0007-D01 resolved: Reconstruct as a vector mark with a single clear impossible-triangle construction (three bars, consistent face shading: one light face, one dark face per bar) and an intentional inner negative-space triangle. Make the over/under logic explicit.
   - AEV-ART-INC-0007-D02 resolved: Produce a flat vector master (one-colour and two-colour versions) plus a separate rendered 'hero' version; check legibility at 16, 32 and 64 px.
@@ -41,10 +41,10 @@ Entries requiring work: 143.
 ### 2. AEV-ART-INC-0023 — Art Deco logo mark: impossible-geometry letter 'A' in brushed brass on near-black textured ground
 
 - **Priority:** P2 (major defect) (category 1, Core brand identity and logo)
-- **Variant:** AEV-ART-BRAND-0001-PV02
+- **Variant:** AEV-ART-BRAND-0003-PV01
 - **Source file:** `artwork/incoming/3EE89AAE-2966-462B-8069-255858C01C09.webp` (original filename `3EE89AAE-2966-462B-8069-255858C01C09.webp`)
 - **Source SHA-256:** `1e312f2594ebff1cf62216c6c1a94bdf9757ae1e25ab47f77cab53fe25ad04fc`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0001 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0003 (confidence Medium)
 - **Intended usage:** social
 - **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
 
@@ -57,10 +57,10 @@ Entries requiring work: 143.
 
 - **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
 - **Must remain unchanged:** All content not named in a defect.
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Historical requirements:** Not a period scene: no 1927 material-culture requirement. Avoid conventional occult iconography and assign no canonical meaning to the emblem (sophisticated-occult-direction.md).
 - **Artistic requirements:**
   - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+  - Distinctive original mark; one-colour, two-colour and full-colour versions; legible at 16, 32 and 64 px; editable SVG master preserved with rejected concepts (WEB-ID-006/007, WEB-VIS-017).
 - **Acceptance criteria:**
   - AEV-ART-INC-0023-D01 resolved: Redraw with a deliberate Penrose construction where each overlap is consistent locally and impossible globally.
   - AEV-ART-INC-0023-D02 resolved: Rebuild as flat vector with a separate 'premium metallic' render variant.
@@ -71,13 +71,54 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 3. AEV-ART-INC-0089 — Art Deco brass 'A' monogram with interlaced impossible strokes and skyscraper-like stepped bars
+### 3. AEV-ART-INC-0085 — Gold-on-navy emblem: impossible-triangle 'A' above an open book inside a compass-like circle
 
 - **Priority:** P2 (major defect) (category 1, Core brand identity and logo)
-- **Variant:** AEV-ART-BRAND-0003-PV01
+- **Variant:** AEV-ART-BRAND-0002-PV01
+- **Source file:** `artwork/incoming/B533F1CE-C58D-4B3E-916B-4A1B9A078532.webp` (original filename `B533F1CE-C58D-4B3E-916B-4A1B9A078532.webp`)
+- **Source SHA-256:** `e55cf086e487623829865733d253c0a2f3e4addae9a0c15012f738b29a65ec6a`
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0002 (confidence Medium)
+- **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0085-D05 | Major | R5 | construction lines behind the triangle [0.15, 0.10, 0.85, 0.75] | The construction lines behind the triangle form a pentagram, a banned brand motif (WEB-VIS-021). Audit finding. | Rebuild the construction geometry without any five-pointed star figure. |
+| AEV-ART-INC-0085-D01 | Moderate | R5 | middle centre [0.30, 0.22, 0.75, 0.65] | Impossible-triangle joins inconsistent (doubled crossbar, flat lower-right join). | Redraw as clean vector with consistent impossible interlocks. |
+| AEV-ART-INC-0085-D02 | Moderate | R5 | whole image [0.00, 0.00, 1.00, 1.00] | Raster with mottled texture; not usable as logo file. | Rebuild as vector. |
+| AEV-ART-INC-0085-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Navy differs from Midnight Ink #171C22; gold more saturated than Aged Brass. | Map to brand hex values. |
+| AEV-ART-INC-0085-D03 | Observation | R0 | whole image [0.00, 0.00, 1.00, 1.00] | Triangle over circle can evoke Masonic/'all-seeing' symbolism. | Review with owner. |
+
+- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
+- **Must remain unchanged:**
+  - Seal concept and open book
+  - Concept
+  - Colours
+  - Design
+  - n/a
+- **Historical requirements:** Not a period scene: no 1927 material-culture requirement. Avoid conventional occult iconography and assign no canonical meaning to the emblem (sophisticated-occult-direction.md).
+- **Artistic requirements:**
+  - No pentagrams or pentagram-like sigils (WEB-VIS-021).
+  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
+  - Distinctive original mark; one-colour, two-colour and full-colour versions; legible at 16, 32 and 64 px; editable SVG master preserved with rejected concepts (WEB-ID-006/007, WEB-VIS-017).
+- **Acceptance criteria:**
+  - AEV-ART-INC-0085-D05 resolved: Rebuild the construction geometry without any five-pointed star figure.
+  - AEV-ART-INC-0085-D01 resolved: Redraw as clean vector with consistent impossible interlocks.
+  - AEV-ART-INC-0085-D02 resolved: Rebuild as vector.
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 4. AEV-ART-INC-0089 — Art Deco brass 'A' monogram with interlaced impossible strokes and skyscraper-like stepped bars
+
+- **Priority:** P2 (major defect) (category 1, Core brand identity and logo)
+- **Variant:** AEV-ART-BRAND-0003-PV02
 - **Source file:** `artwork/incoming/B997AF68-3238-44B9-8E19-8F18F162C33F.webp` (original filename `B997AF68-3238-44B9-8E19-8F18F162C33F.webp`)
 - **Source SHA-256:** `63a7d06d5c025c06ac62655b41104cec4993c83c94bdc0d6dc74fc9a59e2395f`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0003 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0003 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
 
@@ -89,10 +130,10 @@ Entries requiring work: 143.
 
 - **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
 - **Must remain unchanged:** silhouette concept
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Historical requirements:** Not a period scene: no 1927 material-culture requirement. Avoid conventional occult iconography and assign no canonical meaning to the emblem (sophisticated-occult-direction.md).
 - **Artistic requirements:**
   - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+  - Distinctive original mark; one-colour, two-colour and full-colour versions; legible at 16, 32 and 64 px; editable SVG master preserved with rejected concepts (WEB-ID-006/007, WEB-VIS-017).
 - **Acceptance criteria:**
   - AEV-ART-INC-0089-D01 resolved: Rebuild as vector; produce flat, mono and reversed variants.
   - AEV-ART-INC-0089-D02 resolved: Clarify weave logic so the impossibility is deliberate and the A reads instantly.
@@ -103,75 +144,43 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 4. AEV-ART-INC-0085 — Gold-on-navy emblem: impossible-triangle 'A' above an open book inside a compass-like circle
+### 5. AEV-ART-INC-0108 — Group of six investigators react to a spatial rupture showing an inverted city overhead
 
-- **Priority:** P3 (moderate defect) (category 1, Core brand identity and logo)
-- **Variant:** AEV-ART-BRAND-0001-PV03
-- **Source file:** `artwork/incoming/B533F1CE-C58D-4B3E-916B-4A1B9A078532.webp` (original filename `B533F1CE-C58D-4B3E-916B-4A1B9A078532.webp`)
-- **Source SHA-256:** `e55cf086e487623829865733d253c0a2f3e4addae9a0c15012f738b29a65ec6a`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0001 (confidence High)
-- **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+- **Priority:** P2 (major defect) (category 3, Core rulebook cover)
+- **Variant:** AEV-ART-BRAND-0008-PV01
+- **Source file:** `artwork/incoming/DCDCA094-CF89-441C-AE7B-9E1DEB3868FB.webp` (original filename `DCDCA094-CF89-441C-AE7B-9E1DEB3868FB.webp`)
+- **Source SHA-256:** `ca0253f0bcec7f7287273c7e12ef780a5d3da0ced9a1dc858f8daf4fd4c7d066`
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0008 (confidence Medium)
+- **Intended usage:** cover, interior_print, social, website_section
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0085-D01 | Moderate | R5 | middle centre [0.30, 0.22, 0.75, 0.65] | Impossible-triangle joins inconsistent (doubled crossbar, flat lower-right join). | Redraw as clean vector with consistent impossible interlocks. |
-| AEV-ART-INC-0085-D02 | Moderate | R5 | whole image [0.00, 0.00, 1.00, 1.00] | Raster with mottled texture; not usable as logo file. | Rebuild as vector. |
-| AEV-ART-INC-0085-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Navy differs from Midnight Ink #171C22; gold more saturated than Aged Brass. | Map to brand hex values. |
-| AEV-ART-INC-0085-D03 | Observation | R0 | whole image [0.00, 0.00, 1.00, 1.00] | Triangle over circle can evoke Masonic/'all-seeing' symbolism. | Review with owner. |
+| AEV-ART-INC-0108-D02 | Major | R2 | upper right [0.40, 0.00, 1.00, 0.40] | Prismatic sparkle lines and brass armillary/recorder = gratuitous glow and steampunk brass. | Render rift as clean impossible geometry without sparkle; reduce brass props. |
+| AEV-ART-INC-0108-D01 | Moderate | R2 | middle centre [0.00, 0.10, 1.00, 0.70] | Six faces stacked with little depth and all looking different directions; crowded 'movie poster' composition with weak focal point. | Reduce cast or stage around a clear focal action. |
+| AEV-ART-INC-0108-D04 | Moderate | R5 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle 'glitter' noise over skin, fabric and background (generation/upscale artifact); reads as dirt at 100% and degrades faces. | Denoise/clean speckle pass (or regenerate without sparkle texture) while preserving painterly detail. |
+| AEV-ART-INC-0108-D03 | Minor | R1 | lower right [0.60, 0.68, 0.80, 0.80] | Central woman's outstretched arm is elongated. | Shorten arm. |
 
-- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
+- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
-  - Concept
-  - Colours
-  - Design
-  - n/a
+  - Everything else
+  - Composition, figures, palette
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
+  - Supernatural effects restrained with readable visual logic; no gratuitous glow or glowing runes (WEB-ID-014).
+  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
   - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0085-D01 resolved: Redraw as clean vector with consistent impossible interlocks.
-  - AEV-ART-INC-0085-D02 resolved: Rebuild as vector.
+  - AEV-ART-INC-0108-D02 resolved: Render rift as clean impossible geometry without sparkle; reduce brass props.
+  - AEV-ART-INC-0108-D01 resolved: Reduce cast or stage around a clear focal action.
+  - AEV-ART-INC-0108-D04 resolved: Denoise/clean speckle pass (or regenerate without sparkle texture) while preserving painterly detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 5. AEV-ART-INC-0077 — Three investigators study a city map with red string, photographs and notes
-
-- **Priority:** P3 (moderate defect) (category 2, Website hero illustration)
-- **Variant:** AEV-ART-BRAND-0005-PV01
-- **Source file:** `artwork/incoming/A2C5C835-E354-48CA-B8B7-3CE0BE7D7065.webp` (original filename `A2C5C835-E354-48CA-B8B7-3CE0BE7D7065.webp`)
-- **Source SHA-256:** `30c32ccdfad0f3065f57064c02644034d6a68295636341682adaa78e2f8d0cf2`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0005 (confidence Medium)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0077-D01 | Moderate | R1 | lower centre [0.50, 0.68, 0.75, 0.88] | Red-string 'conspiracy board' on the map is a modern TV trope and a cliché. | Replace the string with pencil annotations, pins or tracing-paper overlays. |
-| AEV-ART-INC-0077-D02 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy gold speckle/glitter particles over the whole image, including faces and fur, read as noise. The same artifact appears in IMG-124 and IMG-134. | Remove or strongly reduce the speckle overlay. |
-| AEV-ART-INC-0077-D03 | Minor | R1 | lower centre [0.20, 0.82, 0.75, 1.00] | Notes are pseudo-handwriting gibberish when zoomed. | Make them legibly period-appropriate (short notes) or soften with depth of field. |
-| AEV-ART-INC-0077-D04 | Minor | R6 | upper right [0.75, 0.00, 0.82, 0.30] | The lit Gothic tower through the window looks European (cathedral or town-hall style) rather than Chicago. | Replace with a Chicago landmark of 1927 or generic masonry towers. |
-| AEV-ART-INC-0077-D05 | Observation | R0 | lower centre [0.33, 0.60, 0.62, 0.78] | Hands checked: the woman's pointing hand and the man's spread hand on the table are correct. | None. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:** figures and map
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0077-D01 resolved: Replace the string with pencil annotations, pins or tracing-paper overlays.
-  - AEV-ART-INC-0077-D02 resolved: Remove or strongly reduce the speckle overlay.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
 ### 6. AEV-ART-INC-0045 — Art Deco card back: gold impossible-geometry figure over a celestial/world-map field on navy
@@ -180,22 +189,28 @@ Entries requiring work: 143.
 - **Variant:** AEV-ART-BRAND-0013-PV01
 - **Source file:** `artwork/incoming/6248005A-3DE3-4114-B8E7-B5066443AF86.webp` (original filename `6248005A-3DE3-4114-B8E7-B5066443AF86.webp`)
 - **Source SHA-256:** `dc3b7e751001b4b59b11cfb5ba0e7fa12e1817d35eafe945aa4b0d817a1e3cad`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0013 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0013 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0045-D02 | Major | R5 | whole image [0.00, 0.00, 1.00, 1.00] | Raster AI render with grunge texture and slight asymmetries; card backs must be perfectly symmetrical and print-precise. | Rebuild as vector with exact symmetry, bleed and safe zone. |
+| AEV-ART-INC-0045-D04 | Major | R5 | whole image [0.00, 0.00, 1.00, 1.00] | The design is not 180-degree rotationally symmetric: the central figure and the map continents change under rotation, so the card's orientation would be identifiable in play (audit finding). | Construct the card back as a vector master with exact 180-degree rotational symmetry and uniform borders. |
 | AEV-ART-INC-0045-D01 | Moderate | R5 | lower centre [0.15, 0.60, 0.85, 0.75] | Scale ring contains pseudo-letters. | Replace with clean tick marks or real numerals in vector rebuild. |
 | AEV-ART-INC-0045-D03 | Minor | R5 | middle centre [0.25, 0.30, 0.75, 0.75] | Impossible figure has inconsistent bar joins/thicknesses in places. | Redraw as a clean, deliberate impossible figure. |
 
 - **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
-- **Must remain unchanged:** concept, palette
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Must remain unchanged:**
+  - concept, palette
+  - Concept and palette direction
+- **Historical requirements:** Not a period scene: no 1927 material-culture requirement. Avoid conventional occult iconography and assign no canonical meaning to the emblem (sophisticated-occult-direction.md).
+- **Artistic requirements:**
+  - Distinctive original mark; one-colour, two-colour and full-colour versions; legible at 16, 32 and 64 px; editable SVG master preserved with rejected concepts (WEB-ID-006/007, WEB-VIS-017).
+  - Card back: exact 180-degree rotational symmetry, uniform borders, no identifying irregularities, and clear World versus Agency distinction (World #783B40, Agency #23494D per scripts/generate-cards.fsx).
 - **Acceptance criteria:**
   - AEV-ART-INC-0045-D02 resolved: Rebuild as vector with exact symmetry, bleed and safe zone.
+  - AEV-ART-INC-0045-D04 resolved: Construct the card back as a vector master with exact 180-degree rotational symmetry and uniform borders.
   - AEV-ART-INC-0045-D01 resolved: Replace with clean tick marks or real numerals in vector rebuild.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -206,26 +221,31 @@ Entries requiring work: 143.
 
 ### 7. AEV-ART-INC-0120 — Card back design with Art Deco gold geometry on oxblood leather
 
-- **Priority:** P3 (moderate defect) (category 5, World and Agency card backs)
+- **Priority:** P2 (major defect) (category 5, World and Agency card backs)
 - **Variant:** AEV-ART-BRAND-0014-PV01
 - **Source file:** `artwork/incoming/F7E1C94C-5E62-4704-A943-60AA0C59CB1C.webp` (original filename `F7E1C94C-5E62-4704-A943-60AA0C59CB1C.webp`)
 - **Source SHA-256:** `47f1464779774b61dd74f149318cdbc83681104f21bb54b0eb221f969865cefd`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0014 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0014 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
+| AEV-ART-INC-0120-D03 | Major | R5 | whole image [0.00, 0.00, 1.00, 1.00] | The design is not 180-degree rotationally symmetric: the laurels point up and the central star is lopsided, so the card's orientation would be identifiable in play (audit finding). | Construct the card back as a vector master with exact 180-degree rotational symmetry, a centred star and uniform borders. |
 | AEV-ART-INC-0120-D01 | Moderate | R5 | whole image [0.00, 0.00, 1.00, 1.00] | Oversharpened grunge texture; raster. | Vectorise and use controlled texture. |
 | AEV-ART-INC-0120-D02 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Orange-saturated gold vs Aged Brass. | Align palette. |
 
 - **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
-- **Must remain unchanged:** Design
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Must remain unchanged:**
+  - Concept and palette direction
+  - Design
+- **Historical requirements:** Not a period scene: no 1927 material-culture requirement. Avoid conventional occult iconography and assign no canonical meaning to the emblem (sophisticated-occult-direction.md).
 - **Artistic requirements:**
   - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+  - Distinctive original mark; one-colour, two-colour and full-colour versions; legible at 16, 32 and 64 px; editable SVG master preserved with rejected concepts (WEB-ID-006/007, WEB-VIS-017).
+  - Card back: exact 180-degree rotational symmetry, uniform borders, no identifying irregularities, and clear World versus Agency distinction (World #783B40, Agency #23494D per scripts/generate-cards.fsx).
 - **Acceptance criteria:**
+  - AEV-ART-INC-0120-D03 resolved: Construct the card back as a vector master with exact 180-degree rotational symmetry, a centred star and uniform borders.
   - AEV-ART-INC-0120-D01 resolved: Vectorise and use controlled texture.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -274,7 +294,7 @@ Entries requiring work: 143.
 - **Variant:** AEV-ART-CHR-0008-PV01
 - **Source file:** `artwork/incoming/2504145C-3364-48B2-864E-17764B1D6A9A.webp` (original filename `2504145C-3364-48B2-864E-17764B1D6A9A.webp`)
 - **Source SHA-256:** `16872d7a3bb8c5db8e83672ff698de0fa9fc595736cf3ed13bf72c6cc90bb54b`
-- **Original / current assignment:** unknown / AEV-ART-CHR-0008 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-CHR-0008 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -313,7 +333,7 @@ Entries requiring work: 143.
 - **Variant:** unknown
 - **Source file:** `artwork/incoming/4BCF4BEB-42C4-4C98-9687-4D8BE8A1CAF3.webp` (original filename `4BCF4BEB-42C4-4C98-9687-4D8BE8A1CAF3.webp`)
 - **Source SHA-256:** `a5bd6b45f118194d68a82ca7ba77a8c20ecf2471f8216bdb13cc685f38d7a326`
-- **Original / current assignment:** unknown / unknown (confidence Low)
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -350,7 +370,7 @@ Entries requiring work: 143.
 - **Variant:** AEV-ART-BRAND-0007-PV02
 - **Source file:** `artwork/incoming/81C73AD4-4EF6-4A81-82E3-8DC877D06391.webp` (original filename `81C73AD4-4EF6-4A81-82E3-8DC877D06391.webp`)
 - **Source SHA-256:** `466cc4c48b802aa1bc95408276d18c01216c180a33a73d13fc9a378d41cb2e48`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0007 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -359,7 +379,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0063-D03 | Major | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Overcrowded, theme-park 'Chicago 1920s' collage (sax player, Red Cross tent, flags, flowers); weak focal point. | Simplify background, focus the team and the plan. |
 | AEV-ART-INC-0063-D01 | Moderate | R1 | upper left [0.16, 0.04, 0.22, 0.22] | 'CHICAGO 1927' banner is an on-the-nose caption inside the scene. | Remove or replace with a plausible event banner. |
 | AEV-ART-INC-0063-D02 | Moderate | R6 | upper centre [0.05, 0.00, 1.00, 0.45] | Geographic composite: Art Institute-style lion, Tribune Tower, Wrigley clock tower and an elevated train all in one plaza; these are not co-visible this way. | Choose one real vantage or accept as stylised; research layout. |
-| AEV-ART-INC-0063-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
+| AEV-ART-INC-0063-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:** composition, figures, lighting
@@ -374,7 +394,6 @@ Entries requiring work: 143.
   - AEV-ART-INC-0063-D03 resolved: Simplify background, focus the team and the plan.
   - AEV-ART-INC-0063-D01 resolved: Remove or replace with a plausible event banner.
   - AEV-ART-INC-0063-D02 resolved: Choose one real vantage or accept as stylised; research layout.
-  - AEV-ART-INC-0063-D04 resolved: Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -385,52 +404,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 12. AEV-ART-INC-0108 — Group of six investigators react to a spatial rupture showing an inverted city overhead
-
-- **Priority:** P2 (major defect) (category 6, Recurring character portraits and ensemble)
-- **Variant:** AEV-ART-BRAND-0007-PV05
-- **Source file:** `artwork/incoming/DCDCA094-CF89-441C-AE7B-9E1DEB3868FB.webp` (original filename `DCDCA094-CF89-441C-AE7B-9E1DEB3868FB.webp`)
-- **Source SHA-256:** `ca0253f0bcec7f7287273c7e12ef780a5d3da0ced9a1dc858f8daf4fd4c7d066`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0007 (confidence Medium)
-- **Intended usage:** cover, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0108-D02 | Major | R2 | upper right [0.40, 0.00, 1.00, 0.40] | Prismatic sparkle lines and brass armillary/recorder = gratuitous glow and steampunk brass. | Render rift as clean impossible geometry without sparkle; reduce brass props. |
-| AEV-ART-INC-0108-D01 | Moderate | R2 | middle centre [0.00, 0.10, 1.00, 0.70] | Six faces stacked with little depth and all looking different directions; crowded 'movie poster' composition with weak focal point. | Reduce cast or stage around a clear focal action. |
-| AEV-ART-INC-0108-D04 | Moderate | R5 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle 'glitter' noise over skin, fabric and background (generation/upscale artifact); reads as dirt at 100% and degrades faces. | Denoise/clean speckle pass (or regenerate without sparkle texture) while preserving painterly detail. |
-| AEV-ART-INC-0108-D03 | Minor | R1 | lower right [0.60, 0.68, 0.80, 0.80] | Central woman's outstretched arm is elongated. | Shorten arm. |
-
-- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
-- **Must remain unchanged:**
-  - Everything else
-  - Composition, figures, palette
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Supernatural effects restrained with readable visual logic; no gratuitous glow or glowing runes (WEB-ID-014).
-  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
-  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0108-D02 resolved: Render rift as clean impossible geometry without sparkle; reduce brass props.
-  - AEV-ART-INC-0108-D01 resolved: Reduce cast or stage around a clear focal action.
-  - AEV-ART-INC-0108-D04 resolved: Denoise/clean speckle pass (or regenerate without sparkle texture) while preserving painterly detail.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 13. AEV-ART-INC-0020 — Female aviator in leather jacket and goggles leaning against an aircraft in a hangar
+### 12. AEV-ART-INC-0020 — Female aviator in leather jacket and goggles leaning against an aircraft in a hangar
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0018-PV01
 - **Source file:** `artwork/incoming/337A529A-9E2D-423C-B32E-E1FA58DCFAF1.webp` (original filename `337A529A-9E2D-423C-B32E-E1FA58DCFAF1.webp`)
 - **Source SHA-256:** `54330109da5d817a050882b83ec0cce1643edef3e912cd6909ae5e0a9bdbba28`
-- **Original / current assignment:** unknown / AEV-ART-CHR-0018 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-CHR-0018 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -466,13 +446,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 14. AEV-ART-INC-0035 — Three-quarter-length portrait of a young woman leaning against a curio-shop window on a rainy Chicago street a
+### 13. AEV-ART-INC-0035 — Three-quarter-length portrait of a young woman leaning against a curio-shop window on a rainy Chicago street a
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0003-PV01
 - **Source file:** `artwork/incoming/50A73F86-A2FF-4C6A-9197-F97089196EB4.webp` (original filename `50A73F86-A2FF-4C6A-9197-F97089196EB4.webp`)
 - **Source SHA-256:** `b8f8284d6907f9a3d1de6f38f553197a766e276c5f4028a05ebd08919d117848`
-- **Original / current assignment:** unknown / AEV-ART-CHR-0003 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-CHR-0003 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -502,13 +482,13 @@ Entries requiring work: 143.
   - OR-04: owner decision on recurring-character continuity references
   - OR-01: repository visibility and storage of unapproved originals
 
-### 15. AEV-ART-INC-0061 — Six-person investigator ensemble posed on an autumn sidewalk before a stone building
+### 14. AEV-ART-INC-0061 — Six-person investigator ensemble posed on an autumn sidewalk before a stone building
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-BRAND-0007-PV01
 - **Source file:** `artwork/incoming/7D0CCD6D-2578-4C92-8B8F-91B50E257153.webp` (original filename `7D0CCD6D-2578-4C92-8B8F-91B50E257153.webp`)
 - **Source SHA-256:** `62131b363f9895a66133b9bed920535215c248ab2f597332b1924630c0b0f63f`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0007 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -548,20 +528,20 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 16. AEV-ART-INC-0064 — Six investigators confer over maps, photographs and a gold amulet at a table in a glamorous jazz club
+### 15. AEV-ART-INC-0064 — Six investigators confer over maps, photographs and a gold amulet at a table in a glamorous jazz club
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-BRAND-0007-PV03
 - **Source file:** `artwork/incoming/81EF58D3-507A-47FA-ABC0-FF7314899050.webp` (original filename `81EF58D3-507A-47FA-ABC0-FF7314899050.webp`)
 - **Source SHA-256:** `e09795afdf80e12b96bf481fec6a18f0586a6c303d2b8faf80d9ae5823b06fde`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0007 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0064-D01 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Especially heavy on the tweed jackets. | Denoise. |
 | AEV-ART-INC-0064-D02 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Overall gold-brown saturation with violet glitz; the scene is heavily sepia-warm and glossy, closer to a Gatsby pastiche than restrained 'sophisticated occult'. | Cool the background toward Deep Petrol and Midnight Ink, reduce gold glitter and keep warm light on the table only. |
+| AEV-ART-INC-0064-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Especially heavy on the tweed jackets. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 | AEV-ART-INC-0064-D03 | Minor | R1 | lower centre [0.20, 0.55, 0.85, 0.95] | Spreading secret maps and an amulet openly in a crowded club is narratively odd. Expressions are suitably engaged, but the poses feel arranged for camera. | Optionally move the group to a booth with partial cover or reduce visible crowd proximity. |
 | AEV-ART-INC-0064-D04 | Minor | R1 | middle right [0.72, 0.45, 0.85, 0.72] | The table lamp glows very bright relative to the scene. | Reduce lamp bloom. |
 
@@ -574,7 +554,6 @@ Entries requiring work: 143.
   - Avoid ubiquitous darkness/sepia; darkness is thematic (WEB-ID-011).
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0064-D01 resolved: Denoise.
   - AEV-ART-INC-0064-D02 resolved: Cool the background toward Deep Petrol and Midnight Ink, reduce gold glitter and keep warm light on the table only.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -583,13 +562,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 17. AEV-ART-INC-0097 — Six researchers gathered around a table examining a gilded engraved dodecahedron
+### 16. AEV-ART-INC-0097 — Six researchers gathered around a table examining a gilded engraved dodecahedron
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-BRAND-0007-PV04
 - **Source file:** `artwork/incoming/C48ADA9F-5266-459C-B757-954CA0B47A1F.webp` (original filename `C48ADA9F-5266-459C-B757-954CA0B47A1F.webp`)
 - **Source SHA-256:** `28395e12995a91f0cb500d6416f9cf40da5e667233a0517737207f949c4c687a`
-- **Original / current assignment:** unknown / AEV-ART-BRAND-0007 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-BRAND-0007 (confidence Medium)
 - **Intended usage:** card_art, cover, interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -597,7 +576,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0097-D01 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Crowded, faces stacked, cluttered table. | Reduce cast or space figures. |
 | AEV-ART-INC-0097-D02 | Moderate | R2 | upper right [0.50, 0.10, 1.00, 0.45] | Glowing gold wall linework and brass clutter. | Remove glow, reduce brass. |
-| AEV-ART-INC-0097-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0097-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
@@ -620,13 +599,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 18. AEV-ART-INC-0119 — Young Black man in a charcoal three-piece suit seated at a piano in a jazz club, smiling at the viewer
+### 17. AEV-ART-INC-0119 — Young Black man in a charcoal three-piece suit seated at a piano in a jazz club, smiling at the viewer
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0013-PV02
 - **Source file:** `artwork/incoming/F6F3748D-E04F-47A4-876E-C9B5835C1F41.webp` (original filename `F6F3748D-E04F-47A4-876E-C9B5835C1F41.webp`)
 - **Source SHA-256:** `688d091c4e35657855ffbb28e8465dbcdafefbc9b463e2449ceb6eca9f58d59b`
-- **Original / current assignment:** unknown / AEV-ART-CHR-0013 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-CHR-0013 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -655,13 +634,13 @@ Entries requiring work: 143.
   - OR-04: owner decision on recurring-character continuity references
   - OR-01: repository visibility and storage of unapproved originals
 
-### 19. AEV-ART-INC-0121 — A woman engineer at a lab bench holds an old photograph of a stone archway, hand on a schematic
+### 18. AEV-ART-INC-0121 — A woman engineer at a lab bench holds an old photograph of a stone archway, hand on a schematic
 
 - **Priority:** P3 (moderate defect) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0005-PV01
 - **Source file:** `artwork/incoming/F93847C2-0AF4-4014-871A-CDECEAAC35E5.webp` (original filename `F93847C2-0AF4-4014-871A-CDECEAAC35E5.webp`)
 - **Source SHA-256:** `6b26904110ce44655ed6e2d364772729d9740e73ce6e2e232c9c0ecac6cc52c5`
-- **Original / current assignment:** unknown / AEV-ART-CHR-0005 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-CHR-0005 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -699,7 +678,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 20. AEV-ART-CHR-0006-V001 — Three-quarter-length painted portrait of a young man holding a notebook and pen, fedora in hand
+### 19. AEV-ART-CHR-0006-V001 — Three-quarter-length painted portrait of a young man holding a notebook and pen, fedora in hand
 
 - **Priority:** P4 (minor defects) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0006-V001
@@ -732,13 +711,13 @@ Entries requiring work: 143.
   - OR-04: owner decision on recurring-character continuity references
   - OR-01: repository visibility and storage of unapproved originals
 
-### 21. AEV-ART-INC-0095 — Three-quarter portrait of a young Black man in a tweed suit holding a folio of sheet music
+### 20. AEV-ART-INC-0095 — Three-quarter portrait of a young Black man in a tweed suit holding a folio of sheet music
 
 - **Priority:** P4 (minor defects) (category 6, Recurring character portraits and ensemble)
 - **Variant:** AEV-ART-CHR-0013-PV01
 - **Source file:** `artwork/incoming/C24A1133-1372-4E7B-A0FA-D3900354C056.webp` (original filename `C24A1133-1372-4E7B-A0FA-D3900354C056.webp`)
 - **Source SHA-256:** `afd599bee5407939665a4589b899088738840036cb41f4b8b02c9d79268e3cff`
-- **Original / current assignment:** unknown / AEV-ART-CHR-0013 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-CHR-0013 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -765,13 +744,13 @@ Entries requiring work: 143.
   - OR-04: owner decision on recurring-character continuity references
   - OR-01: repository visibility and storage of unapproved originals
 
-### 22. AEV-ART-INC-0025 — Brass-and-iron optical apparatus with prisms whose large lens shows an impossible landscape instead of the roo
+### 21. AEV-ART-INC-0025 — Brass-and-iron optical apparatus with prisms whose large lens shows an impossible landscape instead of the roo
 
 - **Priority:** P1 (critical defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0007-PV01
 - **Source file:** `artwork/incoming/42B6F118-0A83-43B0-A74D-F3F53DE535B0.webp` (original filename `42B6F118-0A83-43B0-A74D-F3F53DE535B0.webp`)
 - **Source SHA-256:** `b8330a0c5059a0e0e1216e56e8dfb991298510b25e001d370378049c03e75f7f`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0007 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0007 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -803,13 +782,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 23. AEV-ART-INC-0002 — Woman examining an engraved gold amulet on a chain, surrounded by four men in a grand library
+### 22. AEV-ART-INC-0002 — Woman examining an engraved gold amulet on a chain, surrounded by four men in a grand library
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0011-PV01
 - **Source file:** `artwork/incoming/031159F9-6FEC-43F6-A41B-3B4B49F1DCFA.webp` (original filename `031159F9-6FEC-43F6-A41B-3B4B49F1DCFA.webp`)
 - **Source SHA-256:** `1376f44c5f6e4a62bc61dd4e35fbfe016e7ec5f76d524b4d35e916b9e73dceaa`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0011 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0011 (confidence Medium)
 - **Intended usage:** social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -840,31 +819,31 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 24. AEV-ART-INC-0003 — Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city
+### 23. AEV-ART-INC-0003 — Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0002-PV01
 - **Source file:** `artwork/incoming/0A424B28-9CE9-4D58-BF5D-37D9454A7C2F.webp` (original filename `0A424B28-9CE9-4D58-BF5D-37D9454A7C2F.webp`)
 - **Source SHA-256:** `37f2432cc711c1fc3afe9f5807c8247948eaafa9694fce547b31b3ce8ea32287`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0002 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0002 (confidence Medium)
 - **Intended usage:** social
 - **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0003-D01 | Major | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
 | AEV-ART-INC-0003-D02 | Major | R3 | middle centre [0.32, 0.03, 0.82, 0.83] | Excessive steampunk brass/copper machinery (pistons, rivets, coils) and a glowing violet vortex - both explicitly on the brand avoid list. | Redesign apparatus as a plausible 1927 electrical-laboratory instrument (bakelite, enamel, wiring, modest copper ring) and replace the vortex with a restrained spatial anomaly (e.g., the ring frames a view with incompatible perspective/light, no glow). |
 | AEV-ART-INC-0003-D03 | Major | R2 | middle centre [0.45, 0.18, 0.66, 0.62] | Portal content is a Disney-like fairy-tale castle with waterfall - generic fantasy. | Replace portal view with a subtle, grounded impossible place (e.g., the same room from an impossible angle, or a coherent but alien landscape) in restrained palette. |
 | AEV-ART-INC-0003-D04 | Moderate | R1 | upper right [0.73, 0.22, 0.81, 0.36] | Pressure gauge face shows malformed pseudo-numerals. | Repaint dial with clean 0-100 numerals and a period maker-free face. |
 | AEV-ART-INC-0003-D05 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Over-saturated amber/copper grade; lacks palette discipline (Midnight Ink/Deep Petrol/Ivory absent). | Regrade toward brand palette with cooler shadows and neutral highlights. |
+| AEV-ART-INC-0003-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
 
 - **Requested outcome:** Replace with a new original generation that fulfils the assignment without the listed failures.
 - **Must remain unchanged:**
-  - Composition, figure poses, operator's hand on the knob
   - Three-figure staging and window skyline
   - Ring frame
   - Gauge housing
   - Lighting direction
+  - Composition, figure poses, operator's hand on the knob
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:**
   - Apparatus design: Steampunk Victorian aesthetic rather than 1920s electrical engineering; stylistic mismatch, not a datable anachronism.
@@ -876,7 +855,6 @@ Entries requiring work: 143.
   - Avoid generic fantasy imagery; prefer subtle Spatial Dissonance (WEB-VIS-012, SD-001).
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0003-D01 resolved: Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity.
   - AEV-ART-INC-0003-D02 resolved: Redesign apparatus as a plausible 1927 electrical-laboratory instrument (bakelite, enamel, wiring, modest copper ring) and replace the vortex with a restrained spatial anomaly (e.g., the ring frames a view with incompatible perspective/light, no glow).
   - AEV-ART-INC-0003-D03 resolved: Replace portal view with a subtle, grounded impossible place (e.g., the same room from an impossible angle, or a coherent but alien landscape) in restrained palette.
   - AEV-ART-INC-0003-D04 resolved: Repaint dial with clean 0-100 numerals and a period maker-free face.
@@ -887,15 +865,15 @@ Entries requiring work: 143.
 - **Dependencies:** OR-01: repository visibility and storage of unapproved originals
 - **Self-contained regeneration brief (text only, no image inputs):**
 
-  > Original Aevor illustration for AEV-ART-MAG-0002 (Copper Window operation). Editorial painterly realism, historically grounded 1927 setting. Subject: Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city. Setting: Private laboratory/study with bookshelves, window overlooking a gothic-tower skyline. Action: A researcher tunes a large ring-shaped device that opens a luminous window onto another world while two colleagues watch.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain; Excessive steampunk brass/copper machinery (pistons, rivets, coils) and a glowing violet vortex - both explicitly on the brand avoid list; Portal content is a Disney-like fairy-tale castle with waterfall - generic fantasy; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
+  > Original Aevor illustration for AEV-ART-MAG-0002 (Copper Window operation). Editorial painterly realism, historically grounded 1927 setting. Subject: Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city. Setting: Private laboratory/study with bookshelves, window overlooking a gothic-tower skyline. Action: A researcher tunes a large ring-shaped device that opens a luminous window onto another world while two colleagues watch.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Excessive steampunk brass/copper machinery (pistons, rivets, coils) and a glowing violet vortex - both explicitly on the brand avoid list; Portal content is a Disney-like fairy-tale castle with waterfall - generic fantasy; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 25. AEV-ART-INC-0005 — Young woman in an oxblood cloche reaching toward a large copper-framed oval portal/lens that shows a fantasy c
+### 24. AEV-ART-INC-0005 — Young woman in an oxblood cloche reaching toward a large copper-framed oval portal/lens that shows a fantasy c
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0002-PV02
 - **Source file:** `artwork/incoming/1027F04D-E32C-4BB5-BBDA-A69F8654F670.webp` (original filename `1027F04D-E32C-4BB5-BBDA-A69F8654F670.webp`)
 - **Source SHA-256:** `1abb2779922b84cb3e1f06b7f8d9e714d243ae2b9766d7002377d924c39497ce`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0002 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0002 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -905,7 +883,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0005-D02 | Major | R2 | middle right [0.48, 0.00, 1.00, 0.85] | Excessive steampunk brass: riveted copper ring, pipework, armillary, glowing lantern tube - violates 'no excessive steampunk/brass'. | Reduce to a credible 1927 laboratory instrument (bakelite/black enamel panels, few brass fittings), remove decorative pipes and armillary. |
 | AEV-ART-INC-0005-D04 | Moderate | R2 | middle centre [0.52, 0.15, 0.75, 0.68] | Glowing luminous portal surface = gratuitous magical glow. | Lower luminance so the portal reads as optical rather than emissive. |
 | AEV-ART-INC-0005-D03 | Minor | R1 | middle right [0.81, 0.30, 0.88, 0.42] | Clock/gauge dial numerals malformed. | Correct dial to legible 1-12 numerals or a plain graduated scale. |
-| AEV-ART-INC-0005-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0005-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
@@ -935,13 +913,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 26. AEV-ART-INC-0013 — A large copper ring apparatus on twin cast pedestals whose circular aperture shows a distant fantastical lands
+### 25. AEV-ART-INC-0013 — A large copper ring apparatus on twin cast pedestals whose circular aperture shows a distant fantastical lands
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0001-PV01
 - **Source file:** `artwork/incoming/29B20D75-B3BB-4328-91C5-67C088D518DC.webp` (original filename `29B20D75-B3BB-4328-91C5-67C088D518DC.webp`)
 - **Source SHA-256:** `38fb8753510d4428ac823e0458225974dacd339ac4498aa76171faf275e36079`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0001 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0001 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -950,7 +928,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0013-D01 | Major | R2 | middle centre [0.15, 0.00, 0.85, 0.78] | Excess riveted copper and brass, coil column, tubing and gears push it into generic steampunk. The brand explicitly avoids excessive steampunk brass. | Redesign the apparatus as plausible 1927 laboratory engineering: enamelled or blackened steel frame, porcelain insulators, Bakelite knobs, fewer rivets, no decorative gears. Keep one copper ring as the signature element. |
 | AEV-ART-INC-0013-D02 | Moderate | R2 | middle centre [0.42, 0.14, 0.70, 0.62] | Violet sparkle and glow inside the ring, plus the glowing crystal, read as gratuitous magical glow; the fantasy vista is generic (Gothic spires, aqueduct, waterfall). | Make the window view subtle and physically lit (same daylight as the vista, no sparkle). Show a specific, plausible-but-wrong place (e.g. the same lab seen from an impossible angle, or a real but distant locale) rather than a fantasy castle. |
 | AEV-ART-INC-0013-D03 | Moderate | R1 | middle centre [0.48, 0.27, 0.83, 0.72] | Gauge numerals and engraved plaques are malformed gibberish glyphs. | Replace the gauge face with a clean period dial (0–10 or a voltage scale) and the plaques with blank or legible period maker plates. |
-| AEV-ART-INC-0013-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. | Denoise or regenerate without the speckle overlay. |
+| AEV-ART-INC-0013-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise or regenerate without the speckle overlay. |
 | AEV-ART-INC-0013-D05 | Minor | R6 | upper right [0.70, 0.00, 1.00, 0.35] | Night skyline through the window shows floodlit spire tops (one resembles a 1930s Art Deco crown); the city identity and 1927 plausibility are uncertain. | Replace with 1927-plausible Chicago night silhouettes (e.g. Wrigley Building tower, Tribune Tower) or obscure it with rain or reflections. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
@@ -968,7 +946,6 @@ Entries requiring work: 143.
   - AEV-ART-INC-0013-D01 resolved: Redesign the apparatus as plausible 1927 laboratory engineering: enamelled or blackened steel frame, porcelain insulators, Bakelite knobs, fewer rivets, no decorative gears. Keep one copper ring as the signature element.
   - AEV-ART-INC-0013-D02 resolved: Make the window view subtle and physically lit (same daylight as the vista, no sparkle). Show a specific, plausible-but-wrong place (e.g. the same lab seen from an impossible angle, or a real but distant locale) rather than a fantasy castle.
   - AEV-ART-INC-0013-D03 resolved: Replace the gauge face with a clean period dial (0–10 or a voltage scale) and the plaques with blank or legible period maker plates.
-  - AEV-ART-INC-0013-D04 resolved: Denoise or regenerate without the speckle overlay.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -977,13 +954,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 27. AEV-ART-INC-0019 — Leather-and-brass cased instrument with twin copper coils, gauge and large compass-rose dial
+### 26. AEV-ART-INC-0019 — Leather-and-brass cased instrument with twin copper coils, gauge and large compass-rose dial
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0008-PV01
 - **Source file:** `artwork/incoming/30F154E7-ECD2-4105-A58F-3851041C1522.webp` (original filename `30F154E7-ECD2-4105-A58F-3851041C1522.webp`)
 - **Source SHA-256:** `0702cd057d05c546a386cd790cb4222162e9ec3a252f680f31ccd7192fef3db0`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0008 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0008 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -992,13 +969,15 @@ Entries requiring work: 143.
 | AEV-ART-INC-0019-D01 | Major | R2 | middle centre [0.20, 0.00, 0.70, 0.80] | Steampunk aesthetic: brass corner caps, exposed Tesla-style copper coils, riveted porthole dial - excessive brass. | Redesign as credible 1927 radio-era instrument (bakelite panel, black crinkle finish, few nickel fittings). |
 | AEV-ART-INC-0019-D02 | Moderate | R1 | middle centre [0.33, 0.37, 0.66, 0.71] | Gauge numerals, knob labels and nameplate are malformed glyphs. | Replace with legible plausible scales or leave clean blank plates. |
 | AEV-ART-INC-0019-D03 | Minor | R6 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy brown/sepia palette. | Cool the background. |
-| AEV-ART-INC-0019-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0019-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0019-D05 | Minor | R1 | middle right [0.78, 0.47, 0.98, 0.66] | Headphones have padded over-ear cushions and a modern-style yoke; 1920s radio headphones were thin metal cans on a wire or strap band (audit finding). | Repaint as period headphones with thin metal earpieces on a narrow band. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
   - Twin-coil concept, headphones, desk setting
   - Dial layout
   - Composition, lighting, colour
+  - Instrument and operator
 - **Historical requirements:**
   - Twin exposed coils on carry case: Fantasy/steampunk rather than period engineering
   - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
@@ -1018,46 +997,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 28. AEV-ART-INC-0024 — Two researchers comparing a normal seedling with a fractal-branching altered plant under bell jars
-
-- **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
-- **Variant:** AEV-ART-MAG-0015-PV02
-- **Source file:** `artwork/incoming/42965516-2845-4ADF-AEFF-8F64C7FE0DA0.webp` (original filename `42965516-2845-4ADF-AEFF-8F64C7FE0DA0.webp`)
-- **Source SHA-256:** `16ff70ff957f97d73451ef43f1f82c9f3f8876deb94d358efa7a1a02ab4c8abb`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0015 (confidence High)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0024-D01 | Major | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
-| AEV-ART-INC-0024-D02 | Minor | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Warm amber grade dominates; palette lacks cool brand tones. | Introduce Deep Petrol/Midnight Ink in shadows. |
-| AEV-ART-INC-0024-D03 | Observation | R1 | lower centre [0.25, 0.72, 0.82, 1.00] | Notebook pseudo-script legible as fake when zoomed. | Optional: replace with real handwritten notes or soften. |
-
-- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
-- **Must remain unchanged:**
-  - Faces, bell-jar comparison, composition
-  - All content
-  - Layout
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0024-D01 resolved: Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 29. AEV-ART-INC-0038 — Young man using tweezers to hold a crystal over a small lit brass dish apparatus while an older bearded mentor
+### 27. AEV-ART-INC-0038 — Young man using tweezers to hold a crystal over a small lit brass dish apparatus while an older bearded mentor
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0016-PV01
 - **Source file:** `artwork/incoming/57C4848A-4D29-48EC-983F-967C2AF2ECE2.webp` (original filename `57C4848A-4D29-48EC-983F-967C2AF2ECE2.webp`)
 - **Source SHA-256:** `98e3e5468e7fb41f181b817e7558585b4f56578a766049a46f93b401a031ffc6`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0016 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0016 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1065,7 +1011,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0038-D01 | Major | R1 | upper right [0.84, 0.10, 1.00, 0.45] | Chalkboard shows star polygons inscribed in circles — reads as pentagram/hexagram occult sigils (avoid list). | Replace with engineering/geometric diagrams (waveforms, polyhedra, circuit sketches). |
 | AEV-ART-INC-0038-D02 | Moderate | R1 | middle right [0.84, 0.08, 1.00, 0.95] | Chalkboard writing is gibberish pseudo-script. | Replace with legible plausible equations or keep fully illegible chalk smudges. |
-| AEV-ART-INC-0038-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. | Denoise / re-render without speckle; keep painterly texture. |
+| AEV-ART-INC-0038-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle; keep painterly texture. |
 | AEV-ART-INC-0038-D04 | Minor | R2 | upper left [0.00, 0.00, 0.35, 0.60] | Brass desk lamp, armillary, crystals — heavy 'brass and crystals' trope clutter. | Reduce brass props; introduce petrol/silver tones. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -1084,7 +1030,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0038-D01 resolved: Replace with engineering/geometric diagrams (waveforms, polyhedra, circuit sketches).
   - AEV-ART-INC-0038-D02 resolved: Replace with legible plausible equations or keep fully illegible chalk smudges.
-  - AEV-ART-INC-0038-D03 resolved: Denoise / re-render without speckle; keep painterly texture.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -1092,13 +1037,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 30. AEV-ART-INC-0050 — Still life of 1920s expedition gear on a rustic table before alpine mountains
+### 28. AEV-ART-INC-0050 — Still life of 1920s expedition gear on a rustic table before alpine mountains
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0005-PV01
 - **Source file:** `artwork/incoming/6AA1A5B2-4479-4175-8343-16FD1E4FE4FD.webp` (original filename `6AA1A5B2-4479-4175-8343-16FD1E4FE4FD.webp`)
 - **Source SHA-256:** `2c56f47601b753309b88fbc6ce3ad9fce2b0586782e2e512f9723663b0abb86b`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0005 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0005 (confidence High)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -1127,47 +1072,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 31. AEV-ART-INC-0051 — Portrait of a bespectacled woman physician-researcher at her desk
-
-- **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
-- **Variant:** unknown
-- **Source file:** `artwork/incoming/6E1BE97D-CF0C-4ADE-8B97-B0BADB00AE8E.webp` (original filename `6E1BE97D-CF0C-4ADE-8B97-B0BADB00AE8E.webp`)
-- **Source SHA-256:** `f82e2d07426e7133cfec7e496801ba82c335b20ee40a320c7ee69de8b7be1a74`
-- **Original / current assignment:** unknown / unknown (confidence Low)
-- **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0051-D01 | Major | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
-| AEV-ART-INC-0051-D02 | Minor | R1 | lower right [0.45, 0.82, 0.95, 1.00] | Notebook contains pseudo-letters. | Replace with plausible handwriting or blur. |
-
-- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
-- **Must remain unchanged:**
-  - Face, pose, props
-  - Notebook placement
-- **Character continuity:**
-  - Figure "East Asian woman ~30-35, round wire glasses, freckles, curly dark hair in loose updo, line" is a Medium-confidence candidate for Lillian Chen. Do not alter the face, hair or build. Continuity is unapproved: see the character continuity report.
-  - Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0051-D01 resolved: Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-04: owner decision on recurring-character continuity references
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 32. AEV-ART-INC-0053 — Man and woman operating a portable suitcase apparatus aimed at an iridescent shimmering veil inside a ruined s
+### 29. AEV-ART-INC-0053 — Man and woman operating a portable suitcase apparatus aimed at an iridescent shimmering veil inside a ruined s
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** unknown
 - **Source file:** `artwork/incoming/71A180CF-7E2D-4243-B920-74F50CCB608F.webp` (original filename `71A180CF-7E2D-4243-B920-74F50CCB608F.webp`)
 - **Source SHA-256:** `d1ad3cf72bac9e587611d6d243b6b42d86a783e44a89ed2adc275a1ef2a45be1`
-- **Original / current assignment:** unknown / unknown (confidence Low)
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -1177,7 +1088,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0053-D02 | Moderate | R6 | upper right [0.70, 0.00, 1.00, 0.50] | Skyline includes an Empire State-like setback tower (built 1931) / New York-style spires rather than Chicago. | Replace with 1927 Chicago skyline (Tribune Tower, Wrigley Building, Jewelers Building). |
 | AEV-ART-INC-0053-D03 | Moderate | R2 | middle centre [0.40, 0.42, 0.82, 0.90] | Apparatus with brass porthole and glowing bulbs leans steampunk. | Simplify to period radio-style instrument. |
 | AEV-ART-INC-0053-D04 | Minor | R1 | middle centre [0.55, 0.45, 0.72, 0.62] | Woman's second hand hidden/ambiguous under coat. | Show or clearly pocket second hand. |
-| AEV-ART-INC-0053-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0053-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
@@ -1206,13 +1117,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 33. AEV-ART-INC-0056 — Large copper ring apparatus on pedestals framing an iridescent, rippling window-like disc in a laboratory
+### 30. AEV-ART-INC-0056 — Large copper ring apparatus on pedestals framing an iridescent, rippling window-like disc in a laboratory
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
-- **Variant:** AEV-ART-MAG-0001-PV03
+- **Variant:** AEV-ART-MAG-0001-PV02
 - **Source file:** `artwork/incoming/74E0319D-BB38-402A-BA93-2B165C0E8D94.webp` (original filename `74E0319D-BB38-402A-BA93-2B165C0E8D94.webp`)
 - **Source SHA-256:** `54167dd37295d70bc59496e80592ff9043cc19c7e7eb0804fcea6d4773e3f0d3`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0001 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0001 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -1220,7 +1131,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0056-D01 | Major | R2 | middle centre [0.18, 0.00, 0.80, 0.75] | Excess copper/brass coils, rivets, pipes and gauges — reads as steampunk, explicitly avoided. | Simplify to plausible 1920s lab engineering: painted steel/bakelite, insulated cables, fewer pipes, real meters. |
 | AEV-ART-INC-0056-D02 | Moderate | R1 | lower centre [0.03, 0.64, 0.75, 0.95] | Notebook and plaques show gibberish lettering. | Replace with legible short labels or fully illegible handwriting. |
-| AEV-ART-INC-0056-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Overall speckle/noise texture across surfaces. | Clean. |
+| AEV-ART-INC-0056-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Overall speckle/noise texture across surfaces. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Clean. |
 | AEV-ART-INC-0056-D04 | Minor | R1 | upper right [0.70, 0.26, 0.79, 0.38] | Gauge is a clock face, not a scientific meter. | Replace with voltmeter/galvanometer dial. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
@@ -1243,13 +1154,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 34. AEV-ART-INC-0075 — Four explorers operating a wooden instrument box with loop antenna and copper coil in an alien landscape
+### 31. AEV-ART-INC-0075 — Four explorers operating a wooden instrument box with loop antenna and copper coil in an alien landscape
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0013-PV01
 - **Source file:** `artwork/incoming/9CF051A0-CC1E-42B2-8099-B86CE5A05D12.webp` (original filename `9CF051A0-CC1E-42B2-8099-B86CE5A05D12.webp`)
 - **Source SHA-256:** `d23c9a71b2fb58ab5270247deae98b26d25742ea20b38d6c84ab9050ca7361a5`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0013 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0013 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -1282,13 +1193,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 35. AEV-ART-INC-0083 — Still life of a folding camera on a desk
+### 32. AEV-ART-INC-0083 — Still life of a folding camera on a desk
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0001-PV01
 - **Source file:** `artwork/incoming/AE6F7180-F887-4F59-A103-1D661F117913.webp` (original filename `AE6F7180-F887-4F59-A103-1D661F117913.webp`)
 - **Source SHA-256:** `8558fac2d69e75e68575e7cc436edff8ef5e42573a3365fe672f20d49ffbb274`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0001 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0001 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1323,13 +1234,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 36. AEV-ART-INC-0084 — Open leather instrument case containing a gimballed crystal lens, analogue meter, knobs and glowing valve tube
+### 33. AEV-ART-INC-0084 — Open leather instrument case containing a gimballed crystal lens, analogue meter, knobs and glowing valve tube
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0012-PV01
 - **Source file:** `artwork/incoming/B2C3CC39-A3FC-498E-960D-2F1EF32BA533.webp` (original filename `B2C3CC39-A3FC-498E-960D-2F1EF32BA533.webp`)
 - **Source SHA-256:** `afe47b203ce11253dcfba8379b8ab8449b7f2d64d458cfa4ffc188f5214b768c`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0012 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0012 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -1358,90 +1269,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 37. AEV-ART-INC-0086 — Open leather electrician's tool case with tools, wire, insulators and a voltmeter
-
-- **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
-- **Variant:** AEV-ART-EQ-0003-PV01
-- **Source file:** `artwork/incoming/B5F21193-3534-4588-ABF4-31E2EBB49809.webp` (original filename `B5F21193-3534-4588-ABF4-31E2EBB49809.webp`)
-- **Source SHA-256:** `66aaabd7756ce080ddb7fbf035cc41c85caf24a06a65818e014d036dbebd1237`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0003 (confidence High)
-- **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0086-D01 | Major | R1 | middle centre [0.60, 0.38, 0.68, 0.43] | Meter scale reads '0 25 50 750 100 125 150': '750' is a malformed '75'. | Correct the numeral to '75'. |
-| AEV-ART-INC-0086-D04 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Everything is uniformly rusted and grimy, leaning toward a steampunk 'antique' look rather than working 1927 kit that would be fairly new. | Reduce the patina; present the tools as well-used but contemporary to 1927. |
-| AEV-ART-INC-0086-D02 | Minor | R1 | middle right [0.58, 0.48, 0.75, 0.54] | Gibberish maker's marks on the dial. | Remove them or replace with a plausible generic maker line (no real brand). |
-| AEV-ART-INC-0086-D03 | Minor | R1 | middle left [0.00, 0.42, 0.14, 0.55] | '1927' on the book spine is a heavy-handed date stamp. | Replace with an edition or volume mark, or remove the year. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:**
-  - the rest of the meter
-  - layout
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0086-D01 resolved: Correct the numeral to '75'.
-  - AEV-ART-INC-0086-D04 resolved: Reduce the patina; present the tools as well-used but contemporary to 1927.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 38. AEV-ART-INC-0102 — Wooden instrument box with copper coil, ring antenna and three dials on a desk by a skyline window
-
-- **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
-- **Variant:** AEV-ART-EQ-0010-PV02
-- **Source file:** `artwork/incoming/CA00A2E4-59AD-4BEA-810B-7F3577BD136D.webp` (original filename `CA00A2E4-59AD-4BEA-810B-7F3577BD136D.webp`)
-- **Source SHA-256:** `d8569ce50c767d77eb702ad44515209b15963836ebb95539fb14dc5ecadd6b46`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0010 (confidence Medium)
-- **Intended usage:** social, website_section
-- **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0102-D01 | Major | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy mosaic/puzzle-piece texture on table, scroll and books plus gold speckle. | Reconstruct or regenerate cleanly. |
-| AEV-ART-INC-0102-D02 | Moderate | R1 | middle centre [0.33, 0.48, 0.70, 0.75] | Gibberish labels on dials. | Legible invented-period labels or none. |
-| AEV-ART-INC-0102-D03 | Moderate | R6 | upper right [0.65, 0.00, 1.00, 0.35] | Skyline features an Empire-State/Chrysler-like spire (Manhattan, 1930-31), not 1927 Chicago. | Replace with 1927 Chicago skyline (e.g., Tribune Tower, Wrigley). |
-| AEV-ART-INC-0102-D05 | Moderate | R2 | middle centre [0.23, 0.00, 0.75, 0.85] | Brass-heavy steampunk styling. | Use period materials. |
-| AEV-ART-INC-0102-D04 | Minor | R1 | lower left [0.00, 0.78, 0.35, 0.95] | Drafting dividers malformed (extra joint, mismatched legs). | Correct dividers. |
-
-- **Requested outcome:** Replace with a new original generation that fulfils the assignment without the listed failures.
-- **Must remain unchanged:** All content not named in a defect.
-- **Historical requirements:**
-  - Skyline with Art Deco needle spires: Resembles 1930-31 Manhattan towers; not Chicago 1927
-  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
-  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0102-D01 resolved: Reconstruct or regenerate cleanly.
-  - AEV-ART-INC-0102-D02 resolved: Legible invented-period labels or none.
-  - AEV-ART-INC-0102-D03 resolved: Replace with 1927 Chicago skyline (e.g., Tribune Tower, Wrigley).
-  - AEV-ART-INC-0102-D05 resolved: Use period materials.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
-- **Self-contained regeneration brief (text only, no image inputs):**
-
-  > Original Aevor illustration for AEV-ART-EQ-0010 (Return Beacon apparatus). Editorial painterly realism, historically grounded 1927 setting. Subject: Wooden instrument box with copper coil, ring antenna and three dials on a desk by a skyline window. Setting: Laboratory/study overlooking skyscrapers. Action: none. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Heavy mosaic/puzzle-piece texture on table, scroll and books plus gold speckle; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
-
-### 39. AEV-ART-INC-0117 — Bespectacled female physician bandaging a bleeding forearm of an older man amid broken glassware in a laborato
+### 34. AEV-ART-INC-0117 — Bespectacled female physician bandaging a bleeding forearm of an older man amid broken glassware in a laborato
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0018-PV01
 - **Source file:** `artwork/incoming/EB354066-F2C6-4518-A1B6-69C4829D911D.webp` (original filename `EB354066-F2C6-4518-A1B6-69C4829D911D.webp`)
 - **Source SHA-256:** `2aadc8b628da12ca970f7dc95a0199ebaf970252f78aa8710af7702c1d00f037`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0018 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0018 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1449,7 +1283,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0117-D01 | Major | R1 | lower right [0.75, 0.60, 0.88, 0.80] | Visible blood smeared down arm — blood is on avoid list. | Reduce to a clean bandaged dressing with minimal staining. |
 | AEV-ART-INC-0117-D02 | Moderate | R1 | lower right [0.65, 0.65, 0.85, 0.85] | Bandage is applied to the forearm below the wound at the elbow. | Place dressing over wound. |
-| AEV-ART-INC-0117-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. | Denoise / re-render without speckle; keep painterly texture. |
+| AEV-ART-INC-0117-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle; keep painterly texture. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:** composition, lighting, figures
@@ -1463,7 +1297,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0117-D01 resolved: Reduce to a clean bandaged dressing with minimal staining.
   - AEV-ART-INC-0117-D02 resolved: Place dressing over wound.
-  - AEV-ART-INC-0117-D03 resolved: Denoise / re-render without speckle; keep painterly texture.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -1472,13 +1305,13 @@ Entries requiring work: 143.
   - OR-04: owner decision on recurring-character continuity references
   - OR-01: repository visibility and storage of unapproved originals
 
-### 40. AEV-ART-INC-0004 — An ornate open gold pocket watch or astrolabe whose case shows a glowing starfield, examined on a star-chart-c
+### 35. AEV-ART-INC-0004 — An ornate open gold pocket watch or astrolabe whose case shows a glowing starfield, examined on a star-chart-c
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0011-PV02
 - **Source file:** `artwork/incoming/0C0D07A4-B6EE-41DB-A351-523175790695.webp` (original filename `0C0D07A4-B6EE-41DB-A351-523175790695.webp`)
 - **Source SHA-256:** `f9187a0640439513c913937ac6f81fad9b8ef9bc25bf740941ab2a831fa40a6a`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0011 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0011 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -1515,13 +1348,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 41. AEV-ART-INC-0011 — Aviator's kit still life: leather flying helmet with goggles, shearling-collared leather jacket, gauntlets, sc
+### 36. AEV-ART-INC-0011 — Aviator's kit still life: leather flying helmet with goggles, shearling-collared leather jacket, gauntlets, sc
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0004-PV01
 - **Source file:** `artwork/incoming/249799AB-89BA-49FA-BF2D-EEC44372717F.webp` (original filename `249799AB-89BA-49FA-BF2D-EEC44372717F.webp`)
 - **Source SHA-256:** `ae04f78423e9567e701cec3b8aa72d57adb94a41ad7988b2440cd8744a375306`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0004 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0004 (confidence High)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1531,7 +1364,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0011-D01 | Minor | R6 | middle centre [0.60, 0.40, 0.68, 0.62] | Heavy-duty metal zipper on flight jacket; zippers on flight jackets appeared late 1920s - borderline for 1927. | Research; if needed replace zipper with button/buckle front. |
 | AEV-ART-INC-0011-D03 | Minor | R1 | upper right [0.75, 0.08, 0.92, 0.40] | Propeller hub does not appear centred on the radial engine cowling (out-of-focus, minor). | Align propeller to engine axis. |
 | AEV-ART-INC-0011-D04 | Minor | R6 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive brown/sepia leather palette; brand warns against ubiquitous sepia. | Introduce cooler palette notes (Deep Petrol, Antique Silver) in background. |
-| AEV-ART-INC-0011-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0011-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:**
@@ -1557,21 +1390,21 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 42. AEV-ART-INC-0029 — A precision crystal instrument: quartz point held in graduated gimbal rings above a hexagonal enamel-and-nicke
+### 37. AEV-ART-INC-0029 — A precision crystal instrument: quartz point held in graduated gimbal rings above a hexagonal enamel-and-nicke
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0010-PV01
 - **Source file:** `artwork/incoming/448931EF-80C0-456B-9C8C-A3EED97940DA.webp` (original filename `448931EF-80C0-456B-9C8C-A3EED97940DA.webp`)
 - **Source SHA-256:** `62b397c0da82de672ddeb86a0c44054cf089d8eff5e07f993902eeba7d52db30`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0010 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0010 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0029-D01 | Moderate | R1 | lower centre [0.46, 0.62, 0.57, 0.75] | The dial face carries malformed pseudo-numerals. | Replace with a clean graduated dial (0–360° or a 0–10 scale) with period typography. |
-| AEV-ART-INC-0029-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. | Denoise. |
 | AEV-ART-INC-0029-D02 | Minor | R1 | lower left [0.08, 0.62, 0.22, 0.78] | The compass rose is malformed, with multiple needle-like lines and no clear cardinal letters. | Give it a single needle and N/E/S/W markings. |
+| AEV-ART-INC-0029-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 | AEV-ART-INC-0029-D04 | Minor | R2 | middle centre [0.35, 0.00, 0.72, 0.82] | The glowing quartz point in gimbal rings with knurled knobs reads as generic fantasy/steampunk gadget, though the palette is restrained. | Consider making the instrument read as a plausible 1920s surveying or electrical instrument with one subtle wrong detail. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -1584,7 +1417,6 @@ Entries requiring work: 143.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
   - AEV-ART-INC-0029-D01 resolved: Replace with a clean graduated dial (0–360° or a 0–10 scale) with period typography.
-  - AEV-ART-INC-0029-D03 resolved: Denoise.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -1592,49 +1424,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 43. AEV-ART-INC-0031 — Young woman scholar seated at a cluttered desk, writing in a notebook and looking at the viewer
-
-- **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
-- **Variant:** unknown
-- **Source file:** `artwork/incoming/4A418E2B-91D5-4F34-8C79-4F2760625A6E.webp` (original filename `4A418E2B-91D5-4F34-8C79-4F2760625A6E.webp`)
-- **Source SHA-256:** `a70000dcfdffe991762f473654f629f2101fd5ff43095a2b73aed6954fe06c80`
-- **Original / current assignment:** unknown / unknown (confidence Low)
-- **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0031-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
-| AEV-ART-INC-0031-D01 | Minor | R1 | upper centre [0.38, 0.05, 0.75, 0.35] | Posed direct-to-camera gaze while writing reads as stock portrait rather than engaged work. | Optionally redirect gaze to notebook or microscope. |
-| AEV-ART-INC-0031-D02 | Minor | R1 | middle right [0.78, 0.05, 1.00, 0.72] | Brass lamp, brass microscope and armillary emphasise brass/steampunk palette. | Tone down brass; vary props. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:**
-  - composition, figures, lighting
-  - face and costume
-  - lighting
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
-  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0031-D03 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 44. AEV-ART-INC-0036 — Young man in fedora and tweed overcoat with satchel glancing warily over his shoulder on a train platform
+### 38. AEV-ART-INC-0036 — Young man in fedora and tweed overcoat with satchel glancing warily over his shoulder on a train platform
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-CARD-0001-PV01
 - **Source file:** `artwork/incoming/516B73A4-F3A3-4870-B651-CBFD3154926D.webp` (original filename `516B73A4-F3A3-4870-B651-CBFD3154926D.webp`)
 - **Source SHA-256:** `2f00a8eba5b25779379a0a1eb7c9571de070fc40050b1d5876020d3f8df68065`
-- **Original / current assignment:** unknown / AEV-ART-CARD-0001 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-CARD-0001 (confidence Medium)
 - **Intended usage:** card_art, cover, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1643,7 +1439,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0036-D02 | Moderate | R1 | upper left [0.00, 0.20, 0.15, 0.47] | Woman behind train glass: ambiguous whether passenger or reflection; she is lit like an exterior figure. | Make her clearly inside the carriage (interior shading, glass reflection overlay) or make the reflection an intentional, coherent anomaly. |
 | AEV-ART-INC-0036-D01 | Minor | R1 | lower left [0.00, 0.83, 0.12, 0.95] | Left hand at lower-left edge is cropped and its finger/thumb arrangement is unclear. | Clarify the hand (e.g. holding coat edge) or crop it out. |
 | AEV-ART-INC-0036-D03 | Minor | R6 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy brown/sepia grading. | Introduce cooler Midnight Ink shadows. |
-| AEV-ART-INC-0036-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0036-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:**
@@ -1668,13 +1464,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 45. AEV-ART-INC-0040 — Optical apparatus on a laboratory bench whose round lens shows an impossible landscape
+### 39. AEV-ART-INC-0040 — Optical apparatus on a laboratory bench whose round lens shows an impossible landscape
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
-- **Variant:** AEV-ART-MAG-0001-PV02
+- **Variant:** AEV-ART-EQ-0007-PV02
 - **Source file:** `artwork/incoming/5BA5E7E6-71F5-4E19-8C59-A25B03DAAD5F.webp` (original filename `5BA5E7E6-71F5-4E19-8C59-A25B03DAAD5F.webp`)
 - **Source SHA-256:** `66d86a2269c13e1b4c05e54e11fa4803870288352bbe926ac7235696b0e0c493`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0001 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -1682,15 +1478,15 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0040-D01 | Moderate | R2 | upper centre [0.48, 0.14, 0.74, 0.52] | View through lens is generic fantasy (castle spires, waterfall, moon) rather than a subtle impossible place. | Replace view with a restrained anomaly, e.g., the same lab seen from an impossible angle or a real-looking Chicago street in incompatible light. |
 | AEV-ART-INC-0040-D03 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy brass, armillary and gadgetry push toward steampunk. | Reduce brass, use period lab materials (black enamel, nickel, wood, copper if 'Copper Window'). |
-| AEV-ART-INC-0040-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 | AEV-ART-INC-0040-D02 | Minor | R1 | middle right [0.72, 0.38, 0.92, 0.68] | Meter dial numerals/scale are malformed. | Repaint with a clean 0-10 scale or plausible units. |
+| AEV-ART-INC-0040-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
   - apparatus design and plaque
   - composition
-  - composition, figures, lighting
   - meter body
+  - composition, figures, lighting
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
   - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
@@ -1700,7 +1496,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0040-D01 resolved: Replace view with a restrained anomaly, e.g., the same lab seen from an impossible angle or a real-looking Chicago street in incompatible light.
   - AEV-ART-INC-0040-D03 resolved: Reduce brass, use period lab materials (black enamel, nickel, wood, copper if 'Copper Window').
-  - AEV-ART-INC-0040-D04 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -1708,13 +1503,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 46. AEV-ART-INC-0042 — A woman researcher examines a treated iridescent steel bar next to an untreated control with a magnifying glas
+### 40. AEV-ART-INC-0042 — A woman researcher examines a treated iridescent steel bar next to an untreated control with a magnifying glas
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0007-PV01
 - **Source file:** `artwork/incoming/5F7EA5DD-6212-45F1-9C7D-C74A59E9C512.webp` (original filename `5F7EA5DD-6212-45F1-9C7D-C74A59E9C512.webp`)
 - **Source SHA-256:** `032083f8b50f00d3b213ce7d90dd5b113c16196ffb01bf653f543224f4f6e90a`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0007 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0007 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1723,7 +1518,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0042-D01 | Moderate | R1 | lower left [0.14, 0.74, 0.42, 0.90] | 'Corrosion +68%' implies the treatment increases corrosion. A stray '+' fragment sits beneath the list. | Change to 'Corrosion res. +68%' (or similar); remove the stray fragment. |
 | AEV-ART-INC-0042-D03 | Moderate | R1 | upper centre [0.43, 0.00, 0.63, 0.12] | Brass goggles pushed up on the head are a steampunk cliché. | Remove them or replace with plain period safety spectacles. |
 | AEV-ART-INC-0042-D02 | Minor | R1 | upper right [0.75, 0.17, 0.85, 0.38] | Pressure gauge numerals are malformed pseudo-digits. | Redraw with a regular numeric scale (e.g. 0-100 psi). |
-| AEV-ART-INC-0042-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Speckle overlay across the image. | Reduce it. |
+| AEV-ART-INC-0042-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Speckle overlay across the image. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce it. |
 | AEV-ART-INC-0042-D05 | Observation | R0 | middle centre [0.30, 0.38, 0.72, 0.55] | Hand holding the magnifier and the resting hand are checked and correct. | None. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -1746,13 +1541,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 47. AEV-ART-INC-0047 — Open research notebook titled 'Field Notes – Spatial Geometry' with sketches of an impossible ring form, appar
+### 41. AEV-ART-INC-0047 — Open research notebook titled 'Field Notes – Spatial Geometry' with sketches of an impossible ring form, appar
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0017-PV01
 - **Source file:** `artwork/incoming/62FD12EE-CFED-4A34-A55B-0F33A7B57213.webp` (original filename `62FD12EE-CFED-4A34-A55B-0F33A7B57213.webp`)
 - **Source SHA-256:** `cd44ea489153b93c4a0af334463390aa51055042f5faadd7508ab41b7c7bbeb7`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0017 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0017 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1778,27 +1573,27 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 48. AEV-ART-INC-0054 — Investigators gathered around fragments of a glowing metal artifact on a velvet-covered desk
+### 42. AEV-ART-INC-0054 — Investigators gathered around fragments of a glowing metal artifact on a velvet-covered desk
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-CARD-0003-PV01
 - **Source file:** `artwork/incoming/726BDD90-3319-4775-9379-1C31F6CE9F11.webp` (original filename `726BDD90-3319-4775-9379-1C31F6CE9F11.webp`)
 - **Source SHA-256:** `a5425a285ce8f2522339c84d468ecf6ee2f8081f5e72f45b054c9a24d408240d`
-- **Original / current assignment:** unknown / AEV-ART-CARD-0003 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-CARD-0003 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0054-D01 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
 | AEV-ART-INC-0054-D02 | Moderate | R2 | lower right [0.55, 0.60, 0.80, 0.78] | Glowing sparks at the artifact join edge toward 'magical glow' cliché. | Reduce glow to a subtle light catch. |
+| AEV-ART-INC-0054-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
 | AEV-ART-INC-0054-D03 | Minor | R1 | upper right [0.74, 0.14, 1.00, 0.36] | Only one man reacts to the warped street; others ignore a dramatic anomaly directly behind them. | Acceptable if intentional (he alone noticed); otherwise add reaction. |
 | AEV-ART-INC-0054-D04 | Minor | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Dense clutter (lamps, globes, books, brass) and heavy saturation. | Simplify props for card legibility. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
-  - composition, figures, lighting
   - artifact design
+  - composition, figures, lighting
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
@@ -1807,7 +1602,6 @@ Entries requiring work: 143.
   - Reduce clutter; establish one clear focal point.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0054-D01 resolved: Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour.
   - AEV-ART-INC-0054-D02 resolved: Reduce glow to a subtle light catch.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -1816,13 +1610,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 49. AEV-ART-INC-0069 — A woman scientist in a lab coat dispensing liquid with a dropper into a rack of vials
+### 43. AEV-ART-INC-0069 — A woman scientist in a lab coat dispensing liquid with a dropper into a rack of vials
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0014-PV01
 - **Source file:** `artwork/incoming/8FB4B0F2-773E-4137-8D30-B3F739572AE1.webp` (original filename `8FB4B0F2-773E-4137-8D30-B3F739572AE1.webp`)
 - **Source SHA-256:** `963e547dae79eaca3ce69ef048df4da304486da6c37f338fe2c9a31b9726c886`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0014 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0014 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -1857,29 +1651,29 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 50. AEV-ART-INC-0074 — Woman in goggles drops liquid from tweezers onto a clamped metal blade, producing an iridescent ripple, while 
+### 44. AEV-ART-INC-0074 — Woman in goggles drops liquid from tweezers onto a clamped metal blade, producing an iridescent ripple, while 
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0006-PV01
 - **Source file:** `artwork/incoming/9819C492-9E03-4976-B910-35FA29F5A058.webp` (original filename `9819C492-9E03-4976-B910-35FA29F5A058.webp`)
 - **Source SHA-256:** `467e417f31a06bf8ab860185731e3adac574cd66d1b3feac87285a14f4cccf6e`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0006 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0006 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0074-D01 | Moderate | R1 | upper right [0.55, 0.00, 0.80, 0.38] | Brass steampunk goggles on forehead - a steampunk cliché. | Remove goggles or replace with period safety spectacles. |
-| AEV-ART-INC-0074-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 | AEV-ART-INC-0074-D02 | Minor | R1 | middle centre [0.42, 0.35, 0.62, 0.75] | Liquid drips from the tips of tweezers, which cannot hold a drop like a pipette. | Replace tweezers with a glass dropper/pipette. |
 | AEV-ART-INC-0074-D03 | Minor | R1 | upper left [0.00, 0.00, 0.35, 0.50] | Gauge numerals malformed. | Repaint clean scale. |
+| AEV-ART-INC-0074-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:**
   - face and hair
-  - composition, figures, lighting
   - drop and ripple effect
   - gauge
+  - composition, figures, lighting
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
@@ -1888,7 +1682,6 @@ Entries requiring work: 143.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
   - AEV-ART-INC-0074-D01 resolved: Remove goggles or replace with period safety spectacles.
-  - AEV-ART-INC-0074-D04 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -1896,13 +1689,48 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 51. AEV-ART-INC-0087 — A man on a train platform glances back over his shoulder as hidden watchers observe him
+### 45. AEV-ART-INC-0086 — Open leather electrician's tool case with tools, wire, insulators and a voltmeter
+
+- **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
+- **Variant:** AEV-ART-EQ-0003-PV01
+- **Source file:** `artwork/incoming/B5F21193-3534-4588-ABF4-31E2EBB49809.webp` (original filename `B5F21193-3534-4588-ABF4-31E2EBB49809.webp`)
+- **Source SHA-256:** `66aaabd7756ce080ddb7fbf035cc41c85caf24a06a65818e014d036dbebd1237`
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0003 (confidence High)
+- **Intended usage:** card_art, interior_print, social, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0086-D01 | Moderate | R1 | middle centre [0.60, 0.38, 0.68, 0.43] | Meter scale reads '0 25 50 750 100 125 150': '750' is a malformed '75'. | Correct the numeral to '75'. |
+| AEV-ART-INC-0086-D04 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Everything is uniformly rusted and grimy, leaning toward a steampunk 'antique' look rather than working 1927 kit that would be fairly new. | Reduce the patina; present the tools as well-used but contemporary to 1927. |
+| AEV-ART-INC-0086-D02 | Minor | R1 | middle right [0.58, 0.48, 0.75, 0.54] | Gibberish maker's marks on the dial. | Remove them or replace with a plausible generic maker line (no real brand). |
+| AEV-ART-INC-0086-D03 | Minor | R1 | middle left [0.00, 0.42, 0.14, 0.55] | '1927' on the book spine is a heavy-handed date stamp. | Replace with an edition or volume mark, or remove the year. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:**
+  - the rest of the meter
+  - layout
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - AEV-ART-INC-0086-D01 resolved: Correct the numeral to '75'.
+  - AEV-ART-INC-0086-D04 resolved: Reduce the patina; present the tools as well-used but contemporary to 1927.
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 46. AEV-ART-INC-0087 — A man on a train platform glances back over his shoulder as hidden watchers observe him
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-CARD-0001-PV02
 - **Source file:** `artwork/incoming/B683834F-A5C9-48CD-B91F-019DC8EDC408.webp` (original filename `B683834F-A5C9-48CD-B91F-019DC8EDC408.webp`)
 - **Source SHA-256:** `4afe067c3123c57ddccc1459eaf035c9772bca53b718a5824fe69e822b67d748`
-- **Original / current assignment:** unknown / AEV-ART-CARD-0001 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-CARD-0001 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1929,13 +1757,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 52. AEV-ART-INC-0092 — Spatial Detection Apparatus field case on a desk
+### 47. AEV-ART-INC-0092 — Spatial Detection Apparatus field case on a desk
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0008-PV02
 - **Source file:** `artwork/incoming/C0DE1D79-63B9-4B07-97AC-236DD3E71B5F.webp` (original filename `C0DE1D79-63B9-4B07-97AC-236DD3E71B5F.webp`)
 - **Source SHA-256:** `ec664dee62a098092105cb3a9293391ab32acfa02a30f0350e693c97b67b367b`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0008 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0008 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1970,13 +1798,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 53. AEV-ART-INC-0098 — Laboratory apparatus clamping a pale green crystal in a steel tripod frame above a graduated rotary base
+### 48. AEV-ART-INC-0098 — Laboratory apparatus clamping a pale green crystal in a steel tripod frame above a graduated rotary base
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0009-PV01
 - **Source file:** `artwork/incoming/C52C5CCB-47A5-478D-9D15-886798C36330.webp` (original filename `C52C5CCB-47A5-478D-9D15-886798C36330.webp`)
 - **Source SHA-256:** `4fc317ea7dd6c7db9e1f1829ee9f46fbaf032c9bdbcc5e2c50a6006d6c7e39fd`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0009 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0009 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -1985,7 +1813,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0098-D03 | Moderate | R1 | middle centre [0.25, 0.05, 0.80, 0.70] | Apparatus looks like modern machined stainless steel with hex fasteners and polymer-white pads; reads contemporary. | Re-render in nickel-plated brass/black-enamelled iron with ebonite/cork pads typical of 1920s instruments. |
 | AEV-ART-INC-0098-D01 | Minor | R1 | lower left [0.14, 0.71, 0.25, 0.80] | 'III. .71' formatting inconsistent with other values. | Change to '0.71'. |
 | AEV-ART-INC-0098-D02 | Minor | R1 | lower left [0.00, 0.80, 0.15, 0.95] | Lower-left page has gibberish pseudo-handwriting. | Replace with legible notes or blur. |
-| AEV-ART-INC-0098-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle noise on surfaces. | Clean on upscale. |
+| AEV-ART-INC-0098-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle noise on surfaces. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Clean on upscale. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:** design concept
@@ -2002,13 +1830,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 54. AEV-ART-INC-0100 — Laboratory experiment: a woman writes observations while a crystal on a turntable, lit by an optical bench bea
+### 49. AEV-ART-INC-0100 — Laboratory experiment: a woman writes observations while a crystal on a turntable, lit by an optical bench bea
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0015-PV03
 - **Source file:** `artwork/incoming/C71414E7-33B8-4129-BA9C-6C88226A2BB9.webp` (original filename `C71414E7-33B8-4129-BA9C-6C88226A2BB9.webp`)
 - **Source SHA-256:** `b7a1f48bc0aa13ae0b68806b1c120f7d428f223ef0dddb45cedc7c3f0b9401ae`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0015 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0015 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -2037,13 +1865,54 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 55. AEV-ART-INC-0114 — 1920s physician's equipment still life
+### 50. AEV-ART-INC-0102 — Wooden instrument box with copper coil, ring antenna and three dials on a desk by a skyline window
+
+- **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
+- **Variant:** AEV-ART-EQ-0010-PV02
+- **Source file:** `artwork/incoming/CA00A2E4-59AD-4BEA-810B-7F3577BD136D.webp` (original filename `CA00A2E4-59AD-4BEA-810B-7F3577BD136D.webp`)
+- **Source SHA-256:** `d8569ce50c767d77eb702ad44515209b15963836ebb95539fb14dc5ecadd6b46`
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0010 (confidence Medium)
+- **Intended usage:** social, website_section
+- **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0102-D02 | Moderate | R1 | middle centre [0.33, 0.48, 0.70, 0.75] | Gibberish labels on dials. | Legible invented-period labels or none. |
+| AEV-ART-INC-0102-D03 | Moderate | R6 | upper right [0.65, 0.00, 1.00, 0.35] | Skyline features an Empire-State/Chrysler-like spire (Manhattan, 1930-31), not 1927 Chicago. | Replace with 1927 Chicago skyline (e.g., Tribune Tower, Wrigley). |
+| AEV-ART-INC-0102-D05 | Moderate | R2 | middle centre [0.23, 0.00, 0.75, 0.85] | Brass-heavy steampunk styling. | Use period materials. |
+| AEV-ART-INC-0102-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy mosaic/puzzle-piece texture on table, scroll and books plus gold speckle. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reconstruct or regenerate cleanly. |
+| AEV-ART-INC-0102-D04 | Minor | R1 | lower left [0.00, 0.78, 0.35, 0.95] | Drafting dividers malformed (extra joint, mismatched legs). | Correct dividers. |
+
+- **Requested outcome:** Replace with a new original generation that fulfils the assignment without the listed failures.
+- **Must remain unchanged:** All content not named in a defect.
+- **Historical requirements:**
+  - Skyline with Art Deco needle spires: Resembles 1930-31 Manhattan towers; not Chicago 1927
+  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
+  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - AEV-ART-INC-0102-D02 resolved: Legible invented-period labels or none.
+  - AEV-ART-INC-0102-D03 resolved: Replace with 1927 Chicago skyline (e.g., Tribune Tower, Wrigley).
+  - AEV-ART-INC-0102-D05 resolved: Use period materials.
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - Historical research items listed as R6 must be resolved first
+  - OR-01: repository visibility and storage of unapproved originals
+- **Self-contained regeneration brief (text only, no image inputs):**
+
+  > Original Aevor illustration for AEV-ART-EQ-0010 (Return Beacon apparatus). Editorial painterly realism, historically grounded 1927 setting. Subject: Wooden instrument box with copper coil, ring antenna and three dials on a desk by a skyline window. Setting: Laboratory/study overlooking skyscrapers. Action: none. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: the failures listed above; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
+
+### 51. AEV-ART-INC-0114 — 1920s physician's equipment still life
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0006-PV01
 - **Source file:** `artwork/incoming/E71826AA-6025-426F-996D-46FF7E3FC19E.webp` (original filename `E71826AA-6025-426F-996D-46FF7E3FC19E.webp`)
 - **Source SHA-256:** `1eb212f2c1857f1bb9129437ce74b3175abaadc2bec153483db711680f0a4dde`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0006 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0006 (confidence High)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -2052,7 +1921,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0114-D01 | Moderate | R1 | middle right [0.68, 0.25, 0.77, 0.50] | Label repeats 'IODI'. | Change to 'TINCT. IODI'. |
 | AEV-ART-INC-0114-D02 | Minor | R1 | upper centre [0.36, 0.05, 0.47, 0.50] | Manometer scale irregular; column dark not silver. | Regularize scale, silver mercury. |
 | AEV-ART-INC-0114-D03 | Minor | R1 | lower centre [0.52, 0.75, 0.78, 0.85] | Thermometer markings gibberish. | Fix scale. |
-| AEV-ART-INC-0114-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0114-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:** Composition, lighting, colour
@@ -2067,13 +1936,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 56. AEV-ART-INC-0115 — Green stone polyhedral artifact with interlocking curved cut-outs resting on a striped cloth
+### 52. AEV-ART-INC-0115 — Green stone polyhedral artifact with interlocking curved cut-outs resting on a striped cloth
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0011-PV03
 - **Source file:** `artwork/incoming/E7542D0C-5BD0-414B-9831-E6137C3B2F68.webp` (original filename `E7542D0C-5BD0-414B-9831-E6137C3B2F68.webp`)
 - **Source SHA-256:** `bfb0f8b12c332d68014a7e2fc4c3a0813ed088988491d913243e19a1dab46df2`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0011 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0011 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -2097,13 +1966,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 57. AEV-ART-INC-0116 — A broken bronze amulet in four pieces, decorated with serpent reliefs and a dark central cabochon, laid on red
+### 53. AEV-ART-INC-0116 — A broken bronze amulet in four pieces, decorated with serpent reliefs and a dark central cabochon, laid on red
 
 - **Priority:** P3 (moderate defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0011-PV04
 - **Source file:** `artwork/incoming/E9E9D599-45B0-4540-919C-435FCA5FF7FA.webp` (original filename `E9E9D599-45B0-4540-919C-435FCA5FF7FA.webp`)
 - **Source SHA-256:** `6328eb666bbb00842d3049f997aa62fc9ad239e687c948106013aba11cd4670d`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0011 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0011 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -2112,7 +1981,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0116-D01 | Moderate | R2 | upper left [0.12, 0.00, 0.45, 0.32] | A pith helmet with brass goggles is a steampunk/adventure cliché. Together with the photos of pith-helmeted explorers at a jungle temple and the exotic bust, the set reads as colonial-adventure pastiche. | Replace the helmet and goggles with a fedora or field notebook, and reconsider colonial expedition photos (e.g. use excavation photos with local crew credited, or Great Lakes sites). |
 | AEV-ART-INC-0116-D02 | Minor | R6 | upper left [0.00, 0.00, 0.16, 0.40] | The bust of a crowned figure is ambiguous in culture; as an 'exotic' trophy it may read as Orientalist decor. | Decide the amulet's cultural origin and research appropriate context objects. |
 | AEV-ART-INC-0116-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Overall dark sepia/oxblood warmth with heavy vignetting, close to the 'ubiquitous darkness/sepia' the brand avoids. | Lift the shadows slightly and introduce cooler petrol or ivory accents. |
-| AEV-ART-INC-0116-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle on the velvet and leather (much less than in the scene images). | Light denoise. |
+| AEV-ART-INC-0116-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle on the velvet and leather (much less than in the scene images). Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Light denoise. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:** Amulet on velvet, magnifier, notes
@@ -2134,13 +2003,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 58. AEV-ART-INC-0021 — A woman researcher records observations while a light beam passes through a crystal on an optical bench
+### 54. AEV-ART-INC-0021 — A woman researcher records observations while a light beam passes through a crystal on an optical bench
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0015-PV01
 - **Source file:** `artwork/incoming/34E7F48E-0A22-4DD6-B8C4-B3775E87CDA0.webp` (original filename `34E7F48E-0A22-4DD6-B8C4-B3775E87CDA0.webp`)
 - **Source SHA-256:** `2348e3c1cbada8229e655571079a883cfcad6dbbca94ffa234241102da5b57b9`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0015 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0015 (confidence Medium)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -2148,7 +2017,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0021-D01 | Minor | R1 | upper right [0.83, 0.06, 0.99, 0.10] | The blackboard uses 'kHz'. In 1927 frequency was written in cycles per second ('kc', 'kilocycles'); 'hertz' was adopted by the IEC in 1930 and the SI in 1960. | Change 'Resonance (kHz)' to 'Resonance (kc)' or 'Resonance (kilocycles)'. |
 | AEV-ART-INC-0021-D02 | Minor | R1 | lower centre [0.48, 0.64, 0.70, 0.70] | Specimen card labels are gibberish pseudo-script. | Leave blank, or letter them with plausible mineral names (e.g. 'Quartz', 'Fluorite', 'Beryl', 'Calcite'). |
-| AEV-ART-INC-0021-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle noise on the desk, sleeves and hair (less than in other images in this batch). | Light denoise. |
+| AEV-ART-INC-0021-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle noise on the desk, sleeves and hair (less than in other images in this batch). Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Light denoise. |
 | AEV-ART-INC-0021-D04 | Observation | R6 | upper left [0.00, 0.00, 0.16, 0.30] | The window shows a Gothic spire tower; the city identity is unclear. | Optional: confirm it reads as Chicago (e.g. a University of Chicago Gothic campus) or soften. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -2167,13 +2036,80 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 59. AEV-ART-INC-0044 — Open leather investigator's case fitted with detective tools
+### 55. AEV-ART-INC-0024 — Two researchers comparing a normal seedling with a fractal-branching altered plant under bell jars
+
+- **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
+- **Variant:** AEV-ART-MAG-0015-PV02
+- **Source file:** `artwork/incoming/42965516-2845-4ADF-AEFF-8F64C7FE0DA0.webp` (original filename `42965516-2845-4ADF-AEFF-8F64C7FE0DA0.webp`)
+- **Source SHA-256:** `16ff70ff957f97d73451ef43f1f82c9f3f8876deb94d358efa7a1a02ab4c8abb`
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0015 (confidence High)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0024-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
+| AEV-ART-INC-0024-D02 | Minor | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Warm amber grade dominates; palette lacks cool brand tones. | Introduce Deep Petrol/Midnight Ink in shadows. |
+| AEV-ART-INC-0024-D03 | Observation | R1 | lower centre [0.25, 0.72, 0.82, 1.00] | Notebook pseudo-script legible as fake when zoomed. | Optional: replace with real handwritten notes or soften. |
+
+- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
+- **Must remain unchanged:**
+  - Faces, bell-jar comparison, composition
+  - All content
+  - Layout
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 56. AEV-ART-INC-0031 — Young woman scholar seated at a cluttered desk, writing in a notebook and looking at the viewer
+
+- **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
+- **Variant:** unknown
+- **Source file:** `artwork/incoming/4A418E2B-91D5-4F34-8C79-4F2760625A6E.webp` (original filename `4A418E2B-91D5-4F34-8C79-4F2760625A6E.webp`)
+- **Source SHA-256:** `a70000dcfdffe991762f473654f629f2101fd5ff43095a2b73aed6954fe06c80`
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
+- **Intended usage:** card_art, interior_print, social, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0031-D01 | Minor | R1 | upper centre [0.38, 0.05, 0.75, 0.35] | Posed direct-to-camera gaze while writing reads as stock portrait rather than engaged work. | Optionally redirect gaze to notebook or microscope. |
+| AEV-ART-INC-0031-D02 | Minor | R1 | middle right [0.78, 0.05, 1.00, 0.72] | Brass lamp, brass microscope and armillary emphasise brass/steampunk palette. | Tone down brass; vary props. |
+| AEV-ART-INC-0031-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:**
+  - face and costume
+  - lighting
+  - composition, figures, lighting
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
+  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 57. AEV-ART-INC-0044 — Open leather investigator's case fitted with detective tools
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0002-PV01
 - **Source file:** `artwork/incoming/62065093-3CDC-47B3-8D60-6E3C7C91229B.webp` (original filename `62065093-3CDC-47B3-8D60-6E3C7C91229B.webp`)
 - **Source SHA-256:** `47f8dfe6f53741ce8183feaeb443ec23217fd54f8ea7c12b6100a27399963ae3`
-- **Original / current assignment:** unknown / AEV-ART-EQ-0002 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0002 (confidence High)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -2183,7 +2119,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0044-D02 | Minor | R1 | upper centre [0.51, 0.11, 0.56, 0.38] | Ruler numerals/graduations malformed. | Regularize graduations. |
 | AEV-ART-INC-0044-D03 | Minor | R1 | middle centre [0.45, 0.48, 0.70, 0.70] | Leather strap around photo bundle merges into the case partition. | Clean up strap edges. |
 | AEV-ART-INC-0044-D04 | Minor | R6 | whole image [0.00, 0.00, 1.00, 1.00] | Brown/sepia dominated. | Cooler accent. |
-| AEV-ART-INC-0044-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0044-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:**
@@ -2203,13 +2139,46 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 60. AEV-ART-INC-0078 — A woman inspects an open pocket watch whose dial shows a moving street scene
+### 58. AEV-ART-INC-0051 — Portrait of a bespectacled woman physician-researcher at her desk
+
+- **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
+- **Variant:** unknown
+- **Source file:** `artwork/incoming/6E1BE97D-CF0C-4ADE-8B97-B0BADB00AE8E.webp` (original filename `6E1BE97D-CF0C-4ADE-8B97-B0BADB00AE8E.webp`)
+- **Source SHA-256:** `f82e2d07426e7133cfec7e496801ba82c335b20ee40a320c7ee69de8b7be1a74`
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
+- **Intended usage:** card_art, interior_print, social, website_section
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0051-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
+| AEV-ART-INC-0051-D02 | Minor | R1 | lower right [0.45, 0.82, 0.95, 1.00] | Notebook contains pseudo-letters. | Replace with plausible handwriting or blur. |
+
+- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
+- **Must remain unchanged:**
+  - Face, pose, props
+  - Notebook placement
+- **Character continuity:**
+  - Figure "East Asian woman ~30-35, round wire glasses, freckles, curly dark hair in loose updo, line" is a Medium-confidence candidate for Lillian Chen. Do not alter the face, hair or build. Continuity is unapproved: see the character continuity report.
+  - Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-04: owner decision on recurring-character continuity references
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 59. AEV-ART-INC-0078 — A woman inspects an open pocket watch whose dial shows a moving street scene
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0009-PV01
 - **Source file:** `artwork/incoming/A2F03B18-EFEF-4BC8-887D-DD20BD08CAAA.webp` (original filename `A2F03B18-EFEF-4BC8-887D-DD20BD08CAAA.webp`)
 - **Source SHA-256:** `64df9ecec74c2b725de1f28da69861206d81ec6b2728f6af95f3d100de646cf8`
-- **Original / current assignment:** unknown / AEV-ART-MAG-0009 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-MAG-0009 (confidence High)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -2240,13 +2209,13 @@ Entries requiring work: 143.
   - OR-04: owner decision on recurring-character continuity references
   - OR-01: repository visibility and storage of unapproved originals
 
-### 61. AEV-ART-INC-0104 — A smiling woman in a green cloche meets the gaze of a man in a fedora on a sunlit train platform
+### 60. AEV-ART-INC-0104 — A smiling woman in a green cloche meets the gaze of a man in a fedora on a sunlit train platform
 
 - **Priority:** P4 (minor defects) (category 8, Gameplay-critical illustration)
 - **Variant:** unknown
 - **Source file:** `artwork/incoming/D4C1349C-C9C7-49E7-ADD8-FCF1825F14CB.webp` (original filename `D4C1349C-C9C7-49E7-ADD8-FCF1825F14CB.webp`)
 - **Source SHA-256:** `af47a38ed3693a587983eace7ecd45905035d2fe5c467674a3c05f8b7718d71f`
-- **Original / current assignment:** unknown / unknown (confidence Low)
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -2272,7 +2241,7 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 62. AEV-ART-ACT-0008-V001 — Four investigators react to a vast rift of coiling dark tentacle-like tendrils tearing through an industrial h
+### 61. AEV-ART-ACT-0008-V001 — Four investigators react to a vast rift of coiling dark tentacle-like tendrils tearing through an industrial h
 
 - **Priority:** P1 (critical defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0008-V001
@@ -2286,17 +2255,17 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-ACT-0008-V001-D01 | Critical | R3 | upper right [0.56, 0.00, 1.00, 0.65] | Supernatural phenomenon depicted as a mass of coiling tentacles - an explicit brand 'avoid' item (cosmic-horror cliché). | Regenerate the anomaly as a non-tentacular Spatial Dissonance effect (e.g., wall geometry folding into an impossible second room, inconsistent perspectives/reflections). |
 | AEV-ART-ACT-0008-V001-D02 | Major | R2 | middle right [0.45, 0.00, 1.00, 0.85] | Background masonry dissolves into blocky mosaic/pixel-like fragments that read as AI artifacting rather than painted debris. | Repaint debris as coherent painted fragments or remove. |
-| AEV-ART-ACT-0008-V001-D05 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 | AEV-ART-ACT-0008-V001-D03 | Minor | R1 | middle centre [0.58, 0.35, 0.67, 0.55] | Unexplained silhouetted man standing inside the rift, unclear whether victim or threat. | Clarify or remove the figure. |
 | AEV-ART-ACT-0008-V001-D04 | Minor | R1 | lower left [0.02, 0.58, 0.18, 0.92] | Brass armillary sphere again used as a prop (repeated across batch); adds steampunk brass cliché. | Replace with a period-appropriate instrument or remove. |
+| AEV-ART-ACT-0008-V001-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 
 - **Requested outcome:** Replace with a new original generation that fulfils the assignment without the listed failures.
 - **Must remain unchanged:**
   - four-figure foreground staging, lantern light, industrial hall
   - lighting direction
-  - composition, figures, lighting
   - rest
   - table of books
+  - composition, figures, lighting
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
@@ -2307,7 +2276,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-ACT-0008-V001-D01 resolved: Regenerate the anomaly as a non-tentacular Spatial Dissonance effect (e.g., wall geometry folding into an impossible second room, inconsistent perspectives/reflections).
   - AEV-ART-ACT-0008-V001-D02 resolved: Repaint debris as coherent painted fragments or remove.
-  - AEV-ART-ACT-0008-V001-D05 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -2316,7 +2284,7 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-ACT-0008 (Supernatural confrontation). Editorial painterly realism, historically grounded 1927 setting. Subject: Four investigators react to a vast rift of coiling dark tentacle-like tendrils tearing through an industrial hall. Setting: Industrial hall/workshop with iron framing, chains, gears and arched skylights, opening into a supernatural rift. Action: Group braces and gestures toward an opening rift; one member reaches out as if to intervene. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Supernatural phenomenon depicted as a mass of coiling tentacles - an explicit brand 'avoid' item (cosmic-horror cliché); Background masonry dissolves into blocky mosaic/pixel-like fragments that read as AI artifacting rather than painted debris; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 63. AEV-ART-ENV-0018-V001 — A well-dressed couple walks past a wooden hangar at a grass airfield where mechanics service biplanes
+### 62. AEV-ART-ENV-0018-V001 — A well-dressed couple walks past a wooden hangar at a grass airfield where mechanics service biplanes
 
 - **Priority:** P1 (critical defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0018-V001
@@ -2330,7 +2298,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-ENV-0018-V001-D01 | Critical | R1 | upper right [0.56, 0.20, 0.80, 0.37] | The horizon skyline shows the Willis (Sears) Tower (1973, black bundled-tube profile with twin antennas) and other late-20th-century towers. | Replace the skyline with a 1927-plausible Chicago silhouette (lower masonry towers, e.g. Wrigley Building, Tribune Tower, Straus Building under construction), or haze it out entirely. |
 | AEV-ART-ENV-0018-V001-D02 | Minor | R1 | middle left [0.01, 0.40, 0.09, 0.58] | The poster illustration shows a twin-engine low-wing monoplane airliner (DC-2/DC-3 type, 1934–36) and a tall skyscraper skyline. | Repaint the poster aircraft as a 1920s trimotor or single-engine biplane, with a period skyline. |
-| AEV-ART-ENV-0018-V001-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Mild gold speckle noise on clothing and grass. | Light denoise. |
+| AEV-ART-ENV-0018-V001-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Mild gold speckle noise on clothing and grass. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Light denoise. |
 | AEV-ART-ENV-0018-V001-D04 | Observation | R6 | middle right [0.58, 0.00, 1.00, 0.80] | The red biplane with large exposed radial engine and the yellow biplane are plausible late-1920s types (Waco, Travel Air, Stearman), but they are not identified. | Optional research check against 1927 type availability. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -2351,13 +2319,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 64. AEV-ART-INC-0082 — Rainy-bright Chicago street: a couple reads a newspaper headline at a bookstall beneath the Chicago Theatre si
+### 63. AEV-ART-INC-0082 — Rainy-bright Chicago street: a couple reads a newspaper headline at a bookstall beneath the Chicago Theatre si
 
 - **Priority:** P1 (critical defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0001-PV01
 - **Source file:** `artwork/incoming/A86A5FBF-6A6F-4C32-9F97-DB8226660CF1.webp` (original filename `A86A5FBF-6A6F-4C32-9F97-DB8226660CF1.webp`)
 - **Source SHA-256:** `2ffdab4ede7abc0c3ef9b16f6440cba1c68ec89e49249f53b1f2cca31a064f80`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0001 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0001 (confidence Medium)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -2390,7 +2358,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 65. AEV-ART-ACT-0002-V001 — 1920s car chase under Chicago elevated tracks: a gunman fires from the pursuing car
+### 64. AEV-ART-ACT-0002-V001 — 1920s car chase under Chicago elevated tracks: a gunman fires from the pursuing car
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0002-V001
@@ -2406,7 +2374,7 @@ Entries requiring work: 143.
 | AEV-ART-ACT-0002-V001-D02 | Moderate | R6 | lower left [0.00, 0.33, 0.62, 1.00] | The hero car's chrome grille shell, bar-mounted headlamps and the fleeing car's styling read as 1928-1932 (Ford Model A era), after the 1927 setting. | Restyle both cars as 1924-1927 models (e.g. a Model T-era or 1926-27 Packard/Buick touring car or sedan with a nickel radiator shell). |
 | AEV-ART-ACT-0002-V001-D04 | Moderate | R1 | upper right [0.92, 0.00, 0.98, 0.30] | Giant vertical 'CHICAGO' sign is a tourist cliché, and the same device repeats in IMG-134. | Replace with a period business sign (e.g. a hotel or theatre name) or remove it. |
 | AEV-ART-ACT-0002-V001-D03 | Minor | R6 | upper right [0.78, 0.00, 0.90, 0.30] | Setback Art Deco tower on the skyline suggests a building from 1929 or later. | Replace with a 1927-appropriate skyline (e.g. a Tribune Tower or Wrigley Building silhouette, or generic pre-1928 masonry towers). |
-| AEV-ART-ACT-0002-V001-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy speckle/grain overlay across the car body and sky reads as noise. | Reduce the speckle texture. |
+| AEV-ART-ACT-0002-V001-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy speckle/grain overlay across the car body and sky reads as noise. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce the speckle texture. |
 | AEV-ART-ACT-0002-V001-D06 | Observation | R4 | whole image [0.00, 0.00, 1.00, 1.00] | A generic gangster-chase trope with gunfire and no Aevor occult or science element. | Acceptable for ACT-0002; for brand use, consider an anomaly (e.g. the fleeing car's reflection diverging). |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
@@ -2431,7 +2399,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 66. AEV-ART-ACT-0002-V002 — Rain-soaked car chase under the elevated tracks, with a gunman firing from the foreground car at a sedan marke
+### 65. AEV-ART-ACT-0002-V002 — Rain-soaked car chase under the elevated tracks, with a gunman firing from the foreground car at a sedan marke
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0002-V002
@@ -2475,7 +2443,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 67. AEV-ART-ACT-0003-V001 — Four investigators clinging to the roof/windows of a moving steam passenger train, watching a fleeing man run 
+### 66. AEV-ART-ACT-0003-V001 — Four investigators clinging to the roof/windows of a moving steam passenger train, watching a fleeing man run 
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0003-V001
@@ -2489,7 +2457,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-ACT-0003-V001-D01 | Major | R2 | middle right [0.55, 0.38, 0.85, 0.75] | Shadow becomes tentacle-like tendrils with glowing glyph scribbles — reads as tentacles + glowing runes (both on the avoid list). | Replace with a restrained Spatial Dissonance cue: shadow cast in an impossible direction or a second shadow out of sync; no tendrils, no glowing marks. |
 | AEV-ART-ACT-0003-V001-D02 | Moderate | R2 | middle left [0.00, 0.05, 0.50, 0.75] | Group physically ambiguous: two men lean out of a window while woman and foreground man are on the roof at the same plane; nobody is braced against wind/speed; runner sprints upright with no wind effect. | Clarify positions (ladder at car end / hatch), add wind on coats/hair, brace grips. |
-| AEV-ART-ACT-0003-V001-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. | Denoise / re-render without speckle; keep painterly texture. |
+| AEV-ART-ACT-0003-V001-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle; keep painterly texture. |
 | AEV-ART-ACT-0003-V001-D04 | Observation | R6 | middle right [0.73, 0.25, 1.00, 0.45] | Riverside town/water tower is generic; not identifiably Chicago area. | If set near Chicago, research rail corridor landmarks. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
@@ -2506,7 +2474,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-ACT-0003-V001-D01 resolved: Replace with a restrained Spatial Dissonance cue: shadow cast in an impossible direction or a second shadow out of sync; no tendrils, no glowing marks.
   - AEV-ART-ACT-0003-V001-D02 resolved: Clarify positions (ladder at car end / hatch), add wind on coats/hair, brace grips.
-  - AEV-ART-ACT-0003-V001-D03 resolved: Denoise / re-render without speckle; keep painterly texture.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -2515,7 +2482,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 68. AEV-ART-ACT-0004-V002 — Group negotiation at a speakeasy table
+### 67. AEV-ART-ACT-0004-V002 — Group negotiation at a speakeasy table
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-V002
@@ -2552,7 +2519,7 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 69. AEV-ART-ACT-0005-V001 — Three investigators examining a glowing carved stone disc by lantern light on a rainy riverside at night
+### 68. AEV-ART-ACT-0005-V001 — Three investigators examining a glowing carved stone disc by lantern light on a rainy riverside at night
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0005-V001
@@ -2595,7 +2562,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 70. AEV-ART-ACT-0006-V003 — Three guests at a lavish 1920s reception covertly watching a back-room meeting
+### 69. AEV-ART-ACT-0006-V003 — Three guests at a lavish 1920s reception covertly watching a back-room meeting
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-V003
@@ -2632,7 +2599,7 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 71. AEV-ART-ACT-0009-V001 — Investigators shield fleeing market crowds from an iridescent ribbon-wrapped humanoid entity on a Chicago stre
+### 70. AEV-ART-ACT-0009-V001 — Investigators shield fleeing market crowds from an iridescent ribbon-wrapped humanoid entity on a Chicago stre
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0009-V001
@@ -2647,8 +2614,8 @@ Entries requiring work: 143.
 | AEV-ART-ACT-0009-V001-D01 | Major | R2 | upper right [0.68, 0.00, 1.00, 0.50] | Gaunt humanoid monster wrapped in tentacle-like coiling ribbons - overt creature and tentacle imagery, both brand 'avoid' items. | Replace with a restrained spatial anomaly (e.g., a section of street folding out of perspective, stalls duplicated at incompatible angles). |
 | AEV-ART-ACT-0009-V001-D02 | Moderate | R1 | lower left [0.24, 0.57, 0.40, 0.85] | Book cover sigil is a pentagram-like star in a circle - brand 'avoid' item. | Replace with a neutral emblem or plain tooled leather. |
 | AEV-ART-ACT-0009-V001-D03 | Moderate | R1 | middle right [0.62, 0.50, 0.85, 0.75] | Submachine gun prominent in heroic crouch; heroic posing contradicts brand emphasis on ingenuity over violence; weapon shape generic (no stock, stick magazine). | Replace with non-weapon protective action or a period-accurate revolver held down; avoid action-hero pose. |
-| AEV-ART-ACT-0009-V001-D06 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 | AEV-ART-ACT-0009-V001-D04 | Minor | R1 | upper right [0.60, 0.22, 0.74, 0.42] | Raised gloved hand fingers slightly elongated. | Shorten fingers to natural proportion. |
+| AEV-ART-ACT-0009-V001-D06 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 | AEV-ART-ACT-0009-V001-D05 | Observation | R6 | whole image [0.00, 0.00, 1.00, 1.00] | Open-air produce market directly by a Chicago Theatre-style sign on State Street is geographically unlikely (Maxwell St/Randolph markets were elsewhere). | Optional: remove theatre sign or relocate. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
@@ -2656,8 +2623,8 @@ Entries requiring work: 143.
   - foreground protective action
   - book
   - figure
-  - composition, figures, lighting
   - gesture
+  - composition, figures, lighting
   - market
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:**
@@ -2673,7 +2640,6 @@ Entries requiring work: 143.
   - AEV-ART-ACT-0009-V001-D01 resolved: Replace with a restrained spatial anomaly (e.g., a section of street folding out of perspective, stalls duplicated at incompatible angles).
   - AEV-ART-ACT-0009-V001-D02 resolved: Replace with a neutral emblem or plain tooled leather.
   - AEV-ART-ACT-0009-V001-D03 resolved: Replace with non-weapon protective action or a period-accurate revolver held down; avoid action-hero pose.
-  - AEV-ART-ACT-0009-V001-D06 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -2682,7 +2648,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 72. AEV-ART-ACT-0010-V001 — Investigators react to an iridescent spatial vortex in a laboratory
+### 71. AEV-ART-ACT-0010-V001 — Investigators react to an iridescent spatial vortex in a laboratory
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0010-V001
@@ -2721,7 +2687,7 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 73. AEV-ART-ENV-0003-V001 — Chicago skyline seen from the water: Tribune Tower, Wrigley Building and Michigan Avenue bridge
+### 72. AEV-ART-ENV-0003-V001 — Chicago skyline seen from the water: Tribune Tower, Wrigley Building and Michigan Avenue bridge
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0003-V001
@@ -2734,13 +2700,16 @@ Entries requiring work: 143.
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-ENV-0003-V001-D01 | Major | R1 | lower left [0.24, 0.75, 0.30, 0.84] | The Chicago flag on the steamer shows three red stars. In 1927 the flag had two stars (the third was added in 1933, the fourth in 1939). | Repaint the flag with exactly two six-pointed red stars between the two blue stripes. |
+| AEV-ART-ENV-0003-V001-D06 | Major | R1 | steamer flag (same region as D01) n/a | Flag stars are five-pointed; Chicago municipal flag stars are six-pointed (audit finding, in addition to the star count). | Paint the flag with two red six-pointed stars between the blue stripes, as in 1927. |
 | AEV-ART-ENV-0003-V001-D02 | Moderate | R6 | upper right [0.66, 0.08, 0.73, 0.45] | Dark tower with gold crown resembles the Carbide & Carbon Building (1929), which postdates 1927. | Replace with a pre-1928 tower or generic masonry. |
 | AEV-ART-ENV-0003-V001-D03 | Minor | R1 | lower left [0.00, 0.79, 0.30, 0.86] | Gibberish lettering on the steamer's name boards. | Use a plausible fictional vessel name or plain boards. |
 | AEV-ART-ENV-0003-V001-D04 | Minor | R6 | middle right [0.65, 0.42, 0.95, 0.65] | The Art Institute-like Beaux-Arts building sits beside the river mouth with the Tribune and Wrigley towers, compressing Chicago geography. | Acceptable as artistic licence; if accuracy matters, separate the landmarks or relabel the building as generic. |
 | AEV-ART-ENV-0003-V001-D05 | Observation | R0 | whole image [0.00, 0.00, 1.00, 1.00] | Bright, tourist-postcard mood with no Aevor tension; fine for setting establishment. | None required. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:** boat and passengers
+- **Must remain unchanged:**
+  - boat and passengers
+  - Steamer, water and skyline composition
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:**
   - Chicago municipal flag with three stars: The flag was adopted in 1917 with two stars; the third star was added in 1933 and the fourth in 1939. A three-star flag can't exist in 1927.
@@ -2749,6 +2718,7 @@ Entries requiring work: 143.
 - **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
   - AEV-ART-ENV-0003-V001-D01 resolved: Repaint the flag with exactly two six-pointed red stars between the two blue stripes.
+  - AEV-ART-ENV-0003-V001-D06 resolved: Paint the flag with two red six-pointed stars between the blue stripes, as in 1927.
   - AEV-ART-ENV-0003-V001-D02 resolved: Replace with a pre-1928 tower or generic masonry.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -2759,27 +2729,27 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 74. AEV-ART-INC-0001 — Two investigators hiding behind rusted machinery watching a huge pale insectile creature in a derelict factory
+### 73. AEV-ART-INC-0001 — Two investigators hiding behind rusted machinery watching a huge pale insectile creature in a derelict factory
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0001-PV01
 - **Source file:** `artwork/incoming/024C5E2D-E791-437A-8FB4-A37EECB9F782.webp` (original filename `024C5E2D-E791-437A-8FB4-A37EECB9F782.webp`)
 - **Source SHA-256:** `e65fdb0c450d8b020cc463b40143ca4d5afb1bc0bf5d2d7b628d969428133002`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0001 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0001 (confidence Medium)
 - **Intended usage:** 
 - **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0001-D01 | Major | R3 | middle centre [0.43, 0.08, 0.88, 0.68] | Overt giant insectile/alien monster dominates the scene; generic creature-feature horror rather than restrained, coherent supernatural anomaly. | Replace creature with a restrained Spatial Dissonance anomaly (e.g., hall geometry that cannot connect, incompatible shadows) or a far less explicit presence. |
-| AEV-ART-INC-0001-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 | AEV-ART-INC-0001-D02 | Minor | R2 | middle left [0.00, 0.00, 0.60, 1.00] | Heavy rusted gear/flywheel machinery leans toward steampunk clutter. | Reduce decorative gears; use plausible 1920s industrial machinery. |
+| AEV-ART-INC-0001-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 
 - **Requested outcome:** Replace with a new original generation that fulfils the assignment without the listed failures.
 - **Must remain unchanged:**
   - figures' concealed pose, industrial hall, light shafts
-  - composition, figures, lighting
   - foreground framing
+  - composition, figures, lighting
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
@@ -2789,7 +2759,6 @@ Entries requiring work: 143.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
   - AEV-ART-INC-0001-D01 resolved: Replace creature with a restrained Spatial Dissonance anomaly (e.g., hall geometry that cannot connect, incompatible shadows) or a far less explicit presence.
-  - AEV-ART-INC-0001-D03 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -2798,101 +2767,20 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-ACT-0001 (Warehouse confrontation). Editorial painterly realism, historically grounded 1927 setting. Subject: Two investigators hiding behind rusted machinery watching a huge pale insectile creature in a derelict factory hall. Setting: Abandoned industrial factory/warehouse hall with skylight, brick walls and iron columns. Action: Hiding and watching a large creature prowling the hall. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Overt giant insectile/alien monster dominates the scene; generic creature-feature horror rather than restrained, coherent supernatural anomaly; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 75. AEV-ART-INC-0006 — Ensemble of six investigators examining a letter, map and crystals in a luxury railway parlour car
-
-- **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
-- **Variant:** AEV-ART-ENV-0013-PV01
-- **Source file:** `artwork/incoming/11EA868C-AC51-4A6B-94C4-EBA5BE51E437.webp` (original filename `11EA868C-AC51-4A6B-94C4-EBA5BE51E437.webp`)
-- **Source SHA-256:** `d95f71543a0cb37633f266d91861492a6caa17ca0037bfe92b15ef3f5a689d95`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0013 (confidence Medium)
-- **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0006-D01 | Major | R1 | lower centre [0.60, 0.64, 0.70, 0.77] | Camera is a post-war style 35mm rangefinder (chrome top plate, integrated rangefinder windows, large lens) - coupled-rangefinder bodies of this form date from 1932 onward and this styling reads 1950s. | Replace with a 1920s folding plate/roll-film camera (e.g. bellows folding Kodak) or remove. |
-| AEV-ART-INC-0006-D02 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Crowded frieze of six figures with no clear focal action; everyone looks somewhere different, reads as a posed group shot. | Reduce cast or establish a single focal action (e.g. crystal examination) with converging eye lines. |
-| AEV-ART-INC-0006-D05 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
-| AEV-ART-INC-0006-D03 | Minor | R1 | middle left [0.21, 0.49, 0.36, 0.72] | Letter contains pseudo-handwriting gibberish. | Keep illegible but less letter-like, or replace with legible period handwriting. |
-| AEV-ART-INC-0006-D04 | Minor | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy brass/oxblood saturation, ornate lamps and trunks lean toward luxury cliché. | Lower saturation, introduce Ivory/Petrol/Silver tones. |
-
-- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
-- **Must remain unchanged:**
-  - rest of table props
-  - setting and palette
-  - composition, figures, lighting
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:**
-  - 35mm rangefinder camera: Integrated coupled-rangefinder 35mm cameras with this top-plate form first appeared 1932 (Leica II/Contax I); styling here resembles 1950s Soviet/Japanese bodies.
-  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - No visible blood (WEB-VIS-021).
-  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0006-D01 resolved: Replace with a 1920s folding plate/roll-film camera (e.g. bellows folding Kodak) or remove.
-  - AEV-ART-INC-0006-D02 resolved: Reduce cast or establish a single focal action (e.g. crystal examination) with converging eye lines.
-  - AEV-ART-INC-0006-D05 resolved: Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 76. AEV-ART-INC-0009 — Expedition party observing an impossible landscape where ribbons of sea water arc through the sky
-
-- **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
-- **Variant:** AEV-ART-ACT-0011-PV01
-- **Source file:** `artwork/incoming/1C7D9F73-FC36-4409-9D62-06FE3A06F574.webp` (original filename `1C7D9F73-FC36-4409-9D62-06FE3A06F574.webp`)
-- **Source SHA-256:** `a62b38c50626812fabc13dd2bbfddd781906062b2f98564cc157fe55bbfd2fad`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0011 (confidence Medium)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0009-D01 | Major | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
-| AEV-ART-INC-0009-D02 | Moderate | R2 | upper right [0.35, 0.00, 1.00, 0.60] | Water ribbons and distant cliffs rendered as fragmented, smeary AI brush mush with loose floating flecks; lacks structural clarity at full size. | Repaint water ribbons with coherent flow direction, clean edges and believable spray. |
-| AEV-ART-INC-0009-D03 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Very saturated fantasy-travel-poster palette and a second moon push toward generic fantasy rather than restrained sophisticated occult. | Desaturate toward brand palette, remove or reduce second moon, keep impossibility in the water alone. |
-| AEV-ART-INC-0009-D04 | Minor | R1 | middle centre [0.37, 0.30, 0.60, 0.55] | Several figures pose in profile gazing in parallel; slightly staged. | Vary poses (one pointing, one recording numbers) for agency. |
-
-- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
-- **Must remain unchanged:**
-  - Figure group, instruments, landscape design
-  - Overall shape and arc of ribbons
-  - Composition and cast
-  - Telescope and sketching figures
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid generic fantasy imagery; prefer subtle Spatial Dissonance (WEB-VIS-012, SD-001).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0009-D01 resolved: Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity.
-  - AEV-ART-INC-0009-D02 resolved: Repaint water ribbons with coherent flow direction, clean edges and believable spray.
-  - AEV-ART-INC-0009-D03 resolved: Desaturate toward brand palette, remove or reduce second moon, keep impossibility in the water alone.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 77. AEV-ART-INC-0010 — Three 1920s investigators gaze up at a luminous impossible city of spires, aqueduct arches, waterfalls and a f
+### 74. AEV-ART-INC-0010 — Three 1920s investigators gaze up at a luminous impossible city of spires, aqueduct arches, waterfalls and a f
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0013-PV01
 - **Source file:** `artwork/incoming/1D61B462-4CD7-42FB-89F6-DEFC9319E766.webp` (original filename `1D61B462-4CD7-42FB-89F6-DEFC9319E766.webp`)
 - **Source SHA-256:** `257dd4b3d07ed6b8c8c61a4b75edca8edabe3cb9121df4a645d1ec1df1259d84`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0013 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0013 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0010-D01 | Major | R2 | middle centre [0.25, 0.00, 1.00, 0.70] | The city is generic high-fantasy (elven spires, floating island, banners), which the brand explicitly avoids. It lacks the 'local realism, global impossibility' approach. | Ground the architecture in plausible human-built logic (masonry, engineering) and keep impossibility in geometry or perspective rather than fantasy tropes; remove the floating island or make it architecturally strange rather than fairy-tale. |
-| AEV-ART-INC-0010-D02 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy speckle/glitter overlay on faces and fur. | Reduce the speckle. |
+| AEV-ART-INC-0010-D02 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy speckle/glitter overlay on faces and fur. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce the speckle. |
 | AEV-ART-INC-0010-D03 | Minor | R1 | upper right [0.88, 0.18, 1.00, 0.45] | Banner emblem (circle with cross and pendant) edges toward an occult sigil. | Simplify to a non-occult heraldic device. |
 | AEV-ART-INC-0010-D04 | Observation | R0 | middle centre [0.15, 0.25, 0.60, 1.00] | Faces and gloved hand checked and correct. | None. |
 
@@ -2905,7 +2793,6 @@ Entries requiring work: 143.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
   - AEV-ART-INC-0010-D01 resolved: Ground the architecture in plausible human-built logic (masonry, engineering) and keep impossibility in geometry or perspective rather than fantasy tropes; remove the floating island or make it architecturally strange rather than fairy-tale.
-  - AEV-ART-INC-0010-D02 resolved: Reduce the speckle.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -2913,13 +2800,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 78. AEV-ART-INC-0022 — Four friends toast with champagne coupes at a supper-club table
+### 75. AEV-ART-INC-0022 — Four friends toast with champagne coupes at a supper-club table
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0015-PV01
 - **Source file:** `artwork/incoming/3C297073-DBEC-41EA-9017-C44D6FECF880.webp` (original filename `3C297073-DBEC-41EA-9017-C44D6FECF880.webp`)
 - **Source SHA-256:** `21f07821a9ed0743ff6b50dd6eb1cf663b01773d1b2e5a80053f2334d833338b`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0015 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0015 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -2927,7 +2814,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0022-D01 | Major | R2 | middle right [0.55, 0.15, 1.00, 0.75] | Two male figures share the same face, curly hair, age and suit - a duplicated person. The ensemble's fedora man appears to have been replaced by a clone of the curly-haired man. | Repaint the right-hand man as a distinct person (e.g., the ensemble's fedora man: different face, hair and suit). |
 | AEV-ART-INC-0022-D02 | Major | R2 | upper right [0.72, 0.00, 1.00, 0.25] | Skyline shows an Empire State Building-style setback tower with lit mooring mast (completed 1931, New York) plus a second similar tower and an Eiffel-like lit spire - wrong date and wrong city for 1927 Chicago. | Replace skyline with 1927 Chicago landmarks (e.g., Wrigley Building clock tower, Tribune Tower, Straus/Jewelers Building) or generic period towers without mooring masts. |
-| AEV-ART-INC-0022-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
+| AEV-ART-INC-0022-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
@@ -2943,7 +2830,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0022-D01 resolved: Repaint the right-hand man as a distinct person (e.g., the ensemble's fedora man: different face, hair and suit).
   - AEV-ART-INC-0022-D02 resolved: Replace skyline with 1927 Chicago landmarks (e.g., Wrigley Building clock tower, Tribune Tower, Straus/Jewelers Building) or generic period towers without mooring masts.
-  - AEV-ART-INC-0022-D03 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -2951,13 +2837,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 79. AEV-ART-INC-0028 — Expedition party observing an alien landscape of iridescent giant plants, rock arches and waterfalls
+### 76. AEV-ART-INC-0028 — Expedition party observing an alien landscape of iridescent giant plants, rock arches and waterfalls
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0011-PV02
 - **Source file:** `artwork/incoming/4476818D-12F2-459E-9F2C-2F542AF5E58B.webp` (original filename `4476818D-12F2-459E-9F2C-2F542AF5E58B.webp`)
 - **Source SHA-256:** `e7f661d3adf8bc397fb1ee8e99e9c1eb9f9c04592fc1df439fca902e8f0d0715`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0011 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0011 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -2966,7 +2852,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0028-D01 | Major | R2 | whole image [0.30, 0.00, 1.00, 1.00] | Landscape reads as generic fantasy (Avatar/Pandora-like): rainbow translucent leaves, violet palette, high saturation - conflicts with 'sophisticated occult' and palette. | Desaturate toward brand palette; make strangeness subtler (geometry/scale contradictions) rather than candy colour. |
 | AEV-ART-INC-0028-D02 | Minor | R1 | middle centre [0.38, 0.38, 0.50, 0.75] | Woman wearing a cloche hat and town coat on wilderness expedition; impractical costume. | Swap for field hat/coat. |
 | AEV-ART-INC-0028-D03 | Minor | R0 | middle left [0.00, 0.20, 0.65, 1.00] | Six figures all gaze up in similar posed awe. | Vary actions (sketching, measuring, guarding). |
-| AEV-ART-INC-0028-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle noise and over-sharpened foliage. | Clean on upscale. |
+| AEV-ART-INC-0028-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle noise and over-sharpened foliage. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Clean on upscale. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:** figures and composition
@@ -2984,13 +2870,46 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 80. AEV-ART-INC-0039 — Couple on a State Street sidewalk at dusk beneath the CHICAGO theatre marquee
+### 77. AEV-ART-INC-0037 — Sunny autumn residential street with brownstone stoops, neighbours and 1920s traffic
+
+- **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
+- **Variant:** AEV-ART-ENV-0016-PV01
+- **Source file:** `artwork/incoming/534CAE8C-A013-48E8-99CF-A43CA447966F.webp` (original filename `534CAE8C-A013-48E8-99CF-A43CA447966F.webp`)
+- **Source SHA-256:** `f36e6a398026ebedcc7208b531784c9ba6bab8706aed8a20d7ebe926189a793a`
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0016 (confidence High)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0037-D02 | Major | R1 | upper right [0.84, 0.15, 0.98, 0.40] | The distant tower is a recognisable Willis/Sears-type silhouette with stepped setbacks and twin rooftop antennas (completed 1973). The inspector rated this Minor; the audit raised it to Major for consistency with the other Willis Tower findings. | Replace the tower with a period-plausible 1927 building or remove it. |
+| AEV-ART-INC-0037-D03 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Strongly sepia/golden nostalgic 'Americana' look; no Aevor identity. | Cool the grade, introduce brand palette; optionally add a subtle spatial anomaly. |
+| AEV-ART-INC-0037-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
+
+- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
+- **Must remain unchanged:** composition, figures, lighting
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Avoid ubiquitous darkness/sepia; darkness is thematic (WEB-ID-011).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - AEV-ART-INC-0037-D02 resolved: Replace the tower with a period-plausible 1927 building or remove it.
+  - AEV-ART-INC-0037-D03 resolved: Cool the grade, introduce brand palette; optionally add a subtle spatial anomaly.
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 78. AEV-ART-INC-0039 — Couple on a State Street sidewalk at dusk beneath the CHICAGO theatre marquee
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0002-PV02
 - **Source file:** `artwork/incoming/5B56FC11-5158-43F0-87F2-15F7718C0A81.webp` (original filename `5B56FC11-5158-43F0-87F2-15F7718C0A81.webp`)
 - **Source SHA-256:** `656714851a304f84f3c512d13187fda7ffdf10d39817fa83221f039bd776c271`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0002 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0002 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -2998,8 +2917,8 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0039-D01 | Major | R1 | upper centre [0.52, 0.00, 0.56, 0.22] | Vertical theatre sign letters are malformed (not a clean CHICAGO). | Repaint vertical sign to read C-H-I-C-A-G-O. |
 | AEV-ART-INC-0039-D02 | Moderate | R1 | middle left [0.00, 0.45, 0.08, 0.80] | Secondary newspapers and marquee board carry gibberish lettering. | Blur/obscure or replace with legible period copy. |
-| AEV-ART-INC-0039-D03 | Moderate | R6 | upper left [0.03, 0.15, 0.15, 0.42] | 'The Chicago Record' masthead: the real paper merged in 1901, so it is out of date for 1927 unless intended as fictional. | Use a 1927 paper (e.g. fictional title) or confirm fiction intent. |
 | AEV-ART-INC-0039-D05 | Moderate | R5 | middle left [0.00, 0.00, 0.55, 1.00] | Pervasive fine gold/white speckle 'glitter' noise over skin, fabric and background (generation/upscale artifact); reads as dirt at 100% and degrades faces. | Denoise/clean speckle pass (or regenerate without sparkle texture) while preserving painterly detail. |
+| AEV-ART-INC-0039-D03 | Minor | R6 | upper left [0.03, 0.15, 0.15, 0.42] | 'The Chicago Record' masthead: the real paper merged in 1901, so it is out of date for 1927 unless intended as fictional. | Use a 1927 paper (e.g. fictional title) or confirm fiction intent. |
 | AEV-ART-INC-0039-D04 | Observation | R6 | upper right [0.60, 0.00, 0.75, 0.45] | Chicago Theatre, a Wrigley-Building-like tower and the L are compressed into one view; geographically loose. | Accept as artistic licence or adjust skyline. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -3014,7 +2933,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0039-D01 resolved: Repaint vertical sign to read C-H-I-C-A-G-O.
   - AEV-ART-INC-0039-D02 resolved: Blur/obscure or replace with legible period copy.
-  - AEV-ART-INC-0039-D03 resolved: Use a 1927 paper (e.g. fictional title) or confirm fiction intent.
   - AEV-ART-INC-0039-D05 resolved: Denoise/clean speckle pass (or regenerate without sparkle texture) while preserving painterly detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -3024,13 +2942,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 81. AEV-ART-INC-0055 — An unoccupied wood-panelled private study with a desk full of investigation materials and a broken golden disc
+### 79. AEV-ART-INC-0055 — An unoccupied wood-panelled private study with a desk full of investigation materials and a broken golden disc
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0011-PV01
 - **Source file:** `artwork/incoming/73A05651-1DE6-460D-9E86-DE3463D8852A.webp` (original filename `73A05651-1DE6-460D-9E86-DE3463D8852A.webp`)
 - **Source SHA-256:** `544f1f0c3200f6300f881cdfd4d7fd1ef6ea06ae5aa3e97e42f12bf49243edf3`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0011 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0011 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -3038,10 +2956,10 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0055-D01 | Major | R1 | upper right [0.70, 0.00, 1.00, 0.40] | The window shows an autumn park bordered by skyscrapers including a stepped tower with a mast that closely resembles the Empire State Building (1931). The view reads as Manhattan's Central Park, not 1927 Chicago. | Replace with a 1927 Chicago view (e.g. Lincoln Park or Grant Park toward Michigan Avenue with the Wrigley Building and Tribune Tower), with no Empire-State-like tower. |
 | AEV-ART-INC-0055-D02 | Moderate | R1 | lower left [0.03, 0.66, 0.30, 0.76] | Map labels are garbled ('CHICAUS', 'HATUCHC…'). | Make the map read 'CHICAGO' clearly, or render the labels illegible at this distance. |
-| AEV-ART-INC-0055-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy clutter, oversaturated warm tones and dense speckle noise; too many competing props (two lamps, globe, bust, mask, trunk) weaken the focal point. | Reduce props, lower saturation and denoise; let the broken disc in its box be the clear focal point. |
-| AEV-ART-INC-0055-D06 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. | Denoise. |
 | AEV-ART-INC-0055-D03 | Minor | R6 | middle left [0.05, 0.55, 0.20, 0.68] | The black cradle telephone with integrated handset and dial resembles the Western Electric 302 (1937); in 1927 Chicago a candlestick dial phone would be typical (handset 'French' phones existed but were rare). | Replace with a candlestick telephone, or a 1927-era handset desk set after research. |
+| AEV-ART-INC-0055-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy clutter, oversaturated warm tones and dense speckle noise; too many competing props (two lamps, globe, bust, mask, trunk) weaken the focal point. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce props, lower saturation and denoise; let the broken disc in its box be the clear focal point. |
 | AEV-ART-INC-0055-D05 | Minor | R1 | middle centre [0.52, 0.30, 0.56, 0.40] | The gold mask on the bookshelf has hollow eye sockets and a skull-like read at a glance (the brand avoids skulls). | Swap for a non-skull artifact (e.g. a scientific instrument or ceramic). |
+| AEV-ART-INC-0055-D06 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:** Interior, desk, amulet box
@@ -3056,8 +2974,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0055-D01 resolved: Replace with a 1927 Chicago view (e.g. Lincoln Park or Grant Park toward Michigan Avenue with the Wrigley Building and Tribune Tower), with no Empire-State-like tower.
   - AEV-ART-INC-0055-D02 resolved: Make the map read 'CHICAGO' clearly, or render the labels illegible at this distance.
-  - AEV-ART-INC-0055-D04 resolved: Reduce props, lower saturation and denoise; let the broken disc in its box be the clear focal point.
-  - AEV-ART-INC-0055-D06 resolved: Denoise.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -3066,13 +2982,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 82. AEV-ART-INC-0057 — Two women look up in a vast iron-and-glass railroad station
+### 80. AEV-ART-INC-0057 — Two women look up in a vast iron-and-glass railroad station
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0012-PV01
 - **Source file:** `artwork/incoming/764DAA62-ACF1-45B7-9EC6-19E160DF7C16.webp` (original filename `764DAA62-ACF1-45B7-9EC6-19E160DF7C16.webp`)
 - **Source SHA-256:** `c166419a962a61d503031026649f067944c6cc7b9a69bb4347a7704717434080`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0012 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0012 (confidence Medium)
 - **Intended usage:** social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -3084,11 +3000,13 @@ Entries requiring work: 143.
 | AEV-ART-INC-0057-D04 | Moderate | R1 | middle right [0.80, 0.38, 0.87, 0.65] | Woman in silver belted trench coat looks 1940s. | Restyle as 1927 coat. |
 | AEV-ART-INC-0057-D06 | Moderate | R5 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle 'glitter' noise over skin, fabric and background (generation/upscale artifact); reads as dirt at 100% and degrades faces. | Denoise/clean speckle pass (or regenerate without sparkle texture) while preserving painterly detail. |
 | AEV-ART-INC-0057-D05 | Minor | R1 | upper left [0.00, 0.00, 0.30, 0.45] | Locomotive with brass dome and lamp leans steampunk. | Tone down brass; use period Chicago-railroad loco. |
+| AEV-ART-INC-0057-D07 | Minor | R1 | foreground women n/a | The two foreground women share a nearly identical face (audit finding). | Differentiate one face (age, structure, expression). |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
   - Everything else
   - Composition, figures, palette
+  - Poses and costumes
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:**
   - Streamlined silver trains: US streamliners date from 1934 (Pioneer Zephyr, M-10000)
@@ -3113,13 +3031,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 83. AEV-ART-INC-0066 — 1920s expedition party encountering a vast subterranean crystal-lit city with a robed grey-skinned humanoid gu
+### 81. AEV-ART-INC-0066 — 1920s expedition party encountering a vast subterranean crystal-lit city with a robed grey-skinned humanoid gu
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0013-PV03
 - **Source file:** `artwork/incoming/8BEC1E31-0C58-4C4E-94CE-A28AE2DAEA95.webp` (original filename `8BEC1E31-0C58-4C4E-94CE-A28AE2DAEA95.webp`)
 - **Source SHA-256:** `fa3910560db3bcbadd47cc2d520b8d52be57e9f191a429ee5c2b1113a3264bf4`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0013 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0013 (confidence High)
 - **Intended usage:** social, website_section
 - **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
 
@@ -3158,13 +3076,13 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-ACT-0013 (Hidden civilization discovery). Editorial painterly realism, historically grounded 1927 setting. Subject: 1920s expedition party encountering a vast subterranean crystal-lit city with a robed grey-skinned humanoid guide. Setting: Enormous cavern city with crystal formations, canals, bridges. Action: Guide presents city; explorers observe, take notes, scan with binoculars. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Pervasive glitter/speckle and crackle noise (bright gold flecks and mottled 'crazed' texture) over skin, clothing, paper and backgrounds; reads as a generation/upscale artifact, not intentional texture; Glowing teal/violet crystals, banners and fantasy architecture read as generic fantasy and gratuitous magical glow, contrary to brand; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 84. AEV-ART-INC-0067 — Expedition party on a crystalline ridge overlooking an alien valley with turquoise pools and a giant planet in
+### 82. AEV-ART-INC-0067 — Expedition party on a crystalline ridge overlooking an alien valley with turquoise pools and a giant planet in
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0011-PV03
 - **Source file:** `artwork/incoming/8CE7203E-2E8C-41AB-A7C8-E93301CF4E03.webp` (original filename `8CE7203E-2E8C-41AB-A7C8-E93301CF4E03.webp`)
 - **Source SHA-256:** `7d9d5404cc7738fb2e260db5ab9a329e4608685cc1226521ad1071a4930ca906`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0011 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0011 (confidence Medium)
 - **Intended usage:** social
 - **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
 
@@ -3193,13 +3111,13 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-ACT-0011 (Unfamiliar terrain expedition). Editorial painterly realism, historically grounded 1927 setting. Subject: Expedition party on a crystalline ridge overlooking an alien valley with turquoise pools and a giant planet in the sky. Setting: Alien/extraplanar landscape of crystal spires, terraced pools, natural arches. Action: An expedition pauses on a ridge to survey an unfamiliar world.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Low-poly triangular faceting texture overlays everything, including clothing, faces and sky - reads as filter artifact; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 85. AEV-ART-INC-0071 — Three investigators examine a carved stone idol packed in straw inside a crate on a dusk waterfront, with an a
+### 83. AEV-ART-INC-0071 — Three investigators examine a carved stone idol packed in straw inside a crate on a dusk waterfront, with an a
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0005-PV01
 - **Source file:** `artwork/incoming/938BF4FC-FCBE-4FD5-AA45-2D3566E4032F.webp` (original filename `938BF4FC-FCBE-4FD5-AA45-2D3566E4032F.webp`)
 - **Source SHA-256:** `cd58343c64c8648a1386e41b69fb2e4a6705352ab435cedb0854950b6116683d`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0005 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0005 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -3208,8 +3126,8 @@ Entries requiring work: 143.
 | AEV-ART-INC-0071-D01 | Major | R1 | lower right [0.78, 0.50, 1.00, 1.00] | The crate lid carries a pentagram-hexagram occult seal with pseudo-glyphs; pentagrams are on the brand avoid list. | Replace with shipping stencils (consignee, port, weight in 1920s typography) and at most one subtle unfamiliar mark. |
 | AEV-ART-INC-0071-D02 | Major | R2 | upper right [0.83, 0.08, 0.98, 0.40] | An armed man with a submachine gun stands in plain view facing the group, yet all three ignore him: an incoherent threat response. | Either remove the gunman, or have one investigator notice him (a glance or a hand raised) so the tension is intentional. |
 | AEV-ART-INC-0071-D03 | Moderate | R6 | upper left [0.00, 0.12, 0.12, 0.40] | Sedans with sloped grilles and headlamp pods look early 1930s. | Replace with 1925–27 sedans (upright radiators, separate headlamps, wooden-spoke wheels). |
-| AEV-ART-INC-0071-D05 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. | Denoise. |
 | AEV-ART-INC-0071-D04 | Minor | R1 | middle centre [0.25, 0.38, 0.55, 0.70] | The woman's fur collar has spiky, quill-like strands. | Re-render the fur as soft pelt. |
+| AEV-ART-INC-0071-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 | AEV-ART-INC-0071-D06 | Minor | R2 | lower right [0.55, 0.62, 0.80, 0.92] | The carved owl-faced idol is generic. | Make the artifact specific and plausible (e.g. an engraved instrument or tablet) with one subtle impossible detail. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
@@ -3225,7 +3143,6 @@ Entries requiring work: 143.
   - AEV-ART-INC-0071-D01 resolved: Replace with shipping stencils (consignee, port, weight in 1920s typography) and at most one subtle unfamiliar mark.
   - AEV-ART-INC-0071-D02 resolved: Either remove the gunman, or have one investigator notice him (a glance or a hand raised) so the tension is intentional.
   - AEV-ART-INC-0071-D03 resolved: Replace with 1925–27 sedans (upright radiators, separate headlamps, wooden-spoke wheels).
-  - AEV-ART-INC-0071-D05 resolved: Denoise.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -3234,13 +3151,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 86. AEV-ART-INC-0073 — Expedition party at a cave mouth overlooking an impossible landscape
+### 84. AEV-ART-INC-0073 — Expedition party at a cave mouth overlooking an impossible landscape
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0011-PV04
 - **Source file:** `artwork/incoming/97FF9642-ECF3-4DFC-AA29-F94F2C96F29C.webp` (original filename `97FF9642-ECF3-4DFC-AA29-F94F2C96F29C.webp`)
 - **Source SHA-256:** `51d28e2ff13215f94994963e2b3e570f32d7a5a66f60eba3e76711e1855ad714`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0011 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0011 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -3271,13 +3188,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 87. AEV-ART-INC-0076 — Lounge/speakeasy interior with flapper, smoking patron and band, skyline through window
+### 85. AEV-ART-INC-0076 — Lounge/speakeasy interior with flapper, smoking patron and band, skyline through window
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** unknown
 - **Source file:** `artwork/incoming/A19FA263-C45A-4089-A24C-CCC0BE06390C.webp` (original filename `A19FA263-C45A-4089-A24C-CCC0BE06390C.webp`)
 - **Source SHA-256:** `f0547f55ed2fe239e928d8a7ce7ea098c4c6c972285a2cb0358803792232d0bc`
-- **Original / current assignment:** unknown / unknown (confidence Low)
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** 
 - **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
 
@@ -3286,15 +3203,15 @@ Entries requiring work: 143.
 | AEV-ART-INC-0076-D01 | Major | R2 | middle right [0.78, 0.30, 1.00, 0.65] | Cigar smoke rendered as a glassy liquid stream pouring from the cigar into the mouth. | Repaint as soft drifting smoke. |
 | AEV-ART-INC-0076-D02 | Moderate | R2 | middle centre [0.20, 0.28, 0.50, 0.85] | Flapper has a single lace opera glove fragment on one arm, inconsistent costume; arm/elbow merges with table. | Make gloves symmetrical or remove; clarify arm placement. |
 | AEV-ART-INC-0076-D03 | Moderate | R2 | upper left [0.00, 0.00, 0.40, 0.30] | Speakeasy with prominent venue name on window facing skyline contradicts secrecy. | Remove lettering or recast as legal hotel lounge. |
-| AEV-ART-INC-0076-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Gold glitter speckle across image. | Denoise. |
 | AEV-ART-INC-0076-D05 | Moderate | R3 | whole image [0.00, 0.00, 1.00, 1.00] | Multiple competing focal points; cluttered. | Regenerate with a single narrative focus. |
+| AEV-ART-INC-0076-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Gold glitter speckle across image. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 
 - **Requested outcome:** Replace with a new original generation that fulfils the assignment without the listed failures.
 - **Must remain unchanged:**
   - Face
   - Skyline
-  - All
   - n/a
+  - All
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
@@ -3304,7 +3221,6 @@ Entries requiring work: 143.
   - AEV-ART-INC-0076-D01 resolved: Repaint as soft drifting smoke.
   - AEV-ART-INC-0076-D02 resolved: Make gloves symmetrical or remove; clarify arm placement.
   - AEV-ART-INC-0076-D03 resolved: Remove lettering or recast as legal hotel lounge.
-  - AEV-ART-INC-0076-D04 resolved: Denoise.
   - AEV-ART-INC-0076-D05 resolved: Regenerate with a single narrative focus.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -3314,13 +3230,13 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-ENV-0005 (Jazz club). Editorial painterly realism, historically grounded 1927 setting. Subject: Lounge/speakeasy interior with flapper, smoking patron and band, skyline through window. Setting: Upscale Chicago nightclub with window to a night skyline. Action: Patrons relax in a club while a band plays.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Cigar smoke rendered as a glassy liquid stream pouring from the cigar into the mouth; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 88. AEV-ART-INC-0106 — A stylish couple strolls along a rain-wet Chicago street beneath a theatre marquee, with a newsstand, elevated
+### 86. AEV-ART-INC-0106 — A stylish couple strolls along a rain-wet Chicago street beneath a theatre marquee, with a newsstand, elevated
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0001-PV02
 - **Source file:** `artwork/incoming/D981CF83-1B20-4E75-BCAD-403D445C1134.webp` (original filename `D981CF83-1B20-4E75-BCAD-403D445C1134.webp`)
 - **Source SHA-256:** `d83c9bbab16bac5bd00b7c409d8bb66b6f64856e628e1a2a401efbb6f5e6192a`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0001 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0001 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -3328,10 +3244,10 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0106-D01 | Major | R1 | upper left [0.23, 0.20, 0.42, 0.35] | The marquee reads 'THE JAZZ SINGERS'; the 1927 Al Jolson film is 'The Jazz Singer'. It premiered in New York on 6 October 1927, so a Chicago run would only fit late 1927 or 1928. | Change the marquee to 'AL JOLSON / IN / THE JAZZ SINGER', or use a non-specific attraction to avoid date constraints. |
 | AEV-ART-INC-0106-D04 | Moderate | R6 | upper right [0.55, 0.00, 0.82, 0.40] | The canyon of tall Art Deco setback towers with spires looks like 1929–1933 Chicago or New York, taller and denser than the 1927 Loop. | Lower the skyline to 1927 masonry towers (Wrigley, Tribune, Straus under construction) or obscure it with haze. |
-| AEV-ART-INC-0106-D06 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. | Denoise. |
 | AEV-ART-INC-0106-D02 | Minor | R1 | middle left [0.00, 0.55, 0.08, 0.70] | The secondary newspaper headline and masthead are garbled. | Make it a legible plausible headline or blur it out. |
 | AEV-ART-INC-0106-D03 | Minor | R1 | middle right [0.84, 0.38, 0.89, 0.41] | The streetcar destination sign is gibberish digits. | Give it a plausible route name (e.g. 'STATE ST' / 'CLARK'). |
 | AEV-ART-INC-0106-D05 | Minor | R6 | middle right [0.78, 0.45, 1.00, 0.75] | The sedans look about 1929–31 (Model A-like proportions). | Swap for 1925–27 models. |
+| AEV-ART-INC-0106-D06 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:** Marquee bulbs and 'CHICAGO' sign
@@ -3345,7 +3261,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0106-D01 resolved: Change the marquee to 'AL JOLSON / IN / THE JAZZ SINGER', or use a non-specific attraction to avoid date constraints.
   - AEV-ART-INC-0106-D04 resolved: Lower the skyline to 1927 masonry towers (Wrigley, Tribune, Straus under construction) or obscure it with haze.
-  - AEV-ART-INC-0106-D06 resolved: Denoise.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -3354,13 +3269,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 89. AEV-ART-INC-0110 — Seven investigators in a luxurious train lounge car studying a sealed letter, plans and a carved artifact
+### 87. AEV-ART-INC-0110 — Seven investigators in a luxurious train lounge car studying a sealed letter, plans and a carved artifact
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0013-PV02
 - **Source file:** `artwork/incoming/E0329BEB-D383-4205-ACF7-71FA2F2AD5C0.webp` (original filename `E0329BEB-D383-4205-ACF7-71FA2F2AD5C0.webp`)
 - **Source SHA-256:** `f09cdafdd983791eef7d287e203fdf5e4f3fd161501ef9d23a75683032718f32`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0013 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0013 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -3370,7 +3285,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0110-D02 | Moderate | R1 | middle centre [0.36, 0.60, 0.42, 0.68] | Woman has a visible forearm tattoo, unusual for a respectable 1927 woman. | Remove tattoo. |
 | AEV-ART-INC-0110-D03 | Moderate | R6 | upper right [0.70, 0.05, 1.00, 0.35] | Skyline has Art Deco needle spires and stone arch bridge, not clearly 1927 Chicago. | Match 1927 Chicago skyline. |
 | AEV-ART-INC-0110-D04 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Seven figures crowd a frieze; saturated orange-red grade. | Reduce cast; regrade. |
-| AEV-ART-INC-0110-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle. | Denoise. |
+| AEV-ART-INC-0110-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:** All content not named in a defect.
@@ -3393,13 +3308,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 90. AEV-ART-INC-0113 — A busy 1920s newspaper newsroom labelled 'Chicago Tribune', with a woman reporter reading a typed sheet
+### 88. AEV-ART-INC-0113 — A busy 1920s newspaper newsroom labelled 'Chicago Tribune', with a woman reporter reading a typed sheet
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** unknown
 - **Source file:** `artwork/incoming/E662D864-F6A6-4C92-A43E-207F42588F06.webp` (original filename `E662D864-F6A6-4C92-A43E-207F42588F06.webp`)
 - **Source SHA-256:** `09e191cc8b674aeb715c5e3ddc25647cf4dee1e8055d1dd6b281cca3c6990315`
-- **Original / current assignment:** unknown / unknown (confidence Low)
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -3432,7 +3347,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 91. AEV-ART-ACT-0001-V001 — Warehouse confrontation: an investigator aims a pistol at approaching thugs while a woman shields an injured m
+### 89. AEV-ART-ACT-0001-V001 — Warehouse confrontation: an investigator aims a pistol at approaching thugs while a woman shields an injured m
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0001-V001
@@ -3447,7 +3362,7 @@ Entries requiring work: 143.
 | AEV-ART-ACT-0001-V001-D01 | Moderate | R2 | middle centre [0.27, 0.13, 0.68, 0.95] | Gunman sits exposed on top of a crate in a relaxed seated pose while aiming one-handed - reads posed rather than taking cover. | Re-pose him crouched behind crate edge, two-handed grip or braced. |
 | AEV-ART-ACT-0001-V001-D02 | Minor | R1 | lower left [0.25, 0.75, 0.37, 0.85] | Blood stains on injured man's sleeve; brand avoids blood. | Reduce to dirt/torn sleeve or very subtle staining. |
 | AEV-ART-ACT-0001-V001-D03 | Minor | R1 | lower left [0.00, 0.50, 0.25, 0.90] | Injured man looks off toward the right rather than at threat or helper; slightly disconnected. | Adjust eye line. |
-| AEV-ART-ACT-0001-V001-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle on fabrics. | Clean on upscale. |
+| AEV-ART-ACT-0001-V001-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Light speckle on fabrics. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Clean on upscale. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:** face, costume
@@ -3465,7 +3380,7 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 92. AEV-ART-ACT-0004-V001 — Three people negotiate over a photograph at a lamplit table in a crowded jazz club
+### 90. AEV-ART-ACT-0004-V001 — Three people negotiate over a photograph at a lamplit table in a crowded jazz club
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-V001
@@ -3479,15 +3394,15 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-ACT-0004-V001-D01 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | No clear criminal party; all three seated figures are the investigator ensemble, weakening 'criminal negotiation'. | Make one seated party an identifiable gangland figure/broker (with henchman). |
 | AEV-ART-ACT-0004-V001-D02 | Moderate | R1 | upper right [0.75, 0.00, 1.00, 0.40] | Mirror contains dark tentacle-like tendrils - brand 'avoid' item. | Replace with a subtle divergent reflection (e.g., the table reflected with an extra person). |
-| AEV-ART-ACT-0004-V001-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 | AEV-ART-ACT-0004-V001-D03 | Minor | R1 | upper centre [0.00, 0.00, 1.00, 0.40] | Mural and gilding make the background busy. | Simplify. |
+| AEV-ART-ACT-0004-V001-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
   - club setting, photograph prop
   - bar
-  - composition, figures, lighting
   - band
+  - composition, figures, lighting
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
@@ -3496,7 +3411,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-ACT-0004-V001-D01 resolved: Make one seated party an identifiable gangland figure/broker (with henchman).
   - AEV-ART-ACT-0004-V001-D02 resolved: Replace with a subtle divergent reflection (e.g., the table reflected with an extra person).
-  - AEV-ART-ACT-0004-V001-D04 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -3504,112 +3418,7 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 93. AEV-ART-ACT-0005-V002 — Four investigators examine glowing footprints on the floor of a lamplit parlour at night
-
-- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
-- **Variant:** AEV-ART-ACT-0005-V002
-- **Source file:** `artwork/incoming/AFB584CA-11F5-4221-A4FD-CFD0AEA9E399.webp` (original filename `AFB584CA-11F5-4221-A4FD-CFD0AEA9E399.webp`)
-- **Source SHA-256:** `ad0ed815508de44afdd5eb0ecc1bf3dc2d14fe3d6489b2834d4742706b9c21d7`
-- **Original / current assignment:** AEV-ART-ACT-0005 / AEV-ART-ACT-0005 (confidence Verified)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-ACT-0005-V002-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
-| AEV-ART-ACT-0005-V002-D01 | Minor | R1 | upper right [0.86, 0.00, 1.00, 0.30] | Mirror reflection is an indistinct smeared blotch; reads as artifact rather than a deliberate divergent reflection. | Either paint a clear, deliberate divergent reflection (Spatial Dissonance) or a normal reflection. |
-| AEV-ART-ACT-0005-V002-D02 | Minor | R1 | lower left [0.00, 0.65, 0.30, 0.95] | Circular occult-wheel diagram in book edges toward generic occult. | Make diagram technical (measurements, floor plan). |
-| AEV-ART-ACT-0005-V002-D03 | Observation | R6 | upper right [0.52, 0.00, 0.86, 0.35] | Skyline through rainy window is generic; fine for Chicago if unspecified. | none required |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:**
-  - composition, figures, lighting
-  - frame
-  - table props
-  - rest
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-ACT-0005-V002-D04 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 94. AEV-ART-ACT-0006-V001 — Three guests at a lavish reception covertly watch a group of men conferring in a back room
-
-- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
-- **Variant:** AEV-ART-ACT-0006-V001
-- **Source file:** `artwork/incoming/CE1EEA79-1A7E-474A-8437-81FACB06DC9A.webp` (original filename `CE1EEA79-1A7E-474A-8437-81FACB06DC9A.webp`)
-- **Source SHA-256:** `77587812fd7b974854f69f24b97e8d508728ec8463438ffd883282b92e8fcbce`
-- **Original / current assignment:** AEV-ART-ACT-0006 / AEV-ART-ACT-0006 (confidence Verified)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-ACT-0006-V001-D01 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy gold speckle/glitter overlay over faces, fur and dark suits. | Remove or reduce the speckle. |
-| AEV-ART-ACT-0006-V001-D02 | Minor | R1 | middle right [0.86, 0.00, 1.00, 0.75] | Mirror reflection shows guests and chandeliers that don't clearly correspond to the visible room (angle ambiguous). It isn't a deliberate anomaly and reads as accidental. | Either make the reflection geometrically consistent or make it a clear, deliberate subtle dissonance. |
-| AEV-ART-ACT-0006-V001-D03 | Minor | R1 | lower centre [0.42, 0.38, 0.63, 1.00] | Curly-haired man's low crouch beside a seated woman is an awkward, conspicuous posture for an infiltrator at a party. | Have him standing or seated naturally, glancing past a shoulder. |
-| AEV-ART-ACT-0006-V001-D04 | Observation | R0 | lower left [0.14, 0.58, 0.42, 1.00] | Gloved hand on the coupe is correct; no extra limbs found. | None. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:** All content not named in a defect.
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-ACT-0006-V001-D01 resolved: Remove or reduce the speckle.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 95. AEV-ART-ENV-0002-V001 — Elegant couple on a busy Chicago street at night beneath theatre and hotel signs and an elevated train
-
-- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
-- **Variant:** AEV-ART-ENV-0002-V001
-- **Source file:** `artwork/incoming/8BA4D8DA-4445-4947-A5A1-7B0A67FD565F.webp` (original filename `8BA4D8DA-4445-4947-A5A1-7B0A67FD565F.webp`)
-- **Source SHA-256:** `45e1697ef7d81d417743728bf02c85445bd1825c1392b960d62a4a325722a8ea`
-- **Original / current assignment:** AEV-ART-ENV-0002 / AEV-ART-ENV-0002 (confidence Verified)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-ENV-0002-V001-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
-| AEV-ART-ENV-0002-V001-D01 | Minor | R1 | upper right [0.62, 0.00, 1.00, 0.45] | Distant red signage and vehicle license plate contain malformed pseudo-letters. | Repaint as legible period signage/plates or blur intentionally. |
-| AEV-ART-ENV-0002-V001-D02 | Minor | R6 | lower right [0.68, 0.62, 1.00, 0.98] | Foreground sedan's tall chrome grille and bumper may suggest c.1929-32 styling. | Verify against 1925-27 models; repaint as 1926-27 sedan if confirmed late. |
-| AEV-ART-ENV-0002-V001-D03 | Minor | R1 | middle left [0.00, 0.56, 0.12, 0.75] | Some background faces are soft/slightly distorted. | Refine background faces. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:**
-  - composition, figures, lighting
-  - main signs
-  - other vehicles
-  - couple
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:**
-  - Foreground automobile: Grille/bumper styling may be c.1930; not certain.
-  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-ENV-0002-V001-D04 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 96. AEV-ART-ENV-0007-V001 — Grand hotel ballroom with dancing couples
+### 91. AEV-ART-ENV-0007-V001 — Grand hotel ballroom with dancing couples
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0007-V001
@@ -3641,7 +3450,7 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 97. AEV-ART-ENV-0008-V001 — Autumn Gothic university quadrangle with students and faculty; a lecture notice board
+### 92. AEV-ART-ENV-0008-V001 — Autumn Gothic university quadrangle with students and faculty; a lecture notice board
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0008-V001
@@ -3677,7 +3486,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 98. AEV-ART-ENV-0011-V001 — Lamplit private study with desk, maps and city view at night
+### 93. AEV-ART-ENV-0011-V001 — Lamplit private study with desk, maps and city view at night
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0011-V001
@@ -3691,7 +3500,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-ENV-0011-V001-D01 | Moderate | R1 | upper right [0.67, 0.05, 1.00, 0.45] | African mask, statuette and pinned Africa map with 'native' photographs read as colonial trophy décor; risks exoticism. | Replace with neutral research artefacts (instrument, Chicago maps, specimen case) unless the colonial collector framing is intentional and handled critically. |
 | AEV-ART-ENV-0011-V001-D02 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Very dark/brown overall with heavy brass props (armillary, lamps) - edges toward ubiquitous darkness and brass clichés. | Lift shadows slightly, cool tones via Petrol/Silver. |
-| AEV-ART-ENV-0011-V001-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
+| AEV-ART-ENV-0011-V001-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:**
@@ -3705,7 +3514,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-ENV-0011-V001-D01 resolved: Replace with neutral research artefacts (instrument, Chicago maps, specimen case) unless the colonial collector framing is intentional and handled critically.
   - AEV-ART-ENV-0011-V001-D02 resolved: Lift shadows slightly, cool tones via Petrol/Silver.
-  - AEV-ART-ENV-0011-V001-D03 resolved: Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -3713,7 +3521,7 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 99. AEV-ART-ENV-0017-V001 — A busy sunlit harbour boardwalk with a couple in the foreground and a passenger steamer docked
+### 94. AEV-ART-ENV-0017-V001 — A busy sunlit harbour boardwalk with a couple in the foreground and a passenger steamer docked
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0017-V001
@@ -3750,13 +3558,92 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 100. AEV-ART-INC-0014 — Elegant 1920s evening reception in a grand hotel hall; a woman in a burgundy cloche converses while a sealed e
+### 95. AEV-ART-INC-0006 — Ensemble of six investigators examining a letter, map and crystals in a luxury railway parlour car
+
+- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
+- **Variant:** AEV-ART-ENV-0013-PV01
+- **Source file:** `artwork/incoming/11EA868C-AC51-4A6B-94C4-EBA5BE51E437.webp` (original filename `11EA868C-AC51-4A6B-94C4-EBA5BE51E437.webp`)
+- **Source SHA-256:** `d95f71543a0cb37633f266d91861492a6caa17ca0037bfe92b15ef3f5a689d95`
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0013 (confidence Medium)
+- **Intended usage:** interior_print, social, website_section
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0006-D01 | Moderate | R1 | lower centre [0.60, 0.64, 0.70, 0.77] | Camera is a post-war style 35mm rangefinder (chrome top plate, integrated rangefinder windows, large lens) - coupled-rangefinder bodies of this form date from 1932 onward and this styling reads 1950s. | Replace with a 1920s folding plate/roll-film camera (e.g. bellows folding Kodak) or remove. |
+| AEV-ART-INC-0006-D02 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Crowded frieze of six figures with no clear focal action; everyone looks somewhere different, reads as a posed group shot. | Reduce cast or establish a single focal action (e.g. crystal examination) with converging eye lines. |
+| AEV-ART-INC-0006-D03 | Minor | R1 | middle left [0.21, 0.49, 0.36, 0.72] | Letter contains pseudo-handwriting gibberish. | Keep illegible but less letter-like, or replace with legible period handwriting. |
+| AEV-ART-INC-0006-D04 | Minor | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy brass/oxblood saturation, ornate lamps and trunks lean toward luxury cliché. | Lower saturation, introduce Ivory/Petrol/Silver tones. |
+| AEV-ART-INC-0006-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
+
+- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
+- **Must remain unchanged:**
+  - rest of table props
+  - setting and palette
+  - composition, figures, lighting
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:**
+  - 35mm rangefinder camera: Integrated coupled-rangefinder 35mm cameras with this top-plate form first appeared 1932 (Leica II/Contax I); styling here resembles 1950s Soviet/Japanese bodies.
+  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - No visible blood (WEB-VIS-021).
+  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - AEV-ART-INC-0006-D01 resolved: Replace with a 1920s folding plate/roll-film camera (e.g. bellows folding Kodak) or remove.
+  - AEV-ART-INC-0006-D02 resolved: Reduce cast or establish a single focal action (e.g. crystal examination) with converging eye lines.
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 96. AEV-ART-INC-0009 — Expedition party observing an impossible landscape where ribbons of sea water arc through the sky
+
+- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
+- **Variant:** AEV-ART-ACT-0011-PV01
+- **Source file:** `artwork/incoming/1C7D9F73-FC36-4409-9D62-06FE3A06F574.webp` (original filename `1C7D9F73-FC36-4409-9D62-06FE3A06F574.webp`)
+- **Source SHA-256:** `a62b38c50626812fabc13dd2bbfddd781906062b2f98564cc157fe55bbfd2fad`
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0011 (confidence Medium)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0009-D02 | Moderate | R2 | upper right [0.35, 0.00, 1.00, 0.60] | Water ribbons and distant cliffs rendered as fragmented, smeary AI brush mush with loose floating flecks; lacks structural clarity at full size. | Repaint water ribbons with coherent flow direction, clean edges and believable spray. |
+| AEV-ART-INC-0009-D03 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Very saturated fantasy-travel-poster palette and a second moon push toward generic fantasy rather than restrained sophisticated occult. | Desaturate toward brand palette, remove or reduce second moon, keep impossibility in the water alone. |
+| AEV-ART-INC-0009-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
+| AEV-ART-INC-0009-D04 | Minor | R1 | middle centre [0.37, 0.30, 0.60, 0.55] | Several figures pose in profile gazing in parallel; slightly staged. | Vary poses (one pointing, one recording numbers) for agency. |
+
+- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
+- **Must remain unchanged:**
+  - Overall shape and arc of ribbons
+  - Composition and cast
+  - Figure group, instruments, landscape design
+  - Telescope and sketching figures
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Avoid generic fantasy imagery; prefer subtle Spatial Dissonance (WEB-VIS-012, SD-001).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - AEV-ART-INC-0009-D02 resolved: Repaint water ribbons with coherent flow direction, clean edges and believable spray.
+  - AEV-ART-INC-0009-D03 resolved: Desaturate toward brand palette, remove or reduce second moon, keep impossibility in the water alone.
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 97. AEV-ART-INC-0014 — Elegant 1920s evening reception in a grand hotel hall; a woman in a burgundy cloche converses while a sealed e
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-PV01
 - **Source file:** `artwork/incoming/2B5CF567-3B5C-4E95-A349-CA5DA7755118.webp` (original filename `2B5CF567-3B5C-4E95-A349-CA5DA7755118.webp`)
 - **Source SHA-256:** `2174260c0c42ab4295f17c2304d0608e24b9861a7d20e76a83a9c5e2a709f25e`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0006 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0006 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -3787,13 +3674,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 101. AEV-ART-INC-0015 — Couple outside The Drake hotel entrance on a rainy night
+### 98. AEV-ART-INC-0015 — Couple outside The Drake hotel entrance on a rainy night
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0002-PV01
 - **Source file:** `artwork/incoming/2C074736-6CE1-4115-BAB9-14EA53198380.webp` (original filename `2C074736-6CE1-4115-BAB9-14EA53198380.webp`)
 - **Source SHA-256:** `9e15f526946dadf23d051c25b2bb0f6747e6bc15df5bc78ddffefe4e3d6c1d1a`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0002 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0002 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
 
@@ -3824,52 +3711,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 102. AEV-ART-INC-0016 — Three investigators study a circular chart with a magnifying glass in a Gothic library
-
-- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
-- **Variant:** AEV-ART-ENV-0010-PV01
-- **Source file:** `artwork/incoming/2F8E274E-CE09-4A0D-B2D0-F5F786BAF5D4.webp` (original filename `2F8E274E-CE09-4A0D-B2D0-F5F786BAF5D4.webp`)
-- **Source SHA-256:** `0e17c51833354e647584d69fdb5f4da8453d3ddf148fba2d5dcc25ea3c8ec781`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0010 (confidence Medium)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0016-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
-| AEV-ART-INC-0016-D01 | Minor | R1 | middle centre [0.45, 0.53, 0.87, 0.78] | Chart is a zodiac-like occult wheel and stone bears an engraved sigil; edges toward generic occult rather than 'science of the occult'. | Make the chart read as measured survey/diagram (grid, annotations) rather than astrological wheel. |
-| AEV-ART-INC-0016-D02 | Minor | R1 | middle right [0.78, 0.18, 1.00, 0.62] | Brass armillary and green banker's lamp cluster adds brass clutter; armillary repeats across batch. | Remove or replace armillary. |
-| AEV-ART-INC-0016-D03 | Observation | R6 | upper right [0.65, 0.00, 1.00, 0.30] | Cathedral-like stained-glass library is plausible for a university (e.g., Gothic collegiate) but not a specific Chicago location. | Confirm intended location; none needed if generic. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:**
-  - composition, figures, lighting
-  - magnifier action and composition
-  - lamp light
-  - rest
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Reduce clutter; establish one clear focal point.
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0016-D04 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - Historical research items listed as R6 must be resolved first
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 103. AEV-ART-INC-0026 — Three investigators crouched behind an open car door outside a theatre marquee on a rainy night
+### 99. AEV-ART-INC-0026 — Three investigators crouched behind an open car door outside a theatre marquee on a rainy night
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-PV02
 - **Source file:** `artwork/incoming/42FEAB06-7795-4F35-AA37-ED8B27A29ACB.webp` (original filename `42FEAB06-7795-4F35-AA37-ED8B27A29ACB.webp`)
 - **Source SHA-256:** `593860dfaa64d0bd3aab6b3edbe3360668ad022ee9fb8f6497077f52f2622bd2`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0006 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0006 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -3896,13 +3744,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 104. AEV-ART-INC-0030 — Five investigators gathered at a marble table in a lavish jazz club/speakeasy, studying photographs and a map 
+### 100. AEV-ART-INC-0030 — Five investigators gathered at a marble table in a lavish jazz club/speakeasy, studying photographs and a map 
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0006-PV01
 - **Source file:** `artwork/incoming/497EC098-499D-4644-94C2-458B24FD91F7.webp` (original filename `497EC098-499D-4644-94C2-458B24FD91F7.webp`)
 - **Source SHA-256:** `4645f72e08168f982cdca9a45a61a8ec4214d5061d14ca7510f80a4b8944eaec`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0006 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0006 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -3926,46 +3774,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 105. AEV-ART-INC-0037 — Sunny autumn residential street with brownstone stoops, neighbours and 1920s traffic
-
-- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
-- **Variant:** AEV-ART-ENV-0016-PV01
-- **Source file:** `artwork/incoming/534CAE8C-A013-48E8-99CF-A43CA447966F.webp` (original filename `534CAE8C-A013-48E8-99CF-A43CA447966F.webp`)
-- **Source SHA-256:** `f36e6a398026ebedcc7208b531784c9ba6bab8706aed8a20d7ebe926189a793a`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0016 (confidence High)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0037-D01 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
-| AEV-ART-INC-0037-D03 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Strongly sepia/golden nostalgic 'Americana' look; no Aevor identity. | Cool the grade, introduce brand palette; optionally add a subtle spatial anomaly. |
-| AEV-ART-INC-0037-D02 | Minor | R1 | upper right [0.84, 0.15, 0.98, 0.40] | Distant skyscraper with twin masts/antennae reads late 1920s-1930s; not identifiable Chicago building. | Replace with a recognisable 1927 Chicago silhouette or soften. |
-
-- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
-- **Must remain unchanged:** composition, figures, lighting
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid ubiquitous darkness/sepia; darkness is thematic (WEB-ID-011).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0037-D01 resolved: Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour.
-  - AEV-ART-INC-0037-D03 resolved: Cool the grade, introduce brand palette; optionally add a subtle spatial anomaly.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 106. AEV-ART-INC-0048 — Investigators examine a carved effigy in an opened crate at a lakefront warehouse
+### 101. AEV-ART-INC-0048 — Investigators examine a carved effigy in an opened crate at a lakefront warehouse
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0015-PV01
 - **Source file:** `artwork/incoming/6876F002-4DA1-495E-97E2-E610CAE922F6.webp` (original filename `6876F002-4DA1-495E-97E2-E610CAE922F6.webp`)
 - **Source SHA-256:** `f551e8eb6ebb54a72d8e464c05dc32c5f3c8466751eb224bd61557abc2041488`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0015 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0015 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -3990,46 +3805,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 107. AEV-ART-INC-0049 — Couple on a Chicago River wharf at sunset watching a tug push a freight barge
-
-- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
-- **Variant:** AEV-ART-ENV-0004-PV02
-- **Source file:** `artwork/incoming/697DDD8D-B5FA-40D0-BE2A-519E9F8873D0.webp` (original filename `697DDD8D-B5FA-40D0-BE2A-519E9F8873D0.webp`)
-- **Source SHA-256:** `328b8bfb3ef20c7bf83ea800c8a57e4f8874ffa1fbc25af913cdf304cee19ca8`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0004 (confidence High)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0049-D02 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
-| AEV-ART-INC-0049-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Strong orange sunset grading verges on the 'ubiquitous sepia/warm' look. | Slightly cool the palette (introduce Deep Petrol in water/shadows). |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:**
-  - composition, figures, lighting
-  - composition
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid ubiquitous darkness/sepia; darkness is thematic (WEB-ID-011).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0049-D02 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 108. AEV-ART-INC-0052 — Grand 1920s hotel lobby with guests, reception desk and a bellhop pushing a luggage cart
+### 102. AEV-ART-INC-0052 — Grand 1920s hotel lobby with guests, reception desk and a bellhop pushing a luggage cart
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0007-PV01
 - **Source file:** `artwork/incoming/6E5A5432-1DE6-4637-A217-99705C01ED49.webp` (original filename `6E5A5432-1DE6-4637-A217-99705C01ED49.webp`)
 - **Source SHA-256:** `168d603375c85481e624cb83b072410eb6df878cacf806b3ca2f247f97046e43`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0007 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -4061,48 +3843,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 109. AEV-ART-INC-0058 — Portrait of a bespectacled East Asian man seated at a study desk
-
-- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
-- **Variant:** unknown
-- **Source file:** `artwork/incoming/772C9337-BC39-4766-A6EA-E41947CB90DC.webp` (original filename `772C9337-BC39-4766-A6EA-E41947CB90DC.webp`)
-- **Source SHA-256:** `045d992a975c8a3649da283fe36347cd465974adb93de6e1b9c41499c9abab0e`
-- **Original / current assignment:** unknown / unknown (confidence Low)
-- **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0058-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
-| AEV-ART-INC-0058-D01 | Minor | R1 | lower centre [0.30, 0.40, 0.70, 1.00] | Leather straps across chest read as a shoulder-holster/harness hybrid with unclear function. | Clarify as braces/suspenders or a period shoulder holster. |
-| AEV-ART-INC-0058-D02 | Minor | R1 | upper right [0.62, 0.00, 1.00, 0.55] | Repeated brass armillary/lamp prop set. | Vary props. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:**
-  - composition, figures, lighting
-  - face and clothing
-  - window
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0058-D03 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 110. AEV-ART-INC-0060 — Crowded 1920s jazz speakeasy with a band on stage
+### 103. AEV-ART-INC-0060 — Crowded 1920s jazz speakeasy with a band on stage
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0005-PV01
 - **Source file:** `artwork/incoming/77BD4E80-ADE5-400A-B689-881BCEF0EED8.webp` (original filename `77BD4E80-ADE5-400A-B689-881BCEF0EED8.webp`)
 - **Source SHA-256:** `a369394e41b3ea3703eb924344908af628d899f34718978f63a0ab8dc8f398ad`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0005 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0005 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -4136,13 +3883,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 111. AEV-ART-INC-0062 — Joyful reunion at Chicago Union Station as an expedition party returns
+### 104. AEV-ART-INC-0062 — Joyful reunion at Chicago Union Station as an expedition party returns
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0014-PV01
 - **Source file:** `artwork/incoming/816E7056-A98B-4713-8F37-D38202687F3B.webp` (original filename `816E7056-A98B-4713-8F37-D38202687F3B.webp`)
 - **Source SHA-256:** `a40aa5357eeca98a31dd44a5fa5c20cb83e24a4c5b2f4a3eaf87c6db1bff790f`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0014 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0014 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -4151,7 +3898,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0062-D02 | Moderate | R1 | middle right [0.74, 0.40, 1.00, 0.85] | Glass display case with idol appears in the middle of a busy concourse - illogical placement. | Make it a crate/trunk being carried, or remove case. |
 | AEV-ART-INC-0062-D01 | Minor | R6 | upper left [0.10, 0.05, 0.30, 0.15] | Large lettered 'CHICAGO UNION STATION' banner inside the concourse is unlikely historically. | Remove banner or replace with period wayfinding signage. |
 | AEV-ART-INC-0062-D03 | Minor | R1 | middle right [0.74, 0.40, 1.00, 0.85] | Carved idol figure risks exoticizing 'native artifact' trope. | Use a neutral scientific specimen or instrument. |
-| AEV-ART-INC-0062-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0062-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:**
@@ -4171,13 +3918,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 112. AEV-ART-INC-0065 — Six-person 1920s expedition on an ivy-covered stone balcony looking out over a vast hidden city of towers, aqu
+### 105. AEV-ART-INC-0065 — Six-person 1920s expedition on an ivy-covered stone balcony looking out over a vast hidden city of towers, aqu
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0013-PV02
 - **Source file:** `artwork/incoming/83549391-3C37-437E-92C2-719B7F659618.webp` (original filename `83549391-3C37-437E-92C2-719B7F659618.webp`)
 - **Source SHA-256:** `c9a71e8585c4106ddde5f73f4dbf5da933f82b2ead77086f94ed2ea7e9616214`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0013 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0013 (confidence High)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -4206,13 +3953,46 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 113. AEV-ART-INC-0079 — Couple walking arm-in-arm on a rainy Chicago theatre street at night
+### 106. AEV-ART-INC-0077 — Three investigators study a city map with red string, photographs and notes
+
+- **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
+- **Variant:** unknown
+- **Source file:** `artwork/incoming/A2C5C835-E354-48CA-B8B7-3CE0BE7D7065.webp` (original filename `A2C5C835-E354-48CA-B8B7-3CE0BE7D7065.webp`)
+- **Source SHA-256:** `30c32ccdfad0f3065f57064c02644034d6a68295636341682adaa78e2f8d0cf2`
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0077-D01 | Moderate | R1 | lower centre [0.50, 0.68, 0.75, 0.88] | Red-string 'conspiracy board' on the map is a modern TV trope and a cliché. | Replace the string with pencil annotations, pins or tracing-paper overlays. |
+| AEV-ART-INC-0077-D02 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy gold speckle/glitter particles over the whole image, including faces and fur, read as noise. The same artifact appears in IMG-124 and IMG-134. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Remove or strongly reduce the speckle overlay. |
+| AEV-ART-INC-0077-D03 | Minor | R1 | lower centre [0.20, 0.82, 0.75, 1.00] | Notes are pseudo-handwriting gibberish when zoomed. | Make them legibly period-appropriate (short notes) or soften with depth of field. |
+| AEV-ART-INC-0077-D04 | Minor | R6 | upper right [0.75, 0.00, 0.82, 0.30] | The lit Gothic tower through the window looks European (cathedral or town-hall style) rather than Chicago. | Replace with a Chicago landmark of 1927 or generic masonry towers. |
+| AEV-ART-INC-0077-D05 | Observation | R0 | lower centre [0.33, 0.60, 0.62, 0.78] | Hands checked: the woman's pointing hand and the man's spread hand on the table are correct. | None. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:** figures and map
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - AEV-ART-INC-0077-D01 resolved: Replace the string with pencil annotations, pins or tracing-paper overlays.
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - Historical research items listed as R6 must be resolved first
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 107. AEV-ART-INC-0079 — Couple walking arm-in-arm on a rainy Chicago theatre street at night
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0002-PV03
 - **Source file:** `artwork/incoming/A469BDFB-3D69-4527-AC46-30509226FB7E.webp` (original filename `A469BDFB-3D69-4527-AC46-30509226FB7E.webp`)
 - **Source SHA-256:** `0129a881f922e44174ceb022e672d6e2f69b299973b3a9831c44b0d63d878b03`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0002 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0002 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -4221,7 +4001,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0079-D01 | Moderate | R1 | middle centre [0.47, 0.55, 0.62, 0.72] | Arm-link ambiguous: a bare hand grips the woman's sleeve while both her gloved hands are clasped in front; reads as an extra hand. | Clarify that the bare hand is the man's left hand holding her arm, or remove it. |
 | AEV-ART-INC-0079-D02 | Moderate | R6 | middle right [0.60, 0.25, 0.95, 0.60] | Automobile styled like a Ford Model A (introduced Dec 1927, mainly 1928-31). | Replace with Model T or mid-1920s sedan. |
 | AEV-ART-INC-0079-D03 | Minor | R1 | middle left [0.00, 0.25, 0.15, 0.60] | Vertical blade sign is gibberish. | Make illegible by distance or legible plausible name. |
-| AEV-ART-INC-0079-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0079-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 | AEV-ART-INC-0079-D04 | Observation | R6 | lower left [0.00, 0.60, 0.25, 0.95] | Uses real 'Chicago Tribune' masthead; check brand/legal policy. | Confirm or substitute fictional paper. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -4246,13 +4026,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 114. AEV-ART-INC-0080 — Tense meeting at a speakeasy table: a gloved woman points at a city map while a cigar-smoking boss listens
+### 108. AEV-ART-INC-0080 — Tense meeting at a speakeasy table: a gloved woman points at a city map while a cigar-smoking boss listens
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-PV01
 - **Source file:** `artwork/incoming/A4DF755C-2353-4652-854D-AFE7AC87371D.webp` (original filename `A4DF755C-2353-4652-854D-AFE7AC87371D.webp`)
 - **Source SHA-256:** `30b1f2e761cb435b9c179debdfad3c7ed64d5b2540b9fa4d0841e1cda2b81b57`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0004 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0004 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -4260,8 +4040,8 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0080-D01 | Moderate | R1 | upper right [0.79, 0.00, 0.96, 0.12] | Neon-style 'CHICAGO' sign inside a Chicago speakeasy is on-the-nose and implausible for a hidden club. | Replace with a club name or remove. |
 | AEV-ART-INC-0080-D03 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Gangster-film cliché (cigar boss, flapper, pinstripes) and very saturated warm palette. | Cool grade and add Aevor-specific stakes (occult clue on map). |
-| AEV-ART-INC-0080-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
 | AEV-ART-INC-0080-D02 | Minor | R6 | upper centre [0.40, 0.00, 0.60, 0.30] | Speakeasy with large picture windows on a lit skyline conflicts with concealment. | Close windows/curtains or justify as rooftop club. |
+| AEV-ART-INC-0080-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:** composition, figures, lighting
@@ -4271,7 +4051,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0080-D01 resolved: Replace with a club name or remove.
   - AEV-ART-INC-0080-D03 resolved: Cool grade and add Aevor-specific stakes (occult clue on map).
-  - AEV-ART-INC-0080-D04 resolved: Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4280,22 +4059,22 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 115. AEV-ART-INC-0088 — Chaos at a grand auction as a glass display case levitates and tilts while a man steals a golden disc
+### 109. AEV-ART-INC-0088 — Chaos at a grand auction as a glass display case levitates and tilts while a man steals a golden disc
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-PV03
 - **Source file:** `artwork/incoming/B95055F9-7860-4728-A395-B4AE4E4BC642.webp` (original filename `B95055F9-7860-4728-A395-B4AE4E4BC642.webp`)
 - **Source SHA-256:** `c1f61de32483ee3b8610a12587855b12e1479a56dbe8ad51a85d4e9e865521f9`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0006 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0006 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0088-D01 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Too many competing actions and a weak single focal point. | Simplify to one focal action. |
-| AEV-ART-INC-0088-D02 | Moderate | R1 | upper right [0.60, 0.00, 1.00, 0.55] | Gold glitter and clutter, gaudy palette. | Reduce gold and sparkle. |
+| AEV-ART-INC-0088-D02 | Minor | R1 | upper right [0.60, 0.00, 1.00, 0.55] | Gold glitter and clutter, gaudy palette. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce gold and sparkle. |
 | AEV-ART-INC-0088-D03 | Minor | R1 | upper left [0.00, 0.10, 0.35, 0.45] | Auctioneer gestures with gavel ignoring the case behind him. | Turn his gaze to the case. |
-| AEV-ART-INC-0088-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0088-D05 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 | AEV-ART-INC-0088-D04 | Observation | R6 | upper left [0.25, 0.15, 0.35, 0.35] | Stand microphone at podium; carbon/condenser microphones existed 1927. | none |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
@@ -4310,7 +4089,6 @@ Entries requiring work: 143.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
   - AEV-ART-INC-0088-D01 resolved: Simplify to one focal action.
-  - AEV-ART-INC-0088-D02 resolved: Reduce gold and sparkle.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4319,22 +4097,22 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 116. AEV-ART-INC-0090 — A woman in a burgundy cloche and fur-collared coat, holding a wax-sealed envelope and leather portfolio, glanc
+### 110. AEV-ART-INC-0090 — A woman in a burgundy cloche and fur-collared coat, holding a wax-sealed envelope and leather portfolio, glanc
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0012-PV02
 - **Source file:** `artwork/incoming/B9A06E69-553C-4020-9429-1E3503AA851D.webp` (original filename `B9A06E69-553C-4020-9429-1E3503AA851D.webp`)
 - **Source SHA-256:** `96fab6f46df40852969716999fd03d7160f016f1053d2a7ff4ea8f53877f698d`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0012 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0012 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0090-D01 | Moderate | R6 | upper centre [0.15, 0.00, 1.00, 0.55] | Chicago Union Station (opened 1925) served its platforms with low Bush-type train sheds, not a soaring arched glass-and-iron shed like this one. The labelled location therefore does not match its real 1927 appearance. | Research Union Station's 1925 platform and Bush shed appearance, then repaint the roof, or remove the 'Union Station' label and keep a generic station. |
-| AEV-ART-INC-0090-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. | Denoise. |
 | AEV-ART-INC-0090-D02 | Minor | R1 | middle centre [0.43, 0.33, 0.80, 0.70] | The fur collar has spiky, quill-like strands. | Re-render as soft fur. |
 | AEV-ART-INC-0090-D03 | Minor | R1 | middle right [0.75, 0.18, 1.00, 0.65] | The locomotive front is over-riveted with a steampunk feel. | Model on a real 1920s US passenger locomotive (e.g. Pacific 4-6-2) with a correct pilot and headlamp. |
+| AEV-ART-INC-0090-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:** Woman, porter, luggage cart, lighting
@@ -4347,7 +4125,6 @@ Entries requiring work: 143.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
   - AEV-ART-INC-0090-D01 resolved: Research Union Station's 1925 platform and Bush shed appearance, then repaint the roof, or remove the 'Union Station' label and keep a generic station.
-  - AEV-ART-INC-0090-D04 resolved: Denoise.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4356,13 +4133,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 117. AEV-ART-INC-0101 — Negotiation at a jazz-club table over a photograph and map
+### 111. AEV-ART-INC-0101 — Negotiation at a jazz-club table over a photograph and map
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-PV02
 - **Source file:** `artwork/incoming/C80839F1-EDD2-4992-B815-63913BBE16EC.webp` (original filename `C80839F1-EDD2-4992-B815-63913BBE16EC.webp`)
 - **Source SHA-256:** `e8372f90aea3e43f2e8f48704cfe22c6eaa897e33a462e37be029dfbe6080dc7`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0004 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0004 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
 
@@ -4393,13 +4170,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 118. AEV-ART-INC-0103 — Opulent 1920s grand hotel lobby with frescoed ceiling and guests
+### 112. AEV-ART-INC-0103 — Opulent 1920s grand hotel lobby with frescoed ceiling and guests
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0007-PV02
 - **Source file:** `artwork/incoming/CAB23E2B-1CA3-4C72-9D31-E841B42F4650.webp` (original filename `CAB23E2B-1CA3-4C72-9D31-E841B42F4650.webp`)
 - **Source SHA-256:** `7dd9acfa3d1475bf6f67a31627fd206d22f269a39cd6611e5d69f8d1c54df009`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0007 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -4424,20 +4201,20 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 119. AEV-ART-INC-0105 — Three companions on an elevated walkway above a rain-wet Chicago street at dusk, watched by men in fedoras
+### 113. AEV-ART-INC-0105 — Three companions on an elevated walkway above a rain-wet Chicago street at dusk, watched by men in fedoras
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0002-PV04
 - **Source file:** `artwork/incoming/D7B59B0F-F546-47C9-887D-9A438CEAF06F.webp` (original filename `D7B59B0F-F546-47C9-887D-9A438CEAF06F.webp`)
 - **Source SHA-256:** `55f21e27104bb699da28c3ae8b4067a8354d488a550c8160a96b84e7dfb5e463`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0002 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0002 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0105-D01 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
 | AEV-ART-INC-0105-D03 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Very saturated golden palette and glamour-period clichés. | Cool and desaturate toward brand palette. |
+| AEV-ART-INC-0105-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive gold/orange speckle 'glitter' noise over skin, fabric and backgrounds (generation/sharpening artifact), visible at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour. |
 | AEV-ART-INC-0105-D02 | Minor | R1 | lower right [0.75, 0.55, 1.00, 1.00] | Several autos have slanted grilles/rounded bodies reading early 1930s. | Repaint as squared 1920s sedans and touring cars. |
 | AEV-ART-INC-0105-D04 | Minor | R0 | middle right [0.62, 0.20, 0.75, 0.60] | Background men's intent is ambiguous (following or merely passing). | Clarify if 'tail' narrative is intended. |
 
@@ -4449,7 +4226,6 @@ Entries requiring work: 143.
   - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0105-D01 resolved: Denoise/clean the speckle texture (or regenerate at higher resolution without the glitter-dust effect); keep composition and colour.
   - AEV-ART-INC-0105-D03 resolved: Cool and desaturate toward brand palette.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -4458,13 +4234,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 120. AEV-ART-INC-0107 — Corpse-pale, gaunt older man in pinstripe suit lounging in a leather club chair, gesturing as he talks to an i
+### 114. AEV-ART-INC-0107 — Corpse-pale, gaunt older man in pinstripe suit lounging in a leather club chair, gesturing as he talks to an i
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-PV03
 - **Source file:** `artwork/incoming/DB6A1012-D5FD-456A-8820-C37B88500CE1.webp` (original filename `DB6A1012-D5FD-456A-8820-C37B88500CE1.webp`)
 - **Source SHA-256:** `569aeea592fe81aaf9360a56e4b982aa6de731d2425f54fa1983e079c0f2c378`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0004 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0004 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -4472,7 +4248,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0107-D01 | Moderate | R1 | middle left [0.22, 0.50, 0.37, 0.70] | Gesturing hand has odd ring-shaped knuckle creases (logo-like double-C marks) and rubbery fingers. | Repaint knuckles with natural creasing. |
 | AEV-ART-INC-0107-D02 | Moderate | R2 | upper left [0.18, 0.05, 0.35, 0.35] | Zombie-style makeup reads as horror cliché rather than restrained uncanny. | Subtler uncanny cue (no breath fog, wrong reflection) with near-normal complexion. |
-| AEV-ART-INC-0107-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. | Denoise / re-render without speckle; keep painterly texture. |
+| AEV-ART-INC-0107-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle; keep painterly texture. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
@@ -4484,7 +4260,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0107-D01 resolved: Repaint knuckles with natural creasing.
   - AEV-ART-INC-0107-D02 resolved: Subtler uncanny cue (no breath fog, wrong reflection) with near-normal complexion.
-  - AEV-ART-INC-0107-D03 resolved: Denoise / re-render without speckle; keep painterly texture.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4492,27 +4267,27 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 121. AEV-ART-INC-0109 — Six-person expedition climbs a natural rock bridge in an otherworldly landscape of floating islands and waterf
+### 115. AEV-ART-INC-0109 — Six-person expedition climbs a natural rock bridge in an otherworldly landscape of floating islands and waterf
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0012-PV01
 - **Source file:** `artwork/incoming/DD5AFAFE-0B52-489A-A0A2-0388B4E8B6C1.webp` (original filename `DD5AFAFE-0B52-489A-A0A2-0388B4E8B6C1.webp`)
 - **Source SHA-256:** `59ac6e31b180a37f91b6be51edaf59dbd2e0941d8042451e9d51c3b01cdd879b`
-- **Original / current assignment:** unknown / AEV-ART-ACT-0012 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ACT-0012 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0109-D01 | Moderate | R2 | upper centre [0.00, 0.00, 1.00, 0.60] | Floating islands, twin moons and golden fairy-tale city are generic fantasy tropes. | Ground the realm in restrained impossibility (e.g., familiar terrain with incompatible horizons or gravity) and reduce glow. |
-| AEV-ART-INC-0109-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 | AEV-ART-INC-0109-D02 | Minor | R1 | middle centre [0.47, 0.36, 0.60, 0.65] | Woman climbing a rock arch in cloche hat and long dress is impractical for an expedition. | Dress her in field clothing (breeches, boots). |
+| AEV-ART-INC-0109-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
   - expedition procession and helping gestures
-  - composition, figures, lighting
   - her pose
+  - composition, figures, lighting
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
@@ -4520,7 +4295,6 @@ Entries requiring work: 143.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
   - AEV-ART-INC-0109-D01 resolved: Ground the realm in restrained impossibility (e.g., familiar terrain with incompatible horizons or gravity) and reduce glow.
-  - AEV-ART-INC-0109-D03 resolved: Denoise / re-render without speckle overlay while preserving painterly brushwork and detail.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4528,13 +4302,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 122. AEV-ART-INC-0112 — Three investigators in a parked car at night watch a dockside warehouse where a glowing sigil-like pattern sho
+### 116. AEV-ART-INC-0112 — Three investigators in a parked car at night watch a dockside warehouse where a glowing sigil-like pattern sho
 
 - **Priority:** P3 (moderate defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0015-PV02
 - **Source file:** `artwork/incoming/E3C5F364-F18D-4BD7-9D8E-9F8E5130D9AC.webp` (original filename `E3C5F364-F18D-4BD7-9D8E-9F8E5130D9AC.webp`)
 - **Source SHA-256:** `ef2b6cdeeaf0d230586fabaaa97c59c62d7b10b3036eb1f8eedc155d5ad98fed`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0015 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0015 (confidence Medium)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -4543,7 +4317,7 @@ Entries requiring work: 143.
 | AEV-ART-INC-0112-D01 | Moderate | R2 | middle right [0.86, 0.25, 0.99, 0.55] | Glowing circular sigil in the warehouse windows reads as glowing runes and magical glow, which the brand avoids. | Replace with a subtle spatial dissonance (e.g. interior light casting shadows in an impossible direction, or a window reflection that disagrees). |
 | AEV-ART-INC-0112-D02 | Moderate | R1 | upper left [0.00, 0.10, 0.07, 0.20] | Gibberish illuminated sign at the upper left. | Replace with a legible period sign or blur it out. |
 | AEV-ART-INC-0112-D03 | Moderate | R1 | upper left [0.19, 0.00, 0.23, 0.25] | 'CHICAGO' vertical sign cliché, repeated from IMG-074. | Replace with a business name. |
-| AEV-ART-INC-0112-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy speckle overlay plus a full-moon-in-rain cliché. | Reduce the speckle; replace the full moon with an overcast sky or crescent. |
+| AEV-ART-INC-0112-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy speckle overlay plus a full-moon-in-rain cliché. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce the speckle; replace the full moon with an overcast sky or crescent. |
 | AEV-ART-INC-0112-D05 | Minor | R6 | upper centre [0.36, 0.00, 0.65, 0.35] | Several lit Art Deco setback towers with spires suggest a late-1920s to 1930s skyline. | Use a 1927 skyline. |
 | AEV-ART-INC-0112-D06 | Minor | R1 | middle centre [0.25, 0.30, 0.65, 0.75] | On a stakeout, two passengers lean conspicuously out of the windows toward the suspects. | Keep them inside, watching through the glass. |
 
@@ -4561,7 +4335,6 @@ Entries requiring work: 143.
   - AEV-ART-INC-0112-D01 resolved: Replace with a subtle spatial dissonance (e.g. interior light casting shadows in an impossible direction, or a window reflection that disagrees).
   - AEV-ART-INC-0112-D02 resolved: Replace with a legible period sign or blur it out.
   - AEV-ART-INC-0112-D03 resolved: Replace with a business name.
-  - AEV-ART-INC-0112-D04 resolved: Reduce the speckle; replace the full moon with an overcast sky or crescent.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4570,7 +4343,109 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 123. AEV-ART-ENV-0010-V001 — Large Gothic library reading room with readers
+### 117. AEV-ART-ACT-0005-V002 — Four investigators examine glowing footprints on the floor of a lamplit parlour at night
+
+- **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
+- **Variant:** AEV-ART-ACT-0005-V002
+- **Source file:** `artwork/incoming/AFB584CA-11F5-4221-A4FD-CFD0AEA9E399.webp` (original filename `AFB584CA-11F5-4221-A4FD-CFD0AEA9E399.webp`)
+- **Source SHA-256:** `ad0ed815508de44afdd5eb0ecc1bf3dc2d14fe3d6489b2834d4742706b9c21d7`
+- **Original / current assignment:** AEV-ART-ACT-0005 / AEV-ART-ACT-0005 (confidence Verified)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-ACT-0005-V002-D01 | Minor | R1 | upper right [0.86, 0.00, 1.00, 0.30] | Mirror reflection is an indistinct smeared blotch; reads as artifact rather than a deliberate divergent reflection. | Either paint a clear, deliberate divergent reflection (Spatial Dissonance) or a normal reflection. |
+| AEV-ART-ACT-0005-V002-D02 | Minor | R1 | lower left [0.00, 0.65, 0.30, 0.95] | Circular occult-wheel diagram in book edges toward generic occult. | Make diagram technical (measurements, floor plan). |
+| AEV-ART-ACT-0005-V002-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
+| AEV-ART-ACT-0005-V002-D03 | Observation | R6 | upper right [0.52, 0.00, 0.86, 0.35] | Skyline through rainy window is generic; fine for Chicago if unspecified. | none required |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:**
+  - frame
+  - table props
+  - composition, figures, lighting
+  - rest
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - Historical research items listed as R6 must be resolved first
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 118. AEV-ART-ACT-0006-V001 — Three guests at a lavish reception covertly watch a group of men conferring in a back room
+
+- **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
+- **Variant:** AEV-ART-ACT-0006-V001
+- **Source file:** `artwork/incoming/CE1EEA79-1A7E-474A-8437-81FACB06DC9A.webp` (original filename `CE1EEA79-1A7E-474A-8437-81FACB06DC9A.webp`)
+- **Source SHA-256:** `77587812fd7b974854f69f24b97e8d508728ec8463438ffd883282b92e8fcbce`
+- **Original / current assignment:** AEV-ART-ACT-0006 / AEV-ART-ACT-0006 (confidence Verified)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-ACT-0006-V001-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy gold speckle/glitter overlay over faces, fur and dark suits. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Remove or reduce the speckle. |
+| AEV-ART-ACT-0006-V001-D02 | Minor | R1 | middle right [0.86, 0.00, 1.00, 0.75] | Mirror reflection shows guests and chandeliers that don't clearly correspond to the visible room (angle ambiguous). It isn't a deliberate anomaly and reads as accidental. | Either make the reflection geometrically consistent or make it a clear, deliberate subtle dissonance. |
+| AEV-ART-ACT-0006-V001-D03 | Minor | R1 | lower centre [0.42, 0.38, 0.63, 1.00] | Curly-haired man's low crouch beside a seated woman is an awkward, conspicuous posture for an infiltrator at a party. | Have him standing or seated naturally, glancing past a shoulder. |
+| AEV-ART-ACT-0006-V001-D04 | Observation | R0 | lower left [0.14, 0.58, 0.42, 1.00] | Gloved hand on the coupe is correct; no extra limbs found. | None. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:** All content not named in a defect.
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 119. AEV-ART-ENV-0002-V001 — Elegant couple on a busy Chicago street at night beneath theatre and hotel signs and an elevated train
+
+- **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
+- **Variant:** AEV-ART-ENV-0002-V001
+- **Source file:** `artwork/incoming/8BA4D8DA-4445-4947-A5A1-7B0A67FD565F.webp` (original filename `8BA4D8DA-4445-4947-A5A1-7B0A67FD565F.webp`)
+- **Source SHA-256:** `45e1697ef7d81d417743728bf02c85445bd1825c1392b960d62a4a325722a8ea`
+- **Original / current assignment:** AEV-ART-ENV-0002 / AEV-ART-ENV-0002 (confidence Verified)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-ENV-0002-V001-D01 | Minor | R1 | upper right [0.62, 0.00, 1.00, 0.45] | Distant red signage and vehicle license plate contain malformed pseudo-letters. | Repaint as legible period signage/plates or blur intentionally. |
+| AEV-ART-ENV-0002-V001-D02 | Minor | R6 | lower right [0.68, 0.62, 1.00, 0.98] | Foreground sedan's tall chrome grille and bumper may suggest c.1929-32 styling. | Verify against 1925-27 models; repaint as 1926-27 sedan if confirmed late. |
+| AEV-ART-ENV-0002-V001-D03 | Minor | R1 | middle left [0.00, 0.56, 0.12, 0.75] | Some background faces are soft/slightly distorted. | Refine background faces. |
+| AEV-ART-ENV-0002-V001-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:**
+  - main signs
+  - other vehicles
+  - couple
+  - composition, figures, lighting
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:**
+  - Foreground automobile: Grille/bumper styling may be c.1930; not certain.
+  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - Historical research items listed as R6 must be resolved first
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 120. AEV-ART-ENV-0010-V001 — Large Gothic library reading room with readers
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0010-V001
@@ -4602,7 +4477,7 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 124. AEV-ART-ENV-0012-V001 — Interior of Chicago Union Station's grand waiting hall with travellers
+### 121. AEV-ART-ENV-0012-V001 — Interior of Chicago Union Station's grand waiting hall with travellers
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0012-V001
@@ -4639,7 +4514,7 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 125. AEV-ART-ENV-0013-V001 — Luxurious parlor railcar with passengers in warm afternoon light
+### 122. AEV-ART-ENV-0013-V001 — Luxurious parlor railcar with passengers in warm afternoon light
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0013-V001
@@ -4652,7 +4527,7 @@ Entries requiring work: 143.
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-ENV-0013-V001-D02 | Minor | R1 | middle left [0.20, 0.40, 0.33, 0.50] | Gold band on cloche shows pseudo-letters. | Make it an abstract pattern. |
-| AEV-ART-ENV-0013-V001-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-ENV-0013-V001-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 | AEV-ART-ENV-0013-V001-D01 | Observation | R6 | lower centre [0.40, 0.60, 0.65, 0.90] | Real Chicago Tribune masthead. | Confirm brand policy. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -4670,13 +4545,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 126. AEV-ART-INC-0008 — Chicago River embankment with double-deck stone riverfront roadway (Wacker Drive style) on a rainy day
+### 123. AEV-ART-INC-0008 — Chicago River embankment with double-deck stone riverfront roadway (Wacker Drive style) on a rainy day
 
 - **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0004-PV01
 - **Source file:** `artwork/incoming/197D045F-F1B8-48CB-A833-0071B8FA7AC0.png` (original filename `197D045F-F1B8-48CB-A833-0071B8FA7AC0.png`)
 - **Source SHA-256:** `af9f3dfac42bb35f0e1eed3ce102bf3b2ad8d61f9115518307419afd75db7e24`
-- **Original / current assignment:** unknown / AEV-ART-ENV-0004 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0004 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -4700,72 +4575,69 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 127. AEV-ART-INC-0017 — Large grey wolf with blade-like spiked mane standing on a snowy rock
+### 124. AEV-ART-INC-0016 — Three investigators study a circular chart with a magnifying glass in a Gothic library
 
-- **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
-- **Variant:** AEV-ART-ECO-0006-PV01
-- **Source file:** `artwork/incoming/302747B1-BDAA-48B2-8162-0B11A26296A0.webp` (original filename `302747B1-BDAA-48B2-8162-0B11A26296A0.webp`)
-- **Source SHA-256:** `aa24e6f617a4f21baff4c8be84ae61f16f22ba7ddaaef0dd3a2a7b77664fec1d`
-- **Original / current assignment:** unknown / AEV-ART-ECO-0006 (confidence Medium)
-- **Intended usage:** card_art, interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
+- **Variant:** AEV-ART-ENV-0010-PV01
+- **Source file:** `artwork/incoming/2F8E274E-CE09-4A0D-B2D0-F5F786BAF5D4.webp` (original filename `2F8E274E-CE09-4A0D-B2D0-F5F786BAF5D4.webp`)
+- **Source SHA-256:** `0e17c51833354e647584d69fdb5f4da8453d3ddf148fba2d5dcc25ea3c8ec781`
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0010 (confidence Medium)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0017-D01 | Major | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
-| AEV-ART-INC-0017-D02 | Moderate | R1 | lower centre [0.43, 0.68, 0.72, 0.98] | Paw prints are enormous relative to the wolf's paws and humans, with smeared, doubled pad clusters. | Either resize prints to match the wolf or make the size discrepancy an explicit story beat (e.g., a second unseen creature) with crisp, anatomically correct pad/claw marks. |
-| AEV-ART-INC-0017-D03 | Minor | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Oversaturated golden-hour grade and sparkle snow push toward fantasy-calendar look. | Cool and desaturate the grade toward brand palette. |
-| AEV-ART-INC-0017-D04 | Minor | R1 | upper right [0.58, 0.03, 0.96, 0.45] | Wolf stares directly at the viewer rather than at the observers, slightly weakening the in-scene tension. | Turn wolf's gaze toward the hidden pair. |
+| AEV-ART-INC-0016-D01 | Minor | R1 | middle centre [0.45, 0.53, 0.87, 0.78] | Chart is a zodiac-like occult wheel and stone bears an engraved sigil; edges toward generic occult rather than 'science of the occult'. | Make the chart read as measured survey/diagram (grid, annotations) rather than astrological wheel. |
+| AEV-ART-INC-0016-D02 | Minor | R1 | middle right [0.78, 0.18, 1.00, 0.62] | Brass armillary and green banker's lamp cluster adds brass clutter; armillary repeats across batch. | Remove or replace armillary. |
+| AEV-ART-INC-0016-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
+| AEV-ART-INC-0016-D03 | Observation | R6 | upper right [0.65, 0.00, 1.00, 0.30] | Cathedral-like stained-glass library is plausible for a university (e.g., Gothic collegiate) but not a specific Chicago location. | Confirm intended location; none needed if generic. |
 
-- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:**
-  - Wolf design and figure placement
-  - Snow texture and lighting
-  - Composition
-  - Wolf anatomy
+  - magnifier action and composition
+  - lamp light
+  - composition, figures, lighting
+  - rest
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:**
-  - Avoid generic fantasy imagery; prefer subtle Spatial Dissonance (WEB-VIS-012, SD-001).
+  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
+  - Reduce clutter; establish one clear focal point.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0017-D01 resolved: Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity.
-  - AEV-ART-INC-0017-D02 resolved: Either resize prints to match the wolf or make the size discrepancy an explicit story beat (e.g., a second unseen creature) with crisp, anatomically correct pad/claw marks.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 128. AEV-ART-INC-0033 — Naturalist sketching a stag beside a tableau of autumn wildlife
+### 125. AEV-ART-INC-0049 — Couple on a Chicago River wharf at sunset watching a tug push a freight barge
 
-- **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
-- **Variant:** AEV-ART-ECO-0005-PV01
-- **Source file:** `artwork/incoming/4C4C68B5-F7E5-4758-BAC6-A19D7C58AF8C.webp` (original filename `4C4C68B5-F7E5-4758-BAC6-A19D7C58AF8C.webp`)
-- **Source SHA-256:** `403a4d17142f3d98065caec1d1e37756a969d83c81b76766744f61d9d3dc3c10`
-- **Original / current assignment:** unknown / AEV-ART-ECO-0005 (confidence High)
-- **Intended usage:** interior_print, social, website_section
-- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+- **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
+- **Variant:** AEV-ART-ENV-0004-PV02
+- **Source file:** `artwork/incoming/697DDD8D-B5FA-40D0-BE2A-519E9F8873D0.webp` (original filename `697DDD8D-B5FA-40D0-BE2A-519E9F8873D0.webp`)
+- **Source SHA-256:** `328b8bfb3ef20c7bf83ea800c8a57e4f8874ffa1fbc25af913cdf304cee19ca8`
+- **Original / current assignment:** none recorded / AEV-ART-ENV-0004 (confidence High)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0033-D01 | Major | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
-| AEV-ART-INC-0033-D02 | Moderate | R2 | upper right [0.37, 0.05, 1.00, 0.60] | Seven species (incl. fox beside fawn) posed together calmly like a Disney tableau; implausible unless meant as anomaly. | Either reduce to 2-3 animals at natural distance, or make the unnatural calm an explicit, subtle anomaly. |
-| AEV-ART-INC-0033-D03 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy amber/orange autumn saturation; storybook rather than sophisticated. | Regrade toward brand palette. |
+| AEV-ART-INC-0049-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Strong orange sunset grading verges on the 'ubiquitous sepia/warm' look. | Slightly cool the palette (introduce Deep Petrol in water/shadows). |
+| AEV-ART-INC-0049-D02 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
 
-- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:**
-  - Animal anatomy and composition
-  - Naturalist figure and sketch
-  - Lighting direction
+  - composition
+  - composition, figures, lighting
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Artistic requirements:**
+  - Avoid ubiquitous darkness/sepia; darkness is thematic (WEB-ID-011).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0033-D01 resolved: Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity.
-  - AEV-ART-INC-0033-D02 resolved: Either reduce to 2-3 animals at natural distance, or make the unnatural calm an explicit, subtle anomaly.
-  - AEV-ART-INC-0033-D03 resolved: Regrade toward brand palette.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4773,22 +4645,56 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 129. AEV-ART-INC-0034 — Six-person expedition watching a colossal crystalline dragon-shaped landform or creature with waterfalls pouri
+### 126. AEV-ART-INC-0058 — Portrait of a bespectacled East Asian man seated at a study desk
+
+- **Priority:** P4 (minor defects) (category 9, Historical and setting illustration)
+- **Variant:** unknown
+- **Source file:** `artwork/incoming/772C9337-BC39-4766-A6EA-E41947CB90DC.webp` (original filename `772C9337-BC39-4766-A6EA-E41947CB90DC.webp`)
+- **Source SHA-256:** `045d992a975c8a3649da283fe36347cd465974adb93de6e1b9c41499c9abab0e`
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
+- **Intended usage:** card_art, interior_print, social, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0058-D01 | Minor | R1 | lower centre [0.30, 0.40, 0.70, 1.00] | Leather straps across chest read as a shoulder-holster/harness hybrid with unclear function. | Clarify as braces/suspenders or a period shoulder holster. |
+| AEV-ART-INC-0058-D02 | Minor | R1 | upper right [0.62, 0.00, 1.00, 0.55] | Repeated brass armillary/lamp prop set. | Vary props. |
+| AEV-ART-INC-0058-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Dense bright glitter/speckle noise overlaid across the whole image (skin, fabric, background); reads as compression or generation artifact, not painterly texture. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle overlay while preserving painterly brushwork and detail. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:**
+  - face and clothing
+  - window
+  - composition, figures, lighting
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 127. AEV-ART-INC-0034 — Six-person expedition watching a colossal crystalline dragon-shaped landform or creature with waterfalls pouri
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0001-PV01
 - **Source file:** `artwork/incoming/4F6EEB5D-8041-4DAB-A977-52B1ADDA7745.webp` (original filename `4F6EEB5D-8041-4DAB-A977-52B1ADDA7745.webp`)
 - **Source SHA-256:** `b309d0184ea0ea0ac470a66d2475d47f42fe3deb56fc7e3ba3a1db1e68eed5f3`
-- **Original / current assignment:** unknown / AEV-ART-ECO-0001 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ECO-0001 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0034-D01 | Major | R3 | upper centre [0.18, 0.00, 1.00, 0.60] | The central subject is a dragon, a generic-fantasy cliché the brand avoids. | Regenerate the primordial as a non-zoomorphic impossible entity (e.g. a geologic formation with incompatible perspectives or recursive structure) instead of a dragon. |
-| AEV-ART-INC-0034-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy speckle and faceted noise; oversaturated sunset. | Reduce the texture noise; cool the palette. |
 | AEV-ART-INC-0034-D02 | Minor | R1 | lower left [0.20, 0.60, 0.32, 0.80] | The East Asian woman sketches detailed creature anatomy while looking away from the page. | Have her glance at the page, or accept it as reasonable field sketching. |
 | AEV-ART-INC-0034-D03 | Minor | R1 | middle left [0.00, 0.15, 0.45, 1.00] | Six figures stacked tightly at the left edge. | Reduce or space them out. |
+| AEV-ART-INC-0034-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy speckle and faceted noise; oversaturated sunset. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce the texture noise; cool the palette. |
 
 - **Requested outcome:** Replace with a new original generation that fulfils the assignment without the listed failures.
 - **Must remain unchanged:** expedition party poses and props
@@ -4799,7 +4705,6 @@ Entries requiring work: 143.
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
   - AEV-ART-INC-0034-D01 resolved: Regenerate the primordial as a non-zoomorphic impossible entity (e.g. a geologic formation with incompatible perspectives or recursive structure) instead of a dragon.
-  - AEV-ART-INC-0034-D04 resolved: Reduce the texture noise; cool the palette.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4808,13 +4713,13 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-ECO-0001 (Primordials). Editorial painterly realism, historically grounded 1927 setting. Subject: Six-person expedition watching a colossal crystalline dragon-shaped landform or creature with waterfalls pouring from it. Setting: Unfamiliar extraplanar wilderness: rocky lakeshore, terraced cliffs, sunset. Action: Observing and documenting a colossal being or landform from cover. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: The central subject is a dragon, a generic-fantasy cliché the brand avoids; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 130. AEV-ART-INC-0072 — 1920s explorers meeting tall grey-skinned crested humanoid beings at a market stall in a luminous extraplanar 
+### 128. AEV-ART-INC-0072 — 1920s explorers meeting tall grey-skinned crested humanoid beings at a market stall in a luminous extraplanar 
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0007-PV01
 - **Source file:** `artwork/incoming/978A4E1A-6449-40C6-A01F-069D6BBCE867.webp` (original filename `978A4E1A-6449-40C6-A01F-069D6BBCE867.webp`)
 - **Source SHA-256:** `d28ae43a839e156b431fb746ed4493066eae8e51139e148843acb62d80cda125`
-- **Original / current assignment:** unknown / AEV-ART-COS-0007 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-COS-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
 
@@ -4822,8 +4727,8 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0072-D01 | Major | R3 | middle right [0.75, 0.20, 1.00, 0.85] | Grey-skinned crested aliens and floating airship read as stock sci-fi/fantasy; brand calls for restrained impossibility. | Redesign beings to be subtler (human-like with impossible features) and reduce fantasy architecture. |
 | AEV-ART-INC-0072-D02 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Oversaturated purple/gold; far from brand palette. | Regrade to brand palette. |
-| AEV-ART-INC-0072-D04 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. | Denoise / re-render without speckle; keep painterly texture. |
 | AEV-ART-INC-0072-D03 | Minor | R1 | lower right [0.65, 0.60, 0.85, 0.90] | Armillary and glowing crystals cliché props. | Replace with unfamiliar but grounded goods. |
+| AEV-ART-INC-0072-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle; keep painterly texture. |
 
 - **Requested outcome:** Replace with a new original generation that fulfils the assignment without the listed failures.
 - **Must remain unchanged:** composition, lighting, figures
@@ -4836,7 +4741,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0072-D01 resolved: Redesign beings to be subtler (human-like with impossible features) and reduce fantasy architecture.
   - AEV-ART-INC-0072-D02 resolved: Regrade to brand palette.
-  - AEV-ART-INC-0072-D04 resolved: Denoise / re-render without speckle; keep painterly texture.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4845,13 +4749,13 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-COS-0007 (Extraplanar civilization A). Editorial painterly realism, historically grounded 1927 setting. Subject: 1920s explorers meeting tall grey-skinned crested humanoid beings at a market stall in a luminous extraplanar city. Setting: Sunlit marketplace in a fantastical city with arches and domes. Action: Peaceful exchange/conversation with alien merchants. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Grey-skinned crested aliens and floating airship read as stock sci-fi/fantasy; brand calls for restrained impossibility; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 131. AEV-ART-INC-0094 — Woman in a 1920s study where the back half of the room becomes an overgrown ancient stone ruin
+### 129. AEV-ART-INC-0094 — Woman in a 1920s study where the back half of the room becomes an overgrown ancient stone ruin
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0003-PV02
 - **Source file:** `artwork/incoming/C0FC5587-8F97-4C21-B492-32B25DFC7A49.webp` (original filename `C0FC5587-8F97-4C21-B492-32B25DFC7A49.webp`)
 - **Source SHA-256:** `ab3515dabd8bfcde294017af7c20a939a0c054eb587845cc0874d4d9f3b4dc0d`
-- **Original / current assignment:** unknown / AEV-ART-COS-0003 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-COS-0003 (confidence Medium)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -4877,13 +4781,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 132. AEV-ART-INC-0099 — Six human investigators meet tall, crested, scaled humanoid beings and examine a crystalline glowing leaf toge
+### 130. AEV-ART-INC-0099 — Six human investigators meet tall, crested, scaled humanoid beings and examine a crystalline glowing leaf toge
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0007-PV02
 - **Source file:** `artwork/incoming/C69BAC26-6E17-44B1-8BE7-13C2860F483F.webp` (original filename `C69BAC26-6E17-44B1-8BE7-13C2860F483F.webp`)
 - **Source SHA-256:** `d819f5ca9bb557c041d4772148645104b96518c13f125ad0d8f2ab2f73c91565`
-- **Original / current assignment:** unknown / AEV-ART-COS-0007 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-COS-0007 (confidence Medium)
 - **Intended usage:** interior_print, social, website_section
 - **Recommended remediation:** R3 — Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.
 
@@ -4891,7 +4795,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0099-D01 | Major | R3 | middle right [0.55, 0.00, 1.00, 1.00] | The beings are a generic 'elegant alien' design (crested fish-like heads, almond eyes, iridescent scales) that reads as stock sci-fi/fantasy rather than Aevor-specific. | Develop an original creature design brief first (silhouette, material logic, a subtle spatial contradiction such as bodies whose reflections or shadows disagree), then regenerate. |
 | AEV-ART-INC-0099-D02 | Moderate | R2 | middle centre [0.45, 0.35, 0.70, 0.90] | The glowing crystal flower and leaf, iridescence and sparkle add up to gratuitous magical glow. | Remove the emitted glow; let objects read through material and light refraction only. |
-| AEV-ART-INC-0099-D03 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. | Denoise. |
+| AEV-ART-INC-0099-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 | AEV-ART-INC-0099-D04 | Minor | R2 | middle left [0.00, 0.00, 0.55, 0.75] | Six humans are crammed into the left half, with background figures stacked behind. | Reduce to 3–4 humans for clarity. |
 
 - **Requested outcome:** Replace with a new original generation that fulfils the assignment without the listed failures.
@@ -4905,7 +4809,6 @@ Entries requiring work: 143.
 - **Acceptance criteria:**
   - AEV-ART-INC-0099-D01 resolved: Develop an original creature design brief first (silhouette, material logic, a subtle spatial contradiction such as bodies whose reflections or shadows disagree), then regenerate.
   - AEV-ART-INC-0099-D02 resolved: Remove the emitted glow; let objects read through material and light refraction only.
-  - AEV-ART-INC-0099-D03 resolved: Denoise.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -4914,46 +4817,13 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-COS-0007 (Extraplanar civilization A). Editorial painterly realism, historically grounded 1927 setting. Subject: Six human investigators meet tall, crested, scaled humanoid beings and examine a crystalline glowing leaf together. Setting: Otherworldly arboreal hall with Gothic tree-arch columns and lanterns. Action: Investigators and beings jointly study a crystal leaf: a peaceful exchange of knowledge. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: The beings are a generic 'elegant alien' design (crested fish-like heads, almond eyes, iridescent scales) that reads as stock sci-fi/fantasy rather than Aevor-specific; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 133. AEV-ART-INC-0111 — Woman in oxblood cloche conversing with a translucent Edwardian ghost in a parlour
-
-- **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
-- **Variant:** AEV-ART-ECO-0009-PV01
-- **Source file:** `artwork/incoming/E202D86D-7A0A-4B1A-8A6A-DB44D6500A27.webp` (original filename `E202D86D-7A0A-4B1A-8A6A-DB44D6500A27.webp`)
-- **Source SHA-256:** `b933f39e05a3cfa86f8eb8f6c408048e0084db110c15996a5b565e7978b9a200`
-- **Original / current assignment:** unknown / AEV-ART-ECO-0009 (confidence High)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0111-D01 | Major | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
-| AEV-ART-INC-0111-D02 | Minor | R2 | middle right [0.55, 0.00, 1.00, 1.00] | Ghost glow and wisps lean toward generic spectre imagery. | Reduce glow; use subtler spatial/optical inconsistency. |
-
-- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
-- **Must remain unchanged:**
-  - Figures and composition
-  - Ghost pose
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Supernatural effects restrained with readable visual logic; no gratuitous glow or glowing runes (WEB-ID-014).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0111-D01 resolved: Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 134. AEV-ART-INC-0118 — Physician examines iridescent scale-like markings on a patient's arm
+### 131. AEV-ART-INC-0118 — Physician examines iridescent scale-like markings on a patient's arm
 
 - **Priority:** P2 (major defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0004-PV01
 - **Source file:** `artwork/incoming/F145BCEB-B0C1-474F-B0E1-3C27E9CF0E93.webp` (original filename `F145BCEB-B0C1-474F-B0E1-3C27E9CF0E93.webp`)
 - **Source SHA-256:** `76b72c3fd985fa117690bf885babfa12af9a4504ae174b851d05b65859711ebf`
-- **Original / current assignment:** unknown / AEV-ART-ECO-0004 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ECO-0004 (confidence Medium)
 - **Intended usage:** card_art, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -4987,13 +4857,50 @@ Entries requiring work: 143.
   - OR-04: owner decision on recurring-character continuity references
   - OR-01: repository visibility and storage of unapproved originals
 
-### 135. AEV-ART-INC-0018 — Expedition party on the Lake Michigan shore watching an impossible landscape (giant planet, colossal stone arc
+### 132. AEV-ART-INC-0017 — Large grey wolf with blade-like spiked mane standing on a snowy rock
+
+- **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
+- **Variant:** AEV-ART-ECO-0006-PV01
+- **Source file:** `artwork/incoming/302747B1-BDAA-48B2-8162-0B11A26296A0.webp` (original filename `302747B1-BDAA-48B2-8162-0B11A26296A0.webp`)
+- **Source SHA-256:** `aa24e6f617a4f21baff4c8be84ae61f16f22ba7ddaaef0dd3a2a7b77664fec1d`
+- **Original / current assignment:** none recorded / AEV-ART-ECO-0006 (confidence Medium)
+- **Intended usage:** card_art, interior_print, social, website_section
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0017-D02 | Moderate | R1 | lower centre [0.43, 0.68, 0.72, 0.98] | Paw prints are enormous relative to the wolf's paws and humans, with smeared, doubled pad clusters. | Either resize prints to match the wolf or make the size discrepancy an explicit story beat (e.g., a second unseen creature) with crisp, anatomically correct pad/claw marks. |
+| AEV-ART-INC-0017-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
+| AEV-ART-INC-0017-D03 | Minor | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Oversaturated golden-hour grade and sparkle snow push toward fantasy-calendar look. | Cool and desaturate the grade toward brand palette. |
+| AEV-ART-INC-0017-D04 | Minor | R1 | upper right [0.58, 0.03, 0.96, 0.45] | Wolf stares directly at the viewer rather than at the observers, slightly weakening the in-scene tension. | Turn wolf's gaze toward the hidden pair. |
+
+- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
+- **Must remain unchanged:**
+  - Snow texture and lighting
+  - Wolf design and figure placement
+  - Composition
+  - Wolf anatomy
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Avoid generic fantasy imagery; prefer subtle Spatial Dissonance (WEB-VIS-012, SD-001).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - AEV-ART-INC-0017-D02 resolved: Either resize prints to match the wolf or make the size discrepancy an explicit story beat (e.g., a second unseen creature) with crisp, anatomically correct pad/claw marks.
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 133. AEV-ART-INC-0018 — Expedition party on the Lake Michigan shore watching an impossible landscape (giant planet, colossal stone arc
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0004-PV01
 - **Source file:** `artwork/incoming/3055E0FC-D7E3-4B0B-B242-75907560491C.webp` (original filename `3055E0FC-D7E3-4B0B-B242-75907560491C.webp`)
 - **Source SHA-256:** `d34bd679f024a875388e3af94a832bcf0da846f616b2e280577a54d159f68ca9`
-- **Original / current assignment:** unknown / AEV-ART-COS-0004 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-COS-0004 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
@@ -5001,7 +4908,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0018-D01 | Moderate | R2 | upper right [0.40, 0.00, 1.00, 0.50] | The giant planet and mega-arches are spectacle fantasy; the brand prefers restrained 'local realism, global impossibility'. | Remove the planet or reduce it to a subtle sky anomaly (e.g. a second horizon); make the overlap read through geometric incompatibility. |
 | AEV-ART-INC-0018-D02 | Minor | R1 | middle left [0.00, 0.20, 0.65, 1.00] | Six figures crowded into the left half, with overlapping silhouettes and a weak single focal point. | Thin to 3-4 figures or stagger the depth. |
-| AEV-ART-INC-0018-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Speckle/glitter overlay. | Reduce it. |
+| AEV-ART-INC-0018-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Speckle/glitter overlay. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce it. |
 | AEV-ART-INC-0018-D04 | Observation | R0 | middle centre [0.05, 0.30, 0.75, 1.00] | Hands checked (binoculars, pen, map) and correct. | None. |
 
 - **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
@@ -5020,34 +4927,33 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 136. AEV-ART-INC-0041 — Hotel lobby whose polished marble floor reflects an inverted gothic city and a moon in a ring instead of the r
+### 134. AEV-ART-INC-0033 — Naturalist sketching a stag beside a tableau of autumn wildlife
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
-- **Variant:** AEV-ART-COS-0001-PV01
-- **Source file:** `artwork/incoming/5DD33132-ACC0-4A00-ABFA-C0989C7576A5.webp` (original filename `5DD33132-ACC0-4A00-ABFA-C0989C7576A5.webp`)
-- **Source SHA-256:** `d0b570cdc37c51931a8d7aef98d8c632ca29028ede6038583f2df26216726470`
-- **Original / current assignment:** unknown / AEV-ART-COS-0001 (confidence Medium)
-- **Intended usage:** cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+- **Variant:** AEV-ART-ECO-0005-PV01
+- **Source file:** `artwork/incoming/4C4C68B5-F7E5-4758-BAC6-A19D7C58AF8C.webp` (original filename `4C4C68B5-F7E5-4758-BAC6-A19D7C58AF8C.webp`)
+- **Source SHA-256:** `403a4d17142f3d98065caec1d1e37756a969d83c81b76766744f61d9d3dc3c10`
+- **Original / current assignment:** none recorded / AEV-ART-ECO-0005 (confidence High)
+- **Intended usage:** interior_print, social, website_section
+- **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0041-D01 | Moderate | R1 | middle left [0.00, 0.00, 0.50, 1.00] | Light speckle noise on clothing and skin (less than other images). | Denoise foreground figures. |
-| AEV-ART-INC-0041-D02 | Minor | R1 | middle left [0.00, 0.10, 0.50, 0.60] | Foreground figures look up/away rather than at the impossible reflection; tension relies on viewer alone. | Optionally have one figure glance down at the floor. |
-| AEV-ART-INC-0041-D04 | Minor | R1 | lower left [0.25, 0.85, 0.35, 1.00] | Woman's hand holding the folio is small/partly lost in shadow. | Clarify hand and fingers on folio. |
-| AEV-ART-INC-0041-D03 | Observation | R0 | lower right [0.50, 0.45, 1.00, 1.00] | Reflection contradicts the room - intentional anomaly; not a defect. | None |
+| AEV-ART-INC-0033-D02 | Moderate | R2 | upper right [0.37, 0.05, 1.00, 0.60] | Seven species (incl. fox beside fawn) posed together calmly like a Disney tableau; implausible unless meant as anomaly. | Either reduce to 2-3 animals at natural distance, or make the unnatural calm an explicit, subtle anomaly. |
+| AEV-ART-INC-0033-D03 | Moderate | R2 | whole image [0.00, 0.00, 1.00, 1.00] | Heavy amber/orange autumn saturation; storybook rather than sophisticated. | Regrade toward brand palette. |
+| AEV-ART-INC-0033-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
 
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Requested outcome:** Revise the listed regions substantially while preserving the composition, subject and the elements listed as unchanged.
 - **Must remain unchanged:**
-  - Everything else
-  - Reflection and overall composition
-  - Folio
-  - Keep reflection
+  - Naturalist figure and sketch
+  - Lighting direction
+  - Animal anatomy and composition
 - **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
 - **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
 - **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0041-D01 resolved: Denoise foreground figures.
+  - AEV-ART-INC-0033-D02 resolved: Either reduce to 2-3 animals at natural distance, or make the unnatural calm an explicit, subtle anomaly.
+  - AEV-ART-INC-0033-D03 resolved: Regrade toward brand palette.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
@@ -5055,53 +4961,20 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 137. AEV-ART-INC-0046 — Three expedition members on a forested ridge gaze at colossal interlocking stone rings rising above waterfalls
-
-- **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
-- **Variant:** AEV-ART-COS-0002-PV01
-- **Source file:** `artwork/incoming/62604E8D-0D46-44A9-ACFD-00C9B539CD1B.webp` (original filename `62604E8D-0D46-44A9-ACFD-00C9B539CD1B.webp`)
-- **Source SHA-256:** `d2d876b0ea2ff2c34f4c54b339007f9afea30831aa4ed56a37182616ec7e0a33`
-- **Original / current assignment:** unknown / AEV-ART-COS-0002 (confidence Medium)
-- **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0046-D01 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Very visible on skin and the gloved hands. | Denoise or regenerate without speckle. |
-| AEV-ART-INC-0046-D02 | Minor | R1 | middle centre [0.37, 0.20, 0.48, 0.97] | The theodolite stands unattended in the centre; nobody uses it, so it reads as a staged prop. | Have the curly-haired man sighting through the theodolite toward the rings, or move it aside. |
-| AEV-ART-INC-0046-D03 | Minor | R2 | upper right [0.65, 0.00, 1.00, 0.60] | Rings plus multiple waterfalls read as generic epic fantasy landscape rather than restrained Spatial Dissonance. | Reduce to a single waterfall and a quieter, more architectural ring structure with subtle contradictory perspective. |
-| AEV-ART-INC-0046-D04 | Minor | R1 | lower centre [0.37, 0.78, 0.47, 0.95] | The woman's lower gloved hand on the journal is slightly lumpy and indistinct. | Refine the glove fingers. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:** Ring concept
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid generic fantasy imagery; prefer subtle Spatial Dissonance (WEB-VIS-012, SD-001).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0046-D01 resolved: Denoise or regenerate without speckle.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 138. AEV-ART-INC-0059 — Woman in a decayed room watching a translucent, glowing 1920s ballroom dance through a doorway
+### 135. AEV-ART-INC-0059 — Woman in a decayed room watching a translucent, glowing 1920s ballroom dance through a doorway
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0010-PV01
 - **Source file:** `artwork/incoming/779DAF9D-8240-4F95-9A7E-D1754E233FDC.webp` (original filename `779DAF9D-8240-4F95-9A7E-D1754E233FDC.webp`)
 - **Source SHA-256:** `1a7723cfaa66aea443852d42972d1aad3ace1e585f71768a9dbaff541b349e4a`
-- **Original / current assignment:** unknown / AEV-ART-ECO-0010 (confidence Medium)
+- **Original / current assignment:** none recorded / AEV-ART-ECO-0010 (confidence Medium)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R2 — Substantial targeted revision of the listed regions. Generative editing with this image as input is blocked until owner decision OR-02; meanwhile only manual repainting is permitted, or text-only regeneration of the whole image (R3) if repainting is impractical. Record the result as a new variant.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0059-D01 | Moderate | R1 | whole image [0.33, 0.00, 1.00, 1.00] | Sparkle/glitter particles throughout apparition region and shawl; some is intended glow, some reads as noise. | Reduce random flecks; keep coherent luminous haze. |
 | AEV-ART-INC-0059-D04 | Moderate | R2 | whole image [0.33, 0.00, 1.00, 1.00] | Apparition is glamorous and sparkly ('magical glow'); brand prefers restrained anomaly. | Lower glow; make overlap via divergent light/shadows rather than sparkle. |
+| AEV-ART-INC-0059-D01 | Minor | R1 | whole image [0.33, 0.00, 1.00, 1.00] | Sparkle/glitter particles throughout apparition region and shawl; some is intended glow, some reads as noise. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce random flecks; keep coherent luminous haze. |
 | AEV-ART-INC-0059-D02 | Minor | R1 | middle centre [0.58, 0.42, 0.64, 0.50] | Gibberish logo on bass drum head. | Blank head or period-plausible band name. |
 | AEV-ART-INC-0059-D03 | Minor | R6 | middle centre [0.55, 0.38, 0.66, 0.52] | Drum kit with rack tom and cymbal stands looks more 1930s+ than 1927 trap kit. | Use 1920s trap set (bass drum with painted scene, snare, woodblock, Chinese tom). |
 | AEV-ART-INC-0059-D05 | Minor | R1 | middle centre [0.33, 0.00, 0.36, 1.00] | Doorway edge with peeling plaster creates a hard vertical split; observer's face partly blocked. | Slightly reveal more of face/expression. |
@@ -5116,7 +4989,6 @@ Entries requiring work: 143.
   - Supernatural effects restrained with readable visual logic; no gratuitous glow or glowing runes (WEB-ID-014).
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0059-D01 resolved: Reduce random flecks; keep coherent luminous haze.
   - AEV-ART-INC-0059-D04 resolved: Lower glow; make overlap via divergent light/shadows rather than sparkle.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -5126,13 +4998,13 @@ Entries requiring work: 143.
   - Historical research items listed as R6 must be resolved first
   - OR-01: repository visibility and storage of unapproved originals
 
-### 139. AEV-ART-INC-0068 — A woman physician examines a patient's outstretched hand with a small flashlight; the hand's shadow on the she
+### 136. AEV-ART-INC-0068 — A woman physician examines a patient's outstretched hand with a small flashlight; the hand's shadow on the she
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** unknown
 - **Source file:** `artwork/incoming/8F8DAE67-50DC-4E4D-AFFA-05B97081AF6D.webp` (original filename `8F8DAE67-50DC-4E4D-AFFA-05B97081AF6D.webp`)
 - **Source SHA-256:** `d27a0de076e2b3fa77ad320224e41a52162b4b0713f86d71f7267e3839363583`
-- **Original / current assignment:** unknown / unknown (confidence Low)
+- **Original / current assignment:** none recorded / unassigned (confidence Low)
 - **Intended usage:** card_art, interior_print, social, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -5140,7 +5012,7 @@ Entries requiring work: 143.
 |---|---|---|---|---|---|
 | AEV-ART-INC-0068-D01 | Moderate | R1 | upper right [0.70, 0.02, 0.82, 0.33] | The skyline tower seen through the window strongly resembles the Empire State Building (1931, New York), which is wrong city and post-1927. | Replace with a pre-1928 Chicago skyline element (e.g. a Wrigley or Tribune Tower silhouette or generic masonry towers). |
 | AEV-ART-INC-0068-D02 | Moderate | R1 | upper left [0.00, 0.00, 0.15, 0.36] | A full anatomical skeleton with skull is prominent at upper left; the brand avoid-list includes skulls, though it is diegetic in a medical office. | Replace with an anatomical chart, cabinet or partially obscured model, or crop out. |
-| AEV-ART-INC-0068-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Gold speckle and dust overlay across the image. | Reduce the speckle. |
+| AEV-ART-INC-0068-D04 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Gold speckle and dust overlay across the image. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Reduce the speckle. |
 | AEV-ART-INC-0068-D03 | Observation | R0 | middle centre [0.43, 0.48, 0.70, 0.65] | The patient's hand is checked: five fingers, correct thumb, and it reads well. The doctor's hand holding the penlight is correct. | None needed. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -5167,20 +5039,20 @@ Entries requiring work: 143.
   - OR-04: owner decision on recurring-character continuity references
   - OR-01: repository visibility and storage of unapproved originals
 
-### 140. AEV-ART-INC-0081 — Inside a sunlit conservatory-laboratory, the polished floor turns into a mossy riverbank of an impossible land
+### 137. AEV-ART-INC-0081 — Inside a sunlit conservatory-laboratory, the polished floor turns into a mossy riverbank of an impossible land
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0003-PV01
 - **Source file:** `artwork/incoming/A826C349-7F43-4150-B9D1-5B8E04EF153D.webp` (original filename `A826C349-7F43-4150-B9D1-5B8E04EF153D.webp`)
 - **Source SHA-256:** `8714490c445bbcb47f222f3b8404a9301b076634ea9beee923aa80406a803134`
-- **Original / current assignment:** unknown / AEV-ART-COS-0003 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-COS-0003 (confidence High)
 - **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
-| AEV-ART-INC-0081-D01 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. | Denoise. |
 | AEV-ART-INC-0081-D02 | Moderate | R2 | upper right [0.62, 0.00, 1.00, 0.60] | The spires, double natural arch bridges and waterfall are generic fantasy-art tropes (also seen in IMG-018). | Make the other place more specific and less fantastical, e.g. an unfamiliar but naturalistic shoreline with subtly wrong light direction. |
+| AEV-ART-INC-0081-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise. |
 | AEV-ART-INC-0081-D03 | Observation | R0 | lower right [0.55, 0.55, 0.95, 0.95] | Lighting and reflections are continuous across the boundary, which is coherent; the window light and the landscape sun agree. | No change needed. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
@@ -5191,7 +5063,6 @@ Entries requiring work: 143.
   - Avoid generic fantasy imagery; prefer subtle Spatial Dissonance (WEB-VIS-012, SD-001).
   - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
 - **Acceptance criteria:**
-  - AEV-ART-INC-0081-D01 resolved: Denoise.
   - AEV-ART-INC-0081-D02 resolved: Make the other place more specific and less fantastical, e.g. an unfamiliar but naturalistic shoreline with subtly wrong light direction.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
@@ -5200,45 +5071,13 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
-### 141. AEV-ART-INC-0091 — Curly-haired woman with an open sketchbook looking up in a marble hall of impossible interlocking Escher-like 
-
-- **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
-- **Variant:** AEV-ART-COS-0001-PV02
-- **Source file:** `artwork/incoming/BA2CEF04-EB5F-49F4-B1F5-EBCC27699604.webp` (original filename `BA2CEF04-EB5F-49F4-B1F5-EBCC27699604.webp`)
-- **Source SHA-256:** `ceda6f8e67c0d480809d99272a37a2bd77effef41ed514fa3478b59947958a10`
-- **Original / current assignment:** unknown / AEV-ART-COS-0001 (confidence High)
-- **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0091-D02 | Moderate | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. | Denoise / re-render without speckle; keep painterly texture. |
-| AEV-ART-INC-0091-D01 | Minor | R1 | middle right [0.50, 0.30, 1.00, 0.65] | Escher stairs are a well-worn trope; heavy gold bloom. | Add a less familiar contradiction (divergent reflection) and cooler grade. |
-| AEV-ART-INC-0091-D03 | Minor | R1 | middle centre [0.30, 0.55, 0.45, 0.72] | Sketchbook drawing is random scribble rather than stair study. | Make the sketch record the staircase geometry. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:**
-  - composition, lighting, figures
-  - stairs concept
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0091-D02 resolved: Denoise / re-render without speckle; keep painterly texture.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
-  - OR-01: repository visibility and storage of unapproved originals
-
-### 142. AEV-ART-INC-0096 — Two researchers at a large inscribed slate table that merges into an alien rocky landscape with a stone arch o
+### 138. AEV-ART-INC-0096 — Two researchers at a large inscribed slate table that merges into an alien rocky landscape with a stone arch o
 
 - **Priority:** P3 (moderate defect) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-COS-0003-PV03
 - **Source file:** `artwork/incoming/C46D8BF9-A777-47A9-8944-E61A401F165C.webp` (original filename `C46D8BF9-A777-47A9-8944-E61A401F165C.webp`)
 - **Source SHA-256:** `fd1eb9b4cf92bdf88049f81e8e5bfeaf9a0649ebc3f05af753d243be1696e9d1`
-- **Original / current assignment:** unknown / AEV-ART-COS-0003 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-COS-0003 (confidence High)
 - **Intended usage:** interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
@@ -5268,20 +5107,149 @@ Entries requiring work: 143.
   - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
   - OR-01: repository visibility and storage of unapproved originals
 
+### 139. AEV-ART-INC-0041 — Hotel lobby whose polished marble floor reflects an inverted gothic city and a moon in a ring instead of the r
+
+- **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
+- **Variant:** AEV-ART-COS-0001-PV01
+- **Source file:** `artwork/incoming/5DD33132-ACC0-4A00-ABFA-C0989C7576A5.webp` (original filename `5DD33132-ACC0-4A00-ABFA-C0989C7576A5.webp`)
+- **Source SHA-256:** `d0b570cdc37c51931a8d7aef98d8c632ca29028ede6038583f2df26216726470`
+- **Original / current assignment:** none recorded / AEV-ART-COS-0001 (confidence Medium)
+- **Intended usage:** cover, interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0041-D01 | Minor | R1 | middle left [0.00, 0.00, 0.50, 1.00] | Light speckle noise on clothing and skin (less than other images). Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise foreground figures. |
+| AEV-ART-INC-0041-D02 | Minor | R1 | middle left [0.00, 0.10, 0.50, 0.60] | Foreground figures look up/away rather than at the impossible reflection; tension relies on viewer alone. | Optionally have one figure glance down at the floor. |
+| AEV-ART-INC-0041-D04 | Minor | R1 | lower left [0.25, 0.85, 0.35, 1.00] | Woman's hand holding the folio is small/partly lost in shadow. | Clarify hand and fingers on folio. |
+| AEV-ART-INC-0041-D03 | Observation | R0 | lower right [0.50, 0.45, 1.00, 1.00] | Reflection contradicts the room - intentional anomaly; not a defect. | None |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:**
+  - Everything else
+  - Reflection and overall composition
+  - Folio
+  - Keep reflection
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 140. AEV-ART-INC-0046 — Three expedition members on a forested ridge gaze at colossal interlocking stone rings rising above waterfalls
+
+- **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
+- **Variant:** AEV-ART-COS-0002-PV01
+- **Source file:** `artwork/incoming/62604E8D-0D46-44A9-ACFD-00C9B539CD1B.webp` (original filename `62604E8D-0D46-44A9-ACFD-00C9B539CD1B.webp`)
+- **Source SHA-256:** `d2d876b0ea2ff2c34f4c54b339007f9afea30831aa4ed56a37182616ec7e0a33`
+- **Original / current assignment:** none recorded / AEV-ART-COS-0002 (confidence Medium)
+- **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0046-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white speckle noise (scattered dots, like glitter or dust) overlays the whole image, including skin, fabric and sky; reads as a generation/upscale artifact rather than atmosphere. Very visible on skin and the gloved hands. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise or regenerate without speckle. |
+| AEV-ART-INC-0046-D02 | Minor | R1 | middle centre [0.37, 0.20, 0.48, 0.97] | The theodolite stands unattended in the centre; nobody uses it, so it reads as a staged prop. | Have the curly-haired man sighting through the theodolite toward the rings, or move it aside. |
+| AEV-ART-INC-0046-D03 | Minor | R2 | upper right [0.65, 0.00, 1.00, 0.60] | Rings plus multiple waterfalls read as generic epic fantasy landscape rather than restrained Spatial Dissonance. | Reduce to a single waterfall and a quieter, more architectural ring structure with subtle contradictory perspective. |
+| AEV-ART-INC-0046-D04 | Minor | R1 | lower centre [0.37, 0.78, 0.47, 0.95] | The woman's lower gloved hand on the journal is slightly lumpy and indistinct. | Refine the glove fingers. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:** Ring concept
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Avoid generic fantasy imagery; prefer subtle Spatial Dissonance (WEB-VIS-012, SD-001).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 141. AEV-ART-INC-0091 — Curly-haired woman with an open sketchbook looking up in a marble hall of impossible interlocking Escher-like 
+
+- **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
+- **Variant:** AEV-ART-COS-0001-PV02
+- **Source file:** `artwork/incoming/BA2CEF04-EB5F-49F4-B1F5-EBCC27699604.webp` (original filename `BA2CEF04-EB5F-49F4-B1F5-EBCC27699604.webp`)
+- **Source SHA-256:** `ceda6f8e67c0d480809d99272a37a2bd77effef41ed514fa3478b59947958a10`
+- **Original / current assignment:** none recorded / AEV-ART-COS-0001 (confidence High)
+- **Intended usage:** card_art, cover, interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0091-D01 | Minor | R1 | middle right [0.50, 0.30, 1.00, 0.65] | Escher stairs are a well-worn trope; heavy gold bloom. | Add a less familiar contradiction (divergent reflection) and cooler grade. |
+| AEV-ART-INC-0091-D02 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive fine gold/white speckle (glitter-like noise) overlays skin, clothing and surfaces; reads as a generation/upscale artifact, not atmosphere. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / re-render without speckle; keep painterly texture. |
+| AEV-ART-INC-0091-D03 | Minor | R1 | middle centre [0.30, 0.55, 0.45, 0.72] | Sketchbook drawing is random scribble rather than stair study. | Make the sketch record the staircase geometry. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:**
+  - stairs concept
+  - composition, lighting, figures
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
+### 142. AEV-ART-INC-0111 — Woman in oxblood cloche conversing with a translucent Edwardian ghost in a parlour
+
+- **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
+- **Variant:** AEV-ART-ECO-0009-PV01
+- **Source file:** `artwork/incoming/E202D86D-7A0A-4B1A-8A6A-DB44D6500A27.webp` (original filename `E202D86D-7A0A-4B1A-8A6A-DB44D6500A27.webp`)
+- **Source SHA-256:** `b933f39e05a3cfa86f8eb8f6c408048e0084db110c15996a5b565e7978b9a200`
+- **Original / current assignment:** none recorded / AEV-ART-ECO-0009 (confidence High)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R5 — Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation). Build vector masters from scratch to a written geometric specification. Auto-tracing or using this raster as an underlay counts as using it as an input, so it is subject to owner decision OR-02.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0111-D01 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Pervasive dark and gold speckle/dust noise covers the whole image (skin, clothing, paper, background), visible at 100% and in zooms; reads as generation artifact rather than film grain. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise/reconstruct the full frame to remove the speckle pattern without smearing fine detail; if denoising degrades faces, regenerate at higher fidelity. |
+| AEV-ART-INC-0111-D02 | Minor | R2 | middle right [0.55, 0.00, 1.00, 1.00] | Ghost glow and wisps lean toward generic spectre imagery. | Reduce glow; use subtler spatial/optical inconsistency. |
+
+- **Requested outcome:** Produce a technically correct master (vector, symmetric or cleaned) suitable for its intended reproduction.
+- **Must remain unchanged:**
+  - Figures and composition
+  - Ghost pose
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:** Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Supernatural effects restrained with readable visual logic; no gratuitous glow or glowing runes (WEB-ID-014).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - OR-02: owner policy decision on using existing Aevor candidates as editing or tracing inputs
+  - OR-01: repository visibility and storage of unapproved originals
+
 ### 143. AEV-ART-INC-0122 — Ceramic-and-wood humanoid construct lifting a carved stone relief while three researchers watch
 
 - **Priority:** P4 (minor defects) (category 10, Supplemental and alternate artwork)
 - **Variant:** AEV-ART-ECO-0012-PV01
 - **Source file:** `artwork/incoming/F98D0149-B2C2-42D4-AF65-F7D9729D433E.webp` (original filename `F98D0149-B2C2-42D4-AF65-F7D9729D433E.webp`)
 - **Source SHA-256:** `b3cc8e8514b801806241e0707a2a943db48edd91e4c248696f25ed2bfba22f1e`
-- **Original / current assignment:** unknown / AEV-ART-ECO-0012 (confidence High)
+- **Original / current assignment:** none recorded / AEV-ART-ECO-0012 (confidence High)
 - **Intended usage:** cover, interior_print, social, website_hero, website_section
 - **Recommended remediation:** R1 — Localized correction. Prefer non-generative retouching (manual paint-over, clone, hand-lettered text, global denoise filter). Any generative inpainting that takes this image as an input needs owner decision OR-02 first (ART-ORIG-004/005). Save the result as a new variant with its own SHA-256; never overwrite the original.
 
 | Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
 |---|---|---|---|---|---|
 | AEV-ART-INC-0122-D01 | Minor | R1 | middle centre [0.40, 0.00, 0.75, 0.90] | Some steampunk clockwork exposed in joints. | Reduce brass gears. |
-| AEV-ART-INC-0122-D02 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. | Denoise / remove sparkle speckle globally without softening detail. |
+| AEV-ART-INC-0122-D02 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Fine gold/white 'glitter' speckle noise sprinkled across the whole image (generation artifact common to this set); reads as dust/sparkle on faces and fabrics at 100%. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Denoise / remove sparkle speckle globally without softening detail. |
 
 - **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
 - **Must remain unchanged:**
