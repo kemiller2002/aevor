@@ -51,22 +51,22 @@ Acceptance: he looks 24, not 35. The hat is tipped back. He is unarmed. All thre
 
 Acceptance: he is about 38. The spectacles are present in every view. He has no moustache (one fixed look). He is dignified and specific, not a generic type.
 
-### R-04 — Isabel Reyes (RC-04; no queue task yet)
+### R-04 — Isabel Reyes (RC-04; queue AEV-ART-FU-0007)
 > Character reference sheet, editorial painterly realism, Chicago 1927, plain warm-grey studio background, three views of the same woman: head-and-shoulders portrait, three-quarter full-length standing view, and a small vignette. Isabel Reyes, 26, Mexican American architectural draftswoman; medium height; warm medium complexion with freckles, brown eyes, defined brows; dark brown curly hair pinned up, a pencil tucked behind one ear. Signature: gold drop earrings and rolled architectural drawings under one arm. Olive wool jacket, cream embroidered blouse, brown skirt, sturdy shoes, leather satchel with a ruler. Vignette: astride a bicycle at a kerb, she sketches a doorway in a small sketchbook propped on the handlebars. Expression: precise, outspoken, about to laugh. Palette midnight ink, deep petrol, ivory, olive accent. Natural anatomy, five fingers per hand, no text.
 
 Acceptance: she is clearly distinct from Eleanor. She is not exoticised. The drawings carry no readable text.
 
-### R-05 — Dr. Lillian Chen (RC-05; no queue task yet)
+### R-05 — Dr. Lillian Chen (RC-05; queue AEV-ART-FU-0008)
 > Character reference sheet, editorial painterly realism, Chicago 1927, plain warm-grey studio background, three views of the same woman: head-and-shoulders portrait, three-quarter full-length standing view, and a small vignette. Dr. Lillian Chen, 31, Chinese American physician and researcher; medium build; dark eyes, light freckles, dark hair in a neat low bun. Signature: slim round gold-rimmed spectacles and a leather physician's bag. Ivory clinical coat over a cream blouse and a dark teal skirt, stethoscope, fountain pen clipped to the pocket. Vignette: on a fire escape she tends a row of potted herbs in shirtsleeves, with a tennis racket leaning against the railing. Expression: wry, calm, alert. Palette midnight ink, deep petrol, ivory, dark teal accent. Not exoticised, and her ancestry is not framed as mystical. Natural anatomy, five fingers per hand, no text.
 
 Acceptance: the spectacles are present in every view. She is not exoticised. The props are plausible for the 1920s.
 
-### R-06 — Professor Edmund Hale (RC-06; no queue task yet)
+### R-06 — Professor Edmund Hale (RC-06; queue AEV-ART-FU-0009)
 > Character reference sheet, editorial painterly realism, Chicago 1927, plain warm-grey studio background, three views of the same man: head-and-shoulders portrait, three-quarter full-length standing view, and a small vignette. Professor Edmund Hale, a 62-year-old retired professor of comparative history; tall, slightly stooped; kind lined face, full neatly kept white beard, swept-back grey hair. Signature: half-moon reading glasses indoors; a flat cap, field coat and walking stick outdoors. Heather-brown tweed three-piece suit with watch chain. Vignette: on a rooftop with beehives, wearing a veil pushed back, he peers at the sky through battered field glasses, delighted. Expression: gentle, curious, stubborn. Palette midnight ink, deep petrol, ivory, heather tweed. Not a wizard or occult sage. Natural anatomy, five fingers per hand, no text.
 
 Acceptance: he reads as a scholar, not a wizard. The full-length view shows the outdoor look and the portrait shows the indoor look.
 
-### R-07 — Rory Fenwick (RC-11; no queue task yet)
+### R-07 — Rory Fenwick (RC-11; queue AEV-ART-FU-0010)
 > Character reference sheet, editorial painterly realism, Chicago 1927, plain warm-grey studio background, three views of the same man: head-and-shoulders portrait, three-quarter full-length standing view, and a small vignette. Rory Fenwick, a 37-year-old former vaudeville illusionist who now exposes fake mediums; medium build; lined, expressive face, light stubble, sandy tight curly hair. Signature: shirtsleeves rolled over a mustard waistcoat, a coin balanced across his knuckles. Brown pinstripe trousers, braces, an open collar. Vignette: at a séance table he lifts the cloth to reveal a hidden wire, eyebrows raised, half triumphant and half sorry for the people who were fooled. Expression: showman's grin with a soft heart. Palette midnight ink, deep petrol, ivory, mustard accent. Natural anatomy, five fingers per hand, no text.
 
 Acceptance: he appears once in each view. The coin trick is anatomically plausible. He reads as a performer, not a criminal.

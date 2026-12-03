@@ -24,5 +24,5 @@ This queue lists only decisions that need the owner's judgement. Each open entry
 
 ## Open
 
-No owner decisions are open. The remaining gates are reviews, not choices: independent design review of the vector candidates, a trademark image search for the logo, clearance searches for the in-world names, and running the regeneration briefs.
+No owner decisions are open. The remaining gates are reviews, not choices: independent design review of the vector candidates, a trademark image search for the logo, clearance searches for the in-world names, and running the regeneration briefs. They are queued as tasks; start with `work-queue.md`.
 
