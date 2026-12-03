@@ -33,7 +33,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
 
@@ -66,7 +66,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 3. AEV-ART-INC-0085 — Gold-on-navy emblem: impossible-triangle 'A' above an open book inside a compass-like circle
 
@@ -105,7 +105,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 4. AEV-ART-INC-0089 — Art Deco brass 'A' monogram with interlaced impossible strokes and skyscraper-like stepped bars
 
@@ -135,7 +135,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 5. AEV-ART-INC-0108 — Group of six investigators react to a spatial rupture showing an inverted city overhead
 
@@ -172,7 +172,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 6. AEV-ART-INC-0045 — Art Deco card back: gold impossible-geometry figure over a celestial/world-map field on navy
 
@@ -206,7 +206,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 7. AEV-ART-INC-0120 — Card back design with Art Deco gold geometry on oxblood leather
 
@@ -239,7 +239,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 8. AEV-ART-CHR-0001-V004 — Full-length standing portrait of a young woman in charcoal jacket, ivory blouse, deep teal below-knee skirt an
 
@@ -308,7 +308,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 10. AEV-ART-INC-0032 — Young woman researcher leaning over architectural plans, photographs and documents at a library desk
@@ -344,7 +344,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 11. AEV-ART-INC-0063 — Six-person team studying architectural plans at an outdoor table in a festive 1927 Chicago plaza
@@ -381,7 +381,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
@@ -423,7 +423,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - Historical research items listed as R6 must be resolved first
 
@@ -459,7 +459,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 14. AEV-ART-INC-0061 — Six-person investigator ensemble posed on an autumn sidewalk before a stone building
@@ -503,7 +503,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - Historical research items listed as R6 must be resolved first
 
@@ -537,7 +537,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 16. AEV-ART-INC-0097 — Six researchers gathered around a table examining a gilded engraved dodecahedron
 
@@ -572,7 +572,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 17. AEV-ART-INC-0119 — Young Black man in a charcoal three-piece suit seated at a piano in a jazz club, smiling at the viewer
 
@@ -605,7 +605,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 18. AEV-ART-INC-0121 — A woman engineer at a lab bench holds an old photograph of a stone archway, hand on a schematic
@@ -647,7 +647,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - Historical research items listed as R6 must be resolved first
 
@@ -710,7 +710,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 21. AEV-ART-INC-0025 — Brass-and-iron optical apparatus with prisms whose large lens shows an impossible landscape instead of the roo
@@ -747,7 +747,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 22. AEV-ART-INC-0002 — Woman examining an engraved gold amulet on a chain, surrounded by four men in a grand library
 
@@ -782,7 +782,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 23. AEV-ART-INC-0003 — Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city
 
@@ -827,7 +827,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-MAG-0002 (Copper Window operation). Editorial painterly realism, historically grounded 1927 setting. Subject: Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city. Setting: Private laboratory/study with bookshelves, window overlooking a gothic-tower skyline. Action: A researcher tunes a large ring-shaped device that opens a luminous window onto another world while two colleagues watch.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Excessive steampunk brass/copper machinery (pistons, rivets, coils) and a glowing violet vortex - both explicitly on the brand avoid list; Portal content is a Disney-like fairy-tale castle with waterfall - generic fantasy; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -874,7 +874,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 25. AEV-ART-INC-0013 — A large copper ring apparatus on twin cast pedestals whose circular aperture shows a distant fantastical lands
 
@@ -913,7 +913,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 26. AEV-ART-INC-0019 — Leather-and-brass cased instrument with twin copper coils, gauge and large compass-rose dial
@@ -955,7 +955,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 27. AEV-ART-INC-0038 — Young man using tweezers to hold a crystal over a small lit brass dish apparatus while an older bearded mentor
@@ -994,7 +994,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 28. AEV-ART-INC-0050 — Still life of 1920s expedition gear on a rustic table before alpine mountains
 
@@ -1027,7 +1027,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 29. AEV-ART-INC-0053 — Man and woman operating a portable suitcase apparatus aimed at an iridescent shimmering veil inside a ruined s
@@ -1071,7 +1071,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 30. AEV-ART-INC-0056 — Large copper ring apparatus on pedestals framing an iridescent, rippling window-like disc in a laboratory
@@ -1107,7 +1107,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 31. AEV-ART-INC-0075 — Four explorers operating a wooden instrument box with loop antenna and copper coil in an alien landscape
 
@@ -1144,7 +1144,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 32. AEV-ART-INC-0083 — Still life of a folding camera on a desk
@@ -1184,7 +1184,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 33. AEV-ART-INC-0084 — Open leather instrument case containing a gimballed crystal lens, analogue meter, knobs and glowing valve tube
 
@@ -1217,7 +1217,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 34. AEV-ART-INC-0117 — Bespectacled female physician bandaging a bleeding forearm of an older man amid broken glassware in a laborato
 
@@ -1251,7 +1251,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 35. AEV-ART-INC-0004 — An ornate open gold pocket watch or astrolabe whose case shows a glowing starfield, examined on a star-chart-c
@@ -1293,7 +1293,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 36. AEV-ART-INC-0011 — Aviator's kit still life: leather flying helmet with goggles, shearling-collared leather jacket, gauntlets, sc
 
@@ -1333,7 +1333,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 37. AEV-ART-INC-0029 — A precision crystal instrument: quartz point held in graduated gimbal rings above a hexagonal enamel-and-nicke
@@ -1366,7 +1366,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 38. AEV-ART-INC-0036 — Young man in fedora and tweed overcoat with satchel glancing warily over his shoulder on a train platform
 
@@ -1403,7 +1403,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
   - Historical research items listed as R6 must be resolved first
 
@@ -1442,7 +1442,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 40. AEV-ART-INC-0042 — A woman researcher examines a treated iridescent steel bar next to an untreated control with a magnifying glas
 
@@ -1478,7 +1478,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 41. AEV-ART-INC-0047 — Open research notebook titled 'Field Notes – Spatial Geometry' with sketches of an impossible ring form, appar
 
@@ -1508,7 +1508,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 42. AEV-ART-INC-0054 — Investigators gathered around fragments of a glowing metal artifact on a velvet-covered desk
 
@@ -1543,7 +1543,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 43. AEV-ART-INC-0069 — A woman scientist in a lab coat dispensing liquid with a dropper into a rack of vials
 
@@ -1582,7 +1582,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 44. AEV-ART-INC-0074 — Woman in goggles drops liquid from tweezers onto a clamped metal blade, producing an iridescent ripple, while 
 
@@ -1618,7 +1618,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 45. AEV-ART-INC-0086 — Open leather electrician's tool case with tools, wire, insulators and a voltmeter
 
@@ -1651,7 +1651,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 46. AEV-ART-INC-0087 — A man on a train platform glances back over his shoulder as hidden watchers observe him
 
@@ -1682,7 +1682,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 47. AEV-ART-INC-0092 — Spatial Detection Apparatus field case on a desk
 
@@ -1721,7 +1721,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 48. AEV-ART-INC-0098 — Laboratory apparatus clamping a pale green crystal in a steel tripod frame above a graduated rotary base
 
@@ -1751,7 +1751,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 49. AEV-ART-INC-0100 — Laboratory experiment: a woman writes observations while a crystal on a turntable, lit by an optical bench bea
 
@@ -1784,7 +1784,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 50. AEV-ART-INC-0102 — Wooden instrument box with copper coil, ring antenna and three dials on a desk by a skyline window
 
@@ -1821,7 +1821,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 - **Self-contained regeneration brief (text only, no image inputs):**
 
@@ -1853,7 +1853,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 52. AEV-ART-INC-0115 — Green stone polyhedral artifact with interlocking curved cut-outs resting on a striped cloth
 
@@ -1881,7 +1881,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 53. AEV-ART-INC-0116 — A broken bronze amulet in four pieces, decorated with serpent reliefs and a dark central cabochon, laid on red
@@ -1917,7 +1917,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 54. AEV-ART-INC-0021 — A woman researcher records observations while a light beam passes through a crystal on an optical bench
@@ -1949,7 +1949,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 55. AEV-ART-INC-0024 — Two researchers comparing a normal seedling with a fractal-branching altered plant under bell jars
@@ -1980,7 +1980,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 56. AEV-ART-INC-0031 — Young woman scholar seated at a cluttered desk, writing in a notebook and looking at the viewer
 
@@ -2013,7 +2013,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 57. AEV-ART-INC-0044 — Open leather investigator's case fitted with detective tools
 
@@ -2047,7 +2047,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 58. AEV-ART-INC-0051 — Portrait of a bespectacled woman physician-researcher at her desk
@@ -2079,7 +2079,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 59. AEV-ART-INC-0078 — A woman inspects an open pocket watch whose dial shows a moving street scene
@@ -2115,7 +2115,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 60. AEV-ART-INC-0104 — A smiling woman in a green cloche meets the gaze of a man in a fedora on a sunlit train platform
@@ -2146,7 +2146,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 61. AEV-ART-ACT-0008-V001 — Four investigators react to a vast rift of coiling dark tentacle-like tendrils tearing through an industrial h
 
@@ -2256,7 +2256,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
 
@@ -2639,7 +2639,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ACT-0001 (Warehouse confrontation). Editorial painterly realism, historically grounded 1927 setting. Subject: Two investigators hiding behind rusted machinery watching a huge pale insectile creature in a derelict factory hall. Setting: Abandoned industrial factory/warehouse hall with skylight, brick walls and iron columns. Action: Hiding and watching a large creature prowling the hall. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Overt giant insectile/alien monster dominates the scene; generic creature-feature horror rather than restrained, coherent supernatural anomaly; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -2673,7 +2673,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 75. AEV-ART-INC-0022 — Four friends toast with champagne coupes at a supper-club table
 
@@ -2708,7 +2708,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 76. AEV-ART-INC-0028 — Expedition party observing an alien landscape of iridescent giant plants, rock arches and waterfalls
 
@@ -2739,7 +2739,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 77. AEV-ART-INC-0037 — Sunny autumn residential street with brownstone stoops, neighbours and 1920s traffic
 
@@ -2770,7 +2770,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 78. AEV-ART-INC-0039 — Couple on a State Street sidewalk at dusk beneath the CHICAGO theatre marquee
 
@@ -2807,7 +2807,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 79. AEV-ART-INC-0055 — An unoccupied wood-panelled private study with a desk full of investigation materials and a broken golden disc
@@ -2846,7 +2846,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 80. AEV-ART-INC-0057 — Two women look up in a vast iron-and-glass railroad station
@@ -2894,7 +2894,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 81. AEV-ART-INC-0066 — 1920s expedition party encountering a vast subterranean crystal-lit city with a robed grey-skinned humanoid gu
 
@@ -2935,7 +2935,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 - **Self-contained regeneration brief (text only, no image inputs):**
 
@@ -2971,7 +2971,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ACT-0011 (Unfamiliar terrain expedition). Editorial painterly realism, historically grounded 1927 setting. Subject: Expedition party on a crystalline ridge overlooking an alien valley with turquoise pools and a giant planet in the sky. Setting: Alien/extraplanar landscape of crystal spires, terraced pools, natural arches. Action: An expedition pauses on a ridge to survey an unfamiliar world.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Low-poly triangular faceting texture overlays everything, including clothing, faces and sky - reads as filter artifact; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -3012,7 +3012,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 84. AEV-ART-INC-0073 — Expedition party at a cave mouth overlooking an impossible landscape
@@ -3048,7 +3048,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 85. AEV-ART-INC-0076 — Lounge/speakeasy interior with flapper, smoking patron and band, skyline through window
 
@@ -3087,7 +3087,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ENV-0005 (Jazz club). Editorial painterly realism, historically grounded 1927 setting. Subject: Lounge/speakeasy interior with flapper, smoking patron and band, skyline through window. Setting: Upscale Chicago nightclub with window to a night skyline. Action: Patrons relax in a club while a band plays.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Cigar smoke rendered as a glassy liquid stream pouring from the cigar into the mouth; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -3127,7 +3127,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 87. AEV-ART-INC-0110 — Seven investigators in a luxurious train lounge car studying a sealed letter, plans and a carved artifact
@@ -3165,7 +3165,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 88. AEV-ART-INC-0113 — A busy 1920s newspaper newsroom labelled 'Chicago Tribune', with a woman reporter reading a typed sheet
@@ -3202,7 +3202,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
 
@@ -3437,7 +3437,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 96. AEV-ART-INC-0009 — Expedition party observing an impossible landscape where ribbons of sea water arc through the sky
 
@@ -3473,7 +3473,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 97. AEV-ART-INC-0014 — Elegant 1920s evening reception in a grand hotel hall; a woman in a burgundy cloche converses while a sealed e
 
@@ -3508,7 +3508,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 98. AEV-ART-INC-0015 — Couple outside The Drake hotel entrance on a rainy night
 
@@ -3542,7 +3542,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
 
@@ -3575,7 +3575,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 100. AEV-ART-INC-0030 — Five investigators gathered at a marble table in a lavish jazz club/speakeasy, studying photographs and a map 
 
@@ -3603,7 +3603,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 101. AEV-ART-INC-0048 — Investigators examine a carved effigy in an opened crate at a lakefront warehouse
 
@@ -3632,7 +3632,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 102. AEV-ART-INC-0052 — Grand 1920s hotel lobby with guests, reception desk and a bellhop pushing a luggage cart
@@ -3669,7 +3669,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 103. AEV-ART-INC-0060 — Crowded 1920s jazz speakeasy with a band on stage
@@ -3708,7 +3708,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 104. AEV-ART-INC-0062 — Joyful reunion at Chicago Union Station as an expedition party returns
 
@@ -3741,7 +3741,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 105. AEV-ART-INC-0065 — Six-person 1920s expedition on an ivy-covered stone balcony looking out over a vast hidden city of towers, aqu
@@ -3775,7 +3775,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 106. AEV-ART-INC-0077 — Three investigators study a city map with red string, photographs and notes
 
@@ -3806,7 +3806,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 107. AEV-ART-INC-0079 — Couple walking arm-in-arm on a rainy Chicago theatre street at night
@@ -3844,7 +3844,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-05: owner decision on real institution and trademark names in artwork
   - Historical research items listed as R6 must be resolved first
 
@@ -3877,7 +3877,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 109. AEV-ART-INC-0088 — Chaos at a grand auction as a glass display case levitates and tilts while a man steals a golden disc
@@ -3914,7 +3914,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 110. AEV-ART-INC-0090 — A woman in a burgundy cloche and fur-collared coat, holding a wax-sealed envelope and leather portfolio, glanc
@@ -3949,7 +3949,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 111. AEV-ART-INC-0101 — Negotiation at a jazz-club table over a photograph and map
@@ -3985,7 +3985,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 112. AEV-ART-INC-0103 — Opulent 1920s grand hotel lobby with frescoed ceiling and guests
@@ -4015,7 +4015,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 113. AEV-ART-INC-0105 — Three companions on an elevated walkway above a rain-wet Chicago street at dusk, watched by men in fedoras
 
@@ -4046,7 +4046,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 114. AEV-ART-INC-0107 — Corpse-pale, gaunt older man in pinstripe suit lounging in a leather club chair, gesturing as he talks to an i
 
@@ -4077,7 +4077,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 115. AEV-ART-INC-0109 — Six-person expedition climbs a natural rock bridge in an otherworldly landscape of floating islands and waterf
 
@@ -4110,7 +4110,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 116. AEV-ART-INC-0112 — Three investigators in a parked car at night watch a dockside warehouse where a glowing sigil-like pattern sho
 
@@ -4149,7 +4149,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 117. AEV-ART-ACT-0005-V002 — Four investigators examine glowing footprints on the floor of a lamplit parlour at night
@@ -4363,7 +4363,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 124. AEV-ART-INC-0016 — Three investigators study a circular chart with a magnifying glass in a Gothic library
@@ -4400,7 +4400,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 125. AEV-ART-INC-0049 — Couple on a Chicago River wharf at sunset watching a tug push a freight barge
@@ -4431,7 +4431,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 126. AEV-ART-INC-0058 — Portrait of a bespectacled East Asian man seated at a study desk
 
@@ -4463,7 +4463,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 127. AEV-ART-INC-0034 — Six-person expedition watching a colossal crystalline dragon-shaped landform or creature with waterfalls pouri
 
@@ -4494,7 +4494,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-ECO-0001 (Primordials). Editorial painterly realism, historically grounded 1927 setting. Subject: Six-person expedition watching a colossal crystalline dragon-shaped landform or creature with waterfalls pouring from it. Setting: Unfamiliar extraplanar wilderness: rocky lakeshore, terraced cliffs, sunset. Action: Observing and documenting a colossal being or landform from cover. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: The central subject is a dragon, a generic-fantasy cliché the brand avoids; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -4530,7 +4530,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-COS-0007 (Extraplanar civilization A). Editorial painterly realism, historically grounded 1927 setting. Subject: 1920s explorers meeting tall grey-skinned crested humanoid beings at a market stall in a luminous extraplanar city. Setting: Sunlit marketplace in a fantastical city with arches and domes. Action: Peaceful exchange/conversation with alien merchants. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Grey-skinned crested aliens and floating airship read as stock sci-fi/fantasy; brand calls for restrained impossibility; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -4563,7 +4563,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 130. AEV-ART-INC-0099 — Six human investigators meet tall, crested, scaled humanoid beings and examine a crystalline glowing leaf toge
 
@@ -4596,7 +4596,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 - **Self-contained regeneration brief (text only, no image inputs):**
 
   > Original Aevor illustration for AEV-ART-COS-0007 (Extraplanar civilization A). Editorial painterly realism, historically grounded 1927 setting. Subject: Six human investigators meet tall, crested, scaled humanoid beings and examine a crystalline glowing leaf together. Setting: Otherworldly arboreal hall with Gothic tree-arch columns and lanterns. Action: Investigators and beings jointly study a crystal leaf: a peaceful exchange of knowledge. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: The beings are a generic 'elegant alien' design (crested fish-like heads, almond eyes, iridescent scales) that reads as stock sci-fi/fantasy rather than Aevor-specific; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
@@ -4637,7 +4637,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 132. AEV-ART-INC-0017 — Large grey wolf with blade-like spiked mane standing on a snowy rock
@@ -4673,7 +4673,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 133. AEV-ART-INC-0018 — Expedition party on the Lake Michigan shore watching an impossible landscape (giant planet, colossal stone arc
 
@@ -4704,7 +4704,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 134. AEV-ART-INC-0033 — Naturalist sketching a stag beside a tableau of autumn wildlife
 
@@ -4736,7 +4736,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 135. AEV-ART-INC-0059 — Woman in a decayed room watching a translucent, glowing 1920s ballroom dance through a doorway
 
@@ -4771,7 +4771,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
 
 ### 136. AEV-ART-INC-0068 — A woman physician examines a patient's outstretched hand with a small flashlight; the hand's shadow on the she
@@ -4811,7 +4811,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:**
-  - ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
 ### 137. AEV-ART-INC-0081 — Inside a sunlit conservatory-laboratory, the polished floor turns into a mossy riverbank of an impossible land
@@ -4842,7 +4842,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 138. AEV-ART-INC-0096 — Two researchers at a large inscribed slate table that merges into an alien rocky landscape with a stone arch o
 
@@ -4876,7 +4876,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 139. AEV-ART-INC-0041 — Hotel lobby whose polished marble floor reflects an inverted gothic city and a moon in a ring instead of the r
 
@@ -4908,7 +4908,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 140. AEV-ART-INC-0046 — Three expedition members on a forested ridge gaze at colossal interlocking stone rings rising above waterfalls
 
@@ -4938,7 +4938,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 141. AEV-ART-INC-0091 — Curly-haired woman with an open sketchbook looking up in a marble hall of impossible interlocking Escher-like 
 
@@ -4967,7 +4967,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 142. AEV-ART-INC-0111 — Woman in oxblood cloche conversing with a translucent Edwardian ghost in a parlour
 
@@ -4997,7 +4997,7 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
 ### 143. AEV-ART-INC-0122 — Ceramic-and-wood humanoid construct lifting a carved stone relief while three researchers watch
 
@@ -5027,4 +5027,4 @@ Entries requiring work: 143.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:** ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)
+- **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only

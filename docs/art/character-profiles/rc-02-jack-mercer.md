@@ -10,7 +10,8 @@ The profile itself is section RC-02 of [`recurring-character-bible.md`](../recur
 
 ## Drift from the bible baseline (to correct)
 
-- Age: he reads about ten years older than 24, which the bible rules out ("do not age him into a middle-aged noir detective").
+- Decided 2026-12-03: Jack stays 24 with the CHR-0006-V001 face; these older fedora figures are corrected toward him at regeneration (OR-11). Fedora tipped back, not pulled low.
+- Age: he reads about ten years older than 24.
 - Face: differs from the candidate portrait AEV-ART-CHR-0006-V001 (IMG-145) and its match INC-0012 (IMG-017). IMG-046, IMG-105 and IMG-125 sit between the two.
 - Stubble: the bible allows only consistent light stubble, after review.
 

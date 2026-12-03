@@ -10,7 +10,7 @@ The profile itself is section RC-01 of [`recurring-character-bible.md`](../recur
 
 ## Drift from the bible baseline (to correct)
 
-- Hair: the bible keeps the dark chestnut chin-length bob with warm auburn highlights. Both ringlet readings drift from it, the brunette ringlets most of all.
+- Decided 2026-12-03: the ringlets are corrected to her chestnut bob with warm auburn highlights; the burgundy cloche is her signature mark. Both ringlet readings drift, the brunette ringlets most of all.
 - Face: close to the candidate portrait AEV-ART-CHR-0001-V004 (IMG-029) but not a side-by-side match (character-continuity-report.md). The approved facial identity governs.
 - Role: these images rarely show her electrical kit (meter, insulated tools, circuit drawings). The bible asks for an engineer, not a glamorous model.
 - Expression: several images show serene glamour; the bible asks for deliberate concern under danger.

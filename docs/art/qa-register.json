@@ -6756,7 +6756,7 @@
         ],
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-ACT-0001 (Warehouse confrontation). Editorial painterly realism, historically grounded 1927 setting. Subject: Two investigators hiding behind rusted machinery watching a huge pale insectile creature in a derelict factory hall. Setting: Abandoned industrial factory/warehouse hall with skylight, brick walls and iron columns. Action: Hiding and watching a large creature prowling the hall. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Overt giant insectile/alien monster dominates the scene; generic creature-feature horror rather than restrained, coherent supernatural anomaly; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
       },
@@ -7045,7 +7045,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -7342,7 +7342,7 @@
         ],
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-MAG-0002 (Copper Window operation). Editorial painterly realism, historically grounded 1927 setting. Subject: Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city. Setting: Private laboratory/study with bookshelves, window overlooking a gothic-tower skyline. Action: A researcher tunes a large ring-shaped device that opens a luminous window onto another world while two colleagues watch.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Excessive steampunk brass/copper machinery (pistons, rivets, coils) and a glowing violet vortex - both explicitly on the brand avoid list; Portal content is a Disney-like fairy-tale castle with waterfall - generic fantasy; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
       },
@@ -7621,7 +7621,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -7921,7 +7921,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -8244,7 +8244,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -8444,7 +8444,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-05: owner decision on real institution and trademark names in artwork",
           "Historical research items listed as R6 must be resolved first"
         ],
@@ -8678,7 +8678,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -8955,7 +8955,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -9214,7 +9214,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -9489,7 +9489,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -9777,7 +9777,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
         ],
         "regenerationBrief": null
@@ -10068,7 +10068,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -10313,7 +10313,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -10580,7 +10580,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-05: owner decision on real institution and trademark names in artwork",
           "Historical research items listed as R6 must be resolved first"
         ],
@@ -10852,7 +10852,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -11084,7 +11084,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -11356,7 +11356,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -11662,7 +11662,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -11924,7 +11924,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/",
           "Historical research items listed as R6 must be resolved first"
         ],
@@ -12254,7 +12254,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -12814,7 +12814,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -13042,7 +13042,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -13280,7 +13280,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -13548,7 +13548,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -13816,7 +13816,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -14305,7 +14305,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -14564,7 +14564,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -14816,7 +14816,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -15050,7 +15050,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -15306,7 +15306,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -15529,7 +15529,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -15796,7 +15796,7 @@
         ],
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-ECO-0001 (Primordials). Editorial painterly realism, historically grounded 1927 setting. Subject: Six-person expedition watching a colossal crystalline dragon-shaped landform or creature with waterfalls pouring from it. Setting: Unfamiliar extraplanar wilderness: rocky lakeshore, terraced cliffs, sunset. Action: Observing and documenting a colossal being or landform from cover. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: The central subject is a dragon, a generic-fantasy cliché the brand avoids; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
       },
@@ -16074,7 +16074,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
         ],
         "regenerationBrief": null
@@ -16361,7 +16361,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/",
           "Historical research items listed as R6 must be resolved first"
         ],
@@ -16619,7 +16619,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -16893,7 +16893,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -17243,7 +17243,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -17515,7 +17515,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -17785,7 +17785,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -18337,7 +18337,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -18845,7 +18845,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -19069,7 +19069,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -19215,7 +19215,7 @@
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: unreviewed variant; parent lineage unknown (ART-ORIG-013)"
+      "publicationEligibility": "not eligible: unreviewed candidate; needs design review and owner approval"
     },
     {
       "assetId": "AEV-ART-INC-0046",
@@ -19474,7 +19474,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -19797,7 +19797,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -20041,7 +20041,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -20260,7 +20260,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -20506,7 +20506,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -20716,7 +20716,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
         ],
         "regenerationBrief": null
@@ -20973,7 +20973,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -21247,7 +21247,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -21511,7 +21511,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -22039,7 +22039,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -22304,7 +22304,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -22629,7 +22629,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -22845,7 +22845,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -23114,7 +23114,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -23374,7 +23374,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -23627,7 +23627,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/",
           "Historical research items listed as R6 must be resolved first"
         ],
@@ -23927,7 +23927,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -24213,7 +24213,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/",
           "OR-05: owner decision on real institution and trademark names in artwork",
           "Historical research items listed as R6 must be resolved first"
@@ -24510,7 +24510,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -24771,7 +24771,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -25082,7 +25082,7 @@
         ],
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-ACT-0013 (Hidden civilization discovery). Editorial painterly realism, historically grounded 1927 setting. Subject: 1920s expedition party encountering a vast subterranean crystal-lit city with a robed grey-skinned humanoid guide. Setting: Enormous cavern city with crystal formations, canals, bridges. Action: Guide presents city; explorers observe, take notes, scan with binoculars. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Pervasive glitter/speckle and crackle noise (bright gold flecks and mottled 'crazed' texture) over skin, clothing, paper and backgrounds; reads as a generation/upscale artifact, not intentional texture; Glowing teal/violet crystals, banners and fantasy architecture read as generic fantasy and gratuitous magical glow, contrary to brand; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
@@ -25327,7 +25327,7 @@
         ],
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-ACT-0011 (Unfamiliar terrain expedition). Editorial painterly realism, historically grounded 1927 setting. Subject: Expedition party on a crystalline ridge overlooking an alien valley with turquoise pools and a giant planet in the sky. Setting: Alien/extraplanar landscape of crystal spires, terraced pools, natural arches. Action: An expedition pauses on a ridge to survey an unfamiliar world.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Low-poly triangular faceting texture overlays everything, including clothing, faces and sky - reads as filter artifact; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
       },
@@ -25585,7 +25585,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
         ],
         "regenerationBrief": null
@@ -26114,7 +26114,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -26629,7 +26629,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -26897,7 +26897,7 @@
         ],
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-COS-0007 (Extraplanar civilization A). Editorial painterly realism, historically grounded 1927 setting. Subject: 1920s explorers meeting tall grey-skinned crested humanoid beings at a market stall in a luminous extraplanar city. Setting: Sunlit marketplace in a fantastical city with arches and domes. Action: Peaceful exchange/conversation with alien merchants. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Grey-skinned crested aliens and floating airship read as stock sci-fi/fantasy; brand calls for restrained impossibility; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
       },
@@ -27168,7 +27168,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -27424,7 +27424,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -27695,7 +27695,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -27953,7 +27953,7 @@
         ],
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-ENV-0005 (Jazz club). Editorial painterly realism, historically grounded 1927 setting. Subject: Lounge/speakeasy interior with flapper, smoking patron and band, skyline through window. Setting: Upscale Chicago nightclub with window to a night skyline. Action: Patrons relax in a club while a band plays.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Cigar smoke rendered as a glassy liquid stream pouring from the cigar into the mouth; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
       },
@@ -28237,7 +28237,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -28486,7 +28486,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
         ],
         "regenerationBrief": null
@@ -28803,7 +28803,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-05: owner decision on real institution and trademark names in artwork",
           "Historical research items listed as R6 must be resolved first"
         ],
@@ -29064,7 +29064,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -29302,7 +29302,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -29648,7 +29648,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-05: owner decision on real institution and trademark names in artwork",
           "Historical research items listed as R6 must be resolved first"
         ],
@@ -29932,7 +29932,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -30178,7 +30178,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -30403,7 +30403,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -30684,7 +30684,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -30955,7 +30955,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -31245,7 +31245,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -31452,7 +31452,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -31724,7 +31724,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -31945,7 +31945,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -32286,7 +32286,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -32729,7 +32729,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -32922,7 +32922,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
         ],
         "regenerationBrief": null
@@ -33172,7 +33172,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -33431,7 +33431,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -33743,7 +33743,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -34004,7 +34004,7 @@
         ],
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-COS-0007 (Extraplanar civilization A). Editorial painterly realism, historically grounded 1927 setting. Subject: Six human investigators meet tall, crested, scaled humanoid beings and examine a crystalline glowing leaf together. Setting: Otherworldly arboreal hall with Gothic tree-arch columns and lanterns. Action: Investigators and beings jointly study a crystal leaf: a peaceful exchange of knowledge. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: The beings are a generic 'elegant alien' design (crested fish-like heads, almond eyes, iridescent scales) that reads as stock sci-fi/fantasy rather than Aevor-specific; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
       },
@@ -34255,7 +34255,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -34518,7 +34518,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -34764,7 +34764,7 @@
         ],
         "method": "Complete regeneration from the self-contained text-only brief below. No image inputs. Keep this file as a preserved candidate; do not delete it.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": "Original Aevor illustration for AEV-ART-EQ-0010 (Return Beacon apparatus). Editorial painterly realism, historically grounded 1927 setting. Subject: Wooden instrument box with copper coil, ring antenna and three dials on a desk by a skyline window. Setting: Laboratory/study overlooking skyscrapers. Action: none. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: the failures listed above; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input."
@@ -34951,7 +34951,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -35175,7 +35175,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -35456,7 +35456,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -35829,7 +35829,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -36062,7 +36062,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -36342,7 +36342,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -36598,7 +36598,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -36891,7 +36891,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -37099,7 +37099,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -37415,7 +37415,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -37720,7 +37720,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-05: owner decision on real institution and trademark names in artwork",
           "Historical research items listed as R6 must be resolved first"
         ],
@@ -37984,7 +37984,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -38203,7 +38203,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -38455,7 +38455,7 @@
         ],
         "method": "Substantial targeted revision of the listed regions under ART-ORIG-012: manual repainting, or masked generative inpainting with a text-only prompt and the mask, prompt and parent recorded. If the revision would cover most of the image, use text-only regeneration (R3) instead. Record the result as a new variant.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "Historical research items listed as R6 must be resolved first"
         ],
         "regenerationBrief": null
@@ -38690,7 +38690,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
         ],
         "regenerationBrief": null
@@ -38957,7 +38957,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
         ],
         "regenerationBrief": null
@@ -39216,7 +39216,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/"
         ],
         "regenerationBrief": null
@@ -39420,7 +39420,7 @@
         ],
         "method": "Technical reconstruction (vector redraw, exact symmetry construction, cleanup or print preparation) under ART-ORIG-012 (c). Build vector masters from a written geometric specification; do not auto-trace or use the raster as an underlay. Card backs: see `aevor-artwork cardbacks`.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },
@@ -39558,7 +39558,7 @@
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: unreviewed variant; parent lineage unknown (ART-ORIG-013)"
+      "publicationEligibility": "not eligible: unreviewed candidate; needs design review and owner approval"
     },
     {
       "assetId": "AEV-ART-INC-0121",
@@ -39828,7 +39828,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)",
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only",
           "OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/",
           "Historical research items listed as R6 must be resolved first"
         ],
@@ -40044,7 +40044,7 @@
         ],
         "method": "Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.",
         "dependencies": [
-          "ART-ORIG-013: lineage is unrecoverable (OR-03), so approval needs text-only regeneration or a separate owner provenance decision (OR-11)"
+          "ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only"
         ],
         "regenerationBrief": null
       },

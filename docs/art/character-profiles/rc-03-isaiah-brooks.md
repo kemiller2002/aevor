@@ -11,20 +11,22 @@ The profile itself is section RC-03 of [`recurring-character-bible.md`](../recur
 
 ## Drift from the bible baseline (to correct)
 
-- Face: differs from the only age-appropriate musician candidates, INC-0119 (IMG-142, at a piano) and INC-0095 (IMG-113). Those two show one younger man. The owner chooses which face is Isaiah.
-- Age: the bible leaves age unresolved; the earlier sample concept said 25 (character-experience-requirements.md).
-- Role: these images give him no musician cues, which is consistent with the bible ("not automatically a detective").
+- Decided 2026-12-03: this recurring man IS Isaiah (about 38, round wire spectacles). Drift that remains: the moustache comes and goes, and some images show no glasses. Fix one look in his reference sheet.
+- Age: IMG-009 reads 25-30 and IMG-010 reads 45-50; both drift from 38.
+- Role: these images give him no musician cues. Regenerated scenes should show his pianist and bandleader life where it fits.
+- The younger pianist images INC-0119 (IMG-142) and INC-0095 (IMG-113) are not Isaiah; they stay unassigned studies.
 
 ## Reference images (candidates, not approved)
 
-- AEV-ART-INC-0119 (IMG-142) and IMG-113 (younger candidate face)
 - AEV-ART-INC-0002 (IMG-002)
 - AEV-ART-ACT-0005-V002 (IMG-101)
+- AEV-ART-ACT-0008-V001 (IMG-011)
 - AEV-ART-INC-0061 (IMG-075)
 - AEV-ART-INC-0108 (IMG-130)
 
 ## Do not confuse with
 
+- The younger pianist of INC-0119/INC-0095 is a different man.
 - IMG-116 and IMG-093 may show other Black men; screen before counting them.
 
 ## Screening list

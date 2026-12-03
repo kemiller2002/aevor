@@ -9,17 +9,10 @@ This queue lists only decisions that need the owner's judgement. Each open entry
 | OR-01 Public repository | "we need to keep public" | ART-ORIG-011 in `docs/website/original-artwork-policy.md` | The repository stays public, and unapproved candidates may be stored in it; storage is not approval. Conflicting clauses in `production-workflow.md` and `spatial-dissonance-and-living-worlds.md` are annotated. The 147 originals were moved from `artwork/incoming/` to `artwork/originals/` and `artwork/derivatives/lossy/` by byte-identical git renames (`organization-plan.json`). |
 | OR-02 Editing inputs | "change the policy and do what you need to do" | ART-ORIG-012 | Non-generative retouching, masked text-only inpainting and vector reconstruction from a written specification are allowed. Each result is a new variant and needs independent re-review. Work done under it: despeckle variants AEV-ART-INC-0021/0041/0054/0068-RT01 and vector card backs AEV-ART-INC-0045-VR01 (World) and AEV-ART-INC-0120-VR01 (Agency). All are candidates. |
 | OR-03 Lineage recovery | "I don't think I can" | ART-ORIG-013; manifest `lineage` of every AEV-ART-INC record | Intake images stay quarantined design studies (ART-ORIG-005). Approval needs text-only regeneration or a separate owner provenance decision (OR-11). |
-| OR-04 Unnamed figures | Unnamed cast are extras; the recurring core figures need profiles. The owner then wrote `docs/art/recurring-character-bible.md` (RC-01 to RC-10), then said "do what you recommend" | ART-ORIG-014; image evidence in `docs/art/character-profiles/` | The bible is authoritative. The six evidence notes (RC-01 to RC-06) list each figure's images and drift from the bible's baseline. Figures matching no RC profile are extras. Face choices stay open as OR-04b. |
-
-## OR-04b — Named-character references (still open)
-
-Evidence is in `character-continuity-report.md`. Decide:
-
-1. **Eleanor:** approve CHR-0001-V004 with INC-0035 and INC-0121 as face references? Are the curly or updo variants acceptable drift?
-2. **Jack (RC-02):** adopt CHR-0006-V001 with INC-0012 (same face) as the face? The bible makes the fedora man a probable Jack, but most fedora images read about ten years older. Correct or regenerate them toward the portrait.
-3. **Isaiah (RC-03):** which face? Option 1 is the younger pianist and composer of INC-0119 and INC-0095. Option 2 is the recurring Black man in tweed, about 35–45, whom the bible makes a probable Isaiah. Settle eyewear and moustache at the same time.
-4. **Clara:** INC-0020 (library title "Clara Whitmore Beside a Vintage Biplane") is the only candidate.
-5. **Eleanor (RC-01):** the cloche woman's ringlets differ from the bible's chestnut bob. Confirm that the ensemble scenes should be corrected toward the bob. Name the older scholar (RC-06) when ready.
+| OR-04 Unnamed figures | Unnamed cast are extras; the recurring core figures need profiles. The owner then wrote `docs/art/recurring-character-bible.md` (RC-01 to RC-10), then said "do what you recommend" | ART-ORIG-014; image evidence in `docs/art/character-profiles/` | The bible is authoritative. The six evidence notes (RC-01 to RC-06) list each figure's images and drift from the bible's baseline. Figures matching no RC profile are extras. Faces were decided in the second round (OR-04b). |
+| OR-04b Faces | "we want an older gentleman, a black man, and do what you can think is best"; overall rule "striking and engaging", and characters are not static | `recurring-character-bible.md` (direction section and per-character "Decided" and "Living character" paragraphs) | Eleanor keeps the CHR-0001-V004 face and her bob, so the ringlets are corrected. Jack stays 24, so the older fedora figures are corrected. Isaiah is the recurring Black man, about 38, in round spectacles. The older gentleman is Professor Edmund Hale (working name). Each character has a signature mark, an accent colour, hobbies and a tell. Details are marked proposed until the owner confirms them. |
+| OR-11 Provenance path | "regenerate if you feel that's the better" | ART-ORIG-013; `docs/art/regeneration-briefs-2026-12-03.md` | Regenerate. There are 12 text-only briefs: seven character sheets, the ensemble, and four Spatial Dissonance scenes. The card-back vectors count as independent works. No image was generated, because this environment cannot generate images. |
+| OR-12 Curly-haired man | "create one" (read as OR-12; there is no OR-13) | Bible RC-11 | New profile: Rory Fenwick (working name), a former illusionist who now exposes fake mediums. |
 
 ## OR-05 — Real names and trademarks in artwork
 
@@ -60,7 +53,7 @@ The strongest on-brand Spatial Dissonance scenes, all R1, are:
 | INC-0068 | hand with a mismatched shadow |
 | INC-0054 | street curling upward |
 
-Choose which to take forward. They still need provenance (ART-ORIG-013). Despeckled variants exist for INC-0021, INC-0041, INC-0054 and INC-0068 (`artwork/variants/`); INC-0100 has no speckle defect.
+Choose which to take forward. Under OR-11 the production versions are regenerated: briefs R-09 to R-12 in `docs/art/regeneration-briefs-2026-12-03.md` cover INC-0100/0021, INC-0041, INC-0054 and INC-0068. Despeckled variants exist for INC-0021, INC-0041, INC-0054 and INC-0068 (`artwork/variants/`); INC-0100 has no speckle defect.
 
 ## OR-09 — Cultural sensitivity
 
@@ -70,17 +63,8 @@ Several images show non-European objects styled as trophies: ENV-0011-V001 and I
 
 No file supports print or cover use. Choose either native high-resolution regeneration for print, or an approved upscale pipeline. ART-ORIG-012 allows deterministic resampling only for labelled derivatives, never as native resolution; generative upscaling needs this decision first.
 
-## OR-11 — Provenance path for intake images (new)
+## OR-13 — Confirm working names and proposed details (new)
 
-- **Facts:** generation IDs cannot be recovered (OR-03). Under ART-ORIG-013 no intake image or variant of one can be approved as it stands.
-- **Options:**
-  - (a) Regenerate the shortlisted images from text-only briefs. This is the policy default.
-  - (b) Make a written owner provenance attestation: who generated each image, with which tool, from text-only prompts, without third-party image inputs. The agent cannot make or assume such a statement.
-- **Also decide:** do vector reconstructions whose parent raster informed only the written specification (the two card backs) inherit the parent's lineage block?
-- **Recommendation:** (a) for hero and cover art; (b) only where you can state the facts yourself. Treat the card backs as new works if you accept that no pixels were used.
+- **Facts:** the working names Professor Edmund Hale (RC-06) and Rory Fenwick (RC-11) were proposed, along with proposed ages (Isaiah 38, Lillian 31, Hale 62, Rory 37) and the hobbies and tells marked *proposed 2026-12-03* in the bible.
+- **Decide:** keep, rename or change them. Nothing proposed is canon until you confirm it.
 
-## OR-12 — The sandy curly-haired man (new)
-
-- **Facts:** the bible's six (Eleanor, Jack, Isaiah, Isabel, Lillian, the scholar) match the six figures in INC-0061, INC-0099 and INC-0108. The sandy curly-haired man from earlier images matches no RC profile. He has about nine appearances and is cloned twice in INC-0022.
-- **Current treatment:** he is an extra.
-- **Decide:** keep him as an extra, or assign him a profile (for example RC-08 Thomas Keane, an industrial mechanic). No assignment is inferred.

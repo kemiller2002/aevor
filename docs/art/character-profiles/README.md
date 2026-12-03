@@ -8,7 +8,7 @@ Profiles live in [`docs/art/recurring-character-bible.md`](../recurring-characte
 - **Ensemble.** The six figures below are the bible's recent ensemble.
 - **Earlier cast.** Clara Whitmore, Thomas Keane, Dr. Miriam Adler and the Protector (RC-07 to RC-10) have bible profiles but no reliable image evidence yet. AEV-ART-INC-0020 is the only Clara candidate.
 
-## Ensemble
+## Ensemble (plus RC-11)
 
 | Bible profile | Name | Figure in the images | Evidence |
 |---|---|---|---|
@@ -17,9 +17,11 @@ Profiles live in [`docs/art/recurring-character-bible.md`](../recurring-characte
 | RC-03 | Isaiah Brooks | the Black man in tweed | [rc-03-isaiah-brooks.md](rc-03-isaiah-brooks.md) |
 | RC-04 | Isabel Reyes | the Latina woman with gold earrings and rolled plans | [rc-04-isabel-reyes.md](rc-04-isabel-reyes.md) |
 | RC-05 | Dr. Lillian Chen | the East Asian woman in round glasses | [rc-05-lillian-chen.md](rc-05-lillian-chen.md) |
-| RC-06 | Older scholar (identity pending) | the older bearded man | [rc-06-older-scholar.md](rc-06-older-scholar.md) |
+| RC-06 | Professor Edmund Hale (working name) | the older bearded man | [rc-06-older-scholar.md](rc-06-older-scholar.md) |
+| RC-11 | Rory Fenwick (working name) | the sandy curly-haired man | [rc-11-rory-fenwick.md](rc-11-rory-fenwick.md) |
 
 ## Open points
 
-- The bible lists RC-01 to RC-03 as probable matches. On the image evidence, the cloche woman's hair, the fedora man's age and the Black man's face all drift from the candidate portraits of Eleanor, Jack and Isaiah. Each evidence note lists what to correct. Choosing the canonical face stays with the owner (OR-04b).
-- The sandy curly-haired man of the earlier images (about nine appearances, e.g. IMG-002, IMG-031, IMG-090; cloned twice in INC-0022) matches no RC profile. He is treated as an extra unless the owner assigns him one, for example Thomas Keane (RC-08). This is not inferred (OR-12).
+- Decided 2026-12-03 (OR-04b): Eleanor keeps her bob, so the ringlets are drift. Jack stays 24, so the older fedora figures are drift. Isaiah is the recurring Black man in spectacles, about 38. The older gentleman is Professor Edmund Hale (working name).
+- Decided 2026-12-03 (OR-12): the sandy curly-haired man has his own profile, RC-11 Rory Fenwick (working name).
+- Decided 2026-12-03 (OR-11): intake images are regenerated from text-only briefs (docs/art/regeneration-briefs-2026-12-03.md). These notes guide that regeneration.

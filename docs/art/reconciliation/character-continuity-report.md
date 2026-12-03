@@ -158,7 +158,7 @@ The verdicts above stand as image evidence. They are now read as drift to correc
 - RC-02: about ten years too old, and a different face from CHR-0006-V001.
 - RC-03: a different face from INC-0119 and INC-0095.
 
-The sandy curly-haired man matches no RC profile and is treated as an extra unless the owner assigns him (OR-12). Choosing the canonical faces remains OR-04b.
+**Second round, 2026-12-03.** The owner decided the faces (OR-04b). Eleanor keeps her bob, so the ringlets are corrected. Jack stays 24, so the older fedora figures are corrected. The recurring Black man in spectacles *is* Isaiah, at about 38; the younger pianist images are not Isaiah. The older gentleman is Professor Edmund Hale (working name). The sandy curly-haired man became RC-11 Rory Fenwick (OR-12). Intake scenes are regenerated from text-only briefs (OR-11). See `recurring-character-bible.md` and `docs/art/character-profiles/`.
 
 ## Summary
 
