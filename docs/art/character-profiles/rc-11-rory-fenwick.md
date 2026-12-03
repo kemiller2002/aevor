@@ -1,4 +1,4 @@
-# RC-11 Rory Fenwick (working name): image evidence
+# RC-11 Rory Fenwick: image evidence
 
 The profile itself is section RC-11 of [`recurring-character-bible.md`](../recurring-character-bible.md). That bible is authoritative. These notes only record what the candidate images show of the sandy curly-haired man, and how far it drifts from the bible's baseline, so that corrections and new art converge on one design. Nothing here is approved. `continuity-register.json` is unchanged. These notes add no lore.
 

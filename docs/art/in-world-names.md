@@ -2,7 +2,7 @@
 
 Owner decision OR-05 (2026-12-03): swap real names for fictional ones. "We don't want to get caught up in something." The rule is ART-ORIG-015 in `docs/website/original-artwork-policy.md`. This list supplies the replacements.
 
-These names are invented for Aevor. They were screened only against general knowledge, not against trademark databases. Before commercial release, run a clearance search on any name that appears prominently, for example on a cover or in marketing. Replace any name that turns out to be in use.
+The owner approved these names on 2026-12-03 ("Names look good"). These names are invented for Aevor. They were screened only against general knowledge, not against trademark databases. Before commercial release, run a clearance search on any name that appears prominently, for example on a cover or in marketing. Replace any name that turns out to be in use.
 
 ## Replacements
 

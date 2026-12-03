@@ -17,11 +17,11 @@ Profiles live in [`docs/art/recurring-character-bible.md`](../recurring-characte
 | RC-03 | Isaiah Brooks | the Black man in tweed | [rc-03-isaiah-brooks.md](rc-03-isaiah-brooks.md) |
 | RC-04 | Isabel Reyes | the Latina woman with gold earrings and rolled plans | [rc-04-isabel-reyes.md](rc-04-isabel-reyes.md) |
 | RC-05 | Dr. Lillian Chen | the East Asian woman in round glasses | [rc-05-lillian-chen.md](rc-05-lillian-chen.md) |
-| RC-06 | Professor Edmund Hale (working name) | the older bearded man | [rc-06-older-scholar.md](rc-06-older-scholar.md) |
-| RC-11 | Rory Fenwick (working name) | the sandy curly-haired man | [rc-11-rory-fenwick.md](rc-11-rory-fenwick.md) |
+| RC-06 | Professor Edmund Hale | the older bearded man | [rc-06-older-scholar.md](rc-06-older-scholar.md) |
+| RC-11 | Rory Fenwick | the sandy curly-haired man | [rc-11-rory-fenwick.md](rc-11-rory-fenwick.md) |
 
 ## Open points
 
-- Decided 2026-12-03 (OR-04b): Eleanor keeps her bob, so the ringlets are drift. Jack stays 24, so the older fedora figures are drift. Isaiah is the recurring Black man in spectacles, about 38. The older gentleman is Professor Edmund Hale (working name).
-- Decided 2026-12-03 (OR-12): the sandy curly-haired man has his own profile, RC-11 Rory Fenwick (working name).
+- Decided 2026-12-03 (OR-04b): Eleanor keeps her bob, so the ringlets are drift. Jack stays 24, so the older fedora figures are drift. Isaiah is the recurring Black man in spectacles, about 38. The older gentleman is Professor Edmund Hale.
+- Decided 2026-12-03 (OR-12): the sandy curly-haired man has his own profile, RC-11 Rory Fenwick. Names, ages and living-character details confirmed by the owner (OR-13).
 - Decided 2026-12-03 (OR-11): intake images are regenerated from text-only briefs (docs/art/regeneration-briefs-2026-12-03.md). These notes guide that regeneration.
