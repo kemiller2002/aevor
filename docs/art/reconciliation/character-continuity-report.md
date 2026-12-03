@@ -140,21 +140,26 @@ Asset IDs are manifest IDs. Review IDs (IMG-NNN) appear in `qa-register.json` as
 
 These are consolidated as OR-04 in the [owner review queue](owner-review-queue.md).
 
-### Owner decision of 2026-12-03 (OR-04)
+### Owner decisions of 2026-12-03 (OR-04)
 
-Unnamed cast are extras. They may appear in scenes but are not used for anything else (ART-ORIG-014). The recurring core figures get profiles; draft visual profiles are in [`docs/art/character-profiles/`](../character-profiles/README.md):
+Unnamed cast are extras: they may appear in scenes, but they are not used for anything else (ART-ORIG-014). The owner's [`recurring-character-bible.md`](../recurring-character-bible.md) profiles the recent six-person ensemble. It places three of the unnamed figures above as **probable** matches for named characters:
 
-| Profile | Figure in this report |
-|---|---|
-| AEV-PROF-ENS-001 | East Asian woman in round glasses (Lillian Chen candidate design) |
-| AEV-PROF-ENS-002 | Latina-appearing woman with gold earrings (Isabel Reyes candidate design) |
-| AEV-PROF-ENS-003 | Unnamed cloche woman |
-| AEV-PROF-ENS-004 | Unnamed fedora man |
-| AEV-PROF-ENS-005 | Older bearded man (not separately profiled in this report; about 31 appearances) |
-| AEV-PROF-ENS-006 | Unnamed bespectacled Black man |
+| Figure in this report | Bible profile | Image evidence |
+|---|---|---|
+| Unnamed cloche woman | RC-01 Eleanor Voss (proposed reconciliation: chestnut bob with auburn highlights, burgundy cloche) | [rc-01](../character-profiles/rc-01-eleanor-voss.md) |
+| Unnamed fedora man | RC-02 Jack Mercer (probable) | [rc-02](../character-profiles/rc-02-jack-mercer.md) |
+| Unnamed bespectacled Black man | RC-03 Isaiah Brooks (probable) | [rc-03](../character-profiles/rc-03-isaiah-brooks.md) |
+| Latina-appearing woman | RC-04 Isabel Reyes | [rc-04](../character-profiles/rc-04-isabel-reyes.md) |
+| East Asian woman in round glasses | RC-05 Dr. Lillian Chen | [rc-05](../character-profiles/rc-05-lillian-chen.md) |
+| Older bearded man | RC-06 older scholar (identity pending) | [rc-06](../character-profiles/rc-06-older-scholar.md) |
 
-The sandy curly-haired man is now classed as an extra, pending owner confirmation (OR-12). Decision 1 is answered by profile ENS-003; decision 6 by ENS-001 and ENS-002 as profiles, with names awaiting confirmation; decision 7 by the extras rule. Decisions 2 to 5 remain open as OR-04b.
+The verdicts above stand as image evidence. They are now read as drift to correct toward the bible's baseline, not as separate people:
+- RC-01: ringlets instead of the bob.
+- RC-02: about ten years too old, and a different face from CHR-0006-V001.
+- RC-03: a different face from INC-0119 and INC-0095.
+
+The sandy curly-haired man matches no RC profile and is treated as an extra unless the owner assigns him (OR-12). Choosing the canonical faces remains OR-04b.
 
 ## Summary
 
-Eleanor: IMG-045 and IMG-144 match IMG-029 (same person). IMG-095/054/053 are plausible with hair/lipstick/wardrobe drift; IMG-041/042 show significant facial "glamour" drift; IMG-115/028 cannot be assessed; IMG-005 (cloche woman variant), IMG-024 (Isabel-type woman) and IMG-030 are different people. Jack: IMG-017 matches IMG-145; IMG-046 drifts older; 105/125/129 unassessable; 009/039/099 are the older generic fedora man. Isaiah: IMG-142 and IMG-113 are the same person; the recurring bespectacled man is one consistent person aged ~35-45 and is not Isaiah. Lillian Chen and Isabel Reyes candidate images each form a consistent single design (minor drift in IMG-075/084). The unnamed cloche woman is a consistent, dominant de-facto protagonist matching no written character (not Eleanor); an auburn variant wears the same costume. Fedora man and sandy curly man are consistent unnamed regulars. Clone: IMG-031 (curly man twice). All verdicts are visual judgements on painterly renders; nothing here is canon.
+Eleanor: IMG-045 and IMG-144 match IMG-029 (same person). IMG-095/054/053 are plausible with hair/lipstick/wardrobe drift; IMG-041/042 show significant facial "glamour" drift; IMG-115/028 cannot be assessed; IMG-005 (cloche woman variant), IMG-024 (Isabel-type woman) and IMG-030 are different people. Jack: IMG-017 matches IMG-145; IMG-046 drifts older; 105/125/129 unassessable; 009/039/099 are the older generic fedora man. Isaiah: IMG-142 and IMG-113 are the same person; the recurring bespectacled man is one consistent person aged ~35-45 and is not Isaiah. Lillian Chen and Isabel Reyes candidate images each form a consistent single design (minor drift in IMG-075/084). The unnamed cloche woman is a consistent, dominant de-facto protagonist matching no written character (not Eleanor); an auburn variant wears the same costume. Fedora man and sandy curly man are consistent unnamed regulars. Clone: IMG-031 (curly man twice). All verdicts are visual judgements on painterly renders; nothing here is canon. Since the owner's recurring-character-bible.md (2026-12-03), the "unnamed" cloche woman, fedora man and bespectacled man are read as probable Eleanor, Jack and Isaiah, and the differences above as drift to correct (see the owner decisions section).

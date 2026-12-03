@@ -9,18 +9,17 @@ This queue lists only decisions that need the owner's judgement. Each open entry
 | OR-01 Public repository | "we need to keep public" | ART-ORIG-011 in `docs/website/original-artwork-policy.md` | The repository stays public, and unapproved candidates may be stored in it; storage is not approval. Conflicting clauses in `production-workflow.md` and `spatial-dissonance-and-living-worlds.md` are annotated. The 147 originals were moved from `artwork/incoming/` to `artwork/originals/` and `artwork/derivatives/lossy/` by byte-identical git renames (`organization-plan.json`). |
 | OR-02 Editing inputs | "change the policy and do what you need to do" | ART-ORIG-012 | Non-generative retouching, masked text-only inpainting and vector reconstruction from a written specification are allowed. Each result is a new variant and needs independent re-review. Work done under it: despeckle variants AEV-ART-INC-0021/0041/0054/0068-RT01 and vector card backs AEV-ART-INC-0045-VR01 (World) and AEV-ART-INC-0120-VR01 (Agency). All are candidates. |
 | OR-03 Lineage recovery | "I don't think I can" | ART-ORIG-013; manifest `lineage` of every AEV-ART-INC record | Intake images stay quarantined design studies (ART-ORIG-005). Approval needs text-only regeneration or a separate owner provenance decision (OR-11). |
-| OR-04 Unnamed figures | Unnamed cast are extras; the Asian woman, the Hispanic figure, the white woman, two white men and the Black man need profiles | ART-ORIG-014; `docs/art/character-profiles/` | Six draft visual profiles (AEV-PROF-ENS-001 to 006). Extras get no profile and no use beyond appearing in scenes. Items 2 to 6 of the original OR-04 (named-character face references) stay open below as OR-04b. |
+| OR-04 Unnamed figures | Unnamed cast are extras; the recurring core figures need profiles. The owner then wrote `docs/art/recurring-character-bible.md` (RC-01 to RC-10), then said "do what you recommend" | ART-ORIG-014; image evidence in `docs/art/character-profiles/` | The bible is authoritative. The six evidence notes (RC-01 to RC-06) list each figure's images and drift from the bible's baseline. Figures matching no RC profile are extras. Face choices stay open as OR-04b. |
 
 ## OR-04b — Named-character references (still open)
 
 Evidence is in `character-continuity-report.md`. Decide:
 
 1. **Eleanor:** approve CHR-0001-V004 with INC-0035 and INC-0121 as face references? Are the curly or updo variants acceptable drift?
-2. **Jack:** adopt CHR-0006-V001 with INC-0012 (same face)? The fedora man (AEV-PROF-ENS-004) is about ten years older and must stay visibly distinct.
-3. **Isaiah:** adopt INC-0119 and INC-0095 (the pianist and the composer, same person)? The Black man in tweed (AEV-PROF-ENS-006) is not Isaiah.
+2. **Jack (RC-02):** adopt CHR-0006-V001 with INC-0012 (same face) as the face? The bible makes the fedora man a probable Jack, but most fedora images read about ten years older. Correct or regenerate them toward the portrait.
+3. **Isaiah (RC-03):** which face? Option 1 is the younger pianist and composer of INC-0119 and INC-0095. Option 2 is the recurring Black man in tweed, about 35–45, whom the bible makes a probable Isaiah. Settle eyewear and moustache at the same time.
 4. **Clara:** INC-0020 (library title "Clara Whitmore Beside a Vintage Biplane") is the only candidate.
-5. Confirm that the East Asian woman (ENS-001) is **Dr. Lillian Chen** and the Latina woman (ENS-002) is **Isabel Reyes**. Name the cloche woman, fedora man, bearded elder and Black man in tweed (ENS-003 to 006), or leave them unnamed for now.
-6. Choose one canonical reading where a profile records two: the cloche woman's dark ringlets or auburn curls, and the Black man's glasses with stubble or moustache without glasses.
+5. **Eleanor (RC-01):** the cloche woman's ringlets differ from the bible's chestnut bob. Confirm that the ensemble scenes should be corrected toward the bob. Name the older scholar (RC-06) when ready.
 
 ## OR-05 — Real names and trademarks in artwork
 
@@ -80,8 +79,8 @@ No file supports print or cover use. Choose either native high-resolution regene
 - **Also decide:** do vector reconstructions whose parent raster informed only the written specification (the two card backs) inherit the parent's lineage block?
 - **Recommendation:** (a) for hero and cover art; (b) only where you can state the facts yourself. Treat the card backs as new works if you accept that no pixels were used.
 
-## OR-12 — Confirm the profile interpretation (new)
+## OR-12 — The sandy curly-haired man (new)
 
-- **Facts:** no recurring Hispanic **man** appears in the scenes. The recurring Hispanic figure is the Latina woman (ENS-002). She appears with the other five profiled figures in INC-0061, INC-0099 and INC-0108. The two white men in those scenes are the fedora man and the bearded elder.
-- **Consequence:** the sandy curly-haired man from earlier images (about nine appearances; cloned twice in INC-0022) is classed as an **extra**.
-- **Decide:** confirm, or name the figure you meant.
+- **Facts:** the bible's six (Eleanor, Jack, Isaiah, Isabel, Lillian, the scholar) match the six figures in INC-0061, INC-0099 and INC-0108. The sandy curly-haired man from earlier images matches no RC profile. He has about nine appearances and is cloned twice in INC-0022.
+- **Current treatment:** he is an extra.
+- **Decide:** keep him as an extra, or assign him a profile (for example RC-08 Thomas Keane, an industrial mechanic). No assignment is inferred.

@@ -159,7 +159,7 @@ The owner answered OR-01 to OR-04. The answers are recorded as ART-ORIG-011 to 0
 - **OR-01:** the repository stays public. The originals were reorganized by renames.
 - **OR-02:** six variants were created under the new correction rule. They are listed below; none is approved.
 - **OR-03:** lineage is unrecoverable and is recorded on every intake record.
-- **OR-04:** six draft character profiles are in `docs/art/character-profiles/`, and the remaining unnamed figures are extras.
+- **OR-04:** the owner's `recurring-character-bible.md` (RC-01 to RC-10) is the profile source. `docs/art/character-profiles/` holds image evidence and drift notes for RC-01 to RC-06. Figures matching no RC profile are extras.
 
 | Variant | Parent | Method | Location |
 |---|---|---|---|

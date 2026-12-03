@@ -1,26 +1,25 @@
-# Character profiles
+# Character image evidence
 
-Visual profiles for recurring figures. A profile describes what is shown. It does not add lore, and it does not approve any image.
+Profiles live in [`docs/art/recurring-character-bible.md`](../recurring-character-bible.md) (RC-01 to RC-10). These notes are the image-side evidence for the recent six-person ensemble. Each lists which candidate images show the figure, and where the images drift from the bible's baseline.
 
-## Rule for unnamed figures (owner decision OR-04, 2026-12-03)
+## Rule for other figures (owner decision OR-04, 2026-12-03; ART-ORIG-014)
 
-- **Extras.** Unnamed people outside the core ensemble may appear in scenes. They have no profile, no continuity tracking and no role elsewhere: no card, character sheet, marketing focus or narrative use.
-- **Core ensemble.** The six recurring figures below are not extras. Each has a profile.
-- **Named characters.** Eleanor Voss, Jack Mercer, Isaiah Brooks, Clara Whitmore and the Protector keep their existing production tasks (AEV-ART-CHR-0001..0025) and references in `reconciliation/character-continuity-report.md`.
+- **Extras.** Unnamed people who match no RC profile may appear in scenes. They have no profile, no continuity tracking, and no use elsewhere: no card, character sheet, marketing focus or narrative role.
+- **Ensemble.** The six figures below are the bible's recent ensemble.
+- **Earlier cast.** Clara Whitmore, Thomas Keane, Dr. Miriam Adler and the Protector (RC-07 to RC-10) have bible profiles but no reliable image evidence yet. AEV-ART-INC-0020 is the only Clara candidate.
 
-## Core ensemble
+## Ensemble
 
-| Profile | Figure | Name |
-|---|---|---|
-| [AEV-PROF-ENS-001](east-asian-physician.md) | East Asian woman in round glasses | Dr. Lillian Chen |
-| [AEV-PROF-ENS-002](latina-draftswoman.md) | Latina woman with gold earrings and rolled plans | Isabel Reyes |
-| [AEV-PROF-ENS-003](cloche-woman.md) | White woman in the oxblood cloche | Unnamed |
-| [AEV-PROF-ENS-004](fedora-man.md) | White man in the brown fedora | Unnamed |
-| [AEV-PROF-ENS-005](bearded-elder.md) | Older white man with a grey beard | Unnamed |
-| [AEV-PROF-ENS-006](black-scholar.md) | Black man in tweed | Unnamed |
+| Bible profile | Name | Figure in the images | Evidence |
+|---|---|---|---|
+| RC-01 | Eleanor Voss | the woman in the oxblood cloche | [rc-01-eleanor-voss.md](rc-01-eleanor-voss.md) |
+| RC-02 | Jack Mercer | the fedora man | [rc-02-jack-mercer.md](rc-02-jack-mercer.md) |
+| RC-03 | Isaiah Brooks | the Black man in tweed | [rc-03-isaiah-brooks.md](rc-03-isaiah-brooks.md) |
+| RC-04 | Isabel Reyes | the Latina woman with gold earrings and rolled plans | [rc-04-isabel-reyes.md](rc-04-isabel-reyes.md) |
+| RC-05 | Dr. Lillian Chen | the East Asian woman in round glasses | [rc-05-lillian-chen.md](rc-05-lillian-chen.md) |
+| RC-06 | Older scholar (identity pending) | the older bearded man | [rc-06-older-scholar.md](rc-06-older-scholar.md) |
 
-## Interpretation notes
+## Open points
 
-- The owner listed an "Asian lady", a "Hispanic man", a "white lady", "2 white men" and a "black man". The scenes contain no recurring Hispanic man. The recurring Hispanic figure is the Latina woman (ENS-002), who appears alongside the other five in AEV-ART-INC-0061 (IMG-075), AEV-ART-INC-0099 (IMG-118) and AEV-ART-INC-0108 (IMG-130). This profile set assumes she is the figure meant. The owner should correct this if a male figure was intended.
-- The two white men are taken to be the fedora man (ENS-004) and the bearded elder (ENS-005), the two white men in those six-person scenes.
-- The sandy curly-haired man of the earlier images (about nine appearances, e.g. IMG-002, IMG-031, IMG-090) is therefore classed as an extra. Because he features prominently in those images, the owner should confirm this (owner review queue OR-12).
+- The bible lists RC-01 to RC-03 as probable matches. On the image evidence, the cloche woman's hair, the fedora man's age and the Black man's face all drift from the candidate portraits of Eleanor, Jack and Isaiah. Each evidence note lists what to correct. Choosing the canonical face stays with the owner (OR-04b).
+- The sandy curly-haired man of the earlier images (about nine appearances, e.g. IMG-002, IMG-031, IMG-090; cloned twice in INC-0022) matches no RC profile. He is treated as an extra unless the owner assigns him one, for example Thomas Keane (RC-08). This is not inferred (OR-12).
