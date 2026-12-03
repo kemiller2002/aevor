@@ -2942,5 +2942,6 @@
       "sha256": null
     }
   ],
-  "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md"
+  "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md",
+  "sessionCheckpoint": "session-checkpoint-2026-12-02-ecology.md"
 }
