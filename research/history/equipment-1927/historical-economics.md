@@ -165,11 +165,11 @@ Policewomen were appropriated on the same scale as patrolmen (not to exceed 30 p
 | Steam railroad employees, U.S. average annual earnings | $1,613 | 1926 | SRC-ECO-011 |
 | Street railway employees, U.S. average annual earnings | $1,566 | 1926 | SRC-ECO-011 |
 
-Not found in this pass (see register candidates): Chicago Board of Education salary schedule for 1927; retail clerks' and department-store saleswomen's pay in Chicago; private-duty nurses' earnings; physicians', lawyers' and professors' incomes; railway wages by Chicago craft. The leads are recorded as unresolved questions. Do not fill these with guesses.
+Not found in this pass (see register candidates): Chicago Board of Education salary schedule for 1927; retail clerks' and department-store saleswomen's pay in Chicago; private-duty nurses' earnings; physicians' and lawyers' incomes; railway wages by Chicago craft. The leads are recorded as unresolved questions. Do not fill these with guesses. Professors' salaries (national, 1926-27) were found later, in EQT-053: see section 2.11.
 
 ### 2.9 Domestic work and women's household earnings
 
-No 1927 Chicago wage rate for domestic servants was found. The best Chicago evidence is Houghteling's 1924 survey (SRC-ECO-009): 108 of 467 laborers' wives worked; the commonest jobs were day work or housework, factory work, laundries and office cleaning; their own estimates of a year's earnings ran from under $50 to over $1,200, and the 26 who earned $600 to $1,300 roughly match the 29 who worked the whole year. Pass 06 records the Encyclopedia of Chicago's account of the shift from live-in service to day work and racially unequal access.
+No 1927 Chicago wage rate for domestic servants was found. The nearest Chicago wage survey is for 1930 (section 2.11.8). The best 1920s Chicago evidence is Houghteling's 1924 survey (SRC-ECO-009): 108 of 467 laborers' wives worked; the commonest jobs were day work or housework, factory work, laundries and office cleaning; their own estimates of a year's earnings ran from under $50 to over $1,200, and the 26 who earned $600 to $1,300 roughly match the 29 who worked the whole year. Pass 06 records the Encyclopedia of Chicago's account of the shift from live-in service to day work and racially unequal access.
 
 ### 2.10 Race and gender gaps that are documented
 
@@ -178,6 +178,153 @@ No 1927 Chicago wage rate for domestic servants was found. The best Chicago evid
 - **Gender, union scales**: bindery women 56.8 to 60.2 cents an hour against bookbinders' 100.0 to 115.9 cents (SRC-ECO-001).
 - **Gender, city pay**: janitress $1,440 against janitor $1,620 to $1,740; policewomen, by contrast, on the patrolman scale (SRC-ECO-007).
 - **Not found**: an Illinois wage table for Black women. The Women's Bureau's 1924 Illinois study counted 1,533 Black women in industry but its later bulletin gives no Illinois earnings (SRC-ECO-025).
+
+### 2.11 Occupations the character profiles could not source (EQT-053)
+
+Task EQT-053 looked for wages, about 1925 to 1929, for the occupations that [character-profiles/README.md](character-profiles/README.md) could not source. For most of them no Chicago figure for 1927 exists in anything reachable from this environment. What follows is the best evidence found, and every row says which kind of figure it is:
+
+- **Direct**: the occupation itself, at or near the right date and place.
+- **Comparator**: the occupation itself, but another place, another date (including later evidence) or another branch, so it can only bracket a 1927 Chicago figure.
+- **Substitute**: a different occupation doing similar work or paid from the same budget, used because nothing for the occupation itself was found.
+- **Charge**: what a customer paid for the service. This is not the worker's wage.
+
+Access: every source here was read as OCR text except SRC-ECO-029, whose page image was checked. Single digits may be wrong. Weekly equivalents marked *derived* are annual ÷ 52 or monthly × 12 ÷ 52. They assume full-year pay, which seasonal workers (seamen, musicians, guides) did not have.
+
+#### 2.11.1 Summary table
+
+| Occupation | Figure | Unit | Year | Place | Source and locator | Kind and confidence |
+|---|---|---|---|---|---|---|
+| Professor, all colleges of arts and sciences | $3,798 (derived $73.04 a week) | year, average salary | 1926-27 | United States, 302 institutions | SRC-ECO-027, p. 134 (Arnett, General Education Board, 1928) | Direct but national. Moderate. |
+| Professor, large men's and coeducational institutions (1,000+ students) | $4,620 (derived $88.85 a week) | year, average | 1926-27 | United States | SRC-ECO-027, p. 134 | Comparator for a Chicago university. Moderate. |
+| Associate professor, all / large institutions | $3,256 / $3,547 | year, average | 1926-27 | United States | SRC-ECO-027, p. 134 | Direct but national. Moderate. |
+| Assistant professor, all / large institutions | $2,669 / $2,833 | year, average | 1926-27 | United States | SRC-ECO-027, p. 134 | Direct but national. Moderate. |
+| Instructor, all / large institutions | $1,941 / $2,000 | year, average | 1926-27 | United States | SRC-ECO-027, p. 134 | Direct but national. Moderate. |
+| College teachers' outside earnings | median $522 (7,072 teachers); 76.2% of professors did extra work | year | 1926-27 | United States | SRC-ECO-027, pp. 135-136 | Direct but national. Moderate. |
+| Reporter, big-city staff, typical | "nearer half" of $100 a week, so about $50 | week, editor's estimate | 1927 | Large U.S. cities | SRC-ECO-035 (E&P, January 22, 1927) | Comparator, opinion. Weak. |
+| Reporter, union scale, staff (present average) | $50; copy desk $60; photographers $40 to $45 | week | 1927 | Boston | SRC-ECO-038 (E&P, November 12, 1927) | Comparator, union's own figures. Moderate. |
+| Reporter, union minimum, five years' service | $56 | week | 1927 | Scranton, Pa. | SRC-ECO-037 (E&P, September 10, 1927) | Comparator. Moderate. |
+| Reporter relative to printers | "the average reporter is paid less than printers" | statement | 1927 | United States | SRC-ECO-036 (E&P, July 16, 1927, p. 12) | Comparator, opinion. Weak. |
+| Newspaper compositor, day (the printer in the same building) | $61.00 | week, union scale | May 1927 | Chicago | SRC-ECO-001 (section 2.4) | Substitute. Strong for the scale. |
+| Great Lakes wheelsman | $99.00 (derived $22.85 a week), with meals and quarters | month, minimum scale | 1934-35 | Great Lakes, Lake Carriers' Association fleet | SRC-ECO-034, pp. 273-274 | Comparator, later evidence (after depression cuts). Moderate. |
+| Great Lakes watchman; fireman and oiler | $96.00 each (derived $22.15) | month, minimum scale | 1934-35 | Great Lakes | SRC-ECO-034, p. 274 | Comparator, later. Moderate. |
+| Great Lakes deck watch (able seaman) | $85.50 (derived $19.73) | month | 1934-35 | Great Lakes | SRC-ECO-034, p. 274 | Comparator, later. Moderate. |
+| Great Lakes deckhand (ordinary seaman) | $72.00 (derived $16.62) | month | 1934-35 | Great Lakes | SRC-ECO-034, p. 274 | Comparator, later. Moderate. |
+| Great Lakes coal passer | $67.50 (derived $15.58) | month | 1934-35 | Great Lakes | SRC-ECO-034, p. 274 | Comparator, later. Moderate. |
+| Lake seamen's scale in 1927 | the 1923 scale "continued without change" through 1928; no figures | statement | 1928 | Great Lakes | SRC-ECO-033 (Marine Review, July 1928) | Direct for the fact, no figure. Moderate. |
+| Ocean able seaman / ordinary seaman, Shipping Board | $62.50 / $47.50 (derived $14.42 / $10.96) | month | January 1927 | Ocean (India service) | SRC-ECO-032, Table IV | Comparator, ocean. Moderate. |
+| Ocean fireman (coal) / coal passer, union | $75.00 / $60.00 (derived $17.31 / $13.85) | month | 1927 | Atlantic and Gulf | SRC-ECO-005, p. 98 | Comparator, ocean. Moderate. |
+| Hotel employees, all grades, cash pay roll per head | $17.34 national; $17.20 East North Central (derived) | week, cash only (no board, room or tips) | November 1928 | United States; East North Central (Ill., Ind., Mich., Ohio, Wis.) | SRC-ECO-027, p. 157 | Comparator: an average across all grades, not a maid's, bellman's or clerk's wage. Moderate. |
+| Hotel and restaurant women, median | $10.15 (white, 64) and $10.75 (Black, 21) | week, earnings | 1924 | Delaware | SRC-ECO-043, pp. 38-39 | Comparator, weak (small, early, another state). |
+| Private detective or agency operative | none found | | | | | See substitutes below. |
+| City investigator (election frauds; law department) | $1,740; $1,680 to $1,980; chiefs $3,000 (derived $33.46; $32.31 to $38.08; $57.69) | year, appropriated | 1927 | Chicago | SRC-ECO-007, about pp. 5177-5181 | Substitute. Strong for the rate. |
+| Police detective, average | $2,589.49 (derived $49.80) | year | 1925 | 12 large cities including Chicago | SRC-ECO-031, p. 62 | Substitute. Moderate. |
+| Watchman, city of Chicago | $5.35 a day (as laborer); $100 and $130 a month; $1,560 a year with one meal (derived $23.08, $30.00, $30.00 a week) | day, month, year, appropriated | 1927 | Chicago | SRC-ECO-007, about pp. 5199, 5207, 5216, 5236 | Direct for city watchmen. Strong for the rate. |
+| Watchman, average | $1,374.98 (derived $26.44) | year | 1925 | 12 large cities | SRC-ECO-031, p. 61 | Comparator. Moderate. |
+| Fishing guide, charged to sportsmen | $2.50 a day per guide | day, charge | 1927 | Northern Ontario camp | SRC-ECO-039 (Field and Stream, April 1927) | Charge, not wage. Moderate for the charge. |
+| Guide service, charged per party | $6.00 a day | day, charge | 1927 | Ontario; advertised in Chicago's Outdoor America | SRC-ECO-039, SRC-ECO-041 | Charge. Moderate. |
+| Duck-shooting guide, all-inclusive | $10 a day with board, room, guide and transport | day, charge | 1927 | Maryland | SRC-ECO-040 | Charge. Moderate. |
+| Launch captain acting as fishing guide | $20 to $30 a day ("we understand") | day, charge with boat | 1927 | Florida | SRC-ECO-040 | Charge, hearsay. Weak. |
+| Picture-theatre musician, Chicago Federation of Musicians (Local 10) | $87 a week for two years, $90 in the third | week, settlement "as reported in the press" | September 1926 | Chicago | SRC-ECO-028, pp. 94-95 | Direct, press report. Moderate. |
+| Symphony orchestra musician (Chicago Orchestral Association) | asked $80 to $90; settled $84, $87, $90 over three years | week | 1928 | Chicago | SRC-ECO-029, p. 85 (page image) | Direct. Strong. |
+| Theatre musicians' season in outlying houses | 10 to 44 weeks a year | season | 1928 | Chicago | SRC-ECO-030, p. 116 | Direct, no rate. Moderate. |
+| Local 208 (Black musicians) scale | none found for the 1920s; lower than Local 10's in 1960 | | 1960 | Chicago | SRC-ECO-042, p. 127 | Comparator, much later. Weak. |
+| Domestic servant, full-time woman, median | about $19.50 (white, 388); about $17 (Black, 170) | week, plus board and room for most | 1930 | Chicago | SRC-CHP-004, pp. 39-40 | Comparator, three years later. Moderate. |
+| Domestic servant, resident white, commonest band | $20 to under $25 (39%); $15 to under $20 (37%) | week, with room and board | 1930 | Chicago | SRC-CHP-004, p. 39 | Comparator. Moderate. |
+| Professional engineer, median earned income | $3,412 (derived $65.62) | year | 1929 | United States, 30,032 engineers | SRC-ECO-034, p. 412; SRC-CHP-005 | Comparator, two years later, national. Moderate. |
+| City engineers: junior; assistant; engineer in charge | $2,820 to $3,480; $3,720 to $4,140; $4,800 | year, appropriated | 1927 | Chicago (Board of Local Improvements) | SRC-ECO-007, about pp. 5222-5223 | Direct for city employment. Strong for the rate. |
+| City draftsmen; chief draftsman | $2,040 to $3,480 (derived $39.23 to $66.92); $3,660 | year, appropriated | 1927 | Chicago | SRC-ECO-007, about pp. 5200, 5223, 5232, 5236 | Direct for city employment. Strong for the rate. |
+| Draftsmen; engineers, municipal average | $2,098.77; $3,219.12 | year | 1925 | 12 large cities | SRC-ECO-031, p. 61 | Comparator. Moderate. |
+
+#### 2.11.2 College and university professors
+
+The General Education Board's survey of 1926-27 (Trevor Arnett, *Teachers' Salaries in Certain Endowed and State Supported Colleges and Universities*, 1928), as summarised in the *Monthly Labor Review* of January 1929 (SRC-ECO-027, pp. 134-136), is the best figure found. It covers colleges of arts, literature and science in 302 institutions, not professional or medical schools. The full table:
+
+| Rank | Class A (1,000+ students) | Class B (500-1,000) | Class C (under 500) | All men's and coeducational | All women's colleges | All |
+|---|---|---|---|---|---|---|
+| Professor | $4,620 | $3,355 | $2,726 | $3,847 | $3,392 | $3,798 |
+| Associate professor | $3,547 | $2,741 | $2,435 | $3,305 | $2,987 | $3,256 |
+| Assistant professor | $2,833 | $2,461 | $2,169 | $2,696 | $2,496 | $2,669 |
+| Instructor | $2,000 | $1,890 | $1,623 | $1,947 | $1,905 | $1,941 |
+
+The Class A men's-and-coeducational column is the nearest comparator for the University of Chicago or Northwestern, but it is an average over all large institutions, and the University of Chicago's own salaries were not found. The general average was $2,958, from $2,660 in the South to $3,385 in New England. Two-thirds of the teachers (66.5%) earned extra income, mostly out of what they called necessity; the median supplement was $522 a year. Derived: a Class A professor's $4,620 was about 1.8 times the senior high school teacher's median of $2,580 (section 2.8) and 1.9 times a senior patrolman's $2,425 (section 2.7). An instructor's $1,941 was below the elementary teacher's median of $2,008.
+
+A lead that was not read: Viva Boothe's 1932 study of salaries in 27 state universities from 1913 to 1932 (SRC-ECO-046) is a lending-only item and was seen only in search snippets.
+
+#### 2.11.3 Newspaper reporters
+
+No Chicago reporters' scale for 1927 was found. Reporters were almost all unorganized: the Boston News Writers Union called itself "one of two news writers unions existing in this country" in November 1927 (SRC-ECO-038). The American Newspaper Guild was founded in 1933, so Guild contracts and the BLS's later newspaper studies are later evidence and should not be read back into 1927.
+
+What the 1927 trade press shows:
+
+- A senior editor told the American Society of Newspaper Editors that reporters earning over $100 a week, even after years in the biggest cities, were exceptional, and that the average was "nearer half that amount" (SRC-ECO-035). This is an estimate, not a survey.
+- Boston's union put its present averages at $60 for copy-desk men, $50 for staff reporters and $40 to $45 for photographers, and asked $75, $65 and $55 (SRC-ECO-038).
+- Scranton's minimum for five-year reporters was $56 (SRC-ECO-037).
+- The managing editor of the Miami Herald wrote that "the average reporter is paid less than printers" (SRC-ECO-036).
+
+Substitute: Chicago's union scale for newspaper compositors was $61.00 a week for day work and $66.00 for night work in May 1927 (SRC-ECO-001). Taken together, the 1927 evidence puts an experienced big-city reporter at roughly $40 to $60 a week, usually below the compositor in the same building. This range is a reading of comparators, not a documented Chicago figure.
+
+#### 2.11.4 Great Lakes seamen, deckhands, firemen and wheelsmen
+
+The Lake Carriers' Association's annual reports, which printed the card of wages, were not reachable (not on archive.org; HathiTrust and Google Books were blocked from this environment). What was found:
+
+- The association's own statement for 1928: the wage advances of 1923 for all men below licensed officers "have been continued without change" (SRC-ECO-033). The 1927 scale was therefore the 1923 scale, but its figures were not found.
+- The BLS survey of August 1935 (SRC-ECO-034) gives the association's minimum monthly scale of early 1934 for unlicensed men: wheelsmen $99, watchmen $96, deck watches (able seamen) $85.50, deckhands (ordinary seamen) $72, firemen and oilers $96, coal passers $67.50, second cooks $87, chief cooks $135 to $151.50. Average rates actually paid on bulk freighters matched the scale (wheelsmen $99.02, ordinary seamen $72.08). All hands got meals and quarters for the season, which firms valued at $1.40 to $2.00 a day. These are **later evidence**, after the depression, and may be lower or higher than 1927.
+- Ocean comparators for 1927: Shipping Board able seamen $62.50 and ordinary seamen $47.50 a month, firemen $65 and oilers $72.50 (SRC-ECO-032); the Atlantic and Gulf firemen's union $75 for coal firemen and $60 for coal passers (SRC-ECO-005, p. 98). The profile's existing figure, Douglas's $15.06 a week for ocean able seamen in 1926 (SRC-ECO-011, Table 57), matches the Shipping Board's $62.50 a month (derived $14.42 a week) closely.
+
+Working conditions that bear on income: lake navigation ran seven to eight months, so a monthly rate times twelve overstates a year's pay; seamen could bank wages through the master under the association's savings plan ($1,750,969 deposited in the 1927 season); the association ran free schools that took oilers to assistant engineers and wheelsmen to second mates (SRC-ECO-033). College students signed on as ordinary seamen for the summer at the association's shipping rooms until it decided in 1929 to stop hiring them (SRC-ECO-044). In 1935 all of the Black crewmen surveyed (7.0%) and all of the women (108) were in the stewards' department (SRC-ECO-034). That is 1935 evidence and was not checked for 1927.
+
+#### 2.11.5 Hotel employees
+
+No wage for hotel maids, bellmen, clerks or cooks, in Chicago or Illinois, was found for the 1920s. The Women's Bureau's Illinois study (Bulletin 51, 1926) was checked and covers hotel and restaurant women's hours, not their pay; *Hotel Monthly*, published in Chicago, is not on archive.org.
+
+- The BLS hotel series began in November 1928: 315 hotels paid 55,201 employees $957,099 in cash in one week. Derived: **$17.34 a head nationally and $17.20 in the East North Central division** (40 hotels, 8,173 employees). The bureau warns that these are cash pay rolls only, without board, room or tips, and the average mixes managers, clerks, cooks, maids and bellmen (SRC-ECO-027, p. 157).
+- Delaware, 1924: median weekly earnings of women in hotel and restaurant service $10.15 (white) and $10.75 (Black) (SRC-ECO-043).
+- Substitutes already in this file: Chicago janitress $1,440 a year (section 2.7); Illinois department-store women $16.07 a week (SRC-PER-007, as used by CP-020). For a chambermaid in a private house, see 2.11.8.
+
+#### 2.11.6 Private detectives and watchmen
+
+No pay for private detectives or agency operatives was found; Illinois did not license them in 1927 (see UQ-075), and nothing in the sources read records an agency's rates. Substitutes:
+
+- Chicago's 1927 appropriation ordinance paid civilian investigators $1,740 (Board of Election Commissioners, ten posts) and $1,680 to $1,980 (law clerks and investigators, Law Department), with chief investigators at $3,000 (SRC-ECO-007).
+- Police detectives in twelve large cities averaged $2,589.49 in 1925 (SRC-ECO-031). Chicago patrolmen are in section 2.7.
+
+Watchmen are documented directly for the city: $5.35 a day when carried as laborers, $100 a month in the Department of Gas and Electricity, $130 a month at the Municipal Pier and on water and tunnel work, and $1,560 a year with one meal at the Municipal Contagious Disease Hospital; one city hospital paid $70 a month alongside nurses on maintenance, so that post probably included keep (SRC-ECO-007). The twelve-city average for watchmen in 1925 was $1,374.98 (SRC-ECO-031). Private-company night watchmen were not found.
+
+#### 2.11.7 Hunting and fishing guides
+
+Only charges to clients were found, from 1927 sporting advertisements: $2.50 a day per guide at a Northern Ontario fishing camp, with board $35 a week (SRC-ECO-039); $6.00 a day per party at another Ontario lodge, advertised in Field and Stream and in the Izaak Walton League's Chicago-published *Outdoor America* (SRC-ECO-039, SRC-ECO-041); $10 a day all-inclusive for duck shooting in Maryland; $20 to $30 a day for Florida launch captains acting as guides, which the magazine reported as hearsay (SRC-ECO-040). These are what the sportsman paid, not the guide's season income. No Wisconsin, Minnesota or Michigan guide rate was found.
+
+#### 2.11.8 Domestic servants
+
+The Women's Bureau's Chicago study (Borghild Johnson, *Household Employment in Chicago*, Bulletin 106; SRC-CHP-004) is dated 1930 by its author. For EQT-053 it was read again from the University of Chicago reprint on archive.org (identifier householdemploym00john). Among 558 full-time women whose wages and living status were reported:
+
+- White employees (388): range under $10 (mothers' helpers) to $35 a week; commonest $20 to under $25; median about **$19.50**.
+- Black employees (170): range $10 to $30; commonest $15 to under $20; median about **$17**.
+- Resident white employees (366): 39% $20 to under $25, 37% $15 to under $20, 10% $25 or more, 14% under $15.
+- By branch, resident white: almost 70% of general houseworkers got under $20, but 91% of cooks got at least $20 and 26% got $25 or more; more than seven-tenths of second girls and nearly three-fourths of chambermaids got $20 or more.
+- Resident Black employees (93): 59% $15 to under $20, 24% $20 or more, five women $25 or more.
+- Live-out employees were paid less: only 1 of 22 white nonresidents got $20, and 91% of Black nonresidents got under $20. Resident workers had room and board and "frequently her uniforms and laundry"; live-out workers usually had only meals (pp. 39-43).
+- Ninety-five per cent of the white employees lived in, against 55% of the Black employees.
+
+The study itself prices a servant at $15 a week as $780 a year, nearly 16% of a $5,000 income (p. 4). This is 1930 evidence, three years after 1927. The pre-1927 Chicago evidence (Houghteling's day workers, the Urban League figures used by CP-024) is in section 2.9 and the character-profile sources.
+
+#### 2.11.9 Musicians
+
+- Picture-theatre musicians of the Chicago Federation of Musicians (Local 10) settled a four-day strike of 400 houses in September 1926 at a reported **$87 a week for two years and $90 in the third** (SRC-ECO-028). The 1924 Time report used by CP-021 put theatre musicians at $60 to $90 after a 5% offer (SRC-CHP-011); the two agree on the top of the range.
+- The weekly scale did not mean steady work. In the 1928 dispute with about 300 outlying houses, the union kept four-man orchestras in small theatres but agreed to seasons of 10 to 44 weeks (SRC-ECO-030). Derived, only if the $87 rate applied: 44 weeks came to $3,828 and 10 weeks to $870.
+- Symphony players: the Chicago Orchestral Association's 90 musicians asked a rise from $80 to $90 a week and settled for $84, $87 and $90 over three years from 1928 (SRC-ECO-029, page image checked).
+- Local 208, the Black musicians' local: in the jazz bassist Milton Hinton's account, as reported by Absher, the Black local's leaders in the 1910s and 1920s kept the South Side, "where the money was made", for Black musicians, and the white local later dominated the downtown hotels and radio (SRC-ECO-042, pp. 65-66). No 1920s Local 208 scale was found. The only documented comparison of scales is from 1960, when Local 10's was higher (SRC-ECO-042). An older figure, that the two locals had the same scale about 1920, is cited by CP-021 from SRC-DOM-005. Dance-hall and cabaret pay was not found.
+
+#### 2.11.10 Engineers and draftsmen
+
+- National, 1929: the BLS survey of 30,032 professional engineers found a median earned income of $3,412, with a lower quartile of $2,509 and a lowest decile of $1,878 (SRC-ECO-034, p. 412; full report SRC-CHP-005). Engineers who graduated in 1927-28 earned a median of $2,098 in 1929 (SRC-CHP-005).
+- Chicago, 1927, city service: junior engineers $2,820 to $3,480, assistant engineers $3,720 to $4,140 and the engineer in charge of estimates and surveys $4,800 (Board of Local Improvements); draftsmen $2,040 to $3,480, map engineering draftsmen $2,760 to $2,940, architectural draftsmen up to $3,480 and chief draftsmen $3,660 (SRC-ECO-007).
+- Twelve large cities, 1925: draftsmen averaged $2,098.77, engineers $3,219.12, transitmen $2,070.99 and rodmen $1,677.03 (SRC-ECO-031).
+- No *Engineering News-Record* or American Society of Civil Engineers salary survey of the 1920s was reached. Private-office draftsmen's pay in Chicago was not found.
+
+#### 2.11.11 What was searched and not reached
+
+Lake Carriers' Association annual reports for 1923 to 1928; the University of Chicago's salary records or annual register; a Chicago newspaper reporters' scale or the *Chicago Defender*'s and *International Musician*'s Local 208 and dance-hall scales; *Hotel Monthly*; agency operatives' pay; *Engineering News-Record* and ASCE salary surveys; Ethel M. Smith, "America's Domestic Servant Shortage" (*Current History*, May 1927, cited by Johnson). Al Miller's *Tin Stackers* (1999) and Boothe's 1932 university salary study were seen only in search snippets (SRC-ECO-045, SRC-ECO-046). HathiTrust full-text search returned 403 and the Google Books API was over quota.
 
 ## 3. Household expenditure
 
@@ -304,3 +451,23 @@ Same examples as shares of a week:
 ## 5. Sources
 
 All sources are in the registry file with access levels. Principal ones: SRC-ECO-001 BLS Bulletin 457 (union scales 1927); SRC-ECO-002 BLS Bulletin 464 (retail prices 1927); SRC-ECO-003 Monthly Labor Review February 1928 (cost of living); SRC-ECO-005 MLR July 1927 (teacher salaries); SRC-ECO-007 Chicago 1927 appropriation ordinance; SRC-ECO-008 1927 census of electric railways (fares); SRC-ECO-009 Houghteling (1927); SRC-ECO-010 Abbott (1936); SRC-ECO-011 Douglas (1930); SRC-ECO-013 Women's Bureau Bulletin 75; SRC-ECO-014 NICB (1930); repository passes 05, 06, 08, 13 and 14 (SRC-ECO-021 to 024).
+
+Added in EQT-053 (section 2.11): SRC-ECO-027 MLR January 1929 (college salaries 1926-27; hotel pay rolls 1928); SRC-ECO-028 to 030 MLR November 1926, October 1928 and November 1928 (Chicago musicians); SRC-ECO-031 MLR June 1926 (municipal salaries in 12 cities, 1925); SRC-ECO-032 and 033 *Marine Review* March 1927 and July 1928 (ocean crew scale; Lake Carriers' 1923 scale unchanged); SRC-ECO-034 MLR August 1937 (Great Lakes shipping 1935; engineers' incomes 1929); SRC-ECO-035 to 038 *Editor & Publisher*, 1927 (reporters); SRC-ECO-039 to 041 *Field and Stream* and *Outdoor America*, 1927 (guide charges); SRC-ECO-042 Absher (2014, Local 208); SRC-ECO-043 MLR August 1927 (Delaware hotel women, 1924); SRC-ECO-044 *Wisconsin Rapids Daily Tribune*, April 27, 1929 (students as lake deckhands); leads only: SRC-ECO-045 Miller (1999) and SRC-ECO-046 Boothe (1932). SRC-ECO-005 and SRC-ECO-007 were extended with the marine scales and the city's watchmen, investigators, draftsmen and engineers. The household-employment and engineering figures cite the character-profiles workstream's SRC-CHP-004 and SRC-CHP-005 rather than duplicating them.
+
+## For character profiles
+
+Which profiles can now use better figures (proposals for the character-profiles workstream; this file does not edit them). "Better" means closer in occupation, date or place than the figure the profile uses now; none of these is a documented 1927 Chicago wage unless stated.
+
+| Profile | Current basis | Better figure now available | Kind | Section |
+|---|---|---|---|---|
+| CP-007 Journalist (named weakest) | Compositors' day scale $61 (substitute) | Reporters themselves, 1927: big-city average "nearer" $50 (editor's estimate); Boston union staff average $50, copy desk $60; Scranton five-year minimum $56; reporters generally paid less than printers. Keep the $61 compositor scale as the Chicago substitute and quote the reporters' range of roughly $40 to $60 as comparator evidence. | Comparator (other cities, trade-press) | 2.11.3 |
+| CP-012 Great Lakes seaman (named weakest) | Ocean able seamen $15.06 a week, 1926 (Douglas) | The Lake Carriers' 1934 minimum scale: deckhand $72, deck watch $85.50, wheelsman $99, fireman $96, coal passer $67.50 a month with meals and quarters (later evidence); the association's statement that its 1923 scale ran unchanged through 1928; Shipping Board ocean scale January 1927 (AB $62.50, OS $47.50, fireman $65), which confirms Douglas. A 7- to 8-month season and the savings plan bear on annual income. | Comparator (later lake evidence; 1927 ocean) | 2.11.4 |
+| CP-020 Hotel employee (named weakest) | Illinois department-store women $16.07; janitress $1,440 a year (substitutes) | Hotel cash pay roll per head, November 1928: $17.34 national, $17.20 East North Central, excluding board, room and tips; Chicago private-house chambermaids 1930: nearly three-fourths of resident white chambermaids got $20 or more a week with room and board. | Comparator (hotel average, 1928); substitute (private service, 1930) | 2.11.5, 2.11.8 |
+| CP-003 University professor | None; senior high teacher $2,580 (comparator) | 1926-27 averages by rank: professor $3,798 (all) and $4,620 (large institutions), associate $3,256 / $3,547, assistant $2,669 / $2,833, instructor $1,941 / $2,000; median outside earnings $522. | Direct but national | 2.11.2 |
+| CP-006 Private investigator | Patrolman and general clerk (bracket) | Chicago civilian investigators $1,680 to $1,980, chiefs $3,000 (1927); police detectives in 12 cities $2,589.49 (1925); city watchmen $100 to $130 a month (1927) for the night-watch end of the trade. Still no agency figure. | Substitute | 2.11.6 |
+| CP-013 Hunter, and CP-015 Expedition leader | No guide figures | What a sportsman paid for a guide in 1927: $2.50 a day per guide (Ontario camp), $6.00 a day per party, $10 a day all-inclusive (Maryland). Useful as costs the hunter or expedition paid, not as a guide's wage. | Charge | 2.11.7 |
+| CP-021 Black jazz or dance-band musician | Theatre musicians $60 to $90 (1924); same scale about 1920 | Local 10 picture-theatre settlement 1926: $87 a week, $90 in the third year; seasons of 10 to 44 weeks in outlying houses (1928); symphony $84 to $90 (1928). Still no Local 208, dance-hall or cabaret scale; Local 208's scale was lower than Local 10's in 1960. | Comparator (Local 10 theatre work) | 2.11.9 |
+| CP-022 Engineer | City engineers 1927; national 1929 median | Adds the Board of Local Improvements range (junior $2,820 to $3,480, assistant $3,720 to $4,140) and the 12-city 1925 engineers' average $3,219.12. The profile's figures stand. | Direct (city); comparator | 2.11.10 |
+| CP-023 Draftsman | City draftsmen $2,040 to $3,480 | Adds the 12-city 1925 average of $2,098.77 and transitmen and rodmen. The profile's figures stand. | Comparator | 2.11.10 |
+| CP-024 Live-in domestic servant | 1920 Urban League; 1930 commonest bands | Adds the 1930 medians (white about $19.50, Black about $17 a week) and the branch detail (cooks and chambermaids above general houseworkers; live-out workers paid less). Still 1930, not 1927. | Comparator (1930) | 2.11.8 |
+| CP-001 Wealthy socialite | Others' wages | Cost of staff: Johnson's $15 a week servant cost $780 a year, and 1930 resident cooks mostly got $20 to $25 a week plus keep. | Comparator (1930) | 2.11.8 |
