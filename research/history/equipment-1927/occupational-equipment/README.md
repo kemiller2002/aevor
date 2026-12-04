@@ -105,7 +105,7 @@ This is the best-documented occupation after the trades. Two Chicago railroads' 
 |---|---|---|
 | RC-01 electrical engineer | Slide rule, drawing instruments, insulated pliers; city registration applied to electricians (whether to engineers is unresolved); meters via medical-and-scientific | EQ-OCC-0011, 0012, 0015, 0017 |
 | RC-02 private investigator, ex-newspaper researcher | Notebook, directories, telephone; no star; licensing unresolved | EQ-OCC-0007, 0008 |
-| RC-03 pianist and bandleader | Union membership through the segregated Local 208; venue pianos | EQ-OCC-0041 |
+| RC-03 pianist and bandleader | Setting context only: a Black Chicago musician would have joined Local 208, not Local 10 (the bible assigns RC-03 no union); venue pianos | EQ-OCC-0041 |
 | RC-04 architectural draftswoman | Her own instrument case (name-stamped), scales, T-square; office boards and blueprints | EQ-OCC-0011, 0013, 0014 |
 | RC-05 physician | Licence and paperwork (unresearched); bag via medical-and-scientific | EQ-OCC-0009 |
 | RC-06 retired professor | Not covered in this pass | none |

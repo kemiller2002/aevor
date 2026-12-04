@@ -4,7 +4,8 @@
   "prefix": "CHP",
   "updated": "2026-12-04",
   "batches": [
-    "EQB-004"
+    "EQB-004",
+    "EQB-006"
   ],
   "sources": [
     {
@@ -53,6 +54,128 @@
       "summary": "Weekly salaries of the median office employee by occupation, 1926: office boys and girls about $15.38; general clerks $19.38; junior stenographers $21.65; senior stenographers $27.47; senior clerks $30.08; secretarial stenographers about $32.35 (OCR reads 'B2:35'); head bookkeepers $41.34; chief clerks $49.87. The Board notes that the lower-paid posts are those to which beginners are assigned.",
       "reliability": "Employer-association survey with stated method; covers office employees, not executives.",
       "limitations": "1926, national medians; executive and officer salaries are not covered. OCR digits not checked against page images (the secretarial stenographer value in particular)."
+    },
+    {
+      "id": "SRC-CHP-004",
+      "authorOrInstitution": "B. Eleanor Johnson, Women's Bureau, U.S. Department of Labor",
+      "title": "Household Employment in Chicago (Bulletin of the Women's Bureau No. 106)",
+      "publicationDate": "1933",
+      "publicationDateNote": "Published 1933; the study date is 1930.",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/title/household-employment-chicago-5407/fulltext",
+      "locator": "FRASER OCR full text: p. 4 ($15 a week is $780 a year, nearly 16% of a $5,000 income; workers rise with income); pp. 5-8 (summary: employer preferences, race and nativity 42% foreign-born white, 30% Negro, 28% native white of 573; median ages 26 white, 35 Negro; marital status; schooling; wages by race and domicile; living-in preferences); pp. 21-22 (laundry arrangements; a YWCA study begun in 1927: of 94 girls with afternoon time off, 66 were on call); p. 27 (about three-fourths of 250 employers preferred and employed resident workers); p. 38 (employers trained workers in the use of equipment, particularly electric equipment); p. 30 (Chicago Urban League 1928-29: 1,164 of 1,296 requests, 89.8%, for general houseworkers); pp. 42-43 (resident employees have room and board and frequently uniforms and laundry; nonresident wages lower); p. 46 (methods of finding work); p. 54 (time off wanted; Thursday and Sunday afternoons). Page numbers mapped from OCR page markers.",
+      "geography": "Chicago",
+      "summary": "Schedule study of Chicago household employers and full-time women household employees, 1930, gathered through the YWCA, the Chicago Urban League, Winchell Continuation School, employment bureaus and individuals. Of 573 employees, 42% were foreign-born white, 30% Negro and 28% native white; two-thirds of 576 were general houseworkers. Employers preferred the foreign-born white worker, with the Negro worker second, and about three-fourths preferred and employed a resident (live-in) worker. Wages were lower for Negro than white employees, for nonresident than resident workers, and for general work than other branches: the commonest resident white wage was $20 to under $25 a week, the commonest Negro wage $15 to under $20; just over three-fourths of resident Negro employees and 91% of nonresident Negro employees received under $20. Resident employees had room and board and frequently uniforms and laundry. 82% of 156 white employees preferred living in; 55% of 89 Negro employees preferred living out, which the Bureau links to more Negro workers being or having been married. Median age 26 for white and 35 for Negro employees; 62% of Negro but 18% of white employees had ten years or more in household work.",
+      "reliability": "Federal Women's Bureau study with stated method and published tables; the best Chicago-specific account of live-in household work found for this program.",
+      "limitations": "Data for 1930, three years after 1927 and at the start of the depression. Employees were reached mainly through clubs, classes and the Urban League, and employers were not a random sample; the Bureau itself warns that the method probably over-represents single white women. Countries of birth of the foreign-born are not given in the passages read. Read from FRASER's OCR text; digits and page numbers not checked against page images."
+    },
+    {
+      "id": "SRC-CHP-005",
+      "authorOrInstitution": "Andrew Fraser, Jr., Bureau of Labor Statistics, U.S. Department of Labor",
+      "title": "Employment and Earnings in the Engineering Profession, 1929 to 1934 (Bulletin No. 682)",
+      "publicationDate": "1941",
+      "publicationDateNote": "Income data for 1929, 1932 and 1934.",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/title/employment-earnings-engineering-profession-1929-1934-4182/fulltext",
+      "locator": "FRASER OCR full text: summary pp. 10-11 (earned annual incomes, 1929 to 1934, all engineers and by professional class; income by year of graduation); about pp. 14-15 (census category of designers, draftsmen and inventors, 93,518 males in 1930; many graduates served an apprenticeship as draftsmen).",
+      "geography": "United States",
+      "summary": "Survey of professional engineers' earnings. In 1929 the median earned income of 30,032 reporting engineers was $3,412; a quarter earned over $5,012 and a tenth over $7,466; a quarter earned under $2,509 and a tenth under $1,878. The top tenth of electrical engineers earned over $7,185. Engineers who graduated in 1927-28 had median 1929 earnings of $2,098; those who graduated in 1921-24, $3,145. A tenth of 25-year-old engineers earned under $1,462. The bulletin notes that many college graduates served an apprenticeship as draftsmen and that the 1930 census lumped architects' and machine-shop draftsmen together.",
+      "reliability": "Federal statistical survey with a large sample and stated method.",
+      "limitations": "1929, the top of the boom, two years after 1927; national, not Chicago; members of engineering societies and their contacts, so likely to over-represent established engineers. Women engineers were not identified in the passages read. Read from OCR text; digits not checked against page images."
+    },
+    {
+      "id": "SRC-CHP-006",
+      "authorOrInstitution": "Exhibitors Herald (Chicago), 'Chicago Personalities' column",
+      "title": "Exhibitors Herald, September 3, 1927: Chicago Federation of Musicians' demands on 59 theatres",
+      "publicationDate": "1927-09-03",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://lantern.mediahist.org/catalog/exhibitorsherald30unse_1122",
+      "locator": "p. 58, 'Chicago Personalities' (Lantern OCR of archive.org exhibitorsherald30unse, leaf n1121).",
+      "geography": "Chicago",
+      "summary": "James Petrillo, head of the Chicago Federation of Musicians, asked the Chicago Exhibitors Association for seven days' pay for six days' work in 'class six' theatres; day rehearsals to be charged at $4.00 for two consecutive hours or less instead of the present $2.00; no continuous playing by organists where no orchestra was employed; and a minimum of four men, excluding organists, in each class six theatre. A strike would remove musicians from every pit and stage in the city.",
+      "reliability": "Chicago-published film trade weekly reporting a current negotiation; reliable for what was demanded, not for what was settled.",
+      "limitations": "Reports demands, not the settled scale; gives no weekly wage figure; concerns picture theatres under Local 10, not Local 208 work. OCR text read, page image not checked."
+    },
+    {
+      "id": "SRC-CHP-007",
+      "authorOrInstitution": "Exhibitors Herald (Chicago), 'Chicago Personalities' column",
+      "title": "Exhibitors Herald, October 22, 1927: Chicago Federation of Musicians votes on jazz in picture theatres",
+      "publicationDate": "1927-10-22",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://lantern.mediahist.org/catalog/exhibitorsherald31unse_0528",
+      "locator": "p. 58, 'Chicago Personalities' (Lantern OCR of archive.org exhibitorsherald31unse, leaf n527).",
+      "geography": "Chicago",
+      "summary": "By an almost unanimous vote the Chicago Federation of Musicians decided that jazz would continue to be played by orchestras in moving picture theatres, after James C. Petrillo told 6,000 members at Musicians' Hall that the public wanted jazz; two resolutions had decried jazz's ascendancy over the classics.",
+      "reliability": "Chicago trade weekly; reliable for the meeting as reported.",
+      "limitations": "The 6,000 figure is the attendance or membership addressed as reported, for Local 10, not a membership count; nothing on Local 208. OCR text read."
+    },
+    {
+      "id": "SRC-CHP-008",
+      "authorOrInstitution": "Variety",
+      "title": "Variety, October 12, 1927: 'Less Men in Stage Bands Than Formerly in Pit' (Chicago)",
+      "publicationDate": "1927-10-12",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://lantern.mediahist.org/catalog/variety88-1927-10_0117",
+      "locator": "Music and night clubs page (Lantern OCR of archive.org variety88-1927-10, leaf n116).",
+      "geography": "Chicago",
+      "summary": "Chicago, October 11: Paul Ash augmented his stage band to 23 at the request of James C. Petrillo, who said hundreds of musicians were out of work because of the stage-band policy; in most cases 16 to 18 men now played on the stage where 25 to 30 had been used in the pit.",
+      "reliability": "National entertainment trade weekly; Chicago correspondent's report.",
+      "limitations": "The union president's claim as reported; no wage figures. OCR text read."
+    },
+    {
+      "id": "SRC-CHP-009",
+      "authorOrInstitution": "Variety",
+      "title": "Variety, September 26, 1928: walkout of colored musicians in Chicago picture houses (Local 208)",
+      "publicationDate": "1928-09-26",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://lantern.mediahist.org/catalog/variety92-1928-09_0215",
+      "locator": "p. 23, 'More Labor Jams Ironed Out' (Lantern OCR of archive.org variety92-1928-09, leaf n214).",
+      "geography": "Chicago",
+      "summary": "Chicago, September 25, 1928: a walkout of colored musicians in four Class A picture houses controlled by James Coston (Metropolitan, Vendome, Pickford and Owl), begun on Labor Day when their contracts expired, ended after a temporary settlement by Earl Biggs, president of the colored Federation of Musicians, Local 208; under it the Metropolitan used 14 men and the other three houses organists only.",
+      "reliability": "National trade weekly; Chicago correspondent's report.",
+      "limitations": "1928, a year after 1927; no wage figures; the theatres' locations are not stated in the passage read. OCR text read; the OCR renders the owner's name 'Costen', and Exhibitors Herald (SRC-CHP-006) spells it 'Coston'."
+    },
+    {
+      "id": "SRC-CHP-010",
+      "authorOrInstitution": "Variety",
+      "title": "Variety, June 16, 1926: OKeh Record ball under the auspices of Local 208",
+      "publicationDate": "1926-06-16",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://lantern.mediahist.org/catalog/variety83-1926-06_0212",
+      "locator": "p. 43, music page, 'Here and There' (Lantern OCR of archive.org variety83-1926-06, leaf n211).",
+      "geography": "Chicago",
+      "summary": "A number of New York colored musicians and professionals were in Chicago on June 12, 1926, for the OKeh Record ball at the Coliseum under the auspices of the Chicago Musicians (colored) Local 208; the principal Negro bands in the country made the trip, the record company arranging it.",
+      "reliability": "National trade weekly; brief news item.",
+      "limitations": "A single paragraph; says nothing of wages or of how members obtained or kept instruments. OCR text read."
+    },
+    {
+      "id": "SRC-CHP-011",
+      "authorOrInstitution": "Time",
+      "title": "Music: Strike Spreads",
+      "publicationDate": "1924-09-01",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://time.com/archive/6766438/music-strike-spreads/",
+      "locator": "Online archive text of the article.",
+      "geography": "Chicago and other U.S. cities",
+      "summary": "Chicago theatre owners held to a compromise offer of a 5% increase for dissatisfied theatre musicians, which would bring them up to $60 to $90 a week; the original 700 strikers' request for 10% had grown in other cities to demands of up to 50%.",
+      "reliability": "National news weekly; the figures are the owners' offer as reported.",
+      "limitations": "1924, three years before 1927; theatre (pit) musicians, mostly Local 10, not dance-band or cabaret players; the earlier Time article with the pre-increase range was not reached (its archive URL returned 404). Read through a web-fetch extract of the archive page."
     }
   ],
   "equipment": [],
@@ -4331,6 +4454,1164 @@
         "SRC-PER-001"
       ],
       "notes": "Among the weakest profiles: no 1927 hotel wage, uniform rule, tip figure or account of the hotel workforce's race, gender or ethnicity was read. Documented: the Stevens Hotel's services, department-store and city service pay, and the cabaret padlock cases."
+    },
+    {
+      "id": "CP-021",
+      "archetype": "Black jazz or dance-band musician, South Side Chicago",
+      "summary": "A working musician who plays in South Side picture-house orchestras, cabarets, dance halls and on recording dates. Black musicians in Chicago belonged to the American Federation of Musicians through Local 208, chartered in 1902 because Local 10 excluded them; the locals stayed separate until 1966. About 1920 Local 208 had about 325 members, held the Municipal Pier dance-hall contract and, by the Chicago Commission on Race Relations' account, had the same wage scale as Local 10. The musician owns the instrument, its case, the music and stage clothes, and holds the union card; the venue owns the piano, the stands, the stage and the lights. Work came by the engagement, and the 1927 shift from pit orchestras to smaller stage bands put many musicians out of work.",
+      "economicContext": "No 1927 scale for Local 208, or for dance-hall and cabaret work, was found. The nearest figures are for Chicago theatre (pit) musicians: in 1924 the owners' 5% offer would have put them at $60 to $90 a week (SRC-CHP-011). In 1927 the union charged picture theatres $2.00 for a day rehearsal of two hours or less and asked for $4.00 (SRC-CHP-006). About 1920 Local 208 and Local 10 had the same wage scale (SRC-DOM-005, p. 419), but whether Black musicians got steady theatre work at that scale in 1927 was not established. A Local 208 walkout in four Class A picture houses in September 1928 (SRC-CHP-009) shows that such contracts existed. These are the rates for steady engagements. Most dance and cabaret work was by the job and irregular, and no figure for a year's earnings was found. At $60 a week, if steady: a professional tenor banjo at $28.95 to $39.85 was half to two-thirds of a week; a cabinet phonograph at $34.50 to $49.00 was 0.6 to 0.8 of a week; a 75-cent record was about 1/80 of a week (Ward 1927). In a week without engagements none of this applied. For comparison, half of the Black laborers in Houghteling's 1924 survey earned under $1,200 a year, about $23 a week (SRC-ECO-009). EQT-053 (historical-economics) is researching musicians' wages and may supply a reference figure later, which should replace these comparators.",
+      "possessions": {
+        "everydayCarry": [
+          {
+            "equipmentId": "EQ-PER-0046",
+            "label": "Union card",
+            "note": "The pocket credential of a working musician. No 1927 Local 208 card or dues book was examined (EQ-COM-0073 is unverified)."
+          },
+          {
+            "equipmentId": "EQ-PER-0016",
+            "label": "Pocket watch",
+            "note": "Engagements ran to the hour; grade varied ($5.35 to $39.97, Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-PER-0004",
+            "label": "Bill fold",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0003",
+            "label": "Coins for street cars and pay telephones",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0044",
+            "label": "Pocket memorandum book of dates and engagements",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0043",
+            "label": "Automatic pencil for marking parts",
+            "note": null
+          }
+        ],
+        "clothing": [
+          {
+            "equipmentId": "EQ-CLO-0033",
+            "label": "Dinner jacket (tuxedo) for evening engagements",
+            "note": "Not found in the mail-order catalogues read; bought from a tailor or clothier, rented or borrowed (EQ-CLO-0033)."
+          },
+          {
+            "equipmentId": null,
+            "label": "Band uniforms or matching stage costume",
+            "note": "Not registered in the equipment registry. Matching jackets or costumes for a named band or revue are not documented here; who paid for them is unknown."
+          },
+          {
+            "equipmentId": "EQ-CLO-0001",
+            "label": "Good lounge suit for daytime and street",
+            "note": "Ready-made suits ran $9.50 to $15 by mail in 1927; a musician who depended on appearance probably bought better (inference)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0004",
+            "label": "Dress shirts",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0005",
+            "label": "Detachable collars",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0012",
+            "label": "Dress shoes",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0006",
+            "label": "Felt hat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0013",
+            "label": "Wool overcoat for night travel between jobs",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0048",
+            "label": "Pressing and cleaning",
+            "note": "Stage clothes needed frequent pressing; the cost was the musician's (inference)."
+          }
+        ],
+        "occupational": [
+          {
+            "equipmentId": "EQ-PER-0054",
+            "label": "Tenor banjo with case",
+            "note": "The dance-band banjo; Ward 1927 professional models $28.95 to $39.85, cases $1.35 to $9.25."
+          },
+          {
+            "equipmentId": "EQ-PER-0055",
+            "label": "Violin outfit",
+            "note": "Violins led many 1920s dance and theatre orchestras; Ward outfits $5.55 to $45.00. A professional's instrument was probably bought elsewhere (inference)."
+          },
+          {
+            "equipmentId": null,
+            "label": "Brass and reed instruments (cornet or trumpet, trombone, saxophone, clarinet)",
+            "note": "Not registered in the equipment registry. No record for band instruments, their makers, prices or cases. The core of the 1927 dance band is a registry gap."
+          },
+          {
+            "equipmentId": null,
+            "label": "Drum set and traps",
+            "note": "Not registered in the equipment registry. No record for drums, traps or their trunks; drummers needed transport beyond the street car (inference)."
+          },
+          {
+            "equipmentId": null,
+            "label": "Instrument cases for brass and reeds",
+            "note": "Not registered in the equipment registry. Only banjo and violin cases are priced in the registry."
+          },
+          {
+            "equipmentId": "EQ-PER-0014",
+            "label": "Music case or roll for parts and arrangements",
+            "note": "Ward 1927 music cases $1.10 to $3.75. How dance-band musicians carried band books is an open question in the record."
+          },
+          {
+            "equipmentId": "EQ-OCC-0041",
+            "label": "Local 208 membership",
+            "note": "Institutional credential held by the individual. Rules on dues, work permits and closed shops in 1927 are unresolved."
+          },
+          {
+            "equipmentId": null,
+            "label": "Stock and special arrangements (sheet music)",
+            "note": "Not registered in the equipment registry. Published dance orchestrations and hand-copied arrangements are not recorded."
+          }
+        ],
+        "personallyOwned": [
+          {
+            "equipmentId": "EQ-COM-0062",
+            "label": "Phonograph records, including race records",
+            "note": "75 cents for electrically recorded records (Ward 1927), which listed 'Latest Race Records'. Records were also how a musician learned other bands' playing (inference)."
+          },
+          {
+            "equipmentId": "EQ-COM-0060",
+            "label": "Portable phonograph",
+            "note": "Spring-wound; carried to parties (EQ-COM-0060). Ward's portable played electrically recorded records."
+          },
+          {
+            "equipmentId": "EQ-COM-0063",
+            "label": "Phonograph needles",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0051",
+            "label": "Playing cards",
+            "note": "For waits between sets and on trains (plausible)."
+          },
+          {
+            "equipmentId": "EQ-PER-0020",
+            "label": "Pipe or tobacco",
+            "note": "Plausible; not assumed."
+          }
+        ],
+        "household": [
+          {
+            "equipmentId": "EQ-COM-0061",
+            "label": "Cabinet phonograph on instalments",
+            "note": "Ward $34.50 to $49.00 on time payments (EQ-COM-0061)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0029",
+            "label": "Parlor with upright piano, if the family had one",
+            "note": "20.2% of Houghteling's laborers' families had a piano in 1924; a pianist's household is more likely to have had one (inference, not documented)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0001",
+            "label": "Electric or gas light",
+            "note": "In the Black districts surveyed in 1919-21, gas lighting was still common (domestic-and-institutional dossier)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0005",
+            "label": "Coal heating stove",
+            "note": "Older South Side housing stock (SRC-DOM-005)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0014",
+            "label": "Icebox",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-ECO-0002",
+            "label": "Instalment purchase agreement",
+            "note": "Phonographs, pianos and instruments were sold on easy payments (EQ-DOM-0029 notes pianos bought on instalments)."
+          }
+        ],
+        "occasionallyAccessible": [
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Coin telephone to take calls for engagements",
+            "note": "How Local 208 members were booked (union hall, booking agent, telephone) was not researched."
+          },
+          {
+            "equipmentId": "EQ-COM-0016",
+            "label": "Telegram for out-of-town engagements",
+            "note": null
+          },
+          {
+            "equipmentId": null,
+            "label": "Recording studio and its equipment",
+            "note": "Not registered in the equipment registry. Recording dates for race-record companies happened in Chicago (an OKeh ball was held under Local 208's auspices in 1926, SRC-CHP-010), but studio equipment is not recorded."
+          },
+          {
+            "equipmentId": "EQ-PER-0010",
+            "label": "Postal money order",
+            "note": "To send money home or pay for mail-order goods (plausible)."
+          }
+        ],
+        "employerOrInstitution": [
+          {
+            "equipmentId": null,
+            "label": "Venue piano",
+            "note": "Not registered in the equipment registry. Pianos were supplied by venues (inference recorded in EQ-OCC-0041); no record for theatre, cabaret or dance-hall pianos."
+          },
+          {
+            "equipmentId": null,
+            "label": "Music stands and stand lights",
+            "note": "Not registered in the equipment registry. No record for orchestra stands; presumed venue property (inference)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0045",
+            "label": "Picture-palace building services",
+            "note": "Pit and stage bands worked in the theatre's plant; Local 208 men played in Class A picture houses in 1928 (SRC-CHP-009)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0038",
+            "label": "Cabaret table setup",
+            "note": "Cabarets serving setups to flask drinkers could be padlocked by injunction in 1927, closing the musician's job with them (SRC-DOM-016)."
+          },
+          {
+            "equipmentId": "EQ-COM-0029",
+            "label": "Chicago broadcasting stations",
+            "note": "Broadcast engagements are plausible; musicians' radio work and pay were not researched."
+          }
+        ],
+        "travel": [
+          {
+            "equipmentId": "EQ-TRN-0022",
+            "label": "Street car to the job",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0023",
+            "label": "The L",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0009",
+            "label": "Taxicab late at night with heavy instruments",
+            "note": "Plausible after late engagements; not documented."
+          },
+          {
+            "equipmentId": "EQ-TRN-0018",
+            "label": "Railway coach on tour",
+            "note": "3.6 cents a mile interstate in 1927. Segregated travel in the South and its effect on touring bands were not researched in this program."
+          },
+          {
+            "equipmentId": "EQ-TRN-0034",
+            "label": "Trunk for clothes and music on the road",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0038",
+            "label": "Checked baggage for drums and trunks",
+            "note": null
+          }
+        ],
+        "emergency": [
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Pay telephone",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0034",
+            "label": "Theatre and hall fire exits",
+            "note": "Unverified record; building fire protection not researched."
+          },
+          {
+            "equipmentId": "EQ-MED-0016",
+            "label": "Small first-aid kit",
+            "note": "Plausible at the venue, not on the musician."
+          }
+        ]
+      },
+      "variations": [
+        {
+          "name": "Theatre pit or stage-band musician",
+          "note": "The steadiest work, on a contract between the union and the exhibitors (SRC-CHP-006). In 1927 the move to stage bands of 16 to 18 men in place of pit orchestras of 25 to 30 left hundreds out of work, by the union president's account (SRC-CHP-008). Uniform stage clothes are likelier here (inference)."
+        },
+        {
+          "name": "Bandleader and pianist",
+          "note": "Owns the band's book of arrangements and hires the players. The venue supplies the piano. Takes the bookings, so needs a telephone and a reputation, and in 1928 the Local 208 president negotiated contracts for picture-house orchestras (SRC-CHP-009). The leader's income above scale was not documented."
+        },
+        {
+          "name": "Part-time musician with a day job",
+          "note": "Plays weekends and evenings and works days. The day wage is the household's base: Houghteling's 1924 Black laborers mostly earned under $1,400 a year, half under $1,200 (SRC-ECO-009). Owns one instrument, probably bought on instalments (inference). Whether non-members could play union jobs is unresolved (EQ-OCC-0041)."
+        }
+      ],
+      "linkedCharacters": [
+        {
+          "id": "RC-03",
+          "note": "Historical context only. The recurring character bible makes Isaiah Brooks, 38, a pianist and bandleader who knows everyone worth knowing in the clubs (decided 2026-12-03). It does not say where he lives, which venues he plays, whether he is a union member, or which instruments or records he owns. It describes him as collecting phonograph records of other people's music, carrying a music folio or notebook, and having an instrument only when a scene calls for one. This profile supplies the 1927 setting for that occupation: Local 208 as the union of Chicago's Black musicians, venue-owned pianos, irregular engagements, and records as working material. It assigns nothing to him, including Local 208 membership or any venue. The bible says to contextualise barriers without making them his whole story, and this profile records segregation as documented history of the union, not as a trait of the character."
+        }
+      ],
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-017",
+        "SRC-DOM-005",
+        "SRC-CHP-006",
+        "SRC-CHP-007",
+        "SRC-CHP-008",
+        "SRC-CHP-009",
+        "SRC-CHP-010",
+        "SRC-CHP-011",
+        "SRC-ECO-009",
+        "SRC-PER-001",
+        "SRC-COM-001",
+        "SRC-CLO-001",
+        "SRC-DOM-004",
+        "SRC-DOM-016",
+        "SRC-TRN-033"
+      ],
+      "notes": "Documented: Local 208's founding, the segregation of the locals, its size and joint wage scale about 1920, its role in 1926 and 1928 events, and 1927 Chicago theatre-musician bargaining. Not documented: a 1927 Local 208 scale, earnings in dance halls and cabarets, how musicians bought or financed horns and drums, band uniforms, and how touring Black bands travelled. The Commission (SRC-DOM-005, p. 419) wrote that Local 208 'much prefers its own union'; the union's own history (SRC-OCC-017) says Local 208 was formed for musicians excluded from Local 10. Both views are recorded. Instruments other than banjo, violin, harmonica and ukulele are the largest registry gap here."
+    },
+    {
+      "id": "CP-022",
+      "archetype": "Electrical or industrial engineer",
+      "summary": "A college-trained engineer employed by a utility, manufacturer, telephone company or the city. The City of Chicago's 1927 appropriation ordinance gives the salaries of its own electrical engineers and draftsmen in the Department of Gas and Electricity. The engineer owns a slide rule, drawing instruments, handbooks and perhaps a portable meter, and dresses as a professional. The employer owns the laboratory standards, test sets, drafting room, blueprint machines and the plant. Engineering was a salaried profession whose earnings rose steeply with experience.",
+      "economicContext": "Chicago's 1927 appropriation ordinance (SRC-ECO-007, p. 5200) paid its Bureau of Electrical Engineering: electrical engineer in charge $5,340 a year; assistant electrical engineer $3,840; six junior electrical engineers $3,420 each; electrical draftsmen $2,040 to $2,160. Junior engineers elsewhere in the city service also received $3,420 and assistant engineers $3,360 to $3,900 (Bureau of Maps and Plats, p. 5233). These are appropriated rates. Nationally in 1929, engineers' median earned income was $3,412; graduates of 1927-28 had a median of $2,098 and graduates of 1921-24 $3,145; a tenth of 25-year-olds earned under $1,462 (SRC-CHP-005; 1929, national). At the junior city rate of $3,420 ($65.77 a week, derived): a $2.98 slide rule was about a third of a day; an eleven-piece drawing set at $11.75 was 0.18 of a week; a portable typewriter at $50 to $60 was 0.8 to 0.9 of a week; a Wheatstone bridge at $70 (1922 supply-house price) was just over a week. A new graduate at about $2,100 a year earned less than a city patrolman ($2,065 to $2,425). EQT-053 (historical-economics) is researching engineers' pay and may supply a reference figure later.",
+      "possessions": {
+        "everydayCarry": [
+          {
+            "equipmentId": "EQ-OCC-0012",
+            "label": "Pocket or ten-inch slide rule",
+            "note": "$2.98 with case (Ward 1927). Personally owned."
+          },
+          {
+            "equipmentId": "EQ-PER-0016",
+            "label": "Pocket watch",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0042",
+            "label": "Fountain pen",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0043",
+            "label": "Automatic pencil",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0044",
+            "label": "Pocket notebook for readings and calculations",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0004",
+            "label": "Bill fold",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0008",
+            "label": "Keys, including office or plant keys",
+            "note": null
+          }
+        ],
+        "clothing": [
+          {
+            "equipmentId": "EQ-CLO-0001",
+            "label": "Lounge suits",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0004",
+            "label": "Dress shirts",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0006",
+            "label": "Felt hat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0013",
+            "label": "Wool overcoat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0003",
+            "label": "Work suit or coat for plant and field work",
+            "note": "Moleskin or similar; the registry has no record for engineers' shop coats (inference)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0034",
+            "label": "Galoshes",
+            "note": null
+          }
+        ],
+        "occupational": [
+          {
+            "equipmentId": "EQ-OCC-0011",
+            "label": "Case of drawing instruments",
+            "note": "$0.78 to $11.75 (Ward 1927); personally owned, name stamped in gold."
+          },
+          {
+            "equipmentId": "EQ-OCC-0013",
+            "label": "T-square, triangles and scales for home work",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-MED-0051",
+            "label": "Portable voltmeter and ammeter",
+            "note": "Mostly employer-owned. A personal instrument is plausible for an electrical engineer but not assumed."
+          },
+          {
+            "equipmentId": "EQ-OCC-0015",
+            "label": "Insulated pliers and screwdrivers",
+            "note": "Plausible for field and test work."
+          },
+          {
+            "equipmentId": null,
+            "label": "Engineering handbooks and trade journals",
+            "note": "Not registered in the equipment registry. A personal working library (handbooks, society journals) is not recorded; the same gap as CP-003."
+          },
+          {
+            "equipmentId": null,
+            "label": "Engineering society membership",
+            "note": "Not registered in the equipment registry. Society dues and certificates are not recorded; SRC-CHP-005 surveyed members of the societies."
+          }
+        ],
+        "personallyOwned": [
+          {
+            "equipmentId": "EQ-COM-0037",
+            "label": "Portable typewriter",
+            "note": "$50 to $60; plausible, not assumed."
+          },
+          {
+            "equipmentId": "EQ-COM-0020",
+            "label": "Radio receiver, perhaps home-built",
+            "note": "An engineer was likelier than most to build or rebuild a set (inference)."
+          },
+          {
+            "equipmentId": "EQ-MED-0054",
+            "label": "Radio battery meter",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0013",
+            "label": "Brief case",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0051",
+            "label": "Folding camera",
+            "note": "Plausible; also used to record installations."
+          }
+        ],
+        "household": [
+          {
+            "equipmentId": "EQ-DOM-0001",
+            "label": "Electric light",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0006",
+            "label": "Central heating, if renting a modern flat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0014",
+            "label": "Icebox, or an electric refrigerator if prosperous",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0001",
+            "label": "Home telephone",
+            "note": "Plausible at this salary; only 19.7% of laborers' families had one in 1924 (SRC-DOM-004)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0031",
+            "label": "Small electric appliances",
+            "note": null
+          }
+        ],
+        "occasionallyAccessible": [
+          {
+            "equipmentId": "EQ-COM-0042",
+            "label": "Photostat service",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0042",
+            "label": "Public and technical libraries",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0008",
+            "label": "Drive-yourself car for site visits",
+            "note": "Plausible; company cars not documented."
+          }
+        ],
+        "employerOrInstitution": [
+          {
+            "equipmentId": "EQ-MED-0053",
+            "label": "Wheatstone bridge and resistance box",
+            "note": "$70 (1922 supply-house price); laboratory equipment."
+          },
+          {
+            "equipmentId": "EQ-MED-0052",
+            "label": "Galvanometers",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-OCC-0013",
+            "label": "Drafting room: boards, tables and large tools",
+            "note": "Offices furnished these (inference in EQ-OCC-0013)."
+          },
+          {
+            "equipmentId": "EQ-OCC-0014",
+            "label": "Blueprint and tracing papers and printing machine",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0044",
+            "label": "Plant electric drive and services",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0036",
+            "label": "Office typewriters and stenographers",
+            "note": "The city's Bureau of Electrical Engineering had a principal stenographer and a junior clerk (SRC-ECO-007, p. 5200)."
+          },
+          {
+            "equipmentId": "EQ-COM-0045",
+            "label": "Filing cabinets for drawings and correspondence",
+            "note": null
+          }
+        ],
+        "travel": [
+          {
+            "equipmentId": "EQ-TRN-0022",
+            "label": "Street car",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0023",
+            "label": "The L",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0026",
+            "label": "Suburban train",
+            "note": "If living in a suburb."
+          },
+          {
+            "equipmentId": "EQ-TRN-0001",
+            "label": "Low-priced automobile, if any",
+            "note": "Not assumed; possible at this salary."
+          },
+          {
+            "equipmentId": "EQ-TRN-0019",
+            "label": "Pullman berth on company business",
+            "note": null
+          }
+        ],
+        "emergency": [
+          {
+            "equipmentId": "EQ-MED-0017",
+            "label": "Plant first-aid cabinet",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PRO-0011",
+            "label": "Safety goggles where issued",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Pay telephone",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-OCC-0040",
+            "label": "Street fire alarm box",
+            "note": null
+          }
+        ]
+      },
+      "variations": [
+        {
+          "name": "City electrical engineer",
+          "note": "Department of Gas and Electricity: junior electrical engineer $3,420, assistant $3,840, engineer in charge $5,340 (SRC-ECO-007, p. 5200). The bureau also ran street lighting, and the department registered electricians and examined projectionists (EQ-OCC-0017)."
+        },
+        {
+          "name": "Industrial engineer in a manufacturing plant",
+          "note": "Works on layout, time study and plant services, with the factory's machines, time clocks and motor drives (EQ-OCC-0025, EQ-DOM-0044). Nationally, the top tenth of mechanical and industrial engineers earned over $8,508 in 1929 (SRC-CHP-005). No Chicago figure was found."
+        },
+        {
+          "name": "Recent graduate",
+          "note": "Median 1929 earnings of 1927-28 graduates were $2,098 (SRC-CHP-005), below a first-year patrolman. Owns a slide rule and a drawing set from college and little else. Many graduates served an apprenticeship as draftsmen (SRC-CHP-005)."
+        }
+      ],
+      "linkedCharacters": [
+        {
+          "id": "RC-01",
+          "note": "Historical context only. The recurring character bible makes Eleanor Voss, 26, an electrical engineer who investigates impossible signals, carries an electrical meter and insulated tools, and is a licensed amateur radio operator. It does not name her employer. This profile supplies the 1927 setting: the city's salary ladder for electrical engineers, what an engineer personally owned (slide rule, drawing instruments, perhaps a portable meter) and what employers held (bridges, galvanometers, oscillographs, drafting rooms). Women engineers' numbers, pay and barriers were not documented in any source read here; SRC-CHP-005 identifies none, and city titles do not show sex. It assigns nothing to her."
+        }
+      ],
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ECO-007",
+        "SRC-CHP-005",
+        "SRC-OCC-001",
+        "SRC-OCC-008",
+        "SRC-OCC-003",
+        "SRC-MED-001",
+        "SRC-MED-033",
+        "SRC-COM-001",
+        "SRC-COM-027",
+        "SRC-DOM-004",
+        "SRC-PER-001",
+        "SRC-CLO-001"
+      ],
+      "notes": "The salary basis is unusually firm for Chicago public employment (appropriated 1927 rates) and national for private employment (1929). What an engineer personally owned is inferred from retail listings and trade practice. No record exists for engineering handbooks, society membership or the engineer's office and laboratory as a whole."
+    },
+    {
+      "id": "CP-023",
+      "archetype": "Draftsman or drafter (architectural, map or engineering)",
+      "summary": "A salaried drafting-room worker who turns designs and surveys into finished drawings and tracings for blueprinting. The draftsman owns a case of instruments, scales, triangles, a T-square and pencils, and often a board for work at home or for study. The office owns the tables, the large tools, the paper stocks and the blueprint machine. Chicago's 1927 appropriation ordinance gives a full salary ladder from assistant draftsman to chief draftsman. Drafting was also the usual first job for engineering graduates.",
+      "economicContext": "City of Chicago, 1927 appropriation ordinance (SRC-ECO-007): Bureau of Architecture architectural draftsmen $3,360 to $3,480, a draftsman $3,240, eight architectural draftsmen on the capital account at $2,640 and two assistants at $2,040 (p. 5234); Bureau of Maps and Plats chief draftsman $3,660, map engineering draftsmen $2,760 to $2,940, map draftsmen $2,040 to $2,580 (p. 5233); electrical draftsmen $2,040 to $2,160 (p. 5200). The ladder thus runs from $39.23 to $70.38 a week (derived). At $2,040 ($39.23 a week): an eleven-piece precision drawing set at $11.75 was 0.3 of a week; a $7.68 set 0.2; a school set at 78 cents about 2% of a week; T-squares 69 cents to $2.19; a twelve-inch triangular scale 49 cents; a drawing board 99 cents to $1.30 (Ward 1927). Drafting tools were cheap against the wage; the skill was the capital. No private-office drafting wage for Chicago was found. EQT-053 (historical-economics) may supply a reference figure later.",
+      "possessions": {
+        "everydayCarry": [
+          {
+            "equipmentId": "EQ-PER-0043",
+            "label": "Automatic pencil and leads",
+            "note": "Leads 13 cents for 36 (Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-PER-0042",
+            "label": "Fountain pen",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0016",
+            "label": "Pocket watch",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0044",
+            "label": "Pocket notebook",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0004",
+            "label": "Bill fold",
+            "note": null
+          }
+        ],
+        "clothing": [
+          {
+            "equipmentId": "EQ-CLO-0001",
+            "label": "Lounge suit",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0004",
+            "label": "Dress shirts",
+            "note": "Sleeve guards and office coats are not recorded."
+          },
+          {
+            "equipmentId": "EQ-CLO-0006",
+            "label": "Felt hat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0013",
+            "label": "Wool overcoat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0022",
+            "label": "Day dress, for a woman drafter",
+            "note": "Women in drafting rooms are not documented in the sources read; the variation below says so."
+          },
+          {
+            "equipmentId": "EQ-CLO-0027",
+            "label": "Cloche hat, for a woman drafter",
+            "note": null
+          }
+        ],
+        "occupational": [
+          {
+            "equipmentId": "EQ-OCC-0011",
+            "label": "Case of drawing instruments",
+            "note": "Personally owned; name stamped free on better sets."
+          },
+          {
+            "equipmentId": "EQ-OCC-0013",
+            "label": "T-square, triangles, scales and a drawing board",
+            "note": "Bought by students and freelances; offices furnished the large tools (inference in the record)."
+          },
+          {
+            "equipmentId": "EQ-OCC-0012",
+            "label": "Slide rule",
+            "note": "Plausible for engineering and map draftsmen."
+          },
+          {
+            "equipmentId": null,
+            "label": "Lettering guides, French curves, erasers and erasing shields",
+            "note": "Not registered in the equipment registry. Small drafting supplies beyond those in EQ-OCC-0011 and -0013."
+          },
+          {
+            "equipmentId": "EQ-PER-0057",
+            "label": "Sewing kit",
+            "note": "Not occupational; for buttons and cuffs worn on drawing tables (plausible)."
+          }
+        ],
+        "personallyOwned": [
+          {
+            "equipmentId": "EQ-PER-0013",
+            "label": "Brief case or portfolio for drawings",
+            "note": "A tube or portfolio for rolled drawings is not recorded."
+          },
+          {
+            "equipmentId": "EQ-COM-0051",
+            "label": "Folding camera",
+            "note": "Plausible; not assumed."
+          },
+          {
+            "equipmentId": "EQ-COM-0061",
+            "label": "Phonograph",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0014",
+            "label": "Bicycle",
+            "note": "Plausible cheap transport; not assumed."
+          }
+        ],
+        "household": [
+          {
+            "equipmentId": "EQ-DOM-0001",
+            "label": "Electric light for evening drawing",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0028",
+            "label": "Kitchen table or cabinet top as a drawing surface",
+            "note": "Plausible at home."
+          },
+          {
+            "equipmentId": "EQ-DOM-0014",
+            "label": "Icebox",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0005",
+            "label": "Coal stove or furnace, depending on the flat",
+            "note": null
+          }
+        ],
+        "occasionallyAccessible": [
+          {
+            "equipmentId": "EQ-COM-0042",
+            "label": "Photostat service",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0042",
+            "label": "Public library",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-MED-0045",
+            "label": "Pocket transit or hand level, borrowed for survey work",
+            "note": "Survey instruments were institutional (CP-004)."
+          },
+          {
+            "equipmentId": "EQ-ECO-0001",
+            "label": "Mail-order catalogue for instruments",
+            "note": null
+          }
+        ],
+        "employerOrInstitution": [
+          {
+            "equipmentId": "EQ-OCC-0013",
+            "label": "Drafting tables, boards and pantograph",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-OCC-0014",
+            "label": "Tracing cloth, blueprint papers and blueprint machine",
+            "note": "Eugene Dietzgen Co. of Chicago catalogued both in 1928."
+          },
+          {
+            "equipmentId": "EQ-COM-0045",
+            "label": "Plan files",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-MED-0042",
+            "label": "Engineer's transit",
+            "note": "Surveying instruments, used by the city's survey division (rodmen and engineers) and not by the draftsman."
+          },
+          {
+            "equipmentId": null,
+            "label": "Sanborn fire-insurance atlases",
+            "note": "Not registered in the equipment registry. The city appropriated money for installing and maintaining Sanborn atlases and employed a Sanborn map expert (SRC-ECO-007, p. 5233)."
+          },
+          {
+            "equipmentId": "EQ-COM-0036",
+            "label": "Office typewriters for specifications",
+            "note": null
+          }
+        ],
+        "travel": [
+          {
+            "equipmentId": "EQ-TRN-0022",
+            "label": "Street car",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0023",
+            "label": "The L",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0025",
+            "label": "Motor coach",
+            "note": null
+          }
+        ],
+        "emergency": [
+          {
+            "equipmentId": "EQ-MED-0017",
+            "label": "Office first-aid cabinet",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Pay telephone",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0034",
+            "label": "Office building fire escapes",
+            "note": "Unverified record."
+          }
+        ]
+      },
+      "variations": [
+        {
+          "name": "Architectural draftsman in a private office",
+          "note": "The same kit. No private Chicago wage was found; the city's architectural draftsmen were paid $2,640 to $3,480 (SRC-ECO-007, p. 5234). Private building work depended on the construction cycle (not researched)."
+        },
+        {
+          "name": "Engineering graduate serving as draftsman",
+          "note": "The bulletin on engineers records that many college graduates served an apprenticeship as draftsmen (SRC-CHP-005). Owns a slide rule as well as the drawing kit; earns at the bottom of the scale with prospects of promotion."
+        },
+        {
+          "name": "Woman drafter",
+          "note": "The city ordinance lists positions by title only, without sex, and the census category cited in SRC-CHP-005 is given for males only. No source read documents women's numbers, pay or barriers in Chicago drafting rooms in 1927. The equipment is identical; where she worked and what she was paid are open questions."
+        }
+      ],
+      "linkedCharacters": [
+        {
+          "id": "RC-04",
+          "note": "Historical context only. The recurring character bible makes Isabel Reyes, 26, a Mexican American architectural draftswoman whose props are rolled drawings, a pencil, a ruler and a survey notebook, and who cycles across the city. It says not to infer her birthplace, citizenship history or accent. This profile supplies the 1927 setting: drafting instruments as cheap personal capital, the office's large tools and blueprinting, and the city's salary ladder for architectural draftsmen. Women's place in drafting rooms and any barriers facing Mexican American women in Chicago were not documented in any source read. It assigns nothing to her, including an employer or a wage."
+        }
+      ],
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ECO-007",
+        "SRC-CHP-005",
+        "SRC-OCC-001",
+        "SRC-OCC-008",
+        "SRC-PER-001",
+        "SRC-CLO-001",
+        "SRC-COM-001",
+        "SRC-COM-027"
+      ],
+      "notes": "The wage ladder is firm for city service in 1927 (appropriated rates). The kit and its prices are documented from Ward 1927 and Dietzgen 1928. No source read describes a Chicago drafting room, its hours, or who worked in it."
+    },
+    {
+      "id": "CP-024",
+      "archetype": "Live-in domestic servant in a Chicago household",
+      "summary": "A woman employed full time as a general houseworker, cook or second girl, living in her employer's house in a room provided with the job. The Women's Bureau's 1930 Chicago study found that about three-fourths of employers preferred and employed resident workers, and that the workers were 42% foreign-born white, 30% Black and 28% native white. Employers' stated first preference was for foreign-born white workers. A resident worker received room and board and frequently uniforms and laundry. She owned her clothes, a few personal things and what fitted in her room. She worked with the household's range, washtubs or washer, irons, vacuum and carpet sweeper, and was expected to answer bells and telephone in her off hours.",
+      "economicContext": "No 1927 Chicago servants' wage was found. The nearest figures are: (1) Chicago Urban League placements about 1920: 81 orders for maids averaged $12.84 a week with room and board (range $6 to $18, one $20); cooks $14 to $25 a week with room and board; laundresses by the day $4.00 and car fare with one meal, falling to $3.60 after November 1920 (SRC-DOM-005, pp. 370-371). The same report put the going rate for domestics at about $15 a week with room and board (p. 624). (2) The Women's Bureau's 1930 study: the commonest wage for resident white workers was $20 to under $25 a week and for Black workers $15 to under $20; just over three-fourths of resident Black workers received under $20; nonresident workers earned less and lacked room and board (SRC-CHP-004, pp. 8, 42-43). The Bureau put $15 a week at $780 a year, nearly 16% of a $5,000 family income (p. 4). The cash wage understates her pay, since room, board and often uniforms and laundry came with it, but she had no household of her own. At $15 a week: a $1.00 to $2.98 house dress was 0.07 to 0.2 of a week; a $7.35 bracelet watch half a week; an $8.89 silk frock 0.6 of a week; a cabinet phonograph at $34.50 more than two weeks, and she had nowhere of her own to put one (Ward 1927). EQT-053 (historical-economics) is researching domestic servants' wages and may supply a reference figure later.",
+      "possessions": {
+        "everydayCarry": [
+          {
+            "equipmentId": "EQ-PER-0005",
+            "label": "Coin purse",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0037",
+            "label": "Handkerchief",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0034",
+            "label": "Combs and bob pins",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0008",
+            "label": "House key, if trusted with one",
+            "note": "Plausible; household practice not documented."
+          }
+        ],
+        "clothing": [
+          {
+            "equipmentId": "EQ-OCC-0044",
+            "label": "Maid's uniform, apron and cap",
+            "note": "Frequently provided to resident workers (SRC-CHP-004, p. 42); otherwise bought by the worker (the record's open question)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0023",
+            "label": "House dress and apron dress",
+            "note": "$1.00 to $2.98 (Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0022",
+            "label": "Day dress for her afternoon off",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0031",
+            "label": "Cloth winter coat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0027",
+            "label": "Cloche hat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0026",
+            "label": "Stockings",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0025",
+            "label": "Underwear and slips",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0046",
+            "label": "Secondhand clothing or employer's cast-offs",
+            "note": "Secondhand trade is documented; gifts of clothing from employers are a plausible practice, not documented here."
+          }
+        ],
+        "occupational": [
+          {
+            "equipmentId": "EQ-PER-0057",
+            "label": "Sewing kit for mending",
+            "note": null
+          },
+          {
+            "equipmentId": null,
+            "label": "Cleaning cloths, brushes, polish and soap",
+            "note": "Not registered in the equipment registry. Household cleaning supplies are not recorded as a category."
+          },
+          {
+            "equipmentId": "EQ-OCC-0044",
+            "label": "Servants' kit as a category",
+            "note": "Unverified record; household practice not documented in the registry."
+          }
+        ],
+        "personallyOwned": [
+          {
+            "equipmentId": "EQ-TRN-0035",
+            "label": "Suitcase holding most of what she owned",
+            "note": "Moving between places with one case is an inference from live-in work."
+          },
+          {
+            "equipmentId": "EQ-PER-0011",
+            "label": "Handbag",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0019",
+            "label": "Bracelet watch",
+            "note": "Plausible; $7.35 up (Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-PER-0056",
+            "label": "Photographs and letters from family",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0047",
+            "label": "Bible or prayer book",
+            "note": "Religion varied; Catholic workers might carry a rosary (EQ-PER-0048)."
+          },
+          {
+            "equipmentId": "EQ-PER-0035",
+            "label": "Compact and lipstick",
+            "note": null
+          }
+        ],
+        "household": [
+          {
+            "equipmentId": null,
+            "label": "Servant's room in the employer's house or flat",
+            "note": "Not registered in the equipment registry. The registry has no record for servants' quarters. Employers' homes in the 1930 study ranged from 4 rooms and 1 bath to 28 rooms and 12 baths; one employer had never had a room for a servant (SRC-CHP-004, pp. 4, 27)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0027",
+            "label": "Bed in her room",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0024",
+            "label": "Bathroom, shared or separate",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0001",
+            "label": "Electric light",
+            "note": null
+          }
+        ],
+        "occasionallyAccessible": [
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Coin telephone on her afternoon off",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0010",
+            "label": "Postal money order to send money home",
+            "note": "Plausible; not documented for this population."
+          },
+          {
+            "equipmentId": "EQ-TRN-0022",
+            "label": "Street car on Thursday and Sunday afternoons off",
+            "note": "One employer complained that 'the general housework girl expects two afternoons a week—Thursdays, and Sundays after dinner' (SRC-CHP-004, p. 54)."
+          },
+          {
+            "equipmentId": "EQ-ECO-0002",
+            "label": "Instalment purchase",
+            "note": null
+          }
+        ],
+        "employerOrInstitution": [
+          {
+            "equipmentId": "EQ-DOM-0009",
+            "label": "Gas range",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0014",
+            "label": "Icebox, or electric refrigerator in a prosperous house",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0020",
+            "label": "Tubs, washboard and wringer",
+            "note": "Laundry arrangements varied: some households sent it out or hired a part-time laundress (SRC-CHP-004, p. 21)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0019",
+            "label": "Electric washing machine",
+            "note": "$79.50 to $87.50 (Ward 1927); in better-off houses."
+          },
+          {
+            "equipmentId": "EQ-DOM-0021",
+            "label": "Electric flatiron",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0022",
+            "label": "Electric vacuum cleaner",
+            "note": "Employers reported training workers in the use of equipment, particularly electric equipment (SRC-CHP-004, p. 38)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0023",
+            "label": "Carpet sweeper",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0001",
+            "label": "Household telephone she answered",
+            "note": "Answering the telephone and door was expected even in 'free time': of 94 girls with afternoons off in a YWCA study begun in 1927, 66 were on call (SRC-CHP-004, p. 22)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0028",
+            "label": "Kitchen cabinet",
+            "note": null
+          }
+        ],
+        "travel": [
+          {
+            "equipmentId": "EQ-TRN-0022",
+            "label": "Street car",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0023",
+            "label": "The L",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0018",
+            "label": "Railway coach on leaving a place or visiting family",
+            "note": null
+          }
+        ],
+        "emergency": [
+          {
+            "equipmentId": "EQ-MED-0020",
+            "label": "The household's medicine cabinet",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0033",
+            "label": "Household fire extinguisher",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0001",
+            "label": "Household telephone",
+            "note": null
+          }
+        ]
+      },
+      "variations": [
+        {
+          "name": "Black domestic worker",
+          "note": "30% of the 1930 Chicago sample. Older on average (median age 35, against 26 for white workers) and more often married or formerly married (66% were not single, against 4% of white workers). Longer in the trade: 62% of Black workers against 18% of white workers had ten years or more of household work. Paid less: the commonest wage was $15 to under $20 against $20 to under $25 for resident white workers. 55% of Black respondents preferred living out, which the Bureau linked to more of them having homes of their own; a day worker lost the room and board (SRC-CHP-004, pp. 5-8, 42-43). The Commission on Race Relations recommended in 1922 that Black domestics doing the same work be paid at white domestics' rate (SRC-DOM-005, p. 648, recommendation 48), which shows the gap was recognised then. The Urban League was one channel to work (SRC-CHP-004, pp. 3, 30)."
+        },
+        {
+          "name": "Immigrant domestic worker",
+          "note": "Foreign-born white women were 42% of the 1930 sample and the employers' stated first preference. The Bureau notes that living in the employer's home was customary for them, and 82% of white respondents preferred living in (SRC-CHP-004, pp. 5-8). Many white employees were reached through English classes and household-employee clubs (p. 3). Countries of origin are not given in the passages read, so none is assigned here. Naturalization papers (EQ-COM-0071) apply only if she had begun to naturalize, which was not researched."
+        },
+        {
+          "name": "Day worker or laundress living out",
+          "note": "Works by the day or week and goes home at night. About 1920, laundresses charged $4.00 a day and car fare with one meal (SRC-DOM-005, p. 371). In 1930, 91% of nonresident Black workers earned under $20 a week, without room (SRC-CHP-004, p. 42). She has her own household equipment (CP-009 pattern) and only her meals from the employer."
+        }
+      ],
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CHP-004",
+        "SRC-DOM-005",
+        "SRC-ECO-009",
+        "SRC-OCC-016",
+        "SRC-CLO-001",
+        "SRC-CLO-004",
+        "SRC-CLO-012",
+        "SRC-DOM-001",
+        "SRC-PER-001"
+      ],
+      "notes": "The wage brackets are documented for about 1920 and 1930 in Chicago, and 1927 sits between them; neither is a 1927 figure. The race and nativity composition, preferences and conditions come from a 1930 study whose sample over-represents single white women in clubs and classes (the Bureau's own caution). Race is recorded as documented differences in pay and conditions, not as a trait of any worker. The Commission's case of a Florida woman abused by a suburban employer (SRC-DOM-005, pp. 371-372) shows the risk in arrangements where travel and clothes were advanced against wages; it is noted here, not generalised."
     }
   ]
 }
