@@ -505,7 +505,7 @@
             "note": "$25 (Ward, against a stated regular price of $40)."
           },
           {
-            "equipmentId": "EQ-OCC-0028",
+            "equipmentId": "EQ-SEC-0038",
             "label": "Check writer",
             "note": "$6.75 to $17.50."
           },
@@ -1739,7 +1739,7 @@
       "possessions": {
         "everydayCarry": [
           {
-            "equipmentId": "EQ-OCC-0003",
+            "equipmentId": "EQ-SEC-0035",
             "label": "Police star and star number",
             "note": "Issued; must be shown with name to anyone who asked (Moss 1923)."
           },
@@ -2459,7 +2459,7 @@
         ],
         "personallyOwned": [
           {
-            "equipmentId": "EQ-PER-0017",
+            "equipmentId": "EQ-OCC-0030",
             "label": "The same watch, as a possession",
             "note": "Often engraved; inheritance is the likely norm for watches but was not measured (personal-possessions dossier)."
           },
@@ -3789,7 +3789,7 @@
       "possessions": {
         "everydayCarry": [
           {
-            "equipmentId": "EQ-CLO-0038",
+            "equipmentId": "EQ-PER-0018",
             "label": "Strap wristwatch",
             "note": "Sears in 1926 linked the strap watch to 'the great war'; pocket watches still dominated."
           },
