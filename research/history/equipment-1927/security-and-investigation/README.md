@@ -40,7 +40,7 @@ Recorded elsewhere:
    Insurers' approval was already a selling point. One lock is "recommended and specified by burglary insurance companies" (EQ-SEC-0005).
 2. **Insurance, not law, set the security standard.** After the Chicago burglary epidemic of the winter of 1920–21, the burglary insurers and Underwriters' Laboratories began testing and grading alarms, safes, locks and central-station services in 1921, with rate reductions for approved equipment (SRC-SEC-010). No statute required any of it. EQ-SEC-0008, 0011, 0016 and 0017.
 3. **Bank crime in Illinois was a small-town story.** There were 73 bank attacks in Illinois in 1924, with losses of about $350,000. Small banks fortified themselves with armor plate, bullet-proof glass and armed tellers. From April 1925 the Illinois Bankers' Association organised more than 3,200 unpaid special deputies armed with shotguns and rifles. Attacks fell to 15 in 1927 (SRC-SEC-001, p. 342). EQ-SEC-0013 and 0021.
-4. **Identification was a mix of old and new.** Chicago police had fingerprint files by 1910, and Illinois was the first state whose supreme court admitted fingerprint evidence (People v. Jennings, 1911). But in 1927:
+4. **Identification was a mix of old and new.** Chicago police had fingerprint files by 1910, and the Illinois Supreme Court admitted fingerprint evidence in People v. Jennings (1911), a leading early American case. But in 1927:
    - Illinois had no state identification bureau;
    - local agencies mailed cards to the federal Division of Identification (created July 1, 1924);
    - the prisons still took Bertillon measurements.

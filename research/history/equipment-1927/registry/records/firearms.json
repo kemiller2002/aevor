@@ -1,0 +1,3951 @@
+{
+  "schemaVersion": 1,
+  "workstream": "firearms",
+  "prefix": "ARM",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "id": "SRC-ARM-001",
+      "authorOrInstitution": "United States Congress (69th Congress, 2nd session)",
+      "title": "An Act Declaring pistols, revolvers, and other firearms capable of being concealed on the person nonmailable and providing penalty (ch. 75, Public No. 583, H.R. 4502), 44 Stat. 1059-1060",
+      "publicationDate": "1927-02-08",
+      "locator": "44 Stat. 1059 (from 'CHAP. 75') to 1060 ('Approved, February 8, 1927')",
+      "url": "https://www.govinfo.gov/link/statute/44/1059",
+      "geography": "United States",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-legislation",
+      "accessLevel": "full-text-read",
+      "summary": "Full text of the Act of February 8, 1927. Declares pistols, revolvers and other firearms capable of being concealed on the person nonmailable. Provisos allow mailing, under Postmaster General regulations, to Army, Navy, Marine Corps and Officers' Reserve Corps officers, National Guard and militia officers, officers whose duty is to serve process or warrants, Postal Service employees and watchmen guarding government property, and between manufacturers and bona fide dealers in customary trade shipments (including repairs). Penalty: fine up to $1,000, imprisonment up to two years, or both. Section 2: takes effect ninety days after approval.",
+      "reliability": "Official Statutes at Large page images (GPO scan); highest authority for the text as enacted.",
+      "limitations": "Covers only the United States mails. Says nothing about express companies, freight, or retail sale. The effective date (ninety days after February 8, 1927, i.e. May 9, 1927) is computed here, not stated in the text. Implementing Post Office regulations were not read."
+    },
+    {
+      "id": "SRC-ARM-002",
+      "authorOrInstitution": "Sears, Roebuck and Co.",
+      "title": "Catalog No. 147, Fall 1923 (sporting goods, firearms, ammunition and police goods pages)",
+      "publicationDate": "1923",
+      "locator": "Firearms, cartridge and police-goods pages near the end of the catalog (OCR text; printed page 902 appears on an adjoining page)",
+      "url": "https://archive.org/details/SearsRoebuckAndCoCatalog1923",
+      "geography": "United States (mail order from Chicago)",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "summary": "National mail-order catalog. The firearms pages carry a notice that Sears sells revolvers and pistols only to persons legally entitled to carry or possess them, catering to policemen, sheriffs, deputies, marshals, game wardens, express and bank messengers and militia and National Guard officers, and asking for a permit or recommendation signed by the local mayor, chief of police, justice of the peace or sheriff. Listings include Colt Police Positive Special and Pocket Positive revolvers, Colt .25, .32, .38 and .45 automatic pistols (the .32 described as popular with detectives and other officers of the law), a small double-action pocket revolver, police stars and badges, handcuffs and police whistles. Cartridge tables list black-powder and smokeless cartridges for Colt and Smith & Wesson revolvers and sporting rifles, with the note that cartridges cannot be shipped by parcel post. Gun cases including a cowhide case are listed.",
+      "reliability": "Primary national retail evidence for 1923. Sears was based in Chicago.",
+      "limitations": "Read only as archive.org OCR text; the OCR of these pages is badly scrambled, so prices could not be attributed to particular models and are not used. Page images were not checked. 1923 is four years before 1927. The archive.org copy's issue number was taken from its metadata title."
+    },
+    {
+      "id": "SRC-ARM-003",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Catalogue No. 105, Fall & Winter 1926-27 (index, guns and ammunition pages)",
+      "publicationDate": "1926",
+      "locator": "Index entries 'Pistol Cartridges 694', 'Shotguns'; guns and ammunition pages (OCR text)",
+      "url": "https://archive.org/details/montgomery-ward-catalogue-105",
+      "geography": "United States (mail order from Chicago)",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "summary": "National mail-order catalog from Chicago. Lists single-barrel, double-barrel and repeating shotguns (store brands Western Field, Hercules, Knockabout and makers including Iver Johnson, Fox, Lefever, Ithaca, L. C. Smith, Harrington & Richardson), with advertising copy calling the Western Field 'the most popular repeating shotgun we ever sold' and claiming that repeaters 'selling for from $45 to $60' are no better. Ammunition pages state that loaded shells, or guns with ammunition, can be shipped by freight or express only, and guns without ammunition by parcel post. Hunters' supplies include duck shotgun and rifle cases, cleaning rods and brushes. The index lists 'Pistol Cartridges' but a full-text search found no revolvers or pistols offered, only toy pistols.",
+      "reliability": "Primary national retail evidence close to 1927. Montgomery Ward was based in Chicago.",
+      "limitations": "OCR text only, page images not checked; most prices in the gun pages could not be reliably attributed to models. Absence of handguns is an OCR search result and could miss a listing."
+    },
+    {
+      "id": "SRC-ARM-004",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Catalogue No. 106, Spring & Summer 1927 (index; rifles, air rifles, ammunition and hunters' supplies pages)",
+      "publicationDate": "1927",
+      "locator": "Rifle, air rifle and ammunition pages (catalog page about 460, per index; OCR text)",
+      "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
+      "geography": "United States (mail order from Chicago)",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "summary": "1927 national mail-order catalog. Lists .22 rifles (Winchester Model 1890 and Model 1906 slide-action repeaters at $20.65 as read in the OCR; Remington Model 24 autoloading .22, described as new and the first rifle to handle .22 short successfully; Stevens Junior, Little Scout, Crackshot and No. 27 Favorite; Hamilton; Page-Lewis Model D; Premier), air rifles (King, Daisy, Benjamin pneumatic, Premier pneumatic), BB shot, shotgun shells (Red Head brands, sold by the box of 25 and case of 500), rimfire and centerfire cartridges, a duck case for .22 repeating takedown rifles, and cleaning rods. States that cartridges can be shipped by freight or express only. The index lists Savage, Stevens, Remington and Winchester rifles and Iver Johnson shotguns. No handguns found by full-text search.",
+      "reliability": "Primary national retail evidence for 1927 itself.",
+      "limitations": "OCR text only; digits unreliable and page images not checked. Rifle pages are fragmentary in the OCR."
+    },
+    {
+      "id": "SRC-ARM-005",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Catalogue No. 103, Fall-Winter 1925-26 (guns pages and index)",
+      "publicationDate": "1925",
+      "locator": "Full-text OCR search",
+      "url": "https://archive.org/details/montgomery-ward-catalogue-103-1925-26-fall-win",
+      "geography": "United States",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "summary": "Searched for handgun listings: only toy pistols and the phrase 'revolver rod' found; shotgun pages present.",
+      "reliability": "Primary catalog, used only as negative evidence.",
+      "limitations": "OCR search only; absence of evidence is not proof of absence."
+    },
+    {
+      "id": "SRC-ARM-006",
+      "authorOrInstitution": "Sears, Roebuck and Co.",
+      "title": "Catalog No. 157, Fall and Winter 1928-29 (guns and ammunition pages)",
+      "publicationDate": "1928",
+      "locator": "Guns and ammunition pages (OCR text)",
+      "url": "https://archive.org/details/sears-roebuck-catalog-157-fall-1928",
+      "geography": "United States (mail order from Chicago)",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "summary": "National mail-order catalog after the 1927 mailing act. Lists shotguns (Ranger store brand single and double guns, Marlin hammer repeater 12-gauge at $29.95 for the 32-inch barrel, Winchester 12-gauge visible-hammer repeater at $39.95, Winchester Model 12, Remington 20-gauge repeater at $45.60, Remington Model 11 and Browning autoloading shotguns) and rifles (Remington, Marlin Model 39, Savage Model 40). Shells shipped by freight or express only. A full-text search found no revolvers or pistols, only toy cork pistols.",
+      "reliability": "Primary catalog close to 1927.",
+      "limitations": "Post-dates 1927 by about a year; OCR text only, page images not checked."
+    },
+    {
+      "id": "SRC-ARM-007",
+      "authorOrInstitution": "A. F. Stoeger, Inc. (New York)",
+      "title": "Stoeger Fire Arms & Ammunition [catalog and wholesale price list], 1925",
+      "publicationDate": "1925",
+      "locator": "Front pages (target pistols), pp. 14-20 (Mauser pistols, Luger), Mauser rifle pages, wholesale price list pp. 45-53 (OCR text)",
+      "url": "https://archive.org/details/stoeger-1925_202506",
+      "geography": "New York; shipped nationally and to Canada",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "summary": "Catalog of a New York importer and jobber calling itself the 'U.S. Headquarters for Foreign Arms and Ammunition' and sole authorized importer for the United States and Canada of genuine Mauser and Luger arms. Prices Luger (Parabellum) pistols from $35.00 (No. 750, 7.65 mm, 3 3/4-inch barrel) to $48.00; Mauser pocket and 7.63 mm holster-stock pistols; Mauser sporting rifles from $55.00 to $125.00 (No. 600 for the 1906 U.S. Government cartridge, $70.00); Buchel 'William Tell' and 'Luna' single-shot target pistols ($87.50, $92.50) and a Walther .22 automatic target pistol ($32.50); high-grade imported double guns and three-barrel guns ($85 to $1,000). The bound wholesale/list price sheet gives Iver Johnson revolvers ($13.35 to $16.10 list), Harrington & Richardson revolvers ($5.50 to $13.50 list), a 'Model 95 Double Derringer' ($11.65 list), the H. & R. Handy Gun ($16.60 list), holsters for Colt and Smith & Wesson revolvers and Colt automatics, and pearl grips for Colt (Single Action Army, New Service, Army Special, Officer's Model, Pocket Positive, Police Positive, Police Positive Special, automatic pistols) and Smith & Wesson (Military & Police, Regulation Police, .44 Hand Ejector) models. Terms note that explosives cannot be shipped by mail. Luger copy says the pistol 'has become a favorite with motorcycle policemen'.",
+      "reliability": "Primary trade catalog of the leading importer; prices are the firm's own list and wholesale prices.",
+      "limitations": "New York firm, not Chicago; buyers in New York were subject to the Sullivan Law. The archive.org OCR covers only part of the catalog (162 kB of text), so the main pages for American-made revolvers and their prices were not read. Advertising claims (e.g. about police use and penetration) are the seller's. Page images not checked."
+    },
+    {
+      "id": "SRC-ARM-008",
+      "authorOrInstitution": "Illinois Association for Criminal Justice (John H. Wigmore, ed.; chapters by Bruce Smith, Arthur V. Lashly, John Landesco and others)",
+      "title": "The Illinois Crime Survey",
+      "publicationDate": "1929",
+      "locator": "pp. 341-342; 593; 608-609 (incl. footnote on carrying concealed firearms, Table 7); 639; 833-834; 945; about 1010 (OCR page markers)",
+      "url": "https://archive.org/details/illinoiscrimesur00illi",
+      "geography": "Illinois; Chicago and Cook County",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "summary": "Contemporary survey of crime and criminal justice in Illinois covering 1926-1927. Chapter on rural police protection (pp. 341-342): after 73 bank attacks in 1924, small banks added rifles and shotguns and their tellers and officers 'have become accustomed to carrying revolvers and automatic pistols on their persons'; from April 1, 1925, bankers' councils in about 80 counties had over 3,200 men appointed special deputies and 'equipped with sawed-off shotguns and rifles'. Homicide chapter by Arthur V. Lashly (pp. 593, 608-609, 639): 'The weapons which have made Chicago infamous are the machine gun, the pistol, and the sawed-off shotgun'; only two innocent bystanders were killed in Cook County in two years, neither by gangsters; 63.68% of 1926 murders and 61.84% of 1927 murders were by shooting; carrying concealed firearms is a misdemeanor (felony for certain ex-convicts) with 9 felony prosecutions in 1926 and 1,358 (1926) and 1,710 (1927) municipal court misdemeanor prosecutions; the practice of carrying concealed firearms 'is prevalent in Chicago'; 74 gang killings in 1926 and 56 in 1927; a recommendation for legislation like New York's regulating transportation, sale and possession of firearms. Landesco's 'Organized Crime in Chicago' (pp. 833-834, 945, about 1010): after the April 1926 McSwiggin killing, 'Machine-guns had only been introduced into gang warfare in Chicago a few months before'; a hardware dealer testified he had sold Thompson machine guns, obtained through a Valparaiso firm, to a manager connected with the Capone organization; 1919 arrest of men who had bought ten revolvers at a hardware store; 'gun toting' permits held by gangsters, including permits signed by justices of the peace, investigated in 1923 and after 1925.",
+      "reliability": "The standard contemporary survey, compiled from police, coroner and court records by named researchers. Strongest single source for documented firearm use in Chicago crime in 1926-27.",
+      "limitations": "Read as archive.org OCR full text, searched and read at the passages cited; page images not checked. The homicide chapter was written partly to defend Chicago's reputation and its framing (for example on bystanders) should be weighed accordingly. Counts are of prosecutions and coroner-classified murders, not of guns owned."
+    },
+    {
+      "id": "SRC-ARM-009",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "People v. Borgeson, 335 Ill. 136, 166 N.E. 451 (1929)",
+      "publicationDate": "1929-04-20",
+      "locator": "Opinion of Duncan, J.",
+      "url": "https://hallapproved.com/il/cases/supreme/1929/3418716",
+      "geography": "Illinois",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "summary": "Opinion affirming a Chicago municipal court conviction for carrying a concealed pistol under section 4 of 'An act to revise the law in relation to deadly weapons' (Laws 1925, p. 339). Summarizes the statutory history: Criminal Code section 56 (concealed weapons, fine up to $100); the 1881 act (Laws 1881, p. 73) whose section 2 forbade sale to minors, section 3 required dealers' registers and section 4 penalized concealed carrying (held void in People v. Horan, 293 Ill. 314); the 1919 deadly weapons act (Laws 1919, p. 431), which required a written license to carry a concealed pistol; and the 1925 act, which repealed the 1919 act. The 1925 act: section 1 bans blackjacks, slung-shots, sand-clubs, metal knuckles and similar; section 2 requires a register of retail sales of firearms of a size which may be concealed upon the person; section 3 prohibits sale of such firearms to aliens and to minors under eighteen; section 4 prohibits carrying concealed a pistol, revolver or other firearm, except named officers and persons in certain employments; section 5 penalty up to $300 and/or one year; section 6 makes a violation by a person convicted within five years of murder, robbery, burglary or assault with intent a felony (one to ten years); section 7 preserves the right to keep in one's home or place of business any firearm reasonably necessary for protection. The defendant, sentenced to six months and $100, was found to have carried 'a loaded revolver, without a written permit'.",
+      "reliability": "A court's own summary of the statutes; authoritative for what the 1925 act contained as the court read it in 1929.",
+      "limitations": "The 1925 session law itself was not read; the opinion paraphrases most sections ('in substance'). The list of excepted officers and employments in section 4 is not given. Read through a third-party case-law website transcription.",
+      "conflicts": "The trial judgment speaks of carrying 'without a written permit', although the court's summary of the 1925 act describes exceptions for officers and employments rather than a permit system; the 1919 act had licensed carrying. How permits operated in Chicago after 1925 is unresolved."
+    },
+    {
+      "id": "SRC-ARM-010",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "People v. Niemoth, 322 Ill. 51, 152 N.E. 537 (1926)",
+      "publicationDate": "1926-06-16",
+      "locator": "Opening of opinion of Thompson, J.",
+      "url": "https://case-law.vlex.com/vid/people-v-niemoth-no-887030347",
+      "geography": "Chicago, Illinois",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "summary": "Error to the Municipal Court of Chicago; conviction reversed. The information charged carrying concealed 'one automatic Winchester shotgun, loaded, one automatic Colt's pistol, .32 caliber, loaded, one Colt's revolver, .38 caliber, loaded' in violation of section 4 of Senate Bill 348, in force July 3, 1925 (Laws 1925, p. 339). Chicago police found a loaded Winchester automatic shotgun and a .38 Colt revolver on the floor behind the front seat of a parked car at 51st Street and Hoyne Avenue at 2:30 a.m. on August 7, 1925. Quotes section 4: 'No person shall carry concealed on or about his person a pistol, revolver or other fire-arm.' Defines 'about his person' as sufficiently close to be readily accessible for immediate use.",
+      "reliability": "Primary court record of a documented Chicago firearms case and of the 1925 statute's wording.",
+      "limitations": "Only the preview portion of the opinion was available on the site; the court's reasoning for reversal was not read."
+    },
+    {
+      "id": "SRC-ARM-011",
+      "authorOrInstitution": "City Council of the City of Chicago",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1914-15 (meetings of May 11, 1914, pp. 186-187, and May 25, 1914, pp. 416-419)",
+      "publicationDate": "1914-05-11",
+      "locator": "pp. 186-187 (May 11, 1914); pp. 416-419 (May 25, 1914), partly read",
+      "url": "https://archive.org/details/proceedingsofcit75chic",
+      "geography": "Chicago",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "summary": "Text of 'An ordinance regulating the sale of firearms and other dangerous weapons' passed May 11, 1914 (65 yeas, no nays). Section 1: no person may sell or give away within the city any pistol, revolver, derringer, bowie knife, dirk or other weapon which can be concealed on the person without a license, nor sell to anyone without a permit from the General Superintendent of Police to purchase. Section 2: dealer license from the Mayor, $25 a year. Section 3: daily written report to the General Superintendent of Police of every sale (date, purchaser's name, address and age, number, kind, description and price of weapon, permit number, stated purpose). Section 4: revocation. Section 5: unlawful to purchase such a weapon without a permit; application gives name, address, age, height, weight, complexion, nationality and other identification, with a recommendation from two taxpayers residing in the city. Section 6: permits refused to all persons convicted of any crime and to all minors; otherwise granted for a fee of $1. Section 7: no public display of revolvers, daggers, stilettos, knuckles or billies or signs suggesting their sale. Section 8: fines $50 to $200 per offense. A companion ordinance (Section 1753 1/2) banned showing such weapons in show windows visible from the street. The May 25, 1914 proceedings include a Corporation Counsel opinion that the city could license and regulate the sale of firearms under its charter power to 'regulate and prevent the use of fireworks and firearms'.",
+      "reliability": "Official council journal; primary text of the ordinance as passed.",
+      "limitations": "1914, thirteen years before 1927. Whether these sections remained in force, amended or recodified, in the Chicago Municipal Code of 1922 and in 1927 was not verified. OCR read from the archive.org scan; page images not checked. The May 25 opinion was read only in part."
+    },
+    {
+      "id": "SRC-ARM-012",
+      "authorOrInstitution": "City of Chicago",
+      "title": "Index to New General Ordinances Passed by the City Council of the City of Chicago Subsequently to the Enactment of The Chicago Code of 1911, up to and including July 21, 1919",
+      "publicationDate": "1919",
+      "locator": "'Weapons' heading and cross-references (pp. 95-96 of the index)",
+      "url": "https://archive.org/details/indextonewgenera00chic",
+      "geography": "Chicago",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "summary": "Index heading 'Weapons' lists: dealers in deadly weapons, licenses, sales limited to persons with purchase permits, permit fee, permits prohibited to criminals and minors, reports of sales (ordinances of March 4 and July 1, 1912, repealed May 25, 1914; third ordinance passed May 11, 1914, amended May 25, 1914); display of weapons in stores regulated; concealed weapons minimum penalty fixed (June 9, 1914; Feb. 4, 1918); confiscated weapons disposed of by the Custodian of Lost and Stolen Property (1912, 1918); air rifles sales to minors prohibited (Dec. 20, 1915); dealers in toy weapons including air rifles licensed and sales limited to permit holders (Dec. 3, 1917); discharge of revolvers at fireworks displays prohibited (1911).",
+      "reliability": "Official index; reliable as a finding aid to ordinances in force in 1919.",
+      "limitations": "An index, not ordinance text (except where read in SRC-ARM-011). Stops at July 1919."
+    },
+    {
+      "id": "SRC-ARM-013",
+      "authorOrInstitution": "City of Chicago (compiled under the direction of the City Council)",
+      "title": "The Revised Municipal Code of Chicago of 1905",
+      "publicationDate": "1905",
+      "locator": "ch. XXIV ss. 882-883; ch. XXX ss. 956-959 (pp. 274-275); ch. LXXII ss. 2454-2463 (pp. 687-689)",
+      "url": "https://archive.org/details/revisedmunicipa00masogoog",
+      "geography": "Chicago",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "summary": "Chapter XXIV, sections 882-883: no discharge of firearms in the city except at licensed shooting galleries, gun clubs or rifle clubs; no sale or loan of any gun, pistol or other firearm, or toy firearm using an explosive, to a minor. Chapter XXX, sections 956-959: a fire marshal's license is required to keep or sell loaded shot shells or cartridges (fee $25, or $10 for a shells-and-cartridges-only license up to 25,000 rounds); a person may keep on his own premises for his own use up to one pound of gunpowder or 500 loaded shells or cartridges. Chapter LXXII, Article I (sections 2454-2459): carrying concealed any pistol, revolver, derringer, bowie knife, dirk, knife, razor, dagger, slung-shot or knuckles is unlawful; police may arrest without warrant; weapons confiscated; officers excepted; fine $25-200. Article II (sections 2460-2463): sale to minors of guns, pistols, revolvers or fowling-pieces prohibited; retail dealers must keep a register (date, purchaser's name and age, description, purpose and price) open to police inspection.",
+      "reliability": "Official municipal code; primary text.",
+      "limitations": "1905; later recodified in the Chicago Code of 1911 and the Municipal Code of 1922, which were not read. Continuity into 1927 is inferred, not verified. OCR read from scan."
+    },
+    {
+      "id": "SRC-ARM-014",
+      "authorOrInstitution": "City Council of the City of Chicago",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, regular meeting of November 3, 1926, p. 4655 (orders presented by Alderman Toman, 23rd Ward)",
+      "publicationDate": "1926-11-03",
+      "locator": "p. 4655",
+      "url": "https://archive.org/details/proceedingsofcit103chic",
+      "geography": "Chicago",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "summary": "Two orders directing the Committee on Judiciary to report legislation. The first, on periodicals advertising firearms, recites that legislation 'would help to stop the indiscriminate sale of firearms by mail order houses in Illinois and outside of the state, many of such firearms now finding their way into the hands of youths and other irresponsible people'. The second recites that silencers for guns, revolvers and pistols 'are now being manufactured and placed on sale' and, according to police reports, have recently been used in other cities, and asks for ordinances or state legislation to prevent their sale or use. The 1926-27 annual index records the first as passed.",
+      "reliability": "Official council journal.",
+      "limitations": "These are orders to study legislation, not enacted law; the claims about mail-order sales and silencer use are the alderman's recitals. Outcome not traced. OCR text from scan."
+    },
+    {
+      "id": "SRC-ARM-015",
+      "authorOrInstitution": "City of Chicago",
+      "title": "Annual Index to the Journal of the Proceedings of the City Council, 1925-1926 and 1926-1927 ('Weapons' headings)",
+      "publicationDate": "1927",
+      "locator": "'Weapons' heading in each annual index",
+      "url": "https://archive.org/details/annual-index-to-the-journal-of-the-proceedings-1926-1927",
+      "geography": "Chicago",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "summary": "1925-26 index: 'Weapons: Seizure of weapons unlawfully carried: direction for payment of a bounty to police officers for such seizures. Resolution (referred Jan. 14, 1925, p. 4448).' 1926-27 index: advertisement of firearms order (passed, p. 4655) and silencers order (p. 4655).",
+      "reliability": "Official index; finding aid.",
+      "limitations": "Index entries only; outcome of the bounty resolution not traced."
+    },
+    {
+      "id": "SRC-ARM-016",
+      "authorOrInstitution": "State of New York (as printed in a commercial compilation)",
+      "title": "The Penal Law and Code of Criminal Procedure of the State of New York (edition including the amendments of 1911): Penal Law sections 1897 and 1914 as amended or added by L. 1911, ch. 195",
+      "publicationDate": "1911",
+      "locator": "Penal Law ss. 1897-1898 and 1914 (pp. about 389-392)",
+      "url": "https://archive.org/details/penallawandcode00stagoog",
+      "geography": "New York State",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "summary": "Section 1897 as amended by L. 1911, ch. 195 (the Sullivan Law), in effect September 1, 1911: possession by a person over sixteen, in any city, village or town of the state, of any pistol, revolver or other firearm of a size which may be concealed upon the person without a written license is a misdemeanor; concealed carrying without a license likewise; licenses issued by a police magistrate or justice of the peace as prescribed by local ordinance; a non-citizen who has or carries firearms or dangerous weapons in any public place is guilty of a felony; exceptions for transportation as merchandise, sheriffs, policemen, peace officers and parading organizations. Section 1914, added by the same act: every seller of a concealable pistol, revolver or other firearm (retail dealer, pawnbroker or otherwise) must keep a register of date, purchaser's name, age, occupation and residence and the arm's calibre, make, model and number; must require production of the purchaser's permit and record it; registers open to peace officers; private owners transferring such a firearm without notifying the police commit a misdemeanor; wholesale dealers excepted.",
+      "reliability": "Primary statutory text as printed in a contemporary compilation.",
+      "limitations": "The scan of section 1897 is damaged (a pasted newspaper clipping overlaps it), so its wording was read only in part; section 1914 is legible. The session law itself (Laws of 1911, ch. 195) was not read."
+    },
+    {
+      "id": "SRC-ARM-017",
+      "authorOrInstitution": "State of New York (as printed in a commercial compilation)",
+      "title": "General Laws of the State of New York containing amendments ... enacted by the Legislature during the session of 1915: Penal Law section 1897 as amended by L. 1915, ch. 390",
+      "publicationDate": "1915",
+      "locator": "Penal Law s. 1897, pp. 585-586",
+      "url": "https://archive.org/details/generallawsstat00stagoog",
+      "geography": "New York State",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-legislation",
+      "accessLevel": "pages-read",
+      "summary": "Full text of section 1897 as amended in 1915 (in effect September 1, 1915): license required for anyone over sixteen to possess a concealable pistol, revolver or other firearm in any city, village or town; separate license to carry concealed; any non-citizen without a license who has or carries firearms or dangerous weapons anywhere is guilty of a misdemeanor; magistrates must issue licenses to employees of prisons and jails, and, on proof of good moral character, licenses to householders (to keep in the dwelling), merchants and storekeepers (in the place of business) and messengers of banks or express companies (to carry concealed while employed); a magistrate may issue a general carry license on proof of good moral character and 'proper cause'; licenses to aliens or non-residents only from a judge of a court of record; licenses statewide; exceptions for transportation as merchandise, police and peace officers and parading organizations.",
+      "reliability": "Primary statutory text as printed.",
+      "limitations": "Text in force from 1915; later amendments up to 1927 (if any) were not checked."
+    },
+    {
+      "id": "SRC-ARM-018",
+      "authorOrInstitution": "United States Congress (73rd Congress, 2nd session)",
+      "title": "National Firearms Act (ch. 757, Public No. 474, H.R. 9741), 48 Stat. 1236",
+      "publicationDate": "1934-06-26",
+      "locator": "48 Stat. 1236-1237",
+      "url": "https://www.govinfo.gov/link/statute/48/1236",
+      "geography": "United States",
+      "accessed": "2026-12-04",
+      "sourceType": "primary-legislation",
+      "accessLevel": "pages-read",
+      "summary": "Defines 'firearm' as a shotgun or rifle with a barrel of less than eighteen inches, any other weapon except a pistol or revolver from which a shot is discharged by an explosive if capable of being concealed on the person, or a machine gun, including silencers; defines 'machine gun' as any weapon which shoots, or is designed to shoot, automatically or semiautomatically more than one shot without manual reloading by a single function of the trigger; requires importers, manufacturers and dealers to register and pay special taxes ($500; dealers $200; pawnbrokers $300); levies a $200 tax on each transfer, paid by stamp.",
+      "reliability": "Official Statutes at Large page images.",
+      "limitations": "Comparative only: enacted seven years after 1927. Only the first pages (definitions, sections 1-3) were read."
+    },
+    {
+      "id": "SRC-ARM-019",
+      "authorOrInstitution": "Duke Center for Firearms Law, Repository of Historical Gun Laws",
+      "title": "1881 Ill. Crim. Code 73, Regulating the Traffic in Deadly Weapons, s. 1",
+      "publicationDate": null,
+      "publicationDateNote": "Repository page undated; law of 1881.",
+      "locator": null,
+      "url": "https://firearmslaw.duke.edu/laws/1881-ill-crim-code-71-regulating-the-traffic-in-deadly-weapons-c2a7-1",
+      "geography": "Illinois",
+      "accessed": "2026-12-04",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "excerpt-read",
+      "summary": "Transcribes section 1 of the 1881 Illinois act: possession, sale, gift, loan, hire or barter of any slung-shot or metallic knuckles or similar weapon is a misdemeanor, fine $10 to $200.",
+      "reliability": "University-maintained transcription of the session law.",
+      "limitations": "Only section 1 transcribed on the page; the repository lists the year as 1885 although the citation is 1881. Companion pages for later Illinois acts returned server errors."
+    },
+    {
+      "id": "SRC-ARM-020",
+      "authorOrInstitution": "American Rifleman (National Rifle Association of America)",
+      "title": "A Look Back at the Thompson Submachine Gun",
+      "publicationDate": "2019-04-17",
+      "locator": null,
+      "url": "https://www.americanrifleman.org/articles/2019/4/17/a-look-back-at-the-thompson-submachine-gun",
+      "geography": "United States",
+      "accessed": "2026-12-04",
+      "sourceType": "secondary-popular",
+      "accessLevel": "full-text-read",
+      "summary": "Popular history of the Thompson. States Auto-Ordnance began producing and selling the gun in 1921; that 'virtually anyone with the cash could buy one across the counter' at $200 including one 20-round stick magazine; that sales 'trickled in' (some Marine Corps, U.S. Postal Inspection Service, a handful of police departments, limited export); that a Cutts compensator was offered from 1926; that a couple of years later Federal Laboratories took over distribution, by which time the Model 21 was $175, the Model 21C with compensator $200 and a 50-round drum five dollars; that the Model 1928 reduced the rate of fire; that nicknames such as 'Chicago Typewriter' and 'Chicago Piano' arose; and that the National Firearms Act of 1934 imposed a $200 tax.",
+      "reliability": "Magazine of a firearms advocacy organization; useful for commonly reported figures, not authoritative.",
+      "limitations": "No citations. Contains statements that conflict with the Illinois Crime Survey (it says the Thompson was 'the guns of choice for most of these gangs') and an apparently confused description of the Model 1928 mechanism; its dating of the military M1 and M1A1 to 1938 needs checking. Advocacy framing about the 1934 act. Prices not confirmed from an Auto-Ordnance price list.",
+      "conflicts": "Its 'guns of choice' claim is contradicted by SRC-ARM-008, which names the pistol and sawed-off shotgun with the machine gun and dates gang use of machine guns only from about 1926."
+    },
+    {
+      "id": "SRC-ARM-021",
+      "authorOrInstitution": "National Park Service, Springfield Armory National Historic Site",
+      "title": "Making Guns; National Matches (museum interpretive pages)",
+      "publicationDate": null,
+      "publicationDateNote": "Undated web pages.",
+      "locator": "'Making Guns' (M1911 caption); 'National Matches' (Case 52 introduction)",
+      "url": "https://www.nps.gov/spar/learn/historyculture/making-guns.htm",
+      "geography": "United States",
+      "accessed": "2026-12-04",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "excerpt-read",
+      "summary": "States that Springfield Armory made U.S. M1911 pistols between 1913 and 1917 and shaped M1903 rifle stocks by duplicating lathe and hand tools; National Matches page states that in 1903 an Army board recommended National Match competitions to promote rifle shooting among Army, National Guard and civilian marksmen, initially with service rifles.",
+      "reliability": "Museum interpretive text from the institution holding the national small-arms collection.",
+      "limitations": "Interpretive summaries, not catalog records; no data on civilian sales or surplus in the 1920s."
+    },
+    {
+      "id": "SRC-ARM-022",
+      "authorOrInstitution": "The Canadian Encyclopedia",
+      "title": "Gun Control (timeline)",
+      "publicationDate": "2006-02-07",
+      "publicationDateNote": "Published 2006, last edited 2025.",
+      "locator": null,
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/gun-control",
+      "geography": "Canada",
+      "accessed": "2026-12-04",
+      "sourceType": "secondary-reference",
+      "accessLevel": "excerpt-read",
+      "summary": "Timeline entries: 1892, 'The first Criminal Code includes penalties for carrying a pistol without a permit'; 1930s, 'Various restrictions make it more difficult to possess or carry a handgun.'",
+      "reliability": "Reputable national reference work.",
+      "limitations": "Read through a web-fetch summary that quoted the entries; no entries between 1892 and the 1930s, so the law in force in 1927 is not described."
+    },
+    {
+      "id": "SRC-ARM-023",
+      "authorOrInstitution": "Royal Canadian Mounted Police",
+      "title": "History of firearms in Canada (timeline web page)",
+      "publicationDate": null,
+      "publicationDateNote": "Undated web page.",
+      "locator": null,
+      "url": "https://rcmp.ca/en/firearms/history-firearms-canada",
+      "geography": "Canada",
+      "accessed": "2026-12-04",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "search-result-only",
+      "summary": "Search-engine snippets indicate: 1913 increased penalty for carrying a handgun outside home or business without a permit; an amendment (about 1919-1920) requiring a permit to possess any firearm, valid one year in the issuing province; a later amendment repealing the universal permit so that only non-British subjects needed a permit to have firearms, while British subjects still needed a permit to carry pistols.",
+      "reliability": "Official police agency page.",
+      "limitations": "Page blocked from this environment; only search snippets seen, and the year of the repeal was not visible. Leads only."
+    },
+    {
+      "id": "SRC-ARM-024",
+      "authorOrInstitution": "Gary A. Mauser",
+      "title": "Gun Control in Canada (entry in Encyclopedia of Guns in American Society, ABC-CLIO)",
+      "publicationDate": "2003",
+      "publicationDateNote": "Year of the encyclopedia's first edition; the PDF itself is undated.",
+      "locator": null,
+      "url": "https://www.sfu.ca/~mauser/papers/encyclopedia/CanadianGunControl.pdf",
+      "geography": "Canada",
+      "accessed": "2026-12-04",
+      "sourceType": "secondary-reference",
+      "accessLevel": "full-text-read",
+      "summary": "States that in 1934 Canada mandated handgun registration with separate permits for British subjects and aliens, motivated in part by fear of labour unrest and American rum-runners; that before 1947 few Asian or Black residents qualified as British subjects.",
+      "reliability": "Author is an academic who writes from a gun-rights perspective; reference-work entry.",
+      "limitations": "Covers 1934 onward; says nothing specific about the law in force in 1927. Publication date taken from the encyclopedia's edition, not shown in the PDF."
+    },
+    {
+      "id": "SRC-ARM-025",
+      "authorOrInstitution": "Karl T. Frederick",
+      "title": "Pistol Regulation: Its Principles and History (Parts I-III), American Journal of Police Science / Journal of Criminal Law and Criminology, 1931-1932",
+      "publicationDate": "1931",
+      "locator": null,
+      "url": "https://generalstaff.org/Firearms/Pistol_Regulation_Frederick_1930.htm",
+      "geography": "United States",
+      "accessed": "2026-12-04",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "search-result-only",
+      "summary": "Search snippets state that in August 1930 the National Conference of Commissioners on Uniform State Laws, meeting in Chicago, finally approved a Uniform Firearms Act that had been before it for several years, and that the article prints the draft. A separate law-review footnote seen in search results cites 'The Uniform Firearms Act (1926)' in the American Bar Association Journal.",
+      "reliability": "Frederick was a contemporary participant in drafting firearms legislation; a period source.",
+      "limitations": "Not read: the reprint site and the journal archive were blocked. The 1926 draft's content is therefore unverified."
+    },
+    {
+      "id": "SRC-ARM-026",
+      "authorOrInstitution": "Northwestern University Libraries / Leigh B. Bienen",
+      "title": "Homicide in Chicago 1870-1930 (online archive and dataset, doi:10.21985/N2HB3R)",
+      "publicationDate": null,
+      "publicationDateNote": "Web resource, continually updated.",
+      "locator": null,
+      "url": "https://homicide.northwestern.edu/",
+      "geography": "Chicago",
+      "accessed": "2026-12-04",
+      "sourceType": "archival-finding-aid",
+      "accessLevel": "catalog-record-only",
+      "summary": "Archive of the Chicago Police Department homicide record index (about 11,000 homicides, 1870-1930) with database search, scans and dataset. A study using it (seen only in search results) reports the Chicago gun-homicide rate rising through the 1920s to a peak in 1928.",
+      "reliability": "Scholarly archive built from police ledgers.",
+      "limitations": "Only the home page and its research guide were read; the database was not queried (the site disallows automated access) and the dataset download was refused. No weapon counts are taken from it."
+    },
+    {
+      "id": "SRC-ARM-027",
+      "authorOrInstitution": "Aevor research repository",
+      "title": "Research pass 05: Everyday economics and civic life (research/history/great-lakes-1927/research-pass-05-everyday-economics.md)",
+      "publicationDate": "2026-11-30",
+      "locator": null,
+      "url": null,
+      "archivalId": "research/history/great-lakes-1927/research-pass-05-everyday-economics.md",
+      "geography": "Chicago",
+      "accessed": "2026-12-04",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "summary": "Wage register: Chicago Hay and Grain Teamsters Local 732 contract scales agreed August 28, 1926 and published February 1927: $37.50 to $46 a week depending on vehicle; notes that $1 equals about 2.2-2.7% of these weekly scales and that contract scales are not actual earnings.",
+      "reliability": "Repository research with its own cited primary sources (Monthly Labor Review, BLS Bulletin 464).",
+      "limitations": "Union contract scales for one trade; not representative of non-union, women's or Black workers' earnings; continued validity through 1927 unverified (pass 05's own qualification)."
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EQ-ARM-0001",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Handguns (revolvers and pistols) in Chicago, 1927",
+      "category": "firearms",
+      "subcategory": "revolvers",
+      "description": "Firearms of a size which may be concealed on the person: revolvers, semiautomatic ('automatic') pistols, derringers and single-shot pistols. In 1927 Chicago they were the firearms most tied to street crime and to police and guard work, and the most heavily regulated: Illinois law forbade carrying them concealed and selling them to aliens and minors, Chicago had a purchase-permit ordinance from 1914, and from May 1927 they could no longer be sent to private buyers through the U.S. mails.",
+      "introduction": {
+        "date": null,
+        "note": "Class long predates 1927; no single introduction date."
+      },
+      "alternativeNames": [
+        "pistols",
+        "revolvers",
+        "side arms"
+      ],
+      "periodTerminology": [
+        "revolver",
+        "automatic",
+        "automatic pistol",
+        "gat (slang, attested later; unverified for 1927)",
+        "fire-arm of a size which may be concealed upon the person"
+      ],
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Home possession was preserved by s. 7 of the 1925 Illinois act; carrying was the offence. New York (Sullivan Law) required a licence even to possess.",
+        "basis": "Classified by legal position. Illinois statute (SRC-ARM-009, SRC-ARM-010) and Chicago ordinance (SRC-ARM-011) restricted carrying, sale and purchase. Prevalence is recorded separately: the Illinois Crime Survey reports 1,358 (1926) and 1,710 (1927) Chicago municipal court prosecutions for carrying concealed firearms and calls the practice prevalent (SRC-ARM-008)."
+      },
+      "typicalOwners": [
+        "police officers and detectives",
+        "private watchmen and guards",
+        "bank and express messengers",
+        "bank tellers in rural Illinois",
+        "storekeepers and householders (home or business possession)",
+        "veterans",
+        "members of criminal organizations"
+      ],
+      "occupationalAssociations": [
+        "police",
+        "sheriff's deputies",
+        "watchmen",
+        "bank and express messengers",
+        "game wardens",
+        "National Guard officers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "retail-store",
+        "mail-order",
+        "secondhand",
+        "pawnshop",
+        "employer-issued",
+        "government-issued",
+        "inherited"
+      ],
+      "socialAssociations": "Respectable ownership was framed as occupational (police, watchmen, messengers) or protective of home and shop; carrying on the street was associated in the press and the Crime Survey with gangs. The 1925 ban on sales to aliens bore on Chicago's large non-citizen immigrant population.",
+      "legalConsiderations": "Illinois 1925 deadly weapons act (Laws 1925, p. 339, in force July 3, 1925): no carrying concealed on or about the person of a pistol, revolver or other firearm, except named officers and certain employments (s. 4); retail sales of concealable firearms registered (s. 2); no sale of concealable firearms to aliens or minors under 18 (s. 3); penalty up to $300 and/or a year (s. 5); felony for certain ex-convicts within five years (s. 6); the right to keep a firearm reasonably necessary for protection of home or place of business preserved (s. 7). Chicago ordinance of May 11, 1914 required a dealer licence and a police purchase permit for any weapon that can be concealed on the person (continuity to 1927 not verified). Federal Act of February 8, 1927 (effective May 9, 1927, computed) made concealable firearms nonmailable except to officials and between the trade.",
+      "documentedUse": "Concealed-carry prosecutions in Chicago: 1,358 in 1926 and 1,710 in 1927 (SRC-ARM-008). Shooting was the means in 63.68% of Cook County murders in 1926 and 61.84% in 1927 (SRC-ARM-008); the survey does not split shootings by gun type.",
+      "misconceptions": [
+        "That anyone could order a pistol by mail from Sears in the 1920s: Sears's 1923 catalog limited handgun sales to officials and messengers with a permit or recommendation, and the Montgomery Ward catalogs of 1925-27 searched here list no handguns.",
+        "That 1920s Chicago had no gun laws: state law banned concealed carrying and sales to aliens and minors, and a city ordinance (1914) required a purchase permit."
+      ],
+      "narrativeRelevance": "Legal friction is a scene engine: a revolver at home is lawful, the same revolver in a coat pocket on Halsted Street is an arrestable offence, and a non-citizen cannot lawfully buy one at all.",
+      "gameDesignNotes": "Proposal: treat a carried handgun as creating legal exposure (a narrative consequence) rather than as a stat package; see game-design-implications/firearms.md.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-009",
+          "locator": "opinion",
+          "supports": "Contents of the 1925 Illinois deadly weapons act; Chicago conviction for carrying a loaded revolver."
+        },
+        {
+          "sourceId": "SRC-ARM-010",
+          "locator": null,
+          "supports": "Wording of s. 4 of the 1925 act; Chicago arrest with a Colt .32 automatic pistol and Colt .38 revolver, 1925."
+        },
+        {
+          "sourceId": "SRC-ARM-011",
+          "locator": "pp. 186-187",
+          "supports": "Chicago dealer licence and police purchase permit ordinance of 1914."
+        },
+        {
+          "sourceId": "SRC-ARM-008",
+          "locator": "pp. 593, 608",
+          "supports": "Prosecution counts; 'the practice of carrying concealed firearms is prevalent in Chicago'; the pistol among the weapons that made Chicago infamous."
+        },
+        {
+          "sourceId": "SRC-ARM-001",
+          "locator": null,
+          "supports": "Federal mailing restriction from 1927."
+        },
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "Sears sold handguns only to officials and messengers with a permit or recommendation (1923)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were the 1914 dealer-licence and purchase-permit sections carried into the Chicago Municipal Code of 1922 and enforced in 1927?",
+        "How did Chicago 'gun toting' permits signed by justices of the peace (Illinois Crime Survey) relate to the 1925 act, which per Borgeson lists exempt officers and employments rather than a permit system?",
+        "How many handguns were registered or sold in Chicago in 1926-27? Police department annual reports were not reached."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0002",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Police-service .38 double-action revolver",
+      "category": "firearms",
+      "subcategory": "revolvers",
+      "description": "Medium-frame, six-shot, double-action revolver with a swing-out cylinder, usually in .38 calibre, with a 4- to 6-inch barrel, blued or nickel finish and wood or hard-rubber grips. The standard pattern sold to American police and watchmen in the 1920s; Colt's Police Positive Special and Army Special and Smith & Wesson's Military & Police were the best-known makes.",
+      "introduction": {
+        "date": "1923",
+        "note": "Earliest date in the sources read (Sears 1923 lists the Colt Police Positive Special for policemen and officers). Manufacturers' introduction dates (before 1910) were not verified in this pass."
+      },
+      "alternativeNames": [
+        "police revolver",
+        "service revolver",
+        ".38 Special revolver"
+      ],
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Ordinary civilians could own one at home; carrying required an officer's status or an exempt employment under Illinois law.",
+        "basis": "Sold through police and sporting-goods channels to officers and licensed persons (SRC-ARM-002); accessories for these models were stocked by the leading jobber in 1925 (SRC-ARM-007); a Colt .38 revolver was seized in Chicago in 1925 (SRC-ARM-010)."
+      },
+      "manufacturers": [
+        {
+          "name": "Colt's Patent Fire Arms Manufacturing Co., Hartford, Connecticut",
+          "note": "Police Positive, Police Positive Special, Army Special, Officer's Model",
+          "sourceIds": [
+            "SRC-ARM-002",
+            "SRC-ARM-007"
+          ]
+        },
+        {
+          "name": "Smith & Wesson, Springfield, Massachusetts",
+          "note": "Military & Police (.38)",
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "representativeExamples": [
+        {
+          "name": "Colt Police Positive Special",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-002",
+            "SRC-ARM-007"
+          ]
+        },
+        {
+          "name": "Smith & Wesson .38 Military & Police",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "materials": [
+        "blued or nickel-plated steel",
+        "walnut or hard rubber grips (pearl grips sold as extras)"
+      ],
+      "construction": "Double-action revolver, six-shot swing-out cylinder (museum-label level).",
+      "typicalOwners": [
+        "city police patrolmen and detectives",
+        "sheriff's deputies",
+        "private watchmen",
+        "bank and express messengers"
+      ],
+      "occupationalAssociations": [
+        "police",
+        "watchmen",
+        "express messengers",
+        "bank messengers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "employer-issued",
+        "secondhand"
+      ],
+      "legalConsiderations": "Carrying lawful for officers and exempt employments under the 1925 Illinois act; see EQ-ARM-0001.",
+      "culturalConsiderations": "The revolver, not the automatic, was the police norm in American catalogs of the period.",
+      "misconceptions": [
+        "'Every detective carried a .45': the catalog evidence ties police and detectives to .38 revolvers and .32 pocket automatics; the .45 automatic was the Army's pistol."
+      ],
+      "narrativeRelevance": "The default police and watchman's weapon; its presence marks someone as police, guard or someone imitating them.",
+      "gameDesignNotes": "Proposal: no explicit mechanical representation beyond 'armed'; social signal (police) matters more.",
+      "artworkBrief": "Plain blued revolver with a round-butt or square-butt wooden grip, 4-6 inch barrel, carried in a brown leather belt holster with a flap or open top; worn under a uniform coat or on a plainclothes officer's hip. No maker's marks.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": "police goods page",
+          "supports": "Colt Police Positive Special listed; handguns sold to policemen, sheriffs, marshals, messengers and militia officers."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "pp. 48, 53 of price list",
+          "supports": "Holsters and grips listed for Smith & Wesson Military & Police and Colt Police Positive, Police Positive Special and Army Special."
+        },
+        {
+          "sourceId": "SRC-ARM-010",
+          "locator": null,
+          "supports": "'one Colt's revolver, .38 caliber' in a Chicago concealed-weapons case, August 1925."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What sidearm did the Chicago Police Department issue or require in 1927, and did officers buy their own?",
+        "Retail price of a Colt or Smith & Wesson police revolver in Chicago in 1927 (the Stoeger catalog pages for American revolvers were not in the OCR)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0003",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Colt Police Positive Special revolver",
+      "category": "firearms",
+      "subcategory": "revolvers",
+      "description": "Colt's six-shot double-action revolver built for police sale; .38 calibre on the Police Positive frame lengthened for longer cartridges. Listed by Sears in 1923 in the restricted handgun section for officers.",
+      "introduction": {
+        "date": "1923",
+        "note": "Earliest date in the sources read; manufacturer's introduction date not verified."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Sears to officers and messengers with a permit or recommendation (SRC-ARM-002); accessories stocked by Stoeger in 1925 (SRC-ARM-007). No Chicago-specific listing read."
+      },
+      "manufacturers": [
+        {
+          "name": "Colt's Patent Fire Arms Manufacturing Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-002"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "police officers",
+        "watchmen",
+        "messengers"
+      ],
+      "occupationalAssociations": [
+        "police"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "employer-issued"
+      ],
+      "legalConsiderations": "As EQ-ARM-0001.",
+      "artworkBrief": "Compact blued revolver, slim barrel about four inches, chequered dark grip; generic, no logo.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "Listed as 'Colt's Police Positive Special', double action, six-shot."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list p. 48",
+          "supports": "Pearl stocks offered for the Police Positive Special."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price in 1926-27 (not attributable in the Sears 1923 OCR)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0004",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Smith & Wesson .38 Military & Police revolver",
+      "category": "firearms",
+      "subcategory": "revolvers",
+      "description": "Smith & Wesson's medium-frame six-shot double-action .38 revolver, the firm's main police and service model; holsters and grips for it were catalogued by the leading arms jobber in 1925.",
+      "introduction": {
+        "date": "1925",
+        "note": "Earliest date in the sources read (accessories listed by Stoeger). Manufacturer's introduction date not verified."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Only accessory listings were read (SRC-ARM-007); the model's existence and trade circulation in 1925 follow from them. Chicago availability inferred from national distribution."
+      },
+      "manufacturers": [
+        {
+          "name": "Smith & Wesson, Springfield, Massachusetts",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "police officers",
+        "guards"
+      ],
+      "occupationalAssociations": [
+        "police"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "employer-issued"
+      ],
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list pp. 48, 53",
+          "supports": "'M. & P. 38' pearl stocks and Military and Police holsters in 4-, 5- and 6-inch lengths."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Retail price and police adoption in Chicago, not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0005",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Inexpensive pocket revolver",
+      "category": "firearms",
+      "subcategory": "revolvers",
+      "description": "Small, cheap double-action revolver in .22, .32 or .38 (short) calibre with a 2- to 6-inch barrel, often nickel-plated, with a hinged or solid frame, sometimes 'hammerless' (enclosed hammer). Made in large numbers by Iver Johnson, Harrington & Richardson and others and sold through hardware and sporting-goods stores. List prices in 1925 ran from about $5.50 to $16.",
+      "introduction": {
+        "date": null,
+        "note": "Type established well before 1927; no single date."
+      },
+      "alternativeNames": [
+        "pocket revolver",
+        "bulldog revolver (period trade term for short heavy revolvers; not verified in sources read)",
+        "hammerless revolver"
+      ],
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Cheap enough to be within reach of a wage earner (about one-seventh of a teamster's weekly contract scale for the cheapest H&R).",
+        "basis": "Legal position: concealable firearm under the 1925 Illinois act and the 1914 Chicago ordinance. Market: cheap list prices in the New York jobber's 1925 sheet (SRC-ARM-007); a 1919 Chicago arrest followed the purchase of ten revolvers in a hardware store (SRC-ARM-008)."
+      },
+      "manufacturers": [
+        {
+          "name": "Iver Johnson's Arms & Cycle Works, Fitchburg, Massachusetts",
+          "note": "hammer and hammerless models",
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        },
+        {
+          "name": "Harrington & Richardson Arms Co., Worcester, Massachusetts",
+          "note": "American Double Action, Young America, Premier, Automatic Ejecting, Hammerless, 'Baby' .22",
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "materials": [
+        "nickel-plated or blued steel",
+        "hard rubber grips",
+        "walnut grips (option)"
+      ],
+      "typicalOwners": [
+        "householders and shopkeepers",
+        "night workers",
+        "people carrying unlawfully"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "specialist-dealer",
+        "secondhand",
+        "pawnshop",
+        "mail-order"
+      ],
+      "socialAssociations": "Cheap, plated, small: the 'bedside drawer' and 'shop till' gun of working- and lower-middle-class households, and the commonest weapon of the opportunist.",
+      "legalConsiderations": "As EQ-ARM-0001; sale to aliens and minors under 18 barred by the 1925 Illinois act.",
+      "narrativeRelevance": "The revolver an ordinary character might plausibly own or find in a drawer or pawnshop.",
+      "gameDesignNotes": "Proposal: represent as 'a cheap revolver' with no statistics; its cheapness and plating are visual and social cues.",
+      "artworkBrief": "Small nickel-plated revolver with a short barrel and black hard-rubber grip, slightly worn at the edges; rests in a drawer with a box of cartridges and a handkerchief.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list pp. 45-47",
+          "supports": "H. & R. 'American Double Action' and 'Young America' $5.50-6.50 list; H. & R. Premier $11.00-12.50; Iver Johnson hammer and hammerless models $13.35-16.10 list."
+        },
+        {
+          "sourceId": "SRC-ARM-008",
+          "locator": "p. 945",
+          "supports": "Ten revolvers bought at a Chicago hardware store, 1919."
+        },
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "Sears lists a small double-action revolver 'suitable for pocket carrying' (1923), sold only to entitled persons."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago retail prices for these revolvers in 1927.",
+        "Share of such revolvers among weapons seized by Chicago police (Crime Survey does not break down)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0006",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Iver Johnson safety hammerless revolver",
+      "category": "firearms",
+      "subcategory": "revolvers",
+      "description": "Iver Johnson's small double-action revolver with an enclosed hammer, in .22, .32 or .38 calibre and 3- to 6-inch barrels, nickel or blue. Listed at $13.50 to $15.00 (list) by Stoeger in 1925, with walnut-grip and 'perfect grip' variants up to $16.10.",
+      "introduction": {
+        "date": "1925",
+        "note": "Earliest date in the sources read; manufacturer's introduction date not verified."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National trade listing (SRC-ARM-007). Legal restrictions as EQ-ARM-0001 apply to purchase and carrying in Chicago."
+      },
+      "manufacturers": [
+        {
+          "name": "Iver Johnson's Arms & Cycle Works",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "specialist-dealer",
+        "secondhand"
+      ],
+      "legalConsiderations": "As EQ-ARM-0001.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list p. 45",
+          "supports": "'Hammerless Model, I. J.' price lines."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0007",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Harrington & Richardson low-priced revolvers",
+      "category": "firearms",
+      "subcategory": "revolvers",
+      "description": "Harrington & Richardson's range of cheap revolvers: the 'American Double Action' and 'Young America' ($5.50-6.50 list in 1925), Models 1904, 1905 and 1906 ($6.25-7.25), and the better 'Premier', 'Automatic Ejecting' and 'Hammerless' ($11.00-13.50).",
+      "introduction": {
+        "date": "1925",
+        "note": "Earliest date in the sources read; individual models carry earlier model-year names (e.g. 'Model 1904')."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National trade listing (SRC-ARM-007)."
+      },
+      "manufacturers": [
+        {
+          "name": "Harrington & Richardson Arms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "specialist-dealer",
+        "secondhand",
+        "pawnshop"
+      ],
+      "legalConsiderations": "As EQ-ARM-0001.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list pp. 46-47",
+          "supports": "Model names and wholesale/list prices."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0008",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Large-frame revolver (.44 and .45)",
+      "category": "firearms",
+      "subcategory": "revolvers",
+      "description": "Heavy six-shot revolvers in .44 or .45 calibre with 5- to 7 1/2-inch barrels: Colt New Service (U.S. Army Model 1917 in wartime form), Smith & Wesson .44 Hand Ejector, and the older single-action Colt. Used by the Army, some police and outdoorsmen; bulky for concealment.",
+      "introduction": {
+        "date": "1925",
+        "note": "Earliest date in the sources read (accessories listed). Earlier introduction not verified."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Accessories catalogued by the jobber (SRC-ARM-007). No Chicago-specific evidence read."
+      },
+      "manufacturers": [
+        {
+          "name": "Colt's Patent Fire Arms Manufacturing Co.",
+          "note": "New Service",
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        },
+        {
+          "name": "Smith & Wesson",
+          "note": ".44 Hand Ejector",
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "veterans",
+        "outdoorsmen and ranchers (outside Chicago)",
+        "some police"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "secondhand",
+        "inherited",
+        "military-surplus"
+      ],
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list pp. 48, 53",
+          "supports": "Holsters for 'Colt New Service or Single Action, 7 1/2 inches' and grips for New Service and S. & W. .44 Hand Ejector."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were surplus Model 1917 revolvers sold to civilians before 1927?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0009",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pocket semiautomatic pistol (.25, .32, .380)",
+      "category": "firearms",
+      "subcategory": "semiautomatic-pistols",
+      "description": "Flat, compact self-loading pistols fed from a magazine in the grip, in .25, .32 or .380 calibre: Colt's pocket automatics and imported Mauser, Walther, Ortgies and Spanish makes. In the 1920s called 'automatics'. Easier to conceal than a revolver and marketed to detectives and for 'defense'.",
+      "introduction": {
+        "date": "1923",
+        "note": "Earliest date in the sources read (Sears 1923 lists Colt .25 and .32 automatics). Earlier introduction not verified."
+      },
+      "alternativeNames": [
+        "automatic",
+        "vest-pocket automatic",
+        "self-loader"
+      ],
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Legal position as EQ-ARM-0001. Prevalence: a Colt .32 automatic was seized in Chicago in 1925 (SRC-ARM-010); rural Illinois bank tellers carried 'revolvers and automatic pistols' (SRC-ARM-008); importer's listings (SRC-ARM-007)."
+      },
+      "manufacturers": [
+        {
+          "name": "Colt's Patent Fire Arms Manufacturing Co.",
+          "note": ".25, .32 and .380 pocket models",
+          "sourceIds": [
+            "SRC-ARM-002",
+            "SRC-ARM-007"
+          ]
+        },
+        {
+          "name": "Waffenfabrik Mauser, Oberndorf, Germany",
+          "note": ".25 and .32 pocket models, imported by Stoeger",
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "detectives",
+        "businessmen",
+        "bank tellers and officers",
+        "gang members"
+      ],
+      "occupationalAssociations": [
+        "detectives",
+        "bank staff"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "import",
+        "secondhand",
+        "mail-order"
+      ],
+      "legalConsiderations": "As EQ-ARM-0001.",
+      "culturalConsiderations": "'Automatic' was the period word for a self-loading pistol and did not mean fully automatic fire.",
+      "misconceptions": [
+        "'Automatic' in 1920s texts means self-loading, not machine-gun fire."
+      ],
+      "artworkBrief": "Slim, flat blued pistol about the size of a hand, smooth slide, small chequered grips; drawn from a vest or overcoat pocket. Generic, no markings.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "Colt .25 and .32 automatics listed; the .32 'popular with detectives and other officers of the law'."
+        },
+        {
+          "sourceId": "SRC-ARM-010",
+          "locator": null,
+          "supports": "'one automatic Colt's pistol, .32 caliber, loaded', Chicago, 1925."
+        },
+        {
+          "sourceId": "SRC-ARM-008",
+          "locator": "p. 341",
+          "supports": "Bank tellers and officers 'accustomed to carrying revolvers and automatic pistols on their persons'."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "pp. 14-17; cartridge list",
+          "supports": "Mauser pocket models in .25 and .32 'a compact, accurate, safe, and true weapon of defense'; imported Ortgies and Browning cartridges."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Relative frequency of automatics versus revolvers among Chicago weapons seizures, 1926-27."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0010",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Colt .32 pocket automatic pistol",
+      "category": "firearms",
+      "subcategory": "semiautomatic-pistols",
+      "description": "Colt's .32-calibre hammerless pocket automatic, eight shots, with grip safety, about 6 3/4 inches long and 23 ounces as read in the Sears 1923 OCR. Sears described it as 'popular with detectives and other officers of the law'.",
+      "introduction": {
+        "date": "1923",
+        "note": "Earliest date in the sources read; manufacturer's introduction date not verified."
+      },
+      "alternativeNames": [
+        "Colt Pocket Model .32"
+      ],
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Seized in a Chicago concealed-weapons case in 1925 (SRC-ARM-010); restricted sale by Sears (SRC-ARM-002)."
+      },
+      "manufacturers": [
+        {
+          "name": "Colt's Patent Fire Arms Manufacturing Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-002"
+          ]
+        }
+      ],
+      "dimensions": "About 6 3/4 in. long (Sears 1923, OCR, unchecked).",
+      "typicalOwners": [
+        "detectives",
+        "businessmen"
+      ],
+      "occupationalAssociations": [
+        "detectives",
+        "police"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "secondhand"
+      ],
+      "legalConsiderations": "As EQ-ARM-0001.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": "police goods page",
+          "supports": "Description and detective association."
+        },
+        {
+          "sourceId": "SRC-ARM-010",
+          "locator": null,
+          "supports": "Chicago case, 1925."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list pp. 48, 53",
+          "supports": "Holsters and grips for 'Colt's Auto, 32 Caliber'."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0011",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Colt .45 automatic pistol (U.S. Model of 1911, Government Model)",
+      "category": "firearms",
+      "subcategory": "semiautomatic-pistols",
+      "description": "Large self-loading pistol in .45 calibre adopted by the U.S. Army; made by Colt and, from 1913 to 1917, by Springfield Armory. Sold commercially by Colt and listed by Sears in 1923 as 'the automatic adopted by the United States'. Familiar to many veterans of 1917-18.",
+      "introduction": {
+        "date": "1913",
+        "note": "Springfield Armory production documented 1913-1917; the designation 'Model of 1911' implies adoption in 1911 (inference)."
+      },
+      "alternativeNames": [
+        "Government Model",
+        "Colt .45 automatic",
+        "M1911"
+      ],
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Many Chicago veterans of 1917-18 had used one; private ownership through commercial sale or retained items is not quantified.",
+        "basis": "Commercial sale listed by Sears 1923 (restricted to entitled buyers) and accessories by Stoeger 1925; issued to the Army (SRC-ARM-021). No Chicago listing read."
+      },
+      "manufacturers": [
+        {
+          "name": "Colt's Patent Fire Arms Manufacturing Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-002"
+          ]
+        },
+        {
+          "name": "Springfield Armory (U.S. government)",
+          "note": "1913-1917",
+          "sourceIds": [
+            "SRC-ARM-021"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "Army officers and soldiers",
+        "veterans",
+        "some police"
+      ],
+      "occupationalAssociations": [
+        "military",
+        "National Guard"
+      ],
+      "acquisitionChannels": [
+        "government-issued",
+        "specialist-dealer",
+        "secondhand",
+        "military-surplus"
+      ],
+      "legalConsiderations": "As EQ-ARM-0001; National Guard officers could receive handguns by mail after May 1927 under the federal act's proviso.",
+      "misconceptions": [
+        "That the .45 automatic was the standard detective's gun: the period catalog evidence associates detectives with .32 automatics and .38 revolvers."
+      ],
+      "artworkBrief": "Large, squared-off blued pistol with a long slide and chequered walnut grips, lanyard loop at the butt; in a brown leather flap holster on a web or leather belt. Generic, no markings.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-021",
+          "locator": null,
+          "supports": "Springfield Armory made U.S. M1911 pistols 1913-1917."
+        },
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "45-calibre Colt automatic listed as the automatic adopted by the United States."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list pp. 48, 53",
+          "supports": "'Military Colt's Auto., 45 Cal.' holsters and 'Auto Military .45' grips."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago police or detectives carry .45 automatics in any number in 1927?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0012",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Luger (Parabellum) automatic pistol, imported",
+      "category": "firearms",
+      "subcategory": "semiautomatic-pistols",
+      "description": "German self-loading pistol in 7.65 mm or 9 mm with a distinctive raked grip and toggle action, sold in barrel lengths from 3 3/4 to 12 3/4 inches. Stoeger of New York, its sole authorized U.S. importer, listed it from $35.00 in 1925 and offered shoulder stocks and long barrels. Many came home as war souvenirs.",
+      "introduction": {
+        "date": "1900",
+        "circa": true,
+        "note": "Stoeger says the Luger 'has been used all over the world since 1900' (seller's claim)."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Importer's claim of popularity with 'motorcycle policemen' is advertising.",
+        "basis": "Sold by a New York importer by mail and to the trade (SRC-ARM-007); Chicago availability inferred from national distribution."
+      },
+      "manufacturers": [
+        {
+          "name": "German manufacturers (imported by A. F. Stoeger, Inc.)",
+          "note": "maker not named in OCR read",
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "veterans (souvenirs)",
+        "collectors and target shooters"
+      ],
+      "acquisitionChannels": [
+        "import",
+        "specialist-dealer",
+        "secondhand",
+        "inherited",
+        "mail-order"
+      ],
+      "legalConsiderations": "As EQ-ARM-0001.",
+      "culturalConsiderations": "A recognized war trophy; owning one could signal overseas service.",
+      "artworkBrief": "Slender pistol with a sharply angled grip and a jointed top mechanism, dark blue finish with straw-coloured small parts; kept in a drawer with a veteran's discharge papers.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "pp. 18-20",
+          "supports": "Description, claims of military and police use, price list $35.00-48.00."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many war-souvenir Lugers were in private hands in Chicago?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0013",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Mauser 7.63 mm self-loading pistol with holster-stock",
+      "category": "firearms",
+      "subcategory": "semiautomatic-pistols",
+      "description": "Large German self-loading pistol with the magazine ahead of the trigger and a wooden holster that doubled as a shoulder stock. Stoeger sold parts, leather carriers and shoulder straps for the 'Mauser wooden holster pistol and carabine' in 1925.",
+      "introduction": {
+        "date": "1925",
+        "note": "Earliest date in the sources read; earlier introduction not verified."
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Only parts and accessory listings were read (SRC-ARM-007)."
+      },
+      "manufacturers": [
+        {
+          "name": "Waffenfabrik Mauser, Oberndorf",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "import",
+        "specialist-dealer",
+        "secondhand"
+      ],
+      "legalConsiderations": "As EQ-ARM-0001.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "pp. 14-16; holster page",
+          "supports": "Parts list for 7.63 mm Mauser pistol; carrier and shoulder strap for the 'wooden holster pistol'."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price of the pistol itself in 1925-27."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0014",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Target pistol (single-shot and .22 automatic)",
+      "category": "firearms",
+      "subcategory": "semiautomatic-pistols",
+      "description": "Pistols made for formal target shooting: long-barrelled single-shot European match pistols (Buchel 'William Tell' and 'Luna', $87.50-92.50 in 1925) and .22 automatic target pistols (Walther, $32.50). Owned by club and match shooters.",
+      "introduction": {
+        "date": "1925",
+        "note": "Earliest date in the sources read."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Imported and sold to target shooters (SRC-ARM-007)."
+      },
+      "typicalOwners": [
+        "members of pistol and rifle clubs"
+      ],
+      "acquisitionChannels": [
+        "import",
+        "specialist-dealer"
+      ],
+      "legalConsiderations": "Concealable firearms in law regardless of purpose; see EQ-ARM-0001.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "front pages",
+          "supports": "Buchel and Walther target pistols, descriptions and prices."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago pistol clubs and ranges in 1927 (licensed shooting galleries and clubs were exempt from the city's discharge ban, SRC-ARM-013)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0015",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": ".22 rimfire small-game and boy's rifle",
+      "category": "firearms",
+      "subcategory": "sporting-rifles",
+      "description": "Light, inexpensive .22-calibre rifles, mostly single-shot, many 'takedown' (separating into two pieces for a case), weighing 2 1/2 to 5 pounds, for small game, pests and target practice. Montgomery Ward listed at least eight models in spring 1927 (Stevens Junior, Little Scout, Crackshot and Favorite; Hamilton; Page-Lewis Model D; Premier), at prices from a few dollars.",
+      "introduction": {
+        "date": null,
+        "note": "Type long predates 1927."
+      },
+      "alternativeNames": [
+        "twenty-two",
+        "boy's rifle",
+        "takedown rifle"
+      ],
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Common in farm and small-town Illinois, Indiana and Wisconsin; in Chicago mostly kept for trips out of the city or club shooting.",
+        "basis": "Many cheap models in the 1927 national catalog (SRC-ARM-004). Common in rural households; urban Chicago use limited by the city's ban on discharging firearms except at licensed galleries and clubs (SRC-ARM-013)."
+      },
+      "manufacturers": [
+        {
+          "name": "J. Stevens Arms Co., Chicopee Falls, Massachusetts",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-004"
+          ]
+        },
+        {
+          "name": "Hamilton Rifle Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-004"
+          ]
+        },
+        {
+          "name": "Page-Lewis Arms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-004"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "farm families",
+        "boys and young men",
+        "rural residents"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "secondhand",
+        "inherited"
+      ],
+      "socialAssociations": "A boy's first gun and a farm tool; ordinary and unremarkable in rural life.",
+      "legalConsiderations": "Not concealable; not covered by the 1927 mailing ban. Chicago: no sale to minors, no discharge in the city except licensed premises (1905 code).",
+      "gameDesignNotes": "Proposal: no explicit mechanical representation; a rural background implies familiarity.",
+      "artworkBrief": "Short, light rifle with a plain dark wood stock and a thin round barrel, leaning by a farmhouse door or broken down in a canvas case.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": null,
+          "supports": "Models, weights, 'suitable for rabbits, birds and small game'."
+        },
+        {
+          "sourceId": "SRC-ARM-013",
+          "locator": "ss. 882-883",
+          "supports": "Chicago discharge prohibition and minor-sales ban (1905 code)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Was the 1905 Chicago ban on selling guns to minors carried forward unchanged to 1927?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0016",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Winchester slide-action .22 repeating rifle (Models 1890 and 1906)",
+      "category": "firearms",
+      "subcategory": "sporting-rifles",
+      "description": "Winchester's pump-action .22 repeaters with tubular magazines, listed in the Montgomery Ward spring 1927 catalog at $20.65 (OCR reading), the Model 1890 for one length of .22 cartridge and the Model 1906 handling short, long and long rifle. Popular gallery and small-game rifles.",
+      "introduction": {
+        "date": "1927",
+        "note": "Date of the source read; model names indicate earlier introduction (1890, 1906), not verified."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Listed in the 1927 national catalog (SRC-ARM-004)."
+      },
+      "manufacturers": [
+        {
+          "name": "Winchester Repeating Arms Co., New Haven, Connecticut",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-004"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "secondhand"
+      ],
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": null,
+          "supports": "Listings and price."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Check the page image for the $20.65 price."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0017",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Remington Model 24 autoloading .22 rifle",
+      "category": "firearms",
+      "subcategory": "sporting-rifles",
+      "description": "Remington's takedown self-loading .22 rifle on Browning patents, offered in versions for .22 short (15-shot magazine) or .22 long rifle (10-shot). Montgomery Ward's 1927 copy called it new and 'the first rifle to successfully handle .22 short rimfire cartridges'.",
+      "introduction": {
+        "date": "1927",
+        "note": "Described as new in the spring 1927 catalog; actual introduction date not verified."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Listed in the 1927 national catalog (SRC-ARM-004)."
+      },
+      "manufacturers": [
+        {
+          "name": "Remington Arms Co.",
+          "note": "Browning patents",
+          "sourceIds": [
+            "SRC-ARM-004"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": null,
+          "supports": "Description, magazine capacities, 'new'."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price (not legible in OCR)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0018",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Centerfire hunting rifle (lever and bolt action)",
+      "category": "firearms",
+      "subcategory": "sporting-rifles",
+      "description": "Repeating rifles for deer and larger game in calibres such as .30-30, .32 Winchester Special, .250-3000 and .300 Savage, .25-35 and .38-55: lever actions from Winchester, Marlin and Savage, slide and autoloading Remingtons, and bolt-action sporters. Cartridge tables in Sears (1923) and the Montgomery Ward index (1927) show the range sold by mail.",
+      "introduction": {
+        "date": null,
+        "note": "Type long predates 1927."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Hunters travelled from Chicago to Wisconsin, Michigan and Minnesota for deer; ownership concentrated among hunters and rural residents.",
+        "basis": "Mail-order cartridge and rifle listings (SRC-ARM-002, SRC-ARM-004, SRC-ARM-006)."
+      },
+      "manufacturers": [
+        {
+          "name": "Winchester Repeating Arms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-002"
+          ]
+        },
+        {
+          "name": "Savage Arms Corp., Utica, New York",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-002",
+            "SRC-ARM-006"
+          ]
+        },
+        {
+          "name": "Marlin Firearms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-006"
+          ]
+        },
+        {
+          "name": "Remington Arms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-004"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "deer hunters",
+        "rural residents",
+        "sportsmen's club members"
+      ],
+      "occupationalAssociations": [
+        "hunting guides (outside Chicago)",
+        "game wardens"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "specialist-dealer",
+        "secondhand",
+        "inherited"
+      ],
+      "legalConsiderations": "Not concealable; outside the 1927 mailing ban and the Illinois concealed-carry section; game laws applied to hunting (not researched here).",
+      "artworkBrief": "Lever-action rifle with a straight-grip walnut stock, a loop lever under the action and a tubular magazine under the barrel; carried in a fleece-lined canvas case to the train.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "Cartridge tables for .22 Hi-Power, .25-35, .30-30, .250-3000 and .300 Savage, .32 Winchester Special, .38-55 and others."
+        },
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": null,
+          "supports": "Index lists Savage, Winchester, Remington and Stevens rifles."
+        },
+        {
+          "sourceId": "SRC-ARM-006",
+          "locator": null,
+          "supports": "Savage Model 40 bolt-action and Winchester lever-action rifles in fall 1928."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago retail prices in 1927 (Sears 1928 OCR suggests about $30 for a lever-action, not attributable with confidence)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0019",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Military-pattern bolt-action rifle (surplus and sporterized)",
+      "category": "firearms",
+      "subcategory": "military-rifles",
+      "description": "Bolt-action rifles of military design and their sporting conversions: the U.S. Model 1903 (Springfield) and its .30 government cartridge, older Krag rifles, and German Mauser actions. In 1925 Stoeger warned that 'many so-called hyphenated Mauser rifles' were built by makers 'who have secured cast-off Mauser military actions', which shows that surplus actions were in commercial circulation.",
+      "introduction": {
+        "date": null,
+        "note": "Type predates 1927."
+      },
+      "alternativeNames": [
+        "Springfield",
+        "Krag",
+        "army rifle",
+        "sporterized military rifle"
+      ],
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Owned by National Guard members, rifle-club and match shooters and veterans; channels for government surplus sales to civilians in the 1920s were not verified.",
+        "basis": "Ammunition for the .30 Springfield (1906) cartridge was sold by Sears in 1923 (SRC-ARM-002); Stoeger documents surplus Mauser actions in the trade and sold Mauser sporters chambered for the U.S. 1906 cartridge (SRC-ARM-007); National Match competitions promoted civilian shooting with service rifles (SRC-ARM-021)."
+      },
+      "typicalOwners": [
+        "veterans",
+        "National Guard members",
+        "rifle club members",
+        "hunters"
+      ],
+      "occupationalAssociations": [
+        "military",
+        "National Guard"
+      ],
+      "acquisitionChannels": [
+        "military-surplus",
+        "specialist-dealer",
+        "secondhand",
+        "import"
+      ],
+      "legalConsiderations": "Not concealable; not covered by the 1927 mailing ban.",
+      "misconceptions": [
+        "That ex-army rifles were sold everywhere as cheap surplus: the channels and prices for 1927 are unverified."
+      ],
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "'.30 Springfield Rimless, 1906' cartridges listed."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "Mauser rifle pages",
+          "supports": "Warning about rifles built on cast-off Mauser military actions."
+        },
+        {
+          "sourceId": "SRC-ARM-021",
+          "locator": null,
+          "supports": "National Matches for Army, National Guard and civilian marksmen with service rifles."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Terms and prices of War Department / Director of Civilian Marksmanship sales of rifles to civilian club members in the 1920s.",
+        "Were surplus rifles sold by general retailers in Chicago in 1927?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0020",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "U.S. Rifle, Model of 1903 (Springfield)",
+      "category": "firearms",
+      "subcategory": "military-rifles",
+      "description": "The U.S. Army's bolt-action service rifle in .30 calibre (the 1906 cartridge), made at Springfield Armory and elsewhere. The standard infantry rifle of the First World War American soldier and of the National Guard in 1927.",
+      "introduction": {
+        "date": "1903",
+        "circa": true,
+        "note": "Model designation; National Match competitions from 1903 used service rifles. Exact adoption date not verified here."
+      },
+      "alternativeNames": [
+        "Springfield",
+        "'03"
+      ],
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Illinois National Guard armories in Chicago held service rifles; civilian ownership through clubs or surplus is unverified.",
+        "basis": "A military service rifle held by the Army and National Guard (SRC-ARM-021); the cartridge was sold to civilians (SRC-ARM-002); importers sold sporters for its cartridge (SRC-ARM-007)."
+      },
+      "manufacturers": [
+        {
+          "name": "Springfield Armory (U.S. government)",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-021"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "soldiers",
+        "National Guard",
+        "rifle club members"
+      ],
+      "occupationalAssociations": [
+        "military",
+        "National Guard"
+      ],
+      "acquisitionChannels": [
+        "government-issued",
+        "military-surplus",
+        "secondhand"
+      ],
+      "artworkBrief": "Long, slim military rifle with a full-length wooden stock, upper handguard and a leather sling; National Guardsmen at an armory or a veteran's rifle on wall pegs.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-021",
+          "locator": null,
+          "supports": "Springfield Armory M1903 manufacture; National Matches."
+        },
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "Cartridges for the 1906 Springfield."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": null,
+          "supports": "Mauser No. 600 chambered for the 1906 U.S. Government cartridge."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0021",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Imported Mauser sporting rifle",
+      "category": "firearms",
+      "subcategory": "sporting-rifles",
+      "description": "German Mauser bolt-action sporting rifles imported by Stoeger: models for the U.S. 1906 cartridge with cheekpiece stocks ($70.00 and $80.00), metric calibres ($55.00), large-game calibres ($115-125), and telescopic sights mounted at the factory for $75.00-82.50 extra. .22 Mauser training rifles were $29.75-45.00.",
+      "introduction": {
+        "date": "1925",
+        "note": "Date of the source read."
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "High prices relative to domestic rifles and a single importer (SRC-ARM-007)."
+      },
+      "manufacturers": [
+        {
+          "name": "Waffenfabrik Mauser, Oberndorf am Neckar",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "affluent sportsmen",
+        "big-game hunters"
+      ],
+      "acquisitionChannels": [
+        "import",
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "socialAssociations": "A prestige rifle; a mark of means and of travel to distant hunting grounds.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "Mauser rifle pages",
+          "supports": "Models and prices."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0022",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Single-barrel shotgun",
+      "category": "firearms",
+      "subcategory": "shotguns",
+      "description": "The cheapest shotgun: one barrel, usually with an exposed hammer, hinged to open for loading, in 12, 16, 20 or .410 gauge. Sold under store brands (Montgomery Ward's 'Hercules') and by makers such as Iver Johnson and Harrington & Richardson. The farm gun for crows, rabbits and pests.",
+      "introduction": {
+        "date": null,
+        "note": "Type long predates 1927."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Common on farms; in Chicago, kept by hunters and households with rural ties.",
+        "basis": "Listed in national mail-order catalogs of 1926-28 at low prices (SRC-ARM-003, SRC-ARM-006)."
+      },
+      "typicalOwners": [
+        "farmers",
+        "rural households",
+        "boys and young men"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "secondhand",
+        "inherited"
+      ],
+      "legalConsiderations": "Not concealable; outside the 1927 mailing ban; shortened examples later fell under the 1934 National Firearms Act.",
+      "gameDesignNotes": "Proposal: no explicit mechanical representation; a household or farm object.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-003",
+          "locator": null,
+          "supports": "Hercules single-barrel shotgun and other single guns listed."
+        },
+        {
+          "sourceId": "SRC-ARM-006",
+          "locator": null,
+          "supports": "Ranger store-brand guns listed (one hammer gun at $12.35 as read)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Exact 1927 mail-order price of a single-barrel shotgun (OCR attribution uncertain)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0023",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Double-barrel shotgun",
+      "category": "firearms",
+      "subcategory": "shotguns",
+      "description": "Side-by-side two-barrel shotgun, hammer or hammerless, the traditional bird and field gun. Ranged from store brands (Ward's 'Knockabout' and 'Hercules', Sears's 'Ranger') and mid-priced American makes (Fox, L. C. Smith, Lefever, Ithaca, Iver Johnson) to imported English, Belgian and German guns at $85 to $1,000.",
+      "introduction": {
+        "date": null,
+        "note": "Type long predates 1927."
+      },
+      "alternativeNames": [
+        "double gun",
+        "side-by-side",
+        "hammerless double"
+      ],
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National catalogs (SRC-ARM-003, SRC-ARM-006) and the importer's high-grade list (SRC-ARM-007)."
+      },
+      "typicalOwners": [
+        "bird hunters",
+        "farmers",
+        "trap and skeet shooters",
+        "affluent sportsmen (imported grades)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "specialist-dealer",
+        "import",
+        "secondhand",
+        "inherited"
+      ],
+      "socialAssociations": "Grade signals class: a plain store-brand double is a farm gun; an engraved imported double is a gentleman's.",
+      "artworkBrief": "Two side-by-side barrels on a straight or pistol-grip walnut stock; plain blued gun with worn finish for a farmer, an engraved silver-grey action for a wealthy sportsman. No markings.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-003",
+          "locator": null,
+          "supports": "Knockabout hammerless and Hercules hammer doubles; Fox, Lefever Nitro Special, Ithaca, L. C. Smith, Iver Johnson listed."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": null,
+          "supports": "Ithaca Field Gun ($37.50 list), Lefever Nitro Special, imported doubles and three-barrel guns $85-1,000."
+        },
+        {
+          "sourceId": "SRC-ARM-006",
+          "locator": null,
+          "supports": "Ranger double barrel, 1928."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0024",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Repeating (slide-action) shotgun",
+      "category": "firearms",
+      "subcategory": "shotguns",
+      "description": "Pump-action shotgun with a tubular magazine under the barrel, holding about six shells: Winchester's visible-hammer repeater and Model 12, Marlin, Remington and Ward's 'Western Field'. Montgomery Ward called the Western Field its most popular repeater and claimed competitors cost $45 to $60; in 1928 Sears sold a Marlin hammer repeater for $29.95 and a Winchester visible-hammer repeater for $39.95.",
+      "introduction": {
+        "date": null,
+        "note": "Type predates 1927."
+      },
+      "alternativeNames": [
+        "pump gun",
+        "repeater",
+        "trench gun (military version; not documented in sources read)"
+      ],
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Common among duck hunters around the Illinois River and Lake Calumet marshes (inferred from marketing to duck hunters; not documented locally).",
+        "basis": "National catalogs 1926-28 (SRC-ARM-003, SRC-ARM-006)."
+      },
+      "manufacturers": [
+        {
+          "name": "Winchester Repeating Arms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-006"
+          ]
+        },
+        {
+          "name": "Marlin Firearms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-006"
+          ]
+        },
+        {
+          "name": "Remington Arms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-006"
+          ]
+        },
+        {
+          "name": "Montgomery Ward & Co. (store brand 'Western Field')",
+          "note": "described as a Browning design sold only by Ward",
+          "sourceIds": [
+            "SRC-ARM-003"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "duck and upland hunters",
+        "guards",
+        "police (riot guns, not documented in sources read)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "secondhand"
+      ],
+      "artworkBrief": "Long shotgun with a ribbed sliding fore-end under the barrel and an exposed hammer on older models; plain walnut, blued steel, carried by a hunter in a canvas coat.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-003",
+          "locator": null,
+          "supports": "Western Field repeater copy: 'Six shots in ten seconds', 'most popular repeating shotgun we ever sold', competitors $45 to $60."
+        },
+        {
+          "sourceId": "SRC-ARM-006",
+          "locator": null,
+          "supports": "Marlin, Winchester and Remington repeaters with prices (1928)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Page-image check of Sears 1928 prices."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0025",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Autoloading shotgun",
+      "category": "firearms",
+      "subcategory": "shotguns",
+      "description": "Self-loading shotgun on Browning's long-recoil design: the Browning Automatic Shotgun, the Remington Model 11 and Winchester's autoloader. Expensive (the Sears 1928 page shows prices around $55 to $66, OCR attribution uncertain). A 'loaded Winchester automatic shotgun' was found in a parked car in Chicago in August 1925.",
+      "introduction": {
+        "date": "1925",
+        "note": "Earliest date in sources read for Chicago; type introduced earlier (not verified)."
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago case (SRC-ARM-010); national catalog listing (SRC-ARM-006)."
+      },
+      "manufacturers": [
+        {
+          "name": "Remington Arms Co.",
+          "note": "Model 11",
+          "sourceIds": [
+            "SRC-ARM-006"
+          ]
+        },
+        {
+          "name": "Browning (imported)",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-006"
+          ]
+        },
+        {
+          "name": "Winchester Repeating Arms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-010"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "affluent hunters",
+        "trap shooters"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-010",
+          "locator": null,
+          "supports": "'one automatic Winchester shotgun, loaded', Chicago, 1925."
+        },
+        {
+          "sourceId": "SRC-ARM-006",
+          "locator": null,
+          "supports": "Remington Model 11 'Autoloading' and Browning Automatic Shotgun listed, 1928."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0026",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shortened ('sawed-off') shotgun",
+      "category": "firearms",
+      "subcategory": "shotguns",
+      "description": "An ordinary shotgun with its barrel, and often its stock, cut short so that it can be carried under a coat or used in a car. Not a factory product in the sources read. The Illinois Crime Survey names the sawed-off shotgun, with the machine gun and the pistol, as the weapons that made Chicago infamous, and records that rural Illinois bank guards were officially equipped with sawed-off shotguns from 1925.",
+      "introduction": {
+        "date": "1925",
+        "note": "Earliest date in sources read for Illinois; the practice is older (not verified)."
+      },
+      "alternativeNames": [
+        "sawed-off",
+        "riot gun (factory short-barrelled police shotgun; not documented in sources read)"
+      ],
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Gang use concentrated in Chicago and Cicero; lawful guard use in rural Illinois banks.",
+        "basis": "Classified by documented prevalence in Chicago gang violence and rural bank defence (SRC-ARM-008). Not specifically restricted by Illinois or federal law in 1927 beyond the concealed-carry ban on firearms; federally taxed from 1934 (SRC-ARM-018)."
+      },
+      "typicalOwners": [
+        "gang members",
+        "deputized bank guards"
+      ],
+      "occupationalAssociations": [
+        "bank guards (rural Illinois)",
+        "bootleggers (as documented in the Crime Survey)"
+      ],
+      "acquisitionChannels": [
+        "handmade",
+        "secondhand",
+        "retail-store"
+      ],
+      "legalConsiderations": "In 1927 covered by Illinois's ban on carrying any concealed 'other fire-arm' (s. 4 of the 1925 act). The National Firearms Act of 1934 taxed shotguns with barrels under 18 inches (comparative).",
+      "misconceptions": [
+        "Popular images favour the Thompson; the Crime Survey ranks the sawed-off shotgun with the pistol and machine gun, and shotgun killings recur in its gang chronology."
+      ],
+      "narrativeRelevance": "The documented weapon of the 1920s Chicago ambush and of the rural bank guard.",
+      "artworkBrief": "A plain double- or single-barrel shotgun with a crudely shortened barrel and a cut-down wooden grip, the cut ends bright against old blued steel; half-hidden under an overcoat or on a car floor.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-008",
+          "locator": "pp. 341-342, 593, about 1000-1010",
+          "supports": "'machine gun, the pistol, and the sawed-off shotgun'; 3,200 deputized bank guards 'equipped with sawed-off shotguns and rifles'; killings and finds of sawed-off shotguns."
+        },
+        {
+          "sourceId": "SRC-ARM-018",
+          "locator": null,
+          "supports": "1934 definition of short-barrelled shotguns as taxable 'firearms' (comparative)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did any Chicago ordinance or Illinois statute specifically address shortened shotguns before 1934?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0027",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Guard and police long guns (shotguns and rifles)",
+      "category": "firearms",
+      "subcategory": "shotguns",
+      "description": "Shotguns and rifles held by police stations, banks, payroll guards and deputized citizens rather than carried daily. The Crime Survey records banks adding 'rifles and shotguns' to vaults and alarms, deputized bank guards armed with sawed-off shotguns and rifles, and Chicago-area policemen who 'blazed back with shotguns and rifles' at a 1926 polling-place shooting.",
+      "introduction": {
+        "date": "1924",
+        "note": "Earliest date in sources read (bank defence measures after 1924 attacks)."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Held by police and banks (SRC-ARM-008)."
+      },
+      "typicalOwners": [
+        "police departments",
+        "banks",
+        "payroll and armoured-car services (not researched)"
+      ],
+      "occupationalAssociations": [
+        "police",
+        "bank guards",
+        "sheriff's deputies"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "employer-issued"
+      ],
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-008",
+          "locator": "pp. 341-342; about 1007",
+          "supports": "Bank defences, bank guards, police use of shotguns and rifles."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Models and numbers of shotguns, rifles and machine guns held by the Chicago Police Department in 1927."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0028",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Thompson submachine gun, Model of 1921",
+      "category": "firearms",
+      "subcategory": "automatic-weapons",
+      "description": "Shoulder-fired automatic weapon in .45 calibre made for the Auto-Ordnance Corporation, with finned barrel, front and rear pistol grips, and either a 20-round box magazine or a 50- or 100-round drum. Sold commercially from 1921 to police, guards, export customers and private buyers. The Illinois Crime Survey dates its arrival in Chicago gang warfare to the months before April 1926, and records a hardware dealer's testimony that he sold Thompsons, obtained through a Valparaiso, Indiana firm, to a man connected with the Capone organization.",
+      "introduction": {
+        "date": "1921",
+        "note": "Per American Rifleman (secondary); not checked against Auto-Ordnance records."
+      },
+      "alternativeNames": [
+        "Thompson",
+        "Tommy gun",
+        "machine gun (period usage)",
+        "sub-machine gun"
+      ],
+      "periodTerminology": [
+        "machine-gun",
+        "Thompson machine gun",
+        "sub-machine gun"
+      ],
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Rare in ordinary experience; concentrated in police arsenals, a few guard services and gang arsenals in Chicago and Cicero.",
+        "basis": "Sold through dealers, including a hardware dealer, to buyers who included gang members (SRC-ARM-008); price about $175-200 (SRC-ARM-020), i.e. four to five weeks of a Chicago teamster's contract scale (SRC-ARM-027). Not restricted by any specific federal law until 1934 (SRC-ARM-018); covered by Illinois's general concealed-carry ban only if concealed."
+      },
+      "manufacturers": [
+        {
+          "name": "Auto-Ordnance Corporation, New York (marketer)",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-020"
+          ]
+        },
+        {
+          "name": "Colt's Patent Fire Arms Manufacturing Co. (contract maker, per secondary accounts seen only in search results)",
+          "note": "not verified"
+        }
+      ],
+      "materials": [
+        "blued steel",
+        "walnut stock and grips"
+      ],
+      "weight": "Not recorded from a source read.",
+      "typicalOwners": [
+        "police departments",
+        "a few guard and payroll services",
+        "gang arsenals",
+        "export customers"
+      ],
+      "occupationalAssociations": [
+        "police (few)",
+        "postal inspectors (per secondary source)",
+        "bootleggers (as documented in grand jury testimony)"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "retail-store",
+        "institution"
+      ],
+      "legalConsiderations": "No federal licensing or tax in 1927 (the National Firearms Act came in 1934). Not concealable in the ordinary sense; the Illinois 1925 act banned carrying concealed any firearm. Shipping as merchandise was lawful. Purchase by gang members through a hardware dealer is documented.",
+      "culturalConsiderations": "Already notorious in Chicago by 1927 after the 1926 McSwiggin and Hymie Weiss killings; the image of the gun outran its numbers.",
+      "documentedUse": "McSwiggin killing (April 1926) and later machine-gun attacks recorded in the Crime Survey chronology.",
+      "misconceptions": [
+        "That every gangster carried a Thompson: the Crime Survey names pistol and sawed-off shotgun alongside the machine gun, dates gang use of machine guns only from about 1926, and records 74 gang killings in Cook County in 1926 and 56 in 1927.",
+        "That drum magazines were standard: the gun was sold with a 20-round box magazine, the drum being an extra (secondary source).",
+        "That Thompsons were illegal in 1927: no federal law applied until 1934."
+      ],
+      "anachronismWarnings": [
+        "The Model of 1928 and wartime military versions (stick magazine, no finned barrel or front grip on the M1) are later; see EQ-ARM-0042."
+      ],
+      "narrativeRelevance": "A rare, expensive, notorious object whose appearance is itself news; a strong signal of organised crime or police escalation.",
+      "gameDesignNotes": "Proposal: treat as an escalation object with heavy narrative consequence (newspapers, police attention) rather than as a superior weapon profile.",
+      "artworkBrief": "Compact automatic weapon with a ribbed (finned) barrel, a vertical front grip and a pistol grip, walnut butt-stock, straight box magazine below; a round drum only occasionally. Shown rarely and never in every hand; prefer it in a police armoury rack or in a newspaper photograph context. No markings.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-008",
+          "locator": "pp. 593, 833-834",
+          "supports": "Machine guns introduced into Chicago gang warfare 'a few months before' April 1926; hardware dealer's sales of Thompson machine guns obtained through a Valparaiso firm; machine guns among the weapons that made Chicago infamous."
+        },
+        {
+          "sourceId": "SRC-ARM-020",
+          "locator": null,
+          "supports": "Commercial sale from 1921; $200 then $175 (Model 21), $200 (21C with compensator); drum magazine; Cutts compensator from 1926; 'Chicago Typewriter' nickname."
+        },
+        {
+          "sourceId": "SRC-ARM-018",
+          "locator": null,
+          "supports": "1934 definition of 'machine gun' and $200 transfer tax (comparative)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Auto-Ordnance price lists and sales records for 1926-27 (not reached).",
+        "Did Illinois enact a machine-gun statute before 1931? Not verified.",
+        "How many Thompsons did the Chicago Police Department hold in 1927?",
+        "When did the nickname 'Chicago typewriter' first appear in print?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0029",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Automatic weapons in Chicago, 1926-1927",
+      "category": "firearms",
+      "subcategory": "automatic-weapons",
+      "description": "Fully automatic arms present in Chicago in 1927: Thompson submachine guns above all, with military machine guns and automatic rifles in institutional hands. The Crime Survey uses 'machine gun' for the Thompson and dates gang use from about early 1926.",
+      "introduction": {
+        "date": "1926",
+        "circa": true,
+        "note": "Gang use in Chicago dated by the Crime Survey to the months before April 1926."
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Few in number, concentrated in police, military and gang hands (SRC-ARM-008); price high (SRC-ARM-020)."
+      },
+      "typicalOwners": [
+        "police",
+        "military and National Guard",
+        "gangs"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "specialist-dealer",
+        "government-issued"
+      ],
+      "legalConsiderations": "No specific federal or verified Illinois control in 1927; National Firearms Act 1934 (comparative).",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-008",
+          "locator": "pp. 833-834; chronology",
+          "supports": "Gang machine-gun attacks 1926-27 and introduction date."
+        },
+        {
+          "sourceId": "SRC-ARM-020",
+          "locator": null,
+          "supports": "Price and limited sales."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were Browning Automatic Rifles or other military automatic weapons used in Chicago crimes by 1927? Not documented in sources read.",
+        "Holdings of the Illinois National Guard in Chicago armories."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0030",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Derringer and double derringer",
+      "category": "firearms",
+      "subcategory": "antique-firearms",
+      "description": "Very small one- or two-shot pistols, mostly of older design, small enough for a vest pocket. Named in the 1905 and 1914 Chicago ordinances alongside revolvers and bowie knives; a 'Model 95 Double Derringer' was still listed at $11.65 in 1925.",
+      "introduction": {
+        "date": null,
+        "note": "Type predates 1900."
+      },
+      "availability": {
+        "classification": "obsolete-but-surviving",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Still catalogued in 1925 (SRC-ARM-007) and named in Chicago weapons ordinances (SRC-ARM-011, SRC-ARM-013)."
+      },
+      "typicalOwners": [
+        "gamblers and older men (cultural association, unverified)",
+        "inheritors"
+      ],
+      "acquisitionChannels": [
+        "secondhand",
+        "inherited",
+        "specialist-dealer",
+        "pawnshop"
+      ],
+      "legalConsiderations": "Concealable firearm; as EQ-ARM-0001.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list p. 47",
+          "supports": "'Model 95 Double Derringer' wholesale $9.46, list $11.65."
+        },
+        {
+          "sourceId": "SRC-ARM-011",
+          "locator": null,
+          "supports": "Derringers named in the 1914 sale ordinance."
+        },
+        {
+          "sourceId": "SRC-ARM-013",
+          "locator": null,
+          "supports": "Derringers named in the 1905 concealed-weapons article."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Maker of the 'Model 95' listed by Stoeger (not named in the OCR line)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0031",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Antique and inherited firearms",
+      "category": "firearms",
+      "subcategory": "antique-firearms",
+      "description": "Older guns that survived in homes and shops in 1927: Civil War and frontier-era revolvers and rifles, single-action revolvers, muzzle-loaders and black-powder breechloaders, family shotguns. Their survival is shown indirectly by 1920s catalogs still selling black-powder cartridges for old revolver and rifle calibres and grips for the Colt Single Action Army.",
+      "introduction": {
+        "date": null,
+        "note": "Objects made before about 1900."
+      },
+      "availability": {
+        "classification": "obsolete-but-surviving",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Black-powder cartridges for old calibres in Sears 1923 (SRC-ARM-002); accessories for old models in Stoeger 1925 (SRC-ARM-007). No 1927 Chicago antique-dealer evidence read."
+      },
+      "typicalOwners": [
+        "veterans' families",
+        "Grand Army of the Republic veterans",
+        "collectors",
+        "farm households"
+      ],
+      "acquisitionChannels": [
+        "inherited",
+        "secondhand",
+        "specialist-dealer"
+      ],
+      "legalConsiderations": "Concealable antique pistols were still 'pistols' under Illinois law; no antique exemption found.",
+      "culturalConsiderations": "Heirlooms carried family memory of the Civil War; display on walls or in cases.",
+      "narrativeRelevance": "A plausible way for an unarmed character's household to contain an old gun of uncertain condition.",
+      "artworkBrief": "An old long-barrelled revolver with a worn grey finish and cracked wooden grip in a cloth-lined box; or a long muzzle-loading rifle over a farmhouse mantel.",
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "Black-powder centre-fire cartridges for revolvers and rifles listed."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": null,
+          "supports": "Pearl stocks and holsters for the Colt Single Action Army."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago antique and curio dealers selling arms in 1927; Bannerman-type military goods catalogs (not reached)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0032",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Colt Single Action Army revolver",
+      "category": "firearms",
+      "subcategory": "antique-firearms",
+      "description": "Colt's single-action six-shot revolver of the frontier era, loaded through a side gate and fired by cocking the hammer for each shot. Still supported by accessory makers in 1925 (pearl stocks, 7 1/2-inch holsters).",
+      "introduction": {
+        "date": null,
+        "note": "Introduction predates 1900; date not verified in sources read."
+      },
+      "alternativeNames": [
+        "Peacemaker (popular name; not in sources read)",
+        "frontier revolver"
+      ],
+      "availability": {
+        "classification": "obsolete-but-surviving",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Accessories listed in 1925 (SRC-ARM-007)."
+      },
+      "manufacturers": [
+        {
+          "name": "Colt's Patent Fire Arms Manufacturing Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "inherited",
+        "secondhand",
+        "specialist-dealer"
+      ],
+      "misconceptions": [
+        "Western-film revolvers on Chicago streets: a frontier single-action was an old-fashioned choice in 1927."
+      ],
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list pp. 48, 53",
+          "supports": "'Single Action Army' pearl stocks; holster for 'Colt New Service or Single Action, 7 1/2 inches'."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Was it still in production and sold new in 1927?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0033",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "H. & R. Handy-Gun",
+      "category": "firearms",
+      "subcategory": "antique-firearms",
+      "description": "Harrington & Richardson's short smoothbore single-shot pistol for shot cartridges, listed at $16.60 in 1925. A legal oddity: concealable and shotgun-like, it later fell within the 1934 National Firearms Act's 'any other weapon' category.",
+      "introduction": {
+        "date": "1925",
+        "note": "Earliest date in sources read."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's price list (SRC-ARM-007)."
+      },
+      "manufacturers": [
+        {
+          "name": "Harrington & Richardson Arms Co.",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-007"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "specialist-dealer"
+      ],
+      "legalConsiderations": "Concealable firearm in 1927 (as EQ-ARM-0001); later taxed under the 1934 Act.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list p. 47",
+          "supports": "'H. & R. Handy Gun' wholesale $12.00, list $16.60."
+        },
+        {
+          "sourceId": "SRC-ARM-018",
+          "locator": null,
+          "supports": "1934 definition of concealable non-pistol shot-firing weapons (comparative)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0034",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Air rifle and BB gun",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Spring or pneumatic air guns firing BB shot or pellets, sold as boys' gifts and practice guns: Daisy and King spring guns and Benjamin and Premier pneumatic rifles in the Montgomery Ward 1927 catalog. Chicago regulated them like toy firearms: sales to minors banned (1915) and dealers licensed (1917).",
+      "introduction": {
+        "date": null,
+        "note": "Type predates 1927."
+      },
+      "alternativeNames": [
+        "BB gun",
+        "air gun",
+        "pneumatic rifle"
+      ],
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Chicago law restricted sales to minors, the main market.",
+        "basis": "Cheap national listings (SRC-ARM-004); Chicago ordinances on sale to minors and dealer licensing (SRC-ARM-012)."
+      },
+      "typicalOwners": [
+        "boys",
+        "families"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store"
+      ],
+      "legalConsiderations": "Chicago: sale to minors prohibited and dealers licensed (1915, 1917 ordinances).",
+      "narrativeRelevance": "The 'gun' most Chicago children could actually get, and a source of neighbourhood complaints.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": null,
+          "supports": "King, Daisy, Benjamin and Premier air rifles; BB shot in 1-lb and 5-lb bags."
+        },
+        {
+          "sourceId": "SRC-ARM-012",
+          "locator": null,
+          "supports": "Air rifle sales to minors prohibited (Dec. 20, 1915); toy weapon dealers licensed and sales limited to permit holders (Dec. 3, 1917)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were the 1915 and 1917 air-rifle ordinances still in force in 1927?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0035",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Ammunition as a commercial category",
+      "category": "firearms",
+      "subcategory": "ammunition-commerce",
+      "description": "Factory-loaded cartridges and shotgun shells sold by the box and case through hardware, sporting-goods and mail-order houses: paper-cased shotgun shells (Montgomery Ward's 'Red Head' brands), .22 rimfire cartridges, centre-fire rifle and revolver cartridges in black-powder and smokeless loadings, and imported cartridges for European pistols. Mail-order houses shipped loaded ammunition only by freight or express. Chicago licensed sellers of loaded shells and cartridges through the fire marshal and allowed households to keep up to 500 rounds.",
+      "introduction": {
+        "date": null,
+        "note": "Commercial category long predates 1927."
+      },
+      "alternativeNames": [
+        "cartridges",
+        "shells",
+        "loads"
+      ],
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Chicago: sellers needed a fire-marshal licence ($10 for shells-only up to 25,000 rounds, 1905 code); households limited to 500 loaded shells or cartridges (1905 code; 1927 continuity unverified).",
+        "basis": "Mail-order listings and shipping rules (SRC-ARM-002, SRC-ARM-003, SRC-ARM-004, SRC-ARM-006); Chicago licensing of sellers (SRC-ARM-013)."
+      },
+      "manufacturers": [
+        {
+          "name": "Remington Arms Co., Winchester Repeating Arms Co., Peters, Western Cartridge Co., U.S. Cartridge Co.",
+          "note": "major domestic makers; named makers not all confirmed in sources read"
+        },
+        {
+          "name": "DuPont (smokeless powder named in shell descriptions)",
+          "note": null,
+          "sourceIds": [
+            "SRC-ARM-004"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "specialist-dealer",
+        "import"
+      ],
+      "infrastructureDependencies": "Freight and express networks (not parcel post) for mail-order ammunition.",
+      "legalConsiderations": "Chicago licensing of sellers and quantity limit on household storage (1905 code). No federal ammunition control in 1927.",
+      "narrativeRelevance": "Buying ammunition was a visible transaction at a licensed counter or a freight delivery, which leaves a trail.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": null,
+          "supports": "Red Head shells by box of 25 and case of 500; cartridges 'can be shipped by freight or express only'."
+        },
+        {
+          "sourceId": "SRC-ARM-003",
+          "locator": null,
+          "supports": "'Loaded shells or guns with ammunition can be shipped by freight or express only. Guns without ammunition can be shipped by parcel post.'"
+        },
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "'Cartridges cannot be shipped by parcel post'; tables of rifle and revolver cartridges."
+        },
+        {
+          "sourceId": "SRC-ARM-013",
+          "locator": "ss. 956-959",
+          "supports": "Fire marshal licence for sellers; 500-round household limit."
+        },
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": null,
+          "supports": "Imported pistol cartridges (Luger, Browning, Ortgies) and 'Explosives cannot be shipped by mail'."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price per box of .38 Special and .32 automatic cartridges in Chicago, 1927.",
+        "Was the 500-round household limit still in the 1922 Municipal Code?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0036",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shotgun shells (paper-cased, factory loaded)",
+      "category": "firearms",
+      "subcategory": "ammunition-commerce",
+      "description": "Factory-loaded shotgun shells with paper tubes and brass bases, sold in boxes of 25 and cases of 500 in 10, 12, 16, 20 and .410 gauge with various shot sizes. Montgomery Ward's 1927 'Red Head' line ran from a low-priced field load to trap loads (97 cents a box of 25 and $18.45 a case of 500 for one 12-gauge trap load, as read in the OCR) and an all-brass shell.",
+      "introduction": {
+        "date": null,
+        "note": "Long predates 1927."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Mass-market mail-order listings (SRC-ARM-004, SRC-ARM-003)."
+      },
+      "materials": [
+        "paper tube",
+        "brass base",
+        "felt or card wads",
+        "lead shot"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order"
+      ],
+      "artworkBrief": "Squat cardboard box of twenty-five shells with a bold coloured label (invented brand), shells with red paper tubes and brass heads.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": null,
+          "supports": "Red Head Reliance and Triumph shells, box and case prices."
+        },
+        {
+          "sourceId": "SRC-ARM-003",
+          "locator": null,
+          "supports": "Shell tables and shipping rule."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0037",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": ".22 rimfire cartridges",
+      "category": "firearms",
+      "subcategory": "ammunition-commerce",
+      "description": "Small rimfire cartridges in .22 short, long and long rifle, black-powder, 'Lesmok' and smokeless, sold by the box and in lots of 500 or more; the cheapest and most widely sold ammunition.",
+      "introduction": {
+        "date": null,
+        "note": "Long predates 1927."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Mass-market listings (SRC-ARM-004)."
+      },
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order"
+      ],
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": null,
+          "supports": "M. W. & Co. rimfire cartridges; .22 short, long and long rifle in Lesmok and smokeless; shipping by freight or express only."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Box price (OCR not legible enough)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0038",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Gun case (canvas, leather, flannel-lined)",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Soft cases for carrying long guns: heavy duck cases with leather muzzle and lock protectors and flannel lining for shotguns and takedown rifles (Ward 1926-27; $1.98 for one for .22 repeating takedown rifles, 1927), and cowhide cases (Sears 1923). Used on trains and in cars to hunting grounds.",
+      "introduction": {
+        "date": null,
+        "note": "Type predates 1927."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National catalogs (SRC-ARM-002, SRC-ARM-003, SRC-ARM-004)."
+      },
+      "materials": [
+        "heavy cotton duck",
+        "leather",
+        "flannel",
+        "cowhide"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "narrativeRelevance": "A cased long gun on a train or in a car reads as hunting; it also conceals what is inside.",
+      "artworkBrief": "Long tan canvas case with brown leather tip and strap, a little stained, slung over a hunter's shoulder at a railway platform.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-003",
+          "locator": null,
+          "supports": "Shotgun and repeating rifle cases of heavy duck, leather protectors, flannel lined, by barrel length."
+        },
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": null,
+          "supports": "Case for .22 repeating takedown rifles, $1.98."
+        },
+        {
+          "sourceId": "SRC-ARM-002",
+          "locator": null,
+          "supports": "'Our Best Cowhide Gun Case'."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0039",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Holster (belt and shoulder carry)",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Leather holsters made for specific revolver and pistol models and barrel lengths, priced from about $1.15 to $4.25 list in 1925, plus specialist carriers such as Mauser and Luger holster-stocks and shoulder straps.",
+      "introduction": {
+        "date": "1925",
+        "note": "Date of the source read."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's price list (SRC-ARM-007)."
+      },
+      "materials": [
+        "leather"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "employer-issued"
+      ],
+      "artworkBrief": "Brown leather belt holster shaped to a revolver, stitched edge, belt loop, darkened with handling; uniform officers' versions with a flap.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "price list p. 53; holster page",
+          "supports": "Pistol and revolver holsters by model and barrel length; Mauser carrier and shoulder strap."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were shoulder holsters for concealed carry sold openly in Chicago in 1927?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0040",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Telescope sights and sporting accessories",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Accessories sold with sporting arms: factory-mounted telescopes for Mauser rifles ($75.00-82.50 extra, 1925), Mignon telescopes ($17.50-25.00), Marble and Lyman sights, cleaning rods and brushes, gun oil, shell belts and game bags. Listed here as objects of trade, not as procedures.",
+      "introduction": {
+        "date": "1925",
+        "note": "Date of earliest source read."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Importer's and mail-order listings (SRC-ARM-007, SRC-ARM-003)."
+      },
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": null,
+          "supports": "Telescope prices; Marble and Lyman sights."
+        },
+        {
+          "sourceId": "SRC-ARM-003",
+          "locator": null,
+          "supports": "Cleaning rods, brushes and hunters' supplies."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0041",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Imported high-grade double gun and three-barrel gun (drilling)",
+      "category": "firearms",
+      "subcategory": "shotguns",
+      "description": "European sporting guns imported by Stoeger: engraved side-by-side doubles at $85 to $1,000 and combination guns with two shot barrels over a rifle barrel (chambered for .30-30 or .25-35) at about $195 to $325.",
+      "introduction": {
+        "date": "1925",
+        "note": "Date of the source read."
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Prices far above domestic guns; one importer (SRC-ARM-007)."
+      },
+      "typicalOwners": [
+        "wealthy sportsmen",
+        "German-American hunters (inference from origin; unverified)"
+      ],
+      "acquisitionChannels": [
+        "import",
+        "specialist-dealer"
+      ],
+      "socialAssociations": "Luxury object; engraving and fine wood mark wealth.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-007",
+          "locator": "imported shotgun pages",
+          "supports": "Model lists and prices."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0042",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "comparative",
+      "canonicalName": "Thompson submachine gun, Model of 1928 and later military versions",
+      "category": "firearms",
+      "subcategory": "automatic-weapons",
+      "description": "Later Thompsons: the Model of 1928 (reduced rate of fire) and the simplified military M1 and M1A1 with plain barrel, side charging handle and stick magazines only. They post-date 1927 and should not be shown in 1927 scenes.",
+      "introduction": {
+        "date": "1928",
+        "note": "American Rifleman gives the Model 1928; it dates military M1/M1A1 adoption to 1938, which needs checking (other accounts place the M1 in wartime)."
+      },
+      "availability": {
+        "classification": "anachronistic",
+        "existedIn1927": "no",
+        "chicagoAvailability": "not-available",
+        "basis": "Introduced after 1927 (SRC-ARM-020)."
+      },
+      "anachronismWarnings": [
+        "A plain-barrelled Thompson with a side charging handle and stick magazine is a Second World War weapon."
+      ],
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-020",
+          "locator": null,
+          "supports": "Model 1928 and M1/M1A1 descriptions and dates."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Exact introduction dates of the Model 1928 and of the M1/M1A1."
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "priceObservations": [
+    {
+      "id": "PR-ARM-0001",
+      "equipmentId": "EQ-ARM-0007",
+      "itemAsListed": "H. & R. 'American Double Action' / 'Young America' revolvers",
+      "amount": 5.5,
+      "amountHigh": 6.5,
+      "currency": "USD",
+      "unit": "each, list",
+      "priceType": "retail",
+      "date": "1925",
+      "place": "New York (national mail and trade distribution)",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "price list pp. 46-47",
+      "notes": "List price range over models; upper figure 6.50. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0002",
+      "equipmentId": "EQ-ARM-0007",
+      "itemAsListed": "H. & R. Premier, Automatic Ejecting and Hammerless revolvers",
+      "amount": 11.0,
+      "amountHigh": 13.5,
+      "currency": "USD",
+      "unit": "each, list",
+      "priceType": "retail",
+      "date": "1925",
+      "place": "New York (national distribution)",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "price list p. 47",
+      "notes": "Range across models and finishes. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0003",
+      "equipmentId": "EQ-ARM-0006",
+      "itemAsListed": "Iver Johnson hammer and hammerless revolvers",
+      "amount": 13.35,
+      "amountHigh": 16.1,
+      "currency": "USD",
+      "unit": "each, list",
+      "priceType": "retail",
+      "date": "1925",
+      "place": "New York (national distribution)",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "price list p. 45",
+      "notes": "Range across models, calibres and grips. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0004",
+      "equipmentId": "EQ-ARM-0030",
+      "itemAsListed": "Model 95 Double Derringer",
+      "amount": 11.65,
+      "currency": "USD",
+      "unit": "each, list",
+      "priceType": "retail",
+      "date": "1925",
+      "place": "New York (national distribution)",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "price list p. 47",
+      "notes": "Wholesale $9.46 on the same line. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0005",
+      "equipmentId": "EQ-ARM-0033",
+      "itemAsListed": "H. & R. Handy Gun",
+      "amount": 16.6,
+      "currency": "USD",
+      "unit": "each, list",
+      "priceType": "retail",
+      "date": "1925",
+      "place": "New York (national distribution)",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "price list p. 47",
+      "notes": "Wholesale $12.00 on the same line. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0006",
+      "equipmentId": "EQ-ARM-0012",
+      "itemAsListed": "Luger automatic pistol, 7.65 mm, 3 3/4-inch barrel (No. 750) to long-barrel and carbine-stock outfits",
+      "amount": 35.0,
+      "amountHigh": 48.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1925",
+      "place": "New York",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "pp. 18-20",
+      "notes": "Range across catalogued outfits; upper figure for the dearest standard model read. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0007",
+      "equipmentId": "EQ-ARM-0014",
+      "itemAsListed": "Walther .22 automatic target pistol",
+      "amount": 32.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1925",
+      "place": "New York",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": null,
+      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0008",
+      "equipmentId": "EQ-ARM-0014",
+      "itemAsListed": "Buchel 'William Tell' and No. 772 single-shot match pistols",
+      "amount": 87.5,
+      "amountHigh": 92.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1925",
+      "place": "New York",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": null,
+      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0009",
+      "equipmentId": "EQ-ARM-0021",
+      "itemAsListed": "Mauser sporting rifles (metric calibres to large-game models)",
+      "amount": 55.0,
+      "amountHigh": 125.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1925",
+      "place": "New York",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "Mauser rifle pages",
+      "notes": "No. 600 for the U.S. 1906 cartridge $70.00. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0010",
+      "equipmentId": "EQ-ARM-0040",
+      "itemAsListed": "Telescope sight factory-mounted on Mauser rifle",
+      "amount": 75.0,
+      "amountHigh": 82.5,
+      "currency": "USD",
+      "unit": "each, extra to rifle",
+      "priceType": "mail-order",
+      "date": "1925",
+      "place": "New York",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": null,
+      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0011",
+      "equipmentId": "EQ-ARM-0041",
+      "itemAsListed": "Imported double-barrel shotguns, plain to best grade",
+      "amount": 85.0,
+      "amountHigh": 1000.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1925",
+      "place": "New York",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "imported shotgun pages",
+      "notes": "Range across grades. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0012",
+      "equipmentId": "EQ-ARM-0039",
+      "itemAsListed": "Leather holster for Military & Police revolver, 4-5 inch barrel",
+      "amount": 1.65,
+      "currency": "USD",
+      "unit": "each, list",
+      "priceType": "retail",
+      "date": "1925",
+      "place": "New York (national distribution)",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "price list p. 53",
+      "notes": "Holster list prices on the page run from about $1.15 to $4.25. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0013",
+      "equipmentId": "EQ-ARM-0039",
+      "itemAsListed": "Leather carrier for Mauser holster-stock pistol",
+      "amount": 3.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1925",
+      "place": "New York",
+      "seller": "A. F. Stoeger, Inc., New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-007",
+      "locator": "holster page",
+      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0014",
+      "equipmentId": "EQ-ARM-0016",
+      "itemAsListed": "Winchester slide-action .22 repeating rifle (Models 1890 and 1906)",
+      "amount": 20.65,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "Montgomery Ward & Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-004",
+      "locator": "Catalogue 106",
+      "notes": "Price read from OCR next to the Winchester listings; attribution to both models uncertain. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0015",
+      "equipmentId": "EQ-ARM-0036",
+      "itemAsListed": "Red Head 12-gauge trap load shells",
+      "amount": 0.97,
+      "currency": "USD",
+      "unit": "box of 25",
+      "priceType": "consumable",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "Montgomery Ward & Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-004",
+      "locator": "Catalogue 106",
+      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0016",
+      "equipmentId": "EQ-ARM-0036",
+      "itemAsListed": "Red Head 12-gauge trap load shells",
+      "amount": 18.45,
+      "currency": "USD",
+      "unit": "case of 500",
+      "priceType": "consumable",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "Montgomery Ward & Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-004",
+      "locator": "Catalogue 106",
+      "notes": "Shipped by freight or express only. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0017",
+      "equipmentId": "EQ-ARM-0038",
+      "itemAsListed": "Case for .22 repeating takedown rifles",
+      "amount": 1.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "Montgomery Ward & Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-004",
+      "locator": "Catalogue 106",
+      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0018",
+      "equipmentId": "EQ-ARM-0024",
+      "itemAsListed": "Marlin 12-gauge hammer repeating shotgun, 32-inch barrel",
+      "amount": 29.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1928",
+      "place": "Chicago",
+      "seller": "Sears, Roebuck and Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-006",
+      "locator": "Catalog 157",
+      "notes": "Fall 1928, a year after the target date. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0019",
+      "equipmentId": "EQ-ARM-0024",
+      "itemAsListed": "Winchester 12-gauge visible-hammer repeating shotgun",
+      "amount": 39.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1928",
+      "place": "Chicago",
+      "seller": "Sears, Roebuck and Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-006",
+      "locator": "Catalog 157",
+      "notes": "Fall 1928. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0020",
+      "equipmentId": "EQ-ARM-0024",
+      "itemAsListed": "Remington 20-gauge repeating takedown shotgun",
+      "amount": 45.6,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1928",
+      "place": "Chicago",
+      "seller": "Sears, Roebuck and Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-006",
+      "locator": "Catalog 157",
+      "notes": "Fall 1928. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0021",
+      "equipmentId": "EQ-ARM-0024",
+      "itemAsListed": "Competitors' repeating shotguns (as claimed in Ward copy for the Western Field)",
+      "amount": 45.0,
+      "amountHigh": 60.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "United States (advertising claim)",
+      "seller": "Montgomery Ward & Co., Chicago",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-ARM-003",
+      "locator": "Catalogue 105",
+      "notes": "Seller's comparative claim 'selling for from $45 to $60', not a recorded sale; the Western Field's own price was not legible. OCR reading of a scanned catalog; digits not checked against the page image."
+    },
+    {
+      "id": "PR-ARM-0022",
+      "equipmentId": "EQ-ARM-0028",
+      "itemAsListed": "Thompson submachine gun, Model 21 (later list price)",
+      "amount": 175.0,
+      "amountHigh": 200.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "United States",
+      "seller": "Auto-Ordnance Corporation",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-ARM-020",
+      "locator": null,
+      "notes": "Secondary popular source; initial 1921 price $200, later $175 for the Model 21 and $200 for the 21C with compensator. Date of the $175 price not precisely given; 1926 is an approximation."
+    },
+    {
+      "id": "PR-ARM-0023",
+      "equipmentId": "EQ-ARM-0001",
+      "itemAsListed": "Chicago permit to purchase a concealable weapon",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "per permit",
+      "priceType": "fee",
+      "date": "1914",
+      "place": "Chicago",
+      "seller": "General Superintendent of Police, Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-011",
+      "locator": "pp. 186-187",
+      "notes": "Ordinance of May 11, 1914. Whether the fee was unchanged in 1927 is not verified. Page OCR read alongside page images."
+    },
+    {
+      "id": "PR-ARM-0024",
+      "equipmentId": "EQ-ARM-0001",
+      "itemAsListed": "Chicago licence to deal in concealable weapons",
+      "amount": 25.0,
+      "currency": "USD",
+      "unit": "per year",
+      "priceType": "license",
+      "date": "1914",
+      "place": "Chicago",
+      "seller": "Mayor of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-011",
+      "locator": "pp. 186-187",
+      "notes": "Ordinance of May 11, 1914. 1927 continuity not verified."
+    },
+    {
+      "id": "PR-ARM-0025",
+      "equipmentId": "EQ-ARM-0035",
+      "itemAsListed": "Fire marshal's licence to sell loaded shells and cartridges",
+      "amount": 10.0,
+      "amountHigh": 25.0,
+      "currency": "USD",
+      "unit": "per year",
+      "priceType": "license",
+      "date": "1905",
+      "place": "Chicago",
+      "seller": "Fire Marshal, City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-013",
+      "locator": "ss. 956-959",
+      "notes": "1905 code; $10 for small stocks and $25 for larger. Outside the 1915-1935 window, kept as the legal baseline; 1927 continuity not verified."
+    },
+    {
+      "id": "PR-ARM-0026",
+      "equipmentId": "EQ-ARM-0005",
+      "itemAsListed": "Cheapest pocket revolver as a share of a Chicago teamster's weekly contract scale",
+      "amount": null,
+      "currency": "USD",
+      "unit": "share of weekly wage",
+      "priceType": "estimate",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-ARM-027",
+      "locator": null,
+      "notes": "Inferred: the $5.50 H. & R. list price (SRC-ARM-007, New York, 1925) against teamster contract scales of $37.50-46.00 a week (pass 05) is about 12-15% of a week's pay. Different places and years; for orientation only."
+    }
+  ],
+  "availabilityObservations": [
+    {
+      "id": "AV-ARM-0001",
+      "equipmentId": "EQ-ARM-0001",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "general population",
+      "classification": "restricted",
+      "basis": "1,710 municipal court prosecutions for carrying concealed firearms in 1927 (1,358 in 1926); the survey calls carrying prevalent.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-008"
+      ],
+      "notes": "Shows unlawful carrying was frequent despite restriction."
+    },
+    {
+      "id": "AV-ARM-0002",
+      "equipmentId": "EQ-ARM-0001",
+      "region": "United States (mail)",
+      "date": "1927-05",
+      "population": "mail-order buyers",
+      "classification": "restricted",
+      "basis": "Concealable firearms nonmailable to private buyers from 90 days after February 8, 1927.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-001"
+      ],
+      "notes": "Effective date computed (May 9, 1927); express and freight not covered by the act."
+    },
+    {
+      "id": "AV-ARM-0003",
+      "equipmentId": "EQ-ARM-0001",
+      "region": "United States (Sears mail order)",
+      "date": "1923",
+      "population": "mail-order buyers",
+      "classification": "restricted",
+      "basis": "Sears sold revolvers and automatics only to officials, police, messengers and militia officers with a permit or recommendation.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-002"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0004",
+      "equipmentId": "EQ-ARM-0001",
+      "region": "United States (Montgomery Ward mail order)",
+      "date": "1927",
+      "population": "mail-order buyers",
+      "classification": "restricted",
+      "basis": "No handguns found in OCR searches of Ward catalogs 103, 105 and 106 (1925-27) apart from toys.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ARM-005",
+        "SRC-ARM-003",
+        "SRC-ARM-004"
+      ],
+      "notes": "Negative evidence from OCR; a missed page is possible."
+    },
+    {
+      "id": "AV-ARM-0005",
+      "equipmentId": "EQ-ARM-0009",
+      "region": "Chicago",
+      "date": "1925-08",
+      "population": "motorists arrested for concealed weapons",
+      "classification": "restricted",
+      "basis": "A loaded Colt .32 automatic and a Colt .38 revolver found with an automatic shotgun in a car in Chicago.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-010"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0006",
+      "equipmentId": "EQ-ARM-0026",
+      "region": "Chicago and Cook County",
+      "date": "1927",
+      "population": "gang members",
+      "classification": "common",
+      "basis": "Named with the pistol and machine gun as the weapons that made Chicago infamous; recurrent in gang killings recorded by the survey.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-008"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0007",
+      "equipmentId": "EQ-ARM-0026",
+      "region": "Rural Illinois",
+      "date": "1925",
+      "population": "bank guards",
+      "classification": "institutional",
+      "basis": "Over 3,200 deputized bank guards from April 1925 equipped with sawed-off shotguns and rifles.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-008"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0008",
+      "equipmentId": "EQ-ARM-0009",
+      "region": "Rural Illinois",
+      "date": "1926",
+      "population": "bank staff",
+      "classification": "specialist",
+      "basis": "Bank tellers and officers accustomed to carrying revolvers and automatic pistols.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-008"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0009",
+      "equipmentId": "EQ-ARM-0028",
+      "region": "Chicago",
+      "date": "1926",
+      "population": "gang members and dealers",
+      "classification": "uncommon",
+      "basis": "Machine guns entered gang warfare a few months before April 1926; a hardware dealer sold Thompsons to a Capone-linked buyer.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-008"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0010",
+      "equipmentId": "EQ-ARM-0028",
+      "region": "United States",
+      "date": "1927",
+      "population": "police and private buyers",
+      "classification": "uncommon",
+      "basis": "Commercially sold at $175-200 with few police purchasers.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-020"
+      ],
+      "notes": "Secondary popular source."
+    },
+    {
+      "id": "AV-ARM-0011",
+      "equipmentId": "EQ-ARM-0015",
+      "region": "United States (Montgomery Ward mail order)",
+      "date": "1927",
+      "population": "rural households",
+      "classification": "common",
+      "basis": "At least eight cheap .22 single-shot models listed.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-004"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0012",
+      "equipmentId": "EQ-ARM-0024",
+      "region": "United States (mail order)",
+      "date": "1926",
+      "population": "hunters",
+      "classification": "commercially-available",
+      "basis": "Ward calls its Western Field its most popular repeating shotgun.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-003"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0013",
+      "equipmentId": "EQ-ARM-0034",
+      "region": "Chicago",
+      "date": "1915",
+      "population": "minors",
+      "classification": "restricted",
+      "basis": "Sale of air rifles to minors prohibited by ordinance of December 20, 1915.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-012"
+      ],
+      "notes": "Continuity to 1927 not verified."
+    },
+    {
+      "id": "AV-ARM-0014",
+      "equipmentId": "EQ-ARM-0012",
+      "region": "United States (New York importer)",
+      "date": "1925",
+      "population": "collectors, target shooters",
+      "classification": "specialist",
+      "basis": "Sold by the sole authorized importer by mail at $35-48.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-007"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0015",
+      "equipmentId": "EQ-ARM-0035",
+      "region": "United States (mail order)",
+      "date": "1926",
+      "population": "mail-order buyers",
+      "classification": "commercially-available",
+      "basis": "Loaded shells and cartridges shipped by freight or express only; guns without ammunition by parcel post.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-003"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-ARM-0016",
+      "equipmentId": "EQ-ARM-0001",
+      "region": "New York State (comparator)",
+      "date": "1911",
+      "population": "general population",
+      "classification": "restricted",
+      "basis": "Sullivan Law required a licence to possess a concealable firearm.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-016"
+      ],
+      "notes": "Comparator jurisdiction."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-ARM-0001",
+      "from": "EQ-ARM-0002",
+      "to": "EQ-ARM-0035",
+      "toText": null,
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-002"
+      ],
+      "note": "Revolver cartridges sold by the box (commercial category only)."
+    },
+    {
+      "id": "REL-ARM-0002",
+      "from": "EQ-ARM-0024",
+      "to": "EQ-ARM-0036",
+      "toText": null,
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-004"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0003",
+      "from": "EQ-ARM-0015",
+      "to": "EQ-ARM-0037",
+      "toText": null,
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-004"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0004",
+      "from": "EQ-ARM-0002",
+      "to": "EQ-ARM-0039",
+      "toText": null,
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-007"
+      ],
+      "note": "Model-specific holsters."
+    },
+    {
+      "id": "REL-ARM-0005",
+      "from": "EQ-ARM-0023",
+      "to": "EQ-ARM-0038",
+      "toText": null,
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-003"
+      ],
+      "note": "Flannel-lined duck cases for shotguns."
+    },
+    {
+      "id": "REL-ARM-0006",
+      "from": "EQ-ARM-0021",
+      "to": "EQ-ARM-0040",
+      "toText": null,
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-007"
+      ],
+      "note": "Factory-mounted telescopes."
+    },
+    {
+      "id": "REL-ARM-0007",
+      "from": "EQ-ARM-0003",
+      "to": "EQ-ARM-0002",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-002"
+      ],
+      "note": "Instance of the type."
+    },
+    {
+      "id": "REL-ARM-0008",
+      "from": "EQ-ARM-0004",
+      "to": "EQ-ARM-0002",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-007"
+      ],
+      "note": "Instance of the type."
+    },
+    {
+      "id": "REL-ARM-0009",
+      "from": "EQ-ARM-0006",
+      "to": "EQ-ARM-0005",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-007"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0010",
+      "from": "EQ-ARM-0007",
+      "to": "EQ-ARM-0005",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-007"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0011",
+      "from": "EQ-ARM-0010",
+      "to": "EQ-ARM-0009",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-002"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0012",
+      "from": "EQ-ARM-0028",
+      "to": "EQ-ARM-0029",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-008"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0013",
+      "from": "EQ-ARM-0028",
+      "to": "EQ-ARM-0042",
+      "toText": null,
+      "type": "superseded-by",
+      "basis": "documented",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ARM-020"
+      ],
+      "note": "Comparative; post-1927."
+    },
+    {
+      "id": "REL-ARM-0014",
+      "from": "EQ-ARM-0026",
+      "to": "EQ-ARM-0028",
+      "toText": null,
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-008"
+      ],
+      "note": "The Crime Survey names both among the weapons that made Chicago infamous."
+    },
+    {
+      "id": "REL-ARM-0015",
+      "from": "EQ-ARM-0001",
+      "to": null,
+      "toText": "Knowledge of Illinois carrying law and the occupational exemptions in s. 4 of the 1925 act",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-009",
+        "SRC-ARM-010"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0016",
+      "from": "EQ-ARM-0001",
+      "to": null,
+      "toText": "Police purchase-permit office and licensed dealer (Chicago ordinance of 1914)",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-011"
+      ],
+      "note": "1927 continuity not verified."
+    },
+    {
+      "id": "REL-ARM-0017",
+      "from": "EQ-ARM-0035",
+      "to": null,
+      "toText": "Railway express and freight service (ammunition could not go by parcel post)",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-003",
+        "SRC-ARM-004"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0018",
+      "from": "EQ-ARM-0002",
+      "to": null,
+      "toText": "Police badge, handcuffs and whistle (sold on the same Sears police-goods pages)",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ARM-002"
+      ],
+      "note": "Crossover to security-and-investigation."
+    },
+    {
+      "id": "REL-ARM-0019",
+      "from": "EQ-ARM-0020",
+      "to": "EQ-ARM-0019",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-021"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0020",
+      "from": "EQ-ARM-0032",
+      "to": "EQ-ARM-0031",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ARM-007"
+      ],
+      "note": null
+    },
+    {
+      "id": "REL-ARM-0021",
+      "from": "EQ-ARM-0013",
+      "to": "EQ-ARM-0039",
+      "toText": null,
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-007"
+      ],
+      "note": "Leather carrier and shoulder strap for the holster-stock."
+    }
+  ],
+  "characterProfiles": []
+}

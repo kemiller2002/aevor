@@ -421,7 +421,7 @@
       "sourceType": "museum-record",
       "accessLevel": "search-result-only",
       "accessed": "2026-12-04",
-      "url": null,
+      "url": "https://www.acmi.net.au/works/100536--95mm-pathe-baby-camera-and-projector/",
       "summary": "Snippets from several museum records date the Pathe-Baby 9.5 mm home projector to 1922, with a camera following; hand-cranked projector holding short film magazines.",
       "reliability": "Moderate in agreement; unread.",
       "limitations": "Lead only; nothing on US or Chicago sales in 1927.",
@@ -1885,7 +1885,7 @@
       "canonicalName": "Police radio (one-way 1929, two-way 1939) and portable two-way radio",
       "category": "communications",
       "subcategory": "radio",
-      "description": "Radio dispatch of Chicago police cars began with a 1929 experiment through WGN; there were 96 radio cars by the end of 1930, but only one-way. Two-way car radios came in 1939. Hand-carried two-way sets are later still.",
+      "description": "Radio dispatch of Chicago police cars began with a 1929 experiment through WGN; there were 96 radio cars by the end of 1930, but only one-way. Two-way car radios came in 1939. Hand-carried two-way sets are later still. The occupational-equipment workstream records the radio patrol car (EQ-OCC-0045).",
       "introduction": {
         "date": "1929",
         "note": "First Chicago police radio experiment (SRC-COM-009)."
@@ -2329,7 +2329,7 @@
       "recordKind": "item",
       "registryClass": "historical",
       "temporalClass": "comparative",
-      "canonicalName": "Ballpoint pen",
+      "canonicalName": "Ballpoint pen (office-writing anachronism check; see EQ-PER-0049)",
       "category": "communications",
       "subcategory": "writing-and-office",
       "description": "A pen writing with a rolling ball. Patented by Biro in 1938; first sold in the United States in October 1945 at $12.50. In 1927 people wrote with fountain pens, dip pens and pencils.",
@@ -3378,10 +3378,10 @@
       "recordKind": "item",
       "registryClass": "historical",
       "temporalClass": "supporting",
-      "canonicalName": "United States passport",
+      "canonicalName": "United States passport (identity-document view; see EQ-TRN-0049)",
       "category": "communications",
       "subcategory": "identity-documents",
-      "description": "Passports were required for most foreign travel after the First World War; a collector source gives a $10 fee and two-year validity under 1920 legislation. Travel to Canada did not ordinarily need one (not verified here).",
+      "description": "The transportation workstream holds the main passport record (EQ-TRN-0049). Passports were required for most foreign travel after the First World War; a collector source gives a $10 fee and two-year validity under 1920 legislation. Travel to Canada did not ordinarily need one (not verified here).",
       "introduction": {
         "date": null,
         "note": null
@@ -3453,7 +3453,7 @@
       "canonicalName": "Chicago motor vehicle operator's licence",
       "category": "communications",
       "subcategory": "identity-documents",
-      "description": "Chicago licensed motor vehicle operators under an 1899 ordinance (examination, fee, badge), and from 1920 to 1931 attached city tags to state plates. A statewide Illinois driver's licence seems to date from 1939, so in 1927 there was probably no state licence. Whether every Chicago private driver held a city licence in 1927 is not established.",
+      "description": "Chicago licensed motor vehicle operators under an 1899 ordinance (examination, fee, badge), and from 1920 to 1931 attached city tags to state plates. A statewide Illinois driver's licence seems to date from 1939, so in 1927 there was probably no state licence. Whether every Chicago private driver held a city licence in 1927 is not established. The transportation workstream records the 1939 state law as comparative (EQ-TRN-0051) and the Chicago licence for drivers of vehicles for hire (EQ-TRN-0052); occupational-equipment records the Illinois chauffeur's licence (EQ-OCC-0043).",
       "introduction": {
         "date": "1899",
         "note": "City ordinance (SRC-COM-017)."
