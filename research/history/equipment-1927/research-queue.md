@@ -53,6 +53,20 @@ Persistent queue for the equipment program. Any agent may resume from here. Stat
 | EQT-040 | Independent review of EQB-002 | 1 | EQT-010–017 | independent reviewer | done (findings resolved; R1-21 to owner) | Spot-check sources; findings recorded and resolved | — | — | `reviews/` | 8be4ae5, 578b3e1 |
 | EQT-041 | Independent review of EQB-003 | 1 | EQT-020–025 | independent reviewer | done (findings resolved) | as above | — | — | `reviews/` | 65ed013, f766053 |
 
+## Gap research (EQB-006)
+
+Opened 2026-12-04 from the executive summary, section 8. Research agents write only in their own directory and list registry changes as proposals. EQT-055 applies them, so that no two agents edit one registry file.
+
+| ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQT-050 | 1922 Chicago Municipal Code: weapons, licensing, fortune-telling, detectives, dress, vehicles | 1 | UQ-001–003 | legal historian | in-progress | Sections read and quoted with locators; answers to the open questions; proposed registry changes | — | pending | `municipal-code-1922/` | |
+| EQT-051 | Chicago Police Department annual reports and 1927 police equipment | 1 | EQT-015 | police historian | in-progress | Reports located and read; equipment, strength and procedure facts with locators; proposed changes | — | pending | `police-records/` | |
+| EQT-052 | Race and access to goods, services and equipment in 1927 Chicago | 1 | UQ-023 | social historian | in-progress | Documented evidence on retail, credit, insurance, licensing, transport and policing access; proposed changes | — | pending | `race-and-access/` | |
+| EQT-053 | Missing wage sources (professors, journalists, Great Lakes seamen, hotel staff, private detectives, guides, musicians) | 1 | historical-economics | economic historian | in-progress | Sourced wage records; gaps stated | — | pending | `historical-economics.md`, `registry/records/historical-economics.json` | |
+| EQT-054 | Further character profiles: musician (RC-03 context), engineer, drafter, domestic servant | 2 | EQT-030 | coordinator | in-progress | CP-021 onward, validated; linked to RC profiles without canon change | — | pending | `character-profiles/`, `registry/records/character-profiles.json` | |
+| EQT-055 | Integrate proposed registry changes from EQT-050–052 | 1 | EQT-050–052 | coordinator | queued | Changes applied; validate clean; registers updated | — | pending | workstream registry files | |
+| EQT-056 | Independent review of EQB-004 synthesis and EQB-006 | 1 | EQT-030–036, EQT-050–055 | independent reviewer | queued | Spot-checks; findings recorded and resolved | — | — | `reviews/` | |
+
 ## Carried over from earlier plans
 
 | ID | Topic | Pri | Origin | Status |
