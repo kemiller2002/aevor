@@ -22,6 +22,6 @@ Profiles live in [`docs/art/recurring-character-bible.md`](../recurring-characte
 
 ## Open points
 
-- Decided 2026-12-03 (OR-04b): Eleanor keeps her bob, so the ringlets are drift. Jack stays 24, so the older fedora figures are drift. Isaiah is the recurring Black man in spectacles, about 38. The older gentleman is Professor Edmund Hale.
+- Decided 2026-12-03 (OR-04b): Eleanor keeps her bob, so the ringlets are drift. Jack stays 24, so the older fedora figures are drift. Isaiah is the recurring Black man in spectacles, about 38. The older gentleman is Professor Edmund Hale. (Amended 2026-12-04: the owner ruled that hair, facial hair, jewellery and eyewear may vary between images, so these are no longer drift.)
 - Decided 2026-12-03 (OR-12): the sandy curly-haired man has his own profile, RC-11 Rory Fenwick. Names, ages and living-character details confirmed by the owner (OR-13).
 - Decided 2026-12-03 (OR-11): intake images are regenerated from text-only briefs (docs/art/regeneration-briefs-2026-12-03.md). These notes guide that regeneration.
