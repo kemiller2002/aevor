@@ -2540,31 +2540,42 @@
       "id": "EQ-SEC-0037",
       "recordKind": "type",
       "registryClass": "historical",
-      "temporalClass": "primary",
-      "canonicalName": "Illinois licence to carry a concealed pistol",
+      "temporalClass": "supporting",
+      "canonicalName": "Illinois licence to carry a concealed pistol (1919 act, repealed 1925)",
       "category": "security-and-investigation",
       "subcategory": "credentials",
-      "description": "Illinois law made it unlawful to carry a concealed pistol, revolver or other firearm without a written licence. Chief police officers in cities (and justices of the peace and police magistrates elsewhere) issued licences on sworn application stating the particular cause, with affidavits of two reputable householders, proof of good moral character and 'proper cause'. Dealers kept a register of sales open to public inspection.",
+      "description": "Under the Illinois deadly weapons act as printed in Moss's 1923 police manual (the 1919 act; ANA-024), it was unlawful to carry a concealed pistol, revolver or other firearm without a written licence. Chief police officers in cities (and justices of the peace and police magistrates elsewhere) issued licences on sworn application stating the particular cause, with affidavits of two reputable householders, proof of good moral character and 'proper cause'. Dealers kept a register of sales open to public inspection. The 1925 deadly weapons act (Laws 1925, p. 339; in force July 3, 1925) repealed the 1919 act and, as summarised in People v. Borgeson (1929), replaced the carry licence with exemptions for officers and certain employments. The licence on these terms was therefore superseded before 1927. Whether any paper permit to carry was still issued in Chicago in 1927 is contradicted: the Illinois Crime Survey (1929) describes gangsters holding 'gun toting' permits signed by justices of the peace, and Borgeson's defendant carried 'without a written permit' (ANA-024; UQ-002).",
       "introduction": {
         "date": null,
-        "note": "Statute in force by 1923 (Moss); enactment date not read."
+        "note": "Licence as printed in Moss (1923) under the 1919 act; enactment date not read. Superseded by the 1925 act, in force July 3, 1925 (date as recited in People v. Niemoth, SRC-ARM-010; repeal from People v. Borgeson, SRC-ARM-009 and SRC-EDG-040)."
       },
       "availability": {
-        "classification": "restricted",
-        "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Moss manual pp. 75-76."
+        "classification": "unverified",
+        "existedIn1927": "unknown",
+        "chicagoAvailability": "unknown",
+        "basis": "Licence terms from Moss pp. 75-76 (1923, before the repeal). The 1919 act was repealed by the 1925 act (Borgeson, SRC-ARM-009, case text read). Post-1925 permit practice is contradicted between the Crime Survey (SRC-ARM-008) and the firearms and edged-weapons dossiers, so no 1927 classification is given (EQT-040 conflict; ANA-024, UQ-002)."
       },
-      "confidence": "directly-documented",
+      "confidence": "contradicted",
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
           "locator": "pp. 75-76",
-          "supports": "Licence requirement, issuing officers, application conditions, dealer register."
+          "supports": "Licence requirement, issuing officers, application conditions, dealer register, as printed in 1923."
+        },
+        {
+          "sourceId": "SRC-ARM-009",
+          "locator": "opinion",
+          "supports": "The 1925 act repealed the 1919 act; summary of its exemptions; defendant carried a revolver without a written permit (1929)."
+        },
+        {
+          "sourceId": "SRC-ARM-008",
+          "locator": "pp. 341-342",
+          "supports": "'Gun toting' permits signed by justices of the peace described in the late 1920s."
         }
       ],
       "unresolvedQuestions": [
-        "Enactment year and fee of the licence; number of licences issued by the Chicago police in 1927."
+        "Did any written permit to carry a concealed pistol survive the 1925 act, and who issued it in Chicago in 1927? Read the 1925 act (Laws of Illinois 1925, p. 339) and a 1927 compilation (UQ-002; ANA-024 records the conflict between this record and the firearms and edged-weapons dossiers).",
+        "Enactment year and fee of the 1919 licence; number of licences issued by the Chicago police before July 1925."
       ],
       "reviewStatus": "unreviewed",
       "periodTerminology": [
@@ -2577,9 +2588,12 @@
       "acquisitionChannels": [
         "government-issued"
       ],
-      "legalConsiderations": "Issued by the Chicago chief of police; carrying concealed without one was an offence. Firearms themselves are recorded by the firearms workstream.",
-      "narrativeRelevance": "Who holds a carry licence in Chicago depends on the police chief's discretion, which in 1927 was political.",
-      "artworkBrief": "A small printed card with a typed name, a signature over a rubber-stamped civic seal (invented), folded in a pocket wallet."
+      "legalConsiderations": "As printed in 1923, issued by the Chicago chief of police; carrying concealed without one was an offence. The 1925 act repealed that licence; whether a permit of any kind existed in 1927 is unresolved (UQ-002). Firearms themselves are recorded by the firearms workstream.",
+      "narrativeRelevance": "Do not present the 1919 licence as 1927 law. Whether a character can hold a paper permit in 1927 is uncertain; the Crime Survey's justice-of-the-peace 'gun toting' permits suggest an irregular or political practice that the record cannot yet confirm.",
+      "artworkBrief": "A small printed card with a typed name, a signature over a rubber-stamped civic seal (invented), folded in a pocket wallet.",
+      "anachronismWarnings": [
+        "Do not apply the 1919 licence terms as the 1927 law (ANA-024)."
+      ]
     },
     {
       "id": "EQ-SEC-0038",

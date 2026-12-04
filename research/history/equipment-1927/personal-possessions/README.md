@@ -238,7 +238,7 @@ Walking sticks (EQ-PER-0041) were not found in the pages read. RC-06 Professor H
 - **Barrel colours** included jade green, orange-red and mottled finishes beside black hard rubber.
 - **Women's pens** had a ring for a 42-inch silk neck ribbon. One was "for the professional woman".
 
-Bottled ink cost 22 cents for 4 ounces. Eversharp and similar automatic pencils cost 45 cents to $1.39 (EQ-PER-0043). Ballpoints did not reach U.S. retail until October 1945 (EQ-PER-0049, which absorbed communications' EQ-COM-0044).
+Bottled ink cost 22 cents for 4 ounces. Eversharp and similar automatic pencils cost 45 cents to $1.39 (EQ-PER-0043). The practical ballpoint was patented by Biro in 1938 and did not reach U.S. retail until October 1945 (EQ-PER-0049, which absorbed communications' EQ-COM-0044; the record carries 1938 as its introduction date and 1945 for U.S. retail).
 
 **Character note (context only).** RC-05 Dr. Lillian Chen collects fountain pens and lends none. A 1927 collection could plausibly span hard rubber, the new cellulose-plastic colours and premium gold-trimmed pens. The canon is unchanged.
 
@@ -322,7 +322,7 @@ Inherited goods are the likely norm for watches, Bibles, rosaries, violins and r
 The full register is in [register-candidates.md](register-candidates.md). Do not show any of the following in 1927:
 
 - **Small-size paper money** (1929).
-- **Ballpoint pens** (U.S. retail 1945).
+- **Ballpoint pens** (patented 1938; U.S. retail 1945).
 - **Hinged-lid windproof lighters** (1933).
 - **Disposable plastic lighters.**
 - **Plastic credit cards.**

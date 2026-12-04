@@ -1,6 +1,6 @@
 # Survival and expedition equipment, Chicago 1927
 
-Workstream `survival-and-expedition` (prefix EXP), batch EQB-003, 2026-12-04. Records: `registry/records/survival-and-expedition.json` (60 equipment records, 59 price observations, 11 availability observations, 36 relationships, 20 sources). Companion files: `register-candidates.md` and `expedition-logistics.md` in this folder; `visual-reference-briefs/survival-and-expedition.md`; `game-design-implications/survival-and-expedition.md`.
+Workstream `survival-and-expedition` (prefix EXP), batch EQB-003, 2026-12-04. Records: `registry/records/survival-and-expedition.json` (60 equipment records, 59 price observations, 11 availability observations, 37 relationships, 21 sources). Companion files: `register-candidates.md` and `expedition-logistics.md` in this folder; `visual-reference-briefs/survival-and-expedition.md`; `game-design-implications/survival-and-expedition.md`.
 
 **Safety statement.** Everything here is historical description. Period methods of purifying water, proofing canvas, lighting camps, treating burns, climbing and finding the way are recorded as *period practice* and *period belief*. None of it is survival advice, and nothing here claims that a historical life preserver, rope, stove or filter would protect anyone today. Section 7 lists the hazards explicitly.
 

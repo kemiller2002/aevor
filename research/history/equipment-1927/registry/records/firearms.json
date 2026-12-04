@@ -41,7 +41,7 @@
       "publicationDate": "1926",
       "locator": "Index entries 'Pistol Cartridges 694', 'Shotguns'; guns and ammunition pages (OCR text)",
       "url": "https://archive.org/details/montgomery-ward-catalogue-105",
-      "geography": "United States (mail order from Chicago)",
+      "geography": "National mail order (Baltimore house edition; Chicago head office)",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
@@ -56,7 +56,7 @@
       "publicationDate": "1927",
       "locator": "Rifle, air rifle and ammunition pages (catalog page about 460, per index; OCR text)",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "geography": "United States (mail order from Chicago)",
+      "geography": "National mail order (Baltimore house edition; Chicago head office)",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
@@ -196,9 +196,9 @@
       "accessed": "2026-12-04",
       "sourceType": "primary-government",
       "accessLevel": "pages-read",
-      "summary": "Chapter XXIV, sections 882-883: no discharge of firearms in the city except at licensed shooting galleries, gun clubs or rifle clubs; no sale or loan of any gun, pistol or other firearm, or toy firearm using an explosive, to a minor. Chapter XXX, sections 956-959: a fire marshal's license is required to keep or sell loaded shot shells or cartridges (fee $25, or $10 for a shells-and-cartridges-only license up to 25,000 rounds); a person may keep on his own premises for his own use up to one pound of gunpowder or 500 loaded shells or cartridges. Chapter LXXII, Article I (sections 2454-2459): carrying concealed any pistol, revolver, derringer, bowie knife, dirk, knife, razor, dagger, slung-shot or knuckles is unlawful; police may arrest without warrant; weapons confiscated; officers excepted; fine $25-200. Article II (sections 2460-2463): sale to minors of guns, pistols, revolvers or fowling-pieces prohibited; retail dealers must keep a register (date, purchaser's name and age, description, purpose and price) open to police inspection.",
+      "summary": "Chapter XXIV, sections 882-883: no discharge of firearms in the city except at licensed shooting galleries, gun clubs or rifle clubs; no sale or loan of any gun, pistol or other firearm, or toy firearm using an explosive, to a minor. Chapter XXX, sections 956-959: a fire marshal's license is required to keep or sell loaded shot shells or cartridges (fee $25, or $10 for a shells-and-cartridges-only license up to 25,000 rounds); a person may keep on his own premises for his own use up to one pound of gunpowder or 500 loaded shells or cartridges. Chapter LXXII, Article I (sections 2454-2459): carrying concealed 'any pistol, revolver, derringer, bowie knife, dirk, knife, razor or dagger, slung-shot, metallic knuckles, or other dangerous or deadly weapons of a like character' is unlawful (s. 2454); police may arrest without warrant; weapons confiscated; officers excepted; fine $25-200. Article II: s. 2460 bans possessing or selling slung-shots or metallic knuckles; s. 2461 bans selling or lending to minors any gun, pistol, revolver, fowling-piece or other firearm, explosive toy firearm, bowie knife, dirk or dagger; s. 2462 requires retail dealers in those weapons to keep a register (date, purchaser's name and age, price and purpose) open to police inspection.",
       "reliability": "Official municipal code; primary text.",
-      "limitations": "1905; later recodified in the Chicago Code of 1911 and the Municipal Code of 1922, which were not read. Continuity into 1927 is inferred, not verified. OCR read from scan."
+      "limitations": "1905; later recodified in the Chicago Code of 1911 and the Municipal Code of 1922, which were not read. Continuity into 1927 is inferred, not verified. OCR read from scan. Chapter LXXII confirmed from the OCR sequence of chapter headings (EQT-041 R2-07); page image not viewed."
     },
     {
       "id": "SRC-ARM-014",
@@ -417,6 +417,21 @@
       "summary": "Wage register: Chicago Hay and Grain Teamsters Local 732 contract scales agreed August 28, 1926 and published February 1927: $37.50 to $46 a week depending on vehicle; notes that $1 equals about 2.2-2.7% of these weekly scales and that contract scales are not actual earnings.",
       "reliability": "Repository research with its own cited primary sources (Monthly Labor Review, BLS Bulletin 464).",
       "limitations": "Union contract scales for one trade; not representative of non-union, women's or Black workers' earnings; continued validity through 1927 unverified (pass 05's own qualification)."
+    },
+    {
+      "id": "SRC-ARM-028",
+      "authorOrInstitution": "Aevor repository (historical-economics workstream)",
+      "title": "Historical economics: wages, household costs and labor time, Chicago 1927 (research/history/equipment-1927/historical-economics.md)",
+      "publicationDate": "2026-12",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Program wage yardstick (§2.6, §4.1): Illinois male factory wage earners averaged $31.12 a week in August-October 1927 (its SRC-ECO-013, Table 8); NICB unskilled male factory workers averaged $24.13 a week and 49 cents an hour in the third quarter of 1927 (national; SRC-ECO-013). Chicago teamster and chauffeur union scales in May 1927 ranged from $20 to $54 a week (BLS Bulletin 457, §2.2). Union scales and average earnings must not be mixed.",
+      "reliability": "Repository synthesis; depends on its own sources.",
+      "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
+      "archivalId": "research/history/equipment-1927/historical-economics.md",
+      "geography": "Chicago; Illinois; United States"
     }
   ],
   "equipment": [
@@ -480,7 +495,7 @@
         "inherited"
       ],
       "socialAssociations": "Respectable ownership was framed as occupational (police, watchmen, messengers) or protective of home and shop; carrying on the street was associated in the press and the Crime Survey with gangs. The 1925 ban on sales to aliens bore on Chicago's large non-citizen immigrant population.",
-      "legalConsiderations": "Illinois 1925 deadly weapons act (Laws 1925, p. 339, in force July 3, 1925): no carrying concealed on or about the person of a pistol, revolver or other firearm, except named officers and certain employments (s. 4); retail sales of concealable firearms registered (s. 2); no sale of concealable firearms to aliens or minors under 18 (s. 3); penalty up to $300 and/or a year (s. 5); felony for certain ex-convicts within five years (s. 6); the right to keep a firearm reasonably necessary for protection of home or place of business preserved (s. 7). Chicago ordinance of May 11, 1914 required a dealer licence and a police purchase permit for any weapon that can be concealed on the person (continuity to 1927 not verified). Federal Act of February 8, 1927 (effective May 9, 1927, computed) made concealable firearms nonmailable except to officials and between the trade.",
+      "legalConsiderations": "Illinois 1925 deadly weapons act (Laws 1925, p. 339, in force July 3, 1925 as recited in the information quoted in People v. Niemoth, SRC-ARM-010; the session law was not read): no carrying concealed on or about the person of a pistol, revolver or other firearm, except named officers and certain employments (s. 4); retail sales of concealable firearms registered (s. 2); no sale of concealable firearms to aliens or minors under 18 (s. 3); penalty up to $300 and/or a year (s. 5); felony for certain ex-convicts within five years (s. 6); the right to keep a firearm reasonably necessary for protection of home or place of business preserved (s. 7). Chicago ordinance of May 11, 1914 required a dealer licence and a police purchase permit for any 'pistol, revolver, derringer, bowie knife, dirk or other weapon of like character, which can be concealed on the person' (continuity to 1927 not verified). Federal Act of February 8, 1927 (effective May 9, 1927, computed) made concealable firearms nonmailable except to officials and between the trade.",
       "documentedUse": "Concealed-carry prosecutions in Chicago: 1,358 in 1926 and 1,710 in 1927 (SRC-ARM-008). Shooting was the means in 63.68% of Cook County murders in 1926 and 61.84% in 1927 (SRC-ARM-008); the survey does not split shootings by gun type.",
       "misconceptions": [
         "That anyone could order a pistol by mail from Sears in the 1920s: Sears's 1923 catalog limited handgun sales to officials and messengers with a permit or recommendation, and the Montgomery Ward catalogs of 1925-27 searched here list no handguns.",
@@ -777,7 +792,7 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "geographicNotes": "Cheap enough to be within reach of a wage earner (about one-seventh of a teamster's weekly contract scale for the cheapest H&R).",
+        "geographicNotes": "Cheap enough to be within reach of a wage earner (the cheapest H&R at $5.50 list was about 18% of an Illinois male factory worker's average week of $31.12, 1927; PR-ARM-0026).",
         "basis": "Legal position: concealable firearm under the 1925 Illinois act and the 1914 Chicago ordinance. Market: cheap list prices in the New York jobber's 1925 sheet (SRC-ARM-007); a 1919 Chicago arrest followed the purchase of ten revolvers in a hardware store (SRC-ARM-008)."
       },
       "manufacturers": [
@@ -2230,7 +2245,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": "Rare in ordinary experience; concentrated in police arsenals, a few guard services and gang arsenals in Chicago and Cicero.",
-        "basis": "Sold through dealers, including a hardware dealer, to buyers who included gang members (SRC-ARM-008); price about $175-200 (SRC-ARM-020), i.e. four to five weeks of a Chicago teamster's contract scale (SRC-ARM-027). Not restricted by any specific federal law until 1934 (SRC-ARM-018); covered by Illinois's general concealed-carry ban only if concealed."
+        "basis": "Sold through dealers, including a hardware dealer, to buyers who included gang members (SRC-ARM-008); list price $200 from 1921 (SRC-ARM-020; a $175 Model 21 price is undated and possibly after 1927), about 6.4 weeks of an Illinois male factory worker's average earnings of $31.12 (historical-economics.md, SRC-ARM-028). Not restricted by any specific federal law until 1934 (SRC-ARM-018); covered by Illinois's general concealed-carry ban only if concealed."
       },
       "manufacturers": [
         {
@@ -2290,7 +2305,7 @@
         {
           "sourceId": "SRC-ARM-020",
           "locator": null,
-          "supports": "Commercial sale from 1921; $200 then $175 (Model 21), $200 (21C with compensator); drum magazine; Cutts compensator from 1926; 'Chicago Typewriter' nickname."
+          "supports": "Commercial sale from 1921 at $200 with one stick magazine; later (undated, after the 1926 compensator) $175 Model 21 and $200 21C; drum magazine an extra; 'Chicago Typewriter' nickname."
         },
         {
           "sourceId": "SRC-ARM-018",
@@ -3226,7 +3241,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co., Chicago",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3243,7 +3258,7 @@
       "unit": "box of 25",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co., Chicago",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3260,7 +3275,7 @@
       "unit": "case of 500",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co., Chicago",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3277,7 +3292,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co., Chicago",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3357,20 +3372,19 @@
     {
       "id": "PR-ARM-0022",
       "equipmentId": "EQ-ARM-0028",
-      "itemAsListed": "Thompson submachine gun, Model 21 (later list price)",
-      "amount": 175.0,
-      "amountHigh": 200.0,
+      "itemAsListed": "Thompson submachine gun, Model of 1921 (launch price, with one 20-round stick magazine)",
+      "amount": 200.0,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
-      "date": "1926",
+      "date": "1921",
       "place": "United States",
       "seller": "Auto-Ordnance Corporation",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-ARM-020",
       "locator": null,
-      "notes": "Secondary popular source; initial 1921 price $200, later $175 for the Model 21 and $200 for the 21C with compensator. Date of the $175 price not precisely given; 1926 is an approximation."
+      "notes": "Secondary popular source (full text read): $200 in 1921 'including one 20-round stick magazine', the last list price it dates before 1927. The later $175 Model 21 / $200 Model 21C prices are recorded separately (PR-ARM-0027). Split after EQT-041 R2-05."
     },
     {
       "id": "PR-ARM-0023",
@@ -3427,7 +3441,7 @@
     {
       "id": "PR-ARM-0026",
       "equipmentId": "EQ-ARM-0005",
-      "itemAsListed": "Cheapest pocket revolver as a share of a Chicago teamster's weekly contract scale",
+      "itemAsListed": "Cheapest pocket revolver as a share of an Illinois male factory worker's average weekly earnings",
       "amount": null,
       "currency": "USD",
       "unit": "share of weekly wage",
@@ -3437,9 +3451,27 @@
       "seller": null,
       "observationType": "inferred",
       "confidence": "weakly-inferred",
-      "sourceId": "SRC-ARM-027",
+      "sourceId": "SRC-ARM-028",
       "locator": null,
-      "notes": "Inferred: the $5.50 H. & R. list price (SRC-ARM-007, New York, 1925) against teamster contract scales of $37.50-46.00 a week (pass 05) is about 12-15% of a week's pay. Different places and years; for orientation only."
+      "notes": "Inferred: the $5.50 H. & R. list price (SRC-ARM-007, New York, 1925) against the Illinois male factory average of $31.12 a week (August-October 1927; historical-economics.md §2.6) is about 18% of a week's earnings, or about 23% of the NICB unskilled male average of $24.13. Replaces an earlier teamster-scale comparison (EQT-041 R2-02). Different places and years; for orientation only."
+    },
+    {
+      "id": "PR-ARM-0027",
+      "equipmentId": "EQ-ARM-0028",
+      "itemAsListed": "Thompson submachine gun, Model 21 ($175) and Model 21C with compensator ($200), later list prices",
+      "amount": 175.0,
+      "amountHigh": 200.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1928",
+      "place": "United States",
+      "seller": "Auto-Ordnance Corporation",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-ARM-020",
+      "locator": null,
+      "notes": "Undated in the source: 'a couple of years' after the 1926 Cutts compensator, once Federal Laboratories had taken over distribution; the 50-round drum at 'five bucks' belongs to the same later period. The 1928 date is an approximate placeholder; the price may postdate 1927. Not an Auto-Ordnance price list (EQT-041 R2-05)."
     }
   ],
   "availabilityObservations": [
@@ -3897,15 +3929,14 @@
     {
       "id": "REL-ARM-0018",
       "from": "EQ-ARM-0002",
-      "to": null,
-      "toText": "Police badge, handcuffs and whistle (sold on the same Sears police-goods pages)",
+      "to": "EQ-SEC-0035",
       "type": "commonly-carried-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "sourceIds": [
         "SRC-ARM-002"
       ],
-      "note": "Crossover to security-and-investigation."
+      "note": "Police star (badge), sold on the same Sears police-goods pages as handcuffs and whistles; see also REL-ARM-0022 and -0023. Crossover to security-and-investigation."
     },
     {
       "id": "REL-ARM-0019",
@@ -3945,6 +3976,30 @@
         "SRC-ARM-007"
       ],
       "note": "Leather carrier and shoulder strap for the holster-stock."
+    },
+    {
+      "id": "REL-ARM-0022",
+      "from": "EQ-ARM-0002",
+      "to": "EQ-SEC-0022",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ARM-002"
+      ],
+      "note": "Handcuffs, sold on the same Sears police-goods pages."
+    },
+    {
+      "id": "REL-ARM-0023",
+      "from": "EQ-ARM-0002",
+      "to": "EQ-OCC-0005",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ARM-002"
+      ],
+      "note": "Police whistle, sold on the same Sears police-goods pages."
     }
   ],
   "characterProfiles": []

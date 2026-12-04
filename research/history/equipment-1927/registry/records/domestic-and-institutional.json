@@ -15,12 +15,12 @@
       "locator": "Index (Refrigerators p. 454; Fire Extinguishers p. 348 per index OCR); refrigerator, washer, vacuum, range, plumbing, kitchen cabinet and furniture sections",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
       "archivalId": "archive.org identifier montgomery-ward-catalogue-106-1927",
-      "geography": "United States (mail order from Chicago)",
+      "geography": "National mail order (Baltimore house edition; Chicago head office)",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
       "summary": "Chicago-headquartered national mail-order catalogue. Read the sections on ice refrigerators (Windsor line, index p. 454), ice tools, electric and hand washing machines and wringers, vacuum cleaners and carpet sweepers, gas, combination and oil ranges, bathroom and closet outfits with plumbing advice, a home fire extinguisher, kitchen cabinets, day beds, beds, office letter files and the index lists of household, radio and plumbing goods. Easy-payment terms are printed beside cash prices.",
-      "reliability": "Primary national price list from a Chicago firm. Strong for what was offered and at what mail-order price; says nothing about who bought it.",
+      "reliability": "Primary national price list from a Chicago-headquartered firm (Baltimore house edition). Strong for what was offered and at what mail-order price; says nothing about who bought it.",
       "limitations": "OCR text only; page images not checked, so digits and column alignment are uncertain. Prices are national mail-order prices, freight extra, not Chicago store prices. Page numbers are from the catalogue index where the OCR text gives no page break. Read as the archive.org OCR text layer, not the page image; digits may be wrong."
     },
     {
@@ -31,12 +31,12 @@
       "locator": "Heating section; index entries for Pipeless Furnaces",
       "url": "https://archive.org/details/montgomery-ward-catalogue-105",
       "archivalId": "archive.org identifier montgomery-ward-catalogue-105",
-      "geography": "United States (mail order from Chicago)",
+      "geography": "National mail order (Baltimore house edition; Chicago head office)",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
       "summary": "Fall-winter catalogue in force into early 1927. Read the heating section: Windsor pipeless furnaces (index pp. 653, 656) and the Colonial Windsor circulating heater sold as an 'upstairs furnace' in a furniture-like cabinet.",
-      "reliability": "Primary catalogue from a Chicago firm.",
+      "reliability": "Primary catalogue from a Chicago-headquartered firm (Baltimore house edition).",
       "limitations": "OCR text only; heater prices not legible in the passages read. National mail-order offer. Read as the archive.org OCR text layer, not the page image; digits may be wrong."
     },
     {
@@ -836,7 +836,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Ward 1926-27 sells Windsor pipeless furnaces and the Colonial Windsor cabinet heater (SRC-DOM-002); Wardway 1927 prices pipeless plants (SRC-DOM-003). National mail order from Chicago."
+        "basis": "Ward 1926-27 sells Windsor pipeless furnaces and the Colonial Windsor cabinet heater (SRC-DOM-002); Wardway 1927 prices pipeless plants (SRC-DOM-003). National mail order (Ward; Baltimore house edition read)."
       },
       "periodTerminology": [
         "pipeless furnace",
@@ -1426,7 +1426,7 @@
       "introduction": {
         "date": "1927",
         "circa": true,
-        "note": "GE's June 1928 copy says it had been 'on the market just one year'; a Washington advertisement of 31 October 1927 shows it on retail sale. The brief's 1927 arrival is confirmed."
+        "note": "GE's June 1928 copy says it had been 'on the market just one year'; a Washington advertisement of 31 October 1927 shows it on retail sale. The 1927 arrival rests on these two Library of Congress transcriptions, which independent review EQT-041 could not reach (R2-11, R2-20); unverified by the review, not shown to be wrong."
       },
       "availability": {
         "classification": "uncommon",
@@ -1459,7 +1459,8 @@
       ],
       "unresolvedQuestions": [
         "1927 retail price (a commonly repeated figure was not verified and is not recorded).",
-        "First Chicago sales date."
+        "First Chicago sales date.",
+        "Re-check the 1927 arrival against the two Library of Congress advertisements, which the independent review could not reach (EQT-041 R2-20)."
       ],
       "reviewStatus": "unreviewed"
     },
@@ -2589,7 +2590,7 @@
       "unit": "each, cash, freight extra",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2606,7 +2607,7 @@
       "unit": "each, cash, freight extra",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2624,7 +2625,7 @@
       "unit": "each, cash, unit not included",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2641,7 +2642,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2658,7 +2659,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2743,7 +2744,7 @@
       "unit": "each, cash",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2760,7 +2761,7 @@
       "unit": "each, cash",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2778,7 +2779,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2796,7 +2797,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2813,7 +2814,7 @@
       "unit": "each, cash",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2831,7 +2832,7 @@
       "unit": "each, cash",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2848,7 +2849,7 @@
       "unit": "each, cash",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2866,7 +2867,7 @@
       "unit": "each, cash",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2883,7 +2884,7 @@
       "unit": "outfit, 'about'",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3059,7 +3060,7 @@
       "unit": "each, cash",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3077,7 +3078,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3111,7 +3112,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3129,7 +3130,7 @@
       "unit": "outfit",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "weakly-inferred",
@@ -3586,32 +3587,29 @@
     {
       "id": "REL-DOM-0020",
       "from": "EQ-DOM-0029",
-      "to": null,
-      "toText": "Communications workstream: radio receiver, phonograph and household telephone records",
+      "to": "EQ-COM-0061",
       "type": "commonly-carried-with",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-DOM-004"
       ],
-      "note": "Radio receivers, phonographs and telephones are owned as equipment by the communications workstream; this record treats them as parlor furniture. Coordinator to add EQ-COM links."
+      "note": "Phonographs are owned as equipment by communications; this record treats them as parlor furniture. See also REL-DOM-0026 (radio) and -0027 (telephone)."
     },
     {
       "id": "REL-DOM-0021",
       "from": "EQ-DOM-0039",
-      "to": null,
-      "toText": "Communications writing-and-office and occupational-equipment office records",
+      "to": "EQ-COM-0045",
       "type": "compatible-with",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [],
-      "note": "Office furniture, typewriters and filing are owned by communications (writing-and-office) and occupational-equipment (office)."
+      "note": "Filing cabinets are owned by communications (writing-and-office)."
     },
     {
       "id": "REL-DOM-0022",
       "from": "EQ-DOM-0034",
-      "to": null,
-      "toText": "Street fire alarm telegraph box (EQ-OCC-0040, occupational-equipment)",
+      "to": "EQ-OCC-0040",
       "type": "compatible-with",
       "basis": "inferred",
       "confidence": "unverified",
@@ -3653,6 +3651,30 @@
         "SRC-DOM-016"
       ],
       "note": "Cabaret setups depend on ice, usually from the ice trade."
+    },
+    {
+      "id": "REL-DOM-0026",
+      "from": "EQ-DOM-0029",
+      "to": "EQ-COM-0020",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-004"
+      ],
+      "note": "Radio receivers (the usual 1927 battery set) are owned by communications; here they are parlor furniture."
+    },
+    {
+      "id": "REL-DOM-0027",
+      "from": "EQ-DOM-0029",
+      "to": "EQ-COM-0001",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-004"
+      ],
+      "note": "Household telephones are owned by communications; Houghteling counted them with parlor goods."
     }
   ],
   "characterProfiles": []

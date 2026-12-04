@@ -1,6 +1,6 @@
 # Domestic, commercial and institutional equipment, Chicago 1927
 
-Status: first research batch (EQB-003), 2026-12-04. Historical research, not canon or approved mechanics. Registry file: [`../registry/records/domestic-and-institutional.json`](../registry/records/domestic-and-institutional.json) (46 equipment records, 29 sources, 32 price observations, 15 availability observations, 25 relationships). Register candidates: [register-candidates.md](register-candidates.md). Art briefs: [`../visual-reference-briefs/domestic-and-institutional.md`](../visual-reference-briefs/domestic-and-institutional.md). Design proposals: [`../game-design-implications/domestic-and-institutional.md`](../game-design-implications/domestic-and-institutional.md).
+Status: first research batch (EQB-003), 2026-12-04. Historical research, not canon or approved mechanics. Registry file: [`../registry/records/domestic-and-institutional.json`](../registry/records/domestic-and-institutional.json) (46 equipment records, 29 sources, 32 price observations, 15 availability observations, 27 relationships). Register candidates: [register-candidates.md](register-candidates.md). Art briefs: [`../visual-reference-briefs/domestic-and-institutional.md`](../visual-reference-briefs/domestic-and-institutional.md). Design proposals: [`../game-design-implications/domestic-and-institutional.md`](../game-design-implications/domestic-and-institutional.md).
 
 ## 1. Scope and how to use this chapter
 
@@ -25,7 +25,7 @@ The main gain over pass 07 is that its inventory ("gas or coal range as appropri
 | Chicago Commission on Race Relations, *The Negro in Chicago* (1922) (SRC-DOM-005) | Equipment of Black housing types A-D; caseworker notes | Fieldwork 1919-21 |
 | Abbott, *Tenements of Chicago 1908-1935* (1936) (SRC-DOM-006) | Synthesis; a later Lower North survey; 1930s kitchenettes | Later secondary; used as comparative |
 | BLS Bulletin 464 (1928) (SRC-DOM-007) | Chicago coal, gas and electricity prices for 1927 | Official, dated, Chicago-specific |
-| Montgomery Ward catalogues 105 and 106 (1926-27) and Wardway Homes (1927) (SRC-DOM-001 to 003) | Appliance, furniture, plumbing, heating and wiring prices; easy-payment terms | National mail order from Chicago; OCR text only |
+| Montgomery Ward catalogues 105 and 106 (1926-27) and Wardway Homes (1927) (SRC-DOM-001 to 003) | Appliance, furniture, plumbing, heating and wiring prices; easy-payment terms | National mail order (the Ward scans are Baltimore house editions of the Chicago-based firm); OCR text only |
 | 1927 newspaper advertisements via Chronicling America (SRC-DOM-008 to 016) | Electric refrigerator prices and terms; GE's 1927 arrival; Stevens Hotel; cabaret padlocking | Mostly outside Chicago; no Chicago paper for 1927 was in reach |
 | Field Museum and Chicago Public Library reports for 1927; *The Modern Hospital* June 1927; Goodrich 1926 schedule (SRC-DOM-017 to 020) | Institutional equipment | Institutional self-description |
 

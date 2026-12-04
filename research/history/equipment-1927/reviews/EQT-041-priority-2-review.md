@@ -326,3 +326,95 @@ Prentiss-Wabers stoves at VL&A (EXP README §2.2) are not found in the VL&A OCR.
 - **R2-03.** Whether the 1914 permit ordinance was still in force in 1927 is unknown to both workstreams. I am not asserting that it was. The finding is that edged-weapons omits a documented provision that firearms records, with the same caveat.
 - **R2-08.** The pistol-first ranking may well be right. The finding is only that it is not the survey's.
 - **R2-13.** Naming real products in a written brief is arguably outside ART-ORIG-015, which governs artwork. I recommend generic names as a precaution, not as a rule breach.
+
+## 6. Resolution
+
+Status: fixes applied by the research coordinator's fix editor (task EQT-031 part 2), 2026-12-04. Nothing committed. Scope was the seven priority 2 workstreams only: their registry files, their dossier directories, and their files in `visual-reference-briefs/` and `game-design-implications/`. The Priority 1 workstreams, character profiles, shared registers and the two directory READMEs were not touched.
+
+**Validator after the fixes:** `aevor-equipment.dll validate` gives 15 workstream files, 0 errors and 37 warnings. The 5 new warnings are W014 in `character-profiles.json` (CP-002, CP-008, CP-011, CP-018 point at merged records). They belong to the other agent's files and were left alone. No relationship in the seven files points at a merged record.
+
+Paths below are relative to `research/history/equipment-1927/`. "Registry" means `registry/records/<workstream>.json`.
+
+| Finding | Outcome | What was done | Files changed |
+|---|---|---|---|
+| R2-01 | Fixed, and extended | Ward 105/106 source geography set to "National mail order (Baltimore house edition; Chicago head office)" (SRC-ARM-003/004, SRC-EDG-011/012, SRC-EXP-001/002, SRC-MED-007, SRC-TRN-028, SRC-CER-021, SRC-DOM-001/002), with summaries and reliability lines that called them Chicago catalogues reworded. 121 Ward price `place` values set to "United States (Montgomery Ward mail order)". All 40 listed records downgraded to `chicagoAvailability: inferred`, with a note in `basis`. No Chicago-specific evidence was found for any of them (the Chicago customer's testimonial on the EQ-EXP-0003 page is Ward's own advertising and is noted as such). **20 further records** rested on Ward for their Chicago claim, with only non-Chicago sources beside it. They were downgraded the same way: EQ-EDG-0001, -0011, -0012, -0013, -0015, -0024, -0038; EQ-EXP-0001, -0002, -0009, -0016, -0025, -0034, -0040, -0057; EQ-MED-0005, -0032, -0034; EQ-TRN-0033, -0035. Records with real Chicago evidence (VL&A, Bauer & Black, Chicago press, ERJ accident counts, Chicago ordinances) stay `documented`, and their basis now names that evidence. AV-EDG-0001/0003/0004 and AV-EXP-0001 regions changed to national mail order. Two `ubiquitous` classifications that rested on catalogue pages alone were lowered to `common` on the same reasoning as R2-11: EQ-EDG-0001 (with AV-EDG-0001) and EQ-CER-0024. The dossier text that called the Ward scans Chicago catalogues was reworded in EDG §1, ARM §2, TRN §1 and DOM §1. | all seven registries; `edged-weapons/README.md`; `firearms/README.md`; `transportation/README.md`; `domestic-and-institutional/README.md`; `medical-and-scientific/README.md` |
+| R2-02 | Fixed | The ARM §5, EXP §5, MED §4 and TRN §3.1 tables were recomputed against the program's reference wages in `historical-economics.md` §2.6/§4.1. These are the Illinois male factory average of $31.12 a week (Aug-Oct 1927, SRC-ECO-013 Table 8) and the NICB unskilled male average of $24.13 a week (49 cents an hour; national, Q3 1927). The occupation and the source are named in every table, and the results are marked as derived. CER's baseline and every CER labour-time figure were rewritten on the same rates. Where a driver comparison is useful, the BLS 457 range of $20-54 is given in place of the single $37.50-46 agreement. New repository sources for the yardstick: SRC-ARM-028, SRC-EXP-021, SRC-MED-041, SRC-TRN-047, SRC-CER-041. PR-ARM-0026 was recomputed (about 18% of $31.12; 23% of $24.13). Teamster wording was removed from EQ-ARM-0005, EQ-ARM-0028, EQ-EXP-0005, -0017, -0044, EQ-CER-0003, -0005, -0011, -0017, -0021, -0025, -0032 and -0035, from the ARM register candidates, and from the EDG wage note. Factual statements about teamsters' own pay (TRN §3.6, EQ-TRN-0016/0017) were kept. | firearms, survival-and-expedition, medical-and-scientific, transportation and occult-and-ceremonial registries; `firearms/README.md`; `firearms/register-candidates.md`; `survival-and-expedition/README.md`; `medical-and-scientific/README.md`; `transportation/README.md`; `occult-and-ceremonial/README.md`; `edged-weapons/README.md` |
+| R2-03 | Fixed | New edged law §3.2 covers the 11 May 1914 ordinance (ss. 1-3, 5-8 and companion s. 1753½), read from the council-journal OCR of pp. 186-187, with the shared 1927-continuity caveat. The text is descriptive only. The §1 summary table, the §5 scene list, README finding 5 and §7, and a new register-candidates question 16 were updated. New source SRC-EDG-041 covers the same proceedings as SRC-ARM-011. EQ-EDG-0023 `legalConsiderations` filled: 1905 ss. 2454 and 2461; the 1914 dealer licence and purchase permit; the 1925 intent clause, with "dangerous knife" coverage flagged as an inference; the 1919 minors clause dropped in 1925; and the 10% excise to 1924. The permit and display ban were added to EQ-EDG-0022. The game-design file has a proposal on purchase as an institutional step. | edged-weapons registry; `edged-weapons/law-and-regulation.md`; `edged-weapons/README.md`; `edged-weapons/register-candidates.md`; `game-design-implications/edged-weapons.md` |
+| R2-04 | Fixed | Now reads "75 camels for the expedition's total supplies, including 3,000 gallons of gasoline". The Andrews wording is quoted in the logistics file. | `survival-and-expedition/README.md`; `survival-and-expedition/expedition-logistics.md`; `game-design-implications/survival-and-expedition.md` |
+| R2-05 | Fixed | PR-ARM-0022 is now $200, dated 1921, with one stick magazine. New PR-ARM-0027 records the $175-200 later prices. It is dated 1928 as a placeholder, carries confidence `weakly-inferred`, and its note says the price may postdate 1927 and that the five-dollar drum is of the same later date. EQ-ARM-0028's basis and citation, ARM §3.6, §5 and §8, and the register candidates were changed to match. | firearms registry; `firearms/README.md`; `firearms/register-candidates.md` |
+| R2-06 | Fixed | PR-MED-0011 is now the drop-arm chair at $34.65-38.30. New PR-MED-0036 is the adjustable reclining chair at $37.35-40.35. Both use the reviewer's page-image reading, and the wicker chair is mentioned in the description and notes. EQ-MED-0027's introduction date is now null, with a note. The "did not fold" claim was reworded to "folding X-frame chair is 1930s; no folding chair found in 1927 sources read" in the record, README §3.6 and §7, and the register candidates. | medical-and-scientific registry; `medical-and-scientific/README.md`; `medical-and-scientific/register-candidates.md` |
+| R2-07 | Fixed | The chapter was checked against the 1905 code djvu text. The heading sequence is LXXI "Water", then Weapons (OCR "LXXEL"), then LXXIII "Weights and Measures" (OCR "LXXm"), so the chapter is **LXXII**. The page image was not viewed, and the sources say so. SRC-EDG-003's title and locator were corrected, so both workstreams now read LXXII. "Knife" was added to the firearms list as a direct quotation of s. 2454. Registers are now cited to s. 2462, and ss. 2460-2461 are described correctly in the law file and in SRC-ARM-013. | firearms and edged-weapons registries; `firearms/law-and-regulation.md`; `edged-weapons/law-and-regulation.md` |
+| R2-08 | Fixed | The survey's own order is quoted. A pistol-first ranking appears only as a labelled inference from the carrying-prosecution figures. | `firearms/README.md` |
+| R2-09 | Fixed (sourced) | The date is now sourced. *People v. Niemoth* (SRC-ARM-010) quotes the Chicago information charging a violation of "section 4, Senate Bill 348, in force July 3, 1925 (Laws 1925, p. 339)". The vLex page was rechecked on 2026-12-04. Both law files and EQ-ARM-0001 now cite it and say that the session law itself was not read. The 1925 volume could not be found on archive.org. | firearms registry; `firearms/law-and-regulation.md`; `firearms/README.md`; `edged-weapons/law-and-regulation.md` |
+| R2-10 | Fixed in scope | **Passport:** EQ-TRN-0049 kept as the survivor. The COM record had already been merged into it (`mergedInto`, by the other agent) and was not edited here. Temporal class `primary` agrees on both. The $9 + $1 split from the source is added. Confidence raised from `weakly-inferred` to `strongly-inferred`, because the full-text secondary source was confirmed by review. COM-0070's Canada question was carried over as an unresolved question. **Dry cells:** EQ-EXP-0038 renamed "Flashlight cells and bulbs", its description now points to COM, and REL-EXP-0037 (`compatible-with` EQ-COM-0023) was added. Narrowing COM's description is for the other agent. **Physician:** REL-MED-0033 now has `to: EQ-OCC-0009`. **Razor:** EQ-EDG-0024 changed to `inferred`. **Ice pick:** EQ-EDG-0036 and AV-EDG-0013 changed from `ubiquitous` to `common`; Chicago stays `documented` on the strength of the Chicago press items. **ARM/EDG 1925 act:** firearms law §2.1 now points to edged law §2.3 for s. 1. **W014:** no relationship in the seven files targets a merged record. | transportation, survival-and-expedition, medical-and-scientific and edged-weapons registries; `firearms/law-and-regulation.md` |
+| R2-11 | Fixed (EDG, EXP, MED); DOM marked | EQ-EDG-0036 changed to `common`. EQ-EXP-0027 changed to `common` and `inferred`, with a basis explaining that a manual is not evidence of practice. EQ-EXP-0046 to -0049 are reframed as British evidence, with confidence `weakly-inferred` and geographic notes. EQ-MED-0021 changed to `strongly-inferred`, with the reason in its basis. EQ-DOM-0018 keeps `independently-corroborated`, because the workstream did read both advertisements, but its note no longer says "confirmed" and it now carries a recheck question (see R2-20). | edged-weapons, survival-and-expedition, medical-and-scientific and domestic-and-institutional registries; `survival-and-expedition/README.md` |
+| R2-12 | Fixed | The dose was removed from EQ-EXP-0028 and from the SRC-EXP-014 summary, both of which now say "dose printed in the advertisement (not reproduced)". The citation was reworded to match, and the price was kept. | survival-and-expedition registry |
+| R2-13 | Fixed | Replaced with generic labels: "compact submachine gun of the early 1920s" and "drum-fed submachine gun" for Thompson; "refrigerator with the cooling unit on top" for GE-type; "canvas portage pack" for Duluth-style; "sleeping car" for Pullman sleeper. No other brand names were found in the seven briefs. | `visual-reference-briefs/firearms.md`, `domestic-and-institutional.md`, `survival-and-expedition.md`, `transportation.md` |
+| R2-14 | Fixed | The caveat was carried into README §7, the EQ-MED-0025 description and anachronism warning, the register candidates and the game-design table. | medical-and-scientific registry; `medical-and-scientific/README.md`; `medical-and-scientific/register-candidates.md`; `game-design-implications/medical-and-scientific.md` |
+| R2-15 | Fixed | DOM §3.5 now gives $79.50-87.50 for electric washers and about $71.50 for the engine-drive washer separately. | `domestic-and-institutional/README.md` |
+| R2-16 | Fixed (citation); decision with owner | Citations reworded to "owner direction (to be recorded in design/; see research-status.md, OD-EQ-19)". A third instance was found and changed in the same way: `game-design-implications/transportation.md`, which cited "the repository's Claude Code memory". Recording the direction in `design/` is owner decision OD-EQ-19. | `game-design-implications/survival-and-expedition.md`, `occult-and-ceremonial.md`, `transportation.md` |
+| R2-17 | Fixed (as an open question) | Added as an unresolved question in TRN §4 and §17 item 1, and in register-candidates question 2. It is labelled as a lead, not a finding. | `transportation/README.md`; `transportation/register-candidates.md` |
+| R2-18 | Fixed (optional) | "Hidden under an overcoat" changed to "Carried under an overcoat". | `visual-reference-briefs/firearms.md` |
+| R2-19 | No change needed | — | — |
+| R2-20 | Fixed (marked) | GE refrigerator, folding wheelchair and iron lung are marked as unverified by the review in the record notes (EQ-DOM-0018, EQ-MED-0028, EQ-MED-0036, each with a recheck question), in DOM README §3 and §7, in MED README §3.6 and §7, and in both register candidates. Prentiss-Wabers is now marked unconfirmed in EXP README finding 2. | domestic-and-institutional and medical-and-scientific registries; `domestic-and-institutional/README.md`; `domestic-and-institutional/register-candidates.md`; `medical-and-scientific/README.md`; `medical-and-scientific/register-candidates.md`; `survival-and-expedition/README.md`; `visual-reference-briefs/domestic-and-institutional.md` |
+
+### 6.1 Cross-workstream links
+
+18 `toText` relationships that named a record existing in another workstream were converted to `to` links:
+
+- **ARM:** REL-ARM-0018 → EQ-SEC-0035.
+- **EXP:** REL-EXP-0010 and -0011 → EQ-TRN-0001; REL-EXP-0014 and -0015 → EQ-TRN-0046.
+- **MED:** REL-MED-0018 → EQ-PER-0041; REL-MED-0020 → EQ-COM-0023; REL-MED-0028 → EQ-COM-0020; REL-MED-0032 → EQ-PER-0038; REL-MED-0033 → EQ-OCC-0009; REL-MED-0034 → EQ-OCC-0015.
+- **CER:** REL-CER-0006 → EQ-COM-0052; REL-CER-0017 → EQ-PER-0048; REL-CER-0019 → EQ-PER-0051; REL-CER-0020 → EQ-PER-0046.
+- **DOM:** REL-DOM-0020 → EQ-COM-0061; REL-DOM-0021 → EQ-COM-0045; REL-DOM-0022 → EQ-OCC-0040.
+
+Five relationships were added where one `toText` named several records, plus the R2-10 dry-cell link:
+
+- REL-ARM-0022 → EQ-SEC-0022 (handcuffs);
+- REL-ARM-0023 → EQ-OCC-0005 (whistle);
+- REL-DOM-0026 → EQ-COM-0020 (radio);
+- REL-DOM-0027 → EQ-COM-0001 (telephone);
+- REL-EXP-0037 → EQ-COM-0023 (the R2-10 dry-cell link).
+
+`toText` was kept for two groups:
+
+- **Infrastructure and knowledge dependencies:** permit office, express service, telephone operator, electric service, filling stations, baggage rooms, training and technique.
+- **Objects with no record anywhere yet:** fencing mask, Knights Templar uniform, Boy Scout uniform, butcher's trade tools, knife chain, sheaths and scabbards, kerosene fuel, the expedition short-wave set (EQ-COM-0030 is a licensed amateur station, not the same object), luminous bands, tarot key, loose tea and policy-lottery numbers.
+
+### 6.2 Visual-brief audit items (added by the coordinator)
+
+All of these were applied in the seven per-workstream brief files.
+
+**Medical and scientific**
+- "Red Cross-type outfit" now reads "first-aid outfit".
+- The cabinet's painted cross is now green, with "no red cross on white (protected emblem)".
+
+**Domestic and institutional**
+- "GE-type" now reads "refrigerator with the cooling unit on top".
+
+**Firearms**
+- "Thompson" now reads "compact submachine gun of the early 1920s" or "drum-fed submachine gun".
+- An OD-EQ-11 note was added before the service .45 entry, covering EQ-ARM-0011 to -0013, and before the submachine-gun entry.
+
+**Transportation**
+- The invented names "Lakefront Cab Co.", "Ashgrove Dairy" and "Calder Coal & Ice" were removed, and the signage is now unlabelled or illegible. The approved list in `docs/art/in-world-names.md` has no cab, dairy or coal name.
+- "Pullman sleeper" now reads "sleeping car".
+- An OD-EQ-11 note (by extension to vehicles) was added before the two low-priced car entries.
+
+**Survival and expedition**
+- "Duluth-style pack sack" now reads "canvas portage pack".
+- An ART-ORIG-016 / OD-EQ-06 sign-off note was added to the Mongolian camp entry and to the expedition scenes.
+
+**Occult and ceremonial**
+- The heading "Theosophical headquarters" now reads "Esoteric society headquarters".
+- An OD-EQ-06 sign-off note was added to the storefront church.
+
+**Domestic and institutional**
+- An OD-EQ-06 sign-off note was added for the religious pictures in working-class homes.
+
+### 6.3 For the owner or coordinator
+
+- **OD-EQ-19 (R2-16).** The campaign-first direction still needs a `design/` document. Until then the three game-design files cite owner direction.
+- **OD-EQ-11 and OD-EQ-06.** The briefs flag these decisions but cannot settle them.
+- **Wider effect of R2-01.** 20 more records than the review listed were downgraded, and two `ubiquitous` classifications were lowered. The coordinator may wish to check that the Priority 1 fixes treat comparable records the same way.
+- **Left for the other agent.** Narrowing the description of EQ-COM-0023 to radio and bell batteries (R2-10). The W014 warnings in `character-profiles.json`.

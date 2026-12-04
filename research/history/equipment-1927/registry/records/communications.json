@@ -2345,8 +2345,8 @@
       "subcategory": "writing-and-office",
       "description": "Merged into EQ-PER-0049. A pen writing with a rolling ball. Patented by Biro in 1938; first sold in the United States in October 1945 at $12.50. In 1927 people wrote with fountain pens, dip pens and pencils.",
       "introduction": {
-        "date": "1945-10",
-        "note": "First U.S. retail sale, Gimbels, New York, October 1945 (SRC-COM-029); practical design patented by Biro in 1938."
+        "date": "1938",
+        "note": "Patent for the practical pen, Biro, 1938 (preferred for invention); first U.S. retail sale, Gimbels, New York, October 1945 (SRC-COM-029). Matches survivor EQ-PER-0049."
       },
       "availability": {
         "classification": "anachronistic",
@@ -3464,26 +3464,37 @@
       "recordKind": "type",
       "registryClass": "historical",
       "temporalClass": "supporting",
-      "canonicalName": "Chicago motor vehicle operator's licence",
+      "canonicalName": "Chicago motor vehicle operator's licence (1899 ordinance; scope unestablished)",
       "category": "communications",
       "subcategory": "identity-documents",
-      "description": "Chicago licensed motor vehicle operators under an 1899 ordinance (examination, fee, badge), and from 1920 to 1931 attached city tags to state plates. A statewide Illinois driver's licence seems to date from 1939, so in 1927 there was probably no state licence. Whether every Chicago private driver held a city licence in 1927 is not established. The transportation workstream records the 1939 state law as comparative (EQ-TRN-0051) and the Chicago licence for drivers of vehicles for hire (EQ-TRN-0052); occupational-equipment records the Illinois chauffeur's licence (EQ-OCC-0043).",
+      "description": "Chicago issued motor vehicle operator certificates under an 1899 ordinance (examination, fee, badge), and from 1920 to 1931 attached city tags to state plates (Chicagology, a secondary local-history site). Whom the 1899 ordinance covered, and whether it still applied to private drivers in 1927, is not established. The evidence that was read points the other way: the 1911 Municipal Code (s. 2696), upheld in Chicago v. Kluever (1913), licensed operators of vehicles carrying passengers or goods for hire (EQ-TRN-0052), and Illinois had no general driver's licence until 1939 (EQ-TRN-0051, FHWA table DL-230). Paid drivers also held a state chauffeur's licence (EQ-OCC-0043). In 1927 a private Chicago motorist probably carried no licence at all; treat a city licence for private drivers as unverified (ANA-047; UQ-003).",
       "introduction": {
         "date": "1899",
-        "note": "City ordinance (SRC-COM-017)."
+        "circa": true,
+        "note": "City ordinance (SRC-COM-017, secondary); coverage unestablished. The for-hire licence is documented from the 1911 code (SRC-TRN-044)."
       },
       "availability": {
         "classification": "unverified",
-        "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Chicagology (SRC-COM-017) and search results (SRC-COM-018)."
+        "existedIn1927": "unknown",
+        "chicagoAvailability": "unknown",
+        "basis": "Chicagology (SRC-COM-017) for the 1899 ordinance and city tags; Kluever (SRC-TRN-044) documents only for-hire licensing; FHWA (SRC-TRN-037) dates the state licence to 1939. A city licence for private drivers in 1927 is unverified."
       },
       "confidence": "weakly-inferred",
       "citations": [
         {
           "sourceId": "SRC-COM-017",
           "locator": null,
-          "supports": "City operator licence ordinance and city tags."
+          "supports": "1899 operator ordinance and city tags (secondary; ordinance text not read)."
+        },
+        {
+          "sourceId": "SRC-TRN-044",
+          "locator": null,
+          "supports": "City licensing of operators of vehicles for hire under the 1911 code, upheld 1913."
+        },
+        {
+          "sourceId": "SRC-TRN-037",
+          "locator": "Illinois row",
+          "supports": "First Illinois driver licence law 1939."
         },
         {
           "sourceId": "SRC-COM-018",
@@ -3492,15 +3503,16 @@
         }
       ],
       "unresolvedQuestions": [
-        "Confirm the Illinois statewide driver's licence date from the statutes.",
-        "Did Chicago require a licence of private drivers or only chauffeurs in 1927?"
+        "Did the 1899 ordinance, or the 1922 Municipal Code, require a city licence of private drivers, or only of drivers for hire, in 1927? Read the 1922 Municipal Code (UQ-003; ANA-047).",
+        "Fee, badge and display rules of the city licence in force in 1927."
       ],
       "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "government-issued"
       ],
       "anachronismWarnings": [
-        "Do not show an Illinois state driver's licence card in 1927 without checking."
+        "Do not show an Illinois state driver's licence card in 1927 (EQ-TRN-0051).",
+        "Do not give private drivers a city licence card without checking the 1922 code (UQ-003)."
       ]
     },
     {

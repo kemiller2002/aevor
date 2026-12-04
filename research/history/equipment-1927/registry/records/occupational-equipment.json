@@ -2442,10 +2442,10 @@
       "canonicalName": "Chauffeur's licence (Illinois)",
       "category": "occupational-equipment",
       "subcategory": "chauffeuring",
-      "description": "Illinois licensed chauffeurs (paid drivers) through the Secretary of State, whose office published monthly lists of chauffeurs' licences by 1915-1916. Collectors' material (not read) suggests a numbered metal badge accompanied the licence in the 1920s. Chicago union chauffeurs' and teamsters' weekly scales in May 1927 ranged from $20.00 (grocery and meat-market teamster, 54 hours) to $54.00 (milk-truck chauffeur, day work, 60 hours), with retail milk-route teamsters at $50.00 plus commission (BLS Bulletin 457; historical-economics.md section 2.2). Ownership: government-issued to the driver.",
+      "description": "Illinois licensed chauffeurs (paid drivers) through the Secretary of State, whose office published monthly lists of chauffeurs' licences by 1915-1916. Collectors' material (not read) suggests a numbered metal badge accompanied the licence in the 1920s. Chicago union chauffeurs' and teamsters' weekly scales in May 1927 ranged from $20.00 (grocery and meat-market teamster, 54 hours) to $54.00 (milk-truck chauffeur, day work, 60 hours), with retail milk-route teamsters at $50.00 plus commission (BLS Bulletin 457; historical-economics.md section 2.2). Ownership: government-issued to the driver. A Chicago driver for hire also needed a city licence (EQ-TRN-0052; Chicago v. Kluever, 1913). Private motorists needed no state licence until 1939 (EQ-TRN-0051); whether Chicago licensed private drivers in 1927 is unresolved (EQ-COM-0072; UQ-003).",
       "introduction": {
         "date": null,
-        "note": "In force by 1915."
+        "note": "In force by 1915-1916 (Secretary of State's monthly lists; catalogue entry only, statute not read)."
       },
       "availability": {
         "classification": "restricted",
@@ -2463,12 +2463,12 @@
         {
           "sourceId": "SRC-OCC-006",
           "locator": "Chauffeurs and teamsters, Chicago",
-          "supports": "Weekly scales from $35.77 (small auto cars, parcel delivery) to $48.60 (coal over 2 tons)."
+          "supports": "Chicago union weekly scales for chauffeurs and teamsters, May 15, 1927: $20.00 (grocery and meat-market teamster) to $54.00 (milk-truck chauffeur, day work)."
         }
       ],
       "unresolvedQuestions": [
-        "Text of the Illinois motor vehicle law in force in 1927 on chauffeurs: fee, badge, display requirement and age limits.",
-        "Did ordinary private drivers need a licence in Illinois in 1927, or only paid chauffeurs?"
+        "Text of the Illinois motor vehicle law in force in 1927 on chauffeurs: fee, badge, display requirement and age limits (statute not read; only a 1916 catalogue entry).",
+        "Did a Chicago paid driver carry both the state chauffeur's licence and the city for-hire licence (EQ-TRN-0052), and did Chicago license private drivers at all in 1927 (UQ-003; ANA-047)?"
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -2480,7 +2480,7 @@
       "acquisitionChannels": [
         "government-issued"
       ],
-      "legalConsiderations": "Licensing of paid drivers by the state; details unresolved."
+      "legalConsiderations": "Licensing of paid drivers by the state (catalogue evidence for 1916); city licence for drivers for hire (EQ-TRN-0052). Private drivers needed no state licence (EQ-TRN-0051). Details unresolved."
     },
     {
       "id": "EQ-OCC-0044",

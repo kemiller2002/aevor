@@ -11,7 +11,7 @@ Status: 2026-12-04. Candidates for the coordinator to copy into the shared regis
 | "Without interest" instalment selling cost the same as cash. | Where both were printed, the easy-payment price was higher ($22.65 cash, $26.65 easy payments for a Ward bed outfit). | SRC-ECO-015, SRC-ECO-012 |
 | A union scale is what a worker earned in a year. | Scales are hourly or weekly rates for union work; seasonal unemployment and short time cut annual earnings well below scale times 52. | SRC-ECO-001, SRC-ECO-011 |
 | "A dollar a day" or similar round figures describe 1927 wages. | Illinois male factory workers averaged $31.12 a week in August to October 1927; Chicago building trades scales were $1.50 to $1.625 an hour. | SRC-ECO-013, SRC-ECO-001 |
-| Women and Black workers earned the same scale in the same job. | Bindery women's scales were roughly half of bookbinders'; city janitresses were appropriated $1,440 against $1,620-$1,740 for janitors; Houghteling found half of Black laborers but under a fifth of white laborers earned under $1,200 (1924). | SRC-ECO-001, SRC-ECO-007, SRC-ECO-009 |
+| Women and Black workers earned the same scale in the same job. | Bindery women's scales were under three-fifths of the lowest men's bindery rate (56.8 to 60.2 per cent; historical-economics.md section 2.4); city janitresses were appropriated $1,440 against $1,620-$1,740 for janitors; Houghteling found half of Black laborers but under a fifth of white laborers earned under $1,200 (1924). | SRC-ECO-001, SRC-ECO-007, SRC-ECO-009 |
 | Maxwell Street was a free market without rules. | The city collected a daily stand fee, and press reports of 1926 alleged extortion of vendors. | SRC-ECO-016 |
 | Secondhand dealers were unregulated. | Chicago's 1926 junk ordinance licensed dealers and peddlers, banned night buying and purchases from minors, and imposed a two-day hold before resale. | SRC-ECO-026 |
 
@@ -32,7 +32,7 @@ Status: 2026-12-04. Candidates for the coordinator to copy into the shared regis
 5. Domestic servants' wage rates in 1927 Chicago (lead: Tribune and Defender help-wanted columns).
 6. Illinois earnings of Black women (Women's Bureau Bulletin 70 lists the 1924 Illinois study but gives no Illinois earnings).
 7. Illinois small-loan statute and rates in 1927; Chicago pawnbroker ordinance, license fee, interest rate and holding period.
-8. A Chicago-house 1927 Ward or Sears catalogue, read from page images, including the parcel-post rate chart.
+8. A Chicago-house 1927 Ward or Sears catalogue, read from page images, including the parcel-post rate chart. Shared question from review EQT-040 (R1-01): do the Chicago-house list prices match the Baltimore edition that every workstream read? Until checked, Ward prices are national mail-order evidence, not Chicago prices.
 9. Primary confirmation of Sears' first retail store (1925, Homan Avenue) and Ward's first stores (1926).
 10. Chicago department-store charge-account terms and delivery practice, 1927.
 11. Army-navy surplus stores in Chicago in 1927: addresses, prices, goods.

@@ -1,6 +1,6 @@
 # Medical and scientific equipment, Chicago 1927
 
-Status: first research pass, batch EQB-003, 2026-12-04. Unreviewed. Workstream `medical-and-scientific`, prefix MED. Registry file: [`../registry/records/medical-and-scientific.json`](../registry/records/medical-and-scientific.json) (55 equipment records, 40 sources, 35 price observations, 8 availability observations, 34 relationships).
+Status: first research pass, batch EQB-003, 2026-12-04. Unreviewed. Workstream `medical-and-scientific`, prefix MED. Registry file: [`../registry/records/medical-and-scientific.json`](../registry/records/medical-and-scientific.json) (55 equipment records, 41 sources, 36 price observations, 8 availability observations, 34 relationships).
 
 This dossier covers the objects of medicine and science: what they were, who owned them, what they cost and what they depended on. It does not repeat the institutional history in [`../../chicago-1927/medicine-consciousness-and-death.md`](../../chicago-1927/medicine-consciousness-and-death.md) (hospitals, coroner, capabilities), [`../../chicago-1927/ryerson-physical-laboratory-research.md`](../../chicago-1927/ryerson-physical-laboratory-research.md) or [`../../chicago-1927/hawthorne-works-industrial-research.md`](../../chicago-1927/hawthorne-works-industrial-research.md), and it does not set game mechanics (see [`../game-design-implications/medical-and-scientific.md`](../game-design-implications/medical-and-scientific.md)).
 
@@ -10,7 +10,7 @@ This dossier covers the objects of medicine and science: what they were, who own
 
 In scope: physicians' bags and kits; first-aid kits and dressings; diagnostic instruments (stethoscope, thermometer, sphygmomanometer, examination instruments, electrocardiograph, X-ray); surgical instruments and syringes as objects; ambulance service and stretchers; wheelchairs, crutches, trusses, artificial limbs and hearing aids; quack devices sold as consumer goods; laboratory apparatus (microscopes, glassware, balances, spectroscopes); surveying and geological instruments; meteorological instruments; electrical measuring instruments and radio testers.
 
-Out of scope here and owned elsewhere: walking sticks (personal-possessions, EQ-PER-0041), spectacles (personal-possessions EQ-PER-0038; clothing EQ-CLO-0041), the physician's licence, office and car (occupational-equipment EQ-OCC-0009), nurses' uniforms (EQ-OCC-0010), cameras and radios themselves (communications), hospital furniture (domestic-and-institutional).
+Out of scope here and owned elsewhere: walking sticks (personal-possessions, EQ-PER-0041), spectacles (personal-possessions EQ-PER-0038, into which clothing's EQ-CLO-0041 was merged), the physician's licence, office and car (occupational-equipment EQ-OCC-0009), nurses' uniforms (EQ-OCC-0010), cameras and radios themselves (communications), hospital furniture (domestic-and-institutional).
 
 Evidence came mainly from OCR text of period trade catalogs on archive.org. OCR scrambles prices in multi-column pages, so every price observation is marked `excerpt-read` and says the page image was not checked. Museum records (Science Museum Group, ORAU, Dittrick, Science History Institute) and two local-history websites fill gaps, and are labelled as secondary.
 

@@ -31,7 +31,7 @@ Recorded elsewhere:
 
 ## 2. Main findings
 
-1. **Security hardware was cheap, ordinary and sold by mail.** Montgomery Ward's Spring and Summer 1927 catalogue (SRC-SEC-007), from a Chicago firm, sold:
+1. **Security hardware was cheap, ordinary and sold by mail.** Montgomery Ward's Spring and Summer 1927 catalogue (SRC-SEC-007; the copy read is the Baltimore house edition, national mail-order evidence) sold:
    - an inside-door lock set for 65 cents and a bronze cylinder front-door lock for $7.10;
    - padlocks from 25 cents to $1.70;
    - fire-resistive safes from $40 to $67, shipped by freight from Cincinnati;
@@ -103,13 +103,13 @@ The swing-through ratchet handcuff was patented in 1912 (SRC-SEC-017), and a sea
 
 | Credential | Issuer and law | Notes |
 |---|---|---|
-| Police star (EQ-SEC-0035; see EQ-OCC-0003) | Ordinance sect. 3118: wearing the star or uniform without authority, fine $10–$100 | Plainclothes officers were told to show the star |
+| Police star (EQ-SEC-0035; absorbed occupational EQ-OCC-0003) | Ordinance sect. 3118: wearing the star or uniform without authority, fine $10–$100 | Restricted (institutional issue). Plainclothes officers were told to show the star |
 | Private agency card and badge (EQ-SEC-0036) | Private; city licensing power from 1919; terms of the 1922 code unread | No state licence until 1937 |
-| Concealed-pistol licence (EQ-SEC-0037) | Chief of police, on sworn application with two householders' affidavits | Discretionary |
+| Concealed-pistol licence (EQ-SEC-0037) | As printed in Moss (1923), under the 1919 act: chief of police, on sworn application with two householders' affidavits | Superseded: the 1925 act (in force July 3, 1925) repealed the 1919 act and its licence (People v. Borgeson). Whether any permit was issued in 1927 is contradicted; the Crime Survey mentions justice-of-the-peace "gun toting" permits (ANA-024; UQ-002) |
 
 ### 3.7 Document security (EQ-SEC-0038 to 0041)
 
-- **Check writers** perforated amounts in acid-proof red ink: $6.75 for a hand-feed model and $17.50 for an automatic-feed model (Ward, p. 336).
+- **Check writers** perforated amounts in acid-proof red ink: $6.75 for a hand-feed model and $17.50 for an automatic-feed model (Ward, p. 335). The check writer record absorbed occupational EQ-OCC-0028 (EQ-SEC-0038).
 - **Safety paper** used registered watermarked stock (SRC-SEC-020).
 - **Commercial civil fingerprint registration** was sold in Detroit in 1922: $2 for registration and $3 for a pocket card (SRC-SEC-014).
 - **Notarial seals** are recorded but unverified.
@@ -156,21 +156,23 @@ Four legal categories are recorded, by statute, without operational detail:
 
 ## 4. Prices against wages
 
-Chicago teamster contract scales in 1926–27 were $37.50–$46 a week (SRC-SEC-025), or about $6–$8 a day.
+The yardsticks are the reference rates in historical-economics.md section 4.1: the National Industrial Conference Board (NICB) average for unskilled male labour in manufacturing, $0.49 an hour or $24.13 a week (average earnings, 1927; SRC-ECO-002), and the Chicago union carpenter's scale, $1.50 an hour or $66.00 a week (May 1927; BLS Bulletin 457, SRC-ECO-001). They bracket a labourer and a skilled tradesman; a patrolman's appropriated $46.63 a week falls between.
 
-| Item | 1927 price | Against wages |
-|---|---|---|
-| Inside-door lock set | 65 cents | under an hour's pay |
-| Padlock | 25 cents to $1.70 | minutes to a couple of hours |
-| Night latch | $1.39 | a few hours |
-| Cylinder front-door lock | $7.10 | about a day |
-| Fireproof steel box | $5.45 | under a day |
-| Check writer | $6.75 or $17.50 | one to three days |
-| Wall vault | $12.45 | about two days |
-| Fire-resistive safe | $40–$67, plus freight | one to two weeks |
-| Bank vault alarm | $5,000–$10,000 | institutional only |
-| Civil fingerprint registration (Detroit, 1922) | $2 | a few hours |
-| Prescription book | free to physicians | none |
+| Item | 1927 price | Unskilled labourer (NICB, $0.49/h) | Union carpenter ($1.50/h) |
+|---|---|---|---|
+| Inside-door lock set | 65 cents | about 1.3 hours | about 26 minutes |
+| Padlock | 25 cents to $1.70 | 0.5 to 3.5 hours | 10 minutes to 1.1 hours |
+| Night latch | $1.39 | about 2.8 hours | about 56 minutes |
+| Cylinder front-door lock | $7.10 | about 14.5 hours | about 4.7 hours |
+| Fireproof steel box | $5.45 | about 11 hours | about 3.6 hours |
+| Check writer | $6.75 or $17.50 | about 14 or 36 hours | about 4.5 or 11.7 hours |
+| Wall vault | $12.45 | about 25 hours | about 8.3 hours |
+| Fire-resistive safe | $40–$67, plus freight | 1.7 to 2.8 weeks | 0.6 to 1.0 weeks |
+| Bank vault alarm | $5,000–$10,000 | institutional only | institutional only |
+| Civil fingerprint registration (Detroit, 1922) | $2 | about 4 hours | about 1.3 hours |
+| Prescription book | free to physicians | none | none |
+
+Ward prices are national mail-order list prices from the Baltimore house edition, not Chicago store prices.
 
 Chicago's 1915 detective licence fee ($100 a year) was void and is not a 1927 figure. The 1924 syndicate beer price of $50 a barrel is quoted journalism.
 
@@ -214,7 +216,7 @@ The full entries are in the registry file.
 | SRC-SEC-004 | Laws of Illinois 1919, HB 299 | pages read |
 | SRC-SEC-005 | City of Chicago v. O'Brien, 268 Ill. 228 (1915) | full text |
 | SRC-SEC-006 | Illinois Department of Financial and Professional Regulation (IDFPR) board page | excerpt |
-| SRC-SEC-007 | Montgomery Ward Catalogue 106 (1927) | pages 336 and 524 checked against page images; 338 and 341 OCR only |
+| SRC-SEC-007 | Montgomery Ward Catalogue 106 (1927), Baltimore house edition | printed pages 335, 337, 340 and 524 checked against page images (earlier page numbers 336, 338 and 341 were leaf numbers and are corrected) |
 | SRC-SEC-008 | Moss, Chicago Police Manual (1923) | pages read |
 | SRC-SEC-009 | Schmeckebier, The Bureau of Prohibition (1929) | pages read |
 | SRC-SEC-010 | Brearley, A Symbol of Safety (1923) | pages read |

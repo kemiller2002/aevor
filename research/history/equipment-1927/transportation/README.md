@@ -1,6 +1,6 @@
 # Transportation and travel equipment, 1927
 
-Status: first research batch (EQB-003, task EQT-023), 2026-12-04. Historical research, not canon or approved mechanics. Registry file: [`../registry/records/transportation.json`](../registry/records/transportation.json) (52 equipment records, 46 sources, 50 price observations, 12 availability observations, 34 relationships).
+Status: first research batch (EQB-003, task EQT-023), 2026-12-04. Historical research, not canon or approved mechanics. Registry file: [`../registry/records/transportation.json`](../registry/records/transportation.json) (52 equipment records, 47 sources, 50 price observations, 12 availability observations, 34 relationships).
 
 ## 1. Scope and how this builds on earlier passes
 
@@ -17,7 +17,7 @@ The Great Lakes passes already established a good deal, and this chapter cites t
 | 12 Luggage | Macy's December 1927 luggage prices, Wisconsin trunk makers, rural Illinois trunk sale | SRC-TRN-005 |
 | 05 Everyday economics | Chicago teamster scales for horse wagons and trucks | SRC-TRN-007 |
 
-New evidence in this batch comes mainly from four runs of 1927 periodicals read as archive.org OCR text: **Motor Age** (the Chicago automotive trade weekly, all 52 issues searched), **Aviation** (all 52 issues searched), **Railway Age** and **Electric Railway Journal** (1927 volumes), plus **Montgomery Ward Catalogue No. 106** (Chicago, spring and summer 1927), **Popular Mechanics** (1927) and **Literary Digest** (spring 1927). OCR was not checked against page images; every price drawn from it says so.
+New evidence in this batch comes mainly from four runs of 1927 periodicals read as archive.org OCR text: **Motor Age** (the Chicago automotive trade weekly, all 52 issues searched), **Aviation** (all 52 issues searched), **Railway Age** and **Electric Railway Journal** (1927 volumes), plus **Montgomery Ward Catalogue No. 106** (spring and summer 1927; the scan is the Baltimore house edition, so its prices are national mail-order evidence, not Chicago evidence), **Popular Mechanics** (1927) and **Literary Digest** (spring 1927). OCR was not checked against page images; every price drawn from it says so.
 
 Gaps the earlier passes named and this batch fills: Model T end and Model A arrival (dated from Motor Age), the Model A Tudor price conflict ($495 in Motor Age, 8 December 1927), used cars and financing, Chicago modal shares, Pullman charges, the baggage allowance, motorist equipment prices, motorcycle and bicycle prices, air service, ocean fares, and driver licensing.
 

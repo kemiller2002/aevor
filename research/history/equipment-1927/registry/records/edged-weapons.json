@@ -37,7 +37,7 @@
     {
       "id": "SRC-EDG-003",
       "authorOrInstitution": "City of Chicago (ed. Elliott Anthony / compiled by order of the City Council)",
-      "title": "The Revised Municipal Code of Chicago of 1905, ch. LXXI Weapons, ss. 2454-2462; vagrancy section",
+      "title": "The Revised Municipal Code of Chicago of 1905, ch. LXXII Weapons, ss. 2454-2462; vagrancy section",
       "publicationDate": "1905",
       "sourceType": "primary-legislation",
       "accessLevel": "pages-read",
@@ -45,8 +45,8 @@
       "url": "https://archive.org/details/revisedmunicipa00masogoog",
       "summary": "S. 2454: unlawful within the city 'to carry or wear under his clothes or concealed about his person, any pistol, revolver, derringer, bowie knife, dirk, knife, razor or dagger, slung-shot, metallic knuckles, or other dangerous or deadly weapons of a like character'. Ss. 2455-2458: confiscation, arrest without warrant, hearing, officers excepted. S. 2459: fine $25-200. S. 2460: possession or sale of slung-shot or metallic knuckles, $10-200. S. 2461: no sale to minors of guns, toy guns, bowie knife, dirk or dagger. S. 2462: dealers' register. The vagrancy section includes persons carrying a 'pistol, knife, dirk, knuckles, slung-shot or other dangerous weapon concealed'.",
       "reliability": "Official code; high for 1905 wording.",
-      "limitations": "1905 text only. The Chicago Municipal Code of 1922 and any 1923-27 amendments were not read; whether these sections stood unchanged in 1927 is unverified. Read in OCR text.",
-      "locator": "pp. 687-689 (ch. LXXI)",
+      "limitations": "1905 text only. The Chicago Municipal Code of 1922 and any 1923-27 amendments were not read; whether these sections stood unchanged in 1927 is unverified. Read in OCR text. Chapter number from the OCR sequence of headings (LXXI 'Water', then 'Weapons', then LXXIII 'Weights and Measures'); an earlier version gave LXXI (EQT-041 R2-07). Page image not viewed.",
+      "locator": "pp. 687-689 (ch. LXXII)",
       "geography": "Chicago"
     },
     {
@@ -162,11 +162,11 @@
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-105",
-      "summary": "Chicago mail-order catalog. P. 425 'Every One Needs a Good Pocket Knife': 'With only few exceptions, all of our Pocket Knives are American made'; about thirty pocketknives from 35 cents (Barlow) to $2.35 (mother-of-pearl stock knife), an imported H. Boker & Co. premium punch knife at $1.98, a utility knife taking safety-razor blades at 45 cents, and 'Dependable Hunting Knives' including Marble's Woodcraft at $1.98 and genuine Marble hunting knives at $2.20-3.15. P. 423 'High Grade Cutlery': straight razors from $1.15 (an American copy of an army and navy razor) to $5.25 (Sheffield), and strops.",
-      "reliability": "Primary catalog of a Chicago firm; high for offered prices.",
+      "summary": "National mail-order catalog (Baltimore house edition of the Chicago-based firm). P. 425 'Every One Needs a Good Pocket Knife': 'With only few exceptions, all of our Pocket Knives are American made'; about thirty pocketknives from 35 cents (Barlow) to $2.35 (mother-of-pearl stock knife), an imported H. Boker & Co. premium punch knife at $1.98, a utility knife taking safety-razor blades at 45 cents, and 'Dependable Hunting Knives' including Marble's Woodcraft at $1.98 and genuine Marble hunting knives at $2.20-3.15. P. 423 'High Grade Cutlery': straight razors from $1.15 (an American copy of an army and navy razor) to $5.25 (Sheffield), and strops.",
+      "reliability": "Primary catalog of a Chicago-headquartered national mail-order firm (Baltimore house edition); high for offered prices.",
       "limitations": "Pages 423 and 425 checked against page images. Postage extra. Other pages searched only in OCR; no machete, bayonet, sabre or fencing goods found by OCR search.",
       "locator": "pp. 423, 425 (leaves n434, n436)",
-      "geography": "Chicago; national mail order"
+      "geography": "National mail order (Baltimore house edition; Chicago head office)"
     },
     {
       "id": "SRC-EDG-012",
@@ -178,10 +178,10 @@
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
       "summary": "P. 320 'Handy Knives for Every Purpose': pocketknives 35 cents to $1.98; 'Scout' knife $1.69; genuine Marble hunting knives $2.25-3.25; Marble's Woodcraft $1.98; 'Fly-Lock Hunting Knife' $2.28 ('Knurled sliding button releases blade which flies open and automatically locks'). P. 338: ice tongs and pick, wood-handle ice pick 9 in., set of two 42 cents. P. 342: Lakeside butchers' cleavers $1.98 and $2.48, family cleaver 45 cents. Hardware page (page number partly cut off, leaf n542): hatchets $1.10-1.70, household axe 95 cents, scout and camper's axe $1.35.",
-      "reliability": "Primary catalog of a Chicago firm; high.",
+      "reliability": "Primary catalog of a Chicago-headquartered national mail-order firm (Baltimore house edition); high.",
       "limitations": "Pages checked against page images; the camper's axe price read from a reduced image. Postage extra.",
       "locator": "pp. 320, 338, 342 (leaves n321, n339, n343); hardware page at leaf n542",
-      "geography": "Chicago; national mail order"
+      "geography": "National mail order (Baltimore house edition; Chicago head office)"
     },
     {
       "id": "SRC-EDG-013",
@@ -587,6 +587,21 @@
       "reliability": "Supreme Court opinion; high for the wording it quotes.",
       "limitations": "Read on a secondary case-law website; the 1925 session laws themselves were not seen. The holding on s. 56 dates from 1929, so the position in 1927 was arguable.",
       "geography": "Illinois"
+    },
+    {
+      "id": "SRC-EDG-041",
+      "authorOrInstitution": "City Council of the City of Chicago",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1914-15: ordinance regulating the sale of firearms and other dangerous weapons, passed May 11, 1914, and companion section 1753 1/2",
+      "publicationDate": "1914-05-11",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/proceedingsofcit75chic",
+      "summary": "Ordinance passed 65 to 0. s. 1: unlawful to sell or give away in the city 'any pistol, revolver, derringer, bowie knife, dirk or other weapon of like character, which can be concealed on the person' without a licence, or to sell to anyone without a police purchase permit. s. 2: dealer's licence from the Mayor, $25 a year. s. 3: daily report of every sale to the General Superintendent of Police. s. 5: unlawful to purchase such a weapon without a permit; application with identification and a recommendation from two taxpayers. s. 6: permits refused to anyone convicted of any crime and to minors, otherwise $1. s. 7: no public display for sale of 'revolvers, daggers, stilettos, brass or iron knuckles or billies'. s. 8: fines $50-200. Companion s. 1753 1/2 of the 1911 Code: licensed dealers not to show such weapons in windows visible from the street.",
+      "reliability": "Official council journal; primary text of the ordinance as passed.",
+      "limitations": "1914. Whether these sections survived into the Municipal Code of 1922 and were in force in 1927 was not verified. Read from the archive.org OCR text of pp. 186-187; page images not checked. The same proceedings are the firearms workstream's SRC-ARM-011.",
+      "locator": "pp. 186-187 (meeting of May 11, 1914)",
+      "geography": "Chicago"
     }
   ],
   "equipment": [
@@ -598,17 +613,17 @@
       "canonicalName": "Pocketknife (folding knife)",
       "category": "edged-weapons",
       "subcategory": "pocketknives",
-      "description": "A folding knife with one to four blades closing into the handle, carried in a trouser or vest pocket, sometimes on a chain. In 1926-27 Ward's Chicago catalog offered about thirty patterns from 35 cents to $2.35 and said that 'with only few exceptions' they were American made. Handles were bone, stag pattern, celluloid or mother-of-pearl with nickel-silver bolsters and brass linings.",
+      "description": "A folding knife with one to four blades closing into the handle, carried in a trouser or vest pocket, sometimes on a chain. In 1926-27 Ward's national catalog offered about thirty patterns from 35 cents to $2.35 and said that 'with only few exceptions' they were American made. Handles were bone, stag pattern, celluloid or mother-of-pearl with nickel-silver bolsters and brass linings.",
       "introduction": {
         "date": "1800",
         "note": null,
         "circa": true
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Two Chicago mail-order catalogs devote a full page each to pocketknives at prices from 35 cents (SRC-EDG-011, SRC-EDG-012). 'Ubiquitous' is an inference from the range and the catalog copy."
+        "chicagoAvailability": "inferred",
+        "basis": "Two national Montgomery Ward catalogs (Baltimore house editions) devote a full page each to pocketknives at prices from 35 cents (SRC-EDG-011, SRC-EDG-012). 'Ubiquitous' is an inference from the range and the catalog copy. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01). Classified `common`, not `ubiquitous`: `ubiquitous` needs survey or census evidence (availability-methodology.md), and the basis here is catalog inference."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -715,8 +730,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Listed in Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Listed in Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -763,8 +778,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -810,8 +825,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -859,8 +874,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -980,8 +995,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1926-27 and 1927 list stainless versions (SRC-EDG-011, SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1926-27 and 1927 list stainless versions (SRC-EDG-011, SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1024,8 +1039,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1066,8 +1081,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1112,8 +1127,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1156,8 +1171,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012); maker's catalog 1928 (SRC-EDG-013)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012); maker's catalog 1928 (SRC-EDG-013). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1224,8 +1239,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Chicago's Ward (SRC-EDG-011, SRC-EDG-012) and by the maker (SRC-EDG-013)."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Ward's national mail order (SRC-EDG-011, SRC-EDG-012) and by the maker (SRC-EDG-013). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1292,8 +1307,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward (SRC-EDG-011, SRC-EDG-012); maker (SRC-EDG-013)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward (SRC-EDG-011, SRC-EDG-012); maker (SRC-EDG-013). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1371,7 +1386,7 @@
       "canonicalName": "'Fly-Lock' automatic-opening hunting knife (Ward 46F3149)",
       "category": "edged-weapons",
       "subcategory": "hunting-and-sheath-knives",
-      "description": "A folding stainless hunter's or fisherman's knife, 5 inches long with a 3 5/8-inch saw-backed blade and stag-pattern handle, sold by Ward in spring 1927 for $2.28. The catalog says a knurled sliding button 'releases blade which flies open and automatically locks'. It shows that automatic-opening knives were sold openly by a Chicago mail-order house in 1927. Such a knife would fall within the 1958 federal definition of a switchblade, which did not exist in 1927.",
+      "description": "A folding stainless hunter's or fisherman's knife, 5 inches long with a 3 5/8-inch saw-backed blade and stag-pattern handle, sold by Ward in spring 1927 for $2.28. The catalog says a knurled sliding button 'releases blade which flies open and automatically locks'. It shows that automatic-opening knives were sold openly by a national mail-order house (Montgomery Ward, headquartered in Chicago) in 1927. Such a knife would fall within the 1958 federal definition of a switchblade, which did not exist in 1927.",
       "introduction": {
         "date": "1927-03",
         "note": null,
@@ -1380,8 +1395,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Listed in Ward's spring and summer 1927 catalog (SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Listed in Ward's spring and summer 1927 catalog (SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1436,8 +1451,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1926-27 (SRC-EDG-011)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1926-27 (SRC-EDG-011). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1756,13 +1771,18 @@
           "sourceId": "SRC-EDG-020",
           "locator": null,
           "supports": "Daggers in a 1924 auction"
+        },
+        {
+          "sourceId": "SRC-EDG-041",
+          "locator": "pp. 186-187, ss. 1, 5, 7",
+          "supports": "1914 purchase permit for dirks; display ban on daggers and stilettos"
         }
       ],
       "unresolvedQuestions": [
         "Did the 1918-24 excise in fact suppress retail sale of daggers?",
         "Were daggers sold in Chicago in 1927 by any retailer?"
       ],
-      "legalConsiderations": "Carrying or possessing a dagger, dirk or stiletto 'with intent to use the same unlawfully against another' was unlawful (1925 act s. 1, SRC-EDG-040). Concealed carry in Chicago was banned by the 1905 ordinance (SRC-EDG-003; 1927 status unverified). Federal 100 per cent excise until July 1924; none in 1927 (SRC-EDG-005, SRC-EDG-007).",
+      "legalConsiderations": "Carrying or possessing a dagger, dirk or stiletto 'with intent to use the same unlawfully against another' was unlawful (1925 act s. 1, SRC-EDG-040). Concealed carry in Chicago was banned by the 1905 ordinance (SRC-EDG-003; 1927 status unverified). Federal 100 per cent excise until July 1924; none in 1927 (SRC-EDG-005, SRC-EDG-007). Chicago ordinance of 11 May 1914 (SRC-EDG-041): a dirk could be sold only by a dealer licensed by the Mayor and bought only with a $1 police purchase permit; daggers and stilettos could not be displayed for sale (s. 7). 1927 status unverified.",
       "misconceptions": [
         "That the federal government taxed or banned daggers in 1927: the excise ended in 1924."
       ],
@@ -1820,11 +1840,18 @@
           "sourceId": "SRC-EDG-020",
           "locator": null,
           "supports": "Bowie knives at auction 1924"
+        },
+        {
+          "sourceId": "SRC-EDG-041",
+          "locator": "pp. 186-187, ss. 1-6",
+          "supports": "1914 dealer licence and police purchase permit for bowie knives and dirks"
         }
       ],
       "unresolvedQuestions": [
-        "Did retailers still use the name 'bowie' for hunting knives in 1927?"
+        "Did retailers still use the name 'bowie' for hunting knives in 1927?",
+        "Did the 1914 purchase-permit ordinance still apply to bowie knives in 1927, and did dealers treat large sheath hunting knives as 'bowie knives'?"
       ],
+      "legalConsiderations": "Chicago, 1905 code (SRC-EDG-003): concealed carrying of a bowie knife banned (s. 2454); no sale to minors (s. 2461). Chicago ordinance of 11 May 1914 (SRC-EDG-041): selling a 'bowie knife, dirk or other weapon of like character, which can be concealed on the person' needed a $25 dealer's licence from the Mayor and daily reports to the police, and buying one needed a $1 police purchase permit with two taxpayers' recommendations, refused to minors and anyone convicted of a crime. Whether the 1905 and 1914 provisions were still in force in 1927 is unverified. Illinois 1925 act s. 1 (SRC-EDG-040): carrying or possessing a 'dangerous knife' with intent to use it unlawfully against another was an offence; whether a bowie knife counted is a matter of that wording (inference). The 1919 state ban on selling bowie knives to minors was not carried into the 1925 act. Federal 10 per cent excise on hunting and bowie knives until 2 July 1924; none in 1927 (SRC-EDG-005, SRC-EDG-007).",
       "acquisitionChannels": [
         "inherited",
         "specialist-dealer",
@@ -1849,8 +1876,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "As an object, sold by Ward (SRC-EDG-011); its weapon status is set by law (SRC-EDG-040, SRC-EDG-003)."
+        "chicagoAvailability": "inferred",
+        "basis": "As an object, sold by Ward (SRC-EDG-011); its weapon status is set by law (SRC-EDG-040, SRC-EDG-003). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2495,10 +2522,10 @@
         "circa": true
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Household ice was general (EQ-DOM-0015); Ward listing (SRC-EDG-012); Chicago press (SRC-EDG-031)."
+        "basis": "Ice picks were sold with ice tongs for household iceboxes (SRC-EDG-012, national mail order) and appear in Chicago press reports (SRC-EDG-031), which documents their presence in Chicago. 'Common' is an inference: no survey counts them, and the domestic workstream's ice record (EQ-DOM-0015) is itself `common` and `inferred` (EQT-041 R2-11)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2527,7 +2554,7 @@
         "households"
       ],
       "legalConsiderations": "A household tool; only the intent clause ('any other dangerous or deadly weapon or instrument of like character', 1925 s. 1) could apply.",
-      "narrativeRelevance": "An ordinary kitchen tool present in nearly every home with an icebox; its press appearances are as an improvised weapon in domestic and criminal incidents.",
+      "narrativeRelevance": "An ordinary kitchen tool in homes with an icebox; its press appearances are as an improvised weapon in domestic and criminal incidents.",
       "reviewStatus": "unreviewed"
     },
     {
@@ -2547,8 +2574,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 (SRC-EDG-012)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-EDG-012). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2589,8 +2616,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 (SRC-EDG-012); Marble's 1928 (SRC-EDG-013)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-EDG-012); Marble's 1928 (SRC-EDG-013). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2630,7 +2657,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2648,7 +2675,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2665,7 +2692,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2682,7 +2709,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2699,7 +2726,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2716,7 +2743,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2733,7 +2760,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2750,7 +2777,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2767,7 +2794,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2784,7 +2811,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2801,7 +2828,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2818,7 +2845,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2835,7 +2862,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2853,7 +2880,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2870,7 +2897,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2887,7 +2914,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2904,7 +2931,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2921,7 +2948,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2938,7 +2965,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2956,7 +2983,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2973,7 +3000,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2990,7 +3017,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3007,7 +3034,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3024,7 +3051,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3041,7 +3068,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3058,7 +3085,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3076,7 +3103,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3093,7 +3120,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3110,7 +3137,7 @@
       "unit": "set of 2 picks",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3127,7 +3154,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3145,7 +3172,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3162,7 +3189,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3179,7 +3206,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3196,7 +3223,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3417,10 +3444,10 @@
     {
       "id": "AV-EDG-0001",
       "equipmentId": "EQ-EDG-0001",
-      "region": "Chicago (mail order and retail)",
+      "region": "United States (Montgomery Ward mail order)",
       "date": "1927",
-      "classification": "ubiquitous",
-      "basis": "A full catalog page of pocketknives from 35 cents in both Ward catalogs; 'Every One Needs a Good Pocket Knife'.",
+      "classification": "common",
+      "basis": "A full catalog page of pocketknives from 35 cents in both Ward catalogs; 'Every One Needs a Good Pocket Knife'. (Was `ubiquitous`; lowered because catalog pages are not survey evidence.)",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-EDG-011",
@@ -3446,7 +3473,7 @@
     {
       "id": "AV-EDG-0003",
       "equipmentId": "EQ-EDG-0012",
-      "region": "Chicago (mail order)",
+      "region": "United States (Montgomery Ward mail order)",
       "date": "1927",
       "classification": "commercially-available",
       "basis": "Ward sold genuine Marble hunting knives.",
@@ -3458,7 +3485,7 @@
     {
       "id": "AV-EDG-0004",
       "equipmentId": "EQ-EDG-0015",
-      "region": "Chicago (mail order)",
+      "region": "United States (Montgomery Ward mail order)",
       "date": "1927",
       "classification": "commercially-available",
       "basis": "Ward spring and summer 1927 catalog lists the Fly-Lock automatic-opening knife.",
@@ -3579,8 +3606,8 @@
       "equipmentId": "EQ-EDG-0036",
       "region": "Chicago",
       "date": "1927",
-      "classification": "ubiquitous",
-      "basis": "Ice picks sold with ice tongs for household iceboxes; Chicago press reports incidents involving them.",
+      "classification": "common",
+      "basis": "Ice picks sold with ice tongs for household iceboxes; Chicago press reports incidents involving them. (Was `ubiquitous`; lowered because no survey evidence counts them.)",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-EDG-012",

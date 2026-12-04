@@ -18,7 +18,7 @@ Candidates for the coordinator to merge into the shared registers. Workstream `p
 1. **"Gangsters routinely wore bullet-proof vests."** Not documented in sources read. The documented maker (Detective Publishing Company, Chicago) sold to police, and the museum treats criminal use as rumour. Popular reference sources contain contradictory dates ("by 1900") and prices ($800). Evidence: SRC-PRO-022, SRC-PRO-024, SRC-PRO-001.
 2. **"1920s vests stopped submachine-gun or rifle fire."** Government tests read for this pass show silk cloth failing at about 400 ft/s and padded shields at about 300 ft/s. Only heavy steel plates (Brewster, about 40 lb) stopped rifle bullets, and only in angled demonstrations. Evidence: SRC-PRO-001.
 3. **"Army gas masks protect against all gases."** The Bureau of Mines called this belief false in 1921: no protection against carbon monoxide or ammonia, no oxygen. A Chicago fireman was overcome wearing one. Evidence: SRC-PRO-007, SRC-PRO-008.
-4. **"Period respirators filtered dust."** Partially. Laboratory efficiencies were 5–33 per cent against fine smoke and about 9–70 per cent against silica dust. Evidence: SRC-PRO-006.
+4. **"Period respirators filtered dust."** Partially. Laboratory efficiencies for representative industrial respirators were 5–33 per cent against fine smoke and about 9–70 per cent against silica dust, though a Fogler-type felt filter reached about 97 per cent and a gas-mask canister with cotton filters about 63 per cent in the same tests. Evidence: SRC-PRO-006.
 5. **"Workers in 1927 wore the safety gear provided."** Period safety writers say they often refused it because of discomfort, fogging and heat. Evidence: SRC-PRO-006, SRC-PRO-013, SRC-PRO-014.
 6. **"Heavy clothing or leather protected against weapons."** No source supports this. It should not be assumed.
 7. **"A soft leather flying or football helmet was a crash helmet."** It protected against cold, wind and abrasion. Evidence of impact protection was not found. SRC-PRO-004.
@@ -30,7 +30,7 @@ Candidates for the coordinator to merge into the shared registers. Workstream `p
 2. Did the Chicago Police Department own any body armor, steel shields or gas equipment in 1927? Police annual reports and City Council proceedings.
 3. Chicago Fire Department 1926–1928 annual reports: gas masks, rescue squads, smoke helmets, helmets and coats; who paid for personal gear.
 4. Was the US M1917 helmet sold as civilian surplus in the 1920s, and at what price?
-5. Was the Illinois Occupational Disease Act of 1911 unchanged in 1927, and how was it enforced in Chicago (Illinois Department of Labor annual reports, factory inspection)?
+5. Was the Illinois Occupational Disease Act of 1911 unchanged in 1927 (all statute text in this workstream is the law as printed in 1916; read a 1927 compilation such as Cahill's or Smith-Hurd), and how was it enforced in Chicago (Illinois Department of Labor annual reports, factory inspection)?
 6. National Safety Council 1920s *Proceedings* and *National Safety News*: protective equipment standards, goggles and respirator campaigns, Chicago member firms.
 7. Hard hats in Illinois mines or Chicago industry before 1931.
 8. 1920s Bullard and Mine Safety Appliances catalogs with prices.

@@ -4,7 +4,7 @@ Workstream `edged-weapons` (prefix EDG), research queue item EQT-020, 2026-12-04
 
 The registry is `../registry/records/edged-weapons.json`:
 
-- 40 sources;
+- 41 sources;
 - 38 equipment records;
 - 46 price observations;
 - 16 availability observations;

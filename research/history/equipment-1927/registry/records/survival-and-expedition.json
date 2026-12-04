@@ -16,11 +16,11 @@
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "summary": "Chicago mail-order general catalogue. Camping section pp. 448-453 (tourist, umbrella, auto, wall and scout tents; canvas covers; cots, auto beds, bed rolls, kapok and air mattresses; gasoline stoves, oven, lanterns, carbide lamp; first aid kit, camp axe, waterproofing) and p. 518 (flashlights, batteries, bulbs). Includes parcel-post weight limits and a Chicago customer's auto-tour testimonial.",
+      "summary": "National mail-order general catalogue (Baltimore house edition; Chicago head office). Camping section pp. 448-453 (tourist, umbrella, auto, wall and scout tents; canvas covers; cots, auto beds, bed rolls, kapok and air mattresses; gasoline stoves, oven, lanterns, carbide lamp; first aid kit, camp axe, waterproofing) and p. 518 (flashlights, batteries, bulbs). Includes parcel-post weight limits and a Chicago customer's auto-tour testimonial.",
       "reliability": "High for prices, sizes, weights and the seller's claims on the pages examined; prices are the seller's own list prices for the season.",
       "limitations": "Page images read at archive.org (leaves 451-456, 531), not every page of the catalogue. Prices exclude shipping. Performance claims (candle power, burning hours, 'one person can handle it') are advertising.",
       "locator": "pp. 448-453, 518 (archive.org leaves 451-456, 531)",
-      "geography": "United States (national mail order from Chicago)"
+      "geography": "National mail order (Baltimore house edition; Chicago head office)"
     },
     {
       "id": "SRC-EXP-002",
@@ -31,11 +31,11 @@
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-105",
-      "summary": "Chicago mail-order catalogue for the autumn and winter season. Camp furniture and bedding, carbide hunting lamps and calcium carbide, waterproof match box, gasoline lanterns (p. 600); stoves, aluminium cook set, Duluth pack sack, canvas water bags, folding oven (p. 601); skis, ski bindings and snowshoes (p. 606).",
+      "summary": "National mail-order catalogue (Baltimore house edition; Chicago head office) for the autumn and winter season. Camp furniture and bedding, carbide hunting lamps and calcium carbide, waterproof match box, gasoline lanterns (p. 600); stoves, aluminium cook set, Duluth pack sack, canvas water bags, folding oven (p. 601); skis, ski bindings and snowshoes (p. 606).",
       "reliability": "High for list prices and descriptions on the pages examined.",
       "limitations": "Page images of three pages only. Prices exclude shipping. Fall-season prices differ slightly from the Spring 1927 catalogue for the same goods.",
       "locator": "pp. 600, 601, 606",
-      "geography": "United States (national mail order from Chicago)"
+      "geography": "National mail order (Baltimore house edition; Chicago head office)"
     },
     {
       "id": "SRC-EXP-003",
@@ -210,7 +210,7 @@
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://rcnarchive.rcn.org.uk/volumes/61/Volume",
-      "summary": "British advertisement for Halazone water-disinfecting tablets ('Dakin's new water disinfectant'), one tablet to the quart, bottles of 100 for sixpence, aimed at those on active service.",
+      "summary": "British advertisement for Halazone water-disinfecting tablets ('Dakin's new water disinfectant'), bottles of 100 for sixpence, aimed at those on active service. The dose printed in the advertisement is not reproduced here (methodology §7).",
       "reliability": "Good evidence that the tablets existed and were sold in Britain by 1918.",
       "limitations": "British, wartime; says nothing about American or Chicago sales in 1927. The scanned volume had no text layer; read from a rendered page image.",
       "locator": "vol. 61, p. 35 of the archive scan (advertisement p. vii)",
@@ -299,6 +299,21 @@
       "summary": "Search results point to documents on the approval of kapok life preservers in the early 1900s and later restrictions.",
       "reliability": "Unknown; the page returned an access error.",
       "limitations": "Search snippet only. Supports only an unresolved question."
+    },
+    {
+      "id": "SRC-EXP-021",
+      "authorOrInstitution": "Aevor repository (historical-economics workstream)",
+      "title": "Historical economics: wages, household costs and labor time, Chicago 1927 (research/history/equipment-1927/historical-economics.md)",
+      "publicationDate": "2026-12",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Program wage yardstick (§2.6, §4.1): Illinois male factory wage earners averaged $31.12 a week in August-October 1927 (its SRC-ECO-013, Table 8); NICB unskilled male factory workers averaged $24.13 a week and 49 cents an hour in the third quarter of 1927 (national; SRC-ECO-013). Chicago teamster and chauffeur union scales in May 1927 ranged from $20 to $54 a week (BLS Bulletin 457, §2.2). Union scales and average earnings must not be mixed.",
+      "reliability": "Repository synthesis; depends on its own sources.",
+      "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
+      "archivalId": "research/history/equipment-1927/historical-economics.md",
+      "geography": "Chicago; Illinois; United States"
     }
   ],
   "equipment": [
@@ -318,15 +333,15 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue. Von Lengerke & Antoine sold tents from a separate summer catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Von Lengerke & Antoine sold tents from a separate summer catalogue. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-EXP-001",
           "locator": "pp. 448-451",
-          "supports": "Range of patterns, sizes and prices offered from Chicago in 1927."
+          "supports": "Range of patterns, sizes and prices offered by national mail order in 1927."
         },
         {
           "sourceId": "SRC-EXP-004",
@@ -372,8 +387,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -431,8 +446,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01). The catalogue prints a Chicago customer's testimonial of a 14-month auto tour (AV-EXP-0001); that is the seller's own advertising, not independent Chicago evidence."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -481,8 +496,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -520,8 +535,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -542,7 +557,7 @@
       "acquisitionChannels": [
         "mail-order"
       ],
-      "socialAssociations": "The most expensive tent on the page: about 74-104% of a week's teamster scale (see dossier)."
+      "socialAssociations": "The most expensive tent on the page: about 109-125% of an Illinois male factory worker's average week of $31.12 (see dossier §5)."
     },
     {
       "id": "EQ-EXP-0006",
@@ -560,8 +575,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -649,8 +664,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -691,8 +706,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -767,8 +782,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -802,8 +817,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -848,8 +863,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -892,8 +907,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -931,8 +946,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -973,8 +988,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1064,7 +1079,7 @@
         "mail-order",
         "import"
       ],
-      "socialAssociations": "Expensive: more than a week's teamster scale.",
+      "socialAssociations": "Expensive: about 1.7-2.1 weeks of an Illinois male factory worker's average earnings ($31.12).",
       "misconceptions": [
         "'Eiderdown' did not usually mean eider-duck down."
       ],
@@ -1167,8 +1182,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1248,7 +1263,7 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Sold by both Chicago firms in 1926.",
+        "basis": "Sold by Von Lengerke & Antoine of Chicago (SRC-EXP-003) and by Ward's national mail order in 1926.",
         "geographicNotes": "Upper Great Lakes north woods."
       },
       "confidence": "independently-corroborated",
@@ -1393,8 +1408,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Ward's; general motoring and camping goods."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Ward's; general motoring and camping goods. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1470,10 +1485,10 @@
         "note": "Long-established."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Boiling needs only a pot and fire; recorded in a period manual."
+        "chicagoAvailability": "inferred",
+        "basis": "Boiling needs only a pot and fire. The advice is directly documented in a national period manual (SRC-EXP-004, Kephart); that people commonly followed it, and in Chicago, is an inference. A manual is not evidence that nearly everyone did it (EQT-041 R2-11)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1498,7 +1513,7 @@
       "canonicalName": "Halazone water-disinfecting tablets",
       "category": "survival-and-expedition",
       "subcategory": "water",
-      "description": "Chlorine-releasing tablets devised in the First World War (attributed to Dakin) and sold in Britain by Boots in 1918 in bottles of 100 for sixpence, one tablet to the quart. American availability in 1927 is not established. The period dosage is recorded historically and is not a usable instruction.",
+      "description": "Chlorine-releasing tablets devised in the First World War (attributed to Dakin) and sold in Britain by Boots in 1918 in bottles of 100 for sixpence; the dose printed in the advertisement is not reproduced. American availability in 1927 is not established.",
       "introduction": {
         "date": "1917",
         "note": "The 1918 advertisement cites a British Medical Journal note of May 1917."
@@ -1514,7 +1529,7 @@
         {
           "sourceId": "SRC-EXP-014",
           "locator": "advertisement p. vii",
-          "supports": "Name, attribution to Dakin, dose, packaging and British price in 1918."
+          "supports": "Name, attribution to Dakin, packaging and British price in 1918 (the printed dose is not reproduced)."
         }
       ],
       "unresolvedQuestions": [
@@ -1584,7 +1599,7 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Sold by Ward's and VL&A, both Chicago firms."
+        "basis": "Sold by Von Lengerke & Antoine of Chicago (SRC-EXP-003) and by Ward's national mail order."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1757,7 +1772,7 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1800,8 +1815,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Ward's."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Ward's. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1849,7 +1864,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Sold by both Chicago firms."
+        "basis": "Sold by Von Lengerke & Antoine of Chicago (SRC-EXP-003) and by Ward's national mail order."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1894,8 +1909,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1971,10 +1986,10 @@
       "recordKind": "type",
       "registryClass": "historical",
       "temporalClass": "primary",
-      "canonicalName": "Dry cells and flashlight bulbs",
+      "canonicalName": "Flashlight cells and bulbs",
       "category": "survival-and-expedition",
       "subcategory": "lighting",
-      "description": "Replacement batteries and bulbs. Ward's 1927 cells cost 17 and 21 cents, bulbs 23 cents for two; VL&A cells and bulbs 15 cents each (OCR).",
+      "description": "Replacement flashlight batteries (small dry cells) and bulbs. Ward's 1927 cells cost 17 and 21 cents, bulbs 23 cents for two; VL&A cells and bulbs 15 cents each (OCR). Radio B and C batteries and large bell and telephone dry cells are a different product, recorded by communications (EQ-COM-0023).",
       "introduction": {
         "date": null,
         "note": "Standard by the 1910s."
@@ -1983,7 +1998,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Sold by both Chicago firms."
+        "basis": "Sold by Von Lengerke & Antoine of Chicago (SRC-EXP-003) and by Ward's national mail order."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2078,8 +2093,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Ward's."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Ward's. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2128,8 +2143,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Ward's; also by hardware and mining suppliers (inferred)."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Ward's; also by hardware and mining suppliers (inferred). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2285,7 +2300,7 @@
         "military-surplus",
         "import"
       ],
-      "socialAssociations": "A good prism glass cost more than a week's teamster scale; a battered one suggests long use or inheritance.",
+      "socialAssociations": "A good prism glass cost more than two weeks of an Illinois male factory worker's average earnings ($31.12); a battered one suggests long use or inheritance.",
       "artworkBrief": "A pair of black leather-covered prism binoculars with a worn neck strap and scuffed brass at the eyepieces; no maker's name visible."
     },
     {
@@ -2339,10 +2354,10 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "British manual; American retail availability inferred only.",
+        "basis": "British manual; American retail availability inferred only. Framed as British evidence: existence and use in Britain and the Alps are directly documented in Mountain Craft (1920, SRC-EXP-016); American and Chicago availability in 1927 is weakly inferred from another region (EQT-041 R2-11).",
         "geographicNotes": "Alps, Britain; in North America mainly the Rockies, Cascades and Canadian Rockies."
       },
-      "confidence": "directly-documented",
+      "confidence": "weakly-inferred",
       "citations": [
         {
           "sourceId": "SRC-EXP-016",
@@ -2386,9 +2401,10 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "British manual; American availability not checked."
+        "basis": "British manual; American availability not checked. Framed as British evidence: existence and use in Britain and the Alps are directly documented in Mountain Craft (1920, SRC-EXP-016); American and Chicago availability in 1927 is weakly inferred from another region (EQT-041 R2-11).",
+        "geographicNotes": "Evidence is British and Alpine (1920). American retail sources for 1927 were not found."
       },
-      "confidence": "directly-documented",
+      "confidence": "weakly-inferred",
       "citations": [
         {
           "sourceId": "SRC-EXP-016",
@@ -2422,9 +2438,10 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "British manual; American availability not checked."
+        "basis": "British manual; American availability not checked. Framed as British evidence: existence and use in Britain and the Alps are directly documented in Mountain Craft (1920, SRC-EXP-016); American and Chicago availability in 1927 is weakly inferred from another region (EQT-041 R2-11).",
+        "geographicNotes": "Evidence is British and Alpine (1920). American retail sources for 1927 were not found."
       },
-      "confidence": "directly-documented",
+      "confidence": "weakly-inferred",
       "citations": [
         {
           "sourceId": "SRC-EXP-016",
@@ -2456,9 +2473,10 @@
         "classification": "rare",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "British manual; American availability not checked."
+        "basis": "British manual; American availability not checked. Framed as British evidence: existence and use in Britain and the Alps are directly documented in Mountain Craft (1920, SRC-EXP-016); American and Chicago availability in 1927 is weakly inferred from another region (EQT-041 R2-11).",
+        "geographicNotes": "Evidence is British and Alpine (1920). American retail sources for 1927 were not found."
       },
-      "confidence": "directly-documented",
+      "confidence": "weakly-inferred",
       "citations": [
         {
           "sourceId": "SRC-EXP-016",
@@ -2784,8 +2802,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Montgomery Ward, a Chicago mail-order house, in its 1927 catalogue."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2948,7 +2966,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -2964,7 +2982,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -2980,7 +2998,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -2997,7 +3015,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3014,7 +3032,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3031,7 +3049,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3048,7 +3066,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3066,7 +3084,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3083,7 +3101,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3100,7 +3118,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3117,7 +3135,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3134,7 +3152,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3152,7 +3170,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3168,7 +3186,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3185,7 +3203,7 @@
       "unit": "dozen",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3202,7 +3220,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3219,7 +3237,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3235,7 +3253,7 @@
       "unit": "gallon",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3251,7 +3269,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3267,7 +3285,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3283,7 +3301,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3300,7 +3318,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3316,7 +3334,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3332,7 +3350,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3349,7 +3367,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3365,7 +3383,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3382,7 +3400,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3398,7 +3416,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3414,7 +3432,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3430,7 +3448,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3446,7 +3464,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3462,7 +3480,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3479,7 +3497,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-001",
@@ -3495,7 +3513,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-002",
@@ -3511,7 +3529,7 @@
       "unit": "can",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-002",
@@ -3527,7 +3545,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-002",
@@ -3543,7 +3561,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-002",
@@ -3559,7 +3577,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-002",
@@ -3575,7 +3593,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-002",
@@ -3592,7 +3610,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-002",
@@ -3609,7 +3627,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States (Montgomery Ward mail order)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-002",
@@ -3934,7 +3952,7 @@
     {
       "id": "AV-EXP-0001",
       "equipmentId": "EQ-EXP-0003",
-      "region": "Chicago and national mail order",
+      "region": "United States (Montgomery Ward mail order)",
       "date": "1927",
       "classification": "commercially-available",
       "basis": "Four camping pages of the Spring 1927 Ward's catalogue, aimed at motorists; a Chicago customer's testimonial of a 14-month auto tour.",
@@ -3947,7 +3965,7 @@
     {
       "id": "AV-EXP-0002",
       "equipmentId": "EQ-EXP-0030",
-      "region": "Chicago and national mail order",
+      "region": "Chicago (Von Lengerke & Antoine) and national mail order (Ward)",
       "date": "1927",
       "classification": "commercially-available",
       "basis": "Ward's and VL&A both sold gasoline camp stoves.",
@@ -4185,24 +4203,26 @@
     {
       "id": "REL-EXP-0010",
       "from": "EQ-EXP-0004",
+      "to": "EQ-TRN-0001",
       "type": "requires",
       "basis": "documented",
       "confidence": "directly-documented",
-      "toText": "A motor car (transportation workstream)",
       "sourceIds": [
         "SRC-EXP-001"
-      ]
+      ],
+      "note": "A motor car (any class; transportation EQ-TRN-0001 to -0007)."
     },
     {
       "id": "REL-EXP-0011",
       "from": "EQ-EXP-0013",
+      "to": "EQ-TRN-0001",
       "type": "requires",
       "basis": "documented",
       "confidence": "directly-documented",
-      "toText": "A motor car (transportation workstream)",
       "sourceIds": [
         "SRC-EXP-001"
-      ]
+      ],
+      "note": "A motor car (any class; transportation EQ-TRN-0001 to -0007)."
     },
     {
       "id": "REL-EXP-0012",
@@ -4232,25 +4252,27 @@
     {
       "id": "REL-EXP-0014",
       "from": "EQ-EXP-0030",
+      "to": "EQ-TRN-0046",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
-      "toText": "Motor gasoline",
       "sourceIds": [
         "SRC-EXP-001",
         "SRC-EXP-018"
-      ]
+      ],
+      "note": "Ordinary motor gasoline."
     },
     {
       "id": "REL-EXP-0015",
       "from": "EQ-EXP-0039",
+      "to": "EQ-TRN-0046",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
-      "toText": "Motor gasoline and mantles",
       "sourceIds": [
         "SRC-EXP-001"
-      ]
+      ],
+      "note": "Motor gasoline; mantles are a separate consumable with no record."
     },
     {
       "id": "REL-EXP-0016",
@@ -4486,6 +4508,18 @@
         "SRC-EXP-002"
       ],
       "note": "Both sold to timber cruisers."
+    },
+    {
+      "id": "REL-EXP-0037",
+      "from": "EQ-EXP-0038",
+      "to": "EQ-COM-0023",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "Different dry-cell products under a shared word: flashlight cells here, radio B and C batteries and large bell and telephone dry cells in communications. Same carbon-zinc dry-cell type and the same retail channels; kept separate after EQT-041 R2-10."
     }
   ],
   "characterProfiles": []

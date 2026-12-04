@@ -1,6 +1,6 @@
 # Occult and ceremonial equipment, 1927
 
-Workstream `occult-and-ceremonial` (prefix CER). Registry: [`../registry/records/occult-and-ceremonial.json`](../registry/records/occult-and-ceremonial.json): 40 equipment records, 40 sources, 26 price observations, 7 availability observations and 20 relationships. Register candidates: [`register-candidates.md`](register-candidates.md).
+Workstream `occult-and-ceremonial` (prefix CER). Registry: [`../registry/records/occult-and-ceremonial.json`](../registry/records/occult-and-ceremonial.json): 40 equipment records, 41 sources, 26 price observations, 7 availability observations and 20 relationships. Register candidates: [`register-candidates.md`](register-candidates.md).
 
 This dossier builds on the repository's Chicago occult research and does not repeat it:
 

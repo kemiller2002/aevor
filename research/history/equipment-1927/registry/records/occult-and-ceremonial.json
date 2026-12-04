@@ -328,7 +328,7 @@
       "locator": "pp. 314 (scan n315), 328 (n329), 330 (n331), page images inspected",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
       "archivalId": "archive.org identifier montgomery-ward-catalogue-106-1927",
-      "geography": "National mail order from Chicago",
+      "geography": "National mail order (Baltimore house edition; Chicago head office)",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
       "accessLevel": "pages-read",
@@ -635,6 +635,21 @@
       "summary": "De Laurence ran a Chicago publishing and mail-order house supplying magical and occult goods; distributed public-domain titles such as Secrets of the Psalms and Pow-Wows or the Long-Lost Friend, which influenced hoodoo in the southern US and Obeah in Jamaica; reputation for pirating other occultists' books; died 11 September 1936.",
       "reliability": "Tertiary; consistent with the primary books read (SRC-CER-006 to SRC-CER-009).",
       "limitations": "Read through a web summary; no founding date or 1927 address given."
+    },
+    {
+      "id": "SRC-CER-041",
+      "authorOrInstitution": "Aevor repository (historical-economics workstream)",
+      "title": "Historical economics: wages, household costs and labor time, Chicago 1927 (research/history/equipment-1927/historical-economics.md)",
+      "publicationDate": "2026-12",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Program wage yardstick (§2.6, §4.1): Illinois male factory wage earners averaged $31.12 a week in August-October 1927 (its SRC-ECO-013, Table 8); NICB unskilled male factory workers averaged $24.13 a week and 49 cents an hour in the third quarter of 1927 (national; SRC-ECO-013). Chicago teamster and chauffeur union scales in May 1927 ranged from $20 to $54 a week (BLS Bulletin 457, §2.2). Union scales and average earnings must not be mixed.",
+      "reliability": "Repository synthesis; depends on its own sources.",
+      "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
+      "archivalId": "research/history/equipment-1927/historical-economics.md",
+      "geography": "Chicago; Illinois; United States"
     }
   ],
   "equipment": [
@@ -839,7 +854,7 @@
         "mail-order",
         "specialist-dealer"
       ],
-      "socialAssociations": "Sold through Spiritualist periodicals, alongside astrology and healing advertisements. $2.00 was about two to three hours' pay at a teamster's union rate. At the Chicago teamster union scales of $37.50-$46 a week (SRC-CER-029), $1 was roughly 2.2-2.7 per cent of a week's pay.",
+      "socialAssociations": "Sold through Spiritualist periodicals, alongside astrology and healing advertisements. $2.00 was about four hours of unskilled factory pay. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week.",
       "culturalConsiderations": "A devotional instrument to trumpet mediums and their congregations; a fraud device in Houdini's account. Keep both framings attributed.",
       "anachronismWarnings": [
         "Not a brass musical trumpet or a gramophone horn: a plain, seamless cone without valves or bell flare."
@@ -987,7 +1002,7 @@
         "mail-order",
         "specialist-dealer"
       ],
-      "socialAssociations": "A $1.15 board was about an hour and a half of a teamster's union wage. At the Chicago teamster union scales of $37.50-$46 a week (SRC-CER-029), $1 was roughly 2.2-2.7 per cent of a week's pay. Marketed as amusement; used seriously by some.",
+      "socialAssociations": "A $1.15 board was about two and a third hours of unskilled factory pay. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week. Marketed as amusement; used seriously by some.",
       "culturalConsiderations": "Spiritualists and some bereaved families used boards sincerely; others played. The board's later association with demonic danger is mostly post-1970 (SRC-CER-005).",
       "misconceptions": [
         "That the board was regarded in 1927 primarily as dangerous or demonic. That reputation grew after 1971 (The Exorcist)."
@@ -1348,7 +1363,7 @@
         "specialist-dealer",
         "import"
       ],
-      "socialAssociations": "A 2-inch crystal ($2.00) was two to three hours of teamster pay; a 5-inch ($10.50) more than a day's. At the Chicago teamster union scales of $37.50-$46 a week (SRC-CER-029), $1 was roughly 2.2-2.7 per cent of a week's pay.",
+      "socialAssociations": "A 2-inch crystal ($2.00) was about four hours of unskilled factory pay; a 5-inch ($10.50) about 21 hours, more than two days' work. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week.",
       "culturalConsiderations": "Crystal gazing was practised by occult students and by commercial readers; it was also sold as a parlour novelty (a 'Crystal Ball' question game was advertised in the same pages).",
       "legalConsiderations": "Commercial fortune telling was the target of Chicago's struck-down 1911 ordinance and the 1913 bill (SRC-CER-033, SRC-CER-034).",
       "misconceptions": [
@@ -1686,7 +1701,7 @@
         "mail-order",
         "subscription-or-service"
       ],
-      "socialAssociations": "Price range from 10 cents to $10 spans a casual purchase to more than a day's teamster pay. At the Chicago teamster union scales of $37.50-$46 a week (SRC-CER-029), $1 was roughly 2.2-2.7 per cent of a week's pay.",
+      "socialAssociations": "Price range from 10 cents to $10 spans a casual purchase to about 20 hours of unskilled factory pay. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week.",
       "legalConsiderations": "Astrology for money was named in Chicago's 1911 ordinance and the 1913 bill (SRC-CER-033, SRC-CER-034). Professional astrologers themselves sought regulation of 'charlatans' (SRC-CER-011).",
       "narrativeRelevance": "A paper trail: a horoscope requires the client's exact birth data, which a reader then holds.",
       "artworkBrief": "A typed sheet with a hand-drawn circular chart divided into twelve segments, pencilled notes in the margin, folded for an envelope.",
@@ -1823,7 +1838,7 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Trade catalogue selling to lodges (SRC-CER-022); individual emblem jewellery sold by Chicago mail order in 1927 (SRC-CER-021). No 1927 Chicago regalia dealer verified.",
+        "basis": "Trade catalogue selling to lodges (SRC-CER-022); individual emblem jewellery sold by national mail order in 1927 (SRC-CER-021). No 1927 Chicago regalia dealer verified.",
         "geographicNotes": "Fraternal orders were numerous in 1920s Chicago, including Black Prince Hall Masonry and orders such as the Elks and Knights of Pythias, often in parallel segregated bodies."
       },
       "confidence": "strongly-inferred",
@@ -1887,8 +1902,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago mail-order catalogue with prices, read from page image (SRC-CER-021)."
+        "chicagoAvailability": "inferred",
+        "basis": "National mail-order catalogue with prices, read from page image (SRC-CER-021). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1917,7 +1932,7 @@
         "retail-store",
         "department-store"
       ],
-      "socialAssociations": "A $7-$12 ring was a day or two of teamster pay; a lapel button cost under a dollar. At the Chicago teamster union scales of $37.50-$46 a week (SRC-CER-029), $1 was roughly 2.2-2.7 per cent of a week's pay. Emblems signalled respectability and mutual-aid networks.",
+      "socialAssociations": "A $7-$12 ring was about 14 to 24 hours of unskilled factory pay, two to three days' work; a lapel button cost under a dollar. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week. Emblems signalled respectability and mutual-aid networks.",
       "narrativeRelevance": "A lapel button identifies a stranger's lodge at a glance: a social key, not a secret.",
       "artworkBrief": "A heavy gold signet ring with a black onyx face and a small invented gilt emblem; a tiny enamelled lapel button on a dark coat. Do not reproduce real order symbols.",
       "gameDesignNotes": "Proposal only: creates social circumstances and connections."
@@ -1938,8 +1953,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago mail-order listing with prices, page image read (SRC-CER-021). Chicago's large Catholic population (Polish, Irish, Italian, German, Mexican and other parishes) is background knowledge, not cited here."
+        "chicagoAvailability": "inferred",
+        "basis": "National mail-order listing with prices, page image read (SRC-CER-021). Chicago's large Catholic population (Polish, Irish, Italian, German, Mexican and other parishes) is background knowledge, not cited here. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1990,8 +2005,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago mail-order listing (SRC-CER-021)."
+        "chicagoAvailability": "inferred",
+        "basis": "National mail-order listing (SRC-CER-021). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2038,10 +2053,10 @@
         "note": "Long established."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago mail-order listings across a wide price range (SRC-CER-021)."
+        "chicagoAvailability": "inferred",
+        "basis": "National mail-order listings across a wide price range (SRC-CER-021). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01). Classified `common`, not `ubiquitous`: catalog listings are not the survey or census evidence `ubiquitous` requires."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2117,7 +2132,7 @@
         "specialist-dealer",
         "institution"
       ],
-      "socialAssociations": "A $140 chalice was three to four weeks of a teamster's pay; such vessels were often parish gifts in memory of the dead. At the Chicago teamster union scales of $37.50-$46 a week (SRC-CER-029), $1 was roughly 2.2-2.7 per cent of a week's pay.",
+      "socialAssociations": "A $140 chalice was about four and a half weeks of an Illinois male factory worker's average earnings, or nearly six weeks of unskilled pay; such vessels were often parish gifts in memory of the dead. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week.",
       "culturalConsiderations": "Consecrated vessels are sacred in Catholic practice; their theft or misuse was sacrilege to believers. Do not use them as occult props or loot (ART-ORIG-016 applies to artwork).",
       "legalConsiderations": "Ordinary property law; theft from churches was a crime. No special licensing.",
       "narrativeRelevance": "Objects of high value and high meaning held by institutions, not individuals.",
@@ -2423,7 +2438,7 @@
         "mail-order",
         "specialist-dealer"
       ],
-      "socialAssociations": "$3.15 was about four hours of a teamster's pay; the customers targeted were often poorer than that. At the Chicago teamster union scales of $37.50-$46 a week (SRC-CER-029), $1 was roughly 2.2-2.7 per cent of a week's pay.",
+      "socialAssociations": "$3.15 was about six and a half hours of unskilled factory pay; the customers targeted were often poorer than that. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week.",
       "culturalConsiderations": "Lodestones are part of African American rootwork practice (where they are 'fed' and carried for luck); describe the practice in practitioners' terms and separately from sellers' advertising claims.",
       "narrativeRelevance": "A small heavy stone in a red flannel bag is a believable personal object for many Chicagoans in 1927.",
       "artworkBrief": "Two dark, rough grey-black stones the size of walnuts, a pinch of iron filings bristling on one, on a square of red flannel.",
@@ -2509,7 +2524,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago mail-order listings with prices (SRC-CER-021); occult supplier (SRC-CER-007, SRC-CER-008)."
+        "basis": "National mail-order listings with prices (SRC-CER-021); occult supplier (SRC-CER-007, SRC-CER-008)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2617,7 +2632,7 @@
         "specialist-dealer",
         "secondhand"
       ],
-      "socialAssociations": "A $2 reprint was within reach of a working reader; the $15 Great Book was nearly two days of teamster pay. At the Chicago teamster union scales of $37.50-$46 a week (SRC-CER-029), $1 was roughly 2.2-2.7 per cent of a week's pay.",
+      "socialAssociations": "A $2 reprint was within reach of a working reader; the $15 Great Book was about 31 hours of unskilled factory pay, more than half a week. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week.",
       "legalConsiderations": "Ordinary publishing; copyright disputes possible (piracy). Some colonial governments later banned de Laurence titles (Jamaica, per SRC-CER-040; date not verified).",
       "culturalConsiderations": "Titles borrowed the names of Moses, Solomon, 'Hindu' and 'Egyptian' traditions for marketing; they are not Jewish, Hindu or Egyptian religious texts. Do not accuse the real firm of more than the record shows (piracy reputation is documented in secondary sources only).",
       "misconceptions": [
@@ -3115,7 +3130,7 @@
       "unit": "rosary",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3132,7 +3147,7 @@
       "unit": "rosary",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3149,7 +3164,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3166,7 +3181,7 @@
       "unit": "book",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3184,7 +3199,7 @@
       "unit": "book",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3202,7 +3217,7 @@
       "unit": "ring",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3220,7 +3235,7 @@
       "unit": "emblem",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3237,7 +3252,7 @@
       "unit": "burner",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3254,7 +3269,7 @@
       "unit": "box of 24 cones",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3506,15 +3521,14 @@
     {
       "id": "REL-CER-0006",
       "from": "EQ-CER-0008",
-      "to": null,
-      "toText": "Studio camera, dry plates and darkroom (communications workstream; candidate EQ-COM-0052)",
+      "to": "EQ-COM-0052",
       "type": "requires",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-CER-001"
       ],
-      "note": "Spirit photographs require a camera, plates and darkroom (communications workstream, photography; ID not yet known)."
+      "note": "Spirit photographs required a studio or plate camera, plates and a darkroom."
     },
     {
       "id": "REL-CER-0007",
@@ -3651,34 +3665,31 @@
     {
       "id": "REL-CER-0017",
       "from": "EQ-CER-0022",
-      "to": null,
-      "toText": "Carried rosary and prayer book (personal-possessions; candidate EQ-PER-0048)",
+      "to": "EQ-PER-0048",
       "type": "compatible-with",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-CER-021"
       ],
-      "note": "Personal carry of rosaries and medals belongs to personal-possessions (religious-personal); link when that workstream assigns an ID."
+      "note": "Personal carry of rosaries and prayer books is recorded by personal-possessions."
     },
     {
       "id": "REL-CER-0019",
       "from": "EQ-CER-0014",
-      "to": null,
-      "toText": "Playing cards (personal-possessions; candidate EQ-PER-0051)",
+      "to": "EQ-PER-0051",
       "type": "compatible-with",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-CER-031"
       ],
-      "note": "Cartomancy uses ordinary playing cards; link to the personal-possessions record when the coordinator confirms IDs."
+      "note": "Cartomancy used ordinary playing cards."
     },
     {
       "id": "REL-CER-0020",
       "from": "EQ-CER-0021",
-      "to": null,
-      "toText": "Membership and lodge cards (personal-possessions; candidate EQ-PER-0046)",
+      "to": "EQ-PER-0046",
       "type": "commonly-carried-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",

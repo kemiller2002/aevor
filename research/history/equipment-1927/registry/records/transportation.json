@@ -415,11 +415,11 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "summary": "Chicago mail-order catalogue. Riverside cord tires (30 x 3.5 $7.98 against $11.50-11.85 for named makes bought from dealers; 32 x 4 $13.95 against $18.50-19.25); tire chains (30 x 3.5 about $2.90 a pair); inner-tube patch outfits and reliners; motoring goggles (about 35 cents to $2.59); wardrobe trunk headline $25; steamer and dress trunks about $9 to $45; suitcases and Gladstone bags; Hawthorne bicycles (Scout $24.95, Dolly Varden $26.85); freight estimates by distance.",
+      "summary": "National mail-order catalogue (Baltimore house edition; Chicago head office). Riverside cord tires (30 x 3.5 $7.98 against $11.50-11.85 for named makes bought from dealers; 32 x 4 $13.95 against $18.50-19.25); tire chains (30 x 3.5 about $2.90 a pair); inner-tube patch outfits and reliners; motoring goggles (about 35 cents to $2.59); wardrobe trunk headline $25; steamer and dress trunks about $9 to $45; suitcases and Gladstone bags; Hawthorne bicycles (Scout $24.95, Dolly Varden $26.85); freight estimates by distance.",
       "reliability": "Primary national mail-order catalogue published in Chicago.",
       "limitations": "Read as archive.org OCR full text (djvu.txt), not checked against page images. OCR digits and table columns are unreliable; figures are recorded with that caveat. Prices with garbled digits are omitted or flagged; page numbers in the OCR and the index disagree.",
       "archivalId": "montgomery-ward-catalogue-106-1927",
-      "geography": "Chicago (national mail order)",
+      "geography": "National mail order (Baltimore house edition; Chicago head office)",
       "publicationDateNote": "Spring and Summer 1927 season."
     },
     {
@@ -686,6 +686,21 @@
       "reliability": "Lead only.",
       "limitations": "Pages not read; fee schedule not seen.",
       "geography": "Illinois"
+    },
+    {
+      "id": "SRC-TRN-047",
+      "authorOrInstitution": "Aevor repository (historical-economics workstream)",
+      "title": "Historical economics: wages, household costs and labor time, Chicago 1927 (research/history/equipment-1927/historical-economics.md)",
+      "publicationDate": "2026-12",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Program wage yardstick (§2.6, §4.1): Illinois male factory wage earners averaged $31.12 a week in August-October 1927 (its SRC-ECO-013, Table 8); NICB unskilled male factory workers averaged $24.13 a week and 49 cents an hour in the third quarter of 1927 (national; SRC-ECO-013). Chicago teamster and chauffeur union scales in May 1927 ranged from $20 to $54 a week (BLS Bulletin 457, §2.2). Union scales and average earnings must not be mixed.",
+      "reliability": "Repository synthesis; depends on its own sources.",
+      "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
+      "archivalId": "research/history/equipment-1927/historical-economics.md",
+      "geography": "Chicago; Illinois; United States"
     }
   ],
   "equipment": [
@@ -1379,7 +1394,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago mail-order catalogue listings with prices; bicycles were involved in 67 Chicago motor accidents in May-July 1926 (ERJ)."
+        "basis": "National mail-order catalogue listings with prices; bicycles were involved in 67 Chicago motor accidents in May-July 1926 (ERJ)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1443,8 +1458,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Montgomery Ward catalogue, spring 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Montgomery Ward catalogue, spring 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2187,8 +2202,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order and department-store prices, 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order and department-store prices, 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2236,8 +2251,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order catalogue, spring 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order catalogue, spring 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2281,8 +2296,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order catalogue, spring 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order catalogue, spring 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2330,8 +2345,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order catalogue, spring 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order catalogue, spring 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2449,8 +2464,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order catalogue with dealer comparisons, spring 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order catalogue with dealer comparisons, spring 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2487,8 +2502,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order catalogue, spring 1927; trade advertising."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order catalogue, spring 1927; trade advertising. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2523,8 +2538,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order catalogue, spring 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order catalogue, spring 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2559,8 +2574,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order catalogue listings, spring 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order catalogue listings, spring 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2596,8 +2611,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order catalogue index entries and listings, spring 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order catalogue index entries and listings, spring 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -2632,8 +2647,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order catalogue, spring 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order catalogue, spring 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2814,7 +2829,7 @@
       "canonicalName": "United States passport",
       "category": "transportation",
       "subcategory": "travel-documents",
-      "description": "Required for most foreign travel after the First World War. From 1920 the fee was $10 and a passport was valid for two years; about 200,000 were issued a year in the late 1920s. Applied for through a clerk of court or passport agency with photographs and proof of citizenship.",
+      "description": "Required for most foreign travel after the First World War. From 1920 the cost was $10 (a $9 passport fee and a $1 application fee, per a collector's summary; the split is not independently confirmed) and a passport was valid for two years; about 200,000 were issued a year in the late 1920s. Applied for through a clerk of court or passport agency with photographs and proof of citizenship. This is the survivor record: the communications workstream's identity-document record EQ-COM-0070 was merged into it after reviews EQT-040 and EQT-041.",
       "introduction": {
         "date": "1920",
         "note": "Passport Act of 4 June 1920 set the fee."
@@ -2823,18 +2838,19 @@
         "classification": "uncommon",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "About 200,000 passports a year nationally (collector's summary); most Chicagoans never held one."
+        "basis": "About 200,000 passports a year nationally (SRC-TRN-043, a secondary collector's summary of the 1920 Act and Hanna's 1929 Atlantic essay, read in full and confirmed by independent review EQT-041); most Chicagoans never held one. Temporal class primary: passports were current documents in 1927. The only other record (EQ-COM-0070) rested on a search snippet and adds nothing."
       },
-      "confidence": "weakly-inferred",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-TRN-043",
-          "supports": "Fee $10 and two-year validity"
+          "supports": "Fee $10 ($9 passport and $1 application), two-year validity, about 200,000 a year"
         }
       ],
       "unresolvedQuestions": [
         "Read the Passport Act of 1920 and the 1926 State Department passport regulations.",
-        "Where Chicagoans applied in 1927."
+        "Where Chicagoans applied in 1927.",
+        "Was a passport needed for travel to Canada in 1927? (Raised by the merged EQ-COM-0070; not verified.)"
       ],
       "reviewStatus": "unreviewed",
       "acquisitionChannels": [
@@ -3335,7 +3351,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3351,7 +3367,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3367,7 +3383,7 @@
       "unit": "per shipment",
       "priceType": "fee",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3383,7 +3399,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3416,7 +3432,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3432,7 +3448,7 @@
       "unit": "per pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "strongly-inferred",
@@ -3448,7 +3464,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3464,7 +3480,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "strongly-inferred",
@@ -3481,7 +3497,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "strongly-inferred",
@@ -3497,7 +3513,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward",
       "observationType": "documented",
       "confidence": "strongly-inferred",

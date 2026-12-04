@@ -3069,8 +3069,8 @@
       "subcategory": "stationery",
       "description": "Pen with a rolling ball tip fed by paste ink. A U.S. ball-point patent was issued in 1888, but the practical pen was patented by Biro in 1938 and first retailed in the U.S. in October 1945 at $12.50.",
       "introduction": {
-        "date": "1945-10",
-        "note": "First large U.S. retail sale, Gimbels, New York, October 1945 (SRC-PER-011); practical design patented by Biro in 1938."
+        "date": "1938",
+        "note": "Introduction date = Biro's patent for the practical pen, 1938 (preferred for invention). First U.S. retail sale kept separately: Gimbels, New York, October 1945, at $12.50 (SRC-PER-011). Both dates are after 1927."
       },
       "availability": {
         "classification": "anachronistic",
@@ -3089,7 +3089,7 @@
       ],
       "unresolvedQuestions": [
         "A primary 1945 advertisement or the 1938 patent would raise confidence.",
-        "Survivor of the merge of EQ-COM-0044 (review EQT-040, section 4; R1-11). COM-0044 had given introduction 1938 and confidence directly-documented on the same Encyclopedia.com entry; reconciled to 1945-10 (U.S. retail) with the 1938 patent in the note, and strongly-inferred for a reference summary."
+        "Survivor of the merge of EQ-COM-0044 (review EQT-040, section 4; R1-11). COM-0044 gave 1938; this record gave 1945-10. Reconciled on the coordinator's rule: the survivor carries both dates, 1938 (patent, preferred for invention) in introduction.date and 1945-10 for first U.S. retail in the note and description; confidence strongly-inferred because both rest on one reference summary (ANA-010)."
       ],
       "reviewStatus": "unreviewed",
       "anachronismWarnings": [

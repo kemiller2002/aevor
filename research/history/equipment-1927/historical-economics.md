@@ -245,7 +245,7 @@ Regional comparison, 1927 annual averages (SRC-ECO-002, pp. 75, 110, 122):
 
 ### 3.5 Transit fares, 1927
 
-Census of Electric Railways 1927, summary of fares, page image read (SRC-ECO-008, p. 83):
+Census of Electric Railways 1927 (published 1931), summary of fares, page image read (SRC-ECO-008, p. 83):
 
 | Service | Cash fare | Reduced rate |
 |---|---|---|

@@ -113,12 +113,12 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "summary": "Chicago mail-order catalog. Drug and sickroom pages list Johnson & Johnson 'Red Cross' gauze and absorbent cotton, zinc oxide adhesive plaster, roller bandages, fountain syringes and hot water bottles, a one-minute nursery fever thermometer in hard rubber case ($1.15), trusses, crutches (rock maple, made to measure, $1.98 a pair; a higher grade pair about $11.9x), wheel chairs (drop-arm reclining chair about $34.65-$40.35 by tire type, shipped by freight; free wheel chair catalogue offered), a speaking tube 'for the deaf', violet ray machines marketed for home or professional use with instructions for '88 common ailments', and radio 'B' battery meters and a Jewel pattern 140 combination voltmeter.",
+      "summary": "National mail-order catalog (Baltimore house edition; Chicago head office). Drug and sickroom pages list Johnson & Johnson 'Red Cross' gauze and absorbent cotton, zinc oxide adhesive plaster, roller bandages, fountain syringes and hot water bottles, a one-minute nursery fever thermometer in hard rubber case ($1.15), trusses, crutches (rock maple, made to measure, $1.98 a pair; a higher grade pair about $11.9x), wheel chairs (drop-arm reclining chair about $34.65-$40.35 by tire type, shipped by freight; free wheel chair catalogue offered), a speaking tube 'for the deaf', violet ray machines marketed for home or professional use with instructions for '88 common ailments', and radio 'B' battery meters and a Jewel pattern 140 combination voltmeter.",
       "reliability": "Primary national mail-order catalog published in Chicago.",
       "limitations": "Read as archive.org OCR text (djvu.txt), not page images; digits and column alignment are unreliable. Multi-column OCR scrambles prices and item numbers; every price here needs page-image verification.",
       "locator": "Drug and sickroom pages (index: thermometers, crutches pp. 271, trusses, wheel chairs); violet ray page; radio accessories page",
       "archivalId": "archive.org montgomery-ward-catalogue-106-1927",
-      "geography": "Chicago; national mail order"
+      "geography": "National mail order (Baltimore house edition; Chicago head office)"
     },
     {
       "id": "SRC-MED-008",
@@ -609,6 +609,21 @@
       "limitations": "Contents not read.",
       "archivalId": "archive.org bausch-lomb-metallographic-equipment-1926",
       "geography": "Rochester, New York"
+    },
+    {
+      "id": "SRC-MED-041",
+      "authorOrInstitution": "Aevor repository (historical-economics workstream)",
+      "title": "Historical economics: wages, household costs and labor time, Chicago 1927 (research/history/equipment-1927/historical-economics.md)",
+      "publicationDate": "2026-12",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Program wage yardstick (§2.6, §4.1): Illinois male factory wage earners averaged $31.12 a week in August-October 1927 (its SRC-ECO-013, Table 8); NICB unskilled male factory workers averaged $24.13 a week and 49 cents an hour in the third quarter of 1927 (national; SRC-ECO-013). Chicago teamster and chauffeur union scales in May 1927 ranged from $20 to $54 a week (BLS Bulletin 457, §2.2). Union scales and average earnings must not be mixed.",
+      "reliability": "Repository synthesis; depends on its own sources.",
+      "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
+      "archivalId": "research/history/equipment-1927/historical-economics.md",
+      "geography": "Chicago; Illinois; United States"
     }
   ],
   "equipment": [
@@ -932,9 +947,9 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Sold by Chicago mail order to households (SRC-MED-007) and included in nurses' cases (SRC-MED-009). 'Common' is inferred from household mail-order listing, not from ownership surveys."
+        "basis": "Sold by national mail order (Ward) to households (SRC-MED-007) and included in nurses' cases (SRC-MED-009). 'Common' is inferred from household mail-order listing, not from ownership surveys. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1933,9 +1948,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "National product; no Chicago advertisement read.",
-        "basis": "Museum record dates machine production from 1924 (SRC-MED-017). Not found in the 1927 Ward catalog text read (SRC-MED-007), which lists J&J gauze, cotton and adhesive plaster instead; prevalence in 1927 is uncertain."
+        "basis": "Museum record dates machine production from 1924 (SRC-MED-017). Not found in the 1927 Ward catalog text read (SRC-MED-007), which lists J&J gauze, cotton and adhesive plaster instead; prevalence in 1927 is uncertain. The 1927 availability is an inference from the museum's production note: the product is absent from the 1927 sources read, so the record's confidence is strongly-inferred (EQT-041 R2-11)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-017",
@@ -1985,7 +2000,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago mail order (SRC-MED-007) and Chicago manufacture by Bauer & Black (SRC-MED-018)."
+        "basis": "National mail order (SRC-MED-007) and Chicago manufacture by Bauer & Black (SRC-MED-018)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2152,7 +2167,7 @@
       "canonicalName": "Ambulance service in Chicago",
       "category": "medical-and-scientific",
       "subcategory": "medical-transport",
-      "description": "In 1927 Chicago had no city fire department ambulances (the first six came in 1928). Emergency transport was by police patrol wagons, hospital ambulances and private operators, or by family and bystanders. Callers asked the telephone operator for 'an ambulance'.",
+      "description": "In 1927 Chicago reportedly had no city fire department ambulances (one secondary blog says the first six came in 1928; needs corroboration). Emergency transport was by police patrol wagons, hospital ambulances and private operators, or by family and bystanders. Callers asked the telephone operator for 'an ambulance'.",
       "introduction": {
         "date": "1889",
         "circa": false,
@@ -2194,7 +2209,7 @@
       ],
       "anachronismWarnings": [
         "No 911 or other universal emergency number; no paramedics.",
-        "Chicago Fire Department ambulances begin in 1928 per SRC-MED-029."
+        "Chicago Fire Department ambulances begin in 1928 per SRC-MED-029, a secondary blog that needs corroboration."
       ],
       "misconceptions": [
         "Modern EMS crews with trained medical attendants are a later development."
@@ -2218,9 +2233,9 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Chicago mail order (SRC-MED-007)."
+        "basis": "National mail order (SRC-MED-007). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2259,18 +2274,17 @@
       "canonicalName": "Wheelchair (rigid 'invalid chair')",
       "category": "medical-and-scientific",
       "subcategory": "mobility-and-prosthetics",
-      "description": "Heavy rigid chair on large rear wheels and small front casters, often with a reclining back and extending leg rest; sold by mail order and shipped by freight. Ward's 1927 drop-arm chair weighed 65 lb (100 lb shipping).",
+      "description": "Heavy rigid chair on large rear wheels and small front casters, often with a reclining back and extending leg rest; sold by mail order and shipped by freight. Ward's 1927 page offers a drop-arm chair ($34.65 and $38.30, 65 lb, 100 lb shipping), a separate adjustable reclining chair ($37.35 and $40.35, about 67 lb) and a wicker rolling chair ($33.30-$46.35, 65 lb).",
       "introduction": {
-        "date": "1927",
-        "circa": false,
-        "note": "Ward catalog."
+        "date": null,
+        "note": "Rigid invalid chairs long predate 1927; no introduction date. 1927 is the date of the Ward catalogue read, not of introduction (EQT-041 R2-06)."
       },
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Chicago mail order with freight estimates (SRC-MED-007)."
+        "basis": "National mail order with freight estimates (SRC-MED-007). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2301,7 +2315,7 @@
         "institution",
         "rental"
       ],
-      "environmentalLimitations": "Too heavy and wide for most stairs, streetcars and L platforms; folding was not possible.",
+      "environmentalLimitations": "Too heavy and wide for most stairs, streetcars and L platforms. Every chair on the 1927 Ward page is rigid; no folding chair was found in the 1927 sources read.",
       "anachronismWarnings": [
         "Folding X-frame tubular-steel wheelchairs date from the 1930s (EQ-MED-0028)."
       ],
@@ -2319,7 +2333,7 @@
       "introduction": {
         "date": "1932",
         "circa": true,
-        "note": "Science Museum blog gives 'the 1930s'; secondary accounts give 1932 or 1933."
+        "note": "Science Museum blog gives 'the 1930s'; secondary accounts give 1932 or 1933. Unverified: the only source (Science Museum blog) could not be reached by independent review EQT-041 (R2-20)."
       },
       "availability": {
         "classification": "anachronistic",
@@ -2337,7 +2351,8 @@
         }
       ],
       "unresolvedQuestions": [
-        "Exact year (1932 or 1933)."
+        "Exact year (1932 or 1933).",
+        "Confirm the date from a second, reachable source (unverified in EQT-041)."
       ],
       "reviewStatus": "unreviewed",
       "anachronismWarnings": [
@@ -2472,9 +2487,9 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Several pages of trusses in the Chicago mail-order catalog (SRC-MED-007)."
+        "basis": "Several pages of trusses in the national mail-order catalog (SRC-MED-007). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2524,9 +2539,9 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Speaking tube 'for the deaf' in Chicago mail order (SRC-MED-007); hearing horns in a physicians' supply catalog (SRC-MED-009)."
+        "basis": "Speaking tube 'for the deaf' in national mail order (SRC-MED-007); hearing horns in a physicians' supply catalog (SRC-MED-009). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2650,9 +2665,9 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Sold by Chicago mail order in 1927 (SRC-MED-007)."
+        "basis": "Sold by national mail order (Ward) in 1927 (SRC-MED-007). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2761,7 +2776,7 @@
       "introduction": {
         "date": "1928",
         "circa": false,
-        "note": "First clinical use."
+        "note": "First clinical use. Unverified: the only source (Harvard Medical School page) could not be reached by independent review EQT-041 (R2-20)."
       },
       "availability": {
         "classification": "anachronistic",
@@ -2778,7 +2793,9 @@
           "supports": "Clinical debut 1928"
         }
       ],
-      "unresolvedQuestions": [],
+      "unresolvedQuestions": [
+        "Confirm the date from a second, reachable source (unverified in EQT-041)."
+      ],
       "reviewStatus": "unreviewed",
       "anachronismWarnings": [
         "No iron lungs in 1927 Chicago."
@@ -3785,9 +3802,9 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Chicago mail order (SRC-MED-007)."
+        "basis": "National mail order (SRC-MED-007). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4016,7 +4033,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order, national delivery)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4034,7 +4051,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order, national delivery)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4045,20 +4062,20 @@
     {
       "id": "PR-MED-0011",
       "equipmentId": "EQ-MED-0027",
-      "itemAsListed": "Drop-arm reclining wheel chair, by tire type",
+      "itemAsListed": "Drop Arm Chair (153 F 9309/9310), wheel chair",
       "amount": 34.65,
-      "amountHigh": 40.35,
+      "amountHigh": 38.3,
       "currency": "USD",
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order, national delivery)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-MED-007",
-      "locator": "Catalogue 106, wheel chairs",
-      "notes": "Taken from OCR text; page image not checked. Freight extra; the pairing of prices with tire options is uncertain."
+      "locator": "Catalogue 106, p. 271 (wheel chairs)",
+      "notes": "Two catalogue numbers; independent review EQT-041 checked the page image (leaf n272, printed p. 271): $34.65 and $38.30, actual weight 65 lb. Freight extra. An earlier version merged this chair with the adjustable reclining chair (PR-MED-0036)."
     },
     {
       "id": "PR-MED-0012",
@@ -4070,7 +4087,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order, national delivery)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4088,7 +4105,7 @@
       "unit": "spool",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (mail order, national delivery)",
+      "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4491,6 +4508,24 @@
       "sourceId": "SRC-MED-015",
       "locator": "p. 64",
       "notes": "Taken from OCR text; page image not checked. 'about one hundred and fifty dollars', including carpentry, masonry, painting and plumbing."
+    },
+    {
+      "id": "PR-MED-0036",
+      "equipmentId": "EQ-MED-0027",
+      "itemAsListed": "Adjustable Reclining Chair (153 F 9315/9316), wheel chair",
+      "amount": 37.35,
+      "amountHigh": 40.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-007",
+      "locator": "Catalogue 106, p. 271 (wheel chairs)",
+      "notes": "Two catalogue numbers; independent review EQT-041 checked the page image (leaf n272, printed p. 271): $37.35 and $40.35, about 67 lb. Freight extra. Split from PR-MED-0011 (R2-06). The same page lists a wicker rolling chair at $33.30-$46.35 (65 lb), not recorded separately."
     }
   ],
   "availabilityObservations": [
@@ -4823,14 +4858,14 @@
     {
       "id": "REL-MED-0018",
       "from": "EQ-MED-0026",
+      "to": "EQ-PER-0041",
       "type": "alternative-to",
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "sourceIds": [
         "SRC-MED-007"
       ],
-      "note": "Canes as a lighter mobility aid.",
-      "toText": "Walking stick (cane): personal-possessions EQ-PER-0041"
+      "note": "Canes as a lighter mobility aid."
     },
     {
       "id": "REL-MED-0019",
@@ -4847,14 +4882,14 @@
     {
       "id": "REL-MED-0020",
       "from": "EQ-MED-0033",
+      "to": "EQ-COM-0023",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-MED-013"
       ],
-      "note": "Dry batteries of 3-6 volts.",
-      "toText": "Dry cell batteries"
+      "note": "Dry batteries of 3-6 volts; the communications record covers dry cells and radio batteries."
     },
     {
       "id": "REL-MED-0021",
@@ -4943,14 +4978,14 @@
     {
       "id": "REL-MED-0028",
       "from": "EQ-MED-0054",
+      "to": "EQ-COM-0020",
       "type": "compatible-with",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-MED-007"
       ],
-      "note": "Battery meters for home radio sets.",
-      "toText": "Home radio receivers and A/B batteries (communications workstream)"
+      "note": "Battery meters for home radio sets; the usual 1927 set ran on A, B and C batteries."
     },
     {
       "id": "REL-MED-0029",
@@ -4993,38 +5028,38 @@
     {
       "id": "REL-MED-0032",
       "from": "EQ-MED-0009",
+      "to": "EQ-PER-0038",
       "type": "compatible-with",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-MED-010"
       ],
-      "note": "Snellen and astigmatic charts in the physician's list were used in refraction for spectacles.",
-      "toText": "Spectacles and eyeglasses: personal-possessions EQ-PER-0038 (see also clothing EQ-CLO-0041)"
+      "note": "Snellen and astigmatic charts in the physician's list were used in refraction for spectacles (EQ-CLO-0041 is merged into EQ-PER-0038)."
     },
     {
       "id": "REL-MED-0033",
       "from": "EQ-MED-0001",
+      "to": "EQ-OCC-0009",
       "type": "part-of",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-MED-010"
       ],
-      "note": "The bag is one part of the practitioner's wider kit of office, licence and transport.",
-      "toText": "Physician's occupational kit and credentials: occupational-equipment EQ-OCC-0009"
+      "note": "The bag is one part of the practitioner's wider kit of office, licence and transport (EQT-041 R2-10)."
     },
     {
       "id": "REL-MED-0034",
       "from": "EQ-MED-0051",
+      "to": "EQ-OCC-0015",
       "type": "commonly-carried-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "sourceIds": [
         "SRC-MED-033"
       ],
-      "note": "Portable meters in an electrician's or engineer's kit.",
-      "toText": "Electrician's and engineer's kit: occupational-equipment (see REL-OCC-0021, from EQ-OCC-0015)"
+      "note": "Portable meters in an electrician's or engineer's kit (see also REL-OCC-0021)."
     }
   ],
   "characterProfiles": []
