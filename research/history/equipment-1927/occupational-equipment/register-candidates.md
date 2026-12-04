@@ -35,5 +35,5 @@ For the coordinator to merge into the shared registers. Record IDs refer to `reg
 12. Union card and closed-shop practice in Chicago music in 1927. (EQ-OCC-0041)
 13. Hotel and domestic staff uniforms: employer-supplied or worker-bought? (EQ-OCC-0044)
 14. Not yet covered: archaeologists, academics, clergy, librarians, stage performers and illusionists, cash registers, dictating machines.
-15. Railroad watch boundary: personal-possessions should link to EQ-OCC-0030 rather than create a second railroad-watch record.
+15. Railroad watch overlap: EQ-PER-0017 (railroad-grade pocket watch) and EQ-OCC-0030 (occupational standard) both exist; REL-OCC-0031 links them. Coordinator to decide whether to merge.
 16. Clothing has no record for nurses' uniforms; one is suggested (EQ-OCC-0010 links by text).

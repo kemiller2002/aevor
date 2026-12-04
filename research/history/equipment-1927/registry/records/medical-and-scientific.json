@@ -4830,7 +4830,7 @@
         "SRC-MED-007"
       ],
       "note": "Canes as a lighter mobility aid.",
-      "toText": "Walking sticks and canes (personal-possessions workstream)"
+      "toText": "Walking stick (cane): personal-possessions EQ-PER-0041"
     },
     {
       "id": "REL-MED-0019",
@@ -5000,7 +5000,31 @@
         "SRC-MED-010"
       ],
       "note": "Snellen and astigmatic charts in the physician's list were used in refraction for spectacles.",
-      "toText": "Eyeglasses and spectacles (personal-possessions workstream)"
+      "toText": "Spectacles and eyeglasses: personal-possessions EQ-PER-0038 (see also clothing EQ-CLO-0041)"
+    },
+    {
+      "id": "REL-MED-0033",
+      "from": "EQ-MED-0001",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-010"
+      ],
+      "note": "The bag is one part of the practitioner's wider kit of office, licence and transport.",
+      "toText": "Physician's occupational kit and credentials: occupational-equipment EQ-OCC-0009"
+    },
+    {
+      "id": "REL-MED-0034",
+      "from": "EQ-MED-0051",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-033"
+      ],
+      "note": "Portable meters in an electrician's or engineer's kit.",
+      "toText": "Electrician's and engineer's kit: occupational-equipment (see REL-OCC-0021, from EQ-OCC-0015)"
     }
   ],
   "characterProfiles": []

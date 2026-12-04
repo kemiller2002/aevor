@@ -1799,7 +1799,7 @@
       "canonicalName": "Railroad-standard pocket watch",
       "category": "occupational-equipment",
       "subcategory": "railway",
-      "description": "A sixteen-size, high-jewel, adjusted pocket watch that passed a railroad's watch inspection. Chicago railroads required certified watches of dispatchers, enginemen, firemen, conductors, flagmen, brakemen, yardmasters and others, compared daily with a standard clock and examined by a designated inspector. Ward's 1927 guaranteed its 16-size 21- and 23-jewel watches 'to pass all railroad inspections' (19-jewel five-position approved 'on some roads'): Silverine cases $30.50 (19-jewel) to $44.50 (23-jewel), yellow gold-filled to $51.00. Ownership: bought by the employee; the railroad set the standard and inspected it. Boundary: personal-possessions (timekeeping) holds watches in general; this record covers the occupational standard.",
+      "description": "A sixteen-size, high-jewel, adjusted pocket watch that passed a railroad's watch inspection. Chicago railroads required certified watches of dispatchers, enginemen, firemen, conductors, flagmen, brakemen, yardmasters and others, compared daily with a standard clock and examined by a designated inspector. Ward's 1927 guaranteed its 16-size 21- and 23-jewel watches 'to pass all railroad inspections' (19-jewel five-position approved 'on some roads'): Silverine cases $30.50 (19-jewel) to $44.50 (23-jewel), yellow gold-filled to $51.00. Ownership: bought by the employee; the railroad set the standard and inspected it. Boundary: personal-possessions holds the watch itself (EQ-PER-0017); this record covers the occupational standard.",
       "introduction": {
         "date": null,
         "note": "Railroad watch standards predate 1927 (American Railway Association standard code of 1915)."
@@ -3591,11 +3591,12 @@
     {
       "id": "REL-OCC-0033",
       "from": "EQ-OCC-0030",
-      "to": null,
-      "toText": "Ordinary pocket watches: personal-possessions workstream (PER timekeeping); suggest PER links to EQ-OCC-0030 rather than duplicating the railroad standard",
+      "to": "EQ-PER-0017",
+      "toText": null,
       "type": "alternative-to",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "Overlap: EQ-PER-0017 (railroad-grade pocket watch) holds the watch as a possession; EQ-OCC-0030 holds the occupational standard, inspection and ownership. Coordinator to decide whether to merge or keep both."
     },
     {
       "id": "REL-OCC-0034",

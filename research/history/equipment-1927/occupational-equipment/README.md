@@ -21,7 +21,7 @@ Other workstreams own the objects that occupations share with everyone else. Thi
 | Physician's bag, electrical meters | medical-and-scientific | text links |
 | Cameras, telephones, typewriters | communications | text links |
 | Lanterns as a lighting class | survival-and-expedition | text link |
-| Ordinary pocket watches | personal-possessions | text link; railroad standard kept here |
+| Railroad-grade pocket watch as a possession | personal-possessions | EQ-PER-0017; the railroad standard and inspection stay here (EQ-OCC-0030, REL-OCC-0031) |
 
 ## 2. The main finding: whose tools?
 
