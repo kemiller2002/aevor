@@ -4,23 +4,23 @@ Task EQT-031 (dependency guide), batch EQB-004. Status: descriptive guide, 2026-
 
 This guide describes what the relationship registry records: which 1927 objects needed, used up, carried, replaced or depended on other objects, services, institutions and knowledge. Every fact here comes from [`../registry/relationships.json`](../registry/relationships.json) and [`../registry/equipment.json`](../registry/equipment.json), which are generated from `../registry/records/*.json`. The evidence for each link is in the relationship's `sourceIds`, `basis` and `confidence`, and in the records it connects. This guide adds no new historical claims and proposes no mechanics.
 
-Counts were made with Python over the two consolidated files on 2026-12-04, after the review fixes and merges. The consolidated relationships file matches the 419 relationships in the workstream files. If the registry is rebuilt, recount before quoting these figures.
+Counts were made with Python over the two consolidated files on 2026-12-04, after the review fixes and merges, and recomputed after the coordinator regenerated the registry (one duplicate relationship, REL-SEC-0037, removed). The consolidated relationships file holds 418 relationships. If the registry is rebuilt, recount before quoting these figures.
 
 ## 1. What the registry holds
 
 | Measure | Count |
 |---|---:|
-| Relationships | 419 |
-| Linking two registry records (`to` set) | 345 |
+| Relationships | 418 |
+| Linking two registry records (`to` set) | 344 |
 | Pointing at something not registered (`toText` only) | 74 |
-| `basis: documented` / `inferred` | 253 / 166 |
+| `basis: documented` / `inferred` | 253 / 165 |
 | Equipment records | 660 (8 of them merged stubs; 652 active) |
 | Active records with at least one relationship | 439 |
 | Active records with none | 213 |
 
 One relationship (REL-COM-0004) has both a `to` and a `toText`. One (REL-COM-0031) starts from a merged stub, EQ-COM-0044 (ballpoint, merged into EQ-PER-0049).
 
-Relationship confidence: `directly-documented` 209, `strongly-inferred` 124, `weakly-inferred` 73, `independently-corroborated` 11, `unverified` 1, `contradicted` 1.
+Relationship confidence: `directly-documented` 209, `strongly-inferred` 123, `weakly-inferred` 73, `independently-corroborated` 11, `unverified` 1, `contradicted` 1.
 
 Relationships defined in each workstream file (the "Relationships" column of [`../registry/registry-summary.md`](../registry/registry-summary.md)):
 
@@ -28,7 +28,7 @@ Relationships defined in each workstream file (the "Relationships" column of [`.
 |---|---:|---:|---:|---:|
 | communications | 56 | 53 | 3 | 8 |
 | occupational-equipment | 54 | 47 | 7 | 28 |
-| security-and-investigation | 45 | 38 | 7 | 16 |
+| security-and-investigation | 44 | 37 | 7 | 15 |
 | survival-and-expedition | 37 | 29 | 8 | 5 |
 | medical-and-scientific | 34 | 27 | 7 | 6 |
 | transportation | 34 | 31 | 3 | 0 |
@@ -47,8 +47,8 @@ The schema allows twelve types ([`../registry/equipment.schema.json`](../registr
 
 | Type | Meaning in practice | Total | To a record | `toText` |
 |---|---|---:|---:|---:|
-| `part-of` | A component, variant or member of a larger kit or category | 63 | 57 | 6 |
 | `commonly-carried-with` | Usually found on the person or in the kit together | 63 | 59 | 4 |
+| `part-of` | A component, variant or member of a larger kit or category | 62 | 56 | 6 |
 | `alternative-to` | Could be used instead | 52 | 50 | 2 |
 | `requires` | Does not work, or is not lawful, without the target | 44 | 36 | 8 |
 | `consumable` | Used up in use and bought again | 39 | 28 | 11 |
@@ -111,7 +111,7 @@ EQ-DOM-0001 has 8 relationships, all incoming. The refrigerator EQ-DOM-0016, was
 
 Several records are kits that gather others:
 
-- **Patrolman** EQ-OCC-0001 (10 relationships): the star EQ-SEC-0035, the club EQ-OCC-0004 and handcuffs EQ-SEC-0022 are part of it; the revolver, police uniforms EQ-CLO-0018, the raincoat EQ-CLO-0017 and police protective equipment EQ-PRO-0033 are carried with it; the police signal box EQ-OCC-0002 is its infrastructure (REL-OCC-0001 to -0008, REL-SEC-0037, -0040). The signal box is maintained by the city's Department of Gas and Electricity (`toText`, REL-OCC-0010) and is part of the street-box network EQ-COM-0015 (REL-OCC-0049), which is superseded by police radio EQ-COM-0034 (REL-COM-0022).
+- **Patrolman** EQ-OCC-0001 (9 relationships): the star EQ-SEC-0035, the club EQ-OCC-0004 and handcuffs EQ-SEC-0022 are part of it; the revolver, police uniforms EQ-CLO-0018, the raincoat EQ-CLO-0017 and police protective equipment EQ-PRO-0033 are carried with it; the police signal box EQ-OCC-0002 is its infrastructure (REL-OCC-0001 to -0008, REL-SEC-0040). The signal box is maintained by the city's Department of Gas and Electricity (`toText`, REL-OCC-0010) and is part of the street-box network EQ-COM-0015 (REL-OCC-0049), which is superseded by police radio EQ-COM-0034 (REL-COM-0022).
 - **Physician** EQ-MED-0001 (8): the bag is carried with a sterilizer, stethoscope, syringe and thermometer (REL-MED-0001 to -0004), is part of the physician's occupational kit EQ-OCC-0009 (REL-MED-0033), and is carried with the liquor prescription permit and book EQ-SEC-0043 (REL-SEC-0035).
 - **Private investigator** EQ-OCC-0007 (5): the folding camera and fingerprint inking outfit are carried with it, and agency credentials EQ-SEC-0036 are part of it (REL-OCC-0012, -0013, -0053, REL-SEC-0024).
 - **Tradesman** EQ-OCC-0018 (5): machinist's, carpenter's, mason's and mechanic's tools are part of it, stored in the tool chest EQ-OCC-0021 (REL-OCC-0024, -0025, -0027 to -0029).
@@ -156,32 +156,31 @@ Degree counts every relationship in which the record is the `from` or the `to`.
 | Record | Name | Total | Out | In |
 |---|---|---:|---:|---:|
 | EQ-TRN-0001 | Low-priced new automobile | 17 | 11 | 6 |
-| EQ-OCC-0001 | Chicago patrolman's working kit | 10 | 6 | 4 |
 | EQ-ARM-0002 | Police-service .38 double-action revolver | 9 | 5 | 4 |
 | EQ-COM-0020 | Battery-powered broadcast receiver (storage-battery set) | 9 | 5 | 4 |
+| EQ-OCC-0001 | Chicago patrolman's working kit | 9 | 6 | 3 |
 | EQ-DOM-0001 | Household electric lighting service | 8 | 0 | 8 |
 | EQ-MED-0001 | Physician's emergency bag | 8 | 5 | 3 |
 | EQ-EXP-0001 | Camp and tourist tents | 7 | 0 | 7 |
 | EQ-COM-0023 | Radio B and C batteries; bell and telephone dry cells | 6 | 1 | 5 |
-| EQ-SEC-0035 | Chicago police star (badge) | 5 | 3 | 2 |
 | EQ-TRN-0052 | Chicago licence for drivers of vehicles for hire | 5 | 0 | 5 |
 | EQ-OCC-0040 | Street fire alarm telegraph box | 5 | 4 | 1 |
 | EQ-OCC-0007 | Private investigator's working kit | 5 | 3 | 2 |
 | EQ-OCC-0018 | Tradesman's personally owned tool kit | 5 | 1 | 4 |
 | EQ-SEC-0001 | Door locks and lock sets | 5 | 1 | 4 |
 
-Ten further records have 4. Among active records the distribution is: 0 relationships, 213; 1, 256; 2, 114; 3, 45; 4, 10; 5, 6; 6 or more, 8.
+Eleven further records have 4, among them the police star EQ-SEC-0035. Among active records the distribution is: 0 relationships, 213; 1, 256; 2, 114; 3, 45; 4, 11; 5, 5; 6 or more, 8.
 
-**Pairs recorded more than once.** Thirteen pairs of records are linked by more than one relationship, usually one from each workstream file. One is an exact duplicate: EQ-SEC-0035 is `part-of` EQ-OCC-0001 in both REL-OCC-0001 and REL-SEC-0037. The others include the rosary pair (EQ-CER-0022 and EQ-PER-0048), the dry-cell pair (EQ-COM-0023 and EQ-EXP-0038) and the physician's bag and kit (EQ-MED-0001 and EQ-OCC-0009).
+**Pairs recorded more than once.** Twelve pairs of records are linked by more than one relationship, usually one from each workstream file, such as the rosary pair (EQ-CER-0022 and EQ-PER-0048), the dry-cell pair (EQ-COM-0023 and EQ-EXP-0038) and the physician's bag and kit (EQ-MED-0001 and EQ-OCC-0009). No exact duplicates remain: REL-SEC-0037, which repeated REL-OCC-0001, was removed, and the validator now warns on repeated relationships (W015).
 
 ## 6. Links between workstreams
 
-Of the 345 links between records, 247 stay within one workstream and 98 cross workstreams. Pairs, counting both directions:
+Of the 344 links between records, 247 stay within one workstream and 97 cross workstreams. Pairs, counting both directions:
 
 | Workstream pair | Links |
 |---|---:|
 | communications – occupational-equipment | 8 |
-| occupational-equipment – security-and-investigation | 8 |
+| occupational-equipment – security-and-investigation | 7 |
 | occult-and-ceremonial – personal-possessions | 6 |
 | communications – domestic-and-institutional | 6 |
 | edged-weapons – personal-possessions | 6 |
@@ -195,11 +194,11 @@ Of the 345 links between records, 247 stay within one workstream and 98 cross wo
 | personal-possessions – security-and-investigation | 3 |
 | 13 pairs with 2 links each | 26 |
 | 8 pairs with 1 link each | 8 |
-| **Total** | **98** |
+| **Total** | **97** |
 
 The pairs with 2 links: firearms–occupational, clothing–security, communications–survival, communications–transportation, domestic–occupational, edged–firearms, edged–occult, communications–medical, occupational–personal, occupational–survival, occupational–transportation, security–transportation, medical–security. The pairs with 1: communications–occult, clothing–personal, clothing–protective, edged–occupational, domestic–edged, edged–survival, firearms–protective, protective–security.
 
-Cross-workstream links per workstream (each link counted for both ends): occupational-equipment 39, communications 24, personal-possessions 24, security-and-investigation 23, edged-weapons 13, medical-and-scientific 11, firearms 10, transportation 10, occult-and-ceremonial 9, clothing 9, domestic-and-institutional 9, survival-and-expedition 9, protective-equipment 6.
+Cross-workstream links per workstream (each link counted for both ends): occupational-equipment 38, communications 24, personal-possessions 24, security-and-investigation 22, edged-weapons 13, medical-and-scientific 11, firearms 10, transportation 10, occult-and-ceremonial 9, clothing 9, domestic-and-institutional 9, survival-and-expedition 9, protective-equipment 6.
 
 The transportation file defines no link to another workstream's record; its 10 cross-workstream links are all defined by other files. Many cross-workstream links were converted from `toText` during the review fix passes (EQT-040 Resolution, "Cross-workstream links"; EQT-041 §6.1).
 
@@ -257,7 +256,7 @@ Merged stubs with no relationships: EQ-CLO-0038, -0039, -0041, EQ-COM-0070, EQ-O
 
 ## 8. How to use this guide
 
-**What it is.** A map of recorded links, not a complete account of what 1927 objects depended on. A missing link means nobody has recorded one yet. It does not mean that no dependency existed. Read the relationship's `basis` and `confidence` before relying on it: 166 of the 419 are `inferred`, and 73 are `weakly-inferred`.
+**What it is.** A map of recorded links, not a complete account of what 1927 objects depended on. A missing link means nobody has recorded one yet. It does not mean that no dependency existed. Read the relationship's `basis` and `confidence` before relying on it: 165 of the 418 are `inferred`, and 73 are `weakly-inferred`.
 
 **For designers and writers.**
 

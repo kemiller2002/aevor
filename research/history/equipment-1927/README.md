@@ -1,6 +1,6 @@
 # Equipment, material culture and personal possessions, 1927
 
-Status: active research program, started 2026-12-04. Historical research, not approved rules or canon.
+Status: first full research cycle complete (EQB-001 to EQB-004), 2026-12-04. Historical research, not approved rules or canon.
 
 This directory is the permanent knowledge base for the objects Aevor's characters wear, carry, use, buy, borrow and encounter in 1927: clothing, weapons, protective gear, tools, instruments, vehicles, documents, everyday possessions and the furnishings of the places they move through. It serves the core rulebook, character creation, equipment and inventory design, adventures, artwork briefs, economic modelling, NPCs, Aevor Virtual and possible future supplements.
 
@@ -10,6 +10,7 @@ It does not reproduce a conventional RPG equipment table. Its subject is the mat
 
 | Document | Purpose |
 |---|---|
+| [executive-summary.md](executive-summary.md) | Findings, evidence quality, owner decisions, gaps and product evaluation. Read this first. |
 | [research-plan.md](research-plan.md) | Mission, scope, roles, priorities and deliverables. |
 | [research-methodology.md](research-methodology.md) | Evidence, confidence, source access, prices, safety limits, identifiers, workflow. |
 | [equipment-taxonomy.md](equipment-taxonomy.md) | Workstreams, prefixes and boundary rules. |

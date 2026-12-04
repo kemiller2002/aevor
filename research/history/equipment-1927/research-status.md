@@ -1,6 +1,6 @@
 # Research status
 
-Updated 2026-12-04. Detailed task state is in [research-queue.md](research-queue.md). Registry counts are generated in [registry/registry-summary.md](registry/registry-summary.md).
+Updated 2026-12-04. Start with the [executive summary](executive-summary.md). Detailed task state is in [research-queue.md](research-queue.md). Registry counts are generated in [registry/registry-summary.md](registry/registry-summary.md).
 
 ## Workstreams
 
@@ -21,7 +21,7 @@ Updated 2026-12-04. Detailed task state is in [research-queue.md](research-queue
 | Transportation | 2 | Done (EQB-003) | Reviewed (EQT-041), findings resolved |
 | Occult and ceremonial | 2 | Done (EQB-003) | Reviewed (EQT-041), findings resolved |
 | Domestic and institutional | 3 | Done (EQB-003) | Reviewed (EQT-041), findings resolved |
-| Character profiles, relationships, shared registers | 2 | Done (EQB-004), dependency guide in progress | Not independently reviewed |
+| Character profiles, relationships, shared registers | 2 | Done (EQB-004) | Not independently reviewed |
 | Supernatural proposals | 3 | Draft written (EQT-034) | Pending owner |
 
 ## Owner decisions needed

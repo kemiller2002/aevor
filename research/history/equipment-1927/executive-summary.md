@@ -8,14 +8,14 @@ The program built a sourced knowledge base of what people in Chicago and the Gre
 
 | Deliverable | What it contains | Where |
 |---|---|---|
-| Equipment registry | **660** equipment records (652 active, 8 merged into survivors), **426** sources, **581** price observations, **149** availability observations, **419** relationships, in 15 workstream files that validate with 0 errors | [registry/](registry/), counts in [registry-summary.md](registry/registry-summary.md) |
+| Equipment registry | **660** equipment records (652 active, 8 merged into survivors), **426** sources, **580** price observations, **149** availability observations, **418** relationships, in 15 workstream files that validate with 0 errors (warnings include W015 for repeated relationships, added after this synthesis removed one duplicate) | [registry/](registry/), counts in [registry-summary.md](registry/registry-summary.md) |
 | Encyclopedia chapters | 13 workstream dossiers, plus the wage and cost-of-living baseline, the price-reading guide and the acquisition guide | `*/README.md`, [historical-economics.md](historical-economics.md), [historical-prices/](historical-prices/README.md), [acquisition/](acquisition/README.md) |
 | Character possession profiles | **20** profiles (CP-001 to CP-020), 620 possessions, 599 of them linked to registry records | [character-profiles/](character-profiles/README.md) |
 | Shared registers | **84** anachronisms, **120** misconceptions, **182** unresolved questions (14 priority 1) | [anachronism-register.md](anachronism-register.md), [misconceptions-register.md](misconceptions-register.md), [unresolved-questions.md](unresolved-questions.md) |
 | Artwork reference | 13 brief files and an index with a visual anachronism checklist and a policy audit | [visual-reference-briefs/](visual-reference-briefs/README.md) |
 | Game design report | 13 workstream proposal files and a synthesis; proposals only | [game-design-implications/](game-design-implications/README.md) |
 | Supernatural proposals | 5 proposals, kept outside the registry | [supernatural-proposals/](supernatural-proposals/README.md) |
-| Dependency guide | How the 419 relationships connect objects, services and law | [equipment-relationships/](equipment-relationships/README.md) |
+| Dependency guide | How the 418 relationships connect objects, services and law | [equipment-relationships/](equipment-relationships/README.md) |
 | Independent reviews | Two reviews covering all fourteen research workstreams, with resolution records. The synthesis files (profiles, registers, design report, brief index, this summary) are unreviewed. | [reviews/](reviews/) |
 
 By time: 577 records are `primary` (in use in 1927), 63 `supporting` (older but still circulating) and 20 `comparative` (later; kept only to catch anachronisms, all listed in the anachronism register).
@@ -39,7 +39,7 @@ Other measures from the registry files:
 
 - **Chicago availability:** 196 `documented`, 370 `inferred`, 67 `unknown`, 27 `not-available`. Most Chicago availability is an inference from national evidence.
 - **Source access:** 80 sources read in full, 90 by specific pages, 211 as excerpts or OCR text, 30 from search results only and 15 from catalogue records only.
-- **Prices:** 577 of 581 observations are documented prices; 529 are `directly-documented`.
+- **Prices:** 577 of 580 observations are documented prices; 529 are `directly-documented`.
 - **Character profiles:** 17 `weakly-inferred`, 3 `strongly-inferred` (patrolman, factory worker, railway employee).
 
 **What the two independent reviews found.** A reviewer who had written none of the research re-fetched cited sources and checked them.
@@ -61,7 +61,7 @@ The reviews also found a missing 1914 Chicago ordinance covering bowie knives an
 - **Inaccessible sources.** Library of Congress newspaper pages were blocked throughout, and HathiTrust blocked the 1922 Chicago Municipal Code. Claims that rest on them are unconfirmed, not wrong: a Black-owned clothing chain's advertisement (EQ-CLO-0046), a fur fashion show, the electric refrigerator's 1927 arrival (EQ-DOM-0018), the folding wheelchair (EQ-MED-0028) and the iron lung (EQ-MED-0036).
 - **OCR digits.** Most text was read as OCR. Digits not checked against page images are flagged in the price notes.
 - **Record-level review.** The reviews were spot checks. All 660 records still carry `reviewStatus: unreviewed`.
-- **Thin areas.** Wages for many occupations are missing (section 8). 213 active records have no relationships yet. One price observation (PR-SEC-0031) is a placeholder with no amount.
+- **Thin areas.** Wages for many occupations are missing (section 8). 213 active records have no relationships yet.
 
 ## 3. Ten findings that matter most for 1927 Chicago
 
@@ -210,7 +210,7 @@ Risks shared by every candidate:
 
 ### 9.2 Prices and wages reference
 
-- **Assets:** 581 price observations (577 documented), the wage and labor-time baseline, the price-reading and acquisition guides, worked labor-time examples.
+- **Assets:** 580 price observations (577 documented), the wage and labor-time baseline, the price-reading and acquisition guides, worked labor-time examples.
 - **Gaps:** women's and Black women's wages (UQ-018); many occupational wages; the Chicago-house Ward and 1927 Sears catalogues; telephone tariffs; Loop credit terms.
 - **Depends on:** OD-EQ-17 (reference wage) and OD-GDI-02 (how money is shown).
 - **Risks:** OCR digits; national prices read as Chicago prices; readers converting to modern dollars, which the program avoids; MIS-022 and MIS-025 show how easily prices and scales are misread.

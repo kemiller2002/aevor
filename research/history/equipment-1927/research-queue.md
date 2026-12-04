@@ -39,12 +39,12 @@ Persistent queue for the equipment program. Any agent may resume from here. Stat
 | ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | EQT-030 | Twenty character possession profiles | 2 | EQT-010–017 | coordinator | done | CP-001–020 validated; links to RC profiles without canon change | — | none | `character-profiles/`, `registry/records/character-profiles.json` | 9777545 |
-| EQT-031 | Relationship registry and dependency guide | 2 | EQT-010–025 | coordinator | in-progress | Cross-workstream relationships; guide | — | none | `equipment-relationships/` | |
+| EQT-031 | Relationship registry and dependency guide | 2 | EQT-010–025 | coordinator | done | Cross-workstream relationships; guide | — | none | `equipment-relationships/` | |
 | EQT-032 | Shared registers: anachronisms, misconceptions, unresolved | 1 | each workstream | coordinator | done | Candidates merged and deduplicated | — | none | registers | d611def |
 | EQT-033 | Game design implications report | 2 | EQT-010–025 | game systems analyst | done (proposals; owner decisions OD-GDI-01–10 pending) | Synthesis of workstream proposals against design principles | — | none | `game-design-implications/README.md` | bdab843 |
 | EQT-034 | Supernatural equipment proposals | 3 | EQT-033 | game systems analyst | done (draft; owner decisions OD-EQ-01–03 pending) | Proposals consistent with `design/cosmology/`; separate from registry | — | none | `supernatural-proposals/` | 37df034 |
 | EQT-035 | Visual reference brief index | 2 | each workstream | artwork continuity analyst | done (owner decisions OD-EQ-06, OD-EQ-11 pending) | Index; production queue linkage proposals | — | none | `visual-reference-briefs/README.md` | bdab843 |
-| EQT-036 | Executive summary and product opportunities | 2 | all | coordinator | in-progress | Summary; supplements evaluated, not committed | — | none | `executive-summary.md` | |
+| EQT-036 | Executive summary and product opportunities | 2 | all | coordinator | done (product opportunities evaluated, not committed) | Summary; supplements evaluated, not committed | — | none | `executive-summary.md` | |
 
 ## Review (EQB-005)
 
