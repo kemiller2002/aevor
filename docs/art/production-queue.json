@@ -25,9 +25,10 @@
       "records": [
         "AEV-ART-CHR-0001-V001",
         "AEV-ART-CHR-0001-V002",
-        "AEV-ART-CHR-0001-V003"
+        "AEV-ART-CHR-0001-V003",
+        "AEV-ART-INC-0145"
       ],
-      "next": "V004 moved to CHR-0002 by owner decision OR-07 (2026-12-03). A true facial portrait is still needed: run brief R-01 in docs/art/regeneration-briefs-2026-12-03.md. The existing worker claim is unverified; confirm or release it before generating.",
+      "next": "Owner regenerated this from brief R-01 on 2026-12-04: AEV-ART-INC-0145. Recommended attempt: AEV-ART-INC-0145 (fix its listed defects, then request owner approval). Only attempt. The cloche and composition work; her hair is copper ringlets, not the chestnut bob, so recolour and reshape it with a masked text-only edit (ART-ORIG-012 (b)). Remove the steampunk coil and shorten the skirt. Details: reconciliation/batch-2026-12-04-review.md.",
       "claim": {
         "worker": "chat-art-2026-12-02-1039",
         "record": "AEV-ART-CHR-0001-V004"
@@ -36,7 +37,15 @@
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
-      "sequence": 7
+      "sequence": 7,
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0145"
+        ],
+        "recommended": "AEV-ART-INC-0145",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CHR-0002",
@@ -159,7 +168,7 @@
       "id": "AEV-ART-CHR-0006",
       "title": "Jack Mercer: facial portrait",
       "priority": 1,
-      "status": "candidate",
+      "status": "awaiting_review",
       "brief": "Independently depict Jack Mercer: facial portrait using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -176,14 +185,25 @@
       "file": null,
       "sha256": "81d0692714daa116034c2dff49610c0654f732ec30ae26008f5c7ac5d7fc3fdf",
       "records": [
-        "AEV-ART-CHR-0006-V001"
+        "AEV-ART-CHR-0006-V001",
+        "AEV-ART-INC-0127",
+        "AEV-ART-INC-0147"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned. Run text-only brief R-02 in docs/art/regeneration-briefs-2026-12-03.md.",
+      "next": "Owner regenerated this from brief R-02 on 2026-12-04: AEV-ART-INC-0127, AEV-ART-INC-0147. Recommended attempt: AEV-ART-INC-0147 (fix its listed defects, then request owner approval). Reads as 24, unarmed, no text. Replace the 1930s-style camera and the spiral notepad. INC-0127 fails: a generated text panel says he is 27. Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
-      "sequence": 8
+      "sequence": 8,
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0127",
+          "AEV-ART-INC-0147"
+        ],
+        "recommended": "AEV-ART-INC-0147",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CHR-0007",
@@ -294,7 +314,7 @@
       "id": "AEV-ART-CHR-0011",
       "title": "Isaiah Brooks: facial portrait",
       "priority": 1,
-      "status": "planned",
+      "status": "awaiting_review",
       "brief": "Independently depict Isaiah Brooks: facial portrait using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -312,7 +332,20 @@
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
       "sequence": 9,
-      "next": "Run text-only brief R-03 in docs/art/regeneration-briefs-2026-12-03.md."
+      "next": "Owner regenerated this from brief R-03 on 2026-12-04: AEV-ART-INC-0131, AEV-ART-INC-0148. Recommended attempt: AEV-ART-INC-0131 (fix its listed defects, then request owner approval). Cleanest image in the batch; meets every acceptance check. Minor: his spectacles and hat are close to Lillian's and Jack's marks. INC-0148 is a strong alternate, but it is a parchment collage with pseudo-signage. Details: reconciliation/batch-2026-12-04-review.md.",
+      "records": [
+        "AEV-ART-INC-0131",
+        "AEV-ART-INC-0148"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0131",
+          "AEV-ART-INC-0148"
+        ],
+        "recommended": "AEV-ART-INC-0131",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CHR-0012",
@@ -2328,12 +2361,25 @@
           "recommendedRemediation": "R1"
         }
       ],
-      "next": "Scene shortlist priority 1 of 4 (2026-12-03, OR-08b): run text-only brief R-09 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0100 and AEV-ART-INC-0021 (not an input).",
+      "next": "Owner regenerated this from brief R-09 on 2026-12-04: AEV-ART-INC-0130, AEV-ART-INC-0146. Recommended attempt: AEV-ART-INC-0130 (study only; rerun the brief). Both attempts make the crystal glow and throw a beam, which the brief forbids, and neither shows the slate board. INC-0130 is the better study. As the top-priority scene, rerun R-09 with the glow excluded. Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
-      "sequence": 15
+      "sequence": 15,
+      "records": [
+        "AEV-ART-INC-0130",
+        "AEV-ART-INC-0146"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0130",
+          "AEV-ART-INC-0146"
+        ],
+        "recommended": "AEV-ART-INC-0130",
+        "verdict": "rerun"
+      }
     },
     {
       "id": "AEV-ART-MAG-0016",
@@ -2432,7 +2478,7 @@
       "id": "AEV-ART-COS-0001",
       "title": "Spatial impossibility interior",
       "priority": 2,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Independently depict Spatial impossibility interior using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -2463,12 +2509,23 @@
           "recommendedRemediation": "R1"
         }
       ],
-      "next": "Scene shortlist priority 2 of 4 (2026-12-03, OR-08b): run text-only brief R-10 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0041 (not an input).",
+      "next": "Owner regenerated this from brief R-10 on 2026-12-04: AEV-ART-INC-0144. Recommended attempt: AEV-ART-INC-0144 (fix its listed defects, then request owner approval). Strong hero image. Fix the folding rule's reflection; tip Jack's fedora back. Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
-      "sequence": 16
+      "sequence": 16,
+      "records": [
+        "AEV-ART-INC-0144"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0144"
+        ],
+        "recommended": "AEV-ART-INC-0144",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-COS-0002",
@@ -3104,7 +3161,7 @@
       "id": "AEV-ART-CARD-0001",
       "title": "They Have Noticed",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Independently depict They Have Noticed using original text-only Aevor brief; expand before generation.",
       "usage": [
         "cards",
@@ -3136,12 +3193,25 @@
           "recommendedRemediation": "R1"
         }
       ],
-      "next": "Scene shortlist priority 3 of 4 (2026-12-03, OR-08b): run text-only brief R-12 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0068 (not an input).",
+      "next": "Owner regenerated this from brief R-12 on 2026-12-04: AEV-ART-INC-0137, AEV-ART-INC-0143. Recommended attempt: AEV-ART-INC-0143 (fix its listed defects, then request owner approval). Five fingers on the hand, six on the shadow, no skeleton. Isaiah should be clean-shaven, and Lillian should hold the hand. INC-0137 adds a mirrored, oversized shadow and alarmed faces. Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
-      "sequence": 17
+      "sequence": 17,
+      "records": [
+        "AEV-ART-INC-0137",
+        "AEV-ART-INC-0143"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0137",
+          "AEV-ART-INC-0143"
+        ],
+        "recommended": "AEV-ART-INC-0143",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CARD-0002",
@@ -3169,7 +3239,7 @@
       "id": "AEV-ART-CARD-0003",
       "title": "The Missing Piece",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Independently depict The Missing Piece using original text-only Aevor brief; expand before generation.",
       "usage": [
         "cards",
@@ -3195,12 +3265,23 @@
           "recommendedRemediation": "R2"
         }
       ],
-      "next": "Scene shortlist priority 4 of 4 (2026-12-03, OR-08b): run text-only brief R-11 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0054 (not an input).",
+      "next": "Owner regenerated this from brief R-11 on 2026-12-04: AEV-ART-INC-0132. Recommended attempt: AEV-ART-INC-0132 (fix its listed defects, then request owner approval). Right three characters, correct hands, no glow. Replace the zodiac-like engravings on the disc, make the street read as Chicago, and give Hale half-moon glasses. Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
-      "sequence": 18
+      "sequence": 18,
+      "records": [
+        "AEV-ART-INC-0132"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0132"
+        ],
+        "recommended": "AEV-ART-INC-0132",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CARD-0004",
@@ -4260,7 +4341,7 @@
       "id": "AEV-ART-BRAND-0007",
       "title": "Character ensemble",
       "priority": 2,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict Character ensemble using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -4316,7 +4397,26 @@
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
       "sequence": 14,
-      "next": "Run text-only brief R-08 in docs/art/regeneration-briefs-2026-12-03.md."
+      "next": "Owner regenerated this from brief R-08 on 2026-12-04: AEV-ART-INC-0123, AEV-ART-INC-0133, AEV-ART-INC-0138, AEV-ART-INC-0140, AEV-ART-INC-0142. No attempt is usable; rerun the brief. None of the five attempts meets the brief: no upward rain, no living moments, and drift on every face. INC-0133 could become a cast roster banner once its Chicago Theatre-style sign is replaced. Rerun R-08 after the character sheets are approved. Details: reconciliation/batch-2026-12-04-review.md.",
+      "records": [
+        "AEV-ART-INC-0123",
+        "AEV-ART-INC-0133",
+        "AEV-ART-INC-0138",
+        "AEV-ART-INC-0140",
+        "AEV-ART-INC-0142"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0123",
+          "AEV-ART-INC-0133",
+          "AEV-ART-INC-0138",
+          "AEV-ART-INC-0140",
+          "AEV-ART-INC-0142"
+        ],
+        "recommended": null,
+        "verdict": "rerun"
+      }
     },
     {
       "id": "AEV-ART-BRAND-0008",
@@ -4649,7 +4749,7 @@
       "id": "AEV-ART-FU-0007",
       "title": "Isabel Reyes: character reference sheet",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Run text-only brief R-04 (RC-04) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
       "usage": [
         "website",
@@ -4664,13 +4764,25 @@
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 10
+      "sequence": 10,
+      "records": [
+        "AEV-ART-INC-0141"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0141"
+        ],
+        "recommended": "AEV-ART-INC-0141",
+        "verdict": "fix"
+      },
+      "next": "Owner regenerated this from brief R-04 on 2026-12-04: AEV-ART-INC-0141. Recommended attempt: AEV-ART-INC-0141 (fix its listed defects, then request owner approval). Swap hoops for drop earrings, add the pencil behind her ear, and replace the post-1927 skyline and 1930s camera. INC-0139 is a good extra portrait of her, but its window shows a Willis-style tower and must be fixed before any use. Details: reconciliation/batch-2026-12-04-review.md."
     },
     {
       "id": "AEV-ART-FU-0008",
       "title": "Dr. Lillian Chen: character reference sheet",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Run text-only brief R-05 (RC-05) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
       "usage": [
         "website",
@@ -4685,13 +4797,27 @@
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 11
+      "sequence": 11,
+      "records": [
+        "AEV-ART-INC-0124",
+        "AEV-ART-INC-0149"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0124",
+          "AEV-ART-INC-0149"
+        ],
+        "recommended": "AEV-ART-INC-0124",
+        "verdict": "fix"
+      },
+      "next": "Owner regenerated this from brief R-05 on 2026-12-04: AEV-ART-INC-0124, AEV-ART-INC-0149. Recommended attempt: AEV-ART-INC-0124 (fix its listed defects, then request owner approval). No text and no emblem. Fix the hair to a low bun and the trousers to the teal skirt; the vignette should be the fire-escape herb garden. INC-0149 has a large generated text panel (it says she is 32) and red-cross emblems on her bags. Details: reconciliation/batch-2026-12-04-review.md."
     },
     {
       "id": "AEV-ART-FU-0009",
       "title": "Professor Edmund Hale: character reference sheet",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Run text-only brief R-06 (RC-06) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
       "usage": [
         "website",
@@ -4706,13 +4832,25 @@
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 12
+      "sequence": 12,
+      "records": [
+        "AEV-ART-INC-0136"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0136"
+        ],
+        "recommended": "AEV-ART-INC-0136",
+        "verdict": "fix"
+      },
+      "next": "Owner regenerated this from brief R-06 on 2026-12-04: AEV-ART-INC-0136. Recommended attempt: AEV-ART-INC-0136 (fix its listed defects, then request owner approval). Only attempt and a good likeness. Give him half-moon reading glasses indoors, a whiter beard, and a plain warm-grey background with three views. Details: reconciliation/batch-2026-12-04-review.md."
     },
     {
       "id": "AEV-ART-FU-0010",
       "title": "Rory Fenwick: character reference sheet",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Run text-only brief R-07 (RC-11) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
       "usage": [
         "website",
@@ -4727,7 +4865,23 @@
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 13
+      "sequence": 13,
+      "records": [
+        "AEV-ART-INC-0125",
+        "AEV-ART-INC-0128",
+        "AEV-ART-INC-0129"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0125",
+          "AEV-ART-INC-0128",
+          "AEV-ART-INC-0129"
+        ],
+        "recommended": "AEV-ART-INC-0128",
+        "verdict": "fix"
+      },
+      "next": "Owner regenerated this from brief R-07 on 2026-12-04: AEV-ART-INC-0125, AEV-ART-INC-0128, AEV-ART-INC-0129. Recommended attempt: AEV-ART-INC-0128 (fix its listed defects, then request owner approval). Best vignette: he exposes a seance wire, exactly as briefed. Remove the turbaned-mystic poster (stereotype) and separate the three views. INC-0125 and INC-0129 are near-identical and give him a moustache. Details: reconciliation/batch-2026-12-04-review.md."
     },
     {
       "id": "AEV-ART-FU-0011",

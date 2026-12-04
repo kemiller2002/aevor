@@ -32,6 +32,21 @@ Editorial painterly realism, Chicago 1927. The palette is midnight ink, deep pet
 
 None of these briefs may show real business names, logos, vehicle badges or identifiable landmark buildings. Where a scene needs a newspaper, hotel, theatre or skyline, use the fictional equivalents in `in-world-names.md`: *The Lakefront Clarion*, *The Ashgrove*, *The Aurelian*, the Clarion Tower and the others. Describe them in words; for example, "a stepped limestone newspaper tower with a bronze lantern crown". Any lettering is added afterwards by hand.
 
+## Corrections after the first run (2026-12-04)
+
+The first run of these briefs (intake batch 2026-12-04; see `reconciliation/batch-2026-12-04-review.md`) drifted in the same ways across images. When rerunning a brief, add the relevant lines below to the end of the prompt.
+
+- Run each brief in its own new conversation. An earlier image in the same conversation acts as a visual input (ART-ORIG-004).
+- No text of any kind: no name plates, captions, labels, age or biography panels, posters or signs.
+- Eleanor Voss: dark chestnut chin-length wavy bob, not ringlets or copper curls.
+- Isaiah Brooks: clean-shaven, no moustache or goatee.
+- Professor Hale: full white beard; half-moon reading glasses indoors, not round glasses.
+- Dr. Lillian Chen: hair in a low bun.
+- Isabel Reyes: small gold drop earrings, not hoops.
+- R-09: the crystal itself does not glow and throws no beam; only the lamp gives light.
+- Skylines: low 1927 masonry buildings only; no setback skyscrapers, spire clusters, Willis-style towers or theatre signs.
+- No masks, idols, crystal balls, mystic posters or glowing symbols as props (ART-ORIG-016).
+
 ## Character reference sheets
 
 Each sheet shows the same person three times on a plain warm-grey studio background: a head-and-shoulders portrait, a three-quarter full-length view in their everyday clothes, and one small "living moment" vignette. Every face description below is fixed. Clothing may vary between the three views.

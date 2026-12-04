@@ -22,17 +22,17 @@ Work in this order. Skip a task whose dependencies are not yet approved, and com
 | 5 | AEV-ART-FU-0005 | new | planned | Clearance search for the in-world names | — |
 | 6 | AEV-ART-FU-0006 | new | planned | Re-review the despeckled variants | — |
 | 7 | AEV-ART-CHR-0001 | old (reconciled) | claimed | Eleanor Voss: facial portrait | AEV-ART-FU-0001 |
-| 8 | AEV-ART-CHR-0006 | old (reconciled) | candidate | Jack Mercer: facial portrait | — |
-| 9 | AEV-ART-CHR-0011 | old (reconciled) | planned | Isaiah Brooks: facial portrait | — |
-| 10 | AEV-ART-FU-0007 | new | brief_ready | Isabel Reyes: character reference sheet | — |
-| 11 | AEV-ART-FU-0008 | new | brief_ready | Dr. Lillian Chen: character reference sheet | — |
-| 12 | AEV-ART-FU-0009 | new | brief_ready | Professor Edmund Hale: character reference sheet | — |
-| 13 | AEV-ART-FU-0010 | new | brief_ready | Rory Fenwick: character reference sheet | — |
-| 14 | AEV-ART-BRAND-0007 | old (reconciled) | planned | Character ensemble | AEV-ART-CHR-0001, AEV-ART-CHR-0006, AEV-ART-CHR-0011, AEV-ART-FU-0007, AEV-ART-FU-0008, AEV-ART-FU-0009, AEV-ART-FU-0010 |
+| 8 | AEV-ART-CHR-0006 | old (reconciled) | awaiting_review | Jack Mercer: facial portrait | — |
+| 9 | AEV-ART-CHR-0011 | old (reconciled) | awaiting_review | Isaiah Brooks: facial portrait | — |
+| 10 | AEV-ART-FU-0007 | new | awaiting_review | Isabel Reyes: character reference sheet | — |
+| 11 | AEV-ART-FU-0008 | new | awaiting_review | Dr. Lillian Chen: character reference sheet | — |
+| 12 | AEV-ART-FU-0009 | new | awaiting_review | Professor Edmund Hale: character reference sheet | — |
+| 13 | AEV-ART-FU-0010 | new | awaiting_review | Rory Fenwick: character reference sheet | — |
+| 14 | AEV-ART-BRAND-0007 | old (reconciled) | brief_ready | Character ensemble | AEV-ART-CHR-0001, AEV-ART-CHR-0006, AEV-ART-CHR-0011, AEV-ART-FU-0007, AEV-ART-FU-0008, AEV-ART-FU-0009, AEV-ART-FU-0010 |
 | 15 | AEV-ART-MAG-0015 | old (reconciled) | brief_ready | Controlled experiment observation | AEV-ART-FU-0008 |
-| 16 | AEV-ART-COS-0001 | old (reconciled) | brief_ready | Spatial impossibility interior | AEV-ART-FU-0007 |
-| 17 | AEV-ART-CARD-0001 | old (reconciled) | brief_ready | They Have Noticed | AEV-ART-CHR-0011, AEV-ART-FU-0008 |
-| 18 | AEV-ART-CARD-0003 | old (reconciled) | brief_ready | The Missing Piece | AEV-ART-FU-0007, AEV-ART-FU-0009, AEV-ART-FU-0010 |
+| 16 | AEV-ART-COS-0001 | old (reconciled) | awaiting_review | Spatial impossibility interior | AEV-ART-FU-0007 |
+| 17 | AEV-ART-CARD-0001 | old (reconciled) | awaiting_review | They Have Noticed | AEV-ART-CHR-0011, AEV-ART-FU-0008 |
+| 18 | AEV-ART-CARD-0003 | old (reconciled) | awaiting_review | The Missing Piece | AEV-ART-FU-0007, AEV-ART-FU-0009, AEV-ART-FU-0010 |
 | 19 | AEV-ART-ACT-0009 | old (reconciled) | in_revision | Civilian protection | — |
 | 20 | AEV-ART-FU-0011 | new | planned | Logo export set | AEV-ART-FU-0003 |
 | — | AEV-ART-FU-0012 | new | blocked | Print strategy (owner deferred) | — |
