@@ -1,0 +1,232 @@
+# Independent review EQT-056: EQB-006 gap research, its integration, and the EQB-004 synthesis
+
+Status: review complete, 2026-12-04. Reviewer: independent agent (did not write any of the work reviewed). Nothing outside this file was edited; nothing was committed.
+
+Scope:
+
+- **A. EQB-006 gap research and integration.** `municipal-code-1922/`, `police-records/`, `race-and-access/`, `historical-economics.md` §2.11 and SRC-ECO-027 onward, CP-021 to CP-024, `reviews/integration-log.md` (EQT-055) and the records and sources it created or changed.
+- **B. EQB-004 synthesis, not previously reviewed.** `character-profiles/` (CP-001 to CP-020), `game-design-implications/README.md`, `visual-reference-briefs/README.md`, `equipment-relationships/README.md`, `executive-summary.md`.
+- **Out of scope.** The three shared registers (another agent is editing them). Findings that would touch them are routed to their owners, not reviewed here.
+
+Standards applied: `research-methodology.md` (section 7 binding), `availability-methodology.md`, `agent-brief.md`, `src/Aevor.Equipment/README.md`, and the formats of the two earlier reviews in `reviews/`.
+
+## Method
+
+- Spot-checked 52 claims against the sources themselves (table in §2), weighted toward race and access, legal claims and wages, as the brief asks.
+- Sources I could reach and read: archive.org (*The Negro in Chicago*, 1922; Moss, *Chicago Police Manual*; *Illinois Motor Vehicle Laws*; *Negro Year Book 1931–32*; Chicago City Council *Journal of the Proceedings* vols. 103 and 104); the Digital Library of India scan of *Black Metropolis* (1945); the Caselaw Access Project static files (Hoigard, Adelman, Biffer); FRASER / BLS copies of the *Monthly Labor Review* (November 1926, November 1928, January 1929, August 1937); the *Chicago Defender* page of 19 November 1927; Library of Congress item JSON and ALTO XML for the *Chicago Whip* of 5 and 19 November 1927 (chroniclingamerica.loc.gov itself returns a Cloudflare redirect, but `loc.gov/item/...?fo=json` and `tile.loc.gov` work); Johnson, *Household Employment in Chicago*; Houghteling, *The Income and Standard of Living of Unskilled Laborers in Chicago*.
+- **Could not check (blocked or not attempted). I make no judgement on these:** anything on HathiTrust or Google Books, including the 1922 *Chicago Municipal Code* page images (so every 1922-code claim was checked only through Moss's 1922 police manual, which reprints the sections, and through the case law); *Editor & Publisher* items on reporters; *Field and Stream*; Absher; Owings; the *Illinois Crime Survey* pages on Hughes and Vollmer; the 1928 commissioner ordinance in vol. 104; WPA Foreign Language Press Survey (Spanish) extracts; SRC-COM-036 (1917 Chinese treaty rules; on archive.org but not fetched); SRC-CHP-006 to -011.
+- Registry figures were recomputed with Python from the consolidated files at HEAD and at commit `bc55d6f` (the state the executive summary describes). The validator was not rerun here because the shared registers are being edited; the integration log reports 0 errors and 33 warnings.
+- Canon checked against `docs/art/recurring-character-bible.md`; artwork against ART-ORIG-015 and -016; section 7 against every file in scope.
+
+## 1. Verdicts by area
+
+| Area | Verdict | Main findings |
+|---|---|---|
+| `race-and-access/` | **Strong.** Accurate, carefully attributed, later sources marked as later, respectful language, no stereotyping, no slurs, institutions and remedies recorded alongside exclusion. | R3-05, R3-09 (minor) |
+| `police-records/` | **Strong.** Every figure checked is verbatim from the Council *Journal*; no operational detail. | none |
+| `municipal-code-1922/` | **Strong research with one major error.** The s. 1255 definition is legible and covers bowie knives and dirks; the dossier says otherwise and draws a wrong conclusion from it. | R3-03 (major), R3-04 (minor) |
+| `historical-economics.md` §2.11 | **Strong.** All wage figures checked match the *Monthly Labor Review* and the two Chicago studies. One table mislabelled. | R3-10 (minor) |
+| CP-021 to CP-024 | **Sound.** Correctly held at `weakly-inferred`; canon consistent. Locator slip and stale notes. | R3-09, R3-11 (minor) |
+| Integration (EQT-055) | **Sound.** Rejections and weakenings well judged in every case checked. Some availability classes do not follow the methodology. | R3-06, R3-07, R3-08, R3-14 (minor) |
+| CP-001 to CP-020 | **Sound.** Canon consistent; README table stale against the JSON. | R3-11 (minor) |
+| `game-design-implications/` | **Sound as proposals, with one major legal misstatement** and some stale statements. | R3-02 (major), R3-13 (minor) |
+| `visual-reference-briefs/` | **Good.** Brief files fixed and policy-compliant; the §7 audit was not updated to say so. | R3-12 (minor) |
+| `equipment-relationships/` | **Accurate at writing, now stale** (418 relationships; UQ-003 "open"). | R3-01 (major, shared fix) |
+| `executive-summary.md` | **Accurate at commit `bc55d6f`, now stale and in places contradicted by EQB-006.** | R3-01 (major) |
+
+No section 7 breach was found in any file in scope. No proposal is presented as an approved mechanic except the §3.11 heading noted in R3-13. No canon drift was found.
+
+## 2. Spot-check table
+
+Verdicts: **OK** (matches the source), **Partly** (substance right, detail wrong), **Wrong**, **Not checked** (source unreachable).
+
+| # | WS | Claim | Record / source | What I found | Verdict |
+|---|---|---|---|---|---|
+| 1 | race | Illinois Civil Rights Act: $25–$500 damages; misdemeanour, fine up to $500 or up to one year | race-and-access §2; SRC-DOM-005 pp. 232–233 | Text as stated on pp. 232–233 | OK |
+| 2 | race | 1903 amendment added places; 1911 cemetery clause | race-and-access §2 | As stated | OK |
+| 3 | race | Covered "since 1885 ('railroads')" | race-and-access §6 | 1885 text says "public conveyances on land or water"; "railroads" is in the 1903 wording | Partly (R3-09) |
+| 4 | race | Commission: Illinois law "differs in no respect" from equality; hotels restricted "as strictly as by regulation in the South" | SRC-DOM-005 pp. 231–232 | Both quotations verbatim | OK |
+| 5 | race | Cases: Grace v. Moseley; Gaskill 1913; Dean $300 1913; White v. Pasfield 1918; Baylies $100 | race-and-access §2.2 | All found, amounts and years as stated | OK |
+| 6 | race | Restaurant evasions: "rule of the house" near 43rd and Vincennes; "nothing to serve you" on Randolph St.; cafeteria "within the law"; Lake St. screens | race-and-access §3; SRC-DOM-005 pp. 310–316 | All verbatim | OK |
+| 7 | race | Druggist's "vile concoction"; Chinese restaurant with Japanese waiter | same | Verbatim | OK |
+| 8 | race | Beale awarded $100 before Judge Adams, August 1920 | same | As stated | OK |
+| 9 | race | Tea-room chain "we must serve them" | same | Verbatim | OK |
+| 10 | race | Attorney: suits from "$25 and up … unpleasant and expensive" | SRC-DOM-005 p. 323 | Verbatim | OK |
+| 11 | race | Judge Cook's account of juries | same | As summarised | OK |
+| 12 | race | Identification bureau: 11.5% of population, over 21% of records; "comeback" remark | SRC-DOM-005 pp. 335–336; police-records | As stated | OK |
+| 13 | race | Pullman porters: $60 minimum; tipping an "ancient and honorable custom" | SRC-DOM-005 p. 391; CP-022 | Verbatim | OK |
+| 14 | race | Taxicab company: 250 Black employees, none as drivers | SRC-DOM-005 p. 391 | As stated | OK |
+| 15 | race | Telephone company: Black operators only at the Douglas exchange | SRC-DOM-005 pp. 391–392 | As stated | OK |
+| 16 | race | Five department-store statements on Black employment | same | Five statements found | OK |
+| 17 | race | Musicians' local chartered 1902, about 325 members, same scale, "much prefers its own union" | race-and-access §5 (p. 418); CP-021 (p. 419) | On p. 418; CP-021 locator wrong | Partly (R3-09) |
+| 18 | race | Electricians' union: one Black member of 11,000 | SRC-DOM-005 p. 420 | As stated | OK |
+| 19 | race | Black banks: deposits $1,500,000 and $1,000,000; 4,000 depositors | SRC-DOM-005 p. 221 | As stated | OK |
+| 20 | race | Loan-cost quotation | race-and-access, cited p. 214 | Found on about p. 215 | Partly (R3-09) |
+| 21 | race | Provident Hospital: 1,421 patients, 173 white | SRC-DOM-005 | As stated | OK |
+| 22 | race | 3,007 "Chinese, Japanese, and Indians" in 1920 | SRC-DOM-005 | Verbatim category and figure | OK |
+| 23 | race | 651 Black businesses on State St.; 211 barber shops | SRC-DOM-005 | As stated | OK |
+| 24 | race | Urban League placements: 81 maids averaging $12.84; laundresses $4.00 then $3.60 a day | SRC-DOM-005 pp. 370–371 | As stated | OK |
+| 25 | race | By 1925 bombings ceased and the covenant became "the major device"; covenants on "three-fourths" of residential property | SRC-CER-019 pp. 179, 184 (1945, marked later) | Verbatim; marked as later source | OK |
+| 26 | race | Hotel managers excluded "by general agreement"; *Tribune*: "The law in fact forbids what actually is done" | SRC-CER-019 | Verbatim | OK |
+| 27 | race | Insurers charged Black policyholders higher premiums; Black insurers "mushrooming" 1919–27 | SRC-CER-019 pp. 462–463 | As stated | OK |
+| 28 | race | Binga: $300,000 to $1,181,704.15; closed 31 July 1930 | SRC-CER-019 | As stated | OK |
+| 29 | race | "Both banks closed in 1930" | EQ-PER-0060; race-and-access §4.2 | Only the general p. 84 statement covers Douglass; SRC-PER-018 (1931–32) still lists Douglas National Bank | Partly (R3-05) |
+| 30 | race | Overton's 1927 Harmon award; Douglas National Bank, Victory Life | SRC-PER-018 | As stated | OK |
+| 31 | race | *Defender*, 19 Nov. 1927: bus lines, nine companies, Mexicans "well dressed and clean" seated at rear, waiting-room refusal, ICC petition | AV-TRN-0016/0017; race-and-access §6 | All found on the page | OK |
+| 32 | race | *Whip*, 19 Nov. 1927: Victory Life at 3621 S. State, assets advertised; "Buying Home or Renting" coupon | EQ-PER-0059 and sources | Found in ALTO text | OK |
+| 33 | race | *Whip*: $188 light-socket radio advertised | same | Found | OK |
+| 34 | race | *Whip*: Poro College Chicago branch, 4415 South Parkway; skin-whitener advertising | AV-CLO-0006 | Found (advertising only, see R3-07) | OK |
+| 35 | race | *Whip*, 5 Nov. 1927: hair grower 50 cents; "any toilet goods counter serving race people"; Vincennes Hotel; rent "one third of his monthly earnings" | race-and-access; CP-023 | All found | OK |
+| 36 | law | 1922 code s. 1248: concealed carry of any pistol, knife, razor, dagger etc. prohibited | municipal-code §2.3; Moss | Text as stated | OK |
+| 37 | law | s. 1253 penalty "up to $200" | municipal-code; EQ-ARM-0001; EQ-SEC-0055 | Moss reads "fined $200 for each offense" | Partly (R3-04) |
+| 38 | law | s. 1255 definition "not legible in the OCR read"; only firearms-type "deadly weapons" need a dealer licence; ordinary knives sold openly | municipal-code §2.3, UQ-001 row | Definition legible: "any pistol, revolver, derringer, bowie-knife, dirk, or other dangerous weapon of like character which can be concealed on the person" | Wrong (R3-03) |
+| 39 | law | Dealer licence $100; purchase permit $2; display ban s. 1261 | municipal-code; Moss | As stated | OK |
+| 40 | law | Hoigard, 320 Ill. 317 (1926), quoting s. 3823 and holding the ordinance invalid | municipal-code | As stated | OK |
+| 41 | law | Adelman, 326 Ill. 58 (1927): $200 and $15 fees; licensing upheld | municipal-code | Reversed and remanded; licensing valid | OK |
+| 42 | law | Illinois chauffeur's licence: $5, $3 renewal, metal badge, age 18, photograph | EQ-OCC-0043 | As stated | OK |
+| 43 | law | Knives lawful "until carried 'with intent'" | game-design §3.7, OD-GDI-07 | Contradicted for Chicago by s. 1248 (row 36) | Wrong (R3-02) |
+| 44 | police | 2 Nov. 1927: five Thompson guns at $175, fifty-round magazines $21, from Detective Publishing Co., 1029 S. Wabash; passed 46–0 | police-records; Council *Journal* vol. 104 p. 1404 | Verbatim | OK |
+| 45 | police | Twenty seven-passenger Cadillac touring cars ordered | same | As stated | OK |
+| 46 | police | Mayor's message: 207 Fords, 33 Cadillacs "with shotguns, tear gas bombs"; six officers died, 32 persons killed | vol. 103 | Verbatim | OK |
+| 47 | police | Police appropriation $15,890,869; patrolmen lump sum $11,460,000; policewomen "not to exceed 30" | vol. 103 | As stated | OK |
+| 48 | police | Black officers in 1919 including Sergeant Middleton | SRC-DOM-005 | As stated | OK |
+| 49 | wages | Professors' salaries by class (men's and coed A/B/C/All: $4,620/$3,355/$2,726/$3,847; women's All $3,392) | §2.11.2; MLR Jan. 1929 | Figures right; headers mislabelled | Partly (R3-10) |
+| 50 | wages | Teachers: average $2,958; 66.5% of 11,361 did extra work, 71.9% from necessity; median supplement $522 | §2.11; MLR Jan. 1929 | Verbatim | OK |
+| 51 | wages | Hotel wages: East North Central $17.20 a week (8,173 employees, $140,607) | §2.11; MLR | $140,607 / 8,173 = $17.20 | OK |
+| 52 | wages | Theatre musicians $87 then $90 a week "as reported in the press"; about 300 outlying houses; 10–44-week seasons | CP-021; MLR Nov. 1926 and 1928 | Verbatim | OK |
+| 53 | wages | Great Lakes wheelsmen $99 a month (1934–35 scale); engineers' median $3,412 | CP-024; MLR Aug. 1937 | Correct, and correctly marked as a later scale | OK |
+| 54 | wages | Domestic workers' medians $19.50 (388 white) and $17 (170 Black) | §2.11; Johnson | As stated | OK |
+| 55 | wages | Houghteling: under $1,200, 19.5% white and 50.0% Black; under $1,400, 51.0% and 72.5% | §2.11; Houghteling | As stated | OK |
+| 56 | synth | Executive-summary totals (660 records, 426 sources, 580 prices, 418 relationships, 20 profiles) | executive-summary | True at `bc55d6f`; now 677, 486, 590, 431, 24 | Partly (R3-01) |
+| 57 | synth | "Library of Congress newspaper pages were blocked throughout" | executive-summary | EQT-052 and this review read the *Whip* there | Wrong (R3-01) |
+| 58 | synth | Visual briefs still contain Thompson, Leica, GE-type, red-cross and Pullman-porter items needing fixes | visual-reference-briefs §7 | grep of brief files finds none; fixes applied | Stale (R3-12) |
+| 59 | canon | Hale's field glasses and walking stick; Jack not invariably armed; Isaiah's spectacles; Rory's knife as a tool | CP linkedCharacters; visual §5 | Match the character bible | OK |
+| — | various | 1922 code page images; *Editor & Publisher*; *Field and Stream*; Absher; Owings; *Illinois Crime Survey* (Hughes, Vollmer); 1928 commissioner ordinance; WPA Spanish press extracts; SRC-COM-036; SRC-CHP-006 to -011 | various | Blocked (HathiTrust, Google Books) or not fetched | Not checked |
+
+Totals: 59 rows checked (plus the unchecked row). 48 OK, 7 Partly, 1 Stale, 3 Wrong. The source-level accuracy of EQB-006 is high: every Wrong verdict is an interpretation or a statement in a synthesis file, not a misquoted source.
+
+## 3. Findings
+
+### R3-01 (major) Executive summary and relationship guide are stale against the registry, and partly contradicted by EQB-006
+
+- **Affected:** `executive-summary.md` (all numeric lines; the UQ-001, UQ-003, agency-licence and Library of Congress statements); `equipment-relationships/README.md` lines 7–23 (418 relationships, 660 records) and §3.2 line 89 (UQ-003 "open").
+- **Evidence:** the numbers match the registry at commit `bc55d6f` exactly. At HEAD they are:
+
+  | Figure | Summary says | HEAD |
+  |---|---|---|
+  | Equipment records | 660 | 677 |
+  | Sources | 426 | 486 |
+  | Prices | 580 | 590 |
+  | Availability observations | 149 | 159 |
+  | Relationships | 418 | 431 |
+  | Character profiles | 20 | 24 |
+  | Confidence (DD / IC / SI / WI / spec / unverified) | 293 / 188 / 104 / 52 / 22 / 0 | 297 / 193 / 112 / 52 / 22 / 1 |
+  | Chicago availability (documented / inferred / unknown / not-available) | 196 / 370 / 67 / 27 | 213 / 370 / 67 / 27 |
+  | Source access (full / pages / excerpt / search / catalogue) | 80 / 90 / 211 / 30 / 15 | 86 / 102 / 250 / 33 / 15 |
+
+  Statements now contradicted:
+  1. "Chicago's 1914 ordinance … whether still in force in 1927 is unverified (UQ-001)." EQB-006 established it as reprinted in the 1922 code (ss. 1255–1264, $100 dealer fee, $2 permit) and the integration raised it to strongly-inferred.
+  2. "Chicago's $100 agency licence was struck down in 1915." True, but it omits the 1920 ordinance licensing detectives ($25, $125, $250), in force in 1927 as amended in 1926 (municipal-code dossier).
+  3. "Whether private drivers needed a city licence is open (UQ-003)." EQB-006 found no such licence; the relationship guide repeats "open".
+  4. "Library of Congress newspaper pages were blocked throughout." The *Chicago Whip* was read through `loc.gov` item JSON and `tile.loc.gov` ALTO by EQT-052 and by this review.
+- **Fix:** once the register edits land, recompute every number in both files from the consolidated files and state the commit or date; rewrite the four statements to the EQB-006 findings, with the confidence the integration assigned. Add a short "EQB-006 changed" paragraph to the summary.
+
+### R3-02 (major) Game-design implications misstate Chicago knife law and propose it as the default framing
+
+- **Affected:** `game-design-implications/README.md` §3.7 and open decision OD-GDI-07; also the driver-licence statements in §2 and §3.7 and the ambulance statement.
+- **Evidence:** §3.7 says knives, daggers and razors were "lawful until carried 'with intent'" and OD-GDI-07 proposes adopting the "1925 Illinois intent and possession lines" as the default framing. In Chicago, s. 1248 of the 1922 code (read in Moss) prohibits concealed carry of any knife, razor or dagger outright, with a $200 fine per offence and no intent element; the 1905 code s. 2454 had the same rule and was already in the registry. The state "intent" language is not the binding rule for a Chicago setting. Separately, §2 and §3.7 still treat the private driver's city licence as open (see R3-01), and "no fire department ambulances until 1928" is stated flatly, although EQT-041 R2-14 asked for it to be qualified.
+- **Fix:** rewrite §3.7 to say that in Chicago concealed carry of a knife, razor or dagger was itself an offence under the city code, with the state intent rules applying on top; reframe OD-GDI-07 to offer the Chicago line as the default for Chicago scenes. Update the licence wording; qualify the ambulance date as R2-14 asked.
+
+### R3-03 (major) Municipal-code dossier says the s. 1255 definition is illegible and concludes knives needed no dealer licence
+
+- **Affected:** `municipal-code-1922/README.md` §2.3 and the UQ-001 row; any edged-weapon record that relies on it (route to the register owner, as registers are out of scope).
+- **Evidence:** the dossier says the s. 1255 definition "was not legible in the OCR read" and that "Ordinary knives could be sold openly. Only 'deadly weapons as defined in s. 1255' needed a dealer licence." The archive.org OCR of Moss's *Chicago Police Manual* (1922) is clearly legible at s. 1255: "any pistol, revolver, derringer, bowie-knife, dirk, or other dangerous weapon of like character which can be concealed on the person". The dealer licence and the purchase permit (ss. 1259–1260) therefore covered bowie knives and dirks, not only firearms. The "ordinary knives" half of the sentence may still be right (pocket and kitchen knives are not obviously "of like character"), but the dossier did not reach it on evidence.
+- **Fix:** quote the definition with its locator; state that bowie knives and dirks fell under the dealer licence and purchase permit in 1927 (strongly-inferred: the ordinance is in the 1922 code and no repeal was found); mark the status of other knives as weakly-inferred. Ask the register owner to update the edged-weapons records and their legal notes.
+
+### R3-04 (minor) s. 1253 penalty stated as "up to $200"
+
+- **Affected:** `municipal-code-1922/README.md` §2.3; the same wording in EQ-ARM-0001 and EQ-SEC-0055 (register owner).
+- **Evidence:** Moss reads "shall be fined $200 for each offense", with no "up to" or "not exceeding". I could not see the 1922 code page image (HathiTrust blocked), so an OCR loss is possible.
+- **Fix:** check the page image when HathiTrust is reachable; until then quote Moss's wording and note the doubt.
+
+### R3-05 (minor) "Both banks closed in 1930" rests on a general statement and conflicts with a cited source
+
+- **Affected:** EQ-PER-0060 (register owner); `race-and-access/README.md` §4.2.
+- **Evidence:** the record cites SRC-CER-019 pp. 84 and 465–466. Binga's closure on 31 July 1930 is explicit. For the Douglass bank, only p. 84's "Within a month every bank in Black Metropolis was closed" covers it. SRC-PER-018 (*Negro Year Book 1931–32*), cited in the same record, still lists the Douglas National Bank. The 1927 claim is unaffected.
+- **Fix:** record the conflict in the dossier and the record notes ("Binga closed 31 July 1930; Douglass reported closed within the month by SRC-CER-019, but still listed by SRC-PER-018"); leave the 1927 availability unchanged.
+
+### R3-06 (minor) Two availability observations use `unverified` for directly documented refusals
+
+- **Affected:** AV-TRN-0016, AV-TRN-0017 (register owner); flag to the `Aevor.Equipment` schema owner.
+- **Evidence:** both are `directly-documented` from the *Defender* of 19 November 1927 (bus seating and waiting-room refusal) but take the availability value `unverified`, because the schema has no value for "lawfully open, denied in practice". `unverified` misdescribes a documented practice. AV-DOM-0016 (`unverified`, `weakly-inferred`) is used correctly.
+- **Fix:** raise a schema question (for example a `denied-in-practice` value or a practice qualifier); until it is settled, keep the value but put the reason in the observation note, as the availability methodology allows.
+
+### R3-07 (minor, sensitive) Skin whiteners classed `common` on advertising alone
+
+- **Affected:** AV-CLO-0006 (register owner).
+- **Evidence:** the evidence is advertisements in the *Whip* and *Defender*. The availability methodology §1 says an advertisement shows marketing, not ownership or use. In a race context, overstating how common such products were is a representational problem as well as a methodological one.
+- **Fix:** reclassify as `commercially-available` with Chicago availability `documented`; say in the note that the advertisements prove sale, not use.
+
+### R3-08 (minor) Passbook and bank draft classed `institutional`
+
+- **Affected:** EQ-PER-0060, EQ-PER-0061 (register owner); EQ-TRN-0056 subcategory.
+- **Evidence:** the availability methodology reserves `institutional` for things held by institutions rather than individuals. A depositor holds a passbook; a remitter holds a draft. Separately, EQ-TRN-0056 sits in the `travel-documents` subcategory though it describes a service.
+- **Fix:** classify both as `commercially-available` (or `common` for the depositing population, with a geographic note); move EQ-TRN-0056 to a service subcategory or say in its note why it stays.
+
+### R3-09 (minor) Locator and wording slips in race-and-access and CP-021
+
+- **Affected:** CP-021 (`character-profiles/`); `race-and-access/README.md` §4 and §6.
+- **Evidence:** CP-021 cites the musicians' local passage as SRC-DOM-005 p. 419; it is on p. 418 (race-and-access has it right). The loan-cost quotation is on about p. 215, not p. 214. Race-and-access §6 says public conveyances were covered "since 1885 ('railroads')", but the 1885 text reads "public conveyances on land or water"; "railroads" enters with the 1903 amendment.
+- **Fix:** correct the two page numbers; reword §6 to "since 1885 ('public conveyances on land or water'; railroads named from 1903)".
+
+### R3-10 (minor) §2.11.2 salary table headers are mislabelled
+
+- **Affected:** `historical-economics.md` §2.11.2.
+- **Evidence:** the Class A, B and C columns are headed generically but carry the men's-and-coeducational figures ($4,620, $3,355, $2,726; All $3,847). The all-institutions figures are different ($4,573, $3,344, $2,748 in the source total row).
+- **Fix:** relabel the columns "men's and coeducational institutions" or replace them with the total row; keep the women's figure ($3,392) labelled as such.
+
+### R3-11 (minor) Character-profile README table and profile notes are stale
+
+- **Affected:** `character-profiles/README.md` §2; CP-003, CP-006, CP-007, CP-012, CP-020, CP-021 to CP-024 JSON `economicContext`.
+- **Evidence:** the README table still reads "None found" or "No lake wage" for CP-003, CP-006, CP-007, CP-012, CP-020 and CP-021, although EQT-053 added wage figures to their JSON. CP-021 to CP-024 still say "EQT-053 … may supply a reference figure later" directly above the figures it supplied.
+- **Fix:** regenerate the README table from the JSON; delete the forward-looking sentence where the figure is now present.
+
+### R3-12 (minor) Visual-briefs audit still lists fixed items as outstanding
+
+- **Affected:** `visual-reference-briefs/README.md` §7.
+- **Evidence:** §7 lists F-1 to F-7 and the R items as "Fix". A search of the brief files finds no Thompson, Leica, GE-type, red-cross-type, Duluth, Bakelite or Pullman-in-porter-context wording; the medical brief now says "no red cross". The executive summary already calls them fixed. No ART-ORIG-015 or -016 problem remains in the brief files.
+- **Fix:** mark each item resolved, with the commit or task that fixed it.
+
+### R3-13 (minor) Pending decision presented as settled
+
+- **Affected:** `game-design-implications/README.md` §3.11.
+- **Evidence:** the heading "Care boundaries shared by every workstream" reads as an adopted rule, but OD-GDI-09, which would adopt it, is pending. Every other section is labelled as a proposal.
+- **Fix:** retitle to "Proposed care boundaries (pending OD-GDI-09)".
+
+### R3-14 (minor) Integration log overstates what the economics file holds
+
+- **Affected:** `reviews/integration-log.md`.
+- **Evidence:** the log says "no equipment record was placed" in `historical-economics.md`. True of this pass, but the file already holds EQ-ECO-0001 and EQ-ECO-0002 from earlier work; a reader could take the sentence to mean the file holds none.
+- **Fix:** "no new equipment record was placed in this pass (EQ-ECO-0001 and -0002 predate it)".
+
+## 4. Counts
+
+| Severity | Count | Findings |
+|---|---|---|
+| Critical | 0 | none |
+| Major | 3 | R3-01, R3-02, R3-03 |
+| Minor | 11 | R3-04 to R3-14 |
+
+Five of the minor findings (R3-04 to R3-08) need a register change and are routed to the register owner rather than reviewed here.
+
+## 5. Observations and disagreements preserved
+
+- **Integration judgement.** I agree with every rejection and weakening I checked: D1 and D3 rejected; PRC-08, PRC-10, C3, C8 and B3 weakened. None of the 17 weakened proposals I examined was weakened below what its evidence supported.
+- **Race and access.** The dossier is the strongest file in the batch: claims are attributed to the speaker (commission, attorney, manager, newspaper), not stated as general fact; *Black Metropolis* (1945) and later scales are marked as later; Mexican, Chinese and Japanese Chicagoans are described in the sources' terms only inside quotation marks; Black institutions (banks, insurers, Provident Hospital, the musicians' local, Poro) are recorded alongside the exclusions. RC-03, RC-04 and RC-05 are handled without canon drift.
+- **Police records.** The procurement figures are verbatim and the dossier gives no operating detail for any weapon, so section 7 is satisfied.
+- **Canon.** The "dinner jacket for evening work" for RC-03 is period context, not a canon claim; I do not treat it as drift.
+- **Possible disagreement with the authors (R3-03).** The authors may argue that "of like character" leaves bowie knives in doubt. I disagree: the words are in the definition itself.
+
+## 6. Resolution
+
+Not yet resolved. Owners: synthesis author for R3-01, R3-02, R3-11 to R3-13; municipal-code author for R3-03, R3-04; race-and-access author for R3-05, R3-09; economics author for R3-10; integration coordinator for R3-14; register owner for the register changes in R3-03 to R3-08, once the current register edit is finished.
