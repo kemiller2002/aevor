@@ -57,7 +57,7 @@ General rule: 1927 camping gear is heavy, khaki or white, made of canvas, wood, 
 
 - **Cork life preserver**: a bulky canvas vest of rectangular blocks, tied with tapes, stencilled with a generic inspection stamp; racked under a steamer's deck roof.
 - **Ring buoy**: a white canvas-covered cork ring with a rope becket, on a pier post.
-- **First aid kit**: a small hinged tin box, painted, with a generic red cross-free label (avoid real emblem misuse; use an in-world mark).
+- **First aid kit**: a small hinged painted tin box with a plain in-world mark; do not use the protected red cross emblem.
 - **Pemmican**: dark slabs wrapped in cloth or packed in tins on a sledge.
 
 ## Expedition scenes
