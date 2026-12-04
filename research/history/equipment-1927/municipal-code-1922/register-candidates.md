@@ -1,29 +1,31 @@
 # Register candidates (EQT-050)
 
+> **Source IDs (EQT-055, 2026-12-04):** the provisional source IDs in this file have been replaced by the final registry IDs assigned during integration. Outcomes for each proposal are in [../reviews/integration-log.md](../reviews/integration-log.md).
+
 These are candidates for the shared registers: anachronisms, misconceptions and unresolved questions. Nothing has been entered in any shared register. Sources are listed in [sources.md](sources.md).
 
 ## Anachronisms
 
 | # | Candidate | Correct 1927 position | Source | Confidence |
 |---|---|---|---|---|
-| AN-1 | A private motorist in Chicago showing a "driver's licence". | No Illinois driver's licence until 1939, and no city licence for private drivers was found. Only paid chauffeurs (state licence and metal badge) and drivers for hire (city licence) held licences. | SRC-TRN-NNN-TBD-03 ss. 27-29; SRC-TRN-NNN-TBD-01; EQ-TRN-0051 | strongly-inferred |
-| AN-2 | A city-issued photo identification card for private detectives in 1927. | Proposed in January 1924 but never took effect. The record sections (ss. 1042, 1043, 1045) were repealed on 31 March 1926. Cards were agency-issued. | SRC-SEC-NNN-TBD-04; SRC-SEC-NNN-TBD-05 | directly-documented |
-| AN-3 | A Chicago police officer writing a ticket under a city speed limit in 1927. | City speed limits (e.g. s. 3823) were held void on 18 February 1926 because state law preempted them. Enforcement had to be under the state prima facie limits. | SRC-TRN-NNN-TBD-04 | directly-documented |
-| AN-4 | A city purchase permit needed for a shotgun or rifle in 1927. | Long guns were removed from the ss. 1265 and 1269 licence and permit on 21 March 1923. Hardware stores sold them under an ordinary licence. | SRC-ARM-NNN-TBD-03 | strongly-inferred for 1927 |
-| AN-5 | Pistol permit fee given as $1, or dealer's licence as $25, in 1927. | Those are the 1914 figures. The 1922 code gives $2 and $100. | SRC-SEC-NNN-TBD-01; SRC-ARM-NNN-TBD-01 | strongly-inferred |
-| AN-6 | A state licence for private detectives in 1927. | City licence only. State licensing began in 1937. | SRC-SEC-NNN-TBD-03; existing EQ-SEC-0036 | independently-corroborated |
+| AN-1 | A private motorist in Chicago showing a "driver's licence". | No Illinois driver's licence until 1939, and no city licence for private drivers was found. Only paid chauffeurs (state licence and metal badge) and drivers for hire (city licence) held licences. | SRC-TRN-048 ss. 27-29; SRC-SEC-032; EQ-TRN-0051 | strongly-inferred |
+| AN-2 | A city-issued photo identification card for private detectives in 1927. | Proposed in January 1924 but never took effect. The record sections (ss. 1042, 1043, 1045) were repealed on 31 March 1926. Cards were agency-issued. | SRC-SEC-031; SRC-SEC-032 | directly-documented |
+| AN-3 | A Chicago police officer writing a ticket under a city speed limit in 1927. | City speed limits (e.g. s. 3823) were held void on 18 February 1926 because state law preempted them. Enforcement had to be under the state prima facie limits. | SRC-TRN-049 | directly-documented |
+| AN-4 | A city purchase permit needed for a shotgun or rifle in 1927. | Long guns were removed from the ss. 1265 and 1269 licence and permit on 21 March 1923. Hardware stores sold them under an ordinary licence. | SRC-ARM-031 | strongly-inferred for 1927 |
+| AN-5 | Pistol permit fee given as $1, or dealer's licence as $25, in 1927. | Those are the 1914 figures. The 1922 code gives $2 and $100. | SRC-SEC-008; SRC-ARM-029 | strongly-inferred |
+| AN-6 | A state licence for private detectives in 1927. | City licence only. State licensing began in 1937. | SRC-SEC-030; existing EQ-SEC-0036 | independently-corroborated |
 
 ## Misconceptions
 
 | # | Misconception | Correction | Source |
 |---|---|---|---|
-| MC-1 | "Chicago had no gun permit in 1927." | The city required a purchase permit from the superintendent of police for pistols and other "deadly weapons" (s. 1260). Dealers had to be licensed, report sales daily and keep registers. *Biffer* (1917) upheld the scheme. | SRC-SEC-NNN-TBD-01; SRC-ARM-NNN-TBD-01 |
-| MC-2 | "Anyone could buy a revolver over the counter in Chicago." | Legally, no. A licensed dealer could sell only to a permit holder (s. 1259), and the permit was refused to persons convicted of any crime and to minors. Delivery outside the city was exempt, so out-of-city and mail-order purchase was the legal gap. How well the law was enforced is a separate question. | SRC-SEC-NNN-TBD-01 ss. 1259-1260 |
-| MC-3 | "The city purchase permit allowed concealed carry." | It did not. Carrying concealed was barred by s. 1248 regardless of the permit. The only excuses were a state licence or being a sworn peace officer. | SRC-SEC-NNN-TBD-01 |
-| MC-4 | "Brass knuckles were legal to own; only carrying them was an offence." | In Chicago, possession or sale of metallic knuckles and slung-shots was itself an offence (s. 1254). | SRC-SEC-NNN-TBD-01 |
-| MC-5 | "Shops displayed revolvers in windows." | A window display of revolvers, pistols, daggers, stilettos, knuckles or billies, or a sign advertising them, was an offence for dealers (s. 1261). Pawnbrokers were also barred (s. 2918). | SRC-SEC-NNN-TBD-01 |
-| MC-6 | "Only the police star was protected." | s. 3118 also barred civilians from wearing the police uniform in public. | SRC-SEC-NNN-TBD-01 p. 156 |
-| MC-7 | "A private detective's licence let him carry a gun." | The 1920 ordinance as read gives no weapons privilege. | SRC-SEC-NNN-TBD-03 |
+| MC-1 | "Chicago had no gun permit in 1927." | The city required a purchase permit from the superintendent of police for pistols and other "deadly weapons" (s. 1260). Dealers had to be licensed, report sales daily and keep registers. *Biffer* (1917) upheld the scheme. | SRC-SEC-008; SRC-ARM-029 |
+| MC-2 | "Anyone could buy a revolver over the counter in Chicago." | Legally, no. A licensed dealer could sell only to a permit holder (s. 1259), and the permit was refused to persons convicted of any crime and to minors. Delivery outside the city was exempt, so out-of-city and mail-order purchase was the legal gap. How well the law was enforced is a separate question. | SRC-SEC-008 ss. 1259-1260 |
+| MC-3 | "The city purchase permit allowed concealed carry." | It did not. Carrying concealed was barred by s. 1248 regardless of the permit. The only excuses were a state licence or being a sworn peace officer. | SRC-SEC-008 |
+| MC-4 | "Brass knuckles were legal to own; only carrying them was an offence." | In Chicago, possession or sale of metallic knuckles and slung-shots was itself an offence (s. 1254). | SRC-SEC-008 |
+| MC-5 | "Shops displayed revolvers in windows." | A window display of revolvers, pistols, daggers, stilettos, knuckles or billies, or a sign advertising them, was an offence for dealers (s. 1261). Pawnbrokers were also barred (s. 2918). | SRC-SEC-008 |
+| MC-6 | "Only the police star was protected." | s. 3118 also barred civilians from wearing the police uniform in public. | SRC-SEC-008 p. 156 |
+| MC-7 | "A private detective's licence let him carry a gun." | The 1920 ordinance as read gives no weapons privilege. | SRC-SEC-030 |
 
 ## Unresolved questions
 

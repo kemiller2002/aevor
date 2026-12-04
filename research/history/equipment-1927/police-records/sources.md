@@ -1,12 +1,14 @@
 # Police records (EQT-051): sources
 
-Status: research pass EQT-051, 2026-12-04. Proposed source IDs use the placeholder prefix `POL` and the suffix `-TBD`. The integration agent assigns final IDs in a workstream file; the schema pattern is `SRC-[A-Z]{3}-[0-9]{3}`. Where an existing registry source covers the same publication, that is noted, and the change is proposed in [proposed-registry-changes.md](proposed-registry-changes.md) instead of a duplicate.
+> **Source IDs (EQT-055, 2026-12-04):** the provisional source IDs in this file have been replaced by the final registry IDs assigned during integration. Outcomes for each proposal are in [../reviews/integration-log.md](../reviews/integration-log.md).
+
+Status: research pass EQT-051, 2026-12-04. Placeholder source IDs (prefix `POL`, suffix `-TBD`) were replaced by final IDs during integration (EQT-055); the schema pattern is `SRC-[A-Z]{3}-[0-9]{3}`. Where an existing registry source covers the same publication, that is noted, and the change is proposed in [proposed-registry-changes.md](proposed-registry-changes.md) instead of a duplicate.
 
 Page numbers for the Council *Journal* are taken from the page numbers printed in the archive.org OCR text. Page images were not checked. Where a text runs across a page break the range is given. Digits in budget tables were checked arithmetically (rank count multiplied by the mean of the two half-year rates equals the printed total) for the captain, lieutenant, sergeant, matron and operator lines of the 1927 ordinance. All of them match, which supports the OCR of those lines.
 
 ## Sources read
 
-### SRC-POL-001-TBD: Journal of the Proceedings of the City Council of the City of Chicago, vol. 103 (3 November 1926 – 6 April 1927)
+### SRC-OCC-027: Journal of the Proceedings of the City Council of the City of Chicago, vol. 103 (3 November 1926 – 6 April 1927)
 
 - **Author or institution:** City of Chicago, City Council.
 - **Publication date:** 1927. **Source type:** `primary-government`. **Access level:** `pages-read` (OCR text of the passages listed; page images not checked).
@@ -42,7 +44,7 @@ Page numbers for the Council *Journal* are taken from the page numbers printed i
   - The patrolmen's line is a lump sum with no headcount.
   - The record is silent on uniforms and personal sidearms.
 
-### SRC-POL-002-TBD: Journal of the Proceedings of the City Council of the City of Chicago, vol. 104 (1927–1928)
+### SRC-SEC-036: Journal of the Proceedings of the City Council of the City of Chicago, vol. 104 (1927–1928)
 
 - **Author or institution:** City of Chicago, City Council.
 - **Publication date:** 1928. **Source type:** `primary-government`. **Access level:** `pages-read` (OCR text; images not checked).
@@ -76,9 +78,9 @@ Page numbers for the Council *Journal* are taken from the page numbers printed i
     - Lieutenant of Detectives, 5;
     - Identification Division;
     - operators 112 + 13.
-- **Reliability and limitations:** as SRC-POL-001-TBD.
+- **Reliability and limitations:** as SRC-OCC-027.
 
-### SRC-POL-003-TBD: Journal of the Proceedings of the City Council, vols. 106–108 (October 1928 – March 1930)
+### SRC-OCC-028: Journal of the Proceedings of the City Council, vols. 106–108 (October 1928 – March 1930)
 
 - **Author or institution:** City of Chicago, City Council.
 - **Publication date:** 1929–1930. **Source type:** `primary-government`. **Access level:** `excerpt-read` (located passages only).
@@ -93,7 +95,7 @@ Page numbers for the Council *Journal* are taken from the page numbers printed i
 - **Reliability:** high for dates of authorisation.
 - **Limitations:** does not show when broadcasts began or how many cars carried receivers.
 
-### SRC-POL-004-TBD: Illinois Crime Survey (1929), chapter VIII, "The Police (in Chicago)" by August Vollmer
+### SRC-SEC-001: Illinois Crime Survey (1929), chapter VIII, "The Police (in Chicago)" by August Vollmer
 
 - **Author or institution:** Illinois Association for Criminal Justice; chapter by August Vollmer.
 - **Publication date:** 1929. **Source type:** `primary-government`. **Access level:** `full-text-read` for chapter VIII (pp. 355–372); `excerpt-read` for the other passages below.
@@ -118,7 +120,7 @@ Page numbers for the Council *Journal* are taken from the page numbers printed i
 - **Reliability:** high as a contemporary expert assessment.
 - **Limitations:** Vollmer gives no headcount or equipment inventory. The Landesco passages are drawn partly from newspapers.
 
-### SRC-POL-005-TBD: The Chicago Daily News Almanac and Year-Book for 1926
+### SRC-OCC-029: The Chicago Daily News Almanac and Year-Book for 1926
 
 - **Author or institution:** Chicago Daily News (James Langland, ed.).
 - **Publication date:** 1925 (for 1926). **Source type:** `secondary-reference` (contemporary annual). **Access level:** `excerpt-read` (OCR text; poor OCR in tables).
@@ -139,7 +141,7 @@ Page numbers for the Council *Journal* are taken from the page numbers printed i
   - The year of the 6,010 figure is not stated; it is probably 1925.
   - Table OCR is damaged and the image was not checked.
 
-### SRC-POL-006-TBD: Chloe Owings, *Women Police: A Study of the Development and Status of the Women Police Movement* (1925)
+### SRC-OCC-030: Chloe Owings, *Women Police: A Study of the Development and Status of the Women Police Movement* (1925)
 
 - **Author or institution:** Chloe Owings (Bureau of Social Hygiene).
 - **Publication date:** 1925. **Source type:** `secondary-scholarly` (contemporary study). **Access level:** `pages-read` (OCR text).
@@ -157,7 +159,7 @@ Page numbers for the Council *Journal* are taken from the page numbers printed i
 - **Reliability:** good. Contemporary, and drawn from department correspondence.
 - **Limitations:** describes early 1925, not 1927.
 
-### SRC-POL-007-TBD: Chicago Commission on Race Relations, *The Negro in Chicago* (1922)
+### SRC-DOM-005: Chicago Commission on Race Relations, *The Negro in Chicago* (1922)
 
 - **Author or institution:** Chicago Commission on Race Relations.
 - **Publication date:** 1922. **Source type:** `primary-government` (commission report). **Access level:** `excerpt-read` (searched OCR; passages read).
@@ -168,7 +170,7 @@ Page numbers for the Council *Journal* are taken from the page numbers printed i
 - **Reliability:** high for 1919.
 - **Limitations:** no count of Black officers was found in the passages searched. It describes 1919, not 1927.
 
-### SRC-POL-008-TBD: Moss' Chicago Police Manual (1923)
+### SRC-SEC-008: Moss' Chicago Police Manual (1923)
 
 - Same publication as SRC-SEC-008 and SRC-OCC-003. Do not duplicate it; see proposed changes.
 - Re-read this pass: pp. 236–237, the knowledge an officer should have ("the handling and nomenclature of a revolver and the use of same"), and pp. 254–258, "General rules for all members":

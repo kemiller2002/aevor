@@ -491,6 +491,37 @@
       "summary": "Wage baselines (pass 06: third quarter 1927 national manufacturing male average $29.59 a week, unskilled $24.13); Chicago teamster union scales $37.50-46 a week (pass 05); Hammond had Illinois Bell (about 9,000 stations) and Western Union and Postal Telegraph offices (pass 05); parlour radio or phonograph as optional household items (pass 07); Chicago History Museum directory guide: 1923 and 1928/29 city directories, 1927 Central Business and Office Directory, suburban phone directories from 1920 (pass 06), classified telephone directories on microfilm (pass 14).",
       "reliability": "As reliable as its cited sources; not re-checked in this pass.",
       "limitations": "Wages are national averages or union scales, not Chicago earnings; directories are retrieval targets, not inspected documents."
+    },
+    {
+      "id": "SRC-COM-035",
+      "authorOrInstitution": "Illinois Appellate Court (Caselaw Access Project)",
+      "title": "Nelson v. Seymour (Ill. App. 1927) and Bitzer (Ill. App. 1924): statements of the under-15 driving rule",
+      "publicationDate": "1927",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Both opinions state the Motor Vehicle Act rule that a person under 15 may not drive unless accompanied; before 1920 there was no rule against a child of 10 driving unpaid.",
+      "reliability": "Appellate opinions.",
+      "limitations": "Excerpts only; full citations to be confirmed from the CAP metadata.",
+      "locator": "statements of the under-15 rule",
+      "geography": "Illinois",
+      "archivalId": "Caselaw Access Project (Nelson v. Seymour, 1927; Bitzer, 1924)"
+    },
+    {
+      "id": "SRC-COM-036",
+      "authorOrInstitution": "U.S. Bureau of Immigration",
+      "title": "Treaty, Laws, and Rules Governing the Admission of Chinese (Rules of May 1, 1917)",
+      "publicationDate": "1917",
+      "sourceType": "primary-legislation",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/treatylawsrulesg00unit",
+      "summary": "Pp. 9-10: s. 14 of the act of 6 May 1882, 'no State court or court of the United States shall admit Chinese to citizenship'. Pp. 14-16: s. 6 of the act of 5 May 1892 as amended 3 November 1893: Chinese laborers to obtain a certificate of residence; anyone found without one could be arrested and deported unless he proved residence by 'at least one credible white witness'; the certificate carried the holder's photograph, name, local residence and occupation, with a duplicate filed with the collector of internal revenue; issued without charge.",
+      "reliability": "Official federal compilation.",
+      "limitations": "A 1917 compilation; that these sections were still in force in 1927 is a strongly-inferred step, not read in a 1927 text. OCR text.",
+      "locator": "pp. 9-10, 14-16",
+      "geography": "United States"
     }
   ],
   "equipment": [
@@ -1095,7 +1126,7 @@
       "canonicalName": "Street-box telegraph as a communications network (police and fire alarm)",
       "category": "communications",
       "subcategory": "telegraph",
-      "description": "The municipal street-box telegraph as a communications network: street-corner boxes on dedicated city circuits used to summon police or fire apparatus, outside the public telephone count. Ordinary Chicagoans otherwise called the operator for emergencies. The boxes themselves are recorded by occupational-equipment: the police patrol and signal box (EQ-OCC-0002) and the street fire alarm box (EQ-OCC-0040).",
+      "description": "The municipal street-box telegraph as a communications network: street-corner boxes on dedicated city circuits used to summon police or fire apparatus, outside the public telephone count. Ordinary Chicagoans otherwise called the operator for emergencies. The boxes themselves are recorded by occupational-equipment: the police patrol and signal box (EQ-OCC-0002) and the street fire alarm box (EQ-OCC-0040). In 1926, 55 fire alarm and police telegraph boxes were added, mainly in outlying districts, and overloaded circuits were relieved.",
       "introduction": {
         "date": null,
         "note": null
@@ -1117,6 +1148,11 @@
           "sourceId": "SRC-COM-007",
           "locator": "p. 23",
           "supports": "Police and fire alarm systems excluded from telephone statistics."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "about p. 4559",
+          "supports": "55 boxes added in 1926."
         }
       ],
       "unresolvedQuestions": [
@@ -1896,7 +1932,7 @@
       "canonicalName": "Police radio as a communications system (one-way 1929, two-way 1939) and portable two-way radio",
       "category": "communications",
       "subcategory": "radio",
-      "description": "Police radio as a communications network, and hand-carried two-way radio. In Chicago, radio dispatch of police cars began with a 1929 experiment through WGN; there were 96 radio cars by the end of 1930, but only one-way. Two-way car radio came in 1939, and hand-carried two-way sets are later still. These dates come from a secondary Chicago Public Library account; the police annual reports were not read. The radio patrol car itself is recorded by occupational-equipment (EQ-OCC-0045).",
+      "description": "Police radio as a communications network, and hand-carried two-way radio. In Chicago, radio dispatch of police cars began with a 1929 experiment through WGN; there were 96 radio cars by the end of 1930, but only one-way. Two-way car radio came in 1939, and hand-carried two-way sets are later still. These dates come from a secondary Chicago Public Library account; the police annual reports were not read. The radio patrol car itself is recorded by occupational-equipment (EQ-OCC-0045). Primary corroboration of the 1929 date: the Council authorised $69,555 for a police radio communication system on 12 June 1929 and bought three transmitting stations on 12 December 1929 (SRC-OCC-028). The 1939 two-way date remains secondary.",
       "introduction": {
         "date": "1929",
         "note": "First Chicago police radio experiment (SRC-COM-009)."
@@ -1905,14 +1941,19 @@
         "classification": "anachronistic",
         "existedIn1927": "no",
         "chicagoAvailability": "not-available",
-        "basis": "Chicago Public Library account (SRC-COM-009), a secondary source; police annual reports not read."
+        "basis": "Chicago Public Library account (SRC-COM-009), secondary, for 1929 and 1939; Council journal 1929 (SRC-OCC-028) for the authorisation and purchase dates. Police annual reports not read."
       },
-      "confidence": "strongly-inferred",
+      "confidence": "independently-corroborated",
       "citations": [
         {
           "sourceId": "SRC-COM-009",
           "locator": null,
           "supports": "Police radio 1929-1939 in Chicago."
+        },
+        {
+          "sourceId": "SRC-OCC-028",
+          "locator": "vol. 107 p. 457; vol. 108 pp. 1642-1643",
+          "supports": "Police radio authorised and transmitters bought, 1929."
         }
       ],
       "unresolvedQuestions": [
@@ -3447,16 +3488,27 @@
           "sourceId": "SRC-COM-015",
           "locator": null,
           "supports": "Fees, procedure and districts."
+        },
+        {
+          "sourceId": "SRC-COM-036",
+          "locator": "pp. 9-10",
+          "supports": "Chinese barred from naturalization (1882, s. 14)."
+        },
+        {
+          "sourceId": "SRC-ARM-009",
+          "locator": "opinion",
+          "supports": "1925 act s. 3: no sale of concealable firearms to aliens."
         }
       ],
       "unresolvedQuestions": [
-        "How long did naturalization take in Cook County courts in 1927?"
+        "How long did naturalization take in Cook County courts in 1927?",
+        "Did Chicago gun dealers ask for naturalization papers in 1927?"
       ],
       "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "government-issued"
       ],
-      "legalConsiderations": "Citizenship mattered for some licences: a radio station licence could not go to an alien (SRC-COM-004, s. 12).",
+      "legalConsiderations": "Citizenship mattered for some licences: a radio station licence could not go to an alien (SRC-COM-004, s. 12). Under the 1925 Illinois act (s. 3) concealable firearms could not be sold to aliens (EQ-ARM-0001; SRC-ARM-009, SRC-ARM-010); how sellers verified citizenship is not documented. Chinese immigrants could not be naturalized (act of 6 May 1882, s. 14; SRC-COM-036, pp. 9-10).",
       "gameDesignNotes": "Proposal: papers that change circumstances (legal status) rather than equipment; no mechanic needed."
     },
     {
@@ -3477,7 +3529,7 @@
         "classification": "unverified",
         "existedIn1927": "unknown",
         "chicagoAvailability": "unknown",
-        "basis": "Chicagology (SRC-COM-017) for the 1899 ordinance and city tags; Kluever (SRC-TRN-044) documents only for-hire licensing; FHWA (SRC-TRN-037) dates the state licence to 1939. A city licence for private drivers in 1927 is unverified."
+        "basis": "No city licence for private drivers was found in the 1922 code sections read through Moss (SRC-SEC-008), in the Council journals 1919-28 (SRC-ARM-014) or in Illinois cases (SRC-COM-035). The city licensed only drivers for hire (1922 code s. 3921; 'Public Motor Operator's license', $3; age 18 from 9 December 1925; SRC-SEC-032). State law licensed paid chauffeurs only (Motor Vehicle Act ss. 27-29, SRC-TRN-048). Chicagology (SRC-COM-017) remains the only source for the 1899 ordinance and city tags; Kluever (SRC-TRN-044) documents for-hire licensing; FHWA (SRC-TRN-037) dates the state licence to 1939. Whether the 1899 general licence survived in a code chapter not read stays unknown."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -3500,10 +3552,35 @@
           "sourceId": "SRC-COM-018",
           "locator": null,
           "supports": "Lead: statewide licence 1939."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "1922 code sections, pp. 100-173",
+          "supports": "No private-driver licence among the ordinances printed."
+        },
+        {
+          "sourceId": "SRC-ARM-014",
+          "locator": "vols. 87-104, full-text search",
+          "supports": "No private-driver licence in the 1919-28 journals."
+        },
+        {
+          "sourceId": "SRC-SEC-032",
+          "locator": "about p. 1849; March 1926 refund order",
+          "supports": "City licence for drivers for hire: age 18 from 1925; 'Public Motor Operator's license', $3."
+        },
+        {
+          "sourceId": "SRC-TRN-048",
+          "locator": "ss. 27-29",
+          "supports": "State licensed paid chauffeurs only."
+        },
+        {
+          "sourceId": "SRC-COM-035",
+          "locator": "under-15 rule",
+          "supports": "Illinois cases state the age rule and no general licence."
         }
       ],
       "unresolvedQuestions": [
-        "Did the 1899 ordinance, or the 1922 Municipal Code, require a city licence of private drivers, or only of drivers for hire, in 1927? Read the 1922 Municipal Code (UQ-003; ANA-047).",
+        "Did the 1922 Municipal Code still print the 1899 general operator's licence in a chapter not read? (No private-driver licence was found in Moss, the 1919-28 journals or Illinois cases; UQ-003; ANA-047.)",
         "Fee, badge and display rules of the city licence in force in 1927."
       ],
       "reviewStatus": "unreviewed",
@@ -3538,6 +3615,104 @@
       "citations": [],
       "unresolvedQuestions": [
         "Find an example of a 1927 Chicago union card or dues book (for example from the Chicago Federation of Labor or a teamsters' local)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0074",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Police teletype (page-printing telegraph) between stations",
+      "category": "communications",
+      "subcategory": "telegraph",
+      "description": "Page-printing telegraph machines (teletypes) installed in Chicago police stations in 1926-27 to carry alarms and messages from headquarters to the district stations. The city paid for telephone-line and teletype connections (Police District 27-A, $1,336.23, late 1926), contracted maintenance of 'teletype machines at police stations' at $17.00 a month per machine (January 1927) and bought Morkrum-Kleinschmidt No. 12 page teletypes in July 1927. August Vollmer called the teletype 'a marked improvement' but noted that alarms 'end' at the station, which had no means of reaching the patrolman on the beat or a car on the street: in 1927 the period alternative to police radio was teletype to the station, then the call box or a messenger to the man.",
+      "introduction": {
+        "date": "1926",
+        "circa": true,
+        "note": "Station teletype connections paid in late 1926; maintenance contract January 1927."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Council purchase and maintenance orders 1926-27 (SRC-OCC-027, SRC-SEC-036) and Vollmer's description in the Illinois Crime Survey (SRC-SEC-001, pp. 368-369)."
+      },
+      "typicalOwners": [
+        "Chicago Police Department (station desk and operators)"
+      ],
+      "occupationalAssociations": [
+        "police operator",
+        "desk sergeant"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "anachronismWarnings": [
+        "No radio link to cars or patrolmen in 1927; police radio dates from 1929 (EQ-COM-0034)."
+      ],
+      "artworkBrief": "A boxy page-printing machine on a station desk, paper unrolling from the top, a typewriter-style keyboard and a motor housing; an operator in shirtsleeves beside it. No maker's name or badge.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "about pp. 4695, 5326",
+          "supports": "Teletype connections for a police district; maintenance at $17 a month per machine, January 1927."
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "about pp. 897-898",
+          "supports": "Page teletypes bought for the Department of Police, July 1927."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "pp. 368-369",
+          "supports": "Teletype a 'marked improvement'; alarms end at the stations."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many police stations had teletypes in 1927, and did any other city departments share the network?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0075",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chinese certificate of residence (1892 act as amended 1893)",
+      "category": "communications",
+      "subcategory": "identity-documents",
+      "description": "A federal certificate that Chinese laborers in the United States were required to obtain under s. 6 of the act of 5 May 1892 as amended 3 November 1893. It carried the holder's photograph, name, local residence and occupation, with a duplicate filed with the collector of internal revenue, and was issued without charge. A Chinese laborer found without one could be arrested and deported unless he proved residence by at least one credible white witness. Chinese immigrants could not be naturalized (act of 6 May 1882, s. 14), so this was the status document a Chinese resident carried in place of naturalization papers. Its use in 1927 Chicago is inferred from the 1917 compilation of the rules; it says nothing about any particular person's status.",
+      "introduction": {
+        "date": "1892-05-05",
+        "circa": false,
+        "note": "Act of 5 May 1892, s. 6, as amended 3 November 1893."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Federal rules as compiled in 1917 (SRC-COM-036, pp. 14-16); in force in 1927 strongly-inferred (no 1927 edition read). Classified by legal position: required of, and issued only to, Chinese laborers."
+      },
+      "typicalOwners": [
+        "Chinese laborers resident in the United States"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "Act of 5 May 1892, s. 6, as amended 1893: certificate required; arrest and deportation without one unless residence proved by a credible white witness. Act of 6 May 1882, s. 14: no naturalization of Chinese.",
+      "artworkBrief": "A printed government certificate with an attached photograph, handwritten name, residence and occupation, and an official's signature. Do not reproduce any real certificate design or seal.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-036",
+          "locator": "pp. 9-10, 14-16",
+          "supports": "Certificate requirement, contents, penalty; bar on naturalization."
+        }
+      ],
+      "unresolvedQuestions": [
+        "The 1926 or 1927 edition of the rules; how many Chicagoans held a certificate in 1927."
       ],
       "reviewStatus": "unreviewed"
     }
@@ -4451,6 +4626,23 @@
       "confidence": "weakly-inferred",
       "sourceId": "SRC-COM-016",
       "notes": "Inferred from a search-result snippet about 1920 legislation; the page and statute were not read."
+    },
+    {
+      "id": "PR-COM-0054",
+      "equipmentId": "EQ-COM-0074",
+      "itemAsListed": "Maintenance of teletype machines at police stations",
+      "amount": 17.0,
+      "currency": "USD",
+      "unit": "per machine per month",
+      "priceType": "maintenance",
+      "date": "1927-01",
+      "place": "Chicago",
+      "seller": "Morkrum-Kleinschmidt Corporation (contract with the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "locator": "about p. 5326",
+      "notes": "Council Finance Committee order of 26 January 1927; institutional maintenance contract, not a retail price. OCR text; page image not checked."
     }
   ],
   "availabilityObservations": [
@@ -5266,6 +5458,66 @@
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "note": "The Chicago licence for drivers of vehicles for hire (EQ-TRN-0052) is the city licence for paid drivers; this record covers the city operator's licence generally. Overlap to be resolved with transportation."
+    },
+    {
+      "id": "REL-COM-0057",
+      "from": "EQ-COM-0074",
+      "to": "EQ-OCC-0002",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-001"
+      ],
+      "note": "Teletype linked headquarters and stations; the call box linked the station and the beat. Complementary links in one chain, not alternatives."
+    },
+    {
+      "id": "REL-COM-0058",
+      "from": "EQ-COM-0074",
+      "to": "EQ-COM-0034",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-028"
+      ],
+      "note": "Radio was added from 1929 to reach cars; the teletype was not shown to be withdrawn, so superseded-by would overstate."
+    },
+    {
+      "id": "REL-COM-0059",
+      "from": "EQ-COM-0034",
+      "to": "EQ-COM-0074",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-028"
+      ],
+      "note": "Reciprocal: police radio (1929) added alongside the station teletype."
+    },
+    {
+      "id": "REL-COM-0060",
+      "from": "EQ-COM-0075",
+      "to": "EQ-COM-0071",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-036"
+      ],
+      "note": "The status document carried by Chinese residents, who were barred from naturalization."
+    },
+    {
+      "id": "REL-COM-0061",
+      "from": "EQ-COM-0071",
+      "to": "EQ-COM-0075",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-036"
+      ],
+      "note": "Reciprocal: Chinese immigrants could not obtain naturalization papers."
     }
   ],
   "characterProfiles": []

@@ -278,6 +278,37 @@
       "reliability": "Standard reference work.",
       "limitations": "Brief; no 1927 detail.",
       "conflicts": null
+    },
+    {
+      "id": "SRC-PER-017",
+      "authorOrInstitution": "Works Progress Administration (Illinois), Chicago Foreign Language Press Survey",
+      "title": "Chicago Foreign Language Press Survey: Spanish (translations and extracts), reel 1",
+      "publicationDate": "1936",
+      "publicationDateNote": "WPA survey compiled 1936-1941; the extracts are from periodicals of 1926-1932.",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/5423405_1",
+      "summary": "Extracts from The Social Service Review 2:4 (December 1928), 'The Mexican Colonies in Chicago': Mexican clerks in export departments; a Halsted Street bank (named as the Atlas State Bank) opened a Spanish department in October 1927 with a Mexican employee in charge, reporting about 600 Mexican depositors and more customers buying New York drafts to send to Mexico; banks gave pre-addressed envelopes to men living in railroad box cars; Mexican businesses near Hull-House (14 restaurants, 5 pool halls, 5 groceries, 4 bakeries and others); the People's Stockyards Bank reported over 1,000 Mexican depositors; steel-mill common labour at 42 1/2 cents an hour. Later items: Mexico, 1 December 1928 (racial discrimination); El Nacional, 1931 and 1932 (police raid; Twelfth Street beach refusal).",
+      "reliability": "Contemporary community press and a social-work journal, through WPA translation.",
+      "limitations": "Typed WPA extracts and translations, not the originals; the 1928 article was not read in the original and its author is not given; later items are four to five years after 1927. One clipping labelled 1927 may date from 1926.",
+      "locator": "Social Service Review 2:4 (1928) extracts; Mexico 1 December 1928; El Nacional 7 January 1931 and 13 August 1932",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-PER-018",
+      "authorOrInstitution": "Monroe N. Work (ed.), Tuskegee Institute",
+      "title": "Negro Year Book, 1931-1932",
+      "publicationDate": "1931",
+      "sourceType": "secondary-reference",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/negroyearbookana00workrich",
+      "summary": "Pp. 136-137: Black-operated insurance companies in Chicago (Underwriters Mutual, Unity Mutual, Supreme Liberty Life, Pyramid Mutual, Victory Life). P. 138: Douglass National Bank of Chicago. Pp. 191-192: Harmon Awards, 1927: Anthony Overton, Chicago, first award in industry for 'organizing and developing the Douglas National Bank of Chicago, the Overton Hygienic Company and the Victory Life Insurance Company'.",
+      "reliability": "Annual reference compiled at Tuskegee Institute.",
+      "limitations": "Lists describe 1930-31, after the Binga bank's closure; they confirm names and existence, not 1927 condition. OCR text.",
+      "locator": "pp. 136-138, 191-192",
+      "geography": "United States"
     }
   ],
   "equipment": [
@@ -2917,7 +2948,7 @@
       "canonicalName": "Membership, lodge and union cards",
       "category": "personal-possessions",
       "subcategory": "cards-and-identity",
-      "description": "Pocket cards showing membership in a trade union, a fraternal lodge or a benefit society; with an identification card, the main identity papers an ordinary Chicagoan carried in 1927, when no general government photo identification existed. No primary example was read in this pass.",
+      "description": "Pocket cards showing membership in a trade union, a fraternal lodge or a benefit society; with an identification card, the main identity papers an ordinary Chicagoan carried in 1927, when no general government photo identification existed. No primary example was read in this pass. Black fraternal orders active in Chicago about 1920 included Elks (two orders), Knights of Pythias, Masons, Mosaic Templars, American Woodmen and Foresters; craft unions variously admitted Black members to white, separate or auxiliary locals or excluded them (SRC-DOM-005).",
       "introduction": {
         "date": null,
         "note": null
@@ -2927,10 +2958,16 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
         "geographicNotes": null,
-        "basis": "No source read for 1927 membership or union cards."
+        "basis": "No source read for 1927 membership or union cards as objects. The organisations that issued them are documented about 1920: Black fraternal orders and union admission policies (SRC-DOM-005, pp. 141-142, 412, 420)."
       },
       "confidence": "unverified",
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 141-142, 412, 420",
+          "supports": "Black fraternal orders c. 1920; union admission policies."
+        }
+      ],
       "unresolvedQuestions": [
         "Find dated union cards (for example Chicago Federation of Labor affiliates) and lodge membership cards in museum or archive collections.",
         "Whether union cards were checked on job sites in Chicago in 1927 (closed-shop practice) needs labour-history evidence.",
@@ -3490,6 +3527,215 @@
       ],
       "narrativeRelevance": "Mended clothing shows thrift; a repair done in the field shows skill.",
       "gameDesignNotes": "Proposal: maintenance resource; no bookkeeping."
+    },
+    {
+      "id": "EQ-PER-0058",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pawn ticket (pawnbroker's memorandum)",
+      "category": "personal-possessions",
+      "subcategory": "money-and-wallets",
+      "description": "The memorandum a Chicago pawnbroker gave the pledger, the only record a borrower carried of goods pledged. The Chicago Municipal Code of 1922 (ss. 2904-2922 as printed in Moss, 1923) required pawnbrokers to hold a $600 annual licence and a $1,000 bond, charge at most 3% a month and post the rate (s. 2906), keep a record book open to the police, give the pledger a memorandum and report to the police every day by noon. Goods were held 24 hours after the report and for one year after default; goods bought outright were held 30 days. Pawnbrokers could not take pledges from minors, known thieves or intoxicated persons, employ anyone under 16, or display pistols or knives in windows (s. 2918).",
+      "introduction": {
+        "date": null,
+        "note": "Long-established practice; the ordinance origin was not read. Sections in Moss (1923) at 1922 numbering."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Licensed pawnbroking in Chicago is documented by the ordinance as printed in Moss (SRC-SEC-008, pp. 150-151 and ss. 2904-2922); no amendment found (a 1923 pawnbroker order was filed in 1927-28 without action, SRC-ECO-026; SRC-ARM-014). Strongly-inferred for 1927. How many Chicagoans pawned goods, and the ticket's printed form, are not documented."
+      },
+      "typicalOwners": [
+        "wage earners between paydays",
+        "musicians and other irregularly paid workers"
+      ],
+      "acquisitionChannels": [
+        "pawnshop"
+      ],
+      "legalConsiderations": "Chicago Municipal Code of 1922 ss. 2904-2922: licence $600, bond $1,000, maximum 3% a month, daily police report, one-year hold after default, no pledges from minors (penalty section printed as '2933' in the OCR, probably an error).",
+      "artworkBrief": "A small numbered paper slip, often torn from a stub, with a handwritten description of the article, the sum lent and the date. No real shop names.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "pp. 150-151 (ss. 2904-2922)",
+          "supports": "Licence $600, bond, 3% a month, memorandum, daily police report, holding periods."
+        },
+        {
+          "sourceId": "SRC-ECO-026",
+          "locator": "later volume index, entry Pawnbrokers, p. 167",
+          "supports": "A 1923 pawnbroker order placed on file, 1927-28."
+        },
+        {
+          "sourceId": "SRC-ARM-014",
+          "locator": "vols. 87-104, full-text search",
+          "supports": "No amendment to ss. 2904-2922 found."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What did a 1927 Chicago pawn ticket look like (number, description of goods, amount lent, date, rate)?",
+        "Pawn-loan amounts and the pawnshop clothing trade in 1927 (UQ-008)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PER-0059",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Life insurance policy and premium receipt book from Black-owned companies (Chicago)",
+      "category": "personal-possessions",
+      "subcategory": "cards-and-identity",
+      "description": "The policy and receipt book of life insurance (industrial and ordinary) bought from Black-owned companies in Chicago, such as Victory Life (3621 South State Street) and Liberty Life. Black insurers multiplied in 1919-27, partly because white insurers charged Black policyholders higher premiums. Victory Life was licensed in New York by 1927 and lent on property, mostly in sums under $5,000; a new United Insurance Company was chartered in October 1927. Black-press advertisements of 1927 asked the reader's occupation and whether he was buying a home or renting.",
+      "introduction": {
+        "date": null,
+        "note": "Black-owned insurers in Chicago multiplied from 1919; Liberty Life and Victory Life active by 1927."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Classification describes Black wage-earning households on the South Side; white Chicagoans bought from white-owned insurers.",
+        "basis": "Existence documented by 1927 advertisements and items (SRC-CLO-015, SRC-CLO-016, SRC-CER-016) and a 1931 list of Chicago Black insurers (SRC-PER-018); prevalence among Black Chicagoans is strongly-inferred, partly from later scholarship (SRC-CER-019, pp. 462-463)."
+      },
+      "typicalOwners": [
+        "Black wage earners and families"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "socialAssociations": "Community institutions as well as businesses: insurers' offices hosted meetings, and their growth reflected exclusion and higher premiums elsewhere.",
+      "artworkBrief": "A folded printed policy and a small ruled premium receipt book with weekly entries initialled by an agent. Invented company names only.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-015",
+          "locator": "image 11",
+          "supports": "United Insurance Company incorporated, October 1927."
+        },
+        {
+          "sourceId": "SRC-CLO-016",
+          "locator": "images 2, 6",
+          "supports": "Victory Life advertisement; Liberty Life assembly room."
+        },
+        {
+          "sourceId": "SRC-CER-016",
+          "locator": "Spingarn Medal item",
+          "supports": "Victory Life's New York admission and property loans."
+        },
+        {
+          "sourceId": "SRC-PER-018",
+          "locator": "pp. 136-137",
+          "supports": "Chicago Black insurers listed (1931)."
+        },
+        {
+          "sourceId": "SRC-CER-019",
+          "locator": "pp. 462-463",
+          "supports": "Insurers 1919-27; higher premiums from white insurers (later evidence)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Premium rates and typical policy sizes for industrial insurance from Chicago's Black insurers in 1927."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PER-0060",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Bank account and passbook at a Black-owned bank (Binga State Bank, Douglass National Bank)",
+      "category": "personal-possessions",
+      "subcategory": "money-and-wallets",
+      "description": "Deposits, loans and thrift services at Chicago's Black-owned banks in 1927, with the depositor's passbook as the object carried. The Binga State Bank began as Jesse Binga's private bank in 1908 and became a state bank in 1920; the Douglass National Bank was headed by Anthony Overton, who received the 1927 Spingarn Medal and a 1927 Harmon Award. In 1927 the Binga bank sponsored thrift lectures and appeared on visitors' itineraries. Both banks closed in 1930, a later event: in 1927 they were open.",
+      "introduction": {
+        "date": "1908",
+        "circa": false,
+        "note": "Binga private bank 1908; state bank 1920."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "1927 Defender items (SRC-CLO-017, SRC-CER-016), the Negro Year Book (SRC-PER-018, pp. 138, 192) and Drake and Cayton (SRC-CER-019, pp. 82-84, 465-466, later) agree on the banks and their 1927 standing."
+      },
+      "typicalOwners": [
+        "Black depositors on the South Side"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "socialAssociations": "Symbols of community enterprise in 1927; their 1930 failures wiped out savings (later).",
+      "artworkBrief": "A small cloth-bound passbook with handwritten deposit entries and a teller's initials; a bank counter with brass grilles. Invented bank names only.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-017",
+          "locator": "19 February and 5 March 1927",
+          "supports": "Binga State Bank on a visitors' itinerary; thrift lectures."
+        },
+        {
+          "sourceId": "SRC-CER-016",
+          "locator": "Spingarn Medal item",
+          "supports": "Overton president of the Douglass National Bank (1927)."
+        },
+        {
+          "sourceId": "SRC-PER-018",
+          "locator": "pp. 138, 191-192",
+          "supports": "Douglass National Bank; 1927 Harmon Award to Overton."
+        },
+        {
+          "sourceId": "SRC-CER-019",
+          "locator": "pp. 82-84, 465-466",
+          "supports": "Binga State Bank history; 1930 closures (later evidence)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Deposit totals and passbook form of the two banks in 1927."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PER-0061",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Bank remittance draft to Mexico and Spanish-language bank department (Mexican Chicago)",
+      "category": "personal-possessions",
+      "subcategory": "money-and-wallets",
+      "description": "Banking services for Mexican workers in Chicago: a Halsted Street bank opened a Spanish-language department with a Mexican employee in charge in October 1927 and by 1928 reported about 600 Mexican depositors and more customers buying New York drafts to send money to Mexico; banks gave pre-addressed envelopes to men living in railroad box cars with no fixed address; the People's Stockyards Bank reported over 1,000 Mexican depositors.",
+      "introduction": {
+        "date": "1927-10",
+        "circa": false,
+        "note": "Spanish department of a Halsted Street bank opened October 1927 (1928 report)."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "A December 1928 Social Service Review article as extracted and translated by the WPA Foreign Language Press Survey (SRC-PER-017); the article itself was not read."
+      },
+      "typicalOwners": [
+        "Mexican workers in Chicago (railroad, packing and steel)"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "artworkBrief": "A bank window with a hand-lettered Spanish sign, a printed draft form and an addressed envelope. Invented bank names only.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-017",
+          "locator": "Social Service Review 2:4 extracts",
+          "supports": "Spanish bank department opened October 1927; 600 depositors; New York drafts to Mexico; addressed envelopes."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Read the 1928 Social Service Review article in the original; fees for drafts to Mexico in 1927."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [

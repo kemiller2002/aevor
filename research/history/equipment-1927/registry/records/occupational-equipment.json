@@ -363,6 +363,114 @@
       "reliability": "Exhibition record of a real object.",
       "limitations": "Dated 1986; used only to show that the photo-card form of police press pass is a much later object, not as evidence for 1927.",
       "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-025",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "Chicago Motor Club v. Kinney (Ill. 1928)",
+      "publicationDate": "1928",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Refers to fees under s. 36 of the Motor Vehicle Act for the 'examination and licensing of chauffeurs', showing state chauffeur licensing in operation in 1928.",
+      "reliability": "Supreme court opinion.",
+      "limitations": "Excerpt only; fee amounts in force in 1927 not given in the passage read.",
+      "locator": "s. 36 passage",
+      "geography": "Illinois",
+      "archivalId": "Caselaw Access Project (Chicago Motor Club v. Kinney, 1928)"
+    },
+    {
+      "id": "SRC-OCC-026",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "City of Chicago v. Adelman, 326 Ill. 58 (decided April 20, 1927)",
+      "publicationDate": "1927-04-20",
+      "sourceType": "primary-legislation",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Upholds the licensing provisions of the 1926 junk ordinance (s. 3512: $200 a year for a retail or wholesale junk dealer and $15 for each junk wagon).",
+      "reliability": "Supreme court opinion.",
+      "limitations": "Read in the Caselaw Access Project bulk text; the ordinance's other provisions are in SRC-ECO-026.",
+      "locator": "Opinion (s. 3512)",
+      "geography": "Chicago",
+      "archivalId": "Caselaw Access Project, 326 Ill. 58"
+    },
+    {
+      "id": "SRC-OCC-027",
+      "authorOrInstitution": "City of Chicago, City Council",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, vol. 103 (3 November 1926 - 6 April 1927): police purchases, Mayor Dever's annual message and the 1927 appropriation ordinance (Department of Police)",
+      "publicationDate": "1927",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/proceedingsofcit103chic",
+      "summary": "Mayor Dever's annual message, 3 November 1926 (pp. 4549-4550): 100 Fords added in 1926 and 207 in use; 6 Cadillacs added and 33 in use, 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals'. Department of Gas and Electricity (about p. 4559): 55 fire alarm and police telegraph boxes added in the year, 60 to 75 more proposed. Finance Committee: two Ford roadsters 'with standard police equipment', $911.28 less $700 trade-in of old police Fords numbered F-128 to F-260 (pp. 4619-4620); telephone line and teletype connections for Police District 27-A, $1,336.23 (about p. 4695); 15 December 1926 (pp. 4931-4932): five GMC Model K-17 police patrols 'with special police bodies' at $4,367.40 each less $200 for old White patrol chassis, five Diamond-T 1-ton chassis with 'locomotive bell' for rebodied patrols, and 7-passenger Cadillac touring cars 'for squad purposes' at $4,002.50 each with siren horn, gun rack, two spotlights, a gong, heater, side curtains and reinforced auxiliary seats; Morkrum-Kleinschmidt maintenance of 'teletype machines at police stations' at $17.00 a month per machine (26 January 1927, about p. 5326). Annual appropriation ordinance for 1927, passed 9 February 1927, Department of Police (pp. 5426-5430): ranks and pay; 'Policewoman, not to exceed 30'; matrons; Detective Division; Identification Division of five posts; Departmental Stables (19 hostlers); Police Signal Division (115 + 10 patrolmen as operators); Police Ambulance Division (chief surgeon, 18 police surgeons); lines for automobile tires and parts, motorcycle parts, cartridges for target practice ($6,000), forage and shoeing, machinery and vehicles; no lines for uniforms, revolvers, armour, shields or helmets; total $15,890,869.00.",
+      "reliability": "High for what the city authorised and appropriated; official records.",
+      "limitations": "Appropriations and purchase orders show intent and authority, not delivery or use. The patrolmen's line is a lump sum. Silent on uniforms and sidearms. OCR text; page images not checked (budget-line digits for several ranks were checked arithmetically by EQT-051). Same volume as SRC-ARM-014 and SRC-ECO-007 (W001 for the coordinator).",
+      "locator": "pp. 4549-4550, about 4559, 4619-4620, about 4695, 4931-4932 (repeated about 5029-5030), about 5326, 5426-5430",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-028",
+      "authorOrInstitution": "City of Chicago, City Council",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, vols. 106-108 (October 1928 - March 1930): police manpower and police radio",
+      "publicationDate": "1929",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/proceedingsofcit107chic",
+      "summary": "Vol. 106: 30 January 1929 (pp. 4536-4537), Finance Committee recommends 250 more patrolmen from 1 February and 500 from 1 July 1929, and Commissioner Russell asks for 2,000 and reports a survey requested from the University of Chicago, Northwestern, the Chicago Crime Commission and the American Institute of Criminal Law and Criminology; 30 March 1929 (p. 4851), Chicago Crime Commission Committee on Police Radio recommends a city broadcasting station, a radio division and radio-equipped automobiles. Vol. 107: 12 June 1929 (p. 457), the Commissioner of Police authorised to spend $69,555 on 'construction, purchase and installation of a police radio communication system' and up to $41,800 on its operation in 1929; September-October 1929 (pp. 932-933, about 1368), Ford trucks for radio installation and a 'special radio squad car'. Vol. 108: 12 December 1929 (pp. 1642-1643), three transmitting stations 'for police radio purposes' bought from the Graybar Electric Company for $60,567 f.o.b. Kearny, New Jersey; about p. 1974, Police Signal Division lines include 'Supervisor - Radio'.",
+      "reliability": "High for dates of authorisation; official records.",
+      "limitations": "Located passages only. Does not show when broadcasts began or how many cars carried receivers. OCR text.",
+      "locator": "vol. 106 pp. 4536-4537, 4851; vol. 107 pp. 457, 932-933, about 1368; vol. 108 pp. 1642-1643, about 1974",
+      "geography": "Chicago",
+      "archivalId": "archive.org proceedingsofcit106chic, proceedingsofcit107chic, proceedingsofcit108chic"
+    },
+    {
+      "id": "SRC-OCC-029",
+      "authorOrInstitution": "Chicago Daily News (James Langland, ed.)",
+      "title": "The Chicago Daily News Almanac and Year-Book for 1926",
+      "publicationDate": "1925",
+      "sourceType": "secondary-reference",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/chicagodailynews0000jame",
+      "summary": "'Chicago at a Glance': 'Police force, all branches - 6,010'. City officials: the Police Department under Superintendent Morgan A. Collins; Chief of Detectives William Schoemaker. Salary table 'Department of Police' (apparently the 1925 appropriation): captains 40, lieutenants 150, sergeants 669, policewomen 25 at $2,120 and 1 at $1,800, telegraph division police operators 128, hostlers 21. 'Work of the Police Department (1924)': arrest tables.",
+      "reliability": "Moderate: a newspaper almanac compiled from city data.",
+      "limitations": "The year of the 6,010 figure is not stated (probably 1925). Table OCR is damaged; images not checked.",
+      "locator": "'Chicago at a Glance'; city officials; 'Department of Police' salary table; 'Work of the Police Department (1924)'",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-030",
+      "authorOrInstitution": "Chloe Owings (Bureau of Social Hygiene)",
+      "title": "Women Police: A Study of the Development and Status of the Women Police Movement",
+      "publicationDate": "1925",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/womenpolicebychl0000unse",
+      "summary": "Chicago (pp. 129-134): women police ordinance passed 30 December 1912 and amended 27 January 1913; first 10 women appointed 19 March 1914, raised to 30 the next year under civil service; 'Chicago now has 30 women officers' (from Superintendent Collins), assigned to the Superintendent's office 2, Morals Court 2, State's Attorney's office 2, beaches and piers 6, Missing Persons and Detective Bureau 1, precinct stations 17; some commanders imposed matron duty; Lincoln Park commissioners separately employed 15 seasonal women police. P. 255: Chicago women police are assigned from the Superintendent's office with 'no uniform plan of work'.",
+      "reliability": "Good: contemporary, drawn from department correspondence.",
+      "limitations": "Describes early 1925, not 1927. OCR text.",
+      "locator": "pp. 129-134, 255",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-031",
+      "authorOrInstitution": "The Chicago Defender (national edition); A. Philip Randolph; transcription by Dangerous Press",
+      "title": "The Chicago Defender, 3 December 1927: 'Porters' Union Has Plan of Co-operation to Offer'",
+      "publicationDate": "1927-12-03",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://dangerouspress.org/papers/chicago-defender/1927-12-03",
+      "summary": "Randolph, General Organizer of the Brotherhood of Sleeping Car Porters, reports that the Interstate Commerce Commission had refused the Pullman Company's motion to dismiss the Brotherhood's petition for an investigation, and criticises the company's Employee Representation Plan as a company union imposed on porters and maids.",
+      "reliability": "Advocacy text by the union's leader.",
+      "limitations": "Machine transcription; part 2, page not given; page images not inspected.",
+      "locator": "part 2, page not given",
+      "geography": "Chicago"
     }
   ],
   "equipment": [
@@ -374,7 +482,7 @@
       "canonicalName": "Chicago patrolman's working kit",
       "category": "occupational-equipment",
       "subcategory": "police",
-      "description": "The ordinary equipment of a uniformed Chicago patrolman in the 1920s, recorded as a kit so that its parts can be linked. Documented parts: the star (badge) with its number, the hat number, the club, the prescribed uniform, the revolver, the patrol and signal box system for calling the station, report blanks and the officer's knowledge of rules and ordinances. Ownership: mixed. The star, hat number and club were handed out by the department at swearing-in (1919 report). The police signal boxes, wagons and station property belonged to the city. Uniform clothing appears to have been bought by the officer: the Ward mail-order house sold a 'Chicago style Policemen's Coat' in 1927 claiming that thousands of policemen wore it, which only makes sense if officers bought their own outer clothing; this is an inference, and who paid for the revolver is unresolved (firearms workstream).",
+      "description": "The ordinary equipment of a uniformed Chicago patrolman in the 1920s, recorded as a kit so that its parts can be linked. Documented parts: the star (badge) with its number, the hat number, the club, the prescribed uniform, the revolver, the patrol and signal box system for calling the station, report blanks and the officer's knowledge of rules and ordinances. Ownership: mixed. The star, hat number and club were handed out by the department at swearing-in (1919 report). The police signal boxes, wagons and station property belonged to the city. Uniform clothing appears to have been bought by the officer: the Ward mail-order house sold a 'Chicago style Policemen's Coat' in 1927 claiming that thousands of policemen wore it, which only makes sense if officers bought their own outer clothing; this is an inference, and who paid for the revolver is unresolved (firearms workstream). The city's 1927 and 1928 police appropriations contain lines for target-practice cartridges ($6,000), vehicles, motorcycles and horses but none for uniforms or revolvers. That is consistent with officer purchase, but it does not prove it. Moss's rules require 'complete uniform except those assigned to detective duty' and 'equipment always ready for use'. Recruits had about a month's training in 1927-28 (Vollmer, Crime Survey p. 363).",
       "introduction": {
         "date": null,
         "note": "Uniformed police with stars predate 1927 by decades; the signal service dates from 1880."
@@ -401,6 +509,21 @@
           "sourceId": "SRC-OCC-001",
           "locator": "p. 237",
           "supports": "Chicago Style Policemen's Coat, black rubber with double cape, badge loops in front and a billy pocket, $7.85, 'Thousands of policemen wear these garments'."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "pp. 5426-5430",
+          "supports": "1927 police appropriation: target-practice cartridges, vehicles, horses; no uniform or revolver line."
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "about pp. 1934-1937",
+          "supports": "1928 police appropriation: no uniform or revolver line."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "pp. 363-364",
+          "supports": "About a month of recruit training."
         }
       ],
       "unresolvedQuestions": [
@@ -438,7 +561,7 @@
       "canonicalName": "Police patrol and signal box (call box)",
       "category": "occupational-equipment",
       "subcategory": "police",
-      "description": "A locked street box connected to the district station. Chicago adopted the system in 1880: pulling the alarm summoned a horse-drawn (later motor) patrol wagon carrying stretchers and blankets, and a telephone inside let the patrolman call the station. Patrolmen made regular duty calls from the boxes, which tightened supervision. Locked boxes held the caller's key until the wagon arrived. In 1927 the boxes were still the patrolman's link to the station; radio dispatch began only in 1929. Ownership: city property, maintained by the Department of Gas and Electricity (which also ran the fire alarm system), not by the police department. Patrolmen used keys; private subscribers could reportedly be connected.",
+      "description": "A locked street box connected to the district station. Chicago adopted the system in 1880: pulling the alarm summoned a horse-drawn (later motor) patrol wagon carrying stretchers and blankets, and a telephone inside let the patrolman call the station. Patrolmen made regular duty calls from the boxes, which tightened supervision. Locked boxes held the caller's key until the wagon arrived. In 1927 the boxes were still the patrolman's link to the station; radio dispatch began only in 1929. Ownership: city property, maintained by the Department of Gas and Electricity (which also ran the fire alarm system), not by the police department. Patrolmen used keys; private subscribers could reportedly be connected. The street boxes belonged to the fire alarm and police telegraph system: 55 combined boxes were added in 1926, with 60-75 more proposed. At the stations, 125 patrolmen detailed as operators ran the Police Signal Division in 1927. Stations were linked to headquarters by teletype from 1926-27 (EQ-COM-0074), but in Vollmer's words alarms 'end' at the station, which had no means of reaching the man on the beat.",
       "introduction": {
         "date": "1880",
         "note": "Chicago police signal service introduced 1880 (some sources say 1881)."
@@ -465,10 +588,20 @@
           "sourceId": "SRC-OCC-010",
           "locator": null,
           "supports": "Boxes remained for people without telephones and for officers calling stations; radio experiment 1929; 96 radio cars by end of 1930."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "about pp. 4559, 4695, 5326, 5428-5429",
+          "supports": "55 combined boxes added 1926; teletype at stations; Police Signal Division operators."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "pp. 368-369",
+          "supports": "Alarms reach the stations by teletype and end there."
         }
       ],
       "unresolvedQuestions": [
-        "How many police boxes were in service in Chicago in 1927, and were duty-call intervals still hourly?",
+        "Total number of police boxes in 1927 (only the 1926 additions, 55 combined fire and police, are documented), and were duty-call intervals still hourly?",
         "Were private citizens or businesses still issued keys to police boxes in 1927?"
       ],
       "reviewStatus": "unreviewed",
@@ -558,7 +691,7 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Issue at swearing-in in 1919 (SRC-OCC-011); provision for carrying it in a 1927 police coat (SRC-OCC-001)."
+        "basis": "Issue at swearing-in in 1919 (SRC-OCC-011); provision for carrying it in a 1927 police coat (SRC-OCC-001). City weapons sections excepted police officers (Chicago Municipal Code of 1922 s. 1252); the display ban on 'billies' in s. 1261 applied to dealers (SRC-SEC-008)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -571,10 +704,21 @@
           "sourceId": "SRC-OCC-001",
           "locator": "p. 237",
           "supports": "Policemen's coat with a billy pocket."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "ss. 1252, 1261",
+          "supports": "Officers excepted from the city weapons sections; dealer display ban on billies."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "pp. 5426-5430",
+          "supports": "No club line in the 1927 police appropriation."
         }
       ],
       "unresolvedQuestions": [
-        "Length, wood and any rules on use of the club in the 1927 Chicago department rules."
+        "Length, wood and any rules on use of the club in the 1927 Chicago department rules.",
+        "Not in the 1927 or 1928 police appropriations; issue at swearing-in is documented only for 1919."
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -688,7 +832,7 @@
         "classification": "unverified",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "No source read in this pass describes a 1927 Chicago private detective's kit. Licensing is documented in security-and-investigation (EQ-SEC-0036)."
+        "basis": "No source read in this pass describes a 1927 Chicago private detective's kit. Licensing is documented in security-and-investigation (EQ-SEC-0036). Detective licence terms as amended 31 March 1926 (see EQ-SEC-0036; SRC-SEC-030, SRC-SEC-032). Kit: no city-issued badge or card. Possession of a firearm by an operative was governed by the general city and state weapons law; the 1920 detective ordinance as read grants no carry right."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -701,10 +845,20 @@
           "sourceId": "SRC-OCC-003",
           "locator": "p. 254",
           "supports": "Officers in citizen's clothes identify themselves by showing the star, which a private detective could not lawfully do."
+        },
+        {
+          "sourceId": "SRC-SEC-030",
+          "locator": "pp. 2178-2180",
+          "supports": "Licence ordinance read in full; no weapons clause noted."
+        },
+        {
+          "sourceId": "SRC-SEC-032",
+          "locator": "pp. 3047-3048",
+          "supports": "1926 amendment: strike-duty rule; identification sections repealed."
         }
       ],
       "unresolvedQuestions": [
-        "What credential did an operative carry in 1927? The licensing position is documented in EQ-SEC-0036: Chicago's $100 licence was held void in City of Chicago v. O'Brien (1915), the legislature gave cities licensing power in 1919, and state regulation began only in 1937. The open question is the text, fee and bond of the 1922 Chicago municipal ordinance on detective agencies.",
+        "What credential did an operative carry in 1927? The city licence terms are documented in EQ-SEC-0036 (1920 ordinance, amended 1926; no city-issued card or badge); agency-issued cards and badges are not described in any source read.",
         "What did large agencies (Pinkerton, Burns and local firms) issue to operatives: identification cards, badges, report forms?"
       ],
       "reviewStatus": "unreviewed",
@@ -801,12 +955,22 @@
           "sourceId": "SRC-OCC-022",
           "locator": "RC-05",
           "supports": "Recurring physician carries a leather physician's bag, stethoscope and clinical notebook; used only to choose coverage."
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 148-149",
+          "supports": "Provident Hospital, 1919."
+        },
+        {
+          "sourceId": "SRC-CER-019",
+          "locator": "p. 552",
+          "supports": "1938 elevator incident (later evidence)."
         }
       ],
       "unresolvedQuestions": [
         "Illinois medical licensing in 1927: which body issued licences (Department of Registration and Education), what did the certificate look like, and what did it cost?",
         "Narcotic prescribing under the federal Harrison Act (1914): what registration and order forms did a Chicago physician hold in 1927?",
-        "Barriers for women and for Black, Chinese American and immigrant physicians in Chicago hospitals and medical societies in 1927 (needs sourced research before RC-05 scenes rely on it)."
+        "Barriers for women and for Black, Chinese American and immigrant physicians in Chicago hospitals and medical societies in 1927 (needs sourced research before RC-05 scenes rely on it). Partly addressed by race-and-access: Provident Hospital, Black-staffed with a nurse training school (1,421 patients in 1919, 173 white); a 1938 incident of Black physicians refused a club elevator on the way to a medical society meeting (later). Privileges at white hospitals and Chinese American physicians remain open."
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -2022,7 +2186,7 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Uniform rules (SRC-OCC-004, SRC-OCC-005); Pullman porter costs only from a tertiary encyclopedia summary (SRC-OCC-016) of a 1926 Brotherhood of Sleeping Car Porters report based on a Labor Bureau, Inc. survey, which was not read."
+        "basis": "Uniform rules (SRC-OCC-004, SRC-OCC-005); Pullman porter costs only from a tertiary encyclopedia summary (SRC-OCC-016) of a 1926 Brotherhood of Sleeping Car Porters report based on a Labor Bureau, Inc. survey, which was not read. In 1920 the Pullman Company's representative gave the Commission a porter's minimum of $60 a month ($70 in charge of a car); porters complained of dependence on tips and of the bar on promotion to conductor, a white-only post (SRC-DOM-005, pp. 390-391). In November-December 1927 the Brotherhood of Sleeping Car Porters' petition to the Interstate Commerce Commission on wages, hours and tipping was pending (SRC-TRN-050, SRC-OCC-031)."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -2040,12 +2204,28 @@
           "sourceId": "SRC-OCC-016",
           "locator": null,
           "supports": "Porters paid for their own uniforms and shoe polish; 1926 survey figures."
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 390-391",
+          "supports": "Porter's minimum pay in 1920; tips; no promotion to conductor."
+        },
+        {
+          "sourceId": "SRC-TRN-050",
+          "locator": "porters' petition item",
+          "supports": "Brotherhood's petition on wages, hours and tips, November 1927."
+        },
+        {
+          "sourceId": "SRC-OCC-031",
+          "locator": "part 2",
+          "supports": "ICC refused Pullman's motion to dismiss the petition (December 1927)."
         }
       ],
       "unresolvedQuestions": [
         "Did Chicago railroads charge conductors and brakemen for uniforms in 1927?",
         "Read the 1926 Brotherhood of Sleeping Car Porters report itself.",
-        "Read the 1926 Labor Bureau, Inc. survey for the Brotherhood of Sleeping Car Porters to confirm the $33.82 and $72.50 figures, which rest on Wikipedia (review EQT-040, R1-11)."
+        "Read the 1926 Labor Bureau, Inc. survey for the Brotherhood of Sleeping Car Porters to confirm the $33.82 and $72.50 figures, which rest on Wikipedia (review EQT-040, R1-11).",
+        "Read the Brotherhood's 1927 Interstate Commerce Commission petition on wages, hours and tipping."
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -2361,7 +2541,7 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Union's own web history (SRC-OCC-017), a secondary institutional source; the 1966 merger date and officers' dates are secondary and no 1927 document was read (review EQT-040, R1-11)."
+        "basis": "Union's own web history (SRC-OCC-017), a secondary institutional source; the 1966 merger date and officers' dates are secondary and no 1927 document was read (review EQT-040, R1-11). The Chicago Commission on Race Relations (1922) reports the Black musicians' local chartered in 1902, about 325 members, with the same wage scale as the Chicago Federation of Musicians, holding the Municipal Pier dance-hall contract and preferring its own union (SRC-DOM-005, pp. 418-419). With the union's history this gives two read sources for the separate local and the equal scale about 1920; continuity to 1927 is strongly-inferred, and Variety documents Local 208 contract work and its president in 1928 (SRC-CHP-009)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -2369,11 +2549,22 @@
           "sourceId": "SRC-OCC-017",
           "locator": null,
           "supports": "Local 10 1901; Local 208 1902 for excluded African-American musicians; merger 1966; presidents."
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 418-419",
+          "supports": "About 1920 the Negro musicians' local, chartered 1902, had about 325 members, held the Municipal Pier dance-hall contract and had the same wage scale as the Chicago Federation of Musicians."
+        },
+        {
+          "sourceId": "SRC-CHP-009",
+          "locator": "p. 23",
+          "supports": "In September 1928 Earl Biggs, president of Local 208, settled a walkout of Black musicians in four Class A picture houses."
         }
       ],
       "unresolvedQuestions": [
         "Did a 1927 Chicago musician carry a paid-up union card, and could non-members work in union houses (closed-shop practice)?",
-        "Dues, work-permit and travelling-member rules for out-of-town musicians in 1927."
+        "Dues, work-permit and travelling-member rules for out-of-town musicians in 1927.",
+        "The Commission (SRC-DOM-005, p. 419) wrote that Local 208 'much prefers its own union'; the union's own history (SRC-OCC-017) says Local 208 was formed for musicians excluded from Local 10. Which describes 1927 practice?"
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -2442,7 +2633,7 @@
       "canonicalName": "Chauffeur's licence (Illinois)",
       "category": "occupational-equipment",
       "subcategory": "chauffeuring",
-      "description": "Illinois licensed chauffeurs (paid drivers) through the Secretary of State, whose office published monthly lists of chauffeurs' licences by 1915-1916. Collectors' material (not read) suggests a numbered metal badge accompanied the licence in the 1920s. Chicago union chauffeurs' and teamsters' weekly scales in May 1927 ranged from $20.00 (grocery and meat-market teamster, 54 hours) to $54.00 (milk-truck chauffeur, day work, 60 hours), with retail milk-route teamsters at $50.00 plus commission (BLS Bulletin 457; historical-economics.md section 2.2). Ownership: government-issued to the driver. A Chicago driver for hire also needed a city licence (EQ-TRN-0052; Chicago v. Kluever, 1913). Private motorists needed no state licence until 1939 (EQ-TRN-0051); whether Chicago licensed private drivers in 1927 is unresolved (EQ-COM-0072; UQ-003).",
+      "description": "Illinois licensed chauffeurs (paid drivers) through the Secretary of State, whose office published monthly lists of chauffeurs' licences by 1915-1916. The 1919 Motor Vehicle Act (in force 1920) required an examination, a photograph, two references and a minimum age of 18, charged $5 ($3 to renew) and required a metal badge worn on the clothing (ss. 27-29). Chicago union chauffeurs' and teamsters' weekly scales in May 1927 ranged from $20.00 (grocery and meat-market teamster, 54 hours) to $54.00 (milk-truck chauffeur, day work, 60 hours), with retail milk-route teamsters at $50.00 plus commission (BLS Bulletin 457; historical-economics.md section 2.2). Ownership: government-issued to the driver. A Chicago driver for hire also needed a city licence (EQ-TRN-0052; Chicago v. Kluever, 1913). Private motorists needed no state licence until 1939 (EQ-TRN-0051); no Chicago licence for private drivers was found (EQ-COM-0072; UQ-003).",
       "introduction": {
         "date": null,
         "note": "In force by 1915-1916 (Secretary of State's monthly lists; catalogue entry only, statute not read)."
@@ -2450,10 +2641,10 @@
       "availability": {
         "classification": "restricted",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "State licensing documented by an archive catalogue entry (SRC-OCC-018); wages from BLS (SRC-OCC-006)."
+        "chicagoAvailability": "documented",
+        "basis": "Illinois Motor Vehicle Act (in force 1 January 1920) ss. 27-29, read in full (SRC-TRN-048): 'chauffeur' means a paid operator; the Secretary of State licenses after an examination; applicants give a photograph and two references and must be at least 18; fee $5, renewal $3; a metal badge is worn on the clothing (s. 28); employers may not hire unlicensed chauffeurs (s. 29). Chicago Motor Club v. Kinney (1928, SRC-OCC-025) refers to the chauffeur licensing fees. Statute applies in Chicago; the 1919 text was read and amendments to 1927 were not, so the 1927 fee may differ. Wages from BLS (SRC-OCC-006)."
       },
-      "confidence": "weakly-inferred",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-OCC-018",
@@ -2464,11 +2655,21 @@
           "sourceId": "SRC-OCC-006",
           "locator": "Chauffeurs and teamsters, Chicago",
           "supports": "Chicago union weekly scales for chauffeurs and teamsters, May 15, 1927: $20.00 (grocery and meat-market teamster) to $54.00 (milk-truck chauffeur, day work)."
+        },
+        {
+          "sourceId": "SRC-TRN-048",
+          "locator": "ss. 27-29",
+          "supports": "Chauffeur licensing: examination, photograph, references, age 18, $5 fee, metal badge, employer duty."
+        },
+        {
+          "sourceId": "SRC-OCC-025",
+          "locator": "s. 36 passage",
+          "supports": "Chauffeur licensing fees still in operation in 1928."
         }
       ],
       "unresolvedQuestions": [
-        "Text of the Illinois motor vehicle law in force in 1927 on chauffeurs: fee, badge, display requirement and age limits (statute not read; only a 1916 catalogue entry).",
-        "Did a Chicago paid driver carry both the state chauffeur's licence and the city for-hire licence (EQ-TRN-0052), and did Chicago license private drivers at all in 1927 (UQ-003; ANA-047)?"
+        "Were ss. 27-29 amended between 1920 and 1927 (fee, badge, age)? Only the 1919 text was read.",
+        "Did a Chicago paid driver for hire carry both the state chauffeur's licence and badge and the city 'Public Motor Operator's license' (EQ-TRN-0052)? Both requirements are documented; their combination in practice is not."
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -2480,7 +2681,7 @@
       "acquisitionChannels": [
         "government-issued"
       ],
-      "legalConsiderations": "Licensing of paid drivers by the state (catalogue evidence for 1916); city licence for drivers for hire (EQ-TRN-0052). Private drivers needed no state licence (EQ-TRN-0051). Details unresolved."
+      "legalConsiderations": "Motor Vehicle Act ss. 27-29 (1919 text): state licence and metal badge for paid drivers; employers barred from hiring unlicensed chauffeurs. City licence for drivers for hire (EQ-TRN-0052). Private drivers needed no state licence (EQ-TRN-0051). Amendments between 1920 and 1927 not checked."
     },
     {
       "id": "EQ-OCC-0044",
@@ -2499,7 +2700,7 @@
         "classification": "unverified",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "Only the Pullman evidence (SRC-OCC-016) was read; hotel and household practice is not documented here."
+        "basis": "Only the Pullman evidence (SRC-OCC-016) was read; hotel and household practice is not documented here. For private household service, employer-provided uniforms and laundry for resident employees are documented in Chicago for 1930 (SRC-CHP-004, p. 42); classification unchanged."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -2507,6 +2708,16 @@
           "sourceId": "SRC-OCC-016",
           "locator": null,
           "supports": "Pullman porters and maids paid for their own uniforms."
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 390, 418",
+          "supports": "Union placement of Black hotel waiters; white dining-car stewards."
+        },
+        {
+          "sourceId": "SRC-CHP-004",
+          "locator": "p. 42",
+          "supports": "Resident household employees in Chicago had room and board and frequently their uniforms and laundry provided (1930)."
         }
       ],
       "unresolvedQuestions": [
@@ -2525,7 +2736,8 @@
         "employer-issued",
         "mail-order",
         "tailor-or-maker"
-      ]
+      ],
+      "socialAssociations": "Black waiters in city hotels were placed in the Pullman Porters and Dining-Car Waiters' local, not the white waiters' local (1920-21); dining-car stewards were white by company practice (SRC-DOM-005, pp. 390, 418)."
     },
     {
       "id": "EQ-OCC-0045",
@@ -2535,7 +2747,7 @@
       "canonicalName": "Radio-dispatched police patrol car",
       "category": "occupational-equipment",
       "subcategory": "police",
-      "description": "Patrol cars receiving broadcast dispatches by radio. Chicago's first experiment was in 1929, when WGN broadcast crimes in progress to radio-equipped cars; the department then bought its own system and had 96 radio-equipped cars by the end of 1930. Two-way car radio came in 1939. Recorded to prevent anachronism: in 1927 Chicago police were reached through call boxes and telephones.",
+      "description": "Patrol cars receiving broadcast dispatches by radio. Chicago's first experiment was in 1929, when WGN broadcast crimes in progress to radio-equipped cars; the department then bought its own system and had 96 radio-equipped cars by the end of 1930. Two-way car radio came in 1939. Recorded to prevent anachronism: in 1927 Chicago police were reached through call boxes and telephones. Primary dates: the Chicago Crime Commission's Committee on Police Radio reported to the Council on 30 March 1929; the Council authorised $69,555 for a police radio communication system on 12 June 1929; three transmitting stations were bought from Graybar Electric on 12 December 1929; and the 1930 budget has a 'Supervisor - Radio'. The WGN experiment and the 96 cars of 1930 remain secondary.",
       "introduction": {
         "date": "1929",
         "note": "First Chicago police radio experiment, 1929, per the department's 1929 annual report as cited by the Chicago Public Library (secondary; the report was not read)."
@@ -2544,14 +2756,19 @@
         "classification": "anachronistic",
         "existedIn1927": "no",
         "chicagoAvailability": "not-available",
-        "basis": "Secondary: a Chicago Public Library history citing the 1929 and 1930 annual reports (SRC-OCC-010); the annual reports themselves were not read (review EQT-040, R1-11)."
+        "basis": "Primary: Council journal 1929-30 (SRC-OCC-028: committee report 30 March 1929, authorisation 12 June 1929, transmitters bought 12 December 1929). Secondary: a Chicago Public Library history citing the 1929 and 1930 annual reports (SRC-OCC-010), the source for the WGN experiment and the 96 cars of 1930. The annual reports themselves were not read."
       },
-      "confidence": "strongly-inferred",
+      "confidence": "independently-corroborated",
       "citations": [
         {
           "sourceId": "SRC-OCC-010",
           "locator": null,
           "supports": "1929 radio experiment, 96 radio cars by end of 1930, two-way radio 1939."
+        },
+        {
+          "sourceId": "SRC-OCC-028",
+          "locator": "vol. 107 p. 457; vol. 108 pp. 1642-1643",
+          "supports": "Police radio system authorised June 1929; transmitters bought December 1929."
         }
       ],
       "unresolvedQuestions": [
@@ -2564,6 +2781,160 @@
       "anachronismWarnings": [
         "No police radio dispatch in Chicago in 1927; use call boxes, station telephones and runners."
       ]
+    },
+    {
+      "id": "EQ-OCC-0046",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chicago junk dealer's and junk wagon licence",
+      "category": "occupational-equipment",
+      "subcategory": "retail",
+      "description": "The city licences of the junk trade under the ordinance of 19 May 1926 (s. 3512): $200 a year for a retail or wholesale junk dealer, $15 for each junk wagon or boat and $15 for a junk peddler. Dealers could not also hold a pawnbroker's licence, take pledges, receive goods between 7 p.m. and 6 a.m. or buy from minors without written parental consent, and had to hold goods two days before resale and show suspected stolen goods to the police. The Illinois Supreme Court upheld the licensing provisions in City of Chicago v. Adelman (20 April 1927).",
+      "introduction": {
+        "date": "1920",
+        "circa": false,
+        "note": "Junk licensing under a 1920 ordinance (code ch. 70 art. 3, cited in Peisner, 1925, SRC-ECO-047); replaced by the ordinance of May 19, 1926."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Classified by legal position. The 1926 ordinance (SRC-ECO-026) and its licensing provisions upheld on 20 April 1927 (SRC-OCC-026, full text) document the licence in force in 1927."
+      },
+      "typicalOwners": [
+        "junk dealers",
+        "junk peddlers with horse-drawn wagons"
+      ],
+      "occupationalAssociations": [
+        "junk dealer",
+        "junk peddler",
+        "rag and bottle collector"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "Ordinance of May 19, 1926 (s. 3512 licences); upheld in City of Chicago v. Adelman, 326 Ill. 58 (1927).",
+      "artworkBrief": "A horse-drawn junk wagon with a small numbered metal city tag on the side board; a framed licence on the wall of a junk yard office. No real business names.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-026",
+          "locator": "opinion (s. 3512)",
+          "supports": "Licensing provisions of the 1926 junk ordinance upheld, April 1927."
+        },
+        {
+          "sourceId": "SRC-ECO-026",
+          "locator": "about pp. 3454-3458",
+          "supports": "Ordinance of May 19, 1926: fees, hours, holding period, ban on pledges."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What did the licence plate or tag on a Chicago junk wagon look like in 1927?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-OCC-0047",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chicago peddler's badge and wagon plate",
+      "category": "occupational-equipment",
+      "subcategory": "retail",
+      "description": "Under ss. 2930-2937 of the Chicago Municipal Code of 1922 (as printed in Moss, 1923) a licensed peddler wore a badge stamped with his class (wagon, handcart, pack or basket peddler), and a peddler's wagon carried a plate reading 'Chicago Wagon Peddler'. Sunday peddling was barred.",
+      "introduction": {
+        "date": null,
+        "note": "Sections in Moss (1923) at 1922 numbering; origin of the badge requirement not read."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Classified by legal position: required of licensed peddlers by ordinance as printed in Moss (SRC-SEC-008, ss. 2930-2937); no amendment found (SRC-ARM-014). Strongly-inferred for 1927; licence fees were not recorded and the badge's appearance was not seen."
+      },
+      "typicalOwners": [
+        "street and wagon peddlers (fruit, vegetables, notions)"
+      ],
+      "occupationalAssociations": [
+        "peddler",
+        "huckster"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "artworkBrief": "A small numbered metal badge pinned to a peddler's coat with the class word stamped on it; a painted wagon plate with the city name and 'Wagon Peddler'. Plain municipal lettering.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "ss. 2930-2937",
+          "supports": "Badges stamped by class; 'Chicago Wagon Peddler' plate; no Sunday peddling."
+        },
+        {
+          "sourceId": "SRC-ARM-014",
+          "locator": "vols. 87-104, full-text search",
+          "supports": "No amendment found."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Peddler licence fees in 1927 and the badge's shape and metal."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-OCC-0048",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Beauty culturist's kit and diploma (Black beauty-culture schools)",
+      "category": "occupational-equipment",
+      "subcategory": "retail",
+      "description": "The working equipment of a Black hairdresser or beauty culturist in Chicago: training in a manufacturer's 'system' with its diploma, pressing irons and combs, and the system's preparations. The workplace was often the home or a storefront. The Commission counted 108 hairdressing parlours among Black business places in 1920; Poro College had a Chicago branch in 1927; beauticians' associations are recorded by the late 1930s.",
+      "introduction": {
+        "date": null,
+        "note": "Beauty-culture systems and parlours before 1920."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "108 hairdressing parlours in 1920 (SRC-DOM-005, p. 141); Poro College Chicago branch, 1927 (SRC-CLO-016); training systems and equipment described later (SRC-CER-019, pp. 460-461). 1927 kit contents are strongly-inferred."
+      },
+      "typicalOwners": [
+        "Black women proprietors and operators"
+      ],
+      "occupationalAssociations": [
+        "beauty culturist",
+        "hairdresser"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "artworkBrief": "A framed diploma on a parlour wall, a small gas burner with pressing combs, unbranded jars on a shelf, a chair by a window in a storefront or front room.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "p. 141",
+          "supports": "108 hairdressing parlours among Black business places, 1920."
+        },
+        {
+          "sourceId": "SRC-CLO-016",
+          "locator": "image 11",
+          "supports": "Poro College Chicago branch, 1927."
+        },
+        {
+          "sourceId": "SRC-CER-019",
+          "locator": "pp. 460-461",
+          "supports": "Beauty-culture systems and beauticians (later evidence)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What did a 1927 Chicago beauty-culture course cost, and what did its diploma and kit include?"
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -3854,6 +4225,43 @@
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "note": "The Illinois chauffeur's licence (this record) and the Chicago licence for drivers of vehicles for hire (EQ-TRN-0052) were separate documents; a Chicago cab or hire driver may have needed both. Not established."
+    },
+    {
+      "id": "REL-OCC-0055",
+      "from": "EQ-OCC-0002",
+      "to": "EQ-COM-0074",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-001"
+      ],
+      "note": "Reciprocal of the teletype link: box to station, teletype station to headquarters."
+    },
+    {
+      "id": "REL-OCC-0056",
+      "from": "EQ-OCC-0048",
+      "to": "EQ-CLO-0053",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CER-019"
+      ],
+      "note": "The operator's consumables."
+    },
+    {
+      "id": "REL-OCC-0057",
+      "from": "EQ-OCC-0041",
+      "to": "EQ-PER-0046",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-DOM-005"
+      ],
+      "note": "The union card as the carried credential of membership; no 1927 card was read."
     }
   ],
   "characterProfiles": []

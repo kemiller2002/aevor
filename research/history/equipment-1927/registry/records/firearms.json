@@ -203,32 +203,32 @@
     {
       "id": "SRC-ARM-014",
       "authorOrInstitution": "City Council of the City of Chicago",
-      "title": "Journal of the Proceedings of the City Council of the City of Chicago, regular meeting of November 3, 1926, p. 4655 (orders presented by Alderman Toman, 23rd Ward)",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, vols. 87-104 (1919-1928): orders of November 3, 1926, p. 4655, and full-text searches for amendments",
       "publicationDate": "1926-11-03",
-      "locator": "p. 4655",
+      "locator": "p. 4655 (vol. 103); OCR full-text searches of vols. 87-104 (EQT-050)",
       "url": "https://archive.org/details/proceedingsofcit103chic",
       "geography": "Chicago",
       "accessed": "2026-12-04",
       "sourceType": "primary-government",
       "accessLevel": "pages-read",
-      "summary": "Two orders directing the Committee on Judiciary to report legislation. The first, on periodicals advertising firearms, recites that legislation 'would help to stop the indiscriminate sale of firearms by mail order houses in Illinois and outside of the state, many of such firearms now finding their way into the hands of youths and other irresponsible people'. The second recites that silencers for guns, revolvers and pistols 'are now being manufactured and placed on sale' and, according to police reports, have recently been used in other cities, and asks for ordinances or state legislation to prevent their sale or use. The 1926-27 annual index records the first as passed.",
+      "summary": "Two orders directing the Committee on Judiciary to report legislation. The first, on periodicals advertising firearms, recites that legislation 'would help to stop the indiscriminate sale of firearms by mail order houses in Illinois and outside of the state, many of such firearms now finding their way into the hands of youths and other irresponsible people'. The second recites that silencers for guns, revolvers and pistols 'are now being manufactured and placed on sale' and, according to police reports, have recently been used in other cities, and asks for ordinances or state legislation to prevent their sale or use. The 1926-27 annual index records the first as passed. EQT-050 extended the use of this series: the archive.org OCR of vols. 87-104 (1919-1928) was searched by section number and keyword for amendments to the 1922 code's weapons (ss. 1248-1264), discharge and minors (ss. 1226-1235), police impersonation (s. 3118) and pawnbroker (ss. 2904-2922) sections; no amending ordinance was found. Hits that were read are recorded as separate sources by volume (SRC-ARM-031 to SRC-ARM-034, SRC-SEC-030 to SRC-SEC-033).",
       "reliability": "Official council journal.",
-      "limitations": "These are orders to study legislation, not enacted law; the claims about mail-order sales and silencer use are the alderman's recitals. Outcome not traced. OCR text from scan."
+      "limitations": "These are orders to study legislation, not enacted law; the claims about mail-order sales and silencer use are the alderman's recitals. Outcome not traced. OCR text from scan. The negative findings rest on OCR full-text search, whose quality varies; a July-November 1926 gap between vols. 102 and 103 was not resolved. Absence of an amendment is not proof that a section was enforced."
     },
     {
       "id": "SRC-ARM-015",
       "authorOrInstitution": "City of Chicago",
-      "title": "Annual Index to the Journal of the Proceedings of the City Council, 1925-1926 and 1926-1927 ('Weapons' headings)",
+      "title": "Annual Indexes to the Journal of the Proceedings of the City Council, 1922-23, 1923-24, 1925-26, 1926-27 and 1927-28 ('Weapons' and related headings)",
       "publicationDate": "1927",
-      "locator": "'Weapons' heading in each annual index",
+      "locator": "'Weapons', 'Firearms', 'Revolvers', 'Detective', 'Pawnbrokers' and 'Fortune' headings in each index; 1927-28 index p. 36",
       "url": "https://archive.org/details/annual-index-to-the-journal-of-the-proceedings-1926-1927",
       "geography": "Chicago",
       "accessed": "2026-12-04",
       "sourceType": "primary-government",
-      "accessLevel": "excerpt-read",
-      "summary": "1925-26 index: 'Weapons: Seizure of weapons unlawfully carried: direction for payment of a bounty to police officers for such seizures. Resolution (referred Jan. 14, 1925, p. 4448).' 1926-27 index: advertisement of firearms order (passed, p. 4655) and silencers order (p. 4655).",
+      "accessLevel": "pages-read",
+      "summary": "1925-26 index: 'Weapons: Seizure of weapons unlawfully carried: direction for payment of a bounty to police officers for such seizures. Resolution (referred Jan. 14, 1925, p. 4448).' 1926-27 index: advertisement of firearms order (passed, p. 4655) and silencers order (p. 4655). EQT-050 read the 'Weapons', 'Firearms', 'Revolvers', 'Detective', 'Pawnbrokers' and 'Fortune' headings in the 1922-23, 1923-24, 1925-26, 1926-27 and 1927-28 indexes: only a railroad special-police exemption (filed), the Coroner's recommendation to restrict sales to householders (referred, then filed), a 'conference on revolvers' (filed), the bounty resolution, Ald. Toman's 1926 orders for state legislation and a 1927-28 order for legislation to prohibit unauthorized possession of machine guns (passed, 1927-28 index p. 36); none is an ordinance amending the code.",
       "reliability": "Official index; finding aid.",
-      "limitations": "Index entries only; outcome of the bounty resolution not traced."
+      "limitations": "Index entries only; outcome of the bounty resolution not traced. The 1924-25 index is not on archive.org; the 1924-25 journal volumes were searched in full text instead."
     },
     {
       "id": "SRC-ARM-016",
@@ -432,6 +432,98 @@
       "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
       "archivalId": "research/history/equipment-1927/historical-economics.md",
       "geography": "Chicago; Illinois; United States"
+    },
+    {
+      "id": "SRC-ARM-029",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "Biffer v. City of Chicago, 278 Ill. 562 (decided April 19, 1917)",
+      "publicationDate": "1917-04-19",
+      "sourceType": "primary-legislation",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Upholds the city's power to license dealers in deadly weapons and to require a police permit to purchase, and the reasonableness of both. The opinion quotes the 1914 ordinance ss. 1-9, s. 4a and s. 1753 1/2 in full (dealer licence $25, purchase permit $1, permit refused to persons convicted of any crime and to minors, daily sales report, display ban).",
+      "reliability": "Supreme court opinion quoting the ordinance verbatim.",
+      "limitations": "1917 opinion on the 1914 text; the 1922 code raised the dealer fee to $100 and the permit fee to $2 (SRC-SEC-008). Read from the Caselaw Access Project static bulk text, not a printed report.",
+      "locator": "Opinion (ordinance ss. 1-9, 4a, 1753 1/2 quoted)",
+      "geography": "Chicago",
+      "archivalId": "Caselaw Access Project, ill vol. 278, p. 562"
+    },
+    {
+      "id": "SRC-ARM-030",
+      "authorOrInstitution": "Duke Center for Firearms Law, Repository of Historical Gun Laws",
+      "title": "Repository entry: Chicago Municipal Code of 1922, s. 2870 (parks), p. 809",
+      "publicationDate": "1922",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Quotes s. 2870 of the 1922 code: 'All persons are forbidden to carry firearms or to throw stones or other missiles within any of the parks, public playgrounds or bathing beaches of the city.' Gives the page as 809.",
+      "reliability": "Academic repository transcribing the code page.",
+      "limitations": "Excerpt of one section; the code page image was not seen by this program.",
+      "locator": "s. 2870, p. 809",
+      "geography": "Chicago",
+      "archivalId": "Duke Repository of Historical Gun Laws, Chicago Municipal Code of 1922 s. 2870"
+    },
+    {
+      "id": "SRC-ARM-031",
+      "authorOrInstitution": "City Council of the City of Chicago",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1922-23 (vol. 94): ordinance of March 21, 1923 amending sections 1265 and 1269 and adding Article XVIII, Retail Hardware Stores",
+      "publicationDate": "1923-03-21",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/proceedingsofcit94chic",
+      "summary": "Strikes 'shot-gun, rifle, fowling-piece' from ss. 1265 and 1269 of the 1922 code, so the toy-firearms licence and permit cover only air rifles, air guns and toy weapons. Adds Article XVIII, Retail Hardware Stores (ss. 2617A-2617I): licence fees from $10 to $200 by number of employees, at least $25 for a store selling rifles, shotguns and up to 25,000 loaded shells; the hardware licence does not authorise sale of 'deadly weapons, as defined in Section 1255', air rifles and toy weapons, or gunpowder and explosives as defined in s. 1426.",
+      "reliability": "Official Council record of a passed ordinance.",
+      "limitations": "OCR text; page images not checked. Moss (corrected June 1923) still prints the old s. 1265; the amended text is taken from this ordinance.",
+      "locator": "pp. 2104-2106",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-ARM-032",
+      "authorOrInstitution": "City Council of the City of Chicago",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1924-25 (vol. 99): ordinance of January 2, 1925 amending sections 1425, 1426, 1428, 1430 and 1440 (black powder)",
+      "publicationDate": "1925-01-02",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/proceedingsofcit99chic",
+      "summary": "Replaces 'gunpowder' with 'black powder' and lowers the licensing threshold from ten pounds to one pound; a business needing no more than one pound of black powder takes out a $25 annual licence and gives a $5,000 penal bond; a similar $25 licence covers flashlight powder. Deferred from December 23, 1924 (p. 4336).",
+      "reliability": "Official Council record of a passed ordinance.",
+      "limitations": "Read at statutory level only; OCR text; page images not checked. The 1905 household exemption (500 rounds and one pound of powder) was not found in the 1922-1925 texts searched.",
+      "locator": "pp. 4410-4411 (deferred from p. 4336)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-ARM-033",
+      "authorOrInstitution": "City Council of the City of Chicago",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, vol. 95: fire prevention ordinance of May 3, 1922 (s. 144)",
+      "publicationDate": "1922-05-03",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/proceedingsofcit95chic",
+      "summary": "Fire prevention ordinance: explosives licence $100 a year; a licence to keep only loaded shells or cartridges, up to 25,000, $10 a year.",
+      "reliability": "Official Council record.",
+      "limitations": "Excerpt read; page numbers approximate (around p. 148). The dossier gives the volume as 95, which does not sit easily with vol. 94 covering 1922-23; the volume and page need checking against the scan.",
+      "locator": "s. 144 (around p. 148)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-ARM-034",
+      "authorOrInstitution": "City Council of the City of Chicago",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1925 (vol. 100): the city's legislative report",
+      "publicationDate": "1925",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/proceedingsofcit100chic",
+      "summary": "The city's report on state legislation lists Senate Bill 348 (1925), 'revising the law with respect to the carrying of deadly weapons'.",
+      "reliability": "Official Council record.",
+      "limitations": "One entry read; the act itself (Laws 1925, p. 339) was not read.",
+      "locator": "entry for Senate Bill 348 (1925)",
+      "geography": "Chicago"
     }
   ],
   "equipment": [
@@ -465,7 +557,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": "Home possession was preserved by s. 7 of the 1925 Illinois act; carrying was the offence. New York (Sullivan Law) required a licence even to possess.",
-        "basis": "Classified by legal position. Illinois statute (SRC-ARM-009, SRC-ARM-010) and Chicago ordinance (SRC-ARM-011) restricted carrying, sale and purchase. Prevalence is recorded separately: the Illinois Crime Survey reports 1,358 (1926) and 1,710 (1927) Chicago municipal court prosecutions for carrying concealed firearms and calls the practice prevalent (SRC-ARM-008)."
+        "basis": "Classified by legal position. Illinois statute (SRC-ARM-009, SRC-ARM-010) and Chicago ordinance (SRC-ARM-011) restricted carrying, sale and purchase. Prevalence is recorded separately: the Illinois Crime Survey reports 1,358 (1926) and 1,710 (1927) Chicago municipal court prosecutions for carrying concealed firearms and calls the practice prevalent (SRC-ARM-008). The 1914 ordinance was carried into the Chicago Municipal Code of 1922 as ss. 1255-1264 (Moss, SRC-SEC-008, pp. 115-121, 1922 numbering): dealer licence from the Mayor at $100 a year (s. 1256), daily sales report to police (s. 1257), sales only to dealers or permit holders (s. 1259), purchase permit from the superintendent of police at $2, refused to persons convicted of any crime and to minors (s. 1260), window display ban (s. 1261), dealer's register (s. 1263). Concealed carry: s. 1248, penalty up to $200 (s. 1253). Biffer v. City of Chicago (1917, SRC-ARM-029) upheld the scheme. No amendment was found in the 1922-28 Council journals and indexes (SRC-ARM-014, SRC-ARM-015); the 21 March 1923 ordinance cross-refers to s. 1255 (SRC-ARM-031). In force in 1927: strongly-inferred."
       },
       "typicalOwners": [
         "police officers and detectives",
@@ -495,7 +587,7 @@
         "inherited"
       ],
       "socialAssociations": "Respectable ownership was framed as occupational (police, watchmen, messengers) or protective of home and shop; carrying on the street was associated in the press and the Crime Survey with gangs. The 1925 ban on sales to aliens bore on Chicago's large non-citizen immigrant population.",
-      "legalConsiderations": "Illinois 1925 deadly weapons act (Laws 1925, p. 339, in force July 3, 1925 as recited in the information quoted in People v. Niemoth, SRC-ARM-010; the session law was not read): no carrying concealed on or about the person of a pistol, revolver or other firearm, except named officers and certain employments (s. 4); retail sales of concealable firearms registered (s. 2); no sale of concealable firearms to aliens or minors under 18 (s. 3); penalty up to $300 and/or a year (s. 5); felony for certain ex-convicts within five years (s. 6); the right to keep a firearm reasonably necessary for protection of home or place of business preserved (s. 7). Chicago ordinance of May 11, 1914 required a dealer licence and a police purchase permit for any 'pistol, revolver, derringer, bowie knife, dirk or other weapon of like character, which can be concealed on the person' (continuity to 1927 not verified). Federal Act of February 8, 1927 (effective May 9, 1927, computed) made concealable firearms nonmailable except to officials and between the trade.",
+      "legalConsiderations": "Illinois 1925 deadly weapons act (Laws 1925, p. 339, in force July 3, 1925 as recited in the information quoted in People v. Niemoth, SRC-ARM-010; the session law was not read): no carrying concealed on or about the person of a pistol, revolver or other firearm, except named officers and certain employments (s. 4); retail sales of concealable firearms registered (s. 2); no sale of concealable firearms to aliens or minors under 18 (s. 3); penalty up to $300 and/or a year (s. 5); felony for certain ex-convicts within five years (s. 6); the right to keep a firearm reasonably necessary for protection of home or place of business preserved (s. 7). Chicago ordinance of May 11, 1914 required a dealer licence and a police purchase permit for any 'pistol, revolver, derringer, bowie knife, dirk or other weapon of like character, which can be concealed on the person' (carried into the 1922 code as ss. 1255-1264 with a $100 dealer licence and a $2 permit; no amendment found to 1928, so strongly-inferred in force in 1927). Federal Act of February 8, 1927 (effective May 9, 1927, computed) made concealable firearms nonmailable except to officials and between the trade.",
       "documentedUse": "Concealed-carry prosecutions in Chicago: 1,358 in 1926 and 1,710 in 1927 (SRC-ARM-008). Shooting was the means in 63.68% of Cook County murders in 1926 and 61.84% in 1927 (SRC-ARM-008); the survey does not split shootings by gun type.",
       "misconceptions": [
         "That anyone could order a pistol by mail from Sears in the 1920s: Sears's 1923 catalog limited handgun sales to officials and messengers with a permit or recommendation, and the Montgomery Ward catalogs of 1925-27 searched here list no handguns.",
@@ -534,10 +626,35 @@
           "sourceId": "SRC-ARM-002",
           "locator": null,
           "supports": "Sears sold handguns only to officials and messengers with a permit or recommendation (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "pp. 115-121 (ss. 1248-1264)",
+          "supports": "Weapons sections of the 1922 code as printed in 1923: dealer licence $100, purchase permit $2, register, display ban, concealed carry."
+        },
+        {
+          "sourceId": "SRC-ARM-029",
+          "locator": "opinion",
+          "supports": "Ordinance of 1914 upheld (1917)."
+        },
+        {
+          "sourceId": "SRC-ARM-014",
+          "locator": "vols. 87-104, full-text search",
+          "supports": "No amendment to ss. 1248-1264 found, 1922-28."
+        },
+        {
+          "sourceId": "SRC-ARM-015",
+          "locator": "'Weapons' headings",
+          "supports": "No amending ordinance in the 1922-28 annual indexes."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "21 March 1923 ordinance refers to 'deadly weapons, as defined in Section 1255'."
         }
       ],
       "unresolvedQuestions": [
-        "Were the 1914 dealer-licence and purchase-permit sections carried into the Chicago Municipal Code of 1922 and enforced in 1927?",
+        "How strictly were the s. 1260 purchase permit and the s. 1256 dealer licence enforced in 1927, and how many permits were issued? (The sections are strongly-inferred in force; the 1922 printed code page was not seen; Chicago Police annual reports were not reached.)",
         "How did Chicago 'gun toting' permits signed by justices of the peace (Illinois Crime Survey) relate to the 1925 act, which per Borgeson lists exempt officers and employments rather than a permit system?",
         "How many handguns were registered or sold in Chicago in 1926-27? Police department annual reports were not reached."
       ],
@@ -649,11 +766,17 @@
           "sourceId": "SRC-ARM-010",
           "locator": null,
           "supports": "'one Colt's revolver, .38 caliber' in a Chicago concealed-weapons case, August 1925."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "p. 5430",
+          "supports": "No revolver line in the 1927 police appropriation; target-practice cartridges."
         }
       ],
       "unresolvedQuestions": [
         "What sidearm did the Chicago Police Department issue or require in 1927, and did officers buy their own?",
-        "Retail price of a Colt or Smith & Wesson police revolver in Chicago in 1927 (the Stoeger catalog pages for American revolvers were not in the OCR)."
+        "Retail price of a Colt or Smith & Wesson police revolver in Chicago in 1927 (the Stoeger catalog pages for American revolvers were not in the OCR).",
+        "The city's 1927-28 police budgets have no revolver line, only 'cartridges for target practice' ($6,000 a year)."
       ],
       "reviewStatus": "unreviewed"
     },
@@ -1416,7 +1539,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "Common in farm and small-town Illinois, Indiana and Wisconsin; in Chicago mostly kept for trips out of the city or club shooting.",
-        "basis": "Many cheap models in the 1927 national catalog (SRC-ARM-004). Common in rural households; urban Chicago use limited by the city's ban on discharging firearms except at licensed galleries and clubs (SRC-ARM-013)."
+        "basis": "Many cheap models in the 1927 national catalog (SRC-ARM-004). Common in rural households; urban Chicago use limited by the city's ban on discharging firearms except at licensed galleries and clubs (SRC-ARM-013). Chicago law (EQT-050): from 21 March 1923 rifles and shotguns were removed from the city's toy-firearms licence and purchase permit (ss. 1265 and 1269 amended), and retail hardware stores could sell rifles, shotguns and up to 25,000 loaded shells under a hardware licence (art. XVIII, ss. 2617A-2617I; at least $25) (SRC-ARM-031). No city purchase permit was needed for a long gun in 1927 (strongly-inferred). Sale or loan of firearms to minors was banned (s. 1227, SRC-SEC-008)."
       },
       "manufacturers": [
         {
@@ -1467,6 +1590,16 @@
           "sourceId": "SRC-ARM-013",
           "locator": "ss. 882-883",
           "supports": "Chicago discharge prohibition and minor-sales ban (1905 code)."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "Long guns removed from the city licence and permit; hardware-store licence (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 1227",
+          "supports": "No sale or loan of firearms to minors (1922 code as printed in 1923)."
         }
       ],
       "unresolvedQuestions": [
@@ -1583,7 +1716,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "Hunters travelled from Chicago to Wisconsin, Michigan and Minnesota for deer; ownership concentrated among hunters and rural residents.",
-        "basis": "Mail-order cartridge and rifle listings (SRC-ARM-002, SRC-ARM-004, SRC-ARM-006)."
+        "basis": "Mail-order cartridge and rifle listings (SRC-ARM-002, SRC-ARM-004, SRC-ARM-006). Chicago law (EQT-050): from 21 March 1923 rifles and shotguns were removed from the city's toy-firearms licence and purchase permit (ss. 1265 and 1269 amended), and retail hardware stores could sell rifles, shotguns and up to 25,000 loaded shells under a hardware licence (art. XVIII, ss. 2617A-2617I; at least $25) (SRC-ARM-031). No city purchase permit was needed for a long gun in 1927 (strongly-inferred). Sale or loan of firearms to minors was banned (s. 1227, SRC-SEC-008)."
       },
       "manufacturers": [
         {
@@ -1650,6 +1783,16 @@
           "sourceId": "SRC-ARM-006",
           "locator": null,
           "supports": "Savage Model 40 bolt-action and Winchester lever-action rifles in fall 1928."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "Long guns removed from the city licence and permit; hardware-store licence (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 1227",
+          "supports": "No sale or loan of firearms to minors (1922 code as printed in 1923)."
         }
       ],
       "unresolvedQuestions": [
@@ -1681,7 +1824,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "Owned by National Guard members, rifle-club and match shooters and veterans; channels for government surplus sales to civilians in the 1920s were not verified.",
-        "basis": "Ammunition for the .30 Springfield (1906) cartridge was sold by Sears in 1923 (SRC-ARM-002); Stoeger documents surplus Mauser actions in the trade and sold Mauser sporters chambered for the U.S. 1906 cartridge (SRC-ARM-007); National Match competitions promoted civilian shooting with service rifles (SRC-ARM-021)."
+        "basis": "Ammunition for the .30 Springfield (1906) cartridge was sold by Sears in 1923 (SRC-ARM-002); Stoeger documents surplus Mauser actions in the trade and sold Mauser sporters chambered for the U.S. 1906 cartridge (SRC-ARM-007); National Match competitions promoted civilian shooting with service rifles (SRC-ARM-021). Chicago law (EQT-050): from 21 March 1923 rifles and shotguns were removed from the city's toy-firearms licence and purchase permit (ss. 1265 and 1269 amended), and retail hardware stores could sell rifles, shotguns and up to 25,000 loaded shells under a hardware licence (art. XVIII, ss. 2617A-2617I; at least $25) (SRC-ARM-031). No city purchase permit was needed for a long gun in 1927 (strongly-inferred). Sale or loan of firearms to minors was banned (s. 1227, SRC-SEC-008)."
       },
       "typicalOwners": [
         "veterans",
@@ -1719,6 +1862,16 @@
           "sourceId": "SRC-ARM-021",
           "locator": null,
           "supports": "National Matches for Army, National Guard and civilian marksmen with service rifles."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "Long guns removed from the city licence and permit; hardware-store licence (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 1227",
+          "supports": "No sale or loan of firearms to minors (1922 code as printed in 1923)."
         }
       ],
       "unresolvedQuestions": [
@@ -1814,7 +1967,7 @@
         "classification": "uncommon",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "High prices relative to domestic rifles and a single importer (SRC-ARM-007)."
+        "basis": "High prices relative to domestic rifles and a single importer (SRC-ARM-007). Chicago law (EQT-050): from 21 March 1923 rifles and shotguns were removed from the city's toy-firearms licence and purchase permit (ss. 1265 and 1269 amended), and retail hardware stores could sell rifles, shotguns and up to 25,000 loaded shells under a hardware licence (art. XVIII, ss. 2617A-2617I; at least $25) (SRC-ARM-031). No city purchase permit was needed for a long gun in 1927 (strongly-inferred). Sale or loan of firearms to minors was banned (s. 1227, SRC-SEC-008)."
       },
       "manufacturers": [
         {
@@ -1841,6 +1994,16 @@
           "sourceId": "SRC-ARM-007",
           "locator": "Mauser rifle pages",
           "supports": "Models and prices."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "Long guns removed from the city licence and permit; hardware-store licence (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 1227",
+          "supports": "No sale or loan of firearms to minors (1922 code as printed in 1923)."
         }
       ],
       "unresolvedQuestions": [],
@@ -1864,7 +2027,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "Common on farms; in Chicago, kept by hunters and households with rural ties.",
-        "basis": "Listed in national mail-order catalogs of 1926-28 at low prices (SRC-ARM-003, SRC-ARM-006)."
+        "basis": "Listed in national mail-order catalogs of 1926-28 at low prices (SRC-ARM-003, SRC-ARM-006). Chicago law (EQT-050): from 21 March 1923 rifles and shotguns were removed from the city's toy-firearms licence and purchase permit (ss. 1265 and 1269 amended), and retail hardware stores could sell rifles, shotguns and up to 25,000 loaded shells under a hardware licence (art. XVIII, ss. 2617A-2617I; at least $25) (SRC-ARM-031). No city purchase permit was needed for a long gun in 1927 (strongly-inferred). Sale or loan of firearms to minors was banned (s. 1227, SRC-SEC-008)."
       },
       "typicalOwners": [
         "farmers",
@@ -1890,6 +2053,16 @@
           "sourceId": "SRC-ARM-006",
           "locator": null,
           "supports": "Ranger store-brand guns listed (one hammer gun at $12.35 as read)."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "Long guns removed from the city licence and permit; hardware-store licence (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 1227",
+          "supports": "No sale or loan of firearms to minors (1922 code as printed in 1923)."
         }
       ],
       "unresolvedQuestions": [
@@ -1919,7 +2092,7 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "National catalogs (SRC-ARM-003, SRC-ARM-006) and the importer's high-grade list (SRC-ARM-007)."
+        "basis": "National catalogs (SRC-ARM-003, SRC-ARM-006) and the importer's high-grade list (SRC-ARM-007). Chicago law (EQT-050): from 21 March 1923 rifles and shotguns were removed from the city's toy-firearms licence and purchase permit (ss. 1265 and 1269 amended), and retail hardware stores could sell rifles, shotguns and up to 25,000 loaded shells under a hardware licence (art. XVIII, ss. 2617A-2617I; at least $25) (SRC-ARM-031). No city purchase permit was needed for a long gun in 1927 (strongly-inferred). Sale or loan of firearms to minors was banned (s. 1227, SRC-SEC-008)."
       },
       "typicalOwners": [
         "bird hunters",
@@ -1953,6 +2126,16 @@
           "sourceId": "SRC-ARM-006",
           "locator": null,
           "supports": "Ranger double barrel, 1928."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "Long guns removed from the city licence and permit; hardware-store licence (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 1227",
+          "supports": "No sale or loan of firearms to minors (1922 code as printed in 1923)."
         }
       ],
       "unresolvedQuestions": [],
@@ -1981,7 +2164,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "Common among duck hunters around the Illinois River and Lake Calumet marshes (inferred from marketing to duck hunters; not documented locally).",
-        "basis": "National catalogs 1926-28 (SRC-ARM-003, SRC-ARM-006)."
+        "basis": "National catalogs 1926-28 (SRC-ARM-003, SRC-ARM-006). Chicago law (EQT-050): from 21 March 1923 rifles and shotguns were removed from the city's toy-firearms licence and purchase permit (ss. 1265 and 1269 amended), and retail hardware stores could sell rifles, shotguns and up to 25,000 loaded shells under a hardware licence (art. XVIII, ss. 2617A-2617I; at least $25) (SRC-ARM-031). No city purchase permit was needed for a long gun in 1927 (strongly-inferred). Sale or loan of firearms to minors was banned (s. 1227, SRC-SEC-008)."
       },
       "manufacturers": [
         {
@@ -2035,6 +2218,16 @@
           "sourceId": "SRC-ARM-006",
           "locator": null,
           "supports": "Marlin, Winchester and Remington repeaters with prices (1928)."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "Long guns removed from the city licence and permit; hardware-store licence (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 1227",
+          "supports": "No sale or loan of firearms to minors (1922 code as printed in 1923)."
         }
       ],
       "unresolvedQuestions": [
@@ -2059,7 +2252,7 @@
         "classification": "uncommon",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago case (SRC-ARM-010); national catalog listing (SRC-ARM-006)."
+        "basis": "Chicago case (SRC-ARM-010); national catalog listing (SRC-ARM-006). Chicago law (EQT-050): from 21 March 1923 rifles and shotguns were removed from the city's toy-firearms licence and purchase permit (ss. 1265 and 1269 amended), and retail hardware stores could sell rifles, shotguns and up to 25,000 loaded shells under a hardware licence (art. XVIII, ss. 2617A-2617I; at least $25) (SRC-ARM-031). No city purchase permit was needed for a long gun in 1927 (strongly-inferred). Sale or loan of firearms to minors was banned (s. 1227, SRC-SEC-008)."
       },
       "manufacturers": [
         {
@@ -2104,6 +2297,16 @@
           "sourceId": "SRC-ARM-006",
           "locator": null,
           "supports": "Remington Model 11 'Autoloading' and Browning Automatic Shotgun listed, 1928."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "Long guns removed from the city licence and permit; hardware-store licence (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 1227",
+          "supports": "No sale or loan of firearms to minors (1922 code as printed in 1923)."
         }
       ],
       "unresolvedQuestions": [],
@@ -2178,7 +2381,7 @@
       "canonicalName": "Guard and police long guns (shotguns and rifles)",
       "category": "firearms",
       "subcategory": "shotguns",
-      "description": "Shotguns and rifles held by police stations, banks, payroll guards and deputized citizens rather than carried daily. The Crime Survey records banks adding 'rifles and shotguns' to vaults and alarms, deputized bank guards armed with sawed-off shotguns and rifles, and Chicago-area policemen who 'blazed back with shotguns and rifles' at a 1926 polling-place shooting.",
+      "description": "Shotguns and rifles held by police stations, banks, payroll guards and deputized citizens rather than carried daily. The Crime Survey records banks adding 'rifles and shotguns' to vaults and alarms, deputized bank guards armed with sawed-off shotguns and rifles, and Chicago-area policemen who 'blazed back with shotguns and rifles' at a 1926 polling-place shooting. Mayor Dever reported in November 1926 that the department's 33 Cadillac touring cars were 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals'. Squad car orders of December 1926 and May 1927 specify gun racks (EQ-TRN-0054).",
       "introduction": {
         "date": "1924",
         "note": "Earliest date in sources read (bank defence measures after 1924 attacks)."
@@ -2209,10 +2412,20 @@
           "sourceId": "SRC-ARM-008",
           "locator": "pp. 341-342; about 1007",
           "supports": "Bank defences, bank guards, police use of shotguns and rifles."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "pp. 4550, 4932",
+          "supports": "Squad cars equipped with shotguns (1926); gun racks ordered (December 1926)."
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "pp. 286-288",
+          "supports": "'One approved gun rack' in each squad car ordered May 1927."
         }
       ],
       "unresolvedQuestions": [
-        "Models and numbers of shotguns, rifles and machine guns held by the Chicago Police Department in 1927."
+        "Models and numbers of shotguns and rifles held by the Chicago Police Department in 1927 (the Council orders read do not itemise them)."
       ],
       "reviewStatus": "unreviewed"
     },
@@ -2224,7 +2437,7 @@
       "canonicalName": "Thompson submachine gun, Model of 1921",
       "category": "firearms",
       "subcategory": "automatic-weapons",
-      "description": "Shoulder-fired automatic weapon in .45 calibre made for the Auto-Ordnance Corporation, with finned barrel, front and rear pistol grips, and either a 20-round box magazine or a 50- or 100-round drum. Sold commercially from 1921 to police, guards, export customers and private buyers. The Illinois Crime Survey dates its arrival in Chicago gang warfare to the months before April 1926, and records a hardware dealer's testimony that he sold Thompsons, obtained through a Valparaiso, Indiana firm, to a man connected with the Capone organization.",
+      "description": "Shoulder-fired automatic weapon in .45 calibre made for the Auto-Ordnance Corporation, with finned barrel, front and rear pistol grips, and either a 20-round box magazine or a 50- or 100-round drum. Sold commercially from 1921 to police, guards, export customers and private buyers. The Illinois Crime Survey dates its arrival in Chicago gang warfare to the months before April 1926, and records a hardware dealer's testimony that he sold Thompsons, obtained through a Valparaiso, Indiana firm, to a man connected with the Capone organization. Police acquisition: on 2 November 1927 the Council's Finance Committee recommended, and the Council then passed, the purchase of five Thompson submachine guns 'complete' at $175.00 each, with fifty-round drum magazines at $21.00 and carrying cases, from the Detective Publishing Company, 1029 South Wabash Avenue (superintendent's recommendation of 27 October 1927). No earlier Council order for Thompsons was found in the 1926-27 Journal.",
       "introduction": {
         "date": "1921",
         "note": "Per American Rifleman (secondary); not checked against Auto-Ordnance records."
@@ -2311,12 +2524,17 @@
           "sourceId": "SRC-ARM-018",
           "locator": null,
           "supports": "1934 definition of 'machine gun' and $200 transfer tax (comparative)."
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "pp. 1245, 1404",
+          "supports": "Five Thompson submachine guns bought by the city, November 1927."
         }
       ],
       "unresolvedQuestions": [
         "Auto-Ordnance price lists and sales records for 1926-27 (not reached).",
         "Did Illinois enact a machine-gun statute before 1931? Not verified.",
-        "How many Thompsons did the Chicago Police Department hold in 1927?",
+        "How many Thompsons did the Chicago Police Department hold before the November 1927 order for five, and were any held by detectives or squads earlier?",
         "When did the nickname 'Chicago typewriter' first appear in print?"
       ],
       "reviewStatus": "unreviewed"
@@ -2329,7 +2547,7 @@
       "canonicalName": "Automatic weapons in Chicago, 1926-1927",
       "category": "firearms",
       "subcategory": "automatic-weapons",
-      "description": "Fully automatic arms present in Chicago in 1927: Thompson submachine guns above all, with military machine guns and automatic rifles in institutional hands. The Crime Survey uses 'machine gun' for the Thompson and dates gang use from about early 1926.",
+      "description": "Fully automatic arms present in Chicago in 1927: Thompson submachine guns above all, with military machine guns and automatic rifles in institutional hands. The Crime Survey uses 'machine gun' for the Thompson and dates gang use from about early 1926. The Chicago Police Department's first Council-authorised Thompson purchase found is five guns in November 1927 (EQ-ARM-0028).",
       "introduction": {
         "date": "1926",
         "circa": true,
@@ -2363,6 +2581,11 @@
           "sourceId": "SRC-ARM-020",
           "locator": null,
           "supports": "Price and limited sales."
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "pp. 1245, 1404",
+          "supports": "Five Thompsons bought for the police, November 1927."
         }
       ],
       "unresolvedQuestions": [
@@ -2944,7 +3167,7 @@
         "classification": "uncommon",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Prices far above domestic guns; one importer (SRC-ARM-007)."
+        "basis": "Prices far above domestic guns; one importer (SRC-ARM-007). Chicago law (EQT-050): from 21 March 1923 rifles and shotguns were removed from the city's toy-firearms licence and purchase permit (ss. 1265 and 1269 amended), and retail hardware stores could sell rifles, shotguns and up to 25,000 loaded shells under a hardware licence (art. XVIII, ss. 2617A-2617I; at least $25) (SRC-ARM-031). No city purchase permit was needed for a long gun in 1927 (strongly-inferred). Sale or loan of firearms to minors was banned (s. 1227, SRC-SEC-008)."
       },
       "typicalOwners": [
         "wealthy sportsmen",
@@ -2961,6 +3184,16 @@
           "sourceId": "SRC-ARM-007",
           "locator": "imported shotgun pages",
           "supports": "Model lists and prices."
+        },
+        {
+          "sourceId": "SRC-ARM-031",
+          "locator": "pp. 2104-2106",
+          "supports": "Long guns removed from the city licence and permit; hardware-store licence (1923)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 1227",
+          "supports": "No sale or loan of firearms to minors (1922 code as printed in 1923)."
         }
       ],
       "unresolvedQuestions": [],
@@ -3472,6 +3705,57 @@
       "sourceId": "SRC-ARM-020",
       "locator": null,
       "notes": "Undated in the source: 'a couple of years' after the 1926 Cutts compensator, once Federal Laboratories had taken over distribution; the 50-round drum at 'five bucks' belongs to the same later period. The 1928 date is an approximate placeholder; the price may postdate 1927. Not an Auto-Ordnance price list (EQT-041 R2-05)."
+    },
+    {
+      "id": "PR-ARM-0028",
+      "equipmentId": "EQ-ARM-0028",
+      "itemAsListed": "Thompson submachine gun, complete",
+      "amount": 175.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-11",
+      "place": "Chicago",
+      "seller": "Detective Publishing Company, 1029 South Wabash Avenue (sale to the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-036",
+      "locator": "pp. 1245, 1404",
+      "notes": "Council order authorised 2 November 1927 and passed later in November; dealer price to the city for an institutional purchase, not an advertised retail price. OCR text; page image not checked."
+    },
+    {
+      "id": "PR-ARM-0029",
+      "equipmentId": "EQ-ARM-0028",
+      "itemAsListed": "Fifty-round drum magazine for Thompson submachine gun",
+      "amount": 21.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-11",
+      "place": "Chicago",
+      "seller": "Detective Publishing Company, 1029 South Wabash Avenue (sale to the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-036",
+      "locator": "pp. 1245, 1404",
+      "notes": "Same Council order; institutional purchase. OCR text; page image not checked."
+    },
+    {
+      "id": "PR-ARM-0030",
+      "equipmentId": "EQ-ARM-0028",
+      "itemAsListed": "Gun carrying case for Thompson submachine gun",
+      "amount": 20.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-11",
+      "place": "Chicago",
+      "seller": "Detective Publishing Company, 1029 South Wabash Avenue (sale to the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-036",
+      "locator": "pp. 1245, 1404",
+      "notes": "Same Council order; institutional purchase. OCR text; page image not checked. Magazine cases at $6.00 were also ordered."
     }
   ],
   "availabilityObservations": [
@@ -3700,6 +3984,35 @@
         "SRC-ARM-016"
       ],
       "notes": "Comparator jurisdiction."
+    },
+    {
+      "id": "AV-ARM-0017",
+      "equipmentId": "EQ-ARM-0028",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Chicago Police Department",
+      "classification": "institutional",
+      "basis": "Council order of November 1927 for five Thompson submachine guns 'complete', with drum magazines and cases, for the Department of Police.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-036"
+      ],
+      "notes": "Authorisation, not proof of delivery; no earlier Council order found in the 1926-27 Journal."
+    },
+    {
+      "id": "AV-ARM-0018",
+      "equipmentId": "EQ-ARM-0001",
+      "region": "Illinois",
+      "date": "1925-07",
+      "population": "non-citizens (aliens)",
+      "classification": "restricted",
+      "basis": "1925 act s. 3: no sale of concealable firearms to aliens (as summarised in People v. Borgeson and People v. Niemoth).",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-009",
+        "SRC-ARM-010"
+      ],
+      "notes": "Court summaries; the session law was not read. Citizenship, not race, was the legal line; no weapons law read names race. Proof of citizenship would have been naturalization papers for the foreign-born (EQ-COM-0071); that dealers asked for them is not documented."
     }
   ],
   "relationships": [

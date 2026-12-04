@@ -651,13 +651,14 @@
       "title": "City of Chicago v. Kluever, 257 Ill. 317, 100 N.E. 917 (1913)",
       "publicationDate": "1913-02-20",
       "sourceType": "primary-legislation",
-      "accessLevel": "excerpt-read",
+      "accessLevel": "full-text-read",
       "accessed": "2026-12-04",
       "url": "https://case-law.vlex.com/vid/city-of-chicago-v-888950090",
       "summary": "Upheld section 2696 of the Chicago Municipal Code of 1911 requiring operators of motor vehicles carrying passengers or goods for hire to be examined and licensed by the city.",
       "reliability": "Appellate decision read in a case-law database summary and extracts.",
-      "limitations": "1913 decision; the 1927 text of the Chicago ordinance and its fees were not seen.",
-      "geography": "Chicago"
+      "limitations": "1913 decision on the 1911 code. Upgraded from excerpt-read: EQT-050 read the full opinion in the Caselaw Access Project bulk text. The 1927 text of the ordinance is known only through the 1922 code chapter LXXXV references and the 1925-26 Council journal (SRC-SEC-032).",
+      "geography": "Chicago",
+      "archivalId": "Caselaw Access Project, 257 Ill. 317"
     },
     {
       "id": "SRC-TRN-045",
@@ -701,6 +702,52 @@
       "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
       "archivalId": "research/history/equipment-1927/historical-economics.md",
       "geography": "Chicago; Illinois; United States"
+    },
+    {
+      "id": "SRC-TRN-048",
+      "authorOrInstitution": "State of Illinois",
+      "title": "Illinois Motor Vehicle Laws (1919 act, in force January 1, 1920)",
+      "publicationDate": "1919",
+      "sourceType": "primary-legislation",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/illinoismotorveh00unse",
+      "summary": "Full text: s. 22 prima facie speed limits (10, 15, 20 and 30 mph by district); s. 26 state rules exclusive, cities may levy a wheel tax on residents' vehicles but may not require plates other than state plates and those of the owner's home city; ss. 27-29 chauffeurs ('chauffeur' means a paid operator): Secretary of State licence after examination, photograph and two references, minimum age 18, fee $5 and $3 to renew, metal badge worn on the clothing (s. 28), employers may not hire unlicensed chauffeurs (s. 29); s. 31 nobody under 15 to drive unless accompanied by a licensed chauffeur or the owner; s. 36 fees.",
+      "reliability": "Official statute text.",
+      "limitations": "1919 text; amendments between 1920 and 1927 were not read, so 1927 fees and details may differ.",
+      "locator": "ss. 22, 26, 27-29, 31, 36",
+      "geography": "Illinois"
+    },
+    {
+      "id": "SRC-TRN-049",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "Hoigard v. Yellow Cab Co., 320 Ill. 317 (decided February 18, 1926)",
+      "publicationDate": "1926-02-18",
+      "sourceType": "primary-legislation",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Quotes 'section 3823 of the Chicago Municipal Code of 1922' (10 mph across streets with streetcar lines) and holds the city speed limit invalid because s. 26 of the state Motor Vehicle Act made the state's speed rules exclusive.",
+      "reliability": "Supreme court opinion.",
+      "limitations": "Read in the Caselaw Access Project bulk text. Whether Chicago police still enforced printed city limits after 1926 is not shown.",
+      "locator": "Opinion",
+      "geography": "Chicago",
+      "archivalId": "Caselaw Access Project, 320 Ill. 317"
+    },
+    {
+      "id": "SRC-TRN-050",
+      "authorOrInstitution": "The Chicago Defender (national edition); article by Albert A. Libby; transcription by Dangerous Press",
+      "title": "The Chicago Defender, 19 November 1927: 'Exposes Bus Segregation in Chicago' and Brotherhood of Sleeping Car Porters item",
+      "publicationDate": "1927-11-19",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://dangerouspress.org/papers/chicago-defender/1927-11-19",
+      "summary": "A white reporter posing as a Southerner asked ticket agents of about nine intercity motor-coach ('motor stage') companies operating from Chicago whether he would have to sit near Black passengers. The article reports agents saying Black passengers were seated at the back or refused tickets, one agent saying Mexican passengers were sold tickets only 'if they are well dressed and clean' and seated at the rear, and another office saying Black passengers would not be allowed the waiting room; it calls the practice a breach of the civil-rights law and of Illinois Commerce Commission rules. A separate item reports the Brotherhood of Sleeping Car Porters' petition to the Interstate Commerce Commission on porters' wages, hours and dependence on tips.",
+      "reliability": "Contemporary investigative journalism by an advocacy newspaper; quotations are the reporter's account.",
+      "limitations": "Machine-generated transcription, garbled in places (company names partly corrupted); national edition; the continuation on page 2 was not found; page images not inspected.",
+      "locator": "front page, 'Exposes Bus Segregation in Chicago'; porters' petition item (page not given)",
+      "geography": "Chicago"
     }
   ],
   "equipment": [
@@ -736,6 +783,16 @@
         {
           "sourceId": "SRC-TRN-010",
           "supports": "Model A prices December 1927"
+        },
+        {
+          "sourceId": "SRC-TRN-049",
+          "locator": "opinion",
+          "supports": "City speed limit void after February 18, 1926."
+        },
+        {
+          "sourceId": "SRC-TRN-048",
+          "locator": "s. 22",
+          "supports": "State prima facie speed limits."
         }
       ],
       "unresolvedQuestions": [
@@ -772,7 +829,7 @@
       "socialAssociations": "A new low-priced car signalled steady income and access to credit rather than wealth. Closed sedans carried more status than open tourings by 1927.",
       "maintenance": "Weekly greasing and oil checks were owner or garage tasks; tires and batteries were recurring costs (see EQ-TRN-0039).",
       "infrastructureDependencies": "Filling stations (16 cents a gallon at Chicago service stations in May 1927), paved streets and garage storage in the city.",
-      "legalConsiderations": "Annual Illinois registration with the Secretary of State; no Illinois driver's licence for private drivers until 1939 (see EQ-TRN-0050, EQ-TRN-0051).",
+      "legalConsiderations": "Annual Illinois registration with the Secretary of State; no Illinois driver's licence for private drivers until 1939 (see EQ-TRN-0050, EQ-TRN-0051). Speed limits in 1927 Chicago: the city's own limits (for example 10 mph across streetcar lines, 1922 code s. 3823) were held void on 18 February 1926 in Hoigard v. Yellow Cab Co. because s. 26 of the state Motor Vehicle Act made state rules exclusive; the state's prima facie limits of 10, 15, 20 and 30 mph by district (s. 22) applied (SRC-TRN-049, SRC-TRN-048). City limits were still printed in the code.",
       "misconceptions": [
         "That most Chicagoans drove to work or to shop in 1927. A January 1927 survey of 96,082 downtown patrons found 8 per cent arrived by automobile (EQ-TRN-0022, EQ-TRN-0023)."
       ],
@@ -808,6 +865,11 @@
         {
           "sourceId": "SRC-TRN-002",
           "supports": "Model T touring $380 in May 1927; specifications"
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "pp. 4550, 4619-4620",
+          "supports": "207 Fords in police use, 1926; Ford roadsters with police equipment."
         }
       ],
       "unresolvedQuestions": [
@@ -1158,11 +1220,17 @@
         {
           "sourceId": "SRC-TRN-044",
           "supports": "Chicago licensing of drivers of vehicles for hire"
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "p. 392",
+          "supports": "Taxicab company employed Black men in repair, none as drivers (1920)."
         }
       ],
       "unresolvedQuestions": [
         "Chicago meter fares in 1927 (Yellow and Checker) were not found.",
-        "Number of licensed cabs in Chicago in 1927."
+        "Number of licensed cabs in Chicago in 1927.",
+        "Did Chicago cab companies or drivers refuse Black or other minority passengers in 1927? Lead: Defender city edition; Illinois Commerce Commission complaints."
       ],
       "reviewStatus": "unreviewed",
       "acquisitionChannels": [
@@ -1252,11 +1320,16 @@
         {
           "sourceId": "SRC-TRN-042",
           "supports": "Excelsior and Henderson made by Schwinn in Chicago"
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "pp. 1471, 1505",
+          "supports": "114 police motorcycles with sidecars ordered, November-December 1927."
         }
       ],
       "unresolvedQuestions": [
         "1927 Indian and Excelsior-Henderson list prices.",
-        "Chicago police motorcycle fleet size in 1927."
+        "Chicago police motorcycle fleet size before the November 1927 order for 114 machines with sidecars."
       ],
       "reviewStatus": "unreviewed",
       "manufacturers": [
@@ -1312,6 +1385,11 @@
         {
           "sourceId": "SRC-TRN-029",
           "supports": "Sidecar advertised for a friend and gear"
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "pp. 1471, 1505",
+          "supports": "Police motorcycles bought with sidecars, 1927."
         }
       ],
       "unresolvedQuestions": [
@@ -1613,6 +1691,11 @@
         {
           "sourceId": "SRC-TRN-035",
           "supports": "Coach revenue declining"
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 232-233",
+          "supports": "Civil Rights Act text and the Williams case."
         }
       ],
       "unresolvedQuestions": [
@@ -1623,7 +1706,8 @@
         "subscription-or-service"
       ],
       "infrastructureDependencies": "Chicago's terminals (Union, Dearborn, LaSalle Street, Grand Central, Central, North Western).",
-      "artworkBrief": "A long steel coach interior with paired plush walkover seats, luggage racks above the windows, gas or electric lamps, a water cooler at the end, a conductor punching card tickets."
+      "artworkBrief": "A long steel coach interior with paired plush walkover seats, luggage racks above the windows, gas or electric lamps, a water cooler at the end, a conductor punching card tickets.",
+      "legalConsiderations": "Illinois Civil Rights Act (1885, amended 1903, 1911) covers railroads and public conveyances; the 1870 case Williams v. Chicago & Northwestern awarded $200 to a Black woman excluded from the ladies' car (SRC-DOM-005, pp. 232-233)."
     },
     {
       "id": "EQ-TRN-0019",
@@ -1654,6 +1738,11 @@
         {
           "sourceId": "SRC-TRN-035",
           "supports": "Surcharge about 10 per cent of sleeping-car fare"
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 232, 391",
+          "supports": "Porters and conductors by company custom; Civil Rights Act covers railroads."
         }
       ],
       "unresolvedQuestions": [
@@ -1663,7 +1752,7 @@
       "acquisitionChannels": [
         "subscription-or-service"
       ],
-      "socialAssociations": "Pullman porters were Black men employed by the Pullman Company; the Brotherhood of Sleeping Car Porters was organising in 1925-27 (background knowledge; not verified here).",
+      "socialAssociations": "Pullman porters were Black men employed by the Pullman Company; the Brotherhood of Sleeping Car Porters was organising in 1925-27 (background knowledge; not verified here). Service was by Black porters and white conductors as a matter of company 'custom' (company representative to the Commission, 1920-21). Within Illinois the Civil Rights Act (1885, 'railroads') forbade exclusion of passengers by race; whether Black passengers could buy berths on southbound trains is unresolved (SRC-DOM-005, pp. 232, 391).",
       "artworkBrief": "A green-curtained open section at night: heavy curtains buttoned along the aisle, upper berth folded down from the car wall, ladder, small reading lamp, shoes left in the aisle for the porter to shine."
     },
     {
@@ -1893,6 +1982,16 @@
         {
           "sourceId": "SRC-TRN-031",
           "supports": "11.4 per cent of downtown patrons by motor coach"
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 298, 301",
+          "supports": "City transit not segregated (1920)."
+        },
+        {
+          "sourceId": "SRC-TRN-050",
+          "locator": "front page",
+          "supports": "Intercity motor-stage segregation reported, November 1927."
         }
       ],
       "unresolvedQuestions": [
@@ -1901,7 +2000,8 @@
       "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "subscription-or-service"
-      ]
+      ],
+      "socialAssociations": "City motor coaches, street cars and the elevated were not segregated (Commission, 1920). Do not conflate with the intercity motor-stage lines reported in 1927 to seat Black passengers at the rear or refuse them (EQ-TRN-0056)."
     },
     {
       "id": "EQ-TRN-0026",
@@ -2957,21 +3057,32 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Supreme Court of Illinois, 1913."
+        "basis": "1911 code s. 2696 upheld in Kluever (1913, SRC-TRN-044, full text). Carried into the 1922 code chapter LXXXV (public passenger vehicles; s. 3917 commission; s. 3921 age). The minimum age was lowered from 21 to 18 by the ordinance of 9 December 1925, and a March 1926 refund order calls the licence the 'Public Motor Operator's license' (fee $3) (SRC-SEC-032). Drivers might not have a firearm or blackjack in the driver's compartment (s. 3939, SRC-SEC-008)."
       },
-      "confidence": "strongly-inferred",
+      "confidence": "independently-corroborated",
       "citations": [
         {
           "sourceId": "SRC-TRN-044",
-          "supports": "City licensing of for-hire operators"
+          "supports": "City licensing of for-hire operators",
+          "locator": "opinion (1911 code s. 2696)"
         },
         {
           "sourceId": "SRC-TRN-046",
           "supports": "1899 certificates (lead)"
+        },
+        {
+          "sourceId": "SRC-SEC-032",
+          "locator": "about p. 1849; March 1926 refund order",
+          "supports": "Age lowered to 18 (1925); 'Public Motor Operator's license', $3 (1926)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 3939",
+          "supports": "Drivers of public vehicles barred from having a firearm or blackjack."
         }
       ],
       "unresolvedQuestions": [
-        "Text and fee of the ordinance in force in 1927; whether a badge was issued."
+        "Printed 1922 text of chapter LXXXV; whether a badge was issued with the city licence (fee $3 in 1926 is documented)."
       ],
       "reviewStatus": "unreviewed",
       "acquisitionChannels": [
@@ -2982,6 +3093,218 @@
         "chauffeur for hire",
         "truck driver for hire"
       ]
+    },
+    {
+      "id": "EQ-TRN-0053",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chicago city vehicle licence tag (worn with the state plate)",
+      "category": "transportation",
+      "subcategory": "travel-documents",
+      "description": "A Chicago city tag carried on resident motor vehicles alongside the Illinois state plate. The state Motor Vehicle Act (s. 26) let cities levy a wheel tax on residents' vehicles but barred plates other than the state's and those of the owner's home city. The city code as printed in Moss (1923) punished altering or removing city licence tags and plates (ss. 2432-2433, 2741), and garage keepers recorded transient cars' city and state licence numbers in a register open to the police (ss. 253-259). A local-history site reports city tags attached to state plates from 1920 to 1931. The tag's 1927 form and fee were not read.",
+      "introduction": {
+        "date": "1920",
+        "circa": false,
+        "note": "City tags attached to state plates from 1920 (secondary local-history site, SRC-COM-017)."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "City tag offences and garage registers in the ordinance as printed in Moss (SRC-SEC-008); state act s. 26 permitting a home-city plate and wheel tax (SRC-TRN-048); a secondary local-history site for 1920-1931 tags (SRC-COM-017). Appearance and fee are not documented."
+      },
+      "typicalOwners": [
+        "Chicago motor vehicle owners"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "Motor Vehicle Act s. 26 (wheel tax; home-city plate). City offences of altering or removing tags (ss. 2432-2433, 2741).",
+      "artworkBrief": "A small stamped metal tag fixed above or beside the state number plate, with a number and year. Do not copy any real plate design.",
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "ss. 253-259, 2432-2433, 2741",
+          "supports": "City licence tags protected; garage registers of city and state numbers."
+        },
+        {
+          "sourceId": "SRC-TRN-048",
+          "locator": "s. 26",
+          "supports": "Cities may levy a wheel tax and require a home-city plate."
+        },
+        {
+          "sourceId": "SRC-COM-017",
+          "locator": null,
+          "supports": "City tags attached to state plates, 1920-1931 (secondary)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What did the 1927 Chicago city tag look like, and what was the wheel-tax fee?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0054",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Police squad car (seven-passenger touring car)",
+      "category": "transportation",
+      "subcategory": "automobiles",
+      "description": "The Chicago police 'squad' car of 1926-27: a large seven-passenger touring car bought by the city and fitted with a siren horn, a gong, two spotlights, a gun rack, a heater, side curtains and reinforced auxiliary seats. The Mayor reported 33 Cadillac touring cars in service in November 1926, 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals'; the city ordered more at $4,002.50 each in December 1926 and twenty at $3,974.50 in May 1927 (trading in older cars), with two Peerless touring cars at $3,450. Squads in automobiles ('flivver' squads, 'flying' squads) are reported from 1922-24. In 1927 a squad was sent out from the station and could not be reached once it had left: police radio came only in 1929.",
+      "introduction": {
+        "date": "1922",
+        "circa": true,
+        "note": "Detective Bureau 'flivver' squads by 1922 and squads in thirty-six automobiles in 1924 (Crime Survey); Cadillac touring cars in service by 1926."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "City purchase orders and the Mayor's message, 1926-27 (SRC-OCC-027, SRC-SEC-036); Crime Survey on squads in automobiles (SRC-SEC-001)."
+      },
+      "typicalOwners": [
+        "Chicago Police Department (Detective Bureau and district squads)"
+      ],
+      "occupationalAssociations": [
+        "police detective",
+        "police chauffeur"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "anachronismWarnings": [
+        "No radio aerial, two-way radio or roof light bar in 1927; police radio came in 1929 (EQ-OCC-0045)."
+      ],
+      "artworkBrief": "A long open seven-passenger touring car with the side curtains up, two spotlights on the windshield posts, a gong and a siren horn at the front, a rack for long guns inside, and plain-clothes men on folding auxiliary seats. No aerial, no light bar, no lettering copied from a real department or maker.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "pp. 4550, 4931-4932",
+          "supports": "33 Cadillac squad cars with shotguns and tear gas bombs (1926); more ordered at $4,002.50 with siren, gong, spotlights, gun rack."
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "pp. 286-288",
+          "supports": "Twenty Cadillac touring cars at $3,974.50 and two Peerless at $3,450, May 1927, with the same equipment."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "pp. 965, 1011, 1013",
+          "supports": "'Flivver' and 'flying' squads in automobiles, 1922-24."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many squad cars did the department run at the end of 1927, and how were they assigned to districts and the Detective Bureau?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0055",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Police patrol wagon (motor)",
+      "category": "transportation",
+      "subcategory": "trucks",
+      "description": "The motor patrol wagon of the Chicago police in 1926-27: a truck chassis with a special police patrol body, a locomotive bell, a spotlight and pneumatic tyres, replacing older White patrols. In December 1926 the city bought five GMC Model K-17 patrols complete at $4,367.40 each (less $200 for each old White chassis) and five Diamond-T 1-ton chassis to carry rebuilt bodies; in December 1927 it ordered six International SF-36 1 1/2-ton chassis at $2,100 and six patrol bodies at $2,262. The wagon was summoned through the patrol and signal box system, carried prisoners and the injured, and took children to the Juvenile Detention Home 'in the patrol wagon'.",
+      "introduction": {
+        "date": null,
+        "note": "Motor patrols had replaced horse-drawn ones before 1926 (old White chassis traded in, December 1926); introduction date not read. The box-and-wagon system dates from 1880."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "City purchase orders 1926-27 (SRC-OCC-027, SRC-SEC-036); juvenile chapter of the Crime Survey (SRC-SEC-001, p. 680); the box system (SRC-OCC-009)."
+      },
+      "typicalOwners": [
+        "Chicago Police Department (district stations)"
+      ],
+      "occupationalAssociations": [
+        "police patrol driver",
+        "patrolman"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "artworkBrief": "A boxy enclosed truck body on a heavy chassis with rear doors and benches, a bell mounted at the front, a spotlight and pneumatic tyres; plain dark paint with a simple department lettering invented for the setting.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "pp. 4931-4932",
+          "supports": "GMC K-17 patrols with special police bodies; Diamond-T chassis with locomotive bell (December 1926)."
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "pp. 1505-1506",
+          "supports": "International SF-36 chassis and patrol bodies (December 1927)."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "p. 680",
+          "supports": "Children taken to detention 'in the patrol wagon'."
+        },
+        {
+          "sourceId": "SRC-OCC-009",
+          "locator": null,
+          "supports": "Box alarm summoned the patrol wagon (system from 1880)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many motor patrols served Chicago's districts in 1927, and were any horse-drawn patrols left?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0056",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Intercity motor-stage (bus) travel and ticket from Chicago",
+      "category": "transportation",
+      "subcategory": "travel-documents",
+      "description": "Travel by private intercity motor-coach ('motor stage') lines sold from ticket offices in Chicago's Loop to other cities. In November 1927 the Chicago Defender reported an investigation of about nine such companies: agents said Black passengers were seated at the back or refused tickets, one said Mexican passengers were sold tickets only if 'well dressed and clean' and seated at the rear, and one office would not allow Black passengers in its waiting room. The paper called this a breach of the Illinois Civil Rights Act, which named 'omnibuses, stages', and of Illinois Commerce Commission rules. City motor coaches, street cars and the elevated were not segregated (EQ-TRN-0025).",
+      "introduction": {
+        "date": null,
+        "note": "Intercity motor-stage lines were operating from Chicago by 1927; start date not read."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago ticket offices of intercity motor-stage lines reported in November 1927 (SRC-TRN-050); civil-rights law (SRC-DOM-005, pp. 231-234). Fares were not found."
+      },
+      "typicalOwners": [
+        "travellers without cars on routes not served by rail"
+      ],
+      "acquisitionChannels": [
+        "retail-store"
+      ],
+      "legalConsiderations": "Illinois Civil Rights Act (1885, amended 1903, 1911) named 'omnibuses, stages'; segregated seating and refusals reported in 1927 were contrary to that law.",
+      "artworkBrief": "A long motor coach with a luggage rail on the roof parked at a Loop curb, a small ticket office with a painted window listing destinations. Invented line names only.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-050",
+          "locator": "front page",
+          "supports": "Intercity motor-stage ticket offices in Chicago and their seating practices, November 1927."
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 231-234",
+          "supports": "Illinois Civil Rights Act covering 'omnibuses, stages'."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Fares and routes of Chicago intercity motor-stage lines in 1927.",
+        "Did the Illinois Commerce Commission act on the November 1927 complaint?"
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -3792,6 +4115,108 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-022",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Regional comparison: a Kansas City school, not Chicago. Same page advertises Pal-Waukee Airport near Chicago without prices."
+    },
+    {
+      "id": "PR-TRN-0051",
+      "equipmentId": "EQ-TRN-0054",
+      "itemAsListed": "Seven-passenger touring car for squad purposes, equipped",
+      "amount": 4002.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926-12",
+      "place": "Chicago",
+      "seller": "Cadillac dealer (sale to the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "locator": "pp. 4931-4932",
+      "notes": "Council order of 15 December 1926; institutional purchase price including siren, gun rack, spotlights, heater and side curtains, before trade-ins. OCR text; page image not checked."
+    },
+    {
+      "id": "PR-TRN-0052",
+      "equipmentId": "EQ-TRN-0054",
+      "itemAsListed": "Seven-passenger touring car, equipped for squad use",
+      "amount": 3974.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-05",
+      "place": "Chicago",
+      "seller": "Cadillac dealer (sale to the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-036",
+      "locator": "pp. 286-288",
+      "notes": "Order passed 25 May 1927; institutional purchase price before trade-in of old cars. OCR text; page image not checked."
+    },
+    {
+      "id": "PR-TRN-0053",
+      "equipmentId": "EQ-TRN-0054",
+      "itemAsListed": "Peerless seven-passenger touring car, equipped for squad use",
+      "amount": 3450.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-05",
+      "place": "Chicago",
+      "seller": "Peerless dealer (sale to the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-036",
+      "locator": "pp. 286-288",
+      "notes": "Order passed 25 May 1927; institutional purchase price. OCR text; page image not checked."
+    },
+    {
+      "id": "PR-TRN-0054",
+      "equipmentId": "EQ-TRN-0055",
+      "itemAsListed": "Police patrol, complete with special police body",
+      "amount": 4367.4,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926-12",
+      "place": "Chicago",
+      "seller": "GMC dealer (sale to the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "locator": "pp. 4931-4932",
+      "notes": "Council order of 15 December 1926; institutional purchase price, less $200 allowance for each old chassis. OCR text; page image not checked."
+    },
+    {
+      "id": "PR-TRN-0055",
+      "equipmentId": "EQ-TRN-0055",
+      "itemAsListed": "1 1/2-ton six-cylinder truck chassis for police patrol",
+      "amount": 2100.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-12",
+      "place": "Chicago",
+      "seller": "International Harvester (sale to the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-036",
+      "locator": "pp. 1505-1506",
+      "notes": "Finance Committee, 14 December 1927; chassis only. OCR text; page image not checked."
+    },
+    {
+      "id": "PR-TRN-0056",
+      "equipmentId": "EQ-TRN-0055",
+      "itemAsListed": "Police patrol body",
+      "amount": 2262.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-12",
+      "place": "Chicago",
+      "seller": "Erlinder-Platt Body Corporation, 4007-31 South Wabash Avenue (sale to the City of Chicago)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-036",
+      "locator": "pp. 1505-1506",
+      "notes": "Finance Committee, 14 December 1927; body only, for the chassis above. OCR text; page image not checked."
     }
   ],
   "availabilityObservations": [
@@ -3955,6 +4380,76 @@
         "SRC-TRN-040"
       ],
       "population": "middle-class travellers"
+    },
+    {
+      "id": "AV-TRN-0013",
+      "equipmentId": "EQ-TRN-0011",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Chicago Police Department",
+      "classification": "institutional",
+      "basis": "On 30 November 1927 the Council authorised 114 motorcycles with sidecars from the Excelsior company (Chicago) for the police; the OCR reads $489.25 each, amended on 14 December 1927 to $449.25 from the 'Excelsior Motor Manufacturing and Supply Company'.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-036"
+      ],
+      "notes": "Authorisation, not delivery. The two prices conflict in the OCR; page images not checked."
+    },
+    {
+      "id": "AV-TRN-0014",
+      "equipmentId": "EQ-TRN-0012",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Chicago Police Department",
+      "classification": "institutional",
+      "basis": "The 114 police motorcycles authorised on 30 November 1927 were bought with sidecars.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-036"
+      ],
+      "notes": "Authorisation, not delivery. OCR text."
+    },
+    {
+      "id": "AV-TRN-0015",
+      "equipmentId": "EQ-TRN-0002",
+      "region": "Chicago",
+      "date": "1926",
+      "population": "Chicago Police Department",
+      "classification": "institutional",
+      "basis": "Mayor Dever's message of November 1926: 100 Fords added in 1926 and 207 in use by the police; police Fords numbered in an F-series; two Ford roadsters 'with standard police equipment' bought for $911.28 less trade-in.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "notes": "The message says 'Fords'; that they were Model Ts is inferred from the date (the Model A came at the end of 1927). OCR text."
+    },
+    {
+      "id": "AV-TRN-0016",
+      "equipmentId": "EQ-TRN-0009",
+      "region": "Chicago",
+      "date": "1920",
+      "population": "Black job seekers",
+      "classification": "unverified",
+      "basis": "One large taxicab company employed 250 Black men in repair and upkeep but no Black drivers.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-005"
+      ],
+      "notes": "Employment evidence only; whether cabs refused Black passengers is not documented (open question)."
+    },
+    {
+      "id": "AV-TRN-0017",
+      "equipmentId": "EQ-TRN-0056",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Black passengers (and Mexican passengers at one line)",
+      "classification": "unverified",
+      "basis": "A Defender investigation reported ticket agents of intercity motor-stage lines seating Black passengers at the rear, refusing them tickets or barring them from a waiting room; one line sold to Mexican passengers only if well dressed, at the rear.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-050"
+      ],
+      "notes": "Practice as reported by the newspaper, not law: the Illinois Civil Rights Act forbade it, so 'restricted', which describes a legal position, is not used. Machine transcription; continuation not read."
     }
   ],
   "relationships": [
@@ -4346,6 +4841,44 @@
       "sourceIds": [
         "SRC-TRN-034"
       ]
+    },
+    {
+      "id": "REL-TRN-0035",
+      "from": "EQ-TRN-0054",
+      "to": "EQ-ARM-0027",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027",
+        "SRC-SEC-036"
+      ],
+      "note": "Squad cars carried shotguns (1926) and were fitted with gun racks (1926-27)."
+    },
+    {
+      "id": "REL-TRN-0036",
+      "from": "EQ-TRN-0054",
+      "to": "EQ-ARM-0028",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-036"
+      ],
+      "note": "From November 1927 only, when the city bought five Thompsons with carrying cases; that they rode in squad cars is not documented."
+    },
+    {
+      "id": "REL-TRN-0037",
+      "from": "EQ-TRN-0055",
+      "to": "EQ-OCC-0002",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-009",
+        "SRC-OCC-003"
+      ],
+      "note": "The patrol wagon was summoned through the box system (documented for the system from 1880; continuity to the 1927 motor patrols inferred)."
     }
   ],
   "characterProfiles": []

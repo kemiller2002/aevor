@@ -230,6 +230,52 @@
       "summary": "Chicago Loop department stores (Marshall Field, Carson Pirie Scott, Mandel Brothers, The Fair); H. Gordon and Sons clothing in Whiting and Gary; installment arrangements and trading stamps reported in the region.",
       "reliability": "Retrospective secondary accounts as qualified in the pass.",
       "limitations": "No 1927 floor directories or credit terms verified."
+    },
+    {
+      "id": "SRC-CLO-015",
+      "authorOrInstitution": "The Chicago Whip (Black weekly, Chicago)",
+      "title": "The Chicago Whip, 5 November 1927 (advertisements and items, whole issue)",
+      "publicationDate": "1927-11-05",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://www.loc.gov/item/sn86056950/1927-11-05/ed-1/",
+      "summary": "Image 2: Poro Tea Room advertisement; a mail-order hair grower from Oklahoma City, 50 cents plus 10 cents postage, 'Can be used with Hot Iron for straightening'. Images 4-5: house-furnishing advertisement, bedroom and living-room suites on 'Easiest Payments'. Image 6: skin-whitener advertisement, 25 cents a box 'from any toilet goods counter serving race people'; social column naming the Vincennes Hotel, 36th and Vincennes, where visitors registered. Image 11: Illinois Division of Insurance notice of the incorporation of United Insurance Company, Chicago, October 1927. Image 12: editorial 'Rent Falls' (vacant flats 'out south'; rent said to take a third of monthly earnings).",
+      "reliability": "The community's own press, Chicago, 1927.",
+      "limitations": "ALTO OCR of each page image; images not inspected. Prices and figures need page-image checks; advertisers' names partly illegible. SRC-CLO-005 cites another advertisement in the same issue (page 8).",
+      "locator": "images 2, 4-5, 6, 11, 12",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-CLO-016",
+      "authorOrInstitution": "The Chicago Whip (Black weekly, Chicago)",
+      "title": "The Chicago Whip, 19 November 1927 (advertisements and items, whole issue)",
+      "publicationDate": "1927-11-19",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://www.loc.gov/item/sn86056950/1927-11-19/ed-1/",
+      "summary": "Image 2: Victory Life Insurance Company, 3621 South State Street, advertisement (October business figure garbled in OCR; coupon asks occupation and 'Buying Home or Renting'). Image 5: light-socket radio set, complete, $188. Image 6: social note of a meeting in the assembly room of the Liberty Life Insurance Company. Image 11: Poro Tea Room advertisement naming the 'Chicago Branch of Poro College, An Institution for Public Service, 4415 South Parkway'; skin-whitener advertisement.",
+      "reliability": "The community's own press, Chicago, 1927.",
+      "limitations": "ALTO OCR only; the October figure's digits are garbled. SRC-CLO-004 cites another advertisement in the same issue (page 8).",
+      "locator": "images 2, 5, 6, 11",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-CLO-017",
+      "authorOrInstitution": "The Chicago Defender (national edition); transcription by Dangerous Press",
+      "title": "The Chicago Defender, 1927 issues: community business items and advertisements (22 January, 12 and 19 February, 5 March, 16 July 1927)",
+      "publicationDate": "1927",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://dangerouspress.org/papers/chicago-defender/1927-02-19",
+      "summary": "19 February 1927: a visitors' itinerary listing the Binga State Bank, the Whip office, the Defender, the Associated Negro Press and the Liberty Life Insurance Company. 5 March 1927: the Binga State Bank's board sponsoring a thrift lecture series, Jesse Binga presiding. 16 July 1927: an interracial businessmen's association with Binga as an officer. 22 January 1927: divorce suit between the founders of Poro College, St. Louis, naming Annie Pope Malone as founder and maker of hair preparations. 12 February 1927: advertisements for a skin-lightening cream and for face powder and vanishing cream 'in Pink, White, High Brown', 25 cents (Birmingham manufacturer).",
+      "reliability": "Contemporary Black press, national edition.",
+      "limitations": "Machine-generated text; one passage contains obvious modern nonsense, so only details repeated in several items are used. The URL is the 19 February issue; the other issues are at the same site by date. National edition: thinner on Chicago local news than the city edition.",
+      "locator": "issues of 22 January, 12 February, 19 February, 5 March and 16 July 1927",
+      "geography": "Chicago",
+      "archivalId": "dangerouspress.org chicago-defender 1927-01-22, 1927-02-12, 1927-02-19, 1927-03-05, 1927-07-16"
     }
   ],
   "equipment": [
@@ -1402,7 +1448,7 @@
       "recordKind": "category",
       "canonicalName": "Police uniforms (as clothing)",
       "subcategory": "uniforms",
-      "description": "Patrolmen wore dark wool tunics or coats, caps, heavy black shoes and, in winter, long overcoats; rain capes and coats as above. In this pass only the commercial rain coat and the catalogue's suggestion of black calfskin shoes for policemen were documented. Chicago ordinance sect. 3118 (Moss 1923, p. 156) fined non-members $10 to $100 for wearing the police uniform or star in public. Police equipment (badge, baton, revolver) belongs to occupational-equipment and firearms.",
+      "description": "Patrolmen wore dark wool tunics or coats, caps, heavy black shoes and, in winter, long overcoats; rain capes and coats as above. In this pass only the commercial rain coat and the catalogue's suggestion of black calfskin shoes for policemen were documented. Chicago ordinance sect. 3118 (Moss 1923, p. 156) fined non-members $10 to $100 for wearing the police uniform or star in public. Police equipment (badge, baton, revolver) belongs to occupational-equipment and firearms. Moss's general rules require members on duty to appear in 'complete uniform except those assigned to detective duty' and to 'wear the prescribed uniform in the prescribed manner'; the city's 1927-28 police appropriations have no uniform line.",
       "introduction": {
         "date": null,
         "note": "Established before 1927."
@@ -1443,6 +1489,11 @@
           "sourceId": "SRC-SEC-008",
           "locator": "p. 156 (sect. 3118)",
           "supports": "Impersonation ordinance covering the uniform."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "pp. 5426-5430",
+          "supports": "No uniform line in the 1927 police appropriation."
         }
       ],
       "legalConsiderations": "Ordinance sect. 3118 (1922 code as printed in Moss, 1923): non-members wearing in public the police uniform, or the star or anything similar in appearance, fined $10 to $100 (SRC-SEC-008, p. 156)."
@@ -2780,7 +2831,7 @@
       "category": "clothing",
       "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
-        "Black-owned cosmetics and hair-care businesses and their 1927 advertising in the Chicago Whip and Chicago Defender.",
+        "Partly answered by race-and-access (EQT-052): Poro College's Chicago branch and tea room advertised in the Whip in November 1927; Walker agents' clubs appear in the 1927 Defender. Still open: Chicago Walker outlets and prices, and Overton Hygienic's product line in 1927.",
         "Lipstick range reconciled with EQ-PER-0035 from the page image of p. 134 (leaf n135) during the EQT-040 fixes: the page runs 27-89 cents across all lipsticks; PER-0035's 27-57 cents covers the metal-case box only. Both are correct."
       ],
       "id": "EQ-CLO-0040",
@@ -2823,7 +2874,7 @@
         "department-store",
         "retail-store"
       ],
-      "socialAssociations": "Visible makeup and touching up in public was modern and, to some, fast. Skin-lightening and freckle-bleaching products reflect period colour prejudice and were sold to white and Black customers; record and depict with care.",
+      "socialAssociations": "Visible makeup and touching up in public was modern and, to some, fast. Skin-lightening and freckle-bleaching products reflect period colour prejudice and were sold to white and Black customers; record and depict with care. Skin-whitening and bleaching ointments, soaps and powders were also sold at about 25 cents in the Chicago Black press in 1927 (SRC-CLO-015, SRC-CLO-016, SRC-CLO-017): recorded as evidence of period beauty standards and colourism, not as a prop to use without context and never as a mechanical item.",
       "culturalConsiderations": "Black Chicago had its own beauty industry and press advertising; not researched in this pass.",
       "misconceptions": [],
       "anachronismWarnings": [],
@@ -2833,6 +2884,21 @@
           "sourceId": "SRC-CLO-001",
           "locator": "p.134 (n135)",
           "supports": "Cosmetics range and prices."
+        },
+        {
+          "sourceId": "SRC-CLO-015",
+          "locator": "image 6",
+          "supports": "Skin-whitener at 25 cents from counters serving race people (November 1927)."
+        },
+        {
+          "sourceId": "SRC-CLO-016",
+          "locator": "image 11",
+          "supports": "Poro College Chicago branch; skin-whitener advertisement."
+        },
+        {
+          "sourceId": "SRC-CLO-017",
+          "locator": "12 February 1927",
+          "supports": "Face powder and vanishing cream 'in Pink, White, High Brown', 25 cents."
         }
       ]
     },
@@ -2978,7 +3044,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "geographicNotes": null,
+        "geographicNotes": "Beach use followed custom in 1919-21: the shore from 26th to 36th Street was allotted by custom to one race or another, and the 1919 riot began at 29th Street (SRC-DOM-005, pp. 274, 286-287; race-and-access dossier §7.5). Bathing-suit rules remain UQ-032.",
         "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
@@ -3005,6 +3071,11 @@
           "sourceId": "SRC-CLO-001",
           "locator": "leaves n241-n242 (OCR only)",
           "supports": "Sweaters and knit bathing suits."
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 274, 286-287",
+          "supports": "Beaches allotted by custom; 1919 riot at 29th Street."
         }
       ]
     },
@@ -3146,7 +3217,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "geographicNotes": "Documented on the South Side Black Belt and the West Side; other districts not yet researched.",
+        "geographicNotes": "Documented on the South Side Black Belt and the West Side; other districts not yet researched. Department-store service to Black customers in 1920-21 was generally courteous with documented refusals (a basement shoe section); no Black sales clerks were employed on State Street (SRC-DOM-005, pp. 320, 391-392).",
         "basis": "Repeated Chicago newspaper advertisement."
       },
       "typicalOwners": [
@@ -3176,6 +3247,11 @@
           "sourceId": "SRC-CLO-005",
           "locator": null,
           "supports": "Repeat run, 5 November 1927."
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 320, 391-392",
+          "supports": "Department-store service and employment, 1920-21."
         }
       ]
     },
@@ -3491,6 +3567,59 @@
           "supports": "Rayon uses and prices."
         }
       ]
+    },
+    {
+      "id": "EQ-CLO-0053",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Hair preparations and pressing goods marketed to Black customers",
+      "category": "clothing",
+      "subcategory": "grooming-and-cosmetics",
+      "description": "Hair growers, pomades and preparations used with a heated pressing iron, sold by mail, through agents and in beauty shops. A 1927 Chicago Whip advertisement offered a hair grower by mail at 50 cents plus 10 cents postage, 'Can be used with Hot Iron for straightening'. Beauty culture was taught in manufacturers' 'systems'; Poro College had a Chicago branch with a tea room at 4415 South Parkway in 1927. Black-owned firms (Poro, Walker, Overton) were among the largest Black businesses, and white firms also sold to the market.",
+      "introduction": {
+        "date": null,
+        "note": "Established before 1920; Poro College Chicago branch advertised in 1927."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Classification describes Black households in Chicago.",
+        "basis": "Chicago Black-press advertisements, November 1927 (SRC-CLO-015, SRC-CLO-016); prevalence strongly-inferred, with later description of beauty culture (SRC-CER-019, pp. 460-462)."
+      },
+      "typicalOwners": [
+        "Black women and men in Chicago"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "specialist-dealer"
+      ],
+      "socialAssociations": "Period beauty standards and their critique within the community; beauty culture was also a large field of Black women's enterprise.",
+      "artworkBrief": "Small unbranded tins and jars, a heated metal pressing comb on a stove burner, a dressing table. No real brand names or labels.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-015",
+          "locator": "image 2",
+          "supports": "Mail-order hair grower, 50 cents plus 10 cents postage, for use with a hot iron."
+        },
+        {
+          "sourceId": "SRC-CLO-016",
+          "locator": "image 11",
+          "supports": "Poro College Chicago branch and tea room."
+        },
+        {
+          "sourceId": "SRC-CER-019",
+          "locator": "pp. 460-462",
+          "supports": "Beauty-culture systems and cosmetics makers (later evidence)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "1927 Chicago prices and outlets of Walker and Overton preparations."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -4731,6 +4860,22 @@
         "SRC-CLO-012"
       ],
       "notes": "Regional comparator to Chicago and mail-order prices."
+    },
+    {
+      "id": "AV-CLO-0006",
+      "equipmentId": "EQ-CLO-0040",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Black readers of the Chicago Whip and Chicago Defender",
+      "classification": "common",
+      "basis": "Black-press advertisements for face powder and vanishing cream in pink, white and 'high brown' shades at 25 cents, and for skin-whitening ointment at 25 cents 'from any toilet goods counter serving race people'.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CLO-016",
+        "SRC-CLO-017"
+      ],
+      "notes": "OCR only; prices not checked against page images. Evidence of period colourism; not a prop to reuse without context."
     }
   ],
   "relationships": [
@@ -4893,6 +5038,32 @@
         "SRC-CLO-002"
       ],
       "note": "Ordinary gloves (clothing) against protective work gloves and gauntlets (protective-equipment); both sold on the same Ward glove pages. Boundary set by review EQT-040, section 4."
+    },
+    {
+      "id": "REL-CLO-0014",
+      "from": "EQ-CLO-0053",
+      "to": "EQ-CLO-0040",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CLO-016"
+      ],
+      "note": "Same retail world, different markets."
+    },
+    {
+      "id": "REL-CLO-0015",
+      "from": "EQ-CLO-0040",
+      "to": "EQ-CLO-0053",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CLO-016"
+      ],
+      "note": "Reciprocal: cosmetics and hair preparations sold side by side in the Black press."
     }
   ],
   "characterProfiles": []

@@ -778,6 +778,34 @@
       "note": "Ordinary gloves (clothing) against protective work gloves and gauntlets (protective-equipment); both sold on the same Ward glove pages. Boundary set by review EQT-040, section 4."
     },
     {
+      "workstream": "clothing",
+      "id": "REL-CLO-0014",
+      "from": "EQ-CLO-0053",
+      "to": "EQ-CLO-0040",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CLO-016"
+      ],
+      "note": "Same retail world, different markets."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0015",
+      "from": "EQ-CLO-0040",
+      "to": "EQ-CLO-0053",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CLO-016"
+      ],
+      "note": "Reciprocal: cosmetics and hair preparations sold side by side in the Black press."
+    },
+    {
       "workstream": "communications",
       "id": "REL-COM-0001",
       "from": "EQ-COM-0001",
@@ -1480,6 +1508,71 @@
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "note": "The Chicago licence for drivers of vehicles for hire (EQ-TRN-0052) is the city licence for paid drivers; this record covers the city operator's licence generally. Overlap to be resolved with transportation."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0057",
+      "from": "EQ-COM-0074",
+      "to": "EQ-OCC-0002",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-001"
+      ],
+      "note": "Teletype linked headquarters and stations; the call box linked the station and the beat. Complementary links in one chain, not alternatives."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0058",
+      "from": "EQ-COM-0074",
+      "to": "EQ-COM-0034",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-028"
+      ],
+      "note": "Radio was added from 1929 to reach cars; the teletype was not shown to be withdrawn, so superseded-by would overstate."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0059",
+      "from": "EQ-COM-0034",
+      "to": "EQ-COM-0074",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-028"
+      ],
+      "note": "Reciprocal: police radio (1929) added alongside the station teletype."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0060",
+      "from": "EQ-COM-0075",
+      "to": "EQ-COM-0071",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-036"
+      ],
+      "note": "The status document carried by Chinese residents, who were barred from naturalization."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0061",
+      "from": "EQ-COM-0071",
+      "to": "EQ-COM-0075",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-036"
+      ],
+      "note": "Reciprocal: Chinese immigrants could not obtain naturalization papers."
     },
     {
       "workstream": "domestic-and-institutional",
@@ -3683,6 +3776,46 @@
       "note": "The Illinois chauffeur's licence (this record) and the Chicago licence for drivers of vehicles for hire (EQ-TRN-0052) were separate documents; a Chicago cab or hire driver may have needed both. Not established."
     },
     {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0055",
+      "from": "EQ-OCC-0002",
+      "to": "EQ-COM-0074",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-001"
+      ],
+      "note": "Reciprocal of the teletype link: box to station, teletype station to headquarters."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0056",
+      "from": "EQ-OCC-0048",
+      "to": "EQ-CLO-0053",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CER-019"
+      ],
+      "note": "The operator's consumables."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0057",
+      "from": "EQ-OCC-0041",
+      "to": "EQ-PER-0046",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-DOM-005"
+      ],
+      "note": "The union card as the carried credential of membership; no 1927 card was read."
+    },
+    {
       "workstream": "personal-possessions",
       "id": "REL-PER-0001",
       "from": "EQ-PER-0004",
@@ -5374,6 +5507,47 @@
       "sourceIds": [
         "SRC-TRN-034"
       ]
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0035",
+      "from": "EQ-TRN-0054",
+      "to": "EQ-ARM-0027",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027",
+        "SRC-SEC-036"
+      ],
+      "note": "Squad cars carried shotguns (1926) and were fitted with gun racks (1926-27)."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0036",
+      "from": "EQ-TRN-0054",
+      "to": "EQ-ARM-0028",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-036"
+      ],
+      "note": "From November 1927 only, when the city bought five Thompsons with carrying cases; that they rode in squad cars is not documented."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0037",
+      "from": "EQ-TRN-0055",
+      "to": "EQ-OCC-0002",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-009",
+        "SRC-OCC-003"
+      ],
+      "note": "The patrol wagon was summoned through the box system (documented for the system from 1880; continuity to the 1927 motor patrols inferred)."
     }
   ]
 }

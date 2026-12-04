@@ -1,10 +1,12 @@
 # Race and access: sources
 
+> **Source IDs (EQT-055, 2026-12-04):** the provisional source IDs in this file have been replaced by the final registry IDs assigned during integration. Outcomes for each proposal are in [../reviews/integration-log.md](../reviews/integration-log.md).
+
 Task EQT-052, 2026-12-04. Sources used by the [race-and-access dossier](README.md), with proposed identifiers.
 
 ## About the proposed identifiers
 
-`race-and-access` is a cross-cutting gap study, not a workstream in [equipment-taxonomy.md](../equipment-taxonomy.md), so it has no registry file and no prefix of its own. The identifiers below use the provisional prefix `SRC-RAA-NNN`. The integration agent should either:
+`race-and-access` is a cross-cutting gap study, not a workstream in [equipment-taxonomy.md](../equipment-taxonomy.md), so it has no registry file and no prefix of its own. The identifiers below were first given the provisional prefix `SRC-RAA`; integration (EQT-055) replaced them with final registry IDs. The integration agent was asked to either:
 
 - move each source into the workstream file that first cites it in [proposed-registry-changes.md](proposed-registry-changes.md), renumbering it in that workstream's sequence, or
 - where a source is the same work as an existing registry source (noted below), extend that source's `locator` and `summary` instead of creating a duplicate (avoids W001 shared-URL warnings).
@@ -13,7 +15,7 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
 
 ## Primary sources
 
-### SRC-RAA-001 Chicago Commission on Race Relations, *The Negro in Chicago* (1922)
+### SRC-DOM-005 Chicago Commission on Race Relations, *The Negro in Chicago* (1922)
 
 - **Author or institution:** Chicago Commission on Race Relations.
 - **Title:** *The Negro in Chicago: A Study of Race Relations and a Race Riot.* University of Chicago Press, 1922.
@@ -25,7 +27,7 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
 - **Limitations:** fieldwork 1919–21, six to eight years before 1927. Some of its interpretive language reflects 1922 assumptions (for example, its account of "migration" manners on street cars); those passages are used only for the facts they report. It reproduces slurs in quoted testimony; this dossier does not repeat them.
 - **Relation to the registry:** same work as SRC-DOM-005 (domestic-and-institutional, `excerpt-read`, pp. 96, 152–153, 186–191). Integration may extend SRC-DOM-005's locator rather than add a new source.
 
-### SRC-RAA-002 *The Chicago Whip*, 5 November 1927
+### SRC-CLO-015 *The Chicago Whip*, 5 November 1927
 
 - **Author or institution:** *The Chicago Whip* (Black weekly, Chicago).
 - **URL:** https://www.loc.gov/item/sn86056950/1927-11-05/ed-1/ (Library of Congress, Chronicling America).
@@ -35,14 +37,14 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
 - **Limitations:** OCR only; prices and figures need page-image checks. Advertisers' names are partly illegible in OCR.
 - **Relation to the registry:** SRC-CLO-004 and SRC-CLO-005 cite other advertisements in the Whip of 5 and 19 November 1927.
 
-### SRC-RAA-003 *The Chicago Whip*, 19 November 1927
+### SRC-CLO-016 *The Chicago Whip*, 19 November 1927
 
 - **URL:** https://www.loc.gov/item/sn86056950/1927-11-19/ed-1/
 - **Source type:** `primary-newspaper`. **Access level:** `excerpt-read` (ALTO OCR). **Accessed:** 2026-12-04.
 - **Locator:** image 2 (Victory Life Insurance Company, 3621 South State Street, advertisement; OCR gives "$1,033463 Paid For Business In October"; coupon asks occupation and "Buying Home or Renting"); image 5 (light-socket radio set, complete, $188); image 6 (social note: a meeting in the assembly room of the Liberty Life Insurance Company); image 11 (Poro Tea Room advertisement naming the "Chicago Branch of Poro College, An Institution for Public Service, 4415 South Parkway"; skin-whitener advertisement).
 - **Limitations:** OCR only; the October figure's digits are garbled.
 
-### SRC-RAA-004 *The Chicago Defender*, 19 November 1927 (national edition)
+### SRC-TRN-050 *The Chicago Defender*, 19 November 1927 (national edition)
 
 - **Author or institution:** *The Chicago Defender*; article by Albert A. Libby.
 - **URL:** https://dangerouspress.org/papers/chicago-defender/1927-11-19
@@ -52,7 +54,7 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
 - **Reliability:** contemporary investigative journalism by an advocacy newspaper; the quotations are the reporter's account.
 - **Limitations:** the transcription is machine-generated and visibly garbled in places; company names are partly corrupted. National edition. The continuation was not read.
 
-### SRC-RAA-005 *The Chicago Defender*, 11 June 1927 (national edition)
+### SRC-CER-016 *The Chicago Defender*, 11 June 1927 (national edition)
 
 - **URL:** https://dangerouspress.org/papers/chicago-defender/1927-06-11
 - **Source type:** `primary-newspaper`. **Access level:** `excerpt-read` (machine-generated text). **Accessed:** 2026-12-04.
@@ -60,15 +62,15 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
 - **Summary:** Overton, of Chicago, president of the Victory Life Insurance Company and of the Douglass National Bank, and a manufacturer (the Overton Hygienic Company, moved to Chicago in 1911), received the Spingarn Medal for, among other things, securing the admission of Victory Life to New York. The item says Victory Life had lent more than $333,000 to property owners, mostly in sums under $5,000.
 - **Limitations:** machine-generated text; the OCR prints "1827" for 1927. Same issue as SRC-CER-016 (advertisements); integration may merge locators.
 
-### SRC-RAA-006 *The Chicago Defender*, 3 December 1927 (national edition)
+### SRC-OCC-031 *The Chicago Defender*, 3 December 1927 (national edition)
 
 - **URL:** https://dangerouspress.org/papers/chicago-defender/1927-12-03
 - **Source type:** `primary-newspaper`. **Access level:** `excerpt-read`. **Accessed:** 2026-12-04.
 - **Locator:** "Porters' Union Has Plan of Co-operation to Offer", by A. Philip Randolph, General Organizer (part 2, page not given).
-- **Summary:** the Interstate Commerce Commission had refused the Pullman Company's motion to dismiss the Brotherhood of Sleeping Car Porters' petition for an investigation. Randolph criticises the company's Employee Representation Plan as a company union imposed on porters and maids. The 19 November issue (SRC-RAA-004) describes the petition's subject as porters' wages, hours and dependence on tips.
+- **Summary:** the Interstate Commerce Commission had refused the Pullman Company's motion to dismiss the Brotherhood of Sleeping Car Porters' petition for an investigation. Randolph criticises the company's Employee Representation Plan as a company union imposed on porters and maids. The 19 November issue (SRC-TRN-050) describes the petition's subject as porters' wages, hours and dependence on tips.
 - **Limitations:** advocacy text by the union's leader, machine-transcribed.
 
-### SRC-RAA-007 *The Chicago Defender*, 1927 issues: community business items (national edition)
+### SRC-CLO-017 *The Chicago Defender*, 1927 issues: community business items (national edition)
 
 - **URLs:** https://dangerouspress.org/papers/chicago-defender/1927-02-19 ; …/1927-03-05 ; …/1927-07-16 ; …/1927-01-22 ; …/1927-02-12
 - **Source type:** `primary-newspaper`. **Access level:** `excerpt-read`. **Accessed:** 2026-12-04.
@@ -80,7 +82,7 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
   - 12 February 1927: advertisements for a skin-lightening cream and for face powder and vanishing cream "in Pink, White, High Brown", 25 cents (Birmingham manufacturer).
 - **Limitations:** machine-generated text; one OCR passage contains obvious modern nonsense, so no detail is used that is not repeated in several items. National edition: Chicago local news is thinner than in the city edition.
 
-### SRC-RAA-008 U.S. Bureau of Immigration, *Treaty, Laws, and Rules Governing the Admission of Chinese* (Rules of 1 May 1917)
+### SRC-COM-036 U.S. Bureau of Immigration, *Treaty, Laws, and Rules Governing the Admission of Chinese* (Rules of 1 May 1917)
 
 - **URL:** https://archive.org/details/treatylawsrulesg00unit
 - **Source type:** `primary-legislation` (official compilation). **Access level:** `pages-read` (OCR). **Accessed:** 2026-12-04.
@@ -88,7 +90,7 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
 - **Reliability:** official federal compilation.
 - **Limitations:** a 1917 compilation. That these sections were still in force in 1927 is a strongly-inferred step, not read in a 1927 text (lead: the 1926 or 1927 edition of the rules, or the Commissioner-General's annual report).
 
-### SRC-RAA-009 Chicago Foreign Language Press Survey: Spanish (WPA, 1936–41)
+### SRC-PER-017 Chicago Foreign Language Press Survey: Spanish (WPA, 1936–41)
 
 - **Author or institution:** Works Progress Administration (Illinois), Chicago Foreign Language Press Survey; translations and extracts.
 - **URL:** https://archive.org/details/5423405_1 (reel 1 of 2).
@@ -102,7 +104,7 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
 - **Reliability:** contemporary community press and a social-work journal, through WPA translation.
 - **Limitations:** translations and extracts, not originals; the 1928 article is a year after 1927 and the 1931–32 items four to five years after. Treat as later evidence.
 
-### SRC-RAA-010 Monroe N. Work (ed.), *Negro Year Book, 1931–1932*
+### SRC-PER-018 Monroe N. Work (ed.), *Negro Year Book, 1931–1932*
 
 - **URL:** https://archive.org/details/negroyearbookana00workrich
 - **Source type:** `secondary-reference` (annual reference compiled at Tuskegee Institute). **Access level:** `pages-read` (OCR). **Accessed:** 2026-12-04.
@@ -111,7 +113,7 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
 
 ## Scholarly and retrospective sources
 
-### SRC-RAA-011 St. Clair Drake and Horace R. Cayton, *Black Metropolis* (1945)
+### SRC-CER-019 St. Clair Drake and Horace R. Cayton, *Black Metropolis* (1945)
 
 - **Title:** *Black Metropolis: A Study of Negro Life in a Northern City.* Harcourt, Brace, 1945.
 - **URL:** https://archive.org/details/in.ernet.dli.2015.7040 (Digital Library of India scan).
@@ -122,15 +124,15 @@ Access levels follow [research-methodology.md](../research-methodology.md) §5. 
 
 ## Repository research relied on (`repository-research`)
 
-| Proposed ID | Repository file or record | What is used |
+| Registry source ID(s) | Repository file or record | What is used |
 |---|---|---|
-| SRC-RAA-012 | [firearms/law-and-regulation.md](../firearms/law-and-regulation.md) §2.1 and §8; EQ-ARM-0001 | The 1925 Illinois act's s. 3: no sale of concealable firearms to aliens or minors (court summaries SRC-ARM-009, SRC-ARM-010) |
-| SRC-RAA-013 | EQ-COM-0071 and SRC-COM-015 | Naturalization papers and fees under the 1906 Act |
-| SRC-RAA-014 | SRC-ECO-009 (Houghteling, pp. 25–26) and [historical-economics.md](../historical-economics.md) | Earnings of Black and white labourers, 1924 |
-| SRC-RAA-015 | EQ-OCC-0041 (SRC-OCC-017), EQ-OCC-0034 (SRC-OCC-016) | Musicians' locals; Pullman porters' costs |
-| SRC-RAA-016 | EQ-CLO-0040, EQ-CLO-0046, EQ-CER-0010, EQ-CER-0027 | Catalogue cosmetics; Black-owned clothing chain; storefront churches; Defender devotional advertising |
+| SRC-ARM-009, SRC-ARM-010 | [firearms/law-and-regulation.md](../firearms/law-and-regulation.md) §2.1 and §8; EQ-ARM-0001 | The 1925 Illinois act's s. 3: no sale of concealable firearms to aliens or minors (court summaries SRC-ARM-009, SRC-ARM-010) |
+| SRC-COM-015 | EQ-COM-0071 and SRC-COM-015 | Naturalization papers and fees under the 1906 Act |
+| SRC-ECO-009 | SRC-ECO-009 (Houghteling, pp. 25–26) and [historical-economics.md](../historical-economics.md) | Earnings of Black and white labourers, 1924 |
+| SRC-OCC-017, SRC-OCC-016 | EQ-OCC-0041 (SRC-OCC-017), EQ-OCC-0034 (SRC-OCC-016) | Musicians' locals; Pullman porters' costs |
+| SRC-CLO-001, SRC-CLO-004, SRC-CLO-005, SRC-CER-018, SRC-CER-019, SRC-CER-028 | EQ-CLO-0040, EQ-CLO-0046, EQ-CER-0010, EQ-CER-0027 | Catalogue cosmetics; Black-owned clothing chain; storefront churches; Defender devotional advertising |
 
-Integration should cite the underlying registry sources rather than these placeholders where it can.
+Integration (EQT-055) cites the underlying registry sources listed in the first column instead of placeholders.
 
 ## Leads not reached
 
@@ -142,7 +144,7 @@ Integration should cite the underlying registry sources rather than these placeh
 | *Chinese in Chicago, 1870–1945* (2005), archive.org `chineseinchicago0000unse` | As above | `catalog-record-only`: lending-restricted |
 | Chicago Foreign Language Press Survey: Chinese (archive.org `5418479`) | Chinese community press | Read in part: the extracts are from 1933–38, not usable for 1927 |
 | Paul S. Taylor, *Mexican Labor in the United States: Chicago and the Calumet Region* (1932) | Mexican Chicago, 1920s, firsthand | Not found on archive.org |
-| *The Social Service Review* 2:4 (1928), the full article | Author, tables and full text behind SRC-RAA-009 | Not read in the original |
+| *The Social Service Review* 2:4 (1928), the full article | Author, tables and full text behind SRC-PER-017 | Not read in the original |
 | Brailsford R. Brazeal, *The Brotherhood of Sleeping Car Porters* (1946), archive.org `brotherhoodofsle0000braz` | Porters' wages, tips, uniforms, 1925–27 | `catalog-record-only`: lending-restricted |
 | Sterling Spero and Abram Harris, *The Black Worker* (1931), archive.org `blackworkernegro0000sper` | Pullman, unions, 1920s | Not checked |
 | *Chicago Defender* city edition, 1927 (microfilm, Chicago Public Library) | Local civil-rights suits, store and hotel incidents, covenant coverage | Only the national edition transcription was reached |

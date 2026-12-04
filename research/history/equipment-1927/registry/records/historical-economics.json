@@ -707,6 +707,38 @@
       "reliability": "Lead only.",
       "limitations": "Search-result-only; cannot support any figure.",
       "geography": "United States (state universities)"
+    },
+    {
+      "id": "SRC-ECO-047",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "Peisner v. City of Chicago (Ill. 1925)",
+      "publicationDate": "1925",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Cites chapter 70, article 3 (ss. 3511-3524) of the code on junk dealers, derived from a 1920 ordinance, and an article 3-A on waste reclamation.",
+      "reliability": "Supreme court opinion.",
+      "limitations": "Excerpt only; describes the pre-1926 junk ordinance.",
+      "locator": "ch. 70 art. 3 ss. 3511-3524; art. 3-A",
+      "geography": "Chicago",
+      "archivalId": "Caselaw Access Project (Peisner v. City of Chicago, 1925)"
+    },
+    {
+      "id": "SRC-ECO-048",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "Northern Paper Stock Co. case (Ill. 1929)",
+      "publicationDate": "1929",
+      "sourceType": "primary-legislation",
+      "accessLevel": "search-result-only",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Search result indicating that s. 3512 of the junk ordinance, as amended, was litigated in 1929.",
+      "reliability": "Lead only.",
+      "limitations": "Seen only in search results; supports no claim.",
+      "locator": "s. 3512 as amended (search result)",
+      "geography": "Chicago",
+      "archivalId": "Caselaw Access Project (Northern Paper Stock Co., 1929)"
     }
   ],
   "equipment": [

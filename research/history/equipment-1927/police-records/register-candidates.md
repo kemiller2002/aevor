@@ -1,6 +1,8 @@
 # Police records (EQT-051): register candidates
 
-Status: candidates for the coordinator to merge into the shared registers, 2026-12-04. Proposed IDs use `-NEW` suffixes. The current highest IDs are ANA-084, MIS-120 and UQ-182. Source IDs ending `-TBD` are defined in [sources.md](sources.md).
+> **Source IDs (EQT-055, 2026-12-04):** the provisional source IDs in this file have been replaced by the final registry IDs assigned during integration. Outcomes for each proposal are in [../reviews/integration-log.md](../reviews/integration-log.md).
+
+Status: candidates for the coordinator to merge into the shared registers, 2026-12-04. Proposed IDs use `-NEW` suffixes. The current highest IDs are ANA-084, MIS-120 and UQ-182. Source IDs are the final registry IDs (EQT-055) described in [sources.md](sources.md).
 
 ## 1. Anachronisms
 
@@ -10,7 +12,7 @@ Status: candidates for the coordinator to merge into the shared registers, 2026-
 - **Issue:** the title in city law until January 1928 was Superintendent of Police (formerly General Superintendent).
 - **Actual date:** the ordinance of 3 January 1928 created the office of Commissioner of Police and renamed the Superintendent. Chief Hughes had informally "revived the old commissioner system" from April 1927 (Crime Survey p. 357), so 1927 usage may have been mixed.
 - **Period alternative:** "Superintendent of Police" or "the chief" for 1927; "Commissioner" from January 1928.
-- **Evidence:** SRC-POL-002-TBD pp. 1696–1697; SRC-SEC-001 p. 357; the 1927 appropriation (SRC-POL-001-TBD p. 5426) uses "Superintendent".
+- **Evidence:** SRC-SEC-036 pp. 1696–1697; SRC-SEC-001 p. 357; the 1927 appropriation (SRC-OCC-027 p. 5426) uses "Superintendent".
 - **Implications:** letterheads, orders and dialogue in 1927 adventures. Prop documents should use the right title for their date.
 - **Confidence:** `directly-documented`.
 
@@ -20,7 +22,7 @@ Status: candidates for the coordinator to merge into the shared registers, 2026-
 - **Issue:** the first Council-authorised police purchase found is five Thompsons on 2 November 1927 (passed later that month).
 - **Actual date:** November 1927 (five guns).
 - **Period alternative:** shotguns and rifles in the racks of Cadillac squad cars; tear gas bombs (1926).
-- **Evidence:** SRC-POL-002-TBD pp. 1245, 1404; SRC-POL-001-TBD p. 4550.
+- **Evidence:** SRC-SEC-036 pp. 1245, 1404; SRC-OCC-027 p. 4550.
 - **Caveat:** guns held by other routes (gifts, loans, federal or county holdings) are not excluded. This is an absence of Council records, not proof of absence.
 - **Implications:** artwork and adventures set before November 1927 should not show departmental Thompsons as routine. After November there were only five.
 - **Confidence:** `strongly-inferred`.
@@ -32,14 +34,14 @@ Status: candidates for the coordinator to merge into the shared registers, 2026-
   - Council authorisation of a police radio system, 12 June 1929;
   - Graybar transmitters, 12 December 1929.
 - **Period alternative to add to ANA-038:** **station-to-station teletype** (Morkrum-Kleinschmidt, 1926–27), which carried alarms to district stations but not to cars or beat men (Vollmer, Crime Survey pp. 368–369).
-- **Evidence:** SRC-POL-003-TBD; SRC-POL-001-TBD about pp. 4695, 5326.
+- **Evidence:** SRC-OCC-028; SRC-OCC-027 about pp. 4695, 5326.
 - **Confidence:** raise ANA-038 to `independently-corroborated` for the 1929 date.
 
 ### ANA-NEW-4 A Chicago police crime laboratory in 1927 or 1928
 
 - **Proposal:** merge into ANA-032. Wolffram re-read: established summer 1929, incorporated June, Northwestern affiliation July 1929, after the massacre of 14 February 1929.
 - **Note:** the January 1928 ordinance created an office of "criminologist". It is a title only in sources read and should not be depicted as a laboratory.
-- **Evidence:** SRC-SEC-016; SRC-POL-002-TBD pp. 1696–1697.
+- **Evidence:** SRC-SEC-016; SRC-SEC-036 pp. 1696–1697.
 
 ## 2. Misconceptions
 
@@ -47,8 +49,8 @@ Status: candidates for the coordinator to merge into the shared registers, 2026-
 
 - **Misconception:** police were on foot or in horse-drawn wagons while gangsters drove.
 - **Evidence:**
-  - In 1926 the department had **207 Ford cars and 33 Cadillac touring cars** (mayor's message, SRC-POL-001-TBD p. 4550).
-  - It bought 20 more Cadillac squad cars in May 1927, motor patrol wagons in 1926 and 1927, and 114 motorcycles with sidecars in late 1927 (SRC-POL-002-TBD).
+  - In 1926 the department had **207 Ford cars and 33 Cadillac touring cars** (mayor's message, SRC-OCC-027 p. 4550).
+  - It bought 20 more Cadillac squad cars in May 1927, motor patrol wagons in 1926 and 1927, and 114 motorcycles with sidecars in late 1927 (SRC-SEC-036).
   - Horses remained, with 19 hostlers in 1927.
   - Vollmer still recommended "more extensive use of the automobile patrol" (Crime Survey pp. 369, 372). That implies beat patrol was still largely on foot, which is an inference.
 - **Correct picture:** a mixed fleet. Foot patrol on beats; motor squads, patrol wagons and motorcycles from stations; some horses.
@@ -62,7 +64,7 @@ Status: candidates for the coordinator to merge into the shared registers, 2026-
   - 1927 budget "not to exceed 30" and 1928 "not to exceed 31";
   - "patrolwomen" in the January 1928 code.
 - **Correct picture:** few, scattered, doing morals, juvenile and women's cases.
-- **Confidence:** `independently-corroborated` (SRC-POL-006-TBD, SRC-POL-001-TBD).
+- **Confidence:** `independently-corroborated` (SRC-OCC-030, SRC-OCC-027).
 
 ### MIS-044 update (police outgunned)
 
@@ -71,7 +73,7 @@ Status: candidates for the coordinator to merge into the shared registers, 2026-
   - the department bought five Thompsons in November 1927;
   - gangs had used machine guns since about early 1926 (EQ-ARM-0029).
 - **Reading:** in 1926–27 the police had long guns but few or no submachine guns of their own. "Outgunned" in automatic weapons is plausible for 1926 to mid-1927 and is unproven overall.
-- **Evidence:** SRC-POL-001-TBD p. 4550; SRC-POL-002-TBD pp. 1245, 1404.
+- **Evidence:** SRC-OCC-027 p. 4550; SRC-SEC-036 pp. 1245, 1404.
 
 ## 3. Unresolved questions
 
@@ -95,7 +97,7 @@ Status: candidates for the coordinator to merge into the shared registers, 2026-
 ### UQ-NEW-3 Black officers in the 1920s
 
 - **Question:** how many Black officers served in 1924–1929, at what ranks, and where were they assigned?
-- **Known:** Black patrolmen and a Black sergeant (Middleton) served in 1919 (SRC-POL-007-TBD pp. 5, 32).
+- **Known:** Black patrolmen and a Black sergeant (Middleton) served in 1919 (SRC-DOM-005 pp. 5, 32).
 - **Best lead:** Gosnell, *Negro Politicians* (1935), police chapter; Krinitsky (2017); *Chicago Defender*.
 - **Priority:** 2. Needed before any recurring character or NPC is placed as a Black officer with a specific rank or assignment.
 

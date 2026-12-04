@@ -2308,7 +2308,7 @@
       "canonicalName": "Chicago police protective equipment, 1920s",
       "category": "protective-equipment",
       "subcategory": "body-armor",
-      "description": "What a Chicago police officer had for personal protection in the 1920s. The 1923 police manual consulted emphasises a ready revolver and careful searching and mentions no armor, shield, helmet or gas mask. A Chicago firm supplied plated vests to the police trade (EQ-PRO-0003) and a 1929 wire story reported a dealer claiming sales to Chicago police, but no Chicago procurement was found. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
+      "description": "What a Chicago police officer had for personal protection in the 1920s. The 1923 police manual consulted emphasises a ready revolver and careful searching and mentions no armor, shield, helmet or gas mask. A Chicago firm supplied plated vests to the police trade (EQ-PRO-0003) and a 1929 wire story reported a dealer claiming sales to Chicago police, but no Chicago procurement was found. Historical protective claims are historical: nothing here says this equipment would protect anyone today. The 1926 mayor's message lists 'tear gas bombs' carried in the 33 Cadillac squad cars. The 1927 and 1928 police appropriations contain no line for body armour, shields or helmets.",
       "introduction": {
         "date": null,
         "note": "Not applicable."
@@ -2335,6 +2335,11 @@
           "sourceId": "SRC-PRO-026",
           "locator": null,
           "supports": "Lead: 1929 claim of vest sales to Chicago police."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "pp. 4550, 5430",
+          "supports": "Tear gas bombs in squad cars (1926); no armour line in the 1927 appropriation."
         }
       ],
       "unresolvedQuestions": [

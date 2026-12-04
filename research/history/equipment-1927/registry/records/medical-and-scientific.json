@@ -2167,7 +2167,7 @@
       "canonicalName": "Ambulance service in Chicago",
       "category": "medical-and-scientific",
       "subcategory": "medical-transport",
-      "description": "In 1927 Chicago reportedly had no city fire department ambulances (one secondary blog says the first six came in 1928; needs corroboration). Emergency transport was by police patrol wagons, hospital ambulances and private operators, or by family and bystanders. Callers asked the telephone operator for 'an ambulance'.",
+      "description": "In 1927 Chicago reportedly had no city fire department ambulances (one secondary blog says the first six came in 1928; needs corroboration). Emergency transport was by police patrol wagons, hospital ambulances and private operators, or by family and bystanders. Callers asked the telephone operator for 'an ambulance'. The police department had a Police Ambulance Division (chief surgeon and 18 police surgeons in 1927). Patrol wagons (EQ-TRN-0055) carried the injured and prisoners; the Crime Survey records juveniles taken to detention 'in the patrol wagon'.",
       "introduction": {
         "date": "1889",
         "circa": false,
@@ -2191,6 +2191,16 @@
           "sourceId": "SRC-MED-029",
           "locator": null,
           "supports": "Chicago ambulance chronology"
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "p. 5429",
+          "supports": "Police Ambulance Division, 1927."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "p. 680",
+          "supports": "Juveniles taken in the patrol wagon."
         }
       ],
       "unresolvedQuestions": [

@@ -1,5 +1,7 @@
 # The Chicago Police Department, 1924–1929: records dossier (EQT-051)
 
+> **Source IDs (EQT-055, 2026-12-04):** the provisional source IDs in this file have been replaced by the final registry IDs assigned during integration. Outcomes for each proposal are in [../reviews/integration-log.md](../reviews/integration-log.md).
+
 Status: research pass EQT-051, 2026-12-04. Historical and descriptive only. The dossier records what the department was, what it owned and bought, and how it was organised. It gives no operational guidance of any kind. Sources are in [sources.md](sources.md), changes proposed to other workstreams' records in [proposed-registry-changes.md](proposed-registry-changes.md), and shared-register candidates in [register-candidates.md](register-candidates.md).
 
 ## 1. The source problem, and how it was worked around
@@ -13,9 +15,9 @@ The department's own annual reports for 1924–1929 could not be reached:
 
 The dossier therefore rests on three primary substitutes that were read:
 
-1. **The City Council *Journal of the Proceedings*, vols. 103–108 (1926–1930)** (SRC-POL-001/002/003-TBD). These are the 1927 and 1928 appropriation ordinances, the Finance Committee's purchase orders for cars, patrol wagons, motorcycles, submachine guns, teletypes and radio, and the mayor's 1926 annual message, which summarises the department's year. This is the strongest evidence in the pass.
-2. **August Vollmer's chapter "The Police (in Chicago)" in the *Illinois Crime Survey*** (1929, pp. 355–372), read in full, with Landesco's organized-crime passages on squads (SRC-POL-004-TBD, which is the existing SRC-SEC-001).
-3. **Contemporary reference works**: the *Chicago Daily News Almanac for 1926* (SRC-POL-005-TBD), Owings's *Women Police* (1925) (SRC-POL-006-TBD) and *The Negro in Chicago* (1922) (SRC-POL-007-TBD), plus Moss's 1923 manual, already in the registry.
+1. **The City Council *Journal of the Proceedings*, vols. 103–108 (1926–1930)** (SRC-OCC-027, SRC-SEC-036, SRC-OCC-028). These are the 1927 and 1928 appropriation ordinances, the Finance Committee's purchase orders for cars, patrol wagons, motorcycles, submachine guns, teletypes and radio, and the mayor's 1926 annual message, which summarises the department's year. This is the strongest evidence in the pass.
+2. **August Vollmer's chapter "The Police (in Chicago)" in the *Illinois Crime Survey*** (1929, pp. 355–372), read in full, with Landesco's organized-crime passages on squads (SRC-SEC-001, which is the existing SRC-SEC-001).
+3. **Contemporary reference works**: the *Chicago Daily News Almanac for 1926* (SRC-OCC-029), Owings's *Women Police* (1925) (SRC-OCC-030) and *The Negro in Chicago* (1922) (SRC-DOM-005), plus Moss's 1923 manual, already in the registry.
 
 Appropriations and purchase orders show what the city authorised and paid for. They do not show how equipment was used on the street, and they do not count patrolmen individually.
 
@@ -203,17 +205,17 @@ What the sources read show, and no more:
 
 | UQ | Question | Result | Evidence |
 |---|---|---|---|
-| UQ-004 | Who paid for uniforms and revolvers | **Partly answered.** The city budget for 1927–28 has no uniform or revolver line; target cartridges were city-paid; still unproven | SRC-POL-001-TBD pp. 5426–5430; SRC-POL-002-TBD pp. 1934–1937; Moss pp. 236–258 |
-| UQ-005 | Police long guns, armour, gas, restraints | **Partly answered.** 5 Thompsons bought November 1927; 33 Cadillacs with shotguns and tear gas bombs (1926); squad cars with gun racks; no armour or shields in the budgets; restraints not found | SRC-POL-001-TBD p. 4550; SRC-POL-002-TBD pp. 1245, 1404 |
+| UQ-004 | Who paid for uniforms and revolvers | **Partly answered.** The city budget for 1927–28 has no uniform or revolver line; target cartridges were city-paid; still unproven | SRC-OCC-027 pp. 5426–5430; SRC-SEC-036 pp. 1934–1937; Moss pp. 236–258 |
+| UQ-005 | Police long guns, armour, gas, restraints | **Partly answered.** 5 Thompsons bought November 1927; 33 Cadillacs with shotguns and tear gas bombs (1926); squad cars with gun racks; no armour or shields in the budgets; restraints not found | SRC-OCC-027 p. 4550; SRC-SEC-036 pp. 1245, 1404 |
 | UQ-006 | Star design; detectives' identification | **Not answered** | — |
 | UQ-045 | Police blackjacks | **Not answered** | — |
-| UQ-076 | Call boxes in 1927 | **Partly answered.** 55 combined boxes added in 1926; 125 operators; teletype to stations; no total or duty-call interval | SRC-POL-001-TBD about pp. 4559, 5428–5429 |
+| UQ-076 | Call boxes in 1927 | **Partly answered.** 55 combined boxes added in 1926; 125 operators; teletype to stations; no total or duty-call interval | SRC-OCC-027 about pp. 4559, 5428–5429 |
 | UQ-087 | Required equipment in the rule book | **Partly answered** from Moss's rules ("complete uniform", "equipment always ready", revolver kept ready); the 1927 rule book was not found | SRC-SEC-008 pp. 255–258 |
-| UQ-104 | Ambulance providers | **Partly answered.** The police department had an ambulance division of surgeons and used patrol wagons (including for juveniles); no fees | SRC-POL-001-TBD p. 5429; SRC-POL-004-TBD p. 680 |
-| UQ-142 | Bureau of Identification size | **Partly answered.** 5 appropriated posts in 1927; card exchange with Washington not shown | SRC-POL-001-TBD p. 5428 |
+| UQ-104 | Ambulance providers | **Partly answered.** The police department had an ambulance division of surgeons and used patrol wagons (including for juveniles); no fees | SRC-OCC-027 p. 5429; SRC-SEC-001 p. 680 |
+| UQ-142 | Bureau of Identification size | **Partly answered.** 5 appropriated posts in 1927; card exchange with Washington not shown | SRC-OCC-027 p. 5428 |
 | UQ-143 | End of Bertillon | **Not answered** | — |
-| UQ-147 | Chicago firearms examiner in 1927 | **Advanced.** No laboratory or examiner post in the 1927 budget; "criminologist" office created January 1928; laboratory summer 1929 confirmed | SRC-POL-002-TBD pp. 1696–1697; SRC-SEC-016 |
-| UQ-123 (part) | Motorcycle prices | **Partly answered.** An institutional price for an Excelsior with sidecar, $489.25 or $449.25 (OCR), December 1927 | SRC-POL-002-TBD pp. 1471, 1505 |
+| UQ-147 | Chicago firearms examiner in 1927 | **Advanced.** No laboratory or examiner post in the 1927 budget; "criminologist" office created January 1928; laboratory summer 1929 confirmed | SRC-SEC-036 pp. 1696–1697; SRC-SEC-016 |
+| UQ-123 (part) | Motorcycle prices | **Partly answered.** An institutional price for an Excelsior with sidecar, $489.25 or $449.25 (OCR), December 1927 | SRC-SEC-036 pp. 1471, 1505 |
 
 New questions are in [register-candidates.md](register-candidates.md).
 

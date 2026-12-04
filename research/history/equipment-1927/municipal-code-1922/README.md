@@ -1,5 +1,7 @@
 # The Chicago Municipal Code of 1922 and its amendments to 1927 (EQT-050)
 
+> **Source IDs (EQT-055, 2026-12-04):** the provisional source IDs in this file have been replaced by the final registry IDs assigned during integration. Outcomes for each proposal are in [../reviews/integration-log.md](../reviews/integration-log.md).
+
 Workstream: legal history, cross-cutting (ARM, EDG, SEC, OCC, TRN, COM, CER, ECO, PER).
 Task: EQT-050. Files: this README, [sources.md](sources.md), [proposed-registry-changes.md](proposed-registry-changes.md), [register-candidates.md](register-candidates.md).
 
@@ -9,7 +11,7 @@ The 1922 code itself was **not read**. HathiTrust holds two full-view copies (hv
 
 What was used instead:
 
-1. **Moss, *Chicago Police Manual* (corrected to 25 June 1923)** (SRC-SEC-NNN-TBD-01; the same work as SRC-SEC-008 / SRC-OCC-003 / SRC-PRO-020). Full OCR read, city-ordinance part pp. 100-173. Moss quotes the ordinances **using 1922 code section numbers**. Three independent checks confirm this:
+1. **Moss, *Chicago Police Manual* (corrected to 25 June 1923)** (SRC-SEC-008, extended; the same work as SRC-OCC-003 / SRC-PRO-020). Full OCR read, city-ordinance part pp. 100-173. Moss quotes the ordinances **using 1922 code section numbers**. Three independent checks confirm this:
    - *Hoigard v. Yellow Cab* (1926) quotes "section 3823 of the Chicago Municipal Code of 1922", and its text matches Moss s. 3823.
    - The Council ordinance of 21 March 1923 amends ss. 1265 and 1269 and refers to "deadly weapons, as defined in Section 1255" and "gunpowder and explosives, as defined in Section 1426" of the 1922 code. These are the same subjects at the same numbers in Moss.
    - The Duke Repository of Historical Gun Laws gives 1922 code s. 2870 (parks) at p. 809, which fits the code's page density.

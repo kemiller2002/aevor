@@ -246,6 +246,37 @@
       "notes": "Comparator jurisdiction."
     },
     {
+      "workstream": "firearms",
+      "id": "AV-ARM-0017",
+      "equipmentId": "EQ-ARM-0028",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Chicago Police Department",
+      "classification": "institutional",
+      "basis": "Council order of November 1927 for five Thompson submachine guns 'complete', with drum magazines and cases, for the Department of Police.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-036"
+      ],
+      "notes": "Authorisation, not proof of delivery; no earlier Council order found in the 1926-27 Journal."
+    },
+    {
+      "workstream": "firearms",
+      "id": "AV-ARM-0018",
+      "equipmentId": "EQ-ARM-0001",
+      "region": "Illinois",
+      "date": "1925-07",
+      "population": "non-citizens (aliens)",
+      "classification": "restricted",
+      "basis": "1925 act s. 3: no sale of concealable firearms to aliens (as summarised in People v. Borgeson and People v. Niemoth).",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ARM-009",
+        "SRC-ARM-010"
+      ],
+      "notes": "Court summaries; the session law was not read. Citizenship, not race, was the legal line; no weapons law read names race. Proof of citizenship would have been naturalization papers for the foreign-born (EQ-COM-0071); that dealers asked for them is not documented."
+    },
+    {
       "workstream": "occult-and-ceremonial",
       "id": "AV-CER-0001",
       "equipmentId": "EQ-CER-0005",
@@ -429,6 +460,23 @@
         "SRC-CLO-012"
       ],
       "notes": "Regional comparator to Chicago and mail-order prices."
+    },
+    {
+      "workstream": "clothing",
+      "id": "AV-CLO-0006",
+      "equipmentId": "EQ-CLO-0040",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Black readers of the Chicago Whip and Chicago Defender",
+      "classification": "common",
+      "basis": "Black-press advertisements for face powder and vanishing cream in pink, white and 'high brown' shades at 25 cents, and for skin-whitening ointment at 25 cents 'from any toilet goods counter serving race people'.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CLO-016",
+        "SRC-CLO-017"
+      ],
+      "notes": "OCR only; prices not checked against page images. Evidence of period colourism; not a prop to reuse without context."
     },
     {
       "workstream": "communications",
@@ -832,6 +880,39 @@
         "SRC-DOM-023"
       ],
       "notes": "No ownership count read."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0016",
+      "equipmentId": "EQ-DOM-0035",
+      "region": "Chicago Loop",
+      "date": "1920",
+      "population": "Black guests",
+      "classification": "unverified",
+      "basis": "In 1920 the Commission listed hotels among places where association was limited by custom as strictly as by Southern regulation; in the late 1930s hotel managers 'by general agreement' did not sanction Black guests' use of sleeping accommodations, except for conventions and teams.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-DOM-005",
+        "SRC-CER-019",
+        "SRC-CLO-015"
+      ],
+      "notes": "For 1927 this is a weak inference between 1920 and late-1930s evidence; no 1927 hotel case was read. Black visitors in 1927 registered at Black-serving hotels such as the Vincennes Hotel."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0017",
+      "equipmentId": "EQ-DOM-0029",
+      "region": "Chicago South Side",
+      "date": "1927-11",
+      "population": "Black readers of the Chicago Whip",
+      "classification": "commercially-available",
+      "basis": "Instalment-furniture advertisements (bedroom and living-room suites on 'Easiest Payments') and a light-socket radio at $188 complete in the Whip.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CLO-016"
+      ],
+      "notes": "OCR only; advertiser names illegible. No evidence of refusal to sell goods; the barrier was housing credit."
     },
     {
       "workstream": "edged-weapons",
@@ -2194,6 +2275,81 @@
         "SRC-TRN-040"
       ],
       "population": "middle-class travellers"
+    },
+    {
+      "workstream": "transportation",
+      "id": "AV-TRN-0013",
+      "equipmentId": "EQ-TRN-0011",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Chicago Police Department",
+      "classification": "institutional",
+      "basis": "On 30 November 1927 the Council authorised 114 motorcycles with sidecars from the Excelsior company (Chicago) for the police; the OCR reads $489.25 each, amended on 14 December 1927 to $449.25 from the 'Excelsior Motor Manufacturing and Supply Company'.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-036"
+      ],
+      "notes": "Authorisation, not delivery. The two prices conflict in the OCR; page images not checked."
+    },
+    {
+      "workstream": "transportation",
+      "id": "AV-TRN-0014",
+      "equipmentId": "EQ-TRN-0012",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Chicago Police Department",
+      "classification": "institutional",
+      "basis": "The 114 police motorcycles authorised on 30 November 1927 were bought with sidecars.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-036"
+      ],
+      "notes": "Authorisation, not delivery. OCR text."
+    },
+    {
+      "workstream": "transportation",
+      "id": "AV-TRN-0015",
+      "equipmentId": "EQ-TRN-0002",
+      "region": "Chicago",
+      "date": "1926",
+      "population": "Chicago Police Department",
+      "classification": "institutional",
+      "basis": "Mayor Dever's message of November 1926: 100 Fords added in 1926 and 207 in use by the police; police Fords numbered in an F-series; two Ford roadsters 'with standard police equipment' bought for $911.28 less trade-in.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "notes": "The message says 'Fords'; that they were Model Ts is inferred from the date (the Model A came at the end of 1927). OCR text."
+    },
+    {
+      "workstream": "transportation",
+      "id": "AV-TRN-0016",
+      "equipmentId": "EQ-TRN-0009",
+      "region": "Chicago",
+      "date": "1920",
+      "population": "Black job seekers",
+      "classification": "unverified",
+      "basis": "One large taxicab company employed 250 Black men in repair and upkeep but no Black drivers.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-005"
+      ],
+      "notes": "Employment evidence only; whether cabs refused Black passengers is not documented (open question)."
+    },
+    {
+      "workstream": "transportation",
+      "id": "AV-TRN-0017",
+      "equipmentId": "EQ-TRN-0056",
+      "region": "Chicago",
+      "date": "1927-11",
+      "population": "Black passengers (and Mexican passengers at one line)",
+      "classification": "unverified",
+      "basis": "A Defender investigation reported ticket agents of intercity motor-stage lines seating Black passengers at the rear, refusing them tickets or barring them from a waiting room; one line sold to Mexican passengers only if well dressed, at the rear.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-050"
+      ],
+      "notes": "Practice as reported by the newspaper, not law: the Illinois Civil Rights Act forbade it, so 'restricted', which describes a legal position, is not used. Machine transcription; continuation not read."
     }
   ]
 }

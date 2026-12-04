@@ -76,16 +76,16 @@
       "authorOrInstitution": "Chicago Commission on Race Relations",
       "title": "The Negro in Chicago: A Study of Race Relations and a Race Riot",
       "publicationDate": "1922",
-      "locator": "pp. 96, 152-153, 186-191 (housing conditions, Types A-D)",
+      "locator": "pp. 96, 152-153, 186-191 (housing conditions, Types A-D); EQT-051: pp. 5, 32 (Black police officers in 1919, read in the copy negroinchicagost00chicrich); EQT-052 (whole-page OCR): pp. 86, 106, 122-128, 140-141, 148-149, 214-229, 231-234, 274, 286-287, 297-301, 309-323, 329, 335-336, 390-393, 412, 418, 420",
       "url": "https://archive.org/details/negroinchicagost00chic_0",
-      "archivalId": "archive.org identifier negroinchicagost00chic_0",
+      "archivalId": "Also read in the archive.org copy negroinchicagost00chicrich (pp. 5, 32; EQT-051)",
       "geography": "Chicago (South Side and West Side Black districts)",
       "accessed": "2026-12-04",
       "sourceType": "primary-government",
       "accessLevel": "excerpt-read",
-      "summary": "Official commission report after the 1919 riot. Housing chapter: on the South Side 'bathrooms are often missing. Gas lighting is common, and electric lighting is a rarity. Heating is commonly done by wood or coal stoves, and furnaces are rather exceptional'; caseworker notes list leaking toilets, yard toilets shared by two or four families, gas turned off, water carried in. Housing types A-D: Type A homes of Black professionals on South Park, Vernon, Langley and Rhodes Avenues with steam or hot-water heat, electricity, one or two bathrooms; Type C areas with gas lighting, about as many homes without as with bathrooms, common hall or yard toilets and stove heat. Records 58 bombings of Black homes and property owners' association pressure, 1917-1921.",
+      "summary": "Official commission report after the 1919 riot. Housing chapter: on the South Side 'bathrooms are often missing. Gas lighting is common, and electric lighting is a rarity. Heating is commonly done by wood or coal stoves, and furnaces are rather exceptional'; caseworker notes list leaking toilets, yard toilets shared by two or four families, gas turned off, water carried in. Housing types A-D: Type A homes of Black professionals on South Park, Vernon, Langley and Rhodes Avenues with steam or hot-water heat, electricity, one or two bathrooms; Type C areas with gas lighting, about as many homes without as with bathrooms, common hall or yard toilets and stove heat. Records 58 bombings of Black homes and property owners' association pressure, 1917-1921. EQT-051: in the 1919 riot a Black man who fired on officers was 'shot and killed by a Negro policeman who had been sent to help restore order' (p. 5); 'Police Sergeant Middleton, Negro' and another Black policeman are quoted (p. 32); no count of Black officers was found. EQT-052 read further pages: the Illinois Civil Rights Act as amended 1903 and 1911 and the Illinois cases (pp. 231-234); restaurant, theater, store and restroom tests by Black and white observers in 1920-21, with refusals, counter-examples and civil-rights prosecutions (pp. 309-323); street cars and the elevated not segregated (pp. 297-301); beaches allotted by custom between 26th and 36th Streets (pp. 274, 286-287); loans, mortgages and deposits for Black housing (pp. 214-229); an insurer cancelling cover after a bombing (pp. 126-127); Black business places (pp. 140-141) and Provident Hospital (pp. 148-149); arrest statistics and the identification bureau (pp. 329, 335-336); Pullman and dining-car service, porters' pay and the bar on promotion to conductor, industries excluding Black workers (pp. 390-393); union policy, the Black musicians' local (chartered 1902, about 325 members, same scale as the Chicago Federation of Musicians) and unions excluding Black members (pp. 412, 418, 420).",
       "reliability": "Primary government commission report based on field surveys; widely used by historians.",
-      "limitations": "Fieldwork 1919-1921, six to eight years before 1927; conditions in 1927 must be inferred. Survey families were not a random sample. OCR text read, not page images."
+      "limitations": "Fieldwork 1919-1921, six to eight years before 1927; conditions in 1927 must be inferred. Survey families were not a random sample. OCR text read, not page images. Access level kept at excerpt-read for the record as a whole; the EQT-052 pages were read as whole-page OCR. The report reproduces slurs in quoted testimony; they are not repeated in the registry."
     },
     {
       "id": "SRC-DOM-006",
@@ -532,7 +532,8 @@
       ],
       "unresolvedQuestions": [
         "What share of all Chicago dwellings was wired in 1927? Leads: Commonwealth Edison annual reports for 1927, Electrical World, National Electric Light Association statistics, the Chicago Daily News Almanac for 1928. No citywide figure was reached.",
-        "How common were convenience outlets (wall sockets) as against lamp-socket plugs in 1927 Chicago flats?"
+        "How common were convenience outlets (wall sockets) as against lamp-socket plugs in 1927 Chicago flats?",
+        "Insurers cancelled cover on at least one bombed Black-owned home (1920); did Commonwealth Edison or gas companies treat Black districts differently in service or deposits?"
       ],
       "reviewStatus": "unreviewed"
     },
@@ -2154,6 +2155,16 @@
           "sourceId": "SRC-DOM-015",
           "locator": "p. 6",
           "supports": "3,000 bathrooms, 24 elevators, house generators, air handling, electrical equipment list"
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "p. 231",
+          "supports": "Hotels among places limited by custom (1920)."
+        },
+        {
+          "sourceId": "SRC-CER-019",
+          "locator": "pp. 107-108",
+          "supports": "Hotel managers' 'general agreement' (late 1930s; later evidence)."
         }
       ],
       "unresolvedQuestions": [
@@ -2191,12 +2202,23 @@
           "sourceId": "SRC-DOM-015",
           "locator": "p. 6",
           "supports": "Twenty-four elevators with 'automatic floor-landing control'"
+        },
+        {
+          "sourceId": "SRC-DOM-005",
+          "locator": "pp. 233-234, 321",
+          "supports": "Elevators in the Civil Rights Act; Dean case; office-building exclusions."
+        },
+        {
+          "sourceId": "SRC-CER-019",
+          "locator": "pp. 107-108, 552",
+          "supports": "Later elevator exclusions (1930s)."
         }
       ],
       "unresolvedQuestions": [
         "Elevator operators' work and uniforms are an occupational topic."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "legalConsiderations": "Elevators named in the Civil Rights Act from 1903. Dean v. Chicago & Northwestern Ry. (1913): $300 damages for refusal of a station elevator to a Black passenger. Office-building elevator and restroom exclusions are documented in 1920-21 and the 1930s (SRC-DOM-005, pp. 233-234, 321; SRC-CER-019, pp. 107-108, 552, later)."
     },
     {
       "id": "EQ-DOM-0037",
@@ -2576,6 +2598,50 @@
       ],
       "unresolvedQuestions": [
         "1927 Goodrich and Graham and Morton schedules; freighter crew quarters."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0047",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chicago dog licence tag and muzzle requirement",
+      "category": "domestic-and-institutional",
+      "subcategory": "household-licences",
+      "description": "Chicago dog owners paid a $3 licence (s. 1048 of the 1922 code as printed in Moss, 1923) and a dog at large had to be muzzled (s. 1051). Fierce and rabid dogs and bitches in heat were dealt with in ss. 1058, 1061 and 1062; the impounding period for vicious dogs (s. 1059) was shortened from 30 to 15 in March 1926.",
+      "introduction": {
+        "date": null,
+        "note": "Sections in Moss (1923) at 1922 numbering; origin not read."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Classified by legal position: licence and muzzling required by ordinance as printed in Moss (SRC-SEC-008, ss. 1048-1062); 'Dogs' chapter at p. 324 of the 1922 code (SRC-SEC-023, table of contents only). Strongly-inferred for 1927. The tag's form was not seen."
+      },
+      "typicalOwners": [
+        "dog-owning households"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "artworkBrief": "A small stamped metal tag with a number and the year on a dog's collar; a wire or leather muzzle. No real municipal seal.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "ss. 1048-1062",
+          "supports": "Dog licence $3; muzzling at large; fierce and rabid dogs."
+        },
+        {
+          "sourceId": "SRC-SEC-023",
+          "locator": "Google Books table of contents, p. 324",
+          "supports": "'Dogs' chapter in the 1922 code (contents only)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Shape, metal and colour of the 1927 Chicago dog tag; how strictly the licence was enforced."
       ],
       "reviewStatus": "unreviewed"
     }
@@ -3351,6 +3417,37 @@
         "SRC-DOM-023"
       ],
       "notes": "No ownership count read."
+    },
+    {
+      "id": "AV-DOM-0016",
+      "equipmentId": "EQ-DOM-0035",
+      "region": "Chicago Loop",
+      "date": "1920",
+      "population": "Black guests",
+      "classification": "unverified",
+      "basis": "In 1920 the Commission listed hotels among places where association was limited by custom as strictly as by Southern regulation; in the late 1930s hotel managers 'by general agreement' did not sanction Black guests' use of sleeping accommodations, except for conventions and teams.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-DOM-005",
+        "SRC-CER-019",
+        "SRC-CLO-015"
+      ],
+      "notes": "For 1927 this is a weak inference between 1920 and late-1930s evidence; no 1927 hotel case was read. Black visitors in 1927 registered at Black-serving hotels such as the Vincennes Hotel."
+    },
+    {
+      "id": "AV-DOM-0017",
+      "equipmentId": "EQ-DOM-0029",
+      "region": "Chicago South Side",
+      "date": "1927-11",
+      "population": "Black readers of the Chicago Whip",
+      "classification": "commercially-available",
+      "basis": "Instalment-furniture advertisements (bedroom and living-room suites on 'Easiest Payments') and a light-socket radio at $188 complete in the Whip.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-015",
+        "SRC-CLO-016"
+      ],
+      "notes": "OCR only; advertiser names illegible. No evidence of refusal to sell goods; the barrier was housing credit."
     }
   ],
   "relationships": [

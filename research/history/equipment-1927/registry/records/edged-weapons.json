@@ -2338,7 +2338,7 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Legal position: banned per se (SRC-EDG-002, SRC-EDG-040). Prevalence is recorded separately in availability observations (SRC-EDG-028, SRC-EDG-004)."
+        "basis": "Legal position: banned per se (SRC-EDG-002, SRC-EDG-040). Prevalence is recorded separately in availability observations (SRC-EDG-028, SRC-EDG-004). City law, independently: possession or sale of slung-shots and metallic knuckles was banned (Chicago Municipal Code of 1922 s. 1254, $10-200), and window display of brass or iron knuckles and billies was banned (s. 1261). Drivers for hire could not have a blackjack (s. 3939). No amendment found to 1928 (SRC-SEC-008; SRC-ARM-014)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2361,6 +2361,11 @@
           "sourceId": "SRC-EDG-004",
           "locator": "organized crime chapter",
           "supports": "Bouncer's blackjack"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "ss. 1254, 1261, 3939",
+          "supports": "City possession and sale ban on knuckles and slung-shots; display ban; drivers for hire barred from blackjacks."
         }
       ],
       "unresolvedQuestions": [
