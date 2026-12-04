@@ -112,3 +112,10 @@ let ``merged records must point at a live record`` () =
 let ``references to merged records warn`` () =
     let ws = valid () |> withText "equipment/1/mergedInto" "EQ-CLO-0001" |> withText "relationships/0/to" "EQ-CLO-0002" |> withText "relationships/0/from" "EQ-CLO-0001"
     Assert.Contains("W014", codes (run [ ws ]))
+
+[<Fact>]
+let ``repeated relationships warn`` () =
+    let link id = sprintf """{ "id": "%s", "from": "EQ-CLO-0001", "to": "EQ-CLO-0002", "type": "commonly-carried-with", "basis": "inferred", "confidence": "weakly-inferred", "sourceIds": [], "note": null }""" id
+    let ws = valid () |> withValue "relationships" (parse (sprintf "[%s, %s]" (link "REL-CLO-0001") (link "REL-CLO-0002")))
+    Assert.Contains("W015", codes (run [ ws ]))
+    Assert.DoesNotContain("W015", codes (run [ valid () ]))

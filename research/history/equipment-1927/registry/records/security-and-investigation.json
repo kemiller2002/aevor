@@ -1510,7 +1510,8 @@
       ],
       "unresolvedQuestions": [
         "Price of a watchclock and station keys in 1927.",
-        "Chicago insurance requirements for watchman service with recording clocks."
+        "Chicago insurance requirements for watchman service with recording clocks.",
+        "No 1927 price found for a watchman's clock with station keys (placeholder price observation PR-SEC-0031 removed)."
       ],
       "reviewStatus": "unreviewed",
       "periodTerminology": [
@@ -4019,21 +4020,6 @@
       "sourceId": "SRC-SEC-001",
       "locator": "p. 916",
       "notes": "Chicago Daily News 1924 quoted in the Illinois Crime Survey: $50 a barrel or more, against $35 for production and 'fixing'. Quoted journalism, three years before 1927."
-    },
-    {
-      "id": "PR-SEC-0031",
-      "equipmentId": "EQ-SEC-0019",
-      "itemAsListed": "Watchman's clock with station keys",
-      "amount": null,
-      "currency": "USD",
-      "unit": "each",
-      "priceType": "estimate",
-      "date": "1927",
-      "place": "United States",
-      "observationType": "inferred",
-      "confidence": "speculative",
-      "sourceId": "SRC-SEC-018",
-      "notes": "No 1927 price found; placeholder for future research."
     }
   ],
   "availabilityObservations": [
@@ -4663,18 +4649,6 @@
       ],
       "to": "EQ-MED-0038",
       "note": "Target set during EQT-040 fixes: Pyrex laboratory glassware (EQ-MED-0038)."
-    },
-    {
-      "id": "REL-SEC-0037",
-      "from": "EQ-SEC-0035",
-      "to": "EQ-OCC-0001",
-      "type": "part-of",
-      "basis": "inferred",
-      "confidence": "strongly-inferred",
-      "sourceIds": [
-        "SRC-SEC-008"
-      ],
-      "note": "The star is part of the patrolman's working kit; EQ-OCC-0003 covers the star as occupational equipment, this record its legal and credential role."
     },
     {
       "id": "REL-SEC-0039",

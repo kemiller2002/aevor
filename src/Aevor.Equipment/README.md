@@ -49,5 +49,6 @@ dotnet test tests/Aevor.Equipment.Tests
 | W009 | warning | Production starts before the recorded introduction date. |
 | W013 | warning | Price dated before 1915 or after 1935. |
 | W014 | warning | A relationship or character profile refers to a merged record instead of its survivor. |
+| W015 | warning | Two relationships record the same link (same endpoints and type). |
 
 Integrity rules run only when the documents are structurally valid, so a schema error is reported first.

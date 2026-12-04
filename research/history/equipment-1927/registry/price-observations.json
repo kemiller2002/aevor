@@ -9704,22 +9704,6 @@
       "notes": "Chicago Daily News 1924 quoted in the Illinois Crime Survey: $50 a barrel or more, against $35 for production and 'fixing'. Quoted journalism, three years before 1927."
     },
     {
-      "workstream": "security-and-investigation",
-      "id": "PR-SEC-0031",
-      "equipmentId": "EQ-SEC-0019",
-      "itemAsListed": "Watchman's clock with station keys",
-      "amount": null,
-      "currency": "USD",
-      "unit": "each",
-      "priceType": "estimate",
-      "date": "1927",
-      "place": "United States",
-      "observationType": "inferred",
-      "confidence": "speculative",
-      "sourceId": "SRC-SEC-018",
-      "notes": "No 1927 price found; placeholder for future research."
-    },
-    {
       "workstream": "transportation",
       "id": "PR-TRN-0001",
       "equipmentId": "EQ-TRN-0003",

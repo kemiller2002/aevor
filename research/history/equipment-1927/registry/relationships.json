@@ -4846,19 +4846,6 @@
     },
     {
       "workstream": "security-and-investigation",
-      "id": "REL-SEC-0037",
-      "from": "EQ-SEC-0035",
-      "to": "EQ-OCC-0001",
-      "type": "part-of",
-      "basis": "inferred",
-      "confidence": "strongly-inferred",
-      "sourceIds": [
-        "SRC-SEC-008"
-      ],
-      "note": "The star is part of the patrolman's working kit; EQ-OCC-0003 covers the star as occupational equipment, this record its legal and credential role."
-    },
-    {
-      "workstream": "security-and-investigation",
       "id": "REL-SEC-0039",
       "from": "EQ-SEC-0035",
       "to": "EQ-CLO-0018",

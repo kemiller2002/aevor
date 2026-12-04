@@ -290,19 +290,27 @@ let mergeIssues (ws: Workstream list) =
 /// Likely duplicates across workstreams. Warnings only: the coordinator decides.
 let duplicateIssues (ws: Workstream list) =
     let normalise (s: string) = s.Trim().ToLowerInvariant()
+    let shared code describe (keyed: (string * string) list) =
+        keyed
+        |> List.groupBy fst
+        |> List.filter (snd >> List.length >> (<) 1)
+        |> List.map (fun (key, ids) -> issue Warning code (ids |> List.map snd |> String.concat ", ") (describe key))
     let sameName =
         collection "equipment" ws
         |> List.choose (fun (_, e) -> tryString "canonicalName" e |> Option.map (fun n -> normalise n, idOf e))
-        |> List.groupBy fst
-        |> List.filter (snd >> List.length >> (<) 1)
-        |> List.map (fun (name, ids) -> issue Warning "W002" (ids |> List.map snd |> String.concat ", ") (sprintf "share the canonical name \"%s\"" name))
+        |> shared "W002" (sprintf "share the canonical name \"%s\"")
     let sameUrl =
         collection "sources" ws
         |> List.choose (fun (_, s) -> tryString "url" s |> Option.map (fun u -> normalise u, idOf s))
-        |> List.groupBy fst
-        |> List.filter (snd >> List.length >> (<) 1)
-        |> List.map (fun (url, ids) -> issue Warning "W001" (ids |> List.map snd |> String.concat ", ") (sprintf "share the URL %s" url))
-    sameName @ sameUrl
+        |> shared "W001" (sprintf "share the URL %s")
+    let sameLink =
+        collection "relationships" ws
+        |> List.choose (fun (_, r) ->
+            match tryString "from" r, tryString "to" r, tryString "type" r with
+            | Some f, Some t, Some k -> Some (sprintf "%s %s %s" f k t, idOf r)
+            | _ -> None)
+        |> shared "W015" (sprintf "record the same relationship (%s)")
+    sameName @ sameUrl @ sameLink
 
 let validate (schema: JsonNode) (ws: Workstream list) =
     let structural = schemaIssues schema ws @ workstreamIssues ws
