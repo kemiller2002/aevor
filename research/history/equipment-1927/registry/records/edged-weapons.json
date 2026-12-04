@@ -1,0 +1,3888 @@
+{
+  "schemaVersion": 1,
+  "workstream": "edged-weapons",
+  "prefix": "EDG",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "id": "SRC-EDG-001",
+      "authorOrInstitution": "State of Illinois (compiled by Harvey B. Hurd)",
+      "title": "Revised Statutes of the State of Illinois 1913, ch. 38 Criminal Code: Deadly weapons (paras. 54a-54f) and s. 56 Disturbing the peace",
+      "publicationDate": "1913",
+      "sourceType": "primary-legislation",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/revisedstatuteso00illi_0",
+      "summary": "Text of 'An Act to regulate the traffic in deadly weapons, and to prevent the sale of them to minors' (approved 16 April 1881, in force 1 July 1881). S. 1: possession or sale of 'slung-shot or metallic knuckles, or other deadly weapon of like character', fine $10-200. S. 2: no sale to minors of a pistol, revolver, derringer, bowie knife, dirk or other deadly weapon 'capable of being secreted upon the person'. S. 3: dealers' sales register. S. 4: carrying a concealed weapon 'of the character in this act specified, or razor as a weapon', or displaying or flourishing a deadly weapon, fine $25-200. S. 6: officers excepted from s. 4. Criminal Code s. 56 (as amended 1879) punishes carrying concealed weapons or displaying in a threatening manner a 'pistol, knife, slung-shot, brass, steel or iron knuckles', fine up to $100.",
+      "reliability": "Official compilation of statute text; high for wording.",
+      "limitations": "Read in OCR text, not checked against page images. Superseded: s. 4 was held void in People v. Horan (1920) and the whole act was repealed in 1919 (see SRC-EDG-002, SRC-EDG-040).",
+      "locator": "pp. 813-814 (paras. 54a-54f); s. 56",
+      "geography": "Illinois"
+    },
+    {
+      "id": "SRC-EDG-002",
+      "authorOrInstitution": "State of Illinois, 51st General Assembly",
+      "title": "Laws of the State of Illinois 1919: 'An Act to revise the law in relation to deadly weapons' (Senate Bill No. 92)",
+      "publicationDate": "1919",
+      "sourceType": "primary-legislation",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/lawsofstateofill1919illi",
+      "summary": "Full act. S. 1: unlawful 'to carry or possess or sell, loan or give, to any person, any blackjack, slung-shot, sand-club, sand-bag, metal knuckles, bludgeon, or to carry or possess, with intent to use the same unlawfully against another, a dagger, dirk, billy, dangerous knife, razor, stiletto or any other dangerous or deadly weapon or instrument of like character.' S. 2: no sale to minors of pistol, revolver, derringer, bowie knife, dirk. S. 3: dealers' register. S. 4: concealed carry of firearms needs a written licence. S. 5 exempts officers from s. 4 only. S. 6: s. 1 and s. 4 violations fined $100-1,000 and/or up to a year in jail. S. 7: felony for certain ex-convicts. S. 8 repeals the 1881 act. Filed 11 July 1919; became law without the governor's signature.",
+      "reliability": "Session-law text; high.",
+      "limitations": "Read in OCR text. Repealed and replaced in 1925 (SRC-EDG-040); s. 1 was re-enacted in the same words.",
+      "locator": "Criminal Code, pp. 431-433",
+      "geography": "Illinois"
+    },
+    {
+      "id": "SRC-EDG-003",
+      "authorOrInstitution": "City of Chicago (ed. Elliott Anthony / compiled by order of the City Council)",
+      "title": "The Revised Municipal Code of Chicago of 1905, ch. LXXI Weapons, ss. 2454-2462; vagrancy section",
+      "publicationDate": "1905",
+      "sourceType": "primary-legislation",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/revisedmunicipa00masogoog",
+      "summary": "S. 2454: unlawful within the city 'to carry or wear under his clothes or concealed about his person, any pistol, revolver, derringer, bowie knife, dirk, knife, razor or dagger, slung-shot, metallic knuckles, or other dangerous or deadly weapons of a like character'. Ss. 2455-2458: confiscation, arrest without warrant, hearing, officers excepted. S. 2459: fine $25-200. S. 2460: possession or sale of slung-shot or metallic knuckles, $10-200. S. 2461: no sale to minors of guns, toy guns, bowie knife, dirk or dagger. S. 2462: dealers' register. The vagrancy section includes persons carrying a 'pistol, knife, dirk, knuckles, slung-shot or other dangerous weapon concealed'.",
+      "reliability": "Official code; high for 1905 wording.",
+      "limitations": "1905 text only. The Chicago Municipal Code of 1922 and any 1923-27 amendments were not read; whether these sections stood unchanged in 1927 is unverified. Read in OCR text.",
+      "locator": "pp. 687-689 (ch. LXXI)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-004",
+      "authorOrInstitution": "Illinois Association for Criminal Justice (John H. Wigmore, ed.; homicide chapter by Arthur V. Lashly; organized crime by John Landesco)",
+      "title": "The Illinois Crime Survey",
+      "publicationDate": "1929",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/illinoiscrimesur00illi",
+      "summary": "Contemporary survey of Illinois criminal justice, data mainly 1926-27. Homicide chapter: Cook County murders in 1926 were 63.68% by shooting and 11.84% 'cut or stabbed'; 1927, 61.84% and 13.68%. Footnote on carrying concealed firearms: 9 felony prosecutions in Chicago in 1926; 1,358 (1926) and 1,710 (1927) municipal court misdemeanour prosecutions. Felony table 1926: carrying concealed weapons 15 cases. Probation table: 803 discharged Municipal Court probationers whose offence was carrying concealed weapons (1921-26). Landesco's chapter mentions a bouncer's 'black-jack' and knuckles fights in the stockyards district.",
+      "reliability": "Strong for Cook County statistics of its date; a reform-minded civic body, not a government agency.",
+      "limitations": "Read in OCR text. Weapon categories in the homicide tables do not distinguish knives from razors or other blades. Racial breakdowns are victim data and must not be read as evidence for a stereotype.",
+      "locator": "pp. 557-558 (probation tables); 593, 607-609 (homicide); organized crime chapter",
+      "publicationDateNote": "Published 1929; data mostly 1926-1927.",
+      "geography": "Illinois; Cook County"
+    },
+    {
+      "id": "SRC-EDG-005",
+      "authorOrInstitution": "United States Congress",
+      "title": "Revenue Act of 1921, s. 900(8)-(9), 42 Stat. 292",
+      "publicationDate": "1921-11-23",
+      "sourceType": "primary-legislation",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/sim_united-states-united-states-statutes-at-large_april-1921-march-1923_42",
+      "summary": "Manufacturers' excise: s. 900(8) hunting and bowie knives 10 per cent; s. 900(9) 'dirk knives, daggers, sword canes, stilettos, and brass or metallic knuckles' 100 per centum of the manufacturer's sale price.",
+      "reliability": "Statutes at Large; high.",
+      "limitations": "Read in OCR text.",
+      "locator": "42 Stat. 292",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-006",
+      "authorOrInstitution": "Supreme Court of the United States, record and briefs",
+      "title": "McCaughn v. Hershey Chocolate Co., 283 U.S. 488 (1931): brief quoting Revenue Act of 1918, s. 900",
+      "publicationDate": "1931",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/micro_IA40386008_0039",
+      "summary": "The brief reproduces Revenue Act of 1918, s. 900, including s. 900(12) taxing dirk knives, daggers, sword canes, stilettos and brass or metallic knuckles at 100 per centum and hunting and bowie knives at 10 per cent.",
+      "reliability": "Quotation of statute text in a court record; good.",
+      "limitations": "Excerpt read in OCR; the 1918 Statutes at Large page itself was not seen.",
+      "locator": "statutory appendix (s. 900)",
+      "archivalId": "archive.org micro_IA40386008_0039 and micro_IA40386007_0402",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-007",
+      "authorOrInstitution": "The Lowell Sun (Lowell, Massachusetts)",
+      "title": "News report on the Revenue Act of 1924: articles no longer taxed",
+      "publicationDate": "1924-06-24",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/lowell-sun-1924-06-24",
+      "summary": "Lists articles freed from excise by the new revenue law, including hunting and bowie knives, daggers, sword canes, stilettos and brass or metallic knuckles; repeal effective at midnight 2 July 1924 (per the report).",
+      "reliability": "Contemporary newspaper summary of a statute; moderate.",
+      "limitations": "OCR excerpt; the 1924 Statutes at Large were not read.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-008",
+      "authorOrInstitution": "The Jewelers' Circular",
+      "title": "Table of former and present excise rates under the Revenue Act of 1924",
+      "publicationDate": "1924-08-06",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/sim_jck_1924-08-06_89_1",
+      "summary": "Trade table showing hunting and bowie knives moving from 10% to none, and the dirk/dagger/sword cane/stiletto/knuckles line from 100% (OCR garbled) to none.",
+      "reliability": "Trade journal; good for trade understanding of the law.",
+      "limitations": "OCR excerpt; the '100%' figure is garbled in OCR and is supported by SRC-EDG-005 rather than this table.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-009",
+      "authorOrInstitution": "Hardware Age (New York)",
+      "title": "Comment on the war excise on daggers and knuckles as 'prohibitory'",
+      "publicationDate": "1919-05-15",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "search-result-only",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Search-result snippet in which the trade paper calls the 100 per cent tax 'prohibitory'.",
+      "reliability": "Unknown; snippet only.",
+      "limitations": "Snippet only; page not seen. Supports nothing beyond a lead.",
+      "archivalId": "archive.org Hardware Age 1919-05-15 issue (sim_hardware-age-home-improvement-market series), full-text search hit",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-010",
+      "authorOrInstitution": "United States Code (Legal Information Institute, Cornell Law School)",
+      "title": "15 U.S.C. 1241: Definitions (Switchblade Knife Act, Pub. L. 85-623, 72 Stat. 562)",
+      "publicationDate": "1958-08-12",
+      "sourceType": "primary-legislation",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": "https://www.law.cornell.edu/uscode/text/15/1241",
+      "summary": "Defines 'switchblade knife' as one with a blade that opens automatically by hand pressure applied to a button or other device in the handle, or by operation of inertia, gravity, or both. The Act dates from 12 August 1958.",
+      "reliability": "Current code text; high.",
+      "limitations": "Comparative only: a 1958 statute with no force in 1927. Current text may include later amendments.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-011",
+      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
+      "title": "Catalogue No. 105, Fall and Winter 1926-27",
+      "publicationDate": "1926",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/montgomery-ward-catalogue-105",
+      "summary": "Chicago mail-order catalog. P. 425 'Every One Needs a Good Pocket Knife': 'With only few exceptions, all of our Pocket Knives are American made'; about thirty pocketknives from 35 cents (Barlow) to $2.35 (mother-of-pearl stock knife), an imported H. Boker & Co. premium punch knife at $1.98, a utility knife taking safety-razor blades at 45 cents, and 'Dependable Hunting Knives' including Marble's Woodcraft at $1.98 and genuine Marble hunting knives at $2.20-3.15. P. 423 'High Grade Cutlery': straight razors from $1.15 (an American copy of an army and navy razor) to $5.25 (Sheffield), and strops.",
+      "reliability": "Primary catalog of a Chicago firm; high for offered prices.",
+      "limitations": "Pages 423 and 425 checked against page images. Postage extra. Other pages searched only in OCR; no machete, bayonet, sabre or fencing goods found by OCR search.",
+      "locator": "pp. 423, 425 (leaves n434, n436)",
+      "geography": "Chicago; national mail order"
+    },
+    {
+      "id": "SRC-EDG-012",
+      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
+      "title": "Catalogue No. 106, Spring and Summer 1927",
+      "publicationDate": "1927",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
+      "summary": "P. 320 'Handy Knives for Every Purpose': pocketknives 35 cents to $1.98; 'Scout' knife $1.69; genuine Marble hunting knives $2.25-3.25; Marble's Woodcraft $1.98; 'Fly-Lock Hunting Knife' $2.28 ('Knurled sliding button releases blade which flies open and automatically locks'). P. 338: ice tongs and pick, wood-handle ice pick 9 in., set of two 42 cents. P. 342: Lakeside butchers' cleavers $1.98 and $2.48, family cleaver 45 cents. Hardware page (page number partly cut off, leaf n542): hatchets $1.10-1.70, household axe 95 cents, scout and camper's axe $1.35.",
+      "reliability": "Primary catalog of a Chicago firm; high.",
+      "limitations": "Pages checked against page images; the camper's axe price read from a reduced image. Postage extra.",
+      "locator": "pp. 320, 338, 342 (leaves n321, n339, n343); hardware page at leaf n542",
+      "geography": "Chicago; national mail order"
+    },
+    {
+      "id": "SRC-EDG-013",
+      "authorOrInstitution": "Marble Arms & Manufacturing Co., Gladstone, Michigan",
+      "title": "Marble's Outing Equipment, Catalog No. 32, 1928 (first edition)",
+      "publicationDate": "1928",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/marblesoutingequipmentcatno321928",
+      "summary": "Maker's catalog. P. 8: Ideal hunting knives, leather handle (Nos. 41/45) 4 1/4-in $2.50 to 8-in $3.50, stag handle $3.25-4.25; warns that imitations are marked 'Marble Pattern' and to buy only those marked 'Marble's, Gladstone, Michigan, U.S.A.' Woodcraft No. 49 leather $2.25 and No. 50 stag $3.00 ('Thousands of Boy Scouts own these knives'); Expert knife $2.50; Trailmaker (10-in blade) $5.50; sheaths 60-75 cents; belt and camp axes $1.50-2.50 and safety pocket axes $2.00-4.50.",
+      "reliability": "Maker's list prices; high for list price, a year after 1927.",
+      "limitations": "Only p. 8 (Ideal prices) checked against the page image; other prices from OCR. 1928, not 1927.",
+      "locator": "p. 8 (leaf n7) and following pages",
+      "geography": "Gladstone, Michigan; national"
+    },
+    {
+      "id": "SRC-EDG-014",
+      "authorOrInstitution": "Albany Hardware & Iron Co. (Remington Arms Co. cutlery section)",
+      "title": "Remington cutlery pages from the 1927 Albany Hardware & Iron Co. catalog",
+      "publicationDate": "1927",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/RemingtonArmsCoKnives1927",
+      "summary": "Wholesale prices per dozen: Official Boy Scout knife $21.00; Junior Official Scout $21.00; hunter's knives $30.00-40.50; fisherman's knives $13.50-24.00; sportsman's knife $42.00.",
+      "reliability": "Jobber's catalog; good for wholesale level.",
+      "limitations": "OCR only; prices not verified against page images. Albany, New York jobber, not Chicago.",
+      "locator": "p. 371",
+      "geography": "Albany, New York"
+    },
+    {
+      "id": "SRC-EDG-015",
+      "authorOrInstitution": "Boy Scouts of America",
+      "title": "Boys' Life, April 1927 (advertisements and questions column)",
+      "publicationDate": "1927-04",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/sim_boys-life_1927-04_17_4",
+      "summary": "Remington advertisement for the 'Official Knife, Boy Scouts of America' (big blade, punch, screwdriver, bottle and can opener). A reader's question answered: 'The scout knife is undoubtedly better for the average boy' than a hunting knife.",
+      "reliability": "Primary; the organization's own magazine.",
+      "limitations": "OCR excerpts; no price in the excerpts read.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-016",
+      "authorOrInstitution": "Boy Scouts of America",
+      "title": "Boys' Life, November and December 1927 (advertisements)",
+      "publicationDate": "1927-11",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/sim_boys-life_1927-12_17_12",
+      "summary": "December: the Remington official scout knife advertised as endorsed by the Boy Scouts of America and the U.S. Bureau of Standards. November (sim_boys-life_1927-11_17_11): an Ulster 'Official Boy Scout Knife' advertised.",
+      "reliability": "Primary advertising; claims are the advertisers'.",
+      "limitations": "OCR excerpts; no prices in the excerpts read.",
+      "archivalId": "archive.org sim_boys-life_1927-11_17_11 and sim_boys-life_1927-12_17_12",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-017",
+      "authorOrInstitution": "Boy Scouts of America",
+      "title": "Boys' Life, March 1928: Remington advertisement",
+      "publicationDate": "1928-03",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/sim_boys-life_1928-03_18_3",
+      "summary": "Remington Official Scout Knife, RS 3333, 'Price, $1.50'; the same pattern in a smaller size, RS 4233; mailed postpaid by Remington Arms Company, New York.",
+      "reliability": "Primary advertisement; high for the advertised price.",
+      "limitations": "OCR only, not checked against the page image. March 1928.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-018",
+      "authorOrInstitution": "Benedict Crowell and Robert Forrest Wilson",
+      "title": "The Armies of Industry, vol. 1 (How America Went to War)",
+      "publicationDate": "1921",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/armiesofindustry01crow",
+      "summary": "Bayonets: about 545,500 bought on British contracts; Remington delivered 1,565,644 and Winchester 395,894; Springfield Armory 347,533 Model 1903 bayonets and Rock Island 36,800; about 3,480,000 scabbards. Trench knife Model 1917 with triangular 9-inch blade; Landers, Frary & Clark made 113,000 and Oneida Community 10,000. After AEF tests (1 June 1918) the Mark I with flat blade, cast bronze handle and metal scabbard was adopted; orders of 1,232,780 cut to 119,424 after the armistice.",
+      "reliability": "Written by the wartime Assistant Secretary of War from department records; good for production figures.",
+      "limitations": "Read in OCR text. Figures not cross-checked.",
+      "locator": "pp. 292-295",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-019",
+      "authorOrInstitution": "American Legion Weekly (C. B. Drake advertisement)",
+      "title": "Advertisement: 'U.S. Model 1917 Trench Knives'",
+      "publicationDate": "1920-06-25",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/sim_american-legion-weekly_1920-06-25_2_22",
+      "summary": "'The U.S. Government has just sold us a large quantity of new Trench Knives which are still in the original packing... triangular blade with walnut grip and heavy studded guard... a sample should hang in your den.' Sent prepaid for $1.00 from C. B. Drake, 34 S. 17th St., Philadelphia.",
+      "reliability": "Primary advertisement; page image seen.",
+      "limitations": "1920, Philadelphia; national veterans' readership.",
+      "locator": "p. 22 (leaf n21)",
+      "geography": "Philadelphia; national mail order"
+    },
+    {
+      "id": "SRC-EDG-020",
+      "authorOrInstitution": "Walpole Galleries, New York",
+      "title": "Firearms and Edged Weapons... property of Emerson Chamberlin (sale No. 331)",
+      "publicationDate": "1924-07-10",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/firearmsedgedwea00walp_1",
+      "summary": "Auction catalog. Lots include a 'U.S. World War (1918) Knuckle Knife Dagger. Metal scabbard. Bronze hilt. New; rare, but few were made'; brass knuckles as curiosities; a fencing set (pair of steel foils with buttons, leather-bound netting masks, chamois gloves); French foils; a U.S. officer's dress sword; bowie knives; machetes; a German trench bayonet-dagger; and an 'old-time Bootlegger's Cane' with a glass liquor vial and drinking glass.",
+      "reliability": "Primary sale catalog; descriptions are the auctioneer's.",
+      "limitations": "Read in OCR text. New York collectors' market, not Chicago; no prices realized seen.",
+      "geography": "New York"
+    },
+    {
+      "id": "SRC-EDG-021",
+      "authorOrInstitution": "Francis Bannerman Sons, New York (uploader-cropped images)",
+      "title": "Bannerman catalogue of military goods, page 299 'Revolver Equipment' (image)",
+      "publicationDate": "1927",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/1927BannermanCatalogueOfMilitaryGoods-Part17",
+      "summary": "Single page image listing surplus revolver equipment, including a U.S. Marine Corps leather sword frog, new, 25 cents.",
+      "reliability": "Weak: dating to 1927 is the uploader's; only cropped images survive.",
+      "limitations": "One page image seen; no knives, bayonet or sword prices taken from it.",
+      "locator": "image 1927299.jpg (p. 299)",
+      "publicationDateNote": "Date as given by the uploader; not verified.",
+      "geography": "New York; national mail order"
+    },
+    {
+      "id": "SRC-EDG-022",
+      "authorOrInstitution": "Henderson-Ames Co., Kalamazoo, Michigan",
+      "title": "I.O.O.F. Costumes and Regalia, Catalog No. Five",
+      "publicationDate": "1910",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/IOOFCatalogNumberFive",
+      "summary": "Fraternal regalia catalog. P. 58 'Grecian and Roman Swords' for degree work: short swords Nos. 2373-2386 from $1.95; a 'Combat Sword' No. 2388 with basket guard 'for combat purposes' in degree work; long swords Nos. 2390-2392. 'All prices in this catalog are net.'",
+      "reliability": "Primary catalog; good for type and approximate price.",
+      "limitations": "Date about 1910 (not printed on pages seen); parts of several prices cut off on the scan.",
+      "locator": "p. 58 (leaf n62)",
+      "publicationDateNote": "Circa 1910; undated on the pages seen.",
+      "geography": "Kalamazoo, Michigan; national"
+    },
+    {
+      "id": "SRC-EDG-023",
+      "authorOrInstitution": "Grand Encampment of Knights Templar of the United States",
+      "title": "Constitution and Statutes of the Grand Encampment, as amended at the 31st Triennial Conclave, Chicago, 1910",
+      "publicationDate": "1911",
+      "sourceType": "primary-manual",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/constitutionstat00knig",
+      "summary": "S. 302: each Grand Commandery prescribes the uniform; s. 305: uniform as prescribed in 1862; s. 306 (p. 66): the uniform for companions of the Red Cross includes a sword. Ritual and drill wording refers to sword commands.",
+      "reliability": "Primary governing document of the order; high for rules.",
+      "limitations": "Illinois printing of 1911; 1927 amendments not read.",
+      "locator": "ss. 302-306, p. 66",
+      "geography": "United States; Illinois printing"
+    },
+    {
+      "id": "SRC-EDG-024",
+      "authorOrInstitution": "Chicago Daily Tribune",
+      "title": "'Templars tread...' report of the 69th annual conclave parade",
+      "publicationDate": "1925-09-30",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1925-09-30_84_234",
+      "summary": "Between 10,000 and 12,000 Knights Templar of 84 Illinois commanderies, in 'white plumed lines', paraded through the Loop with twenty bands, the first State Street march in fifteen years, with drill contests in the Grant Park stadium.",
+      "reliability": "Primary local report.",
+      "limitations": "OCR excerpt; swords are not mentioned in the OCR text read.",
+      "locator": "p. 17 and back page",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-025",
+      "authorOrInstitution": "Chicago Daily Tribune",
+      "title": "'Illini, Maroons split fencing and gym meet'",
+      "publicationDate": "1925-03-05",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1925-03-05_84_55",
+      "summary": "Illinois beat the University of Chicago in fencing at Urbana while Chicago won the gymnastics; shows both universities fielding fencing teams.",
+      "reliability": "Primary sports report.",
+      "limitations": "OCR excerpt.",
+      "geography": "Chicago; Urbana"
+    },
+    {
+      "id": "SRC-EDG-026",
+      "authorOrInstitution": "Chicago Daily Tribune ('A Friend in Need', Sally Joy Brown)",
+      "title": "Request for fencing foils and masks",
+      "publicationDate": "1926-04-05",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1926-04-05_85_81",
+      "summary": "A reader asks for 'an old pair of fencing foils and masks' for two boys who had 'recently become fencing enthusiasts'.",
+      "reliability": "Primary; charitable exchange column.",
+      "limitations": "OCR excerpt.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-027",
+      "authorOrInstitution": "Chicago Daily Tribune ('A Friend in Need', Sally Joy Brown)",
+      "title": "'Treasures for a Boy'",
+      "publicationDate": "1927-07-16",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-07-16_86_169",
+      "summary": "A donor offers 'a fine sword, fencing foils, bayonets, canteen, and a number of other things which a real boy would like to have in his room'; the columnist calls such boys 'twentieth century knights'.",
+      "reliability": "Primary; shows household souvenirs passing between Chicago families.",
+      "limitations": "OCR excerpt; the sword is not described further.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-028",
+      "authorOrInstitution": "Chicago Daily Tribune",
+      "title": "Report of weapons found at a union office (revolvers, iron bars, brass knuckles and blackjacks)",
+      "publicationDate": "1925-08-13",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1925-08-13_84_193",
+      "summary": "Police reported finding revolvers, iron bars, and brass knuckles and blackjacks wrapped in old newspapers in the offices of a union.",
+      "reliability": "Primary news report of a police claim; the police account is not independently tested.",
+      "limitations": "OCR excerpt from a front-page column; the union is not named in this record. The report is one side of a labor dispute.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-029",
+      "authorOrInstitution": "Chicago Daily Tribune",
+      "title": "Convention disorder report: 'one improvised slungshot was taken'",
+      "publicationDate": "1927-03-16",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-03-16_86_64",
+      "summary": "Report of a contentious political meeting at which police took one improvised slungshot.",
+      "reliability": "Primary news report.",
+      "limitations": "OCR excerpt; context only partly read.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-030",
+      "authorOrInstitution": "Chicago Daily Tribune",
+      "title": "'Knife robs...' (stiletto robbery)",
+      "publicationDate": "1927-07-02",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-07-02_86_157",
+      "summary": "Short item: a man threatening a woman with a stiletto robbed her.",
+      "reliability": "Primary news report.",
+      "limitations": "OCR excerpt; place (possibly Aurora) only partly legible.",
+      "geography": "Chicago area"
+    },
+    {
+      "id": "SRC-EDG-031",
+      "authorOrInstitution": "Chicago Daily Tribune",
+      "title": "Gang profile and 'Stabbed with ice pick' item",
+      "publicationDate": "1926-08-12",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1926-08-12_85_193",
+      "summary": "A gang profile says one bootlegger would go out 'piercing automobile tires' with an ice pick over trifles. A separate item: a West Madison Street dry-goods merchant was stabbed with an ice pick while grappling with a burglar in his home.",
+      "reliability": "Primary news reports.",
+      "limitations": "OCR excerpts.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-032",
+      "authorOrInstitution": "Chicago Daily Tribune",
+      "title": "Theater listings including the film 'Brass Knuckles' (1927)",
+      "publicationDate": "1927-12-31",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-12-31_86_313",
+      "summary": "Neighborhood theater listings show the Warner Bros. film 'Brass Knuckles' playing in Chicago.",
+      "reliability": "Primary listing.",
+      "limitations": "OCR excerpt; shows the term in popular culture, not the object.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-033",
+      "authorOrInstitution": "The Metropolitan Museum of Art",
+      "title": "Sword cane, c. 1650, German (Munich) hilt with Spanish blade, accession 04.3.42 (object 25068)",
+      "publicationDate": null,
+      "sourceType": "museum-record",
+      "accessLevel": "catalog-record-only",
+      "accessed": "2026-12-04",
+      "url": "https://www.metmuseum.org/art/collection/search/25068",
+      "summary": "Museum catalog record of a 17th-century sword cane (length 128.3 cm), probably made for Don Juan José of Austria. The Met also holds 18th-19th-century sword canes from South and Southeast Asia (catalog records only).",
+      "reliability": "Museum record; high for the object, irrelevant to 1927 retail.",
+      "limitations": "Catalog record only; shows that sword canes are an old and elite form, not their 1927 availability.",
+      "geography": "Museum collection (New York)"
+    },
+    {
+      "id": "SRC-EDG-034",
+      "authorOrInstitution": "Walpole Galleries, New York",
+      "title": "Auction catalog listing 'Swords and Sword-Canes' (1921)",
+      "publicationDate": "1921",
+      "sourceType": "primary-catalog",
+      "accessLevel": "search-result-only",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/unset00walp_94",
+      "summary": "Search-result title and snippet only: a 1921 New York sale grouping swords and sword-canes.",
+      "reliability": "Unknown.",
+      "limitations": "Not read; lead only.",
+      "geography": "New York"
+    },
+    {
+      "id": "SRC-EDG-035",
+      "authorOrInstitution": "Anderson Galleries, New York",
+      "title": "Firearms and edged weapons auction catalog (1922), listing 'Freak Cane, Sword Canes'",
+      "publicationDate": "1922",
+      "sourceType": "primary-catalog",
+      "accessLevel": "search-result-only",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/firearmsedgedwea00ande",
+      "summary": "Search-result snippet only.",
+      "reliability": "Unknown.",
+      "limitations": "Not read; lead only.",
+      "geography": "New York"
+    },
+    {
+      "id": "SRC-EDG-036",
+      "authorOrInstitution": "Central Law Journal",
+      "title": "Anecdote of the 69th Regiment trench knife",
+      "publicationDate": "1920-04-23",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/sim_central-law-journal_1920-04-23_90",
+      "summary": "Describes the trench knife as having a 'three-cornered blade and on the hilt indentations like brass knuckles'.",
+      "reliability": "Popular anecdote in a legal periodical; low for facts, useful for period perception.",
+      "limitations": "OCR excerpt.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EDG-037",
+      "authorOrInstitution": "Aevor repository (historical-economics workstream)",
+      "title": "Historical economics: wages, household costs and labor time, Chicago 1927 (research/history/equipment-1927/historical-economics.md)",
+      "publicationDate": "2026-12",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Wage baseline: Illinois male factory wage earners averaged $31.12 a week in August-October 1927 (its SRC-ECO-013, Table 8); union scales and average earnings must not be mixed.",
+      "reliability": "Repository synthesis; depends on its own sources.",
+      "limitations": "Not an original source; use its qualifications.",
+      "archivalId": "research/history/equipment-1927/historical-economics.md",
+      "geography": "Chicago; Illinois"
+    },
+    {
+      "id": "SRC-EDG-038",
+      "authorOrInstitution": "Aevor repository (Great Lakes 1927 research)",
+      "title": "Research pass 05: everyday economics (research/history/great-lakes-1927/research-pass-05-everyday-economics.md)",
+      "publicationDate": "2026-12",
+      "sourceType": "repository-research",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Gives 1926-27 Chicago teamster union weekly scales of $37.50-46 and notes that $1 was about 2.2-2.7% of those scales.",
+      "reliability": "Repository synthesis.",
+      "limitations": "Union scales are full-time contract rates, not average earnings.",
+      "archivalId": "research/history/great-lakes-1927/research-pass-05-everyday-economics.md",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-039",
+      "authorOrInstitution": "State of Illinois, 52nd General Assembly",
+      "title": "Laws of the State of Illinois 1921 (index and Criminal Code titles)",
+      "publicationDate": "1921",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/lawsofstateofill1921illi",
+      "summary": "Searched for any amendment to the 1919 deadly weapons act; none found.",
+      "reliability": "Session laws; high.",
+      "limitations": "Negative search in OCR only.",
+      "geography": "Illinois"
+    },
+    {
+      "id": "SRC-EDG-040",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "People v. Borgeson, 335 Ill. 136, 166 N.E. 451 (1929)",
+      "publicationDate": "1929-04-20",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://hallapproved.com/il/cases/supreme/1929/3418716",
+      "summary": "Statutory history of Illinois deadly-weapons law. The 1925 act (Laws 1925, p. 339) expressly repealed the 1919 act; 's. 1 of each act contains the same provisions', quoted: black-jack, slung-shot, sand-club, sand-bag, metal knuckles, bludgeon banned outright; dagger, dirk, billy, dangerous knife, razor, stiletto unlawful to carry or possess 'with intent to use the same unlawfully against another'. 1925 s. 2-3 limit the dealers' register and the ban on sales to minors and aliens to concealable firearms; s. 4 bans carrying a concealed firearm except by named officers and employments; s. 5 penalty up to $300 and/or a year in jail for ss. 1 and 4; s. 6 felony for certain ex-convicts violating ss. 1 or 4; s. 7 right to keep a firearm at home or business. Notes that s. 4 of the 1881 act (concealed weapons, 'razor as a weapon') had been held void in People v. Horan, 293 Ill. 314, and holds that the 1919 act repealed by implication the concealed-weapons part of Criminal Code s. 56.",
+      "reliability": "Supreme Court opinion; high for the wording it quotes.",
+      "limitations": "Read on a secondary case-law website; the 1925 session laws themselves were not seen. The holding on s. 56 dates from 1929, so the position in 1927 was arguable.",
+      "geography": "Illinois"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EQ-EDG-0001",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pocketknife (folding knife)",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "A folding knife with one to four blades closing into the handle, carried in a trouser or vest pocket, sometimes on a chain. In 1926-27 Ward's Chicago catalog offered about thirty patterns from 35 cents to $2.35 and said that 'with only few exceptions' they were American made. Handles were bone, stag pattern, celluloid or mother-of-pearl with nickel-silver bolsters and brass linings.",
+      "introduction": {
+        "date": "1800",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Two Chicago mail-order catalogs devote a full page each to pocketknives at prices from 35 cents (SRC-EDG-011, SRC-EDG-012). 'Ubiquitous' is an inference from the range and the catalog copy."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "Range, prices, 'American made' statement"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Range and prices, spring 1927"
+        },
+        {
+          "sourceId": "SRC-EDG-014",
+          "locator": "p. 371",
+          "supports": "Remington wholesale range"
+        }
+      ],
+      "unresolvedQuestions": [
+        "What share of Chicago men and boys carried a pocketknife daily?",
+        "Which Chicago hardware and department stores sold cutlery, and at what markup over Ward?"
+      ],
+      "alternativeNames": [
+        "jack-knife",
+        "penknife",
+        "folding knife"
+      ],
+      "periodTerminology": [
+        "pocket knife",
+        "jack knife",
+        "pen knife",
+        "stock knife",
+        "cattle knife",
+        "Barlow"
+      ],
+      "manufacturers": [
+        {
+          "name": "Remington Arms Co., cutlery division",
+          "note": "Official scout, hunter's and fisherman's patterns",
+          "sourceIds": [
+            "SRC-EDG-014",
+            "SRC-EDG-015"
+          ]
+        },
+        {
+          "name": "H. Boker & Co.",
+          "note": "German import sold by Ward",
+          "sourceIds": [
+            "SRC-EDG-011"
+          ]
+        },
+        {
+          "name": "Marble Arms & Mfg. Co.",
+          "note": "Sheath knives rather than pocketknives",
+          "sourceIds": [
+            "SRC-EDG-013"
+          ]
+        }
+      ],
+      "materials": [
+        "carbon steel blades",
+        "stainless steel (from the mid-1920s in Ward)",
+        "bone, stag-pattern, celluloid or mother-of-pearl handles",
+        "nickel-silver bolsters",
+        "brass linings"
+      ],
+      "typicalOwners": [
+        "working men",
+        "farmers and stockmen",
+        "clerks and office men (pen knives)",
+        "boys and Boy Scouts"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store",
+        "import",
+        "inherited"
+      ],
+      "legalConsiderations": "An ordinary pocketknife was lawful to own and carry. Under the 1925 Illinois act a 'dangerous knife' was unlawful only when carried with intent to use it unlawfully against another (SRC-EDG-040). Chicago's 1905 ordinance listed 'knife' among weapons not to be carried concealed (SRC-EDG-003); whether police applied this to ordinary pocketknives is not documented.",
+      "documentedUse": "Whittling, cutting cord, opening parcels, farm and stock work, pruning, sharpening pencils",
+      "misconceptions": [
+        "That ordinary pocketknives were treated as weapons in law: the statutes named daggers, dirks, stilettos, bowie knives and razors, and required unlawful intent for knives."
+      ],
+      "narrativeRelevance": "An everyday object nearly every adult man would have; useful as a tell of trade (stockman's knife, pearl pen knife) rather than as a weapon.",
+      "gameDesignNotes": "Proposal: treat as background competence with no explicit mechanical representation; see game-design-implications/edged-weapons.md.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0002",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Jack knife and Barlow knife",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "Plain one- or two-blade working pocketknives. The Barlow, with a long bolster, was the cheapest knife on Ward's page (35 cents); jack knives ran to 98 cents (Texas Jack). Some were sold with a chain to fasten to a belt or trouser button.",
+      "introduction": {
+        "date": "1800",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed in Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "Barlow 35-42 cents; Texas Jack 98 cents; chain jacks"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Barlow 35-45 cents; jack with 15-in chain 89 cents"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were Barlow knives in Ward's line American or imported (one chain jack is marked imported)?"
+      ],
+      "typicalOwners": [
+        "boys",
+        "laborers",
+        "farm hands"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "narrativeRelevance": "The cheapest knife a boy could buy, at roughly an hour's factory pay or less.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0003",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Stock and cattle knife",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "Three- and four-blade pocketknives (clip, sheepfoot and spey or punch blades) sold for stockmen and farmers; Ward priced them from 85 cents to $2.35, with stainless and pearl versions at the top.",
+      "introduction": {
+        "date": "1880",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "Cattle and stock knives 87 cents to $2.35"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Cattle knives 85 cents to $1.48"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How common were stock knives among Chicago stockyard workers as distinct from farmers?"
+      ],
+      "occupationalAssociations": [
+        "stockmen",
+        "farmers",
+        "stockyard trades (inferred)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0004",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pen knife and pearl-handled pocketknife",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "Small, slim folding knives with pearl or fancy handles, carried in a vest pocket by office men and on watch chains; Ward's pearl pen knives cost $1.10-1.85.",
+      "introduction": {
+        "date": "1800",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "Pearl pen knife $1.52; fancy pearl $1.67-1.85"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Pen 46F3155 $1.10; pearl pen $1.58"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were watch-chain knives sold by Chicago jewelers?"
+      ],
+      "typicalOwners": [
+        "clerks",
+        "businessmen",
+        "professional men"
+      ],
+      "socialAssociations": "respectability; a gentleman's small tool rather than a working knife",
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0005",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Scout and utility multi-blade pocketknife",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "A pocketknife combining a spear blade with a screwdriver/bottle opener, punch and can opener. Ward sold a 'Handy Scout Knife' at $1.65 (fall 1926) and a stainless 'Scout' knife at $1.69 (spring 1927), and a larger tool knife at $1.95-1.98.",
+      "introduction": {
+        "date": "1910",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "Handy Scout Knife 46E3161 $1.65; tool knife $1.95"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Scout knife 46F3161 $1.69 with listed implements"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago troops buy through local outfitters or by mail?"
+      ],
+      "typicalOwners": [
+        "Boy Scouts",
+        "campers",
+        "handymen"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "gameDesignNotes": "Proposal: a camp and repair tool; no explicit mechanical representation.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0006",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Official Boy Scout knife (Remington, Ulster and others)",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "A scout-pattern pocketknife sold under the Boy Scouts of America's official designation. Remington advertised its 'Official Knife, Boy Scouts of America' in Boys' Life through 1927, with a big blade, punch, screwdriver, bottle and can opener; in March 1928 its RS 3333 cost $1.50 postpaid. Ulster advertised an 'Official Boy Scout Knife' in November 1927. Remington sold it to the hardware trade at $21.00 a dozen.",
+      "introduction": {
+        "date": "1923",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National advertising in the BSA magazine (SRC-EDG-015, SRC-EDG-016, SRC-EDG-017); Chicago supply is inferred from national mail order and the hardware trade."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-015",
+          "locator": "advertisement",
+          "supports": "Official Knife, Boy Scouts of America; implements"
+        },
+        {
+          "sourceId": "SRC-EDG-016",
+          "locator": "Dec. and Nov. advertisements",
+          "supports": "Endorsement claims; Ulster official knife"
+        },
+        {
+          "sourceId": "SRC-EDG-017",
+          "locator": "Remington advertisement",
+          "supports": "RS 3333 price $1.50 postpaid"
+        },
+        {
+          "sourceId": "SRC-EDG-014",
+          "locator": "p. 371",
+          "supports": "Wholesale $21.00 a dozen"
+        }
+      ],
+      "unresolvedQuestions": [
+        "When was the official designation first granted to Remington and to Ulster?",
+        "Which Chicago stores sold official scout equipment in 1927?"
+      ],
+      "manufacturers": [
+        {
+          "name": "Remington Arms Co.",
+          "note": "RS 3333 and smaller RS 4233",
+          "sourceIds": [
+            "SRC-EDG-017"
+          ]
+        },
+        {
+          "name": "Ulster Knife Co.",
+          "note": "Advertised as official, Nov. 1927",
+          "sourceIds": [
+            "SRC-EDG-016"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "Boy Scouts"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "culturalConsiderations": "Boys' Life advised that the scout knife was 'undoubtedly better for the average boy' than a hunting knife (SRC-EDG-015).",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0007",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Stainless-steel pocketknife",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "Pocketknives with rustless (stainless) steel blades, offered by Ward in 1926-27 and 1927 at a premium of roughly 40-60 cents over the same pattern in carbon steel.",
+      "introduction": {
+        "date": "1924",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1926-27 and 1927 list stainless versions (SRC-EDG-011, SRC-EDG-012)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "Stainless cattle $1.67 vs $1.10; stainless stock $1.55"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Stainless jack 82 cents; stainless cattle $1.42-1.48"
+        }
+      ],
+      "unresolvedQuestions": [
+        "When did stainless pocketknives first appear in Ward's catalog?"
+      ],
+      "anachronismWarnings": [
+        "Introduction date is circa and inferred; the novelty of stainless cutlery in the early 1920s needs a source."
+      ],
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0008",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Imported German pocketknife (H. Boker & Co. premium punch knife)",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "Ward stressed that most of its knives were American made but sold an H. Boker & Co. (Germany) premium punch knife at $1.98, among its dearest patterns; its razors also included German (Boker, Henckels) and Sheffield (Wade & Butcher, Wostenholm) makes.",
+      "introduction": {
+        "date": "1926",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "pp. 423, 425",
+          "supports": "Boker knife $1.98; German and Sheffield razors"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Boker Premium Punch 46F3124 $1.98"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How large was the share of imported cutlery in Chicago retail in 1927?"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "import"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0009",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Trade pocketknives: pruning and castrating knives",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "Specialised farm pocketknives: a hooked pruning knife (59 cents) and a castrating knife (58-59 cents) in Ward's pocketknife page.",
+      "introduction": {
+        "date": "1880",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "Pruning 59 cents; castrating 59 cents"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Pruning 59 cents; castrating 58 cents"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None for the city; these are farm tools."
+      ],
+      "occupationalAssociations": [
+        "fruit growers",
+        "gardeners",
+        "stock farmers"
+      ],
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0010",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Utility knife taking safety-razor blades",
+      "category": "edged-weapons",
+      "subcategory": "pocketknives",
+      "description": "A small holder that used a safety-razor blade as its cutting edge, sold for 45 cents among Ward's pocketknives in both 1926-27 and 1927; a cheap tool for cutting paper, cloth and cord.",
+      "introduction": {
+        "date": "1926",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "46E3143 45 cents"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "46F3143 45 cents"
+        }
+      ],
+      "unresolvedQuestions": [
+        "What was it called in the trade, and who made it?"
+      ],
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "anachronismWarnings": [
+        "Not the modern retractable utility knife with snap-off or trapezoid blades."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0011",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Hunting and sheath knife (fixed blade)",
+      "category": "edged-weapons",
+      "subcategory": "hunting-and-sheath-knives",
+      "description": "A fixed-blade knife of about 4 to 8 inches carried in a leather belt sheath, sold for hunting, fishing and camping. Ward advertised 'Dependable Hunting Knives' and Marble's sold a range from the Woodcraft to the 10-inch Trailmaker. The federal 10 per cent excise on hunting and bowie knives (1918-24) had been repealed by 1927.",
+      "introduction": {
+        "date": "1880",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1926-27 and 1927 (SRC-EDG-011, SRC-EDG-012); maker's catalog 1928 (SRC-EDG-013)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "Hunting knives $1.55-3.15"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Hunting knives $1.98-3.25"
+        },
+        {
+          "sourceId": "SRC-EDG-013",
+          "locator": "p. 8",
+          "supports": "Marble's line and list prices"
+        },
+        {
+          "sourceId": "SRC-EDG-005",
+          "locator": "s. 900(8)",
+          "supports": "10 per cent excise to 1924"
+        },
+        {
+          "sourceId": "SRC-EDG-007",
+          "locator": null,
+          "supports": "Excise repealed 1924"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How did Chicago police treat a sheath knife worn in the city outside a hunting context?"
+      ],
+      "typicalOwners": [
+        "hunters",
+        "fishermen",
+        "campers",
+        "Boy Scouts",
+        "trappers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "retail-store"
+      ],
+      "legalConsiderations": "Illinois deadly weapons act of 1925 (in force July 1925), s. 1 as quoted in People v. Borgeson: carrying or possessing a dagger, dirk, billy, dangerous knife, razor or stiletto is unlawful only 'with intent to use the same unlawfully against another' (SRC-EDG-040). Chicago's 1905 code banned carrying a knife, dirk, dagger, bowie knife or razor concealed (s. 2454); its 1927 status is unverified (SRC-EDG-003).",
+      "environmentalLimitations": "A belt sheath on a city street was out of place; in the woods, normal (inference from catalog framing).",
+      "socialAssociations": "outdoor sport; respectable in camp, suspicious if worn concealed in the city (inference)",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0012",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Marble's Ideal hunting knife",
+      "category": "edged-weapons",
+      "subcategory": "hunting-and-sheath-knives",
+      "description": "The Gladstone, Michigan maker's flagship fixed-blade hunting knife, in 4 1/4- to 8-inch blade lengths with leather or stag handles. Ward sold 'Genuine Marble Hunting Knives' at $2.25-3.25 in spring 1927; Marble's own 1928 list was $2.50-3.50 (leather) and $3.25-4.25 (stag). Marble's warned that imitations were marked 'Marble Pattern'.",
+      "introduction": {
+        "date": "1900",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Chicago's Ward (SRC-EDG-011, SRC-EDG-012) and by the maker (SRC-EDG-013)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "$2.20-3.15, fall 1926"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "$2.25-3.25, spring 1927, 'Recognized by hunters and sportsmen everywhere'"
+        },
+        {
+          "sourceId": "SRC-EDG-013",
+          "locator": "p. 8",
+          "supports": "List prices; imitation warning"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Introduction date of the Ideal pattern needs a source."
+      ],
+      "manufacturers": [
+        {
+          "name": "Marble Arms & Manufacturing Co., Gladstone, Michigan",
+          "note": null,
+          "sourceIds": [
+            "SRC-EDG-013"
+          ]
+        }
+      ],
+      "materials": [
+        "carbon steel blade",
+        "stacked leather or stag handle",
+        "leather sheath"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "retail-store"
+      ],
+      "misconceptions": [
+        "Knives marked 'Marble Pattern' were imitations, per the maker."
+      ],
+      "anachronismWarnings": [
+        "Introduction date given as circa 1900 is an estimate."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0013",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Marble's Woodcraft knife",
+      "category": "edged-weapons",
+      "subcategory": "hunting-and-sheath-knives",
+      "description": "A short (about 4 1/2-inch) general-purpose sheath knife with a leather handle, sold by Ward at $1.98 in both 1926-27 and 1927; Marble's 1928 list price was $2.25 (leather) or $3.00 (stag), and the maker said 'Thousands of Boy Scouts own these knives'.",
+      "introduction": {
+        "date": "1915",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward (SRC-EDG-011, SRC-EDG-012); maker (SRC-EDG-013)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "$1.98 with genuine leather sheath"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "$1.98"
+        },
+        {
+          "sourceId": "SRC-EDG-013",
+          "locator": "Woodcraft listing",
+          "supports": "List $2.25/$3.00; Boy Scouts claim"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Introduction date needs a source."
+      ],
+      "typicalOwners": [
+        "Boy Scouts",
+        "campers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0014",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Marble's Expert and Trailmaker knives",
+      "category": "edged-weapons",
+      "subcategory": "hunting-and-sheath-knives",
+      "description": "Larger Marble's sheath knives in the 1928 maker's catalog: the Expert ($2.50) and the 10-inch-bladed Trailmaker ($5.50), a heavy woods and camp knife.",
+      "introduction": {
+        "date": null,
+        "note": "First seen in the 1928 catalog; earlier introduction not established"
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Maker's 1928 catalog only (SRC-EDG-013); not in Ward's 1927 pages read."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-013",
+          "locator": "catalog listings (OCR)",
+          "supports": "Expert $2.50; Trailmaker $5.50"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were these in Marble's 1927 catalog? The 1928 catalog is the earliest read.",
+        "Did any Chicago sporting-goods store stock them?"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0015",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "'Fly-Lock' automatic-opening hunting knife (Ward 46F3149)",
+      "category": "edged-weapons",
+      "subcategory": "hunting-and-sheath-knives",
+      "description": "A folding stainless hunter's or fisherman's knife, 5 inches long with a 3 5/8-inch saw-backed blade and stag-pattern handle, sold by Ward in spring 1927 for $2.28. The catalog says a knurled sliding button 'releases blade which flies open and automatically locks'. It shows that automatic-opening knives were sold openly by a Chicago mail-order house in 1927. Such a knife would fall within the 1958 federal definition of a switchblade, which did not exist in 1927.",
+      "introduction": {
+        "date": "1927-03",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed in Ward's spring and summer 1927 catalog (SRC-EDG-012)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 320",
+          "supports": "Description and $2.28 price"
+        },
+        {
+          "sourceId": "SRC-EDG-010",
+          "locator": null,
+          "supports": "Later federal definition, for comparison only"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Who made it, and under what name was it sold elsewhere?",
+        "Was it in the fall 1927 catalog?",
+        "Did any Illinois or Chicago law of 1927 address automatic-opening knives as such? None found."
+      ],
+      "alternativeNames": [
+        "automatic knife",
+        "spring knife (period usage unverified)"
+      ],
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "legalConsiderations": "No Illinois or Chicago provision read names automatic or spring-opening knives. As a knife it fell under the intent clause of the 1925 act (SRC-EDG-040) and, if carried concealed in the city, the 1905 ordinance (SRC-EDG-003, 1927 status unverified). The federal Switchblade Knife Act is of 1958 (SRC-EDG-010).",
+      "misconceptions": [
+        "That switchblades were a postwar invention or were banned in 1927: an automatic-opening knife was a catalog item in Chicago in 1927."
+      ],
+      "anachronismWarnings": [
+        "Do not apply 1958 federal switchblade law or 1950s moral panic to 1927.",
+        "Do not describe it with modern 'tactical' styling, pocket clips or black finishes."
+      ],
+      "narrativeRelevance": "An unusual but ordinary catalog gadget; it carried no special legal stigma in 1927 on the evidence read.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0016",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Lock-blade folding hunting knife",
+      "category": "edged-weapons",
+      "subcategory": "hunting-and-sheath-knives",
+      "description": "A folding hunting knife whose blade locks open, sold by Ward in fall 1926 at $1.55.",
+      "introduction": {
+        "date": "1926",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1926-27 (SRC-EDG-011)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 425",
+          "supports": "46E3125 $1.55"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Maker unknown."
+      ],
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0017",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "comparative",
+      "canonicalName": "'Switchblade knife' as a federally restricted category (1958 Act)",
+      "category": "edged-weapons",
+      "subcategory": "hunting-and-sheath-knives",
+      "description": "Comparative record. The legal category 'switchblade knife' (15 U.S.C. 1241: a knife opening automatically by a button in the handle, or by inertia or gravity) and its interstate restrictions date from the Act of 12 August 1958. Automatic-opening knives themselves existed in 1927 (EQ-EDG-0015); this record exists to stop the later law and its associations being read back.",
+      "introduction": {
+        "date": "1958-08-12",
+        "note": "Pub. L. 85-623, 72 Stat. 562"
+      },
+      "availability": {
+        "classification": "anachronistic",
+        "existedIn1927": "no",
+        "chicagoAvailability": "not-available",
+        "basis": "The statute dates from 1958 (SRC-EDG-010)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-010",
+          "locator": "15 U.S.C. 1241",
+          "supports": "Definition and date"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which states restricted automatic knives before 1958, and when?"
+      ],
+      "anachronismWarnings": [
+        "No federal knife law of this kind in 1927; Illinois law in 1927 did not name automatic knives on the evidence read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0018",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "U.S. trench knife, Model 1917 and 1918 (triangular blade, knuckle guard)",
+      "category": "edged-weapons",
+      "subcategory": "military-knives-and-bayonets",
+      "description": "An American First World War trench knife with a triangular 9-inch blade, a walnut grip and, in the 1918 version, a studded knuckle guard. Landers, Frary & Clark made 113,000 and Oneida Community 10,000. In June 1920 a Philadelphia dealer advertised 'new Trench Knives... still in the original packing' bought from the government for $1.00 prepaid, suggesting it 'should hang in your den'.",
+      "introduction": {
+        "date": "1917",
+        "note": null
+      },
+      "availability": {
+        "classification": "obsolete-but-surviving",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Government surplus sold nationally by mail in 1920 (SRC-EDG-019); production figures (SRC-EDG-018). Presence in Chicago homes is inferred from veterans and national mail order."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-018",
+          "locator": "pp. 292-295",
+          "supports": "Design and production"
+        },
+        {
+          "sourceId": "SRC-EDG-019",
+          "locator": "p. 22",
+          "supports": "Surplus sale at $1.00, den souvenir framing"
+        },
+        {
+          "sourceId": "SRC-EDG-036",
+          "locator": null,
+          "supports": "Period perception of the knuckle hilt"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago surplus or army-navy stores sell trench knives in 1927?",
+        "How did police treat a knuckle-guarded trench knife under the knuckles ban?"
+      ],
+      "productionPeriod": {
+        "start": "1917",
+        "end": "1918",
+        "note": "Wartime contracts; production ended with the armistice."
+      },
+      "manufacturers": [
+        {
+          "name": "Landers, Frary & Clark",
+          "note": "113,000",
+          "sourceIds": [
+            "SRC-EDG-018"
+          ]
+        },
+        {
+          "name": "Oneida Community",
+          "note": "10,000",
+          "sourceIds": [
+            "SRC-EDG-018"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "military-surplus",
+        "mail-order",
+        "inherited",
+        "secondhand"
+      ],
+      "typicalOwners": [
+        "veterans",
+        "souvenir collectors",
+        "boys given war relics"
+      ],
+      "legalConsiderations": "The knuckle guard raises an unresolved question under the per se ban on 'metal knuckles' in s. 1 of the 1925 Illinois act (SRC-EDG-040); no case or police practice read. As a dagger it fell under the intent clause.",
+      "culturalConsiderations": "A war souvenir hung on a wall or kept in a trunk; veterans' memory and the Legion press framed it as a relic.",
+      "misconceptions": [
+        "That the trench knife was a gangster's standard weapon: the evidence read shows it as a souvenir and surplus curiosity."
+      ],
+      "anachronismWarnings": [
+        "Not the 1943 M3 trench knife or the 1942 USMC fighting knife; both are later."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0019",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "U.S. Mark I trench knife (1918)",
+      "category": "edged-weapons",
+      "subcategory": "military-knives-and-bayonets",
+      "description": "The flat-bladed trench knife adopted after AEF tests in June 1918, with a cast bronze knuckle-bow handle and metal scabbard. Orders of over 1.2 million were cut to 119,424 after the armistice. A New York auction of 1924 described one as 'New; rare, but few were made'.",
+      "introduction": {
+        "date": "1918",
+        "note": null
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Limited production (SRC-EDG-018); treated as rare by a 1924 auction catalog (SRC-EDG-020)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-018",
+          "locator": "pp. 294-295",
+          "supports": "Adoption, design, production cut"
+        },
+        {
+          "sourceId": "SRC-EDG-020",
+          "locator": "lot description",
+          "supports": "'Knuckle Knife Dagger... rare, but few were made'"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many Mark I knives reached the surplus market?"
+      ],
+      "productionPeriod": {
+        "start": "1918",
+        "end": "1919",
+        "note": "Contract reduced after the armistice."
+      },
+      "acquisitionChannels": [
+        "military-surplus",
+        "specialist-dealer",
+        "inherited"
+      ],
+      "legalConsiderations": "As EQ-EDG-0018: knuckle bow plus dagger blade; legal treatment in Illinois unresolved.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0020",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "U.S. military bayonets as surplus and souvenirs (M1905 and M1917)",
+      "category": "edged-weapons",
+      "subcategory": "military-knives-and-bayonets",
+      "description": "Rifle bayonets from the First World War: Remington and Winchester delivered nearly two million M1917 bayonets and the arsenals about 384,000 M1905 bayonets, with about 3.5 million scabbards. After the war they turned up as souvenirs; in 1927 a Chicago donor offered 'a fine sword, fencing foils, bayonets, canteen' for a boy's room.",
+      "introduction": {
+        "date": "1905",
+        "note": null
+      },
+      "availability": {
+        "classification": "obsolete-but-surviving",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago household example (SRC-EDG-027); production scale (SRC-EDG-018)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-018",
+          "locator": "pp. 292-293",
+          "supports": "Production numbers"
+        },
+        {
+          "sourceId": "SRC-EDG-027",
+          "locator": null,
+          "supports": "Bayonets offered as boys' room souvenirs in Chicago, 1927"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Surplus bayonet prices in 1926-28 (Bannerman 1927 pages with bayonets not seen)."
+      ],
+      "acquisitionChannels": [
+        "military-surplus",
+        "inherited",
+        "secondhand"
+      ],
+      "typicalOwners": [
+        "veterans",
+        "boys",
+        "collectors"
+      ],
+      "culturalConsiderations": "Household war relic rather than a carried weapon.",
+      "anachronismWarnings": [
+        "Not the later M1 or knife-bayonets of the Second World War."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0021",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Foreign war-souvenir bayonets and trench daggers",
+      "category": "edged-weapons",
+      "subcategory": "military-knives-and-bayonets",
+      "description": "German and other foreign bayonets and trench daggers brought home by soldiers or sold by dealers; a German trench bayonet-dagger appears in a 1924 New York auction.",
+      "introduction": {
+        "date": "1914",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "antique-or-collectible",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Collector market evidence only (SRC-EDG-020)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-020",
+          "locator": "lot list",
+          "supports": "German trench bayonet-dagger"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Any Chicago evidence of foreign souvenir blades in homes or pawnshops?"
+      ],
+      "acquisitionChannels": [
+        "inherited",
+        "specialist-dealer",
+        "pawnshop"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0022",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Dagger, dirk and stiletto",
+      "category": "edged-weapons",
+      "subcategory": "daggers-and-fighting-knives",
+      "description": "Double- or single-edged pointed knives made for fighting rather than work. In 1927 these were legal categories as much as objects: named in Chicago's 1905 concealed-weapons ordinance, in the 1919 and 1925 Illinois acts (unlawful to carry or possess with intent to use unlawfully), and taxed at 100 per cent of the maker's price by the federal excise of 1918-24, which a trade journal called 'prohibitory'. A Chicago-area robbery with a stiletto was reported in July 1927.",
+      "introduction": {
+        "date": "1800",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Named in law (SRC-EDG-003, SRC-EDG-040); none in the Ward pages read; one Chicago-area stiletto robbery (SRC-EDG-030); collector market (SRC-EDG-020). 'Uncommon' is an inference."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-040",
+          "locator": "statutory history",
+          "supports": "1925 s. 1 intent clause"
+        },
+        {
+          "sourceId": "SRC-EDG-003",
+          "locator": "s. 2454",
+          "supports": "Concealed carry banned in Chicago, 1905"
+        },
+        {
+          "sourceId": "SRC-EDG-005",
+          "locator": "s. 900(9)",
+          "supports": "100 per cent excise"
+        },
+        {
+          "sourceId": "SRC-EDG-030",
+          "locator": null,
+          "supports": "Stiletto robbery 1927"
+        },
+        {
+          "sourceId": "SRC-EDG-020",
+          "locator": null,
+          "supports": "Daggers in a 1924 auction"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did the 1918-24 excise in fact suppress retail sale of daggers?",
+        "Were daggers sold in Chicago in 1927 by any retailer?"
+      ],
+      "legalConsiderations": "Carrying or possessing a dagger, dirk or stiletto 'with intent to use the same unlawfully against another' was unlawful (1925 act s. 1, SRC-EDG-040). Concealed carry in Chicago was banned by the 1905 ordinance (SRC-EDG-003; 1927 status unverified). Federal 100 per cent excise until July 1924; none in 1927 (SRC-EDG-005, SRC-EDG-007).",
+      "misconceptions": [
+        "That the federal government taxed or banned daggers in 1927: the excise ended in 1924."
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "inherited",
+        "secondhand",
+        "unknown"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0023",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Bowie knife",
+      "category": "edged-weapons",
+      "subcategory": "daggers-and-fighting-knives",
+      "description": "A large clip-point fixed-blade knife of the nineteenth century, named in Chicago's 1905 ordinance and the 1919 Illinois ban on sales to minors (dropped from the 1925 act, which limited that ban to firearms). By 1927 it was mostly an antique or a name for a large hunting knife; bowie knives appear in a 1924 New York auction. Hunting and bowie knives bore a 10 per cent federal excise until 1924.",
+      "introduction": {
+        "date": "1830",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Collector evidence (SRC-EDG-020); statutes (SRC-EDG-003, SRC-EDG-002, SRC-EDG-040); not named in Ward's pages."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-003",
+          "locator": "s. 2454, s. 2461",
+          "supports": "Named in Chicago code"
+        },
+        {
+          "sourceId": "SRC-EDG-002",
+          "locator": "s. 2",
+          "supports": "Minors clause, 1919"
+        },
+        {
+          "sourceId": "SRC-EDG-040",
+          "locator": null,
+          "supports": "1925 minors ban limited to firearms"
+        },
+        {
+          "sourceId": "SRC-EDG-005",
+          "locator": "s. 900(8)",
+          "supports": "10 per cent excise"
+        },
+        {
+          "sourceId": "SRC-EDG-020",
+          "locator": null,
+          "supports": "Bowie knives at auction 1924"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did retailers still use the name 'bowie' for hunting knives in 1927?"
+      ],
+      "acquisitionChannels": [
+        "inherited",
+        "specialist-dealer",
+        "secondhand"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0024",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Straight razor as a weapon (legal and popular aspects)",
+      "category": "edged-weapons",
+      "subcategory": "razors",
+      "description": "The open razor was an ordinary shaving tool (recorded by personal-possessions as EQ-PER-0030); this record covers it as a weapon in law and imagination. Illinois law named the razor explicitly: the 1881 act punished carrying 'razor as a weapon' (s. 4, held void in 1920); the 1919 and 1925 acts made it unlawful to carry or possess a razor with intent to use it unlawfully against another; Chicago's 1905 ordinance listed the razor among weapons not to be carried concealed. Ward sold straight razors from $1.15 to $5.25 in 1926-27.",
+      "introduction": {
+        "date": "1800",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "As an object, sold by Ward (SRC-EDG-011); its weapon status is set by law (SRC-EDG-040, SRC-EDG-003)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "p. 423",
+          "supports": "Razor prices and makes"
+        },
+        {
+          "sourceId": "SRC-EDG-001",
+          "locator": "s. 4 (1881)",
+          "supports": "'razor as a weapon'"
+        },
+        {
+          "sourceId": "SRC-EDG-040",
+          "locator": null,
+          "supports": "1925 intent clause; Horan voiding 1881 s. 4"
+        },
+        {
+          "sourceId": "SRC-EDG-003",
+          "locator": "s. 2454",
+          "supports": "Razor in Chicago concealed-weapons list"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How often did Chicago police charge razor carrying in 1925-27, and against whom?",
+        "How far was the safety razor replacing the straight razor for home shaving by 1927?"
+      ],
+      "manufacturers": [
+        {
+          "name": "Wade & Butcher (Sheffield)",
+          "note": "$2.10-3.95 at Ward",
+          "sourceIds": [
+            "SRC-EDG-011"
+          ]
+        },
+        {
+          "name": "George Wostenholm (Sheffield)",
+          "note": "$4.50-5.25",
+          "sourceIds": [
+            "SRC-EDG-011"
+          ]
+        },
+        {
+          "name": "H. Boker & Co.; J. A. Henckels (Germany)",
+          "note": "German razors at Ward; one Boker model carried an ethnic slur as its brand name and is not named here",
+          "sourceIds": [
+            "SRC-EDG-011"
+          ]
+        }
+      ],
+      "legalConsiderations": "Lawful to own and carry for shaving; unlawful with intent to use against another (1925 act s. 1). Concealed carry in Chicago listed in the 1905 code (1927 status unverified).",
+      "culturalConsiderations": "The 'razor-wielding' figure was a racist stereotype of Black men in period popular culture. Aevor must not reproduce it. The Crime Survey's homicide tables, which show stabbing and cutting as a larger share of deaths among Black victims, are victim data shaped by segregation and policing, not evidence for the stereotype.",
+      "misconceptions": [
+        "That razor violence was characteristic of any racial group: a stereotype, not a finding."
+      ],
+      "narrativeRelevance": "A barber's or a man's shaving razor; its weapon role is a legal question of intent.",
+      "gameDesignNotes": "Proposal: no weapon framing by default; treat as grooming equipment.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0025",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Military officer's dress sword and saber",
+      "category": "edged-weapons",
+      "subcategory": "swords-and-sabers",
+      "description": "Swords worn with full-dress uniform by army and navy officers and kept by veterans; a U.S. officer's dress sword appears in a 1924 New York auction and a 'fine sword' was offered to a Chicago boy in 1927. A Marine Corps leather sword frog was listed as surplus at 25 cents in a Bannerman page dated by its uploader to 1927.",
+      "introduction": {
+        "date": "1850",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "obsolete-but-surviving",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago household example (SRC-EDG-027); auction (SRC-EDG-020); surplus accessory (SRC-EDG-021, weak)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-027",
+          "locator": null,
+          "supports": "'a fine sword' offered in Chicago 1927"
+        },
+        {
+          "sourceId": "SRC-EDG-020",
+          "locator": null,
+          "supports": "Officer's dress sword at auction"
+        },
+        {
+          "sourceId": "SRC-EDG-021",
+          "locator": "p. 299",
+          "supports": "USMC sword frog 25 cents (uploader-dated)"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago National Guard or ROTC officers wear swords in 1927 ceremonies?"
+      ],
+      "acquisitionChannels": [
+        "inherited",
+        "military-surplus",
+        "specialist-dealer"
+      ],
+      "culturalConsiderations": "A family relic and mark of service; displayed on walls or kept in closets.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0026",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Antique and inherited edged weapons",
+      "category": "edged-weapons",
+      "subcategory": "swords-and-sabers",
+      "description": "Old swords, sabers, daggers, bowie knives, foreign blades and curiosities held as heirlooms or bought from antique dealers and auctions. New York galleries held edged-weapon sales in 1921, 1922 and 1924; Chicago families passed war swords and bayonets to boys.",
+      "introduction": {
+        "date": "1800",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "antique-or-collectible",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago household evidence (SRC-EDG-027); New York auction catalogs (SRC-EDG-020; SRC-EDG-034 and -035 search results only)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-020",
+          "locator": null,
+          "supports": "1924 sale contents"
+        },
+        {
+          "sourceId": "SRC-EDG-027",
+          "locator": null,
+          "supports": "Chicago household souvenirs"
+        },
+        {
+          "sourceId": "SRC-EDG-034",
+          "locator": null,
+          "supports": "1921 'Swords and Sword-Canes' (lead)"
+        },
+        {
+          "sourceId": "SRC-EDG-035",
+          "locator": null,
+          "supports": "1922 sale (lead)"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were there Chicago auction houses or antique dealers specialising in arms in 1927?"
+      ],
+      "acquisitionChannels": [
+        "inherited",
+        "specialist-dealer",
+        "pawnshop",
+        "secondhand"
+      ],
+      "culturalConsiderations": "Objects from colonised or non-Western cultures in such collections are not to be used as props (ART-ORIG-016).",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0027",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Knights Templar sword (fraternal uniform sword)",
+      "category": "edged-weapons",
+      "subcategory": "fraternal-and-ceremonial-swords",
+      "description": "The sword worn as part of the Masonic Knights Templar uniform. The order's 1910 statutes leave the uniform to each Grand Commandery and include the sword in the prescribed uniform; drills use sword commands. In September 1925 between 10,000 and 12,000 Illinois Templars in 'white plumed lines' paraded through the Loop.",
+      "introduction": {
+        "date": "1862",
+        "note": null
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Uniform rules (SRC-EDG-023) and a large 1925 Chicago parade (SRC-EDG-024); swords are not named in the parade OCR."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-023",
+          "locator": "ss. 302-306",
+          "supports": "Uniform including sword"
+        },
+        {
+          "sourceId": "SRC-EDG-024",
+          "locator": null,
+          "supports": "1925 Loop parade of 10,000-12,000 Templars"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Who supplied Templar swords to Chicago commanderies in 1927, and at what price?"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "inherited"
+      ],
+      "typicalOwners": [
+        "Knights Templar (Masonic) members"
+      ],
+      "culturalConsiderations": "A ceremonial object with fraternal meaning; it is not a weapon in use. No real emblems in art.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0028",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Fraternal degree-work swords (Odd Fellows and similar)",
+      "category": "edged-weapons",
+      "subcategory": "fraternal-and-ceremonial-swords",
+      "description": "Costume swords sold by regalia houses for lodge degree work: Henderson-Ames's Odd Fellows catalog (about 1910) offered 'Grecian and Roman' short swords from $1.95, a basket-guarded 'Combat Sword' for degree combats, and long swords.",
+      "introduction": {
+        "date": "1910",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Regalia catalog of about 1910 (SRC-EDG-022); continuation to 1927 inferred."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-022",
+          "locator": "p. 58",
+          "supports": "Types and prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago regalia houses sell such swords in 1927?"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "institution"
+      ],
+      "typicalOwners": [
+        "lodges (as lodge property)"
+      ],
+      "culturalConsiderations": "Lodge property used in ritual drama; not carried outside.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0029",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Knights of Columbus fourth-degree sword",
+      "category": "edged-weapons",
+      "subcategory": "fraternal-and-ceremonial-swords",
+      "description": "A ceremonial sword carried by Knights of Columbus fourth-degree honor guards. No 1920s source was read in this pass.",
+      "introduction": {
+        "date": null,
+        "note": "Not established in this pass"
+      },
+      "availability": {
+        "classification": "unverified",
+        "existedIn1927": "unknown",
+        "chicagoAvailability": "unknown",
+        "basis": "No source read."
+      },
+      "confidence": "unverified",
+      "citations": [],
+      "unresolvedQuestions": [
+        "Was the fourth-degree sword in use in Chicago in 1927, and who supplied it?"
+      ],
+      "culturalConsiderations": "Catholic fraternal ceremonial object; no emblems in art.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0030",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Machete",
+      "category": "edged-weapons",
+      "subcategory": "occupational-implements",
+      "description": "A long, broad chopping blade for clearing brush and cutting cane. The only evidence read is machetes among lots in a 1924 New York auction; none appeared in Ward's 1926-27 OCR search.",
+      "introduction": {
+        "date": "1800",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Auction lots only (SRC-EDG-020)."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-020",
+          "locator": null,
+          "supports": "Machetes in 1924 auction"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago hardware jobbers stock machetes for export or plantation trade?"
+      ],
+      "acquisitionChannels": [
+        "unknown",
+        "specialist-dealer"
+      ],
+      "environmentalLimitations": "A tool of tropical agriculture and brush clearing; out of place in the city.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0031",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fencing foil, mask and gloves",
+      "category": "edged-weapons",
+      "subcategory": "fencing",
+      "description": "Sport fencing equipment: buttoned steel foils, wire-mesh masks bound in leather, and gloves. The University of Chicago and the University of Illinois fenced against each other in 1925; Chicago readers sought secondhand foils and masks for boys in 1926 and 1927. A 1924 auction set comprised a pair of buttoned steel foils, leather-bound netting masks and chamois gloves.",
+      "introduction": {
+        "date": "1880",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago university teams (SRC-EDG-025) and private demand (SRC-EDG-026, SRC-EDG-027)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-025",
+          "locator": null,
+          "supports": "Chicago and Illinois teams"
+        },
+        {
+          "sourceId": "SRC-EDG-026",
+          "locator": null,
+          "supports": "Request for foils and masks"
+        },
+        {
+          "sourceId": "SRC-EDG-027",
+          "locator": null,
+          "supports": "Foils offered"
+        },
+        {
+          "sourceId": "SRC-EDG-020",
+          "locator": null,
+          "supports": "Components of a fencing set"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which Chicago clubs (e.g. athletic clubs) taught fencing in 1927?",
+        "Retail prices of foils and masks in 1927."
+      ],
+      "alternativeNames": [
+        "foils",
+        "fencing sticks (unverified)"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "institution",
+        "secondhand"
+      ],
+      "typicalOwners": [
+        "university athletes",
+        "club members",
+        "boys"
+      ],
+      "legalConsiderations": "Sporting equipment; not named in any weapons law read.",
+      "socialAssociations": "university and athletic-club sport; genteel",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0032",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Sword cane (swordstick)",
+      "category": "edged-weapons",
+      "subcategory": "cane-swords-and-combination-canes",
+      "description": "A walking stick concealing a blade. The form is old and often elite (a museum example is of about 1650). In federal law 'sword canes' were a named excise category (100 per cent, 1918-24) alongside daggers and knuckles, so they were a recognised trade article; New York auctions of 1921-22 grouped 'Swords and Sword-Canes'. No 1927 retail listing, Chicago example or Chicago court case was found.",
+      "introduction": {
+        "date": "1650",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Federal tax categories (SRC-EDG-005, SRC-EDG-006, SRC-EDG-007); museum and auction evidence (SRC-EDG-033; SRC-EDG-034 lead). 'Rare' is an inference from absence in catalogs read."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-005",
+          "locator": "s. 900(9)",
+          "supports": "Sword canes taxed at 100 per cent"
+        },
+        {
+          "sourceId": "SRC-EDG-007",
+          "locator": null,
+          "supports": "Tax repealed 1924"
+        },
+        {
+          "sourceId": "SRC-EDG-033",
+          "locator": null,
+          "supports": "Historic example (catalog record)"
+        },
+        {
+          "sourceId": "SRC-EDG-034",
+          "locator": null,
+          "supports": "Auction grouping (search result)"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Was any sword cane sold at retail in Chicago in 1927?",
+        "Did Chicago police or courts treat a sword cane as a 'dagger' or 'dirk'?"
+      ],
+      "legalConsiderations": "Not named in Illinois law read; as a concealed blade it would fall within the 1925 act's intent clause ('dagger... or any other dangerous or deadly weapon... of like character') and, if carried, the Chicago 1905 concealed-weapons ordinance (status in 1927 unverified).",
+      "misconceptions": [
+        "That gentlemen commonly carried sword canes: ordinary walking sticks (EQ-PER-0041) were common; sword canes were a rare curiosity on the evidence read.",
+        "That every trick cane held a blade: a 1924 auction lists a 'bootlegger's cane' concealing a liquor vial and glass, not a weapon."
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "inherited",
+        "secondhand"
+      ],
+      "anachronismWarnings": [
+        "Fictional exaggeration: avoid making sword canes a default accessory for gentlemen or detectives."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0033",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Blackjack and sap",
+      "category": "edged-weapons",
+      "subcategory": "blackjacks-saps-and-knuckles",
+      "description": "A short, flexible, weighted leather club. Illinois banned carrying, possessing, selling, lending or giving any 'black-jack' outright in s. 1 of the 1919 act, re-enacted in 1925, with no intent requirement. Chicago police in 1925 reported finding brass knuckles and blackjacks wrapped in newspapers in a union office; the Crime Survey mentions a bouncer's 'black-jack'. Police association: patrolmen carried a turned wooden club (EQ-OCC-0004); whether plainclothes men carried blackjacks in 1927 Chicago is not documented here.",
+      "introduction": {
+        "date": "1880",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Legal position: banned per se (SRC-EDG-002, SRC-EDG-040). Prevalence is recorded separately in availability observations (SRC-EDG-028, SRC-EDG-004)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-040",
+          "locator": null,
+          "supports": "1925 s. 1 per se ban"
+        },
+        {
+          "sourceId": "SRC-EDG-002",
+          "locator": "s. 1",
+          "supports": "1919 per se ban"
+        },
+        {
+          "sourceId": "SRC-EDG-028",
+          "locator": null,
+          "supports": "Blackjacks found in 1925"
+        },
+        {
+          "sourceId": "SRC-EDG-004",
+          "locator": "organized crime chapter",
+          "supports": "Bouncer's blackjack"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago police officers carry blackjacks in 1927, and under what authority given the per se ban? The 1925 officer exemption read covers firearms (s. 4) only; this is an inference from the text quoted, not from enforcement.",
+        "Who sold blackjacks in 1927 if sale was illegal?"
+      ],
+      "alternativeNames": [
+        "sap",
+        "slapper (unverified)"
+      ],
+      "periodTerminology": [
+        "black-jack",
+        "blackjack"
+      ],
+      "acquisitionChannels": [
+        "handmade",
+        "unknown"
+      ],
+      "legalConsiderations": "Unlawful to carry, possess, sell, loan or give in Illinois (1925 act s. 1; penalty up to $300 and/or one year; felony for certain ex-convicts under s. 6).",
+      "socialAssociations": "criminals, strong-arm men, bouncers, labor-dispute violence (press reports); police (popular association; not documented here for Chicago)",
+      "misconceptions": [
+        "That blackjacks were legal to own in Illinois in 1927: possession itself was banned."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0034",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Brass (metal) knuckles",
+      "category": "edged-weapons",
+      "subcategory": "blackjacks-saps-and-knuckles",
+      "description": "A metal grip worn over the fingers. Illinois banned their possession or sale from 1881; the 1919 and 1925 acts banned carrying, possessing, selling, lending or giving 'metal knuckles' outright. Chicago's 1905 code fined possession or sale. The federal excise taxed 'brass or metallic knuckles' at 100 per cent until 1924. Police reported finding them in a Chicago union office in 1925; the Crime Survey speaks of knuckles in stockyards-district fights; a 1927 film titled 'Brass Knuckles' played in Chicago.",
+      "introduction": {
+        "date": "1850",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Legal position (SRC-EDG-001, SRC-EDG-003, SRC-EDG-040). Prevalence in availability observations."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-040",
+          "locator": null,
+          "supports": "1925 s. 1"
+        },
+        {
+          "sourceId": "SRC-EDG-001",
+          "locator": "s. 1 (1881)",
+          "supports": "Possession or sale banned"
+        },
+        {
+          "sourceId": "SRC-EDG-003",
+          "locator": "s. 2460",
+          "supports": "Chicago fine for possession or sale"
+        },
+        {
+          "sourceId": "SRC-EDG-005",
+          "locator": "s. 900(9)",
+          "supports": "Federal excise"
+        },
+        {
+          "sourceId": "SRC-EDG-028",
+          "locator": null,
+          "supports": "Found 1925"
+        },
+        {
+          "sourceId": "SRC-EDG-032",
+          "locator": null,
+          "supports": "Film title 1927"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were knuckles sold openly anywhere in Illinois in 1927?"
+      ],
+      "periodTerminology": [
+        "metal knuckles",
+        "metallic knuckles",
+        "brass knuckles",
+        "knuckle-dusters"
+      ],
+      "acquisitionChannels": [
+        "handmade",
+        "unknown",
+        "secondhand"
+      ],
+      "legalConsiderations": "Banned per se in Illinois (1925 act s. 1).",
+      "misconceptions": [
+        "That brass knuckles were legal novelties in 1927 Illinois: they had been banned since 1881."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0035",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Slungshot, sand-club and sandbag",
+      "category": "edged-weapons",
+      "subcategory": "blackjacks-saps-and-knuckles",
+      "description": "Weighted striking weapons named in Illinois law from 1881 ('slung-shot') and in the 1919 and 1925 acts ('slung-shot, sand-club, sand-bag... bludgeon'), all banned outright. Police took 'one improvised slungshot' at a contentious Chicago political meeting in March 1927.",
+      "introduction": {
+        "date": "1850",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Legal position (SRC-EDG-001, SRC-EDG-040); a 1927 Chicago seizure (SRC-EDG-029)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-040",
+          "locator": null,
+          "supports": "1925 s. 1"
+        },
+        {
+          "sourceId": "SRC-EDG-001",
+          "locator": "s. 1 (1881)",
+          "supports": "Slung-shot banned"
+        },
+        {
+          "sourceId": "SRC-EDG-029",
+          "locator": null,
+          "supports": "Improvised slungshot taken 1927"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None beyond enforcement data."
+      ],
+      "acquisitionChannels": [
+        "handmade"
+      ],
+      "legalConsiderations": "Banned per se in Illinois (1925 act s. 1).",
+      "narrativeRelevance": "Mentioned as evidence of planned violence; this record does not describe construction.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0036",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Ice pick",
+      "category": "edged-weapons",
+      "subcategory": "occupational-implements",
+      "description": "A pointed steel spike on a wooden handle used to split block ice in households, saloons and ice delivery. Ward sold a 9-inch wood-handle ice pick with ice tongs, two picks for 42 cents (1927). The Tribune reported a Chicago merchant stabbed with an ice pick by a burglar and a bootlegger who punctured tires with one (1926).",
+      "introduction": {
+        "date": "1850",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Household ice was general (EQ-DOM-0015); Ward listing (SRC-EDG-012); Chicago press (SRC-EDG-031)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 338",
+          "supports": "Ice tongs and pick; 2 picks 42 cents"
+        },
+        {
+          "sourceId": "SRC-EDG-031",
+          "locator": null,
+          "supports": "Ice-pick stabbing and tire-puncturing reports"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "occupationalAssociations": [
+        "ice delivery men",
+        "saloon and speakeasy bartenders (inferred)",
+        "households"
+      ],
+      "legalConsiderations": "A household tool; only the intent clause ('any other dangerous or deadly weapon or instrument of like character', 1925 s. 1) could apply.",
+      "narrativeRelevance": "An ordinary kitchen tool present in nearly every home with an icebox; its press appearances are as an improvised weapon in domestic and criminal incidents.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0037",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Butcher's and family cleaver",
+      "category": "edged-weapons",
+      "subcategory": "occupational-implements",
+      "description": "A heavy rectangular chopping blade. Ward sold forged Lakeside butchers' cleavers at $1.98 (7-inch) and $2.48 (9-inch) and a cheaper family cleaver at 45 cents (1927).",
+      "introduction": {
+        "date": "1850",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1927 (SRC-EDG-012)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "p. 342",
+          "supports": "Prices and grades"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "occupationalAssociations": [
+        "butchers",
+        "packinghouse trades (inferred)",
+        "cooks"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0038",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Hatchet and household axe",
+      "category": "edged-weapons",
+      "subcategory": "occupational-implements",
+      "description": "Hand axes for kindling, carpentry and camp. Ward (1927) sold half and claw hatchets from 79 cents to $1.25, a lath hatchet at $1.70, a household axe at 95 cents and a scout and camper's axe at $1.35; Marble's sold belt and camp axes at $1.50-2.50 (1928).",
+      "introduction": {
+        "date": "1800",
+        "note": null,
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Ward 1927 (SRC-EDG-012); Marble's 1928 (SRC-EDG-013)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "hardware page, leaf n542",
+          "supports": "Hatchet and axe prices"
+        },
+        {
+          "sourceId": "SRC-EDG-013",
+          "locator": "axe listings (OCR)",
+          "supports": "Boy Scout belt axe $1.50; camp axe $2.50"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "occupationalAssociations": [
+        "carpenters and lathers",
+        "householders (kindling)",
+        "campers"
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "priceObservations": [
+    {
+      "id": "PR-EDG-0001",
+      "equipmentId": "EQ-EDG-0002",
+      "itemAsListed": "Barlow knife 46E3119 / 46E3120",
+      "amount": 0.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "amountHigh": 0.42,
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0002",
+      "equipmentId": "EQ-EDG-0002",
+      "itemAsListed": "Texas Jack knife 46E3117",
+      "amount": 0.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0003",
+      "equipmentId": "EQ-EDG-0003",
+      "itemAsListed": "Cattle knife 46E3100 (stainless 46E3160 $1.67)",
+      "amount": 1.1,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0004",
+      "equipmentId": "EQ-EDG-0003",
+      "itemAsListed": "Stockmen's four-blade knife 46E3109",
+      "amount": 1.15,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0005",
+      "equipmentId": "EQ-EDG-0003",
+      "itemAsListed": "Mother-of-pearl stock knife 46E3108",
+      "amount": 2.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0006",
+      "equipmentId": "EQ-EDG-0004",
+      "itemAsListed": "Pearl pen knife 46E3142",
+      "amount": 1.52,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0007",
+      "equipmentId": "EQ-EDG-0005",
+      "itemAsListed": "Handy Scout Knife 46E3161",
+      "amount": 1.65,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0008",
+      "equipmentId": "EQ-EDG-0005",
+      "itemAsListed": "Tool knife 46E3118",
+      "amount": 1.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0009",
+      "equipmentId": "EQ-EDG-0007",
+      "itemAsListed": "Stainless stock knife 46E3154",
+      "amount": 1.55,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0010",
+      "equipmentId": "EQ-EDG-0008",
+      "itemAsListed": "H. Boker & Co. Premium Punch knife 46E3124",
+      "amount": 1.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0011",
+      "equipmentId": "EQ-EDG-0009",
+      "itemAsListed": "Pruning knife 46E3136",
+      "amount": 0.59,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0012",
+      "equipmentId": "EQ-EDG-0010",
+      "itemAsListed": "Utility knife using safety-razor blades 46E3143",
+      "amount": 0.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0013",
+      "equipmentId": "EQ-EDG-0012",
+      "itemAsListed": "Genuine Marble Hunting Knife, 4 1/4-in to 8-in blade (46E3127-46E3134)",
+      "amount": 2.2,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "amountHigh": 3.15,
+      "notes": "Range across five blade lengths. Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0014",
+      "equipmentId": "EQ-EDG-0013",
+      "itemAsListed": "Marble's Woodcraft knife with genuine leather sheath 46E3137",
+      "amount": 1.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0015",
+      "equipmentId": "EQ-EDG-0016",
+      "itemAsListed": "Lock-blade hunting knife 46E3125",
+      "amount": 1.55,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 425",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0016",
+      "equipmentId": "EQ-EDG-0024",
+      "itemAsListed": "Wade & Butcher straight razor 46E3231 ('popular with barbers')",
+      "amount": 2.1,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 423",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0017",
+      "equipmentId": "EQ-EDG-0024",
+      "itemAsListed": "American-made razor, 'Duplicate of Razor made for the United States Army and Navy' 46E3230",
+      "amount": 1.15,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 423",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0018",
+      "equipmentId": "EQ-EDG-0024",
+      "itemAsListed": "Geo. Wostenholm IXL razor 46E3238",
+      "amount": 4.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-011",
+      "locator": "p. 423",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0019",
+      "equipmentId": "EQ-EDG-0002",
+      "itemAsListed": "Barlow knife 46F3119 / 46F3120",
+      "amount": 0.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "amountHigh": 0.45,
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0020",
+      "equipmentId": "EQ-EDG-0002",
+      "itemAsListed": "Sturdy Jack with 15-in chain 46F3116",
+      "amount": 0.89,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0021",
+      "equipmentId": "EQ-EDG-0003",
+      "itemAsListed": "Popular Cattle Knife 46F3100",
+      "amount": 1.12,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0022",
+      "equipmentId": "EQ-EDG-0004",
+      "itemAsListed": "Pen knife 46F3155",
+      "amount": 1.1,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0023",
+      "equipmentId": "EQ-EDG-0005",
+      "itemAsListed": "'Scout' knife 46F3161 (spear blade, screwdriver/bottle opener, punch, can opener)",
+      "amount": 1.69,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0024",
+      "equipmentId": "EQ-EDG-0007",
+      "itemAsListed": "Stainless jack knife 46F3151",
+      "amount": 0.82,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0025",
+      "equipmentId": "EQ-EDG-0009",
+      "itemAsListed": "Castrating knife 46F3138",
+      "amount": 0.58,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0026",
+      "equipmentId": "EQ-EDG-0012",
+      "itemAsListed": "Genuine Marble Hunting Knives, 4 1/4-in to 8-in",
+      "amount": 2.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "amountHigh": 3.25,
+      "notes": "Range across five blade lengths. Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0027",
+      "equipmentId": "EQ-EDG-0013",
+      "itemAsListed": "Marble's Woodcraft 46F3137",
+      "amount": 1.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0028",
+      "equipmentId": "EQ-EDG-0015",
+      "itemAsListed": "Fly-Lock Hunting Knife 46F3149",
+      "amount": 2.28,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 320",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0029",
+      "equipmentId": "EQ-EDG-0036",
+      "itemAsListed": "Ice Tongs and Pick: wood handle ice pick, 9 in. long, 86F51",
+      "amount": 0.42,
+      "currency": "USD",
+      "unit": "set of 2 picks",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 338",
+      "notes": "Price is for two picks. Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0030",
+      "equipmentId": "EQ-EDG-0037",
+      "itemAsListed": "Lakeside Butchers' Cleaver 86F949, 7-in / 9-in",
+      "amount": 1.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 342",
+      "amountHigh": 2.48,
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0031",
+      "equipmentId": "EQ-EDG-0037",
+      "itemAsListed": "Family Cleaver 86F931 (not forged)",
+      "amount": 0.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "p. 342",
+      "notes": "Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0032",
+      "equipmentId": "EQ-EDG-0038",
+      "itemAsListed": "Eclipse Household Axe 84F1669",
+      "amount": 0.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "hardware page, leaf n542",
+      "notes": "Page number partly cut off on the scan. Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0033",
+      "equipmentId": "EQ-EDG-0038",
+      "itemAsListed": "Lakeside Half Hatchet",
+      "amount": 1.1,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "hardware page, leaf n542",
+      "notes": "Page number partly cut off. Checked against the page image. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0034",
+      "equipmentId": "EQ-EDG-0038",
+      "itemAsListed": "Lakeside Scout and Camper's Axe",
+      "amount": 1.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "Chicago (national mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-012",
+      "locator": "hardware page, leaf n542",
+      "notes": "Read from a reduced page image; figure legible but small. Postage extra."
+    },
+    {
+      "id": "PR-EDG-0035",
+      "equipmentId": "EQ-EDG-0012",
+      "itemAsListed": "Ideal Hunting Knife, leather handle Nos. 41/45, 4 1/4-in to 8-in",
+      "amount": 2.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1928",
+      "place": "Gladstone, Michigan (maker's catalog, national)",
+      "seller": "Marble Arms & Manufacturing Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-013",
+      "locator": "p. 8",
+      "amountHigh": 3.5,
+      "notes": "Maker's list price, 1928. Checked against the page image."
+    },
+    {
+      "id": "PR-EDG-0036",
+      "equipmentId": "EQ-EDG-0012",
+      "itemAsListed": "Ideal Hunting Knife, stag handle Nos. 42/46, 4 1/4-in to 8-in",
+      "amount": 3.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1928",
+      "place": "Gladstone, Michigan (maker's catalog, national)",
+      "seller": "Marble Arms & Manufacturing Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-013",
+      "locator": "p. 8",
+      "amountHigh": 4.25,
+      "notes": "Maker's list price, 1928. Checked against the page image."
+    },
+    {
+      "id": "PR-EDG-0037",
+      "equipmentId": "EQ-EDG-0013",
+      "itemAsListed": "Woodcraft No. 49 leather / No. 50 stag",
+      "amount": 2.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1928",
+      "place": "Gladstone, Michigan (maker's catalog, national)",
+      "seller": "Marble Arms & Manufacturing Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-013",
+      "locator": "Woodcraft listing",
+      "amountHigh": 3.0,
+      "notes": "Maker's list price, 1928. OCR only; not verified against the page image."
+    },
+    {
+      "id": "PR-EDG-0038",
+      "equipmentId": "EQ-EDG-0014",
+      "itemAsListed": "Trailmaker No. 56 (10-in blade)",
+      "amount": 5.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1928",
+      "place": "Gladstone, Michigan (maker's catalog, national)",
+      "seller": "Marble Arms & Manufacturing Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-013",
+      "locator": "Trailmaker listing",
+      "notes": "Maker's list price, 1928. OCR only; not verified against the page image."
+    },
+    {
+      "id": "PR-EDG-0039",
+      "equipmentId": "EQ-EDG-0014",
+      "itemAsListed": "Expert Knife No. 545",
+      "amount": 2.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1928",
+      "place": "Gladstone, Michigan (maker's catalog, national)",
+      "seller": "Marble Arms & Manufacturing Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-013",
+      "locator": "Expert listing",
+      "notes": "Maker's list price, 1928. OCR only; not verified against the page image."
+    },
+    {
+      "id": "PR-EDG-0040",
+      "equipmentId": "EQ-EDG-0038",
+      "itemAsListed": "Boy Scout Belt Axe No. 9",
+      "amount": 1.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1928",
+      "place": "Gladstone, Michigan (maker's catalog, national)",
+      "seller": "Marble Arms & Manufacturing Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-013",
+      "locator": "axe listings",
+      "notes": "Maker's list price, 1928. OCR only; not verified against the page image."
+    },
+    {
+      "id": "PR-EDG-0041",
+      "equipmentId": "EQ-EDG-0006",
+      "itemAsListed": "Official Boy Scout knife (Remington)",
+      "amount": 21.0,
+      "currency": "USD",
+      "unit": "dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "Albany, New York (hardware jobber)",
+      "seller": "Albany Hardware & Iron Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-014",
+      "locator": "p. 371",
+      "notes": "Wholesale per dozen ($1.75 a knife). OCR only; not verified against the page image."
+    },
+    {
+      "id": "PR-EDG-0042",
+      "equipmentId": "EQ-EDG-0011",
+      "itemAsListed": "Remington hunter's knives",
+      "amount": 30.0,
+      "currency": "USD",
+      "unit": "dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "Albany, New York (hardware jobber)",
+      "seller": "Albany Hardware & Iron Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-014",
+      "locator": "p. 371",
+      "amountHigh": 40.5,
+      "notes": "Wholesale per dozen. OCR only; not verified against the page image."
+    },
+    {
+      "id": "PR-EDG-0043",
+      "equipmentId": "EQ-EDG-0006",
+      "itemAsListed": "Remington Official Scout Knife, RS 3333",
+      "amount": 1.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1928-03",
+      "place": "United States (manufacturer's mail order, postpaid)",
+      "seller": "Remington Arms Company, New York",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-017",
+      "locator": "Boys' Life advertisement",
+      "notes": "Postpaid. OCR only; not verified against the page image."
+    },
+    {
+      "id": "PR-EDG-0044",
+      "equipmentId": "EQ-EDG-0018",
+      "itemAsListed": "U.S. Model 1917 Trench Knives, new, in original packing",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "military-surplus",
+      "date": "1920-06-25",
+      "place": "Philadelphia (national mail order)",
+      "seller": "C. B. Drake",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-019",
+      "locator": "p. 22",
+      "notes": "Sent prepaid. Checked against the page image. 1920, not 1927."
+    },
+    {
+      "id": "PR-EDG-0045",
+      "equipmentId": "EQ-EDG-0028",
+      "itemAsListed": "Grecian and Roman short swords Nos. 2373-2386 (lowest price legible)",
+      "amount": 1.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1910",
+      "place": "Kalamazoo, Michigan (regalia catalog, national)",
+      "seller": "Henderson-Ames Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-022",
+      "locator": "p. 58",
+      "notes": "Circa 1910 catalog; net prices. Higher prices partly cut off on the scan. Checked against the page image."
+    },
+    {
+      "id": "PR-EDG-0046",
+      "equipmentId": "EQ-EDG-0025",
+      "itemAsListed": "U.S.M.C. leather sword frog, new",
+      "amount": 0.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "military-surplus",
+      "date": "1927",
+      "place": "New York (surplus dealer, national mail order)",
+      "seller": "Francis Bannerman Sons",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-EDG-021",
+      "locator": "p. 299",
+      "notes": "Accessory, not a sword. Catalog date is the uploader's and unverified. Checked against the page image."
+    }
+  ],
+  "availabilityObservations": [
+    {
+      "id": "AV-EDG-0001",
+      "equipmentId": "EQ-EDG-0001",
+      "region": "Chicago (mail order and retail)",
+      "date": "1927",
+      "classification": "ubiquitous",
+      "basis": "A full catalog page of pocketknives from 35 cents in both Ward catalogs; 'Every One Needs a Good Pocket Knife'.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EDG-011",
+        "SRC-EDG-012"
+      ],
+      "population": "Men and boys of all classes"
+    },
+    {
+      "id": "AV-EDG-0002",
+      "equipmentId": "EQ-EDG-0006",
+      "region": "United States",
+      "date": "1927",
+      "classification": "commercially-available",
+      "basis": "Advertised monthly in the BSA magazine; wholesale listing.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-015",
+        "SRC-EDG-016",
+        "SRC-EDG-014"
+      ],
+      "population": "Boy Scouts"
+    },
+    {
+      "id": "AV-EDG-0003",
+      "equipmentId": "EQ-EDG-0012",
+      "region": "Chicago (mail order)",
+      "date": "1927",
+      "classification": "commercially-available",
+      "basis": "Ward sold genuine Marble hunting knives.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-012"
+      ]
+    },
+    {
+      "id": "AV-EDG-0004",
+      "equipmentId": "EQ-EDG-0015",
+      "region": "Chicago (mail order)",
+      "date": "1927",
+      "classification": "commercially-available",
+      "basis": "Ward spring and summer 1927 catalog lists the Fly-Lock automatic-opening knife.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-012"
+      ],
+      "notes": "One catalog listing; does not show how many were sold."
+    },
+    {
+      "id": "AV-EDG-0005",
+      "equipmentId": "EQ-EDG-0018",
+      "region": "United States (mail order)",
+      "date": "1920",
+      "classification": "obsolete-but-surviving",
+      "basis": "Government surplus sold new for $1.00 by a dealer advertising nationally to veterans.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-019"
+      ],
+      "population": "Veterans"
+    },
+    {
+      "id": "AV-EDG-0006",
+      "equipmentId": "EQ-EDG-0019",
+      "region": "New York (collector market)",
+      "date": "1924",
+      "classification": "rare",
+      "basis": "Auction catalog: 'rare, but few were made'.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-020"
+      ],
+      "population": "Collectors"
+    },
+    {
+      "id": "AV-EDG-0007",
+      "equipmentId": "EQ-EDG-0020",
+      "region": "Chicago",
+      "date": "1927",
+      "classification": "obsolete-but-surviving",
+      "basis": "Swords, fencing foils and bayonets offered by a Chicago household to a boy.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-027"
+      ],
+      "population": "Families of veterans; boys"
+    },
+    {
+      "id": "AV-EDG-0008",
+      "equipmentId": "EQ-EDG-0031",
+      "region": "Chicago",
+      "date": "1925",
+      "classification": "specialist",
+      "basis": "University of Chicago fencing team competed with Illinois.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-025"
+      ],
+      "population": "University athletes"
+    },
+    {
+      "id": "AV-EDG-0009",
+      "equipmentId": "EQ-EDG-0031",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "uncommon",
+      "basis": "A reader asked the Tribune exchange column for an old pair of foils and masks, implying cost or scarcity for families.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EDG-026"
+      ],
+      "population": "Boys of ordinary families"
+    },
+    {
+      "id": "AV-EDG-0010",
+      "equipmentId": "EQ-EDG-0033",
+      "region": "Chicago",
+      "date": "1925",
+      "classification": "uncommon",
+      "basis": "Police reported blackjacks among weapons found in a union office; the Crime Survey mentions bouncers' blackjacks. Prevalence otherwise unmeasured.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EDG-028",
+        "SRC-EDG-004"
+      ],
+      "population": "Strong-arm men, bouncers, parties to labor disputes (press reports)",
+      "notes": "Legal position is restricted (banned per se); this observation concerns actual presence."
+    },
+    {
+      "id": "AV-EDG-0011",
+      "equipmentId": "EQ-EDG-0034",
+      "region": "Chicago",
+      "date": "1925",
+      "classification": "uncommon",
+      "basis": "Police reported brass knuckles found in 1925; Crime Survey refers to knuckles in stockyards-district fights.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EDG-028",
+        "SRC-EDG-004"
+      ],
+      "notes": "Legal position is restricted (banned per se)."
+    },
+    {
+      "id": "AV-EDG-0012",
+      "equipmentId": "EQ-EDG-0035",
+      "region": "Chicago",
+      "date": "1927",
+      "classification": "rare",
+      "basis": "One improvised slungshot taken at a political meeting.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EDG-029"
+      ]
+    },
+    {
+      "id": "AV-EDG-0013",
+      "equipmentId": "EQ-EDG-0036",
+      "region": "Chicago",
+      "date": "1927",
+      "classification": "ubiquitous",
+      "basis": "Ice picks sold with ice tongs for household iceboxes; Chicago press reports incidents involving them.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EDG-012",
+        "SRC-EDG-031"
+      ],
+      "population": "Households with iceboxes"
+    },
+    {
+      "id": "AV-EDG-0014",
+      "equipmentId": "EQ-EDG-0027",
+      "region": "Chicago",
+      "date": "1925",
+      "classification": "specialist",
+      "basis": "10,000-12,000 Illinois Templars paraded in the Loop; the order's uniform includes a sword.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EDG-024",
+        "SRC-EDG-023"
+      ],
+      "population": "Knights Templar members"
+    },
+    {
+      "id": "AV-EDG-0015",
+      "equipmentId": "EQ-EDG-0032",
+      "region": "United States",
+      "date": "1924",
+      "classification": "rare",
+      "basis": "Sword canes were a named federal excise category until 1924; auction groupings in New York; no retail listing found.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EDG-005",
+        "SRC-EDG-007",
+        "SRC-EDG-034"
+      ]
+    },
+    {
+      "id": "AV-EDG-0016",
+      "equipmentId": "EQ-EDG-0022",
+      "region": "Chicago area",
+      "date": "1927",
+      "classification": "uncommon",
+      "basis": "One reported stiletto robbery; daggers absent from catalogs read; named in law.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EDG-030",
+        "SRC-EDG-040"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-EDG-0001",
+      "from": "EQ-EDG-0024",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PER-0030",
+      "note": "Same physical object: EQ-PER-0030 covers the straight razor as shaving equipment; EQ-EDG-0024 covers its legal and weapon aspects."
+    },
+    {
+      "id": "REL-EDG-0002",
+      "from": "EQ-EDG-0024",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-PER-0031",
+      "sourceIds": [
+        "SRC-EDG-011"
+      ],
+      "note": "Strops sold on the same Ward page as razors."
+    },
+    {
+      "id": "REL-EDG-0003",
+      "from": "EQ-EDG-0024",
+      "type": "superseded-by",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-PER-0028",
+      "note": "For home shaving the safety razor was displacing the open razor; extent in 1927 unquantified."
+    },
+    {
+      "id": "REL-EDG-0004",
+      "from": "EQ-EDG-0032",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PER-0041",
+      "note": "An ordinary walking stick is the common object; a sword cane is a rare concealed-blade variant."
+    },
+    {
+      "id": "REL-EDG-0005",
+      "from": "EQ-EDG-0033",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-OCC-0004",
+      "note": "The patrolman's wooden club was the officer-carried impact weapon; the blackjack was banned per se for private persons."
+    },
+    {
+      "id": "REL-EDG-0006",
+      "from": "EQ-EDG-0036",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-DOM-0015",
+      "sourceIds": [
+        "SRC-EDG-012"
+      ],
+      "note": "Ward sold the ice pick with ice tongs; household ice handling."
+    },
+    {
+      "id": "REL-EDG-0007",
+      "from": "EQ-EDG-0038",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EXP-0036",
+      "note": "Same class of object; EQ-EXP-0036 covers the camp axe as expedition equipment."
+    },
+    {
+      "id": "REL-EDG-0008",
+      "from": "EQ-EDG-0020",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0020",
+      "sourceIds": [
+        "SRC-EDG-018"
+      ],
+      "note": "M1905 bayonet fits the Model 1903 rifle."
+    },
+    {
+      "id": "REL-EDG-0009",
+      "from": "EQ-EDG-0020",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-ARM-0019",
+      "note": "Surplus military rifles and their bayonets."
+    },
+    {
+      "id": "REL-EDG-0010",
+      "from": "EQ-EDG-0012",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": null,
+      "toText": "Leather belt sheath (sold with the knife; separately 60-75 cents)",
+      "sourceIds": [
+        "SRC-EDG-013"
+      ]
+    },
+    {
+      "id": "REL-EDG-0011",
+      "from": "EQ-EDG-0013",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": null,
+      "toText": "Genuine leather sheath",
+      "sourceIds": [
+        "SRC-EDG-011"
+      ]
+    },
+    {
+      "id": "REL-EDG-0012",
+      "from": "EQ-EDG-0019",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "independently-corroborated",
+      "to": null,
+      "toText": "Metal scabbard",
+      "sourceIds": [
+        "SRC-EDG-018",
+        "SRC-EDG-020"
+      ]
+    },
+    {
+      "id": "REL-EDG-0013",
+      "from": "EQ-EDG-0031",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": null,
+      "toText": "Fencing mask and gloves (protective-equipment workstream; no record yet)",
+      "sourceIds": [
+        "SRC-EDG-020",
+        "SRC-EDG-026"
+      ]
+    },
+    {
+      "id": "REL-EDG-0014",
+      "from": "EQ-EDG-0031",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": null,
+      "toText": "Fencing instruction at a university or athletic club",
+      "sourceIds": [
+        "SRC-EDG-025"
+      ]
+    },
+    {
+      "id": "REL-EDG-0015",
+      "from": "EQ-EDG-0027",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": null,
+      "toText": "Knights Templar uniform (clothing / occult-and-ceremonial workstreams)",
+      "sourceIds": [
+        "SRC-EDG-023"
+      ]
+    },
+    {
+      "id": "REL-EDG-0016",
+      "from": "EQ-EDG-0027",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-CER-0020",
+      "note": "Fraternal regalia and paraphernalia."
+    },
+    {
+      "id": "REL-EDG-0017",
+      "from": "EQ-EDG-0028",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-CER-0020",
+      "sourceIds": [
+        "SRC-EDG-022"
+      ],
+      "note": "Degree-work swords sold by the same regalia house as other lodge paraphernalia."
+    },
+    {
+      "id": "REL-EDG-0018",
+      "from": "EQ-EDG-0005",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0011",
+      "sourceIds": [
+        "SRC-EDG-015"
+      ],
+      "note": "Boys' Life: the scout knife is 'undoubtedly better for the average boy' than a hunting knife."
+    },
+    {
+      "id": "REL-EDG-0019",
+      "from": "EQ-EDG-0006",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": null,
+      "toText": "Boy Scout uniform and outfit",
+      "sourceIds": [
+        "SRC-EDG-015"
+      ]
+    },
+    {
+      "id": "REL-EDG-0020",
+      "from": "EQ-EDG-0037",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": null,
+      "toText": "Butcher's trade tools (occupational-equipment workstream)"
+    },
+    {
+      "id": "REL-EDG-0021",
+      "from": "EQ-EDG-0015",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0017",
+      "sourceIds": [
+        "SRC-EDG-010"
+      ],
+      "note": "The 1927 Fly-Lock would meet the 1958 federal switchblade definition; comparison only."
+    },
+    {
+      "id": "REL-EDG-0022",
+      "from": "EQ-EDG-0018",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-EDG-0034",
+      "note": "Its studded or knuckle-bow guard raises the unresolved question of treatment under the knuckles ban."
+    },
+    {
+      "id": "REL-EDG-0023",
+      "from": "EQ-EDG-0002",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": null,
+      "toText": "Knife chain (sold fitted on chain jacks)",
+      "sourceIds": [
+        "SRC-EDG-011",
+        "SRC-EDG-012"
+      ]
+    }
+  ],
+  "characterProfiles": []
+}
