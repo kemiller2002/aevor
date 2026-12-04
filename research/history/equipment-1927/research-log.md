@@ -17,3 +17,25 @@ Chronological record of batches, merges and coordinator decisions. Newest last.
 - Corrections that surfaced during research: the Theosophical Society moved to Wheaton in 1927, not 1926 (the program brief was wrong; `../chicago-1927/occult-institutions-and-publishing.md` already had the right dates). Illinois had no driver's licence until 1939. The 1925 Illinois deadly weapons act, not the 1919 act, governed in 1927.
 - Known reconciliation items, deferred to EQT-031 and the review rounds: shared sources across workstreams (validator W001, chiefly the Montgomery Ward 1927 catalogue), duplicate records (ballpoint pen, passport, police radio, check writer, police star, railroad watch, dry cells), and cross-workstream relationships recorded as `toText` pending target IDs.
 - Started EQT-030 (character profiles), EQT-032 (shared registers), EQT-033/035 (design report and visual index), EQT-040 and EQT-041 (independent reviews).
+
+## 2026-12-04 — EQB-004 synthesis, reviews and fixes
+
+- EQT-030: twenty character possession profiles CP-001–020 with 620 possessions, 599 linked to registry records. Recurring cast are linked as historical context only, with no canon change. RC-03 has no matching profile, because there is no musician profile (gap).
+- EQT-032: shared registers merged. 84 anachronisms, 120 misconceptions, 182 unresolved questions (14 priority 1).
+- EQT-033 and EQT-035: game-design synthesis and visual brief index. Conflicts with approved design documents were resolved in favour of the approved documents. Owner decisions OD-GDI-01–10 were added.
+- EQT-040 and EQT-041 independent reviews. Neither found critical findings. Both found the same two systemic errors: the Montgomery Ward scans are Baltimore house editions, not Chicago ones, and the wage yardsticks were inconsistent. Both were resolved in the fix passes. All records whose Chicago availability rested only on mail-order evidence were downgraded from documented to inferred, and catalogue-only `ubiquitous` ratings were lowered to `common`. Labor-time comparisons now use the reference rates in `historical-economics.md` §4.1.
+- Merges (methodology §11). The merged record keeps its ID and points at the survivor through `mergedInto` (validator E014/W014):
+  - EQ-COM-0044 → EQ-PER-0049 (ballpoint; 1938 patent, October 1945 US retail)
+  - EQ-COM-0070 → EQ-TRN-0049 (passport)
+  - EQ-OCC-0028 → EQ-SEC-0038 (check writer)
+  - EQ-OCC-0003 → EQ-SEC-0035 (police star)
+  - EQ-PER-0017 → EQ-OCC-0030 (railroad watch)
+  - EQ-CLO-0038 → EQ-PER-0018 and EQ-CLO-0039 → EQ-PER-0019 (wristwatches)
+  - EQ-CLO-0041 → EQ-PER-0038 (spectacles)
+  REL-SEC-0026 and REL-SEC-0038 were removed because they linked only pairs that are now merged. Character profiles were repointed to the survivors.
+- Kept separate and linked: police radio (EQ-COM-0034 narrowed, EQ-OCC-0045), dry cells (EQ-COM-0023 radio, bell and telephone batteries; EQ-EXP-0038 flashlight cells and bulbs), physician (EQ-OCC-0009, EQ-MED-0001), razor, ice pick.
+- Conflicts reconciled:
+  - EQ-SEC-0037: the Illinois concealed-carry licence was repealed with the 1919 act by the 1925 act, so the record is now `contradicted` for 1927.
+  - Driver licensing: Chicago licensed drivers for hire, a state chauffeur's licence covered paid drivers, and the state licensed all drivers only from 1939. Whom the 1899 ordinance covered stays open (UQ-003).
+- Decision: EQ-COM-0072 (Chicago operator's licence) stays in `communications` (identity documents) for now. Moving it to `transportation` would change its identifier, and the gain is small. Revisit when the 1922 Municipal Code is read.
+- Built the consolidated registry: 660 equipment records (8 merged), 426 sources, 581 price observations, 20 profiles. The validator reports 0 errors and 33 warnings (W001 shared URLs by design, W005 COM sources without a URL, W013 pre-1915 prices kept as comparative evidence).

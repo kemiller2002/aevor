@@ -7,21 +7,21 @@ Updated 2026-12-04. Detailed task state is in [research-queue.md](research-queue
 | Workstream | Priority | State | Review |
 |---|---|---|---|
 | Program foundation | 1 | Done (EQB-001) | — |
-| Clothing | 1 | Researching (EQB-002) | Pending |
-| Firearms | 1 | Researching (EQB-002) | Pending |
-| Personal possessions | 1 | Researching (EQB-002) | Pending |
-| Protective equipment | 1 | Researching (EQB-002) | Pending |
-| Communications | 1 | Researching (EQB-002) | Pending |
-| Occupational equipment | 1 | Researching (EQB-002) | Pending |
-| Security and investigation | 1 | Researching (EQB-002) | Pending |
-| Historical economics, prices, acquisition | 1 | Researching (EQB-002) | Pending |
-| Edged weapons | 2 | Researching (EQB-003) | Pending |
-| Survival and expedition | 2 | Researching (EQB-003) | Pending |
-| Medical and scientific | 2 | Researching (EQB-003) | Pending |
-| Transportation | 2 | Researching (EQB-003) | Pending |
-| Occult and ceremonial | 2 | Researching (EQB-003) | Pending |
-| Domestic and institutional | 3 | Researching (EQB-003) | Pending |
-| Character profiles, relationships, shared registers | 2 | Queued (EQB-004) | — |
+| Clothing | 1 | Done (EQB-002) | Reviewed (EQT-040), findings resolved |
+| Firearms | 1 | Done (EQB-002) | Reviewed (EQT-040), findings resolved |
+| Personal possessions | 1 | Done (EQB-002) | Reviewed (EQT-040), findings resolved |
+| Protective equipment | 1 | Done (EQB-002) | Reviewed (EQT-040), findings resolved |
+| Communications | 1 | Done (EQB-002) | Reviewed (EQT-040), findings resolved |
+| Occupational equipment | 1 | Done (EQB-002) | Reviewed (EQT-040), findings resolved |
+| Security and investigation | 1 | Done (EQB-002) | Reviewed (EQT-040), findings resolved |
+| Historical economics, prices, acquisition | 1 | Done (EQB-002) | Reviewed (EQT-040), findings resolved |
+| Edged weapons | 2 | Done (EQB-003) | Reviewed (EQT-041), findings resolved |
+| Survival and expedition | 2 | Done (EQB-003) | Reviewed (EQT-041), findings resolved |
+| Medical and scientific | 2 | Done (EQB-003) | Reviewed (EQT-041), findings resolved |
+| Transportation | 2 | Done (EQB-003) | Reviewed (EQT-041), findings resolved |
+| Occult and ceremonial | 2 | Done (EQB-003) | Reviewed (EQT-041), findings resolved |
+| Domestic and institutional | 3 | Done (EQB-003) | Reviewed (EQT-041), findings resolved |
+| Character profiles, relationships, shared registers | 2 | Done (EQB-004), dependency guide in progress | Not independently reviewed |
 | Supernatural proposals | 3 | Draft written (EQT-034) | Pending owner |
 
 ## Owner decisions needed
