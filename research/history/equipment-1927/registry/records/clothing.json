@@ -9,54 +9,57 @@
   "sources": [
     {
       "id": "SRC-CLO-001",
-      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
-      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (\"55th Anniversary\")",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary), Baltimore house edition",
       "publicationDate": "1927",
       "publicationDateNote": "Spring and Summer season 1927; 638 pages per archive record.",
-      "locator": "Page images inspected (printed page = scan leaf): p.12 (n15), p.20 (n23), p.26 (n29), p.56 (n59), p.59 (n62), p.134 (n135), p.144 (n145), p.164 (n165), p.170 (n171), p.174 (n175), p.189 (n190), p.206 (n207), p.211 (n212), p.238 (n239), p.243 (n244), p.311 (n312), lower half of leaf n328. Other leaves searched in OCR text only.",
+      "locator": "Page images inspected (printed page = scan leaf): p.12 (n15), p.20 (n23), p.26 (n29), p.56 (n59), p.59 (n62), p.134 (n135), p.144 (n145), p.164 (n165), p.170 (n171), p.174 (n175), p.189 (n190), p.206 (n207), p.211 (n212), p.237 (n238, police coat; checked by the coordinator during the EQT-040 fixes, 2026-12-04), p.238 (n239), p.243 (n244), p.311 (n312), lower half of leaf n328. Other leaves searched in OCR text only.",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
       "archivalId": "archive.org identifier montgomery-ward-catalogue-106-1927 (digitized by Google)",
-      "geography": "National mail order from Chicago",
+      "geography": "National mail order (Baltimore house edition)",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
       "accessLevel": "pages-read",
-      "summary": "Complete general-merchandise catalogue of the Chicago mail-order house for spring and summer 1927. Clothing, footwear, hats, underwear, hosiery, cosmetics and watches with prices, materials, sizes and sales copy.",
-      "reliability": "High for what was offered for sale nationally and at what price in spring 1927. The firm was headquartered in Chicago.",
-      "limitations": "Offer prices, not paid prices or ownership. Postage extra. Aimed at rural and small-town buyers as much as city ones. OCR digits are unreliable; prices are taken from inspected page images unless a price note says OCR only. Negative findings (items absent) depend on OCR search and are not conclusive."
+      "summary": "Complete general-merchandise catalogue of the Chicago-headquartered mail-order house (this scan is the Baltimore house edition) for spring and summer 1927. Clothing, footwear, hats, underwear, hosiery, cosmetics and watches with prices, materials, sizes and sales copy.",
+      "reliability": "High for what was offered for sale nationally and at what price in spring 1927. The firm was headquartered in Chicago, but this copy is the Baltimore house edition and its prices are national list prices.",
+      "limitations": "Offer prices, not paid prices or ownership. Postage extra, and the zone chart in this edition is measured from Baltimore, so postage figures worked from it do not apply to Chicago buyers. Aimed at rural and small-town buyers as much as city ones. OCR digits are unreliable; prices are taken from inspected page images unless a price note says OCR only. Negative findings (items absent) depend on OCR search and are not conclusive.",
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition (cover line 'Catalogue 106 BALTIMORE'; freight and parcel-post rates 'from Baltimore'; goods 'Shipped from our Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-012, SRC-EXP-001, SRC-TRN-028, SRC-CER-021, SRC-MED-007, SRC-DOM-001, SRC-ARM-004), describe it as mail order from Chicago; this copy follows the corrected edition. The 1927 Chicago-house edition was not read, so whether its list prices were identical is unverified (likely, not shown). Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-CLO-002",
-      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
-      "title": "Montgomery Ward & Co. Catalogue No. 105, Fall and Winter 1926-27",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Montgomery Ward & Co. Catalogue No. 105, Fall and Winter 1926-27, Baltimore house edition",
       "publicationDate": "1926",
       "publicationDateNote": "Fall and Winter 1926-27 season; prices in force into early 1927.",
       "locator": "Page images inspected: p.17 (n24, fur coats), p.220 (n231, galoshes and arctics), p.259 (n270, overcoats), p.291 (n302, sheepskin-lined coats), p.300 (n311, raincoats and slickers). Other leaves (mackinaws n309, union suits n113-n132, gloves n195-n201, hunting coats n607) OCR text only.",
       "url": "https://archive.org/details/montgomery-ward-catalogue-105",
       "archivalId": "archive.org identifier montgomery-ward-catalogue-105",
-      "geography": "National mail order from Chicago",
+      "geography": "National mail order (Baltimore house edition)",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
       "accessLevel": "pages-read",
       "summary": "Winter catalogue covering overcoats, sheepskin-lined coats, mackinaws, fur coats, raincoats, rubber footwear, wool underwear and gloves.",
       "reliability": "High for national mail-order offers in winter 1926-27.",
-      "limitations": "One season before 1927 winter; the Fall-Winter 1927-28 catalogue was not located. Offer prices only. Postage extra."
+      "limitations": "One season before 1927 winter; the Fall-Winter 1927-28 catalogue was not located. Offer prices only. Postage extra.",
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition ('Baltimore 1926-27' on the cover leaves; 'U.S. Parcel Post Rates from Baltimore'; 'Ward's Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-011, SRC-EXP-002, SRC-DOM-002, SRC-ARM-003), describe it as mail order from Chicago; this copy follows the corrected edition. The Chicago-house edition was not read, so whether its list prices were identical is unverified. Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-CLO-003",
-      "authorOrInstitution": "Sears, Roebuck and Co., Chicago",
-      "title": "Sears, Roebuck and Co. Catalog No. 153, Fall 1926 (University of Illinois copy)",
+      "authorOrInstitution": "Sears, Roebuck and Co.",
+      "title": "Sears, Roebuck and Co. Catalog No. 153, Fall and Winter 1926-27 (University of Illinois copy)",
       "publicationDate": "1926",
       "publicationDateNote": "Volume label \"1926 pt.2 (no.153)\".",
       "locator": "OCR text searched; leaves n118 (hookless-fastener handbag), n378-n391 (men's suits and overcoats), n695 (men's strap watches), n690 and n720 (eyeglass accessories). No page images inspected.",
       "url": "https://archive.org/details/catalog1926sear",
       "archivalId": "archive.org identifier catalog1926sear",
-      "geography": "National mail order from Chicago",
+      "geography": "United States, national mail order (Chicago-headquartered firm)",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
       "summary": "Competing Chicago mail-order catalogue for fall 1926, used as a comparator for wristwatches, fasteners and ready-made tailoring claims.",
       "reliability": "High as a source for what Sears offered; read only through OCR.",
-      "limitations": "OCR only. Digits not checked against page images. Fall 1926, not 1927."
+      "limitations": "OCR only. Digits not checked against page images. Fall 1926, not 1927.",
+      "conflicts": "Same scan as SRC-PER-002, which titles it 'Fall and Winter 1926-1927' from the cover text; the volume label reads '1926 pt.2 (no.153)'. Titles harmonized in the EQT-040 fixes. Which Sears house edition this is was not established."
     },
     {
       "id": "SRC-CLO-004",
@@ -349,7 +352,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. Ward offered an all-wool serge suit at $14.75 in spring 1927."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Ward offered an all-wool serge suit at $14.75 in spring 1927."
       },
       "materials": [
         "all-wool worsted serge",
@@ -404,7 +407,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "cotton moleskin cloth (dense brushed cotton)"
@@ -465,7 +468,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. Shirts on every page of the men's furnishings section."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Shirts on every page of the men's furnishings section."
       },
       "materials": [
         "cotton broadcloth",
@@ -527,7 +530,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. 64.8 per cent of surveyed husbands bought collars in 1918-19."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. 64.8 per cent of surveyed husbands bought collars in 1918-19."
       },
       "materials": [
         "starched linen",
@@ -672,7 +675,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "sennit straw",
@@ -734,7 +737,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. Price detail on the cap page read only by OCR."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Price detail on the cap page read only by OCR."
       },
       "materials": [
         "wool suitings",
@@ -934,7 +937,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "chrome-tanned leather (\"elk\")",
@@ -1000,7 +1003,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "calfskin",
@@ -1140,7 +1143,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. Also listed among Christmas gifts in a 1927 Niles, Michigan advertisement."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Also listed among Christmas gifts in a 1927 Niles, Michigan advertisement."
       },
       "materials": [
         "moleskin cloth",
@@ -1209,7 +1212,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "heavy plaid wool mackinaw cloth"
@@ -1271,7 +1274,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "oiled cotton",
@@ -1334,17 +1337,17 @@
         "Chicago Style Police Coat",
         "regulation police raincoat"
       ],
-      "description": "Long black rubber raincoat with a double cape over the back, front and shoulders, a \"billy pocket\" and badge loops on the front, about 50 inches long. Ward sold it to the public at $7.85 in 1926-27 as \"a regulation Police Raincoat\" on which \"thousands of policemen depend\".",
+      "description": "Long black rubber raincoat with a double cape over the back, front and shoulders, a \"billy pocket\" and badge loops on the front, about 50 inches long. Ward sold it to the public at $7.85 in fall and winter 1926-27 as \"a regulation Police Raincoat\" on which \"thousands of policemen depend\", and again at $7.85 in spring and summer 1927 as the \"Chicago Style Policemen's Coat\" (\"Thousands of policemen wear these garments\").",
       "introduction": {
         "date": null,
-        "note": "In the 1926-27 catalogue."
+        "note": "In the 1926-27 and spring 1927 catalogues."
       },
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. Listed for open sale, not restricted to officers."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Listed for open sale, not restricted to officers."
       },
       "materials": [
         "black rubber",
@@ -1363,7 +1366,7 @@
         "employer-issued"
       ],
       "socialAssociations": "Shows that police rain gear in a city style was a commodity anyone could buy, which matters for disguise and identification.",
-      "legalConsiderations": "The catalogue imposed no restriction. Whether Chicago ordinances restricted wearing police-pattern uniforms by civilians in 1927 is not established here.",
+      "legalConsiderations": "The catalogue imposed no restriction on sale. Wearing the police uniform in public was another matter: Chicago ordinance sect. 3118, as printed in Moss's 1923 manual, fined anyone not a member of the department $10 to $100 for wearing in public the uniform adopted as the police uniform, or the star or anything similar in appearance (SRC-SEC-008, p. 156; SRC-OCC-003). Whether a plain rubber coat without the star counted as 'the uniform' is not established.",
       "misconceptions": [],
       "anachronismWarnings": [],
       "artworkBrief": "Long black rubber coat with a short shoulder cape, peaked cap, badge on the coat front through loops.",
@@ -1373,6 +1376,16 @@
           "sourceId": "SRC-CLO-002",
           "locator": "p.300 (n311)",
           "supports": "Description and $7.85 price."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "p.237 (n238)",
+          "supports": "Spring 1927 listing: '$7.85 Chicago Style Policemen's Coat', billy pocket, badge loops in front (page image)."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "p. 156 (sect. 3118)",
+          "supports": "Impersonation ordinance covering the police uniform and star."
         }
       ]
     },
@@ -1389,7 +1402,7 @@
       "recordKind": "category",
       "canonicalName": "Police uniforms (as clothing)",
       "subcategory": "uniforms",
-      "description": "Patrolmen wore dark wool tunics or coats, caps, heavy black shoes and, in winter, long overcoats; rain capes and coats as above. In this pass only the commercial rain coat and the catalogue's suggestion of black calfskin shoes for policemen were documented. Police equipment (badge, baton, revolver) belongs to occupational-equipment and firearms.",
+      "description": "Patrolmen wore dark wool tunics or coats, caps, heavy black shoes and, in winter, long overcoats; rain capes and coats as above. In this pass only the commercial rain coat and the catalogue's suggestion of black calfskin shoes for policemen were documented. Chicago ordinance sect. 3118 (Moss 1923, p. 156) fined non-members $10 to $100 for wearing the police uniform or star in public. Police equipment (badge, baton, revolver) belongs to occupational-equipment and firearms.",
       "introduction": {
         "date": null,
         "note": "Established before 1927."
@@ -1425,8 +1438,14 @@
           "sourceId": "SRC-CLO-001",
           "locator": "p.170 (n171)",
           "supports": "Shoes recommended for policemen."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "p. 156 (sect. 3118)",
+          "supports": "Impersonation ordinance covering the uniform."
         }
-      ]
+      ],
+      "legalConsiderations": "Ordinance sect. 3118 (1922 code as printed in Moss, 1923): non-members wearing in public the police uniform, or the star or anything similar in appearance, fined $10 to $100 (SRC-SEC-008, p. 156)."
     },
     {
       "registryClass": "historical",
@@ -1511,7 +1530,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. Prices from OCR."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Prices from OCR."
       },
       "materials": [
         "nainsook (cotton)",
@@ -1573,7 +1592,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "elastic webbing",
@@ -1710,7 +1729,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. Also sold by the yard for home sewing (gingham at 8 cents a yard in a Michigan 1927 advertisement)."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Also sold by the yard for home sewing (gingham at 8 cents a yard in a Michigan 1927 advertisement)."
       },
       "materials": [
         "gingham",
@@ -1778,7 +1797,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. 1918-19: 69.3 per cent of surveyed wives bought corsets in the year."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. 1918-19: 69.3 per cent of surveyed wives bought corsets in the year."
       },
       "materials": [
         "coutil",
@@ -1843,7 +1862,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "ribbed cotton",
@@ -1968,7 +1987,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. 1918-19: 76.6 per cent of wives bought a hat in a year, averaging 1.2 hats at $4.42."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. 1918-19: 76.6 per cent of wives bought a hat in a year, averaging 1.2 hats at $4.42."
       },
       "materials": [
         "Milan hemp straw",
@@ -2038,7 +2057,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "khaki",
@@ -2099,7 +2118,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "leatherette (coated fabric)",
@@ -2154,7 +2173,7 @@
         "Marcoon",
         "raccoon"
       ],
-      "description": "Full-length fur coats. Ward fall 1926: dyed coney (rabbit) sold under trade names imitating costlier furs (\"Muskratine\" $42.50, \"Silverette Coney\" $49.95, \"Mendoza Beaver\" and \"Sealine\" $99.85-$139.75), dyed marmot \"Marcoon\" made to look like raccoon ($114.98, \"The College Favorite\"), and genuine Northern muskrat $184.50-$198.98. Chicago theatres staged an annual Fur Fashion Stage Show (sixth year in 1927). In 1918-19 under 3 per cent of surveyed wives bought furs in a year.",
+      "description": "Full-length fur coats. Ward fall 1926: dyed coney (rabbit) sold under trade names imitating costlier furs (\"Muskratine\" $42.50, \"Silverette Coney\" $49.95, \"Mendoza Beaver\" and \"Sealine\" $99.85-$139.75), dyed marmot \"Marcoon\" made to look like raccoon ($114.98, \"The College Favorite\"), and genuine Northern muskrat $184.50-$198.98. A Chicago theatre programme in July 1927 included a Fur Fashion Stage Show, which its publicity called the sixth annual show (SRC-CLO-006, the source's own claim). In 1918-19 under 3 per cent of surveyed wives bought furs in a year.",
       "introduction": {
         "date": null,
         "note": "Established before 1927."
@@ -2202,7 +2221,7 @@
         {
           "sourceId": "SRC-CLO-006",
           "locator": null,
-          "supports": "Chicago Fur Fashion Stage Show July 1927."
+          "supports": "Fur Fashion Stage Show on the Chicago Theater programme, July 1927 (publicity; sixth-year count is the notice's claim)."
         },
         {
           "sourceId": "SRC-CLO-008",
@@ -2432,7 +2451,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. Essential in Chicago winters."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Essential in Chicago winters."
       },
       "materials": [
         "rubber",
@@ -2484,7 +2503,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "cashmerette",
@@ -2643,7 +2662,9 @@
       "temporalClass": "primary",
       "category": "clothing",
       "reviewStatus": "unreviewed",
-      "unresolvedQuestions": [],
+      "unresolvedQuestions": [
+        "Merged into EQ-PER-0018 after review EQT-040 (section 4; R1-07). The earlier upper bound of $22.98 was a truncated reading of p. 311; the page image shows $26.56 (EQ-PER-0018). This record keeps its appearance note and Sears citation."
+      ],
       "id": "EQ-CLO-0038",
       "recordKind": "type",
       "canonicalName": "Men's strap wristwatch",
@@ -2652,7 +2673,7 @@
         "strap watch",
         "wrist watch"
       ],
-      "description": "Small watch on a leather strap, often with a luminous dial, in nickel-alloy (\"silverine\") or gold-filled cases. Ward spring 1927 men's page: twelve pocket watch models ($10.95 to $39.97) and one strip of strap watches ($6.98 to $22.98) under the headline \"You'll Be Surprised at the Practical Convenience of a Strap Watch\". Sears fall 1926 men's strap watches $3.30 to $36.50, with copy that \"the great war taught us the desirability of a strap watch\" and that their \"popularity is growing\".",
+      "description": "Merged into EQ-PER-0018. Small watch on a leather strap, often with a luminous dial, in nickel-alloy (\"silverine\") or gold-filled cases. Ward spring 1927 men's page: twelve pocket watch models ($10.95 to $39.97) and one strip of strap watches ($6.98 to $26.56; the top model is a 15-jewel white gold-filled watch) under the headline \"You'll Be Surprised at the Practical Convenience of a Strap Watch\". Sears fall 1926 men's strap watches $3.30 to $36.50, with copy that \"the great war taught us the desirability of a strap watch\" and that their \"popularity is growing\".",
       "introduction": {
         "date": null,
         "note": "Wartime adoption by men; growing in the mid-1920s."
@@ -2662,7 +2683,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order. Sold, but presented as a novelty needing persuasion; the pocket watch still dominated the men's page."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Sold, but presented as a novelty needing persuasion; the pocket watch still dominated the men's page."
       },
       "materials": [
         "nickel alloy",
@@ -2699,7 +2720,8 @@
           "locator": "leaf n695 (OCR only)",
           "supports": "Sears strap watches and wartime copy."
         }
-      ]
+      ],
+      "mergedInto": "EQ-PER-0018"
     },
     {
       "registryClass": "historical",
@@ -2707,13 +2729,14 @@
       "category": "clothing",
       "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
-        "Women's watch prices from OCR; check page image n311."
+        "Women's watch prices from OCR; check page image n311.",
+        "Merged into EQ-PER-0019 after review EQT-040 (section 4), which holds page-image prices ($7.35-$48.75) that supersede the OCR range here."
       ],
       "id": "EQ-CLO-0039",
       "recordKind": "type",
       "canonicalName": "Women's wristwatch",
       "subcategory": "jewelry-and-watches",
-      "description": "Small rectangular or oval wristwatch on a ribbon or bracelet, often in white gold-filled cases; marketed as fashionable jewellery. Ward spring 1927 had a page of \"Distinctive Wrist Watches\" for women (prices read by OCR, roughly $12 to $35).",
+      "description": "Merged into EQ-PER-0019. Small rectangular or oval wristwatch on a ribbon or bracelet, often in white gold-filled cases; marketed as fashionable jewellery. Ward spring 1927 had a page of \"Distinctive Wrist Watches\" for women (prices read by OCR, roughly $12 to $35).",
       "introduction": {
         "date": null,
         "note": "Established before 1927."
@@ -2723,7 +2746,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "white gold-filled case",
@@ -2748,7 +2771,8 @@
           "locator": "leaf n311 (OCR only)",
           "supports": "Women's wrist watches."
         }
-      ]
+      ],
+      "mergedInto": "EQ-PER-0019"
     },
     {
       "registryClass": "historical",
@@ -2756,7 +2780,8 @@
       "category": "clothing",
       "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
-        "Black-owned cosmetics and hair-care businesses and their 1927 advertising in the Chicago Whip and Chicago Defender."
+        "Black-owned cosmetics and hair-care businesses and their 1927 advertising in the Chicago Whip and Chicago Defender.",
+        "Lipstick range reconciled with EQ-PER-0035 from the page image of p. 134 (leaf n135) during the EQT-040 fixes: the page runs 27-89 cents across all lipsticks; PER-0035's 27-57 cents covers the metal-case box only. Both are correct."
       ],
       "id": "EQ-CLO-0040",
       "recordKind": "category",
@@ -2773,7 +2798,7 @@
         "vanishing cream",
         "cold cream"
       ],
-      "description": "A full page of the spring 1927 Ward catalogue: imported and American face powders (42 to 92 cents), rouge, lipsticks (about 27 to 89 cents), powder and rouge compacts (39 cents to $1.89), eyebrow pencils and a preparation to darken lashes and brows, cleansing and vanishing creams, perfumes and toilet waters. The same page sold freckle creams and \"skin bleach\" preparations. Cosmetics were cheap, mass-marketed and carried in compacts in public.",
+      "description": "A full page of the spring 1927 Ward catalogue: imported and American face powders (42 to 92 cents), rouge, lipsticks (27 to 89 cents: 27 and 57 cents in burnished metal cases, 42 cents in a gunmetal case, and a perfumer's branded lipstick at 89 cents), powder and rouge compacts (39 cents to $1.89), eyebrow pencils and a preparation to darken lashes and brows, cleansing and vanishing creams, perfumes and toilet waters. The same page sold freckle creams and \"skin bleach\" preparations. Cosmetics were cheap, mass-marketed and carried in compacts in public.",
       "introduction": {
         "date": null,
         "note": "Mass-market cosmetics established by 1927."
@@ -2783,7 +2808,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "powder",
@@ -2817,13 +2842,14 @@
       "category": "clothing",
       "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
-        "Price of an eye examination and spectacles from a Chicago optician in 1927."
+        "Price of an eye examination and spectacles from a Chicago optician in 1927.",
+        "Merged into EQ-PER-0038 after review EQT-040 (R1-24, section 4). Both records rest on the same negative catalogue evidence; the survivor is now classified unverified, as this record was, until an optician or optometry source is read."
       ],
       "id": "EQ-CLO-0041",
       "recordKind": "category",
       "canonicalName": "Eyeglasses and spectacles",
       "subcategory": "eyewear",
-      "description": "Corrective spectacles were worn by many; round lenses in tortoise-shell-effect or metal frames were current. In this pass the mail-order catalogues offered motorists' and sun spectacles, eyeglass chains and reels, and magnifying reading glasses (hand lenses at 39 and 65 cents), but no prescription spectacles were found by OCR search. This suggests corrective glasses came mainly through optometrists and opticians.",
+      "description": "Merged into EQ-PER-0038. Corrective spectacles were worn by many; round lenses in tortoise-shell-effect or metal frames were current. In this pass the mail-order catalogues offered motorists' and sun spectacles, eyeglass chains and reels, and magnifying reading glasses (hand lenses at 39 and 65 cents), but no prescription spectacles were found by OCR search. This suggests corrective glasses came mainly through optometrists and opticians.",
       "introduction": {
         "date": null,
         "note": "Established long before 1927."
@@ -2868,7 +2894,8 @@
           "locator": "leaf n720 (OCR only)",
           "supports": "Eyeglass chains and reels."
         }
-      ]
+      ],
+      "mergedInto": "EQ-PER-0038"
     },
     {
       "registryClass": "historical",
@@ -2895,7 +2922,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "canvas",
@@ -2952,7 +2979,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "wool",
@@ -3007,7 +3034,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "cotton duck",
@@ -3046,7 +3073,7 @@
       "recordKind": "category",
       "canonicalName": "Gloves and mittens",
       "subcategory": "gloves",
-      "description": "Work gloves and gauntlets of horsehide, cowhide and canvas; dress gloves of cape and kid leather; knit and leather mittens. Ward offered extensive ranges in both 1926-27 and 1927 (OCR read only).",
+      "description": "Ordinary gloves and mittens: dress gloves of cape and kid leather, knit and leather mittens, and everyday work gloves of canvas and leather. Ward offered extensive ranges in both 1926-27 and 1927 (OCR read only). Heavy protective work gloves and long-cuff gauntlets for industrial and farm work are recorded by protective-equipment (EQ-PRO-0026), under the boundary rule that ordinary gloves are clothing and protective gauntlets are protective equipment.",
       "introduction": {
         "date": null,
         "note": "Established before 1927."
@@ -3056,7 +3083,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "horsehide",
@@ -3441,7 +3468,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Mail-order national offer; Chicago is Montgomery Ward's home city, so chicagoAvailability is inferred from mail order."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
       },
       "materials": [
         "regenerated cellulose"
@@ -3476,7 +3503,7 @@
       "unit": "suit",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3493,7 +3520,7 @@
       "unit": "suit with two pairs of trousers",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3510,7 +3537,7 @@
       "unit": "suit",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3527,7 +3554,7 @@
       "unit": "suit",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3544,7 +3571,7 @@
       "unit": "suit",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3631,7 +3658,7 @@
       "unit": "shirt",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3648,7 +3675,7 @@
       "unit": "shirt",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3665,7 +3692,7 @@
       "unit": "box of 3",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3682,7 +3709,7 @@
       "unit": "box of 3",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3699,7 +3726,7 @@
       "unit": "box of 6",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3733,7 +3760,7 @@
       "unit": "hat",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3750,7 +3777,7 @@
       "unit": "hat",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3767,7 +3794,7 @@
       "unit": "hat",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3784,7 +3811,7 @@
       "unit": "hat",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3801,7 +3828,7 @@
       "unit": "hat",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3818,7 +3845,7 @@
       "unit": "garment",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3835,7 +3862,7 @@
       "unit": "garment",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3852,7 +3879,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3869,7 +3896,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3886,7 +3913,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3903,7 +3930,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3920,7 +3947,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3937,7 +3964,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3972,7 +3999,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3989,7 +4016,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4006,7 +4033,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4023,7 +4050,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4040,7 +4067,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4057,7 +4084,7 @@
       "unit": "dress",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4074,7 +4101,7 @@
       "unit": "dress",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4091,7 +4118,7 @@
       "unit": "dress",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4108,7 +4135,7 @@
       "unit": "garment",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4125,7 +4152,7 @@
       "unit": "garment",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4142,7 +4169,7 @@
       "unit": "garment",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4159,7 +4186,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4176,7 +4203,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4193,7 +4220,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4210,7 +4237,7 @@
       "unit": "hat",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4228,7 +4255,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4245,7 +4272,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4262,7 +4289,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4279,7 +4306,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4296,7 +4323,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4313,7 +4340,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4330,7 +4357,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4347,7 +4374,7 @@
       "unit": "coat",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4364,7 +4391,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4381,7 +4408,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4398,7 +4425,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4415,7 +4442,7 @@
       "unit": "garment",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4432,7 +4459,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4449,7 +4476,7 @@
       "unit": "watch",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4466,7 +4493,7 @@
       "unit": "watch",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4483,7 +4510,7 @@
       "unit": "watch",
       "priceType": "mail-order",
       "date": "1926",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Sears)",
       "seller": "Sears, Roebuck and Co.",
       "observationType": "documented",
       "confidence": "strongly-inferred",
@@ -4501,7 +4528,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4519,7 +4546,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4537,7 +4564,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States, mail order from Chicago",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -4612,6 +4639,23 @@
       "sourceId": "SRC-CLO-012",
       "locator": "Source A",
       "notes": "Repository pass 13; Boorda's Outlet Store sale September 9-10, 1927; pass notes scans not independently inspected."
+    },
+    {
+      "id": "PR-CLO-0068",
+      "equipmentId": "EQ-CLO-0017",
+      "itemAsListed": "Chicago Style Policemen's Coat (42 F 5455)",
+      "amount": 7.85,
+      "currency": "USD",
+      "unit": "coat",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "p.237 (n238)",
+      "notes": "Read from page image during the EQT-040 fixes (R1-09). Same price as the 1926-27 listing (PR-CLO-0034). Postage extra."
     }
   ],
   "availabilityObservations": [
@@ -4637,7 +4681,7 @@
       "date": "1927-07",
       "population": "Theatre audiences; fashion display rather than ownership",
       "classification": "uncommon",
-      "basis": "Fur Fashion Stage Show in the Balaban and Katz theatres shows furs as aspirational spectacle; purchase rates in 1918-19 were under 3 per cent of wives a year.",
+      "basis": "A Fur Fashion Stage Show on one Chicago theatre's programme (publicity naming the Chicago Theater and Balaban and Katz) shows furs as aspirational spectacle; purchase rates in 1918-19 were under 3 per cent of wives a year.",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-CLO-006",
@@ -4810,6 +4854,45 @@
         "SRC-CLO-002"
       ],
       "note": "Sold as a regulation police raincoat."
+    },
+    {
+      "id": "REL-CLO-0011",
+      "from": "EQ-CLO-0017",
+      "to": "EQ-SEC-0035",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001",
+        "SRC-SEC-008"
+      ],
+      "note": "The coat has 'badge loops in front' for the police star (EQ-SEC-0035, which absorbed EQ-OCC-0003); wearing the star without authority was an ordinance offence."
+    },
+    {
+      "id": "REL-CLO-0012",
+      "from": "EQ-CLO-0040",
+      "to": "EQ-PER-0035",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001",
+        "SRC-PER-001"
+      ],
+      "note": "Overlap kept by design (EQT-040 section 4): this record is the cosmetics category; EQ-PER-0035 is the compact and lipstick carried in the handbag, from the same Ward p. 134."
+    },
+    {
+      "id": "REL-CLO-0013",
+      "from": "EQ-CLO-0045",
+      "to": "EQ-PRO-0026",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-001",
+        "SRC-CLO-002"
+      ],
+      "note": "Ordinary gloves (clothing) against protective work gloves and gauntlets (protective-equipment); both sold on the same Ward glove pages. Boundary set by review EQT-040, section 4."
     }
   ],
   "characterProfiles": []
