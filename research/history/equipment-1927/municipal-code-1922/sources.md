@@ -43,7 +43,7 @@
 
 | Subject | Sections (page where read) |
 |---|---|
-| Weapons | ss. 1248-1264 (pp. 115-121); ss. 1265-1272 (pp. 121-122) |
+| Weapons | ss. 1248-1264 (pp. 115-121: s. 1248 p. 115; s. 1253 p. 116; s. 1255 p. 117; ss. 1259-1260 pp. 118-119); ss. 1265-1272 (pp. 121-122) |
 | Firearms discharge, minors, fireworks | ss. 1226-1229, 1235 |
 | Dogs | ss. 1048-1062 |
 | Disorderly conduct, dress, vagabonds, burglars' tools | ss. 2655, 2666, 2679, 2680 |
@@ -59,7 +59,7 @@
 
 | Lead | What it would settle | Why not reached |
 |---|---|---|
-| HathiTrust full view of the 1922 code: hvd.hl33l4 and inu.30000107803946 (babel.hathitrust.org) | The 1922 wording of every section above; any fortune-telling, mask or private-driver sections; the s. 1255 definition | 403 behind Cloudflare from this environment |
+| HathiTrust full view of the 1922 code: hvd.hl33l4 and inu.30000107803946 (babel.hathitrust.org) | The 1922 wording of every section above, including the s. 1253 penalty wording; any fortune-telling, mask or private-driver sections. (The s. 1255 definition was read in Moss, p. 117, in EQT-056 R3-03.) | 403 behind Cloudflare from this environment |
 | Google Books GuskAAAAYAAJ, full table of contents and search inside | Chapter list after "G" (Masks? Fortune-tellers?) | CAPTCHA. The google.com search through curl was denied, so it was not retried. |
 | *Journal of the Proceedings*, 7 April 1920, p. 2521 | Amendment of the detective agency ordinance | Not located in the OCR in the time available |
 | Annual index 1924-25 | Completes the index check for the weapons and dress sections | Not on archive.org |
