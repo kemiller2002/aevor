@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 1,
+  "workstream": "historical-economics",
+  "prefix": "ECO",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "id": "SRC-ECO-001",
+      "authorOrInstitution": "U.S. Bureau of Labor Statistics",
+      "title": "Union Scales of Wages and Hours of Labor, May 15, 1927 (Bulletin 457)",
+      "publicationDate": "1928-03",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0457_1928.pdf",
+      "summary": "Table A gives union scales (hourly rate, full-time weekly rate, hours) for May 15, 1927 and May 15, 1926 by trade and city, including Chicago building trades, bakers, chauffeurs and teamsters, printing trades, bindery women, street-railway motormen and conductors, and barbers.",
+      "reliability": "Official federal compilation of agreed union scales; high reliability for the scale itself.",
+      "limitations": "Scales are contract minimums for union members, not average earnings or annual income; they say nothing about unemployment, nonunion workers or hours actually worked. Printed pp. 89, 142, 153, 168 and 170 were checked against the page image; other Chicago rows were taken from FRASER OCR text and are excerpt-level (OCR digits unverified).",
+      "locator": "Table A; page images checked for printed pp. 89 (bricklayers), 142 and 153 (chauffeurs, teamsters), 168 (bindery women), 170 (bookbinders); OCR text only for other trades, street railways (Table A, street railways section) and barbers.",
+      "geography": "Chicago and other U.S. cities"
+    },
+    {
+      "id": "SRC-ECO-002",
+      "authorOrInstitution": "U.S. Bureau of Labor Statistics",
+      "title": "Retail Prices, 1890 to 1927 (Bulletin 464)",
+      "publicationDate": "1928",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0464_1928.pdf",
+      "summary": "Table 13 gives monthly and annual average retail food prices for 1926 and 1927 by city, including Chicago (pp. 74-75), Milwaukee (p. 110) and New York (p. 122). Table 16 gives retail coal prices per ton of 2,000 pounds by month (Chicago Pennsylvania anthracite and bituminous); Table 17 gives net gas price per 1,000 cubic feet; Table 20 gives household electricity rates.",
+      "reliability": "Official federal price series collected from 15-25 dealers per city; standard source for period retail prices.",
+      "limitations": "Averages across dealers, not a single shop's price. Taken from FRASER OCR text without checking page images; OCR digits may be wrong (e.g. one Chicago 1927 round-steak month reads '3&0').",
+      "locator": "pp. 74-75 (Chicago food), 110 (Milwaukee), 122 (New York), 202-203 (coal, Table 16), gas Table 17, electricity Table 20",
+      "geography": "Chicago, Milwaukee, New York and 51 U.S. cities"
+    },
+    {
+      "id": "SRC-ECO-003",
+      "authorOrInstitution": "U.S. Bureau of Labor Statistics",
+      "title": "Changes in Cost of Living in the United States (Monthly Labor Review, February 1928)",
+      "publicationDate": "1928-02",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/title/monthly-labor-review-6130/february-1928-608140",
+      "summary": "Semiannual cost-of-living survey to December 1927. National index (1913=100) June 1927 173.4, December 1927 172.0. Chicago cost of living fell 1.6% from June to December 1927 and 2.6% from December 1926. Table 3 gives, for Chicago, percentage increase over December 1914 by group (food, clothing, rent, fuel and light, house furnishing goods, miscellaneous, all items) for each survey date to December 1927.",
+      "reliability": "Official federal index; method described in the article (food from 15-25 dealers, rents from 400-2,200 dwellings per city).",
+      "limitations": "Weights date from the 1918-19 family budget survey; the bureau itself said in December 1927 that installment buying and changed spending made the weights out of date. Index numbers, not dollar budgets. OCR text; one Chicago value (rent, December 1924, printed as '305.8') is evidently an OCR error for 105.8.",
+      "locator": "pp. 218-221 (Table 1, Table 2, Table 3 Chicago)",
+      "geography": "Chicago and United States"
+    },
+    {
+      "id": "SRC-ECO-004",
+      "authorOrInstitution": "U.S. Bureau of Labor Statistics",
+      "title": "Cooperative Provision of Credit to the Needy Worker (Monthly Labor Review, August 1927)",
+      "publicationDate": "1927-08",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/title/monthly-labor-review-6130/august-1927-608133",
+      "summary": "Summary of an International Labour Review article: only 7-15% of the population had bank credit; small borrowers used remedial-loan associations, private lenders and credit unions; uniform small-loan laws allowed 3 1/2% a month (42% a year) on loans of $300 or less; unregulated lenders' rates found in investigations ranged from 260% to 3,600% a year; credit-union shares could be paid at 25 cents a week.",
+      "reliability": "Federal periodical summarising a secondary article; reliable as a statement of contemporary expert views.",
+      "limitations": "National, not Illinois-specific; does not state Illinois law. OCR text.",
+      "locator": "pp. 67-69 [cumulative 291-293]",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-ECO-005",
+      "authorOrInstitution": "U.S. Bureau of Labor Statistics",
+      "title": "Salaries Paid in Public Schools, 1926-27; Adequacy of Incomes of Unskilled Laborers in Chicago (Monthly Labor Review, July 1927)",
+      "publicationDate": "1927-07",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/docs/publications/bls_mlr/bls_mlr_192707.pdf",
+      "summary": "Summarises the National Education Association's Salaries in City School Systems, 1926-27: median salaries in 59 cities over 100,000 were elementary teachers $2,008, junior high $2,213, senior high $2,580, school nurses $1,569, principals' office clerks $1,501, janitors $1,390. Also summarises Houghteling's Chicago study (467 laborers earning $800-$2,400 in 1924).",
+      "reliability": "Federal periodical summarising an NEA research bulletin.",
+      "limitations": "Medians for all U.S. cities over 100,000 combined, not Chicago's own schedule. OCR text; one value in the 5,000-10,000 column (senior high '3,671') is evidently an OCR error.",
+      "locator": "pp. 105-109",
+      "geography": "United States cities; Chicago"
+    },
+    {
+      "id": "SRC-ECO-006",
+      "authorOrInstitution": "U.S. Bureau of Labor Statistics",
+      "title": "Annual report material on the need for a new family budget survey (Monthly Labor Review, December 1927)",
+      "publicationDate": "1927-12",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/title/monthly-labor-review-6130/december-1927-608137",
+      "summary": "The bureau states that its cost-of-living weights rest on a 1918-19 survey of 12,096 families, that the survey did not cover installment buying of automobiles, radios and household electrical appliances, and that a new survey should study installment-plan purchases.",
+      "reliability": "The statistical agency's own statement of its index's limits.",
+      "limitations": "Methodological; no prices.",
+      "locator": "pp. 13-14",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-ECO-007",
+      "authorOrInstitution": "City of Chicago, City Council",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago, regular meeting of January 19, 1927: annual appropriation ordinance for 1927",
+      "publicationDate": "1927-01-19",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/proceedingsofcit103chic",
+      "summary": "The 1927 appropriation ordinance sets salary rates for city employees: patrolmen and policewomen first year $1,990 to July 1 and $2,140 thereafter, second year $2,110/$2,260, third year and over $2,350/$2,500; sergeants $2,750/$2,900; firemen first class $2,350/$2,500, probationers $1,990/$2,140; matrons $1,950/$2,100; field nurses $140-$210 a month; hospital nurses $1,140 with maintenance; janitors $1,620-$1,740 and janitresses $1,440 a year; laborers $4.80-$5.30 a day; carpenters, plumbers and machinists $12.00 and painters $13.00 a day; chauffeurs $38.00 a week; clerks $1,500-$2,400.",
+      "reliability": "Official municipal ordinance as printed in the council's journal; high reliability for appropriated rates.",
+      "limitations": "Appropriated rates, not proof that every position was filled or paid at that rate. Read from archive.org OCR text; page numbers are approximate (OCR page markers).",
+      "locator": "pp. about 5177-5254 (police force p. 5192; fire department p. 5196; health department nurses about p. 5212; janitors and janitresses about p. 5234; laborer $5.30 about p. 5254)",
+      "geography": "Chicago",
+      "archivalId": "archive.org identifier proceedingsofcit103chic"
+    },
+    {
+      "id": "SRC-ECO-008",
+      "authorOrInstitution": "U.S. Bureau of the Census",
+      "title": "Census of Electric Railways, 1927: Summary of Fares, Cities of 50,000 Inhabitants or More",
+      "publicationDate": null,
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://www2.census.gov/prod2/decennial/documents/43248416ch1.pdf#page=90",
+      "summary": "Chicago regular fare 7 and 10 cents: surface lines 7 cents, 3 tickets for 20 cents; elevated 10 cents, 3 tickets for 25 cents. Oak Park 10 cents; Gary and Hammond 8 cents, 14 tickets for $1; Milwaukee 7 cents, 8 tickets for 50 cents; Kenosha 7 cents.",
+      "reliability": "Official census summary; page image read directly.",
+      "limitations": "Gives fares, not transfer rules or ridership. Publication year of the volume taken from the series, not checked on the title page.",
+      "locator": "printed p. 83 (PDF p. 90)",
+      "geography": "Chicago and Great Lakes cities",
+      "publicationDateNote": "Census of Electric Railways 1927 volume; exact publication year not checked"
+    },
+    {
+      "id": "SRC-ECO-009",
+      "authorOrInstitution": "Leila Houghteling",
+      "title": "The Income and Standard of Living of Unskilled Laborers in Chicago",
+      "publicationDate": "1927",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/incomestandardof0000leil",
+      "summary": "University of Chicago study of 467 families of unskilled and semiskilled laborers with 1924 data: earnings distribution by race (50% of Negro workers but 19.5% of white workers earned under $1,200; no Negro worker earned over $1,800); 337 renting families, 64.7% paying under $25 a month and 85.6% under $400 a year; more than 80% of colored families spent 20% or more of the chief earner's wage on rent against 30% of white families; working mothers' self-estimated annual earnings from under $50 to $1,200 or more; day work, laundry and office cleaning as common work.",
+      "reliability": "Contemporary social-science survey with stated methods; the original study, not only the federal summary used in pass 06.",
+      "limitations": "Data year 1924, not 1927. Families were those of regularly employed laborers at cooperating firms, not a random sample. Mothers' earnings are self-estimates. Read from archive.org OCR text.",
+      "locator": "pp. 25-26 (earnings by race), 56 (case examples), 61-63 (working mothers, Table XXIX), 111-113 (rent, Tables LXIV-LXV)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-ECO-010",
+      "authorOrInstitution": "Edith Abbott, with Sophonisba P. Breckinridge and others",
+      "title": "The Tenements of Chicago, 1908-1935",
+      "publicationDate": "1936",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/abbott-the-tenements-of-chicago-1908-1935-1936",
+      "summary": "Reports housing canvasses: the share of apartments renting for under $3.00 a room a month fell from 77% before 1920 to 9% in 1927; the median for 11,751 apartments canvassed 1923-1927 was between $4.00 and $5.00 a room a month; four-fifths of those apartments rented below $25 a month; in predominantly Negro districts the proportion below $25 ranged from two-thirds to under one-half. A furnished room usually rented for $5.00-$7.00 a week ($22-$30 a month) in later canvass data.",
+      "reliability": "Major scholarly study by the University of Chicago School of Social Service Administration, built on its own house-to-house canvasses.",
+      "limitations": "Published 1936; the canvassed districts were the poorest tenement areas, not the whole city. The furnished-room figures come from a recanvass whose dates are not given in the excerpt read and may postdate 1927. OCR text.",
+      "locator": "pp. 290, 302-303, 328-329",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-ECO-011",
+      "authorOrInstitution": "Paul H. Douglas",
+      "title": "Real Wages in the United States, 1890-1926",
+      "publicationDate": "1930",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/realwagesinunite00doug",
+      "summary": "National series of earnings by group to 1926: average annual earnings of employed wage earners in all industries excluding farm labor $1,444 (1926; $1,284 including farm labor); teachers $1,277 (school year 1925-26); postal employees $2,128; Methodist and Congregational ministers $1,826; steam railroads $1,613 and street railways $1,566; clerical workers in manufacturing probably about $1,750 in 1924.",
+      "reliability": "Standard scholarly reconstruction of U.S. wages; widely cited.",
+      "limitations": "National averages ending in 1926, not Chicago 1927. OCR of tables is poor in places; only values legible in the OCR were used.",
+      "locator": "pp. 362-363 (clerical), 378 (postal, Table 141), 383-386 (teachers Table 142, ministers Table 143), 391-392 (all industries), Table 123 (public utilities)",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-ECO-012",
+      "authorOrInstitution": "Edwin R. A. Seligman",
+      "title": "The Economics of Instalment Selling: A Study in Consumers' Credit",
+      "publicationDate": "1927",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/economicsofinsta0001edwi",
+      "summary": "Contemporary study commissioned in the automobile-finance controversy. Better furniture houses required about 10% down with about 18 months to pay; 1924 finance-company convention recommended at least one-third down and 12 monthly instalments on new cars and 40% down on used cars; Table XII reproduces Ayres's 1925 estimates of the share of sales made on time and typical down payments (e.g. furniture 70% on time, 15% down; pianos 90%, 15%; phonographs 80%, 25%; radios 75%, 25%; washing machines 90%, 10%; vacuum cleaners 85%, 15%; sewing machines 90%, 10%; jewelry 25% on time, 20% down); Seligman's informants put radio down payments at 20-25% and terms at 4-12 months, and washing machines at 80% on time.",
+      "reliability": "Leading contemporary economist; acknowledges that volume estimates are guesses by trade informants.",
+      "limitations": "National estimates for 1925; the sponsorship of the study was not checked in this pass. OCR of Table XII is partly garbled; only legible values were used.",
+      "locator": "pp. 15-17, 59-60, 100-101 (Table XII), 107-108",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-ECO-013",
+      "authorOrInstitution": "U.S. Women's Bureau",
+      "title": "What the Wage-Earning Woman Contributes to Family Support (Bulletin 75)",
+      "publicationDate": "1929",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/docs/publications/women/b0075_dolwb_1929.pdf",
+      "summary": "Table 8 gives average actual weekly earnings of male factory wage earners in the third quarter of 1927: NICB 25 industries $29.59 (unskilled $24.13, skilled and semiskilled $31.09); New York $33.25; Massachusetts $29.12; Illinois (Department of Labor, about 1,100 plants and 250,000 employees) $31.12. NICB unskilled men averaged 49 cents an hour and 49.2 hours a week; skilled and semiskilled 65 cents and 47.6 hours. Table 7 gives NICB 1927 minimum fair standard for a family of four at $1,442-$1,660 a year.",
+      "reliability": "Federal bulletin quoting state labor departments and NICB with citations.",
+      "limitations": "Male earnings only in Table 8; Illinois figure is statewide manufacturing, not Chicago, and covers men only. OCR text.",
+      "locator": "pp. 7-9, Tables 7-8",
+      "geography": "United States; Illinois"
+    },
+    {
+      "id": "SRC-ECO-014",
+      "authorOrInstitution": "National Industrial Conference Board",
+      "title": "Wages in the United States, 1914-1929",
+      "publicationDate": "1930",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/wagesinunitedsta0000unse",
+      "summary": "Women's average hourly earnings in 25 manufacturing industries were about 15 1/2 cents in July 1914, over 42 cents at the end of 1920, 35 cents in the third quarter of 1922 and nearly 40 cents at the end of 1929; over the last six years female hourly earnings fluctuated within two cents. Unskilled male hourly earnings were nearly 50 cents at the end of 1929.",
+      "reliability": "Employers' research body; consistent payroll sample.",
+      "limitations": "National manufacturing only; the year-by-year 1927 table values were not legible in the OCR text, so 1927 female rates are inferred from the stated range. OCR text.",
+      "locator": "p. 20",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-ECO-015",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Catalogue No. 106, Spring and Summer 1927 (55th anniversary; Baltimore house edition)",
+      "publicationDate": "1927",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
+      "summary": "Ordering pages explain that each item lists a shipping weight, the customer finds the parcel-post zone on a zone map and adds postage from a rate chart, freight and express are normally paid to the station agent on arrival, prices are strictly as quoted with no discounts, remittance by check, money order or registered cash, and easy-payment terms apply only to goods with an easy-payment price (order blank p. 623). Examples: Windsor pianos shipped on 30 days' trial with monthly payments 'without interest'; an electric portable sewing machine for $4 down and $4 a month; typewriters $5 down and $5 a month; an enamel bed, spring and mattress outfit at a cash price of $22.65 and an easy-payment price of $26.65; estimated freight on a 336-pound ironer $1.93 for 150 miles, $2.38 for 300 miles and $3.50 for 500 miles.",
+      "reliability": "Primary catalog; the seller's own terms.",
+      "limitations": "This scanned copy is the Baltimore house edition, so its zone chart is measured from Baltimore, not Chicago; Chicago-house editions would differ in postage. Read from archive.org OCR text; prices not checked against page images and some OCR digits are garbled. Page locators approximate.",
+      "locator": "pp. 304-305 (ordering, postage, freight, easy payment); furniture, sewing-machine and appliance pages (OCR, page numbers not confirmed)",
+      "geography": "National mail order (Baltimore house edition)"
+    },
+    {
+      "id": "SRC-ECO-016",
+      "authorOrInstitution": "Louis Wirth",
+      "title": "The Ghetto",
+      "publicationDate": "1928",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/ghetto0000loui",
+      "summary": "University of Chicago sociological study of the Near West Side. Describes Halsted Street's one-price stores and Maxwell Street's open-air market of street stands on wheels, bargaining without fixed prices, secondhand clothing, shoes, salvaged tools and jewelry, 'pullers' who steer customers, Sunday as the busiest day, a mixed clientele (Polish, Russian, Lithuanian, Bohemian, Black and Jewish customers), Jewish women prominent in fish and poultry stands, a city charge of a dime a day per stand, and newspaper reports (Chicago Tribune, July 15, 1926) of alleged graft by market officials.",
+      "reliability": "Contemporary participant-observation study; vivid but uses ethnic stereotypes of its time and anecdotal manuscript sources.",
+      "limitations": "Not statistical; prices are anecdotes. Language about Jewish and Polish customers reflects 1920s stereotypes and must not be reproduced as fact. Allegations of graft are reported newspaper claims, not findings. Reprint edition (1928 text) read via OCR.",
+      "locator": "pp. 229-239",
+      "geography": "Chicago, Near West Side"
+    },
+    {
+      "id": "SRC-ECO-017",
+      "authorOrInstitution": "Commercial and Financial Chronicle",
+      "title": "Commercial and Financial Chronicle, March 12, 1927",
+      "publicationDate": "1927-03-12",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/title/commercial-financial-chronicle-1339/march-12-1927-516960/fulltext",
+      "summary": "Reports Sears, Roebuck & Co. February 1927 sales $20,966,268 (down 2.13%) and two-month sales $43,046,542; Montgomery Ward & Co. February sales $14,184,130 (down 4.45%) and two-month sales $27,341,184.",
+      "reliability": "Leading financial weekly; company-reported figures.",
+      "limitations": "Company-wide sales, not Chicago store sales; does not separate catalog from store sales. OCR text.",
+      "locator": "weekly review of business (page not resolved)",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-ECO-018",
+      "authorOrInstitution": "WBEZ Chicago",
+      "title": "What's That Building? The Former Real Estate Legacy Of Sears",
+      "publicationDate": "2018-04-25",
+      "sourceType": "secondary-popular",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://www.wbez.org/stories/_/ffb04aa6-308a-4be2-971d-409d9c018136",
+      "summary": "States that Sears opened its first brick-and-mortar store in 1925 in the Homan and Arthington complex on Chicago's West Side, the mail-order plant built for about $5 million and designed by Nimmons & Fellows.",
+      "reliability": "Public-radio feature; retrospective.",
+      "limitations": "Not a primary source; read through an automated extract. Needs corroboration from Sears records or 1925 newspapers.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-ECO-019",
+      "authorOrInstitution": "Elkhart County Historical Society (Indiana Memory, Indiana State Library)",
+      "title": "Montgomery Ward Store [grand opening, Elkhart, Indiana] (photograph record)",
+      "publicationDate": "1926",
+      "sourceType": "museum-record",
+      "accessLevel": "catalog-record-only",
+      "accessed": "2026-12-04",
+      "url": "https://digital.library.in.gov/Record/ISL_p16066coll63-3597",
+      "summary": "Catalog record of a 1926 photograph of customers in front of a Montgomery Ward & Co. store on its grand opening day in Elkhart, Indiana.",
+      "reliability": "Archival catalog record; the photograph itself was not examined.",
+      "limitations": "Catalog record only; shows that Ward retail stores were opening in northern Indiana in 1926 but not which was the first.",
+      "geography": "Elkhart, Indiana"
+    },
+    {
+      "id": "SRC-ECO-020",
+      "authorOrInstitution": "Wikipedia and other web search summaries",
+      "title": "Search results on Montgomery Ward's first retail store (Plymouth, Indiana, 1926)",
+      "publicationDate": null,
+      "sourceType": "secondary-reference",
+      "accessLevel": "search-result-only",
+      "accessed": "2026-12-04",
+      "url": "https://en.wikipedia.org/wiki/Montgomery_Ward",
+      "summary": "Search summaries state that Montgomery Ward opened its first retail store in Plymouth, Indiana, in 1926 and that Sears's first store opened in Chicago in 1925.",
+      "reliability": "Lead only.",
+      "limitations": "Search-result-only; cannot support documented claims. Britannica page returned 403.",
+      "publicationDateNote": "Undated web pages, consulted 2026-12-04"
+    },
+    {
+      "id": "SRC-ECO-021",
+      "authorOrInstitution": "Aevor repository research",
+      "title": "Research pass 05: Everyday economics and civic life (research/history/great-lakes-1927/research-pass-05-everyday-economics.md)",
+      "publicationDate": "2026-11-30",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "BLS Bulletin 464 Chicago food prices 1927; Hay and Grain Teamsters Local 732 weekly scales from the February 1927 Monthly Labor Review; national union wage and food indices.",
+      "reliability": "Repository synthesis citing FRASER sources; this pass re-checked Bulletin 464 Chicago food prices and found the hay-and-grain $40.00 two-horse scale in Bulletin 457 (page image).",
+      "limitations": "Repository research, not a primary source; its own qualifications apply.",
+      "locator": "Price register; Wage register",
+      "geography": "Chicago; Great Lakes",
+      "archivalId": "research/history/great-lakes-1927/research-pass-05-everyday-economics.md"
+    },
+    {
+      "id": "SRC-ECO-022",
+      "authorOrInstitution": "Aevor repository research",
+      "title": "Research pass 06: Household budgets and labor (research/history/great-lakes-1927/research-pass-06-households.md)",
+      "publicationDate": "2026-11-30",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Federal summaries of Houghteling (1924 data), Women's Bureau Bulletin 75 (NICB 1927 family budget and earnings), Secretary of Labor reports (1927 union hours, cost-of-living index), Census of Manufactures Chicago clothing payroll.",
+      "reliability": "Repository synthesis; this pass read Houghteling's original text and Bulletin 75 directly.",
+      "limitations": "Repository research; keeps its own qualifications.",
+      "geography": "Chicago; United States",
+      "archivalId": "research/history/great-lakes-1927/research-pass-06-households.md"
+    },
+    {
+      "id": "SRC-ECO-023",
+      "authorOrInstitution": "Aevor repository research",
+      "title": "Research pass 08: Transportation (research/history/great-lakes-1927/research-pass-08-transportation.md)",
+      "publicationDate": "2026-11-30",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "1927 census fare summary for Chicago and Calumet cities; Chicago Surface Lines May 1927 ridership; Chicago and Eastern Illinois excursion fares.",
+      "reliability": "Repository synthesis; this pass checked the census fare page image (SRC-ECO-008) and confirmed the Chicago fares.",
+      "limitations": "Repository research.",
+      "geography": "Chicago; Great Lakes",
+      "archivalId": "research/history/great-lakes-1927/research-pass-08-transportation.md"
+    },
+    {
+      "id": "SRC-ECO-024",
+      "authorOrInstitution": "Aevor repository research",
+      "title": "Research passes 13 and 14 and the passes 12-14 index: clothing retail, Calumet retail, credit (research/history/great-lakes-1927/)",
+      "publicationDate": "2026-12-03",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Dated 1927 clothing advertisements in southwestern Michigan and South Bend, a Niles Christmas charge-account promotion without stated terms, Sears/Ward/Kresge February 1927 sales, Seifer installment furniture retailing in the Calumet region, State Street department stores (Marshall Field, Carson Pirie Scott, Mandel Brothers, the Fair).",
+      "reliability": "Repository synthesis.",
+      "limitations": "Repository research; Seifer installment terms unknown; Encyclopedia of Chicago used retrospectively.",
+      "geography": "Chicago; Calumet; southwestern Michigan",
+      "archivalId": "research/history/great-lakes-1927/"
+    },
+    {
+      "id": "SRC-ECO-025",
+      "authorOrInstitution": "U.S. Women's Bureau",
+      "title": "Negro Women in Industry in 15 States (Bulletin 70)",
+      "publicationDate": "1929",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/docs/publications/women/b0070_dolwb_1929.pdf",
+      "summary": "Lists the 1924 Illinois study as covering 1,533 Black women in manufacturing and mercantile establishments, but the bulletin's earnings summaries cover other states; no Illinois earnings are given. Cites the Chicago Commission on Race Relations (1922) on the limited occupational field open to Black women in Chicago.",
+      "reliability": "Federal bulletin.",
+      "limitations": "Shows a gap rather than filling it: no Illinois wage figures for Black women. OCR text.",
+      "locator": "pp. 2-8",
+      "geography": "Illinois and 14 other states"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EQ-ECO-0001",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "General-merchandise mail-order catalogue with order blanks",
+      "alternativeNames": [
+        "mail-order catalog",
+        "wish book"
+      ],
+      "periodTerminology": [
+        "catalogue",
+        "order blank",
+        "easy payment order blank"
+      ],
+      "category": "historical-economics",
+      "subcategory": "retail-channels",
+      "description": "A thick seasonal catalogue issued by a mail-order house, listing goods with catalogue numbers, prices and shipping weights, and bound with order blanks. Customers totalled shipping weights, looked up parcel-post postage by zone, and sent payment by check, money order or registered cash; freight and express were usually paid on arrival. Separate order blanks were used for easy-payment (instalment) purchases.",
+      "introduction": {
+        "date": "1872",
+        "circa": false,
+        "note": "Montgomery Ward's 1927 catalogue dates the business to 1872; this record concerns the 1927 form."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Mail-order houses issued regional editions (the scanned 1927 Ward copy is the Baltimore house edition with zones from Baltimore). Both Sears and Ward had their headquarters and main plants in Chicago.",
+        "basis": "Ward Catalogue No. 106 (1927) ordering pages; February 1927 company sales of $20,966,268 (Sears) and $14,184,130 (Ward) show a very large national trade. Ownership rates in Chicago are not documented; classification is inferred from trade volume."
+      },
+      "manufacturers": [
+        {
+          "name": "Montgomery Ward & Co.",
+          "note": "Catalogue No. 106, Spring and Summer 1927.",
+          "sourceIds": [
+            "SRC-ECO-015"
+          ]
+        },
+        {
+          "name": "Sears, Roebuck and Co.",
+          "note": "Company sales reported March 1927; no 1927 Sears catalogue read in this pass.",
+          "sourceIds": [
+            "SRC-ECO-017"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "subscription-or-service"
+      ],
+      "typicalOwners": [
+        "rural and small-town households",
+        "urban households ordering goods not stocked locally"
+      ],
+      "documentedUse": "Ordering by weight and zone; easy-payment terms only on items with an easy-payment price; goods returnable under the seller's guarantee.",
+      "misconceptions": [
+        "Catalogue prices were not delivered prices: postage, freight or express were extra unless stated.",
+        "One national catalogue did not exist: houses issued editions for their regional plants with different zone charts."
+      ],
+      "narrativeRelevance": "A catalogue, its order blanks and money-order receipts are ordinary documents that place a character in time and show what they could afford and how they paid.",
+      "gameDesignNotes": "Proposal only: a catalogue could give information (what exists and its listed price) and impose time and cost constraints (shipping weight, zone, delivery time), rather than act as an item with statistics.",
+      "artworkBrief": "A thick soft-bound catalogue, newsprint pages with dense halftone illustrations and small type, corners curled from handling, a tear-out order blank partly filled in pencil with columns for pounds and ounces. Use an invented house name, never a real company mark.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ECO-015",
+          "locator": "pp. 304-305",
+          "supports": "Ordering method, postage by zone, freight collect, easy-payment order blank, remittance methods."
+        },
+        {
+          "sourceId": "SRC-ECO-017",
+          "locator": null,
+          "supports": "Scale of Sears and Ward trade in February 1927."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Read a Chicago-house 1927 Ward or Sears catalogue and its parcel-post rate chart from page images.",
+        "How long did delivery to Chicago addresses take, and did Chicagoans use the catalogue mainly for goods unavailable in local stores?"
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ECO-0002",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Instalment (easy-payment) purchase agreement",
+      "alternativeNames": [
+        "time-payment contract",
+        "conditional sale contract",
+        "chattel mortgage"
+      ],
+      "periodTerminology": [
+        "easy payments",
+        "instalment plan",
+        "time sale",
+        "so much down and so much a month"
+      ],
+      "category": "historical-economics",
+      "subcategory": "credit",
+      "description": "The paperwork of buying on time: a down payment followed by weekly or monthly instalments, with the seller (or a finance company) keeping title or a lien until the last payment. Price was often higher than the cash price; the difference was the cost of credit even when advertised as 'without interest'.",
+      "introduction": {
+        "date": null,
+        "note": "Seligman (1927) traces furniture and sewing-machine instalment selling to the nineteenth century."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "National evidence; Chicago-specific contracts not yet read.",
+        "basis": "Seligman's 1927 study (with Ayres's 1925 estimates) puts 70-90% of furniture, piano, phonograph, washing-machine, sewing-machine and vacuum-cleaner sales on time; the BLS noted in December 1927 that its budget weights missed installment buying of automobiles, radios and appliances; Ward's 1927 catalogue offered easy-payment prices."
+      },
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store",
+        "specialist-dealer"
+      ],
+      "typicalOwners": [
+        "wage-earning households buying furniture, pianos, phonographs, radios, washing machines, sewing machines and automobiles"
+      ],
+      "legalConsiderations": "Contracts took the form of a lease or chattel mortgage with the seller entitled to repossess on default (Seligman, furniture trade). Illinois law on instalment contracts and repossession not read in this pass.",
+      "documentedUse": "Examples: cars one-third down and twelve monthly payments (1924 finance-company recommendation); better furniture houses about 10% down and about 18 months; Ward 1927: sewing machine $4 down and $4 a month, typewriter $5 down and $5 a month, bed outfit cash $22.65 against easy-payment $26.65.",
+      "misconceptions": [
+        "'Without interest' did not mean credit was free: easy-payment prices were higher than cash prices.",
+        "Instalment buying was not new in the 1920s; what grew was its spread to cars, radios and appliances."
+      ],
+      "narrativeRelevance": "Debts, missed payments and repossession are ordinary pressures that can drive a story without any crime or supernatural cause.",
+      "gameDesignNotes": "Proposal only: buying on time could create a narrative obligation (regular payments, risk of repossession) rather than a modifier.",
+      "artworkBrief": "A printed single-sheet form with ruled lines for item, cash price, amount down and monthly payment, signed in ink, with a payment card stamped month by month. Invented firm name only.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ECO-012",
+          "locator": "pp. 15-17, 59-60, 100-101",
+          "supports": "Terms, shares sold on time, contract form."
+        },
+        {
+          "sourceId": "SRC-ECO-015",
+          "locator": "easy-payment offers",
+          "supports": "Ward 1927 down payments, monthly payments and cash versus easy-payment prices."
+        },
+        {
+          "sourceId": "SRC-ECO-006",
+          "locator": "pp. 13-14",
+          "supports": "Federal recognition that installment buying of cars, radios and appliances was widespread by 1927."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Read a Chicago furniture or automobile instalment contract of 1927 and the Illinois statute governing conditional sales.",
+        "Typical Chicago repossession practice and frequency."
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ],
+  "priceObservations": [],
+  "availabilityObservations": [],
+  "relationships": [],
+  "characterProfiles": []
+}
