@@ -4,6 +4,8 @@ Status: 2026-12-04. Generated from the workstream register candidates (task EQT-
 
 Update EQT-032b (2026-12-04): merged the register candidates of `municipal-code-1922` (EQT-050), `police-records` (EQT-051), `race-and-access` (EQT-052), the EQT-053 additions in `historical-prices` and both sections of `character-profiles` (EQT-030 and EQT-054), citing the final source IDs in [reviews/integration-log.md](reviews/integration-log.md). New entries MIS-121 to MIS-146 are filed under their themes (provenance in the table below). Entries that a candidate refined carry a "Raised by" note: MIS-025, MIS-028, MIS-033, MIS-038, MIS-040, MIS-044, MIS-055, MIS-068, MIS-079, MIS-080 and MIS-119.
 
+Update after review EQT-056 (2026-12-04, §6.2 items 1, 2 and 5): MIS-138 no longer says the 1903 amendment named railroads (the 1903 additions are listed as on p. 233; railroads and street cars appear in the text as amended in 1903 and 1911); MIS-129 drops the note on CP-021's page reference, which now reads p. 418. MIS-080's confidence line now gives the registry's `weakly-inferred` for the absence of a city private-driver licence (EQ-COM-0072). No entry quoted the old availability classifications changed by that review.
+
 | New entry | Candidate(s) |
 |---|---|
 | MIS-121, MIS-122, MIS-123 | municipal-code-1922 MC-2, MC-3, MC-5 |
@@ -827,7 +829,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 
 - **Misconception:** Chicago's jazz and Black musicians were unorganised freelancers, or were barred from the musicians' union.
 - **Evidence:** Chicago's working musicians were organised in the American Federation of Musicians, in segregated locals: Local 10 (1901) and Local 208 (1902), formed for Black musicians excluded from Local 10; they merged on 11 January 1966. In 1920-21 the Black local had about 325 members, the same wage scale as the white local and its own contracts (the Municipal Pier dance hall), and the Commission reported that it "much prefers its own union" and worked jointly with the white local. In September 1928 Local 208 members walked out of four South Side picture houses when their contracts expired, and a temporary settlement followed. In a later account, Local 208's leaders kept South Side work for Black musicians while the white local controlled downtown hotels and radio. The only documented comparison of scales is from 1960, when Local 10's was higher; no 1920s Local 208 scale was found (UQ-203).
-- **Records and sources:** EQ-OCC-0041, EQ-PER-0046; SRC-OCC-017, SRC-DOM-005 (p. 418; CP-021 cites p. 419, which review EQT-056 R3-09 found wrong), SRC-CHP-009, SRC-ECO-042 (pp. 65-66, 127); CP-021.
+- **Records and sources:** EQ-OCC-0041, EQ-PER-0046; SRC-OCC-017, SRC-DOM-005 (p. 418), SRC-CHP-009, SRC-ECO-042 (pp. 65-66, 127); CP-021.
 - **Confidence:** `independently-corroborated` (union history and Commission); 1927 scales open.
 - **Implication for Aevor:** RC-03 context only: a working Black musician's credential was the card of Local 208. Canon does not say whether RC-03 holds one, and this changes no canon.
 
@@ -985,7 +987,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Misconception:** private motorists held licences.
 - **Evidence:** Illinois had no general driver's licence until 1939 (ANA-047). Paid chauffeurs held a state licence and wore a metal badge; drivers for hire also held a city licence; no city or state licence for private, unpaid drivers was found in the 1922-28 Council journals, indexes or court reports (ANA-047; UQ-003).
 - **Records and sources:** EQ-TRN-0051, EQ-TRN-0052, EQ-COM-0072, EQ-OCC-0043; SRC-TRN-037, SRC-TRN-048, SRC-SEC-032.
-- **Confidence:** state position `directly-documented`; no private licence `strongly-inferred` (absence in the sources searched).
+- **Confidence:** state position `directly-documented`; no city licence for private drivers `weakly-inferred`, as the registry holds it (EQ-COM-0072: absence in the sources searched; aligned after review EQT-056).
 - **Implication for Aevor:** licence checks on private motorists are wrong for Illinois in 1927; a paid chauffeur or cab driver is the one who carries a licence.
 - **Raised by:** original entry (EQT-032); municipal-code-1922 AN-1, EQT-032b.
 
@@ -1334,7 +1336,7 @@ Entries MIS-138 to MIS-146 come from the race-and-access study (EQT-052). Discri
 ### MIS-138 Chicago had Jim Crow laws like the South
 
 - **Misconception:** segregation in 1927 Chicago was required by law.
-- **Evidence:** Illinois law forbade racial discrimination in public accommodation (Civil Rights Act of 1885, covering inns, restaurants, barber shops, theaters and "public conveyances on land or water"; amended 1903, when railroads, soda fountains and elevators among others were named, and 1911; damages $25 to $500 and a misdemeanour penalty) and in schools (1874). The Commission wrote that Black residents' "legal status ... differs in no respect from that of white persons"; the limits came from private rules and the non-enforcement of existing law.
+- **Evidence:** Illinois law forbade racial discrimination in public accommodation (Civil Rights Act of 1885, covering inns, restaurants, barber shops, theaters and "public conveyances on land or water"; amended 1903, adding soda fountains, saloons, bathrooms, skating rinks, concerts, bicycle rinks, elevators and ice-cream parlors, and 1911; railroads and street cars are named in the text as amended in 1903 and 1911 (p. 233; review EQT-056, R3-09); damages $25 to $500 and a misdemeanour penalty) and in schools (1874). The Commission wrote that Black residents' "legal status ... differs in no respect from that of white persons"; the limits came from private rules and the non-enforcement of existing law.
 - **Records and sources:** SRC-DOM-005 (pp. 232-235).
 - **Confidence:** `directly-documented` (law as of 1922); unchanged by 1927 as far as read (UQ-192).
 - **Implication for Aevor:** discrimination in 1927 Chicago is practice against the law, with remedies people used.

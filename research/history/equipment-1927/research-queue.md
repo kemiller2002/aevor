@@ -65,7 +65,7 @@ Opened 2026-12-04 from the executive summary, section 8. Research agents write o
 | EQT-053 | Missing wage sources (professors, journalists, Great Lakes seamen, hotel staff, private detectives, guides, musicians) | 1 | historical-economics | economic historian | done | Sourced wage records; gaps stated | — | pending | `historical-economics.md`, `registry/records/historical-economics.json` | 0af4ab1 |
 | EQT-054 | Further character profiles: musician (RC-03 context), engineer, drafter, domestic servant | 2 | EQT-030 | coordinator | done | CP-021 onward, validated; linked to RC profiles without canon change | — | pending | `character-profiles/`, `registry/records/character-profiles.json` | de5c05c |
 | EQT-055 | Integrate proposed registry changes from EQT-050–052 | 1 | EQT-050–052 | coordinator | done | Changes applied; validate clean; registers updated | — | pending | workstream registry files | c331cf8 |
-| EQT-056 | Independent review of EQB-004 synthesis and EQB-006 | 1 | EQT-030–036, EQT-050–055 | independent reviewer | in-progress | Spot-checks; findings recorded and resolved | — | — | `reviews/` | |
+| EQT-056 | Independent review of EQB-004 synthesis and EQB-006 | 1 | EQT-030–036, EQT-050–055 | independent reviewer | done (findings resolved) | Spot-checks; findings recorded and resolved | — | — | `reviews/` | 8bf7c8e, c22a4c9 |
 
 ## Carried over from earlier plans
 

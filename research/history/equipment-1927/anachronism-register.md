@@ -4,6 +4,8 @@ Status: 2026-12-04. Generated from the workstream register candidates (task EQT-
 
 Update EQT-032b (2026-12-04): merged the register candidates of the gap studies of batch EQB-006 (`municipal-code-1922`, `police-records`, `race-and-access`), the EQT-053 additions in `historical-prices` and both sections of `character-profiles` (EQT-030 and EQT-054), using the final source IDs assigned in [reviews/integration-log.md](reviews/integration-log.md). New entries ANA-085 to ANA-097 are filed under their themes; ANA-018, ANA-019, ANA-024, ANA-032, ANA-034, ANA-038, ANA-047 and ANA-082 were updated, each with a "Raised by" note. Historical-prices and character-profiles proposed no new anachronisms.
 
+Update after review EQT-056 (2026-12-04, §6.2 items 1, 3 and 5): ANA-096 no longer says the 1903 amendment named railroads (they appear in the text as amended in 1903 and 1911); ANA-066's 1928 date for the first fire department ambulances is qualified as resting on one uncorroborated secondary source; ANA-092 points to the new question on the Douglass National Bank's closing date (UQ-216). ANA-047's confidence line now gives the registry's `weakly-inferred` for the absence of a city private-driver licence (EQ-COM-0072). No entry quoted the old availability classifications changed by that review (AV-TRN-0017, AV-CLO-0006, EQ-PER-0060, EQ-PER-0061).
+
 This is the permanent register of common anachronisms in depictions of the 1920s, both technological and social. Each entry gives the common depiction, the historical issue, the actual introduction or adoption date (with its precision and any conflicting dates), the period alternative, the supporting evidence, the implications for artwork, adventure design and equipment availability, and a confidence value from the scale in [research-methodology.md](research-methodology.md) section 4.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Where a date rests only on a researcher's background knowledge, the entry says so: such a date is a lead, not a citation, and its confidence is `unverified`. The period alternative is often better documented than the later date, and the confidence line says which part is which.
@@ -819,7 +821,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Artwork:** no licence cards for private drivers; a paid chauffeur wears a metal badge.
 - **Adventure design:** a stop turns on plates, registration or a chauffeur's badge, not a licence. See MIS-080.
 - **Equipment availability:** EQ-TRN-0051 `anachronistic`.
-- **Confidence:** state licence date `directly-documented`; city for-hire licence in 1927 `directly-documented` (1925-26 journal entries); state chauffeur's licence in 1927 `strongly-inferred` (1919 text); no licence for private drivers `strongly-inferred` (absence in the sources searched).
+- **Confidence:** state licence date `directly-documented`; city for-hire licence in 1927 `directly-documented` (1925-26 journal entries); state chauffeur's licence in 1927 `strongly-inferred` (1919 text); no state licence for private drivers `directly-documented` (EQ-TRN-0051); no city licence for private drivers `weakly-inferred`, as the registry holds it (EQ-COM-0072: absence in the sources searched, 1922 code chapters unseen; aligned after review EQT-056).
 - **Raised by:** transportation TRN-A1; communications; social anachronism; municipal-code-1922 AN-1 (merged here), EQT-032b.
 
 ### ANA-048 Ford Model A before December 1927
@@ -1077,8 +1079,8 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 ### ANA-066 Chicago Fire Department ambulance
 
 - **Common depiction:** a fire department ambulance answers a 1927 call.
-- **Historical issue:** did not exist.
-- **Introduction or adoption:** first six CFD ambulances 1928.
+- **Historical issue:** reportedly did not exist in 1927; the only source is one secondary local-history blog, which needs corroboration (EQ-MED-0025; review EQT-041, R2-14; review EQT-056, §6.2).
+- **Introduction or adoption:** reportedly 1928 (first six CFD ambulances, according to SRC-MED-029 alone; uncorroborated).
 - **Period alternative:** police patrol wagon, hospital or private ambulance, private car (providers and fees open, UQ-104).
 - **Evidence:** SRC-MED-029 (one secondary blog).
 - **Artwork:** patrol wagons and private ambulances.
@@ -1352,7 +1354,7 @@ Entries ANA-091 to ANA-097 come from the race-and-access study (EQT-052). As the
 - **Artwork:** no Arcade in 1927; artwork uses in-world names (ART-ORIG-015).
 - **Adventure design:** Drake and Cayton call the later 1920s the "Fat Years" of Black business (SRC-CER-019, later); 1927 South Side banking is open and growing.
 - **Equipment availability:** bank accounts and passbooks at Black-owned banks (EQ-PER-0060).
-- **Confidence:** 1927 activity `directly-documented` (1927 newspapers, machine-read); Arcade date and Binga closure `directly-documented` from a later secondary source; the Douglass closure `contradicted` between SRC-CER-019 and SRC-PER-018.
+- **Confidence:** 1927 activity `directly-documented` (1927 newspapers, machine-read); Arcade date and Binga closure `directly-documented` from a later secondary source; the Douglass closure `contradicted` between SRC-CER-019 and SRC-PER-018 (UQ-216).
 - **Raised by:** race-and-access RAA-A2.
 
 ### ANA-093 Black saleswomen at Loop department-store counters
@@ -1397,7 +1399,7 @@ Entries ANA-091 to ANA-097 come from the race-and-access study (EQT-052). As the
 ### ANA-096 Racial seating signs on Chicago street cars, L platforms or city buses
 
 - **Common depiction:** signs separating Black and white riders on Chicago street cars, elevated platforms or city buses.
-- **Historical issue:** no Illinois law required separation; the Civil Rights Act covered "public conveyances on land or water" from 1885 and, as amended in 1903, named railroads and street cars. In 1920 street cars and the elevated carried Black and white riders on equal terms, and the companies reported little friction; migrants from the South remarked on sitting where they liked.
+- **Historical issue:** no Illinois law required separation; the Civil Rights Act covered "public conveyances on land or water" from 1885; railroads and street cars are named in the text as amended in 1903 and 1911 (the 1903 additions listed on p. 233 are soda fountains, saloons, bathrooms, skating rinks, concerts, bicycle rinks, elevators and ice-cream parlors; review EQT-056, R3-09). In 1920 street cars and the elevated carried Black and white riders on equal terms, and the companies reported little friction; migrants from the South remarked on sitting where they liked.
 - **Introduction or adoption:** not a Chicago transit practice at any date read.
 - **Period alternative:** mixed riders, with occasional individual friction. Intercity motor coaches leaving Chicago were a different matter: in November 1927 the *Defender* reported agents seating Black passengers at the rear or refusing them tickets (MIS-139, EQ-TRN-0056).
 - **Evidence:** SRC-DOM-005 (pp. 232-233, 298-301); SRC-TRN-050; EQ-TRN-0025.

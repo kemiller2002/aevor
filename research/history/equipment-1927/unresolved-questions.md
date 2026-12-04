@@ -4,6 +4,8 @@ Status: 2026-12-04. Generated from the workstream register candidates (task EQT-
 
 Update EQT-032b (2026-12-04): merged the register candidates of `municipal-code-1922` (EQT-050), `police-records` (EQT-051), `race-and-access` (EQT-052), the EQT-053 additions in `historical-prices` and both sections of `character-profiles` (EQT-030, EQT-054), with final source IDs from [reviews/integration-log.md](reviews/integration-log.md) and the corrections of review [EQT-056](reviews/EQT-056-review.md). New questions UQ-183 to UQ-215 are in sections 16 to 19. Statuses of existing questions were changed only where the new evidence answers part of the question; each change cites the dossier section and record or source IDs, and each fold-in carries a "Raised by" note.
 
+Update after review EQT-056 (2026-12-04, §6.2 item 4): UQ-001 is narrowed to whether ordinary sheath knives (and, by the same words, blackjacks) were weapons "of like character" under s. 1255; new question UQ-216 records the conflict over the Douglass National Bank's closing date; UQ-003, and the confidence lines of ANA-047 and MIS-080, now give the registry's confidence for the absence of a city private-driver licence (`weakly-inferred`, EQ-COM-0072).
+
 Each entry gives the question, why it matters for Aevor, the best lead (source or archive), the workstream that raised it with the original candidate number, a priority and a status.
 
 - **Priority 1:** blocks core rulebook, character-creation or common-scene decisions (law, policing, wages, everyday infrastructure), or content guidance.
@@ -32,7 +34,7 @@ Candidate numbers refer to each workstream's `register-candidates.md` ("Q" is th
 15. [Historical prices](#15-historical-prices): UQ-173 to UQ-182
 16. [Municipal code of 1922](#16-municipal-code-of-1922): UQ-183 to UQ-185
 17. [Police records](#17-police-records): UQ-186 to UQ-189
-18. [Race and access](#18-race-and-access): UQ-190 to UQ-200
+18. [Race and access](#18-race-and-access): UQ-190 to UQ-200, and UQ-216 (added after review EQT-056)
 19. [Wages and character profiles](#19-wages-and-character-profiles): UQ-201 to UQ-215
 20. [Priority 1 summary](#20-priority-1-summary)
 
@@ -50,14 +52,14 @@ Recurring leads. Many questions turn on the same few sources, which would answer
 
 Questions raised by two or more workstreams, or raised by one and answered in part by another.
 
-### UQ-001 Weapons sections of the Chicago Municipal Code in force in 1927
+### UQ-001 Weapons sections of the Chicago Municipal Code in force in 1927: ordinary sheath knives under s. 1255
 
-- **Question:** were the 1914 dealer-licence and purchase-permit sections (which covered bowie knives and dirks as well as firearms), the 1905 rules (500-round household limit, fire-marshal licence for ammunition, discharge ban, minor-sales ban), s. 2454 (concealed "knife", "razor", "dagger") and s. 2460 (knuckles) carried into the Municipal Code of 1922 and enforced in 1927? Was the 1914 ordinance enforced against knife sellers, and was a sheath hunting knife ever treated as a "bowie knife"?
-- **Why it matters:** decides whether buying a pistol in Chicago needed a city permit, and whether carrying an ordinary pocketknife concealed was a city offence. Firearms calls it the most important gap in city law.
-- **Best lead:** Municipal Code of Chicago 1922; Council proceedings 1914–27; the 1919 index (SRC-ARM-012).
-- **Raised by:** firearms Q1 and Q15; edged-weapons Q1 and Q16 (review EQT-041, R2-03).; municipal-code-1922 UQ-new-5 and UQ-new-6 folded in (EQT-032b).
+- **Question:** narrowed after review EQT-056 (R3-03, §6.2 item 4). Did an ordinary sheath or hunting knife count as an "other dangerous weapon of like character which can be concealed on the person" under s. 1255 of the 1922 code, so that selling or buying one needed a licensed dealer (s. 1256) and a police purchase permit (s. 1260)? Was a sheath hunting knife ever treated as a "bowie knife"? Blackjacks are not named in the s. 1255 definition, so whether they fell under it is the same "like character" question. (Concealed carry of any knife, razor, dagger, dirk or bowie knife was already barred outright by s. 1248, so this question concerns sale and purchase only.)
+- **Why it matters:** decides whether a character could buy a hunting or sheath knife over the counter in Chicago, or only from a licensed dealer with a permit, as for a pistol, a bowie knife or a dirk. Firearms called the city weapons code the most important gap in city law; most of it is now answered (below).
+- **Best lead:** Chicago municipal court and Council records of prosecutions or licence disputes under ss. 1255-1260; Illinois cases construing "of like character"; the printed 1922 code page (UQ-185); Council proceedings 1914-27; the 1919 index (SRC-ARM-012).
+- **Raised by:** firearms Q1 and Q15; edged-weapons Q1 and Q16 (review EQT-041, R2-03).; municipal-code-1922 UQ-new-5 and UQ-new-6 folded in (EQT-032b); narrowed after review EQT-056 (R3-03).
 - **Priority:** 1
-- **Status:** partly answered by municipal-code-1922 (README §2.1-2.3, §9): the 1914 dealer-licence and purchase-permit ordinance survived into the 1922 code as ss. 1255-1264 ($100 dealer fee, $2 permit), the concealed-carry ban s. 1248 names "knife, razor or dagger" (outright, $200 for each offense, s. 1253), possession or sale of knuckles is banned (s. 1254), and discharge and minor-sales bans are ss. 1226-1228; no amendment was found to 1928, so all are `strongly-inferred` for 1927 (EQ-SEC-0055, EQ-SEC-0056, EQ-ARM-0001; SRC-SEC-008, SRC-ARM-029, SRC-ARM-014). Review EQT-056 (R3-03) found the s. 1255 definition legible: "any pistol, revolver, derringer, bowie-knife, dirk, or other dangerous weapon of like character which can be concealed on the person", so bowie knives and dirks needed a licensed dealer and a permit. Still open: enforcement in 1927 (UQ-184); whether an ordinary sheath knife counted as a weapon "of like character"; whether any household ammunition limit (the 1905 code's 500 rounds) survived, since the 1922 fire-prevention and 1925 black-powder amendments as read concern licensed keeping (SRC-ARM-032, SRC-ARM-033); the printed 1922 page (UQ-185).
+- **Status:** open, narrowed; the rest of the original question (whether the weapons sections were carried into the 1922 code and in force in 1927) is partly answered by municipal-code-1922 (README §2.1-2.3, §9): the 1914 dealer-licence and purchase-permit ordinance survived into the 1922 code as ss. 1255-1264 ($100 dealer fee, $2 permit), the concealed-carry ban s. 1248 names "bowie-knife, dirk, knife, razor or dagger" (outright, "shall be fined $200 for each offense", s. 1253, as read in Moss), possession or sale of knuckles is banned (s. 1254), and discharge and minor-sales bans are ss. 1226-1228; no amendment was found to 1928, so all are `strongly-inferred` for 1927 (EQ-SEC-0055, EQ-SEC-0056, EQ-ARM-0001; SRC-SEC-008, SRC-ARM-029, SRC-ARM-014). Review EQT-056 (R3-03) found the s. 1255 definition legible: "any pistol, revolver, derringer, bowie-knife, dirk, or other dangerous weapon of like character which can be concealed on the person", so bowie knives and dirks needed a licensed dealer and a permit (`strongly-inferred` for 1927); that ordinary knives fell outside it is only `weakly-inferred` from the wording. Tracked elsewhere: enforcement in 1927 (UQ-184); the printed 1922 page and amendment gaps (UQ-185). Also still open here, as a secondary item: whether any household ammunition limit (the 1905 code's 500 rounds) survived, since the 1922 fire-prevention and 1925 black-powder amendments as read concern licensed keeping (SRC-ARM-032, SRC-ARM-033).
 
 ### UQ-002 Concealed-carry permits in Illinois after the 1925 act
 
@@ -75,7 +77,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Illinois motor vehicle law in force in 1927 and the Illinois Blue Book (transportation's lead, from background knowledge); Municipal Code of Chicago 1922; *Chicago v. Kluever* (SRC-TRN-044); Illinois Wheel Books chauffeurs' licence lists (SRC-OCC-018, catalog record only). FHWA table DL-230 footnotes chauffeur laws for some states but not Illinois, which does not settle whether Illinois had one.
 - **Raised by:** communications Q16 (first part); transportation Q2 (review EQT-041, R2-17); occupational-equipment Q6 (chauffeurs).; municipal-code-1922 (README §3.1; AN-1) (EQT-032b).
 - **Priority:** 1
-- **Status:** partly answered; the paid-driver parts are answered. Municipal-code-1922 (README §3.1): the city licensed drivers for hire (1922 code s. 3921; minimum age 18 from 9 December 1925; "Public Motor Operator's license", $3), verified for 1927 (SRC-SEC-032, SRC-TRN-044); the state licensed paid chauffeurs (Motor Vehicle Act ss. 27-29: examination, photograph, two references, $5 fee, metal badge worn on the clothing), `strongly-inferred` for 1927 from the 1919 text (SRC-TRN-048, SRC-OCC-025, EQ-OCC-0043). No licence for private drivers was found at either level (`strongly-inferred` from absence in the journals, indexes and court reports searched); the 1899 city licence (EQ-COM-0072) was probably not in force. Open: the printed 1922 code chapters (UQ-183) and any 1920-27 amendments of the state act.
+- **Status:** partly answered; the paid-driver parts are answered. Municipal-code-1922 (README §3.1): the city licensed drivers for hire (1922 code s. 3921; minimum age 18 from 9 December 1925; "Public Motor Operator's license", $3), verified for 1927 (SRC-SEC-032, SRC-TRN-044); the state licensed paid chauffeurs (Motor Vehicle Act ss. 27-29: examination, photograph, two references, $5 fee, metal badge worn on the clothing), `strongly-inferred` for 1927 from the 1919 text (SRC-TRN-048, SRC-OCC-025, EQ-OCC-0043). No licence for private drivers was found at either level, in the 1922 code sections read through Moss, the journals and indexes of 1919-28 or the court reports searched; the 1899 city licence (EQ-COM-0072) was probably not in force. The registry holds this at `weakly-inferred` (EQ-COM-0072, kept there by the integration, PRC-08, because it rests on absence and the 1922 code chapters were not seen). Open: the printed 1922 code chapters (UQ-183) and any 1920-27 amendments of the state act.
 
 ### UQ-004 Chicago patrolmen's uniforms and revolvers: who paid?
 
@@ -1800,7 +1802,7 @@ Questions from the police-records study (EQT-051, [police-records/README.md](pol
 
 ## 18. Race and access
 
-Questions from the race-and-access study (EQT-052, [race-and-access/README.md](race-and-access/README.md)). They make specific parts of UQ-023. RAA-Q11 was folded into UQ-030.
+Questions from the race-and-access study (EQT-052, [race-and-access/README.md](race-and-access/README.md)). They make specific parts of UQ-023. RAA-Q11 was folded into UQ-030. UQ-216, raised by review EQT-056, is placed here because it arises from the same records, though it is numbered after section 19.
 
 ### UQ-190 Loop hotels and Black guests in 1927
 
@@ -1900,6 +1902,15 @@ Questions from the race-and-access study (EQT-052, [race-and-access/README.md](r
 - **Raised by:** race-and-access RAA-A1 (the start date the candidate left open).
 - **Priority:** 3
 - **Status:** open.
+
+### UQ-216 When did the Douglass National Bank close?
+
+- **Question:** When did the Douglass National Bank (Anthony Overton's bank, listed as the "Douglas National Bank of Chicago") close? Drake and Cayton (1945) date the Binga State Bank's closure to 31 July 1930 and say that "within a month every bank in Black Metropolis was closed", which would put the Douglass bank's closure in 1930; the *Negro Year Book 1931-32* still lists the bank.
+- **Why it matters:** Not a 1927 question (both banks were open in 1927, EQ-PER-0060), but it fixes the edge of the setting for later-dated scenes and for anachronism checks (ANA-092). Until it is settled, the 1930 date for the Douglass bank stays unconfirmed.
+- **Best lead:** Comptroller of the Currency annual reports, 1930-1932 (national bank failures and receiverships); *Chicago Defender* and *Chicago Whip*, 1930-1932; later histories of Overton's enterprises.
+- **Raised by:** review EQT-056, R3-05 and §6.2 item 4 (SRC-CER-019 p. 84 against SRC-PER-018 p. 138); EQ-PER-0060 unresolved question.
+- **Priority:** 3
+- **Status:** open (new, added after review EQT-056). Sources in conflict: SRC-CER-019 (pp. 84, 465, later secondary) against SRC-PER-018 (1931-32 listing).
 
 ## 19. Wages and character profiles
 
@@ -2044,7 +2055,7 @@ Questions from the EQT-053 additions in historical-prices ([historical-economics
 
 | ID | Question | Status |
 |---|---|---|
-| UQ-001 | Weapons sections of the 1922 Municipal Code | partly answered (municipal-code-1922: in force, strongly-inferred; enforcement open) |
+| UQ-001 | Weapons sections of the 1922 Municipal Code: ordinary sheath knives under s. 1255 | open, narrowed (sections in force, strongly-inferred; bowie knives and dirks covered; ordinary sheath knives and blackjacks open) |
 | UQ-002 | Concealed-carry permits after the 1925 act | partly answered, contested (city side added) |
 | UQ-003 | Licensing of private drivers and chauffeurs | partly answered (paid drivers answered; no private licence found) |
 | UQ-004 | Patrolmen's uniforms and revolvers | open, narrowed (no budget line) |

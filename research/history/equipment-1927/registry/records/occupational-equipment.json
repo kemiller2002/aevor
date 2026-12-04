@@ -4221,10 +4221,10 @@
       "id": "REL-OCC-0054",
       "from": "EQ-OCC-0043",
       "to": "EQ-TRN-0052",
-      "type": "alternative-to",
+      "type": "commonly-carried-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",
-      "note": "The Illinois chauffeur's licence (this record) and the Chicago licence for drivers of vehicles for hire (EQ-TRN-0052) were separate documents; a Chicago cab or hire driver may have needed both. Not established."
+      "note": "The Illinois chauffeur's licence (this record) covered drivers paid to drive, and the Chicago licence for drivers of vehicles for hire (EQ-TRN-0052) covered drivers for hire (municipal-code-1922 §3.1). A Chicago cab or hire driver was paid, so would have fallen under both; no source read states that both were carried. Type changed from alternative-to after review EQT-056."
     },
     {
       "id": "REL-OCC-0055",
