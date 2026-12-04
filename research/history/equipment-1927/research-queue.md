@@ -42,7 +42,7 @@ Persistent queue for the equipment program. Any agent may resume from here. Stat
 | EQT-031 | Relationship registry and dependency guide | 2 | EQT-010–025 | coordinator | queued | Cross-workstream relationships; guide | — | none | `equipment-relationships/` | |
 | EQT-032 | Shared registers: anachronisms, misconceptions, unresolved | 1 | each workstream | coordinator | in-progress | Candidates merged and deduplicated | — | none | registers | |
 | EQT-033 | Game design implications report | 2 | EQT-010–025 | game systems analyst | in-progress | Synthesis of workstream proposals against design principles | — | none | `game-design-implications/README.md` | |
-| EQT-034 | Supernatural equipment proposals | 3 | EQT-033 | game systems analyst | in-progress | Proposals consistent with `design/cosmology/`; separate from registry | — | none | `supernatural-proposals/` | |
+| EQT-034 | Supernatural equipment proposals | 3 | EQT-033 | game systems analyst | done (draft; owner decisions OD-EQ-01–03 pending) | Proposals consistent with `design/cosmology/`; separate from registry | — | none | `supernatural-proposals/` | 37df034 |
 | EQT-035 | Visual reference brief index | 2 | each workstream | artwork continuity analyst | in-progress | Index; production queue linkage proposals | — | none | `visual-reference-briefs/README.md` | |
 | EQT-036 | Executive summary and product opportunities | 2 | all | coordinator | queued | Summary; supplements evaluated, not committed | — | none | `executive-summary.md` | |
 
