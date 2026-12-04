@@ -2,6 +2,8 @@
 
 Status: 2026-12-04. Generated from the workstream register candidates (task EQT-032). The `register-candidates.md` file in each workstream directory remains the per-workstream record; this register merges and deduplicates them. Historical research, not approved rules or canon.
 
+Update EQT-032b (2026-12-04): merged the register candidates of the gap studies of batch EQB-006 (`municipal-code-1922`, `police-records`, `race-and-access`), the EQT-053 additions in `historical-prices` and both sections of `character-profiles` (EQT-030 and EQT-054), using the final source IDs assigned in [reviews/integration-log.md](reviews/integration-log.md). New entries ANA-085 to ANA-097 are filed under their themes; ANA-018, ANA-019, ANA-024, ANA-032, ANA-034, ANA-038, ANA-047 and ANA-082 were updated, each with a "Raised by" note. Historical-prices and character-profiles proposed no new anachronisms.
+
 This is the permanent register of common anachronisms in depictions of the 1920s, both technological and social. Each entry gives the common depiction, the historical issue, the actual introduction or adoption date (with its precision and any conflicting dates), the period alternative, the supporting evidence, the implications for artwork, adventure design and equipment availability, and a confidence value from the scale in [research-methodology.md](research-methodology.md) section 4.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Where a date rests only on a researcher's background knowledge, the entry says so: such a date is a lead, not a citation, and its confidence is `unverified`. The period alternative is often better documented than the later date, and the confidence line says which part is which.
@@ -14,14 +16,14 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 1. [Dress](#1-dress): ANA-001 to ANA-008
 2. [Money and possessions](#2-money-and-possessions): ANA-009 to ANA-015
-3. [Weapons and law](#3-weapons-and-law): ANA-016 to ANA-030
-4. [Policing and investigation](#4-policing-and-investigation): ANA-031 to ANA-038
+3. [Weapons and law](#3-weapons-and-law): ANA-016 to ANA-030; ANA-085, ANA-086
+4. [Policing and investigation](#4-policing-and-investigation): ANA-031 to ANA-038; ANA-087 to ANA-089
 5. [Communications and photography](#5-communications-and-photography): ANA-039 to ANA-046
-6. [Transport](#6-transport): ANA-047 to ANA-051
+6. [Transport](#6-transport): ANA-047 to ANA-051; ANA-090
 7. [Home and technology](#7-home-and-technology): ANA-052 to ANA-063
 8. [Medicine and science](#8-medicine-and-science): ANA-064 to ANA-074
 9. [Occult and religion](#9-occult-and-religion): ANA-075 to ANA-081
-10. [Social](#10-social): ANA-082 to ANA-084
+10. [Social](#10-social): ANA-082 to ANA-084; ANA-091 to ANA-097
 11. [Appendix A: comparative records](#appendix-a-comparative-records)
 12. [Appendix B: conflicting dates](#appendix-b-conflicting-dates)
 
@@ -111,6 +113,19 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 | ANA-082 | Mass South Side kitchenette apartments | Social |
 | ANA-083 | Laminated photo-ID press pass on a lanyard | Social |
 | ANA-084 | Today's consumer price index | Social |
+| ANA-085 | A city purchase permit for a rifle or shotgun | Weapons and law |
+| ANA-086 | The 1914 permit and dealer fees as 1927 figures | Weapons and law |
+| ANA-087 | A city-issued photo identification card for private detectives | Policing and investigation |
+| ANA-088 | "Commissioner of Police" in 1927 | Policing and investigation |
+| ANA-089 | Departmental police Thompsons before November 1927 | Policing and investigation |
+| ANA-090 | A ticket under a city speed limit | Transport |
+| ANA-091 | "Bronzeville" as the 1927 name of the South Side Black district (candidate) | Social |
+| ANA-092 | The Binga State Bank failed, or the Binga Arcade standing, in 1927 | Social |
+| ANA-093 | Black saleswomen at Loop department-store counters | Social |
+| ANA-094 | Black motormen, conductors, ticket agents, telephone operators or Loop cab drivers | Social |
+| ANA-095 | Poro College headquartered in Chicago | Social |
+| ANA-096 | Racial seating signs on Chicago street cars, L platforms or city buses | Social |
+| ANA-097 | A Chinese immigrant with naturalization papers | Social |
 
 ---
 
@@ -346,26 +361,26 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Common depiction:** tax stamps or registration for machine guns or sawed-off shotguns in 1927; federal agents enforcing machine-gun law.
 - **Historical issue:** the National Firearms Act is of 1934. There was no federal machine-gun statute in 1927.
 - **Introduction or adoption:** 1934 (48 Stat. 1236).
-- **Period alternative:** no federal tax or registration. Illinois 1925 act on carrying and sales; Chicago purchase-permit ordinance of 1914 (continuity into 1927 unverified, UQ-001). Police and Prohibition agents acted under other laws. No Illinois machine-gun statute was found for 1927 (UQ-033).
+- **Period alternative:** no federal tax or registration. Illinois 1925 act on carrying and sales; Chicago purchase-permit ordinance of 1914, carried into the 1922 code as ss. 1255-1264 and strongly-inferred in force in 1927 (EQ-SEC-0055, EQ-SEC-0056; SRC-SEC-008, SRC-ARM-029; UQ-001). Police and Prohibition agents acted under other laws. No Illinois machine-gun statute was found for 1927 (UQ-033); in 1927-28 the City Council passed an order asking for legislation against unauthorised possession of machine guns (SRC-ARM-015, 1927-28 index p. 36), which suggests none was yet in force (inference).
 - **Evidence:** EQ-ARM-0028, EQ-ARM-0026; SRC-ARM-018, SRC-ARM-009.
 - **Artwork:** none.
 - **Adventure design:** no federal "gun charge" for a Thompson or a shortened shotgun in 1927; gun charges are state and municipal matters. See MIS-030.
 - **Equipment availability:** unaffected.
 - **Confidence:** `directly-documented` (statute read).
-- **Raised by:** firearms (two candidate rows merged).
+- **Raised by:** firearms (two candidate rows merged); city ordinance and Council order updated from municipal-code-1922 (README §2.1), EQT-032b.
 
 ### ANA-019 Handguns ordered by post after mid-1927
 
 - **Common depiction:** a character mails away for a pistol in late 1927.
 - **Historical issue:** the federal act of 8 February 1927 made concealable firearms nonmailable.
 - **Introduction or adoption:** in force about 9 May 1927, computed from approval on 8 February plus 90 days.
-- **Period alternative:** over the counter with a dealer's register entry (and a city permit, if the 1914 ordinance survived); express shipment from out-of-state dealers (inference).
+- **Period alternative:** over the counter from a licensed dealer, with a dealer's register entry and the city purchase permit ($2; 1922 code s. 1260, strongly-inferred in force in 1927; EQ-SEC-0055); express shipment from out-of-state dealers (inference). Delivery outside the city was exempt from the permit (s. 1259).
 - **Evidence:** EQ-ARM-0001; SRC-ARM-001 (full text read).
 - **Artwork:** none.
 - **Adventure design:** before May 1927, mail-order pistols from small advertisers are plausible; after it, not by mail. The large catalogues of 1925–28 did not sell pistols to the public anyway (MIS-029).
 - **Equipment availability:** changes in mid-1927.
 - **Confidence:** statute `directly-documented`; effective date computed (`strongly-inferred`); express route `weakly-inferred`.
-- **Raised by:** firearms.
+- **Raised by:** firearms; city permit updated from municipal-code-1922 (README §2.1; MC-2), EQT-032b.
 
 ### ANA-020 Uniform Firearms Act in force
 
@@ -425,13 +440,14 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Historical issue:** the 1925 act repealed the 1919 act. It kept s. 1 on blades and blunt weapons (blackjacks, knuckles and the like banned outright; knives, daggers and razors unlawful "with intent to use the same unlawfully against another") and, as summarised, replaced the carry licence with exemptions for officers and certain employments.
 - **Introduction or adoption:** 1925 act in force July 1925.
 - **Conflict:** the security-and-investigation record EQ-SEC-0037 describes an Illinois written licence to carry a concealed pistol, issued by chief police officers, as in force by 1923 (Moss, SRC-SEC-008), and does not say whether it survived the 1925 act. The firearms dossier (`firearms/law-and-regulation.md`) says the 1925 act ended the licence, while the Crime Survey describes gangsters holding "gun toting" permits signed by justices of the peace and *Borgeson* (1929) describes a defendant carrying "without a written permit". How permits operated after July 1925 is open (UQ-002). Until resolved, do not present the 1919 licence system as 1927 law.
+- **Update (EQT-055 and EQT-050):** EQ-SEC-0037 now records the 1925 repeal of the 1919 licence and is classed `contradicted` on whether any paper permit survived. On the city side, the 1922 code's concealed-carry section (s. 1248) excused persons "licensed ... under the provisions of an Act of the general assembly" and sworn peace officers; no amendment was found to 1928, so in 1927 that excuse pointed to a repealed act. No city carry permit was found in the code sections read through Moss or in the 1919-28 Council journals; the city's s. 1260 permit was a purchase permit, not a carry permit (EQ-SEC-0055; SRC-SEC-008, SRC-ARM-014; MIS-122). How police and courts read the s. 1248 excuse after 1925 was not found.
 - **Period alternative:** the 1925 act's s. 1 rules on blades and blunt weapons; concealed-carry offences for firearms; the officer exemption in s. 4.
 - **Evidence:** EQ-EDG-0033, EQ-EDG-0034, EQ-EDG-0035, EQ-EDG-0024, EQ-SEC-0037, EQ-SEC-0036; SRC-EDG-040 and SRC-ARM-009 (both *People v. Borgeson*, 1929), SRC-SEC-008, SRC-ARM-008.
 - **Artwork:** none.
 - **Adventure design:** a character cannot simply "get a carry licence" on 1919 terms; whether some paper permit was obtainable in 1927 is uncertain.
 - **Equipment availability:** affects lawful concealed carry of pistols.
 - **Confidence:** repeal `directly-documented` (case text read); permit practice after 1925 `contradicted` between workstreams.
-- **Raised by:** edged-weapons (coordinate with firearms); conflict with security-and-investigation found in merge.
+- **Raised by:** edged-weapons (coordinate with firearms); conflict with security-and-investigation found in merge; city side added from municipal-code-1922 (README §2.1, UQ-new-3), EQT-032b.
 
 ### ANA-025 Modern materials and designs on guns, knives and accessories
 
@@ -510,6 +526,32 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Confidence:** period pattern `directly-documented`; later date `unverified`.
 - **Raised by:** protective-equipment.
 
+### ANA-085 A city purchase permit for a rifle or shotgun
+
+- **Common depiction:** a 1927 Chicago character needs a police permit to buy a shotgun or hunting rifle.
+- **Historical issue:** the city's long-gun permit had been removed. The 1922 code's toy-firearms article (ss. 1265-1272) required a $100 licence to sell, and a $1 purchase permit for, air guns, shotguns, rifles and fowling-pieces; the ordinance of 21 March 1923 struck "shot-gun, rifle, fowling-piece" from ss. 1265 and 1269.
+- **Introduction or adoption:** removed 21 March 1923. The same ordinance added a retail hardware licence (art. XVIII, ss. 2617A-2617I; at least $25 for a store selling rifles, shotguns and up to 25,000 loaded shells).
+- **Period alternative:** a hardware store or sporting-goods dealer sells rifles and shotguns under its hardware licence with no buyer's permit. Pistols and revolvers still needed a licensed dealer and the s. 1260 permit (EQ-SEC-0055, EQ-SEC-0056).
+- **Evidence:** SRC-ARM-031 (Journal pp. 2104-2106, pages read); SRC-SEC-008 (Moss pp. 121-122, still printing the pre-1923 text); long-gun records EQ-ARM-0015, EQ-ARM-0018, EQ-ARM-0019, EQ-ARM-0021 to EQ-ARM-0025, EQ-ARM-0041.
+- **Artwork:** none.
+- **Adventure design:** a long gun is easy to buy lawfully in the city; a handgun involves a permit or a purchase outside the city (MIS-121).
+- **Equipment availability:** long guns over the counter at hardware stores.
+- **Confidence:** the 1923 amendment `directly-documented`; its continuity to 1927 `strongly-inferred` (no later amendment found in the journals searched).
+- **Raised by:** municipal-code-1922 AN-4.
+
+### ANA-086 The 1914 permit and dealer fees as 1927 figures
+
+- **Common depiction:** a pistol permit costing $1, or a deadly-weapon dealer's licence costing $25, in 1927.
+- **Historical issue:** these are the 1914 figures quoted in *Biffer v. City of Chicago* (1917). The 1922 code, as printed in Moss (1923), gives $2 for the purchase permit (s. 1260) and $100 a year for the dealer's licence (s. 1256).
+- **Introduction or adoption:** the higher fees appear in the 1922 code numbering; the date of the change between 1914 and 1922 was not read.
+- **Period alternative:** $2 permit; $100 dealer's licence.
+- **Evidence:** SRC-SEC-008 (pp. 115-121); SRC-ARM-029; EQ-SEC-0055, EQ-SEC-0056.
+- **Artwork:** prop permits and licences should show the 1922 fees.
+- **Adventure design:** the cost of a lawful pistol purchase includes the $2 permit.
+- **Equipment availability:** unaffected.
+- **Confidence:** `strongly-inferred` for 1927 (1923 text, no later amendment found).
+- **Raised by:** municipal-code-1922 AN-5.
+
 ## 4. Policing and investigation
 
 ### ANA-031 "FBI" as a name
@@ -531,12 +573,13 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Historical issue:** founded later. Firearms comparison was an emerging specialty.
 - **Introduction or adoption:** Goddard's Bureau of Forensic Ballistics, New York, 1926; Scientific Crime Detection Laboratory, summer 1929, Northwestern affiliation July 1929, sold to the city 1938.
 - **Period alternative:** the Cook County coroner's chemist; the federal prohibition chemical laboratory (Chicago branch); sending evidence east to the New York bureau; the coroner's limited bullet work (the coroner was criticised for "careless identification of the bullet").
-- **Evidence:** EQ-SEC-0034 (comparative), EQ-SEC-0032, EQ-SEC-0030, EQ-SEC-0031; SRC-SEC-016, SRC-SEC-001.
+- **Evidence:** EQ-SEC-0034 (comparative), EQ-SEC-0032, EQ-SEC-0030, EQ-SEC-0031; SRC-SEC-016, SRC-SEC-001. Wolffram (SRC-SEC-016) re-read for the police-records study: laboratory established summer 1929, incorporated June, Northwestern affiliation July 1929, after the massacre of 14 February 1929. No laboratory or examiner post appears in the 1927 or 1928 police appropriations (SRC-OCC-027, SRC-SEC-036).
+- **The 1928 "criminologist":** the ordinance of 3 January 1928 created an office of "criminologist" in the police department (SRC-SEC-036, pp. 1696-1697). In the sources read it is a title only; its holder and duties are unknown (UQ-147). Do not depict it as a laboratory.
 - **Artwork:** no comparison microscopes in Chicago police stations.
 - **Adventure design:** forensic results are slow, distant and costly. Whether any Chicago examiner existed in 1927 is open (UQ-147).
 - **Equipment availability:** laboratory `anachronistic`.
 - **Confidence:** `directly-documented`.
-- **Raised by:** security-and-investigation (two rows merged).
+- **Raised by:** security-and-investigation (two rows merged); police-records ANA-NEW-4 (merged here), EQT-032b.
 
 ### ANA-033 Polygraph interrogation
 
@@ -555,14 +598,14 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** a private detective shows a state licence card; private detectives as state-licensed professionals.
 - **Historical issue:** Illinois had no state licensing of private detectives in 1927.
-- **Introduction or adoption:** state regulation began in 1937. Chicago's 1915 ordinance requiring a $100 licence was held void (*City of Chicago v. O'Brien*, 1915); a 1919 amendment to the Cities and Villages Act empowered city councils to license detective agencies and private detectives; the 1922 Chicago Municipal Code has a detective-agencies section whose terms were not read (UQ-138).
-- **Period alternative:** an agency's own card or badge, an employer's letter, a municipal licence (terms unread).
-- **Evidence:** EQ-SEC-0036, EQ-OCC-0007; SRC-SEC-006, SRC-SEC-005, SRC-SEC-004.
+- **Introduction or adoption:** state regulation began in 1937. Chicago's 1915 ordinance requiring a $100 licence was held void (*City of Chicago v. O'Brien*, 1915); a 1919 amendment to the Cities and Villages Act empowered city councils to license detective agencies and private detectives (clause 91). Chicago's ordinance of 10 March 1920 (read in full) licensed them through the Mayor after a police investigation: private detective $25, agency of six or fewer operatives $125, larger agency $250; bond $500 or $1,000; applicants US citizens with five citizen references and three years' detective, Secret Service, sheriff's or senior police experience; employees of a licensee needed no licence; uniformed watch and guard firms fell outside it. It became chapter XXIII of the 1922 code (printed text not seen; an amendment of 7 April 1920 not read). The ordinance of 31 March 1926 (read in full) made s. 1034 a strike-duty rule and repealed ss. 1042, 1043 and 1045 (UQ-138).
+- **Period alternative:** an agency's own card or badge, an employer's letter, the city licence certificate (which had to be posted). The 1920 ordinance as read gives no weapons privilege (MIS-055).
+- **Evidence:** EQ-SEC-0036, EQ-OCC-0007; SRC-SEC-006, SRC-SEC-005, SRC-SEC-004; SRC-SEC-030 (1920 ordinance), SRC-SEC-032 (1926 ordinance), SRC-SEC-034, SRC-SEC-035 (clause 91 cases).
 - **Artwork:** agency cards only, with invented agency names.
 - **Adventure design:** police can treat private detectives as civilians; private detectives had no police powers, and a police-like star was an ordinance offence (MIS-055).
 - **Equipment availability:** no state credential.
 - **Confidence:** `independently-corroborated`.
-- **Raised by:** security-and-investigation; answers occupational-equipment's question (UQ-075).
+- **Raised by:** security-and-investigation; answers occupational-equipment's question (UQ-075); city licence terms added from municipal-code-1922 AN-6 (README §5), EQT-032b.
 
 ### ANA-035 Tamper-evident evidence bags and chain-of-custody forms
 
@@ -608,13 +651,54 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Common depiction:** Chicago police cars dispatched by radio; investigators with portable two-way radios.
 - **Historical issue:** no police radio in Chicago in 1927.
 - **Introduction or adoption:** first experiment 1929 (WGN broadcasts to radio-equipped cars); 96 radio cars by the end of 1930; two-way car radio 1939; walkie-talkies late 1960s. Both workstreams cite the same Chicago Public Library account, which cites the department's 1929 and 1930 annual reports.
-- **Period alternative:** street patrol boxes with telephones, station telephones, the patrol wagon summoned by box, the operator, messengers and telegrams.
-- **Evidence:** EQ-OCC-0045 (comparative), EQ-COM-0034 (comparative, duplicate), EQ-OCC-0002, EQ-COM-0015; SRC-OCC-010, SRC-COM-009 (the same publication, recorded twice).
+- **Primary confirmation (police-records, EQT-051):** the Chicago Crime Commission's Committee on Police Radio recommended a city station and radio-equipped cars on 30 March 1929; the Council authorised a police radio communication system on 12 June 1929; three transmitting stations were bought from Graybar Electric on 12 December 1929; the 1930 budget has a radio supervisor and operators (SRC-OCC-028, Journal vols. 106-108). The Chicago Public Library account's details (the WGN experiment; 96 radio cars by the end of 1930) were not checked against an annual report.
+- **Period alternative:** street patrol boxes with telephones, station telephones, the patrol wagon summoned by box, the operator, messengers and telegrams; and **station-to-station teletype** (Morkrum-Kleinschmidt machines, 1926-27), which carried alarms to district stations but not to cars or men on the beat (EQ-COM-0074; SRC-OCC-027 about pp. 4695, 5326; SRC-SEC-036 about pp. 897-898; Vollmer, SRC-SEC-001 pp. 368-369).
+- **Evidence:** EQ-OCC-0045 (comparative), EQ-COM-0034 (comparative, duplicate), EQ-OCC-0002, EQ-COM-0015, EQ-COM-0074; SRC-OCC-010, SRC-COM-009 (the same publication, recorded twice); SRC-OCC-028, SRC-OCC-027, SRC-SEC-036, SRC-SEC-001.
 - **Artwork:** no aerials or radio sets in 1927 police cars.
-- **Adventure design:** summoning help needs a fixed point and time; police response depends on someone reaching a box or telephone. The police call boxes were run by the city's Department of Gas and Electricity (MIS-056).
+- **Adventure design:** summoning help needs a fixed point and time; police response depends on someone reaching a box or telephone. Once a squad car has left the station, nothing reaches it. The police call boxes were run by the city's Department of Gas and Electricity (MIS-056).
 - **Equipment availability:** `anachronistic`.
-- **Confidence:** `strongly-inferred` (one secondary account citing annual reports).
-- **Raised by:** occupational-equipment; communications.
+- **Confidence:** 1929 start `independently-corroborated` (Council journals and the library account agree); the 1929-30 details from the library account `strongly-inferred`.
+- **Raised by:** occupational-equipment; communications; police-records ANA-NEW-3 (merged here), EQT-032b.
+
+### ANA-087 A city-issued photo identification card for private detectives
+
+- **Common depiction:** a 1927 Chicago private detective or agency operative shows a city-issued identification card with his photograph.
+- **Historical issue:** the city never issued one. An ordinance of 2 January 1924 would have required photographic identification cards for operatives, but it was reconsidered on 23 January 1924 and referred back, so it did not take effect. The ordinance of 31 March 1926 repealed the code's identification and record sections (ss. 1042, 1043, 1045).
+- **Introduction or adoption:** not in force at any date read.
+- **Period alternative:** an agency's own card or badge; the posted city licence certificate (ANA-034).
+- **Evidence:** SRC-SEC-031 (Journal, 2 and 23 January 1924, pages read); SRC-SEC-032 (Journal, 31 March 1926, pp. 3047-3048, full text of the ordinance); EQ-SEC-0036.
+- **Artwork:** agency cards with invented agency names only.
+- **Adventure design:** an operative's identity rests on his agency's paper; a police-like star was an offence (MIS-055).
+- **Equipment availability:** no city photo card.
+- **Confidence:** `directly-documented`.
+- **Raised by:** municipal-code-1922 AN-2.
+
+### ANA-088 "Commissioner of Police" in 1927
+
+- **Common depiction:** the head of the Chicago police called "Commissioner" in a 1927 scene, letterhead or order.
+- **Historical issue:** the title in city law until January 1928 was Superintendent of Police (formerly General Superintendent). The ordinance of 3 January 1928 created the office of Commissioner of Police and renamed the Superintendent; it also created a first deputy and deputy commissioners.
+- **Introduction or adoption:** 3 January 1928. Chief Michael E. Hughes, appointed 14 April 1927, "reorganized the department by reviving the old commissioner system" (Crime Survey p. 357), so 1927 usage may have been mixed.
+- **Period alternative:** "Superintendent of Police" or "the chief" for 1927; "Commissioner" from January 1928.
+- **Evidence:** SRC-SEC-036 (Journal vol. 104, pp. 1696-1697); SRC-SEC-001 (p. 357); the 1927 appropriation ordinance uses "Superintendent" (SRC-OCC-027, p. 5426).
+- **Artwork:** prop documents use the title of their date.
+- **Adventure design:** letterheads, orders and dialogue in 1927 adventures.
+- **Equipment availability:** not applicable.
+- **Confidence:** title change `directly-documented`; informal 1927 usage uncertain.
+- **Raised by:** police-records ANA-NEW-1.
+
+### ANA-089 Departmental police Thompsons before November 1927
+
+- **Common depiction:** Chicago police squads with department-owned Thompson submachine guns in early or mid-1927.
+- **Historical issue:** the first Council-authorised police purchase found is five Thompson submachine guns "complete" at $175 each, with five fifty-round drums and carrying cases, recommended on 2 November 1927 and passed later that month. No earlier Council order was found in Journal vols. 103-104.
+- **Introduction or adoption:** November 1927 (five guns).
+- **Caveat:** guns held by other routes (gifts, loans, federal or county holdings) are not excluded. This is an absence of Council records, not proof of absence.
+- **Period alternative:** shotguns and tear gas bombs in the Cadillac squad cars (mayor's message, 1926), gun racks in the 1926-27 squad cars (EQ-TRN-0054).
+- **Evidence:** SRC-SEC-036 (pp. 1245, 1404); SRC-OCC-027 (p. 4550); EQ-ARM-0027, EQ-ARM-0028, EQ-ARM-0029; AV-ARM-0017; PR-ARM-0028, PR-ARM-0029, PR-ARM-0030.
+- **Artwork:** no departmental Thompsons in police scenes before November 1927; after it, only five.
+- **Adventure design:** see MIS-044 and MIS-126.
+- **Equipment availability:** police Thompsons from late 1927, in very small numbers.
+- **Confidence:** purchase `directly-documented`; absence of earlier departmental guns `strongly-inferred`.
+- **Raised by:** police-records ANA-NEW-2.
 
 ## 5. Communications and photography
 
@@ -729,13 +813,14 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Historical issue:** Illinois had no general driver's licence law in 1927.
 - **Introduction or adoption:** state law 1939; driver examinations 1953 (FHWA table DL-230, full text read).
 - **Unresolved and partly conflicting local position:** transportation states that anyone could drive a car they could get, with a City of Chicago licence for drivers for hire (EQ-TRN-0052; *Chicago v. Kluever*, 1913). Communications records a Chicago motor vehicle operator's licence dated to an 1899 city ordinance (EQ-COM-0072, `weakly-inferred`) and asks whether it applied to private drivers in 1927. Occupational-equipment records an Illinois chauffeur's licence in force by 1915 (EQ-OCC-0043, from a catalog record of 1916 chauffeurs' licence lists), and communications calls this the paid driver's licence. Whether the paid driver's licence was state, city or both is open (UQ-003).
-- **Period alternative:** registration card and licence plates for the car (EQ-TRN-0050); a chauffeur's or for-hire licence for paid drivers; an out-of-state licence for a visitor from Michigan (1919) or New York (1924).
-- **Evidence:** EQ-TRN-0051 (comparative), EQ-TRN-0050, EQ-TRN-0052, EQ-COM-0072, EQ-OCC-0043; SRC-TRN-037, SRC-TRN-044, SRC-COM-017, SRC-COM-018, SRC-OCC-018.
-- **Artwork:** no licence cards for private drivers.
+- **Update (municipal-code-1922, EQT-050):** both existed, for different drivers. The state licensed **chauffeurs** (persons paid to drive) under ss. 27-29 of the Motor Vehicle Act: examination by the Secretary of State, photograph and two references, minimum age 18, fee $5 ($3 to renew), and a metal badge worn on the clothing (1919 text, in force 1920; later amendments not read). The city licensed **drivers for hire** (1911 code s. 2696, upheld in *Kluever*; 1922 code ch. LXXXV, s. 3921, minimum age lowered from 21 to 18 on 9 December 1925); a March 1926 refund order calls it a "Public Motor Operator's license", $3. No city or state licence for private, unpaid drivers was found in the 1922-28 Council journals, indexes or court reports; under s. 31 nobody under 15 could drive unless accompanied by a licensed chauffeur or the owner. The 1899 city operator's licence (EQ-COM-0072) was not found in the 1922 code sections read and was probably not in force (weakly-inferred).
+- **Period alternative:** registration card, the state plate and the Chicago city tag (EQ-TRN-0050, EQ-TRN-0053); a paid chauffeur's state licence and badge; a for-hire driver's city licence as well; an out-of-state licence for a visitor from Michigan (1919) or New York (1924).
+- **Evidence:** EQ-TRN-0051 (comparative), EQ-TRN-0050, EQ-TRN-0052, EQ-TRN-0053, EQ-COM-0072, EQ-OCC-0043; SRC-TRN-037, SRC-TRN-044, SRC-COM-017, SRC-COM-018, SRC-OCC-018; SRC-TRN-048 (ss. 27-29, 31), SRC-SEC-032 (9 December 1925 and March 1926), SRC-COM-035, SRC-OCC-025.
+- **Artwork:** no licence cards for private drivers; a paid chauffeur wears a metal badge.
 - **Adventure design:** a stop turns on plates, registration or a chauffeur's badge, not a licence. See MIS-080.
 - **Equipment availability:** EQ-TRN-0051 `anachronistic`.
-- **Confidence:** state licence date `directly-documented`; city licensing of private drivers `unverified`.
-- **Raised by:** transportation TRN-A1; communications; social anachronism.
+- **Confidence:** state licence date `directly-documented`; city for-hire licence in 1927 `directly-documented` (1925-26 journal entries); state chauffeur's licence in 1927 `strongly-inferred` (1919 text); no licence for private drivers `strongly-inferred` (absence in the sources searched).
+- **Raised by:** transportation TRN-A1; communications; social anachronism; municipal-code-1922 AN-1 (merged here), EQT-032b.
 
 ### ANA-048 Ford Model A before December 1927
 
@@ -788,6 +873,19 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Equipment availability:** air seats scarce.
 - **Confidence:** 1927 alternatives `directly-documented`; later dates `unverified`.
 - **Raised by:** transportation TRN-A5.
+
+### ANA-090 A ticket under a city speed limit
+
+- **Common depiction:** a Chicago policeman in 1927 cites a motorist for breaking a city speed limit (for example the 10 mph limit across streetcar lines, s. 3823).
+- **Historical issue:** on 18 February 1926 the Illinois Supreme Court held s. 3823 invalid because s. 26 of the state Motor Vehicle Act made the state's speed rules exclusive (*Hoigard v. Yellow Cab*). The city limits (including 5 mph near schools, playgrounds and churches, ss. 3844-3846) were still printed in the code and may still have been enforced, but they were not law.
+- **Introduction or adoption:** void from 18 February 1926.
+- **Period alternative:** the state's prima facie limits of 10, 15, 20 and 30 mph by district (s. 22). City traffic rules that were not speed limits stood: the Loop left-turn ban (s. 3822A) and the parking rules of 3 February 1926.
+- **Evidence:** SRC-TRN-049 (full text read); SRC-TRN-048 (ss. 22, 26); SRC-SEC-032 (3 February 1926 traffic ordinance, pp. 2484-2488); EQ-TRN-0001 (legal note).
+- **Artwork:** none.
+- **Adventure design:** a speeding charge in 1927 is a state charge; a city "speed limit" ticket could be challenged.
+- **Equipment availability:** unaffected.
+- **Confidence:** `directly-documented` (the holding); street enforcement after 1926 not researched.
+- **Raised by:** municipal-code-1922 AN-3.
 
 ## 7. Home and technology
 
@@ -1197,11 +1295,11 @@ Several social anachronisms are filed under their subject: "FBI" (ANA-031), stat
 - **Introduction or adoption:** kitchenettes existed in apartment hotels and efficiencies by 1927; mass conversion 1930s.
 - **Period alternative:** old flats with shared toilets and stove heat; rooming houses; light-housekeeping rooms with gas plates.
 - **Evidence:** EQ-DOM-0037; SRC-DOM-006 (p. 465), SRC-DOM-024, SRC-DOM-025 (VIS-007, 1941).
-- **Artwork:** do not use 1941 photographs as 1927 references.
+- **Artwork:** do not use 1941 photographs as 1927 references. The same applies to street and shop scenes: late-1930s and 1941 South Side photographs (kitchenettes, relief lines, Depression storefronts) show conditions that postdate 1927. Better references are the 1919-21 housing descriptions in *The Negro in Chicago* (SRC-DOM-005) and 1927 advertising in the *Whip* and *Defender* (SRC-CLO-015, SRC-CLO-016).
 - **Adventure design:** housing follows housing stock and the colour line (MIS-118).
 - **Equipment availability:** not applicable.
 - **Confidence:** `strongly-inferred`.
-- **Raised by:** domestic-and-institutional.
+- **Raised by:** domestic-and-institutional; extended to street and shop scenes from race-and-access RAA-A5 (SRC-CER-019), EQT-032b.
 
 ### ANA-083 Laminated photo-ID press pass on a lanyard
 
@@ -1228,7 +1326,101 @@ Several social anachronisms are filed under their subject: "FBI" (ANA-031), stat
 - **Confidence:** `directly-documented` (excerpt read).
 - **Raised by:** historical-prices.
 
-Three social defaults recur across workstreams and are recorded above: women in trousers in town (ANA-004), every man in a wristwatch (ANA-003) and every adult carrying an identity licence (ANA-034, ANA-047). Together they show a common error: giving 1927 people the documents and dress habits of later decades. Which identity papers people did carry (union, lodge and other cards) is open (UQ-013).
+Entries ANA-091 to ANA-097 come from the race-and-access study (EQT-052). As there, discrimination is recorded as documented history attributed to its source, slurs in the sources are not repeated, and the evidence is dated: 1919-21 field evidence (*The Negro in Chicago*, SRC-DOM-005), 1927 newspapers, and later sources marked as later.
+
+### ANA-091 "Bronzeville" as the 1927 name of the South Side Black district (candidate)
+
+- **Common depiction:** narration, dialogue or signage calls the 1927 South Side Black district "Bronzeville".
+- **Historical issue (candidate):** the race-and-access study reports that a text search of the 53 *Chicago Defender* (national edition) issues of 1927 and of the three digitised 1927 *Chicago Whip* issues did not find the name. Those papers say "South Side" (about 170 times) and occasionally "Black Belt". *Black Metropolis* (1945) uses "Bronzeville" for the 1930s and 1940s.
+- **Limits of the evidence:** this is absence in the papers read, not proof that the name was unused in 1927. The *Defender* text read is a machine transcription of the national edition (the city edition was not reached); the *Whip* text is OCR; other papers, advertising, speech and fiction were not searched. The search and its counts are reported in the study's register candidates; the dossier's README and sources list do not describe it separately. When the name came into use was not established.
+- **Introduction or adoption:** not established. In use for the 1930s-40s (SRC-CER-019).
+- **Period alternative:** "the South Side", "State Street", named streets and corners; "Black Belt" appears in the 1927 Black press and in white and official usage of the time (the 1922 Commission report, SRC-DOM-005). The Black press also used "Race" for the community and its businesses.
+- **Evidence:** SRC-CLO-015, SRC-CLO-016 (*Whip*, November 1927); SRC-TRN-050, SRC-CER-016, SRC-OCC-031, SRC-CLO-017 (*Defender*, 1927 issues); SRC-DOM-005 (1922 usage); SRC-CER-019.
+- **Artwork:** avoid "Bronzeville" on signs in 1927 scenes.
+- **Adventure design:** in 1927 voice, prefer the period terms above; the later name can be used in out-of-world text that explains the place.
+- **Equipment availability:** not applicable.
+- **Confidence:** absence in the issues searched as reported (a text search of machine-read text); that the name was not current in 1927 `weakly-inferred`. Recorded as a candidate pending a dated first use (UQ-200).
+- **Raised by:** race-and-access RAA-A1.
+
+### ANA-092 The Binga State Bank failed, or the Binga Arcade standing, in 1927
+
+- **Common depiction:** a closed or failed Binga State Bank, the Binga Arcade building, or Depression bank-run scenes on State Street in 1927.
+- **Historical issue:** in 1927 the bank was open and active: its board sponsored a lecture series on thrift (March 1927) and Jesse Binga presided. The Binga Arcade was built in 1929. The bank closed on 31 July 1930, and every bank in the Black district closed within a month.
+- **Introduction or adoption:** 1929 (Arcade); 1930 (failures).
+- **Period alternative:** an open, busy bank at 35th and State; the Douglass National Bank (Anthony Overton) also open (EQ-PER-0060).
+- **Evidence:** SRC-CLO-017 (*Defender*, 19 February and 5 March 1927); SRC-CER-019 (pp. 82-84, 465-466, later); EQ-PER-0060.
+- **Artwork:** no Arcade in 1927; artwork uses in-world names (ART-ORIG-015).
+- **Adventure design:** Drake and Cayton call the later 1920s the "Fat Years" of Black business (SRC-CER-019, later); 1927 South Side banking is open and growing.
+- **Equipment availability:** bank accounts and passbooks at Black-owned banks (EQ-PER-0060).
+- **Confidence:** 1927 activity `directly-documented` (1927 newspapers, machine-read); 1929 and 1930 dates `directly-documented` from a later secondary source.
+- **Raised by:** race-and-access RAA-A2.
+
+### ANA-093 Black saleswomen at Loop department-store counters
+
+- **Common depiction:** Black sales clerks serving at State Street department-store counters as an ordinary sight in 1927.
+- **Historical issue:** in 1920-21 State Street department stores employed no Black sales clerks; five employment managers gave customers' and white employees' supposed objections as the reason. Drake and Cayton record that some light-skinned Black women passed as white to hold Christmas jobs in Loop stores, and that an organised campaign to place Black saleswomen downtown came in 1943-44.
+- **Introduction or adoption:** the downtown campaign 1943-44 (later source); no earlier change found.
+- **Period alternative:** Black customers at the counters (stores generally served them, with documented refusals, MIS-141); Black porters, elevator operators and maids in store service; Black clerks in South Side stores on State Street from 26th to 47th.
+- **Evidence:** SRC-DOM-005 (pp. 310, 391-392); SRC-CER-019 (pp. 168, 300, later).
+- **Artwork:** who stands behind which counter.
+- **Adventure design:** a Loop store scene in 1927 has white clerks; South Side shops have Black staff and owners.
+- **Equipment availability:** not applicable.
+- **Confidence:** 1920-21 `directly-documented`; 1927 an inference from that evidence and the 1943-44 campaign (`strongly-inferred`).
+- **Raised by:** race-and-access RAA-A3.
+
+### ANA-094 Black motormen, conductors, ticket agents, telephone operators or Loop cab drivers
+
+- **Common depiction:** Black motormen or conductors on street cars, L guards or ticket agents, telephone operators, or Loop taxi drivers in 1927.
+- **Historical issue:** in 1920 the transit companies employed no Black conductors, motormen, guards or ticket agents; the telephone company employed no Black operators, even at the South Side's Douglas exchange; one large cab company employed about 250 Black men in repair and upkeep but none as drivers.
+- **Introduction or adoption:** later; dates not established.
+- **Period alternative:** Black passengers seated freely on street cars and the L (ANA-096); Black porters and repairmen; Black-owned businesses on the South Side.
+- **Evidence:** SRC-DOM-005 (pp. 391-392); EQ-TRN-0009 (AV-TRN-0016).
+- **Artwork:** uniformed transit, switchboard and Loop cab staff are white in 1927 unless a source shows otherwise.
+- **Adventure design:** employment, not the law, set these limits.
+- **Equipment availability:** the uniforms, tools and training of these jobs were not open to Black workers (race-and-access README §8).
+- **Confidence:** 1920 `directly-documented`; 1927 `weakly-inferred` (seven years later, no 1927 source read).
+- **Raised by:** race-and-access RAA-A4.
+
+### ANA-095 Poro College headquartered in Chicago
+
+- **Common depiction:** Poro College's headquarters in Chicago in 1927.
+- **Historical issue:** in 1927 the college's seat was St. Louis, where a lawsuit between its founders filled the *Defender*'s front page in January. Chicago had a branch: in November 1927 the *Whip* advertised the "Chicago Branch of Poro College, An Institution for Public Service, 4415 South Parkway" and its Poro Tea Room, which took banquets and luncheons.
+- **Introduction or adoption:** 1927: branch only. The headquarters' later move was not read and is not dated here.
+- **Period alternative:** "the Chicago branch of the college" and its tea room.
+- **Evidence:** SRC-CLO-016 (19 November 1927, image 11); SRC-CLO-015 (5 November 1927, image 2); SRC-CLO-017 (22 January 1927); EQ-OCC-0048, EQ-CLO-0053.
+- **Artwork:** unbranded, with in-world names (ART-ORIG-015).
+- **Adventure design:** the branch is a South Side institution for training, products and social events.
+- **Equipment availability:** beauty-culture kits and diplomas (EQ-OCC-0048).
+- **Confidence:** `directly-documented` (1927 newspapers, OCR).
+- **Raised by:** race-and-access RAA-A6.
+
+### ANA-096 Racial seating signs on Chicago street cars, L platforms or city buses
+
+- **Common depiction:** signs separating Black and white riders on Chicago street cars, elevated platforms or city buses.
+- **Historical issue:** no Illinois law required separation; the Civil Rights Act named railroads and street cars among places of public accommodation. In 1920 street cars and the elevated carried Black and white riders on equal terms, and the companies reported little friction; migrants from the South remarked on sitting where they liked.
+- **Introduction or adoption:** not a Chicago transit practice at any date read.
+- **Period alternative:** mixed riders, with occasional individual friction. Intercity motor coaches leaving Chicago were a different matter: in November 1927 the *Defender* reported agents seating Black passengers at the rear or refusing them tickets (MIS-139, EQ-TRN-0056).
+- **Evidence:** SRC-DOM-005 (pp. 232-233, 298-301); SRC-TRN-050; EQ-TRN-0025.
+- **Artwork:** no racial transit signage in Chicago.
+- **Adventure design:** a street car or L ride is shared space; a bus trip south from the Loop may not be.
+- **Equipment availability:** not applicable.
+- **Confidence:** law and 1920 practice `directly-documented`; 1927 practice `strongly-inferred`.
+- **Raised by:** race-and-access RAA-A7.
+
+### ANA-097 A Chinese immigrant with naturalization papers
+
+- **Common depiction:** a Chinese immigrant in 1927 Chicago holding naturalization papers or a certificate of citizenship.
+- **Historical issue:** federal law barred courts from admitting Chinese immigrants to citizenship (s. 14 of the act of 6 May 1882). Chinese laborers had to hold a certificate of residence carrying the holder's photograph, name, residence and occupation (act of 1892 as amended 1893); without one a laborer could be arrested and deported unless residence was proved by "at least one credible white witness".
+- **Introduction or adoption:** bar from 1882; its later repeal was not read and is not dated here. In force in 1927 `strongly-inferred` from a 1917 compilation.
+- **Period alternative:** the certificate of residence (EQ-COM-0075). For U.S.-born Chinese Americans, evidence of birth (not researched).
+- **Evidence:** SRC-COM-036 (pp. 9-10, 14-16); EQ-COM-0075; REL-COM-0060, REL-COM-0061.
+- **Artwork:** props and documents.
+- **Adventure design:** do not infer any recurring character's status from this law: canon leaves RC-05's birthplace and citizenship open.
+- **Equipment availability:** not applicable.
+- **Confidence:** law `directly-documented` (1917 compilation); in force in 1927 `strongly-inferred`.
+- **Raised by:** race-and-access RAA-A8.
+
+Three social defaults recur across workstreams and are recorded above: women in trousers in town (ANA-004), every man in a wristwatch (ANA-003) and every adult carrying an identity licence (ANA-034, ANA-047). Together they show a common error: giving 1927 people the documents and dress habits of later decades. Which identity papers people did carry (union, lodge and other cards) is partly answered (UQ-013): the race-and-access study documents union and lodge papers, naturalization papers and the Chinese certificate of residence (ANA-097).
 
 ---
 
@@ -1271,6 +1463,6 @@ Where sources or workstreams disagree, the entries preserve both sides. Summary:
 | ANA-016 | Thompson M1/M1A1 | 1938 (one secondary source) against wartime (other accounts) |
 | ANA-008 | Plastic football helmet | 1939 or 1940 |
 | ANA-064 | Folding wheelchair | 1932 or 1933; source not rechecked in review |
-| ANA-024 | Illinois concealed-carry licence | in force by 1923 (EQ-SEC-0037) against repealed by the 1925 act (firearms, edged-weapons) |
-| ANA-047 | Chicago licensing of drivers | city operator's licence from 1899 (EQ-COM-0072) against city licence for hire only (EQ-TRN-0052); state chauffeur's licence (EQ-OCC-0043) against city for-hire licence |
+| ANA-024 | Illinois concealed-carry licence | in force by 1923 (EQ-SEC-0037) against repealed by the 1925 act (firearms, edged-weapons). EQ-SEC-0037 now records the repeal (EQT-055); whether any paper permit survived remains contradicted |
+| ANA-047 | Chicago licensing of drivers | city operator's licence from 1899 (EQ-COM-0072) against city licence for hire only (EQ-TRN-0052); state chauffeur's licence (EQ-OCC-0043) against city for-hire licence. Largely resolved by municipal-code-1922 (EQT-050): state chauffeur's licence and city for-hire licence both existed; no private-driver licence found; the 1899 licence probably not in force |
 | ANA-010 | Ballpoint pen | two records give 1938 (patent) and 1945-10 (first U.S. sale); consistent, but different fields |

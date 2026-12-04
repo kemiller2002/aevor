@@ -2,6 +2,28 @@
 
 Status: 2026-12-04. Generated from the workstream register candidates (task EQT-032). The `register-candidates.md` file in each workstream directory remains the per-workstream record; this register merges and deduplicates them. Historical research, not approved rules or canon.
 
+Update EQT-032b (2026-12-04): merged the register candidates of `municipal-code-1922` (EQT-050), `police-records` (EQT-051), `race-and-access` (EQT-052), the EQT-053 additions in `historical-prices` and both sections of `character-profiles` (EQT-030 and EQT-054), citing the final source IDs in [reviews/integration-log.md](reviews/integration-log.md). New entries MIS-121 to MIS-146 are filed under their themes (provenance in the table below). Entries that a candidate refined carry a "Raised by" note: MIS-025, MIS-028, MIS-033, MIS-038, MIS-040, MIS-044, MIS-055, MIS-068, MIS-079, MIS-080 and MIS-119.
+
+| New entry | Candidate(s) |
+|---|---|
+| MIS-121, MIS-122, MIS-123 | municipal-code-1922 MC-2, MC-3, MC-5 |
+| MIS-124 | race-and-access RAA-M7 |
+| MIS-125 | character-profiles (EQT-030) "Veterans kept their service rifles" |
+| MIS-126, MIS-127 | police-records MIS-NEW-1, MIS-NEW-2 |
+| MIS-128 | race-and-access RAA-M10 |
+| MIS-129 | race-and-access RAA-M9; character-profiles (EQT-054) "Jazz musicians were unorganised freelancers" (merged) |
+| MIS-130 | historical-prices (EQT-053) reporters |
+| MIS-131 | historical-prices (EQT-053) hotel pay; character-profiles (EQT-054) "A servant's low wage was her whole pay" (merged) |
+| MIS-132 | historical-prices (EQT-053) lake seamen |
+| MIS-133 | character-profiles (EQT-030) "Doctors were rich" and "Professors earned like doctors" (merged), with EQT-053 professor figures |
+| MIS-134 | character-profiles (EQT-054) engineers |
+| MIS-135 | character-profiles (EQT-030) chauffeur |
+| MIS-136 | character-profiles (EQT-054) "Chicago's domestic servants were mostly Black women" |
+| MIS-137 | character-profiles (EQT-030) explorers and archaeologists |
+| MIS-138 to MIS-146 | race-and-access RAA-M1, RAA-M2, RAA-M3, RAA-M5, RAA-M4, RAA-M6, RAA-M8, RAA-M11, RAA-M12 |
+
+Folded into existing entries rather than added: municipal MC-1 (MIS-033), MC-4 (MIS-038), MC-6 and MC-7 (MIS-055); police MIS-044 update; historical-prices (EQT-053) musicians' scale (MIS-025); character-profiles "Farm families lacked cars" (MIS-079) and "Black and white servants were paid alike" (MIS-068).
+
 Each entry gives the popular misconception, what the evidence shows, the supporting record and source IDs, a confidence value (scale in [research-methodology.md](research-methodology.md) section 4) and the implication for Aevor. Where sources disagree, both sides are kept. Where a popular claim was not tested, the entry says so rather than correcting it. Implications are proposals for writers and designers; nothing here approves mechanics or canon.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Related registers: [anachronism-register.md](anachronism-register.md) and [unresolved-questions.md](unresolved-questions.md).
@@ -10,17 +32,17 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 
 1. [Dress and appearance](#1-dress-and-appearance): MIS-001 to MIS-015
 2. [Money, prices and possessions](#2-money-prices-and-possessions): MIS-016 to MIS-028
-3. [Weapons and law](#3-weapons-and-law): MIS-029 to MIS-046
+3. [Weapons and law](#3-weapons-and-law): MIS-029 to MIS-046; MIS-121 to MIS-125
 4. [Protective equipment and safety](#4-protective-equipment-and-safety): MIS-047 to MIS-054
-5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063
-6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068
+5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063; MIS-126, MIS-127
+6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068; MIS-128 to MIS-136
 7. [Communications and photography](#7-communications-and-photography): MIS-069 to MIS-078
 8. [Transport and travel](#8-transport-and-travel): MIS-079 to MIS-084
 9. [Home and housing](#9-home-and-housing): MIS-085 to MIS-089
 10. [Medicine and science](#10-medicine-and-science): MIS-090 to MIS-097
-11. [Outdoors and expedition](#11-outdoors-and-expedition): MIS-098 to MIS-105
+11. [Outdoors and expedition](#11-outdoors-and-expedition): MIS-098 to MIS-105; MIS-137
 12. [Occult and religion](#12-occult-and-religion): MIS-106 to MIS-116
-13. [Social](#13-social): MIS-117 to MIS-120
+13. [Social](#13-social): MIS-117 to MIS-120; MIS-138 to MIS-146
 
 | ID | Misconception | Theme |
 |---|---|---|
@@ -144,6 +166,32 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 | MIS-118 | Black Chicagoans lacked modern equipment because of race as such | Social |
 | MIS-119 | Restrictive covenants alone created the 1927 colour line | Social |
 | MIS-120 | Sacramental-wine abuse was the work of one religious community | Social |
+| MIS-121 | Anyone could buy a revolver over the counter in Chicago | Weapons |
+| MIS-122 | The city purchase permit allowed concealed carry | Weapons |
+| MIS-123 | Shops displayed revolvers in their windows | Weapons |
+| MIS-124 | 1920s weapons laws named race | Weapons |
+| MIS-125 | Veterans kept their service rifles | Weapons |
+| MIS-126 | 1920s Chicago police walked; the gangs had the cars | Policing |
+| MIS-127 | Chicago had no women police in the 1920s | Policing |
+| MIS-128 | Pullman porters were servants without organisation | Work |
+| MIS-129 | Black and jazz musicians were unorganised, or shut out of the union | Work |
+| MIS-130 | Reporters were well-paid professionals with union scales like the printers | Work |
+| MIS-131 | A hotel or domestic worker's cash wage was the whole of the pay | Work |
+| MIS-132 | Lake seamen were paid by the year | Work |
+| MIS-133 | Doctors were rich, and professors earned like them | Work |
+| MIS-134 | Engineers were well paid from the start | Work |
+| MIS-135 | The chauffeur's world was his own | Work |
+| MIS-136 | Chicago's domestic servants were mostly Black women | Work |
+| MIS-137 | Explorers and archaeologists owned their gear | Outdoors |
+| MIS-138 | Chicago had Jim Crow laws like the South | Social |
+| MIS-139 | Northern cities had no segregation in public places | Social |
+| MIS-140 | Victims of discrimination had no recourse | Social |
+| MIS-141 | Black customers could not shop in department stores | Social |
+| MIS-142 | Black Chicagoans were unbanked and uninsured | Social |
+| MIS-143 | Chicago beaches were segregated by ordinance | Social |
+| MIS-144 | Discrimination ran only between white and Black | Social |
+| MIS-145 | Mexican Chicagoans were all transient farm workers | Social |
+| MIS-146 | Hair straightening and skin whitening were imposed only by white advertisers | Social |
 
 ---
 
@@ -346,10 +394,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-025 A union scale is what a worker earned in a year
 
 - **Misconception:** scale times 52 weeks equals annual income.
-- **Evidence:** scales are hourly or weekly rates for union work; seasonal unemployment and short time cut annual earnings well below that.
-- **Records and sources:** SRC-ECO-001, SRC-ECO-011.
+- **Evidence:** scales are hourly or weekly rates for union work; seasonal unemployment and short time cut annual earnings well below that. Musicians show it plainly: Chicago picture-theatre musicians (Local 10) settled in September 1926 at a reported $87 a week for two years and $90 in the third, but in 1928 the union agreed seasons of 10 to 44 weeks a year with about 300 outlying houses. Only if the $87 rate applied, 44 weeks came to $3,828 and 10 weeks to $870 (derived, historical-economics.md §2.11.9).
+- **Records and sources:** SRC-ECO-001, SRC-ECO-011; SRC-ECO-028 (pp. 94-95), SRC-ECO-030 (p. 116); CP-021.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** use earnings, not scales, for household budgets.
+- **Raised by:** original entry (EQT-032); musicians' example from historical-prices (EQT-053, "A musician's union weekly scale was a year's income"), EQT-032b.
 
 ### MIS-026 Round figures such as "a dollar a day" describe 1927 wages
 
@@ -370,10 +419,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-028 Secondhand dealers were unregulated
 
 - **Misconception:** anyone could buy and resell goods freely.
-- **Evidence:** Chicago's 1926 junk ordinance licensed dealers and peddlers, banned night buying and purchases from minors, and imposed a two-day hold before resale.
-- **Records and sources:** SRC-ECO-026.
-- **Confidence:** `directly-documented` (official journal, OCR).
-- **Implication for Aevor:** fencing goods through junk dealers has rules to evade; pawnbroking law is open (UQ-008).
+- **Evidence:** Chicago's 1926 junk ordinance licensed dealers and peddlers, banned night buying and purchases from minors, and imposed a two-day hold before resale. Its licensing provisions ($200 for a dealer, $15 a wagon) were upheld in *City of Chicago v. Adelman* (20 April 1927). Second-hand dealers kept a record book of each seller's name, age, sex, race and residence and reported daily to the police (ss. 3497-3502), and pawnbrokers were licensed at $600 a year with a $1,000 bond, a maximum of 3 per cent a month, daily police reports and holding periods (ss. 2904-2922); both strongly-inferred in force in 1927 from Moss's 1923 text.
+- **Records and sources:** SRC-ECO-026, SRC-OCC-026, SRC-SEC-008; EQ-OCC-0046, EQ-PER-0058.
+- **Confidence:** junk ordinance `directly-documented` (official journal, OCR; upheld 1927); pawnbroker and second-hand sections `strongly-inferred` for 1927.
+- **Implication for Aevor:** fencing goods through junk dealers, second-hand dealers or pawnshops has rules and police records to evade; pawnbroking practice beyond the ordinance is open (UQ-008).
+- **Raised by:** original entry (EQT-032); ordinance detail from municipal-code-1922 (README §6), EQT-032b.
 
 ## 3. Weapons and law
 
@@ -412,10 +462,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-033 There were no gun laws in 1920s Chicago
 
 - **Misconception:** 1920s Chicago had no firearm law.
-- **Evidence:** state law banned concealed carrying and sales to aliens and minors and required sales registers (1925). City ordinances banned carrying (1905), required a purchase permit (1914) and banned discharge in the city; their 1927 continuity is unverified (UQ-001). Federal law closed the mails to handguns in 1927.
-- **Records and sources:** EQ-ARM-0001; SRC-ARM-001, SRC-ARM-009, SRC-ARM-011, SRC-ARM-013.
-- **Confidence:** `independently-corroborated` (state and federal); city continuity `weakly-inferred`.
-- **Implication for Aevor:** carrying a pistol in public is an offence; how carry permits worked after 1925 is contested (UQ-002, ANA-024).
+- **Evidence:** state law banned concealed carrying and sales to aliens and minors and required sales registers (1925). City ordinances were carried into the 1922 code: a concealed-carry ban (s. 1248); a dealer's licence from the Mayor ($100 a year), daily sales reports and a register open to police (ss. 1255-1258, 1263); sale only to permit holders and a purchase permit from the superintendent of police ($2), refused to persons convicted of any crime and to minors (ss. 1259-1260); a window-display ban (s. 1261); and discharge and minor-sales bans (ss. 1226-1228). *Biffer v. City of Chicago* (1917) upheld the permit scheme. No amendment was found to 1928, so their 1927 force is strongly-inferred (UQ-001). Federal law closed the mails to handguns in 1927.
+- **Records and sources:** EQ-ARM-0001, EQ-SEC-0055, EQ-SEC-0056; SRC-ARM-001, SRC-ARM-009, SRC-ARM-011, SRC-ARM-013, SRC-SEC-008 (pp. 115-121), SRC-ARM-029, SRC-ARM-014.
+- **Confidence:** `independently-corroborated` (state and federal); city ordinances in 1927 `strongly-inferred` (1923 text at 1922 numbering; no amendment found).
+- **Implication for Aevor:** carrying a pistol in public is an offence; a lawful city purchase leaves a permit and a register entry (MIS-121); how carry permits worked after 1925 is contested (UQ-002, ANA-024).
+- **Raised by:** original entry (EQT-032); city ordinances from municipal-code-1922 MC-1, EQT-032b.
 
 ### MIS-034 Switchblades did not exist yet, or were illegal
 
@@ -452,10 +503,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-038 Knuckles and blackjacks were legal to own
 
 - **Misconception:** only using them was a crime.
-- **Evidence:** Illinois banned possession of knuckles from 1881. From 1919, and again in 1925, it was unlawful to carry, possess, sell, lend or give a blackjack, slungshot, sand-club, sandbag, metal knuckles or bludgeon, with no intent requirement.
-- **Records and sources:** EQ-EDG-0033, EQ-EDG-0034, EQ-EDG-0035; SRC-EDG-001, SRC-EDG-002, SRC-EDG-040.
-- **Confidence:** `independently-corroborated`.
-- **Implication for Aevor:** possession alone is an offence.
+- **Evidence:** Illinois banned possession of knuckles from 1881. From 1919, and again in 1925, it was unlawful to carry, possess, sell, lend or give a blackjack, slungshot, sand-club, sandbag, metal knuckles or bludgeon, with no intent requirement. In Chicago the city code also made possession or sale of slung-shots and metallic knuckles an offence ($10-200; s. 1254), and barred window display of knuckles and billies (s. 1261).
+- **Records and sources:** EQ-EDG-0033, EQ-EDG-0034, EQ-EDG-0035; SRC-EDG-001, SRC-EDG-002, SRC-EDG-040; SRC-SEC-008.
+- **Confidence:** `independently-corroborated`; city sections `strongly-inferred` for 1927.
+- **Implication for Aevor:** possession alone is an offence, under both state law and the city code.
+- **Raised by:** original entry (EQT-032); city section from municipal-code-1922 MC-4, EQT-032b.
 
 ### MIS-039 Gangsters fought with knives and trench knives
 
@@ -468,10 +520,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-040 Carrying any knife was a crime
 
 - **Misconception:** knives were banned outright.
-- **Evidence:** under the 1925 act, knives, daggers and razors were unlawful only "with intent to use the same unlawfully against another". Chicago's 1905 code banned carrying a "knife" concealed; its 1927 status is unverified (UQ-001) and enforcement against pocketknives is undocumented.
-- **Records and sources:** EQ-EDG-0001, EQ-EDG-0022; SRC-EDG-040, SRC-EDG-003.
-- **Confidence:** state law `directly-documented`; city position `unverified`.
-- **Implication for Aevor:** an ordinary pocketknife is lawful.
+- **Evidence:** under the 1925 act, knives, daggers and razors were unlawful only "with intent to use the same unlawfully against another". The Chicago code carried into 1922 barred carrying concealed any "bowie-knife, dirk, knife, razor or dagger" (s. 1248), and disorderly conduct included carrying a concealed knife (s. 2655); no amendment was found to 1928 (UQ-001). Ordinary knives could be sold openly; only "deadly weapons as defined in s. 1255" needed a dealer's licence, and that definition's wording was not legible in the text read. Enforcement against pocketknives is undocumented.
+- **Records and sources:** EQ-EDG-0001, EQ-EDG-0022; SRC-EDG-040, SRC-EDG-003, SRC-SEC-008.
+- **Confidence:** state law `directly-documented`; city text in 1927 `strongly-inferred`; enforcement `unverified`.
+- **Implication for Aevor:** owning and buying an ordinary pocketknife is lawful; carrying one concealed in Chicago was on paper a city offence, though no enforcement against ordinary pocketknives is documented.
+- **Raised by:** original entry (EQT-032); city sections from municipal-code-1922 (README §2.1, §2.3), EQT-032b.
 
 ### MIS-041 Gentlemen and detectives commonly carried sword canes
 
@@ -500,10 +553,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-044 Chicago police were outgunned by gangs (unverified)
 
 - **Misconception:** widely repeated claim.
-- **Evidence:** no source read supports it. Recorded as unverified. Police holdings are open (UQ-005).
-- **Records and sources:** none.
-- **Confidence:** `unverified`.
-- **Implication for Aevor:** do not state it as fact.
+- **Evidence:** no source read supports it as a sweeping claim. Evidence now in hand (police-records, EQT-051): the department's 33 Cadillac squad cars carried shotguns and tear gas bombs in 1926, and the 1926-27 squad cars had gun racks; the first Council-authorised police purchase of Thompsons found is five guns in November 1927 (ANA-089); gangs had used machine guns since about early 1926 (EQ-ARM-0029). Reading: in 1926-27 the police had long guns but few or no submachine guns of their own, so "outgunned" in automatic weapons is plausible for 1926 to mid-1927 and is unproven overall. Holdings by other routes are not excluded (UQ-005).
+- **Records and sources:** EQ-ARM-0027, EQ-ARM-0028, EQ-ARM-0029, EQ-TRN-0054, EQ-PRO-0033; SRC-OCC-027 (p. 4550), SRC-SEC-036 (pp. 1245, 1404).
+- **Confidence:** `unverified` as a sweeping claim; the long-gun and Thompson evidence `directly-documented`.
+- **Implication for Aevor:** do not state it as fact. Police squads had shotguns and gas; police submachine guns were absent or very few until late 1927.
+- **Raised by:** original entry (EQT-032); evidence added from police-records (MIS-044 update), EQT-032b.
 
 ### MIS-045 Most Thompsons sold went to criminals (unverified)
 
@@ -592,10 +646,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-055 Private detectives were state-licensed, with police powers and police-style badges
 
 - **Misconception:** private detectives were state-licensed professionals with police powers who carried police-style badges.
-- **Evidence:** Illinois had no state licence until 1937 (ANA-034). Private detectives had no police powers. A Chicago ordinance (s. 3118, 1923 text) penalised wearing or using a badge or star similar to the police star.
-- **Records and sources:** EQ-SEC-0035, EQ-SEC-0036, EQ-OCC-0003, EQ-OCC-0007; SRC-SEC-005, SRC-SEC-006, SRC-SEC-008, SRC-OCC-003 (the same police manual as SRC-SEC-008).
-- **Confidence:** `independently-corroborated`.
-- **Implication for Aevor:** investigators carry agency cards and act as private citizens.
+- **Evidence:** Illinois had no state licence until 1937 (ANA-034); Chicago licensed detectives and agencies under its ordinance of 10 March 1920 (amended 1926), and that ordinance as read gives no weapons privilege. Private detectives had no police powers. A Chicago ordinance (s. 3118, 1923 text, no amendment found to 1928) penalised falsely pretending to be a policeman, wearing in public the uniform adopted as the police uniform, and wearing or using the police badge or star "or any similar in appearance" ($10-100); so it protected the uniform as well as the star. The city never issued detectives a photo card (ANA-087).
+- **Records and sources:** EQ-SEC-0035, EQ-SEC-0036, EQ-OCC-0003, EQ-OCC-0007; SRC-SEC-005, SRC-SEC-006, SRC-SEC-008 (p. 156), SRC-OCC-003 (the same police manual as SRC-SEC-008), SRC-SEC-030.
+- **Confidence:** `independently-corroborated`; s. 3118 in 1927 `strongly-inferred`.
+- **Implication for Aevor:** investigators carry agency cards, act as private citizens, and gain no right to carry a gun from their licence; a police-pattern uniform worn in public is a disguise that breaks city law.
+- **Raised by:** original entry (EQT-032); city licence, uniform and weapons points from municipal-code-1922 MC-6 and MC-7, EQT-032b.
 
 ### MIS-056 The police ran the police call boxes
 
@@ -698,10 +753,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-068 Black and women workers earned the same scale in the same job
 
 - **Misconception:** pay scales were uniform by job.
-- **Evidence:** bindery women's scales were roughly half of bookbinders'; city janitresses were appropriated $1,440 against $1,620–$1,740 for janitors; Houghteling found half of Black labourers but under a fifth of white labourers earned under $1,200 (1924).
-- **Records and sources:** SRC-ECO-001, SRC-ECO-007, SRC-ECO-009.
-- **Confidence:** `independently-corroborated`.
+- **Evidence:** bindery women's union scales (56.8 to 60.2 cents an hour) were under three-fifths of the lowest men's bindery rate (bookbinders 100.0 to 115.9 cents; historical-economics.md §2.4, §2.10); city janitresses were appropriated $1,440 against $1,620–$1,740 for janitors; Houghteling found half of Black labourers but under a fifth of white labourers earned under $1,200 (1924). Domestic service shows the same gap: in the Women's Bureau's 1930 Chicago study the commonest resident wage was $15 to under $20 a week for Black workers against $20 to under $25 for white workers (medians about $17 and $19.50); the Chicago Commission on Race Relations had recommended equal rates in 1922. Policewomen were an exception, appropriated on the patrolmen's scale (MIS-127).
+- **Records and sources:** SRC-ECO-001, SRC-ECO-007, SRC-ECO-009; SRC-CHP-004 (pp. 8, 39-40), SRC-DOM-005 (p. 648); CP-024.
+- **Confidence:** `independently-corroborated`; the servants' figures are 1930 (later evidence).
 - **Implication for Aevor:** price burdens differ by sex and race; women's wages are partly open (UQ-018).
+- **Raised by:** original entry (EQT-032); bindery figures corrected to the current historical-prices candidate wording; domestic servants from character-profiles (EQT-054, "Black and white servants were paid alike"), EQT-032b.
 
 ## 7. Communications and photography
 
@@ -790,18 +846,20 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-079 1927 Chicago was a car city
 
 - **Misconception:** people got around Chicago by car.
-- **Evidence:** of 96,082 downtown patrons surveyed, 8.0 per cent arrived by car and 1.1 per cent by taxi; 33.8 per cent by L, 26.2 per cent by streetcar, 19.5 per cent by suburban train and 11.4 per cent by motor coach. Downtown, daytime sample only. Curb parking was limited by a half-hour rule.
-- **Records and sources:** SRC-TRN-031.
-- **Confidence:** `directly-documented` (one survey).
-- **Implication for Aevor:** transit is the default for characters and crowds.
+- **Evidence:** of 96,082 downtown patrons surveyed, 8.0 per cent arrived by car and 1.1 per cent by taxi; 33.8 per cent by L, 26.2 per cent by streetcar, 19.5 per cent by suburban train and 11.4 per cent by motor coach. Downtown, daytime sample only. Curb parking was limited by a half-hour rule. About 3 per cent of regularly employed Chicago labourers' families had a car in 1924, while 78.2 per cent of North Central farm families used one for household purposes in 1922-24 (USDA survey of white farm families in Iowa, Missouri, Kansas and Ohio, not Illinois). The car was the exception in the city and normal on the farm.
+- **Records and sources:** SRC-TRN-031, SRC-DOM-004, SRC-CHP-001 (pp. 23-24); CP-009, CP-014.
+- **Confidence:** `directly-documented` (one survey each).
+- **Implication for Aevor:** transit is the default for characters and crowds in the city; a farm family with a car is typical.
+- **Raised by:** original entry (EQT-032); farm comparison from character-profiles (EQT-030, "Farm families lacked cars while city workers drove"), EQT-032b.
 
 ### MIS-080 Every driver had a licence
 
 - **Misconception:** private motorists held licences.
-- **Evidence:** Illinois had no general driver's licence until 1939 (ANA-047). City licensing of private drivers is open (UQ-003).
-- **Records and sources:** EQ-TRN-0051, EQ-TRN-0052, EQ-COM-0072; SRC-TRN-037.
-- **Confidence:** state position `directly-documented`.
-- **Implication for Aevor:** licence checks on private motorists are wrong for Illinois in 1927.
+- **Evidence:** Illinois had no general driver's licence until 1939 (ANA-047). Paid chauffeurs held a state licence and wore a metal badge; drivers for hire also held a city licence; no city or state licence for private, unpaid drivers was found in the 1922-28 Council journals, indexes or court reports (ANA-047; UQ-003).
+- **Records and sources:** EQ-TRN-0051, EQ-TRN-0052, EQ-COM-0072, EQ-OCC-0043; SRC-TRN-037, SRC-TRN-048, SRC-SEC-032.
+- **Confidence:** state position `directly-documented`; no private licence `strongly-inferred` (absence in the sources searched).
+- **Implication for Aevor:** licence checks on private motorists are wrong for Illinois in 1927; a paid chauffeur or cab driver is the one who carries a licence.
+- **Raised by:** original entry (EQT-032); municipal-code-1922 AN-1, EQT-032b.
 
 ### MIS-081 More lifeboats always means a safer ship
 
@@ -1121,9 +1179,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 
 - **Misconception:** covenants were the single cause.
 - **Evidence:** covenant drives were active in the later 1920s, but historians dispute their weight against housing shortage and violence; much coverage dates from the 1930s–40s. The Real Estate Board's 1927 campaign needs primary reading before being stated as fact (UQ-172).
-- **Records and sources:** SRC-DOM-021, SRC-DOM-028 (lead).
+- **Further evidence (race-and-access, EQT-052):** *The Negro in Chicago* (1922) treats bombings (58 recorded, 1917-21), property owners' associations, lenders' refusals and insurers' cancellations as what confined Black families to old housing, not covenants. Drake and Cayton (1945) date covenants as "the major device" from about 1925, after the bombings stopped, and put three-quarters of the city's residential property under covenants by 1930; that figure is theirs and its method is not given on the page read (UQ-198). The 1927 *Defender* national edition reported covenant suits in Washington and a drive in Denver, but no Chicago campaign was found in its text (UQ-172).
+- **Records and sources:** SRC-DOM-021, SRC-DOM-028 (lead); SRC-DOM-005 (pp. 122-128, 214-221), SRC-CER-019 (pp. 179, 184, later), SRC-TRN-050, SRC-CER-016, SRC-OCC-031, SRC-CLO-017.
 - **Confidence:** `contradicted` (historians disagree).
-- **Implication for Aevor:** present several mechanisms, not one.
+- **Implication for Aevor:** present several mechanisms, not one; do not repeat the three-quarters figure as fact.
+- **Raised by:** original entry (EQT-032); race-and-access (README §5, RAA-Q9), EQT-032b.
 
 ### MIS-120 Sacramental-wine abuse was the work of one religious community
 
