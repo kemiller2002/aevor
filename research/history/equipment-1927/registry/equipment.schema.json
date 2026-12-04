@@ -5,256 +5,976 @@
   "description": "One file per research workstream in registry/records/. The F# tool src/Aevor.Equipment validates these files and compiles the consolidated registry files. Historical evidence only: approved game statistics never appear here, and fictional or supernatural equipment is rejected.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schemaVersion", "workstream", "prefix", "updated", "sources", "equipment", "priceObservations", "availabilityObservations", "relationships", "characterProfiles"],
+  "required": [
+    "schemaVersion",
+    "workstream",
+    "prefix",
+    "updated",
+    "sources",
+    "equipment",
+    "priceObservations",
+    "availabilityObservations",
+    "relationships",
+    "characterProfiles"
+  ],
   "properties": {
-    "schemaVersion": { "const": 1 },
-    "workstream": { "$ref": "#/$defs/workstream" },
-    "prefix": { "type": "string", "pattern": "^[A-Z]{3}$" },
-    "updated": { "$ref": "#/$defs/isoDate" },
-    "batches": { "type": "array", "items": { "type": "string", "pattern": "^EQB-[0-9]{3}$" } },
-    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
-    "equipment": { "type": "array", "items": { "$ref": "#/$defs/equipment" } },
-    "priceObservations": { "type": "array", "items": { "$ref": "#/$defs/priceObservation" } },
-    "availabilityObservations": { "type": "array", "items": { "$ref": "#/$defs/availabilityObservation" } },
-    "relationships": { "type": "array", "items": { "$ref": "#/$defs/relationship" } },
-    "characterProfiles": { "type": "array", "items": { "$ref": "#/$defs/characterProfile" } }
+    "schemaVersion": {
+      "const": 1
+    },
+    "workstream": {
+      "$ref": "#/$defs/workstream"
+    },
+    "prefix": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "updated": {
+      "$ref": "#/$defs/isoDate"
+    },
+    "batches": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^EQB-[0-9]{3}$"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    },
+    "equipment": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/equipment"
+      }
+    },
+    "priceObservations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/priceObservation"
+      }
+    },
+    "availabilityObservations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/availabilityObservation"
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relationship"
+      }
+    },
+    "characterProfiles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/characterProfile"
+      }
+    }
   },
   "$defs": {
     "workstream": {
-      "enum": ["clothing", "firearms", "edged-weapons", "protective-equipment", "survival-and-expedition", "occupational-equipment", "communications", "medical-and-scientific", "transportation", "personal-possessions", "security-and-investigation", "occult-and-ceremonial", "domestic-and-institutional", "historical-economics", "character-profiles"]
+      "enum": [
+        "clothing",
+        "firearms",
+        "edged-weapons",
+        "protective-equipment",
+        "survival-and-expedition",
+        "occupational-equipment",
+        "communications",
+        "medical-and-scientific",
+        "transportation",
+        "personal-possessions",
+        "security-and-investigation",
+        "occult-and-ceremonial",
+        "domestic-and-institutional",
+        "historical-economics",
+        "character-profiles"
+      ]
     },
-    "isoDate": { "type": "string", "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$" },
-    "nullableText": { "type": ["string", "null"] },
-    "textList": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "isoDate": {
+      "type": "string",
+      "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+    },
+    "nullableText": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "textList": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
     "confidence": {
-      "enum": ["directly-documented", "independently-corroborated", "strongly-inferred", "weakly-inferred", "speculative", "unverified", "contradicted"]
+      "enum": [
+        "directly-documented",
+        "independently-corroborated",
+        "strongly-inferred",
+        "weakly-inferred",
+        "speculative",
+        "unverified",
+        "contradicted"
+      ]
     },
     "availability": {
-      "enum": ["ubiquitous", "common", "commercially-available", "specialist", "uncommon", "rare", "institutional", "restricted", "experimental", "obsolete-but-surviving", "antique-or-collectible", "anachronistic", "unverified"]
+      "enum": [
+        "ubiquitous",
+        "common",
+        "commercially-available",
+        "specialist",
+        "uncommon",
+        "rare",
+        "institutional",
+        "restricted",
+        "experimental",
+        "obsolete-but-surviving",
+        "antique-or-collectible",
+        "anachronistic",
+        "unverified"
+      ]
     },
     "citation": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["sourceId", "supports"],
+      "required": [
+        "sourceId",
+        "supports"
+      ],
       "properties": {
-        "sourceId": { "type": "string", "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$" },
-        "locator": { "$ref": "#/$defs/nullableText" },
-        "supports": { "type": "string", "minLength": 1 }
+        "sourceId": {
+          "type": "string",
+          "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$"
+        },
+        "locator": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "supports": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     },
     "dated": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["date", "note"],
+      "required": [
+        "date",
+        "note"
+      ],
       "properties": {
-        "date": { "oneOf": [{ "$ref": "#/$defs/isoDate" }, { "type": "null" }] },
-        "circa": { "type": "boolean" },
-        "note": { "$ref": "#/$defs/nullableText" }
+        "date": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/isoDate"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "circa": {
+          "type": "boolean"
+        },
+        "note": {
+          "$ref": "#/$defs/nullableText"
+        }
       }
     },
     "namedEvidence": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["name"],
+      "required": [
+        "name"
+      ],
       "properties": {
-        "name": { "type": "string", "minLength": 1 },
-        "note": { "$ref": "#/$defs/nullableText" },
-        "sourceIds": { "type": "array", "items": { "type": "string", "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$" } }
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$"
+          }
+        }
       }
     },
     "source": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "authorOrInstitution", "title", "publicationDate", "sourceType", "accessLevel", "accessed", "url", "summary", "reliability", "limitations"],
+      "required": [
+        "id",
+        "authorOrInstitution",
+        "title",
+        "publicationDate",
+        "sourceType",
+        "accessLevel",
+        "accessed",
+        "url",
+        "summary",
+        "reliability",
+        "limitations"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$" },
-        "authorOrInstitution": { "type": "string", "minLength": 1 },
-        "title": { "type": "string", "minLength": 1 },
-        "publicationDate": { "oneOf": [{ "$ref": "#/$defs/isoDate" }, { "type": "null" }] },
-        "publicationDateNote": { "$ref": "#/$defs/nullableText" },
-        "locator": { "$ref": "#/$defs/nullableText" },
-        "url": { "$ref": "#/$defs/nullableText" },
-        "archivalId": { "$ref": "#/$defs/nullableText" },
-        "geography": { "$ref": "#/$defs/nullableText" },
-        "accessed": { "$ref": "#/$defs/isoDate" },
+        "id": {
+          "type": "string",
+          "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$"
+        },
+        "authorOrInstitution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publicationDate": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/isoDate"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publicationDateNote": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "locator": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "url": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "archivalId": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "geography": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "accessed": {
+          "$ref": "#/$defs/isoDate"
+        },
         "sourceType": {
-          "enum": ["primary-catalog", "primary-advertisement", "primary-newspaper", "primary-periodical", "primary-trade-journal", "primary-government", "primary-legislation", "primary-manual", "primary-military", "primary-diary-or-journal", "primary-photograph", "primary-patent", "primary-directory", "museum-record", "archival-finding-aid", "secondary-scholarly", "secondary-reference", "secondary-institutional", "secondary-popular", "repository-research"]
+          "enum": [
+            "primary-catalog",
+            "primary-advertisement",
+            "primary-newspaper",
+            "primary-periodical",
+            "primary-trade-journal",
+            "primary-government",
+            "primary-legislation",
+            "primary-manual",
+            "primary-military",
+            "primary-diary-or-journal",
+            "primary-photograph",
+            "primary-patent",
+            "primary-directory",
+            "museum-record",
+            "archival-finding-aid",
+            "secondary-scholarly",
+            "secondary-reference",
+            "secondary-institutional",
+            "secondary-popular",
+            "repository-research"
+          ]
         },
         "accessLevel": {
-          "enum": ["full-text-read", "pages-read", "excerpt-read", "catalog-record-only", "search-result-only"],
+          "enum": [
+            "full-text-read",
+            "pages-read",
+            "excerpt-read",
+            "catalog-record-only",
+            "search-result-only"
+          ],
           "description": "What the researcher actually examined. search-result-only sources may support leads and unresolved questions only, never directly-documented claims."
         },
-        "summary": { "type": "string", "minLength": 1 },
-        "reliability": { "type": "string", "minLength": 1 },
-        "limitations": { "type": "string", "minLength": 1 },
-        "conflicts": { "$ref": "#/$defs/nullableText" }
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reliability": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limitations": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conflicts": {
+          "$ref": "#/$defs/nullableText"
+        }
       }
     },
     "equipment": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "recordKind", "registryClass", "temporalClass", "canonicalName", "category", "subcategory", "description", "introduction", "availability", "confidence", "citations", "unresolvedQuestions"],
+      "required": [
+        "id",
+        "recordKind",
+        "registryClass",
+        "temporalClass",
+        "canonicalName",
+        "category",
+        "subcategory",
+        "description",
+        "introduction",
+        "availability",
+        "confidence",
+        "citations",
+        "unresolvedQuestions"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$" },
-        "recordKind": { "enum": ["item", "category", "type"] },
-        "registryClass": { "const": "historical", "description": "Only documented mundane equipment belongs in the registry. Fictional and supernatural proposals live in supernatural-proposals/." },
-        "temporalClass": { "enum": ["primary", "supporting", "comparative"] },
-        "canonicalName": { "type": "string", "minLength": 1 },
-        "alternativeNames": { "$ref": "#/$defs/textList" },
-        "periodTerminology": { "$ref": "#/$defs/textList" },
-        "category": { "$ref": "#/$defs/workstream" },
-        "subcategory": { "type": "string", "minLength": 1 },
-        "description": { "type": "string", "minLength": 1 },
-        "introduction": { "$ref": "#/$defs/dated" },
+        "id": {
+          "type": "string",
+          "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$"
+        },
+        "recordKind": {
+          "enum": [
+            "item",
+            "category",
+            "type"
+          ]
+        },
+        "registryClass": {
+          "const": "historical",
+          "description": "Only documented mundane equipment belongs in the registry. Fictional and supernatural proposals live in supernatural-proposals/."
+        },
+        "temporalClass": {
+          "enum": [
+            "primary",
+            "supporting",
+            "comparative"
+          ]
+        },
+        "canonicalName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternativeNames": {
+          "$ref": "#/$defs/textList"
+        },
+        "periodTerminology": {
+          "$ref": "#/$defs/textList"
+        },
+        "category": {
+          "$ref": "#/$defs/workstream"
+        },
+        "subcategory": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "introduction": {
+          "$ref": "#/$defs/dated"
+        },
         "productionPeriod": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["start", "end", "note"],
+          "required": [
+            "start",
+            "end",
+            "note"
+          ],
           "properties": {
-            "start": { "oneOf": [{ "$ref": "#/$defs/isoDate" }, { "type": "null" }] },
-            "end": { "oneOf": [{ "$ref": "#/$defs/isoDate" }, { "type": "null" }] },
-            "note": { "$ref": "#/$defs/nullableText" }
+            "start": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/isoDate"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "end": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/isoDate"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "note": {
+              "$ref": "#/$defs/nullableText"
+            }
           }
         },
         "availability": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["classification", "existedIn1927", "chicagoAvailability", "basis"],
+          "required": [
+            "classification",
+            "existedIn1927",
+            "chicagoAvailability",
+            "basis"
+          ],
           "properties": {
-            "classification": { "$ref": "#/$defs/availability" },
-            "existedIn1927": { "enum": ["yes", "no", "unknown"] },
-            "chicagoAvailability": { "enum": ["documented", "inferred", "unknown", "not-available"] },
-            "geographicNotes": { "$ref": "#/$defs/nullableText" },
-            "basis": { "type": "string", "minLength": 1 }
+            "classification": {
+              "$ref": "#/$defs/availability"
+            },
+            "existedIn1927": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown"
+              ]
+            },
+            "chicagoAvailability": {
+              "enum": [
+                "documented",
+                "inferred",
+                "unknown",
+                "not-available"
+              ]
+            },
+            "geographicNotes": {
+              "$ref": "#/$defs/nullableText"
+            },
+            "basis": {
+              "type": "string",
+              "minLength": 1
+            }
           }
         },
-        "manufacturers": { "type": "array", "items": { "$ref": "#/$defs/namedEvidence" } },
-        "representativeExamples": { "type": "array", "items": { "$ref": "#/$defs/namedEvidence" } },
-        "materials": { "$ref": "#/$defs/textList" },
-        "construction": { "$ref": "#/$defs/nullableText" },
-        "dimensions": { "$ref": "#/$defs/nullableText" },
-        "weight": { "$ref": "#/$defs/nullableText" },
-        "typicalOwners": { "$ref": "#/$defs/textList" },
-        "occupationalAssociations": { "$ref": "#/$defs/textList" },
+        "manufacturers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/namedEvidence"
+          }
+        },
+        "representativeExamples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/namedEvidence"
+          }
+        },
+        "materials": {
+          "$ref": "#/$defs/textList"
+        },
+        "construction": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "dimensions": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "weight": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "typicalOwners": {
+          "$ref": "#/$defs/textList"
+        },
+        "occupationalAssociations": {
+          "$ref": "#/$defs/textList"
+        },
         "acquisitionChannels": {
           "type": "array",
-          "items": { "enum": ["retail-store", "department-store", "mail-order", "specialist-dealer", "tailor-or-maker", "secondhand", "pawnshop", "military-surplus", "employer-issued", "institution", "rental", "borrowed", "inherited", "handmade", "import", "government-issued", "subscription-or-service", "unknown"] }
+          "items": {
+            "enum": [
+              "retail-store",
+              "department-store",
+              "mail-order",
+              "specialist-dealer",
+              "tailor-or-maker",
+              "secondhand",
+              "pawnshop",
+              "military-surplus",
+              "employer-issued",
+              "institution",
+              "rental",
+              "borrowed",
+              "inherited",
+              "handmade",
+              "import",
+              "government-issued",
+              "subscription-or-service",
+              "unknown"
+            ]
+          }
         },
-        "socialAssociations": { "$ref": "#/$defs/nullableText" },
-        "durability": { "$ref": "#/$defs/nullableText" },
-        "maintenance": { "$ref": "#/$defs/nullableText" },
-        "environmentalLimitations": { "$ref": "#/$defs/nullableText" },
-        "infrastructureDependencies": { "$ref": "#/$defs/nullableText" },
-        "legalConsiderations": { "$ref": "#/$defs/nullableText" },
-        "culturalConsiderations": { "$ref": "#/$defs/nullableText" },
-        "documentedUse": { "$ref": "#/$defs/nullableText" },
-        "misconceptions": { "$ref": "#/$defs/textList" },
-        "anachronismWarnings": { "$ref": "#/$defs/textList" },
-        "narrativeRelevance": { "$ref": "#/$defs/nullableText" },
-        "gameDesignNotes": { "$ref": "#/$defs/nullableText", "description": "Proposals only. Never approved mechanics or statistics." },
-        "artworkBrief": { "$ref": "#/$defs/nullableText", "description": "Original written description for future text-only artwork briefs. No real brands, marks or third-party imagery." },
-        "confidence": { "$ref": "#/$defs/confidence" },
-        "citations": { "type": "array", "items": { "$ref": "#/$defs/citation" } },
-        "unresolvedQuestions": { "$ref": "#/$defs/textList" },
-        "reviewStatus": { "enum": ["unreviewed", "reviewed", "reviewed-with-findings"] }
+        "socialAssociations": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "durability": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "maintenance": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "environmentalLimitations": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "infrastructureDependencies": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "legalConsiderations": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "culturalConsiderations": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "documentedUse": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "misconceptions": {
+          "$ref": "#/$defs/textList"
+        },
+        "anachronismWarnings": {
+          "$ref": "#/$defs/textList"
+        },
+        "narrativeRelevance": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "gameDesignNotes": {
+          "$ref": "#/$defs/nullableText",
+          "description": "Proposals only. Never approved mechanics or statistics."
+        },
+        "artworkBrief": {
+          "$ref": "#/$defs/nullableText",
+          "description": "Original written description for future text-only artwork briefs. No real brands, marks or third-party imagery."
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          }
+        },
+        "unresolvedQuestions": {
+          "$ref": "#/$defs/textList"
+        },
+        "reviewStatus": {
+          "enum": [
+            "unreviewed",
+            "reviewed",
+            "reviewed-with-findings"
+          ]
+        },
+        "mergedInto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$",
+          "description": "Set when this record was merged into another. The record keeps its identifier so references stay valid; new references should use the surviving record."
+        }
       }
     },
     "priceObservation": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "equipmentId", "itemAsListed", "amount", "currency", "unit", "priceType", "date", "place", "observationType", "confidence", "sourceId"],
+      "required": [
+        "id",
+        "equipmentId",
+        "itemAsListed",
+        "amount",
+        "currency",
+        "unit",
+        "priceType",
+        "date",
+        "place",
+        "observationType",
+        "confidence",
+        "sourceId"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^PR-[A-Z]{3}-[0-9]{4}$" },
-        "equipmentId": { "type": "string", "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$" },
-        "itemAsListed": { "type": "string", "minLength": 1 },
-        "amount": { "type": ["number", "null"], "minimum": 0 },
-        "amountHigh": { "type": ["number", "null"], "minimum": 0 },
-        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
-        "unit": { "type": "string", "minLength": 1 },
-        "priceType": { "enum": ["retail", "mail-order", "wholesale", "secondhand", "military-surplus", "rental", "repair", "maintenance", "consumable", "fee", "license", "estimate"] },
-        "date": { "$ref": "#/$defs/isoDate" },
-        "place": { "type": "string", "minLength": 1 },
-        "seller": { "$ref": "#/$defs/nullableText" },
-        "observationType": { "enum": ["documented", "inferred"] },
-        "confidence": { "$ref": "#/$defs/confidence" },
-        "sourceId": { "type": "string", "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$" },
-        "locator": { "$ref": "#/$defs/nullableText" },
-        "notes": { "$ref": "#/$defs/nullableText" }
+        "id": {
+          "type": "string",
+          "pattern": "^PR-[A-Z]{3}-[0-9]{4}$"
+        },
+        "equipmentId": {
+          "type": "string",
+          "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$"
+        },
+        "itemAsListed": {
+          "type": "string",
+          "minLength": 1
+        },
+        "amount": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "amountHigh": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "priceType": {
+          "enum": [
+            "retail",
+            "mail-order",
+            "wholesale",
+            "secondhand",
+            "military-surplus",
+            "rental",
+            "repair",
+            "maintenance",
+            "consumable",
+            "fee",
+            "license",
+            "estimate"
+          ]
+        },
+        "date": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "place": {
+          "type": "string",
+          "minLength": 1
+        },
+        "seller": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "observationType": {
+          "enum": [
+            "documented",
+            "inferred"
+          ]
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$"
+        },
+        "locator": {
+          "$ref": "#/$defs/nullableText"
+        },
+        "notes": {
+          "$ref": "#/$defs/nullableText"
+        }
       }
     },
     "availabilityObservation": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "equipmentId", "region", "date", "classification", "basis", "confidence", "sourceIds"],
+      "required": [
+        "id",
+        "equipmentId",
+        "region",
+        "date",
+        "classification",
+        "basis",
+        "confidence",
+        "sourceIds"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^AV-[A-Z]{3}-[0-9]{4}$" },
-        "equipmentId": { "type": "string", "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$" },
-        "region": { "type": "string", "minLength": 1 },
-        "date": { "$ref": "#/$defs/isoDate" },
-        "population": { "$ref": "#/$defs/nullableText", "description": "Who the observation concerns: occupation, class, community." },
-        "classification": { "$ref": "#/$defs/availability" },
-        "basis": { "type": "string", "minLength": 1 },
-        "confidence": { "$ref": "#/$defs/confidence" },
-        "sourceIds": { "type": "array", "items": { "type": "string", "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$" } },
-        "notes": { "$ref": "#/$defs/nullableText" }
+        "id": {
+          "type": "string",
+          "pattern": "^AV-[A-Z]{3}-[0-9]{4}$"
+        },
+        "equipmentId": {
+          "type": "string",
+          "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$"
+        },
+        "region": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "population": {
+          "$ref": "#/$defs/nullableText",
+          "description": "Who the observation concerns: occupation, class, community."
+        },
+        "classification": {
+          "$ref": "#/$defs/availability"
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$"
+          }
+        },
+        "notes": {
+          "$ref": "#/$defs/nullableText"
+        }
       }
     },
     "relationship": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "from", "type", "basis", "confidence"],
+      "required": [
+        "id",
+        "from",
+        "type",
+        "basis",
+        "confidence"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^REL-[A-Z]{3}-[0-9]{4}$" },
-        "from": { "type": "string", "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$" },
-        "to": { "type": ["string", "null"], "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$" },
-        "toText": { "$ref": "#/$defs/nullableText", "description": "Dependency not registered as equipment, such as infrastructure or knowledge." },
-        "type": { "enum": ["requires", "optional-accessory", "compatible-with", "alternative-to", "consumable", "maintenance-resource", "infrastructure", "knowledge", "storage-or-transport", "part-of", "superseded-by", "commonly-carried-with"] },
-        "basis": { "enum": ["documented", "inferred"] },
-        "confidence": { "$ref": "#/$defs/confidence" },
-        "sourceIds": { "type": "array", "items": { "type": "string", "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$" } },
-        "note": { "$ref": "#/$defs/nullableText" }
+        "id": {
+          "type": "string",
+          "pattern": "^REL-[A-Z]{3}-[0-9]{4}$"
+        },
+        "from": {
+          "type": "string",
+          "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$"
+        },
+        "to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$"
+        },
+        "toText": {
+          "$ref": "#/$defs/nullableText",
+          "description": "Dependency not registered as equipment, such as infrastructure or knowledge."
+        },
+        "type": {
+          "enum": [
+            "requires",
+            "optional-accessory",
+            "compatible-with",
+            "alternative-to",
+            "consumable",
+            "maintenance-resource",
+            "infrastructure",
+            "knowledge",
+            "storage-or-transport",
+            "part-of",
+            "superseded-by",
+            "commonly-carried-with"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "documented",
+            "inferred"
+          ]
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$"
+          }
+        },
+        "note": {
+          "$ref": "#/$defs/nullableText"
+        }
       }
     },
     "possession": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["label"],
+      "required": [
+        "label"
+      ],
       "properties": {
-        "equipmentId": { "type": ["string", "null"], "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$" },
-        "label": { "type": "string", "minLength": 1 },
-        "note": { "$ref": "#/$defs/nullableText" }
+        "equipmentId": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^EQ-[A-Z]{3}-[0-9]{4}$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "$ref": "#/$defs/nullableText"
+        }
       }
     },
     "characterProfile": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "archetype", "summary", "economicContext", "possessions", "confidence", "sourceIds"],
+      "required": [
+        "id",
+        "archetype",
+        "summary",
+        "economicContext",
+        "possessions",
+        "confidence",
+        "sourceIds"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^CP-[0-9]{3}$" },
-        "archetype": { "type": "string", "minLength": 1 },
-        "summary": { "type": "string", "minLength": 1 },
-        "economicContext": { "type": "string", "minLength": 1 },
+        "id": {
+          "type": "string",
+          "pattern": "^CP-[0-9]{3}$"
+        },
+        "archetype": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "economicContext": {
+          "type": "string",
+          "minLength": 1
+        },
         "possessions": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["everydayCarry", "clothing", "occupational", "personallyOwned", "household", "occasionallyAccessible", "employerOrInstitution", "travel", "emergency"],
+          "required": [
+            "everydayCarry",
+            "clothing",
+            "occupational",
+            "personallyOwned",
+            "household",
+            "occasionallyAccessible",
+            "employerOrInstitution",
+            "travel",
+            "emergency"
+          ],
           "properties": {
-            "everydayCarry": { "type": "array", "items": { "$ref": "#/$defs/possession" } },
-            "clothing": { "type": "array", "items": { "$ref": "#/$defs/possession" } },
-            "occupational": { "type": "array", "items": { "$ref": "#/$defs/possession" } },
-            "personallyOwned": { "type": "array", "items": { "$ref": "#/$defs/possession" } },
-            "household": { "type": "array", "items": { "$ref": "#/$defs/possession" } },
-            "occasionallyAccessible": { "type": "array", "items": { "$ref": "#/$defs/possession" } },
-            "employerOrInstitution": { "type": "array", "items": { "$ref": "#/$defs/possession" } },
-            "travel": { "type": "array", "items": { "$ref": "#/$defs/possession" } },
-            "emergency": { "type": "array", "items": { "$ref": "#/$defs/possession" } }
+            "everydayCarry": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/possession"
+              }
+            },
+            "clothing": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/possession"
+              }
+            },
+            "occupational": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/possession"
+              }
+            },
+            "personallyOwned": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/possession"
+              }
+            },
+            "household": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/possession"
+              }
+            },
+            "occasionallyAccessible": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/possession"
+              }
+            },
+            "employerOrInstitution": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/possession"
+              }
+            },
+            "travel": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/possession"
+              }
+            },
+            "emergency": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/possession"
+              }
+            }
           }
         },
-        "variations": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["name", "note"], "properties": { "name": { "type": "string" }, "note": { "type": "string" } } } },
-        "linkedCharacters": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["id", "note"], "properties": { "id": { "type": "string", "pattern": "^RC-[0-9]{2}$" }, "note": { "type": "string" } } } },
-        "confidence": { "$ref": "#/$defs/confidence" },
-        "sourceIds": { "type": "array", "items": { "type": "string", "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$" } },
-        "notes": { "$ref": "#/$defs/nullableText" }
+        "variations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "note"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "linkedCharacters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "note"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^RC-[0-9]{2}$"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^SRC-[A-Z]{3}-[0-9]{3}$"
+          }
+        },
+        "notes": {
+          "$ref": "#/$defs/nullableText"
+        }
       }
     }
   }

@@ -102,3 +102,13 @@ let ``inferred prices must explain their derivation`` () =
 let ``game design notes without a proposal label warn`` () =
     let ws = valid () |> withText "equipment/0/gameDesignNotes" "Gives +1 to stealth"
     Assert.Contains("W004", codes (run [ ws ]))
+
+[<Fact>]
+let ``merged records must point at a live record`` () =
+    let ws = valid () |> withText "equipment/1/mergedInto" "EQ-CLO-0099"
+    Assert.Contains("E014", codes (run [ ws ]))
+
+[<Fact>]
+let ``references to merged records warn`` () =
+    let ws = valid () |> withText "equipment/1/mergedInto" "EQ-CLO-0001" |> withText "relationships/0/to" "EQ-CLO-0002" |> withText "relationships/0/from" "EQ-CLO-0001"
+    Assert.Contains("W014", codes (run [ ws ]))

@@ -41,11 +41,13 @@ dotnet test tests/Aevor.Equipment.Tests
 | E011 | error | Confidence not supported by citations: any claim above `unverified`/`speculative` needs a citation; `directly-documented` needs a source that was read; `independently-corroborated` needs two. |
 | E012 | error | Availability classified without supporting evidence. |
 | E013 | error | Price provenance: documented prices need a read source; inferred prices need notes and cannot claim strong confidence; amount ranges must be ordered. |
+| E014 | error | `mergedInto` names an unknown record, itself, or a record that is itself merged. |
 | W001 | warning | Two sources share a URL (possible duplicate across workstreams). |
 | W002 | warning | Two equipment records share a canonical name. |
 | W004 | warning | `gameDesignNotes` not labelled as a proposal. |
 | W005 | warning | Source has neither URL nor archival identifier. |
 | W009 | warning | Production starts before the recorded introduction date. |
 | W013 | warning | Price dated before 1915 or after 1935. |
+| W014 | warning | A relationship or character profile refers to a merged record instead of its survivor. |
 
 Integrity rules run only when the documents are structurally valid, so a schema error is reported first.

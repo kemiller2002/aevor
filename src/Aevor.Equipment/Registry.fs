@@ -256,6 +256,37 @@ let evidenceIssues (ws: Workstream list) =
               | _ -> () ])
     equipmentIssues @ priceIssues @ availabilityIssues @ sourceIssues
 
+/// Merged records must point at a live record, and other records should not point at merged ones.
+let mergeIssues (ws: Workstream list) =
+    let equipment = collection "equipment" ws |> List.map snd
+    let merged =
+        equipment |> List.choose (fun e -> tryString "mergedInto" e |> Option.map (fun target -> idOf e, target)) |> Map.ofList
+    let known = equipment |> List.map idOf |> Set.ofList
+    let targetIssues =
+        merged
+        |> Map.toList
+        |> List.collect (fun (id, target) ->
+            [ if not (known.Contains target) then issue Error "E014" id (sprintf "merged into unknown record %s" target)
+              elif target = id then issue Error "E014" id "merged into itself"
+              elif merged.ContainsKey target then issue Error "E014" id (sprintf "merged into %s, which is itself merged" target) ])
+    let referenceWarnings =
+        let warnIf subject target =
+            match merged.TryFind target with
+            | Some survivor -> [ issue Warning "W014" subject (sprintf "refers to merged record %s; use %s" target survivor) ]
+            | None -> []
+        (collection "relationships" ws
+         |> List.collect (fun (_, r) ->
+             if merged.ContainsKey(tryString "from" r |> Option.defaultValue "") then []
+             else tryString "to" r |> Option.toList |> List.collect (warnIf (idOf r))))
+        @ (collection "characterProfiles" ws
+           |> List.collect (fun (_, p) ->
+               tryProp "possessions" p
+               |> Option.map properties
+               |> Option.defaultValue []
+               |> List.collect (fun (_, list) -> match list with :? JsonArray as a -> a |> Seq.toList |> List.choose (tryString "equipmentId") | _ -> [])
+               |> List.collect (warnIf (idOf p))))
+    targetIssues @ referenceWarnings
+
 /// Likely duplicates across workstreams. Warnings only: the coordinator decides.
 let duplicateIssues (ws: Workstream list) =
     let normalise (s: string) = s.Trim().ToLowerInvariant()
@@ -284,4 +315,5 @@ let validate (schema: JsonNode) (ws: Workstream list) =
         @ referenceIssues ws
         @ chronologyIssues ws
         @ evidenceIssues ws
+        @ mergeIssues ws
         @ duplicateIssues ws
