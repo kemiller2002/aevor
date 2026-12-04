@@ -59,13 +59,13 @@ Opened 2026-12-04 from the executive summary, section 8. Research agents write o
 
 | ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EQT-050 | 1922 Chicago Municipal Code: weapons, licensing, fortune-telling, detectives, dress, vehicles | 1 | UQ-001–003 | legal historian | in-progress | Sections read and quoted with locators; answers to the open questions; proposed registry changes | — | pending | `municipal-code-1922/` | |
-| EQT-051 | Chicago Police Department annual reports and 1927 police equipment | 1 | EQT-015 | police historian | in-progress | Reports located and read; equipment, strength and procedure facts with locators; proposed changes | — | pending | `police-records/` | |
-| EQT-052 | Race and access to goods, services and equipment in 1927 Chicago | 1 | UQ-023 | social historian | in-progress | Documented evidence on retail, credit, insurance, licensing, transport and policing access; proposed changes | — | pending | `race-and-access/` | |
-| EQT-053 | Missing wage sources (professors, journalists, Great Lakes seamen, hotel staff, private detectives, guides, musicians) | 1 | historical-economics | economic historian | in-progress | Sourced wage records; gaps stated | — | pending | `historical-economics.md`, `registry/records/historical-economics.json` | |
-| EQT-054 | Further character profiles: musician (RC-03 context), engineer, drafter, domestic servant | 2 | EQT-030 | coordinator | in-progress | CP-021 onward, validated; linked to RC profiles without canon change | — | pending | `character-profiles/`, `registry/records/character-profiles.json` | |
-| EQT-055 | Integrate proposed registry changes from EQT-050–052 | 1 | EQT-050–052 | coordinator | queued | Changes applied; validate clean; registers updated | — | pending | workstream registry files | |
-| EQT-056 | Independent review of EQB-004 synthesis and EQB-006 | 1 | EQT-030–036, EQT-050–055 | independent reviewer | queued | Spot-checks; findings recorded and resolved | — | — | `reviews/` | |
+| EQT-050 | 1922 Chicago Municipal Code: weapons, licensing, fortune-telling, detectives, dress, vehicles | 1 | UQ-001–003 | legal historian | done | Sections read and quoted with locators; answers to the open questions; proposed registry changes | — | pending | `municipal-code-1922/` | 386d674 |
+| EQT-051 | Chicago Police Department annual reports and 1927 police equipment | 1 | EQT-015 | police historian | done | Reports located and read; equipment, strength and procedure facts with locators; proposed changes | — | pending | `police-records/` | b032dc2 |
+| EQT-052 | Race and access to goods, services and equipment in 1927 Chicago | 1 | UQ-023 | social historian | done | Documented evidence on retail, credit, insurance, licensing, transport and policing access; proposed changes | — | pending | `race-and-access/` | 0be2c6e |
+| EQT-053 | Missing wage sources (professors, journalists, Great Lakes seamen, hotel staff, private detectives, guides, musicians) | 1 | historical-economics | economic historian | done | Sourced wage records; gaps stated | — | pending | `historical-economics.md`, `registry/records/historical-economics.json` | 0af4ab1 |
+| EQT-054 | Further character profiles: musician (RC-03 context), engineer, drafter, domestic servant | 2 | EQT-030 | coordinator | done | CP-021 onward, validated; linked to RC profiles without canon change | — | pending | `character-profiles/`, `registry/records/character-profiles.json` | de5c05c |
+| EQT-055 | Integrate proposed registry changes from EQT-050–052 | 1 | EQT-050–052 | coordinator | done | Changes applied; validate clean; registers updated | — | pending | workstream registry files | c331cf8 |
+| EQT-056 | Independent review of EQB-004 synthesis and EQB-006 | 1 | EQT-030–036, EQT-050–055 | independent reviewer | in-progress | Spot-checks; findings recorded and resolved | — | — | `reviews/` | |
 
 ## Carried over from earlier plans
 

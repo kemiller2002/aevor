@@ -39,3 +39,11 @@ Chronological record of batches, merges and coordinator decisions. Newest last.
   - Driver licensing: Chicago licensed drivers for hire, a state chauffeur's licence covered paid drivers, and the state licensed all drivers only from 1939. Whom the 1899 ordinance covered stays open (UQ-003).
 - Decision: EQ-COM-0072 (Chicago operator's licence) stays in `communications` (identity documents) for now. Moving it to `transportation` would change its identifier, and the gain is small. Revisit when the 1922 Municipal Code is read.
 - Built the consolidated registry: 660 equipment records (8 merged), 426 sources, 581 price observations, 20 profiles. The validator reports 0 errors and 33 warnings (W001 shared URLs by design, W005 COM sources without a URL, W013 pre-1915 prices kept as comparative evidence).
+
+## 2026-12-04 — EQB-006 gap research
+
+- The owner asked for the research gaps in the executive summary (section 8) to be filled. Five tasks ran in parallel: EQT-050 (1922 Chicago Municipal Code), EQT-051 (police records), EQT-052 (race and access), EQT-053 (missing wages) and EQT-054 (CP-021–024).
+- Ownership: the research agents wrote only in their own directories and listed registry changes as proposals. A single integrator (EQT-055) then applied them, so no two agents edited the same registry file.
+- Access limits: HathiTrust page text and Google Books were blocked from the cloud environment. The 1922 code itself was not read; it was reconstructed from Moss's 1923 police manual, which cites code section numbers, cross-checked against court opinions and Council journals. Chicago Police annual reports for the 1920s were not found online; the City Council proceedings substituted for them.
+- Integration (EQT-055): 112 proposals. 92 applied, 17 applied with weaker claims, 3 rejected. This added 17 equipment records, 32 sources and 13 relationships, and changed 54 records and 7 profiles. See reviews/integration-log.md. No records were merged.
+- Coordinator correction: occupational-equipment/README.md no longer says that RC-03 belonged to Local 208. The bible assigns RC-03 no union, so the line now states setting context only.
