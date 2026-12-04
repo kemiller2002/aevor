@@ -378,6 +378,22 @@
       "limitations": "Shows a gap rather than filling it: no Illinois wage figures for Black women. OCR text.",
       "locator": "pp. 2-8",
       "geography": "Illinois and 14 other states"
+    },
+    {
+      "id": "SRC-ECO-026",
+      "authorOrInstitution": "City of Chicago, City Council",
+      "title": "Journal of the Proceedings of the City Council of the City of Chicago: ordinance licensing and regulating dealers in junk (passed May 19, 1926); order on pawnbrokers placed on file (1927)",
+      "publicationDate": "1926-05-19",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/proceedingsofcit102chic",
+      "summary": "Ordinance passed 44 to 0 on May 19, 1926, replacing Municipal Code of 1922 sections 3511-3534: defines junk (old metals, rope, bags, rags, waste paper, rubber, glass, bottles under one gross of a kind, discarded manufactured articles) and wholesale dealers, retail dealers and junk peddlers; annual license $200 for a retail or for a wholesale junk dealer, $15 for each junk wagon or boat, $15 for a junk peddler; no junk dealer may also hold a pawnbroker's license, and retail dealers and peddlers may not take pledges or lend on goods; no receiving goods between 7 p.m. and 6 a.m.; goods must be held two days before resale; suspected lost or stolen goods to be shown to police on demand; no purchases from minors without written parental consent; keeping a fence fined $10-$200 a day and bars a license for a year. The 1927-28 journal index (volume proceedingsofcit104chic) records a 1923 order directing an ordinance on pawnbrokers' purchases and sales as placed on file.",
+      "reliability": "Official municipal ordinance as printed in the council journal, with the roll call.",
+      "limitations": "Read from archive.org OCR text; page numbers approximate. The pawnbroker entry was seen only in the index of the later volume, not in the minutes. The effective date and later amendments were not checked; the pawnbroker licensing ordinance itself was not read.",
+      "locator": "vol. for 1926-27, pp. about 3454-3458 (May 19, 1926); later volume index, entry Pawnbrokers, p. 167",
+      "geography": "Chicago",
+      "archivalId": "archive.org identifiers proceedingsofcit102chic and proceedingsofcit104chic"
     }
   ],
   "equipment": [

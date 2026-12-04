@@ -1,0 +1,3748 @@
+{
+  "schemaVersion": 1,
+  "workstream": "occupational-equipment",
+  "prefix": "OCC",
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "id": "SRC-OCC-001",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Montgomery Ward & Co. Catalogue No. 106, 55th Anniversary Spring and Summer 1927",
+      "publicationDate": "1927",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
+      "summary": "National mail-order catalogue issued from Chicago. Page images read for pp. 237 (rubber and oiled work coats, Chicago-style policemen's coat), 312 (railroad-grade pocket watches), 335 (adding machines, check writers, drawing instruments, slide rule), 341 (household and trade scales), 451 (camper's carbide lamp), 495 (mechanics' socket wrench sets, tool bag), 520 (linemen's climbers, telephones), 523 (78-piece carpenter tool set, home-owner tool set), 527 (squares, drills), 529 (micrometer, combination squares, tool chests, mason's tools, pliers) and 595 (hay forks, tool grinders). OCR text searched for other pages.",
+      "reliability": "High for what was offered and at what mail-order price in spring 1927. Page images were read, so prices on those pages are not OCR-dependent.",
+      "limitations": "Mail-order prices are national, shipping extra, and do not show who bought the goods or how common they were in Chicago. Ward's own copy ('thousands of policemen wear these') is advertising. Pages located through OCR other than those listed were not checked against images.",
+      "locator": "Printed pages 237, 312, 335, 341, 451, 495, 520, 523, 527, 529, 595 (archive.org leaves n238, n313, n336, n342, n454, n508, n533, n536, n540, n542, n608)",
+      "geography": "Chicago publisher; national distribution"
+    },
+    {
+      "id": "SRC-OCC-002",
+      "authorOrInstitution": "L. S. Starrett Company",
+      "title": "Starrett Tools: Catalog No. 24 (Fine Mechanical Tools)",
+      "publicationDate": "1927",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/starrett-catalog-24-1927",
+      "summary": "Precision measuring-tool maker's catalogue, copyright 1927, listing a Chicago branch at 17 N. Jefferson St. The front matter says prices are net selling prices and that mechanics are asked to buy Starrett tools from hardware and mill-supply dealers; it warns that no tool 'on which a name has been stamped' will be replaced or exchanged. Page 8 offers Set No. 900 'for students and apprentices' at $8.75; page 155 prices the No. 230 one-inch micrometer at $10.00 ($11.25 with leather case).",
+      "reliability": "Manufacturer's own list; reliable for product range, list prices and the maker's assumptions about its buyers.",
+      "limitations": "List prices, not shop-floor prices; says nothing directly about how many machinists owned which tools. Page 9 (Set No. 901) read only in OCR.",
+      "locator": "Front matter p. 4 (OCR text read); pp. 8 and 155 (page images read); p. 9-10 (OCR)",
+      "geography": "Athol, Mass.; Chicago branch; national"
+    },
+    {
+      "id": "SRC-OCC-003",
+      "authorOrInstitution": "Stewart P. Moss, Sergeant of Police (compiler); T. H. Flood & Co.",
+      "title": "Moss' Chicago Police Manual",
+      "publicationDate": "1923",
+      "sourceType": "primary-manual",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/mosschicagopolic00mossrich",
+      "summary": "Handbook for Chicago police officers, corrected to June 25, 1923: statutes, city ordinances and general information. Read passages: Sect. 3118 on impersonating a member of the department (uniform, badge or star; fine $10 to $100); the Commissioner of Gas and Electricity's charge of the fire alarm and police signal systems, registration of electricians and examination of moving-picture operators; the list of knowledge an officer should have (orders and rules, keeping records and making out reports, first aid, revolver); report formats; the general rules that members wear complete uniform except on detective duty, keep 'their equipment always ready for use', give name and star number on request, and that commanding officers are responsible for city property at stations.",
+      "reliability": "Contemporary practitioner's compilation by a serving Chicago sergeant; good for rules and ordinances as stated in 1923.",
+      "limitations": "Private compilation, not the department's official rule book; four years before 1927; read through OCR text, not page images. Does not list issued equipment or say who paid for uniforms.",
+      "locator": "pp. 236-237, 254-258 and ordinance sections 3118 and on the Commissioner of Gas and Electricity (OCR text)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-004",
+      "authorOrInstitution": "Chicago and North Western Railway Company",
+      "title": "Rules for the government of the operating department, to take effect June 1, 1919",
+      "publicationDate": "1919",
+      "sourceType": "primary-manual",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/rulesforgovernme00chicrich",
+      "summary": "Operating rule book of a Chicago-headquartered railroad, issued under the 1915 American Railway Association standard code. Read: General rule J (employees on duty must wear the prescribed badge and uniform); rules 2-3a (watches examined and certified by a designated inspector required for dispatchers, enginemen, firemen, conductors, flagmen, brakemen and others; certificate renewed every three months; weekly inspection card; daily comparison with a standard clock); the form of the watch inspector's certificate (maker, grade, movement number, case; variation within thirty seconds a week); rule 33b (crossing watchmen 'must provide themselves with the required signal equipments'); rule 35 (flagmen's signals: red flag, red and white lights, torpedoes, fusees); rule 869 (agents see that stations are supplied with lanterns, flags, fusees and torpedoes); rules 901-904 (conductors in full uniform, examining tickets); equipment lists for cabooses and engines (lantern globes, frames, red and white lanterns) and rules 1144-1145 (signal and track foremen keep themselves supplied with torpedoes, fusees, flags and lanterns).",
+      "reliability": "Primary operating rules; authoritative for what the company required of its employees.",
+      "limitations": "1919 edition, eight years before 1927; one railroad; OCR text read, not page images; rules state requirements, not compliance.",
+      "locator": "General rules H-K; rules 1-3a, 33-35, 869, 901-904, 1144-1145; caboose and engine supply lists (OCR text)",
+      "geography": "Chicago and North Western system (Illinois, Wisconsin, Iowa and beyond)"
+    },
+    {
+      "id": "SRC-OCC-005",
+      "authorOrInstitution": "Chicago, Milwaukee and St. Paul Railway Company",
+      "title": "The standard code of train rules, block signal and interlocking rules (to take effect December 2nd 1917)",
+      "publicationDate": "1923",
+      "sourceType": "primary-manual",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/standardcodeoftr00chic",
+      "summary": "Second Chicago-headquartered railroad's rule book (archive.org dates the copy 1923). Rule J requires the prescribed badge and uniform. Rule 2 requires watches examined and certified by a designated inspector for trainmasters, dispatchers, yardmasters, conductors, flagmen, brakemen, train baggagemen, motormen, enginemen and firemen, with the certificate renewed every three months and the same thirty-seconds-a-week certificate wording as the Chicago and North Western book.",
+      "reliability": "Primary operating rules; independent of SRC-OCC-004 as a document, though both follow the same American Railway Association standard code.",
+      "limitations": "OCR text read, not page images; rules effective 1917 in a copy catalogued as 1923; requirements, not observed practice.",
+      "locator": "General rule J; rules 1-3 (OCR text)",
+      "geography": "Chicago, Milwaukee and St. Paul system"
+    },
+    {
+      "id": "SRC-OCC-006",
+      "authorOrInstitution": "U.S. Bureau of Labor Statistics",
+      "title": "Union Scales of Wages and Hours of Labor, May 15, 1927 (Bulletin No. 457)",
+      "publicationDate": "1928-03",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0457_1928.pdf",
+      "summary": "National survey of union wage scales on May 15, 1927, by trade and city. Chicago rows read in the text layer: carpenters 150.0 cents an hour, $66.00 for a full 44-hour week; bricklayers 162.5 cents, $71.50; inside wiremen 156.3 cents, $68.75; linemen 112.5 cents, $49.50; hod carriers 90.0 cents, $39.60; plumbers and sheet-metal workers 150.0 cents, $66.00; chauffeurs and teamsters on varying weekly scales (for example baggage and parcel delivery, small auto cars, $35.77 a week; coal, over 2 tons, $48.60); barbers $30.00 a week guarantee with 60 per cent of receipts over $42.00.",
+      "reliability": "Official statistical bulletin; strong for union scales on one date.",
+      "limitations": "Union scales are contract rates, not actual earnings; they exclude non-union, women's and most factory wages. Read from FRASER's OCR text layer (PDF pp. 97 and 113 checked as text); digits not verified against page images.",
+      "locator": "Table A: building trades (PDF pp. 97 carpenters, 113 inside wiremen); linemen; chauffeurs and teamsters; barbers (text layer)",
+      "geography": "United States; Chicago rows used"
+    },
+    {
+      "id": "SRC-OCC-007",
+      "authorOrInstitution": "H. H. Clark and L. C. Ilsley, U.S. Bureau of Mines",
+      "title": "Approved Electric Lamps for Miners (Bulletin 131)",
+      "publicationDate": "1917",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/approvedelectric00clar",
+      "summary": "Bureau of Mines bulletin on the approval of portable electric miners' lamps. Introduction read: open-flame lamps are a source of fire and explosion risk in coal mines; the Bureau began approval schedules in 1913 (Schedule 5) and revised them in 1914-1915 (Schedules 6 and 6A); approval was voluntary for manufacturers; and in November 1916 approved lamps 'were being put into use by mine operators in this country at the rate of about 2,000 a week'.",
+      "reliability": "Federal technical bulletin; strong for the approval system and its early adoption.",
+      "limitations": "1917, ten years before 1927; introduction only read; says nothing about Illinois mines specifically or who paid for lamps beyond 'mine operators'.",
+      "locator": "Introduction and scope, pp. 7-8 (OCR text)",
+      "geography": "United States coal mining"
+    },
+    {
+      "id": "SRC-OCC-008",
+      "authorOrInstitution": "Eugene Dietzgen Co.",
+      "title": "Catalog of Eugene Dietzgen Co., Thirteenth Edition",
+      "publicationDate": "1928",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/catalogofeugened00euge",
+      "summary": "Drafting-room and surveying supply catalogue, copyright 1928, of a firm with its factory in Chicago and branches in Chicago, New York, San Francisco, New Orleans, Pittsburgh, Philadelphia, Washington, Milwaukee and Los Angeles. Lists drawing and tracing papers 'largely used by Mechanical and Architectural draftsmen', blue print and Ozalid papers, instruments and scales.",
+      "reliability": "Primary trade catalogue of a Chicago maker; good for the range of drafting-room supplies.",
+      "limitations": "1928, a year after 1927; OCR text only, so prices were not taken from it.",
+      "locator": "Introduction and drawing-paper section (OCR text)",
+      "geography": "Chicago and national branches"
+    },
+    {
+      "id": "SRC-OCC-009",
+      "authorOrInstitution": "Chicago Public Library",
+      "title": "Calling 911, 1877-1900: Technology That Changed Chicago",
+      "publicationDate": null,
+      "sourceType": "secondary-institutional",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://www.chipublib.org/blogs/post/technology-that-changed-chicago-calling-911-1877-1900/",
+      "summary": "Library blog post on the 1880 police signal ('little joker') system: pulling a police box brought a wagon with stretchers and blankets in three or four minutes; each box had a telephone for patrolmen to call the station; locked boxes trapped the caller's key until the wagon came.",
+      "reliability": "Institutional summary drawing on contemporary newspaper reports; reasonable for the system's design.",
+      "limitations": "Secondary, undated post read through a summarising fetch; nineteenth-century focus.",
+      "publicationDateNote": "Undated web post, accessed 2026-12-04",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-010",
+      "authorOrInstitution": "Chicago Public Library",
+      "title": "Calling 911, 1900-1970: Technology That Changed Chicago",
+      "publicationDate": null,
+      "sourceType": "secondary-institutional",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://www.chipublib.org/blogs/post/technology-that-changed-chicago-calling-911-1900-1970/",
+      "summary": "Library blog post: alarm boxes stayed on the street for people without telephones and officers could call their stations from them; in 1929 WGN radio broadcast crimes in progress to radio-equipped cars as a first experiment (citing the department's 1929 annual report); the police then bought their own radio system; by the end of 1930, 96 radio-equipped cars; two-way radios in 1939; walkie-talkies for foot patrol in the late 1960s.",
+      "reliability": "Institutional summary citing Chicago Police annual reports for 1929 and 1930.",
+      "limitations": "Secondary; the annual reports themselves were not read.",
+      "publicationDateNote": "Undated web post, accessed 2026-12-04",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-011",
+      "authorOrInstitution": "Chicago Daily Tribune (transcribed by the University of Chicago ECUIP project)",
+      "title": "Heroes of War Sworn in to Be Heroes of City",
+      "publicationDate": "1919-08-16",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://ecuip.lib.uchicago.edu/diglib/social/chi1919/aline/a3/trib8-16.html",
+      "summary": "Report on the swearing-in of temporary policemen after the city council voted for 1,000 more: recruits were handed hat numbers, clubs and stars, told to wear their stars on their outer coats until their uniforms arrived, and to report in plain clothes or old army uniforms.",
+      "reliability": "Contemporary Chicago newspaper report.",
+      "limitations": "1919 emergency recruitment of temporary officers, not regular 1927 practice; read through a summarising fetch of a transcription; does not say who paid for uniforms.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-012",
+      "authorOrInstitution": "London Museum (Docklands)",
+      "title": "Hook, stevedores 's' hook, DK86.11/607",
+      "publicationDate": null,
+      "sourceType": "museum-record",
+      "accessLevel": "catalog-record-only",
+      "accessed": "2026-12-04",
+      "url": "https://londonmuseum.org.uk/collections/v/object-279008/hook-stevedores-s-hook",
+      "summary": "Museum record of an S-shaped stevedore's hook with wooden handle, iron alloy, length 285 mm, dated 1910-1935. The record says London dockers used different hooks for different cargoes and often owned their own hooks, buying them or having them made when they started work.",
+      "reliability": "Museum catalogue entry with curatorial note.",
+      "limitations": "London, not Chicago or the Great Lakes; catalogue entry only.",
+      "publicationDateNote": "Object dated 1910-1935",
+      "geography": "London",
+      "archivalId": "DK86.11/607"
+    },
+    {
+      "id": "SRC-OCC-013",
+      "authorOrInstitution": "West Virginia Mine Wars Museum (CatalogIt HUB)",
+      "title": "Justrite: Carbide Miner's Headlamp, WS.0092",
+      "publicationDate": null,
+      "sourceType": "museum-record",
+      "accessLevel": "catalog-record-only",
+      "accessed": "2026-12-04",
+      "url": "https://hub.catalogit.app/west-virginia-mine-wars-museum/folder/entry/justrite-carbide-miners-headlamp-1",
+      "summary": "Museum record of a brass carbide miner's headlamp with hat-mounting wires by the Justrite Manufacturing Company. Research notes quote a collector reference: Justrite of Chicago was formed in 1906, entered the carbide mining lamp business around 1911, employed 350 people by 1919 and made 42 types of carbide lamps, with catalogues 1 to 10A spanning 1912 to 1931.",
+      "reliability": "Museum record quoting a collector reference; fair for company outline.",
+      "limitations": "The object itself is dated 1960; company history is second-hand; catalogue entry only.",
+      "geography": "West Virginia (object); Chicago (maker)",
+      "archivalId": "WS.0092"
+    },
+    {
+      "id": "SRC-OCC-014",
+      "authorOrInstitution": "Smithsonian National Museum of American History",
+      "title": "Train Conductor's Ticket Punch (nmah_1061199)",
+      "publicationDate": null,
+      "sourceType": "museum-record",
+      "accessLevel": "search-result-only",
+      "accessed": "2026-12-04",
+      "url": "https://www.si.edu/object/nmah_1061199",
+      "summary": "Search-result summary only: a conductor's ticket punch used on a Southern Railway branch in the 1920s, made by a ticket-punch maker; each conductor had his own punch making a distinctively shaped hole so the railroad could tell who had cancelled a ticket.",
+      "reliability": "Unknown until the record is read.",
+      "limitations": "The page refused automated access; only search-engine summaries were seen. Lead only.",
+      "geography": "Southern Railway, North Carolina (object)"
+    },
+    {
+      "id": "SRC-OCC-015",
+      "authorOrInstitution": "IBM",
+      "title": "The International Time Recording Company (IBM Heritage)",
+      "publicationDate": null,
+      "sourceType": "secondary-institutional",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://www.ibm.com/history/international-time-recording",
+      "summary": "Corporate history: the time-recording business grew from Bundy's 1888 key recorder and Dey's 1888 dial recorder; International Time Recording was organised around 1900, merged into the Computing-Tabulating-Recording Company in 1911, and its products printed the time and an employee's number on tape or card to settle payroll.",
+      "reliability": "Corporate heritage page; reliable for product lineage, promotional in tone.",
+      "limitations": "Secondary; no Chicago installation data; read through a summarising fetch.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-OCC-016",
+      "authorOrInstitution": "Wikipedia contributors",
+      "title": "Pullman porter",
+      "publicationDate": null,
+      "sourceType": "secondary-reference",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://en.wikipedia.org/wiki/Pullman_porter",
+      "summary": "Encyclopedia article. Cites a 1926 Brotherhood of Sleeping Car Porters report based on a Labor Bureau, Inc. survey: minimum monthly wage $72.50, average $78.11, average tips $58.15, and average out-of-pocket costs of $33.82 a month for meals, lodging, uniforms and shoe-shine supplies; porters paid for their own uniforms and the shoe polish used on passengers' shoes.",
+      "reliability": "Tertiary; figures attributed to a named 1926 union report.",
+      "limitations": "The 1926 report itself was not read; union advocacy source behind it.",
+      "geography": "United States; Pullman Company headquartered in Chicago"
+    },
+    {
+      "id": "SRC-OCC-017",
+      "authorOrInstitution": "Chicago Federation of Musicians, Locals 10-208",
+      "title": "Our History",
+      "publicationDate": null,
+      "sourceType": "secondary-institutional",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://cfm10208.com/about/our-history",
+      "summary": "Union's own history: Local 10 formed in 1901; Local 208 formed a year later for the African-American musicians excluded from it; segregation lasted until the locals merged on January 11, 1966. Lists James C. Petrillo as Local 10 president from 1923 and Dr. Robert Giles as Local 208 president 1924-1927.",
+      "reliability": "Institutional history; reliable for dates and officers.",
+      "limitations": "Says nothing about union cards, dues or closed-shop practice in 1927.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-018",
+      "authorOrInstitution": "Illinois State Archives (Office of Secretary of State)",
+      "title": "List of Chauffeurs' Licenses, May 1, 1916 to May 31, 1916 (Illinois Wheel Books)",
+      "publicationDate": "1916",
+      "sourceType": "archival-finding-aid",
+      "accessLevel": "catalog-record-only",
+      "accessed": "2026-12-04",
+      "url": "https://oa-isla.libnova.com/view/336005/list-of-chauffeurs-licenses-may-1-1916-to-may-31-1916",
+      "summary": "Digitised archive item: monthly published list of chauffeurs' licenses issued by the Illinois Secretary of State, part of the Illinois Wheel Books (RS 103.264). Shows that the state licensed chauffeurs by 1915-1916.",
+      "reliability": "Official archive catalogue entry.",
+      "limitations": "Only the catalogue entry was read, not the scanned list; 1916, not 1927.",
+      "geography": "Illinois",
+      "archivalId": "RS 103.264"
+    },
+    {
+      "id": "SRC-OCC-019",
+      "authorOrInstitution": "Grace Fay Schryver",
+      "title": "A History of the Illinois Training School for Nurses, 1880-1929",
+      "publicationDate": "1930",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/historyofillinoi00schr",
+      "summary": "Institutional history of the Chicago nursing school serving Cook County Hospital. Read: from March 1887 pupils received seersucker dresses, twelve aprons, 'a sufficient number of caps' and textbooks instead of an allowance; later changes to white cotton uniforms and washable muslin caps; enamel pins with bars for each year of training; affiliates wore their own uniforms; references to state registration of nurses and the Board of Examiners.",
+      "reliability": "Detailed institutional history written from school records; contemporary with 1927 events.",
+      "limitations": "Institutional perspective; OCR text; uniform details span decades and are not all dated to 1927.",
+      "locator": "pp. around 45-50 (1887 uniform), 'A Critical Period' p. 107 (pins and affiliates), and passages on registration (OCR text)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-OCC-020",
+      "authorOrInstitution": "Aevor repository",
+      "title": "Western Electric Hawthorne Works, Cicero, 1927 (research/history/chicago-1927/hawthorne-works-industrial-research.md)",
+      "publicationDate": "2026-11-30",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Earlier Aevor dossier: Hawthorne Works scale and departments; relay assembly test room from April 1927 with output recorded by punched paper tape; a paycheck dated August 13, 1927 held at Harvard. Lists plausible workplace props (work logs, piecework records, inspection reports, parts trays).",
+      "reliability": "Sourced repository dossier; keeps its own qualifications.",
+      "limitations": "Secondary to its cited sources; no wage amounts or tool-issue rules verified there.",
+      "locator": "Sections 'Research chronology and methods' and 'Workers and material culture'",
+      "geography": "Cicero, Illinois",
+      "archivalId": "aevor repository: research/history/chicago-1927/hawthorne-works-industrial-research.md"
+    },
+    {
+      "id": "SRC-OCC-021",
+      "authorOrInstitution": "Aevor repository",
+      "title": "Research pass 05: Everyday economics and civic life (research/history/great-lakes-1927/research-pass-05-everyday-economics.md)",
+      "publicationDate": "2026-11-30",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Earlier Aevor pass: BLS Bulletin 464 Chicago retail food prices for 1927; Chicago Hay and Grain Teamsters weekly scales from August 1926 ($37.50 to $46.00); national union wage index 1927.",
+      "reliability": "Sourced repository pass.",
+      "limitations": "Scales are contract rates; continued validity through 1927 unverified there.",
+      "locator": "Wage register",
+      "geography": "Chicago and Great Lakes",
+      "archivalId": "aevor repository: research/history/great-lakes-1927/research-pass-05-everyday-economics.md"
+    },
+    {
+      "id": "SRC-OCC-022",
+      "authorOrInstitution": "Aevor repository",
+      "title": "Aevor recurring character bible (docs/art/recurring-character-bible.md)",
+      "publicationDate": "2026-12-03",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Owner-confirmed profiles of the recurring cast: RC-01 electrical engineer, RC-02 private investigator and former newspaper researcher, RC-03 pianist and bandleader, RC-04 architectural draftswoman, RC-05 physician, RC-06 retired professor, RC-11 former vaudeville illusionist; with listed props.",
+      "reliability": "Canon reference for the cast; not historical evidence.",
+      "limitations": "Used only to choose which occupations to cover and to link props; it is not evidence about 1927.",
+      "geography": "Aevor",
+      "archivalId": "aevor repository: docs/art/recurring-character-bible.md"
+    },
+    {
+      "id": "SRC-OCC-023",
+      "authorOrInstitution": "Aevor repository",
+      "title": "Research pass 03: Calumet and South Shore (research/history/great-lakes-1927/research-pass-03-calumet.md)",
+      "publicationDate": "2026-11-30",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Earlier Aevor pass: Hammond's reported 2,200 resident railway workers and $3.5 million railway payroll (1927 civic history); regional railway and steel employers.",
+      "reliability": "Sourced repository pass; figures are contemporary estimates.",
+      "limitations": "Promotional civic-history figures; not audited.",
+      "geography": "Calumet region",
+      "archivalId": "aevor repository: research/history/great-lakes-1927/research-pass-03-calumet.md"
+    },
+    {
+      "id": "SRC-OCC-024",
+      "authorOrInstitution": "Vanderbilt University Special Collections",
+      "title": "Chicago Police Department, News Photographer Press Pass (Jack Corn Collection), exhibition page",
+      "publicationDate": null,
+      "sourceType": "museum-record",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://exhibitions.library.vanderbilt.edu/news-as-it-happened/?p=39",
+      "summary": "Exhibition entry for a Chicago Police Department news photographer press pass issued in 1986 (expiring 1987), showing the holder's personal details and allowing access to restricted areas.",
+      "reliability": "Exhibition record of a real object.",
+      "limitations": "Dated 1986; used only to show that the photo-card form of police press pass is a much later object, not as evidence for 1927.",
+      "geography": "Chicago"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EQ-OCC-0001",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chicago patrolman's working kit",
+      "category": "occupational-equipment",
+      "subcategory": "police",
+      "description": "The ordinary equipment of a uniformed Chicago patrolman in the 1920s, recorded as a kit so that its parts can be linked. Documented parts: the star (badge) with its number, the hat number, the club, the prescribed uniform, the revolver, the patrol and signal box system for calling the station, report blanks and the officer's knowledge of rules and ordinances. Ownership: mixed. The star, hat number and club were handed out by the department at swearing-in (1919 report). The police signal boxes, wagons and station property belonged to the city. Uniform clothing appears to have been bought by the officer: a Chicago mail-order house sold a 'Chicago style Policemen's Coat' in 1927 claiming that thousands of policemen wore it, which only makes sense if officers bought their own outer clothing; this is an inference, and who paid for the revolver is unresolved (firearms workstream).",
+      "introduction": {
+        "date": null,
+        "note": "Uniformed police with stars predate 1927 by decades; the signal service dates from 1880."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Issue of stars, hat numbers and clubs to new officers is reported in a 1919 Chicago newspaper (SRC-OCC-011); uniform and equipment rules from Moss' 1923 manual (SRC-OCC-003); the police raincoat was sold by Chicago mail order in 1927 (SRC-OCC-001)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-003",
+          "locator": "pp. 255-258",
+          "supports": "Complete uniform on duty except detective duty; equipment always ready for use; name and star number given on request; revolver kept in good working condition; city property at stations."
+        },
+        {
+          "sourceId": "SRC-OCC-011",
+          "locator": null,
+          "supports": "Recruits handed hat numbers, clubs and stars; told to wear stars on outer coats until uniforms arrived."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 237",
+          "supports": "Chicago Style Policemen's Coat, black rubber with double cape, badge loops in front and a billy pocket, $7.85, 'Thousands of policemen wear these garments'."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Who paid for the patrolman's uniform and revolver in 1927: the officer, the city, or an allowance? A Dayton, Ohio, police history (seen only in search results) says Dayton officers still bought their own guns and uniforms in 1920; Chicago evidence is needed (department rules, city council proceedings, annual reports).",
+        "What did the 1927 Chicago Police Department rule book (not Moss's private compilation) list as required equipment?"
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "uniformed patrolmen of the Chicago Police Department",
+        "suburban and park police (different issue rules, unresearched)"
+      ],
+      "occupationalAssociations": [
+        "police patrolman",
+        "police sergeant"
+      ],
+      "acquisitionChannels": [
+        "government-issued",
+        "mail-order",
+        "retail-store"
+      ],
+      "socialAssociations": "The uniform and star made the officer instantly recognisable and were legally protected against impersonation (ordinance Sect. 3118). Detectives worked in plain clothes and showed the star by pulling back the coat.",
+      "legalConsiderations": "Chicago ordinance Sect. 3118 (as printed in 1923) fined anyone not a member of the department $10 to $100 for wearing the police uniform or using the department's badge or star or anything similar in appearance.",
+      "misconceptions": [
+        "That 1927 patrolmen were dispatched by radio. Chicago's first radio dispatch experiment was in 1929 (see EQ-OCC-0002 and EQ-OCC-0045)."
+      ],
+      "narrativeRelevance": "An officer's kit mixes personal property and city property: losing a star is a disciplinary matter, losing a raincoat is a personal expense. Detectives can choose plain clothes; patrolmen cannot.",
+      "gameDesignNotes": "Proposal: treat the patrolman's kit as a bundle granted by the institution, with social appropriateness and institutional dependence as its main traits; no separate item bookkeeping.",
+      "artworkBrief": "Dark wool tunic or rubberised double-cape raincoat with badge loops, peaked cap with a hat number plate, a plain metal star on the left breast, a turned wooden club, a holstered revolver at the belt by the mid-1920s. No real department insignia or lettering."
+    },
+    {
+      "id": "EQ-OCC-0002",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Police patrol and signal box (call box)",
+      "category": "occupational-equipment",
+      "subcategory": "police",
+      "description": "A locked street box connected to the district station. Chicago adopted the system in 1880: pulling the alarm summoned a horse-drawn (later motor) patrol wagon carrying stretchers and blankets, and a telephone inside let the patrolman call the station. Patrolmen made regular duty calls from the boxes, which tightened supervision. Locked boxes held the caller's key until the wagon arrived. In 1927 the boxes were still the patrolman's link to the station; radio dispatch began only in 1929. Ownership: city property, maintained by the Department of Gas and Electricity (which also ran the fire alarm system), not by the police department. Patrolmen used keys; private subscribers could reportedly be connected.",
+      "introduction": {
+        "date": "1880",
+        "note": "Chicago police signal service introduced 1880 (some sources say 1881)."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Moss's 1923 manual names the police signal system among the duties of the Commissioner of Gas and Electricity (SRC-OCC-003); CPL histories describe the 1880 system and its survival until radio (SRC-OCC-009, SRC-OCC-010)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-003",
+          "locator": "Duties of the Commissioner of Gas and Electricity",
+          "supports": "Commissioner has charge of the municipal street lighting system, the fire alarm system and police signal system."
+        },
+        {
+          "sourceId": "SRC-OCC-009",
+          "locator": null,
+          "supports": "1880 system: wagon in three or four minutes, telephone in each box, locked boxes trapping the caller's key."
+        },
+        {
+          "sourceId": "SRC-OCC-010",
+          "locator": null,
+          "supports": "Boxes remained for people without telephones and for officers calling stations; radio experiment 1929; 96 radio cars by end of 1930."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many police boxes were in service in Chicago in 1927, and were duty-call intervals still hourly?",
+        "Were private citizens or businesses still issued keys to police boxes in 1927?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "police patrolman",
+        "patrol wagon crew",
+        "Department of Gas and Electricity linemen"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "infrastructureDependencies": "Dedicated police telegraph and telephone circuits from boxes to district stations, maintained by the city's Department of Gas and Electricity.",
+      "documentedUse": "Calling the station, summoning the patrol wagon as ambulance or prisoner van, and making the patrolman's routine duty calls.",
+      "anachronismWarnings": [
+        "Police radio cars and broadcast dispatch in Chicago date from 1929-1930, two-way radio from 1939 and walkie-talkies for foot patrol from the late 1960s."
+      ],
+      "narrativeRelevance": "A patrolman away from his box is out of touch; a missed duty call is noticed at the station. A pulled box brings the wagon within minutes, which can bring help or unwanted attention.",
+      "gameDesignNotes": "Proposal: the box network is infrastructure that changes circumstances (police can be summoned fast near a box) rather than an item characters carry.",
+      "artworkBrief": "A cast-iron box on a post or wall at a street corner, painted, with a small hinged door, a keyhole and a lamp or globe on top; a patrolman with one hand on the open door and a telephone receiver at his ear. No lettering."
+    },
+    {
+      "id": "EQ-OCC-0003",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Police star and star number",
+      "category": "occupational-equipment",
+      "subcategory": "police",
+      "description": "The Chicago police badge, called the star, with an individual star number. Officers had to give their name and star number to anyone who asked. Officers in plain clothes were told to pull back the coat and show the star when accosting someone. Ownership: issued by the department; new officers were handed stars at swearing-in in 1919. Imitating it was an ordinance offence.",
+      "introduction": {
+        "date": null,
+        "note": "In use long before 1927."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Issue at swearing-in (SRC-OCC-011); rules on star number and the impersonation ordinance (SRC-OCC-003). Classified restricted because the ordinance prohibited non-members from wearing or using the star or anything similar."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-003",
+          "locator": "Sect. 3118; general rules p. 256; 'Officers accosting suspicious characters' p. 254",
+          "supports": "Impersonation ordinance; name and star number to all who inquire; plain-clothes officers display the star."
+        },
+        {
+          "sourceId": "SRC-OCC-011",
+          "locator": null,
+          "supports": "Stars handed to recruits and worn on outer coats."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What did a 1927 Chicago police star look like (shape, metal, lettering)? A museum or Chicago History Museum record is needed before art fixes a design."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "sworn members of the Chicago Police Department"
+      ],
+      "occupationalAssociations": [
+        "police"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "Ordinance Sect. 3118 (1923 text): fine of $10 to $100 for wearing or using the department's badge or star, or any similar in appearance, by a non-member.",
+      "culturalConsiderations": "The star number made an officer identifiable and accountable to the public in principle.",
+      "narrativeRelevance": "A star number is a lead: it identifies an officer to the station. A fake star is an offence with a modest fine, so impersonation is cheap but risky if checked.",
+      "artworkBrief": "A plain metal star or star-shaped shield with a number plate, worn on the left breast or on the outer coat; invented design, no city seal or real lettering."
+    },
+    {
+      "id": "EQ-OCC-0004",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Police club (nightstick)",
+      "category": "occupational-equipment",
+      "subcategory": "police",
+      "description": "A turned wooden club carried by uniformed patrolmen. In 1919 Chicago recruits were handed clubs with their stars and hat numbers; the 1927 mail-order police raincoat had a 'billy pocket' for it. Ownership: issued by the department at swearing-in, on the 1919 evidence. The edged-weapons workstream's blunt-implements subcategory may link here for its legal and weapon aspects.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established police equipment."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Issue at swearing-in in 1919 (SRC-OCC-011); provision for carrying it in a 1927 police coat (SRC-OCC-001)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-011",
+          "locator": null,
+          "supports": "Clubs handed to recruits at swearing-in."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 237",
+          "supports": "Policemen's coat with a billy pocket."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Length, wood and any rules on use of the club in the 1927 Chicago department rules."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "police patrolman"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "Illinois law as printed in Moss's manual restricted carrying blackjacks, slingshots and sand-clubs by private persons; a patrolman's club was carried under his office. This record does not describe use.",
+      "artworkBrief": "A plain turned hardwood club with a grooved grip and a leather thong, hanging from the belt or tucked in a coat pocket."
+    },
+    {
+      "id": "EQ-OCC-0005",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Police and referee's whistle",
+      "category": "occupational-equipment",
+      "subcategory": "police",
+      "description": "A loud metal whistle used to call for assistance and direct traffic. A 1927 Chicago mail-order catalogue sold a 'Referees' Whistle' for 'referees, police' with a loud clear tone. Ownership: unresolved; cheap enough for an officer to buy, but the department may have issued it.",
+      "introduction": {
+        "date": null,
+        "note": "In use before 1927."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by national mail order in 1927 (SRC-OCC-001, OCR excerpt; page image not checked)."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "sporting goods page (OCR, archive.org leaf n470)",
+          "supports": "Referees' whistle described as for referees, police and others."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago patrolmen carry department-issued whistles in 1927, and was there a signal code (for example, calls for assistance)?",
+        "Price of the whistle (OCR unreadable)."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "police",
+        "traffic officer",
+        "referee",
+        "railway yardmen (unverified)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "government-issued"
+      ]
+    },
+    {
+      "id": "EQ-OCC-0006",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Police report blanks and officer's memorandum book",
+      "category": "occupational-equipment",
+      "subcategory": "police",
+      "description": "Paperwork of police work. Moss's manual lists the keeping of records and making out of reports among the knowledge every officer should have, and sets out the fields of a robbery report (complainant's name, address and telephone number, time and place, number of offenders and how many carried revolvers, articles and money taken, officer on post, officers assigned). Leave applications were made 'upon blanks provided for that purpose'. Ownership: printed blanks were supplied by the department; a pocket notebook for the officer's own notes was probably his own purchase (inference).",
+      "introduction": {
+        "date": null,
+        "note": "Standard police practice before 1927."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Report formats and blanks described in Moss's 1923 manual (SRC-OCC-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-003",
+          "locator": "pp. 236-237, 256",
+          "supports": "Knowledge of keeping records and making out reports; robbery report fields; blanks for leave applications."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did the 1927 department issue a standard pocket memorandum book to patrolmen?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "police"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "retail-store"
+      ],
+      "narrativeRelevance": "Reports create a paper trail: a complainant's name and telephone number, the officer on post, the officers assigned. Investigators can follow it, and it can be wrong.",
+      "gameDesignNotes": "Proposal: police records give information and reduce uncertainty for characters with institutional access; no form-filling rules."
+    },
+    {
+      "id": "EQ-OCC-0007",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Private investigator's working kit",
+      "category": "occupational-equipment",
+      "subcategory": "investigation",
+      "description": "What a private detective in 1920s Chicago worked with: notebooks and pencils, the city directory and telephone, a camera when needed (communications workstream), the agency's letterhead and business cards, and ordinary clothing that let him blend in. Restraints and fingerprint equipment are recorded by the security-and-investigation workstream; firearms by the firearms workstream. Ownership: largely personal, with an agency's office, files and credentials where he worked for one. This category is recorded mainly to hold links and open questions; the kit is an inference from the general office and communications material of the period, not from a source describing private detectives.",
+      "introduction": {
+        "date": null,
+        "note": "Private detective agencies operated in Chicago from the mid-nineteenth century."
+      },
+      "availability": {
+        "classification": "unverified",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "No source read in this pass describes a 1927 Chicago private detective's kit or licensing."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-022",
+          "locator": "RC-02",
+          "supports": "Aevor's recurring private investigator (former newspaper researcher) uses notebook, pencil and camera; used only to choose coverage."
+        },
+        {
+          "sourceId": "SRC-OCC-003",
+          "locator": "p. 254",
+          "supports": "Officers in citizen's clothes identify themselves by showing the star, which a private detective could not lawfully do."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Illinois or Chicago license private detectives or detective agencies in 1927? If so, what credential did an operative carry?",
+        "What did large agencies (Pinkerton, Burns and local firms) issue to operatives: identification cards, badges, report forms?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "private detective",
+        "agency operative",
+        "insurance investigator",
+        "store detective"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "employer-issued"
+      ],
+      "misconceptions": [
+        "That a private detective carried a badge with police powers. A Chicago ordinance penalised wearing anything similar in appearance to the police star (EQ-OCC-0003)."
+      ],
+      "narrativeRelevance": "A private investigator has no star and no access to police boxes or records; information comes through directories, telephone calls, contacts and paid sources."
+    },
+    {
+      "id": "EQ-OCC-0008",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Newspaper reporter's and press photographer's working kit",
+      "category": "occupational-equipment",
+      "subcategory": "press",
+      "description": "Reporters worked with notebooks, soft pencils and copy paper, the newsroom typewriter, and the telephone to call in stories to a rewrite desk; press photographers carried large press cameras, plate or film holders and flash equipment (cameras are recorded by the communications workstream). Ownership: the newspaper supplied typewriters, telephones and darkrooms; reporters supplied their own notebooks and pencils; whether 1927 Chicago photographers owned their cameras or used the paper's is unresolved. Press credentials in 1927 are unresolved: the laminated photo-ID police press pass is a much later form (a Chicago Police photographer's pass in a university collection is dated 1986).",
+      "introduction": {
+        "date": null,
+        "note": "Mature newspaper practice by 1927."
+      },
+      "availability": {
+        "classification": "unverified",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "No 1927 source on Chicago reporters' kit or credentials was read; the only Chicago press pass seen is from 1986 (SRC-OCC-024)."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-024",
+          "locator": null,
+          "supports": "A Chicago Police news photographer press pass of 1986 with personal details, giving access to restricted areas: evidence of the later form only."
+        },
+        {
+          "sourceId": "SRC-OCC-022",
+          "locator": "RC-02",
+          "supports": "Recurring cast member is a former newspaper researcher; used only to choose coverage."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What credential, if any, did Chicago police or the papers issue to reporters and photographers in 1927 (badge, card, car card)?",
+        "Did Chicago press photographers own their cameras in 1927, and what did the paper supply?",
+        "How did the City News Bureau of Chicago equip its police reporters?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "newspaper reporter",
+        "rewrite man",
+        "press photographer",
+        "City News Bureau reporter"
+      ],
+      "acquisitionChannels": [
+        "employer-issued",
+        "retail-store"
+      ],
+      "anachronismWarnings": [
+        "Laminated photo-ID press passes on lanyards belong to a much later period; 1927 art should not show them."
+      ],
+      "artworkBrief": "A reporter with a narrow ruled notebook and a stub of pencil, hat on, standing at a telephone on a wall bracket; a photographer with a bulky box camera and a flash pan or reflector. No newspaper names; use the in-world names list if lettering is added later."
+    },
+    {
+      "id": "EQ-OCC-0009",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Physician's occupational kit and credentials",
+      "category": "occupational-equipment",
+      "subcategory": "medicine",
+      "description": "The working kit of a general practitioner beyond the bag itself (the physician's bag and its instruments are recorded by the medical-and-scientific workstream): the state licence certificate on the office wall, prescription blanks, appointment and account books, the office's examining room furniture, and, for home visits, an automobile or taxis. Ownership: personal; physicians bought their own instruments and paid for their offices, while hospital equipment belonged to the hospital. This record holds links and questions; no 1927 source on Chicago physicians' kit was read in this pass.",
+      "introduction": {
+        "date": null,
+        "note": "Established professional practice."
+      },
+      "availability": {
+        "classification": "unverified",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "No source read in this pass; recorded for links."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-022",
+          "locator": "RC-05",
+          "supports": "Recurring physician carries a leather physician's bag, stethoscope and clinical notebook; used only to choose coverage."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Illinois medical licensing in 1927: which body issued licences (Department of Registration and Education), what did the certificate look like, and what did it cost?",
+        "Narcotic prescribing under the federal Harrison Act (1914): what registration and order forms did a Chicago physician hold in 1927?",
+        "Barriers for women and for Black, Chinese American and immigrant physicians in Chicago hospitals and medical societies in 1927 (needs sourced research before RC-05 scenes rely on it)."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "physician",
+        "surgeon",
+        "general practitioner"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "retail-store",
+        "government-issued"
+      ]
+    },
+    {
+      "id": "EQ-OCC-0010",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Nurse's uniform, cap and training-school pin",
+      "category": "occupational-equipment",
+      "subcategory": "medicine",
+      "description": "The working dress and insignia of a trained nurse. At the Illinois Training School for Nurses (Cook County Hospital), pupils from 1887 received seersucker dresses, aprons, caps and textbooks instead of a cash allowance; later the school changed to white cotton for graduate head nurses and washable muslin caps, and issued enamel pins with bars marking the first, second and third year. Affiliated pupils wore their own uniforms. Clothing details belong to the clothing workstream; this record covers the occupational meaning. Ownership: institution-issued during training; graduate private-duty nurses bought their own uniforms (a 1927 Chicago mail-order catalogue addressed nurses and physicians' assistants as buyers of uniform goods; OCR excerpt, inference).",
+      "introduction": {
+        "date": "1887",
+        "note": "Uniform issue at the Illinois Training School documented from March 1887."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago training-school practice documented in Schryver's 1930 history (SRC-OCC-019); mail-order supply of uniform goods to nurses (SRC-OCC-001, OCR excerpt)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-019",
+          "locator": "1887 allowance change; 'A Critical Period' p. 107",
+          "supports": "Pupils given dresses, aprons, caps and books; later white uniforms and muslin caps; year pins; affiliates wore their own uniforms."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "women's apparel section (OCR, leaf n56)",
+          "supports": "Copy addressed to housekeepers, physicians' assistants and nurses who send to Ward's every year."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Illinois nurse registration in 1927: title (R.N.), examining board and what document a registered nurse held.",
+        "Did Chicago hospitals other than the ITS supply uniforms to graduate staff nurses?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "pupil nurse",
+        "graduate nurse",
+        "private-duty nurse",
+        "head nurse"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "mail-order",
+        "tailor-or-maker"
+      ],
+      "socialAssociations": "Cap style and pin identified the school a nurse trained at; the uniform signalled professional status distinct from domestic service.",
+      "artworkBrief": "White or striped cotton dress with a bibbed apron, a small washable muslin cap, a small enamel pin at the collar; sensible black or white shoes. Invent the pin design."
+    },
+    {
+      "id": "EQ-OCC-0011",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Case of drawing instruments",
+      "category": "occupational-equipment",
+      "subcategory": "science-and-engineering",
+      "description": "A fitted case of compasses, dividers, bow pens and ruling pens for mechanical and architectural drawing. In 1927 a Chicago mail-order house sold imported German-silver sets from a six-piece school set at 78 cents to an eleven-piece precision set at $11.75, with the owner's name stamped in gold free on better sets; Chicago's Eugene Dietzgen Co. made and sold drafting supplies nationally. Ownership: personally owned: students and draftsmen bought their own sets, and the free name-stamping shows personal ownership; drafting tables, boards and blueprint machines were the office's (inference).",
+      "introduction": {
+        "date": null,
+        "note": "Standard drafting equipment long before 1927."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago-based mail order with prices (SRC-OCC-001, p. 335); Chicago maker Dietzgen (SRC-OCC-008)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 335",
+          "supports": "Drawing instrument sets $0.78 to $11.75; name stamped in gold free; 14-piece outfit for mechanics and artists $7.68."
+        },
+        {
+          "sourceId": "SRC-OCC-008",
+          "locator": "Introduction",
+          "supports": "Dietzgen factory in Chicago, branches nationally; papers used by mechanical and architectural draftsmen."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Professional-grade American sets (Dietzgen, Keuffel & Esser) cost more than Ward's imported sets; 1927 list prices need a page-image reading of a Dietzgen or K&E catalogue."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "draftsmen and draftswomen",
+        "engineering and architecture students",
+        "engineers"
+      ],
+      "occupationalAssociations": [
+        "architectural draftsman",
+        "mechanical draftsman",
+        "engineer"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "manufacturers": [
+        {
+          "name": "Eugene Dietzgen Co. (Chicago)",
+          "sourceIds": [
+            "SRC-OCC-008"
+          ]
+        }
+      ],
+      "maintenance": "Ruling pens needed cleaning after inking; points had to be protected in the case.",
+      "narrativeRelevance": "RC-04's instruments are her own property and probably carry her name; a draftswoman without her case is slowed but not stopped if the office has spares.",
+      "gameDesignNotes": "Proposal: a personal instrument set enables precise drawing and measurement work; it need not be tracked beyond 'has her instruments'.",
+      "artworkBrief": "A flat black leather or leatherette case opening on a plush-lined tray of bright nickel-silver compasses and pens; owner's name in small gilt letters on the lid (invented name)."
+    },
+    {
+      "id": "EQ-OCC-0012",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Engineer's slide rule",
+      "category": "occupational-equipment",
+      "subcategory": "science-and-engineering",
+      "description": "A boxwood or celluloid-faced slide rule for multiplication, division and roots to about three figures, the everyday calculating instrument of engineers. A 1927 Chicago mail-order catalogue sold a ten-inch engine-divided rule with celluloid runner, leatherette case and instruction book for $2.98. Ownership: personally owned by engineers and students.",
+      "introduction": {
+        "date": null,
+        "note": "In common engineering use well before 1927."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Chicago mail order in 1927 (SRC-OCC-001, p. 335)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 335",
+          "supports": "Slide rule with engine-divided scales, $2.98, for problems where accuracy beyond three digits is not required."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices of the professional duplex and polyphase rules used by electrical engineers in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "engineer",
+        "electrical engineer",
+        "draftsman",
+        "student"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "artworkBrief": "A ten-inch rule with pale scales and a clear cursor, slipped from a dark case; held in two hands with the cursor between thumbs."
+    },
+    {
+      "id": "EQ-OCC-0013",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Drafting-room equipment: T-square, triangles, scales and drawing board",
+      "category": "occupational-equipment",
+      "subcategory": "science-and-engineering",
+      "description": "The larger drafting tools. In 1927 Ward's sold T-squares from 69 cents to $2.19, celluloid triangles from 23 to 60 cents, a twelve-inch architects' triangular boxwood scale for 49 cents, basswood drawing boards at 99 cents and $1.30, and a pantograph at $1.57. Ownership: mixed: students and freelance draftsmen bought their own; architectural and engineering offices furnished boards, tables and large tools (inference from office practice; not documented here).",
+      "introduction": {
+        "date": null,
+        "note": "Standard drafting equipment."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Prices in a 1927 Chicago mail-order catalogue (SRC-OCC-001, p. 335)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 335",
+          "supports": "T-squares, triangles, architects' scale, drawing boards, pantograph and tracing cloth with prices."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What did a 1927 Chicago architectural office supply to a junior draftsman, and what was she expected to bring?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "draftsman",
+        "architect",
+        "engineer"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "employer-issued"
+      ]
+    },
+    {
+      "id": "EQ-OCC-0014",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Blueprint and tracing papers",
+      "category": "occupational-equipment",
+      "subcategory": "science-and-engineering",
+      "description": "Drafting-room consumables: drawing paper, tracing paper and cloth, and sensitised blueprint (white line on blue) and positive or Ozalid papers for copying drawings. The Chicago firm of Eugene Dietzgen Co. catalogued them in 1928 for mechanical and architectural draftsmen, including papers for electric blueprint machines. Ownership: consumables bought by offices and blueprint shops; the printing machines were office or shop equipment.",
+      "introduction": {
+        "date": null,
+        "note": "Blueprinting in use since the nineteenth century."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago maker's 1928 catalogue (SRC-OCC-008) and 1927 mail-order tracing cloth and paper (SRC-OCC-001, p. 335)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-008",
+          "locator": "drawing and blue print paper sections",
+          "supports": "Drawing, tracing and blue print papers for draftsmen and electric blue print machines (1928)."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 335",
+          "supports": "Tracing cloth and tracing paper sold by the yard and roll in 1927."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Ozalid papers are listed in the 1928 Dietzgen catalogue; check whether they were already offered in Chicago in 1927 before showing them."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "draftsman",
+        "architect",
+        "engineer",
+        "blueprint shop worker"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "employer-issued"
+      ],
+      "narrativeRelevance": "A blueprint is a copy: the tracing is the master, and blueprints fade and shrink. A missing tracing matters more than a missing print."
+    },
+    {
+      "id": "EQ-OCC-0015",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Electrician's insulated pliers and hand tools",
+      "category": "occupational-equipment",
+      "subcategory": "trades",
+      "description": "Side-cutting lineman's pliers and screwdrivers used for wiring. A 1927 Chicago mail-order catalogue sold 'Klein pattern' side-cutting pliers at 48 to 70 cents and a version with hard rubber insulated handles 'guaranteed for 5000 volts' at 95 cents, and listed electricians' bits for boring. Ownership: personally owned by journeyman electricians, as with other building tradesmen (inference from trade practice and the retail offer). Electrical meters are recorded by the medical-and-scientific workstream (electrical-measurement).",
+      "introduction": {
+        "date": null,
+        "note": "Established by 1927."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Prices in SRC-OCC-001, p. 529; Chicago union scale for inside wiremen in SRC-OCC-006."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 529",
+          "supports": "Klein pattern pliers; insulated version guaranteed for 5000 volts, 95 cents."
+        },
+        {
+          "sourceId": "SRC-OCC-006",
+          "locator": "Inside wiremen, PDF p. 113",
+          "supports": "Chicago inside wiremen's union scale 156.3 cents an hour, $68.75 a week (May 15, 1927)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago electrical contractors supply any tools to journeymen in 1927, and what did the IBEW working rules require?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "electrician",
+        "inside wireman",
+        "electrical engineer"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "specialist-dealer"
+      ],
+      "misconceptions": [
+        "That a catalogue claim of insulation 'guaranteed for 5000 volts' made a 1927 tool safe. Historical protective claims are not safety advice."
+      ],
+      "gameDesignNotes": "Proposal: insulated tools enable ordinary electrical work; no protection value should be modelled from catalogue claims.",
+      "artworkBrief": "Heavy forged pliers with flat jaws and a side cutter, black rubber grips, carried in a back pocket or a leather pouch; a coil of cloth-covered wire."
+    },
+    {
+      "id": "EQ-OCC-0016",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Lineman's climbers and safety strap",
+      "category": "occupational-equipment",
+      "subcategory": "trades",
+      "description": "Steel leg irons with spurs, strapped to the shins, for climbing wooden utility poles, used with a body belt and pole strap. Ward's sold linemen's climbers in 1927 at $2.45 a pair without straps, with climber straps sold separately. Ownership: commonly bought by the lineman himself (inference: sold retail and by mail to individuals); telephone and power companies may also have issued them. Fall protection belongs to the protective-equipment workstream.",
+      "introduction": {
+        "date": null,
+        "note": "In use before 1927."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mail-order offer (SRC-OCC-001, p. 520) and Chicago linemen's union scale (SRC-OCC-006)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 520",
+          "supports": "Linemen's climbers, tempered steel, no straps included, sizes 15-18 inches, $2.45 per pair; four-strap set sold separately."
+        },
+        {
+          "sourceId": "SRC-OCC-006",
+          "locator": "Linemen",
+          "supports": "Chicago linemen 112.5 cents an hour, $49.50 a week (May 15, 1927)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Commonwealth Edison and Illinois Bell issue climbers and belts to linemen, or require them to bring their own?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "lineman",
+        "telephone lineman",
+        "Department of Gas and Electricity lineman"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "employer-issued"
+      ],
+      "environmentalLimitations": "Wooden poles only; ice and rot made climbing hazardous.",
+      "artworkBrief": "Curved steel irons along the inside of each calf with a short downward spur at the instep, leather straps at ankle and below the knee; a wide leather belt with a looped strap around the pole."
+    },
+    {
+      "id": "EQ-OCC-0017",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Municipal registration of electricians and examination of moving-picture operators",
+      "category": "occupational-equipment",
+      "subcategory": "trades",
+      "description": "Chicago's Commissioner of Gas and Electricity was responsible for the registration of electricians and the examination of moving-picture operators (projectionists), as well as inspection of electrical installations. A registered electrician or licensed operator held a city credential tied to his trade. Ownership: issued by the city to the individual.",
+      "introduction": {
+        "date": null,
+        "note": "In force by 1923."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Moss's 1923 manual lists these duties of the Commissioner (SRC-OCC-003). Classified restricted because the city controlled who could do the work."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-003",
+          "locator": "Duties of the Commissioner of Gas and Electricity",
+          "supports": "Inspection of all electrical installations, registration of electricians and examination of moving picture operators."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What did the certificate or card look like, what did it cost, and was it required of every journeyman or only of contractors?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "electrician",
+        "electrical contractor",
+        "moving-picture projectionist"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "narrativeRelevance": "An electrician or projectionist has a city paper with his name on it; the Department of Gas and Electricity keeps the register."
+    },
+    {
+      "id": "EQ-OCC-0018",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Tradesman's personally owned tool kit",
+      "category": "occupational-equipment",
+      "subcategory": "trades",
+      "description": "The key ownership pattern of skilled manual work in 1927: machinists, toolmakers, carpenters, masons and auto mechanics bought and kept their own hand and measuring tools, while employers supplied machines, power, benches and heavy equipment. Evidence: Starrett's 1927 catalogue tells 'mechanics' to buy its tools from hardware and mill-supply dealers, describes its tools as a matter of pride 'as well as of livelihood', refuses to exchange tools 'on which a name has been stamped', and sells starter sets of the tools 'the journeyman's experience has proved to be both essential and sufficient to the equipment of a beginner'. Ward's sold lockable oak 'mechanic's tool chests' and a 78-piece set 'suited to the needs of amateur or skilled carpenters'. Ownership: worker-owned; marked with the owner's name; carried between jobs in a chest or bag.",
+      "introduction": {
+        "date": null,
+        "note": "Long-standing craft practice."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Manufacturer's 1927 statements about buyers (SRC-OCC-002) and Chicago mail-order offers of complete trade sets and lockable chests (SRC-OCC-001). 'Common' refers to skilled tradesmen, not the whole population."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-002",
+          "locator": "p. 4 front matter; p. 8",
+          "supports": "Mechanics asked to buy from dealers; name-stamped tools; apprentice set of essential journeyman's tools."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "pp. 523, 529",
+          "supports": "78-piece carpenter set $39.95; mechanic's oak tool chests with cylinder locks $8.65-$11.45."
+        },
+        {
+          "sourceId": "SRC-OCC-006",
+          "locator": "Carpenters, PDF p. 97",
+          "supports": "Chicago carpenters' union scale $1.50 an hour, $66.00 a week."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago union working rules (carpenters, machinists) specify which tools the journeyman furnished and which the employer furnished in 1927?",
+        "Were tool losses in shop fires or thefts insured, or compensated by employers?"
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "journeyman machinists and toolmakers",
+        "carpenters",
+        "bricklayers and plasterers",
+        "auto mechanics",
+        "electricians"
+      ],
+      "occupationalAssociations": [
+        "machinist",
+        "toolmaker",
+        "carpenter",
+        "mason",
+        "mechanic",
+        "electrician"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "specialist-dealer",
+        "secondhand",
+        "inherited",
+        "handmade"
+      ],
+      "socialAssociations": "Owning a full kit marked a journeyman; an apprentice built his up. Tools were stamped or engraved with the owner's name.",
+      "narrativeRelevance": "A tradesman's tools are his capital: stolen or burned tools mean lost work. Tools carry names, and a named tool found at a scene points to a person.",
+      "gameDesignNotes": "Proposal: a tradesman's kit is personal property that travels with the character, unlike employer machines; losing it is a meaningful setback rather than an inventory deduction.",
+      "artworkBrief": "A varnished hardwood chest with drawers and a brass lock, tools in fitted drawers, each with a stamped name on the handle or blade; worn handles and oiled steel."
+    },
+    {
+      "id": "EQ-OCC-0019",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Machinist's precision measuring tools",
+      "category": "occupational-equipment",
+      "subcategory": "trades",
+      "description": "Micrometer calipers, combination squares, steel rules, calipers and dividers, the core of a machinist's own kit. Prices in 1927: Starrett No. 230 one-inch micrometer $10.00 ($11.25 with case); a Goodell-Pratt one-inch micrometer by mail order $7.25; Goodell-Pratt combination squares $1.98 to $2.98; inside and outside calipers and dividers 49 to 70 cents. Ownership: worker-owned.",
+      "introduction": {
+        "date": null,
+        "note": "Standard by 1927."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Starrett list prices (SRC-OCC-002, p. 155; Chicago branch) and Ward's mail-order prices (SRC-OCC-001, p. 529)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-002",
+          "locator": "p. 155",
+          "supports": "No. 230 micrometer, range 0-1 inch by thousandths, $10.00; with leather case $11.25."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 529",
+          "supports": "Goodell-Pratt micrometer $7.25; combination squares; calipers and dividers for 'machinist, mechanic or carpenter'."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Typical cost of a journeyman machinist's full measuring kit in 1927, and Chicago machinists' wages (BLS scales for machinists in metal trades are not in Bulletin 457)."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "machinist",
+        "toolmaker",
+        "inspector",
+        "auto mechanic"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "secondhand"
+      ],
+      "manufacturers": [
+        {
+          "name": "L. S. Starrett Company",
+          "sourceIds": [
+            "SRC-OCC-002"
+          ]
+        },
+        {
+          "name": "Goodell-Pratt Company",
+          "sourceIds": [
+            "SRC-OCC-001"
+          ]
+        }
+      ],
+      "maintenance": "Kept oiled and in cases; checked against standards; dropped micrometers lost accuracy.",
+      "narrativeRelevance": "RC-08-type mechanics and Hawthorne inspectors measure in thousandths; a precise measurement is evidence.",
+      "artworkBrief": "A small C-shaped micrometer with a knurled thimble, a steel rule with a sliding square head, spring calipers; bright steel with satin finish, kept in a felt-lined drawer."
+    },
+    {
+      "id": "EQ-OCC-0020",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Starrett Set of Tools No. 900 for students and apprentices",
+      "category": "occupational-equipment",
+      "subcategory": "trades",
+      "description": "A folding leather case containing a six-inch combination square, center punch, six-inch flexible steel rule in pocket case, center gage, four-inch caliper, four-inch outside and inside calipers and four-inch divider, sold in 1927 for $8.75 as the beginner's equipment that journeymen considered 'essential and sufficient'. A larger Set No. 901 came in a wooden case with the Starrett Book for Machinists' Apprentices. Ownership: bought by the apprentice or student.",
+      "introduction": {
+        "date": null,
+        "note": "Listed in the 1927 catalogue."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Listed in Starrett's 1927 catalogue with a Chicago branch (SRC-OCC-002); dealers in Chicago are inferred."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-002",
+          "locator": "p. 8",
+          "supports": "Set No. 900 contents and price $8.75; addressed to students and apprentices."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price of Set No. 901 (page 9 not read as image)."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "machinist's apprentice",
+        "trade-school student"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "manufacturers": [
+        {
+          "name": "L. S. Starrett Company",
+          "sourceIds": [
+            "SRC-OCC-002"
+          ]
+        }
+      ],
+      "dimensions": "Folding leather case about 1 1/4 x 4 3/4 x 7 inches."
+    },
+    {
+      "id": "EQ-OCC-0021",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Mechanic's and machinist's wooden tool chest",
+      "category": "occupational-equipment",
+      "subcategory": "trades",
+      "description": "A portable hardwood chest with drawers and a lock, in which a tradesman kept and carried his tools. Ward's sold 'Mechanic's Oak Tool Chests' of solid quarter-sawed oak with cylinder locks and six or eight drawers at $8.65 to $11.45 in 1927, and larger bench tool chests at $10.85 and $11.95. Ownership: worker-owned; the lock protected the worker's tools on the employer's premises.",
+      "introduction": {
+        "date": null,
+        "note": "Established by 1927."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago mail-order prices (SRC-OCC-001, p. 529)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 529",
+          "supports": "Mechanic's oak tool chests with cylinder locks, two keys, six or eight drawers, $8.65, $9.75, $11.45; bench chests $10.85, $11.95."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "machinist",
+        "toolmaker",
+        "mechanic"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "handmade"
+      ],
+      "dimensions": "Ward's smallest: about 18 x 7 3/4 x 11 1/2 inches; 28 pounds shipping weight.",
+      "artworkBrief": "A compact oak chest with a front panel that slides down to reveal shallow felt-lined drawers, plated corners and a small cylinder lock; a carrying handle on top."
+    },
+    {
+      "id": "EQ-OCC-0022",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Carpenter's hand tool kit",
+      "category": "occupational-equipment",
+      "subcategory": "construction",
+      "description": "Saws, planes, chisels, braces and bits, hammers, squares, levels and rules. In 1927 Ward's sold a 78-piece 'Lakeside' set in a birch chest for $39.95 for 'amateur or skilled carpenters', a home-owner's set for $6.95, steel squares from 75 cents to $3.20, claw hammers from 85 cents to $1.40, and a three-saw outfit for $1.15. Ownership: worker-owned; a carpenter's set cost a little over half a week's union wage in Chicago.",
+      "introduction": {
+        "date": null,
+        "note": "Traditional trade kit."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago mail-order offer (SRC-OCC-001, pp. 523, 527, 529) and Chicago carpenters' scale (SRC-OCC-006)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "pp. 523, 527, 529",
+          "supports": "78-piece set $39.95; home-owner set $6.95; steel squares; hammers."
+        },
+        {
+          "sourceId": "SRC-OCC-006",
+          "locator": "Carpenters, PDF p. 97",
+          "supports": "Chicago carpenters $66.00 for a 44-hour week."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "carpenter",
+        "joiner",
+        "cabinetmaker",
+        "handyman"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "secondhand",
+        "inherited"
+      ],
+      "artworkBrief": "An open wooden tote or chest of saws with wooden handles, a wooden-bodied jack plane, a row of chisels, a steel square with white figures; sawdust and pencil marks."
+    },
+    {
+      "id": "EQ-OCC-0023",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Mason's and plasterer's tools and canvas tool bag",
+      "category": "occupational-equipment",
+      "subcategory": "construction",
+      "description": "Trowels, brick hammers, pointing and edging tools carried in a canvas bag. Ward's 1927 prices: plastering trowels $1.45 to $1.55, brick trowels $1.85 to $1.90 (cheaper grades 72 to 85 cents), brick hammer 98 cents, mason's white canvas tool bag with riveted straps and lock $3.25 to $3.65. Ownership: worker-owned.",
+      "introduction": {
+        "date": null,
+        "note": "Traditional trade kit."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mail-order prices (SRC-OCC-001, p. 529); Chicago bricklayers' scale (SRC-OCC-006)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 529",
+          "supports": "Mason's tools and canvas tool bag with prices."
+        },
+        {
+          "sourceId": "SRC-OCC-006",
+          "locator": "Bricklayers",
+          "supports": "Chicago bricklayers 162.5 cents an hour, $71.50 a week."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "bricklayer",
+        "plasterer",
+        "stonemason",
+        "cement finisher"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "artworkBrief": "A heavy white canvas bag with a leather-reinforced mouth and riveted straps, a pointed steel trowel with a worn wooden handle, mortar-crusted."
+    },
+    {
+      "id": "EQ-OCC-0024",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Auto mechanic's socket wrench set and tool bag",
+      "category": "occupational-equipment",
+      "subcategory": "trades",
+      "description": "Socket and speeder wrench sets for automobile repair. Ward's 1927 copy said 'mechanics and garagemen insist on' its 28-piece speeder wrench set at $3.89; smaller sets cost 85 cents to $3.35, makes-specific wrench sets for popular cars $1.12 to $1.75, and a canvas tool bag 95 cents. Starrett published a handbook 'For Motor Machinists and Auto Repairmen'. Ownership: garage mechanics owned their hand tools; the garage owned lifts, presses, compressors and stock (inference).",
+      "introduction": {
+        "date": null,
+        "note": "Automobile repair was an established trade by 1927."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mail-order offer aimed at mechanics and owners (SRC-OCC-001, p. 495); trade handbook (SRC-OCC-002, p. 10)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 495",
+          "supports": "28-piece high grade speeder wrench set $3.89, 'why mechanics and garagemen insist on a set like this'; tool bag 95 cents."
+        },
+        {
+          "sourceId": "SRC-OCC-002",
+          "locator": "p. 10 (OCR)",
+          "supports": "Starrett Book Volume III for motor machinists and auto repairmen."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Garage mechanics' wages in Chicago in 1927 (not in the union scale tables read)."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "auto mechanic",
+        "garageman",
+        "chauffeur (roadside repair)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "artworkBrief": "A steel box of hexagonal sockets with a crank-shaped speeder handle, a rolled canvas bag of open-end wrenches; grease-blackened hands and rags."
+    },
+    {
+      "id": "EQ-OCC-0025",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Time recorder (time clock) and time cards",
+      "category": "occupational-equipment",
+      "subcategory": "factory",
+      "description": "A mechanical clock that printed the time, and on some machines the worker's number, on a card or tape when the worker arrived and left, used to compute pay. Key recorders and dial recorders were introduced in 1888 and the business consolidated as International Time Recording, part of the Computing-Tabulating-Recording Company from 1911. Ownership: employer-owned; the worker owned nothing but the card's record. Factory records of this kind, with output records, belong with the Hawthorne Works material already researched.",
+      "introduction": {
+        "date": "1888",
+        "note": "Bundy key recorder and Dey dial recorder, both 1888."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Product history from IBM (SRC-OCC-015); Chicago-area factory recordkeeping from the Hawthorne dossier (SRC-OCC-020). No 1927 Chicago installation was read."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-015",
+          "locator": null,
+          "supports": "Time recorders printed time and employee number for payroll; ITR merged into CTR in 1911."
+        },
+        {
+          "sourceId": "SRC-OCC-020",
+          "locator": "Workers and material culture",
+          "supports": "Hawthorne records include output records and a 1927 paycheck."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which Chicago plants used card time recorders in 1927, and did any still use brass check boards?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "factory worker",
+        "office clerk",
+        "timekeeper"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "narrativeRelevance": "Time cards place a worker at the plant at a recorded minute, unless someone else punched the card.",
+      "gameDesignNotes": "Proposal: time cards are information sources that can confirm or break an alibi."
+    },
+    {
+      "id": "EQ-OCC-0026",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Factory worker's equipment: employer machines and personal kit",
+      "category": "occupational-equipment",
+      "subcategory": "factory",
+      "description": "In large plants such as Western Electric's Hawthorne Works, machines, jigs, parts trays, inspection gauges and output recorders belonged to the company and stayed in the plant; workers brought their own work clothing (overalls and aprons, clothing workstream), lunch, and in skilled departments their own hand tools. Records generated about the worker (output tapes, inspection reports, pay records) were the company's. Ownership: employer for machinery and records; worker for clothing and personal tools.",
+      "introduction": {
+        "date": null,
+        "note": "General industrial practice."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Hawthorne dossier (SRC-OCC-020) and the tool-ownership evidence for skilled trades (SRC-OCC-002)."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-020",
+          "locator": null,
+          "supports": "Relay assembly test room, punched paper tape output recorder, parts trays and inspection records."
+        },
+        {
+          "sourceId": "SRC-OCC-002",
+          "locator": "p. 4",
+          "supports": "Mechanics buy their own Starrett tools."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Hawthorne or other Chicago plants issue tools from a tool crib against a brass check, and did production workers own any tools?",
+        "Badges or numbered checks for plant entry in 1927 Chicago factories."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "assembly worker",
+        "inspector",
+        "toolmaker",
+        "maintenance man"
+      ],
+      "acquisitionChannels": [
+        "employer-issued",
+        "institution"
+      ]
+    },
+    {
+      "id": "EQ-OCC-0027",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Desk and pocket adding machine",
+      "category": "occupational-equipment",
+      "subcategory": "office",
+      "description": "Mechanical adding machines for office and shop accounts. Ward's 1927 offered the Todd 'Star' desk adding machine, nine columns with a total dial and lock, at $25.00 against a stated regular retail price of $40, and the 'Golden Gem' pocket adding machine at $10.75 (seven columns) and $16.50 (nine). Full-keyboard printing machines used in large offices cost far more (not priced here). Ownership: office and shop property, bought by the employer or proprietor.",
+      "introduction": {
+        "date": null,
+        "note": "Mechanical adding machines were well established by 1927."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago mail-order prices (SRC-OCC-001, p. 335)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 335",
+          "supports": "Star desk adding machine $25.00 (regular retail $40); Golden Gem $10.75 and $16.50."
+        }
+      ],
+      "unresolvedQuestions": [
+        "1927 prices of full-keyboard listing machines (Burroughs and others) used in Chicago offices and banks."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "bookkeeper",
+        "office clerk",
+        "shopkeeper"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ]
+    },
+    {
+      "id": "EQ-OCC-0028",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Check writer (check protector)",
+      "category": "occupational-equipment",
+      "subcategory": "office",
+      "description": "A desk machine that perforated and inked the amount into a cheque to prevent alteration. Ward's sold Todd's 'Protectograph' at $6.75 and a model with automatic feed at $17.50 in 1927, with the copy 'Guard against fraud'. Ownership: business-owned.",
+      "introduction": {
+        "date": null,
+        "note": "Available by 1927."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mail-order prices (SRC-OCC-001, p. 335)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 335",
+          "supports": "Protectograph check writer $6.75; automatic model $17.50; amounts perforated with indelible red ink."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "bookkeeper",
+        "cashier",
+        "shopkeeper"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "narrativeRelevance": "A cheque's amount was hard to alter once protected; forgers turned to signatures and blank cheques instead."
+    },
+    {
+      "id": "EQ-OCC-0029",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shopkeeper's trade scale",
+      "category": "occupational-equipment",
+      "subcategory": "retail",
+      "description": "Counter and platform scales for selling by weight. Ward's 1927 catalogue separated household scales 'not legal for trade use in some states' from a double beam platform scale 'accurate and legal for trade use', weighing up to 240 pounds, at $14.90 (single beam $12.40). Ownership: shopkeeper's property, subject to official inspection and sealing (inference; Chicago's weights-and-measures inspection was not read).",
+      "introduction": {
+        "date": null,
+        "note": "Long established."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mail-order distinction between trade-legal and household scales (SRC-OCC-001, p. 341)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 341",
+          "supports": "Double beam platform scale legal for trade use $14.90; household scales not legal for trade use in some states."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago's 1927 weights-and-measures inspection: who sealed scales and how often?",
+        "Computing scales and cash registers in Chicago groceries: 1927 prices (no source read)."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "grocer",
+        "butcher",
+        "coal dealer",
+        "feed dealer",
+        "shopkeeper"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "legalConsiderations": "Scales used in trade had to be legal for trade use; the catalogue warns that its household scales were not, in some states."
+    },
+    {
+      "id": "EQ-OCC-0030",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Railroad-standard pocket watch",
+      "category": "occupational-equipment",
+      "subcategory": "railway",
+      "description": "A sixteen-size, high-jewel, adjusted pocket watch that passed a railroad's watch inspection. Chicago railroads required certified watches of dispatchers, enginemen, firemen, conductors, flagmen, brakemen, yardmasters and others, compared daily with a standard clock and examined by a designated inspector. Ward's 1927 guaranteed its 16-size 21- and 23-jewel watches 'to pass all railroad inspections' (19-jewel five-position approved 'on some roads'): Silverine cases $30.50 (19-jewel) to $44.50 (23-jewel), yellow gold-filled to $51.00. Ownership: bought by the employee; the railroad set the standard and inspected it. Boundary: personal-possessions (timekeeping) holds watches in general; this record covers the occupational standard.",
+      "introduction": {
+        "date": null,
+        "note": "Railroad watch standards predate 1927 (American Railway Association standard code of 1915)."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Two Chicago railroads' rules (SRC-OCC-004, SRC-OCC-005) and a Chicago mail-order offer (SRC-OCC-001, p. 312)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-004",
+          "locator": "Rules 2-3a",
+          "supports": "Certified watches required for named employees; quarterly certificate; weekly inspection card; daily comparison."
+        },
+        {
+          "sourceId": "SRC-OCC-005",
+          "locator": "Rule 2",
+          "supports": "Same requirement and certificate on the Chicago, Milwaukee and St. Paul."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 312",
+          "supports": "Watches guaranteed to pass railroad inspections; prices."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago railroads in 1927 publish lists of approved watch grades, and were time-payment plans through watch inspectors common?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "conductor",
+        "engineman",
+        "fireman",
+        "brakeman",
+        "flagman",
+        "yardmaster",
+        "train dispatcher",
+        "motorman"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "secondhand"
+      ],
+      "socialAssociations": "A railroad watch on a chain was a mark of a train-service man.",
+      "narrativeRelevance": "Every train-service employee's watch is checked against standard time; times in their reports are trustworthy to within seconds a week.",
+      "gameDesignNotes": "Proposal: a certified watch reduces uncertainty about time and gives information; it needs no rules beyond that.",
+      "artworkBrief": "An open-face pocket watch with a plain white dial and bold black numerals, a lever-set crown, a heavy chain; a conductor comparing it with a station clock."
+    },
+    {
+      "id": "EQ-OCC-0031",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Railroad watch inspector's certificate and inspection card",
+      "category": "occupational-equipment",
+      "subcategory": "railway",
+      "description": "Paperwork attached to the railroad watch: a certificate in prescribed form, signed by the inspector, giving the maker, grade, movement number, open or hunting case and case metal, renewed every three months, and a weekly card on which the inspector noted whether the watch was fast, slow, run down, stopped, set or regulated. Ownership: carried by the employee; issued by the railroad's designated inspector (usually a local jeweller).",
+      "introduction": {
+        "date": null,
+        "note": "Prescribed by 1915-1919 rule books."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Form of certificate printed in Chicago railroad rule books (SRC-OCC-004, SRC-OCC-005)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-004",
+          "locator": "Rules 2-2a and form",
+          "supports": "Certificate fields; quarterly renewal; weekly card fields."
+        },
+        {
+          "sourceId": "SRC-OCC-005",
+          "locator": "Rule 2 and form",
+          "supports": "Certificate wording, thirty seconds a week."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "train-service employees",
+        "watch inspectors"
+      ],
+      "acquisitionChannels": [
+        "employer-issued"
+      ],
+      "narrativeRelevance": "The certificate ties a watch's movement number to a named employee, a small but exact identification trail."
+    },
+    {
+      "id": "EQ-OCC-0032",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Railway signal lanterns, flags, fusees and torpedoes",
+      "category": "occupational-equipment",
+      "subcategory": "railway",
+      "description": "Hand lanterns with white, red and green globes, red and green flags, fusees (flares) and track torpedoes used for train-protection signals. Rule books list them as supplies of stations, cabooses and engines (for example, three red and six white lantern globes and six lantern frames on a caboose; one red and one white lantern on an engine). Ownership: company supplies, issued to stations, crews and foremen, who had to keep themselves supplied; crossing watchmen, however, had to 'provide themselves with the required signal equipments' (rule 33b), a reminder that ownership varied by job. Lanterns as a general lighting class belong to survival-and-expedition.",
+      "introduction": {
+        "date": null,
+        "note": "Standard railway signals by 1915."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Equipment lists and rules in the 1919 C&NW rule book (SRC-OCC-004)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-004",
+          "locator": "Rules 33b, 35, 869, 1144-1145; caboose and engine supply lists",
+          "supports": "Signals required, who keeps them, and supply lists."
+        }
+      ],
+      "unresolvedQuestions": [
+        "What fuel did 1927 Chicago railroad hand lanterns burn, and when did electric hand lanterns appear in yard service?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "brakeman",
+        "flagman",
+        "conductor",
+        "station agent",
+        "crossing watchman",
+        "signal maintainer",
+        "section foreman"
+      ],
+      "acquisitionChannels": [
+        "employer-issued",
+        "institution"
+      ],
+      "misconceptions": [
+        "That fusees and torpedoes were weapons or explosives for general use. They were railway warning signals; this record gives no handling details."
+      ],
+      "artworkBrief": "A wire-framed hand lantern with a tall glass globe, carried by a bail handle; a red globe and a clear one; a red flag rolled on a short stick; a pocketed fusee."
+    },
+    {
+      "id": "EQ-OCC-0033",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Conductor's ticket punch",
+      "category": "occupational-equipment",
+      "subcategory": "railway",
+      "description": "A hand punch with which conductors cancelled tickets. Museum records (seen only in search results) describe each conductor's punch as making a distinctively shaped hole so the railroad could tell who had punched a ticket. Rule books required conductors to examine tickets. Ownership: probably issued by the railroad and assigned to the individual (inference from the identifying die).",
+      "introduction": {
+        "date": null,
+        "note": "In use before 1927."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ticket examination in rule books (SRC-OCC-004); the identifying die shape is a lead from a museum search result (SRC-OCC-014)."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-004",
+          "locator": "Rules 903-904",
+          "supports": "Conductors examine tickets and enforce fares."
+        },
+        {
+          "sourceId": "SRC-OCC-014",
+          "locator": null,
+          "supports": "Search result: 1920s conductor's punch with an individual die shape."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Read the Smithsonian record and a 1920s ticket-punch maker's catalogue to confirm die assignment and ownership."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "conductor",
+        "trainman",
+        "streetcar conductor"
+      ],
+      "acquisitionChannels": [
+        "employer-issued"
+      ],
+      "narrativeRelevance": "A punched ticket can be traced to the conductor's die, a quiet piece of evidence."
+    },
+    {
+      "id": "EQ-OCC-0034",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Railway and Pullman service uniform and badge",
+      "category": "occupational-equipment",
+      "subcategory": "railway",
+      "description": "Railroad rules required employees on duty to wear the prescribed badge and uniform and be neat; conductors stayed in full uniform until passengers had alighted and removed their caps in dining cars. Pullman porters, employed by the Chicago-based Pullman Company, paid for their own uniforms: a 1926 union survey put porters' average out-of-pocket costs for meals, lodging, uniforms and shoe-shine supplies at $33.82 a month against a $72.50 minimum monthly wage. Garments belong to the clothing workstream. Ownership: prescribed by the employer, paid for by the employee in the Pullman case; for train-service men on Chicago railroads, who paid is unresolved.",
+      "introduction": {
+        "date": null,
+        "note": "Uniform rules in force before 1927."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Uniform rules (SRC-OCC-004, SRC-OCC-005); Pullman porter costs (SRC-OCC-016, tertiary)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-004",
+          "locator": "Rule J; rules 901, 903",
+          "supports": "Prescribed badge and uniform; full uniform; cap removed in dining cars."
+        },
+        {
+          "sourceId": "SRC-OCC-005",
+          "locator": "Rule J",
+          "supports": "Prescribed badge and uniform."
+        },
+        {
+          "sourceId": "SRC-OCC-016",
+          "locator": null,
+          "supports": "Porters paid for their own uniforms and shoe polish; 1926 survey figures."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago railroads charge conductors and brakemen for uniforms in 1927?",
+        "Read the 1926 Brotherhood of Sleeping Car Porters report itself."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "Pullman porter",
+        "Pullman maid",
+        "conductor",
+        "brakeman",
+        "station agent"
+      ],
+      "acquisitionChannels": [
+        "employer-issued",
+        "tailor-or-maker"
+      ],
+      "culturalConsiderations": "Pullman porters were almost all Black men; the uniform costs were among the grievances of the Brotherhood of Sleeping Car Porters, organised in 1925. Treat this as labour history, not a costume.",
+      "artworkBrief": "Dark blue railway uniform with brass buttons and a cap with a badge plate (invented lettering); a porter's white jacket for car service. Show the porter as a skilled worker, not a servant stereotype."
+    },
+    {
+      "id": "EQ-OCC-0035",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Railway employee's book of rules and timetable",
+      "category": "occupational-equipment",
+      "subcategory": "railway",
+      "description": "Each operating employee worked under a printed book of rules and the current employee timetable, which conferred class and direction (train orders conferred right). The rule books open by requiring employees to know and obey them. Ownership: issued by the railroad to the employee (inference from the books' form and purpose).",
+      "introduction": {
+        "date": null,
+        "note": "American Railway Association standard code adopted 1915; local editions 1917-1923."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Surviving Chicago railroad rule books (SRC-OCC-004, SRC-OCC-005)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-004",
+          "locator": "Rule 71 and general rules",
+          "supports": "Superiority of trains by right, class or direction; time-table and train orders."
+        },
+        {
+          "sourceId": "SRC-OCC-005",
+          "locator": "Title page and rules 1-3",
+          "supports": "Rule book issued under the standard code."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "all operating employees"
+      ],
+      "acquisitionChannels": [
+        "employer-issued"
+      ],
+      "narrativeRelevance": "A rule book in a pocket identifies a railroad man and his road; its numbered rules are a shared language."
+    },
+    {
+      "id": "EQ-OCC-0036",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Longshoreman's cargo hook",
+      "category": "occupational-equipment",
+      "subcategory": "maritime",
+      "description": "A short iron or steel hook with a wooden crosswise handle used to grip sacks, bales, crates and timber. A London museum's 1910-1935 stevedore's hook record says dockers used different hooks for different cargoes and often owned their own, buying them or having them made when they started work. Chicago and Great Lakes practice is inferred from this, not documented. Ownership: probably worker-owned (inference from London evidence).",
+      "introduction": {
+        "date": null,
+        "note": "Traditional dock tool."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "London museum record (SRC-OCC-012); no Chicago source read."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-012",
+          "locator": "DK86.11/607",
+          "supports": "Stevedore's S hook, 1910-1935, 285 mm; dockers often owned their hooks."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago and Great Lakes longshore work in 1927: how many men, which cargoes, which union (ILA locals), and whether hooks were owned or issued.",
+        "Did Great Lakes package-freight handlers use hand trucks more than hooks?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "longshoreman",
+        "freight handler",
+        "warehouse worker"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "handmade",
+        "unknown"
+      ],
+      "dimensions": "London example: length 285 mm.",
+      "culturalConsiderations": "Hooks marked dock labour; hand-to-hand use is described here only as cargo handling.",
+      "artworkBrief": "A curved steel hook projecting from the middle of a short turned wooden handle held in the fist; tucked in a belt when not in use."
+    },
+    {
+      "id": "EQ-OCC-0037",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Farm hand tools: hay forks and tool grinders",
+      "category": "occupational-equipment",
+      "subcategory": "agriculture",
+      "description": "Hand tools of hay and grain farming. Ward's 1927 sold two-tine and harpoon hay forks at $2.20 to $2.90 (single harpoon fork $2.90), grapple forks at $7.75 and $9.95, a hand tool grinder at $4.50 and a power sickle and tool grinder at $6.50, alongside barn hay carrier outfits. Ownership: farmer-owned; hired hands used the farmer's tools (inference).",
+      "introduction": {
+        "date": null,
+        "note": "Traditional."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail-order offer (SRC-OCC-001, p. 595); common among farmers, not Chicago residents."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 595",
+          "supports": "Hay forks, hay carriers, grinders with prices."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "farmers in the Chicago hinterland"
+      ],
+      "occupationalAssociations": [
+        "farmer",
+        "hired man"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ]
+    },
+    {
+      "id": "EQ-OCC-0038",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Miner's carbide cap lamp",
+      "category": "occupational-equipment",
+      "subcategory": "mining",
+      "description": "A small brass lamp clipped to a miner's cap, producing an open acetylene flame from calcium carbide and water. Chicago's Justrite Manufacturing Company was a leading maker, with about 350 employees and 42 lamp types by 1919; carbide was also sold to campers, and Ward's 1927 'Campers' Reliable Carbide Lamp' cost $2.65. The Bureau of Mines treated open flames as a fire and explosion risk in coal mines and promoted approved electric lamps. Ownership: not established; carbide lamps were cheap enough for miners to buy, but company-store supply is unresearched.",
+      "introduction": {
+        "date": null,
+        "note": "Carbide cap lamps came into mining use in the 1910s (Justrite from about 1911)."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Chicago maker documented in a museum record (SRC-OCC-013, catalogue only); Ward's camper version (SRC-OCC-001, p. 451); Bureau of Mines on open flames (SRC-OCC-007)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-007",
+          "locator": "Introduction",
+          "supports": "Open-flame lamps a fire and explosion risk; approved electric lamps entering use."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 451",
+          "supports": "Campers' carbide lamp $2.65, burns about five hours per charge."
+        },
+        {
+          "sourceId": "SRC-OCC-013",
+          "locator": "WS.0092 research notes",
+          "supports": "Justrite of Chicago, carbide lamps from about 1911, 42 types by 1919."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Illinois coal miners in 1927 buy their own carbide lamps and carbide, and from whom (company store, union cooperative, hardware)?",
+        "How far had electric cap lamps displaced carbide in Illinois mines by 1927?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "coal miner",
+        "metal miner",
+        "tunnel worker"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "unknown"
+      ],
+      "manufacturers": [
+        {
+          "name": "Justrite Manufacturing Company (Chicago)",
+          "sourceIds": [
+            "SRC-OCC-013"
+          ]
+        }
+      ],
+      "environmentalLimitations": "Open flame: dangerous in gassy mines, as the Bureau of Mines warned.",
+      "misconceptions": [
+        "That carbide lamps were safe everywhere underground. They were open flames."
+      ],
+      "artworkBrief": "A small brass lamp with a round polished reflector, clipped to the front of a soft cloth or leather cap, a small flame at the centre; no maker's marks."
+    },
+    {
+      "id": "EQ-OCC-0039",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Permissible electric miner's cap lamp",
+      "category": "occupational-equipment",
+      "subcategory": "mining",
+      "description": "A storage-battery electric cap lamp approved by the Bureau of Mines for use in gassy mines. Approval schedules began in 1913; by November 1916 approved lamps were being put into use by mine operators at about 2,000 a week. Ownership: operator-owned and maintained (inference from the bulletin's statement that mine operators were putting them into use and from the need for battery charging); details of lamp-house issue unresearched.",
+      "introduction": {
+        "date": "1913",
+        "note": "First Bureau of Mines electric lamp schedule, April 1913."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Bureau of Mines bulletin (SRC-OCC-007)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-007",
+          "locator": "pp. 7-8",
+          "supports": "Approval schedules 1913-1915; operators adopting approved lamps at about 2,000 a week in November 1916."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How did Illinois mines issue, charge and check electric cap lamps in 1927 (lamp house, numbered checks)?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "coal miner"
+      ],
+      "acquisitionChannels": [
+        "employer-issued"
+      ],
+      "infrastructureDependencies": "Charging racks and attendants at the mine.",
+      "narrativeRelevance": "An issued lamp ties a miner to a numbered check; a lamp not returned means a man still underground."
+    },
+    {
+      "id": "EQ-OCC-0040",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Street fire alarm telegraph box",
+      "category": "occupational-equipment",
+      "subcategory": "fire-service",
+      "description": "Street boxes that sent a coded alarm to fire headquarters, part of the municipal fire alarm system run in Chicago by the Commissioner of Gas and Electricity. They stayed in service alongside telephones for people without one. Firefighters' protective clothing and the fire company's apparatus belong to protective-equipment and domestic-and-institutional. Ownership: city property.",
+      "introduction": {
+        "date": null,
+        "note": "Fire alarm telegraph in Chicago long before 1927."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Moss's 1923 manual (SRC-OCC-003) and CPL history (SRC-OCC-010)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-003",
+          "locator": "Commissioner of Gas and Electricity",
+          "supports": "Fire alarm system under the Commissioner."
+        },
+        {
+          "sourceId": "SRC-OCC-010",
+          "locator": null,
+          "supports": "Fire alarm boxes continued in service; pull-type boxes survive."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Number of fire alarm boxes in Chicago in 1927 and their look."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "firefighter",
+        "fire alarm operator",
+        "lineman"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "artworkBrief": "A small cast-iron box on a post with a glass-fronted pull or hook, painted; no lettering beyond an invented number."
+    },
+    {
+      "id": "EQ-OCC-0041",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Musicians' union membership (Chicago Federation of Musicians)",
+      "category": "occupational-equipment",
+      "subcategory": "entertainment",
+      "description": "Professional musicians in Chicago belonged to the American Federation of Musicians through Local 10 (formed 1901) or, for Black musicians excluded from it, Local 208 (formed 1902). The locals stayed segregated until they merged on January 11, 1966. James C. Petrillo led Local 10 from 1923; Dr. Robert Giles led Local 208 in 1924-1927. Membership was the working musician's main credential. Ownership: union-provided credential held by the individual; instruments were the musician's own (pianos excepted, supplied by venues; inference).",
+      "introduction": {
+        "date": "1901",
+        "note": "Local 10 formed 1901; Local 208 1902."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Union history (SRC-OCC-017)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-017",
+          "locator": null,
+          "supports": "Local 10 1901; Local 208 1902 for excluded African-American musicians; merger 1966; presidents."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did a 1927 Chicago musician carry a paid-up union card, and could non-members work in union houses (closed-shop practice)?",
+        "Dues, work-permit and travelling-member rules for out-of-town musicians in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "pianist",
+        "bandleader",
+        "dance-band musician",
+        "theatre orchestra musician"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "culturalConsiderations": "Segregated locals shaped where Black and white musicians could work and how disputes were handled. Record and portray this as documented labour history.",
+      "narrativeRelevance": "RC-03, a Black pianist and bandleader, would belong to Local 208; its officers, hall and rules are part of his world (canon unchanged; this describes the historical setting).",
+      "gameDesignNotes": "Proposal: union membership is a connection that grants access and obligations; it is not an item."
+    },
+    {
+      "id": "EQ-OCC-0042",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Barber's tools",
+      "category": "occupational-equipment",
+      "subcategory": "retail",
+      "description": "Razors, clippers, shears, combs and strops used in barber shops. Ward's 1927 catalogue offered 'Barber Tools Expertly Made for Shop or Home' and standard barber's combs. Chicago barbers' union scale in May 1927 was a $30.00 weekly guarantee plus 60 per cent of receipts over $42.00. Ownership: journeyman barbers commonly owned razors and shears (inference); the shop owner supplied chairs, fixtures and linens.",
+      "introduction": {
+        "date": null,
+        "note": "Traditional trade."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mail-order listing (SRC-OCC-001, OCR excerpt; page image not checked) and union scale (SRC-OCC-006)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "barber tools page (OCR, leaf n322)",
+          "supports": "Barber tools for shop or home; barber's comb."
+        },
+        {
+          "sourceId": "SRC-OCC-006",
+          "locator": "Barbers",
+          "supports": "Chicago $30.00 guarantee and 60 per cent over $42.00."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Illinois barber licensing in 1927 (licence card displayed at the chair?)."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "barber"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "artworkBrief": "Folding straight razors laid on a white towel, a leather strop hanging from a chair, hand clippers, a row of combs in a glass jar of disinfectant; no product labels."
+    },
+    {
+      "id": "EQ-OCC-0043",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chauffeur's licence (Illinois)",
+      "category": "occupational-equipment",
+      "subcategory": "chauffeuring",
+      "description": "Illinois licensed chauffeurs (paid drivers) through the Secretary of State, whose office published monthly lists of chauffeurs' licences by 1915-1916. Collectors' material (not read) suggests a numbered metal badge accompanied the licence in the 1920s. Chicago union chauffeurs and teamsters worked under weekly scales that in May 1927 ranged from about $35 to over $48 depending on the vehicle and cargo. Ownership: government-issued to the driver.",
+      "introduction": {
+        "date": null,
+        "note": "In force by 1915."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "State licensing documented by an archive catalogue entry (SRC-OCC-018); wages from BLS (SRC-OCC-006)."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-018",
+          "locator": "RS 103.264",
+          "supports": "Secretary of State's monthly lists of chauffeurs' licences, 1916."
+        },
+        {
+          "sourceId": "SRC-OCC-006",
+          "locator": "Chauffeurs and teamsters, Chicago",
+          "supports": "Weekly scales from $35.77 (small auto cars, parcel delivery) to $48.60 (coal over 2 tons)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Text of the Illinois motor vehicle law in force in 1927 on chauffeurs: fee, badge, display requirement and age limits.",
+        "Did ordinary private drivers need a licence in Illinois in 1927, or only paid chauffeurs?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "chauffeur",
+        "taxi driver",
+        "truck driver",
+        "delivery driver"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "Licensing of paid drivers by the state; details unresolved."
+    },
+    {
+      "id": "EQ-OCC-0044",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Domestic and hotel service uniforms and kit",
+      "category": "occupational-equipment",
+      "subcategory": "domestic-service",
+      "description": "Maids', waiters', bellmen's and porters' uniforms, aprons and caps, and the keys and pass cards of hotel staff. The best-documented Chicago-based case is the Pullman Company, whose porters and maids paid for their own uniforms. Household servants' working dress was sold by mail order. Ownership: often prescribed by the employer and paid for by the worker (Pullman evidence); hotel practice unresearched.",
+      "introduction": {
+        "date": null,
+        "note": "Traditional."
+      },
+      "availability": {
+        "classification": "unverified",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Only the Pullman evidence (SRC-OCC-016) was read; hotel and household practice is not documented here."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-016",
+          "locator": null,
+          "supports": "Pullman porters and maids paid for their own uniforms."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago hotels such as the large Loop and lakefront houses supply uniforms and laundering to staff in 1927?",
+        "Domestic servants' uniforms: employer-supplied or bought by the servant?"
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "maid",
+        "waiter",
+        "bellman",
+        "hotel porter",
+        "Pullman maid"
+      ],
+      "acquisitionChannels": [
+        "employer-issued",
+        "mail-order",
+        "tailor-or-maker"
+      ]
+    },
+    {
+      "id": "EQ-OCC-0045",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "comparative",
+      "canonicalName": "Radio-dispatched police patrol car",
+      "category": "occupational-equipment",
+      "subcategory": "police",
+      "description": "Patrol cars receiving broadcast dispatches by radio. Chicago's first experiment was in 1929, when WGN broadcast crimes in progress to radio-equipped cars; the department then bought its own system and had 96 radio-equipped cars by the end of 1930. Two-way car radio came in 1939. Recorded to prevent anachronism: in 1927 Chicago police were reached through call boxes and telephones.",
+      "introduction": {
+        "date": "1929",
+        "note": "First Chicago police radio experiment, 1929 (per the department's 1929 annual report as cited by CPL)."
+      },
+      "availability": {
+        "classification": "anachronistic",
+        "existedIn1927": "no",
+        "chicagoAvailability": "not-available",
+        "basis": "CPL history citing the 1929 and 1930 annual reports (SRC-OCC-010)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-010",
+          "locator": null,
+          "supports": "1929 radio experiment, 96 radio cars by end of 1930, two-way radio 1939."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Read the 1929 and 1930 Chicago Police annual reports directly."
+      ],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "police"
+      ],
+      "anachronismWarnings": [
+        "No police radio dispatch in Chicago in 1927; use call boxes, station telephones and runners."
+      ]
+    }
+  ],
+  "priceObservations": [
+    {
+      "id": "PR-OCC-0001",
+      "equipmentId": "EQ-OCC-0011",
+      "itemAsListed": "Six-Piece Flat Type Drawing School Set (57 F 9904)",
+      "amount": 0.78,
+      "currency": "USD",
+      "unit": "set",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 335",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0002",
+      "equipmentId": "EQ-OCC-0011",
+      "itemAsListed": "11-Piece Precision Square Style Set, name stamped on case free (557 F 9912)",
+      "amount": 11.75,
+      "currency": "USD",
+      "unit": "set",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 335",
+      "notes": "National mail-order price, shipping extra; read from the page image. A similar set without sliding catch was $9.25."
+    },
+    {
+      "id": "PR-OCC-0003",
+      "equipmentId": "EQ-OCC-0011",
+      "itemAsListed": "14-Piece Outfit for Mechanics and Artists (557 F 9321)",
+      "amount": 7.68,
+      "currency": "USD",
+      "unit": "outfit",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 335",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0004",
+      "equipmentId": "EQ-OCC-0012",
+      "itemAsListed": "Slide rule with engine divided scales, celluloid runner, case and instructions (57 F 9315)",
+      "amount": 2.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 335",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0005",
+      "equipmentId": "EQ-OCC-0013",
+      "itemAsListed": "'T' Square, amber celluloid or hardwood lined",
+      "amount": 0.69,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 335",
+      "amountHigh": 2.19,
+      "notes": "National mail-order price, shipping extra; read from the page image. Range across four lengths and two edge types."
+    },
+    {
+      "id": "PR-OCC-0006",
+      "equipmentId": "EQ-OCC-0013",
+      "itemAsListed": "Architects' Triangular Scale, boxwood, 12 inches (57 F 9351)",
+      "amount": 0.49,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 335",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0007",
+      "equipmentId": "EQ-OCC-0015",
+      "itemAsListed": "Klein Pattern Pliers with hard rubber insulated handles, guaranteed for 5000 volts (84 F 2181)",
+      "amount": 0.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 529",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0008",
+      "equipmentId": "EQ-OCC-0015",
+      "itemAsListed": "Klein Pattern Pliers, 6 to 8 inches (84 F 2180)",
+      "amount": 0.48,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 529",
+      "amountHigh": 0.7,
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0009",
+      "equipmentId": "EQ-OCC-0016",
+      "itemAsListed": "Linemen's Climbers, tempered steel, no straps (63 F 1225)",
+      "amount": 2.45,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 520",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0010",
+      "equipmentId": "EQ-OCC-0019",
+      "itemAsListed": "Micrometer Calipers No. 230, range 0-1 inch",
+      "amount": 10.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927",
+      "place": "United States",
+      "seller": "L. S. Starrett Co. (through dealers)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-002",
+      "locator": "p. 155",
+      "notes": "Manufacturer's net selling price; $11.25 with leather case. Read from the page image."
+    },
+    {
+      "id": "PR-OCC-0011",
+      "equipmentId": "EQ-OCC-0019",
+      "itemAsListed": "Goodell-Pratt Micrometer, measures up to one inch by thousandths (84 F 2599)",
+      "amount": 7.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 529",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0012",
+      "equipmentId": "EQ-OCC-0019",
+      "itemAsListed": "Goodell-Pratt No. 261 Combination Square, 6, 9 and 12 inch blades (84 F 2603)",
+      "amount": 1.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 529",
+      "amountHigh": 2.98,
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0013",
+      "equipmentId": "EQ-OCC-0020",
+      "itemAsListed": "Set of Tools No. 900 for Students and Apprentices",
+      "amount": 8.75,
+      "currency": "USD",
+      "unit": "set",
+      "priceType": "retail",
+      "date": "1927",
+      "place": "United States",
+      "seller": "L. S. Starrett Co. (through dealers)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-002",
+      "locator": "p. 8",
+      "notes": "Manufacturer's net selling price, read from the page image."
+    },
+    {
+      "id": "PR-OCC-0014",
+      "equipmentId": "EQ-OCC-0021",
+      "itemAsListed": "Mechanic's Oak Tool Chest, six drawers (484 F 2793)",
+      "amount": 8.65,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 529",
+      "amountHigh": 11.45,
+      "notes": "National mail-order price, shipping extra; read from the page image. Larger chests $9.75 (six drawers) and $11.45 (eight drawers)."
+    },
+    {
+      "id": "PR-OCC-0015",
+      "equipmentId": "EQ-OCC-0021",
+      "itemAsListed": "Fine Quality Bench Tool Chest (184 F 2802, 184 F 2804)",
+      "amount": 10.85,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 529",
+      "amountHigh": 11.95,
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0016",
+      "equipmentId": "EQ-OCC-0022",
+      "itemAsListed": "78 Piece Lakeside Tool Set in chest (184 F 2747)",
+      "amount": 39.95,
+      "currency": "USD",
+      "unit": "set",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 523",
+      "notes": "National mail-order price, shipping extra; read from the page image. Freight estimated 90 cents for 150 miles."
+    },
+    {
+      "id": "PR-OCC-0017",
+      "equipmentId": "EQ-OCC-0022",
+      "itemAsListed": "Big Value Home-Owners' Tool Set (84 F 2749)",
+      "amount": 6.95,
+      "currency": "USD",
+      "unit": "set",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 523",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0018",
+      "equipmentId": "EQ-OCC-0022",
+      "itemAsListed": "Lakeside Steel Square No. 14 (584 F 1870)",
+      "amount": 1.1,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 527",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0019",
+      "equipmentId": "EQ-OCC-0022",
+      "itemAsListed": "Lakeside Quality Hammers, 12 to 20 ounce heads",
+      "amount": 0.85,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 529",
+      "amountHigh": 1.4,
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0020",
+      "equipmentId": "EQ-OCC-0023",
+      "itemAsListed": "Marshalltown Philadelphia Pattern Brick Trowel (84 F 2627)",
+      "amount": 1.85,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 529",
+      "amountHigh": 1.9,
+      "notes": "National mail-order price, shipping extra; read from the page image. 11-inch $1.90; standard quality 72 and 85 cents."
+    },
+    {
+      "id": "PR-OCC-0021",
+      "equipmentId": "EQ-OCC-0023",
+      "itemAsListed": "Mason's White Canvas Tool Bag (84 F 2672)",
+      "amount": 3.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 529",
+      "amountHigh": 3.65,
+      "notes": "National mail-order price, shipping extra; read from the page image. 20-inch $3.25; 24-inch $3.65."
+    },
+    {
+      "id": "PR-OCC-0022",
+      "equipmentId": "EQ-OCC-0024",
+      "itemAsListed": "28-Piece High Grade Speeder Wrench Set (61 F 9745)",
+      "amount": 3.89,
+      "currency": "USD",
+      "unit": "set",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 495",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0023",
+      "equipmentId": "EQ-OCC-0024",
+      "itemAsListed": "Tool Bag, heavy canvas duck, leather handles (61 F 9743)",
+      "amount": 0.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 495",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0024",
+      "equipmentId": "EQ-OCC-0027",
+      "itemAsListed": "The Star Desk Adding Machine (57 F 8500)",
+      "amount": 25.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 335",
+      "notes": "National mail-order price, shipping extra; read from the page image. Catalogue states regular retail price $40."
+    },
+    {
+      "id": "PR-OCC-0025",
+      "equipmentId": "EQ-OCC-0027",
+      "itemAsListed": "The Golden Gem pocket adding machine, 7 and 9 column (57 F 9801, 57 F 9814)",
+      "amount": 10.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 335",
+      "amountHigh": 16.5,
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0026",
+      "equipmentId": "EQ-OCC-0028",
+      "itemAsListed": "Todd's Protectograph Check Writer (57 F 7609, 57 F 7610)",
+      "amount": 6.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 335",
+      "amountHigh": 17.5,
+      "notes": "National mail-order price, shipping extra; read from the page image. $17.50 with automatic feed."
+    },
+    {
+      "id": "PR-OCC-0027",
+      "equipmentId": "EQ-OCC-0029",
+      "itemAsListed": "Double Beam Platform Scale, legal for trade use (486 F 2122)",
+      "amount": 14.9,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 341",
+      "notes": "National mail-order price, shipping extra; read from the page image. Single beam $12.40."
+    },
+    {
+      "id": "PR-OCC-0028",
+      "equipmentId": "EQ-OCC-0030",
+      "itemAsListed": "16-size Silverine watch, 19-Jewel Hampden Railway (545 F 4041)",
+      "amount": 30.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 312",
+      "notes": "National mail-order price, shipping extra; read from the page image. Ward's says 19-jewel five-position watches were approved on some roads."
+    },
+    {
+      "id": "PR-OCC-0029",
+      "equipmentId": "EQ-OCC-0030",
+      "itemAsListed": "16-size Silverine watch, 21-Jewel Waltham Crescent St. (545 F 4045)",
+      "amount": 36.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 312",
+      "notes": "National mail-order price, shipping extra; read from the page image. Guaranteed to pass all railroad inspections."
+    },
+    {
+      "id": "PR-OCC-0030",
+      "equipmentId": "EQ-OCC-0030",
+      "itemAsListed": "16-size yellow gold filled watch, 23-Jewel Waltham Vanguard (545 F 4054)",
+      "amount": 51.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 312",
+      "notes": "National mail-order price, shipping extra; read from the page image. Guaranteed to pass all railroad inspections."
+    },
+    {
+      "id": "PR-OCC-0031",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hay Forks, two-tine and harpoon",
+      "amount": 2.2,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 595",
+      "amountHigh": 4.2,
+      "notes": "National mail-order price, shipping extra; read from the page image. Three-tine forks to $4.20 (alfalfa); single harpoon fork $2.90."
+    },
+    {
+      "id": "PR-OCC-0032",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hand Grinder, attaches to mower or bench (487 F 329)",
+      "amount": 4.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 595",
+      "notes": "National mail-order price, shipping extra; read from the page image."
+    },
+    {
+      "id": "PR-OCC-0033",
+      "equipmentId": "EQ-OCC-0038",
+      "itemAsListed": "Campers' Reliable Carbide Lamp (60 F 8793)",
+      "amount": 2.65,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (mail order from Chicago)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-001",
+      "locator": "p. 451",
+      "notes": "National mail-order price, shipping extra; read from the page image. A camping lamp, not a miner's cap lamp; used as a price comparison only."
+    }
+  ],
+  "availabilityObservations": [
+    {
+      "id": "AV-OCC-0001",
+      "equipmentId": "EQ-OCC-0018",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "union carpenters",
+      "classification": "common",
+      "basis": "A 78-piece carpenter's set at $39.95 equals about 27 hours at the May 1927 Chicago union scale of $1.50 an hour; a working kit was within reach of a journeyman but a real outlay for an apprentice.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001",
+        "SRC-OCC-006"
+      ],
+      "notes": "Labour-time comparison only; union scales are not actual earnings."
+    },
+    {
+      "id": "AV-OCC-0002",
+      "equipmentId": "EQ-OCC-0019",
+      "region": "United States",
+      "date": "1927",
+      "population": "machinists' apprentices",
+      "classification": "specialist",
+      "basis": "Starrett's 1927 catalogue sells beginner sets explicitly to students and apprentices ($8.75), which implies apprentices were expected to buy their first measuring tools.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-002"
+      ]
+    },
+    {
+      "id": "AV-OCC-0003",
+      "equipmentId": "EQ-OCC-0030",
+      "region": "Chicago railroads",
+      "date": "1919",
+      "population": "train-service employees",
+      "classification": "restricted",
+      "basis": "Certified watches were a condition of the job for named grades; for those employees the watch was required, not optional, and subject to inspection.",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-OCC-004",
+        "SRC-OCC-005"
+      ],
+      "notes": "Classified restricted in the sense of a regulated occupational requirement; the watches themselves were sold freely."
+    },
+    {
+      "id": "AV-OCC-0004",
+      "equipmentId": "EQ-OCC-0034",
+      "region": "United States (Pullman Company, Chicago headquarters)",
+      "date": "1926",
+      "population": "Pullman porters (Black men)",
+      "classification": "common",
+      "basis": "Porters bought their own uniforms out of wages; reported average out-of-pocket costs including uniforms $33.82 a month against a $72.50 minimum wage.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-016"
+      ],
+      "notes": "Tertiary source citing a 1926 union survey."
+    },
+    {
+      "id": "AV-OCC-0005",
+      "equipmentId": "EQ-OCC-0041",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Black professional musicians",
+      "classification": "institutional",
+      "basis": "Black musicians were organised in Local 208, separate from Local 10, under AFM practice; access to union work ran through the segregated local.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-017"
+      ]
+    },
+    {
+      "id": "AV-OCC-0006",
+      "equipmentId": "EQ-OCC-0036",
+      "region": "London",
+      "date": "1910",
+      "population": "dockers",
+      "classification": "common",
+      "basis": "London dockers often owned their own hooks, bought or made when they started work.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-012"
+      ],
+      "notes": "Museum catalogue entry; the date is the start of the object's 1910-1935 range. Not evidence for Chicago."
+    },
+    {
+      "id": "AV-OCC-0007",
+      "equipmentId": "EQ-OCC-0039",
+      "region": "United States coal fields",
+      "date": "1916",
+      "population": "coal mine operators",
+      "classification": "institutional",
+      "basis": "Approved electric cap lamps were being put into use by mine operators at about 2,000 a week in November 1916.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-007"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-OCC-0001",
+      "from": "EQ-OCC-0003",
+      "to": "EQ-OCC-0001",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-OCC-003",
+        "SRC-OCC-011"
+      ]
+    },
+    {
+      "id": "REL-OCC-0002",
+      "from": "EQ-OCC-0004",
+      "to": "EQ-OCC-0001",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-011"
+      ]
+    },
+    {
+      "id": "REL-OCC-0003",
+      "from": "EQ-OCC-0001",
+      "to": "EQ-OCC-0002",
+      "toText": null,
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-OCC-009",
+        "SRC-OCC-010"
+      ]
+    },
+    {
+      "id": "REL-OCC-0004",
+      "from": "EQ-OCC-0001",
+      "to": null,
+      "toText": "Police service revolver: firearms workstream (suggested link to an ARM revolver record)",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-003"
+      ]
+    },
+    {
+      "id": "REL-OCC-0005",
+      "from": "EQ-OCC-0001",
+      "to": null,
+      "toText": "Handcuffs and restraints: security-and-investigation workstream (SEC restraints)",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0006",
+      "from": "EQ-OCC-0001",
+      "to": "EQ-CLO-0018",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-003"
+      ],
+      "note": "Police uniform as clothing."
+    },
+    {
+      "id": "REL-OCC-0007",
+      "from": "EQ-OCC-0001",
+      "to": "EQ-CLO-0017",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Chicago-style police raincoat ($7.85, Ward's 1927 p. 237); priced in the clothing file."
+    },
+    {
+      "id": "REL-OCC-0008",
+      "from": "EQ-OCC-0001",
+      "to": "EQ-PRO-0033",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Chicago police protective equipment, 1920s (protective-equipment file)."
+    },
+    {
+      "id": "REL-OCC-0009",
+      "from": "EQ-OCC-0002",
+      "to": "EQ-OCC-0045",
+      "toText": null,
+      "type": "superseded-by",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-010"
+      ],
+      "note": "Superseded as the dispatch channel from 1929-1930; boxes stayed in use for decades."
+    },
+    {
+      "id": "REL-OCC-0010",
+      "from": "EQ-OCC-0002",
+      "to": null,
+      "toText": "Chicago Department of Gas and Electricity (police signal and fire alarm systems)",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-003"
+      ]
+    },
+    {
+      "id": "REL-OCC-0011",
+      "from": "EQ-OCC-0006",
+      "to": null,
+      "toText": "Knowledge of departmental rules, report formats, ordinances and court procedure",
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-003"
+      ]
+    },
+    {
+      "id": "REL-OCC-0012",
+      "from": "EQ-OCC-0007",
+      "to": null,
+      "toText": "Camera: communications workstream (COM photography)",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0013",
+      "from": "EQ-OCC-0007",
+      "to": null,
+      "toText": "Fingerprint and evidence kits, restraints: security-and-investigation workstream (SEC forensics)",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0014",
+      "from": "EQ-OCC-0008",
+      "to": null,
+      "toText": "Press camera, film or plates and flash equipment: communications workstream (COM photography)",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0015",
+      "from": "EQ-OCC-0008",
+      "to": null,
+      "toText": "Telephone network and newsroom rewrite desk: communications workstream (COM telephone)",
+      "type": "infrastructure",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0016",
+      "from": "EQ-OCC-0009",
+      "to": null,
+      "toText": "Physician's bag and instruments: medical-and-scientific workstream (MED physician-kit)",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0017",
+      "from": "EQ-OCC-0010",
+      "to": null,
+      "toText": "Nurses' uniforms and caps as garments: clothing workstream (no CLO record yet; suggest one)",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-019"
+      ]
+    },
+    {
+      "id": "REL-OCC-0018",
+      "from": "EQ-OCC-0011",
+      "to": "EQ-OCC-0012",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ]
+    },
+    {
+      "id": "REL-OCC-0019",
+      "from": "EQ-OCC-0011",
+      "to": "EQ-OCC-0013",
+      "toText": null,
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ]
+    },
+    {
+      "id": "REL-OCC-0020",
+      "from": "EQ-OCC-0013",
+      "to": "EQ-OCC-0014",
+      "toText": null,
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-008"
+      ]
+    },
+    {
+      "id": "REL-OCC-0021",
+      "from": "EQ-OCC-0015",
+      "to": null,
+      "toText": "Electrical meters and test instruments: medical-and-scientific workstream (MED electrical-measurement)",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0022",
+      "from": "EQ-OCC-0015",
+      "to": "EQ-OCC-0017",
+      "toText": null,
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-003"
+      ],
+      "note": "City registration of electricians."
+    },
+    {
+      "id": "REL-OCC-0023",
+      "from": "EQ-OCC-0016",
+      "to": null,
+      "toText": "Lineman's body belt and fall protection: protective-equipment workstream",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0024",
+      "from": "EQ-OCC-0018",
+      "to": "EQ-OCC-0021",
+      "toText": null,
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ]
+    },
+    {
+      "id": "REL-OCC-0025",
+      "from": "EQ-OCC-0019",
+      "to": "EQ-OCC-0018",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-002"
+      ]
+    },
+    {
+      "id": "REL-OCC-0026",
+      "from": "EQ-OCC-0020",
+      "to": "EQ-OCC-0019",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-002"
+      ],
+      "note": "The apprentice set is a starter subset of machinist's measuring tools."
+    },
+    {
+      "id": "REL-OCC-0027",
+      "from": "EQ-OCC-0022",
+      "to": "EQ-OCC-0018",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ]
+    },
+    {
+      "id": "REL-OCC-0028",
+      "from": "EQ-OCC-0023",
+      "to": "EQ-OCC-0018",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ]
+    },
+    {
+      "id": "REL-OCC-0029",
+      "from": "EQ-OCC-0024",
+      "to": "EQ-OCC-0018",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ]
+    },
+    {
+      "id": "REL-OCC-0030",
+      "from": "EQ-OCC-0025",
+      "to": "EQ-OCC-0026",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-015"
+      ],
+      "note": "Time recording is part of the factory's equipment that governs the worker."
+    },
+    {
+      "id": "REL-OCC-0031",
+      "from": "EQ-OCC-0026",
+      "to": "EQ-CLO-0009",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Bib overalls and overall jacket (clothing file); see also EQ-CLO-0010 work shirt."
+    },
+    {
+      "id": "REL-OCC-0032",
+      "from": "EQ-OCC-0030",
+      "to": "EQ-OCC-0031",
+      "toText": null,
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-OCC-004",
+        "SRC-OCC-005"
+      ]
+    },
+    {
+      "id": "REL-OCC-0033",
+      "from": "EQ-OCC-0030",
+      "to": null,
+      "toText": "Ordinary pocket watches: personal-possessions workstream (PER timekeeping); suggest PER links to EQ-OCC-0030 rather than duplicating the railroad standard",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0034",
+      "from": "EQ-OCC-0032",
+      "to": null,
+      "toText": "Portable lanterns as a general lighting class: survival-and-expedition workstream (EXP lighting)",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0035",
+      "from": "EQ-OCC-0034",
+      "to": "EQ-OCC-0035",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-OCC-004",
+        "SRC-OCC-005"
+      ]
+    },
+    {
+      "id": "REL-OCC-0036",
+      "from": "EQ-OCC-0036",
+      "to": "EQ-CLO-0016",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Oiled slickers and sou'westers worn by dock and lake workers; Ward's 1927 p. 237."
+    },
+    {
+      "id": "REL-OCC-0037",
+      "from": "EQ-OCC-0038",
+      "to": "EQ-OCC-0039",
+      "toText": null,
+      "type": "superseded-by",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-007"
+      ],
+      "note": "In gassy coal mines; carbide remained in use elsewhere."
+    },
+    {
+      "id": "REL-OCC-0038",
+      "from": "EQ-OCC-0038",
+      "to": null,
+      "toText": "Calcium carbide and water",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001",
+        "SRC-OCC-013"
+      ]
+    },
+    {
+      "id": "REL-OCC-0039",
+      "from": "EQ-OCC-0039",
+      "to": null,
+      "toText": "Mine lamp-house charging racks",
+      "type": "infrastructure",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-007"
+      ]
+    },
+    {
+      "id": "REL-OCC-0040",
+      "from": "EQ-OCC-0040",
+      "to": null,
+      "toText": "Chicago Department of Gas and Electricity",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-003"
+      ]
+    },
+    {
+      "id": "REL-OCC-0041",
+      "from": "EQ-OCC-0040",
+      "to": "EQ-PRO-0032",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0042",
+      "from": "EQ-OCC-0041",
+      "to": "EQ-CLO-0033",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Dinner jacket for evening engagements; instruments belong to personal-possessions (games-and-music)."
+    },
+    {
+      "id": "REL-OCC-0043",
+      "from": "EQ-OCC-0043",
+      "to": null,
+      "toText": "Automobiles and motorist equipment: transportation workstream (TRN automobiles, motorist-equipment)",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred"
+    },
+    {
+      "id": "REL-OCC-0044",
+      "from": "EQ-OCC-0022",
+      "to": "EQ-PRO-0010",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Hard hats on construction sites (protective-equipment file)."
+    },
+    {
+      "id": "REL-OCC-0045",
+      "from": "EQ-OCC-0030",
+      "to": "EQ-CLO-0038",
+      "toText": null,
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Strap wristwatches were not the railroad standard in these rule books, which assume pocket watches with open or hunting cases."
+    },
+    {
+      "id": "REL-OCC-0046",
+      "from": "EQ-OCC-0044",
+      "to": "EQ-OCC-0034",
+      "toText": null,
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-016"
+      ],
+      "note": "Pullman service is the documented Chicago-based case of worker-paid uniforms."
+    }
+  ],
+  "characterProfiles": []
+}
