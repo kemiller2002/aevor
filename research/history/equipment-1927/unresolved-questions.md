@@ -2,12 +2,14 @@
 
 Status: 2026-12-04. Generated from the workstream register candidates (task EQT-032). The `register-candidates.md` file in each workstream directory remains the per-workstream record; this file merges and deduplicates their open questions. Historical research, not approved rules or canon.
 
+Update EQT-032b (2026-12-04): merged the register candidates of `municipal-code-1922` (EQT-050), `police-records` (EQT-051), `race-and-access` (EQT-052), the EQT-053 additions in `historical-prices` and both sections of `character-profiles` (EQT-030, EQT-054), with final source IDs from [reviews/integration-log.md](reviews/integration-log.md) and the corrections of review [EQT-056](reviews/EQT-056-review.md). New questions UQ-183 to UQ-215 are in sections 16 to 19. Statuses of existing questions were changed only where the new evidence answers part of the question; each change cites the dossier section and record or source IDs, and each fold-in carries a "Raised by" note.
+
 Each entry gives the question, why it matters for Aevor, the best lead (source or archive), the workstream that raised it with the original candidate number, a priority and a status.
 
 - **Priority 1:** blocks core rulebook, character-creation or common-scene decisions (law, policing, wages, everyday infrastructure), or content guidance.
 - **Priority 2:** affects adventures, prices or availability in a specific area.
 - **Priority 3:** detail, a single object or price, or a page-image check.
-- **Status:** `open`; `partly answered` (another workstream's research answers part; the answering record is named); `answered` (kept here so the question is not reopened).
+- **Status:** `open`; `open, narrowed` (new evidence limits the question but answers no part of it; added in EQT-032b); `partly answered` (another workstream's research answers part; the answering record is named); `answered` (kept here so the question is not reopened).
 
 Candidate numbers refer to each workstream's `register-candidates.md` ("Q" is the item number in its unresolved-questions list; personal-possessions uses its own `U-` numbers). Leads are where to look, not citations: where the raising workstream named a lead it is given; otherwise the lead is the coordinator's suggestion of an archive or record series, not a claim that the source holds the answer. Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to [registry/records/](registry/records/). Related registers: [anachronism-register.md](anachronism-register.md) and [misconceptions-register.md](misconceptions-register.md).
 
@@ -28,12 +30,16 @@ Candidate numbers refer to each workstream's `register-candidates.md` ("Q" is th
 13. [Occult and ceremonial](#13-occult-and-ceremonial): UQ-148 to UQ-162
 14. [Domestic and institutional](#14-domestic-and-institutional): UQ-163 to UQ-172
 15. [Historical prices](#15-historical-prices): UQ-173 to UQ-182
-16. [Priority 1 summary](#16-priority-1-summary)
+16. [Municipal code of 1922](#16-municipal-code-of-1922): UQ-183 to UQ-185
+17. [Police records](#17-police-records): UQ-186 to UQ-189
+18. [Race and access](#18-race-and-access): UQ-190 to UQ-200
+19. [Wages and character profiles](#19-wages-and-character-profiles): UQ-201 to UQ-215
+20. [Priority 1 summary](#20-priority-1-summary)
 
 Recurring leads. Many questions turn on the same few sources, which would answer several at once:
 
-- **Municipal Code of Chicago, 1922** (HathiTrust access was blocked from this environment): UQ-001, UQ-003, UQ-008, UQ-027, UQ-138, UQ-148.
-- **Chicago Police Department annual reports, 1926–1928**: UQ-004, UQ-005, UQ-006, UQ-076, UQ-087, UQ-142, UQ-143, UQ-147.
+- **Municipal Code of Chicago, 1922** (HathiTrust access was blocked from this environment): UQ-001, UQ-003, UQ-008, UQ-027, UQ-138, UQ-148. The municipal study (EQT-050) worked round the block through Moss's 1923 police manual, which quotes the ordinances at 1922 numbering, and the Council journals of 1919-28; the printed code page is still unseen (UQ-183, UQ-185).
+- **Chicago Police Department annual reports, 1926–1928**: UQ-004, UQ-005, UQ-006, UQ-076, UQ-087, UQ-142, UQ-143, UQ-147, UQ-187. Where the reports for 1924-29 can be read is itself open (UQ-186); the police-records study (EQT-051) used the Council journals instead.
 - **Laws of Illinois, 1923–1927 session laws**: UQ-002, UQ-033, UQ-042, UQ-148.
 - **Chicago Tribune and Chicago Daily News 1927 advertising** (Chicago Public Library microfilm; Library of Congress pages were blocked): UQ-026, UQ-035, UQ-052, UQ-117, UQ-164, and many price questions.
 - **A 1927 Sears catalogue and a Chicago-house Ward catalogue, read from page images**: UQ-014, UQ-015.
@@ -49,36 +55,36 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** were the 1914 dealer-licence and purchase-permit sections (which covered bowie knives and dirks as well as firearms), the 1905 rules (500-round household limit, fire-marshal licence for ammunition, discharge ban, minor-sales ban), s. 2454 (concealed "knife", "razor", "dagger") and s. 2460 (knuckles) carried into the Municipal Code of 1922 and enforced in 1927? Was the 1914 ordinance enforced against knife sellers, and was a sheath hunting knife ever treated as a "bowie knife"?
 - **Why it matters:** decides whether buying a pistol in Chicago needed a city permit, and whether carrying an ordinary pocketknife concealed was a city offence. Firearms calls it the most important gap in city law.
 - **Best lead:** Municipal Code of Chicago 1922; Council proceedings 1914–27; the 1919 index (SRC-ARM-012).
-- **Raised by:** firearms Q1 and Q15; edged-weapons Q1 and Q16 (review EQT-041, R2-03).
+- **Raised by:** firearms Q1 and Q15; edged-weapons Q1 and Q16 (review EQT-041, R2-03).; municipal-code-1922 UQ-new-5 and UQ-new-6 folded in (EQT-032b).
 - **Priority:** 1
-- **Status:** open.
+- **Status:** partly answered by municipal-code-1922 (README §2.1-2.3, §9): the 1914 dealer-licence and purchase-permit ordinance survived into the 1922 code as ss. 1255-1264 ($100 dealer fee, $2 permit), the concealed-carry ban s. 1248 names "knife, razor or dagger" (outright, $200 for each offense, s. 1253), possession or sale of knuckles is banned (s. 1254), and discharge and minor-sales bans are ss. 1226-1228; no amendment was found to 1928, so all are `strongly-inferred` for 1927 (EQ-SEC-0055, EQ-SEC-0056, EQ-ARM-0001; SRC-SEC-008, SRC-ARM-029, SRC-ARM-014). Review EQT-056 (R3-03) found the s. 1255 definition legible: "any pistol, revolver, derringer, bowie-knife, dirk, or other dangerous weapon of like character which can be concealed on the person", so bowie knives and dirks needed a licensed dealer and a permit. Still open: enforcement in 1927 (UQ-184); whether an ordinary sheath knife counted as a weapon "of like character"; whether any household ammunition limit (the 1905 code's 500 rounds) survived, since the 1922 fire-prevention and 1925 black-powder amendments as read concern licensed keeping (SRC-ARM-032, SRC-ARM-033); the printed 1922 page (UQ-185).
 
 ### UQ-002 Concealed-carry permits in Illinois after the 1925 act
 
 - **Question:** what did s. 4 of the 1925 Illinois act exempt (officers, employments)? How did justices' "gun toting" permits operate after the 1919 written licence was repealed? Was the licence described in Moss's 1923 police manual (chief police officers issuing on sworn application) still issued in 1927, and if so under what authority, at what fee, and how many in Chicago? Could private detectives carry under it?
 - **Why it matters:** decides whether any character can lawfully carry a concealed pistol in 1927 Chicago. The workstreams conflict: EQ-SEC-0037 presents the licence without reference to the 1925 repeal; the firearms dossier and edged-weapons say the 1925 act replaced it with exemptions (see ANA-024).
 - **Best lead:** Laws of Illinois 1925, p. 339 (full text, not as quoted in *Borgeson*); Laws 1919, p. 431; Illinois Crime Survey, Landesco chapter (SRC-ARM-008); Chicago Police annual reports for licence counts.
-- **Raised by:** firearms Q2; security-and-investigation Q11; EQ-SEC-0036 (detectives).
+- **Raised by:** firearms Q2; security-and-investigation Q11; EQ-SEC-0036 (detectives).; municipal-code-1922 UQ-new-3 (EQT-032b).
 - **Priority:** 1
-- **Status:** partly answered and contested. Enactment answered in part by the firearms dossier (`firearms/law-and-regulation.md`: 1919 act required a written licence; 1925 act repealed it); the officer exemption in s. 4 is recorded by edged-weapons (EQ-EDG-0033, SRC-EDG-040). Permit practice after July 1925 open.
+- **Status:** partly answered and contested. Enactment answered in part by the firearms dossier (`firearms/law-and-regulation.md`: 1919 act required a written licence; 1925 act repealed it); the officer exemption in s. 4 is recorded by edged-weapons (EQ-EDG-0033, SRC-EDG-040). EQ-SEC-0037 now records the repeal (EQT-055). City side (municipal-code-1922 README §2.1): s. 1248 excused persons licensed under a state act and sworn peace officers, was not amended to 1928, and so in 1927 pointed to a repealed act; no city carry permit was found (SRC-SEC-008, SRC-ARM-014); the city's legislative report notes Senate Bill 348 (1925) as revising the carrying law (SRC-ARM-034). Still open: permit practice after July 1925, and how police and courts read the s. 1248 excuse.
 
 ### UQ-003 Licensing of private drivers and chauffeurs in Chicago
 
 - **Question:** did Chicago require private (unpaid) drivers to hold a city operator's licence in 1927, or only drivers for hire? Was the paid driver's licence issued by the state (an Illinois chauffeur's licence, EQ-OCC-0043), by the city (EQ-TRN-0052), or both? What were the fees, badges and display rules?
 - **Why it matters:** traffic stops, forged papers and hired drivers. The workstreams differ: transportation says anyone could drive a car they could get; communications records an 1899 city operator's licence (EQ-COM-0072) without knowing whom it covered.
 - **Best lead:** Illinois motor vehicle law in force in 1927 and the Illinois Blue Book (transportation's lead, from background knowledge); Municipal Code of Chicago 1922; *Chicago v. Kluever* (SRC-TRN-044); Illinois Wheel Books chauffeurs' licence lists (SRC-OCC-018, catalog record only). FHWA table DL-230 footnotes chauffeur laws for some states but not Illinois, which does not settle whether Illinois had one.
-- **Raised by:** communications Q16 (first part); transportation Q2 (review EQT-041, R2-17); occupational-equipment Q6 (chauffeurs).
+- **Raised by:** communications Q16 (first part); transportation Q2 (review EQT-041, R2-17); occupational-equipment Q6 (chauffeurs).; municipal-code-1922 (README §3.1; AN-1) (EQT-032b).
 - **Priority:** 1
-- **Status:** partly answered. The statewide driver's licence date (1939) is answered by EQ-TRN-0051 (SRC-TRN-037); see UQ-099.
+- **Status:** partly answered; the paid-driver parts are answered. Municipal-code-1922 (README §3.1): the city licensed drivers for hire (1922 code s. 3921; minimum age 18 from 9 December 1925; "Public Motor Operator's license", $3), verified for 1927 (SRC-SEC-032, SRC-TRN-044); the state licensed paid chauffeurs (Motor Vehicle Act ss. 27-29: examination, photograph, two references, $5 fee, metal badge worn on the clothing), `strongly-inferred` for 1927 from the 1919 text (SRC-TRN-048, SRC-OCC-025, EQ-OCC-0043). No licence for private drivers was found at either level (`strongly-inferred` from absence in the journals, indexes and court reports searched); the 1899 city licence (EQ-COM-0072) was probably not in force. Open: the printed 1922 code chapters (UQ-183) and any 1920-27 amendments of the state act.
 
 ### UQ-004 Chicago patrolmen's uniforms and revolvers: who paid?
 
 - **Question:** who paid for a Chicago patrolman's uniform and revolver in 1927? What sidearm did the department issue or require? Was Ward's "Chicago Style Police Coat" the department pattern?
 - **Why it matters:** police appearance, police corruption and money, and what a policeman carries.
 - **Best lead:** Chicago Police Department rule book and annual reports, 1927; Ward catalogue (EQ-CLO-0017, EQ-CLO-0018).
-- **Raised by:** clothing Q3; occupational-equipment Q1; firearms Q5 (part).
+- **Raised by:** clothing Q3; occupational-equipment Q1; firearms Q5 (part).; character-profiles (EQT-030) Q2, police part (EQT-032b).
 - **Priority:** 1
-- **Status:** open.
+- **Status:** open, narrowed. Police-records (README §3.4, §4): the city's 1927 and 1928 police appropriations contain no uniform, revolver, star or club line, while cartridges for target practice were city-paid ($6,000 a year) (SRC-OCC-027 pp. 5426-5430; SRC-SEC-036 pp. 1934-1937); Moss's rules require "complete uniform" and a revolver kept in good condition without naming a model or payer (SRC-SEC-008 pp. 236-237, 255-258); stars, hat numbers and clubs were issued at swearing-in in 1919 (SRC-OCC-011). This is consistent with officers buying uniforms and revolvers (`weakly-inferred`) but does not show it. The police-records candidate proposed `partly answered`; its own README §4 says "not answered", and no part of the question (who paid, which sidearm, the Ward coat) is answered.
 
 ### UQ-005 Police department holdings: long guns, armour, gas equipment, restraints
 
@@ -87,7 +93,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Chicago Police Department annual reports; City Council proceedings; Cook County jail records.
 - **Raised by:** firearms Q5 (part); protective-equipment Q2; security-and-investigation Q3.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered by police-records (README §3.4; EQ-ARM-0027, EQ-ARM-0028, EQ-PRO-0033): the 33 Cadillac squad cars of 1926 carried "shotguns, tear gas bombs" (SRC-OCC-027 p. 4550) and the 1926-27 squad cars had gun racks; the Council authorised five Thompsons in November 1927 (SRC-SEC-036 pp. 1245, 1404; ANA-089). No body armour or shields appear in the 1927-28 budgets (absence, not proof). Open: total holdings of shotguns and any Thompsons held by other routes; restraints and the Cook County jail.
 
 ### UQ-006 The 1927 Chicago police star and detectives' identification
 
@@ -96,7 +102,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Chicago History Museum or other museum records of stars; the 1927 rule book.
 - **Raised by:** occupational-equipment Q2; security-and-investigation Q2.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open. The police-records study (EQT-051) found nothing on star design or detectives' cards in the Council journals.
 
 ### UQ-007 Army and Navy surplus in Chicago
 
@@ -112,9 +118,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** what were Chicago's pawnbroker ordinance, licence fee, interest rate and holding period in 1927, and how did pawnshops and Maxwell Street handle clothing, watches, instruments and jewellery?
 - **Why it matters:** pawning is how characters raise cash and how stolen goods move; the junk ordinance (MIS-028) is documented but pawnbroking is not.
 - **Best lead:** Municipal Code of Chicago 1922; Chicago newspapers; Maxwell Street histories.
-- **Raised by:** personal-possessions U-13; historical-prices Q7 (pawnbroker part); clothing Q11.
+- **Raised by:** personal-possessions U-13; historical-prices Q7 (pawnbroker part); clothing Q11.; municipal-code-1922 (README §6) (EQT-032b).
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered by municipal-code-1922 (README §6): pawnbrokers ss. 2904-2922 (licence $600 a year, $1,000 bond, at most 3 per cent a month posted, record book and pledger's memorandum, daily police report, 24-hour hold after the report, one year after default, 30 days for goods bought second-hand, no window display of pistols or knives, no pledges from minors, known thieves or intoxicated persons), `strongly-inferred` for 1927 (SRC-SEC-008; EQ-PER-0058); second-hand dealers ss. 3497-3502. Open: trade practice in pawnshops and Maxwell Street, and the second-hand clothing trade.
 
 ### UQ-009 Passport fee and process in 1927
 
@@ -157,9 +163,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** what union cards, dues books, lodge cards and other identity papers did Chicagoans carry in 1927? How did the closed shop work in Chicago music?
 - **Why it matters:** with no driver's or state licences (ANA-034, ANA-047), these cards are what identity rests on.
 - **Best lead:** Chicago labour archives; lodge collections; museum ephemera.
-- **Raised by:** communications Q17; personal-possessions U-06; occupational-equipment Q12.
+- **Raised by:** communications Q17; personal-possessions U-06; occupational-equipment Q12.; race-and-access (EQT-052) (EQT-032b).
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered by race-and-access (README §10): the Chinese certificate of residence with photograph (EQ-COM-0075; SRC-COM-036, 1917 compilation, `strongly-inferred` for 1927); naturalization papers and their link to firearm purchase (EQ-COM-0071, AV-ARM-0018); the separate musicians' local's card (EQ-OCC-0041; SRC-DOM-005 p. 418); lodge and benefit-society papers of Black fraternal orders (SRC-DOM-005 pp. 141-142); insurance receipt books and bank passbooks (EQ-PER-0059, EQ-PER-0060). Open: the physical form of union and lodge cards in 1927 (EQ-PER-0046 stays `unverified`), and the closed shop in music beyond the two locals (UQ-203).
 
 ### UQ-014 A 1927 Sears catalogue and a Chicago-house or fall 1927 Ward catalogue
 
@@ -215,7 +221,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Women's Bureau bulletins (Bulletin 70 lists the 1924 Illinois study but gives no Illinois earnings); SRC-PER-007, SRC-PER-008; help-wanted columns.
 - **Raised by:** clothing Q2; historical-prices Q6.
 - **Priority:** 1
-- **Status:** partly answered by historical-prices: bindery women's scales were about half of bookbinders'; city janitresses were appropriated $1,440 against $1,620–$1,740 for janitors (SRC-ECO-001, SRC-ECO-007).
+- **Status:** partly answered by historical-prices: bindery women's scales (56.8 to 60.2 cents an hour) were under three-fifths of bookbinders' (100.0 to 115.9 cents); city janitresses were appropriated $1,440 against $1,620–$1,740 for janitors (SRC-ECO-001, SRC-ECO-007). One more data point from EQT-053 (historical-economics.md §2.11.8): in 1930 Chicago Black household workers' median was about $17 a week against $19.50 for white workers (SRC-CHP-004, later evidence). Black women's 1927 earnings in Illinois remain open.
 
 ### UQ-019 Renting evening clothes and other goods
 
@@ -258,9 +264,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** how did race and ethnicity shape access to transport services (Pullman porters, hire cars, rentals) and to protective equipment and safety instruction? (More specific questions are UQ-030, UQ-031, UQ-061, UQ-062, UQ-115, UQ-136, UQ-153, UQ-154, UQ-155, UQ-170 and UQ-172.)
 - **Why it matters:** the program must record discrimination plainly, from sources, and distinguish law from practice (methodology section 8). Several workstreams said they had not examined it.
 - **Best lead:** *The Negro in Chicago* (SRC-DOM-005, already used by domestic-and-institutional); *Chicago Defender* and *Chicago Whip*; Pullman porters' union records (source of SRC-OCC-016's survey).
-- **Raised by:** transportation Q14; protective-equipment Q14 (race part).
+- **Raised by:** transportation Q14; protective-equipment Q14 (race part).; race-and-access (EQT-052) (EQT-032b).
 - **Priority:** 1
-- **Status:** open.
+- **Status:** partly answered by race-and-access (README §§3-10): the Illinois Civil Rights Act and its evasion (SRC-DOM-005 pp. 232-235, 310-323); open city transit and segregated intercity buses (SRC-DOM-005 pp. 298-301; SRC-TRN-050; EQ-TRN-0056); store service and employment (pp. 320, 391-392); credit, loans and insurance (pp. 126-127, 214-229; SRC-CER-019, later); work-linked equipment through unions (p. 420); identification practice at police stations (pp. 335-336); citizenship-based limits (EQ-ARM-0001, EQ-COM-0075). Pullman porters: Black porters and white conductors by company custom, and the Brotherhood's 1927 petition (SRC-DOM-005 pp. 390-391; SRC-TRN-050, SRC-OCC-031). Open, with new specific questions: taxi refusals (UQ-191), car rental, protective-equipment instruction by language and race (UQ-061), 1927 hotel and restaurant cases (UQ-190), and UQ-192 to UQ-199.
 
 ### UQ-024 Cash registers, shop fittings and office machines
 
@@ -296,9 +302,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** did Chicago ordinances restrict civilians from wearing police-pattern clothing in 1927?
 - **Why it matters:** impersonation and disguise.
 - **Best lead:** Municipal Code of Chicago 1922.
-- **Raised by:** clothing Q4.
+- **Raised by:** clothing Q4.; municipal-code-1922 MC-6 (EQT-032b).
 - **Priority:** 3
-- **Status:** partly answered: occupational-equipment records that s. 3118 (1923 text) penalised wearing or using a badge or star similar to the police star (EQ-OCC-0003, SRC-OCC-003). Clothing is not addressed.
+- **Status:** answered by municipal-code-1922 (README §7): s. 3118 barred falsely pretending to be a policeman, wearing "in public the uniform adopted as the police uniform", and wearing or using the police badge or star "or any similar in appearance" ($10-100); no amendment found 1923-28, so `strongly-inferred` for 1927 (SRC-SEC-008 p. 156; EQ-SEC-0035). The look-alike clause is attached to the badge or star; whether a merely similar coat (such as Ward's "Chicago Style Police Coat", EQ-CLO-0017) was treated as the uniform is not documented.
 
 ### UQ-028 Laundry, pressing and shoe repair
 
@@ -323,9 +329,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** what Black-owned beauty and hair-care businesses operated in Chicago in 1927, and how did they advertise (EQ-CLO-0040)?
 - **Why it matters:** appearance, commerce and Bronzeville life.
 - **Best lead:** *Chicago Whip* and *Chicago Defender*.
-- **Raised by:** clothing Q9.
+- **Raised by:** clothing Q9.; race-and-access RAA-Q11 folded in (EQT-032b).
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered by race-and-access (README §4.4, §11): the Chicago branch of Poro College and its tea room at 4415 South Parkway (1927; SRC-CLO-016); Walker agents' clubs in the 1927 *Defender* (SRC-CLO-017); 108 hairdressing parlours and 10 toilet-article firms in 1920 (SRC-DOM-005 p. 141); Overton's toilet goods (SRC-CER-016); advertising forms and prices (SRC-CLO-015, SRC-CLO-016; EQ-CLO-0053, EQ-OCC-0048). Open: where in Chicago Madam C. J. Walker products and training were available in 1927, and at what price (leads: *Defender* city edition advertising; Walker company records, Indiana Historical Society).
 
 ### UQ-031 Dress and shops of Chicago's immigrant communities
 
@@ -334,7 +340,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** foreign-language press; community museums; settlement-house records.
 - **Raised by:** clothing Q10.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered for Mexican shops only by race-and-access (README §12): Mexican-owned restaurants, groceries, bakeries, a barber, shoemaker, tailor, printer, photographer and music shop near Hull-House, and a Spanish bank department from October 1927 (SRC-PER-017, 1928 extracts, later; EQ-PER-0061). Dress, and the other communities, remain open.
 
 ### UQ-032 Bathing-suit rules on Chicago beaches
 
@@ -354,16 +360,16 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Illinois session laws 1925–31.
 - **Raised by:** firearms Q3.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open, narrowed. The 1927-28 Council index records a passed order asking for "enactment of legislation to prohibit the unauthorized possession of machine guns" (municipal-code-1922 README §2.1; SRC-ARM-015, p. 36), which suggests no state law was yet in force (inference).
 
 ### UQ-034 Alderman Toman's 1926 orders on firearm advertising and silencers
 
 - **Question:** did Alderman Toman's November 1926 order on firearm advertising produce an ordinance? What happened to the silencer order?
 - **Why it matters:** city regulation of gun advertising in 1927.
 - **Best lead:** Chicago City Council proceedings 1926–27.
-- **Raised by:** firearms Q4.
+- **Raised by:** firearms Q4.; municipal-code-1922 (README §9) (EQT-032b).
 - **Priority:** 3
-- **Status:** open.
+- **Status:** partly answered by municipal-code-1922 (README §2.1, §9): the journal and index entries show Toman's 3 November 1926 orders asking for state legislation; no city ordinance on firearm advertising or silencers was found to 1928 (absence in a full-text search; SRC-ARM-014, SRC-ARM-015). The existing s. 1261 already banned window display of pistols and signs advertising them (MIS-123). What became of the request at the state level is open.
 
 ### UQ-035 Chicago retail prices for revolvers and ammunition
 
@@ -464,7 +470,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Chicago Police rule book; Crime Survey.
 - **Raised by:** edged-weapons Q5.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open. City side only (municipal-code-1922 README §9): s. 1252 excepted officers from ss. 1248-1251, and the code names "blackjack" only in s. 3939 (drivers for hire); this does not settle the state act. The police-records study found nothing on blackjacks.
 
 ### UQ-046 Sword canes in retail and in court
 
@@ -610,7 +616,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** NSC and Illinois Department of Labor publications; employer safety programmes.
 - **Raised by:** protective-equipment Q14 (language part).
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open. Race-and-access (README §8) found only a related point: desk sergeants often recorded foreigners' nationality wrongly (SRC-DOM-005 p. 329).
 
 ## 6. Survival and expedition
 
@@ -621,7 +627,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** state park and tourist-camp records; *Chicago Defender* travel reporting.
 - **Raised by:** survival-and-expedition Q10.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open. Not reached by race-and-access; the nearest 1927 finding is exclusion on intercity buses (SRC-TRN-050; MIS-139).
 
 ### UQ-063 First Coleman camp stove
 
@@ -740,7 +746,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** —
 - **Raised by:** occupational-equipment Q4.
 - **Priority:** 1
-- **Status:** answered by security-and-investigation, EQ-SEC-0036: no state licence until 1937; Chicago's 1915 ordinance void (*O'Brien*); city licensing power from 1919; agencies issued their own cards and badges. The terms of the 1922 city ordinance remain open (UQ-138). See ANA-034.
+- **Status:** answered by security-and-investigation, EQ-SEC-0036: no state licence until 1937; Chicago's 1915 ordinance void (*O'Brien*); city licensing power from 1919; agencies issued their own cards and badges. Municipal-code-1922 added the city licence terms (ordinance of 10 March 1920: fees $25, $125 or $250, bonds $500 or $1,000, citizenship and experience requirements; rewritten 31 March 1926; SRC-SEC-030, SRC-SEC-032) and found that the city photo card of 1924 never took effect (SRC-SEC-031). The 1922 printed wording remains UQ-138. See ANA-034, ANA-087.
 
 ### UQ-076 Police call boxes in 1927
 
@@ -749,7 +755,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Department of Gas and Electricity reports; police annual reports.
 - **Raised by:** occupational-equipment Q3.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open, narrowed. Police-records (README §3.5): 55 combined fire-alarm and police telegraph boxes were added in 1926 and 60 to 75 more proposed (SRC-OCC-027 about p. 4559); 125 patrolmen were detailed as station operators in 1927 (pp. 5428-5429); stations were linked by teletype in 1926-27 (EQ-COM-0074). None of this gives the number in service, the duty-call interval or citizens' keys; the candidate's proposed `partly answered` was not adopted.
 
 ### UQ-077 Press credentials and press cameras
 
@@ -819,9 +825,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** were hotel and domestic staff uniforms supplied by employers or bought by workers (EQ-OCC-0044)?
 - **Why it matters:** compare Pullman porters (MIS-067).
 - **Best lead:** *Hotel Monthly*; union records.
-- **Raised by:** occupational-equipment Q13.
+- **Raised by:** occupational-equipment Q13.; historical-prices (EQT-053); character-profiles (EQT-030) Q2, hotel and railway part (EQT-032b).
 - **Priority:** 3
-- **Status:** open.
+- **Status:** partly answered for domestic staff only by historical-prices (EQT-053; historical-economics.md §2.11.8): in 1930 Chicago, resident household employees had room and board and "frequently her uniforms and laundry" (SRC-CHP-004, later evidence). Hotels, and railway uniforms other than Pullman porters' (MIS-067), remain open.
 
 ### UQ-085 Occupations not yet covered
 
@@ -848,7 +854,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** 1927 rule book; Moss' manual (1923) as the nearest edition read.
 - **Raised by:** occupational-equipment Q2 (equipment part).
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered from the nearest edition by police-records (README §4): Moss's 1923 rules require members on duty to appear "in complete uniform except those assigned to detective duty", to wear "the prescribed uniform in the prescribed manner; their equipment always ready for use", to keep the revolver in good condition, and to give name and star number on request (SRC-SEC-008 pp. 236-237, 255-258). The official 1927 rule book was not found.
 
 ## 8. Communications
 
@@ -958,7 +964,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** —
 - **Raised by:** communications Q16 (second part).
 - **Priority:** 1
-- **Status:** answered by transportation, EQ-TRN-0051: law 1939, examinations 1953 (FHWA table DL-230, SRC-TRN-037, full text read). City licensing remains open (UQ-003).
+- **Status:** answered by transportation, EQ-TRN-0051: law 1939, examinations 1953 (FHWA table DL-230, SRC-TRN-037, full text read). City and chauffeur licensing is now partly answered (UQ-003).
 
 ### UQ-100 Newspaper street prices
 
@@ -1005,7 +1011,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** hospital reports; city directories; newspaper advertising.
 - **Raised by:** medical-and-scientific Q4.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered for the police side by police-records (README §2, §8): the 1927 budget has a Police Ambulance Division of a chief surgeon and 18 police surgeons (SRC-OCC-027 p. 5429), and patrol wagons carried people, including juveniles (SRC-SEC-001 p. 680; EQ-MED-0025, EQ-TRN-0055). Ambulance numbers, other providers and fees remain open.
 
 ### UQ-105 ECG and X-ray installations
 
@@ -1102,9 +1108,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** what barriers did women, Black, Chinese American and immigrant physicians in Chicago face in equipment, credit and hospital privileges?
 - **Why it matters:** needed before scenes with recurring character RC-05 rely on it.
 - **Best lead:** Provident Hospital records; medical society records; *Chicago Defender*.
-- **Raised by:** medical-and-scientific Q14.
+- **Raised by:** medical-and-scientific Q14.; race-and-access (EQT-052) (EQT-032b).
 - **Priority:** 1
-- **Status:** open.
+- **Status:** open, narrowed. Race-and-access (README §11, §13) found Provident Hospital as a Black-staffed hospital with its own nurse training (1,421 patients in 1919; SRC-DOM-005 pp. 148-149) and a 1938 refusal of a club elevator to two Black physicians (SRC-CER-019 p. 552, later). These are context; neither addresses hospital privileges, credit or equipment, and nothing was found on Chinese American, immigrant or women physicians. The candidate's proposed `partly answered` was not adopted.
 
 ## 10. Transportation
 
@@ -1113,9 +1119,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** what were Illinois motor-vehicle registration fees in 1927 (by horsepower or weight), and what colours were the plates?
 - **Why it matters:** the car's papers are what a stop checks (ANA-047).
 - **Best lead:** Illinois Secretary of State reports.
-- **Raised by:** transportation Q1.
+- **Raised by:** transportation Q1.; municipal-code-1922 UQ-new-8 (city tag) folded in (EQT-032b).
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open. Municipal-code-1922 (README §3.2): Chicago cars carried both the state plate and a Chicago city tag (wheel tax under state act s. 26; `strongly-inferred`; EQ-TRN-0053), but the tag's form and fee were not read (lead: Council journal or city clerk's reports; Chicagology, SRC-COM-017).
 
 ### UQ-117 Chicago taxicab fares
 
@@ -1124,7 +1130,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Municipal Code; newspaper advertising.
 - **Raised by:** transportation Q3.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open. Municipal-code-1922 (README §3.4) confirms a licensed taximeter regime in 1927 (ss. 3958, 3963, amended 1924 and 1926) but did not read the fares.
 
 ### UQ-118 Hertz Driv-Ur-Self rates
 
@@ -1176,9 +1182,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** what were 1927 list prices for Indian, Excelsior and Henderson motorcycles and for Schwinn bicycles?
 - **Why it matters:** cheaper private transport.
 - **Best lead:** manufacturers' catalogues; trade press.
-- **Raised by:** transportation Q10.
+- **Raised by:** transportation Q10.; police-records UQ-NEW-5 folded in (EQT-032b).
 - **Priority:** 3
-- **Status:** open.
+- **Status:** partly answered for one institutional price by police-records (README §3.2): on 30 November 1927 the Council authorised 114 Excelsior motorcycles with sidecars at $489.25 each, amended on 14 December to $449.25 (OCR gives both; page images not checked) (SRC-SEC-036 pp. 1471, 1505; EQ-TRN-0011, EQ-TRN-0012). This is a city contract price, not a list price, and the order names the company, not the model. Open: list prices; which Excelsior model and which price is right (leads: page images of Journal vol. 104 pp. 1471 and 1505; the Excelsior company's 1927-28 catalogue).
 
 ### UQ-124 Garage, parking and repair costs
 
@@ -1315,9 +1321,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** what were the text, fee and bond of the "Detective agencies" section of the 1922 Chicago Municipal Code (HathiTrust blocked) (EQ-SEC-0036)?
 - **Why it matters:** the only licence a 1927 private detective might hold (ANA-034).
 - **Best lead:** Municipal Code of Chicago 1922.
-- **Raised by:** security-and-investigation Q1.
+- **Raised by:** security-and-investigation Q1.; municipal-code-1922 UQ-new-1 folded in (EQT-032b).
 - **Priority:** 1
-- **Status:** open.
+- **Status:** partly answered by municipal-code-1922 (README §5): the ordinance of 10 March 1920 (full text read; SRC-SEC-030) licensed private detectives ($25, bond $500) and agencies ($125 for six or fewer operatives, $250 for more; bond $1,000) through the Mayor after a police investigation; it became chapter XXIII of the 1922 code (p. 319; SRC-SEC-023); the ordinance of 31 March 1926 (SRC-SEC-032) made s. 1034 a strike-duty rule and repealed ss. 1042, 1043 and 1045. Open: the printed 1922 wording, and the amendment of 7 April 1920 (Journal p. 2521, not read), which could have changed the terms (leads: HathiTrust hvd.hl33l4).
 
 ### UQ-139 Alarm and central-station companies
 
@@ -1353,7 +1359,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Chicago Police annual reports; Bureau of Investigation records.
 - **Raised by:** security-and-investigation Q7.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered by police-records (README §3.7): the 1927 Identification Division appropriation has five posts (chief identification inspector, two assistants, a photographer-and-identification inspector, an assistant photographer and a stenographer) (SRC-OCC-027 p. 5428; EQ-SEC-0025). Patrolmen detailed to identification work are not visible in the budget; card exchange with Washington is open.
 
 ### UQ-143 End of Bertillon measurement by Chicago police
 
@@ -1362,7 +1368,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** police annual reports.
 - **Raised by:** security-and-investigation Q8.
 - **Priority:** 3
-- **Status:** open.
+- **Status:** open. The 1927 budget does not mention Bertillon measurement (police-records README §3.7).
 
 ### UQ-144 The Illinois notary statute
 
@@ -1396,9 +1402,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** did any Chicago police or coroner's firearms examiner exist in 1927 (EQ-SEC-0032)?
 - **Why it matters:** ballistics in investigations (ANA-032).
 - **Best lead:** coroner's records; Crime Survey; police annual reports.
-- **Raised by:** security-and-investigation Q14.
+- **Raised by:** security-and-investigation Q14.; police-records UQ-NEW-6 (the 1928 criminologist) folded in (EQT-032b).
 - **Priority:** 2
-- **Status:** partly answered within the workstream: the coroner was criticised for "careless identification of the bullet"; a dedicated laboratory came only in 1929 (EQ-SEC-0032, EQ-SEC-0034).
+- **Status:** partly answered: the coroner was criticised for "careless identification of the bullet"; a dedicated laboratory came only in 1929 (EQ-SEC-0032, EQ-SEC-0034). Police-records (README §3.8) adds that no laboratory or examiner post appears in the 1927 or 1928 police appropriations (SRC-OCC-027, SRC-SEC-036), that the ordinance of 3 January 1928 created an office of "criminologist" (SRC-SEC-036 pp. 1696-1697), and confirms the laboratory dates (SRC-SEC-016). Open: whether any examiner existed in 1927; who held the criminologist office and what it did before 1929 (leads: 1928 appropriation detail, Journal vol. 104 about pp. 1934-1937; Chicago newspapers, January 1928).
 
 ## 13. Occult and ceremonial
 
@@ -1407,9 +1413,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** did the General Assembly pass the enabling act Chicago requested in February 1913, and what law against paid fortune telling, mediumship and astrology applied in Chicago in 1927?
 - **Why it matters:** whether mediums and fortune tellers worked lawfully.
 - **Best lead:** Illinois session laws 1913–27; Municipal Code of Chicago 1922 (SRC-CER-033 to SRC-CER-035).
-- **Raised by:** occult-and-ceremonial Q1.
+- **Raised by:** occult-and-ceremonial Q1.; municipal-code-1922 (README §4) (EQT-032b).
 - **Priority:** 1
-- **Status:** open.
+- **Status:** open, narrowed. Municipal-code-1922 (README §4): no city fortune-telling provision or enabling power was found, 1918-28 (the May 1923 restatement of city powers has no such clause, SRC-SEC-033; the 1911 section had been ruled beyond the city's power in 1912, SRC-CER-033). A weak inference is that there was no valid city ordinance. The state session laws were not searched; whether the 1922 code still printed a section is UQ-183.
 
 ### UQ-149 De Laurence, Scott & Co. in 1927
 
@@ -1472,7 +1478,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** the Temple's own publications; *Chicago Defender*.
 - **Raised by:** occult-and-ceremonial Q8.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open. Not researched by race-and-access (README §10).
 
 ### UQ-156 Valmor's 1927 product line
 
@@ -1609,7 +1615,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** the full Houghteling study; settlement-house surveys.
 - **Raised by:** domestic-and-institutional Q11.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open. Not reached by race-and-access (README §12).
 
 ### UQ-171 Sears Modern Homes 1927 plumbing and heating pages
 
@@ -1625,9 +1631,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** what did the Chicago Real Estate Board's 1927 covenant campaign involve?
 - **Why it matters:** MIS-119; housing and the colour line must be stated from evidence.
 - **Best lead:** Encyclopedia of Chicago entry (unavailable, HTTP 503); primary Real Estate Board material (SRC-DOM-028 is a lead).
-- **Raised by:** domestic-and-institutional Q15.
+- **Raised by:** domestic-and-institutional Q15.; race-and-access (EQT-052) (EQT-032b).
 - **Priority:** 2
-- **Status:** open.
+- **Status:** open, narrowed. Race-and-access (README §5): no primary text of a 1927 Chicago campaign was found; the 1922 Commission report treats bombings and associations, not covenants (SRC-DOM-005); Drake and Cayton date covenant dominance from about 1925 (SRC-CER-019 p. 179, later); a search of the 53 1927 *Defender* national-edition issues found covenant reports from Washington and Denver but no Chicago campaign (SRC-TRN-050, SRC-CER-016, SRC-OCC-031, SRC-CLO-017). The covenant-coverage figure is UQ-198.
 
 ## 15. Historical prices
 
@@ -1654,9 +1660,9 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Question:** what did physicians, lawyers and professors earn?
 - **Why it matters:** professional investigator characters.
 - **Best lead:** Leven, *Incomes of Physicians* (1932); AAUP or Office of Education salary studies; University of Chicago salary records.
-- **Raised by:** historical-prices Q3.
+- **Raised by:** historical-prices Q3.; historical-prices (EQT-053) Q7 (University of Chicago salaries) folded in; character-profiles (EQT-030) Q1 (EQT-032b).
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered by historical-prices (EQT-053; historical-economics.md §2.11.2): national college salaries by rank for 1926-27 (professors $3,798 overall, $4,620 at men's and coeducational institutions of over 1,000 students; SRC-ECO-027 pp. 134-136); physicians' 1929 incomes (mean about $5,300, median $3,827; SRC-CHP-002). Open: lawyers; Chicago figures, including the University of Chicago's 1927 salaries (leads: the president's reports and annual register; Boothe 1932, SRC-ECO-046, search-result only).
 
 ### UQ-176 Private-duty nurses' fees
 
@@ -1671,10 +1677,10 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 
 - **Question:** what were domestic servants' wage rates in 1927 Chicago?
 - **Why it matters:** households that employ help, and servant characters.
-- **Best lead:** Tribune and Defender help-wanted columns.
-- **Raised by:** historical-prices Q5.
+- **Best lead:** Tribune and Defender help-wanted columns; Ethel M. Smith, "America's Domestic Servant Shortage", *Current History*, May 1927 (cited by SRC-CHP-004, not read); the Chicago YWCA's household-employee study begun in 1927.
+- **Raised by:** historical-prices Q5.; character-profiles (EQT-054) Q5 folded in (EQT-032b).
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered for 1930 only by historical-prices (EQT-053; historical-economics.md §2.11.8): Chicago medians about $19.50 a week (white) and $17 (Black), with bands by residence and branch (SRC-CHP-004 pp. 39-43, later evidence). A 1927 figure, between the Urban League figures of about 1920 and the 1930 study, remains open.
 
 ### UQ-178 Illinois small-loan law
 
@@ -1721,21 +1727,336 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Priority:** 3
 - **Status:** open.
 
-## 16. Priority 1 summary
+## 16. Municipal code of 1922
+
+Questions from the municipal-code study (EQT-050, [municipal-code-1922/README.md](municipal-code-1922/README.md)). UQ-new-1, -3, -5, -6 and -8 were folded into UQ-138, UQ-002, UQ-001 and UQ-116.
+
+### UQ-183 Masks, fortune-telling and private-driver sections of the printed 1922 code
+
+- **Question:** Did the printed 1922 Municipal Code still contain a fortune-telling section (1911 s. 1988), a mask section, or a licence for private drivers? None was found in Moss's 1923 manual or the 1919-28 journals.
+- **Why it matters:** Disguise scenes, mediums' legal position (UQ-148) and the private-driver answer in UQ-003 rest on absence until the code's chapter list is seen.
+- **Best lead:** The 1922 code's chapter list and index (HathiTrust hvd.hl33l4 or inu.30000107803946; Google Books GuskAAAAYAAJ, readable only to "G"; SRC-SEC-023).
+- **Raised by:** municipal-code-1922 UQ-new-2.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-184 Pistol purchase permits and dealer licences issued, 1926-27
+
+- **Question:** How many s. 1260 purchase permits and s. 1256 dealer licences were issued in 1926-27, and was the permit enforced?
+- **Why it matters:** Whether a lawful city purchase was routine or rare, and how far the permit shaped who had handguns (MIS-121).
+- **Best lead:** Chicago Police annual reports (see UQ-186); City Collector reports.
+- **Raised by:** municipal-code-1922 UQ-new-4.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-185 Gaps in the amendment check of the 1922 code
+
+- **Question:** Were any weapons, dress or pawn sections amended in July-November 1926 (the gap between Journal vols. 102 and 103) or in 1924-25 (no annual index on archive.org)? The journal full text was searched, but no index check covers these periods.
+- **Why it matters:** Every `strongly-inferred` 1927 position in the municipal study (UQ-001, UQ-008, UQ-027) assumes no amendment in these gaps.
+- **Best lead:** The 1926 volume boundary of the Council journal; the 1924-25 index (library copy).
+- **Raised by:** municipal-code-1922 UQ-new-7.
+- **Priority:** 3
+- **Status:** open.
+
+## 17. Police records
+
+Questions from the police-records study (EQT-051, [police-records/README.md](police-records/README.md)). UQ-NEW-5 and UQ-NEW-6 were folded into UQ-123 and UQ-147.
+
+### UQ-186 Where the Chicago Police annual reports for 1924-1929 can be read
+
+- **Question:** Where can the department's annual reports for 1924-1929 be read? HathiTrust record 102654558 holds only 1899-1900, 1906, 1907 and 1911, and archive.org has none.
+- **Why it matters:** Nine questions name these reports as the best lead (UQ-004, UQ-005, UQ-006, UQ-076, UQ-087, UQ-142, UQ-143, UQ-147, UQ-187); police equipment, numbers and practice are core to common scenes.
+- **Best lead:** Municipal Reference Collection, Harold Washington Library Center; Northwestern University Library (its Chicago crime guide mentions HathiTrust holdings for some years); Chicago History Museum.
+- **Raised by:** police-records UQ-NEW-1.
+- **Priority:** 1
+- **Status:** open.
+
+### UQ-187 Patrolmen and sworn strength in 1927
+
+- **Question:** How many patrolmen and how many sworn members did the department have in 1927?
+- **Why it matters:** Police presence in scenes and the scale of the force. Known: the *Almanac for 1926* gives "Police force, all branches—6,010" (probably 1925; SRC-OCC-029); the 1927 ranks were 52 captains, 140 lieutenants, 599 sergeants, not more than 30 policewomen, 34 matrons and 125 operators; the patrolmen's lump sum of $11,460,000 implies at least about 4,700 posts (an inference; SRC-OCC-027 pp. 5426-5430).
+- **Best lead:** 1927 annual report (UQ-186); *Chicago Police Problems* (1931); Census *Financial Statistics of Cities*, 1927.
+- **Raised by:** police-records UQ-NEW-2.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-188 Black police officers, 1924-1929
+
+- **Question:** How many Black officers served in 1924-1929, at what ranks, and where were they assigned?
+- **Why it matters:** Needed before any recurring character or NPC is placed as a Black officer with a specific rank or assignment. Known only: Black patrolmen and a Black sergeant served in 1919 (SRC-DOM-005 pp. 5, 32); the appropriation ordinances do not record race.
+- **Best lead:** Gosnell, *Negro Politicians* (1935), police chapter; Krinitsky (2017); *Chicago Defender*.
+- **Raised by:** police-records UQ-NEW-3; character-profiles (EQT-030) Q7, police part.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-189 Policewomen's dress, equipment and powers
+
+- **Question:** Did Chicago policewomen wear uniform in 1927, carry stars, firearms or restraints, and have full arrest powers?
+- **Why it matters:** MIS-127: women officers existed but the sources read say nothing on their dress, arms or powers.
+- **Best lead:** Owings's general chapters (SRC-OCC-030); the 1927 rule book; Women's City Club records.
+- **Raised by:** police-records UQ-NEW-4.
+- **Priority:** 3
+- **Status:** open.
+
+## 18. Race and access
+
+Questions from the race-and-access study (EQT-052, [race-and-access/README.md](race-and-access/README.md)). They make specific parts of UQ-023. RAA-Q11 was folded into UQ-030.
+
+### UQ-190 Loop hotels and Black guests in 1927
+
+- **Question:** Did large Loop hotels admit Black guests to rooms or dining rooms in 1927, and were any civil-rights suits brought that year?
+- **Why it matters:** Hotel scenes with RC-03 and other characters; the evidence read is 1920 (hotels "limited by tradition and custom", SRC-DOM-005 p. 231) and the 1930s (managers' "general agreement", SRC-CER-019 pp. 107-108, later). The present reading for 1927 (EQ-DOM-0035) is `weakly-inferred`.
+- **Best lead:** *Defender* city edition and *Whip*, 1927 (Chicago Public Library microfilm); Cook County court records.
+- **Raised by:** race-and-access RAA-Q1.
+- **Priority:** 1
+- **Status:** open.
+
+### UQ-191 Taxicab refusals in 1927
+
+- **Question:** Did Chicago taxicabs refuse Black, Mexican or Chinese passengers in 1927?
+- **Why it matters:** Hire cars are named in UQ-023; only cab-company employment is documented (no Black drivers in 1920; SRC-DOM-005 p. 392; AV-TRN-0016).
+- **Best lead:** *Defender* city edition; Illinois Commerce Commission complaints.
+- **Raised by:** race-and-access RAA-Q2.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-192 The Illinois Civil Rights Act, 1911-1927
+
+- **Question:** Was the Illinois Civil Rights Act amended between 1911 and 1927, and what cases under it were reported in 1922-27?
+- **Why it matters:** The legal baseline for 1927 (MIS-138); the text read is as amended in 1911 (SRC-DOM-005 pp. 232-233).
+- **Best lead:** Laws of Illinois 1913-27; Illinois Appellate Court reports.
+- **Raised by:** race-and-access RAA-Q3.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-193 Charge accounts and instalment credit by race
+
+- **Question:** Did department stores and furniture houses extend charge accounts and instalment credit to Black customers on the same terms?
+- **Why it matters:** Credit is where access differed most (MIS-142); the 1927 Black press carried instalment-furniture advertising (SRC-CLO-015), but no evidence either way was found on store credit. See also UQ-180.
+- **Best lead:** Store credit manuals; *Whip* and *Defender* advertising; Urban League reports.
+- **Raised by:** race-and-access RAA-Q4.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-194 How dealers applied the 1925 ban on sales to aliens
+
+- **Question:** How did Chicago gun dealers apply the 1925 ban on sales of concealable firearms to aliens: did they ask for naturalization papers?
+- **Why it matters:** Links citizenship documents to equipment access (MIS-124, AV-ARM-0018).
+- **Best lead:** Police annual reports (UQ-186); dealer registers; court cases under s. 3 of the 1925 act.
+- **Raised by:** race-and-access RAA-Q5.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-195 Chinese Chicago in 1927
+
+- **Question:** What did Chinese Chicagoans buy, carry and run in 1927 (Chinatown retail, laundries, associations, newspapers)?
+- **Why it matters:** No 1927 source was read; the Chinese press survey extracts are from 1933-38. RC-05 context only, with nothing to be assumed about her.
+- **Best lead:** Ting-chiu Fan, *Chinese Residents in Chicago* (1926 thesis; lending-restricted); *Chinese in Chicago, 1870-1945* (2005); Chinese American Museum of Chicago.
+- **Raised by:** race-and-access RAA-Q6.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-196 The Illinois Commerce Commission and the 1927 bus complaint
+
+- **Question:** Did the Illinois Commerce Commission act on the *Defender*'s November 1927 complaint against intercity bus lines?
+- **Why it matters:** Shows whether the law was enforced in transport (EQ-TRN-0056; MIS-139).
+- **Best lead:** Illinois Commerce Commission orders, 1927-28; *Defender* follow-ups.
+- **Raised by:** race-and-access RAA-Q7.
+- **Priority:** 3
+- **Status:** open.
+
+### UQ-197 Utility service in the Black districts
+
+- **Question:** Did utilities (electricity, gas, telephone) treat Black districts differently in service, deposits or connection?
+- **Why it matters:** Household equipment depends on service (EQ-DOM-0001; UQ-010).
+- **Best lead:** Commonwealth Edison and Illinois Bell records; Urban League reports.
+- **Raised by:** race-and-access RAA-Q8.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-198 The covenant-coverage figure
+
+- **Question:** How was Drake and Cayton's figure of three-quarters of Chicago's residential property under covenants by 1930 measured, and is it supported?
+- **Why it matters:** Prevents repeating a contested figure as fact (MIS-119); the method is not given on the page read (SRC-CER-019 p. 184, later).
+- **Best lead:** Later scholarship on Chicago covenants; Real Estate Board records.
+- **Raised by:** race-and-access RAA-Q9.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-199 Rail travel south: Pullman berths, separate coaches and touring bands
+
+- **Question:** Could Black passengers buy Pullman berths on trains from Chicago to the South in 1927, and where did separate-coach laws take effect? How did Local 208 bands travel on tour?
+- **Why it matters:** Travel scenes; touring musicians (RC-03 context). Illinois law covered railroads (SRC-DOM-005 pp. 232-233); a migrant's letter asks whether one "can buy a Pullman" (p. 86); Southern separate-coach law was outside the reading.
+- **Best lead:** State separate-coach statutes; Interstate Commerce Commission cases; *Defender* travel reporting; band memoirs.
+- **Raised by:** race-and-access RAA-Q10; character-profiles (EQT-054) Q4 (merged).
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-200 First dated use of "Bronzeville"
+
+- **Question:** When did the name "Bronzeville" for the South Side Black district come into use?
+- **Why it matters:** ANA-091 rests on absence in the 1927 papers read (machine-read *Defender* national edition and three *Whip* issues), which does not prove the name was unused.
+- **Best lead:** *Defender* city edition and other Black Chicago papers, 1927-1935; *Black Metropolis* (SRC-CER-019) and later scholarship on the name's origin.
+- **Raised by:** race-and-access RAA-A1 (the start date the candidate left open).
+- **Priority:** 3
+- **Status:** open.
+
+## 19. Wages and character profiles
+
+Questions from the EQT-053 additions in historical-prices ([historical-economics.md](historical-economics.md) §2.11) and from character-profiles (EQT-030 and EQT-054, [character-profiles/README.md](character-profiles/README.md)). Folded elsewhere: EQT-053 Q7 into UQ-175; character-profiles (EQT-030) Q1 into UQ-175 and the questions below, Q2 into UQ-004 and UQ-084; EQT-054 Q4 into UQ-199 and Q5 into UQ-177.
+
+### UQ-201 The Lake Carriers' Association card of wages, 1923-1928
+
+- **Question:** What were the monthly rates on the Lake Carriers' Association card of wages adopted in 1923 and in force through 1928?
+- **Why it matters:** Great Lakes seamen's pay in 1927 (MIS-132; CP-012). Only the 1934-35 scale (SRC-ECO-034) and the statement that the 1923 scale continued (SRC-ECO-033) were found.
+- **Best lead:** The association's annual reports; *Marine Review* 1923; Great Lakes maritime collections (Bowling Green State University).
+- **Raised by:** historical-prices (EQT-053) Q1; character-profiles (EQT-030) Q1, seamen part.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-202 Chicago reporters' salaries in 1927
+
+- **Question:** What was the salary range of Chicago newspaper reporters in 1927?
+- **Why it matters:** Reporter characters (MIS-130); only other cities and editors' opinions were found.
+- **Best lead:** *Editor & Publisher* 1925-1929 beyond the issues read; Chicago newspaper histories; memoirs.
+- **Raised by:** historical-prices (EQT-053) Q2; character-profiles (EQT-030) Q1, journalists part.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-203 Local 208 and Local 10 scales, 1925-1929
+
+- **Question:** What were Local 208's and Local 10's 1927 scales for theatre, dance-hall, cabaret and recording work, and did Local 208 members get theatre work at Local 10's scale?
+- **Why it matters:** RC-03 context and musicians' incomes (MIS-129, MIS-025). The same scale is reported about 1920 (SRC-DOM-005 p. 418) and a higher Local 10 scale in 1960 (SRC-ECO-042); nothing between.
+- **Best lead:** *International Musician*; *Chicago Defender*; *Variety*; Chicago Federation of Musicians archives.
+- **Raised by:** historical-prices (EQT-053) Q3; character-profiles (EQT-054) Q1 (merged).
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-204 Chicago hotel wages by grade, and tipping
+
+- **Question:** What did Chicago hotel maids, bellmen, clerks and cooks earn in the late 1920s, and how did tipping work?
+- **Why it matters:** Hotel workers and travelling characters (MIS-131); only a national cash pay-roll average for November 1928 was found (SRC-ECO-027 p. 157).
+- **Best lead:** *Hotel Monthly* (published in Chicago); Hotel and Restaurant Employees union records; Illinois Department of Labor.
+- **Raised by:** historical-prices (EQT-053) Q4; character-profiles (EQT-030) Q1, hotel part.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-205 Private detective agency operatives' pay
+
+- **Question:** What did private detective agencies pay their operatives in the 1920s?
+- **Why it matters:** Investigator characters (RC-02 context); only substitutes were found (city investigators, police detectives; historical-economics.md §2.11.6).
+- **Best lead:** La Follette committee hearings, 1936-37, for retrospective rates; agency records.
+- **Raised by:** historical-prices (EQT-053) Q5; character-profiles (EQT-030) Q1, investigators part.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-206 Hunting and fishing guides' rates and season earnings
+
+- **Question:** What did guides in northern Wisconsin, Minnesota and Michigan charge per day in 1927, and what did they earn in a season?
+- **Why it matters:** Outdoor adventures; only 1927 charges in Ontario, Maryland and Florida were found (SRC-ECO-039, SRC-ECO-040, SRC-ECO-041).
+- **Best lead:** State conservation commission reports; resort advertising in *Outdoor America* and Chicago newspapers.
+- **Raised by:** historical-prices (EQT-053) Q6; character-profiles (EQT-030) Q1, guides part.
+- **Priority:** 3
+- **Status:** open.
+
+### UQ-207 Great Lakes seamen's papers and the lay-up season
+
+- **Question:** What papers did a Great Lakes seaman carry in 1927, and how did he live during the winter lay-up (roughly December to April)?
+- **Why it matters:** Seaman characters and their year (MIS-132); seaman's papers are an unregistered item in CP-012.
+- **Best lead:** Lake Carriers' Association reports; Bureau of Navigation records; seamen's memoirs.
+- **Raised by:** character-profiles (EQT-030) Q3.
+- **Priority:** 3
+- **Status:** open.
+
+### UQ-208 Illinois hunting licences in 1927
+
+- **Question:** What did an Illinois hunting licence cost in 1927, and what form did it take?
+- **Why it matters:** Hunters and sporting characters; the state hunting licence is an unregistered item in the profiles.
+- **Best lead:** Illinois Department of Conservation reports; Laws of Illinois.
+- **Raised by:** character-profiles (EQT-030) Q4.
+- **Priority:** 3
+- **Status:** open.
+
+### UQ-209 Veterans' discharge papers and adjusted compensation certificates
+
+- **Question:** What did a veteran's discharge certificate and an Adjusted Compensation certificate (World War Adjusted Compensation Act, 1924) look like, and were the certificates used as loan collateral by 1927?
+- **Why it matters:** Veteran characters' papers and money (MIS-125; CP-018).
+- **Best lead:** Veterans' Bureau annual reports; the 1924 Act and its amendments; museum examples.
+- **Raised by:** character-profiles (EQT-030) Q5.
+- **Priority:** 3
+- **Status:** open.
+
+### UQ-210 Railway employee passes
+
+- **Question:** Who received railway employee passes in 1927, and what rules governed them?
+- **Why it matters:** Railway workers' travel; the employee pass is an unregistered item in the profiles.
+- **Best lead:** Railroad rule books; Interstate Commerce Commission rules on passes.
+- **Raised by:** character-profiles (EQT-030) Q6.
+- **Priority:** 3
+- **Status:** open.
+
+### UQ-211 Race and ethnicity of Pullman, hotel, chauffeur and police workforces
+
+- **Question:** What were the race and ethnicity of Chicago's Pullman porters, hotel workers, chauffeurs and police in 1927, and how did they shape wages and housing?
+- **Why it matters:** The profiles do not assert them.
+- **Best lead:** *The Negro in Chicago* (SRC-DOM-005); 1930 census occupation tables; union and company records.
+- **Raised by:** character-profiles (EQT-030) Q7.
+- **Priority:** 2
+- **Status:** partly answered by race-and-access (README §6, §8): porters, maids, cooks and dining-car waiters were Black and conductors and stewards white by company custom (SRC-DOM-005 pp. 390-391, 1920); Black waiters in city hotels were placed in the porters' and dining-car waiters' union local (p. 418); one large cab company employed Black men in repair but not as drivers (p. 392). Police: UQ-188. Chauffeurs, hotel staff by grade, and the link to wages and housing remain open.
+
+### UQ-212 Dance-band musicians' instruments and uniforms
+
+- **Question:** How did Chicago dance-band musicians buy, finance and carry brass, reeds and drums in 1927 (dealers, instalment terms, cases, transport), and who paid for band uniforms and matching stage costume?
+- **Why it matters:** Musician characters (CP-021). No registry record exists for band instruments; integration rejected one without a source (integration log, character-profiles proposal 5).
+- **Best lead:** Instrument makers' and dealers' 1927 catalogues; mail-order catalogues; band memoirs; *Defender* advertising.
+- **Raised by:** character-profiles (EQT-054) Q2 and Q3 (merged); registry gap list.
+- **Priority:** 3
+- **Status:** open.
+
+### UQ-213 Countries of origin of foreign-born live-in servants
+
+- **Question:** From which countries did Chicago's foreign-born live-in servants come in the late 1920s?
+- **Why it matters:** MIS-136: 42 per cent of the 1930 sample were foreign-born white, but SRC-CHP-004 gives no breakdown in the passages read.
+- **Best lead:** SRC-CHP-004 in full; 1930 census occupation tables by nativity.
+- **Raised by:** character-profiles (EQT-054) Q6.
+- **Priority:** 3
+- **Status:** open.
+
+### UQ-214 Women in Chicago engineering offices and drafting rooms
+
+- **Question:** How many women worked in Chicago engineering offices and drafting rooms in 1927, at what pay, and against what barriers?
+- **Why it matters:** Needed before scenes rest on RC-01's or RC-04's working life; not documented in any source read.
+- **Best lead:** Society of Women Engineers histories; 1930 census occupation tables; employers' staff records.
+- **Raised by:** character-profiles (EQT-054) Q7.
+- **Priority:** 2
+- **Status:** open.
+
+### UQ-215 Private-sector engineers' and draftsmen's salaries in Chicago
+
+- **Question:** What did private employers in Chicago (utilities, Western Electric, architectural offices) pay engineers and draftsmen in 1927?
+- **Why it matters:** MIS-134; only city salaries and national 1929 figures were found (SRC-ECO-007, SRC-CHP-005).
+- **Best lead:** *Engineering News-Record* and ASCE salary surveys; company records.
+- **Raised by:** character-profiles (EQT-054) Q8.
+- **Priority:** 2
+- **Status:** open.
+
+## 20. Priority 1 summary
 
 | ID | Question | Status |
 |---|---|---|
-| UQ-001 | Weapons sections of the 1922 Municipal Code | open |
-| UQ-002 | Concealed-carry permits after the 1925 act | partly answered, contested |
-| UQ-003 | Licensing of private drivers and chauffeurs | partly answered |
-| UQ-004 | Patrolmen's uniforms and revolvers | open |
+| UQ-001 | Weapons sections of the 1922 Municipal Code | partly answered (municipal-code-1922: in force, strongly-inferred; enforcement open) |
+| UQ-002 | Concealed-carry permits after the 1925 act | partly answered, contested (city side added) |
+| UQ-003 | Licensing of private drivers and chauffeurs | partly answered (paid drivers answered; no private licence found) |
+| UQ-004 | Patrolmen's uniforms and revolvers | open, narrowed (no budget line) |
 | UQ-010 | Household electricity | open |
 | UQ-014 | A 1927 Sears and Chicago-house Ward catalogue | open |
 | UQ-018 | Women's wages, including Black women | partly answered |
-| UQ-023 | Race, ethnicity and access | open |
-| UQ-075 | Private detective licensing | answered (EQ-SEC-0036) |
+| UQ-023 | Race, ethnicity and access | partly answered (race-and-access) |
+| UQ-075 | Private detective licensing | answered (EQ-SEC-0036; city terms SRC-SEC-030) |
 | UQ-088 | Illinois Bell tariffs | open |
 | UQ-099 | Statewide driver's licence date | answered (EQ-TRN-0051) |
-| UQ-115 | Barriers for minority and women physicians | open |
-| UQ-138 | 1922 detective-agency ordinance | open |
-| UQ-148 | Fortune-telling law | open |
+| UQ-115 | Barriers for minority and women physicians | open, narrowed |
+| UQ-138 | 1922 detective-agency ordinance | partly answered (1920 and 1926 texts read) |
+| UQ-148 | Fortune-telling law | open, narrowed (no city provision found) |
+| UQ-186 | Where the 1924-29 police annual reports can be read | open (new) |
+| UQ-190 | Loop hotels and Black guests in 1927 | open (new) |

@@ -338,7 +338,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-018 Straight razors were gangster weapons
 
 - **Misconception:** the open razor was a criminal's weapon.
-- **Evidence:** straight razors were ordinary shaving tools, sold "for the man who shaves himself" and to barbers, alongside cheap safety razors. Illinois law did name the razor, but carrying one was unlawful only with intent to use it unlawfully. See also MIS-117 on a racist caricature.
+- **Evidence:** straight razors were ordinary shaving tools, sold "for the man who shaves himself" and to barbers, alongside cheap safety razors. Illinois law did name the razor, but under state law carrying one was unlawful only with intent to use it unlawfully; in Chicago, however, s. 1248 of the city code barred carrying a razor concealed outright, with no intent element ($200 for each offense; strongly-inferred in force in 1927, MIS-040). See also MIS-117 on a racist caricature.
 - **Records and sources:** EQ-PER-0030, EQ-PER-0028, EQ-EDG-0024; SRC-PER-001 (pp. 322–323), SRC-EDG-011, SRC-EDG-040.
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** a razor in a kit is a shaving tool.
@@ -520,11 +520,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-040 Carrying any knife was a crime
 
 - **Misconception:** knives were banned outright.
-- **Evidence:** under the 1925 act, knives, daggers and razors were unlawful only "with intent to use the same unlawfully against another". The Chicago code carried into 1922 barred carrying concealed any "bowie-knife, dirk, knife, razor or dagger" (s. 1248), and disorderly conduct included carrying a concealed knife (s. 2655); no amendment was found to 1928 (UQ-001). Ordinary knives could be sold openly; only "deadly weapons as defined in s. 1255" needed a dealer's licence, and that definition's wording was not legible in the text read. Enforcement against pocketknives is undocumented.
+- **Evidence:** under the 1925 act, knives, daggers and razors were unlawful only "with intent to use the same unlawfully against another". The Chicago code carried into 1922 barred carrying concealed any "bowie-knife, dirk, knife, razor or dagger" (s. 1248), outright and with no intent element, on a fine of $200 for each offense (s. 1253); disorderly conduct also included carrying a concealed knife (s. 2655); no amendment was found to 1928 (UQ-001). The dealer's licence and purchase permit (ss. 1255-1260) covered "any pistol, revolver, derringer, bowie-knife, dirk, or other dangerous weapon of like character which can be concealed on the person" (s. 1255, legible in Moss; review EQT-056, R3-03), so bowie knives and dirks were sold only by licensed dealers to permit holders. Whether ordinary sheath or pocket knives counted as weapons "of like character" is open (UQ-001). Enforcement against pocketknives is undocumented.
 - **Records and sources:** EQ-EDG-0001, EQ-EDG-0022; SRC-EDG-040, SRC-EDG-003, SRC-SEC-008.
 - **Confidence:** state law `directly-documented`; city text in 1927 `strongly-inferred`; enforcement `unverified`.
-- **Implication for Aevor:** owning and buying an ordinary pocketknife is lawful; carrying one concealed in Chicago was on paper a city offence, though no enforcement against ordinary pocketknives is documented.
-- **Raised by:** original entry (EQT-032); city sections from municipal-code-1922 (README §2.1, §2.3), EQT-032b.
+- **Implication for Aevor:** owning an ordinary pocketknife is lawful, but in Chicago carrying a knife, razor or dagger concealed was a city offence whatever the intent; the state "intent" rule is not the binding rule in the city. Buying a bowie knife or dirk in the city needed a licensed dealer and a permit. No enforcement against ordinary pocketknives is documented.
+- **Raised by:** original entry (EQT-032); city sections from municipal-code-1922 (README §2.1, §2.3), corrected for s. 1253 and s. 1255 by review EQT-056 (R3-02 to R3-04), EQT-032b.
 
 ### MIS-041 Gentlemen and detectives commonly carried sword canes
 
@@ -574,6 +574,46 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** none.
 - **Confidence:** `unverified`.
 - **Implication for Aevor:** do not state it as fact.
+
+### MIS-121 Anyone could buy a revolver over the counter in Chicago
+
+- **Misconception:** a Chicago shop sold a revolver to any adult who asked.
+- **Evidence:** legally, no. Only a dealer licensed by the Mayor ($100 a year) could sell pistols and other "deadly weapons" (s. 1255: pistols, revolvers, derringers, bowie knives, dirks and like weapons that can be concealed on the person), and only to another licensed dealer or to the holder of a purchase permit from the superintendent of police (ss. 1255-1256, 1259). The permit cost $2; the application gave name, address, age, height, weight, complexion and nationality, and the permit was refused to persons convicted of any crime and to minors (s. 1260). Dealers reported every sale to the police daily and kept a register open to inspection (ss. 1257, 1263). Delivery outside the city was exempt, so purchase outside the city (and by post until May 1927, ANA-019) was the legal gap. State law barred sales to aliens and minors (1925). How well the law was enforced is a separate question (UQ-184).
+- **Records and sources:** EQ-SEC-0055, EQ-SEC-0056, EQ-ARM-0001; SRC-SEC-008 (pp. 115-121), SRC-ARM-029.
+- **Confidence:** ordinance text `directly-documented` (1923 text at 1922 numbering); in force in 1927 `strongly-inferred`; enforcement not documented.
+- **Implication for Aevor:** a lawful handgun bought in the city leaves a permit and a register entry; a gun without them came from outside the city or outside the law.
+
+### MIS-122 The city purchase permit allowed concealed carry
+
+- **Misconception:** the police permit to buy a pistol was also a licence to carry it.
+- **Evidence:** it was not. The city's concealed-carry ban (s. 1248) applied regardless of the purchase permit; its only excuses were a licence "under the provisions of an Act of the general assembly" (the 1919 licence, repealed in 1925, ANA-024) and being sworn in as a peace officer.
+- **Records and sources:** EQ-SEC-0055, EQ-SEC-0037; SRC-SEC-008.
+- **Confidence:** text `directly-documented` (1923); `strongly-inferred` for 1927.
+- **Implication for Aevor:** buying a pistol lawfully and carrying it lawfully are separate questions; in 1927 no clear lawful route to concealed carry for a private citizen was found (UQ-002).
+
+### MIS-123 Shops displayed revolvers in their windows
+
+- **Misconception:** gun dealers and pawnshops put revolvers in their windows.
+- **Evidence:** in Chicago, a dealer's window display of "revolvers, pistols, daggers, stilettos, brass or iron knuckles, billies", or a sign advertising them, was an offence (s. 1261); pawnbrokers could not display pistols or knives in windows (s. 2918). Alderman Toman's November 1926 orders on firearm advertising asked for state legislation; no further city ordinance was found to 1928 (UQ-034).
+- **Records and sources:** EQ-SEC-0056, EQ-PER-0058; SRC-SEC-008, SRC-ARM-015.
+- **Confidence:** text `directly-documented` (1923); `strongly-inferred` for 1927; compliance not documented.
+- **Implication for Aevor:** in Chicago shop scenes, weapons are behind the counter, not in the window.
+
+### MIS-124 1920s weapons laws named race
+
+- **Misconception:** Illinois or Chicago weapons laws excluded people by race.
+- **Evidence:** no Illinois or Chicago weapons law read names race. The 1925 Illinois act barred sales of concealable firearms to aliens and minors (s. 3, as summarised in court decisions; the session law was not read). The Chicago permit application recorded the applicant's complexion and nationality among other particulars (s. 1260), but the stated grounds for refusal were conviction and minority. Chinese immigrants' exclusion from naturalization was federal immigration law (ANA-097); by inference it left them permanently within the alien bar. How dealers checked citizenship is not documented (UQ-194).
+- **Records and sources:** EQ-ARM-0001, AV-ARM-0018, EQ-SEC-0055, EQ-COM-0071, EQ-COM-0075; SRC-ARM-009, SRC-ARM-010, SRC-SEC-008, SRC-COM-036.
+- **Confidence:** `strongly-inferred` (court summaries; session law not read).
+- **Implication for Aevor:** citizenship, not race, is the legal line for firearm purchase. Enforcement by race is undocumented and should not be invented.
+
+### MIS-125 Veterans kept their service rifles
+
+- **Misconception:** discharged soldiers took their service rifles home.
+- **Evidence:** the character-profiles workstream records that discharged men did not normally keep their issued rifles; what veterans kept was clothing, trench knives and souvenirs (sometimes a brought-home pistol), and the discharge paper mattered more than any of them. The discharge rule is stated in the profile without a source read for it. Trench knives as surplus souvenirs are documented (MIS-039).
+- **Records and sources:** CP-018; EQ-EDG-0018, EQ-EDG-0019; SRC-EDG-019.
+- **Confidence:** `weakly-inferred` (the profile's confidence; no source read for the discharge rule).
+- **Implication for Aevor:** a veteran's rifle at home needs an explanation (a sporting rifle, surplus bought later, MIS-046); his discharge certificate is the likelier keepsake (UQ-209).
 
 ## 4. Protective equipment and safety
 
@@ -716,6 +756,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `directly-documented` (one case).
 - **Implication for Aevor:** night-club scenes can be open rooms with setups.
 
+### MIS-126 1920s Chicago police walked; the gangs had the cars
+
+- **Misconception:** the police were on foot or in horse-drawn wagons while gangsters drove.
+- **Evidence:** in 1926 the department had 207 Ford cars and 33 Cadillac touring cars, the Cadillacs "fully equipped with shotguns, tear gas bombs" (mayor's message). It bought 20 more seven-passenger Cadillac squad cars in May 1927, motor patrol wagons in 1926 and 1927, and 114 Excelsior motorcycles with sidecars in late 1927. Horses remained: the 1927 budget kept stables with 19 hostlers. Vollmer still recommended "more extensive use of the automobile patrol" (Crime Survey pp. 369, 372), which implies that beat patrol was still largely on foot (an inference).
+- **Records and sources:** EQ-TRN-0054, EQ-TRN-0055, EQ-TRN-0011, EQ-TRN-0012, EQ-TRN-0002 (AV-TRN-0015), EQ-OCC-0001; SRC-OCC-027 (pp. 4550, 5426-5430), SRC-SEC-036 (pp. 286-288, 1471, 1505-1506), SRC-SEC-001 (pp. 369, 372).
+- **Confidence:** fleet `directly-documented`; foot patrol on beats `strongly-inferred`.
+- **Implication for Aevor:** a mixed fleet: foot patrol on beats; motor squads, patrol wagons and motorcycles sent from stations; some horses. No radio reached the cars (ANA-038).
+
+### MIS-127 Chicago had no women police in the 1920s
+
+- **Misconception:** there were no women officers.
+- **Evidence:** the women police ordinance passed on 30 December 1912; the first ten women were appointed on 19 March 1914 and 30 positions were created under civil service the next year. In early 1925 about 30 served (superintendent's office 2, Morals Court 2, State's Attorney 2, beaches and piers 6, Missing Persons and Detective Bureau 1, precinct stations 17), and some commanders used them as matrons. The 1927 budget allowed "not to exceed 30" on the patrolmen's pay scale, the 1928 budget "not to exceed 31", and the January 1928 ordinance listed "patrolwomen" among policemen. The Crime Survey found that girls taken to the Juvenile Detention Home in the patrol wagon were "almost never accompanied by a woman" (p. 680).
+- **Records and sources:** CP-008; SRC-OCC-030 (pp. 129-134, 255), SRC-OCC-027, SRC-SEC-036 (pp. 1696-1697), SRC-OCC-029, SRC-ECO-007, SRC-SEC-001 (p. 680).
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** women officers existed but were few and scattered, doing morals, juvenile and women's cases. Their uniform, arms and arrest powers are open (UQ-189).
+
 ## 6. Work and occupations
 
 ### MIS-064 Factory workers brought their own tools
@@ -758,6 +814,78 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `independently-corroborated`; the servants' figures are 1930 (later evidence).
 - **Implication for Aevor:** price burdens differ by sex and race; women's wages are partly open (UQ-018).
 - **Raised by:** original entry (EQT-032); bindery figures corrected to the current historical-prices candidate wording; domestic servants from character-profiles (EQT-054, "Black and white servants were paid alike"), EQT-032b.
+
+### MIS-128 Pullman porters were servants without organisation
+
+- **Misconception:** porters were personal servants with no organisation or voice.
+- **Evidence:** porters paid for their own uniforms and shoe polish (1926 union survey, tertiary citation; MIS-067), depended on tips (a $60 monthly minimum in 1920) and could not be promoted to conductor, which the company kept for white employees by "custom". The Brotherhood of Sleeping Car Porters, organised in 1925, petitioned the Interstate Commerce Commission about wages, hours and tipping, and by December 1927 the Commission had refused the company's motion to dismiss.
+- **Records and sources:** EQ-OCC-0034, EQ-TRN-0019; SRC-DOM-005 (pp. 390-391), SRC-TRN-050, SRC-OCC-031, SRC-OCC-016.
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** porters are organised workers with a live federal case in 1927, not props. The company is named here only as a historical employer; artwork uses in-world names.
+
+### MIS-129 Black and jazz musicians were unorganised, or shut out of the union
+
+- **Misconception:** Chicago's jazz and Black musicians were unorganised freelancers, or were barred from the musicians' union.
+- **Evidence:** Chicago's working musicians were organised in the American Federation of Musicians, in segregated locals: Local 10 (1901) and Local 208 (1902), formed for Black musicians excluded from Local 10; they merged on 11 January 1966. In 1920-21 the Black local had about 325 members, the same wage scale as the white local and its own contracts (the Municipal Pier dance hall), and the Commission reported that it "much prefers its own union" and worked jointly with the white local. In September 1928 Local 208 members walked out of four South Side picture houses when their contracts expired, and a temporary settlement followed. In a later account, Local 208's leaders kept South Side work for Black musicians while the white local controlled downtown hotels and radio. The only documented comparison of scales is from 1960, when Local 10's was higher; no 1920s Local 208 scale was found (UQ-203).
+- **Records and sources:** EQ-OCC-0041, EQ-PER-0046; SRC-OCC-017, SRC-DOM-005 (p. 418; CP-021 cites p. 419, which review EQT-056 R3-09 found wrong), SRC-CHP-009, SRC-ECO-042 (pp. 65-66, 127); CP-021.
+- **Confidence:** `independently-corroborated` (union history and Commission); 1927 scales open.
+- **Implication for Aevor:** RC-03 context only: a working Black musician's credential was the card of Local 208. Canon does not say whether RC-03 holds one, and this changes no canon.
+
+### MIS-130 Reporters were well-paid professionals with union scales like the printers
+
+- **Misconception:** newspaper reporters were well paid and organised like the printers in the same building.
+- **Evidence:** in 1927 editors said reporters were usually paid less than printers; a senior editor put the big-city average "nearer half" of $100 a week, about $50. Boston's news writers' union called itself one of two in the country and gave present averages of $50 for staff reporters and $60 for copy-desk men; Scranton's five-year minimum was $56. Chicago's union scale for newspaper compositors was $61 a week for day work and $66 for night work (May 1927). No Chicago reporters' scale was found. historical-economics.md §2.11.3 dates the Newspaper Guild to 1933; no source for that date is recorded.
+- **Records and sources:** CP-007; SRC-ECO-035, SRC-ECO-036, SRC-ECO-037, SRC-ECO-038, SRC-ECO-001.
+- **Confidence:** `weakly-inferred` for Chicago (other cities and editors' opinions); the compositors' scale `directly-documented`.
+- **Implication for Aevor:** an experienced reporter earns roughly $40 to $60 a week, usually below the compositor, without a union (UQ-202).
+
+### MIS-131 A hotel or domestic worker's cash wage was the whole of the pay
+
+- **Misconception:** a hotel or household worker's cash wage measures what the job paid.
+- **Evidence:** the BLS warned that its hotel pay rolls (from November 1928; cash pay of $17.34 a head nationally and $17.20 in the East North Central states, averaged across all grades) excluded board, room and tips, which varied by hotel and by worker. In the Women's Bureau's 1930 Chicago study, resident household workers had room and board and "frequently her uniforms and laundry", so the cash wage understates pay; live-out workers were paid less and usually had only meals. The arrangement also cost the resident worker a home of her own, and the study reports that many were on call in their free time (66 of 94 girls with afternoons off, in a YWCA study begun in 1927).
+- **Records and sources:** EQ-OCC-0044, CP-024; SRC-ECO-027 (p. 157), SRC-CHP-004 (pp. 22, 39-43).
+- **Confidence:** `directly-documented` for what the sources state (1928 and 1930, later evidence).
+- **Implication for Aevor:** price service work as cash plus keep (and tips), and record what living in cost.
+
+### MIS-132 Lake seamen were paid by the year
+
+- **Misconception:** Great Lakes crews earned an annual wage.
+- **Evidence:** the Lake Carriers' Association's scale for unlicensed men was monthly, with meals and quarters for the season (early-1934 scale in the BLS survey of 1935: wheelsmen $99, deckhands $72 a month). The association said the 1923 scale "continued without change" through 1928, but its figures were not found. Navigation was seasonal; historical-economics.md §2.11.4 gives seven to eight months, but the source as recorded (SRC-ECO-034) gives meals and lodging "for the season" without its length (integration log, CP-012), so the season length lacks a read source.
+- **Records and sources:** CP-012; SRC-ECO-034 (pp. 273-274), SRC-ECO-033.
+- **Confidence:** monthly pay with keep `directly-documented` for 1934-35 (later evidence) and `strongly-inferred` for 1927; the season's length `unverified`.
+- **Implication for Aevor:** a seaman's year includes an unpaid winter lay-up; what he carried and how he lived then is open (UQ-207).
+
+### MIS-133 Doctors were rich, and professors earned like them
+
+- **Misconception:** physicians were uniformly well off, and academics earned on the same level.
+- **Evidence:** in 1929 physicians netted about $5,300 on average, with a median of $3,827; for every physician netting over $10,000 about two netted under $2,500; general practitioners averaged $3,900; the first year of practice usually ran at a loss and the third netted about $1,700 to $1,800. College professors averaged $3,798 in 1926-27 ($4,620 at men's and coeducational institutions of over 1,000 students) and instructors $1,941; two-thirds of college teachers earned extra income (median $522). Falk, Rorem and Ring place college teachers' incomes below physicians'. The figures are national and differ in year and measure (net income against salary), so the comparison is rough.
+- **Records and sources:** CP-005, CP-003; SRC-CHP-002, SRC-ECO-027 (pp. 134-136).
+- **Confidence:** `directly-documented` (national; excerpt read).
+- **Implication for Aevor:** a young doctor or general practitioner may be hard up; a professor earns about a typical physician's median, below the mean. Chicago figures and lawyers' incomes are open (UQ-175).
+
+### MIS-134 Engineers were well paid from the start
+
+- **Misconception:** a young engineer was comfortably paid.
+- **Evidence:** in 1929 engineers who had graduated in 1927-28 had median earnings of $2,098, about a first-year Chicago patrolman's 1927 pay ($1,990 to 1 July, $2,140 after). Earnings rose steeply with experience: the national median for all engineers was $3,412 (lower quartile $2,509). The city of Chicago paid junior engineers $2,820 to $3,480 in 1927.
+- **Records and sources:** CP-022, CP-023; SRC-CHP-005 (pp. 10-11), SRC-ECO-034 (p. 412), SRC-ECO-007.
+- **Confidence:** `directly-documented` (national, 1929); the comparison with patrolmen derived.
+- **Implication for Aevor:** young engineers are not affluent; private-sector Chicago salaries are open (UQ-215).
+
+### MIS-135 The chauffeur's world was his own
+
+- **Misconception:** a chauffeur owned or controlled the car and its kit.
+- **Evidence:** in the private-family chauffeur's profile, the car, garage, livery and often the room were the employer's; the chauffeur owned little beyond his licence, watch and personal kit. Paid chauffeurs needed a state licence and wore a metal badge (ANA-047).
+- **Records and sources:** CP-019, EQ-OCC-0043; SRC-TRN-048 (ss. 27-29), SRC-OCC-018.
+- **Confidence:** `weakly-inferred` (the profile's confidence); licence requirement `strongly-inferred` for 1927 (1919 text).
+- **Implication for Aevor:** a chauffeur's equipment belongs to his employer; losing the job means losing car, livery and often lodging.
+
+### MIS-136 Chicago's domestic servants were mostly Black women
+
+- **Misconception:** household service in Chicago was done mostly by Black women.
+- **Evidence:** in the Women's Bureau's 1930 Chicago sample of 573 full-time household workers, 42 per cent were foreign-born white, 30 per cent Black and 28 per cent native white. Employers' stated first preference was for foreign-born white workers, with Black workers second. Ninety-five per cent of the white employees lived in, against 55 per cent of the Black employees.
+- **Records and sources:** CP-024; SRC-CHP-004 (pp. 5-6, 39-43).
+- **Confidence:** `directly-documented` for 1930 (later evidence); not checked for 1927.
+- **Implication for Aevor:** household servants in 1927 scenes vary by origin; do not default to one group. Their countries of origin are open (UQ-213).
 
 ## 7. Communications and photography
 
@@ -1067,6 +1195,14 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** see ANA-062.
 
+### MIS-137 Explorers and archaeologists owned their gear
+
+- **Misconception:** expedition leaders owned their equipment.
+- **Evidence:** in the explorer and archaeologist profiles, expedition equipment, vehicles and field houses were institutional or sponsored; the leader owned clothing, instruments and books.
+- **Records and sources:** CP-004, CP-015; SRC-EXP-005, SRC-EXP-006, SRC-EXP-009, SRC-EXP-010.
+- **Confidence:** `weakly-inferred` (the profiles' confidence).
+- **Implication for Aevor:** expedition kit comes with a sponsor, conditions and records (MIS-101).
+
 ## 12. Occult and religion
 
 ### MIS-106 Ouija boards were regarded as dangerous or demonic in 1927
@@ -1192,5 +1328,79 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-SEC-0045; SRC-SEC-009.
 - **Confidence:** `independently-corroborated` (volumes); the generalisation is not accepted.
 - **Implication for Aevor:** do not repeat the generalisation.
+
+Entries MIS-138 to MIS-146 come from the race-and-access study (EQT-052). Discrimination is recorded as documented history attributed to its source; slurs in the sources are not repeated; institutions and responses are recorded as well as exclusion. Evidence from 1919-21 (*The Negro in Chicago*, SRC-DOM-005) is carried to 1927 only as stated inference, and later sources are marked as later.
+
+### MIS-138 Chicago had Jim Crow laws like the South
+
+- **Misconception:** segregation in 1927 Chicago was required by law.
+- **Evidence:** Illinois law forbade racial discrimination in public accommodation (Civil Rights Act of 1885, covering inns, restaurants, barber shops, theaters and "public conveyances on land or water"; amended 1903, when railroads, soda fountains and elevators among others were named, and 1911; damages $25 to $500 and a misdemeanour penalty) and in schools (1874). The Commission wrote that Black residents' "legal status ... differs in no respect from that of white persons"; the limits came from private rules and the non-enforcement of existing law.
+- **Records and sources:** SRC-DOM-005 (pp. 232-235).
+- **Confidence:** `directly-documented` (law as of 1922); unchanged by 1927 as far as read (UQ-192).
+- **Implication for Aevor:** discrimination in 1927 Chicago is practice against the law, with remedies people used.
+
+### MIS-139 Northern cities had no segregation in public places
+
+- **Misconception:** outside the South, public places were open to all.
+- **Evidence:** the Commission's paired investigators documented, in 1920-21, refusals given without reason, delays, overcharging, spoiled food, screened tables, theater box offices and ushers steering Black patrons to the balcony or side sections, and an office building's whites-only women's restroom. In November 1927 the *Defender* reported that agents of several intercity motor-coach lines operating from Chicago seated Black passengers at the rear, refused them tickets or barred them from waiting rooms. City transit, by contrast, was open (ANA-096).
+- **Records and sources:** SRC-DOM-005 (pp. 310-323); SRC-TRN-050; EQ-TRN-0056 (AV-TRN-0017).
+- **Confidence:** `directly-documented` (1920-21; 1927 for intercity buses, as reported).
+- **Implication for Aevor:** present evasion by institution and place, not a uniform colour bar.
+
+### MIS-140 Victims of discrimination had no recourse
+
+- **Misconception:** people refused service could do nothing.
+- **Evidence:** civil damages of $100 to $300 were won (a candy shop, a station elevator, a restaurant); Drake and Cayton credit the successful prosecution of theaters in the 1920s with the near disappearance of downtown theater discrimination by 1935; the Black press ran exposés (the 1927 bus article). Criminal prosecutions, however, failed before white juries, and an attorney called suits "unpleasant and expensive".
+- **Records and sources:** SRC-DOM-005 (pp. 233-234, 312, 321-323); SRC-CER-019 (pp. 102-103, later); SRC-TRN-050.
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** remedies and their costs are scene material.
+
+### MIS-141 Black customers could not shop in department stores
+
+- **Misconception:** department stores refused Black customers.
+- **Evidence:** the Commission found that stores selling general merchandise generally served Black customers courteously, with documented refusals (two teachers refused a fitting in a basement shoe section; a candy store sued successfully); a clerk who refused service was reprimanded after a complaint. The stores would not employ Black sales clerks (ANA-093). Department-store tea rooms discouraged Black patrons by slow service and screens.
+- **Records and sources:** SRC-DOM-005 (pp. 313-314, 320, 391-392); EQ-CLO-0046.
+- **Confidence:** `directly-documented` (1920-21).
+- **Implication for Aevor:** shopping scenes: service varies by clerk and department; mail order was an equal-price alternative.
+
+### MIS-142 Black Chicagoans were unbanked and uninsured
+
+- **Misconception:** Black Chicagoans had no access to banks or insurance.
+- **Evidence:** in 1920 single banks held $650,000 to $1,500,000 in Black deposits; in 1927 two Black-owned banks (Binga State Bank, Douglass National Bank) and several Black life insurers (Victory Life, Liberty Life and others) operated, and a new insurer was chartered in October 1927. Discrimination lay in loans on property (most large real-estate and loan firms declined to lend on property owned or occupied by Black Chicagoans), in insurers' cancellations after bombings, and in white insurers' higher premiums.
+- **Records and sources:** EQ-PER-0059, EQ-PER-0060; SRC-DOM-005 (pp. 126-127, 214-229); SRC-CER-016; SRC-CLO-015, SRC-CLO-016; SRC-PER-018; SRC-CER-019 (pp. 462-466, later).
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** money and credit worked, unequally; Black-owned institutions are part of the setting (ANA-092).
+
+### MIS-143 Chicago beaches were segregated by ordinance
+
+- **Misconception:** an ordinance divided Chicago's beaches by race.
+- **Evidence:** in 1919-21 the shore from 26th to 36th Street was allotted "by custom" to one race or the other, enforced by crowds and, at 38th Street, by a park policeman; no ordinance was cited. The 1919 riot began at the 29th Street beach. In 1932 a concessionaire at the Twelfth Street beach refused Mexican, Black and Filipino bathers until protest ended the concession (the Spanish-language paper calls the rule an ordinance, which is unverified).
+- **Records and sources:** SRC-DOM-005 (pp. 274, 286-287); SRC-PER-017 (1932, later).
+- **Confidence:** `directly-documented` (1919-21); the 1932 case later.
+- **Implication for Aevor:** beach scenes follow custom and local tension, not posted law; bathing-suit rules are UQ-032.
+
+### MIS-144 Discrimination ran only between white and Black
+
+- **Misconception:** exclusion in 1927 Chicago had only two sides.
+- **Evidence:** in 1927 a bus agent said he would sell tickets to Mexican passengers for the rear seats only if they were "well dressed and clean", and refused Black passengers; in 1920 a Japanese waiter applied a Chinese restaurant's seating rule against Black diners; in 1932 Mexican, Black and Filipino bathers were excluded together.
+- **Records and sources:** SRC-TRN-050; SRC-DOM-005 (p. 314); SRC-PER-017.
+- **Confidence:** `directly-documented`.
+- **Implication for Aevor:** exclusion was graded and applied by many hands.
+
+### MIS-145 Mexican Chicagoans were all transient farm workers
+
+- **Misconception:** Mexican Chicago was a population of seasonal farm labourers.
+- **Evidence:** in 1928 railroad, packinghouse and steel workers predominated, but there were clerks (over 400 in export departments by the consul's estimate), skilled men in electrical and harvester works, doctors and dentists, and Mexican-owned restaurants, groceries, bakeries, a barber, tailor, printer, photographer and music shop near Hull-House. A Halsted Street bank opened a Spanish department in October 1927.
+- **Records and sources:** EQ-PER-0061; SRC-PER-017 (1928 extracts).
+- **Confidence:** `directly-documented` (1928, through WPA translated extracts).
+- **Implication for Aevor:** varied Mexican characters and settings. Nothing here is to be assumed about RC-04, whose birthplace and citizenship canon leaves open.
+
+### MIS-146 Hair straightening and skin whitening were imposed only by white advertisers
+
+- **Misconception:** these products were sold to Black customers only by white firms.
+- **Evidence:** Black-owned manufacturers and schools of beauty culture were central to the trade: Poro College had a Chicago branch in 1927, Walker agents' clubs appear in the 1927 *Defender*, and Overton's company made toilet goods; by 1938 over a dozen Chicago firms making beauty preparations formed a third of Black-owned manufacturing (later). White firms also sold to the market, and national catalogues sold "skin bleach" to all buyers. 1927 Black-press advertisements sold pressing preparations and skin-whitening ointments. Black Chicagoans themselves joked about the contradiction (recorded later by Drake and Cayton).
+- **Records and sources:** EQ-CLO-0040, EQ-CLO-0053, EQ-OCC-0048; SRC-CLO-015, SRC-CLO-016, SRC-CLO-017, SRC-CER-016; SRC-CER-019 (pp. 460-462, later).
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** treat beauty culture as an industry with its own entrepreneurs and debates; record colourism as context, not as a prop.
 
 Related entries elsewhere: women's trousers, wristwatches and licences (MIS-006, MIS-013, MIS-080; ANA-003, ANA-004, ANA-034, ANA-047) record the habit of giving 1927 people later dress and documents; MIS-052 and ANA-007 record that protective equipment was individual and often refused, with employer mandates only in the 1930s.

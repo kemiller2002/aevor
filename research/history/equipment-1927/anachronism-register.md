@@ -416,10 +416,10 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** Ward's 1927 "Fly-Lock" automatic-opening hunting knife at $2.28. No Illinois or Chicago law read names such knives.
 - **Evidence:** EQ-EDG-0017 (comparative), EQ-EDG-0015; SRC-EDG-010, SRC-EDG-012.
 - **Artwork:** stag-pattern handle, no modern styling.
-- **Adventure design:** no special charge for an automatic knife; only the intent clause and concealed-carry rules apply. See MIS-034.
+- **Adventure design:** no special charge for an automatic knife; the state intent clause and the concealed-carry rules apply, and in Chicago s. 1248 barred carrying any knife concealed outright, with no intent element (MIS-040). See MIS-034.
 - **Equipment availability:** EQ-EDG-0017 `anachronistic`; automatic knives on sale by mail.
 - **Confidence:** `directly-documented`.
-- **Raised by:** edged-weapons.
+- **Raised by:** edged-weapons. Chicago s. 1248 note added after review EQT-056 (R3-02), EQT-032b.
 
 ### ANA-023 Federal regulation of daggers, sword canes and knuckles
 
@@ -441,7 +441,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Introduction or adoption:** 1925 act in force July 1925.
 - **Conflict:** the security-and-investigation record EQ-SEC-0037 describes an Illinois written licence to carry a concealed pistol, issued by chief police officers, as in force by 1923 (Moss, SRC-SEC-008), and does not say whether it survived the 1925 act. The firearms dossier (`firearms/law-and-regulation.md`) says the 1925 act ended the licence, while the Crime Survey describes gangsters holding "gun toting" permits signed by justices of the peace and *Borgeson* (1929) describes a defendant carrying "without a written permit". How permits operated after July 1925 is open (UQ-002). Until resolved, do not present the 1919 licence system as 1927 law.
 - **Update (EQT-055 and EQT-050):** EQ-SEC-0037 now records the 1925 repeal of the 1919 licence and is classed `contradicted` on whether any paper permit survived. On the city side, the 1922 code's concealed-carry section (s. 1248) excused persons "licensed ... under the provisions of an Act of the general assembly" and sworn peace officers; no amendment was found to 1928, so in 1927 that excuse pointed to a repealed act. No city carry permit was found in the code sections read through Moss or in the 1919-28 Council journals; the city's s. 1260 permit was a purchase permit, not a carry permit (EQ-SEC-0055; SRC-SEC-008, SRC-ARM-014; MIS-122). How police and courts read the s. 1248 excuse after 1925 was not found.
-- **Period alternative:** the 1925 act's s. 1 rules on blades and blunt weapons; concealed-carry offences for firearms; the officer exemption in s. 4.
+- **Period alternative:** the 1925 act's s. 1 rules on blades and blunt weapons; concealed-carry offences for firearms; the officer exemption in s. 4. In Chicago the city's s. 1248 also barred concealed carry of knives, razors and daggers outright, with no intent element (MIS-040).
 - **Evidence:** EQ-EDG-0033, EQ-EDG-0034, EQ-EDG-0035, EQ-EDG-0024, EQ-SEC-0037, EQ-SEC-0036; SRC-EDG-040 and SRC-ARM-009 (both *People v. Borgeson*, 1929), SRC-SEC-008, SRC-ARM-008.
 - **Artwork:** none.
 - **Adventure design:** a character cannot simply "get a carry licence" on 1919 terms; whether some paper permit was obtainable in 1927 is uncertain.
@@ -1345,14 +1345,14 @@ Entries ANA-091 to ANA-097 come from the race-and-access study (EQT-052). As the
 ### ANA-092 The Binga State Bank failed, or the Binga Arcade standing, in 1927
 
 - **Common depiction:** a closed or failed Binga State Bank, the Binga Arcade building, or Depression bank-run scenes on State Street in 1927.
-- **Historical issue:** in 1927 the bank was open and active: its board sponsored a lecture series on thrift (March 1927) and Jesse Binga presided. The Binga Arcade was built in 1929. The bank closed on 31 July 1930, and every bank in the Black district closed within a month.
-- **Introduction or adoption:** 1929 (Arcade); 1930 (failures).
+- **Historical issue:** in 1927 the bank was open and active: its board sponsored a lecture series on thrift (March 1927) and Jesse Binga presided. The Binga Arcade was built in 1929. The Binga State Bank closed on 31 July 1930. Drake and Cayton (later) say every bank in the Black district closed within a month, which would include the Douglass National Bank, but the *Negro Year Book 1931-32* (SRC-PER-018) still lists the Douglass bank; its closure date is not settled (review EQT-056, R3-05).
+- **Introduction or adoption:** 1929 (Arcade); 31 July 1930 (Binga bank); Douglass closure date unsettled.
 - **Period alternative:** an open, busy bank at 35th and State; the Douglass National Bank (Anthony Overton) also open (EQ-PER-0060).
-- **Evidence:** SRC-CLO-017 (*Defender*, 19 February and 5 March 1927); SRC-CER-019 (pp. 82-84, 465-466, later); EQ-PER-0060.
+- **Evidence:** SRC-CLO-017 (*Defender*, 19 February and 5 March 1927); SRC-CER-019 (pp. 82-84, 465-466, later); SRC-PER-018 (p. 138); EQ-PER-0060.
 - **Artwork:** no Arcade in 1927; artwork uses in-world names (ART-ORIG-015).
 - **Adventure design:** Drake and Cayton call the later 1920s the "Fat Years" of Black business (SRC-CER-019, later); 1927 South Side banking is open and growing.
 - **Equipment availability:** bank accounts and passbooks at Black-owned banks (EQ-PER-0060).
-- **Confidence:** 1927 activity `directly-documented` (1927 newspapers, machine-read); 1929 and 1930 dates `directly-documented` from a later secondary source.
+- **Confidence:** 1927 activity `directly-documented` (1927 newspapers, machine-read); Arcade date and Binga closure `directly-documented` from a later secondary source; the Douglass closure `contradicted` between SRC-CER-019 and SRC-PER-018.
 - **Raised by:** race-and-access RAA-A2.
 
 ### ANA-093 Black saleswomen at Loop department-store counters
@@ -1397,7 +1397,7 @@ Entries ANA-091 to ANA-097 come from the race-and-access study (EQT-052). As the
 ### ANA-096 Racial seating signs on Chicago street cars, L platforms or city buses
 
 - **Common depiction:** signs separating Black and white riders on Chicago street cars, elevated platforms or city buses.
-- **Historical issue:** no Illinois law required separation; the Civil Rights Act named railroads and street cars among places of public accommodation. In 1920 street cars and the elevated carried Black and white riders on equal terms, and the companies reported little friction; migrants from the South remarked on sitting where they liked.
+- **Historical issue:** no Illinois law required separation; the Civil Rights Act covered "public conveyances on land or water" from 1885 and, as amended in 1903, named railroads and street cars. In 1920 street cars and the elevated carried Black and white riders on equal terms, and the companies reported little friction; migrants from the South remarked on sitting where they liked.
 - **Introduction or adoption:** not a Chicago transit practice at any date read.
 - **Period alternative:** mixed riders, with occasional individual friction. Intercity motor coaches leaving Chicago were a different matter: in November 1927 the *Defender* reported agents seating Black passengers at the rear or refusing them tickets (MIS-139, EQ-TRN-0056).
 - **Evidence:** SRC-DOM-005 (pp. 232-233, 298-301); SRC-TRN-050; EQ-TRN-0025.
