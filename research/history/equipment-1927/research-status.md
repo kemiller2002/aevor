@@ -48,3 +48,4 @@ These are the only items escalated, because they would change canon or mechanics
 | OD-EQ-16 | Confirm that religious objects carry no protective mechanics | Occult game-design implications |
 | OD-EQ-17 | Adopt one reference wage for labor-time prices (proposal: NICB unskilled weekly earnings, with the Illinois male factory average as an alternative) | Historical economics |
 | OD-EQ-18 | Guidance on racist caricatures in period advertising, for example razor advertising, as a reference category | Edged weapons visual briefs |
+| OD-EQ-19 | Record the campaign-first design direction (long-running campaigns, not one-shots) in a `design/` document so research can cite it | Review R2-16 |
