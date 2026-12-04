@@ -27,12 +27,12 @@ Persistent queue for the equipment program. Any agent may resume from here. Stat
 
 | ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EQT-020 | Edged weapons and melee equipment, incl. sword canes | 2 | EQT-011 | arms historian | queued | Brief deliverables 1–5; law cited | — | none | `edged-weapons/` | |
-| EQT-021 | Survival and expedition equipment | 2 | EQT-003 | expedition historian | queued | Brief deliverables 1–5; logistics beyond equipment | — | none | `survival-and-expedition/` | |
-| EQT-022 | Medical and scientific equipment | 2 | EQT-003 | medical and scientific historian | queued | Brief deliverables 1–5; links to `../medicine-1927/` | — | none | `medical-and-scientific/` | |
-| EQT-023 | Transportation and travel equipment | 2 | EQT-003 | transportation historian | queued | Brief deliverables 1–5; builds on passes 08–12 | — | none | `transportation/` | |
-| EQT-024 | Occult, religious and ceremonial objects | 2 | EQT-003 | international material culture historian | queued | Brief deliverables 1–5; ART-ORIG-016 respected | — | none | `occult-and-ceremonial/` | |
-| EQT-025 | Domestic, commercial and institutional equipment | 3 | EQT-003 | consumer goods historian | queued | Brief deliverables 1–5 | — | none | `domestic-and-institutional/` | |
+| EQT-020 | Edged weapons and melee equipment, incl. sword canes | 2 | EQT-011 | arms historian | in-progress | Brief deliverables 1–5; law cited | — | none | `edged-weapons/` | |
+| EQT-021 | Survival and expedition equipment | 2 | EQT-003 | expedition historian | in-progress | Brief deliverables 1–5; logistics beyond equipment | — | none | `survival-and-expedition/` | |
+| EQT-022 | Medical and scientific equipment | 2 | EQT-003 | medical and scientific historian | in-progress | Brief deliverables 1–5; links to `../medicine-1927/` | — | none | `medical-and-scientific/` | |
+| EQT-023 | Transportation and travel equipment | 2 | EQT-003 | transportation historian | in-progress | Brief deliverables 1–5; builds on passes 08–12 | — | none | `transportation/` | |
+| EQT-024 | Occult, religious and ceremonial objects | 2 | EQT-003 | international material culture historian | in-progress | Brief deliverables 1–5; ART-ORIG-016 respected | — | none | `occult-and-ceremonial/` | |
+| EQT-025 | Domestic, commercial and institutional equipment | 3 | EQT-003 | consumer goods historian | in-progress | Brief deliverables 1–5 | — | none | `domestic-and-institutional/` | |
 
 ## Synthesis (EQB-004)
 
