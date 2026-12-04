@@ -1,0 +1,738 @@
+{
+  "meta": {
+    "version": "2026-12-03.2",
+    "as_of": "2026-12-03",
+    "currency": "USD",
+    "product_scope": "One commercial product for comparison across paths: Aevor rules plus Chicago starter content, about 160 pages and 60,000 words, plus one shared 60-card table set (24 World + 36 Agency, matching the current two-pile prototype). A free quickstart is assumed in every path and earns no revenue.",
+    "labels": "POSTED = vendor-posted price or calculator; 3P = third-party report; EST = assumption chosen for this model (no quote obtained); ARITH = arithmetic on posted figures. Sources are listed in ../06-economics.md and ../sources.md. No vendor quotes were requested.",
+    "editing": "Edit values here, then run: python3 aevor_model.py && python3 build_workbook.py && python3 check_workbook.py"
+  },
+  "founder_hour_value": {
+    "downside": 25,
+    "base": 25,
+    "upside": 25,
+    "_label": "EST: the founder's own valuation of an hour, used only for the 'incl. founder labor' figures; not cash"
+  },
+  "conversion_rates_to_test": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "campaign": {
+    "_label": "Campaign retention (added 2026-12-03 after the owner confirmed Aevor is designed for long-running campaigns). Rates are ASSUMED FOR TESTING, not forecasts or other publishers' data; the 90-day plan measures Aevor's own. In the staged path the free starter arc is chapter 1 and the first paid product is chapter 2, bought once per continuing table (the GM).",
+    "retention_to_next_paid_chapter_to_test": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "paid_chapters_in_horizon": 4
+  },
+  "prices": {
+    "core_pdf": {
+      "downside": 15,
+      "base": 20,
+      "upside": 25,
+      "_label": "EST; comparison: Starforged digital tier $20, Lancer PDF $25 (3P)"
+    },
+    "pod_book": {
+      "downside": 30,
+      "base": 35,
+      "upside": 40,
+      "_label": "EST retail for 160-page POD softcover"
+    },
+    "pod_cards": {
+      "downside": 15,
+      "base": 18,
+      "upside": 20,
+      "_label": "EST; comparison: Torg Eternity Drama Deck $19.99 (retail, 3P)"
+    },
+    "physical_bundle_msrp": {
+      "downside": 45,
+      "base": 50,
+      "upside": 60,
+      "_label": "EST book + deck; comparison: Mothership Core Set $59, CoC Starter Set $29.99"
+    }
+  },
+  "channels": {
+    "drivethrurpg": {
+      "platform_share": 0.35,
+      "pod_share_of_margin": 0.65,
+      "_label": "POSTED-excerpt: 65% royalty non-exclusive (70% exclusive, digital only); POD royalty is 65%/70% of (retail - print cost). Non-exclusive assumed because itch/direct are also used."
+    },
+    "drivethrucards": {
+      "pod_share_of_margin": 0.65,
+      "_label": "EST: assumed same royalty structure as DriveThruRPG POD; verify in DriveThru Partners help before relying on it"
+    },
+    "itch": {
+      "platform_share": 0.1,
+      "processing_pct": 0.029,
+      "processing_fixed": 0.3,
+      "_label": "POSTED: default 10% open revenue share (adjustable 0-100%); processor fees approx 2.9% + $0.30"
+    },
+    "direct": {
+      "platform_share": 0.05,
+      "processing_pct": 0.029,
+      "processing_fixed": 0.3,
+      "_label": "POSTED: Payhip free plan 5% + Stripe 2.9% + $0.30; Payhip remits VAT/sales tax"
+    },
+    "retail": {
+      "discount_to_distributor": 0.6,
+      "outbound_per_unit": {
+        "downside": 1.5,
+        "base": 1.0,
+        "upside": 0.75
+      },
+      "_label": "3P: distributor about 60% off MSRP (McCoy 2024); outbound freight EST"
+    }
+  },
+  "pod": {
+    "book_print_cost": {
+      "downside": 12.86,
+      "base": 12.36,
+      "upside": 8.35,
+      "_label": "POSTED+ARITH: DTRPG standard colour softcover large 1.74 + 0.0664 x 160 = 12.36; downside +4% for the reported 2026-02-01 increase in case the table predates it; upside = 6x9 standard colour 1.66 + 0.0418 x 160"
+    },
+    "cards_print_cost": {
+      "downside": 10.7,
+      "base": 10.7,
+      "upside": 7.8,
+      "_label": "POSTED: DriveThruCards $0.13/card x 60 = 7.80, + $2.90 tuckbox = 10.70"
+    }
+  },
+  "shipping": {
+    "charged_domestic": {
+      "downside": 8,
+      "base": 10,
+      "upside": 12,
+      "_label": "EST shipping charged on direct physical orders"
+    },
+    "postage_domestic": {
+      "downside": 13.42,
+      "base": 8.91,
+      "upside": 8.39,
+      "_label": "POSTED: USPS Ground Advantage commercial 2 lb, zone 8 / zone 4 / zone 1 (peak notice to 2027-01-17)"
+    },
+    "pick_pack": {
+      "downside": 4.0,
+      "base": 3.2,
+      "upside": 2.0,
+      "_label": "3P: industry pick/pack about $2-3, survey average $3.20; fulfilment partners quote-only"
+    },
+    "replacement_rate": {
+      "downside": 0.04,
+      "base": 0.02,
+      "upside": 0.01,
+      "_label": "EST share of physical orders needing a replacement shipment"
+    }
+  },
+  "manufacturing": {
+    "run_quantity": {
+      "downside": 500,
+      "base": 500,
+      "upside": 500,
+      "_label": "EST minimum print run; actual run = max(this, physical backers x (1 + overage))"
+    },
+    "unit_cost_breaks": {
+      "_label": "Book + 60-card deck per unit. Book: DTRPG POD standard colour 160 pp at $12.36 less posted bulk discount (3% at 100-249, 7% at 250-499, 12% at 500+). Deck: MakePlayingCards 'up to 72 cards' posted price at the same breaks. Downside: no book discount (backer-fulfilment orders do not qualify) and +4% book cost. Upside: deck trimmed to 54 cards printed offset at PrintNinja posted prices ($2.69 at 500, $1.94 at 1000) -- a design change. Offset book printing would likely be cheaper but has no posted price; quote required.",
+      "downside": [
+        {
+          "quantity": 1,
+          "book_plus_deck": 33.36
+        },
+        {
+          "quantity": 100,
+          "book_plus_deck": 21.21
+        },
+        {
+          "quantity": 250,
+          "book_plus_deck": 19.61
+        },
+        {
+          "quantity": 500,
+          "book_plus_deck": 17.71
+        },
+        {
+          "quantity": 1000,
+          "book_plus_deck": 16.46
+        }
+      ],
+      "base": [
+        {
+          "quantity": 1,
+          "book_plus_deck": 32.86
+        },
+        {
+          "quantity": 100,
+          "book_plus_deck": 20.34
+        },
+        {
+          "quantity": 250,
+          "book_plus_deck": 18.24
+        },
+        {
+          "quantity": 500,
+          "book_plus_deck": 15.73
+        },
+        {
+          "quantity": 1000,
+          "book_plus_deck": 14.48
+        }
+      ],
+      "upside": [
+        {
+          "quantity": 1,
+          "book_plus_deck": 29.31
+        },
+        {
+          "quantity": 100,
+          "book_plus_deck": 18.84
+        },
+        {
+          "quantity": 250,
+          "book_plus_deck": 16.74
+        },
+        {
+          "quantity": 500,
+          "book_plus_deck": 13.57
+        },
+        {
+          "quantity": 1000,
+          "book_plus_deck": 12.82
+        }
+      ]
+    },
+    "packaging_per_unit": {
+      "downside": 1.0,
+      "base": 0.5,
+      "upside": 0.3,
+      "_label": "EST tuck box / mailer allowance; MakePlayingCards tuck price not posted (3P: +$0.30 clear case)"
+    },
+    "freight_per_unit": {
+      "downside": 2.0,
+      "base": 1.0,
+      "upside": 0.5,
+      "_label": "3P rule of thumb about $1/unit (McCoy 2024); quote required"
+    },
+    "duties_and_warehousing_per_unit": {
+      "downside": 1.0,
+      "base": 0.5,
+      "upside": 0.25,
+      "_label": "EST"
+    },
+    "proofs_and_samples": {
+      "downside": 300,
+      "base": 150,
+      "upside": 80,
+      "_label": "EST proof copies plus shipping"
+    },
+    "setup_and_plates": {
+      "downside": 0,
+      "base": 0,
+      "upside": 0,
+      "_label": "POSTED: no setup fee at MakePlayingCards or DTRPG POD; offset would add one"
+    }
+  },
+  "creative_costs": {
+    "_label": "Same creative scope in every path so paths compare on format, not content. Cash items are per the sources noted; founder_hours are not cash.",
+    "writing_and_design": {
+      "cost": {
+        "downside": 0,
+        "base": 0,
+        "upside": 0
+      },
+      "founder_hours": {
+        "downside": 500,
+        "base": 350,
+        "upside": 250
+      },
+      "_label": "EST founder time to finish 60k words of rules and scenario"
+    },
+    "editing": {
+      "cost": {
+        "downside": 5100,
+        "base": 3000,
+        "upside": 1800
+      },
+      "_label": "POSTED EFA 2026 medians x 60k words: downside developmental 4.5c + copyedit 4c; base copyedit 3.5c + proofread 1.5c; upside copyedit 3c"
+    },
+    "sensitivity_reading": {
+      "cost": {
+        "downside": 1080,
+        "base": 720,
+        "upside": 300
+      },
+      "_label": "POSTED EFA 2026: 1.2-1.8c/word; project median $300-$600"
+    },
+    "illustration": {
+      "cost": {
+        "downside": 11000,
+        "base": 4300,
+        "upside": 1700
+      },
+      "_label": "3P rates: full page $200-500, GAG $500 floor. Downside cover $1,000 + 20 x $500; base cover $800 + 10 x $350; upside cover $500 + 4 x $300 with public-domain 1920s imagery. Replaces the AI candidates; see 01-audience-segments.md section B"
+    },
+    "cartography": {
+      "cost": {
+        "downside": 800,
+        "base": 500,
+        "upside": 0
+      },
+      "_label": "3P: $170-400 per map; 2 maps; upside founder-made"
+    },
+    "layout": {
+      "cost": {
+        "downside": 4800,
+        "base": 2400,
+        "upside": 800
+      },
+      "founder_hours": {
+        "downside": 0,
+        "base": 0,
+        "upside": 40
+      },
+      "_label": "3P: $2-35+/page x 160 pp (30 / 15 / 5 per page)"
+    },
+    "card_production": {
+      "cost": {
+        "downside": 0,
+        "base": 0,
+        "upside": 0
+      },
+      "founder_hours": {
+        "downside": 40,
+        "base": 30,
+        "upside": 20
+      },
+      "_label": "Existing generator (scripts/generate-cards.fsx); founder time only"
+    },
+    "playtest_materials": {
+      "cost": {
+        "downside": 300,
+        "base": 150,
+        "upside": 0
+      },
+      "founder_hours": {
+        "downside": 80,
+        "base": 60,
+        "upside": 40
+      },
+      "_label": "EST printing and posting playtest kits"
+    },
+    "rights_and_trademark_review": {
+      "cost": {
+        "downside": 1500,
+        "base": 750,
+        "upside": 0
+      },
+      "_label": "EST allowance only -- no quote obtained. Owner policy ART-ORIG-010 requires rights review before commercial release; WEB-ID-005 requires a preliminary trademark check"
+    },
+    "storefront_and_site": {
+      "cost": {
+        "downside": 200,
+        "base": 100,
+        "upside": 0
+      },
+      "founder_hours": {
+        "downside": 20,
+        "base": 15,
+        "upside": 10
+      },
+      "_label": "EST domain, hosting and store set-up"
+    }
+  },
+  "paths": {
+    "digital_first": {
+      "_label": "Free quickstart with print-and-play cards; paid PDF of the full product on DriveThruRPG, itch.io and a direct store. No inventory.",
+      "channel_mix": {
+        "drivethrurpg_pdf": 0.7,
+        "itch_pdf": 0.2,
+        "direct_pdf": 0.1
+      },
+      "extra_fixed_costs": {
+        "marketing_tests": {
+          "cost": {
+            "downside": 1000,
+            "base": 500,
+            "upside": 200
+          },
+          "founder_hours": {
+            "downside": 100,
+            "base": 80,
+            "upside": 60
+          },
+          "_label": "EST newsletter ads, sample prints"
+        }
+      }
+    },
+    "pod_hybrid": {
+      "_label": "Digital-first plus optional print-on-demand softcover (DriveThruRPG) and printed card deck (DriveThruCards). No inventory, no crowdfunding.",
+      "channel_mix": {
+        "drivethrurpg_pdf": 0.55,
+        "itch_pdf": 0.15,
+        "direct_pdf": 0.05,
+        "pod_book": 0.18,
+        "pod_cards": 0.07
+      },
+      "extra_fixed_costs": {
+        "marketing_tests": {
+          "cost": {
+            "downside": 1000,
+            "base": 500,
+            "upside": 200
+          },
+          "founder_hours": {
+            "downside": 100,
+            "base": 80,
+            "upside": 60
+          },
+          "_label": "EST"
+        },
+        "pod_proofs": {
+          "cost": {
+            "downside": 150,
+            "base": 80,
+            "upside": 50
+          },
+          "founder_hours": {
+            "downside": 15,
+            "base": 10,
+            "upside": 5
+          },
+          "_label": "EST proof copy of book and deck plus shipping"
+        }
+      }
+    },
+    "staged_zine": {
+      "_label": "Free quickstart with print-and-play cards, then a ~48-page paid Chicago adventure ('zine scale', about 15,000 words) as PDF plus optional POD softcover. Cards stay free print-and-play. A larger product or crowdfunding follows only if the evidence gates in the 90-day plan are met.",
+      "prices": {
+        "zine_pdf": {
+          "downside": 6,
+          "base": 8,
+          "upside": 10,
+          "_label": "EST"
+        },
+        "pod_zine": {
+          "downside": 12,
+          "base": 15,
+          "upside": 18,
+          "_label": "EST"
+        }
+      },
+      "pod_zine_print_cost": {
+        "downside": 5.13,
+        "base": 4.93,
+        "upside": 3.67,
+        "_label": "POSTED+ARITH DTRPG standard colour softcover 48 pp: large 1.74+0.0664x48=4.93 (+4% downside); upside small 1.66+0.0418x48=3.67"
+      },
+      "channel_mix": {
+        "drivethrurpg_pdf": 0.6,
+        "itch_pdf": 0.2,
+        "direct_pdf": 0.05,
+        "pod_book": 0.15
+      },
+      "creative_costs": {
+        "_label": "Zine-scale scope, same sources as the main creative_costs",
+        "writing_and_design": {
+          "cost": {
+            "downside": 0,
+            "base": 0,
+            "upside": 0
+          },
+          "founder_hours": {
+            "downside": 180,
+            "base": 120,
+            "upside": 80
+          }
+        },
+        "editing": {
+          "cost": {
+            "downside": 1275,
+            "base": 750,
+            "upside": 450
+          },
+          "_label": "POSTED EFA rates x 15k words"
+        },
+        "sensitivity_reading": {
+          "cost": {
+            "downside": 300,
+            "base": 300,
+            "upside": 180
+          },
+          "_label": "POSTED EFA project median $300; 1.2c x 15k = 180"
+        },
+        "illustration": {
+          "cost": {
+            "downside": 3500,
+            "base": 1400,
+            "upside": 0
+          },
+          "_label": "3P: downside cover 1000 + 5x500; base cover 500 + 3x300; upside public-domain and typographic only"
+        },
+        "cartography": {
+          "cost": {
+            "downside": 400,
+            "base": 250,
+            "upside": 0
+          }
+        },
+        "layout": {
+          "cost": {
+            "downside": 1440,
+            "base": 720,
+            "upside": 0
+          },
+          "founder_hours": {
+            "downside": 0,
+            "base": 0,
+            "upside": 20
+          },
+          "_label": "48 pp x 30/15; upside founder layout"
+        },
+        "card_production": {
+          "cost": {
+            "downside": 0,
+            "base": 0,
+            "upside": 0
+          },
+          "founder_hours": {
+            "downside": 40,
+            "base": 30,
+            "upside": 20
+          }
+        },
+        "playtest_materials": {
+          "cost": {
+            "downside": 300,
+            "base": 150,
+            "upside": 0
+          },
+          "founder_hours": {
+            "downside": 80,
+            "base": 60,
+            "upside": 40
+          }
+        },
+        "rights_and_trademark_review": {
+          "cost": {
+            "downside": 1500,
+            "base": 750,
+            "upside": 0
+          },
+          "_label": "EST allowance, no quote"
+        },
+        "storefront_and_site": {
+          "cost": {
+            "downside": 200,
+            "base": 100,
+            "upside": 0
+          },
+          "founder_hours": {
+            "downside": 20,
+            "base": 15,
+            "upside": 10
+          }
+        }
+      },
+      "extra_fixed_costs": {
+        "marketing_tests": {
+          "cost": {
+            "downside": 1000,
+            "base": 500,
+            "upside": 200
+          },
+          "founder_hours": {
+            "downside": 100,
+            "base": 80,
+            "upside": 60
+          },
+          "_label": "EST"
+        },
+        "pod_proofs": {
+          "cost": {
+            "downside": 100,
+            "base": 50,
+            "upside": 30
+          },
+          "founder_hours": {
+            "downside": 10,
+            "base": 5,
+            "upside": 5
+          },
+          "_label": "EST"
+        }
+      }
+    },
+    "crowdfunding_physical": {
+      "_label": "Kickstarter campaign for book + 60-card deck, printed in one run, fulfilled by a partner; BackerKit-style pledge manager collects shipping.",
+      "funding_goal": {
+        "downside": 8000,
+        "base": 8000,
+        "upside": 8000,
+        "_label": "EST; comparable 1920s occult indies set $8k-12k goals (Moonshine $10k, Fellowship of the White Star $8k; 3P)"
+      },
+      "backer_scenarios": [
+        100,
+        200,
+        335,
+        500,
+        1000
+      ],
+      "share_physical_backers": {
+        "downside": 0.5,
+        "base": 0.6,
+        "upside": 0.7,
+        "_label": "EST"
+      },
+      "tiers": {
+        "physical_bundle": {
+          "downside": 45,
+          "base": 50,
+          "upside": 55,
+          "_label": "EST pledge excluding shipping"
+        },
+        "digital_only": {
+          "downside": 15,
+          "base": 20,
+          "upside": 20,
+          "_label": "EST"
+        }
+      },
+      "shipping_collected_per_physical_backer": {
+        "downside": 12,
+        "base": 14,
+        "upside": 16,
+        "_label": "EST blended charge"
+      },
+      "postage_blended_per_physical_backer": {
+        "downside": 17,
+        "base": 15,
+        "upside": 13,
+        "_label": "ARITH: e.g. base 75% US at about $10 commercial Ground Advantage 2 lb + 25% international at about $30 (USPS FCPIS retail Canada $29.05, UK $35.70 for 1-2 lb)"
+      },
+      "platform_fee_pct": {
+        "downside": 0.05,
+        "base": 0.05,
+        "upside": 0.05,
+        "_label": "POSTED Kickstarter 5%"
+      },
+      "processing_pct": {
+        "downside": 0.05,
+        "base": 0.03,
+        "upside": 0.03,
+        "_label": "POSTED 'roughly 3-5%'; 3P 3% + $0.30"
+      },
+      "processing_fixed_per_pledge": {
+        "downside": 0.3,
+        "base": 0.3,
+        "upside": 0.2,
+        "_label": "3P"
+      },
+      "dropped_pledge_rate": {
+        "downside": 0.05,
+        "base": 0.03,
+        "upside": 0.02,
+        "_label": "EST failed payments"
+      },
+      "pledge_manager_pct_on_collected": {
+        "downside": 0.079,
+        "base": 0.064,
+        "upside": 0.064,
+        "_label": "POSTED BackerKit PM: 3.5% transaction + 2.9% processing (4.4% international in downside)"
+      },
+      "overage_rate": {
+        "downside": 0.1,
+        "base": 0.05,
+        "upside": 0.05,
+        "_label": "EST spare stock for damage and late pledges"
+      },
+      "support_cost_per_backer": {
+        "downside": 0.5,
+        "base": 0.25,
+        "upside": 0.1,
+        "_label": "EST cash (help desk, refunds); founder time is separate"
+      },
+      "extra_fixed_costs": {
+        "fulfilment_coordination": {
+          "cost": {
+            "downside": 0,
+            "base": 0,
+            "upside": 0
+          },
+          "founder_hours": {
+            "downside": 60,
+            "base": 40,
+            "upside": 30
+          },
+          "_label": "EST"
+        }
+      },
+      "campaign_costs": {
+        "advertising": {
+          "cost": {
+            "downside": 1500,
+            "base": 750,
+            "upside": 300
+          },
+          "founder_hours": {
+            "downside": 40,
+            "base": 30,
+            "upside": 20
+          },
+          "_label": "EST"
+        },
+        "review_and_sample_copies": {
+          "cost": {
+            "downside": 400,
+            "base": 200,
+            "upside": 100
+          },
+          "_label": "EST printed samples to reviewers"
+        },
+        "campaign_management": {
+          "cost": {
+            "downside": 0,
+            "base": 0,
+            "upside": 0
+          },
+          "founder_hours": {
+            "downside": 150,
+            "base": 120,
+            "upside": 90
+          },
+          "_label": "EST page, video, updates, pledge manager"
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "pdf_prices": [
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "bundle_pledges": [
+      40,
+      45,
+      50,
+      55,
+      60,
+      70
+    ],
+    "run_quantities": [
+      250,
+      500,
+      1000,
+      2000
+    ],
+    "postage_values": [
+      10,
+      13,
+      15,
+      18,
+      22
+    ]
+  }
+}
