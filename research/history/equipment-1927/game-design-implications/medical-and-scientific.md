@@ -21,7 +21,7 @@ Medical and scientific equipment mostly matters as **access to institutions and 
 | Accessibility | Chicago was a national supply centre (Cenco, Mueller, Betz, Bauer & Black, Victor X-Ray, a K&E branch); first-aid supplies and even quack devices were in the Ward catalog | Buying ordinary supplies is not an obstacle in Chicago; prescription-only items and narcotics are (see owner decisions) |
 | Maintenance and knowledge needs | Reading a blood pressure, a transit or a Wheatstone bridge needs training | The instrument **gives information** only to a trained character; untrained use yields nothing reliable rather than a penalty |
 | Cost | First-aid supplies cost cents to a few dollars; a stethoscope or thermometer a few dollars; a transit or quality microscope months of a worker's wages; an artificial leg several weeks or more | **Resource constraint** only for big items (prosthetic, wheelchair, transit, microscope, X-ray work) |
-| Institutional dependence | No 911; no fire department ambulances until 1928; hospitals, police wagons and private ambulances were reached by telephone | Emergency response is a **circumstance**: who has a telephone, who answers, how long it takes |
+| Institutional dependence | No 911; fire department ambulances reportedly only from 1928 (needs corroboration); hospitals, police wagons and private ambulances were reached by telephone | Emergency response is a **circumstance**: who has a telephone, who answers, how long it takes |
 | Narrative consequence | Disability equipment shaped where people could go; veterans received limbs through the Veterans Bureau | Equipment **creates narrative opportunity** and shapes access, without becoming a penalty |
 
 ## Item by item

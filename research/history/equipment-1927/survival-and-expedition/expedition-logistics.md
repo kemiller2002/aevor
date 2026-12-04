@@ -38,7 +38,7 @@ Workstream `survival-and-expedition`, 2026-12-04. A companion to `README.md`. It
 
 - **Transport.**
   - Mongolia had no railway. The expedition used Dodge cars and Fulton one-ton trucks, which covered more than 6,000 miles. Insurers refused to cover them, and the cars were later sold in Kalgan for more than they had cost.
-  - A camel caravan left five weeks ahead as a moving supply base. Each camel carried 400 lb, and 75 camels were needed just for 3,000 gallons of gasoline and 50 gallons of oil.
+  - A camel caravan left five weeks ahead as a moving supply base. Each camel carried 400 lb. The expedition was supplied with 3,000 gallons of gasoline and 50 gallons of oil, and once everything was packed Andrews "found that it required seventy-five camels to carry our total supplies" (SRC-EXP-006). The 75 camels carried everything, not fuel alone.
   - Caravans moved at about 2 mph, 15 to 20 miles a day.
 - **Season.** Work was possible from April to September. Winters fell to -40 or -50 degrees.
 - **Organisation.**

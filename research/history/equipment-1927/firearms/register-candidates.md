@@ -21,7 +21,7 @@ Candidates for the coordinator to merge into the shared registers. Workstream `f
 
 1. **"Tommy guns everywhere."**
    - The Crime Survey ranks the machine gun with the pistol and the sawed-off shotgun, and dates gang use from only a few months before April 1926.
-   - The gun cost $175-200, about four to five weeks of a teamster's contract scale.
+   - The gun listed at $200 from 1921 (the $175 Model 21 price is undated and possibly after 1927), about six and a half weeks of an Illinois male factory worker's average earnings ($31.12 a week, August-October 1927; historical-economics §2.6).
    - Cook County recorded 74 gang killings in 1926 and 56 in 1927.
    - Evidence: SRC-ARM-008, SRC-ARM-020, SRC-ARM-027.
 2. **"Every detective carried a .45."**

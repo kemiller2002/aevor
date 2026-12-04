@@ -33,9 +33,9 @@ Workstream `clothing`, 2026-12-04. For the coordinator to merge into `anachronis
 ## Unresolved questions
 
 1. Chicago department store (Loop) clothing prices in 1927: Tribune and Daily News advertisements not reached.
-2. Women's wages in Chicago in 1927, needed to compare women's clothing prices.
+2. A Chicago-specific women's wage series for 1927. Partly answered: the README now uses the Illinois women's manufacturing average ($17.92, SRC-PER-007) and the Chicago bindery women's union scale ($25.00, SRC-ECO-001).
 3. Chicago Police Department uniform regulations in 1927 and who paid for uniforms; whether Ward's "Chicago Style Police Coat" was the department pattern (EQ-CLO-0017, EQ-CLO-0018).
-4. Whether Chicago ordinances restricted civilians from wearing police-pattern clothing in 1927.
+4. Answered in part: ordinance sect. 3118 (Moss 1923, p. 156; SRC-SEC-008) fined non-members for wearing the police uniform or star in public. Open: whether a plain police-pattern raincoat without the star counted as 'the uniform', and whether the 1922 code was unchanged in 1927.
 5. Army and Navy surplus clothing in Chicago: stores and prices (EQ-CLO-0019).
 6. Dress-suit rental and tailor prices for evening wear (EQ-CLO-0033).
 7. Laundry, collar starching, suit pressing and shoe repair prices in Chicago 1927 (EQ-CLO-0048).
@@ -47,4 +47,4 @@ Workstream `clothing`, 2026-12-04. For the coordinator to merge into `anachronis
 13. Date when zip flies became common on American men's trousers (EQ-CLO-0050).
 14. Whether the "open galoshes" origin story for "flapper" has period evidence (EQ-CLO-0034).
 15. Montgomery Ward Fall and Winter 1927–28 catalogue and a Sears 1927 catalogue on a reachable digitization.
-16. Check against page images: Ward 1927 straw hats (n208), house dresses (n53–n57), union suits (n142–n150), women's watches (n311), mackinaws (Ward 105 n309); MLR Feb 1927 Chicago clothing column.
+16. Check against page images: Ward 1927 straw hats (n208), house dresses (n53–n57), union suits (n142–n150), women's watches (n311; now covered by page-image prices in EQ-PER-0019), mackinaws (Ward 105 n309); MLR Feb 1927 Chicago clothing column.

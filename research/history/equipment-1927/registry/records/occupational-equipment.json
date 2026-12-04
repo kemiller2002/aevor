@@ -7,17 +7,18 @@
     {
       "id": "SRC-OCC-001",
       "authorOrInstitution": "Montgomery Ward & Co.",
-      "title": "Montgomery Ward & Co. Catalogue No. 106, 55th Anniversary Spring and Summer 1927",
+      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary), Baltimore house edition",
       "publicationDate": "1927",
       "sourceType": "primary-catalog",
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "summary": "National mail-order catalogue issued from Chicago. Page images read for pp. 237 (rubber and oiled work coats, Chicago-style policemen's coat), 312 (railroad-grade pocket watches), 335 (adding machines, check writers, drawing instruments, slide rule), 341 (household and trade scales), 451 (camper's carbide lamp), 495 (mechanics' socket wrench sets, tool bag), 520 (linemen's climbers, telephones), 523 (78-piece carpenter tool set, home-owner tool set), 527 (squares, drills), 529 (micrometer, combination squares, tool chests, mason's tools, pliers) and 595 (hay forks, tool grinders). OCR text searched for other pages.",
+      "summary": "National mail-order catalogue of the Chicago-headquartered firm; this scan is the Baltimore house edition. Page images read for pp. 237 (rubber and oiled work coats, Chicago-style policemen's coat), 312 (railroad-grade pocket watches), 335 (adding machines, check writers, drawing instruments, slide rule), 341 (household and trade scales), 451 (camper's carbide lamp), 495 (mechanics' socket wrench sets, tool bag), 520 (linemen's climbers, telephones), 523 (78-piece carpenter tool set, home-owner tool set), 527 (squares, drills), 529 (micrometer, combination squares, tool chests, mason's tools, pliers) and 595 (hay forks, tool grinders). OCR text searched for other pages.",
       "reliability": "High for what was offered and at what mail-order price in spring 1927. Page images were read, so prices on those pages are not OCR-dependent.",
       "limitations": "Mail-order prices are national, shipping extra, and do not show who bought the goods or how common they were in Chicago. Ward's own copy ('thousands of policemen wear these') is advertising. Pages located through OCR other than those listed were not checked against images.",
       "locator": "Printed pages 237, 312, 335, 341, 451, 495, 520, 523, 527, 529, 595 (archive.org leaves n238, n313, n336, n342, n454, n508, n533, n536, n540, n542, n608)",
-      "geography": "Chicago publisher; national distribution"
+      "geography": "National mail order (Baltimore house edition)",
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition (cover line 'Catalogue 106 BALTIMORE'; freight and parcel-post rates 'from Baltimore'; goods 'Shipped from our Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-012, SRC-EXP-001, SRC-TRN-028, SRC-CER-021, SRC-MED-007, SRC-DOM-001, SRC-ARM-004), describe it as mail order from Chicago; this copy follows the corrected edition. The 1927 Chicago-house edition was not read, so whether its list prices were identical is unverified (likely, not shown). Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-OCC-002",
@@ -47,7 +48,8 @@
       "reliability": "Contemporary practitioner's compilation by a serving Chicago sergeant; good for rules and ordinances as stated in 1923.",
       "limitations": "Private compilation, not the department's official rule book; four years before 1927; read through OCR text, not page images. Does not list issued equipment or say who paid for uniforms.",
       "locator": "pp. 236-237, 254-258 and ordinance sections 3118 and on the Commissioner of Gas and Electricity (OCR text)",
-      "geography": "Chicago"
+      "geography": "Chicago",
+      "conflicts": "Same scan as SRC-PRO-020 and SRC-SEC-008. SRC-SEC-008 (page images) locates sect. 3118 on p. 156; this copy was read through OCR. The manual prints the 1922 Chicago code as abridged by the compiler, corrected to 25 June 1923, so 'the 1922 code' and 'the 1923 text' refer to the same ordinance."
     },
     {
       "id": "SRC-OCC-004",
@@ -92,7 +94,8 @@
       "reliability": "Official statistical bulletin; strong for union scales on one date.",
       "limitations": "Union scales are contract rates, not actual earnings; they exclude non-union, women's and most factory wages. Read from FRASER's OCR text layer (PDF pp. 97 and 113 checked as text); digits not verified against page images.",
       "locator": "Table A: building trades (PDF pp. 97 carpenters, 113 inside wiremen); linemen; chauffeurs and teamsters; barbers (text layer)",
-      "geography": "United States; Chicago rows used"
+      "geography": "United States; Chicago rows used",
+      "conflicts": "Same document as SRC-ECO-001, which checked printed pp. 89, 142, 153, 168 and 170 against page images; this copy used the text layer. Titles harmonized in the EQT-040 fixes."
     },
     {
       "id": "SRC-OCC-007",
@@ -371,7 +374,7 @@
       "canonicalName": "Chicago patrolman's working kit",
       "category": "occupational-equipment",
       "subcategory": "police",
-      "description": "The ordinary equipment of a uniformed Chicago patrolman in the 1920s, recorded as a kit so that its parts can be linked. Documented parts: the star (badge) with its number, the hat number, the club, the prescribed uniform, the revolver, the patrol and signal box system for calling the station, report blanks and the officer's knowledge of rules and ordinances. Ownership: mixed. The star, hat number and club were handed out by the department at swearing-in (1919 report). The police signal boxes, wagons and station property belonged to the city. Uniform clothing appears to have been bought by the officer: a Chicago mail-order house sold a 'Chicago style Policemen's Coat' in 1927 claiming that thousands of policemen wore it, which only makes sense if officers bought their own outer clothing; this is an inference, and who paid for the revolver is unresolved (firearms workstream).",
+      "description": "The ordinary equipment of a uniformed Chicago patrolman in the 1920s, recorded as a kit so that its parts can be linked. Documented parts: the star (badge) with its number, the hat number, the club, the prescribed uniform, the revolver, the patrol and signal box system for calling the station, report blanks and the officer's knowledge of rules and ordinances. Ownership: mixed. The star, hat number and club were handed out by the department at swearing-in (1919 report). The police signal boxes, wagons and station property belonged to the city. Uniform clothing appears to have been bought by the officer: the Ward mail-order house sold a 'Chicago style Policemen's Coat' in 1927 claiming that thousands of policemen wore it, which only makes sense if officers bought their own outer clothing; this is an inference, and who paid for the revolver is unresolved (firearms workstream).",
       "introduction": {
         "date": null,
         "note": "Uniformed police with stars predate 1927 by decades; the signal service dates from 1880."
@@ -380,7 +383,7 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Issue of stars, hat numbers and clubs to new officers is reported in a 1919 Chicago newspaper (SRC-OCC-011); uniform and equipment rules from Moss' 1923 manual (SRC-OCC-003); the police raincoat was sold by Chicago mail order in 1927 (SRC-OCC-001)."
+        "basis": "Issue of stars, hat numbers and clubs to new officers is reported in a 1919 Chicago newspaper (SRC-OCC-011); uniform and equipment rules from Moss' 1923 manual (SRC-OCC-003); the police raincoat was sold by national mail order in 1927 (SRC-OCC-001)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -494,7 +497,7 @@
       "canonicalName": "Police star and star number",
       "category": "occupational-equipment",
       "subcategory": "police",
-      "description": "The Chicago police badge, called the star, with an individual star number. Officers had to give their name and star number to anyone who asked. Officers in plain clothes were told to pull back the coat and show the star when accosting someone. Ownership: issued by the department; new officers were handed stars at swearing-in in 1919. Imitating it was an ordinance offence.",
+      "description": "Merged into EQ-SEC-0035. The Chicago police badge, called the star, with an individual star number. Officers had to give their name and star number to anyone who asked. Officers in plain clothes were told to pull back the coat and show the star when accosting someone. Ownership: issued by the department; new officers were handed stars at swearing-in in 1919. Imitating it was an ordinance offence.",
       "introduction": {
         "date": null,
         "note": "In use long before 1927."
@@ -519,7 +522,8 @@
         }
       ],
       "unresolvedQuestions": [
-        "What did a 1927 Chicago police star look like (shape, metal, lettering)? A museum or Chicago History Museum record is needed before art fixes a design."
+        "What did a 1927 Chicago police star look like (shape, metal, lettering)? A museum or Chicago History Museum record is needed before art fixes a design.",
+        "Merged into EQ-SEC-0035 after review EQT-040 (section 4): credentials are a security-and-investigation subcategory. The survivor now carries this record's 'restricted' classification (the ordinance), the 1919 swearing-in evidence (SRC-OCC-011) and an availability observation for institutional issue. Moss prints the 1922 code, corrected to 1923; sect. 3118 is on p. 156 (SRC-SEC-008)."
       ],
       "reviewStatus": "unreviewed",
       "typicalOwners": [
@@ -534,7 +538,8 @@
       "legalConsiderations": "Ordinance Sect. 3118 (1923 text): fine of $10 to $100 for wearing or using the department's badge or star, or any similar in appearance, by a non-member.",
       "culturalConsiderations": "The star number made an officer identifiable and accountable to the public in principle.",
       "narrativeRelevance": "A star number is a lead: it identifies an officer to the station. A fake star is an offence with a modest fine, so impersonation is cheap but risky if checked.",
-      "artworkBrief": "A plain metal star or star-shaped shield with a number plate, worn on the left breast or on the outer coat; invented design, no city seal or real lettering."
+      "artworkBrief": "A plain metal star or star-shaped shield with a number plate, worn on the left breast or on the outer coat; invented design, no city seal or real lettering.",
+      "mergedInto": "EQ-SEC-0035"
     },
     {
       "id": "EQ-OCC-0004",
@@ -589,7 +594,7 @@
       "canonicalName": "Police and referee's whistle",
       "category": "occupational-equipment",
       "subcategory": "police",
-      "description": "A loud metal whistle used to call for assistance and direct traffic. A 1927 Chicago mail-order catalogue sold a 'Referees' Whistle' for 'referees, police' with a loud clear tone. Ownership: unresolved; cheap enough for an officer to buy, but the department may have issued it.",
+      "description": "A loud metal whistle used to call for assistance and direct traffic. A 1927 national mail-order catalogue (Ward) sold a 'Referees' Whistle' for 'referees, police' with a loud clear tone. Ownership: unresolved; cheap enough for an officer to buy, but the department may have issued it.",
       "introduction": {
         "date": null,
         "note": "In use before 1927."
@@ -683,7 +688,7 @@
         "classification": "unverified",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "No source read in this pass describes a 1927 Chicago private detective's kit or licensing."
+        "basis": "No source read in this pass describes a 1927 Chicago private detective's kit. Licensing is documented in security-and-investigation (EQ-SEC-0036)."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -699,7 +704,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Did Illinois or Chicago license private detectives or detective agencies in 1927? If so, what credential did an operative carry?",
+        "What credential did an operative carry in 1927? The licensing position is documented in EQ-SEC-0036: Chicago's $100 licence was held void in City of Chicago v. O'Brien (1915), the legislature gave cities licensing power in 1919, and state regulation began only in 1937. The open question is the text, fee and bond of the 1922 Chicago municipal ordinance on detective agencies.",
         "What did large agencies (Pinkerton, Burns and local firms) issue to operatives: identification cards, badges, report forms?"
       ],
       "reviewStatus": "unreviewed",
@@ -823,7 +828,7 @@
       "canonicalName": "Nurse's uniform, cap and training-school pin",
       "category": "occupational-equipment",
       "subcategory": "medicine",
-      "description": "The working dress and insignia of a trained nurse. At the Illinois Training School for Nurses (Cook County Hospital), pupils from 1887 received seersucker dresses, aprons, caps and textbooks instead of a cash allowance; later the school changed to white cotton for graduate head nurses and washable muslin caps, and issued enamel pins with bars marking the first, second and third year. Affiliated pupils wore their own uniforms. Clothing details belong to the clothing workstream; this record covers the occupational meaning. Ownership: institution-issued during training; graduate private-duty nurses bought their own uniforms (a 1927 Chicago mail-order catalogue addressed nurses and physicians' assistants as buyers of uniform goods; OCR excerpt, inference).",
+      "description": "The working dress and insignia of a trained nurse. At the Illinois Training School for Nurses (Cook County Hospital), pupils from 1887 received seersucker dresses, aprons, caps and textbooks instead of a cash allowance; later the school changed to white cotton for graduate head nurses and washable muslin caps, and issued enamel pins with bars marking the first, second and third year. Affiliated pupils wore their own uniforms. Clothing details belong to the clothing workstream; this record covers the occupational meaning. Ownership: institution-issued during training; graduate private-duty nurses bought their own uniforms (a 1927 national mail-order catalogue (Ward) addressed nurses and physicians' assistants as buyers of uniform goods; OCR excerpt, inference).",
       "introduction": {
         "date": "1887",
         "note": "Uniform issue at the Illinois Training School documented from March 1887."
@@ -874,7 +879,7 @@
       "canonicalName": "Case of drawing instruments",
       "category": "occupational-equipment",
       "subcategory": "science-and-engineering",
-      "description": "A fitted case of compasses, dividers, bow pens and ruling pens for mechanical and architectural drawing. In 1927 a Chicago mail-order house sold imported German-silver sets from a six-piece school set at 78 cents to an eleven-piece precision set at $11.75, with the owner's name stamped in gold free on better sets; Chicago's Eugene Dietzgen Co. made and sold drafting supplies nationally. Ownership: personally owned: students and draftsmen bought their own sets, and the free name-stamping shows personal ownership; drafting tables, boards and blueprint machines were the office's (inference).",
+      "description": "A fitted case of compasses, dividers, bow pens and ruling pens for mechanical and architectural drawing. In 1927 the Ward mail-order house sold imported German-silver sets from a six-piece school set at 78 cents to an eleven-piece precision set at $11.75, with the owner's name stamped in gold free on better sets; Chicago's Eugene Dietzgen Co. made and sold drafting supplies nationally. Ownership: personally owned: students and draftsmen bought their own sets, and the free name-stamping shows personal ownership; drafting tables, boards and blueprint machines were the office's (inference).",
       "introduction": {
         "date": null,
         "note": "Standard drafting equipment long before 1927."
@@ -882,8 +887,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago-based mail order with prices (SRC-OCC-001, p. 335); Chicago maker Dietzgen (SRC-OCC-008)."
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order with prices (SRC-OCC-001, p. 335); Chicago maker Dietzgen (SRC-OCC-008). The Ward evidence is national mail order (Baltimore house edition scanned), which supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02). Dietzgen had a Chicago factory and, in its 1928 catalogue, Chicago branches (SRC-OCC-008), which makes Chicago supply very likely but is a year late and shows no 1927 retail listing."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -937,7 +942,7 @@
       "canonicalName": "Engineer's slide rule",
       "category": "occupational-equipment",
       "subcategory": "science-and-engineering",
-      "description": "A boxwood or celluloid-faced slide rule for multiplication, division and roots to about three figures, the everyday calculating instrument of engineers. A 1927 Chicago mail-order catalogue sold a ten-inch engine-divided rule with celluloid runner, leatherette case and instruction book for $2.98. Ownership: personally owned by engineers and students.",
+      "description": "A boxwood or celluloid-faced slide rule for multiplication, division and roots to about three figures, the everyday calculating instrument of engineers. A 1927 national mail-order catalogue (Ward) sold a ten-inch engine-divided rule with celluloid runner, leatherette case and instruction book for $2.98. Ownership: personally owned by engineers and students.",
       "introduction": {
         "date": null,
         "note": "In common engineering use well before 1927."
@@ -945,8 +950,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Sold by Chicago mail order in 1927 (SRC-OCC-001, p. 335)."
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by national mail order in 1927 (SRC-OCC-001, p. 335). The Ward evidence is national mail order (Baltimore house edition scanned), which supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -988,8 +993,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Prices in a 1927 Chicago mail-order catalogue (SRC-OCC-001, p. 335)."
+        "chicagoAvailability": "inferred",
+        "basis": "Prices in a 1927 national mail-order catalogue (Ward) (SRC-OCC-001, p. 335). The Ward evidence is national mail order (Baltimore house edition scanned), which supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1030,8 +1035,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago maker's 1928 catalogue (SRC-OCC-008) and 1927 mail-order tracing cloth and paper (SRC-OCC-001, p. 335)."
+        "chicagoAvailability": "inferred",
+        "basis": "Chicago maker's 1928 catalogue (SRC-OCC-008) and 1927 mail-order tracing cloth and paper (SRC-OCC-001, p. 335). The Ward evidence is national mail order (Baltimore house edition scanned), which supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02). The 1928 Dietzgen catalogue (SRC-OCC-008) of a Chicago maker with Chicago branches makes Chicago supply very likely; it is a year late."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -1070,7 +1075,7 @@
       "canonicalName": "Electrician's insulated pliers and hand tools",
       "category": "occupational-equipment",
       "subcategory": "trades",
-      "description": "Side-cutting lineman's pliers and screwdrivers used for wiring. A 1927 Chicago mail-order catalogue sold 'Klein pattern' side-cutting pliers at 48 to 70 cents and a version with hard rubber insulated handles 'guaranteed for 5000 volts' at 95 cents, and listed electricians' bits for boring. Ownership: personally owned by journeyman electricians, as with other building tradesmen (inference from trade practice and the retail offer). Electrical meters are recorded by the medical-and-scientific workstream (electrical-measurement).",
+      "description": "Side-cutting lineman's pliers and screwdrivers used for wiring. A 1927 national mail-order catalogue (Ward) sold 'Klein pattern' side-cutting pliers at 48 to 70 cents and a version with hard rubber insulated handles 'guaranteed for 5000 volts' at 95 cents, and listed electricians' bits for boring. Ownership: personally owned by journeyman electricians, as with other building tradesmen (inference from trade practice and the retail offer). Electrical meters are recorded by the medical-and-scientific workstream (electrical-measurement).",
       "introduction": {
         "date": null,
         "note": "Established by 1927."
@@ -1221,7 +1226,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Manufacturer's 1927 statements about buyers (SRC-OCC-002) and Chicago mail-order offers of complete trade sets and lockable chests (SRC-OCC-001). 'Common' refers to skilled tradesmen, not the whole population."
+        "basis": "Manufacturer's 1927 statements about buyers (SRC-OCC-002) and national mail-order offers of complete trade sets and lockable chests (SRC-OCC-001). 'Common' refers to skilled tradesmen, not the whole population."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1291,7 +1296,8 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Starrett list prices (SRC-OCC-002, p. 155; Chicago branch) and Ward's mail-order prices (SRC-OCC-001, p. 529)."
+        "basis": "Starrett's 1927 catalogue (SRC-OCC-002, p. 155) lists a Chicago branch at 17 N. Jefferson St. and directs mechanics to hardware and mill-supply dealers: a documented Chicago trade outlet for trade buyers. Ward's mail-order prices (SRC-OCC-001, p. 529) are national evidence only (review EQT-040, R1-02).",
+        "geographicNotes": "Documented for trade buyers through Starrett's Chicago branch; for the general public, Chicago availability rests on national mail order and is inferred."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1403,8 +1409,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago mail-order prices (SRC-OCC-001, p. 529)."
+        "chicagoAvailability": "inferred",
+        "basis": "National mail-order prices (SRC-OCC-001, p. 529). The Ward evidence is national mail order (Baltimore house edition scanned), which supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1446,7 +1452,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago mail-order offer (SRC-OCC-001, pp. 523, 527, 529) and Chicago carpenters' scale (SRC-OCC-006)."
+        "basis": "National mail-order offer (SRC-OCC-001, pp. 523, 527, 529) and Chicago carpenters' scale (SRC-OCC-006)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1539,8 +1545,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order offer aimed at mechanics and owners (SRC-OCC-001, p. 495); trade handbook (SRC-OCC-002, p. 10)."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order offer aimed at mechanics and owners (SRC-OCC-001, p. 495); trade handbook (SRC-OCC-002, p. 10). The Ward evidence is national mail order (Baltimore house edition scanned), which supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02). The Starrett catalogue cited (SRC-OCC-002) does not list socket wrenches, so its Chicago branch does not bear on this record."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1681,8 +1687,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago mail-order prices (SRC-OCC-001, p. 335)."
+        "chicagoAvailability": "inferred",
+        "basis": "National mail-order prices (SRC-OCC-001, p. 335). The Ward evidence is national mail order (Baltimore house edition scanned), which supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1714,7 +1720,7 @@
       "canonicalName": "Check writer (check protector)",
       "category": "occupational-equipment",
       "subcategory": "office",
-      "description": "A desk machine that perforated and inked the amount into a cheque to prevent alteration. Ward's sold Todd's 'Protectograph' at $6.75 and a model with automatic feed at $17.50 in 1927, with the copy 'Guard against fraud'. Ownership: business-owned.",
+      "description": "Merged into EQ-SEC-0038. A desk machine that perforated and inked the amount into a cheque to prevent alteration. Ward's sold Todd's 'Protectograph' at $6.75 and a model with automatic feed at $17.50 in 1927, with the copy 'Guard against fraud'. Ownership: business-owned.",
       "introduction": {
         "date": null,
         "note": "Available by 1927."
@@ -1722,8 +1728,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order prices (SRC-OCC-001, p. 335)."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order prices (SRC-OCC-001, p. 335). The Ward evidence is national mail order (Baltimore house edition scanned), which supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1733,7 +1739,9 @@
           "supports": "Protectograph check writer $6.75; automatic model $17.50; amounts perforated with indelible red ink."
         }
       ],
-      "unresolvedQuestions": [],
+      "unresolvedQuestions": [
+        "Merged into EQ-SEC-0038 after review EQT-040 (section 4), which now carries this record's office-ownership note and the correct page (p. 335). PR-OCC-0026 stays valid here."
+      ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
         "bookkeeper",
@@ -1744,7 +1752,8 @@
         "mail-order",
         "specialist-dealer"
       ],
-      "narrativeRelevance": "A cheque's amount was hard to alter once protected; forgers turned to signatures and blank cheques instead."
+      "narrativeRelevance": "A cheque's amount was hard to alter once protected; forgers turned to signatures and blank cheques instead.",
+      "mergedInto": "EQ-SEC-0038"
     },
     {
       "id": "EQ-OCC-0029",
@@ -1762,8 +1771,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order distinction between trade-legal and household scales (SRC-OCC-001, p. 341)."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order distinction between trade-legal and household scales (SRC-OCC-001, p. 341). The Ward evidence is national mail order (Baltimore house edition scanned), which supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1799,7 +1808,7 @@
       "canonicalName": "Railroad-standard pocket watch",
       "category": "occupational-equipment",
       "subcategory": "railway",
-      "description": "A sixteen-size, high-jewel, adjusted pocket watch that passed a railroad's watch inspection. Chicago railroads required certified watches of dispatchers, enginemen, firemen, conductors, flagmen, brakemen, yardmasters and others, compared daily with a standard clock and examined by a designated inspector. Ward's 1927 guaranteed its 16-size 21- and 23-jewel watches 'to pass all railroad inspections' (19-jewel five-position approved 'on some roads'): Silverine cases $30.50 (19-jewel) to $44.50 (23-jewel), yellow gold-filled to $51.00. Ownership: bought by the employee; the railroad set the standard and inspected it. Boundary: personal-possessions holds the watch itself (EQ-PER-0017); this record covers the occupational standard.",
+      "description": "A sixteen-size, high-jewel, adjusted pocket watch that passed a railroad's watch inspection. Chicago railroads required certified watches of dispatchers, enginemen, firemen, conductors, flagmen, brakemen, yardmasters and others, compared daily with a standard clock and examined by a designated inspector. Ward's 1927 guaranteed its 16-size 21- and 23-jewel watches 'to pass all railroad inspections' at $36.75 (silverine) to $52.75 (white gold-filled); 19-jewel five-position grades, approved 'on some roads', started at $30.50. Ownership: bought by the employee; the railroad set the standard and inspected it. This record absorbed the personal-possessions view (EQ-PER-0017, merged); the ordinary pocket watch is EQ-PER-0016.",
       "introduction": {
         "date": null,
         "note": "Railroad watch standards predate 1927 (American Railway Association standard code of 1915)."
@@ -1807,8 +1816,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Two Chicago railroads' rules (SRC-OCC-004, SRC-OCC-005) and a Chicago mail-order offer (SRC-OCC-001, p. 312)."
+        "chicagoAvailability": "inferred",
+        "basis": "Two Chicago railroads' rules (SRC-OCC-004, 1919; SRC-OCC-005, copy catalogued 1923) document the requirement for Chicago train-service men; their unchanged force in 1927 is inferred. The watches themselves are documented only in a national mail-order offer (SRC-OCC-001, SRC-PER-001, p. 312; Baltimore house edition), so Chicago availability of the object is inferred (review EQT-040, R1-02 and section 4)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1826,10 +1835,16 @@
           "sourceId": "SRC-OCC-001",
           "locator": "p. 312",
           "supports": "Watches guaranteed to pass railroad inspections; prices."
+        },
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "p. 312",
+          "supports": "White gold-filled 23-jewel watch at $52.75 and the jewel grades (carried over from merged EQ-PER-0017)."
         }
       ],
       "unresolvedQuestions": [
-        "Did Chicago railroads in 1927 publish lists of approved watch grades, and were time-payment plans through watch inspectors common?"
+        "Did Chicago railroads in 1927 publish lists of approved watch grades, and were time-payment plans through watch inspectors common?",
+        "Survivor of the merge of EQ-PER-0017 (review EQT-040, section 4; R1-05). Three price ranges had been quoted ($30.50-$52.75, $36.75-$52.75, $30.50-$44.50); reconciled from the page image of p. 312 as 21-23 jewel $36.75-$52.75 and 19-jewel five-position from $30.50. Chicago availability had been documented here and inferred in PER-0017; reconciled to inferred."
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -2007,9 +2022,9 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Uniform rules (SRC-OCC-004, SRC-OCC-005); Pullman porter costs (SRC-OCC-016, tertiary)."
+        "basis": "Uniform rules (SRC-OCC-004, SRC-OCC-005); Pullman porter costs only from a tertiary encyclopedia summary (SRC-OCC-016) of a 1926 Brotherhood of Sleeping Car Porters report based on a Labor Bureau, Inc. survey, which was not read."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "weakly-inferred",
       "citations": [
         {
           "sourceId": "SRC-OCC-004",
@@ -2029,7 +2044,8 @@
       ],
       "unresolvedQuestions": [
         "Did Chicago railroads charge conductors and brakemen for uniforms in 1927?",
-        "Read the 1926 Brotherhood of Sleeping Car Porters report itself."
+        "Read the 1926 Brotherhood of Sleeping Car Porters report itself.",
+        "Read the 1926 Labor Bureau, Inc. survey for the Brotherhood of Sleeping Car Porters to confirm the $33.82 and $72.50 figures, which rest on Wikipedia (review EQT-040, R1-11)."
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -2214,7 +2230,8 @@
       ],
       "unresolvedQuestions": [
         "Did Illinois coal miners in 1927 buy their own carbide lamps and carbide, and from whom (company store, union cooperative, hardware)?",
-        "How far had electric cap lamps displaced carbide in Illinois mines by 1927?"
+        "How far had electric cap lamps displaced carbide in Illinois mines by 1927?",
+        "Overlaps EQ-EXP-0040 (review EQT-040, section 4): kept as the miner's-kit view with a part-of link. Classification differs (specialist/inferred here; commercially-available/documented there, on mail order only)."
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -2344,9 +2361,9 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Union history (SRC-OCC-017)."
+        "basis": "Union's own web history (SRC-OCC-017), a secondary institutional source; the 1966 merger date and officers' dates are secondary and no 1927 document was read (review EQT-040, R1-11)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-OCC-017",
@@ -2425,7 +2442,7 @@
       "canonicalName": "Chauffeur's licence (Illinois)",
       "category": "occupational-equipment",
       "subcategory": "chauffeuring",
-      "description": "Illinois licensed chauffeurs (paid drivers) through the Secretary of State, whose office published monthly lists of chauffeurs' licences by 1915-1916. Collectors' material (not read) suggests a numbered metal badge accompanied the licence in the 1920s. Chicago union chauffeurs and teamsters worked under weekly scales that in May 1927 ranged from about $35 to over $48 depending on the vehicle and cargo. Ownership: government-issued to the driver.",
+      "description": "Illinois licensed chauffeurs (paid drivers) through the Secretary of State, whose office published monthly lists of chauffeurs' licences by 1915-1916. Collectors' material (not read) suggests a numbered metal badge accompanied the licence in the 1920s. Chicago union chauffeurs' and teamsters' weekly scales in May 1927 ranged from $20.00 (grocery and meat-market teamster, 54 hours) to $54.00 (milk-truck chauffeur, day work, 60 hours), with retail milk-route teamsters at $50.00 plus commission (BLS Bulletin 457; historical-economics.md section 2.2). Ownership: government-issued to the driver.",
       "introduction": {
         "date": null,
         "note": "In force by 1915."
@@ -2521,13 +2538,13 @@
       "description": "Patrol cars receiving broadcast dispatches by radio. Chicago's first experiment was in 1929, when WGN broadcast crimes in progress to radio-equipped cars; the department then bought its own system and had 96 radio-equipped cars by the end of 1930. Two-way car radio came in 1939. Recorded to prevent anachronism: in 1927 Chicago police were reached through call boxes and telephones.",
       "introduction": {
         "date": "1929",
-        "note": "First Chicago police radio experiment, 1929 (per the department's 1929 annual report as cited by CPL)."
+        "note": "First Chicago police radio experiment, 1929, per the department's 1929 annual report as cited by the Chicago Public Library (secondary; the report was not read)."
       },
       "availability": {
         "classification": "anachronistic",
         "existedIn1927": "no",
         "chicagoAvailability": "not-available",
-        "basis": "CPL history citing the 1929 and 1930 annual reports (SRC-OCC-010)."
+        "basis": "Secondary: a Chicago Public Library history citing the 1929 and 1930 annual reports (SRC-OCC-010); the annual reports themselves were not read (review EQT-040, R1-11)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -2559,7 +2576,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2576,7 +2593,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2593,7 +2610,7 @@
       "unit": "outfit",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2610,7 +2627,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2627,7 +2644,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2645,7 +2662,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2662,7 +2679,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2679,7 +2696,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2697,7 +2714,7 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2731,7 +2748,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2748,7 +2765,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2783,7 +2800,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2801,7 +2818,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2819,7 +2836,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2836,7 +2853,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2853,7 +2870,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2870,7 +2887,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2888,7 +2905,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2906,7 +2923,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2924,7 +2941,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2941,7 +2958,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2958,7 +2975,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2975,7 +2992,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -2993,7 +3010,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3011,7 +3028,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3028,7 +3045,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3045,7 +3062,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3062,7 +3079,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3079,7 +3096,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3097,7 +3114,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3114,7 +3131,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "United States (mail order from Chicago)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
@@ -3225,7 +3242,7 @@
   "relationships": [
     {
       "id": "REL-OCC-0001",
-      "from": "EQ-OCC-0003",
+      "from": "EQ-SEC-0035",
       "to": "EQ-OCC-0001",
       "toText": null,
       "type": "part-of",
@@ -3234,7 +3251,8 @@
       "sourceIds": [
         "SRC-OCC-003",
         "SRC-OCC-011"
-      ]
+      ],
+      "note": "Repointed from EQ-OCC-0003 after its merge into EQ-SEC-0035 (EQT-040)."
     },
     {
       "id": "REL-OCC-0002",
@@ -3264,23 +3282,23 @@
     {
       "id": "REL-OCC-0004",
       "from": "EQ-OCC-0001",
-      "to": null,
-      "toText": "Police service revolver: firearms workstream (suggested link to an ARM revolver record)",
+      "to": "EQ-ARM-0002",
       "type": "commonly-carried-with",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-OCC-003"
-      ]
+      ],
+      "note": "Target set during EQT-040 fixes: Police-service .38 revolver (EQ-ARM-0002)."
     },
     {
       "id": "REL-OCC-0005",
       "from": "EQ-OCC-0001",
-      "to": null,
-      "toText": "Handcuffs and restraints: security-and-investigation workstream (SEC restraints)",
+      "to": "EQ-SEC-0022",
       "type": "commonly-carried-with",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "Target set during EQT-040 fixes: Swing-through ratchet handcuffs (EQ-SEC-0022)."
     },
     {
       "id": "REL-OCC-0006",
@@ -3358,47 +3376,47 @@
     {
       "id": "REL-OCC-0012",
       "from": "EQ-OCC-0007",
-      "to": null,
-      "toText": "Camera: communications workstream (COM photography)",
+      "to": "EQ-COM-0051",
       "type": "commonly-carried-with",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "Target set during EQT-040 fixes: Folding roll-film camera (EQ-COM-0051), when needed."
     },
     {
       "id": "REL-OCC-0013",
       "from": "EQ-OCC-0007",
-      "to": null,
-      "toText": "Fingerprint and evidence kits, restraints: security-and-investigation workstream (SEC forensics)",
+      "to": "EQ-SEC-0024",
       "type": "commonly-carried-with",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "Target set during EQT-040 fixes: Fingerprint inking outfit (EQ-SEC-0024); restraints are EQ-SEC-0022."
     },
     {
       "id": "REL-OCC-0014",
       "from": "EQ-OCC-0008",
-      "to": null,
-      "toText": "Press camera, film or plates and flash equipment: communications workstream (COM photography)",
+      "to": "EQ-COM-0052",
       "type": "requires",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "Target set during EQT-040 fixes: Reflex press camera (EQ-COM-0052); flash is EQ-COM-0056."
     },
     {
       "id": "REL-OCC-0015",
       "from": "EQ-OCC-0008",
-      "to": null,
-      "toText": "Telephone network and newsroom rewrite desk: communications workstream (COM telephone)",
+      "to": "EQ-COM-0002",
       "type": "infrastructure",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "Target set during EQT-040 fixes: Chicago telephone exchange service (EQ-COM-0002) and the newsroom rewrite desk."
     },
     {
       "id": "REL-OCC-0016",
       "from": "EQ-OCC-0009",
-      "to": null,
-      "toText": "Physician's bag and instruments: medical-and-scientific workstream (MED physician-kit)",
+      "to": "EQ-MED-0001",
       "type": "requires",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "Target set during EQT-040 fixes: Physician's emergency bag (EQ-MED-0001); reciprocal of REL-MED-0033."
     },
     {
       "id": "REL-OCC-0017",
@@ -3451,11 +3469,11 @@
     {
       "id": "REL-OCC-0021",
       "from": "EQ-OCC-0015",
-      "to": null,
-      "toText": "Electrical meters and test instruments: medical-and-scientific workstream (MED electrical-measurement)",
+      "to": "EQ-MED-0051",
       "type": "commonly-carried-with",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "Target set during EQT-040 fixes: Portable voltmeter and ammeter (EQ-MED-0051); reciprocal of REL-MED-0034."
     },
     {
       "id": "REL-OCC-0022",
@@ -3591,12 +3609,12 @@
     {
       "id": "REL-OCC-0033",
       "from": "EQ-OCC-0030",
-      "to": "EQ-PER-0017",
+      "to": "EQ-PER-0016",
       "toText": null,
       "type": "alternative-to",
       "basis": "inferred",
       "confidence": "weakly-inferred",
-      "note": "Overlap: EQ-PER-0017 (railroad-grade pocket watch) holds the watch as a possession; EQ-OCC-0030 holds the occupational standard, inspection and ownership. Coordinator to decide whether to merge or keep both."
+      "note": "Repointed after EQ-PER-0017 was merged into this record (EQT-040, section 4). The ordinary pocket watch (EQ-PER-0016) is the general type; for train-service grades it was not an acceptable alternative, because the rules required an inspected, certified watch."
     },
     {
       "id": "REL-OCC-0034",
@@ -3649,15 +3667,15 @@
     {
       "id": "REL-OCC-0038",
       "from": "EQ-OCC-0038",
-      "to": null,
-      "toText": "Calcium carbide and water",
+      "to": "EQ-EXP-0041",
       "type": "consumable",
       "basis": "documented",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-OCC-001",
         "SRC-OCC-013"
-      ]
+      ],
+      "note": "Target set during EQT-040 fixes: Calcium carbide (EQ-EXP-0041) with water."
     },
     {
       "id": "REL-OCC-0039",
@@ -3705,11 +3723,11 @@
     {
       "id": "REL-OCC-0043",
       "from": "EQ-OCC-0043",
-      "to": null,
-      "toText": "Automobiles and motorist equipment: transportation workstream (TRN automobiles, motorist-equipment)",
+      "to": "EQ-TRN-0010",
       "type": "requires",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "Target set during EQT-040 fixes: Chauffeur-driven private car (EQ-TRN-0010); automobiles generally are in transportation."
     },
     {
       "id": "REL-OCC-0044",
@@ -3724,12 +3742,12 @@
     {
       "id": "REL-OCC-0045",
       "from": "EQ-OCC-0030",
-      "to": "EQ-CLO-0038",
+      "to": "EQ-PER-0018",
       "toText": null,
       "type": "alternative-to",
       "basis": "inferred",
       "confidence": "weakly-inferred",
-      "note": "Strap wristwatches were not the railroad standard in these rule books, which assume pocket watches with open or hunting cases."
+      "note": "Strap wristwatches were not the railroad standard in these rule books, which assume pocket watches with open or hunting cases. Repointed from EQ-CLO-0038 after its merge into EQ-PER-0018 (EQT-040)."
     },
     {
       "id": "REL-OCC-0046",
@@ -3743,6 +3761,99 @@
         "SRC-OCC-016"
       ],
       "note": "Pullman service is the documented Chicago-based case of worker-paid uniforms."
+    },
+    {
+      "id": "REL-OCC-0047",
+      "from": "EQ-OCC-0008",
+      "to": "EQ-COM-0056",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-012"
+      ],
+      "note": "Press photographers used flash powder and flash guns in 1927, not flashbulbs (EQ-COM-0056, EQ-COM-0057)."
+    },
+    {
+      "id": "REL-OCC-0048",
+      "from": "EQ-OCC-0045",
+      "to": "EQ-COM-0034",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-010"
+      ],
+      "note": "The radio patrol car is the receiving end of the police radio system recorded by communications (review EQT-040, section 4). Both comparative."
+    },
+    {
+      "id": "REL-OCC-0049",
+      "from": "EQ-OCC-0002",
+      "to": "EQ-COM-0015",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-OCC-003",
+        "SRC-OCC-009"
+      ],
+      "note": "Police signal boxes were part of the city street-box telegraph network (review EQT-040, section 4)."
+    },
+    {
+      "id": "REL-OCC-0050",
+      "from": "EQ-OCC-0040",
+      "to": "EQ-COM-0015",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-003"
+      ],
+      "note": "Fire alarm boxes were part of the city street-box telegraph network run by the Commissioner of Gas and Electricity (review EQT-040, section 4)."
+    },
+    {
+      "id": "REL-OCC-0051",
+      "from": "EQ-OCC-0040",
+      "to": "EQ-DOM-0034",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Street alarm boxes and building fire protection worked together to raise and fight fires; reciprocal of REL-DOM-0022."
+    },
+    {
+      "id": "REL-OCC-0052",
+      "from": "EQ-OCC-0038",
+      "to": "EQ-EXP-0040",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001",
+        "SRC-EXP-001"
+      ],
+      "note": "This record is the miner's-kit view of the carbide cap lamp; EQ-EXP-0040 is the main portable-lighting record under the boundary rule (review EQT-040, section 4). The two records classify it differently (specialist/inferred here, commercially-available/documented there, on mail order); the difference is preserved because this record concerns miners."
+    },
+    {
+      "id": "REL-OCC-0053",
+      "from": "EQ-OCC-0007",
+      "to": "EQ-SEC-0036",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-005",
+        "SRC-SEC-006"
+      ],
+      "note": "Agency credentials and the licensing position are in EQ-SEC-0036 (review EQT-040, R1-23)."
+    },
+    {
+      "id": "REL-OCC-0054",
+      "from": "EQ-OCC-0043",
+      "to": "EQ-TRN-0052",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "The Illinois chauffeur's licence (this record) and the Chicago licence for drivers of vehicles for hire (EQ-TRN-0052) were separate documents; a Chicago cab or hire driver may have needed both. Not established."
     }
   ],
   "characterProfiles": []

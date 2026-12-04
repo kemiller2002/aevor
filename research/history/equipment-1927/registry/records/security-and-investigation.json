@@ -101,22 +101,23 @@
     {
       "id": "SRC-SEC-007",
       "authorOrInstitution": "Montgomery Ward & Co.",
-      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th Anniversary)",
+      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary), Baltimore house edition",
       "publicationDate": "1927",
       "sourceType": "primary-catalog",
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "summary": "National mail-order catalog issued from Chicago. Page images checked for p. 336 (fireproof safes $40.00-$67.00, wall or desk vault $12.45, fireproof steel box $5.45, Todd's Protectograph check writer $6.75 and $17.50) and p. 524 (front door cylinder lock $7.10, lock sets 65 cents-$3.25, safety night latch $1.39, jimmy-proof night lock $2.49 and lock $4.49 'recommended and specified by burglary insurance companies', padlocks 25 cents-$1.70, keyless combination padlock 85 cents-$1.10). OCR only for p. 338 (steel bond box 99 cents) and p. 341 (bottle capper 79 cents).",
-      "reliability": "High for what Ward offered and at what list price; Chicago-based firm.",
-      "limitations": "National mail-order prices, freight extra; safes shipped from Cincinnati in 15-20 days. Catalog shows availability and price, not ownership. Pages 338 and 341 read from OCR only.",
-      "locator": "pp. 336, 338, 341, 524 (archive.org leaves n336, n536)",
-      "geography": "United States (mail order from Chicago)",
-      "archivalId": "archive.org montgomery-ward-catalogue-106-1927"
+      "summary": "National mail-order catalogue of the Chicago-headquartered firm; this scan is the Baltimore house edition. Page images checked for printed p. 335 (leaf n336: fireproof safes $40.00-$67.00, wall or desk vault $12.45, fireproof steel box $5.45, Todd's Protectograph check writer $6.75 and $17.50), p. 337 (leaf n338: steel bond box 99 cents; the page refers readers to 'Page 335' for safes), p. 340 (leaf n341: improved bottle capper 79 cents) and p. 524 (leaf n536: front door cylinder lock $7.10, lock sets 65 cents-$3.25, safety night latch $1.39, jimmy-proof night lock $2.49 and lock $4.49 'recommended and specified by burglary insurance companies', padlocks 25 cents-$1.70, keyless combination padlock 85 cents-$1.10).",
+      "reliability": "High for what Ward offered and at what national list price. National mail order supports inferred, not documented, Chicago availability.",
+      "limitations": "National mail-order prices, freight extra; safes shipped from Cincinnati in 15-20 days. Catalogue shows availability and price, not ownership. Page locators were corrected in the EQT-040 fixes (R1-08): the earlier 'pp. 336, 338, 341' were archive.org leaf numbers, not printed pages; the leaf offset is +1 near pp. 335-341 and +12 near p. 524. Pages 337 and 340 were checked against page images by the coordinator during those fixes.",
+      "locator": "Printed pp. 335 (leaf n336), 337 (leaf n338), 340 (leaf n341) and 524 (leaf n536); all page images.",
+      "geography": "National mail order (Baltimore house edition)",
+      "archivalId": "archive.org montgomery-ward-catalogue-106-1927",
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition (cover line 'Catalogue 106 BALTIMORE'; freight and parcel-post rates 'from Baltimore'; goods 'Shipped from our Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-012, SRC-EXP-001, SRC-TRN-028, SRC-CER-021, SRC-MED-007, SRC-DOM-001, SRC-ARM-004), describe it as mail order from Chicago; this copy follows the corrected edition. The 1927 Chicago-house edition was not read, so whether its list prices were identical is unverified (likely, not shown). Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-SEC-008",
-      "authorOrInstitution": "Moss (compiler); T. H. Flood & Co., Chicago",
+      "authorOrInstitution": "Stewart P. Moss (compiler), Sergeant of Police; T. H. Flood & Co., Chicago",
       "title": "Moss' Chicago Police Manual",
       "publicationDate": "1923",
       "sourceType": "primary-manual",
@@ -125,10 +126,11 @@
       "url": "https://archive.org/details/mosschicagopolic00mossrich",
       "summary": "Pocket manual for Chicago police: Illinois felonies (burglary, burglar's tools, burglary with explosives, pp. 20-22), concealed-weapon licensing (pp. 75-76), Illinois Prohibition Act 'Search and Seizure', in force July 1, 1921 (pp. 86-93: definition, excepted articles, prescriptions, utensils, stills, search warrants, vehicle seizure), Chicago ordinances on pawnbrokers (pp. 150-151: $600 licence, record book open to police), impersonating police by wearing the star (sect. 3118, p. 156), and advice that plainclothes officers display the star (p. 255).",
       "reliability": "High as a period police reference; private commercial compilation.",
-      "limitations": "1923 edition; ordinance numbering is the 1922 code as abridged by the compiler. OCR text only. Compiler's given name not captured.",
+      "limitations": "1923 edition; ordinance numbering is the 1922 code as abridged by the compiler. OCR text only.",
       "locator": "pp. 20-22, 75-76, 86-93, 150-151, 156, 254-255",
       "geography": "Chicago and Illinois",
-      "archivalId": "archive.org mosschicagopolic00mossrich (Prelinger Library)"
+      "archivalId": "archive.org mosschicagopolic00mossrich (Prelinger Library)",
+      "conflicts": "Same scan as SRC-OCC-003 and SRC-PRO-020. Compiler's name taken from the archive.org record (creator 'Moss, Stewart P'; publisher 'Chicago : Flood') and harmonized in the EQT-040 fixes. The manual prints the 1922 code as abridged by the compiler, corrected to 1923."
     },
     {
       "id": "SRC-SEC-009",
@@ -296,7 +298,8 @@
       "reliability": "Moderate: knowledgeable collector, partly sourced to company literature.",
       "limitations": "Not peer reviewed; dates are collector estimates.",
       "geography": "United States",
-      "archivalId": "archive.org a-brief-history-of-the-yale-towne-company-examination-of-their-time-lock-product"
+      "archivalId": "archive.org a-brief-history-of-the-yale-towne-company-examination-of-their-time-lock-product",
+      "locator": "pp. 2-8 (approximate; page numbers of the collector's PDF)."
     },
     {
       "id": "SRC-SEC-020",
@@ -304,12 +307,12 @@
       "title": "Protecting the Nation's Money: A Brief Sketch ... of the Labors of American Inventors ... to Develop the Present Art of Protecting Negotiable Instruments",
       "publicationDate": "1918",
       "sourceType": "primary-advertisement",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/protectingnation00spearich",
       "summary": "Company promotional history: Todd Protectograph Co. established 1899, 'World's Largest Makers of Check-Protecting Devices'; describes surface-tinted 'safety' check paper and Todd's registered, watermarked PROTOD check paper not sold to printers or stationers, marketed as part of 'complete check insurance'.",
       "reliability": "Moderate: advertising literature.",
-      "limitations": "Promotional; 1918, not 1927. Forgery methods it describes are not recorded here.",
+      "limitations": "Promotional; 1918, not 1927. Forgery methods it describes are not recorded here. Pages read were not recorded, so the access level was lowered from pages-read to excerpt-read in the EQT-040 fixes (R1-10).",
       "geography": "Rochester, N.Y. (national sales)",
       "archivalId": "archive.org protectingnation00spearich"
     },
@@ -381,7 +384,7 @@
       "url": null,
       "summary": "Wage register: 1926 Chicago teamster contract scales $37.50-$46.00 per week (published February 1927); BLS 1927 national union wage indices.",
       "reliability": "As reliable as its cited primary sources (BLS Bulletin 464; Chicago trade journal).",
-      "limitations": "Contract scales, not actual earnings; not Chicago-wide averages.",
+      "limitations": "Contract scales, not actual earnings; not Chicago-wide averages. No longer used as a wage yardstick: review EQT-040 (R1-03) made the reference rates in historical-economics.md section 4.1 the only yardstick, and BLS Bulletin 457 shows Chicago teamster scales from $20.00 to $54.00, not only the hay-and-grain row behind this figure.",
       "geography": "Chicago; United States",
       "archivalId": "Aevor repository: research/history/great-lakes-1927/research-pass-05-everyday-economics.md"
     },
@@ -460,8 +463,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward catalog No. 106 (Chicago firm, 1927) lists seven grades of door lock and lock set on one page (p. 524, image checked). Hardware of this kind was fitted to virtually every dwelling; 'common' refers to separate purchase of better locks.",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward catalogue No. 106 (1927) lists seven grades of door lock and lock set on one page (p. 524, image checked). Hardware of this kind was fitted to virtually every dwelling; 'common' refers to separate purchase of better locks. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02).",
         "geographicNotes": "Mail-order prices are national; rented flats and rooming houses usually came with whatever the landlord fitted."
       },
       "confidence": "directly-documented",
@@ -520,8 +523,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 lists it at $7.10, roughly a day's pay for a skilled worker and more than ten times the cheapest inside set (SRC-SEC-007, SRC-SEC-025).",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 lists it at $7.10 (p. 524), more than ten times the cheapest inside set (SRC-SEC-007). Derived: about 4.7 hours at the Chicago carpenters' union scale of $1.50 an hour (SRC-ECO-001), or about 14.5 hours at the NICB unskilled male average of 49 cents (SRC-ECO-013); historical-economics.md section 4.1. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02).",
         "geographicNotes": "Middle-class front doors and shops more than tenement doors."
       },
       "confidence": "directly-documented",
@@ -532,9 +535,9 @@
           "supports": "Description, dimensions, three flat keys, $7.10."
         },
         {
-          "sourceId": "SRC-SEC-025",
-          "locator": null,
-          "supports": "Wage baseline for comparison."
+          "sourceId": "SRC-ECO-001",
+          "locator": "Table A, Chicago carpenters",
+          "supports": "Wage yardstick (union scale), as used in historical-economics.md section 4.1."
         }
       ],
       "unresolvedQuestions": [
@@ -579,8 +582,8 @@
       "availability": {
         "classification": "ubiquitous",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Standard interior hardware; Ward's cheapest set at 65 cents (p. 524). 'Ubiquitous' is an inference from its universal fitting in period housing; ownership data were not read."
+        "chicagoAvailability": "inferred",
+        "basis": "Standard interior hardware; Ward's cheapest set at 65 cents (p. 524). 'Ubiquitous' is an inference from its universal fitting in period housing; ownership data were not read. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -630,8 +633,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 sells it at $1.39 (p. 524) as an everyday household add-on."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 sells it at $1.39 (p. 524) as an everyday household add-on. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -676,8 +679,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 (p. 524) lists both at $2.49 and $4.49."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (p. 524) lists both at $2.49 and $4.49. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -744,8 +747,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 'Safety Padlocks' block lists eight padlock types from 25 cents to $1.70 (p. 524, image checked)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 'Safety Padlocks' block lists eight padlock types from 25 cents to $1.70 (p. 524, image checked). National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -799,8 +802,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 p. 524."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 p. 524. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -850,15 +853,15 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 lists six models (p. 336, image checked); UL classifications in force by 1923 (Brearley). Price equals several weeks' wages for a teamster at $37.50-$46 a week (SRC-SEC-025).",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 lists six models (p. 335, image checked); UL classifications in force by 1923 (Brearley). Derived: $40-$67 was 0.6-1.0 of a week at the Chicago carpenters' union scale ($66.00 for 44 hours, SRC-ECO-001) and 1.7-2.8 weeks at the NICB unskilled male average ($24.13, SRC-ECO-013); historical-economics.md section 4.1. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02).",
         "geographicNotes": "Offices, stores, saloons-turned-soft-drink parlors, churches, lodges and better-off households; rare in working-class homes."
       },
       "confidence": "independently-corroborated",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 336",
+          "locator": "p. 335",
           "supports": "Six safe models, dimensions, weights, interior fittings, $40-$67, shipped from Cincinnati."
         },
         {
@@ -867,9 +870,9 @@
           "supports": "UL fire classes A, B, C and Insulated Cabinet and test basis."
         },
         {
-          "sourceId": "SRC-SEC-025",
-          "locator": null,
-          "supports": "Wage baseline."
+          "sourceId": "SRC-ECO-001",
+          "locator": "Table A, Chicago carpenters",
+          "supports": "Wage yardstick (union scale), as used in historical-economics.md section 4.1."
         }
       ],
       "unresolvedQuestions": [
@@ -937,14 +940,14 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 p. 336, $12.45."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 p. 335, $12.45. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 336",
+          "locator": "p. 335",
           "supports": "Description, dimensions, 80 lb, $12.45."
         }
       ],
@@ -987,14 +990,14 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 pp. 336 and 338. 'Common' is inferred from low price and wide indexing; ownership not documented."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 pp. 335 and 338. 'Common' is inferred from low price and wide indexing; ownership not documented. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 336 (image); p. 338 (OCR)",
+          "locator": "p. 335 (image); p. 337 (image)",
           "supports": "Fireproof steel box $5.45; bond box 99 cents (OCR only)."
         }
       ],
@@ -2383,18 +2386,18 @@
       "canonicalName": "Chicago police star (badge)",
       "category": "security-and-investigation",
       "subcategory": "credentials",
-      "description": "Chicago police called their badge the 'star'. City ordinance (sect. 3118 in the 1922 code as printed in Moss) fined anyone not a member of the department $10-$100 for wearing in public the police uniform or 'the badge or star used by the department of police, or any similar in appearance'. The police manual told plainclothes officers to 'pull back his coat and display his star' when accosting a suspect. The star's 1927 design is not documented in sources read.",
+      "description": "Chicago police called their badge the 'star'. City ordinance (sect. 3118 of the 1922 code, as printed in Moss's manual corrected to 1923) fined anyone not a member of the department $10-$100 for wearing in public the police uniform or 'the badge or star used by the department of police, or any similar in appearance'. The police manual told plainclothes officers to 'pull back his coat and display his star' when accosting a suspect. The star's 1927 design is not documented in sources read. Stars were issued by the department: in 1919 recruits were handed 'hat numbers, clubs and stars' at swearing-in. Officers had to give their name and star number to anyone who asked.",
       "introduction": {
         "date": null,
         "note": "Long-established."
       },
       "availability": {
-        "classification": "institutional",
+        "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Moss manual pp. 156 and 255."
+        "basis": "Classified by legal position: ordinance sect. 3118 barred non-members from wearing or using the star or anything similar in appearance (SRC-SEC-008, p. 156). Actual possession was institutional: the department issued stars to sworn members (SRC-OCC-011, 1919), recorded in AV observation for institutional issue. Moss manual pp. 156 and 254-255."
       },
-      "confidence": "directly-documented",
+      "confidence": "independently-corroborated",
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
@@ -2405,11 +2408,22 @@
           "sourceId": "SRC-SEC-028",
           "locator": null,
           "supports": "Lead: star design history (search only)."
+        },
+        {
+          "sourceId": "SRC-OCC-011",
+          "locator": null,
+          "supports": "Stars handed to recruits at swearing-in in 1919 and worn on outer coats (carried over from merged EQ-OCC-0003)."
+        },
+        {
+          "sourceId": "SRC-OCC-003",
+          "locator": "General rules p. 256",
+          "supports": "Name and star number to be given to all who inquire (carried over from merged EQ-OCC-0003)."
         }
       ],
       "unresolvedQuestions": [
         "Design, metal and numbering of the 1927 Chicago patrolman's and detective's star.",
-        "Did detectives carry identification cards in 1927?"
+        "Did detectives carry identification cards in 1927?",
+        "Survivor of the merge of EQ-OCC-0003 (review EQT-040, section 4). The two records classified the star differently (institutional here, restricted in OCC); reconciled to restricted (the ordinance) with an availability observation for institutional issue, as availability-methodology prescribes. 'The 1922 code' and 'the 1923 text' are the same ordinance as printed in Moss (1923)."
       ],
       "reviewStatus": "unreviewed",
       "periodTerminology": [
@@ -2428,7 +2442,7 @@
       "acquisitionChannels": [
         "government-issued"
       ],
-      "legalConsiderations": "Wearing a police star or one 'similar in appearance' by a non-member was an ordinance offence.",
+      "legalConsiderations": "Ordinance sect. 3118 (1922 code, Moss 1923 p. 156): wearing a police star or one 'similar in appearance' by a non-member was an ordinance offence.",
       "misconceptions": [
         "Chicago officers' badges are 'stars', and the star number is the officer's identifier; 'shield' is New York usage."
       ],
@@ -2575,7 +2589,7 @@
       "canonicalName": "Check writer and check protector (document security)",
       "category": "security-and-investigation",
       "subcategory": "document-security",
-      "description": "A desk machine that perforated or shredded the amount of a check into the paper in ink so that it could not be raised. Ward 1927 sold Todd's Protectograph check writer, a light hand-feed model in black gun-metal finish writing amounts in letters 1/8 inch high in indelible red acid-proof perforations ($6.75), and an automatic-feed model with check gauge writing amounts in figures ($17.50). Todd Protectograph Co. of Rochester (est. 1899) called itself the world's largest maker of check-protecting devices.",
+      "description": "A desk machine that perforated or shredded the amount of a check into the paper in ink so that it could not be raised. Ward 1927 sold Todd's Protectograph check writer, a light hand-feed model in black gun-metal finish writing amounts in letters 1/8 inch high in indelible red acid-proof perforations ($6.75), and an automatic-feed model with check gauge writing amounts in figures ($17.50). Todd Protectograph Co. of Rochester (est. 1899) called itself the world's largest maker of check-protecting devices. Ward headed the offer 'Guard Against Fraud'. Ownership: business-owned office equipment (carried over from merged EQ-OCC-0028).",
       "introduction": {
         "date": "1899",
         "note": "Todd Protectograph Co. established; check protectors earlier in the nineteenth century."
@@ -2583,24 +2597,30 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 p. 336 (image checked)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 p. 335 (image checked). National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "independently-corroborated",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 336",
+          "locator": "p. 335",
           "supports": "Two models, specifications, $6.75 and $17.50."
         },
         {
           "sourceId": "SRC-SEC-020",
           "locator": null,
           "supports": "Company establishment and market claim."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 335",
+          "supports": "Same offer read independently by occupational-equipment, with the 'Guard against fraud' copy (merged EQ-OCC-0028)."
         }
       ],
       "unresolvedQuestions": [
-        "Prevalence in Chicago offices; other makers (F&E, Paymaster, Hedman)."
+        "Prevalence in Chicago offices; other makers (F&E, Paymaster, Hedman).",
+        "Survivor of the merge of EQ-OCC-0028 (review EQT-040, section 4). The page was recorded here as p. 336 and in OCC as p. 335; the page image footer reads 335 (leaf n336), corrected here (R1-08)."
       ],
       "reviewStatus": "unreviewed",
       "periodTerminology": [
@@ -2632,7 +2652,9 @@
       ],
       "occupationalAssociations": [
         "bookkeeper",
-        "office manager"
+        "office manager",
+        "cashier",
+        "shopkeeper"
       ],
       "acquisitionChannels": [
         "mail-order",
@@ -3157,14 +3179,14 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Ward 1927 p. 341 (OCR)."
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 p. 340 (page image, 79 cents). National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 341 (OCR)",
+          "locator": "p. 340 (image)",
           "supports": "Bottle capper 79 cents; crown caps."
         },
         {
@@ -3179,7 +3201,6 @@
         }
       ],
       "unresolvedQuestions": [
-        "Page image of p. 341 not checked; confirm price.",
         "Chicago enforcement against hardware sellers under sec. 18."
       ],
       "reviewStatus": "unreviewed",
@@ -3502,7 +3523,7 @@
       "unit": "each, with escutcheons",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3518,7 +3539,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3534,7 +3555,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3550,7 +3571,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3566,7 +3587,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3582,7 +3603,7 @@
       "unit": "set",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3598,7 +3619,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3631,7 +3652,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3647,7 +3668,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3663,7 +3684,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3680,7 +3701,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3697,7 +3718,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3714,7 +3735,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3731,7 +3752,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3749,7 +3770,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
@@ -3771,8 +3792,8 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 336",
-      "notes": "Freight extra: 44, 53 or 88 cents per 100 lb at 150, 300 or 500 miles. Several weeks' wages for a Chicago teamster at $37.50-$46 a week."
+      "locator": "p. 335",
+      "notes": "Freight extra: 44, 53 or 88 cents per 100 lb at 150, 300 or 500 miles. Derived: 0.6 of a week at the Chicago carpenters' union scale ($66.00) or 1.7 weeks at the NICB unskilled male average ($24.13); historical-economics.md section 4.1."
     },
     {
       "id": "PR-SEC-0018",
@@ -3788,7 +3809,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 336",
+      "locator": "p. 335",
       "notes": "Intermediate models $44.00, $47.50, $49.85, $59.85."
     },
     {
@@ -3805,7 +3826,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 336"
+      "locator": "p. 335"
     },
     {
       "id": "PR-SEC-0020",
@@ -3816,12 +3837,12 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 336"
+      "locator": "p. 335"
     },
     {
       "id": "PR-SEC-0021",
@@ -3832,13 +3853,13 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 338 (OCR only)",
-      "notes": "Read from OCR text only; page image not checked."
+      "locator": "p. 337",
+      "notes": "Read from the page image during the EQT-040 fixes (locator corrected from the leaf number). Postage extra."
     },
     {
       "id": "PR-SEC-0022",
@@ -3849,12 +3870,12 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 336"
+      "locator": "p. 335"
     },
     {
       "id": "PR-SEC-0023",
@@ -3865,12 +3886,12 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 336"
+      "locator": "p. 335"
     },
     {
       "id": "PR-SEC-0024",
@@ -3881,13 +3902,13 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 341 (OCR only)",
-      "notes": "Read from OCR text only; page image not checked."
+      "locator": "p. 340",
+      "notes": "Read from the page image during the EQT-040 fixes (locator corrected from the leaf number). Postage extra."
     },
     {
       "id": "PR-SEC-0025",
@@ -4210,6 +4231,21 @@
       "sourceIds": [
         "SRC-SEC-016"
       ]
+    },
+    {
+      "id": "AV-SEC-0017",
+      "equipmentId": "EQ-SEC-0035",
+      "region": "Chicago",
+      "date": "1919",
+      "population": "Sworn members of the Chicago Police Department",
+      "classification": "institutional",
+      "basis": "Stars, hat numbers and clubs were handed to recruits at swearing-in in 1919; officers gave name and star number on request (Moss 1923). In practice the star was department-issued; the restricted classification on the record reflects the ordinance.",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-OCC-011",
+        "SRC-SEC-008"
+      ],
+      "notes": "Added in the EQT-040 fixes when EQ-OCC-0003 was merged into this record."
     }
   ],
   "relationships": [
@@ -4502,18 +4538,6 @@
       "note": "Carry licence by application to the chief of police."
     },
     {
-      "id": "REL-SEC-0026",
-      "from": "EQ-SEC-0038",
-      "to": "EQ-OCC-0028",
-      "type": "compatible-with",
-      "basis": "inferred",
-      "confidence": "strongly-inferred",
-      "sourceIds": [
-        "SRC-SEC-007"
-      ],
-      "note": "Same machine recorded by occupational-equipment as office equipment; this record covers its document-security role."
-    },
-    {
       "id": "REL-SEC-0027",
       "from": "EQ-SEC-0039",
       "to": "EQ-PER-0009",
@@ -4549,35 +4573,38 @@
     {
       "id": "REL-SEC-0030",
       "from": "EQ-SEC-0021",
-      "toText": "Sawed-off shotguns and rifles (firearms workstream, ARM)",
       "type": "requires",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-SEC-001"
-      ]
+      ],
+      "to": "EQ-ARM-0027",
+      "note": "Target set during EQT-040 fixes: Guard and police long guns (EQ-ARM-0027)."
     },
     {
       "id": "REL-SEC-0031",
       "from": "EQ-SEC-0013",
-      "toText": "Revolvers, automatic pistols, rifles and shotguns kept by bank staff (firearms workstream, ARM)",
       "type": "requires",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-SEC-001"
-      ]
+      ],
+      "to": "EQ-ARM-0001",
+      "note": "Target set during EQT-040 fixes: Handguns category (EQ-ARM-0001); bank long guns are EQ-ARM-0027."
     },
     {
       "id": "REL-SEC-0032",
       "from": "EQ-SEC-0037",
-      "toText": "Pistols and revolvers (firearms workstream, ARM)",
       "type": "requires",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-SEC-008"
-      ]
+      ],
+      "to": "EQ-ARM-0001",
+      "note": "Target set during EQT-040 fixes: Handguns category (EQ-ARM-0001)."
     },
     {
       "id": "REL-SEC-0033",
@@ -4605,21 +4632,23 @@
     {
       "id": "REL-SEC-0035",
       "from": "EQ-SEC-0043",
-      "toText": "Physician's bag and office equipment (medical-and-scientific workstream, MED)",
       "type": "commonly-carried-with",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "to": "EQ-MED-0001",
+      "note": "Target set during EQT-040 fixes: Physician's emergency bag (EQ-MED-0001)."
     },
     {
       "id": "REL-SEC-0036",
       "from": "EQ-SEC-0030",
-      "toText": "Laboratory glassware and reagents (medical-and-scientific workstream, MED)",
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-SEC-001"
-      ]
+      ],
+      "to": "EQ-MED-0038",
+      "note": "Target set during EQT-040 fixes: Pyrex laboratory glassware (EQ-MED-0038)."
     },
     {
       "id": "REL-SEC-0037",
@@ -4632,18 +4661,6 @@
         "SRC-SEC-008"
       ],
       "note": "The star is part of the patrolman's working kit; EQ-OCC-0003 covers the star as occupational equipment, this record its legal and credential role."
-    },
-    {
-      "id": "REL-SEC-0038",
-      "from": "EQ-SEC-0035",
-      "to": "EQ-OCC-0003",
-      "type": "compatible-with",
-      "basis": "inferred",
-      "confidence": "strongly-inferred",
-      "sourceIds": [
-        "SRC-SEC-008"
-      ],
-      "note": "Same object, recorded from two angles."
     },
     {
       "id": "REL-SEC-0039",
@@ -4681,21 +4698,23 @@
     {
       "id": "REL-SEC-0042",
       "from": "EQ-SEC-0036",
-      "toText": "Wallet or card case (personal-possessions workstream, PER)",
       "type": "commonly-carried-with",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "to": "EQ-PER-0045",
+      "note": "Target set during EQT-040 fixes: Card case (EQ-PER-0045); bill folds are EQ-PER-0004."
     },
     {
       "id": "REL-SEC-0043",
       "from": "EQ-SEC-0047",
-      "toText": "Luggage and valises (transportation workstream, TRN); carrying described historically only",
       "type": "storage-or-transport",
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "sourceIds": [
         "SRC-SEC-029"
-      ]
+      ],
+      "to": "EQ-TRN-0035",
+      "note": "Target set during EQT-040 fixes: Suitcase (EQ-TRN-0035); carrying described historically only."
     },
     {
       "id": "REL-SEC-0044",

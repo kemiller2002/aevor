@@ -21,33 +21,35 @@
     },
     {
       "id": "SRC-PRO-002",
-      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
-      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary), Baltimore house edition",
       "publicationDate": "1927",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "summary": "National mail-order catalog published from Chicago. Read OCR excerpts for: catchers' league mask, protector and leg guards; general utility and motorcycle goggles; oxy-acetylene welding outfit including a pair of welding goggles; household rubber gloves; a 'Rubber Respirator / Filters Air You Breathe' listing; work gauntlets and gloves; index entries for respirators, motoring goggles and amber goggles.",
-      "reliability": "High as evidence that the goods were offered by national mail order from Chicago in spring 1927.",
+      "summary": "National mail-order catalog of the Chicago-headquartered firm (this scan is the Baltimore house edition). Read OCR excerpts for: catchers' league mask, protector and leg guards; general utility and motorcycle goggles; oxy-acetylene welding outfit including a pair of welding goggles; household rubber gloves; a 'Rubber Respirator / Filters Air You Breathe' listing; work gauntlets and gloves; index entries for respirators, motoring goggles and amber goggles.",
+      "reliability": "High as evidence that the goods were offered by national mail order in spring 1927. National mail order supports inferred, not documented, Chicago availability (availability-methodology).",
       "limitations": "OCR is badly scrambled across columns; most prices could not be matched to items with certainty and page images were not checked. The respirator price was not recoverable.",
       "locator": "OCR lines for catalog pp. ~268 (rubber gloves, rubber respirator), ~496 (goggles), sporting goods pages (catchers' gear); page numbers taken from the catalog index, not verified against images",
-      "geography": "Chicago (publisher); national mail order"
+      "geography": "National mail order (Baltimore house edition)",
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition (cover line 'Catalogue 106 BALTIMORE'; freight and parcel-post rates 'from Baltimore'; goods 'Shipped from our Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-012, SRC-EXP-001, SRC-TRN-028, SRC-CER-021, SRC-MED-007, SRC-DOM-001, SRC-ARM-004), describe it as mail order from Chicago; this copy follows the corrected edition. The 1927 Chicago-house edition was not read, so whether its list prices were identical is unverified (likely, not shown). Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-PRO-003",
-      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
-      "title": "Montgomery Ward & Co. Catalogue No. 105, Fall and Winter 1926-27",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Montgomery Ward & Co. Catalogue No. 105, Fall and Winter 1926-27, Baltimore house edition",
       "publicationDate": "1926",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-105",
       "summary": "National mail-order catalog for the 1926-27 season. Read OCR excerpts for 'Genuine Army Mittens that we bought from the Government' (horsehide palm, split cowhide back, olive drab), work mittens and gauntlets, and the index entry 'Helmets, Football'.",
-      "reliability": "High as evidence of mail-order offering in the 1926-27 season.",
+      "reliability": "High as evidence of national mail-order offering in the 1926-27 season. Supports inferred Chicago availability only.",
       "limitations": "OCR excerpt only; prices for the army mittens were unreadable; football helmet page not located in the OCR.",
       "publicationDateNote": "Fall and Winter 1926-27 season catalog",
-      "geography": "Chicago (publisher); national mail order"
+      "geography": "National mail order (Baltimore house edition)",
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition ('Baltimore 1926-27' on the cover leaves; 'U.S. Parcel Post Rates from Baltimore'; 'Ward's Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-011, SRC-EXP-002, SRC-DOM-002, SRC-ARM-003), describe it as mail order from Chicago; this copy follows the corrected edition. The Chicago-house edition was not read, so whether its list prices were identical is unverified. Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-PRO-004",
@@ -66,7 +68,7 @@
     },
     {
       "id": "SRC-PRO-005",
-      "authorOrInstitution": "Sears, Roebuck and Co., Chicago",
+      "authorOrInstitution": "Sears, Roebuck and Co.",
       "title": "Sears, Roebuck and Co. Catalog No. 157, Fall and Winter 1928-29",
       "publicationDate": "1928",
       "sourceType": "primary-catalog",
@@ -76,7 +78,8 @@
       "summary": "National mail-order catalog. OCR excerpts for a page selling goggles ('Wind, Dust and Glare Goggles', Willson men's and women's goggles in amber, smoked and clear glass) and respirators headed 'Respirators Filter and Clean the Air You Breathe', addressed to the thresherman or workman subjected to dust, including a Willson respirator with 12 cotton filters.",
       "reliability": "Good as evidence of mail-order respirators and goggles sold to farm and industrial customers; one year after 1927.",
       "limitations": "1928-29 season, not 1927. OCR is heavily garbled; prices unreadable or unassignable.",
-      "geography": "Chicago (publisher); national mail order"
+      "geography": "United States, national mail order",
+      "conflicts": "Same scan as SRC-PER-003 (dated 1928-09 there) and SRC-ARM-006. Geography harmonized in the EQT-040 fixes; the Sears house edition of this scan was not established."
     },
     {
       "id": "SRC-PRO-006",
@@ -283,7 +286,7 @@
     },
     {
       "id": "SRC-PRO-020",
-      "authorOrInstitution": "Moss (compiler), Chicago",
+      "authorOrInstitution": "Stewart P. Moss (compiler), Sergeant of Police; T. H. Flood & Co., Chicago",
       "title": "Moss' Chicago Police Manual",
       "publicationDate": "1923",
       "sourceType": "primary-manual",
@@ -293,7 +296,8 @@
       "summary": "Manual of law, ordinances and department rules for Chicago police. Searched the OCR text for armor, vests, helmets, shields and gas masks: none found as police equipment. Rules require officers to keep revolvers ready and describe searching suspects.",
       "reliability": "Good for what the 1923 rules say; a negative search result is weak evidence.",
       "limitations": "OCR keyword search plus reading of the general-rules pages, not a full reading; 1923, four years before 1927.",
-      "geography": "Chicago"
+      "geography": "Chicago",
+      "conflicts": "Same scan as SRC-OCC-003 and SRC-SEC-008. Compiler's name harmonized from the archive.org record (creator 'Moss, Stewart P'; publisher 'Chicago : Flood')."
     },
     {
       "id": "SRC-PRO-021",
@@ -451,7 +455,7 @@
       "url": "research/history/great-lakes-1927/research-pass-05-everyday-economics.md",
       "summary": "Records Chicago teamster contract weekly scales of $37.50-$46 (agreed 1926, published 1927) and BLS 1927 national union wage indices; states that $1 is about 2.2-2.7 per cent of those weekly scales and that this does not establish affordability.",
       "reliability": "As reliable as its cited primary sources; contract scales, not actual earnings.",
-      "limitations": "Union scales only; non-union, women's and Black workers' wages not covered.",
+      "limitations": "Union scales only; non-union, women's and Black workers' wages not covered. No longer used as a price yardstick in this workstream: review EQT-040 (R1-03) made the reference rates in historical-economics.md section 4.1 the only yardstick. Kept for the record.",
       "geography": "Chicago"
     },
     {
@@ -465,7 +469,7 @@
       "url": "research/history/great-lakes-1927/research-pass-13-clothing-retail.md",
       "summary": "Uses an illustrative $40 gross weekly wage to compare clothing prices (work shirt, overalls and work pants $3.43).",
       "reliability": "Illustrative comparison only.",
-      "limitations": "The $40 figure is an illustration, not a measured average.",
+      "limitations": "The $40 figure is an illustration, not a measured average. No longer used as a price yardstick in this workstream: review EQT-040 (R1-03) made the reference rates in historical-economics.md section 4.1 the only yardstick. Kept for the record.",
       "geography": "Great Lakes region"
     }
   ],
@@ -613,7 +617,7 @@
         "classification": "rare",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "Dean describes it as costly (about $80) and made to order by the inventor; no 1920s retail offering was found.",
+        "basis": "Dean gives 'about $80' for the later silk costume with a khaki-drill cover, described with the 1914-1917 Ordnance approaches (c. 1914-1917), not explicitly for the 1897 vest; it was made to order by the inventor and no 1920s retail offering was found.",
         "geographicNotes": "Inventor active in Chicago in the 1890s."
       },
       "confidence": "directly-documented",
@@ -1275,8 +1279,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Listed in the Chicago-published Wards catalog of spring 1927 (SRC-PRO-002) and the Sears 1928 catalog (SRC-PRO-005)."
+        "chicagoAvailability": "inferred",
+        "basis": "Listed in the national Ward catalogue of spring 1927 (SRC-PRO-002; Baltimore house edition) and the Sears 1928 catalogue (SRC-PRO-005). National mail order supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02); no Chicago retail or trade listing was read."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1382,8 +1386,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Included with a mail-order welding outfit from Chicago (SRC-PRO-002) and listed by suppliers in a Chicago trade journal (SRC-PRO-019)."
+        "chicagoAvailability": "inferred",
+        "basis": "Included with a national mail-order welding outfit (SRC-PRO-002; Ward spring 1927, Baltimore house edition) and listed by suppliers in a Chicago-published national trade journal (SRC-PRO-019). Neither shows a Chicago retail or trade outlet, so Chicago availability is inferred (review EQT-040, R1-01/R1-02)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1500,7 +1504,7 @@
       "canonicalName": "Industrial dust respirators",
       "category": "protective-equipment",
       "subcategory": "respiratory",
-      "description": "Half-masks covering nose and mouth, with filters of sponge, paper, felt or cloth in a rubber or metal body, sold for dusty trades and farm work. The Bureau of Mines (1926) found that representative industrial respirators removed only 5-33 per cent of tobacco smoke and about 9-70 per cent of fine silica dust in laboratory tests, were hot, irritated the skin and resisted breathing, and that workers often preferred handkerchiefs, rags or nothing. Mail-order catalogs sold rubber respirators to the general public; Sears in 1928 addressed them to threshermen and workmen exposed to dust. Illinois law from 1911 required employers in lead, brass and zinc processes to furnish 'adequate and approved respirators' free of charge. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
+      "description": "Half-masks covering nose and mouth, with filters of sponge, paper, felt or cloth in a rubber or metal body, sold for dusty trades and farm work. The Bureau of Mines (1926) found that representative industrial respirators removed only 5-33 per cent of tobacco smoke and about 9-70 per cent of fine silica dust in laboratory tests, although the same summary reports that better filters existed: a flat felt filter of the Fogler type removed about 97 per cent and a gas-mask canister with cotton filters about 63 per cent; were hot, irritated the skin and resisted breathing, and that workers often preferred handkerchiefs, rags or nothing. Mail-order catalogs sold rubber respirators to the general public; Sears in 1928 addressed them to threshermen and workmen exposed to dust. Illinois law from 1911 required employers in lead, brass and zinc processes to furnish 'adequate and approved respirators' free of charge. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
       "introduction": {
         "date": null,
         "note": "Long established; 'used in various forms for generations' (SRC-PRO-006)."
@@ -1508,8 +1512,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Listed in the Chicago-published Wards catalog in spring 1927 (SRC-PRO-002) and in Sears 1928 (SRC-PRO-005); described as widely marketed by the Bureau of Mines (SRC-PRO-006).",
+        "chicagoAvailability": "inferred",
+        "basis": "Listed in the national Ward catalogue of spring 1927 (SRC-PRO-002; Baltimore house edition) and in Sears 1928 (SRC-PRO-005); described as widely marketed by the Bureau of Mines (SRC-PRO-006). National mail order supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02); no Chicago retail or trade listing was read.",
         "geographicNotes": "Required by Illinois law for certain poisonous-dust processes (SRC-PRO-011)."
       },
       "confidence": "independently-corroborated",
@@ -1517,7 +1521,7 @@
         {
           "sourceId": "SRC-PRO-006",
           "locator": "pp. 2-3, 8-9, 50-52",
-          "supports": "Types, efficiencies, discomfort and actual use."
+          "supports": "Types, efficiencies (including the better Fogler felt filter and gas-mask canister results), discomfort and actual use."
         },
         {
           "sourceId": "SRC-PRO-002",
@@ -1574,7 +1578,7 @@
       "environmentalLimitations": "Unbearably warm in hot weather per an authority quoted in SRC-PRO-006; useless against gases.",
       "legalConsiderations": "Illinois Occupational Disease Act 1911, s. 2: employer to furnish approved respirators for processes 'unnecessarily productive of noxious or poisonous dusts' in named trades (SRC-PRO-011). Bureau of Mines approval schedule adopted a 50 per cent tobacco-smoke standard (SRC-PRO-006).",
       "misconceptions": [
-        "That a 1920s respirator gave reliable protection: federal tests found most removed well under half of fine smoke."
+        "That a 1920s respirator gave reliable protection: federal tests found most industrial dust respirators removed well under half of fine smoke, although a few filters (Fogler-type felt, about 97 per cent) did much better in the same tests."
       ],
       "gameDesignNotes": "Proposal only: a respirator reduces exposure but not to nothing, and imposes discomfort; better represented as changing circumstances than as immunity. Not approved.",
       "artworkBrief": "A small black rubber snout covering nose and mouth with a round perforated filter cap, held by a single elastic strap; dust-caked around the edges; worn by a man at a threshing machine."
@@ -2024,8 +2028,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Many styles in both 1926-27 Wards catalogs, published in Chicago (SRC-PRO-002, 003)."
+        "chicagoAvailability": "inferred",
+        "basis": "Many styles in both 1926-27 Ward catalogues (SRC-PRO-002, 003; Baltimore house editions). National mail order supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02); no Chicago retail or trade listing was read."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2080,8 +2084,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order listing from Chicago (SRC-PRO-003)."
+        "chicagoAvailability": "inferred",
+        "basis": "National mail-order listing (SRC-PRO-003; Ward 1926-27, Baltimore house edition). National mail order supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02); no Chicago retail or trade listing was read."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2167,8 +2171,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Listed in the spring 1927 Wards catalog (SRC-PRO-002)."
+        "chicagoAvailability": "inferred",
+        "basis": "Listed in the national Ward catalogue of spring 1927 (SRC-PRO-002; Baltimore house edition). National mail order supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02); no Chicago retail or trade listing was read."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2200,7 +2204,7 @@
       "canonicalName": "Employer-furnished working clothing in poisonous trades (Illinois)",
       "category": "protective-equipment",
       "subcategory": "industrial-clothing",
-      "description": "Under the Illinois Occupational Disease Act of 1911, employers using lead compounds, Paris green, or engaged in brass manufacture or lead and zinc smelting had to provide, maintain and keep for exclusive work use 'proper working clothing' without cost to employees, plus approved respirators for dusty work, separate dressing rooms and washrooms with showers, and monthly medical examinations reported to the State Board of Health. Employees were required to wear the clothing. The clothing itself (overalls, caps) is not described in the act. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
+      "description": "Under the Illinois Occupational Disease Act of 1911, as printed in 1916 (the 1927 text was not checked), employers using lead compounds, Paris green, or engaged in brass manufacture or lead and zinc smelting had to provide, maintain and keep for exclusive work use 'proper working clothing' without cost to employees, plus approved respirators for dusty work, separate dressing rooms and washrooms with showers, and monthly medical examinations reported to the State Board of Health. Employees were required to wear the clothing. The clothing itself (overalls, caps) is not described in the act. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
       "introduction": {
         "date": "1911-07-01",
         "note": "Act in force 1 July 1911 (SRC-PRO-011)."
@@ -2209,7 +2213,7 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Legal duty on employers in named trades as of 1916 (SRC-PRO-011); continued force in 1927 is inferred, not checked.",
+        "basis": "Legal duty on employers in named trades, law as printed in 1916 (SRC-PRO-011); the 1927 text was not checked, so continued force in 1927 is inferred.",
         "geographicNotes": "Illinois-wide; Chicago had many brass, lead and paint works (not checked)."
       },
       "confidence": "strongly-inferred",
@@ -2221,7 +2225,8 @@
         }
       ],
       "unresolvedQuestions": [
-        "Confirm the Act remained in force unchanged in 1927 and find factory inspection reports on its enforcement in Chicago."
+        "Confirm the Act remained in force unchanged in 1927 and find factory inspection reports on its enforcement in Chicago.",
+        "Read the Act in a 1927 compilation (Cahill's or Smith-Hurd Illinois Revised Statutes) to confirm the 1927 legal position; everything here is the law as printed in 1916 (review EQT-040, R1-13)."
       ],
       "reviewStatus": "unreviewed",
       "typicalOwners": [
@@ -2504,8 +2509,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago-published mail-order catalog (SRC-PRO-002)."
+        "chicagoAvailability": "inferred",
+        "basis": "National Ward mail-order catalogue (SRC-PRO-002; Baltimore house edition). National mail order supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02); no Chicago retail or trade listing was read."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2840,14 +2845,14 @@
       "currency": "USD",
       "unit": "each",
       "priceType": "estimate",
-      "date": "1920",
+      "date": "1917",
       "place": "United States",
       "seller": "Casimir Zeglin (inventor)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-001",
       "locator": "p. 291",
-      "notes": "Dean says 'about $80'. Date is the book's publication; the price may refer to 1917 or earlier. Conflicts with the $800 figure in SRC-PRO-024. Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Dean (1920, p. 291) says 'about $80'. The price is for the later silk costume with khaki-drill cover, described with the Ordnance Department approaches of 1914-1917, so it is dated c. 1914-1917 (latest year used here), not 1897 and not 1920 (review EQT-040, R1-14). Conflicts with the $800 figure in SRC-PRO-024. Taken from archive.org OCR text; page image not checked; digits may be misread."
     },
     {
       "id": "PR-PRO-0002",
@@ -3851,15 +3856,14 @@
     {
       "id": "REL-PRO-0020",
       "from": "EQ-PRO-0033",
-      "to": null,
-      "toText": "Police service revolver (firearms workstream, suggest EQ-ARM record) and the occupational police kit (EQ-OCC)",
+      "to": "EQ-ARM-0002",
       "type": "commonly-carried-with",
       "basis": "documented",
       "confidence": "weakly-inferred",
       "sourceIds": [
         "SRC-PRO-020"
       ],
-      "note": null
+      "note": "Target set during EQT-040 fixes: the police-service .38 revolver (EQ-ARM-0002). The occupational police kit is EQ-OCC-0001."
     },
     {
       "id": "REL-PRO-0021",

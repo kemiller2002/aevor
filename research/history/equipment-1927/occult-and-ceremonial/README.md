@@ -23,7 +23,7 @@ No occult claim in this file is presented as fact. The registry holds documented
 
 **Living traditions.** Catholic, Orthodox, Jewish, Muslim and Protestant objects, Black Spiritual churches and rootwork practice are described as their practitioners understood them. They are not props, curios or sources of threat. Advertisers' claims about charms are described as advertising. Fraud cases are described as fraud cases and do not stand for the people who believed.
 
-**Wage baseline.** Chicago teamster union scales in 1927 were $37.50 to $46 a week (SRC-CER-029). At that rate $1 was about 2.2 to 2.7 per cent of a week's pay. Hourly figures assume a 48-hour week, which is an inference, giving roughly 80 to 95 cents an hour.
+**Wage baseline.** The program's reference wages ([`historical-economics.md`](../historical-economics.md) §2.6 and §4.1; SRC-CER-041): the NICB unskilled male factory worker averaged **49 cents an hour** and **$24.13 a week** (third quarter 1927, national), and Illinois male factory wage earners averaged **$31.12 a week** (August-October 1927) (both SRC-ECO-013). These are average earnings, not union scales. On them $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week and 3.2 per cent of the Illinois average week. All labor-time figures below are *derived* from the NICB unskilled rate unless stated. Earlier drafts used Chicago teamster union scales of $37.50-46 (SRC-CER-029), one union agreement that understates the cost to an ordinary wage earner (EQT-041, R2-02); Chicago teamster and chauffeur scales actually ran from $20 to $54 a week in May 1927 (BLS Bulletin 457; historical-economics §2.2).
 
 ## 1. Spiritualism and seance apparatus
 
@@ -47,7 +47,7 @@ This is the best single snapshot of the equipment in use near 1927.
 Talking boards (EQ-CER-0005; Fuld's trademarked Ouija, EQ-CER-0006; planchette, EQ-CER-0007) were the cheapest and most widespread seance object.
 
 - **Patents.** Elijah Bond's 1891 patent describes a board about 15 by 22 inches with a four-legged, felt-padded table (SRC-CER-003). Fuld's 1915 patent adds a diamond-shaped table with a glass window and the words "Good bye" (SRC-CER-004).
-- **Chicago price.** In December 1927 J. M. Simmons of 105 North Clark Street sold "Hardwood Ouija Boards" at **$1.15** each, about 1.5 hours of teamster pay (PR-CER-0002, read from the page image).
+- **Chicago price.** In December 1927 J. M. Simmons of 105 North Clark Street sold "Hardwood Ouija Boards" at **$1.15** each, about 2.3 hours of unskilled pay (PR-CER-0002, read from the page image).
 - **Popularity.** Secondary sources put the board's peak at about 1920, with a decline in the late 1920s, and record that Fuld died in 1927 (AV-CER-0001; weak evidence).
 - **Comparative record.** The post-1966 Parker Brothers board with a plastic planchette is recorded as EQ-CER-0040 only to flag the anachronism.
 
@@ -82,7 +82,7 @@ Spiritualism was a religion for its members, with churches, services, hymns and 
 | 4 in. | $6.00 |
 | 5 in. | $10.50 |
 
-Accessories were a glass pyramid stand at $1.50 and a glossy black leather mat at 50 cents (PR-CER-0003 to -0005). The October issue carries a similar list (AV-CER-0007). A 5-inch crystal cost more than a day's teamster pay. Most crystals sold were small.
+Accessories were a glass pyramid stand at $1.50 and a glossy black leather mat at 50 cents (PR-CER-0003 to -0005). The October issue carries a similar list (AV-CER-0007). A 5-inch crystal ($10.50) cost about 21 hours of unskilled pay, more than two days' work. Most crystals sold were small.
 
 **Black concave "magic mirrors"** (EQ-CER-0012) were sold by de Laurence, Scott & Co. as imported glass to be coated at home with bismuth: $2.50, or $3.50 with bismuth and brush, in 1909 (PR-CER-0006). This is supporting, pre-1927 evidence.
 
@@ -150,7 +150,7 @@ Benziger Brothers sold church goods from stores in New York, Cincinnati and Chic
 - a "Missionary Case" portable altar at **$210** (EQ-CER-0026);
 - a "Missionary's Companion" sick-call set at $17, with an OCR ambiguity (EQ-CER-0026).
 
-A chalice cost three to four weeks of a teamster's pay. Such vessels were usually parish property or memorial gifts.
+A $140 chalice cost about four and a half weeks of an Illinois male factory worker's average earnings, or nearly six weeks of unskilled pay. Such vessels were usually parish property or memorial gifts.
 
 **Race-conscious devotional images** (EQ-CER-0027). In October 1927 Rev. Jas. M. Webb of 2638 S. State Street advertised in the *Chicago Defender* "a picture of Jesus as a Colored man" and books on Black people in Biblical history (SRC-CER-018).
 

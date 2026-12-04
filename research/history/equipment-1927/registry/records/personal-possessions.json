@@ -7,7 +7,7 @@
     {
       "id": "SRC-PER-001",
       "authorOrInstitution": "Montgomery Ward & Co.",
-      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary), Baltimore edition",
+      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary), Baltimore house edition",
       "publicationDate": "1927",
       "publicationDateNote": "Copyright 1927; spring and summer season. The scanned copy is the Baltimore house edition; Ward was headquartered in Chicago and the merchandise pages and prices are national.",
       "sourceType": "primary-catalog",
@@ -15,17 +15,17 @@
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
       "archivalId": "archive.org identifier montgomery-ward-catalogue-106-1927 (Google-digitized copy)",
-      "geography": "United States, national mail order; Baltimore edition",
+      "geography": "National mail order (Baltimore house edition)",
       "locator": "Page images read for printed pp. 121 (handkerchiefs, page number cut off, leaf n122), 130, 133, 134, 253, 261-264, 275, 310-312, 322-323, 325-327, 330, 333, 335, 336, 347. Archive.org leaf numbers run one ahead of printed page numbers in this range (for example leaf n134 = p. 133).",
       "summary": "Mail-order catalogue of the Chicago firm. Page images read for wallets, coin purses, key cases, women's bags, brief cases, umbrellas, combs and bob pins, compacts and cosmetics, handkerchiefs, watches, razors and strops, fountain pens and pencils, magnifiers, Bibles, rosaries and prayer books, playing cards, calling cards, diaries, musical instruments, tobacco and pipes, and sewing machines with installment terms.",
       "reliability": "High for what was offered and at what advertised price in spring and summer 1927. Prices were read from page images, not only OCR.",
       "limitations": "Advertised mail-order prices, postage or shipping extra; not proof of ownership or of Chicago store prices. Baltimore edition. Brand names are the catalogue's. Mail-order buyers were weighted toward rural and small-town households.",
-      "conflicts": null
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition (cover line 'Catalogue 106 BALTIMORE'; freight and parcel-post rates 'from Baltimore'; goods 'Shipped from our Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-012, SRC-EXP-001, SRC-TRN-028, SRC-CER-021, SRC-MED-007, SRC-DOM-001, SRC-ARM-004), describe it as mail order from Chicago; this copy follows the corrected edition. The 1927 Chicago-house edition was not read, so whether its list prices were identical is unverified (likely, not shown). Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-PER-002",
       "authorOrInstitution": "Sears, Roebuck and Co.",
-      "title": "Sears, Roebuck and Co. catalog, Fall and Winter 1926-1927",
+      "title": "Sears, Roebuck and Co. Catalog No. 153, Fall and Winter 1926-27 (University of Illinois copy)",
       "publicationDate": "1926",
       "publicationDateNote": "Copyright 1926; the cover text reads 1926-1927. The University of Illinois copy is catalogued only as 'Catalog'; the season was read from the text.",
       "sourceType": "primary-catalog",
@@ -38,7 +38,7 @@
       "summary": "Corroborating national catalogue for the season immediately before 1927. Used for toiletries and grooming kits read from page images, and for OCR leads on smoking accessories and eyeglass chains.",
       "reliability": "High for page-image readings; low for OCR-only leads, which are not used for prices.",
       "limitations": "Late 1926 national offer prices, not Chicago store prices. OCR digits unreliable; no price is taken from OCR alone.",
-      "conflicts": null
+      "conflicts": "Same scan as SRC-CLO-003, which had titled it 'Catalog No. 153, Fall 1926' from the volume label ('1926 pt.2 (no.153)'); the cover text reads 1926-1927. Titles harmonized in the EQT-040 fixes. Which Sears house edition this is was not established."
     },
     {
       "id": "SRC-PER-003",
@@ -122,7 +122,7 @@
       "locator": "Table 2 (average weekly earnings of men and women in manufacturing, New York, Illinois, Ohio) and the Illinois department-store series in the section on stores. FRASER OCR text layer.",
       "summary": "Illinois manufacturing 1927, computed by the Women's Bureau from Illinois Department of Labor monthly figures: men about $31.27 a week, women about $17.92 (57.3 percent of men's). Illinois department-store employees 1927: men $35.76, women $16.07 a week.",
       "reliability": "Federal compilation of state labour-department series.",
-      "limitations": "Published 1938. OCR of a table whose columns ran together; the 1927 values were assigned by counting the yearly series (1924-1936 for Illinois) and check against the stated percentage. Averages for wage earners reported by sampled firms, not all workers; full-time and part-time mixed.",
+      "limitations": "Published 1938. OCR of a table whose columns ran together; the 1927 values were assigned by counting the yearly series (1924-1936 for Illinois) and check against the stated percentage. Averages for wage earners reported by sampled firms, not all workers; full-time and part-time mixed. The $31.27 (men) figure is the 1927 annual average; historical-economics.md uses $31.12 from Women's Bureau Bulletin 75, which is the August-October 1927 average for Illinois male factory workers. Both are genuine and measure different periods (review EQT-040, R1-03).",
       "conflicts": null
     },
     {
@@ -188,11 +188,11 @@
       "url": "https://www.encyclopedia.com/history/culture-magazines/ballpoint-pens",
       "archivalId": null,
       "geography": "United States",
-      "locator": null,
+      "locator": "Single web entry (no page numbers); paragraphs on the 1888 Loud patent, the 1938 Biro patent and the October 1945 Gimbels sale.",
       "summary": "First of about 350 U.S. ballpoint patents to John Loud, 1888; Biro's practical pen patented 1938; Gimbels in New York retailed Reynolds pens at $12.50 from October 1945.",
       "reliability": "Reputable popular reference.",
       "limitations": "Secondary; read through a fetch summary.",
-      "conflicts": null
+      "conflicts": "Same page as SRC-COM-029, which credited it to the St. James Encyclopedia of Popular Culture; the page's own citation block (checked 2026-12-04 during the EQT-040 fixes) names Bowling, Beatniks, and Bell-Bottoms, entry signed Edward Moran, as here. SRC-COM-029 has been corrected to match."
     },
     {
       "id": "SRC-PER-012",
@@ -1164,7 +1164,7 @@
       "canonicalName": "Men's pocket watch",
       "category": "personal-possessions",
       "subcategory": "timekeeping",
-      "description": "The standard man's watch in 1927, carried in a vest or trouser watch pocket on a chain or fob. Ward's spring 1927 range ran from a 7-jewel 16-size 'N. Y. Standard' in a nickel-alloy case at $5.35 (12-size thin model $5.85) through 15- and 17-jewel Elgin and Waltham movements in gold-filled cases at about $9-$26, to 19-23 jewel railroad grades at $30-$52.75. Gold-filled cases were 'guaranteed to wear' 10, 20 or 25 years; solid 14-karat cases cost $27.95-$39.97. Thin 12-size models were the fashionable size; 16-size models were sold to 'men who demand exact time'. Ward also ran a mail-in watch repair department.",
+      "description": "The standard man's watch in 1927, carried in a vest or trouser watch pocket on a chain or fob. Ward's spring 1927 range ran from a 7-jewel 16-size 'N. Y. Standard' in a nickel-alloy case at $5.35 (12-size thin model $5.85) through 15- and 17-jewel Elgin and Waltham movements in gold-filled cases at about $9-$26, to railroad grades (21-23 jewel at $36.75-$52.75; 19-jewel five-position from $30.50, 'approved on some roads'; see EQ-OCC-0030). Gold-filled cases were 'guaranteed to wear' 10, 20 or 25 years; solid 14-karat cases cost $27.95-$39.97. Thin 12-size models were the fashionable size; 16-size models were sold to 'men who demand exact time'. Ward also ran a mail-in watch repair department.",
       "introduction": {
         "date": null,
         "note": "Long established."
@@ -1245,7 +1245,7 @@
       "canonicalName": "Railroad-grade pocket watch",
       "category": "personal-possessions",
       "subcategory": "timekeeping",
-      "description": "High-grade 16-size open-face watches with 21 or 23 jewels and lever setting, which Ward guaranteed 'to pass all railroad inspections' (19-jewel five-position grades were 'approved on some roads'). Movements named included Hampden Railway, Waltham Crescent Street and Waltham Vanguard; prices $30.50-$52.75.",
+      "description": "Merged into EQ-OCC-0030. High-grade 16-size open-face watches with lever setting. Ward guaranteed its 16-size 21- and 23-jewel watches 'to pass all railroad inspections' at $36.75-$52.75; 19-jewel five-position grades, approved 'on some roads', started at $30.50. Movements named included Hampden Railway, Waltham Crescent Street and Waltham Vanguard.",
       "introduction": {
         "date": null,
         "note": null
@@ -1255,7 +1255,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Sold to railroad men by catalogue with an explicit railroad-inspection guarantee (SRC-PER-001). Railroad time-service rules themselves were not read."
+        "basis": "Sold to railroad men by catalogue with an explicit railroad-inspection guarantee (SRC-PER-001). The railroad time-service rules are documented in EQ-OCC-0030."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1266,7 +1266,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Text of railroad time-service rules in force on Chicago lines in 1927 (inspection intervals, approved models) was not read; coordinate with transportation and occupational-equipment."
+        "Merged into EQ-OCC-0030 after review EQT-040 (section 4; R1-05), which holds the occupational standard, the C&NW and CM&StP rules and the inspection. Price ranges reconciled from the page image of p. 312: 21-23 jewel $36.75-$52.75; 19-jewel five-position from $30.50, approved on some roads. This record and PR-PER-0018 stay valid as the possession view."
       ],
       "reviewStatus": "unreviewed",
       "materials": [
@@ -1288,7 +1288,8 @@
       "maintenance": "Regular inspection under railroad rules (lead).",
       "narrativeRelevance": "Railroad men are the people most likely to know exact time.",
       "gameDesignNotes": "Proposal: reduce uncertainty about time; occupational signal.",
-      "artworkBrief": "Heavy plain open-face watch, bold black Arabic numerals on a white dial with a minute track, plain polished case with a swing-ring bow; no railway logos."
+      "artworkBrief": "Heavy plain open-face watch, bold black Arabic numerals on a white dial with a minute track, plain polished case with a swing-ring bow; no railway logos.",
+      "mergedInto": "EQ-OCC-0030"
     },
     {
       "id": "EQ-PER-0018",
@@ -1316,11 +1317,17 @@
           "sourceId": "SRC-PER-001",
           "locator": "p. 311",
           "supports": "Men's strap watches, luminous dials, sales language, prices."
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n695 (OCR only)",
+          "supports": "Sears fall 1926 men's strap watches from $3.30, with wartime sales copy (carried over from merged EQ-CLO-0038)."
         }
       ],
       "unresolvedQuestions": [
         "Proportion of Chicago men wearing wristwatches in 1927, by age and class.",
-        "The luminous paint on 'luminous dial' watches was radium-based in this period (background knowledge, not read here); coordinate with medical-and-scientific before writing about it."
+        "The luminous paint on 'luminous dial' watches was radium-based in this period (background knowledge, not read here); coordinate with medical-and-scientific before writing about it.",
+        "Survivor of the merge of EQ-CLO-0038 (review EQT-040, section 4). CLO-0038 had given $6.98-$22.98 for the Ward page; the page image shows a top price of $26.56 (R1-07), as here."
       ],
       "reviewStatus": "unreviewed",
       "alternativeNames": [
@@ -1390,7 +1397,8 @@
         }
       ],
       "unresolvedQuestions": [
-        "How many Chicago working women owned a watch; whether employers (hospitals) expected nurses to own one."
+        "How many Chicago working women owned a watch; whether employers (hospitals) expected nurses to own one.",
+        "Survivor of the merge of EQ-CLO-0039 (review EQT-040, section 4), whose OCR price range (about $12-$35) is superseded by the page-image prices here."
       ],
       "reviewStatus": "unreviewed",
       "periodTerminology": [
@@ -2441,11 +2449,11 @@
         "note": null
       },
       "availability": {
-        "classification": "common",
+        "classification": "unverified",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Inference: corrective lenses were long established and eyeglass chains and reels were sold (OCR of SRC-PER-002). No ownership survey or Chicago optician price was read."
+        "basis": "Not classified: no ownership survey, optician advertisement or optometry source was read, and the catalogue evidence is negative (no corrective spectacles found in the Ward and Sears catalogues searched; eyeglass chains and reels were sold, OCR of SRC-PER-002). Review EQT-040 (R1-24) judged 'common' an unsupported generalisation from the absence of evidence. Chicago availability through opticians and jewellers is inferred."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -2458,12 +2466,18 @@
           "sourceId": "SRC-PER-002",
           "locator": "p. 713 (OCR only)",
           "supports": "Eyeglass chain and gold-plate eyeglass reel listed."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n328 (image)",
+          "supports": "Motorists' and sun spectacles and hand magnifiers, but no prescription spectacles, on Ward's optical goods (carried over from merged EQ-CLO-0041)."
         }
       ],
       "unresolvedQuestions": [
         "Illinois optometry licensing in 1927 and whether it limited mail-order sale of spectacles (lead).",
         "Prices of an eye examination and spectacles from a Chicago optician, jeweller or department store optical counter.",
-        "Frame styles: round wire and tortoise-shell (celluloid) frames and pince-nez are expected; confirm with dated sources."
+        "Frame styles: round wire and tortoise-shell (celluloid) frames and pince-nez are expected; confirm with dated sources.",
+        "Survivor of the merge of EQ-CLO-0041 (review EQT-040, R1-24). The two records conflicted (common/inferred/weakly-inferred here; unverified/unknown/unverified in clothing); reconciled to classification unverified until an optician or optometry source is read."
       ],
       "reviewStatus": "unreviewed",
       "periodTerminology": [
@@ -3056,7 +3070,7 @@
       "description": "Pen with a rolling ball tip fed by paste ink. A U.S. ball-point patent was issued in 1888, but the practical pen was patented by Biro in 1938 and first retailed in the U.S. in October 1945 at $12.50.",
       "introduction": {
         "date": "1945-10",
-        "note": "First large U.S. retail sale (SRC-PER-011); practical design patented 1938."
+        "note": "First large U.S. retail sale, Gimbels, New York, October 1945 (SRC-PER-011); practical design patented by Biro in 1938."
       },
       "availability": {
         "classification": "anachronistic",
@@ -3074,7 +3088,8 @@
         }
       ],
       "unresolvedQuestions": [
-        "A primary 1945 advertisement or the 1938 patent would raise confidence."
+        "A primary 1945 advertisement or the 1938 patent would raise confidence.",
+        "Survivor of the merge of EQ-COM-0044 (review EQT-040, section 4; R1-11). COM-0044 had given introduction 1938 and confidence directly-documented on the same Encyclopedia.com entry; reconciled to 1945-10 (U.S. retail) with the 1938 patent in the note, and strongly-inferred for a reference summary."
       ],
       "reviewStatus": "unreviewed",
       "anachronismWarnings": [
@@ -5268,26 +5283,24 @@
     {
       "id": "REL-PER-0009",
       "from": "EQ-PER-0030",
-      "to": null,
-      "toText": "edged-weapons workstream: razors (record ID not yet known)",
+      "to": "EQ-EDG-0024",
       "type": "compatible-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "sourceIds": [
         "SRC-PER-001"
       ],
-      "note": "Edged-weapons owns razors as weapons (taxonomy subcategory 'razors'); link when that record exists. No weapon content in this workstream."
+      "note": "Edged-weapons owns razors as weapons (taxonomy subcategory 'razors'); EQ-EDG-0024 records the straight razor's legal and popular aspects as a weapon. Same object. No weapon content in this workstream."
     },
     {
       "id": "REL-PER-0010",
       "from": "EQ-PER-0041",
-      "to": null,
-      "toText": "edged-weapons workstream: sword cane (walking-sticks-and-canes)",
+      "to": "EQ-EDG-0032",
       "type": "alternative-to",
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "sourceIds": [],
-      "note": "Sword canes belong to edged-weapons; link when that record exists."
+      "note": "Sword canes belong to edged-weapons (EQ-EDG-0032)."
     },
     {
       "id": "REL-PER-0011",
@@ -5474,7 +5487,7 @@
       "id": "REL-PER-0025",
       "from": "EQ-PER-0038",
       "to": null,
-      "toText": "clothing eyewear / medical-and-scientific optics records",
+      "toText": "The optical trade (optometrists, opticians, jewellers' optical counters); clothing's EQ-CLO-0041 was merged into this record",
       "type": "part-of",
       "basis": "inferred",
       "confidence": "weakly-inferred",
@@ -5493,6 +5506,58 @@
         "SRC-PER-002"
       ],
       "note": "Fitted cases held safety razor, brushes, comb and toothbrush."
+    },
+    {
+      "id": "REL-PER-0027",
+      "from": "EQ-PER-0044",
+      "to": "EQ-COM-0047",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001",
+        "SRC-COM-001"
+      ],
+      "note": "Overlap kept by design (EQT-040 section 4): same Ward p. 336 diaries and memo books; EQ-COM-0047 also covers office ledgers. Classification aligned to common in both."
+    },
+    {
+      "id": "REL-PER-0028",
+      "from": "EQ-PER-0048",
+      "to": "EQ-CER-0022",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001"
+      ],
+      "note": "Same Ward p. 330 rosaries: this record is the carried object; EQ-CER-0022 the devotional tradition view (taxonomy religious-object rule; EQT-040 section 4). Reciprocal of REL-CER-0017."
+    },
+    {
+      "id": "REL-PER-0029",
+      "from": "EQ-PER-0051",
+      "to": "EQ-CER-0014",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "note": "Ordinary playing cards were also used for fortune telling; reciprocal of REL-CER-0019."
+    },
+    {
+      "id": "REL-PER-0030",
+      "from": "EQ-PER-0046",
+      "to": "EQ-CER-0021",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "note": "Lodge cards and fraternal emblem pins or rings went together; reciprocal of REL-CER-0020."
+    },
+    {
+      "id": "REL-PER-0031",
+      "from": "EQ-PER-0038",
+      "to": "EQ-MED-0009",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Eye examination instruments were used to fit corrective lenses; reciprocal of REL-MED-0032. How Chicagoans obtained spectacles in 1927 is unresolved."
     }
   ],
   "characterProfiles": []

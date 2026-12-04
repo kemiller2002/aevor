@@ -43,7 +43,7 @@ Original written descriptions for text-only artwork briefs under `docs/website/o
 - **Watch.** An open-face pocket watch with a white dial, bold black numerals and a heavy chain across the waistcoat. A conductor checks it against a station clock.
 - **Lanterns.** Wire-framed hand lanterns with tall globes, clear and red, carried by bail handles. Red and green flags furled on short sticks.
 - **Uniforms.** Dark blue with brass buttons, and a cap with an invented badge plate. A porter's white jacket for car service.
-- **Social signals.** Treat Pullman porters as skilled, dignified workers. Avoid servant caricature.
+- **Social signals.** Treat sleeping-car porters as skilled, dignified workers. Avoid servant caricature.
 
 ## Docks, farms, mines (EQ-OCC-0036 to 0039)
 

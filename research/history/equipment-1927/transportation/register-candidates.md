@@ -77,7 +77,7 @@ Workstream: transportation (TRN), EQB-003 / EQT-023, 2026-12-04. Candidates for 
 ## Unresolved questions
 
 1. Illinois motor-vehicle registration fees in 1927, by horsepower or weight; plate colours (Illinois Secretary of State reports).
-2. Whether Illinois or Chicago licensed private chauffeurs separately from cab drivers in 1927, and the fee.
+2. Whether Illinois or Chicago licensed private chauffeurs separately from cab drivers in 1927, and the fee. In particular: was there an Illinois Secretary of State chauffeur licence or badge in 1927? FHWA DL-230 footnotes chauffeur laws for some states but not Illinois, which does not settle it. Check the Illinois Blue Book or the motor vehicle law (EQT-041, R2-17; a lead from background knowledge, not a finding).
 3. Chicago taxicab fares in 1927 (meter rates of Yellow and Checker; Municipal Code).
 4. Hertz Driv-Ur-Self rental rates (per mile or per hour) in Chicago, 1927; date of the General Motors purchase (1926 or 1927).
 5. Lake passenger steamer lines and fares from Chicago in 1927 (Goodrich, Graham & Morton, excursion boats).

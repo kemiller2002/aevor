@@ -15,7 +15,7 @@ General rule: protective equipment in 1927 is scarce, worn badly, and dirty. Sho
 ## Helmets (EQ-PRO-0007 to EQ-PRO-0010)
 
 - **WWI steel helmet (EQ-PRO-0007).** Shallow inverted bowl with a wide flat brim, olive-drab paint gritty in texture, a worn chin strap, small dents. Seen on a nail in a veteran's flat, on a National Guardsman, or in a pawnshop window.
-- **Foreign trophy helmet (EQ-PRO-0008).** A German coal-scuttle shape with flared neck guard, or a French crested helmet, on a mantelpiece. Treat as a personal memento.
+- **Foreign trophy helmet (EQ-PRO-0008).** A German coal-scuttle shape with flared neck guard, or a French crested helmet, on a mantelpiece. Treat as a personal memento. Show no national insignia, cockades, badges or unit markings on the helmet; a plain painted or bare steel shell only.
 - **Canvas miner's hard hat (EQ-PRO-0009).** Black domed hat with a glossy shellac sheen, a narrow stiff leather brim, a lamp bracket at the front. Rare in Chicago.
 - **Anachronisms.** Hard hats on Chicago construction workers; deep WWII helmets.
 

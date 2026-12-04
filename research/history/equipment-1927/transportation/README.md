@@ -42,15 +42,15 @@ This is a downtown, daytime sample, and it says nothing about outlying neighbour
 
 ### 3.1 Price classes (prices f.o.b. factory)
 
-| Class | 1927 examples | List price | Weeks of a $40 contract wage | Records |
-|---|---|---:|---:|---|
-| Low-priced | Ford Model T touring (May) | $380 | 9.5 | EQ-TRN-0002 |
-| | Chevrolet touring to Imperial Landau (Dec.) | $525–$745 | 13–19 | EQ-TRN-0001 |
-| | Ford Model A roadster to Fordor (Dec.) | $385–$570 | 10–14 | EQ-TRN-0003 |
-| Medium | Nash, Buick, Dodge, Studebaker | $845–$1,995 | 21–50 | EQ-TRN-0004 |
-| Luxury | LaSalle, Cadillac, Packard Custom Eight | $2,495–$5,500 | 62–138 | EQ-TRN-0005 |
+| Class | 1927 examples | List price | Weeks of an Illinois male factory average ($31.12) | Weeks of NICB unskilled pay ($24.13) | Records |
+|---|---|---:|---:|---:|---|
+| Low-priced | Ford Model T touring (May) | $380 | 12.2 | 15.7 | EQ-TRN-0002 |
+| | Chevrolet touring to Imperial Landau (Dec.) | $525–$745 | 16.9–23.9 | 21.8–30.9 | EQ-TRN-0001 |
+| | Ford Model A roadster to Fordor (Dec.) | $385–$570 | 12.4–18.3 | 16.0–23.6 | EQ-TRN-0003 |
+| Medium | Nash, Buick, Dodge, Studebaker | $845–$1,995 | 27.2–64.1 | 35.0–82.7 | EQ-TRN-0004 |
+| Luxury | LaSalle, Cadillac, Packard Custom Eight | $2,495–$5,500 | 80.2–176.7 | 103.4–227.9 | EQ-TRN-0005 |
 
-The $40 figure is the 1926–27 Chicago union scale for a two-horse teamster or light-truck driver (pass 05). It is a contract rate, not take-home pay, and many workers earned less. The comparison shows proportion, not affordability.
+Reference wages are the program's ([`historical-economics.md`](../historical-economics.md) §2.6 and §4.1; SRC-TRN-047): the Illinois male factory wage earner's average actual weekly earnings of $31.12 (August–October 1927; SRC-ECO-013, Table 8) and the NICB unskilled male factory worker's $24.13 (third quarter 1927, national; SRC-ECO-013). Both are average earnings, not union scales. The shares are *derived* and show proportion, not affordability: list prices are f.o.b. factory, and most buyers paid in instalments (§3.3). Earlier drafts used a $40 teamster contract scale (pass 05), which is one union agreement and understates the cost to an ordinary wage earner (EQT-041, R2-02). For drivers themselves, Chicago teamster and chauffeur scales in May 1927 ran from $20 (grocery and meat-market teamster) to $54 (milk-truck chauffeur) a week (BLS Bulletin 457; historical-economics §2.2).
 
 ### 3.2 Ford's changeover year
 
@@ -97,6 +97,7 @@ Repairs were done in garages that bought diagnostic tools through jobbers; the H
 
 - **No Illinois driver's licence in 1927.** Illinois's first driver licence law was passed in 1939, and examinations began in 1953 (FHWA Table DL-230; SRC-TRN-037). A private motorist in 1927 Chicago carried no state licence. Indiana and Wisconsin passed laws in 1929; Michigan had one from 1919 and New York from 1924, so an out-of-state visitor might carry one. Record EQ-TRN-0051 is comparative and goes to the anachronism register.
 - **For-hire drivers** held a City of Chicago licence (EQ-TRN-0052).
+- **State chauffeur licence: unexamined.** FHWA Table DL-230 covers general driver licence laws and footnotes chauffeur laws only for some states (Michigan 1915, New York 1910). The absence of an Illinois footnote does not show that Illinois had no state chauffeur licence or badge in 1927. This is an open question, not a finding (EQT-041, R2-17); see §17 Next research, item 1.
 - **Registration** (EQ-TRN-0050): annual, with the Secretary of State, since 1907 (search lead). The 1927 Illinois fee schedule was not found. Cook County reportedly paid almost 40 per cent of 1927 state licence fees (search lead; SRC-TRN-046).
 
 ## 5. Two wheels
@@ -181,7 +182,7 @@ All sources are in the registry file with access levels. Key primary runs (archi
 
 ## 17. Next research
 
-1. Illinois Secretary of State 1927 report or Blue Book: registration fees, totals by county, any chauffeur licensing.
+1. Illinois Secretary of State 1927 report or Blue Book, and the Illinois motor vehicle law: registration fees, totals by county, and whether Illinois issued a state chauffeur licence or badge in 1927 (EQT-041, R2-17).
 2. Chicago Municipal Code 1922 or later: taxicab rates, for-hire licence fees, parking ordinances.
 3. Official Guide of the Railways (1927) and Pullman Company tariffs (Newberry Library Pullman records).
 4. Chicago newspapers 1927 for used-car classifieds, Hertz rates, taxi fares, lake steamer fares (Goodrich, Graham & Morton).

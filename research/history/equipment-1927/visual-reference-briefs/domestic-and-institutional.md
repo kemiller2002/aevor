@@ -37,7 +37,7 @@ The commonest error is the over-modern room. Default working-class kitchen, 1927
 
 - **Icebox:** golden-oak case with two or three panelled doors, nickel latch handles, casters; white enamel lining inside, tinned wire shelves; a galvanized drip pan beneath. Richer kitchens have white-enamelled or gray-lacquered cases.
 - **Iceman:** leather shoulder pad, rubber apron, iron tongs, a dripping block.
-- **Electric refrigerator (rare):** white enamel steel cabinet on legs, compressor box below. The GE-type drum-top cabinet only from late 1927, and only in wealthy homes or shop windows.
+- **Electric refrigerator (rare):** white enamel steel cabinet on legs, compressor box below. A refrigerator with the cooling unit on top only from late 1927 (date unverified; EQ-DOM-0018), and only in wealthy homes or shop windows. Do not copy any maker's distinctive cabinet.
 - **Avoid:** freezer compartments with separate doors, chrome, rounded 1930s-50s styling.
 
 ## Laundry and cleaning (EQ-DOM-0019 to 0023)
@@ -58,6 +58,7 @@ The commonest error is the over-modern room. Default working-class kitchen, 1927
 - **Middle-class bungalow:** oak or mahogany-finish dining set, mohair davenport set, radio or phonograph console, floor lamp, printed felt-base rug in kitchen and wool rug in living room.
 - **Wealthy:** walnut period-revival suites, oriental-style carpets (generic patterns), piano, electric refrigerator in a separate pantry, servants' call bells.
 - **Social signals:** number of beds against people; whether the parlor is lived in or kept for show.
+- **Religious pictures (working-class homes).** These are devotional objects of real traditions. They need owner sign-off under ART-ORIG-016 (OD-EQ-06) before any art is made; until then show framed family photographs or plain landscapes instead.
 
 ## Hotels, clubs and transport (EQ-DOM-0035 to 0038, 0046)
 

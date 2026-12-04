@@ -111,7 +111,7 @@ Original written descriptions for artists. Under ART-ORIG-015 there are no real 
   - Use an invented government seal and no reproduced federal eagle.
 - **Physician's office.** A framed permit certificate beside diplomas and an alphabetical record ledger.
 - **Prescription pint.** A flat pint bottle of amber liquid with a plain pharmacy label and a paper strip seal.
-- **Sacramental wine.** Plain dark bottles labelled "Sacramental" in an invented typeface, in a sacristy. Portray clergy with dignity.
+- **Sacramental wine.** Plain dark bottles labelled "Sacramental" in an invented typeface, in a sacristy. Portray clergy with dignity. Under ART-ORIG-016 and OD-EQ-06, the sacred setting (the sacristy) and any sacred objects in it need the owner's sign-off before any art is made.
 - **Near beer.** Brown crown-capped bottles labelled with an invented brand and "Cereal Beverage". A soft-drink parlor has a chalkboard price list.
 - **Hip flask.** Curved silver or plated metal with a hinged bayonet cap, or glass in a stitched leather sleeve. No hallmarks.
 - **Bottling.** A small cast-iron lever capper clamped to a kitchen table and a paper bag of crown caps.

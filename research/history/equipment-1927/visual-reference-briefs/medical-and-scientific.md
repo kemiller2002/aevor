@@ -35,9 +35,9 @@ Common visual anachronisms to avoid: folding tubular wheelchairs, plastic syring
 
 ## First aid (EQ-MED-0016 to 0023)
 
-- **Industrial wall cabinet:** a shallow japanned-metal box about 20 x 13 inches, dark green or black with a painted cross on a plain white disc (no real brand), hooks for hanging, handles at the sides. Inside: stacked paper packets with printed diagrams, rolled bandages, a pair of scissors, a small bottle or two, a clip of report forms.
+- **Industrial wall cabinet:** a shallow japanned-metal box about 20 x 13 inches, dark green or black with a green cross painted on a plain white disc (no real brand; no red cross on white, which is a protected emblem), hooks for hanging, handles at the sides. Inside: stacked paper packets with printed diagrams, rolled bandages, a pair of scissors, a small bottle or two, a clip of report forms.
 - **Household case:** a small tin or pasteboard box with a hinged lid.
-- **Red Cross-type outfit:** a narrow packet printed with a diagram of a figure wearing a sling.
+- **First-aid outfit:** a narrow packet printed with a diagram of a figure wearing a sling.
 - **Iodine swab:** a slim glass ampoule in a cardboard sleeve.
 - **Dressings:** blue-and-white paper cartons, a fat roll of white cotton, a tin spool of white adhesive plaster, triangular bandages folded into cravats.
 - **Home medicine cabinet:** a small white-painted wall cabinet with mirror door over a washbasin; corked brown bottles, a red rubber hot water bottle, a roll of bandage.

@@ -23,7 +23,7 @@ Historical details come from registry records in [`../registry/records/occult-an
 - **Talking board.** Warm brown wood or a lithographed board, alphabet in two shallow arcs of plain serif capitals, numerals below, YES and NO in the upper corners, GOOD BYE at the foot, simple sun and moon corner motifs. The planchette is a small wooden heart or diamond on three felt-tipped legs, sometimes with a clear glass window. **Avoid:** plastic planchettes, glossy boxes, real trademarks (EQ-CER-0040).
 - **Spirit photograph.** A sepia cabinet-card portrait on an embossed mount. A pale, soft-edged oval suggests a face near the sitter. The studio name is invented or absent.
 - **Investigator's kit.** A plain hinged box with a push contact and wires to a small bell, dry cells, rope, adhesive tape, sealing wax, a notebook. Daylight on a table before the sitting. Suits the debunker RC-11 Rory Fenwick. His canonical props (deck of cards, coin, pocket knife) are fixed in `docs/art/recurring-character-bible.md` and are not changed here.
-- **Storefront church.** A narrow former shop, the window partly painted over with a hand-lettered invented church name. Wooden folding chairs, a small table altar with a white cloth, flowers, a Bible, candles in holders, a framed devotional print. Show it as clean, cared-for and modest: a place of worship, not a set for menace.
+- **Storefront church.** (Devotional objects of a real tradition: owner sign-off under ART-ORIG-016 (OD-EQ-06) is needed before any art is made.) A narrow former shop, the window partly painted over with a hand-lettered invented church name. Wooden folding chairs, a small table altar with a white cloth, flowers, a Bible, candles in holders, a framed devotional print. Show it as clean, cared-for and modest: a place of worship, not a set for menace.
 
 ## Divination (EQ-CER-0011 to EQ-CER-0017)
 
@@ -39,7 +39,7 @@ Historical details come from registry records in [`../registry/records/occult-an
 - **Lodge regalia.** Velvet or cashmere collars in deep blue, red or purple with gilt fringe, folded in a glass-fronted lodge cabinet. Plain cloth aprons, sashes, a painted emblem lantern. **All emblems invented.** Lodge rooms are ordinary civic spaces: a rented hall over a shop, with folding chairs and a flag.
 - **Esoteric-order robes and aprons.** Long plain robes. A triangular cloth apron with a simple border, tied over a dark suit (EQ-CER-0019). "Egyptian" styling should be the order's own invented geometry, not copied ancient Egyptian iconography.
 - **Emblem jewellery.** A heavy gold signet ring with a black onyx face and a small invented gilt emblem. A tiny enamelled lapel button on a dark coat. These are worn openly in public, as respectable badges of membership.
-- **Theosophical headquarters.** Do not depict the real building recognisably. Use a generic brick-and-limestone institutional library: long oak tables, green-shaded lamps, steel book stacks.
+- **Esoteric society headquarters.** Do not depict any real society's building recognisably. Use a generic brick-and-limestone institutional library: long oak tables, green-shaded lamps, steel book stacks.
 
 ## Religious objects (EQ-CER-0022 to EQ-CER-0030, EQ-CER-0034)
 

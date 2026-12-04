@@ -10,7 +10,7 @@ Scope: everyday, business, formal and work clothing for men, women and children;
 
 The evidence base has four layers.
 
-1. **Mail-order catalogues from Chicago.** Montgomery Ward Catalogue 106, Spring and Summer 1927 (SRC-CLO-001), and Catalogue 105, Fall and Winter 1926–27 (SRC-CLO-002), read through archive.org page images for 22 pages and through OCR for the rest. Sears Catalog 153, Fall 1926 (SRC-CLO-003), read through OCR only. These show what was offered nationally and at what price. They do not show what Chicagoans owned. Both firms were Chicago companies, so their goods were within reach of the city, but city dwellers also had department stores and neighbourhood shops.
+1. **National mail-order catalogues.** Montgomery Ward Catalogue 106, Spring and Summer 1927 (SRC-CLO-001), and Catalogue 105, Fall and Winter 1926–27 (SRC-CLO-002), read through archive.org page images for 23 pages and through OCR for the rest. Both scans are Baltimore house editions ("Catalogue 106 BALTIMORE"; rates "from Baltimore"); Ward was headquartered in Chicago, but the Chicago-house editions were not read, so whether their list prices were identical is unverified (likely, not shown). Sears Catalog 153, Fall and Winter 1926–27 (SRC-CLO-003), read through OCR only. These show what was offered nationally and at what price. They do not show what Chicagoans owned. Mail order reached the city, so Chicago availability from these catalogues is inferred, not documented; city dwellers also had department stores and neighbourhood shops.
 2. **A Chicago newspaper advertisement.** The Chicago Whip, a Black weekly, 19 November 1927 (SRC-CLO-004, image crop checked; the OCR misread the street number). This is the only Chicago retail price evidence in the pass.
 3. **Government household surveys.** BLS Bulletin 357 (SRC-CLO-008) reports what 12,096 working families in 92 localities, Chicago among them, actually bought in 1918–19. It is eight years early and at higher post-war prices, but it is the only evidence of purchase frequency. The February 1927 Monthly Labor Review (SRC-CLO-007) gives the Chicago clothing cost index.
 4. **Museum object records.** Metropolitan Museum records for a 1925 American tuxedo, a 1928 American evening dress and 1926–28 cloches (SRC-CLO-009 to SRC-CLO-011). Catalogue records only. They show that elite garments existed, and the survival of fine clothes biases them towards wealth.
@@ -19,24 +19,33 @@ The Chicago Tribune, the Chicago Defender and the trade press (Women's Wear Dail
 
 ## 2. Prices against wages
 
-Wage baselines (from pass 06 and pass 05): the National Industrial Conference Board's third-quarter 1927 national manufacturing sample averaged **$29.59 a week for men, $24.13 for unskilled men**. Chicago teamsters' contract scales ran $37.50 to $46 a week. No women's wage baseline has been established, which is a serious gap for a chapter where half the prices are for women's clothes. The table expresses prices as weeks of wages. It does not say anything about what a family could afford after rent and food.
+Wage yardsticks are the reference rates in [historical-economics.md](../historical-economics.md) section 4.1, plus one women's average:
 
-| Garment | Price | Seller, date | Weeks at $29.59 | Weeks at $24.13 |
-|---|---|---|---|---|
-| Overalls, 2.20 denim | $1.29 | Ward, spring 1927 | 0.04 | 0.05 |
-| Work shoes, six-month guarantee | $3.35 | Ward, spring 1927 | 0.11 | 0.14 |
-| Ready-to-wear suit, South Side store | $3.50 | Lee Averett's, Chicago, Nov 1927 | 0.12 | 0.15 |
-| Fur felt hat | $3.50 | Ward, spring 1927 | 0.12 | 0.15 |
-| Blue serge suit, all wool | $14.75 | Ward, spring 1927 | 0.50 | 0.61 |
-| Used or new Hart Schaffner & Marx suit or coat | $10.50–25 | Lee Averett's, Chicago, Nov 1927 | 0.35–0.84 | 0.44–1.04 |
-| English ulster overcoat | $25.00 | Ward, fall 1926 | 0.84 | 1.04 |
-| Silk dress | $8.89–17.95 | Ward, spring 1927 | 0.30–0.61 | 0.37–0.74 |
-| Silk stockings, service weight | $0.85 a pair | Ward, spring 1927 | 0.03 | 0.04 |
-| Elgin strap watch | $12.69 | Ward, spring 1927 | 0.43 | 0.53 |
-| Dyed rabbit fur coat | $42.50 | Ward, fall 1926 | 1.44 | 1.76 |
-| Genuine muskrat coat, fox collar | $198.98 | Ward, fall 1926 | 6.72 | 8.25 |
+- **NICB unskilled man**: $24.13 a week (national average earnings, third quarter 1927; 49 cents an hour for 49.2 hours; SRC-ECO-013).
+- **Hod carrier**: $39.60 a week (Chicago union scale, May 1927, 44 hours; SRC-ECO-001). A scale is a maximum for steady work, not an income.
+- **Bindery woman**: $25.00 a week (Chicago union scale, lowest women's grade, May 1927; SRC-ECO-001).
+- **Illinois woman in manufacturing**: $17.92 a week (state average earnings, 1927 annual average, Women's Bureau Bulletin 152, SRC-PER-007; the year was assigned from OCR column order). Most women were not union bindery workers, so this is the more representative women's figure.
 
-Mail-order prices exclude postage (20 to 30 cents on a coat). Clothing prices in Chicago had fallen a long way from their 1920 peak: the BLS index puts the Chicago clothing component 224 per cent above December 1914 in June 1920 and 62 per cent above it in December 1926 (SRC-CLO-007, read from OCR text; column assignment to be checked against the scan). A 1927 suit was much cheaper in real terms than the same suit seven years earlier, and catalogue copy says so ("Lowest Price Since 1922").
+Earlier drafts of this chapter used NICB's all-male $29.59 and the Chicago hay-and-grain teamsters' $37.50–$46, and said no women's baseline existed. Both were wrong for this purpose (review EQT-040, R1-03 and R1-04). The table expresses prices as weeks of wages (*derived*). It does not say anything about what a family could afford after rent and food.
+
+| Garment | Price | Seller, date | Weeks, NICB unskilled man ($24.13) | Weeks, hod carrier scale ($39.60) | Weeks, bindery woman scale ($25.00) | Weeks, Illinois woman in manufacturing ($17.92) |
+|---|---|---|---|---|---|---|
+| Overalls, 2.20 denim | $1.29 | Ward, spring 1927 | 0.05 | 0.03 | 0.05 | 0.07 |
+| Work shoes, six-month guarantee | $3.35 | Ward, spring 1927 | 0.14 | 0.08 | 0.13 | 0.19 |
+| Ready-to-wear suit, South Side store | $3.50 | Lee Averett's, Chicago, Nov 1927 | 0.15 | 0.09 | 0.14 | 0.20 |
+| Fur felt hat | $3.50 | Ward, spring 1927 | 0.15 | 0.09 | 0.14 | 0.20 |
+| Blue serge suit, all wool | $14.75 | Ward, spring 1927 | 0.61 | 0.37 | 0.59 | 0.82 |
+| Used or new Hart Schaffner & Marx suit or coat | $10.50–25 | Lee Averett's, Chicago, Nov 1927 | 0.44–1.04 | 0.27–0.63 | 0.42–1.00 | 0.59–1.40 |
+| English ulster overcoat | $25.00 | Ward, fall 1926 | 1.04 | 0.63 | 1.00 | 1.40 |
+| Silk dress | $8.89–17.95 | Ward, spring 1927 | 0.37–0.74 | 0.22–0.45 | 0.36–0.72 | 0.50–1.00 |
+| Silk stockings, service weight | $0.85 a pair | Ward, spring 1927 | 0.04 | 0.02 | 0.03 | 0.05 |
+| Elgin strap watch | $12.69 | Ward, spring 1927 | 0.53 | 0.32 | 0.51 | 0.71 |
+| Dyed rabbit fur coat | $42.50 | Ward, fall 1926 | 1.76 | 1.07 | 1.70 | 2.37 |
+| Genuine muskrat coat, fox collar | $198.98 | Ward, fall 1926 | 8.25 | 5.02 | 7.96 | 11.10 |
+
+For a woman on the Illinois manufacturing average, the cheapest silk dress was half a week's pay and a pair of service-weight silk stockings about 5 per cent of a week.
+
+Mail-order prices exclude postage. The zone chart in the scanned catalogues is measured from Baltimore, so a postage figure worked from it does not apply to a Chicago buyer, who ordered from the Chicago house and was in its nearest zones; the Chicago-house rates were not read. Clothing prices in Chicago had fallen a long way from their 1920 peak: the BLS index puts the Chicago clothing component 224 per cent above December 1914 in June 1920 and 62 per cent above it in December 1926 (SRC-CLO-007, read from OCR text; column assignment to be checked against the scan). A 1927 suit was much cheaper in real terms than the same suit seven years earlier, and catalogue copy says so ("Lowest Price Since 1922").
 
 How often people bought: in 1918–19, working husbands averaged 0.6 wool suits, 0.2 overcoats, 0.7 felt hats, 2.1 pairs of high shoes and 4.4 collars a year, and 87.6 per cent of families paid for shoe repair (SRC-CLO-008). An overcoat lasted around five years. Shoes wore out twice a year. Only 2.9 per cent of wives bought furs in a year; 69 per cent bought corsets.
 
@@ -60,15 +69,15 @@ Bib **overalls and jackets** in denim (EQ-CLO-0009) cost $1.29 to $1.39 by mail 
 
 Chicago winters made outerwear the largest single clothing expense. **Wool overcoats** (EQ-CLO-0013) of 32-ounce melton ran $14.95 to $34; the Bronzeville store sold them for $5 to $8.50. **Sheepskin-lined coats** (EQ-CLO-0014) of moleskin or corduroy ($12.50 to $19.75) and **mackinaws** (EQ-CLO-0015) were the working and student alternatives. **Arctics and galoshes** (EQ-CLO-0034) with buckles were worn over shoes.
 
-Men's **rainwear** (EQ-CLO-0016) was the oiled slicker and the rubber raincoat, plus slicker hats. Ward sold a **"Chicago Style Police Coat"** (EQ-CLO-0017) to anyone for $7.85, a black rubber coat with a double cape, billy pocket and badge loops. Police uniform rules themselves (EQ-CLO-0018) were not found.
+Men's **rainwear** (EQ-CLO-0016) was the oiled slicker and the rubber raincoat, plus slicker hats. Ward sold a **"Chicago Style Police Coat"** (EQ-CLO-0017) to anyone for $7.85 in fall 1926 and again, as the "Chicago Style Policemen's Coat", at $7.85 in spring 1927 (p. 237): a black rubber coat with a double cape, billy pocket and badge loops. Police uniform rules themselves (EQ-CLO-0018) were not found, but the city ordinance on impersonation was: sect. 3118, as printed in Moss's 1923 manual, fined a non-member $10 to $100 for wearing in public the police uniform or the star (SRC-SEC-008, p. 156).
 
 ### Women's dress
 
-The catalogue frock (EQ-CLO-0022) was a straight, low-waisted silk or rayon dress with the hem at or just below the knee, $6.95 to $17.95, sold with references to Fifth Avenue and Paris. Most married women spent most days in a $1 to $3 cotton **house or apron dress** (EQ-CLO-0023). Foundation garments did not vanish: the **corset-brassiere** (EQ-CLO-0024) filled pages, boned with steels, with four suspenders for stockings. **Stockings** (EQ-CLO-0026) ranged from 39-cent rayon to $1.98 full-fashioned silk; silk was within almost every woman's reach. **Cloche hats** (EQ-CLO-0027) cost $1.98 to $3.45.
+The catalogue frock (EQ-CLO-0022) was a straight, low-waisted silk or rayon dress with the hem at or just below the knee, $6.95 to $17.95, sold with references to Fifth Avenue and Paris. Most married women spent most days in a $1 to $3 cotton **house or apron dress** (EQ-CLO-0023). Foundation garments did not vanish: the **corset-brassiere** (EQ-CLO-0024) filled pages, boned with steels, with four suspenders for stockings. **Stockings** (EQ-CLO-0026) ranged from 39-cent rayon to $1.98 full-fashioned silk; silk stockings were cheap enough for most employed women: a 39-cent rayon pair was about 2 per cent of the Illinois women's manufacturing average of $17.92 a week, and a $1.98 full-fashioned silk pair about 11 per cent. **Cloche hats** (EQ-CLO-0027) cost $1.98 to $3.45.
 
 Two catalogue pages overturn easy assumptions. Women's **knickers and riding breeches** (EQ-CLO-0028) were sold for hiking, camping, golf and riding at 95 cents to $3.59. And the only **"trench coat"** in the spring 1927 Ward catalogue is a women's double-breasted leatherette raincoat in royal blue, cranberry red or green (EQ-CLO-0029).
 
-**Fur coats** (EQ-CLO-0030) ranged from $42.50 dyed rabbit, sold under names such as "Muskratine", "Sealine" and "Mendoza Beaver", to $198.98 genuine muskrat. A raccoon-look coat of dyed marmot was "The College Favorite". Chicago's movie palaces staged an annual **Fur Fashion Stage Show** (sixth year, July 1927). Cloth **winter coats** (EQ-CLO-0031) with fur trim cost $22.50 to $35 in regional stores.
+**Fur coats** (EQ-CLO-0030) ranged from $42.50 dyed rabbit, sold under names such as "Muskratine", "Sealine" and "Mendoza Beaver", to $198.98 genuine muskrat. A raccoon-look coat of dyed marmot was "The College Favorite". A Chicago theatre programme in July 1927 included a **Fur Fashion Stage Show**, which its publicity called the sixth annual show (SRC-CLO-006; one theatre, and the count is the notice's claim). Cloth **winter coats** (EQ-CLO-0031) with fur trim cost $22.50 to $35 in regional stores.
 
 ### Formal evening wear
 
@@ -80,11 +89,11 @@ Boys wore **knicker suits** (EQ-CLO-0036) until long trousers marked adolescence
 
 ### Watches, cosmetics and eyewear
 
-The **men's strap wristwatch** (EQ-CLO-0038) was on sale from $6.98 to $22.98 at Ward and from $3.30 at Sears, but the men's watch page was mostly pocket watches, and the strap watch was sold with persuasion ("You'll Be Surprised at the Practical Convenience of a Strap Watch"). Women's wristwatches (EQ-CLO-0039) were sold as jewellery.
+The **men's strap wristwatch** (EQ-CLO-0038, now merged into EQ-PER-0018) was on sale from $6.98 to $26.56 at Ward and from $3.30 at Sears, but the men's watch page was mostly pocket watches, and the strap watch was sold with persuasion ("You'll Be Surprised at the Practical Convenience of a Strap Watch"). Women's wristwatches (EQ-CLO-0039, merged into EQ-PER-0019) were sold as jewellery. Watches are recorded by personal-possessions.
 
-**Cosmetics** (EQ-CLO-0040) were cheap: lipsticks 27 to 89 cents, compacts 39 cents to $1.89. The same page sold freckle creams and skin bleaches.
+**Cosmetics** (EQ-CLO-0040) were cheap: lipsticks 27 to 89 cents (27 and 57 cents in metal cases, 89 cents for a perfumer's brand; page image checked), the carried compact and lipstick being EQ-PER-0035, compacts 39 cents to $1.89. The same page sold freckle creams and skin bleaches.
 
-**Eyeglasses** (EQ-CLO-0041): catalogues sold motoring and sun spectacles and hand magnifiers but, as far as OCR search shows, no prescription spectacles. Corrective glasses probably came through opticians. Not verified.
+**Eyeglasses** (EQ-CLO-0041, merged into EQ-PER-0038): catalogues sold motoring and sun spectacles and hand magnifiers but, as far as OCR search shows, no prescription spectacles. Corrective glasses probably came through opticians. Not verified.
 
 ### Sport and outdoors
 
@@ -105,7 +114,7 @@ Catalogues sold by fibre (EQ-CLO-0049). "All wool" was a selling point. Silk was
 
 - **Occupation.** Overalls and caps meant manual work; a moleskin suit meant a storekeeper or chauffeur; a white collar meant office work. The catalogue tied particular items to police, firemen, farmers, college students and hunters.
 - **Wealth.** The outline was the same at every price. The differences were cloth (all-wool against part-wool, fur felt against wool felt, silk against rayon), fit, pressing and condition. Real fur against dyed rabbit was the clearest winter signal.
-- **Authority.** Uniform pieces such as the police raincoat could be bought by anyone, which matters for impersonation stories.
+- **Authority.** Uniform pieces such as the police raincoat could be bought by anyone, which matters for impersonation stories. Wearing the police uniform or star in public without authority was an ordinance offence (sect. 3118, fine $10 to $100; SRC-SEC-008).
 - **Respectability and belonging.** A clean collar, a hat and shined shoes were the minimum. Black Chicagoans shopped in their own neighbourhood stores, advertised in their own press, and at least one chain made Black ownership a selling point.
 - **Youth and modernity.** Attached collars, strap watches, knickers for girls and visible makeup read as young and modern.
 
@@ -132,15 +141,15 @@ Details are in [register-candidates.md](register-candidates.md).
 
 ## 8. Law and regulation
 
-No clothing law was researched in depth. Leads: Chicago ordinances on impersonating police officers or wearing police uniforms; Chicago Park District bathing-suit rules; fur trade naming (the catalogue's species-disguising trade names were printed openly in 1926). All three are recorded as unresolved questions.
+No clothing law was researched in depth. Impersonation is documented: Chicago ordinance sect. 3118, as printed in Moss's 1923 police manual, fined anyone not a member of the department $10 to $100 for wearing in public the police uniform, or the star or anything similar in appearance (SRC-SEC-008, p. 156; also SRC-OCC-003). Remaining leads: Chicago Park District bathing-suit rules; fur trade naming (the catalogue's species-disguising trade names were printed openly in 1926). Both are recorded as unresolved questions.
 
 ## 9. Sources
 
 | ID | Source | Access |
 |---|---|---|
-| SRC-CLO-001 | Montgomery Ward Catalogue 106, Spring and Summer 1927 | pages-read (17 page images) plus OCR |
-| SRC-CLO-002 | Montgomery Ward Catalogue 105, Fall and Winter 1926–27 | pages-read (5 page images) plus OCR |
-| SRC-CLO-003 | Sears, Roebuck Catalog 153, Fall 1926 | excerpt-read (OCR) |
+| SRC-CLO-001 | Montgomery Ward Catalogue 106, Spring and Summer 1927 (Baltimore house edition) | pages-read (18 page images) plus OCR |
+| SRC-CLO-002 | Montgomery Ward Catalogue 105, Fall and Winter 1926–27 (Baltimore house edition) | pages-read (5 page images) plus OCR |
+| SRC-CLO-003 | Sears, Roebuck Catalog 153, Fall and Winter 1926–27 | excerpt-read (OCR) |
 | SRC-CLO-004 | Chicago Whip, 19 Nov 1927, p.8, Lee Averett's advertisement | pages-read (image crop) |
 | SRC-CLO-005 | Chicago Whip, 5 Nov 1927, p.8, same advertisement | excerpt-read |
 | SRC-CLO-006 | Chicago Citizen, 23 July 1927, p.8, Fur Fashion Stage Show | excerpt-read |
@@ -158,7 +167,7 @@ No clothing law was researched in depth. Leads: Chicago ordinances on impersonat
 1. Ward Fall and Winter 1927–28 and Sears Spring 1927 catalogues (not found on archive.org under obvious titles).
 2. Chicago Defender and Chicago Tribune 1927 clothing advertisements through a library route; Chicago Whip beauty and hair-care advertising.
 3. Chicago History Museum costume collection records for 1925–1929 Chicago-worn garments.
-4. Women's wage baseline for Chicago in 1927 (Women's Bureau bulletins).
+4. A Chicago-specific women's wage series for 1927 (the Illinois state average and the Chicago bindery scale are used above).
 5. Chicago Police Department uniform regulations; Army and Navy surplus store advertisements.
 6. Laundry, pressing, shoe repair and tailoring prices; dress-suit rental.
 7. Secondhand markets (Maxwell Street) and pawnshop clothing.

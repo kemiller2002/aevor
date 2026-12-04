@@ -12,10 +12,10 @@ Body armor and "bullet-proof" garments; military helmets and surplus; industrial
 
 1. **Protection was mostly something employers or institutions held, not individuals.** Breathing apparatus sat in state mine rescue stations (six in Illinois in 1927: La Salle, Springfield, Benton, Eldorado, Du Quoin, Herrin) and with fire department rescue squads (EQ-PRO-0021, EQ-PRO-0022). Industrial goggles, respirators and working clothing were employer-issued where they were used at all (EQ-PRO-0011, EQ-PRO-0030). What an individual could simply buy was mail-order goggles, rubber respirators, work gloves, and sporting goods.
 2. **Workers often did not use what existed.** Every period safety source read complains about it: goggles pushed up or left in lockers because they fogged and hurt (1911, 1924), one shared pair hung on a nail and refused, respirators "hung around the workman's neck", handkerchiefs and rags preferred "placing comfort before efficiency" (SRC-PRO-006, SRC-PRO-013, SRC-PRO-014).
-3. **Period equipment protected far less than its marketing said.** The Bureau of Mines found industrial dust respirators removed only 5–33 per cent of tobacco smoke and about 9–70 per cent of fine silica dust in 1926 laboratory tests. The war-surplus Army gas mask, widely believed to stop "all gases", gave no protection against carbon monoxide or ammonia and supplied no oxygen; a Chicago fireman wearing one was overcome at a rag-shop fire (EQ-PRO-0019). Silk "bullet-proof" cloth failed against jacketed .45 bullets at 600 ft/s in Washington tests (EQ-PRO-0002).
+3. **Period equipment protected far less than its marketing said.** The Bureau of Mines found industrial dust respirators removed only 5–33 per cent of tobacco smoke and about 9–70 per cent of fine silica dust in 1926 laboratory tests, although the same tests found that better filters existed (a Fogler-type flat felt filter about 97 per cent, a gas-mask canister with cotton filters about 63 per cent). The war-surplus Army gas mask, widely believed to stop "all gases", gave no protection against carbon monoxide or ammonia and supplied no oxygen; a Chicago fireman wearing one was overcome at a rag-shop fire (EQ-PRO-0019). Silk "bullet-proof" cloth failed against jacketed .45 bullets at 600 ft/s in Washington tests (EQ-PRO-0002).
 4. **Body armor in 1927 Chicago is mostly legend on the evidence found.** A Chicago police supplier, the Detective Publishing Company, made a plated vest disguised as a suit vest (about 15 lb of metal), but the only dated evidence is a museum's "mid-1920s to 1930s" estimate. No Chicago police purchase was found, and the 1923 police manual mentions no armor (EQ-PRO-0001, EQ-PRO-0003, EQ-PRO-0033).
 5. **The hard hat existed but was not yet a Chicago sight.** Bullard's steamed-canvas "Hard Boiled" hat dates from 1919 and was bought by western miners on their own initiative; employer mandates began at Boulder Dam in 1931 (EQ-PRO-0009, EQ-PRO-0010). Do not draw 1927 Chicago building sites full of hard hats.
-6. **Illinois law did require some protective equipment.** The Occupational Disease Act of 1911 obliged employers in lead, brass, zinc-smelting and similar trades to furnish working clothing and "adequate and approved respirators" without cost, with monthly medical examinations. The 1915 Health, Safety and Comfort Act required machine guarding and exhaust of injurious dust but, in the text read, no personal equipment such as goggles (SRC-PRO-011).
+6. **Illinois law did require some protective equipment** (law as printed in 1916; the 1927 text was not checked). The Occupational Disease Act of 1911 obliged employers in lead, brass, zinc-smelting and similar trades to furnish working clothing and "adequate and approved respirators" without cost, with monthly medical examinations. The 1915 Health, Safety and Comfort Act required machine guarding and exhaust of injurious dust but, in the text read, no personal equipment such as goggles (SRC-PRO-011).
 
 ## 3. Survey by category
 
@@ -24,7 +24,7 @@ Body armor and "bullet-proof" garments; military helmets and surplus; industrial
 | Record | What | Evidence strength |
 |---|---|---|
 | EQ-PRO-0001 | 1920s commercial and police vests, category | Weak: one museum object, inventors' tests, unread newspaper leads |
-| EQ-PRO-0002 | Zeglin woven silk vest (1897, Chicago and New York) | Strong (Dean 1920) |
+| EQ-PRO-0002 | Zeglin woven silk vest (1897, Chicago and New York; later silk costume about $80, c. 1914–1917) | Strong (Dean 1920) |
 | EQ-PRO-0003 | Plated police vest in suit-vest form, Chicago maker | Moderate on object, weak on date |
 | EQ-PRO-0004 | WWI steel body shields (British commercial, Brewster) | Strong |
 | EQ-PRO-0005 | British shop-sold armored waistcoats, $15–$40 | Strong |
@@ -37,7 +37,7 @@ Body armor and "bullet-proof" garments; military helmets and surplus; industrial
 - *Marketed claims.* British military shops sold about eighteen designs to soldiers. The plate "life-saving waistcoat" (about $25) "could resist scarcely more than a pistol bullet at the rate of 200 foot seconds", while makers received grateful letters from the front.
 - *Products tested by government.* The Zeglin cloth resisted barely 400 ft/s. Cheney Brothers' silk pads stopped pistol shots at 30 ft but not a rifle. Dean's conclusion: soft armor heavy enough to stop known velocities "becomes ... about as heavy and as difficult to use as a defense of steel", more expensive, and deteriorates faster.
 
-**Price conflict.** Dean gives about $80 for a Zeglin silk costume. Wikipedia (SRC-PRO-024) gives $800 for 1914 and claims gangsters wore $800 vests "by 1900". The $800 figure and the 1900 claim are recorded as contested (PR-PRO-0001).
+**Price conflict.** Dean gives about $80 for a Zeglin silk costume, the later version with a khaki-drill cover described with the 1914–1917 Ordnance approaches, not the 1897 vest. Wikipedia (SRC-PRO-024) gives $800 for 1914 and claims gangsters wore $800 vests "by 1900". The $800 figure and the 1900 claim are recorded as contested (PR-PRO-0001).
 
 **Do not assume heavy clothing protected against weapons.** No source read for this pass shows ordinary heavy coats, leather jackets or work clothing stopping bullets or blades. Treat any such claim as unsupported.
 
@@ -109,27 +109,36 @@ Antique European armor was a collector's and museum category (EQ-PRO-0043). Geor
 
 ## 5. Prices against wages
 
-The repository's wage baselines are Chicago teamsters' contract scales of $37.50–$46 a week (SRC-PRO-031) and an illustrative $40 gross weekly wage (SRC-PRO-032). Against $40 a week, before rent and dependents:
+Wage yardsticks are the reference rates in [historical-economics.md](../historical-economics.md) section 4.1: the NICB unskilled male average of **$24.13** a week (national average earnings, third quarter 1927; SRC-ECO-013), the Chicago hod carriers' union scale of **$39.60** for 44 hours (May 1927; SRC-ECO-001) and the Chicago bindery women's union scale of **$25.00** (lowest women's grade; SRC-ECO-001). Scales are maxima for steady work, not incomes. Earlier drafts compared prices with a hay-and-grain teamsters' scale and an unsourced "illustrative $40" week; both were dropped (review EQT-040, R1-03). Shares are *derived*, before rent and dependents.
 
-| Item | Price | Share of $40 week |
+**1927 prices against 1927 wages**
+
+| Item | Price | Share of NICB unskilled week ($24.13) | Share of hod carrier's scale ($39.60) | Share of bindery woman's scale ($25.00) |
+|---|---|---|---|---|
+| Rubber mouthpiece | $0.25 | 1.0% | 0.6% | 1.0% |
+| Household rubber gloves | $0.37–$0.57 | 1.5–2.4% | 0.9–1.4% | 1.5–2.3% |
+| Catcher's mask (OCR uncertain) | $3.25 | 13.5% | 8.2% | 13.0% |
+| Football helmet | $4–$9 | 17–37% | 10–23% | 16–36% |
+| Fur-lined flying helmet | $12–$18 | 50–75% | 30–45% | 48–72% |
+| Aviation oxygen mask | $35 | 1.45 weeks | 0.88 of a week | 1.40 weeks |
+
+**Earlier prices, shown for scale only.** These are not 1927 prices, and comparing them with 1927 wages crosses years (historical-economics.md section 4.1, step 5).
+
+| Item | Price and date | Share of NICB unskilled week ($24.13, 1927) |
 |---|---|---|
-| Rubber mouthpiece (1927) | $0.25 | under 1 per cent |
-| Household rubber gloves (1927) | $0.37–$0.57 | 1–1.5 per cent |
-| "Dollar goggle" (1918 retail implied) | about $1 | 2.5 per cent |
-| Hard Boiled hat (1919) | under $3 | under 7.5 per cent |
-| Catcher's mask (1927, OCR uncertain) | $3.25 | about 8 per cent |
-| Football helmet (1927) | $4–$9 | 10–22 per cent |
-| Fur-lined flying helmet (1927) | $12–$18 | 30–45 per cent |
-| Aviation oxygen mask (1927) | $35 | nearly a week |
-| Zeglin silk vest (date unclear) | about $80 | two weeks |
+| "Dollar goggle" | about $1 retail, implied by a 1918 wholesale list | about 4% |
+| Hard Boiled hat | under $3, 1919 | under 12.5% |
+| Zeglin silk costume with khaki-drill cover | about $80, c. 1914–1917 (Dean 1920, p. 291) | about 3.3 weeks |
 
 These are not affordability judgements. Most workplace protection cost the worker nothing because the employer bought it, or did not exist for him because the employer did not.
 
 ## 6. Law and safety culture in Illinois
 
-- **Workmen's Compensation Act 1913** (amended 1915): elective, but employers in listed "extra-hazardous" occupations (building, construction, carriage, warehousing, mining, explosives, molten metal and injurious gases, and any enterprise under statutory guarding rules) were presumed to accept it unless they filed notice. Those who rejected it lost the defences of assumed risk, fellow-servant negligence and contributory negligence. Farm work was excluded (SRC-PRO-011). The period argument for goggles was explicitly about cost: "it is cheaper to provide goggles and insist upon their being worn than to pay injury benefits" (SRC-PRO-012).
-- **Health, Safety and Comfort Act 1915**: guarding of machinery, hoistways and dangerous places; exhaust of injurious dust and fumes "as far as practicable"; enforced by the chief factory inspector (SRC-PRO-011).
-- **Occupational Disease Act 1911**: employer-furnished working clothing, respirators, washrooms and monthly medical examinations in named poisonous trades (SRC-PRO-011).
+All statute text in this section is the law as printed in Walgren's 1916 compilation (SRC-PRO-011); no 1927 compilation (Cahill's or Smith-Hurd Revised Statutes) was read, and later amendments are not reflected (review EQT-040, R1-13).
+
+- **Workmen's Compensation Act 1913** (amended 1915; text as of 1916): elective, but employers in listed "extra-hazardous" occupations (building, construction, carriage, warehousing, mining, explosives, molten metal and injurious gases, and any enterprise under statutory guarding rules) were presumed to accept it unless they filed notice. Those who rejected it lost the defences of assumed risk, fellow-servant negligence and contributory negligence. Farm work was excluded (SRC-PRO-011). The period argument for goggles was explicitly about cost: "it is cheaper to provide goggles and insist upon their being worn than to pay injury benefits" (SRC-PRO-012).
+- **Health, Safety and Comfort Act 1915** (text as of 1916): guarding of machinery, hoistways and dangerous places; exhaust of injurious dust and fumes "as far as practicable"; enforced by the chief factory inspector (SRC-PRO-011).
+- **Occupational Disease Act 1911** (text as of 1916): employer-furnished working clothing, respirators, washrooms and monthly medical examinations in named poisonous trades (SRC-PRO-011).
 - **National Safety Council**: established about 1913 with offices in Chicago, publishing *National Safety News* monthly from Chicago; membership drawn from manufacturers, railroads, mining, power companies and schools (SRC-PRO-012). A 1927 NSC committee report on spray coating exists on archive.org (identifier `8106844.nlm.nih.gov`) but was not read.
 - **Bureau of Mines**: a federal approval scheme for gas masks and breathing apparatus, with a 50 per cent tobacco-smoke standard for dust and smoke respirators by 1926 (SRC-PRO-006).
 - **Mine rescue**: Illinois state stations with superintendents trained men, women, boys and girls in first aid in 1927. Thirteen mines employing over 8,000 men had trained every man (SRC-PRO-010).
@@ -162,7 +171,7 @@ All sources are listed with access level in the registry file. The principal one
 - J. A. Walgren, *Illinois Workmen's Compensation Law* (Chicago, 1916). https://archive.org/details/illinoisworkmens00walgiala
 - E. L. Bowers, *Is It Safe to Work?* (1930). https://archive.org/details/isitsafetoworkst00bowe
 - Resnick and Carris, *Eye Hazards in Industrial Occupations* (1924). https://archive.org/details/eyehazardsinindu00bylo
-- Montgomery Ward catalogs 105 (1926–27) and 106 (1927); Sears catalog 157 (1928–29); Spalding catalog (July 1927).
+- Montgomery Ward catalogs 105 (1926–27) and 106 (1927), both Baltimore house editions of the Chicago firm's national catalogue (Chicago availability from them is inferred, not documented); Sears catalog 157 (1928–29); Spalding catalog (July 1927).
 - *The Welding Engineer*, August 1927 (Chicago).
 - Trade pages: Willson (1918), Standard Optical (1920), Julius King (1920), Mine Safety Appliances (1915).
 - *Moss' Chicago Police Manual* (1923).
@@ -170,7 +179,7 @@ All sources are listed with access level in the registry file. The principal one
 - La Crosse County Historical Society object article (Dunrite vest); Smithsonian Magazine on the hard hat (2020).
 - Leads only (search results): Library of Congress 1923 vest photograph; Papers Past 1929 vest item; Chronicling America hits; Art Institute Harding collection; NMAH Bullard helmet.
 
-Repository research relied on: `../../great-lakes-1927/research-pass-05-everyday-economics.md`, `../../great-lakes-1927/research-pass-13-clothing-retail.md`.
+Repository research relied on: `../../great-lakes-1927/research-pass-05-everyday-economics.md`, `../../great-lakes-1927/research-pass-13-clothing-retail.md` (their wage figures are no longer used as yardsticks; see section 5).
 
 ## 10. Method notes and gaps
 

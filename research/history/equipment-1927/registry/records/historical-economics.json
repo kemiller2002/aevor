@@ -7,7 +7,7 @@
     {
       "id": "SRC-ECO-001",
       "authorOrInstitution": "U.S. Bureau of Labor Statistics",
-      "title": "Union Scales of Wages and Hours of Labor, May 15, 1927 (Bulletin 457)",
+      "title": "Union Scales of Wages and Hours of Labor, May 15, 1927 (Bulletin No. 457)",
       "publicationDate": "1928-03",
       "sourceType": "primary-government",
       "accessLevel": "pages-read",
@@ -17,12 +17,13 @@
       "reliability": "Official federal compilation of agreed union scales; high reliability for the scale itself.",
       "limitations": "Scales are contract minimums for union members, not average earnings or annual income; they say nothing about unemployment, nonunion workers or hours actually worked. Printed pp. 89, 142, 153, 168 and 170 were checked against the page image; other Chicago rows were taken from FRASER OCR text and are excerpt-level (OCR digits unverified).",
       "locator": "Table A; page images checked for printed pp. 89 (bricklayers), 142 and 153 (chauffeurs, teamsters), 168 (bindery women), 170 (bookbinders); OCR text only for other trades, street railways (Table A, street railways section) and barbers.",
-      "geography": "Chicago and other U.S. cities"
+      "geography": "Chicago and other U.S. cities",
+      "conflicts": "Same document as SRC-OCC-006, which used the text layer only. Titles harmonized in the EQT-040 fixes."
     },
     {
       "id": "SRC-ECO-002",
       "authorOrInstitution": "U.S. Bureau of Labor Statistics",
-      "title": "Retail Prices, 1890 to 1927 (Bulletin 464)",
+      "title": "Retail Prices, 1890 to 1927 (Bulletin No. 464)",
       "publicationDate": "1928",
       "sourceType": "primary-government",
       "accessLevel": "excerpt-read",
@@ -32,7 +33,8 @@
       "reliability": "Official federal price series collected from 15-25 dealers per city; standard source for period retail prices.",
       "limitations": "Averages across dealers, not a single shop's price. Taken from FRASER OCR text without checking page images; OCR digits may be wrong (e.g. one Chicago 1927 round-steak month reads '3&0').",
       "locator": "pp. 74-75 (Chicago food), 110 (Milwaukee), 122 (New York), 202-203 (coal, Table 16), gas Table 17, electricity Table 20",
-      "geography": "Chicago, Milwaukee, New York and 51 U.S. cities"
+      "geography": "Chicago, Milwaukee, New York and 51 U.S. cities",
+      "conflicts": "Same document as SRC-DOM-007. Titles harmonized in the EQT-040 fixes."
     },
     {
       "id": "SRC-ECO-003",
@@ -113,18 +115,18 @@
     {
       "id": "SRC-ECO-008",
       "authorOrInstitution": "U.S. Bureau of the Census",
-      "title": "Census of Electric Railways, 1927: Summary of Fares, Cities of 50,000 Inhabitants or More",
-      "publicationDate": null,
+      "title": "Census of Electrical Industries: 1927. Electric Railways and Affiliated Motor Bus Lines (summary of fares, cities of 50,000 inhabitants or more)",
+      "publicationDate": "1931",
       "sourceType": "primary-government",
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://www2.census.gov/prod2/decennial/documents/43248416ch1.pdf#page=90",
       "summary": "Chicago regular fare 7 and 10 cents: surface lines 7 cents, 3 tickets for 20 cents; elevated 10 cents, 3 tickets for 25 cents. Oak Park 10 cents; Gary and Hammond 8 cents, 14 tickets for $1; Milwaukee 7 cents, 8 tickets for 50 cents; Kenosha 7 cents.",
       "reliability": "Official census summary; page image read directly.",
-      "limitations": "Gives fares, not transfer rules or ridership. Publication year of the volume taken from the series, not checked on the title page.",
+      "limitations": "Gives fares, not transfer rules or ridership.",
       "locator": "printed p. 83 (PDF p. 90)",
       "geography": "Chicago and Great Lakes cities",
-      "publicationDateNote": "Census of Electric Railways 1927 volume; exact publication year not checked"
+      "publicationDateNote": "Title page (PDF p. 1) checked 2026-12-04 during the EQT-040 fixes: U.S. Department of Commerce, Bureau of the Census; Government Printing Office, Washington, 1931. Data year 1927."
     },
     {
       "id": "SRC-ECO-009",
@@ -219,7 +221,7 @@
     {
       "id": "SRC-ECO-015",
       "authorOrInstitution": "Montgomery Ward & Co.",
-      "title": "Catalogue No. 106, Spring and Summer 1927 (55th anniversary; Baltimore house edition)",
+      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary), Baltimore house edition",
       "publicationDate": "1927",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
@@ -229,7 +231,8 @@
       "reliability": "Primary catalog; the seller's own terms.",
       "limitations": "This scanned copy is the Baltimore house edition, so its zone chart is measured from Baltimore, not Chicago; Chicago-house editions would differ in postage. Read from archive.org OCR text; prices not checked against page images and some OCR digits are garbled. Page locators approximate.",
       "locator": "pp. 304-305 (ordering, postage, freight, easy payment); furniture, sewing-machine and appliance pages (OCR, page numbers not confirmed)",
-      "geography": "National mail order (Baltimore house edition)"
+      "geography": "National mail order (Baltimore house edition)",
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition (cover line 'Catalogue 106 BALTIMORE'; freight and parcel-post rates 'from Baltimore'; goods 'Shipped from our Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-012, SRC-EXP-001, SRC-TRN-028, SRC-CER-021, SRC-MED-007, SRC-DOM-001, SRC-ARM-004), describe it as mail order from Chicago; this copy follows the corrected edition. The 1927 Chicago-house edition was not read, so whether its list prices were identical is unverified (likely, not shown). Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-ECO-016",
@@ -249,7 +252,7 @@
     {
       "id": "SRC-ECO-017",
       "authorOrInstitution": "Commercial and Financial Chronicle",
-      "title": "Commercial and Financial Chronicle, March 12, 1927",
+      "title": "The Commercial and Financial Chronicle, March 12, 1927",
       "publicationDate": "1927-03-12",
       "sourceType": "primary-periodical",
       "accessLevel": "excerpt-read",

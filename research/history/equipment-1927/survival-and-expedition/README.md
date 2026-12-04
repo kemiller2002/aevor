@@ -13,10 +13,10 @@ Boundaries: trunks and luggage, boats and outboard motors, and maps belong to tr
 ## 2. Main findings
 
 1. **In 1927 camping in Chicago meant motor camping.** Montgomery Ward's Spring 1927 catalogue gave four pages (pp. 448-453) to tents, beds and stoves, nearly all aimed at motorists: umbrella tents, tents stretched over the car top, beds fitting across car seats, a "combination bed, table and luggage carrier". A Chicago customer's testimonial describes a 14-month auto tour and cooking for eight in a Canadian tourist camp (SRC-EXP-001).
-2. **The gasoline stove was the key new item.** Ward's sold a single-burner gasoline stove for $3.98 and stated that its "use is permitted where open fires are prohibited". It ran on ordinary motor gasoline, which cost 16 cents a gallon in Chicago in May 1927 (SRC-EXP-001, SRC-EXP-018). Coleman, Kampkook and Prentiss-Wabers stoves were all on sale in Chicago by 1926 (SRC-EXP-003).
+2. **The gasoline stove was the key new item.** Ward's sold a single-burner gasoline stove for $3.98 and stated that its "use is permitted where open fires are prohibited". It ran on ordinary motor gasoline, which cost 16 cents a gallon in Chicago in May 1927 (SRC-EXP-001, SRC-EXP-018). Coleman and Kampkook stoves were on sale in Chicago by 1926 (SRC-EXP-003). Prentiss-Wabers stoves were also recorded at VL&A, but the review could not find them in the VL&A OCR; treat that name as unconfirmed (EQT-041, R2-20).
 3. **There were two markets.** Mail order (Ward's) sold cheap, standard goods nationally. Von Lengerke & Antoine on South Wabash sold the specialist and luxury tier: eiderdown robes at $52-65, Zeiss binoculars at $66-90, Duluth pack sacks, snowshoes, skis and toboggans (SRC-EXP-003, OCR prices).
 4. **North-woods equipment had a Great Lakes identity.** The Duluth pack sack, snowshoes for "lumbermen and timber cruisers" and Patrick-Duluth blankets tie the Chicago trade to Minnesota, Wisconsin and Ontario (SRC-EXP-002, -003, -004).
-5. **Expeditions were large logistical enterprises, not lone explorers.** Andrews moved fuel and food by a camel caravan of 75 camels for gasoline alone and shipped 18 tons of equipment to Peking. The Field Museum ran sixteen expeditions in 1927, financed by individual donors. Oriental Institute excavations depended on hundreds of paid local labourers and imported foremen (SRC-EXP-005, -006, -010).
+5. **Expeditions were large logistical enterprises, not lone explorers.** Andrews's camel caravan of 75 camels carried the expedition's total supplies, including 3,000 gallons of gasoline and 50 gallons of oil, and he shipped 18 tons of equipment to Peking. The Field Museum ran sixteen expeditions in 1927, financed by individual donors. Oriental Institute excavations depended on hundreds of paid local labourers and imported foremen (SRC-EXP-005, -006, -010).
 6. **Experienced expeditions adopted local equipment.** Andrews used Mongol tents and fur sleeping bags. The Norge used English tents and Russian felt boots. Pemmican was an Indigenous North American food (SRC-EXP-006, -008, -004).
 7. **Safety regulation was narrow.** Federal rules required tested cork or kapok life preservers on *inspected vessels* and banned inflatable preservers there. Ward's still advertised an air cushion "as a canoe cushion or life preserver" for private boats (SRC-EXP-013, SRC-EXP-001).
 
@@ -58,7 +58,7 @@ Waterproof pocket compasses were $1.25-1.50. A sun watch appears in an OCR-uncer
 
 ### 3.8 Rope and climbing (0046 to 0049)
 
-Documented only from the British *Mountain Craft* (1920): manila or hemp rope, ice axes, crampons and pitons. American retail availability is not established. Chicago had no climbing culture on the evidence read; climbing would be a trip to the Rockies, the Canadian Rockies or the Alps.
+Documented only from the British *Mountain Craft* (1920): manila or hemp rope, ice axes, crampons and pitons. The records are framed as British evidence: existence in Britain is documented, American retail availability is not, and their confidence is `weakly-inferred` for the 1927 American setting (EQT-041, R2-11). Chicago had no climbing culture on the evidence read; climbing would be a trip to the Rockies, the Canadian Rockies or the Alps.
 
 ### 3.9 Winter travel (0050 to 0052)
 
@@ -86,23 +86,28 @@ Pemmican, dried foods (erbswurst, dried eggs and vegetables, condensed milk) and
 
 ## 5. Prices against wages
 
-Baseline: the Chicago Hay and Grain Teamsters' contract scale of $37.50-46 a week (agreement of 28 August 1926; SRC-EXP-017). These are union scale rates, not average earnings, so the comparisons show the order of cost only. Ward's prices exclude shipping.
+Reference wages are the program's, from [`historical-economics.md`](../historical-economics.md) §2.6 and §4.1 (SRC-EXP-021):
 
-| Item | Price | Share of a week's scale |
-|---|---|---|
-| Flashlight, complete (Ward's 1927) | $1.88 | 4-5% |
-| Camp cot (Ward's 1927) | $2.65 | 6-7% |
-| Gasoline camp stove, single (Ward's 1927) | $3.98 | 9-11% |
-| Scout tent 5 x 7 (Ward's 1927) | $6.25 | 14-17% |
-| Gasoline lantern with pump (Ward's 1927) | $6.79 | 15-18% |
-| Wall tent 7 x 7, khaki (Ward's 1927) | $11.95 | 26-32% |
-| Air mattress (Ward's 1927) | $13.95 | 30-37% |
-| Umbrella tent, cheapest (Ward's 1927) | $16.98 | 37-45% |
-| Kamp King tent (Ward's 1927) | $33.95-38.95 | 74-104% |
-| Eiderdown robe (VL&A 1926, OCR) | $52-65 | 113-173% |
-| Zeiss prism binoculars (VL&A 1926, OCR) | $66-90 | 143-240% |
+- **Illinois male factory wage earner**, average actual weekly earnings, August-October 1927: **$31.12** (SRC-ECO-013, Table 8). Average earnings, not a union scale.
+- **Unskilled male factory worker** (NICB, national), third quarter 1927: **$24.13** a week (SRC-ECO-013).
 
-A plausible starter motor-camping outfit from the 1927 Ward's catalogue (cheapest umbrella tent, two cots, single stove, gasoline lantern, flashlight, poncho, first aid kit) totals $38.77: roughly one week's teamster scale, before the car, the trip or shipping.
+Shares are *derived* and show the order of cost only. Ward's prices exclude shipping. Earlier drafts used the Chicago hay-and-grain teamsters' scale of $37.50-46 (SRC-EXP-017), which is one union agreement and understates the cost to an ordinary wage earner (EQT-041, R2-02). For comparison, Chicago teamster and chauffeur scales in May 1927 ran from $20 to $54 a week (BLS Bulletin 457; historical-economics §2.2).
+
+| Item | Price | Share of an Illinois male factory week ($31.12) | Share of an NICB unskilled week ($24.13) |
+|---|---|---|---|
+| Flashlight, complete (Ward's 1927) | $1.88 | 6% | 8% |
+| Camp cot (Ward's 1927) | $2.65 | 9% | 11% |
+| Gasoline camp stove, single (Ward's 1927) | $3.98 | 13% | 16% |
+| Scout tent 5 x 7 (Ward's 1927) | $6.25 | 20% | 26% |
+| Gasoline lantern with pump (Ward's 1927) | $6.79 | 22% | 28% |
+| Wall tent 7 x 7, khaki (Ward's 1927) | $11.95 | 38% | 50% |
+| Air mattress (Ward's 1927) | $13.95 | 45% | 58% |
+| Umbrella tent, cheapest (Ward's 1927) | $16.98 | 55% | 70% |
+| Kamp King tent (Ward's 1927) | $33.95-38.95 | 109-125% | 141-161% |
+| Eiderdown robe (VL&A 1926, OCR) | $52-65 | 167-209% | 215-269% |
+| Zeiss prism binoculars (VL&A 1926, OCR) | $66-90 | 212-289% | 274-373% |
+
+A plausible starter motor-camping outfit from the 1927 Ward's catalogue (cheapest umbrella tent, two cots, single stove, gasoline lantern, flashlight, poncho, first aid kit) totals $38.77: about one and a quarter weeks of an Illinois male factory worker's average earnings, or 1.6 weeks of unskilled pay, before the car, the trip or shipping.
 
 ## 6. Law, regulation and permits
 
@@ -130,7 +135,7 @@ These are hazards the period sources themselves record or that later knowledge m
 
 ## 8. Regional and social variation
 
-- **Class.** A tent and outfit cost about a week's wages for a skilled teamster before the car. Auto camping was therefore a middle-class pastime, and the cheapest auto tents and cots made it reachable for car-owning working families.
+- **Class.** A tent and outfit cost more than a week's average earnings for an Illinois factory man before the car. Auto camping was therefore a middle-class pastime, and the cheapest auto tents and cots made it reachable for car-owning working families.
 - **North woods versus motor road.** Chicago customers who went north to Wisconsin, Michigan and Minnesota met an older equipment culture of packs, canoes and blankets alongside the new motor-camp goods.
 - **Discrimination.** Tourist camps and resorts in the region could exclude Black, Jewish and other travellers. This is documented elsewhere in American history but was not researched for this pass and is recorded as an unresolved question. Designers should not assume every camp was open to every character.
 - **Colonial context.** The expeditions studied operated under British, French and Chinese authorities, hired local labour at local wage scales, bought antiquities and depended on local guides, interpreters, cooks and caravan men. Andrews wrote that camp work "could be done better and cheaper by natives." Depict the local workers as the skilled people they were, not as background.

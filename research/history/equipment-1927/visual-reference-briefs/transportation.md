@@ -11,6 +11,8 @@ Workstream TRN, 2026-12-04. Original written descriptions for artists. No real b
 
 ## Automobiles
 
+> **Pending owner decision OD-EQ-11 (by extension).** The two low-priced car entries below follow single, identifiable real models. Until the owner decides how far generic designs must go, make distinctive silhouettes generic: keep the period proportions and do not copy one maker's radiator, body line or wheel pattern.
+
 **Low-priced car, old type (EQ-TRN-0002).** Tall, narrow and upright. A short hood, a tall flat windshield, a high square passenger body, thin wire or wooden-spoked wheels with narrow tires, separate curved fenders joined by a running board. Touring cars have a folding fabric top and side curtains with small celluloid windows; sedans are boxy and tall. Black enamel, nickel or black radiator shell. Wear: dents, faded top fabric, a tool box on the running board, a spare tire at the back.
 
 **Low-priced car, new type (EQ-TRN-0003; only from December 1927).** Lower and rounder than the old type, a slightly longer hood, a rounded radiator shell, wire wheels, colours such as dark green, blue-grey or brown. Do not use before December 1927.
@@ -19,7 +21,7 @@ Workstream TRN, 2026-12-04. Original written descriptions for artists. No real b
 
 **Luxury car (EQ-TRN-0005).** Very long hood, tall radiator, side-mounted spares in fender wells, large drum headlamps, coachbuilt body with fine pinstriping, a glass partition between chauffeur and passengers in town cars, the chauffeur's seat sometimes open to the weather. Signals: old money, a uniformed driver, a lap robe in the back.
 
-**Taxicab (EQ-TRN-0009).** A purpose-built sedan cab, sturdy and upright, with folding jump seats inside, a meter by the driver, and the operating company's name and telephone number painted on the doors (in-world: "Lakefront Cab Co.", never a real company). Colour blocks are fine but no recognisable real livery.
+**Taxicab (EQ-TRN-0009).** A purpose-built sedan cab, sturdy and upright, with folding jump seats inside, a meter by the driver, and a company name and telephone number painted on the doors, left unlabelled or illegible in the art (no approved in-world cab company exists; never a real company). Colour blocks are fine but no recognisable real livery.
 
 **Rental car (EQ-TRN-0008).** An ordinary sedan or touring car with a small painted station sign; the visual cue is the station: a garage front with a counter, a key board and a ledger.
 
@@ -39,7 +41,7 @@ Workstream TRN, 2026-12-04. Original written descriptions for artists. No real b
 
 ## Trucks and wagons
 
-**Light truck (EQ-TRN-0016).** A car-type front end on a heavier chassis with a closed cab or open seat, a stake or panel body, solid or pneumatic tires, painted business lettering (in-world: "Ashgrove Dairy", "Calder Coal & Ice").
+**Light truck (EQ-TRN-0016).** A car-type front end on a heavier chassis with a closed cab or open seat, a stake or panel body, solid or pneumatic tires, painted business lettering left unlabelled or illegible (no approved in-world dairy or coal names exist; do not reuse approved names such as the Ashgrove for unrelated businesses).
 
 **Horse wagon (EQ-TRN-0017).** Milk, ice, coal and bakery wagons with high seats, painted panels, one or two heavy horses in harness with blinkers, nosebags at the kerb.
 
@@ -47,7 +49,7 @@ Workstream TRN, 2026-12-04. Original written descriptions for artists. No real b
 
 **Coach (EQ-TRN-0018).** Heavyweight steel car painted dark green or maroon, clerestory roof, pairs of plush seats, overhead brass luggage racks, gas or electric lamps, spittoons in older cars.
 
-**Pullman sleeper (EQ-TRN-0019, 0020).** By day, facing seats; by night, upper and lower berths behind heavy green curtains, a ladder for the upper, a porter in a white jacket. Compartments have a door, a washstand and a folding bed. Wood panelling, brass fittings.
+**Sleeping car (EQ-TRN-0019, 0020).** By day, facing seats; by night, upper and lower berths behind heavy green curtains, a ladder for the upper, a porter in a white jacket. Compartments have a door, a washstand and a folding bed. Wood panelling, brass fittings.
 
 **Dining car (EQ-TRN-0021).** Tables for four and two, white linen, heavy silver-plated flatware and thick china with an in-world railroad monogram, waiters in white jackets, a kitchen at one end.
 

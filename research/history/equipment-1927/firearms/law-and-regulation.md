@@ -31,6 +31,9 @@ Each section labels its evidence: **text read** (statute or ordinance wording se
 
 **Summarised by a court** (SRC-ARM-009, People v. Borgeson, 1929; SRC-ARM-010, People v. Niemoth, 1926). The session law itself was not read.
 
+- **Commencement date.** *Borgeson* gives the page (Laws 1925, p. 339) and the s. 9 repeal but no date (review EQT-041, R2-09). The date comes from *Niemoth* (SRC-ARM-010): the court quotes the information, which charged a violation of "section 4, Senate Bill 348, in force July 3, 1925 (Laws 1925, p. 339)" (excerpt read on vLex, rechecked 2026-12-04). This is the date as a 1925 Chicago prosecutor recited it and the Supreme Court repeated it. The session law itself was not read; the 1925 volume could not be found on archive.org. The edged-weapons law file cites the same source.
+- **Section 1 in full.** The table below summarises s. 1 only for blackjacks and knuckles. For the per se list and the intent clause covering daggers, dirks, billies, dangerous knives, razors and stilettos, see [`../edged-weapons/law-and-regulation.md`](../edged-weapons/law-and-regulation.md) §2.3.
+
 | Section | Content (as summarised by the Illinois Supreme Court) |
 |---|---|
 | 1 | Bans blackjacks, slung-shots, sand-clubs, metal knuckles and similar weapons (crossover: edged-weapons / security) |
@@ -64,8 +67,10 @@ From the Illinois Crime Survey (SRC-ARM-008):
 
 - **Discharge.** No discharge of firearms in the city except at licensed shooting galleries, gun clubs and rifle clubs (ss. 882-883).
 - **Sales to minors.** No sale or loan of firearms, or of explosive toy firearms, to minors.
-- **Concealed carrying.** Banned for any pistol, revolver, derringer, bowie knife, dirk, razor, dagger, slung-shot or knuckles. Police could arrest without a warrant and weapons were confiscated; officers were excepted. Fine $25-200 (ss. 2454-2459).
-- **Dealers.** Registers of sales (date, purchaser's name and age, description, purpose, price) open to the police (ss. 2460-2463).
+- **Chapter.** Chapter LXXII, "Weapons", pp. 687-689. The OCR sequence of chapter headings is LXXI "Water", then "Weapons" (OCR "LXXEL"), then LXXIII "Weights and Measures" (OCR "LXXm"), so the Weapons chapter is LXXII. The page image was not viewed. The edged-weapons workstream now cites the same chapter number (SRC-EDG-003).
+- **Concealed carrying.** Banned for "any pistol, revolver, derringer, bowie knife, dirk, knife, razor or dagger, slung-shot, metallic knuckles, or other dangerous or deadly weapons of a like character" (s. 2454, quoted from OCR). Police could arrest without a warrant and weapons were confiscated; officers were excepted. Fine $25-200 (ss. 2454-2459).
+- **Article II, deadly weapons.** s. 2460 banned possessing or selling slung-shots and metallic knuckles; s. 2461 banned selling or lending to minors any firearm, explosive toy firearm, bowie knife, dirk or dagger.
+- **Dealers.** Retail dealers in the weapons named in s. 2461 kept a register of sales (date, purchaser's name and age, price, purpose) open to the police (s. 2462).
 - **Ammunition.** Selling or keeping loaded shells and cartridges required a fire marshal's licence ($25, or $10 for a shells-and-cartridges-only licence up to 25,000 rounds). A person could keep up to 500 loaded shells or cartridges and one pound of gunpowder on his own premises for his own use (ss. 956-959).
 
 ### 3.2 The 1914 sale-and-purchase-permit ordinance

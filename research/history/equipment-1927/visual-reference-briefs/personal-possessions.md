@@ -6,7 +6,7 @@ The descriptions below come from 1926–1928 catalogue page images (records cite
 
 ## General look
 
-- **Materials.** Leather in natural browns, tans and black. Nickel, silver and gold-filled metal. Hard black rubber. New cellulose plastics in jade green, orange-red and mottled finishes. Silk, linen and cotton. Small personal items had almost no plastic other than celluloid and Bakelite.
+- **Materials.** Leather in natural browns, tans and black. Nickel, silver and gold-filled metal. Hard black rubber. New cellulose plastics in jade green, orange-red and mottled finishes. Silk, linen and cotton. Small personal items had almost no plastic other than celluloid and early moulded phenolic plastic.
 - **Fastenings.** Kiss-lock frames, snaps, drawstrings, buckled straps and tiny key locks. Zippers belong only on expensive luggage (register A-05).
 - **Personalisation.** Gold-stamped initials on wallets, key cases, Bibles and diaries. Engraved monograms on watches, pens and cigarette cases. Lettering in art should be illegible, or use invented initials.
 - **Wear.** Goods were used for years and repaired. Show it: leather rubbed pale at folds, watch crowns worn, mended umbrellas, a diary with a broken spine.
@@ -77,7 +77,7 @@ The descriptions below come from 1926–1928 catalogue page images (records cite
 
 **Owner sign-off required.**
 
-- **Pocket Bible.** A small black leather or cloth book with gilt edges and gold-stamped initials. Show it in a pocket or on a table.
+- **Pocket Bible.** A small black leather or cloth book with gilt edges and gold-stamped initials. Show it only with the owner's approval, as a person's own belonging in a pocket or on a table, and never as a prop, trophy or protection against the supernatural (ART-ORIG-016).
 - **Rosary and First Communion items.** Show these only with the owner's approval, as a person's own belongings in an everyday setting. Never show them as trophies, curiosities or protection against the supernatural.
 
 **Games and instruments.**

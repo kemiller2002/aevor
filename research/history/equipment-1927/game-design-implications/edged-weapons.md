@@ -41,6 +41,7 @@ The 1925 act drew two different lines:
 - Carrying a pocketknife costs nothing.
 - Displaying a blade in a threatening way, or being found with knuckles or a blackjack, changes the scene. Police attention, the chance of arrest and a fine or jail term become live narrative consequences.
 - A recent conviction raises the stakes, because s. 6 of the act makes a second violation a felony.
+- **Buying, not only carrying.** Chicago's 1914 ordinance required a police purchase permit and a licensed dealer for a bowie knife or a dirk, as for a revolver (1927 status unverified; law file §3.2). Proposal: buying a fighting knife from a city dealer can be an *institutional* step (a permit, two taxpayers' recommendations, a name in the dealer's daily report to the police) rather than a simple purchase. An ordinary pocketknife or a mail-order hunting knife does not raise this.
 
 - **Function:** change circumstances; create a narrative opportunity.
 
@@ -94,7 +95,7 @@ Each entry is a qualitative summary along the dimensions in the brief: reliabili
 | **Automatic-opening knife** (0015) | A novelty mechanism; reliability unverified. Pocket-sized. $2.28 by mail. Not specially regulated in 1927. | No explicit mechanical representation; period-correct colour. |
 | **Trench knife, surplus** (0018, 0019) | Durable. Awkward to carry. A conspicuous war relic. Cheap as surplus in 1920. Its knuckle guard raises the possession ban. | Narrative opportunity (veteran, souvenir). Changes circumstances if carried. |
 | **Bayonet** (0020) | A heavy, single-purpose household souvenir. | Narrative opportunity only. |
-| **Dagger, dirk, stiletto** (0022) | Concealable, but with no ordinary use. Socially and legally suspect when carried, because intent is easy to infer. Uncommon at retail. | Changes circumstances (escalation, legal exposure). |
+| **Dagger, dirk, stiletto** (0022) | Concealable, but with no ordinary use. Socially and legally suspect when carried, because intent is easy to infer. Uncommon at retail; in Chicago a dirk needed a police purchase permit under the 1914 ordinance, and daggers and stilettos could not be displayed for sale. | Changes circumstances (escalation, legal exposure). |
 | **Straight razor** (0024) | Grooming tool. Needs strop, hone and skill (knowledge). Lawful. | Default: no explicit mechanical representation. Never use it to mark a group. |
 | **Dress and antique swords** (0025, 0026) | Unwieldy and unportable. Kept at home. Inherited. | Narrative opportunity. |
 | **Fraternal swords** (0027-0029) | Ceremonial. Depend entirely on the lodge. Appropriate only in ritual and parade. | Narrative opportunity; institutional access. |

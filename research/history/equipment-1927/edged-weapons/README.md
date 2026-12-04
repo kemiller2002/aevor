@@ -17,22 +17,23 @@ Law is treated in depth in [`law-and-regulation.md`](law-and-regulation.md). Can
 ## 1. Main findings
 
 1. **Most blades in 1927 Chicago were tools.**
-   - Ward's Chicago catalogs gave a full page to about thirty pocketknives, from a 35-cent Barlow to a $2.35 pearl stock knife, under the heading "Every One Needs a Good Pocket Knife" (SRC-EDG-011, -012).
+   - Ward's national mail-order catalogs (the scans read are Baltimore house editions of the Chicago-based firm) gave a full page to about thirty pocketknives, from a 35-cent Barlow to a $2.35 pearl stock knife, under the heading "Every One Needs a Good Pocket Knife" (SRC-EDG-011, -012).
    - Ice picks, cleavers, hatchets and razors were household and trade goods.
 2. **The law in force was the Illinois deadly weapons act of 1925, not the 1919 act.** Section 1 of the 1925 act repeated the 1919 wording (SRC-EDG-040):
    - **Blackjacks, slung-shots, sand-clubs, sandbags, metal knuckles and bludgeons were banned outright.** It was unlawful to carry, possess, sell, lend or give one, whatever the intent.
    - **Daggers, dirks, billies, dangerous knives, razors and stilettos** were unlawful only when carried or possessed "with intent to use the same unlawfully against another".
 3. **The razor is named in Illinois law.** The 1881 act punished carrying a "razor as a weapon"; that section was held void in 1920. The 1919 and 1925 acts name the razor in the intent clause, and Chicago's 1905 ordinance lists it among concealed weapons (SRC-EDG-001, -003, -040).
-4. **Automatic-opening knives were sold openly in Chicago in 1927.**
+4. **Automatic-opening knives were sold openly by national mail order in 1927.**
    - Ward's spring 1927 catalog lists a $2.28 "Fly-Lock Hunting Knife": a "knurled sliding button releases blade which flies open and automatically locks" (SRC-EDG-012, p. 320).
-   - No Illinois or Chicago law read names such knives.
+   - No Illinois or Chicago law read names such knives. Chicago buyers could order from the catalog; that it reached Chicago is inferred from national mail order, not documented.
    - The federal switchblade law dates from 1958 and is comparative only.
-5. **Daggers, sword canes, stilettos and knuckles were taxed at 100% from 1918 until 2 July 1924** (Revenue Acts of 1918 and 1921). In 1927 no federal tax or rule applied to them (SRC-EDG-005 to -008).
-6. **War-surplus blades were souvenirs.**
+5. **Chicago's 1914 weapons-sale ordinance covered bowie knives and dirks.** A city dealer needed a $25 licence from the Mayor, and a buyer a $1 police purchase permit, for "any pistol, revolver, derringer, bowie knife, dirk or other weapon of like character, which can be concealed on the person". Daggers and stilettos could not be displayed for sale. Whether it was still in force in 1927 is unverified (SRC-EDG-041; [`law-and-regulation.md`](law-and-regulation.md) §3.2).
+6. **Daggers, sword canes, stilettos and knuckles were taxed at 100% from 1918 until 2 July 1924** (Revenue Acts of 1918 and 1921). In 1927 no federal tax or rule applied to them (SRC-EDG-005 to -008).
+7. **War-surplus blades were souvenirs.**
    - In 1920 new M1917 trench knives sold for $1.00 by mail, with the suggestion that "a sample should hang in your den" (SRC-EDG-019).
    - In 1927 a Chicago family offered "a fine sword, fencing foils, bayonets" for a boy's room (SRC-EDG-027).
-7. **Sword canes are documented as a trade category and a collector's object, not as a Chicago commonplace.** No 1927 retail listing or Chicago example was found.
-8. **Swords in 1927 Chicago were ceremonial or sporting.**
+8. **Sword canes are documented as a trade category and a collector's object, not as a Chicago commonplace.** No 1927 retail listing or Chicago example was found.
+9. **Swords in 1927 Chicago were ceremonial or sporting.**
    - 10,000-12,000 Knights Templar paraded through the Loop in 1925 (SRC-EDG-024). Their uniform includes a sword (SRC-EDG-023).
    - The Universities of Chicago and Illinois had fencing teams (SRC-EDG-025).
 
@@ -41,9 +42,9 @@ Law is treated in depth in [`law-and-regulation.md`](law-and-regulation.md). Can
 **Wage baselines.**
 
 - historical-economics (SRC-EDG-037): average weekly earnings of Illinois male factory wage earners were **$31.12** in August-October 1927. This is average earnings, not a union scale.
-- Great Lakes pass 05 (SRC-EDG-038): Chicago teamster union scales of $37.50-46 a week, so $1 was about 2.2-2.7% of a week's scale.
+- For a driver's comparison: Chicago teamster and chauffeur union scales in May 1927 ran from $20.00 (grocery and meat-market teamster) to $54.00 (milk-truck chauffeur) a week (BLS Bulletin 457, historical-economics §2.2). Great Lakes pass 05 (SRC-EDG-038) gives only one of these agreements, the hay-and-grain teamsters' $37.50-46, and is not used as a yardstick.
 
-The shares below are of the $31.12 average and are illustrative.
+The shares below are of the $31.12 average and are illustrative (derived).
 
 | Item (record) | Price, Ward 1927 unless noted | Share of $31.12 week |
 |---|---|---|
@@ -139,7 +140,7 @@ It sat on the same page as Barlows and scout knives, with no warning or restrict
 
 These are as much legal categories as objects:
 
-- named in the Chicago 1905 code and the Illinois acts;
+- named in the Chicago 1905 code, the 1914 sale-and-purchase-permit ordinance (bowie knife and dirk; display ban on daggers and stilettos) and the Illinois acts;
 - taxed at 100% (daggers) or 10% (bowie knives) until 1924;
 - absent from the Ward pages read;
 - present in New York auction lots.

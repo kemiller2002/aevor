@@ -55,11 +55,11 @@ Gas ranges (EQ-DOM-0009) ran from $26.50 to about $92 by mail (PR-DOM-0015). Com
 
 - **Iceboxes** (EQ-DOM-0014) were the ordinary refrigerator. Ward's 1927 Windsor line ran from $16.98 to $32 for oak cases with enamelled steel linings, on $5 down and $5 a month (PR-DOM-0001, 0002). Ward claimed 70,000 users. The ice trade (EQ-DOM-0015) is attested only through its tools (tongs and pick 42 cents) and the advertisers' promise of "independence of outside ice supply". Chicago ice prices were not found.
 - **Electric refrigerators** (EQ-DOM-0016) were heavily advertised in 1927 and fell in price. In September 1927 the smallest Frigidaire was offered at $180 f.o.b. Dayton, "the lowest price in Frigidaire history" (PR-DOM-0006). Kelvinator's steel Sealtite cost $210 through New Jersey utility stores with 17 months to pay, and $225 delivered in Wyoming (PR-DOM-0008, 0009). $180 is about seven and a half weeks of unskilled pay. Ward also sold an "electric-ready" icebox for $52-66.50, into which a Kelvinator, Frigidaire, Copeland, Servel or other unit could be fitted (EQ-DOM-0017).
-- **The GE "Monitor Top"** (EQ-DOM-0018): **verified as a 1927 arrival.** A Washington advertisement of 31 October 1927 sells the "General Electric Refrigerator" with no belts, fans or drain pipes. GE's own June 1928 copy says it had then been "on the market just one year". In 1927 the period name was "General Electric Refrigerator"; "Monitor Top" is a later nickname. No 1927 price was read, so the often-quoted figure is not recorded.
+- **The GE "Monitor Top"** (EQ-DOM-0018): **a 1927 arrival on the evidence read, not independently verified.** The two Library of Congress advertisement transcriptions could not be reached by the independent review (EQT-041, R2-11 and R2-20), so the date stands on this workstream's reading alone. A Washington advertisement of 31 October 1927 sells the "General Electric Refrigerator" with no belts, fans or drain pipes. GE's own June 1928 copy says it had then been "on the market just one year". In 1927 the period name was "General Electric Refrigerator"; "Monitor Top" is a later nickname. No 1927 price was read, so the often-quoted figure is not recorded.
 
 ### 3.5 Laundry and cleaning (EQ-DOM-0019 to 0023)
 
-Electric washers cost $72.50-87.50 by mail (three to four weeks' unskilled pay) or $5 down and $10 a month (PR-DOM-0010, 0011). Hand washers were $16-19 and wringers $5.65-6.98 (PR-DOM-0012, 0013). Electric irons and ironers were sold. A $15.95 electric vacuum cleaner (PR-DOM-0014) undercut branded models that Ward said cost $35-55. Carpet sweepers cost a few dollars.
+Electric washers cost $79.50-87.50 by mail (three and a third to three and a half weeks' unskilled pay at $24.13), and an engine-drive washer for homes without electricity about $71.50 or $5 down and $10 a month (PR-DOM-0010, 0011). Hand washers were $16-19 and wringers $5.65-6.98 (PR-DOM-0012, 0013). Electric irons and ironers were sold. A $15.95 electric vacuum cleaner (PR-DOM-0014) undercut branded models that Ward said cost $35-55. Carpet sweepers cost a few dollars.
 
 ### 3.6 Plumbing and sanitation (EQ-DOM-0024 to 0026)
 
@@ -137,7 +137,7 @@ Using the pass 06 baseline (unskilled male average $24.13 a week, third quarter 
 | Steam radiators in every flat | Stove heat in 87% of those families |
 | A refrigerator in the kitchen | An icebox and the iceman; electric models cost two months' wages |
 | A radio in every parlor in 1927 | About 7% of laborers' families in 1924; phonographs were six times as common |
-| The "Monitor Top" as an icon of the 1920s | It arrived only in mid-to-late 1927, under another name |
+| The "Monitor Top" as an icon of the 1920s | It arrived only in mid-to-late 1927, under another name (date unverified by the independent review) |
 | Kitchenette apartments in 1927 Bronzeville | Kitchenettes existed in apartment hotels; mass South Side conversions are mainly 1930s |
 | Speakeasies always hid behind secret doors | The documented 1927 cabaret case involved open sale of ice and ginger ale to flask drinkers |
 

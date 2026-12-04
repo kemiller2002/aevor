@@ -6,16 +6,16 @@ This file states what the law said. It does not give legal advice and does not d
 
 ## 1. Summary for 1927
 
-| Object | Illinois law in force in 1927 (1925 act, s. 1) | Chicago (1905 code; 1927 status unverified) | Federal |
+| Object | Illinois law in force in 1927 (1925 act, s. 1) | Chicago (1905 code and 1914 ordinance; 1927 status of both unverified) | Federal |
 |---|---|---|---|
 | Blackjack, slung-shot, sand-club, sand-bag, metal knuckles, bludgeon | **Banned outright.** Unlawful to carry, possess, sell, lend or give. No intent needed. | Knuckles and slung-shot: possession or sale fined $10-200 (s. 2460); concealed carry banned (s. 2454) | 100% excise on knuckles until 2 July 1924; none in 1927 |
-| Dagger, dirk, billy, dangerous knife, razor, stiletto, "any other dangerous or deadly weapon or instrument of like character" | Unlawful to carry or possess **"with intent to use the same unlawfully against another"** | Concealed carry of "bowie knife, dirk, knife, razor or dagger" banned (s. 2454) | 100% excise on dirk knives, daggers, sword canes, stilettos until 1924 |
-| Hunting and bowie knives | As above (a "dangerous knife" only with unlawful intent) | Bowie knife in the concealed-carry list | 10% excise until 1924 |
+| Dagger, dirk, billy, dangerous knife, razor, stiletto, "any other dangerous or deadly weapon or instrument of like character" | Unlawful to carry or possess **"with intent to use the same unlawfully against another"** | Concealed carry of "bowie knife, dirk, knife, razor or dagger" banned (s. 2454). 1914: selling a dirk needed a Mayor's dealer licence, and buying one a police purchase permit; daggers and stilettos could not be displayed for sale (ss. 1, 5, 7) | 100% excise on dirk knives, daggers, sword canes, stilettos until 1924 |
+| Hunting and bowie knives | As above (a "dangerous knife" only with unlawful intent) | Bowie knife in the concealed-carry list and in the 1905 ban on sales to minors (s. 2461). 1914: dealer licence and police purchase permit for any "bowie knife, dirk or other weapon of like character, which can be concealed on the person" (ss. 1, 5). Whether a large sheath hunting knife counted as a "bowie knife" is not documented | 10% excise until 1924 |
 | Automatic-opening knife | Not named anywhere read | Not named | No federal law until 1958 |
 | Pocketknife | Not named; only the intent clause could apply | "knife" is in the concealed-carry list; enforcement against ordinary pocketknives not documented | None |
 | Sword cane | Not named; falls under "dagger... or other... of like character" with intent | Not named; would fall under "dangerous or deadly weapons of a like character" if concealed | 100% excise until 1924 |
 
-Sources: SRC-EDG-040 (Borgeson, quoting the 1925 and 1919 acts), SRC-EDG-002 (1919 act), SRC-EDG-003 (Chicago 1905), SRC-EDG-005 to -008 (excise).
+Sources: SRC-EDG-040 (Borgeson, quoting the 1925 and 1919 acts), SRC-EDG-002 (1919 act), SRC-EDG-003 (Chicago 1905), SRC-EDG-041 (Chicago 1914 ordinance, the same proceedings as the firearms workstream's SRC-ARM-011), SRC-EDG-005 to -008 (excise).
 
 ## 2. Illinois statutes
 
@@ -45,6 +45,8 @@ Its other sections covered sales to minors (pistol, revolver, derringer, bowie k
 
 "An act to revise the law in relation to deadly weapons" (Laws 1925, p. 339), in force 3 July 1925. Its s. 9 expressly repealed the 1919 act. The 1925 session laws were not read; the text below is from the Illinois Supreme Court's account in *People v. Borgeson* (1929) (SRC-EDG-040).
 
+**The commencement date.** *Borgeson* does not give it. It comes from *People v. Niemoth* (1926), where the Supreme Court quotes a Chicago information charging a violation of "section 4, Senate Bill 348, in force July 3, 1925 (Laws 1925, p. 339)" (firearms source SRC-ARM-010, excerpt read; review EQT-041, R2-09). The firearms law file cites the same passage.
+
 - **s. 1.** "Section 1 of each act contains the same provisions". The 1919 wording above was therefore still the law in 1927.
 - **ss. 2-3.** The dealers' register and the ban on sales to minors and aliens now apply only to concealable firearms. **The 1919 ban on selling bowie knives and dirks to minors was dropped.**
 - **s. 4.** Concealed carrying of firearms, with exemptions for named officers and employments.
@@ -73,7 +75,9 @@ No figure was found that separates knife, razor or knuckles cases from firearms 
 
 ## 3. Chicago ordinances
 
-The Revised Municipal Code of 1905, ch. LXXI "Weapons" (SRC-EDG-003, pp. 687-689):
+### 3.1 The Revised Municipal Code of 1905
+
+The Revised Municipal Code of 1905, ch. LXXII "Weapons" (SRC-EDG-003, pp. 687-689). Earlier drafts gave the chapter as LXXI. In the OCR the chapter before it is LXXI "Water" and the one after is LXXIII "Weights and Measures" (OCR "LXXm"); the Weapons heading OCRs as "LXXEL". It is therefore LXXII, as the firearms workstream has it (SRC-ARM-013). The page image was not viewed.
 
 - **s. 2454.** Unlawful "to carry or wear under his clothes or concealed about his person, any pistol, revolver, derringer, bowie knife, dirk, knife, razor or dagger, slung-shot, metallic knuckles, or other dangerous or deadly weapons of a like character".
 - **ss. 2455-2458.** Confiscation; arrest without warrant; hearing; officers excepted.
@@ -83,7 +87,22 @@ The Revised Municipal Code of 1905, ch. LXXI "Weapons" (SRC-EDG-003, pp. 687-689
 - **s. 2462.** Dealers' register.
 - **Vagrancy.** The definition includes persons carrying a "pistol, knife, dirk, knuckles, slung-shot or other dangerous weapon concealed".
 
-The firearms workstream also found a ban on displaying weapons and on window displays (see `../firearms/law-and-regulation.md`).
+### 3.2 The 1914 ordinance regulating the sale of firearms and other dangerous weapons
+
+Passed 11 May 1914, 65 to 0 (Journal of the Proceedings of the City Council, pp. 186-187; SRC-EDG-041, OCR read for this file; the firearms workstream's SRC-ARM-011 is the same text). Despite its title it covers some edged weapons:
+
+- **s. 1. Sale.** Unlawful to sell or give away in the city "any pistol, revolver, derringer, bowie knife, dirk or other weapon of like character, which can be concealed on the person" without a licence, or to sell to anyone without a police purchase permit.
+- **s. 2. Dealer's licence.** From the Mayor, $25 a year.
+- **s. 3. Daily reports.** Licensed dealers reported every sale to the General Superintendent of Police by noon the next day: purchaser's name, address and age, the weapon, its price, the permit number and the stated purpose.
+- **s. 5. Purchase permit.** Unlawful "to purchase any pistol, revolver, derringer, bowie knife, dirk or other weapon of like character, which can be concealed on the person, without first securing from the General Superintendent of Police a permit". The application gave name, address, age, height, weight, complexion and nationality, with a recommendation from two taxpayers living in the city.
+- **s. 6.** Permits refused to anyone convicted of any crime and to all minors; otherwise granted for $1.
+- **s. 7. Display.** No public display for sale of "revolvers, daggers, stilettos, brass or iron knuckles or billies", and no signs suggesting their sale.
+- **s. 8.** Fines $50-200 for each offence; each sale or purchase a separate offence.
+- **Companion section 1753½** of the 1911 Code (passed the same day, 65 to 0): no licensed dealer to show such weapons in a window or anywhere visible from the street.
+
+**What it means for edged weapons.** On its text, a Chicagoan buying a bowie knife or a dirk from a city dealer in 1914 needed the same police permit as a buyer of a revolver. Ordinary pocketknives, kitchen knives and razors are not named. Whether a sheath hunting knife was treated as a "bowie knife" or a weapon "of like character" is not documented.
+
+**1927 status unverified.** The same caveat applies as for the firearms workstream: whether these sections survived into the Municipal Code of 1922 and were in force in 1927 is unknown (see `../firearms/law-and-regulation.md` §3.2). Whether the ordinance reached mail-order sales from outside the city is not documented.
 
 **Unresolved.** The 1922 Municipal Code was not read. The council proceedings searched for 1923, 1924 and 1927 mention only firearms. Whether s. 2454's "knife" and "razor" stood in 1927 is the most important gap in the city law, and it is shared with the firearms workstream.
 
@@ -109,6 +128,7 @@ In spring 1927 Ward's sold the "Fly-Lock Hunting Knife" (EQ-EDG-0015): a "knurle
 - A pocketknife, a hunting knife on a camping trip, a barber's or a man's razor, an ice pick at home, a cleaver in a butcher shop: lawful objects.
 - The same blade carried with intent to harm someone: an offence under the 1925 act, s. 1.
 - Concealed in the city: possibly also an offence under the 1905 ordinance, if it was still in force.
+- Buying a bowie knife or a dirk from a Chicago dealer: on the 1914 ordinance's text, a police purchase permit was needed, if the ordinance was still in force.
 - Brass knuckles, a blackjack or a sand-club in a drawer: an offence in itself, up to $300 and/or a year. It is a felony for someone recently convicted of a listed crime.
 - A trench knife with a knuckle guard: an open question under the knuckles ban.
 - A sword cane: not named. It would be treated as a dagger-like weapon if carried with unlawful intent.

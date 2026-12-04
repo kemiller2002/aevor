@@ -115,7 +115,7 @@ Workstream `communications`, 2026-12-04. These are original written descriptions
 - A wax stencil sheet with a cut-out appearance.
 - Makers' plates are blank or carry an invented name.
 
-**Photostat (EQ-COM-0042)**
+**Photographic copier (EQ-COM-0042)**
 - A room-sized camera on a heavy stand with a copy board.
 - An operator in a sleeve-protector.
 - Developing trays.
@@ -146,7 +146,7 @@ Workstream `communications`, 2026-12-04. These are original written descriptions
 - **Flash moment:** a white flare, sparks, and a rolling cloud of white smoke. Bystanders flinch.
 - **Common anachronisms:** a flashbulb in a polished reflector, a 35 mm camera at the eye, a long telephoto lens.
 
-**Leica-type camera (EQ-COM-0054)**
+**Compact 35 mm roll-film camera (EQ-COM-0054)**
 - A small chrome-and-black body the size of a deck of cards with a short collapsible lens.
 - Use rarely and only for an enthusiast or traveller.
 

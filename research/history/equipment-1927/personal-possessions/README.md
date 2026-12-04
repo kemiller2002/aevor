@@ -33,14 +33,16 @@ These six are recorded as `unverified` or `weakly-inferred` placeholders.
 
 ## 2. Wages as the measuring stick
 
-Three wage figures are used throughout this chapter.
+Three wage figures are used throughout this chapter. The labor-time method and reference rates are those of [historical-economics.md](../historical-economics.md) section 4.1; the NICB unskilled rate (49 cents an hour) is one of its reference rates.
 
 | Measure | 1927 figure | Source |
 |---|---|---|
-| Unskilled male factory worker, U.S. (NICB, third quarter) | $24.13 a week; about 49 cents an hour for 49.2 hours | SRC-PER-008 |
+| Unskilled male factory worker, U.S. (NICB, third quarter; average earnings) | $24.13 a week; about 49 cents an hour for 49.2 hours | SRC-PER-008 |
 | All male wage earners, U.S. (NICB) | $29.59 a week | SRC-PER-008 |
-| Illinois manufacturing, men / women | $31.27 / $17.92 a week (women 57.3 percent) | SRC-PER-007 |
+| Illinois manufacturing, men / women (average earnings, 1927 annual average) | $31.27 / $17.92 a week (women 57.3 percent) | SRC-PER-007 |
 | Illinois department-store employees, men / women | $35.76 / $16.07 a week | SRC-PER-007 |
+
+The Illinois men's $31.27 is the 1927 annual average; historical-economics.md uses $31.12, the August–October 1927 average from Women's Bureau Bulletin 75. Both are genuine and measure different periods.
 
 Earlier repository work (SRC-PER-015, pass 06) records how thin Chicago unskilled households' margins were. The Houghteling study found most annual earnings below $1,500, and 76 percent of households drew on supplementary resources.
 
@@ -49,7 +51,7 @@ At 49 cents an hour, catalogue prices translate into work time like this:
 - **About two hours:** a 98-cent calfskin bill fold (EQ-PER-0004) or a 69-cent briar pipe (EQ-PER-0020).
 - **Most of a day:** a $3.75 safety-razor outfit (EQ-PER-0028), about 7.6 hours.
 - **Nearly two days:** a $6.98 strap watch (EQ-PER-0018).
-- **Close to a week and a half:** a 23-jewel railroad watch at $52.75 (EQ-PER-0017).
+- **Over two weeks:** a 23-jewel railroad watch at $52.75 (EQ-OCC-0030), about 108 hours, or 2.2 weeks of 49.2 hours (*derived*).
 
 For a woman on the Illinois manufacturing average, the cheapest bracelet watch ($7.35, EQ-PER-0019) cost about two-fifths of a week's pay. Possessions were bought rarely, as gifts or on installments. They were repaired and engraved, and they were inherited (section 11).
 
@@ -121,19 +123,19 @@ The pocket watch still dominated the 1927 catalogue (EQ-PER-0016). Ward filled m
 - **Middle:** 15- and 17-jewel Elgin and Waltham movements in gold-filled cases at roughly $9–$26.
 - **Top:** solid 14-karat cases at $27.95–$39.97.
 
-Thin 12-size watches were the fashionable choice. The 16-size was sold "for men who demand exact time". Railroad grades were 21 and 23 jewels, guaranteed "to pass all railroad inspections" at $30.50–$52.75 (EQ-PER-0017).
+Thin 12-size watches were the fashionable choice. The 16-size was sold "for men who demand exact time". Railroad grades were 21 and 23 jewels, guaranteed "to pass all railroad inspections" at $36.75–$52.75; 19-jewel five-position grades, "approved on some roads", started at $30.50. The railroad watch is recorded by occupational-equipment (EQ-OCC-0030), into which EQ-PER-0017 was merged.
 
 Ward also repaired watches by mail, which took about two weeks. A watch was expected to be serviced for decades.
 
 ### Wristwatches were still being sold to men
 
-Men's wristwatches had to be argued for (EQ-PER-0018). The headline read: "You'll be surprised at the practical convenience of a strap watch". About twenty models ran from $6.98 to $26.56, many with luminous dials. The luminous compound is very likely radium-based, but that is background knowledge, not read here; it is referred to medical-and-scientific.
+Men's wristwatches had to be argued for (EQ-PER-0018, which absorbed clothing's EQ-CLO-0038). The headline read: "You'll be surprised at the practical convenience of a strap watch". About twenty models ran from $6.98 to $26.56, many with luminous dials. The luminous compound is very likely radium-based, but that is background knowledge, not read here; it is referred to medical-and-scientific.
 
 Showing every 1927 man with a wristwatch is a misconception (register M-03). A wristwatch on a young man reads as modern, and on an older man as unusual.
 
 ### Women's bracelet watches were jewellery
 
-Women's bracelet watches (EQ-PER-0019) were small octagonal or rectangular white-gold-filled cases on black silk ribbon or expansion bracelets, from $7.35 to $48.75. One 15-jewel model with a second hand was "especially suitable for Nurses". The catalogue expected nurses to buy their own timekeeping.
+Women's bracelet watches (EQ-PER-0019, which absorbed clothing's EQ-CLO-0039) were small octagonal or rectangular white-gold-filled cases on black silk ribbon or expansion bracelets, from $7.35 to $48.75. One 15-jewel model with a second hand was "especially suitable for Nurses". The catalogue expected nurses to buy their own timekeeping.
 
 ## 7. Smoking
 
@@ -204,7 +206,7 @@ An initialled linen handkerchief is a traceable object.
 
 ### Spectacles
 
-**Corrective spectacles did not appear in the mail-order catalogues searched** (EQ-PER-0038). Ward's optical page sold binoculars, telescopes and hand magnifiers (EQ-PER-0039, 39 cents to $3.00), while Sears sold eyeglass chains and reels. The likely explanation is that spectacles came from optometrists, opticians, jewellers and department-store optical counters. Illinois licensing may be part of the reason, but that is unconfirmed (register U-04).
+**Corrective spectacles did not appear in the mail-order catalogues searched** (EQ-PER-0038, which absorbed clothing's EQ-CLO-0041). How common spectacles were is not classified: absence from catalogues is not evidence of ownership, so the record stays `unverified` until an optician or optometry source is read. Ward's optical page sold binoculars, telescopes and hand magnifiers (EQ-PER-0039, 39 cents to $3.00), while Sears sold eyeglass chains and reels. The likely explanation is that spectacles came from optometrists, opticians, jewellers and department-store optical counters. Illinois licensing may be part of the reason, but that is unconfirmed (register U-04).
 
 Three recurring characters wear spectacles in canon:
 
@@ -236,7 +238,7 @@ Walking sticks (EQ-PER-0041) were not found in the pages read. RC-06 Professor H
 - **Barrel colours** included jade green, orange-red and mottled finishes beside black hard rubber.
 - **Women's pens** had a ring for a 42-inch silk neck ribbon. One was "for the professional woman".
 
-Bottled ink cost 22 cents for 4 ounces. Eversharp and similar automatic pencils cost 45 cents to $1.39 (EQ-PER-0043). Ballpoints did not reach U.S. retail until October 1945 (EQ-PER-0049).
+Bottled ink cost 22 cents for 4 ounces. Eversharp and similar automatic pencils cost 45 cents to $1.39 (EQ-PER-0043). Ballpoints did not reach U.S. retail until October 1945 (EQ-PER-0049, which absorbed communications' EQ-COM-0044).
 
 **Character note (context only).** RC-05 Dr. Lillian Chen collects fountain pens and lends none. A 1927 collection could plausibly span hard rubber, the new cellulose-plastic colours and premium gold-trimmed pens. The canon is unchanged.
 
@@ -291,7 +293,7 @@ These readings come directly from the catalogue copy and its target buyers.
 
 ### Where things were bought
 
-**Mail order** (Ward and Sears) is the best-documented channel. Both firms also ran Chicago retail stores. Their February 1927 sales were reported in the *Chronicle*, with Kresge's sales up 10.83 percent (SRC-PER-014).
+**Mail order** (Ward and Sears) is the best-documented channel. Sears probably sold over the counter at its Homan Avenue plant from 1925 (retrospective, SRC-ECO-018); no Ward Chicago store is documented for 1927 (see [acquisition/README.md](../acquisition/README.md) section 4). Their February 1927 sales were reported in the *Chronicle*, with Kresge's sales up 10.83 percent (SRC-PER-014).
 
 **Dime stores** were large chains. Woolworth, Kresge, Kress, McCrory, Grant, Newberry and others sold at fixed low price points (SRC-PER-012, 013, 016, 014):
 

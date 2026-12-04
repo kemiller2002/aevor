@@ -68,3 +68,4 @@ Candidates for the coordinator to merge into the shared registers. Workstream `e
 13. **Knife and razor cases.** Are there any Chicago police or court statistics that separate them from firearms cases?
 14. **The razor caricature.** A scholarly or museum source on the history of the caricature is needed, to support content guidance.
 15. **Surplus prices.** What did Bannerman and Chicago surplus stores charge for bayonets and trench knives in 1926-28? The Bannerman 1927 pages with blades were not seen.
+16. **The 1914 weapons-sale ordinance in 1927.** Did the 1914 ordinance's purchase permit and dealer licence for bowie knives and dirks survive into the Municipal Code of 1922 and stand in 1927? Was it enforced against knife sellers, and did anyone treat a sheath hunting knife as a "bowie knife"? Shared with the firearms workstream (EQT-041, R2-03).

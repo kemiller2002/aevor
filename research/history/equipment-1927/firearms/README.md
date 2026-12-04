@@ -49,15 +49,16 @@ Catalog and survey texts were read as archive.org OCR. Page images were generall
    - "Mail-order pistols" in 1926-27 came from smaller advertisers and out-of-state dealers. This is what Alderman Toman complained of in November 1926 (SRC-ARM-014) and what the federal act of February 8, 1927 closed from about May 9, 1927 (SRC-ARM-001).
 3. **Carrying was illegal and common.**
    - Chicago's municipal court heard 1,358 prosecutions for carrying concealed firearms in 1926 and 1,710 in 1927, and the Crime Survey calls the practice "prevalent" (SRC-ARM-008).
-4. **The documented gang arsenal was pistol, sawed-off shotgun and machine gun, in that order of ubiquity.**
-   - The Crime Survey: "The weapons which have made Chicago infamous are the machine gun, the pistol, and the sawed-off shotgun."
+4. **The Crime Survey names three gang weapons: the machine gun, the pistol and the sawed-off shotgun.**
+   - The Crime Survey: "The weapons which have made Chicago infamous are the machine gun, the pistol, and the sawed-off shotgun." The survey gives no ranking by frequency.
+   - *Inference (not the survey's):* the pistol was probably the commonest, because pistols dominate the carrying prosecutions (finding 3) and machine guns arrived only in 1926.
    - Machine guns (Thompsons) entered Chicago gang warfare only a few months before April 1926.
    - Cook County recorded 74 gang killings in 1926 and 56 in 1927 (SRC-ARM-008). The Thompson was real, notorious, and rare (EQ-ARM-0028).
 5. **Police and detectives were associated with .38 revolvers and .32 automatics, not .45s.**
    - Sears's police pages list the Colt Police Positive Special. They call the Colt .32 automatic "popular with detectives and other officers of the law" (SRC-ARM-002).
    - A 1925 Chicago arrest involved exactly a Colt .32 automatic and a Colt .38 revolver (SRC-ARM-010).
 6. **Long guns were ordinary consumer goods.**
-   - Single-shot .22s, single and double shotguns, and pump shotguns at $30-40 filled the Chicago mail-order catalogs, with ammunition by the box and case shipped by express (EQ-ARM-0015, -0022 to -0024, -0035).
+   - Single-shot .22s, single and double shotguns, and pump shotguns at $30-40 filled the national mail-order catalogs (Ward's scanned editions are Baltimore house editions), with ammunition by the box and case shipped by express (EQ-ARM-0015, -0022 to -0024, -0035).
    - In the country these were tools. In the city, firing one was illegal outside licensed galleries and clubs (1905 code; SRC-ARM-013).
 7. **Rural Illinois armed its banks.** After 73 bank attacks in 1924, tellers carried revolvers and automatics, and from April 1925 more than 3,200 bankers' special deputies were equipped with sawed-off shotguns and rifles (SRC-ARM-008; EQ-ARM-0026, -0027).
 
@@ -128,8 +129,9 @@ Catalog and survey texts were read as archive.org OCR. Page images were generall
 ### 3.6 Automatic weapons
 
 - **Thompson submachine gun, Model of 1921** (EQ-ARM-0028).
-  - Sold commercially from 1921, at $200 and later $175 for the Model 21 and $200 for the 21C (SRC-ARM-020, secondary).
-  - Box magazine standard; 50-round drum an extra.
+  - Sold commercially from 1921 at $200 with one 20-round box magazine (SRC-ARM-020, secondary; PR-ARM-0022). That is the last list price the source dates before 1927.
+  - The same source gives $175 for the Model 21 and $200 for the 21C with compensator only for the period after Federal Laboratories took over distribution, "a couple of years" after the 1926 compensator. Treat $175 as possibly later than 1927 (PR-ARM-0027).
+  - Box magazine standard; 50-round drum an extra (the "five bucks" drum price is also of the later, undated period).
   - A Chicago hardware dealer testified that he had sold Thompsons, obtained through a Valparaiso, Indiana firm, to a Capone associate (SRC-ARM-008).
 - **Category record** (EQ-ARM-0029). Machine guns appear in Chicago gang warfare from about early 1926. No other automatic weapon is documented in Chicago crime in 1927 sources read.
 - **Later versions.** The Model 1928 and the wartime M1/M1A1 are comparative records only (EQ-ARM-0042).
@@ -183,24 +185,29 @@ Ownership counts are not available. No source read gives the number of firearms 
 
 ## 5. Prices against wages
 
-The yardstick comes from repository research pass 05 (SRC-ARM-027): Chicago hay and grain teamsters' contract scales of $37.50-46 a week (1926-27). A dollar was about 2.2-2.7% of a week's scale. Contract scales are not actual earnings. Many workers earned less, and prices below are mostly New York list or national mail-order figures, not Chicago shop prices.
+Reference wages are the program's, from [`historical-economics.md`](../historical-economics.md) §2.6 and §4.1 (SRC-ARM-028):
 
-| Item | Price (source, year) | Share of a $37.50-46 week |
-|---|---|---|
-| Cheapest H. & R. revolver | $5.50-6.50 list (Stoeger, 1925) | about 12-17% |
-| Iver Johnson hammerless | $13.35-16.10 list (1925) | about a third |
-| Chicago purchase permit | $1 (1914 ordinance) | about 2-3% |
-| Box of 25 trap-load shells | $0.97 (Ward, 1927) | about 2-2.6% |
-| Case for a .22 rifle | $1.98 (Ward, 1927) | about 4-5% |
-| Leather holster | $1.15-4.25 list (1925) | about 3-11% |
-| Winchester .22 pump rifle | $20.65 (Ward, 1927) | about half a week |
-| Pump shotgun | $29.95-45.60 (Sears, 1928) | about 0.65-1.2 weeks |
-| Luger pistol | $35-48 (Stoeger, 1925) | about 0.8-1.3 weeks |
-| Mauser sporting rifle | $55-125 (1925) | about 1.2-3.3 weeks |
-| Thompson submachine gun | $175-200 (secondary) | about 3.8-5.3 weeks |
-| Imported best-grade double | up to $1,000 (1925) | over 20 weeks |
+- **Illinois male factory wage earner**, average actual weekly earnings, August-October 1927: **$31.12** (Illinois Department of Labor via Women's Bureau Bulletin 75, SRC-ECO-013, Table 8). Average earnings, not a union scale.
+- **Unskilled male factory worker** (NICB, 25 industries, national), third quarter 1927: **$24.13** a week (SRC-ECO-013).
 
-A cheap revolver cost about a day's pay at union scale. A Thompson cost more than a month's. Ammunition by the box was cheap. These are all PR-ARM records; see notes for OCR and attribution caveats.
+All shares are *derived* and illustrative. Prices below are mostly New York list or national mail-order figures, not Chicago shop prices, and the years differ. Earlier drafts used the Chicago hay-and-grain teamsters' scale ($37.50-46), which is one Local 732 agreement and understates the burden on an ordinary wage earner (review EQT-041, R2-02). Chicago teamster and chauffeur scales in May 1927 ranged from $20 to $54 a week (BLS Bulletin 457, SRC-ECO-001; historical-economics §2.2).
+
+| Item | Price (source, year) | Share of an Illinois male factory week ($31.12) | Share of an NICB unskilled week ($24.13) |
+|---|---|---|---|
+| Cheapest H. & R. revolver | $5.50-6.50 list (Stoeger, 1925) | about 18-21% | about 23-27% |
+| Iver Johnson hammerless | $13.35-16.10 list (1925) | about 43-52% | about 55-67% |
+| Chicago purchase permit | $1 (1914 ordinance) | about 3% | about 4% |
+| Box of 25 trap-load shells | $0.97 (Ward, 1927) | about 3% | about 4% |
+| Case for a .22 rifle | $1.98 (Ward, 1927) | about 6.4% | about 8.2% |
+| Leather holster | $1.15-4.25 list (1925) | about 4-14% | about 5-18% |
+| Winchester .22 pump rifle | $20.65 (Ward, 1927) | about two-thirds of a week | about 0.86 weeks |
+| Pump shotgun | $29.95-45.60 (Sears, 1928) | about 0.96-1.47 weeks | about 1.24-1.89 weeks |
+| Luger pistol | $35-48 (Stoeger, 1925) | about 1.12-1.54 weeks | about 1.45-1.99 weeks |
+| Mauser sporting rifle | $55-125 (1925) | about 1.8-4.0 weeks | about 2.3-5.2 weeks |
+| Thompson submachine gun | $200 (1921 list, secondary; $175 possibly later) | about 6.4 weeks | about 8.3 weeks |
+| Imported best-grade double | up to $1,000 (1925) | about 32 weeks | about 41 weeks |
+
+A cheap revolver cost about a day's average factory pay. A Thompson cost about six weeks of it. Ammunition by the box was cheap. These are all PR-ARM records; see notes for OCR and attribution caveats.
 
 ## 6. Law and regulation (summary)
 
@@ -209,7 +216,7 @@ The detail is in [`law-and-regulation.md`](law-and-regulation.md).
 - **Federal.**
   - 1927: concealable firearms nonmailable from about May 9, 1927, except to officials and between the trade (SRC-ARM-001).
   - No federal licensing, registration or tax existed in 1927. The 1934 National Firearms Act is comparative (SRC-ARM-018).
-- **Illinois.** The 1925 act (in force July 3, 1925), as summarised by the state Supreme Court:
+- **Illinois.** The 1925 act (in force July 3, 1925, as recited in the information quoted in *People v. Niemoth*, SRC-ARM-010; see law §2.1), as summarised by the state Supreme Court:
   - register of retail sales;
   - no sales to aliens or under-18s;
   - no concealed carrying except officers and certain employments;
@@ -244,7 +251,7 @@ The detail is in [`law-and-regulation.md`](law-and-regulation.md).
 
 | Popular image | Evidence |
 |---|---|
-| Tommy guns with drum magazines everywhere | Thompsons were expensive ($175-200), arrived in Chicago gang warfare only in 1926, and are one of three named weapon types. The box magazine was standard; the drum was an extra (SRC-ARM-008, -020). |
+| Tommy guns with drum magazines everywhere | Thompsons were expensive ($200 list from 1921; $175 only later), arrived in Chicago gang warfare only in 1926, and are one of three named weapon types. The box magazine was standard; the drum was an extra (SRC-ARM-008, -020). |
 | Every detective with a .45 | Catalog evidence ties detectives to the .32 automatic and police to the .38 revolver (SRC-ARM-002, -010). |
 | No gun laws in the 1920s | Illinois banned concealed carrying and sales to aliens and minors; Chicago had a permit ordinance from 1914; federal mailing restrictions from 1927 (SRC-ARM-001, -009, -011). |
 | Anyone could order a pistol from Sears | Sears sold only to officials with a permit or recommendation (1923); Ward listed none 1925-27 (SRC-ARM-002 to -005). |

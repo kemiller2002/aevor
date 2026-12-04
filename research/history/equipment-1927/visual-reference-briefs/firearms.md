@@ -21,8 +21,8 @@ These briefs are for depiction only. They describe appearance at museum-label le
 
 ### Common visual anachronisms to avoid
 
-- Thompsons with plain barrels, side charging handles or stick magazines (later models). Drum magazines on every Thompson.
-- Thompsons in ordinary citizens' hands or in every gangster scene.
+- Drum-fed submachine guns of later patterns (plain barrels, side charging handles) in 1927 scenes. A drum magazine on every submachine gun.
+- Submachine guns in ordinary citizens' hands or in every gangster scene.
 - Large .45 automatics as every detective's gun.
 - Matte-black or polymer handguns. Modern speed-loaders, shoulder rigs of nylon, magazine pouches on belts.
 - Plastic shotgun shells. Telescopes on ordinary hunting rifles.
@@ -69,6 +69,8 @@ These briefs are for depiction only. They describe appearance at museum-label le
 - **Social signal.** Detective, businessman, bank teller.
 
 ### Service .45 automatic (EQ-ARM-0011)
+
+> **Pending owner decision OD-EQ-11.** This entry and the next two (EQ-ARM-0011 to -0013) follow single, identifiable real models. Until the owner decides on invented gunmaker names and generic designs (OD-EQ-11, research-status.md), make distinctive silhouettes generic: keep the period type (size, finish, how it is carried) and do not copy one maker's signature profile, grip, toggle, finning or furniture.
 
 - **Silhouette.** Large, squared and heavy, with a long slide, chequered walnut grips and a lanyard ring at the butt.
 - **Carry.** Holstered in a brown leather flap holster on a web or leather belt.
@@ -138,7 +140,7 @@ These briefs are for depiction only. They describe appearance at museum-label le
 ### Shortened shotgun (EQ-ARM-0026)
 
 - **Silhouette.** An ordinary single or double gun with a crudely cut barrel, the cut end bright and uneven against old blue, often with the stock sawn to a pistol-shaped grip.
-- **Where it appears.** Hidden under an overcoat, on a car floor, wrapped in newspaper. A rural bank guard's version is cut neatly and kept by the vault.
+- **Where it appears.** Carried under an overcoat, on a car floor, wrapped in newspaper. A rural bank guard's version is cut neatly and kept by the vault.
 - **Social signal.** Ambush or guard duty.
 
 ### Station and vault long guns (EQ-ARM-0027)
@@ -147,7 +149,9 @@ These briefs are for depiction only. They describe appearance at museum-label le
 
 ## Automatic weapons
 
-### Thompson Model of 1921 (EQ-ARM-0028)
+### Compact submachine gun of the early 1920s (EQ-ARM-0028)
+
+> **Pending owner decision OD-EQ-11.** This entry follows a single, identifiable real model. Until the owner decides on invented gunmaker names and generic designs (OD-EQ-11, research-status.md), make distinctive silhouettes generic: keep the period type (size, finish, how it is carried) and do not copy one maker's signature profile, grip, toggle, finning or furniture.
 
 - **Silhouette.** Compact. A finned (ribbed) barrel, a vertical wooden front grip, a pistol grip and a detachable walnut butt-stock.
 - **Magazine.** A straight box magazine below the receiver; a round drum occasionally.
@@ -156,7 +160,7 @@ These briefs are for depiction only. They describe appearance at museum-label le
 
 ### Not 1927 (EQ-ARM-0042)
 
-- Do not use plain-barrelled, side-cocking, stick-magazine Thompsons, or any Second World War submachine gun.
+- Do not use the later plain-barrelled, side-cocking submachine gun pattern, or any Second World War submachine gun.
 
 ## Accessories and ammunition
 

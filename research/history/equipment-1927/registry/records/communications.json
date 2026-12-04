@@ -6,23 +6,24 @@
   "sources": [
     {
       "id": "SRC-COM-001",
-      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
-      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary)",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary), Baltimore house edition",
       "publicationDate": "1927",
       "sourceType": "primary-catalog",
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "summary": "National mail-order catalogue of a Chicago-headquartered firm. Pages viewed as scan images: radio sets and equipment (leaf n421), radio power units and batteries (leaf n425), cameras and film (leaf n474, p. 471), phonographs and records (leaf n261, p. 260), office supplies, rebuilt typewriter, hectograph and carbon paper (leaf n337, p. 336), portable typewriters and filing cabinets (leaf n338, p. 337), farm-line and private-line telephones (leaf n533, p. 520), fountain pens (leaf n326, p. 325).",
+      "summary": "National mail-order catalogue of a Chicago-headquartered firm; this scan is the Baltimore house edition. Pages viewed as scan images: radio sets and equipment (leaf n421), radio power units and batteries (leaf n425), cameras and film (leaf n474, p. 471), phonographs and records (leaf n261, p. 260), office supplies, rebuilt typewriter, hectograph and carbon paper (leaf n337, p. 336), portable typewriters and filing cabinets (leaf n338, p. 337), farm-line and private-line telephones (leaf n533, p. 520), fountain pens (leaf n326, p. 325).",
       "reliability": "High for what a large mail-order house offered and charged in spring 1927. Prices were read from page images rather than OCR text, but small digits on a scanned page can still be misread.",
       "limitations": "National mail-order prices, not Chicago store prices; Ward's Chicago address does not make its catalogue a local retail record. Catalogue copy is advertising. The printed page number on the radio leaf was not legible beyond '18'. Leaves were located with the archive.org OCR search, which is unreliable, then checked on the image.",
       "locator": "leaves n261, n326, n337, n338, n421, n425, n474, n533 (archive.org scan numbering)",
-      "geography": "United States (national mail order); shipped from Chicago and regional houses"
+      "geography": "National mail order (Baltimore house edition)",
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition (cover line 'Catalogue 106 BALTIMORE'; freight and parcel-post rates 'from Baltimore'; goods 'Shipped from our Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-012, SRC-EXP-001, SRC-TRN-028, SRC-CER-021, SRC-MED-007, SRC-DOM-001, SRC-ARM-004), describe it as mail order from Chicago; this copy follows the corrected edition. The 1927 Chicago-house edition was not read, so whether its list prices were identical is unverified (likely, not shown). Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-COM-002",
-      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
-      "title": "Montgomery Ward & Co. Catalogue No. 105, Fall and Winter 1926-27",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Montgomery Ward & Co. Catalogue No. 105, Fall and Winter 1926-27, Baltimore house edition",
       "publicationDate": "1926",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
@@ -31,7 +32,9 @@
       "summary": "Earlier Ward catalogue consulted only through archive.org OCR full-text search hits: radio head phones (p. 533) and a toy motion-picture projector (p. 382).",
       "reliability": "Moderate: genuine catalogue, but only OCR snippets were seen.",
       "limitations": "No page image checked. No prices from this source are recorded. Cite only for the existence of the listed goods.",
-      "publicationDateNote": "Fall and Winter 1926-27 season."
+      "publicationDateNote": "Fall and Winter 1926-27 season.",
+      "geography": "National mail order (Baltimore house edition)",
+      "conflicts": "Edition: the archive.org scan is the Baltimore house edition ('Baltimore 1926-27' on the cover leaves; 'U.S. Parcel Post Rates from Baltimore'; 'Ward's Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-011, SRC-EXP-002, SRC-DOM-002, SRC-ARM-003), describe it as mail order from Chicago; this copy follows the corrected edition. The Chicago-house edition was not read, so whether its list prices were identical is unverified. Access levels differ between copies because each workstream records what its own researcher examined."
     },
     {
       "id": "SRC-COM-003",
@@ -87,7 +90,8 @@
       "summary": "Tables read on page images: no. 379 p. 360 telephones by state 1927 (Illinois 1,685,690, 231 per 1,000 population); nos. 380-381 p. 361 Bell System 1927; no. 388 p. 365 land telegraph and ocean cable 1927; no. 389 Western Union offices and receipts; no. 595 p. 640 farms with radio, 1925 (Illinois 12.2 per cent).",
       "reliability": "High for aggregate statistics.",
       "limitations": "State and national aggregates only; nothing on Chicago households. Telephones per 1,000 people is not the share of households with a telephone.",
-      "geography": "United States, by state"
+      "geography": "United States, by state",
+      "locator": "Page images: Table 379 p. 360 (telephones by state, 1927); Tables 380-381 p. 361 (Bell System, 1927); Tables 388-389 p. 365 (land telegraph, ocean cable, Western Union); Table 595 p. 640 (farms with radio, 1925)."
     },
     {
       "id": "SRC-COM-007",
@@ -102,7 +106,8 @@
       "reliability": "High.",
       "limitations": "Scanned PDF without a text layer; pp. 23-26 were rendered and viewed. National, not Chicago, figures.",
       "publicationDateNote": "Census year 1927; publication year approximate.",
-      "geography": "United States"
+      "geography": "United States",
+      "locator": "pp. 23-26 (definitions, call counting, national 1927 tables)."
     },
     {
       "id": "SRC-COM-008",
@@ -144,7 +149,8 @@
       "summary": "24-page sales booklet for 16 mm home movies: Cine-Kodak Model A and Model B cameras with prices, weights and running time; Kodascope A and C projectors with lamps, current requirements and prices; reversal film with processing included in the film price; Kodascope Libraries, including Kodascope Library of Chicago, Inc., 38 South Dearborn Street.",
       "reliability": "High for manufacturer prices and specifications at publication.",
       "limitations": "Price page (p. 22) checked on the scan image; other content from OCR. Film prices were illegible in the OCR. Dated 1926, so 1927 prices may differ. Manufacturer advertising.",
-      "geography": "United States"
+      "geography": "United States",
+      "locator": "p. 22 (prices; page image); other pages of the 24-page booklet read through OCR."
     },
     {
       "id": "SRC-COM-011",
@@ -172,7 +178,8 @@
       "summary": "Monthly for amateur and professional photographers. Read passages: Leica advertisements by E. Leitz, Inc., New York, and descriptions (cinema film, 36 exposures of 24 x 36 mm, focal-plane shutter to 1/500, f3.5) (March, April); cinema-film still cameras including the Leica and an American Ansco Memo (December); flashpowder and magnesium ribbon largely displaced for portraits by electric studio and home-portrait lamps 'where there is electric current' (April); portable flash guns with spring and flint-wheel ignition for night snapshots (May); a battery-fired underwater flash-powder device (August).",
       "reliability": "Good for what photographers were offered and told in 1927.",
       "limitations": "Read through archive.org OCR of the March to December 1927 issues (sim_photo-era-magazine-the-american-journal-of-photography_1927-03_58_3 to _1927-12_59_6; URL given for March), not page images; digits and names may be misread. Advertising and editorial opinion, including safety claims, are period claims only.",
-      "geography": "United States"
+      "geography": "United States",
+      "locator": "Issues by month (page numbers not recorded): March and April 1927 (Leica advertisements and descriptions), April (flash powder and magnesium ribbon displaced by electric lamps), May (portable flash guns), August (battery-fired underwater flash device), December (cinema-film still cameras). Review EQT-040 found no occurrence of 'flash' in the March issue."
     },
     {
       "id": "SRC-COM-013",
@@ -200,7 +207,8 @@
       "summary": "Doctoral study of Western Union messengers: about 15,000 messengers nationally; khaki uniforms; continuation-school attendance in New York; very high turnover; classes of messengers in the New York Metropolitan Division in November 1928, including girls on day work and motor messengers.",
       "reliability": "Good for the messenger workforce as Western Union's own personnel department saw it.",
       "limitations": "New York data; Chicago practice inferred. The detailed table is dated 1928.",
-      "geography": "New York; national totals"
+      "geography": "New York; national totals",
+      "locator": "Table I and chapter 1."
     },
     {
       "id": "SRC-COM-015",
@@ -401,8 +409,8 @@
     },
     {
       "id": "SRC-COM-029",
-      "authorOrInstitution": "Encyclopedia.com (St. James Encyclopedia of Popular Culture)",
-      "title": "Ballpoint Pens",
+      "authorOrInstitution": "Edward Moran",
+      "title": "Ballpoint Pens, in Bowling, Beatniks, and Bell-Bottoms: Pop Culture of 20th-Century America (via Encyclopedia.com)",
       "publicationDate": null,
       "sourceType": "secondary-reference",
       "accessLevel": "excerpt-read",
@@ -411,7 +419,10 @@
       "summary": "John Loud's 1888 patent; Biro's 1938 Hungarian patent; first US retail sale at Gimbels, New York, October 1945, at $12.50.",
       "reliability": "Moderate to good.",
       "limitations": "Reference summary; the first-day sales figure is disputed elsewhere.",
-      "publicationDateNote": "Undated reprint."
+      "publicationDateNote": "Undated web reprint of the book entry.",
+      "locator": "Single web entry (no page numbers); paragraphs on the 1888 Loud patent, the 1938 Biro patent and the October 1945 Gimbels sale.",
+      "geography": "United States",
+      "conflicts": "Earlier versions of this source credited the entry to the St. James Encyclopedia of Popular Culture; the page's own citation block (checked 2026-12-04 during the EQT-040 fixes) names Bowling, Beatniks, and Bell-Bottoms, entry signed Edward Moran, as in SRC-PER-011. Harmonized with SRC-PER-011."
     },
     {
       "id": "SRC-COM-030",
@@ -575,14 +586,14 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago had about 690,000 telephones at the end of 1923 and 940,000 at the end of 1931 (SRC-COM-008); Illinois had 231 per 1,000 people in 1927 (SRC-COM-006); the Census definition of central offices and telephones is in SRC-COM-007."
+        "basis": "The telephone company's own figures, as quoted by the Supreme Court in Lindheimer: about 690,000 Chicago telephones at the end of 1923, a peak of 987,000 in 1929 and 940,000 at the end of 1931 (SRC-COM-008); Illinois had 231 per 1,000 people in 1927 (SRC-COM-006; row label lost in OCR, figure beside the state row with 1,685,690 telephones); the Census definition of central offices and telephones is in SRC-COM-007."
       },
       "confidence": "independently-corroborated",
       "citations": [
         {
           "sourceId": "SRC-COM-008",
           "locator": null,
-          "supports": "Chicago telephone counts and the 1923 rate order litigation."
+          "supports": "Chicago telephone counts (the company's statement quoted by the Court: 690,000 end 1923, 987,000 peak 1929, 940,000 end 1931) and the 1923 rate order litigation."
         },
         {
           "sourceId": "SRC-COM-006",
@@ -1081,10 +1092,10 @@
       "recordKind": "type",
       "registryClass": "historical",
       "temporalClass": "supporting",
-      "canonicalName": "Police and fire alarm telegraph street boxes",
+      "canonicalName": "Street-box telegraph as a communications network (police and fire alarm)",
       "category": "communications",
       "subcategory": "telegraph",
-      "description": "Street-corner boxes on dedicated municipal circuits, used to summon police or fire apparatus. They were outside the public telephone count. Ordinary Chicagoans otherwise called the operator for emergencies.",
+      "description": "The municipal street-box telegraph as a communications network: street-corner boxes on dedicated city circuits used to summon police or fire apparatus, outside the public telephone count. Ordinary Chicagoans otherwise called the operator for emergencies. The boxes themselves are recorded by occupational-equipment: the police patrol and signal box (EQ-OCC-0002) and the street fire alarm box (EQ-OCC-0040).",
       "introduction": {
         "date": null,
         "note": null
@@ -1445,7 +1456,7 @@
       "recordKind": "item",
       "registryClass": "historical",
       "temporalClass": "primary",
-      "canonicalName": "Radio dry 'B' and 'C' batteries and dry cells",
+      "canonicalName": "Radio 'B' and 'C' batteries and large dry cells",
       "category": "communications",
       "subcategory": "radio",
       "description": "Dry batteries of 22 1/2 to 45 volts for the plate circuits, small 4 1/2-volt 'C' batteries, and single dry cells (also used for doorbells and farm telephones). They were consumables that ran down with use.",
@@ -1882,10 +1893,10 @@
       "recordKind": "type",
       "registryClass": "historical",
       "temporalClass": "comparative",
-      "canonicalName": "Police radio (one-way 1929, two-way 1939) and portable two-way radio",
+      "canonicalName": "Police radio as a communications system (one-way 1929, two-way 1939) and portable two-way radio",
       "category": "communications",
       "subcategory": "radio",
-      "description": "Radio dispatch of Chicago police cars began with a 1929 experiment through WGN; there were 96 radio cars by the end of 1930, but only one-way. Two-way car radios came in 1939. Hand-carried two-way sets are later still. The occupational-equipment workstream records the radio patrol car (EQ-OCC-0045).",
+      "description": "Police radio as a communications network, and hand-carried two-way radio. In Chicago, radio dispatch of police cars began with a 1929 experiment through WGN; there were 96 radio cars by the end of 1930, but only one-way. Two-way car radio came in 1939, and hand-carried two-way sets are later still. These dates come from a secondary Chicago Public Library account; the police annual reports were not read. The radio patrol car itself is recorded by occupational-equipment (EQ-OCC-0045).",
       "introduction": {
         "date": "1929",
         "note": "First Chicago police radio experiment (SRC-COM-009)."
@@ -1894,7 +1905,7 @@
         "classification": "anachronistic",
         "existedIn1927": "no",
         "chicagoAvailability": "not-available",
-        "basis": "Chicago Public Library account (SRC-COM-009)."
+        "basis": "Chicago Public Library account (SRC-COM-009), a secondary source; police annual reports not read."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -2332,32 +2343,33 @@
       "canonicalName": "Ballpoint pen (office-writing anachronism check; see EQ-PER-0049)",
       "category": "communications",
       "subcategory": "writing-and-office",
-      "description": "A pen writing with a rolling ball. Patented by Biro in 1938; first sold in the United States in October 1945 at $12.50. In 1927 people wrote with fountain pens, dip pens and pencils.",
+      "description": "Merged into EQ-PER-0049. A pen writing with a rolling ball. Patented by Biro in 1938; first sold in the United States in October 1945 at $12.50. In 1927 people wrote with fountain pens, dip pens and pencils.",
       "introduction": {
-        "date": "1938",
-        "note": "Biro patent; US retail sale from October 1945 (SRC-COM-029)."
+        "date": "1945-10",
+        "note": "First U.S. retail sale, Gimbels, New York, October 1945 (SRC-COM-029); practical design patented by Biro in 1938."
       },
       "availability": {
         "classification": "anachronistic",
         "existedIn1927": "no",
         "chicagoAvailability": "not-available",
-        "basis": "Encyclopedia.com reference summary (SRC-COM-029)."
+        "basis": "Reference summary (SRC-COM-029, the same entry as SRC-PER-011)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-COM-029",
-          "locator": null,
+          "locator": "Single web entry",
           "supports": "1888 Loud patent (not a practical writing pen), 1938 Biro patent, 1945 US sale."
         }
       ],
       "unresolvedQuestions": [
-        "None for 1927."
+        "Merged into EQ-PER-0049 after review EQT-040 (section 4; R1-11): stationery is personal-possessions under the taxonomy. This record previously gave introduction 1938 and confidence directly-documented on a reference summary; reconciled to 1945-10 and strongly-inferred."
       ],
       "reviewStatus": "unreviewed",
       "anachronismWarnings": [
         "No ballpoint pens in 1927. Fountain pens (personal-possessions workstream), dip pens and pencils."
-      ]
+      ],
+      "mergedInto": "EQ-PER-0049"
     },
     {
       "id": "EQ-COM-0045",
@@ -2452,10 +2464,10 @@
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Ward 1927 (SRC-COM-001)."
+        "basis": "Ward 1927 (SRC-COM-001). Classification aligned with EQ-PER-0044 ('common') after review EQT-040; ownership was not measured, so 'ubiquitous' was not supported."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2876,15 +2888,16 @@
       "description": "A glass bulb filled with metal foil or wire, fired electrically. Sources date the first commercial flashbulbs to Germany in 1929 and US and British types to about 1930.",
       "introduction": {
         "date": "1929",
-        "note": "Earliest commercial date in the sources seen (SRC-COM-023, search result); British Sashalite about 1930-35 (SRC-COM-022)."
+        "circa": true,
+        "note": "Lead only: search snippets (SRC-COM-023, search-result-only) put the first commercial flashbulbs in Germany in 1929 and US and British types about 1930; a museum record dates Sashalite about 1930-35 (SRC-COM-022). Unverified until a dated 1929-1930 advertisement is read (review EQT-040, R1-12)."
       },
       "availability": {
         "classification": "anachronistic",
         "existedIn1927": "no",
         "chicagoAvailability": "not-available",
-        "basis": "Museum record (SRC-COM-022) and search results (SRC-COM-023); no 1927 advertisement found in Photo-Era 1927 (SRC-COM-012), which discusses only flash powder, ribbon and lamps."
+        "basis": "Museum record (SRC-COM-022) and search results (SRC-COM-023). Photo-Era 1927 (SRC-COM-012) describes flash powder, magnesium ribbon, flash guns and electric lamps, with no flashbulb; the issues are named in the source locator, and the March 1927 issue does not mention flash at all. The absence of flashbulbs in 1927 is not disputed; the introduction date is a lead."
       },
-      "confidence": "strongly-inferred",
+      "confidence": "weakly-inferred",
       "citations": [
         {
           "sourceId": "SRC-COM-022",
@@ -2898,12 +2911,12 @@
         },
         {
           "sourceId": "SRC-COM-012",
-          "locator": null,
+          "locator": "April, May and August 1927 issues (page numbers not recorded)",
           "supports": "1927 flash practice without bulbs."
         }
       ],
       "unresolvedQuestions": [
-        "Resolve the 1929 versus 1930 date and the first US sale from a primary advertisement."
+        "Introduction date unverified: resolve 1929 against 1930 and the first US sale from a dated primary advertisement."
       ],
       "reviewStatus": "unreviewed",
       "anachronismWarnings": [
@@ -3377,11 +3390,11 @@
       "id": "EQ-COM-0070",
       "recordKind": "item",
       "registryClass": "historical",
-      "temporalClass": "supporting",
+      "temporalClass": "primary",
       "canonicalName": "United States passport (identity-document view; see EQ-TRN-0049)",
       "category": "communications",
       "subcategory": "identity-documents",
-      "description": "The transportation workstream holds the main passport record (EQ-TRN-0049). Passports were required for most foreign travel after the First World War; a collector source gives a $10 fee and two-year validity under 1920 legislation. Travel to Canada did not ordinarily need one (not verified here).",
+      "description": "Merged into EQ-TRN-0049. The transportation workstream holds the main passport record (EQ-TRN-0049). Passports were required for most foreign travel after the First World War; a collector source gives a $10 fee and two-year validity under 1920 legislation. Travel to Canada did not ordinarily need one (not verified here).",
       "introduction": {
         "date": null,
         "note": null
@@ -3392,7 +3405,7 @@
         "chicagoAvailability": "inferred",
         "basis": "Search-result snippet only (SRC-COM-016)."
       },
-      "confidence": "weakly-inferred",
+      "confidence": "unverified",
       "citations": [
         {
           "sourceId": "SRC-COM-016",
@@ -3401,12 +3414,13 @@
         }
       ],
       "unresolvedQuestions": [
-        "Confirm the 1927 fee, validity and application process from State Department regulations."
+        "Merged into EQ-TRN-0049 after review EQT-040 (section 4): the taxonomy puts travel documents in transportation. temporalClass corrected from supporting to primary (passports were current documents in 1927). Confidence lowered to unverified because the only source is a search snippet. Both records still need a primary source: the Passport Act of 4 June 1920 and the State Department's passport regulations in force in 1927."
       ],
       "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "government-issued"
-      ]
+      ],
+      "mergedInto": "EQ-TRN-0049"
     },
     {
       "id": "EQ-COM-0071",
@@ -3526,7 +3540,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3543,7 +3557,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3560,7 +3574,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3577,7 +3591,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3594,7 +3608,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3611,7 +3625,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3629,7 +3643,7 @@
       "unit": "per shipment",
       "priceType": "fee",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3647,7 +3661,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3664,7 +3678,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3682,7 +3696,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3699,7 +3713,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3717,7 +3731,7 @@
       "unit": "each",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3735,7 +3749,7 @@
       "unit": "each",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3752,7 +3766,7 @@
       "unit": "each",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3769,7 +3783,7 @@
       "unit": "each",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3786,7 +3800,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3804,7 +3818,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3822,7 +3836,7 @@
       "unit": "per roll",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3840,7 +3854,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3858,7 +3872,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3875,7 +3889,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3892,7 +3906,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3910,7 +3924,7 @@
       "unit": "each",
       "priceType": "retail",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3927,7 +3941,7 @@
       "unit": "3 records",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3944,7 +3958,7 @@
       "unit": "per 500",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3961,7 +3975,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3978,7 +3992,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -3995,7 +4009,7 @@
       "unit": "each",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4012,7 +4026,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4030,7 +4044,7 @@
       "unit": "per dozen sheets",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4047,7 +4061,7 @@
       "unit": "per 500 sheets",
       "priceType": "consumable",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4064,7 +4078,7 @@
       "unit": "per order",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4081,7 +4095,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4099,7 +4113,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4116,7 +4130,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4133,7 +4147,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4150,7 +4164,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4168,7 +4182,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4185,7 +4199,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4203,7 +4217,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4221,7 +4235,7 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4239,7 +4253,7 @@
       "unit": "per pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail-order catalogue of Montgomery Ward & Co., Chicago; not a Chicago store price)",
+      "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-001",
@@ -4750,11 +4764,11 @@
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": null,
-      "toText": "105-120 V, 60-cycle AC house current (domestic-and-institutional workstream)",
+      "to": "EQ-DOM-0001",
       "sourceIds": [
         "SRC-COM-001"
-      ]
+      ],
+      "note": "Target set during EQT-040 fixes: household electric service (EQ-DOM-0001). 105-120 V, 60-cycle AC was required."
     },
     {
       "id": "REL-COM-0015",
@@ -4936,11 +4950,11 @@
       "type": "commonly-carried-with",
       "basis": "inferred",
       "confidence": "strongly-inferred",
-      "to": null,
-      "toText": "fountain pen or pencil (personal-possessions workstream)",
+      "to": "EQ-PER-0042",
       "sourceIds": [
         "SRC-COM-001"
-      ]
+      ],
+      "note": "Target set during EQT-040 fixes: fountain pen (EQ-PER-0042); pencils are EQ-PER-0043."
     },
     {
       "id": "REL-COM-0031",
@@ -4948,11 +4962,11 @@
       "type": "alternative-to",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": null,
-      "toText": "fountain pen, dip pen or pencil in 1927 (personal-possessions workstream)",
+      "to": "EQ-PER-0042",
       "sourceIds": [
         "SRC-COM-029"
-      ]
+      ],
+      "note": "In 1927 people wrote with fountain pens (EQ-PER-0042), dip pens and pencils."
     },
     {
       "id": "REL-COM-0032",
@@ -5063,11 +5077,11 @@
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": null,
-      "toText": "house current 105-125 V AC or DC (32-volt farm-plant version of Model A)",
+      "to": "EQ-DOM-0001",
       "sourceIds": [
         "SRC-COM-010"
-      ]
+      ],
+      "note": "Target set during EQT-040 fixes: household electric service (EQ-DOM-0001). House current 105-125 V AC or DC; a 32-volt farm-plant version of the Model A existed."
     },
     {
       "id": "REL-COM-0042",
@@ -5194,6 +5208,52 @@
         "SRC-COM-004"
       ],
       "note": "Citizenship needed for a station licence (Radio Act s. 12)."
+    },
+    {
+      "id": "REL-COM-0053",
+      "from": "EQ-COM-0023",
+      "to": "EQ-EXP-0038",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001",
+        "SRC-EXP-001"
+      ],
+      "note": "Different products from the same Ward catalogue: radio B and C batteries and No. 6-type cells (31 cents) here, flashlight cells (17 and 21 cents) in EQ-EXP-0038. Kept separate (review EQT-040, section 4); linked as alternative replacement dry batteries for different uses, not interchangeable sizes."
+    },
+    {
+      "id": "REL-COM-0054",
+      "from": "EQ-COM-0072",
+      "to": "EQ-OCC-0043",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-017"
+      ],
+      "note": "A paid driver in Chicago held the Illinois chauffeur's licence (EQ-OCC-0043) as well as any city licence. Different documents, kept separate (review EQT-040, section 4). Under the taxonomy this record belongs in transportation (travel-documents); moving it is for the coordinator and the transportation workstream."
+    },
+    {
+      "id": "REL-COM-0055",
+      "from": "EQ-COM-0072",
+      "to": "EQ-TRN-0051",
+      "type": "superseded-by",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-017"
+      ],
+      "note": "Chicago city licensing of operators came before the general Illinois driver's licence of 1939 (EQ-TRN-0051); city tags ran 1920-1931. Whether the state law formally replaced the city licence is not established."
+    },
+    {
+      "id": "REL-COM-0056",
+      "from": "EQ-COM-0072",
+      "to": "EQ-TRN-0052",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "The Chicago licence for drivers of vehicles for hire (EQ-TRN-0052) is the city licence for paid drivers; this record covers the city operator's licence generally. Overlap to be resolved with transportation."
     }
   ],
   "characterProfiles": []

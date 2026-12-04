@@ -75,12 +75,12 @@ First aid in 1927 was organized around **sterile packaged dressings** and **trai
 
 ### 3.5 Getting to hospital (EQ-MED-0024, 0025)
 
-There was no 911. The 1927 Bell manual told employees to say to the operator "I want an ambulance", and where there was no ambulance service the Chief Operator would connect them to the nearest doctor (SRC-MED-006). In Chicago the fire department had no ambulances until 1928; transport was by police patrol wagon, hospital or private ambulance, or the family car (SRC-MED-029, a secondary blog that needs corroboration). Stretchers were two-pole canvas; first-aid manuals taught four-bearer loading and improvised stretchers from coats and poles.
+There was no 911. The 1927 Bell manual told employees to say to the operator "I want an ambulance", and where there was no ambulance service the Chief Operator would connect them to the nearest doctor (SRC-MED-006). In Chicago the fire department reportedly had no ambulances until 1928 (unverified: one secondary source); transport was by police patrol wagon, hospital or private ambulance, or the family car (SRC-MED-029, a secondary blog that needs corroboration). Stretchers were two-pole canvas; first-aid manuals taught four-bearer loading and improvised stretchers from coats and poles.
 
 ### 3.6 Mobility, prosthetics and hearing (EQ-MED-0026 to 0033)
 
 - **Crutches**: hard maple, rubber tips; Ward made-to-measure pair $1.98.
-- **Wheelchairs**: rigid, heavy (Ward's drop-arm reclining chair weighed 65 lb and cost about $34.65-$40.35 plus freight). They could not fold; folding X-frame chairs date from the 1930s (EQ-MED-0028, comparative). Streetcars, L stairs and most buildings were effectively closed to wheelchair users.
+- **Wheelchairs**: rigid and heavy. Ward's 1927 page offers a drop-arm chair at $34.65 and $38.30 (65 lb), a separate adjustable reclining chair at $37.35 and $40.35 (about 67 lb) and a wicker rolling chair at $33.30-$46.35 (65 lb), all plus freight (PR-MED-0011, PR-MED-0036). The folding tubular-steel X-frame chair is 1930s (EQ-MED-0028, comparative; date unverified, its only source could not be rechecked); no folding chair was found in the 1927 sources read. Streetcars, L stairs and most buildings were effectively closed to wheelchair users.
 - **Trusses**: pages of them in Ward 1927; a common working-man's appliance.
 - **Artificial limbs**: A. A. Marks of New York sold legs mostly at $90-$135 (range $40-$150) and arms and hands around $40-$60 in 1924. World War amputees got limbs and supplies "as frequently as they are needed" through Veterans Bureau orders (SRC-MED-005); industrial amputees paid unless compensation covered it (not verified).
 - **Hearing**: hearing horns and speaking tubes (Ward 1927 sold a speaking tube "for the deaf"), and carbon electric aids such as the Acousticon. One model cost $85 (1910-1923) and weighed about 3 lb with battery (SRC-MED-013).
@@ -122,22 +122,23 @@ Aneroid barometers ran from $5 for a simple dial to $80 for a surveying aneroid;
 
 ## 4. Prices against wages
 
-Wage baseline from repository research (SRC-MED-034): Chicago teamsters' contract scales of $37.50-$46 a week (agreed 1926, published 1927). These are union scales, not typical earnings; many workers, women and non-union workers earned less. Prices below come from different years (1916, 1921, 1922, 1924, 1927); 1916 prices were set before wartime inflation and should be read as lower than 1927 prices.
+Reference wages are the program's, from [`historical-economics.md`](../historical-economics.md) §2.6 and §4.1 (SRC-MED-041): the **Illinois male factory wage earner**'s average actual weekly earnings of **$31.12** (August-October 1927; SRC-ECO-013, Table 8) and the **NICB unskilled male factory worker**'s **$24.13** a week (third quarter 1927, national; SRC-ECO-013). These are average earnings, not union scales; women's factory earnings were lower (historical-economics §2.6). Earlier drafts used the Chicago hay-and-grain teamsters' contract scale of $37.50-46 (SRC-MED-034), one union agreement that understates the cost to an ordinary wage earner (EQT-041, R2-02). Prices below come from different years (1916, 1921, 1922, 1924, 1927); 1916 prices were set before wartime inflation and should be read as lower than 1927 prices. All shares are *derived*.
 
-| Item | Price (year) | Roughly, in weeks of a $37.50-$46 scale |
-|---|---|---|
-| Fever thermometer | $1.15 (1927) | about 3% of a week |
-| Stethoscope | $1.25-$4.00 (1916) | under a day |
-| Crutches, made to measure | $1.98 a pair (1927) | about 5% of a week |
-| Physician's bag | $4.75-$12.00 (1916) | 0.1-0.3 week |
-| Violet ray machine | about $8.45-$12.85 (1927) | 0.2-0.3 week |
-| Brunton pocket transit | $30 (1921) | 0.65-0.8 week |
-| Wheelchair | about $34.65-$40.35 + freight (1927) | 0.75-1.1 weeks |
-| Spencer No. 65 microscope | $60.50-$116.75 (1922) | 1.3-3.1 weeks |
-| Acousticon hearing aid | $85 (1910-1923) | 1.8-2.3 weeks |
-| Artificial leg | $90-$135 typical (1924) | 2-3.6 weeks |
-| Research microscope | $196-$255 (1922) | 4.3-6.8 weeks |
-| Engineer's transit | $315-$380 (1921) | 6.8-10 weeks |
+| Item | Price (year) | Weeks of an Illinois male factory average ($31.12) | Weeks of NICB unskilled pay ($24.13) |
+|---|---|---|---|
+| Fever thermometer | $1.15 (1927) | about 4% of a week | about 5% of a week |
+| Stethoscope | $1.25-$4.00 (1916) | 0.04-0.13 | 0.05-0.17 |
+| Crutches, made to measure | $1.98 a pair (1927) | about 6% of a week | about 8% of a week |
+| Physician's bag | $4.75-$12.00 (1916) | 0.15-0.39 | 0.20-0.50 |
+| Violet ray machine | about $8.45-$12.85 (1927) | 0.27-0.41 | 0.35-0.53 |
+| Brunton pocket transit | $30 (1921) | 0.96 | 1.24 |
+| Wheelchair, drop-arm | $34.65-$38.30 + freight (1927) | 1.11-1.23 | 1.44-1.59 |
+| Wheelchair, adjustable reclining | $37.35-$40.35 + freight (1927) | 1.20-1.30 | 1.55-1.67 |
+| Spencer No. 65 microscope | $60.50-$116.75 (1922) | 1.94-3.75 | 2.51-4.84 |
+| Acousticon hearing aid | $85 (1910-1923) | 2.73 | 3.52 |
+| Artificial leg | $90-$135 typical (1924) | 2.89-4.34 | 3.73-5.59 |
+| Research microscope | $196-$255 (1922) | 6.30-8.19 | 8.12-10.57 |
+| Engineer's transit | $315-$380 (1921) | 10.12-12.21 | 13.05-15.75 |
 
 ## 5. Law and regulation (leads)
 
@@ -159,11 +160,11 @@ Not researched to primary-source standard in this pass; recorded as unresolved q
 
 - The doctor's bag was not a portable hospital (EQ-MED-0001).
 - Adhesive bandages existed but were not the everyday dressing (EQ-MED-0021).
-- No 911, no paramedics, and no Chicago fire department ambulances until 1928 (EQ-MED-0025).
-- Wheelchairs did not fold (EQ-MED-0027, EQ-MED-0028).
-- No iron lungs before 1928 (EQ-MED-0036).
+- No 911 and no paramedics. Chicago fire department ambulances reportedly began only in 1928 (EQ-MED-0025; one secondary blog, needs corroboration).
+- The folding tubular-steel X-frame wheelchair is 1930s; no folding chair was found in the 1927 sources read (EQ-MED-0027, EQ-MED-0028; the 1930s date is unverified because its source could not be rechecked).
+- No iron lungs before 1928 (EQ-MED-0036; the 1928 first clinical use is unverified because its source could not be rechecked).
 - No oscilloscope on the electrical engineer's bench (EQ-MED-0055).
-- Quack devices were not fringe curiosities: a Chicago mail-order giant sold violet rays beside thermometers (EQ-MED-0034).
+- Quack devices were not fringe curiosities: a national mail-order giant sold violet rays beside thermometers (EQ-MED-0034).
 - Shoe-store X-ray machines were not only a 1950s thing, but neither were they shown to be common in 1927 (EQ-MED-0012).
 
 ## 8. Recurring characters (no canon changes)

@@ -2,11 +2,11 @@
 
 Workstream `survival-and-expedition`, 2026-12-04. **Proposals only. Nothing here is approved, and nothing sets statistics, modifiers or balance numbers.** Read with `design/foundational-design-principle.md`, `design/character-development-and-mechanical-simplicity.md` and `design/declarative-roleplaying.md`. Period practice is historical; nothing here is survival advice.
 
-Aevor is built for long-running campaigns (project memory). Expedition equipment suits that well: provisioning, fuel, repairs, permits and the people hired to help are obligations that run across sessions, not one-scene bonuses.
+Aevor is built for long-running campaigns (owner direction (to be recorded in design/; see research-status.md, OD-EQ-19)). Expedition equipment suits that well: provisioning, fuel, repairs, permits and the people hired to help are obligations that run across sessions, not one-scene bonuses.
 
 ## Principles drawn from the evidence
 
-1. **Expeditions are logistics, not inventory.** Andrews needed 75 camels just for fuel. Proposal: treat an expedition's equipment as a single *outfit* attached to the party or a patron, described in a sentence, with its weak links (fuel, transport, permits) as the things play focuses on. Do not track tents and cots individually.
+1. **Expeditions are logistics, not inventory.** Andrews needed 75 camels to carry his expedition's total supplies, including 3,000 gallons of gasoline. Proposal: treat an expedition's equipment as a single *outfit* attached to the party or a patron, described in a sentence, with its weak links (fuel, transport, permits) as the things play focuses on. Do not track tents and cots individually.
 2. **Equipment is a precondition, not a bonus.** Without snowshoes you do not cross deep snow; with them you can. Without a stove where fires are banned, you eat cold. Proposal: items decide whether an action is possible and under what circumstances, consistent with declarative play.
 3. **Competence includes ordinary precautions.** A woodsman character by default keeps matches dry, boils doubtful water and does not pitch a tent in a gully. Do not make players declare routine care; make its *absence* (a novice, an emergency) the source of trouble.
 4. **Local knowledge often beats imported equipment.** Andrews used Mongol tents, the Norge English tents and Russian boots, and expeditions hired guides, cooks and interpreters. Proposal: contacts and hired people are equipment-equivalent resources and should be represented as relationships, with their own interests.
