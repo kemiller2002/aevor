@@ -33,3 +33,18 @@ These are the only items escalated, because they would change canon or mechanics
 | OD-EQ-01 | Do supernatural measuring devices adapt ordinary 1927 instruments? | [supernatural-proposals/](supernatural-proposals/README.md), Proposal 1 |
 | OD-EQ-02 | Should instrument anomalies be the default first sign of supernatural conditions in investigations? | Proposal 2 |
 | OD-EQ-03 | Does component saturation apply to manufactured focuses? | Proposal 5 |
+| OD-EQ-04 | Should a character's clothing be read as a skill (dressing to pass) or as background only? | Clothing game-design implications |
+| OD-EQ-05 | Policy for depicting 1927 gendered dress norms, and characters who break them | Clothing dossier |
+| OD-EQ-06 | May devotional objects of living traditions appear in artwork as personal possessions (ART-ORIG-016 scope)? | Personal possessions, occult dossiers |
+| OD-EQ-07 | Whether period skin-whitening products appear in play or art at all | Personal possessions dossier |
+| OD-EQ-08 | Does Jack Mercer (RC-02) wear a wristwatch or a pocket watch? This touches the character bible. | Personal possessions, character profiles |
+| OD-EQ-09 | Eleanor Voss (RC-01): amateur radio call sign, and her citizenship after marriage under the 1907 Expatriation Act. This is a reviewer lead and still needs a source. | Communications; review R1-21 |
+| OD-EQ-10 | Does the game model the restrictions on gun sales to non-citizens in that period? | Firearms law dossier |
+| OD-EQ-11 | Invented gunmaker names for art and text (in-world names list extension) | Firearms visual briefs |
+| OD-EQ-12 | Contraband blunt weapons as a game principle (legal status shapes what characters carry) | Edged weapons game-design implications |
+| OD-EQ-13 | Do police characters carry blackjacks by default? | Security, occupational dossiers |
+| OD-EQ-14 | May real fraternal orders be named, or only invented ones? | Occult and ceremonial dossier |
+| OD-EQ-15 | Treatment of 1927 fortune-telling law in play | Occult law notes |
+| OD-EQ-16 | Confirm that religious objects carry no protective mechanics | Occult game-design implications |
+| OD-EQ-17 | Adopt one reference wage for labor-time prices (proposal: NICB unskilled weekly earnings, with the Illinois male factory average as an alternative) | Historical economics |
+| OD-EQ-18 | Guidance on racist caricatures in period advertising, for example razor advertising, as a reference category | Edged weapons visual briefs |
