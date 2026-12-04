@@ -1083,8 +1083,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Prices in SRC-OCC-001, p. 529; Chicago union scale for inside wiremen in SRC-OCC-006."
+        "chicagoAvailability": "inferred",
+        "basis": "Prices in SRC-OCC-001, p. 529; Chicago union scale for inside wiremen in SRC-OCC-006. National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability; no Chicago retail or trade source was read (availability-methodology; review EQT-040, R1-02, applied across the workstream)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1135,8 +1135,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order offer (SRC-OCC-001, p. 520) and Chicago linemen's union scale (SRC-OCC-006)."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order offer (SRC-OCC-001, p. 520) and Chicago linemen's union scale (SRC-OCC-006). National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability; no Chicago retail or trade source was read (availability-methodology; review EQT-040, R1-02, applied across the workstream)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1225,8 +1225,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Manufacturer's 1927 statements about buyers (SRC-OCC-002) and national mail-order offers of complete trade sets and lockable chests (SRC-OCC-001). 'Common' refers to skilled tradesmen, not the whole population."
+        "chicagoAvailability": "inferred",
+        "basis": "Manufacturer's 1927 statements about buyers (SRC-OCC-002) and national mail-order offers of complete trade sets and lockable chests (SRC-OCC-001). 'Common' refers to skilled tradesmen, not the whole population. National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability; no Chicago retail or trade source was read (availability-methodology; review EQT-040, R1-02, applied across the workstream)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -1451,8 +1451,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "National mail-order offer (SRC-OCC-001, pp. 523, 527, 529) and Chicago carpenters' scale (SRC-OCC-006)."
+        "chicagoAvailability": "inferred",
+        "basis": "National mail-order offer (SRC-OCC-001, pp. 523, 527, 529) and Chicago carpenters' scale (SRC-OCC-006). National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability; no Chicago retail or trade source was read (availability-methodology; review EQT-040, R1-02, applied across the workstream)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1499,8 +1499,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order prices (SRC-OCC-001, p. 529); Chicago bricklayers' scale (SRC-OCC-006)."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order prices (SRC-OCC-001, p. 529); Chicago bricklayers' scale (SRC-OCC-006). National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability; no Chicago retail or trade source was read (availability-methodology; review EQT-040, R1-02, applied across the workstream)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2405,8 +2405,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Mail-order listing (SRC-OCC-001, OCR excerpt; page image not checked) and union scale (SRC-OCC-006)."
+        "chicagoAvailability": "inferred",
+        "basis": "Mail-order listing (SRC-OCC-001, OCR excerpt; page image not checked) and union scale (SRC-OCC-006). National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability; no Chicago retail or trade source was read (availability-methodology; review EQT-040, R1-02, applied across the workstream)."
       },
       "confidence": "strongly-inferred",
       "citations": [

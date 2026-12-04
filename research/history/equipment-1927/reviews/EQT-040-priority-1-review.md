@@ -299,3 +299,105 @@ Other cross-workstream factual conflicts are covered above: Ward edition (R1-01)
 3. Section 4 merges: ballpoint, passport, check writer, police star, railroad watch, wristwatches, spectacles. Log each merge in `research-log.md`, as methodology §11 requires.
 4. R1-05 to R1-09 factual corrections.
 5. The remaining minor findings and observations.
+
+## Resolution
+
+Fixes applied 2026-12-04 by the priority 1 fix editor (task EQT-031, part 1). Registry files are under `registry/records/`. After the fixes, the validator reported 0 errors. The only W014 warnings left are in character-profiles.json (CP-002, CP-008, CP-011, CP-018), which refer to merged records. The coordinator is handling those.
+
+### Findings
+
+| Finding | Outcome | What changed | Files |
+|---|---|---|---|
+| R1-01 | Fixed | Every in-scope Ward 105 and 106 source now has the same title, author, date and geography: "National mail order (Baltimore house edition)". Each also has a `conflicts` note on the edition. Ward price `place` fields and availability bases now say Baltimore, national mail order. Prose fixed in clothing §1, protective §9, security §2.1 and occupational §3.4. A shared question was added: do the Chicago-house list prices match? Other workstreams' Ward copies are listed in each `conflicts` note for the priority 2 fixer. | clothing.json, personal-possessions.json, protective-equipment.json, communications.json, occupational-equipment.json, security-and-investigation.json, historical-economics.json; clothing, protective, security and occupational READMEs; historical-prices/register-candidates.md |
+| R1-02 | Fixed | All listed records were set to `inferred`, and each basis now says which evidence is national. EQ-OCC-0019 stays `documented` for trade buyers, on Starrett's Chicago branch. The same rule was then applied to records the review did not list: EQ-CLO-0006, 0009, 0022, 0026, 0047 and EQ-OCC-0015, 0016, 0018, 0022, 0023, 0042. Records whose `ubiquitous` rating rested only on catalogue pages were lowered to `common`: EQ-CLO-0004, 0020, 0021, 0034, 0045, 0049, 0052; EQ-PER-0008, 0034, 0037; EQ-SEC-0003. | protective-equipment.json, occupational-equipment.json, security-and-investigation.json, clothing.json, personal-possessions.json |
+| R1-03 | Fixed | historical-economics.md §4.1 is now the only yardstick. Each comparison names its occupation, the kind of figure (union scale, average or appropriation) and its source. The teamster $37.50–$46 figure and the "illustrative $40" are gone. The occupational chauffeur range is now $20.00–$54.00 (BLS 457). The personal-possessions README notes that $31.27 is the 1927 annual figure and $31.12 the August–October figure. | clothing, protective, communications, security, occupational and personal-possessions READMEs; EQ-OCC-0043; EQ-SEC-0002, 0008; PRO-031/032 limitations |
+| R1-04 | Fixed | The clothing §2 table now has women's columns (bindery woman $25.00 scale; Illinois women in manufacturing $17.92) and an unskilled column (NICB $24.13). The silk sentence is qualified. | clothing/README.md |
+| R1-05 | Fixed | "Close to a week and a half" now reads "over two weeks". One railroad-watch range is used everywhere: "21–23 jewel $36.75–$52.75; 19-jewel five-position from $30.50, approved on some roads". | personal-possessions/README.md, occupational-equipment/README.md §3.7, EQ-OCC-0030 |
+| R1-06 | Fixed | Replaced with the review's wording: Sears probably sold over the counter at Homan Avenue from 1925 (retrospective evidence); no Ward Chicago store is documented for 1927. | personal-possessions/README.md |
+| R1-07 | Fixed | The strap-watch range is now $6.98–$26.56. EQ-CLO-0038 was merged into EQ-PER-0018. | clothing.json, clothing/README.md |
+| R1-08 | Fixed | The check writer is now p. 335 (leaf n336). The other security leaf/page pairs were re-checked against page images: the bond box is on p. 337 (leaf n338), the bottle capper on p. 340 (n341), the lock set on p. 524 (n536). | security-and-investigation.json (SRC-SEC-007, citations, prices), security README §3.7 and source table, security register-candidates |
+| R1-09 | Fixed | Added PR-CLO-0068: $7.85, Ward 106 p. 237. Sect. 3118 is now cited (SRC-SEC-008 p. 156), and EQ-CLO-0017 has a compatible-with relationship to EQ-SEC-0035. The §8 lead is closed. | clothing.json, clothing/README.md, clothing/register-candidates.md |
+| R1-10 | Fixed | Added locators to SRC-COM-006, 007, 010, 014 and SRC-SEC-019. SRC-SEC-020 was downgraded to `excerpt-read`. SRC-ECO-008 is dated 1931: its title page reads GPO, Washington, 1931. | communications.json, security-and-investigation.json, historical-economics.json, historical-economics.md |
+| R1-11 | Fixed | Ballpoint: both records use `strongly-inferred` and carry both dates (see Ballpoint below). EQ-OCC-0034 is now `weakly-inferred`, with a lead to the 1926 Labor Bureau survey. EQ-OCC-0041 is now `strongly-inferred` and labelled secondary. The police-radio dates in EQ-COM-0034 and EQ-OCC-0045 and in the READMEs are now labelled secondary. | personal-possessions.json, communications.json, occupational-equipment.json; occupational and communications READMEs and register-candidates |
+| R1-12 | Fixed | EQ-COM-0057: the 1929 date is now a circa lead at `weakly-inferred`. The Photo-Era locator lists the issues by month and records that the March issue has no flash material; page numbers were not recorded. README and register rows now call the date a lead. | communications.json, communications/README.md, communications/register-candidates.md |
+| R1-13 | Fixed | Statute text is labelled "as printed in 1916; 1927 text not checked", and an unresolved question was added to read Cahill's or Smith-Hurd. | protective-equipment.json (EQ-PRO-0030), protective README §2 and §6, protective register-candidates |
+| R1-14 | Fixed | Prices from before 1927 now sit in separate dated rows. The Zeglin $80 is dated c. 1914–1917 (Dean 1920), in PR-PRO-0001 and in README §3.1. | protective-equipment.json, protective README §3.1 and §5 |
+| R1-15 | Fixed | Added the Fogler felt filter (97 per cent) and the gas-mask canister (63 per cent). | EQ-PRO-0017, protective README §2, protective register-candidates |
+| R1-16 | Fixed | The README now lists all ten states of the fourth zone. It separates the Federal Radio Commission zone from the Commerce ninth inspection district. | communications/README.md |
+| R1-17 | Fixed | The wording is now "under three-fifths of the lowest men's bindery rate (56.8 to 60.2 per cent)". SRC-ECO-008 is dated (see R1-10). | historical-prices/register-candidates.md |
+| R1-18 | Fixed | The telephone figures are attributed to the company as quoted in Lindheimer. Added the 987,000 peak in 1929. | EQ-COM-0002, communications/README.md |
+| R1-19 | Fixed | The headings now read "Photographic copier (EQ-COM-0042)" and "Compact 35 mm roll-film camera (EQ-COM-0054)", in both the brief and the game-design tables. The pocket Bible item repeats the owner sign-off. | visual-reference-briefs/communications.md, game-design-implications/communications.md, visual-reference-briefs/personal-possessions.md |
+| R1-20 | Not changed | The review asked for no change. The framing is kept. | none |
+| R1-21 | Escalated to owner | No file change. This is a canon question for the owner: whether RC-01 married an alien before the Cable Act of 22 September 1922 and so lost US citizenship under the Expatriation Act of 1907, which would bar her from a station licence. | none |
+| R1-22 | Fixed | The source now reads as one Chicago theatre programme, and the sixth-year count is attributed to the source. The Lee Averett advertisement and the Fur Fashion show source (LOC) were not rechecked. | clothing.json (EQ-CLO-0030, AV-CLO-0002), clothing/README.md |
+| R1-23 | Fixed | Cross-referenced EQ-SEC-0036, and narrowed the question to the 1922 Chicago Municipal Code. | EQ-OCC-0007, occupational README §3.2 and §6, occupational register-candidates |
+| R1-24 | Fixed | Applied the section 4 merges. The spectacles classification is reconciled on the survivor. The lipstick range was checked against the page image: 27/57 cents in metal cases, 42 cents gunmetal, 89 cents Coty. | clothing.json, personal-possessions.json |
+
+### Section 4 merges
+
+Each merged record keeps its ID and gains `mergedInto`. Its description now starts "Merged into …". Evidence that appeared only on the merged record was moved to the survivor, and relationships were repointed to survivors.
+
+- EQ-COM-0044 → EQ-PER-0049 (ballpoint)
+- EQ-COM-0070 → EQ-TRN-0049 (passport). The survivor is out of scope, so only `mergedInto` was set.
+- EQ-OCC-0028 → EQ-SEC-0038 (check writer)
+- EQ-OCC-0003 → EQ-SEC-0035 (police star). The survivor is classed restricted (institutional issue) at `independently-corroborated`.
+- EQ-PER-0017 → EQ-OCC-0030 (railroad watch)
+- EQ-CLO-0038 → EQ-PER-0018 (strap watch)
+- EQ-CLO-0039 → EQ-PER-0019
+- EQ-CLO-0041 → EQ-PER-0038 (spectacles)
+
+Records kept separate, as the review advised:
+- Narrowed and linked: EQ-COM-0034 (police radio as a system), EQ-COM-0015 (street-box network), EQ-COM-0023 (radio and bell batteries; flashlight cells are EQ-EXP-0038).
+- Linked: EQ-CLO-0045 alternative-to EQ-PRO-0026.
+- REL-SEC-0026 and REL-SEC-0038 were deleted, because they linked pairs that are now merged.
+
+The research-log.md merge entries required by methodology §11 are for the coordinator, because research-log.md is a shared register.
+
+### Cross-workstream links
+
+- Relationships converted from `toText` to `to`: OCC 0004, 0005, 0012, 0013, 0014, 0015, 0016, 0021, 0038, 0043; SEC 0030, 0031, 0032, 0035, 0036, 0042, 0043; PER 0009, 0010; COM 0014, 0030, 0031, 0041; PRO 0020.
+- New relationships to other workstreams' records:
+  - OCC-0008 → COM-0056
+  - OCC-0045, OCC-0002 and OCC-0040 → COM-0034 and COM-0015
+  - OCC-0040 → DOM-0034
+  - OCC-0038 → EXP-0040
+  - OCC-0007 → SEC-0036
+  - OCC-0043 → TRN-0052
+  - COM-0072 → OCC-0043, TRN-0051 and TRN-0052
+  - COM-0023 → EXP-0038
+  - PER-0044 → COM-0047
+  - PER-0048, PER-0051 and PER-0046 → CER records
+  - PER-0038 → MED-0009
+  - CLO-0017 → SEC-0035
+  - CLO-0040 → PER-0035
+- `toText` was kept for infrastructure and knowledge dependencies.
+
+### Coordinator follow-ups
+
+Artwork:
+- visual-reference-briefs/communications.md: "Leica-type camera" now reads as a generic label.
+- visual-reference-briefs/personal-possessions.md: "Bakelite" now reads "early moulded phenolic plastic".
+- visual-reference-briefs/occupational-equipment.md: "sleeping-car porters".
+- visual-reference-briefs/protective-equipment.md: trophy helmets carry no national insignia.
+- visual-reference-briefs/security-and-investigation.md: the sacramental wine text is kept, with a note that it needs owner sign-off under ART-ORIG-016 and OD-EQ-06.
+- game-design-implications/personal-possessions.md: no recurring character is given a pipe.
+
+Conflicts between workstreams:
+- **Concealed carry (ANA-024, UQ-002).** EQ-SEC-0037 now describes the licence as printed in Moss (1923) under the 1919 act. It says the 1925 act (in force July 3, 1925) repealed it, citing Borgeson (SRC-ARM-009). Whether any permit existed in 1927 is `contradicted`; the record cites the Crime Survey's justice-of-the-peace permits (SRC-ARM-008). The record is now temporalClass `supporting` and availability `unverified`/`unknown`, with an unresolved question. Security README §3.6 and register-candidates were updated.
+- **Driver licensing (ANA-047, UQ-003).**
+  - EQ-COM-0072 now says whom the 1899 ordinance covered is not established (secondary source only). The evidence read shows city licensing only of drivers for hire (Kluever, SRC-TRN-044) and no state licence until 1939 (SRC-TRN-037). The record is now `unverified`/`unknown`, `weakly-inferred`.
+  - EQ-OCC-0043 says the state chauffeur's licence is for paid drivers, on a 1916 catalogue entry. It cross-refers to the city for-hire licence and to the open private-driver question.
+  - The communications and occupational READMEs were updated.
+- **Ballpoint.** EQ-PER-0049 (and merged EQ-COM-0044) now gives introduction 1938, the documented patent date, which is preferred for invention. The note keeps October 1945 for first U.S. retail.
+
+### Still open
+
+- Chicago-house Ward 1927 list prices (shared question; historical-prices/register-candidates.md item 8).
+- Other workstreams' Ward source copies outside priority 1 (for the priority 2 fix).
+- RC-01 citizenship (owner).
+- Post-1925 Illinois carry permits (UQ-002).
+- City licensing of private drivers (UQ-003).
+- 1922 Chicago code on private detectives.
+- The flashbulb date.
+- The Fur Fashion show and Lee Averett sources, which were not rechecked.
+- Under the taxonomy, EQ-COM-0072 may belong in transportation; that is a decision for the coordinator.

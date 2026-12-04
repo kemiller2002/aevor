@@ -580,10 +580,10 @@
         "note": "Older technology still standard in 1927 for interior doors."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Standard interior hardware; Ward's cheapest set at 65 cents (p. 524). 'Ubiquitous' is an inference from its universal fitting in period housing; ownership data were not read. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
+        "basis": "Standard interior hardware; Ward's cheapest set at 65 cents (p. 524). 'Ubiquitous' is an inference from its universal fitting in period housing; ownership data were not read. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02). Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
       },
       "confidence": "strongly-inferred",
       "citations": [

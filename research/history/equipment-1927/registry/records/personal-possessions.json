@@ -726,11 +726,11 @@
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Key cases with six hooks were sold as ordinary goods (SRC-PER-001); key-carrying is inferred from that and from the general use of locks, not from a survey."
+        "basis": "Key cases with six hooks were sold as ordinary goods (SRC-PER-001); key-carrying is inferred from that and from the general use of locks, not from a survey. Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -2219,11 +2219,11 @@
         "note": "Bob pins were presented as popular in 1927 with bobbed hair."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Cheap combs and hair goods in a national catalogue (SRC-PER-001); everyone groomed hair."
+        "basis": "Cheap combs and hair goods in a national catalogue (SRC-PER-001); everyone groomed hair. Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2387,11 +2387,11 @@
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Cheap handkerchiefs in many grades for men, women and children in a national catalogue (SRC-PER-001); disposable tissues were not yet marketed as handkerchiefs."
+        "basis": "Cheap handkerchiefs in many grades for men, women and children in a national catalogue (SRC-PER-001); disposable tissues were not yet marketed as handkerchiefs. Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
       },
       "confidence": "directly-documented",
       "citations": [

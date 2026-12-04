@@ -54,7 +54,7 @@ Messengers (EQ-COM-0018) were mostly teenage boys in khaki, with very high turno
 | EQ-COM-0020 | Five-tube storage-battery set | $29.20 bare control set; $67.50 complete with built-in speaker |
 | EQ-COM-0021 | Dry-cell set ("No Storage Battery Required") | $41.75 bare to $99.50 consolette complete |
 | EQ-COM-0022 | Storage A battery, hydrometer | $8.95–10.45 |
-| EQ-COM-0023 | B and C batteries, dry cells | 31¢ dry cell; 98¢–$3.47 B batteries |
+| EQ-COM-0023 | Radio B and C batteries; bell and telephone dry cells (flashlight cells are EQ-EXP-0038) | 31¢ dry cell; 98¢–$3.47 B batteries |
 | EQ-COM-0024 | A power unit, B eliminator (AC only) | $21.45; $22.25–31.45 |
 | EQ-COM-0025 | Speaker, head phones | Built into some sets |
 | EQ-COM-0026 | All-electric set | Not documented; add-on units suggest a transition |

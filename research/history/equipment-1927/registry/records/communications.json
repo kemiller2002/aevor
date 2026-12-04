@@ -1456,10 +1456,10 @@
       "recordKind": "item",
       "registryClass": "historical",
       "temporalClass": "primary",
-      "canonicalName": "Radio 'B' and 'C' batteries and large dry cells",
+      "canonicalName": "Radio 'B' and 'C' batteries and bell and telephone dry cells",
       "category": "communications",
       "subcategory": "radio",
-      "description": "Dry batteries of 22 1/2 to 45 volts for the plate circuits, small 4 1/2-volt 'C' batteries, and single dry cells (also used for doorbells and farm telephones). They were consumables that ran down with use.",
+      "description": "Dry batteries for radio sets and for bells and telephones: 'B' batteries of 22 1/2 to 45 volts for the plate circuits, small 4 1/2-volt 'C' batteries, and large single dry cells (No. 6 type) used for radio filaments, doorbells and farm telephones. They were consumables that ran down with use. Flashlight cells and bulbs are a different product, recorded by survival-and-expedition (EQ-EXP-0038).",
       "introduction": {
         "date": null,
         "note": null
@@ -5225,14 +5225,14 @@
       "id": "REL-COM-0053",
       "from": "EQ-COM-0023",
       "to": "EQ-EXP-0038",
-      "type": "alternative-to",
-      "basis": "documented",
-      "confidence": "directly-documented",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-COM-001",
         "SRC-EXP-001"
       ],
-      "note": "Different products from the same Ward catalogue: radio B and C batteries and No. 6-type cells (31 cents) here, flashlight cells (17 and 21 cents) in EQ-EXP-0038. Kept separate (review EQT-040, section 4); linked as alternative replacement dry batteries for different uses, not interchangeable sizes."
+      "note": "Reciprocal of REL-EXP-0037. Different dry-cell products under a shared word: radio B and C batteries and No. 6-type bell and telephone cells (31 cents) here, flashlight cells (17 and 21 cents) in EQ-EXP-0038. Same carbon-zinc type and retail channels; not interchangeable sizes. Kept separate (EQT-040 section 4; EQT-041 R2-10)."
     },
     {
       "id": "REL-COM-0054",

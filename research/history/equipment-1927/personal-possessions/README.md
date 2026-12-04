@@ -18,7 +18,7 @@ What a catalogue can and cannot show:
 - **It shows** what was manufactured, how it was described, which buyers it was aimed at and what it cost by mail.
 - **It does not show** who owned what, Chicago store prices, or how objects were used.
 
-Every "common" or "ubiquitous" classification in this workstream is therefore an inference from price and range, and is marked as such in the record's availability basis.
+Every "common" classification in this workstream is therefore an inference from price and range, and is marked as such in the record's availability basis. Records that rested only on catalogue pages were lowered from "ubiquitous" to "common" (EQT-040).
 
 No 1927 Chicago newspaper advertisement, museum object record or diary was reached in this pass. Illinois Digital Newspaper Collections and the Smithsonian collections search were blocked, and Chronicling America had nothing useful for 1927 Chicago. That gap matters most for:
 
