@@ -1,0 +1,64 @@
+# Research queue
+
+Persistent queue for the equipment program. Any agent may resume from here. Status values: `queued`, `in-progress`, `done`, `blocked`. Review values: `none`, `pending`, `reviewed`, `findings-open`, `findings-resolved`. Commit references are filled in when work lands.
+
+## Foundation
+
+| ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQT-001 | Methodology, taxonomy, availability system | 1 | — | coordinator | done | Documents written and linked | — | none | `research-methodology.md`, `equipment-taxonomy.md`, `availability-methodology.md` | EQB-001 |
+| EQT-002 | Registry schema and F# validator with tests | 1 | EQT-001 | coordinator | done | Schema; `validate`/`build`; tests pass | — | none | `registry/equipment.schema.json`, `src/Aevor.Equipment`, `tests/Aevor.Equipment.Tests` | EQB-001 |
+| EQT-003 | Agent brief and queue | 1 | EQT-001 | coordinator | done | Brief usable by a fresh agent | — | none | `agent-brief.md`, this file | EQB-001 |
+
+## Priority 1 research (EQB-002)
+
+| ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQT-010 | Clothing and personal appearance | 1 | EQT-003 | clothing historian | in-progress | Brief deliverables 1–5; validator clean | Chicago store ads; museum object records | pending | `clothing/`, `registry/records/clothing.json` | |
+| EQT-011 | Firearms: types, makers, prices, law, myths | 1 | EQT-003 | arms historian | in-progress | Brief deliverables 1–5; statutes cited | Chicago permit ordinance text | pending | `firearms/`, `registry/records/firearms.json` | |
+| EQT-012 | Everyday personal possessions and money | 1 | EQT-003 | consumer goods historian | in-progress | Brief deliverables 1–5 | Dime-store prices; currency change dates | pending | `personal-possessions/`, `registry/records/personal-possessions.json` | |
+| EQT-013 | Protective equipment | 1 | EQT-003 | protective equipment historian | in-progress | Brief deliverables 1–5 | Body armor adoption evidence | pending | `protective-equipment/`, `registry/records/protective-equipment.json` | |
+| EQT-014 | Communications, photography, information | 1 | EQT-003 | communications historian | in-progress | Brief deliverables 1–5 | Chicago dial conversion dates | pending | `communications/`, `registry/records/communications.json` | |
+| EQT-015 | Occupational equipment and ownership | 1 | EQT-003 | occupational historian | in-progress | Brief deliverables 1–5; owner/employer distinction per item | Employer-supply evidence | pending | `occupational-equipment/`, `registry/records/occupational-equipment.json` | |
+| EQT-016 | Security, investigation, Prohibition material culture | 1 | EQT-003 | legal and regulatory historian | in-progress | Brief deliverables 1–5; statutes cited | Chicago police equipment records | pending | `security-and-investigation/`, `registry/records/security-and-investigation.json` | |
+| EQT-017 | Wages, cost of living, price method, acquisition | 1 | EQT-003 | economic historian | in-progress | `historical-economics.md`, `historical-prices/`, `acquisition/` | Nonunion and women's wages | pending | as listed | |
+
+## Priority 2 research (EQB-003)
+
+| ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQT-020 | Edged weapons and melee equipment, incl. sword canes | 2 | EQT-011 | arms historian | queued | Brief deliverables 1–5; law cited | — | none | `edged-weapons/` | |
+| EQT-021 | Survival and expedition equipment | 2 | EQT-003 | expedition historian | queued | Brief deliverables 1–5; logistics beyond equipment | — | none | `survival-and-expedition/` | |
+| EQT-022 | Medical and scientific equipment | 2 | EQT-003 | medical and scientific historian | queued | Brief deliverables 1–5; links to `../medicine-1927/` | — | none | `medical-and-scientific/` | |
+| EQT-023 | Transportation and travel equipment | 2 | EQT-003 | transportation historian | queued | Brief deliverables 1–5; builds on passes 08–12 | — | none | `transportation/` | |
+| EQT-024 | Occult, religious and ceremonial objects | 2 | EQT-003 | international material culture historian | queued | Brief deliverables 1–5; ART-ORIG-016 respected | — | none | `occult-and-ceremonial/` | |
+| EQT-025 | Domestic, commercial and institutional equipment | 3 | EQT-003 | consumer goods historian | queued | Brief deliverables 1–5 | — | none | `domestic-and-institutional/` | |
+
+## Synthesis (EQB-004)
+
+| ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQT-030 | Twenty character possession profiles | 2 | EQT-010–017 | coordinator | queued | CP-001–020 validated; links to RC profiles without canon change | — | none | `character-profiles/`, `registry/records/character-profiles.json` | |
+| EQT-031 | Relationship registry and dependency guide | 2 | EQT-010–025 | coordinator | queued | Cross-workstream relationships; guide | — | none | `equipment-relationships/` | |
+| EQT-032 | Shared registers: anachronisms, misconceptions, unresolved | 1 | each workstream | coordinator | queued | Candidates merged and deduplicated | — | none | registers | |
+| EQT-033 | Game design implications report | 2 | EQT-010–025 | game systems analyst | queued | Synthesis of workstream proposals against design principles | — | none | `game-design-implications/README.md` | |
+| EQT-034 | Supernatural equipment proposals | 3 | EQT-033 | game systems analyst | queued | Proposals consistent with `design/cosmology/`; separate from registry | — | none | `supernatural-proposals/` | |
+| EQT-035 | Visual reference brief index | 2 | each workstream | artwork continuity analyst | queued | Index; production queue linkage proposals | — | none | `visual-reference-briefs/README.md` | |
+| EQT-036 | Executive summary and product opportunities | 2 | all | coordinator | queued | Summary; supplements evaluated, not committed | — | none | `executive-summary.md` | |
+
+## Review (EQB-005)
+
+| ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQT-040 | Independent review of EQB-002 | 1 | EQT-010–017 | independent reviewer | queued | Spot-check sources; findings recorded and resolved | — | — | `reviews/` | |
+| EQT-041 | Independent review of EQB-003 | 1 | EQT-020–025 | independent reviewer | queued | as above | — | — | `reviews/` | |
+
+## Carried over from earlier plans
+
+| ID | Topic | Pri | Origin | Status |
+|---|---|---|---|---|
+| EQT-090 | Railway baggage allowances and excess fees | 2 | pass 12, luggage plan | queued (with EQT-023) |
+| EQT-091 | Chicago 1927 city directories for retail addresses | 2 | passes 12–14 index | queued |
+| EQT-092 | 1927 Sears catalog luggage and clothing pages (page images) | 1 | pass 12 | queued (with EQT-010, EQT-023) |
+| EQT-093 | Hartmann, Belber and Schmit corporate verification | 3 | pass 12 | queued |
+| EQT-094 | Jewelry, watches, cosmetics, pens, footwear, grooming | 1 | passes 12–14 index | in-progress (EQT-010, EQT-012) |
