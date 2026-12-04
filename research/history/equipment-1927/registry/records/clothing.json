@@ -2857,9 +2857,9 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition). Chicago availability is documented by 1927 advertisements in the Chicago Whip and the Chicago Defender for face powder, vanishing cream and skin-whitening preparations (SRC-CLO-015, SRC-CLO-016, SRC-CLO-017; EQT-056 R3-07). The `common` classification rests on the Ward page only."
       },
       "materials": [
         "powder",
@@ -4867,7 +4867,7 @@
       "region": "Chicago",
       "date": "1927-11",
       "population": "Black readers of the Chicago Whip and Chicago Defender",
-      "classification": "common",
+      "classification": "commercially-available",
       "basis": "Black-press advertisements for face powder and vanishing cream in pink, white and 'high brown' shades at 25 cents, and for skin-whitening ointment at 25 cents 'from any toilet goods counter serving race people'.",
       "confidence": "directly-documented",
       "sourceIds": [
@@ -4875,7 +4875,7 @@
         "SRC-CLO-016",
         "SRC-CLO-017"
       ],
-      "notes": "OCR only; prices not checked against page images. Evidence of period colourism; not a prop to reuse without context."
+      "notes": "OCR only; prices not checked against page images. Evidence of period colourism; not a prop to reuse without context. Reclassified from `common` to `commercially-available` after review EQT-056 (R3-07): the evidence is advertising in the Chicago Black press, which proves the products were sold in Chicago, not how many people bought or used them (availability-methodology.md)."
     }
   ],
   "relationships": [

@@ -239,14 +239,14 @@ Access: every source here was read as OCR text except SRC-ECO-029, whose page im
 
 The General Education Board's survey of 1926-27 (Trevor Arnett, *Teachers' Salaries in Certain Endowed and State Supported Colleges and Universities*, 1928), as summarised in the *Monthly Labor Review* of January 1929 (SRC-ECO-027, pp. 134-136), is the best figure found. It covers colleges of arts, literature and science in 302 institutions, not professional or medical schools. The full table:
 
-| Rank | Class A (1,000+ students) | Class B (500-1,000) | Class C (under 500) | All men's and coeducational | All women's colleges | All |
+| Rank | Men's and coeducational, Class A (1,000+ students) | Men's and coeducational, Class B (500-1,000) | Men's and coeducational, Class C (under 500) | Men's and coeducational, all classes | Women's colleges, all classes | All institutions, all classes |
 |---|---|---|---|---|---|---|
 | Professor | $4,620 | $3,355 | $2,726 | $3,847 | $3,392 | $3,798 |
 | Associate professor | $3,547 | $2,741 | $2,435 | $3,305 | $2,987 | $3,256 |
 | Assistant professor | $2,833 | $2,461 | $2,169 | $2,696 | $2,496 | $2,669 |
 | Instructor | $2,000 | $1,890 | $1,623 | $1,947 | $1,905 | $1,941 |
 
-The Class A men's-and-coeducational column is the nearest comparator for the University of Chicago or Northwestern, but it is an average over all large institutions, and the University of Chicago's own salaries were not found. The general average was $2,958, from $2,660 in the South to $3,385 in New England. Two-thirds of the teachers (66.5%) earned extra income, mostly out of what they called necessity; the median supplement was $522 a year. Derived: a Class A professor's $4,620 was about 1.8 times the senior high school teacher's median of $2,580 (section 2.8) and 1.9 times a senior patrolman's $2,425 (section 2.7). An instructor's $1,941 was below the elementary teacher's median of $2,008.
+The Class A, B and C columns are for men's and coeducational institutions only (headers corrected after review EQT-056, R3-10; the figures were already right). The source's total row by class, all institutions, differs: professor $4,573 (Class A), $3,344 (Class B) and $2,748 (Class C); associate professor $3,514, $2,702 and $2,457; assistant professor $2,812, $2,440 and $2,146; instructor $1,997, $1,888 and $1,639 (SRC-ECO-027, p. 134 table; PDF text checked for EQT-056). The Class A men's-and-coeducational column is the nearest comparator for the University of Chicago or Northwestern, but it is an average over all large institutions, and the University of Chicago's own salaries were not found. The general average was $2,958, from $2,660 in the South to $3,385 in New England. Two-thirds of the teachers (66.5%) earned extra income, mostly out of what they called necessity; the median supplement was $522 a year. Derived: a Class A professor's $4,620 was about 1.8 times the senior high school teacher's median of $2,580 (section 2.8) and 1.9 times a senior patrolman's $2,425 (section 2.7). An instructor's $1,941 was below the elementary teacher's median of $2,008.
 
 A lead that was not read: Viva Boothe's 1932 study of salaries in 27 state universities from 1913 to 1932 (SRC-ECO-046) is a lending-only item and was seen only in search snippets.
 

@@ -3649,17 +3649,17 @@
       "canonicalName": "Bank account and passbook at a Black-owned bank (Binga State Bank, Douglass National Bank)",
       "category": "personal-possessions",
       "subcategory": "money-and-wallets",
-      "description": "Deposits, loans and thrift services at Chicago's Black-owned banks in 1927, with the depositor's passbook as the object carried. The Binga State Bank began as Jesse Binga's private bank in 1908 and became a state bank in 1920; the Douglass National Bank was headed by Anthony Overton, who received the 1927 Spingarn Medal and a 1927 Harmon Award. In 1927 the Binga bank sponsored thrift lectures and appeared on visitors' itineraries. Both banks closed in 1930, a later event: in 1927 they were open.",
+      "description": "Deposits, loans and thrift services at Chicago's Black-owned banks in 1927, with the depositor's passbook as the object carried. The Binga State Bank began as Jesse Binga's private bank in 1908 and became a state bank in 1920; the Douglass National Bank was headed by Anthony Overton, who received the 1927 Spingarn Medal and a 1927 Harmon Award. In 1927 the Binga bank sponsored thrift lectures and appeared on visitors' itineraries. In 1927 both banks were open. Their later fate is a later event and the sources disagree on part of it: the state examiner closed the Binga State Bank on 31 July 1930, and Drake and Cayton say that within a month every bank in Black Metropolis was closed (SRC-CER-019, pp. 84, 465, later), which would include the Douglass bank; but the Negro Year Book 1931-32 (SRC-PER-018) still lists the 'Douglas National Bank of Chicago'.",
       "introduction": {
         "date": "1908",
         "circa": false,
         "note": "Binga private bank 1908; state bank 1920."
       },
       "availability": {
-        "classification": "institutional",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "1927 Defender items (SRC-CLO-017, SRC-CER-016), the Negro Year Book (SRC-PER-018, pp. 138, 192) and Drake and Cayton (SRC-CER-019, pp. 82-84, 465-466, later) agree on the banks and their 1927 standing."
+        "basis": "1927 Defender items (SRC-CLO-017, SRC-CER-016), the Negro Year Book (SRC-PER-018, pp. 138, 192) and Drake and Cayton (SRC-CER-019, pp. 82-84, 465-466, later) agree on the banks and their 1927 standing. Classified commercially-available (EQT-056 R3-08), not institutional: the banks took deposits from the public and the depositor held the passbook, whereas `institutional` is for things held by institutions. Most Chicagoans did not hold an account at these two banks."
       },
       "typicalOwners": [
         "Black depositors on the South Side"
@@ -3667,7 +3667,7 @@
       "acquisitionChannels": [
         "institution"
       ],
-      "socialAssociations": "Symbols of community enterprise in 1927; their 1930 failures wiped out savings (later).",
+      "socialAssociations": "Symbols of community enterprise in 1927. The Binga bank's 1930 failure, and by Drake and Cayton's account the closing of the other Black banks within a month, wiped out savings (later; the Douglass bank's closing conflicts with SRC-PER-018).",
       "artworkBrief": "A small cloth-bound passbook with handwritten deposit entries and a teller's initials; a bank counter with brass grilles. Invented bank names only.",
       "confidence": "independently-corroborated",
       "citations": [
@@ -3684,16 +3684,17 @@
         {
           "sourceId": "SRC-PER-018",
           "locator": "pp. 138, 191-192",
-          "supports": "Douglass National Bank; 1927 Harmon Award to Overton."
+          "supports": "Douglass National Bank (still listed as 'Douglas National Bank of Chicago' in 1931-32); 1927 Harmon Award to Overton."
         },
         {
           "sourceId": "SRC-CER-019",
           "locator": "pp. 82-84, 465-466",
-          "supports": "Binga State Bank history; 1930 closures (later evidence)."
+          "supports": "Binga State Bank history; Binga closed by the state examiner 31 July 1930 (p. 465); 'within a month every bank in Black Metropolis was closed' (p. 84) (later evidence)."
         }
       ],
       "unresolvedQuestions": [
-        "Deposit totals and passbook form of the two banks in 1927."
+        "Deposit totals and passbook form of the two banks in 1927.",
+        "When did the Douglass National Bank close? SRC-CER-019 (p. 84) implies by August 1930; SRC-PER-018 (1931-32) still lists it."
       ],
       "reviewStatus": "unreviewed"
     },
@@ -3712,10 +3713,10 @@
         "note": "Spanish department of a Halsted Street bank opened October 1927 (1928 report)."
       },
       "availability": {
-        "classification": "institutional",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "A December 1928 Social Service Review article as extracted and translated by the WPA Foreign Language Press Survey (SRC-PER-017); the article itself was not read."
+        "basis": "A December 1928 Social Service Review article as extracted and translated by the WPA Foreign Language Press Survey (SRC-PER-017); the article itself was not read. Classified commercially-available (EQT-056 R3-08), not institutional: the bank sold accounts and drafts to the public and the depositor or remitter held the passbook or draft. `common` is not used because the evidence covers one bank's department and another bank's depositor count, not most Mexican Chicagoans."
       },
       "typicalOwners": [
         "Mexican workers in Chicago (railroad, packing and steel)"

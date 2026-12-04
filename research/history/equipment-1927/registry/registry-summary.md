@@ -39,10 +39,10 @@ Character profiles: 24.
 |---|---:|
 | anachronistic | 20 |
 | antique-or-collectible | 4 |
-| commercially-available | 149 |
+| commercially-available | 151 |
 | common | 184 |
 | experimental | 4 |
-| institutional | 66 |
+| institutional | 64 |
 | obsolete-but-surviving | 13 |
 | rare | 20 |
 | restricted | 30 |

@@ -468,7 +468,7 @@
       "region": "Chicago",
       "date": "1927-11",
       "population": "Black readers of the Chicago Whip and Chicago Defender",
-      "classification": "common",
+      "classification": "commercially-available",
       "basis": "Black-press advertisements for face powder and vanishing cream in pink, white and 'high brown' shades at 25 cents, and for skin-whitening ointment at 25 cents 'from any toilet goods counter serving race people'.",
       "confidence": "directly-documented",
       "sourceIds": [
@@ -476,7 +476,7 @@
         "SRC-CLO-016",
         "SRC-CLO-017"
       ],
-      "notes": "OCR only; prices not checked against page images. Evidence of period colourism; not a prop to reuse without context."
+      "notes": "OCR only; prices not checked against page images. Evidence of period colourism; not a prop to reuse without context. Reclassified from `common` to `commercially-available` after review EQT-056 (R3-07): the evidence is advertising in the Chicago Black press, which proves the products were sold in Chicago, not how many people bought or used them (availability-methodology.md)."
     },
     {
       "workstream": "communications",
@@ -2334,7 +2334,7 @@
       "sourceIds": [
         "SRC-DOM-005"
       ],
-      "notes": "Employment evidence only; whether cabs refused Black passengers is not documented (open question)."
+      "notes": "Employment evidence only; whether cabs refused Black passengers is not documented (open question). Kept `unverified` after review EQT-056 (R3-06): the observation documents a hiring exclusion at one company, which the schema's availability values cannot express, and it says nothing about Black Chicagoans' access to taxis as passengers, which is what a classification here would describe. `unverified` therefore means the passenger question is open, not that the hiring practice is in doubt."
     },
     {
       "workstream": "transportation",
@@ -2343,13 +2343,13 @@
       "region": "Chicago",
       "date": "1927-11",
       "population": "Black passengers (and Mexican passengers at one line)",
-      "classification": "unverified",
+      "classification": "commercially-available",
       "basis": "A Defender investigation reported ticket agents of intercity motor-stage lines seating Black passengers at the rear, refusing them tickets or barring them from a waiting room; one line sold to Mexican passengers only if well dressed, at the rear.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-TRN-050"
       ],
-      "notes": "Practice as reported by the newspaper, not law: the Illinois Civil Rights Act forbade it, so 'restricted', which describes a legal position, is not used. Machine transcription; continuation not read."
+      "notes": "Practice as reported by the newspaper, not law. Machine transcription; continuation not read. Reclassified from `unverified` to `commercially-available` after review EQT-056 (R3-06): the schema has no value for 'lawfully open, denied in practice'. Tickets were on public sale and, per the report, some lines sold them to Black passengers but seated them at the rear, while some agents refused tickets or barred the waiting room. So the classification records only that the service was sold; it does not mean equal access. `restricted` is not used because it describes a legal position and the Illinois Civil Rights Act forbade the practice; `unverified` is not used because the practice is directly documented."
     }
   ]
 }

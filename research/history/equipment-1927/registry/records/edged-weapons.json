@@ -641,6 +641,11 @@
           "sourceId": "SRC-EDG-014",
           "locator": "p. 371",
           "supports": "Remington wholesale range"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "pp. 115, 117 (ss. 1248, 1255)",
+          "supports": "1922 code: concealed carry of any 'knife' barred; dealer-licence definition names bowie knives and dirks, not pocketknives."
         }
       ],
       "unresolvedQuestions": [
@@ -704,10 +709,10 @@
         "import",
         "inherited"
       ],
-      "legalConsiderations": "An ordinary pocketknife was lawful to own and carry. Under the 1925 Illinois act a 'dangerous knife' was unlawful only when carried with intent to use it unlawfully against another (SRC-EDG-040). Chicago's 1905 ordinance listed 'knife' among weapons not to be carried concealed (SRC-EDG-003); whether police applied this to ordinary pocketknives is not documented.",
+      "legalConsiderations": "An ordinary pocketknife was lawful to own and to buy. State level: under the 1925 Illinois act a 'dangerous knife' was unlawful only when carried with intent to use it unlawfully against another (SRC-EDG-040). City level: in Chicago, s. 1248 of the 1922 Municipal Code barred carrying any 'knife, razor or dagger' concealed, with no intent element (Moss, SRC-SEC-008 p. 115), as the 1905 code had (SRC-EDG-003); in force in 1927 is strongly-inferred (no amendment found). Whether police applied this to ordinary pocketknives is not documented. Ordinary pocketknives are not named in the s. 1255 dealer-licence and s. 1260 purchase-permit definition (pistols, revolvers, derringers, bowie knives, dirks and weapons 'of like character'), so no permit was needed to buy one (weakly-inferred from the wording).",
       "documentedUse": "Whittling, cutting cord, opening parcels, farm and stock work, pruning, sharpening pencils",
       "misconceptions": [
-        "That ordinary pocketknives were treated as weapons in law: the statutes named daggers, dirks, stilettos, bowie knives and razors, and required unlawful intent for knives."
+        "That ordinary pocketknives were treated as weapons in law: the 1925 state act required unlawful intent for a 'dangerous knife', and the city's dealer licence and purchase permit named bowie knives and dirks, not pocketknives. But Chicago's s. 1248 barred carrying any knife concealed, without an intent test; how far police applied it to pocketknives is not documented."
       ],
       "narrativeRelevance": "An everyday object nearly every adult man would have; useful as a tell of trade (stockman's knife, pearl pen knife) rather than as a weapon.",
       "gameDesignNotes": "Proposal: treat as background competence with no explicit mechanical representation; see game-design-implications/edged-weapons.md.",
@@ -1200,10 +1205,16 @@
           "sourceId": "SRC-EDG-007",
           "locator": null,
           "supports": "Excise repealed 1924"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "pp. 115-119 (ss. 1248, 1253, 1255, 1259-1260)",
+          "supports": "1922 code: concealed-carry ban on knives; dealer licence and purchase permit for bowie knives, dirks and weapons 'of like character'."
         }
       ],
       "unresolvedQuestions": [
-        "How did Chicago police treat a sheath knife worn in the city outside a hunting context?"
+        "How did Chicago police treat a sheath knife worn in the city outside a hunting context?",
+        "Did Chicago dealers, police or courts treat large sheath hunting knives as 'bowie knives' needing the s. 1255 dealer licence and s. 1260 purchase permit?"
       ],
       "typicalOwners": [
         "hunters",
@@ -1217,7 +1228,7 @@
         "specialist-dealer",
         "retail-store"
       ],
-      "legalConsiderations": "Illinois deadly weapons act of 1925 (in force July 1925), s. 1 as quoted in People v. Borgeson: carrying or possessing a dagger, dirk, billy, dangerous knife, razor or stiletto is unlawful only 'with intent to use the same unlawfully against another' (SRC-EDG-040). Chicago's 1905 code banned carrying a knife, dirk, dagger, bowie knife or razor concealed (s. 2454); its 1927 status is unverified (SRC-EDG-003).",
+      "legalConsiderations": "Illinois deadly weapons act of 1925 (in force July 1925), s. 1 as quoted in People v. Borgeson: carrying or possessing a dagger, dirk, billy, dangerous knife, razor or stiletto is unlawful only 'with intent to use the same unlawfully against another' (SRC-EDG-040). City level: s. 1248 of the Chicago Municipal Code of 1922 barred carrying concealed any 'bowie-knife, dirk, knife, razor or dagger', with no intent element, at $200 for each offence (s. 1253), continuing the 1905 code (s. 2454, SRC-EDG-003); in force in 1927 is strongly-inferred (Moss, SRC-SEC-008 pp. 115-116; no amendment found). The city's dealer licence (s. 1255) and police purchase permit (s. 1260) covered 'any pistol, revolver, derringer, bowie-knife, dirk, or other dangerous weapon of like character which can be concealed on the person' (SRC-SEC-008 pp. 117-119). Whether an ordinary sheath hunting knife counted as a bowie knife or as 'of like character' is not documented; that it did not is weakly-inferred from the wording.",
       "environmentalLimitations": "A belt sheath on a city street was out of place; in the woods, normal (inference from catalog framing).",
       "socialAssociations": "outdoor sport; respectable in camp, suspicious if worn concealed in the city (inference)",
       "reviewStatus": "unreviewed"
@@ -1409,6 +1420,11 @@
           "sourceId": "SRC-EDG-010",
           "locator": null,
           "supports": "Later federal definition, for comparison only"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "p. 115 (s. 1248)",
+          "supports": "1922 code: concealed carry of any knife barred."
         }
       ],
       "unresolvedQuestions": [
@@ -1423,7 +1439,7 @@
       "acquisitionChannels": [
         "mail-order"
       ],
-      "legalConsiderations": "No Illinois or Chicago provision read names automatic or spring-opening knives. As a knife it fell under the intent clause of the 1925 act (SRC-EDG-040) and, if carried concealed in the city, the 1905 ordinance (SRC-EDG-003, 1927 status unverified). The federal Switchblade Knife Act is of 1958 (SRC-EDG-010).",
+      "legalConsiderations": "No Illinois or Chicago provision read names automatic or spring-opening knives. As a knife it fell under the intent clause of the 1925 act (SRC-EDG-040) and, if carried concealed in Chicago, s. 1248 of the 1922 city code, which barred carrying any knife concealed without an intent test (SRC-SEC-008 p. 115; in force in 1927 strongly-inferred). The federal Switchblade Knife Act is of 1958 (SRC-EDG-010).",
       "misconceptions": [
         "That switchblades were a postwar invention or were banned in 1927: an automatic-opening knife was a catalog item in Chicago in 1927."
       ],
@@ -1733,7 +1749,7 @@
       "canonicalName": "Dagger, dirk and stiletto",
       "category": "edged-weapons",
       "subcategory": "daggers-and-fighting-knives",
-      "description": "Double- or single-edged pointed knives made for fighting rather than work. In 1927 these were legal categories as much as objects: named in Chicago's 1905 concealed-weapons ordinance, in the 1919 and 1925 Illinois acts (unlawful to carry or possess with intent to use unlawfully), and taxed at 100 per cent of the maker's price by the federal excise of 1918-24, which a trade journal called 'prohibitory'. A Chicago-area robbery with a stiletto was reported in July 1927.",
+      "description": "Double- or single-edged pointed knives made for fighting rather than work. In 1927 these were legal categories as much as objects: named in Chicago's concealed-weapons ordinance (1905 code; carried into the 1922 code as s. 1248) and, for the dirk, in its dealer-licence and purchase-permit sections (1922 code ss. 1255-1260), in the 1919 and 1925 Illinois acts (unlawful to carry or possess with intent to use unlawfully), and taxed at 100 per cent of the maker's price by the federal excise of 1918-24, which a trade journal called 'prohibitory'. A Chicago-area robbery with a stiletto was reported in July 1927.",
       "introduction": {
         "date": "1800",
         "note": null,
@@ -1776,13 +1792,18 @@
           "sourceId": "SRC-EDG-041",
           "locator": "pp. 186-187, ss. 1, 5, 7",
           "supports": "1914 purchase permit for dirks; display ban on daggers and stilettos"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "pp. 115-119 (ss. 1248, 1253, 1255, 1259-1261)",
+          "supports": "1922 code: concealed carry banned; dirk under the dealer licence and purchase permit; display ban on daggers and stilettos."
         }
       ],
       "unresolvedQuestions": [
         "Did the 1918-24 excise in fact suppress retail sale of daggers?",
         "Were daggers sold in Chicago in 1927 by any retailer?"
       ],
-      "legalConsiderations": "Carrying or possessing a dagger, dirk or stiletto 'with intent to use the same unlawfully against another' was unlawful (1925 act s. 1, SRC-EDG-040). Concealed carry in Chicago was banned by the 1905 ordinance (SRC-EDG-003; 1927 status unverified). Federal 100 per cent excise until July 1924; none in 1927 (SRC-EDG-005, SRC-EDG-007). Chicago ordinance of 11 May 1914 (SRC-EDG-041): a dirk could be sold only by a dealer licensed by the Mayor and bought only with a $1 police purchase permit; daggers and stilettos could not be displayed for sale (s. 7). 1927 status unverified.",
+      "legalConsiderations": "Carrying or possessing a dagger, dirk or stiletto 'with intent to use the same unlawfully against another' was unlawful (1925 act s. 1, SRC-EDG-040). City level: in Chicago, carrying a dirk or dagger concealed was itself an offence, with no intent element, under s. 1248 of the 1922 code ($200 for each offence, s. 1253), continuing the 1905 code (SRC-EDG-003); in force in 1927 is strongly-inferred (Moss, SRC-SEC-008 pp. 115-116; no amendment found). Federal 100 per cent excise until July 1924; none in 1927 (SRC-EDG-005, SRC-EDG-007). Chicago ordinance of 11 May 1914 (SRC-EDG-041): a dirk could be sold only by a dealer licensed by the Mayor and bought only with a $1 police purchase permit; daggers and stilettos could not be displayed for sale (s. 7). This was carried into the 1922 code: s. 1255 names the 'dirk' among weapons that only a dealer licensed by the Mayor ($100 a year) could sell, s. 1260 requires a $2 police purchase permit to buy one, and s. 1261 bans display of daggers and stilettos (SRC-SEC-008 pp. 117-119); in force in 1927 is strongly-inferred. Daggers and stilettos are not named in s. 1255 and fall under it only as weapons 'of like character' (not documented).",
       "misconceptions": [
         "That the federal government taxed or banned daggers in 1927: the excise ended in 1924."
       ],
@@ -1802,7 +1823,7 @@
       "canonicalName": "Bowie knife",
       "category": "edged-weapons",
       "subcategory": "daggers-and-fighting-knives",
-      "description": "A large clip-point fixed-blade knife of the nineteenth century, named in Chicago's 1905 ordinance and the 1919 Illinois ban on sales to minors (dropped from the 1925 act, which limited that ban to firearms). By 1927 it was mostly an antique or a name for a large hunting knife; bowie knives appear in a 1924 New York auction. Hunting and bowie knives bore a 10 per cent federal excise until 1924.",
+      "description": "A large clip-point fixed-blade knife of the nineteenth century, named in Chicago's 1905 ordinance and in the dealer-licence and purchase-permit sections of the 1922 city code, and in the 1919 Illinois ban on sales to minors (dropped from the 1925 act, which limited that ban to firearms). By 1927 it was mostly an antique or a name for a large hunting knife; bowie knives appear in a 1924 New York auction. Hunting and bowie knives bore a 10 per cent federal excise until 1924.",
       "introduction": {
         "date": "1830",
         "note": null,
@@ -1812,7 +1833,7 @@
         "classification": "uncommon",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "Collector evidence (SRC-EDG-020); statutes (SRC-EDG-003, SRC-EDG-002, SRC-EDG-040); not named in Ward's pages."
+        "basis": "Collector evidence (SRC-EDG-020); statutes (SRC-EDG-003, SRC-EDG-002, SRC-EDG-040); not named in Ward's pages. In Chicago a sale needed a licensed dealer and a police purchase permit (1922 code ss. 1255-1260, SRC-SEC-008); no Chicago seller was found, so Chicago availability stays unknown."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -1845,13 +1866,23 @@
           "sourceId": "SRC-EDG-041",
           "locator": "pp. 186-187, ss. 1-6",
           "supports": "1914 dealer licence and police purchase permit for bowie knives and dirks"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "pp. 115-119 (ss. 1248, 1253, 1255, 1259-1260)",
+          "supports": "1922 code: concealed-carry ban; dealer licence ($100) and purchase permit ($2) for bowie knives."
+        },
+        {
+          "sourceId": "SRC-ARM-014",
+          "locator": "vols. 87-104, full-text search",
+          "supports": "No amendment to ss. 1248-1264 found, 1922-28."
         }
       ],
       "unresolvedQuestions": [
         "Did retailers still use the name 'bowie' for hunting knives in 1927?",
-        "Did the 1914 purchase-permit ordinance still apply to bowie knives in 1927, and did dealers treat large sheath hunting knives as 'bowie knives'?"
+        "How were the 1922 code's dealer licence and purchase permit (ss. 1255-1260) enforced for bowie knives in 1927, and did dealers treat large sheath hunting knives as 'bowie knives'?"
       ],
-      "legalConsiderations": "Chicago, 1905 code (SRC-EDG-003): concealed carrying of a bowie knife banned (s. 2454); no sale to minors (s. 2461). Chicago ordinance of 11 May 1914 (SRC-EDG-041): selling a 'bowie knife, dirk or other weapon of like character, which can be concealed on the person' needed a $25 dealer's licence from the Mayor and daily reports to the police, and buying one needed a $1 police purchase permit with two taxpayers' recommendations, refused to minors and anyone convicted of a crime. Whether the 1905 and 1914 provisions were still in force in 1927 is unverified. Illinois 1925 act s. 1 (SRC-EDG-040): carrying or possessing a 'dangerous knife' with intent to use it unlawfully against another was an offence; whether a bowie knife counted is a matter of that wording (inference). The 1919 state ban on selling bowie knives to minors was not carried into the 1925 act. Federal 10 per cent excise on hunting and bowie knives until 2 July 1924; none in 1927 (SRC-EDG-005, SRC-EDG-007).",
+      "legalConsiderations": "Chicago, 1905 code (SRC-EDG-003): concealed carrying of a bowie knife banned (s. 2454); no sale to minors (s. 2461). Chicago ordinance of 11 May 1914 (SRC-EDG-041): selling a 'bowie knife, dirk or other weapon of like character, which can be concealed on the person' needed a $25 dealer's licence from the Mayor and daily reports to the police, and buying one needed a $1 police purchase permit with two taxpayers' recommendations, refused to minors and anyone convicted of a crime. Both were carried into the Chicago Municipal Code of 1922 (Moss, SRC-SEC-008 pp. 115-119): s. 1248 bars carrying a 'bowie-knife' concealed, with no intent element ($200 for each offence, s. 1253); s. 1255 requires a dealer's licence, now $100 a year, to sell 'any pistol, revolver, derringer, bowie-knife, dirk, or other dangerous weapon of like character which can be concealed on the person'; ss. 1259-1260 allow sale only to licensed dealers and permit holders and require a $2 police purchase permit, refused to minors and to persons convicted of any crime. No amendment was found to 1928 (SRC-ARM-014), so the rules were in force in 1927 (strongly-inferred). Illinois 1925 act s. 1 (SRC-EDG-040): carrying or possessing a 'dangerous knife' with intent to use it unlawfully against another was an offence; whether a bowie knife counted is a matter of that wording (inference). The 1919 state ban on selling bowie knives to minors was not carried into the 1925 act. Federal 10 per cent excise on hunting and bowie knives until 2 July 1924; none in 1927 (SRC-EDG-005, SRC-EDG-007).",
       "acquisitionChannels": [
         "inherited",
         "specialist-dealer",
@@ -1900,6 +1931,11 @@
           "sourceId": "SRC-EDG-003",
           "locator": "s. 2454",
           "supports": "Razor in Chicago concealed-weapons list"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "pp. 115, 117 (ss. 1248, 1255)",
+          "supports": "1922 code: concealed carry of a razor barred; razor not in the dealer-licence definition."
         }
       ],
       "unresolvedQuestions": [
@@ -1929,7 +1965,7 @@
           ]
         }
       ],
-      "legalConsiderations": "Lawful to own and carry for shaving; unlawful with intent to use against another (1925 act s. 1). Concealed carry in Chicago listed in the 1905 code (1927 status unverified).",
+      "legalConsiderations": "Lawful to own and carry for shaving; unlawful with intent to use against another (1925 act s. 1). City level: in Chicago, carrying a razor concealed was itself an offence, with no intent element, under s. 1248 of the 1922 code (SRC-SEC-008 p. 115), continuing the 1905 code (SRC-EDG-003); in force in 1927 is strongly-inferred. Whether police applied it to a barber's or traveller's razor is not documented. The razor is not named in the s. 1255 dealer-licence definition.",
       "culturalConsiderations": "The 'razor-wielding' figure was a racist stereotype of Black men in period popular culture. Aevor must not reproduce it. The Crime Survey's homicide tables, which show stabbing and cutting as a larger share of deaths among Black victims, are victim data shaped by segregation and policing, not evidence for the stereotype.",
       "misconceptions": [
         "That razor violence was characteristic of any racial group: a stereotype, not a finding."
@@ -2299,13 +2335,18 @@
           "sourceId": "SRC-EDG-034",
           "locator": null,
           "supports": "Auction grouping (search result)"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "p. 115 (s. 1248)",
+          "supports": "1922 code concealed-carry ban on daggers and weapons of like character."
         }
       ],
       "unresolvedQuestions": [
         "Was any sword cane sold at retail in Chicago in 1927?",
         "Did Chicago police or courts treat a sword cane as a 'dagger' or 'dirk'?"
       ],
-      "legalConsiderations": "Not named in Illinois law read; as a concealed blade it would fall within the 1925 act's intent clause ('dagger... or any other dangerous or deadly weapon... of like character') and, if carried, the Chicago 1905 concealed-weapons ordinance (status in 1927 unverified).",
+      "legalConsiderations": "Not named in Illinois law read; as a concealed blade it would fall within the 1925 act's intent clause ('dagger... or any other dangerous or deadly weapon... of like character') and, if carried in Chicago, s. 1248 of the 1922 city code, which barred carrying concealed any 'dagger' or 'other dangerous or deadly weapons of a like character' without an intent test (SRC-SEC-008 p. 115; in force in 1927 strongly-inferred; not applied to sword canes in any source read).",
       "misconceptions": [
         "That gentlemen commonly carried sword canes: ordinary walking sticks (EQ-PER-0041) were common; sword canes were a rare curiosity on the evidence read.",
         "That every trick cane held a blade: a 1924 auction lists a 'bootlegger's cane' concealing a liquor vial and glass, not a weapon."

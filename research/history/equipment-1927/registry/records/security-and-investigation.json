@@ -3707,7 +3707,7 @@
       "canonicalName": "Chicago police permit to purchase a pistol or revolver",
       "category": "security-and-investigation",
       "subcategory": "credentials",
-      "description": "A permit issued by the superintendent of police under s. 1260 of the Chicago Municipal Code of 1922 (first enacted 1914) allowing the holder to buy a pistol, revolver or other 'deadly weapon' from a licensed Chicago dealer. The application gave name, address, age, height, weight, complexion and nationality; the permit was refused to persons convicted of any crime and to minors, and cost $2 (the 1914 fee was $1). Dealers could sell only to other licensed dealers or to permit holders (s. 1259), and delivery outside the city was exempt, which left out-of-city and mail-order buying as the legal gap. It was a purchase permit only: it gave no right to carry a weapon concealed (s. 1248; see EQ-SEC-0037).",
+      "description": "A permit issued by the superintendent of police under s. 1260 of the Chicago Municipal Code of 1922 (first enacted 1914) allowing the holder to buy 'any pistol, revolver, derringer, bowie-knife, dirk or other weapon of like character, which can be concealed on the person' from a licensed Chicago dealer. The same permit was needed for a bowie knife or a dirk as for a revolver. The application gave name, address, age, height, weight, complexion and nationality; the permit was refused to persons convicted of any crime and to minors, and cost $2 (the 1914 fee was $1). Dealers could sell only to other licensed dealers or to permit holders (s. 1259), and delivery outside the city was exempt, which left out-of-city and mail-order buying as the legal gap. It was a purchase permit only: it gave no right to carry a weapon concealed (s. 1248; see EQ-SEC-0037).",
       "introduction": {
         "date": "1914-05-11",
         "circa": false,
@@ -3726,9 +3726,9 @@
       "acquisitionChannels": [
         "government-issued"
       ],
-      "legalConsiderations": "Chicago Municipal Code of 1922 ss. 1259-1260 (dealer may sell only to a permit holder; permit refused to convicted persons and minors; $2). Separate from state law: the 1925 Illinois act barred sales of concealable firearms to aliens and minors under 18 and required a dealer's register (EQ-ARM-0001). Not a carry permit (s. 1248).",
+      "legalConsiderations": "Chicago Municipal Code of 1922 ss. 1259-1260 (dealer may sell a pistol, revolver, derringer, bowie knife, dirk or concealable weapon of like character only to a permit holder; permit refused to convicted persons and minors; $2). Separate from state law: the 1925 Illinois act barred sales of concealable firearms to aliens and minors under 18 and required a dealer's register (EQ-ARM-0001). Not a carry permit (s. 1248).",
       "misconceptions": [
-        "That Chicago had no gun permit in 1927: the city required a police purchase permit for pistols and revolvers (s. 1260).",
+        "That Chicago had no gun permit in 1927: the city required a police purchase permit for pistols and revolvers, and also for bowie knives and dirks (s. 1260).",
         "That the purchase permit allowed concealed carry: it did not (s. 1248)."
       ],
       "artworkBrief": "A small printed police-department form filled in by hand: the buyer's name, address, age, height, weight, complexion and nationality, a permit number, a clerk's signature and a rubber-stamped date. Plain municipal typography, no seal design copied from any real document.",
@@ -3736,8 +3736,8 @@
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
-          "locator": "p. 119 (ss. 1259-1260)",
-          "supports": "Permit application details, refusal grounds, $2 fee; sales only to permit holders."
+          "locator": "pp. 118-119 (ss. 1259-1260)",
+          "supports": "Weapons covered (pistol, revolver, derringer, bowie-knife, dirk, weapons of like character); permit application details, refusal grounds, $2 fee; sales only to permit holders."
         },
         {
           "sourceId": "SRC-ARM-029",
@@ -3769,7 +3769,7 @@
       "canonicalName": "Chicago deadly-weapon dealer's licence and sales register",
       "category": "security-and-investigation",
       "subcategory": "credentials",
-      "description": "The licence a Chicago shop needed to sell pistols, revolvers and other 'deadly weapons' as defined in s. 1255 of the 1922 Municipal Code: issued by the Mayor at $100 a year (s. 1256; $25 in 1914), revocable (s. 1258). The dealer reported every sale to the superintendent of police daily by noon (s. 1257), sold only to licensed dealers or permit holders (s. 1259), kept a register open to police inspection (s. 1263) and could not display revolvers, pistols, daggers, stilettos, knuckles or billies in windows or advertise them on signs (s. 1261). From 1923 rifles and shotguns could be sold under an ordinary hardware licence, which did not cover deadly weapons (SRC-ARM-031). State law from 1925 also required a register of retail sales of concealable firearms (EQ-ARM-0001).",
+      "description": "The licence a Chicago shop needed to sell 'any pistol, revolver, derringer, bowie-knife, dirk, or other dangerous weapon of like character which can be concealed on the person' (s. 1255 of the 1922 Municipal Code), so knife sellers offering bowie knives or dirks needed it as well as gun dealers: issued by the Mayor at $100 a year (s. 1256; $25 in 1914), revocable (s. 1258). The dealer reported every sale to the superintendent of police daily by noon (s. 1257), sold only to licensed dealers or permit holders (s. 1259), kept a register open to police inspection (s. 1263) and could not display revolvers, pistols, daggers, stilettos, knuckles or billies in windows or advertise them on signs (s. 1261). From 1923 rifles and shotguns could be sold under an ordinary hardware licence, which did not cover deadly weapons (SRC-ARM-031). State law from 1925 also required a register of retail sales of concealable firearms (EQ-ARM-0001).",
       "introduction": {
         "date": "1914-05-11",
         "circa": false,
@@ -3779,7 +3779,7 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Classified by legal position. Sections as printed in Moss (1923, 1922 numbering, SRC-SEC-008 pp. 115-121); the 1914 licence upheld in Biffer (SRC-ARM-029); no amendment found to 1928 (SRC-ARM-014). Strongly-inferred in force in 1927. The exact wording of the s. 1255 definition was not legible in the OCR read."
+        "basis": "Classified by legal position. Sections as printed in Moss (1923, 1922 numbering, SRC-SEC-008 pp. 115-121); the 1914 licence upheld in Biffer (SRC-ARM-029); no amendment found to 1928 (SRC-ARM-014). Strongly-inferred in force in 1927. The s. 1255 definition was re-read in the Moss OCR at p. 117 for review EQT-056 (R3-03) and is legible; an earlier note that it was illegible was wrong."
       },
       "typicalOwners": [
         "hardware and sporting-goods dealers",
@@ -3798,7 +3798,7 @@
         {
           "sourceId": "SRC-SEC-008",
           "locator": "pp. 115-121 (ss. 1255-1264)",
-          "supports": "Dealer licence $100, daily report, register, display ban, revocation."
+          "supports": "Dealer licence $100 for the weapons defined in s. 1255 (pistol, revolver, derringer, bowie-knife, dirk, concealable weapons of like character; p. 117), daily report, register, display ban, revocation."
         },
         {
           "sourceId": "SRC-ARM-029",
@@ -3817,7 +3817,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Exact wording of the s. 1255 definition of 'deadly weapons': did it cover blackjacks and ordinary sheath knives?",
+        "Did dealers, police or courts treat ordinary sheath knives, or blackjacks (not named in s. 1255), as weapons 'of like character' needing the dealer licence?",
         "How many dealer licences were issued in 1926-27?"
       ],
       "reviewStatus": "unreviewed"

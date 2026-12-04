@@ -3267,7 +3267,7 @@
       "temporalClass": "primary",
       "canonicalName": "Intercity motor-stage (bus) travel and ticket from Chicago",
       "category": "transportation",
-      "subcategory": "travel-documents",
+      "subcategory": "motor-coaches",
       "description": "Travel by private intercity motor-coach ('motor stage') lines sold from ticket offices in Chicago's Loop to other cities. In November 1927 the Chicago Defender reported an investigation of about nine such companies: agents said Black passengers were seated at the back or refused tickets, one said Mexican passengers were sold tickets only if 'well dressed and clean' and seated at the rear, and one office would not allow Black passengers in its waiting room. The paper called this a breach of the Illinois Civil Rights Act, which named 'omnibuses, stages', and of Illinois Commerce Commission rules. City motor coaches, street cars and the elevated were not segregated (EQ-TRN-0025).",
       "introduction": {
         "date": null,
@@ -4435,7 +4435,7 @@
       "sourceIds": [
         "SRC-DOM-005"
       ],
-      "notes": "Employment evidence only; whether cabs refused Black passengers is not documented (open question)."
+      "notes": "Employment evidence only; whether cabs refused Black passengers is not documented (open question). Kept `unverified` after review EQT-056 (R3-06): the observation documents a hiring exclusion at one company, which the schema's availability values cannot express, and it says nothing about Black Chicagoans' access to taxis as passengers, which is what a classification here would describe. `unverified` therefore means the passenger question is open, not that the hiring practice is in doubt."
     },
     {
       "id": "AV-TRN-0017",
@@ -4443,13 +4443,13 @@
       "region": "Chicago",
       "date": "1927-11",
       "population": "Black passengers (and Mexican passengers at one line)",
-      "classification": "unverified",
+      "classification": "commercially-available",
       "basis": "A Defender investigation reported ticket agents of intercity motor-stage lines seating Black passengers at the rear, refusing them tickets or barring them from a waiting room; one line sold to Mexican passengers only if well dressed, at the rear.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-TRN-050"
       ],
-      "notes": "Practice as reported by the newspaper, not law: the Illinois Civil Rights Act forbade it, so 'restricted', which describes a legal position, is not used. Machine transcription; continuation not read."
+      "notes": "Practice as reported by the newspaper, not law. Machine transcription; continuation not read. Reclassified from `unverified` to `commercially-available` after review EQT-056 (R3-06): the schema has no value for 'lawfully open, denied in practice'. Tickets were on public sale and, per the report, some lines sold them to Black passengers but seated them at the rear, while some agents refused tickets or barred the waiting room. So the classification records only that the service was sold; it does not mean equal access. `restricted` is not used because it describes a legal position and the Illinois Civil Rights Act forbade the practice; `unverified` is not used because the practice is directly documented."
     }
   ],
   "relationships": [
