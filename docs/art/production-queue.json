@@ -2509,7 +2509,7 @@
           "recommendedRemediation": "R1"
         }
       ],
-      "next": "Owner regenerated this from brief R-10 on 2026-12-04: AEV-ART-INC-0144. Recommended attempt: AEV-ART-INC-0144 (fix its listed defects, then request owner approval). Strong hero image. Fix the folding rule's reflection; Jack reads about 30 rather than 24. Details: reconciliation/batch-2026-12-04-review.md.",
+      "next": "Owner regenerated this from brief R-10 on 2026-12-04: AEV-ART-INC-0144. Recommended attempt: AEV-ART-INC-0144 (fix its listed defects, then request owner approval). Strong hero image. Fix the folding rule's reflection. Jack reading about 30 can stay as a temporal effect (owner, 2026-12-04). Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",

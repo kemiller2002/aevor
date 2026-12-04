@@ -19,7 +19,7 @@ The owner committed 29 files on 2026-12-04 (commit c41e30a). There are 27 new im
 | R-07 | AEV-ART-FU-0010 | AEV-ART-INC-0128 | fix, then owner review | Best vignette: he exposes a seance wire, exactly as briefed. Remove the turbaned-mystic poster (stereotype) and separate the three views. INC-0125 and INC-0129 are near-identical alternates; their crystal-ball vignettes miss the brief. |
 | R-08 | AEV-ART-BRAND-0007 | — | rerun the brief | None of the five attempts meets the brief: no upward rain, no living moments, and drift on every face. INC-0133 could become a cast roster banner once its Chicago Theatre-style sign is replaced. Rerun R-08 after the character sheets are approved. |
 | R-09 | AEV-ART-MAG-0015 | AEV-ART-INC-0130 | rerun the brief | Both attempts make the crystal glow and throw a beam, which the brief forbids, and neither shows the slate board. INC-0130 is the better study. As the top-priority scene, rerun R-09 with the glow excluded. |
-| R-10 | AEV-ART-COS-0001 | AEV-ART-INC-0144 | fix, then owner review | Strong hero image. Fix the folding rule's reflection; Jack reads about 30 rather than 24. |
+| R-10 | AEV-ART-COS-0001 | AEV-ART-INC-0144 | fix, then owner review | Strong hero image. Fix the folding rule's reflection. Jack reading about 30 can stay as a temporal effect (owner, 2026-12-04). |
 | R-11 | AEV-ART-CARD-0003 | AEV-ART-INC-0132 | fix, then owner review | Right three characters, correct hands, no glow. Replace the zodiac-like engravings on the disc and make the street read as Chicago. |
 | R-12 | AEV-ART-CARD-0001 | AEV-ART-INC-0143 | fix, then owner review | Five fingers on the hand, six on the shadow, no skeleton. Lillian should hold the hand, as briefed. INC-0137 adds a mirrored, oversized shadow and alarmed faces. |
 

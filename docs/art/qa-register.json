@@ -47355,8 +47355,8 @@
         {
           "id": "AEV-ART-INC-0144-D02",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.36,
             0.0,
@@ -47366,7 +47366,10 @@
           "location": "",
           "description": "Jack's fedora sits level, not tipped back; he reads older and noir.",
           "correction": "Inpaint hat tipped back; soften age.",
-          "keepUnchanged": "pose"
+          "keepUnchanged": "pose",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R1",
+          "ownerRule": "Owner ruling 2026-12-04: Jack reading about 30 here can be a temporal effect (\"Time isn't always linear for them now\"); see the bible, temporal displacement. The level fedora is allowed variation."
         },
         {
           "id": "AEV-ART-INC-0144-D03",
