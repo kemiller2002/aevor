@@ -16,11 +16,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068
 7. [Communications and photography](#7-communications-and-photography): MIS-069 to MIS-078
 8. [Transport and travel](#8-transport-and-travel): MIS-079 to MIS-084
-9. [Home and housing](#9-home-and-housing): MIS-085 to MIS-090
-10. [Medicine and science](#10-medicine-and-science): MIS-091 to MIS-097
+9. [Home and housing](#9-home-and-housing): MIS-085 to MIS-089
+10. [Medicine and science](#10-medicine-and-science): MIS-090 to MIS-097
 11. [Outdoors and expedition](#11-outdoors-and-expedition): MIS-098 to MIS-105
 12. [Occult and religion](#12-occult-and-religion): MIS-106 to MIS-116
-13. [Social](#13-social): MIS-117 to MIS-122
+13. [Social](#13-social): MIS-117 to MIS-120
 
 | ID | Misconception | Theme |
 |---|---|---|
@@ -144,8 +144,6 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 | MIS-118 | Black Chicagoans lacked modern equipment because of race as such | Social |
 | MIS-119 | Restrictive covenants alone created the 1927 colour line | Social |
 | MIS-120 | Sacramental-wine abuse was the work of one religious community | Social |
-| MIS-121 | (cross-reference) Women in trousers, wristwatches and licences | Social |
-| MIS-122 | (cross-reference) Hard hats and safety mandates as ordinary | Social |
 
 ---
 
@@ -266,7 +264,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-015 "Flapper" comes from open galoshes
 
 - **Misconception:** the word "flapper" comes from unbuckled galoshes.
-- **Evidence:** not tested. Whether the story has period evidence is open (UQ-020).
+- **Evidence:** not tested. Whether the story has period evidence is open (UQ-029).
 - **Records and sources:** EQ-CLO-0034.
 - **Confidence:** `unverified`.
 - **Implication for Aevor:** do not state the origin story as fact.
@@ -284,7 +282,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-017 Gold coins were treasure, not money
 
 - **Misconception:** gold coins in 1927 are hoards or treasure.
-- **Evidence:** gold coin was lawful money in circulation, about $402 million. Later gold restrictions must not be read back into 1927. How much gold coin ordinary Chicagoans handled is open (UQ-124).
+- **Evidence:** gold coin was lawful money in circulation, about $402 million. Later gold restrictions must not be read back into 1927. How much gold coin ordinary Chicagoans handled is open (UQ-133).
 - **Records and sources:** EQ-PER-0003; SRC-PER-006.
 - **Confidence:** `directly-documented` (circulation totals, not pocket use).
 - **Implication for Aevor:** gold coin is money, though perhaps not in every pocket.
@@ -390,7 +388,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-030 Thompsons were illegal
 
 - **Misconception:** owning a Thompson broke the law.
-- **Evidence:** no federal law in 1927 (ANA-018). No Illinois machine-gun statute was found for 1927, but none was searched successfully (UQ-041).
+- **Evidence:** no federal law in 1927 (ANA-018). No Illinois machine-gun statute was found for 1927, but none was searched successfully (UQ-033).
 - **Records and sources:** EQ-ARM-0028; SRC-ARM-018.
 - **Confidence:** federal position `directly-documented`; state position `unverified`.
 - **Implication for Aevor:** Thompson cases turn on carrying, use and other offences.
@@ -398,7 +396,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-031 Tommy guns everywhere
 
 - **Misconception:** the Thompson was the standard gangland weapon.
-- **Evidence:** the Illinois Crime Survey ranks the machine gun with the pistol and the sawed-off shotgun and dates gang use from only a few months before April 1926. The gun cost $175–200, about four to five weeks of a teamster's contract scale. Cook County recorded 74 gang killings in 1926 and 56 in 1927.
+- **Evidence:** the Illinois Crime Survey ranks the machine gun with the pistol and the sawed-off shotgun and dates gang use from only a few months before April 1926. The gun listed at $200 from 1921 (a $175 price for the Model 21 is undated and possibly after 1927), about six and a half weeks of an Illinois male factory worker's average earnings ($31.12 a week, August–October 1927). An earlier version of the firearms candidate compared it with a teamster's contract scale (four to five weeks); the firearms workstream revised this after review EQT-041. Cook County recorded 74 gang killings in 1926 and 56 in 1927.
 - **Records and sources:** EQ-ARM-0028, EQ-ARM-0026; SRC-ARM-008, SRC-ARM-020, SRC-ARM-027.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** a Thompson is rare, costly and notorious.
@@ -446,7 +444,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-037 "Chicago typewriter" was 1927 slang
 
 - **Misconception:** the nickname was in 1927 use.
-- **Evidence:** reported in a secondary source without a date. First printed use not verified (UQ-043).
+- **Evidence:** reported in a secondary source without a date. First printed use not verified (UQ-036).
 - **Records and sources:** SRC-ARM-020.
 - **Confidence:** `unverified`.
 - **Implication for Aevor:** avoid it in 1927 dialogue until dated.
@@ -486,7 +484,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-042 The police exemption covered blackjacks
 
 - **Misconception:** officers were exempt from the blackjack ban.
-- **Evidence:** the 1925 act's officer exemption, as quoted, sits in the firearms section (s. 4), not s. 1. Actual police practice is undocumented (UQ-052).
+- **Evidence:** the 1925 act's officer exemption, as quoted, sits in the firearms section (s. 4), not s. 1. Actual police practice is undocumented (UQ-045).
 - **Records and sources:** EQ-EDG-0033; SRC-EDG-040.
 - **Confidence:** statutory position `directly-documented` (as quoted in *Borgeson*); practice `unverified`.
 - **Implication for Aevor:** a detective with a blackjack is legally exposed, at least on paper.
@@ -510,7 +508,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-045 Most Thompsons sold went to criminals (unverified)
 
 - **Misconception:** widely repeated claim.
-- **Evidence:** no source read supports it. Auto-Ordnance sales records are open (UQ-043).
+- **Evidence:** no source read supports it. Auto-Ordnance sales records are open (UQ-036).
 - **Records and sources:** none.
 - **Confidence:** `unverified`.
 - **Implication for Aevor:** do not state it as fact.
@@ -518,7 +516,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-046 Surplus Springfield rifles were sold cheaply to anyone (unverified)
 
 - **Misconception:** widely repeated claim.
-- **Evidence:** no source read supports it. Terms of War Department rifle sales are open (UQ-044).
+- **Evidence:** no source read supports it. Terms of War Department rifle sales are open (UQ-037).
 - **Records and sources:** none.
 - **Confidence:** `unverified`.
 - **Implication for Aevor:** do not state it as fact.
@@ -687,7 +685,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Evidence:** the Bureau of Mines treated open flames as a fire and explosion hazard in coal mines and had approved electric cap lamps since 1913.
 - **Records and sources:** EQ-OCC-0038, EQ-OCC-0039; SRC-OCC-007.
 - **Confidence:** `strongly-inferred`.
-- **Implication for Aevor:** lamp type depends on the mine; who paid is open (UQ-067).
+- **Implication for Aevor:** lamp type depends on the mine; who paid is open (UQ-082).
 
 ### MIS-067 Pullman porters' uniforms were supplied
 
@@ -824,7 +822,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-083 Horses had vanished from city streets
 
 - **Misconception:** motor vehicles had replaced horses.
-- **Evidence:** Chicago union scales for one-, two- and three-horse wagons in 1926–27; horse-drawn vehicles in 57 motor accidents in three months of 1926. The number of horses is open (UQ-112).
+- **Evidence:** Chicago union scales for one-, two- and three-horse wagons in 1926–27; horse-drawn vehicles in 57 motor accidents in three months of 1926. The number of horses is open (UQ-126).
 - **Records and sources:** EQ-TRN-0017; SRC-TRN-007, SRC-TRN-031.
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** delivery wagons are normal street traffic.
@@ -932,7 +930,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-096 Before Pyrex, laboratories used ordinary glass
 
 - **Misconception:** laboratory glass was ordinary glass before Pyrex.
-- **Evidence:** Corning's Nonex preceded Pyrex, and U.S. laboratories had used imported (especially German) laboratory glass; Pyrex launched in 1915 (1915 or 1916 is open, UQ-088). The wartime-supply story is widely repeated but was not read in a primary source.
+- **Evidence:** Corning's Nonex preceded Pyrex, and U.S. laboratories had used imported (especially German) laboratory glass; Pyrex launched in 1915 (1915 or 1916 is open, UQ-111). The wartime-supply story is widely repeated but was not read in a primary source.
 - **Records and sources:** EQ-MED-0038; SRC-MED-019.
 - **Confidence:** `independently-corroborated` (record); wartime story `unverified`.
 - **Implication for Aevor:** laboratory glass is a specialist product.
@@ -1106,7 +1104,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-117 "Razor fighting" was characteristic of Black Chicagoans
 
 - **Misconception:** a racist caricature.
-- **Evidence:** this is a caricature, not a historical finding. Crime Survey victim tables reflect segregation and policing and do not support it. A scholarly source on the caricature's history is still needed for content guidance (UQ-059).
+- **Evidence:** this is a caricature, not a historical finding. Crime Survey victim tables reflect segregation and policing and do not support it. A scholarly source on the caricature's history is still needed for content guidance (UQ-051).
 - **Records and sources:** EQ-EDG-0024; SRC-EDG-004 (context).
 - **Confidence:** `contradicted` (the popular claim is wrong).
 - **Implication for Aevor:** do not use.
@@ -1122,7 +1120,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-119 Restrictive covenants alone created the 1927 colour line
 
 - **Misconception:** covenants were the single cause.
-- **Evidence:** covenant drives were active in the later 1920s, but historians dispute their weight against housing shortage and violence; much coverage dates from the 1930s–40s. The Real Estate Board's 1927 campaign needs primary reading before being stated as fact (UQ-185).
+- **Evidence:** covenant drives were active in the later 1920s, but historians dispute their weight against housing shortage and violence; much coverage dates from the 1930s–40s. The Real Estate Board's 1927 campaign needs primary reading before being stated as fact (UQ-172).
 - **Records and sources:** SRC-DOM-021, SRC-DOM-028 (lead).
 - **Confidence:** `contradicted` (historians disagree).
 - **Implication for Aevor:** present several mechanisms, not one.
@@ -1135,10 +1133,4 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `independently-corroborated` (volumes); the generalisation is not accepted.
 - **Implication for Aevor:** do not repeat the generalisation.
 
-### MIS-121 (cross-reference) Women in trousers, wristwatches and licences
-
-See MIS-006, MIS-013 and MIS-080, and in the anachronism register ANA-003, ANA-004, ANA-034 and ANA-047. Together they record the habit of giving 1927 people later dress and documents.
-
-### MIS-122 (cross-reference) Hard hats and safety mandates as ordinary
-
-See MIS-052 and ANA-007. Protective equipment was individual and often refused; employer mandates came in the 1930s.
+Related entries elsewhere: women's trousers, wristwatches and licences (MIS-006, MIS-013, MIS-080; ANA-003, ANA-004, ANA-034, ANA-047) record the habit of giving 1927 people later dress and documents; MIS-052 and ANA-007 record that protective equipment was individual and often refused, with employer mandates only in the 1930s.

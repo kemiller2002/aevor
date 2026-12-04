@@ -21,7 +21,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 7. [Home and technology](#7-home-and-technology): ANA-052 to ANA-063
 8. [Medicine and science](#8-medicine-and-science): ANA-064 to ANA-074
 9. [Occult and religion](#9-occult-and-religion): ANA-075 to ANA-081
-10. [Social](#10-social): ANA-082 to ANA-085
+10. [Social](#10-social): ANA-082 to ANA-084
 11. [Appendix A: comparative records](#appendix-a-comparative-records)
 12. [Appendix B: conflicting dates](#appendix-b-conflicting-dates)
 
@@ -111,7 +111,6 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 | ANA-082 | Mass South Side kitchenette apartments | Social |
 | ANA-083 | Laminated photo-ID press pass on a lanyard | Social |
 | ANA-084 | Today's consumer price index | Social |
-| ANA-085 | Women's trousers, wristwatches and licences as markers of modernity (cross-reference) | Social |
 
 ---
 
@@ -125,7 +124,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** button fly (Ward 1927 p. 238 shows riveted buttons on overalls); side-fastening dresses with snaps, hooks and buttons; kiss-lock frames, snap flaps, drawstrings, buckled straps and small key locks on purses and wallets.
 - **Evidence:** EQ-CLO-0050 (comparative), EQ-CLO-0035, EQ-PER-0004, EQ-PER-0011, EQ-PER-0012, EQ-PER-0013, EQ-PER-0022, EQ-EXP-0017; SRC-CLO-001, SRC-CLO-002, SRC-CLO-003, SRC-PER-001 (pp. 133, 253), SRC-EXP-003.
 - **Artwork:** no zips on garments except a woman's galosh or gaiter, a premium bag or luggage. A zip on a small personal item should be rare and noticeable.
-- **Adventure design:** a zip gaiter or zipper bag is a fashionable novelty and a mark of money. The 1927 "Locktite" tobacco pouch may have had a slide fastener (unresolved; UQ-118).
+- **Adventure design:** a zip gaiter or zipper bag is a fashionable novelty and a mark of money. The 1927 "Locktite" tobacco pouch may have had a slide fastener (unresolved; UQ-131).
 - **Equipment availability:** zip-fly trousers `anachronistic` (EQ-CLO-0050). Zipper bags and gaiters on sale by mail.
 - **Confidence:** absence from garments `strongly-inferred` (catalogue searches, partly OCR); zipper bags and gaiter `directly-documented`.
 - **Raised by:** clothing; personal-possessions A-05; survival-and-expedition.
@@ -199,7 +198,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** rows of construction or factory workers in hard hats.
 - **Historical issue:** employer-mandated hard hats did not exist in 1927.
-- **Introduction or adoption:** Bullard canvas hat 1919, bought individually by western miners; first employer mandates 1931 (Boulder Dam) and 1933 (Golden Gate). Hard hats in Illinois mines or Chicago industry before 1931 are unresearched (UQ-033).
+- **Introduction or adoption:** Bullard canvas hat 1919, bought individually by western miners; first employer mandates 1931 (Boulder Dam) and 1933 (Golden Gate). Hard hats in Illinois mines or Chicago industry before 1931 are unresearched (UQ-056).
 - **Period alternative:** cloth caps, felt hats, bare heads; an occasional black canvas miner's hat.
 - **Evidence:** EQ-PRO-0010 (comparative); SRC-PRO-023.
 - **Artwork:** no hard-hat crowds.
@@ -216,7 +215,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** leather head harness, often none; separate leather nose guard.
 - **Evidence:** EQ-PRO-0039 (comparative), EQ-PRO-0034; SRC-PRO-025, SRC-PRO-004.
 - **Artwork:** brown leather, soft shapes, many bare heads.
-- **Adventure design:** a leather helmet is not a crash helmet (MIS-037).
+- **Adventure design:** a leather helmet is not a crash helmet (MIS-054).
 - **Equipment availability:** plastic helmet `anachronistic`.
 - **Confidence:** `weakly-inferred` for the 1939–40 date (secondary summaries); the leather period alternative `independently-corroborated`.
 - **Raised by:** protective-equipment.
@@ -305,7 +304,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** characters shop at local Sears or Ward department stores.
 - **Historical issue:** large chains of mail-order retail stores are later. Sears' first store (1925) and Ward's first stores (1926) are documented only retrospectively.
-- **Introduction or adoption:** Sears 1925 (Homan Avenue, Chicago); Ward 1926 (Plymouth, Indiana, by search result; Elkhart, Indiana, by photograph record). Primary confirmation is open (UQ-186).
+- **Introduction or adoption:** Sears 1925 (Homan Avenue, Chicago); Ward 1926 (Plymouth, Indiana, by search result; Elkhart, Indiana, by photograph record). Primary confirmation is open (UQ-179).
 - **Period alternative:** ordering by mail from the catalogue; department stores, dime stores and neighbourhood shops.
 - **Evidence:** SRC-ECO-018 (popular secondary), SRC-ECO-019 (catalog record only), SRC-ECO-020 (search result only).
 - **Artwork:** catalogues, parcels and post offices rather than mail-order chain storefronts.
@@ -347,7 +346,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Common depiction:** tax stamps or registration for machine guns or sawed-off shotguns in 1927; federal agents enforcing machine-gun law.
 - **Historical issue:** the National Firearms Act is of 1934. There was no federal machine-gun statute in 1927.
 - **Introduction or adoption:** 1934 (48 Stat. 1236).
-- **Period alternative:** no federal tax or registration. Illinois 1925 act on carrying and sales; Chicago purchase-permit ordinance of 1914 (continuity into 1927 unverified, UQ-001). Police and Prohibition agents acted under other laws. No Illinois machine-gun statute was found for 1927 (UQ-041).
+- **Period alternative:** no federal tax or registration. Illinois 1925 act on carrying and sales; Chicago purchase-permit ordinance of 1914 (continuity into 1927 unverified, UQ-001). Police and Prohibition agents acted under other laws. No Illinois machine-gun statute was found for 1927 (UQ-033).
 - **Evidence:** EQ-ARM-0028, EQ-ARM-0026; SRC-ARM-018, SRC-ARM-009.
 - **Artwork:** none.
 - **Adventure design:** no federal "gun charge" for a Thompson or a shortened shotgun in 1927; gun charges are state and municipal matters. See MIS-030.
@@ -371,7 +370,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 ### ANA-020 Uniform Firearms Act in force
 
 - **Common depiction:** characters or narration cite a uniform state firearms act.
-- **Historical issue:** the Commissioners approved the act only in August 1930; state adoptions came later. A 1926 draft existed (UQ-045).
+- **Historical issue:** the Commissioners approved the act only in August 1930; state adoptions came later. A 1926 draft existed (UQ-038).
 - **Introduction or adoption:** 1930.
 - **Period alternative:** individual state statutes.
 - **Evidence:** SRC-ARM-025 (search result only).
@@ -385,7 +384,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** a border crossing with a Canadian registration certificate.
 - **Historical issue:** Canadian handgun registration began in 1934.
-- **Introduction or adoption:** 1934. Permits to carry pistols from 1892; 1920s possession-permit rules unverified (UQ-046).
+- **Introduction or adoption:** 1934. Permits to carry pistols from 1892; 1920s possession-permit rules unverified (UQ-039).
 - **Period alternative:** a permit to carry.
 - **Evidence:** SRC-ARM-024 (full text read), SRC-ARM-022 (excerpt).
 - **Artwork:** none.
@@ -417,7 +416,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Artwork:** none.
 - **Adventure design:** gangland weapon charges are state and municipal.
 - **Equipment availability:** unaffected by federal law in 1927.
-- **Confidence:** `directly-documented` (Revenue Act text read in part); whether the excise suppressed trade is open (UQ-057).
+- **Confidence:** `directly-documented` (Revenue Act text read in part); whether the excise suppressed trade is open (UQ-047).
 - **Raised by:** edged-weapons.
 
 ### ANA-024 The 1919 Illinois deadly weapons act as 1927 law
@@ -480,7 +479,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** a heavy plated suit-vest under a coat, or nothing.
 - **Evidence:** EQ-PRO-0001, EQ-PRO-0003; SRC-PRO-022.
 - **Artwork:** no external carriers or labelled panels.
-- **Adventure design:** armour is rare and heavy. See MIS-041 and MIS-042.
+- **Adventure design:** armour is rare and heavy. See MIS-047 and MIS-048.
 - **Equipment availability:** modern armour `anachronistic`; period vests rare.
 - **Confidence:** period vest `weakly-inferred`; later date `unverified`.
 - **Raised by:** protective-equipment.
@@ -506,7 +505,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** First World War box respirator with hose and chest satchel.
 - **Evidence:** EQ-PRO-0019; SRC-PRO-007.
 - **Artwork:** hose and satchel.
-- **Adventure design:** army masks did not protect against all gases (MIS-043).
+- **Adventure design:** army masks did not protect against all gases (MIS-050).
 - **Equipment availability:** later pattern `anachronistic`.
 - **Confidence:** period pattern `directly-documented`; later date `unverified`.
 - **Raised by:** protective-equipment.
@@ -534,7 +533,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** the Cook County coroner's chemist; the federal prohibition chemical laboratory (Chicago branch); sending evidence east to the New York bureau; the coroner's limited bullet work (the coroner was criticised for "careless identification of the bullet").
 - **Evidence:** EQ-SEC-0034 (comparative), EQ-SEC-0032, EQ-SEC-0030, EQ-SEC-0031; SRC-SEC-016, SRC-SEC-001.
 - **Artwork:** no comparison microscopes in Chicago police stations.
-- **Adventure design:** forensic results are slow, distant and costly. Whether any Chicago examiner existed in 1927 is open (UQ-101).
+- **Adventure design:** forensic results are slow, distant and costly. Whether any Chicago examiner existed in 1927 is open (UQ-147).
 - **Equipment availability:** laboratory `anachronistic`.
 - **Confidence:** `directly-documented`.
 - **Raised by:** security-and-investigation (two rows merged).
@@ -556,14 +555,14 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** a private detective shows a state licence card; private detectives as state-licensed professionals.
 - **Historical issue:** Illinois had no state licensing of private detectives in 1927.
-- **Introduction or adoption:** state regulation began in 1937. Chicago's 1915 ordinance requiring a $100 licence was held void (*City of Chicago v. O'Brien*, 1915); a 1919 amendment to the Cities and Villages Act empowered city councils to license detective agencies and private detectives; the 1922 Chicago Municipal Code has a detective-agencies section whose terms were not read (UQ-097).
+- **Introduction or adoption:** state regulation began in 1937. Chicago's 1915 ordinance requiring a $100 licence was held void (*City of Chicago v. O'Brien*, 1915); a 1919 amendment to the Cities and Villages Act empowered city councils to license detective agencies and private detectives; the 1922 Chicago Municipal Code has a detective-agencies section whose terms were not read (UQ-138).
 - **Period alternative:** an agency's own card or badge, an employer's letter, a municipal licence (terms unread).
 - **Evidence:** EQ-SEC-0036, EQ-OCC-0007; SRC-SEC-006, SRC-SEC-005, SRC-SEC-004.
 - **Artwork:** agency cards only, with invented agency names.
-- **Adventure design:** police can treat private detectives as civilians; private detectives had no police powers, and a police-like star was an ordinance offence (MIS-049).
+- **Adventure design:** police can treat private detectives as civilians; private detectives had no police powers, and a police-like star was an ordinance offence (MIS-055).
 - **Equipment availability:** no state credential.
 - **Confidence:** `independently-corroborated`.
-- **Raised by:** security-and-investigation; answers occupational-equipment's question (UQ-066).
+- **Raised by:** security-and-investigation; answers occupational-equipment's question (UQ-075).
 
 ### ANA-035 Tamper-evident evidence bags and chain-of-custody forms
 
@@ -599,7 +598,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** wait days or weeks for Washington or another city.
 - **Evidence:** EQ-SEC-0025; SRC-SEC-001 (pp. 368–372, 582–585), SRC-SEC-011.
 - **Artwork:** card files and classifiers.
-- **Adventure design:** identification creates delay. See MIS-053.
+- **Adventure design:** identification creates delay. See MIS-057.
 - **Equipment availability:** institutional.
 - **Confidence:** `independently-corroborated`.
 - **Raised by:** security-and-investigation.
@@ -612,7 +611,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** street patrol boxes with telephones, station telephones, the patrol wagon summoned by box, the operator, messengers and telegrams.
 - **Evidence:** EQ-OCC-0045 (comparative), EQ-COM-0034 (comparative, duplicate), EQ-OCC-0002, EQ-COM-0015; SRC-OCC-010, SRC-COM-009 (the same publication, recorded twice).
 - **Artwork:** no aerials or radio sets in 1927 police cars.
-- **Adventure design:** summoning help needs a fixed point and time; police response depends on someone reaching a box or telephone. The police call boxes were run by the city's Department of Gas and Electricity (MIS-050).
+- **Adventure design:** summoning help needs a fixed point and time; police response depends on someone reaching a box or telephone. The police call boxes were run by the city's Department of Gas and Electricity (MIS-056).
 - **Equipment availability:** `anachronistic`.
 - **Confidence:** `strongly-inferred` (one secondary account citing annual reports).
 - **Raised by:** occupational-equipment; communications.
@@ -627,7 +626,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** flash powder in a trough or flash gun; magnesium ribbon; electric portrait lamps indoors.
 - **Evidence:** EQ-COM-0057 (comparative), EQ-COM-0056; SRC-COM-012, SRC-COM-022, SRC-COM-023.
 - **Artwork:** flare and smoke cloud; no bulbs or bulb reflectors.
-- **Adventure design:** a flash photograph announces itself, has to be reloaded after each picture, and carries a fire risk (MIS-063).
+- **Adventure design:** a flash photograph announces itself, has to be reloaded after each picture, and carries a fire risk (MIS-078).
 - **Equipment availability:** flashbulb `anachronistic`.
 - **Confidence:** absence in 1927 `strongly-inferred`; first-sale date `contradicted` between sources.
 - **Raised by:** communications.
@@ -636,11 +635,11 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** dial telephones in every Chicago home or office.
 - **Historical issue:** most Chicago service was manual.
-- **Introduction or adoption:** dial introduced in Chicago in 1923, citywide only in 1960. Which exchanges were dial in 1927 is open (UQ-073).
+- **Introduction or adoption:** dial introduced in Chicago in 1923, citywide only in 1960. Which exchanges were dial in 1927 is open (UQ-089).
 - **Period alternative:** desk stand without a dial; "Number, please" from an operator.
 - **Evidence:** EQ-COM-0003, EQ-COM-0004; SRC-COM-009.
 - **Artwork:** most desk stands without dials.
-- **Adventure design:** operators connect, delay and remember calls; party lines were shared (MIS-056).
+- **Adventure design:** operators connect, delay and remember calls; party lines were shared (MIS-070).
 - **Equipment availability:** dial service limited.
 - **Confidence:** `strongly-inferred`.
 - **Raised by:** communications.
@@ -655,7 +654,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Artwork:** candlesticks dominate.
 - **Adventure design:** none.
 - **Equipment availability:** handset as standard `anachronistic`; early handset rare.
-- **Confidence:** `weakly-inferred`. Confirm from a Bell System source (UQ-074).
+- **Confidence:** `weakly-inferred`. Confirm from a Bell System source (UQ-090).
 - **Raised by:** communications.
 
 ### ANA-042 35 mm cameras as the ordinary camera
@@ -679,7 +678,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** carbon copies made at the time of typing; hectograph; mimeograph; an institutional Photostat (wet, negative copy).
 - **Evidence:** EQ-COM-0043 (comparative), EQ-COM-0042, EQ-COM-0040; SRC-COM-028, SRC-COM-027.
 - **Artwork:** carbon sheets and duplicators.
-- **Adventure design:** copying an existing document needs a camera, a Photostat at an institution, or a typist. See MIS-061 and MIS-062.
+- **Adventure design:** copying an existing document needs a camera, a Photostat at an institution, or a typist. See MIS-076.
 - **Equipment availability:** `anachronistic`.
 - **Confidence:** `directly-documented`.
 - **Raised by:** communications.
@@ -692,7 +691,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** battery set with a wet storage battery and B batteries.
 - **Evidence:** EQ-COM-0026, EQ-COM-0020; SRC-COM-001.
 - **Artwork:** battery and wires under the radio table.
-- **Adventure design:** a set dies when the battery is flat. See MIS-057.
+- **Adventure design:** a set dies when the battery is flat. See MIS-071.
 - **Equipment availability:** battery sets common; all-electric sets unestablished.
 - **Confidence:** battery sets `independently-corroborated`; all-electric sets `weakly-inferred`.
 - **Raised by:** communications.
@@ -733,7 +732,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** registration card and licence plates for the car (EQ-TRN-0050); a chauffeur's or for-hire licence for paid drivers; an out-of-state licence for a visitor from Michigan (1919) or New York (1924).
 - **Evidence:** EQ-TRN-0051 (comparative), EQ-TRN-0050, EQ-TRN-0052, EQ-COM-0072, EQ-OCC-0043; SRC-TRN-037, SRC-TRN-044, SRC-COM-017, SRC-COM-018, SRC-OCC-018.
 - **Artwork:** no licence cards for private drivers.
-- **Adventure design:** a stop turns on plates, registration or a chauffeur's badge, not a licence. See MIS-070.
+- **Adventure design:** a stop turns on plates, registration or a chauffeur's badge, not a licence. See MIS-080.
 - **Equipment availability:** EQ-TRN-0051 `anachronistic`.
 - **Confidence:** state licence date `directly-documented`; city licensing of private drivers `unverified`.
 - **Raised by:** transportation TRN-A1; communications; social anachronism.
@@ -772,7 +771,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** cork or kapok vests; cork ring buoys; open wooden or metal lifeboats on davits; flat buoyant rafts stowed on deck. Little or nothing in private canoes.
 - **Evidence:** EQ-TRN-0028, EQ-EXP-0054, EQ-EXP-0016; SRC-TRN-041, SRC-EXP-013, SRC-EXP-001 (p. 452).
 - **Artwork:** bulky block vests on steamers.
-- **Adventure design:** see MIS-079 and MIS-071.
+- **Adventure design:** see MIS-098 and MIS-081.
 - **Equipment availability:** modern gear `anachronistic`.
 - **Confidence:** period equipment `directly-documented`; later dates not researched.
 - **Raised by:** transportation TRN-A4; survival-and-expedition.
@@ -785,7 +784,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Period alternative:** heavyweight steel Pullman cars; open-cockpit mail planes with a small cabin.
 - **Evidence:** EQ-TRN-0019; SRC-TRN-018, SRC-TRN-024.
 - **Artwork:** heavyweight cars; small mail planes.
-- **Adventure design:** a passenger flight is a remarkable event (MIS-072).
+- **Adventure design:** a passenger flight is a remarkable event (MIS-082).
 - **Equipment availability:** air seats scarce.
 - **Confidence:** 1927 alternatives `directly-documented`; later dates `unverified`.
 - **Raised by:** transportation TRN-A5.
@@ -798,7 +797,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 
 - **Common depiction:** a "Monitor Top" refrigerator in a 1927 kitchen or in a scene set before autumn 1927.
 - **Historical issue:** GE's sealed top-unit refrigerator reached the market about mid-1927, and "Monitor Top" is a later nickname.
-- **Introduction or adoption:** 1927 market entry; a Washington advertisement of 31 October 1927 shows it on sale; GE copy of June 1928 says "on the market just one year". The 1927 price and first Chicago sale are open (UQ-179).
+- **Introduction or adoption:** 1927 market entry; a Washington advertisement of 31 October 1927 shows it on sale; GE copy of June 1928 says "on the market just one year". The 1927 price and first Chicago sale are open (UQ-165).
 - **Period alternative:** icebox; for the rich, a Frigidaire or Kelvinator with the compressor below. Call the GE model "the General Electric Refrigerator".
 - **Evidence:** EQ-DOM-0018; SRC-DOM-012, SRC-DOM-013.
 - **Artwork:** avoid the drum-top silhouette in early-1927 scenes.
@@ -815,7 +814,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Period alternative:** icebox ($17–32 by mail) with ice delivery.
 - **Evidence:** EQ-DOM-0014, EQ-DOM-0016; SRC-DOM-001, SRC-DOM-008, SRC-DOM-010, SRC-DOM-011.
 - **Artwork:** iceboxes; electric refrigerators signal wealth.
-- **Adventure design:** the iceman is a regular visitor (ice prices open, UQ-178).
+- **Adventure design:** the iceman is a regular visitor (ice prices open, UQ-164).
 - **Equipment availability:** `uncommon`.
 - **Confidence:** `strongly-inferred`.
 - **Raised by:** domestic-and-institutional.
@@ -838,7 +837,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Common depiction:** cool hotel rooms in summer.
 - **Historical issue:** 1927 hotel "conditioning" meant air handling; comfort cooling was a theatre feature, not a hotel-room one.
 - **Introduction or adoption:** later.
-- **Period alternative:** ceiling or desk fans; open transoms. Movie palaces as cool places (evidence secondary, UQ-183).
+- **Period alternative:** ceiling or desk fans; open transoms. Movie palaces as cool places (evidence secondary, UQ-169).
 - **Evidence:** EQ-DOM-0035, EQ-DOM-0045; SRC-DOM-015, SRC-DOM-022.
 - **Artwork:** fans and transoms.
 - **Adventure design:** summer heat is real; open transoms carry sound.
@@ -849,7 +848,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 ### ANA-056 Wall outlets in every room
 
 - **Common depiction:** appliances plugged into wall outlets throughout a 1927 flat.
-- **Historical issue:** not established. Many appliances were sold to plug into lamp sockets. Many households had no electricity at all (MIS-083).
+- **Historical issue:** not established. Many appliances were sold to plug into lamp sockets. Many households had no electricity at all (MIS-085).
 - **Introduction or adoption:** unresolved.
 - **Period alternative:** a cord from a ceiling lamp-socket adapter.
 - **Evidence:** EQ-DOM-0001; SRC-DOM-007 (typical connected load 475–874 W), SRC-DOM-001.
@@ -877,7 +876,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Common depiction:** nylon tents, packs, ropes and sleeping-bag shells; synthetic-fill or zipped mummy sleeping bags; aluminium external-frame packs with padded hip belts; nylon climbing rope, modern harnesses and mechanical ascenders.
 - **Historical issue:** all later.
 - **Introduction or adoption:** nylon at the end of the 1930s; other items after 1927 (background knowledge, not cited: leads).
-- **Period alternative:** cotton duck and drill proofed with wax or paraffin; manila or hemp rope tied round the waist; ice axe and nailed boots; wool blankets, blanket-lined waterproof bags and goose-down robes (one with an early hookless fastener); Duluth pack sack with head strap, rucksack, pack basket (pack baskets unverified, UQ-061).
+- **Period alternative:** cotton duck and drill proofed with wax or paraffin; manila or hemp rope tied round the waist; ice axe and nailed boots; wool blankets, blanket-lined waterproof bags and goose-down robes (one with an early hookless fastener); Duluth pack sack with head strap, rucksack, pack basket (pack baskets unverified, UQ-068).
 - **Evidence:** EQ-EXP-0001, EQ-EXP-0017, EQ-EXP-0018; SRC-EXP-001, SRC-EXP-002, SRC-EXP-003 (pp. 52, 72), SRC-EXP-004, SRC-EXP-016.
 - **Artwork:** heavy, matt khaki or white canvas; thick, hairy natural-fibre rope; blanket rolls; flat canvas sacks with tump lines.
 - **Adventure design:** bedding is bulky and heavy; falls are far more dangerous.
@@ -893,7 +892,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Period alternative:** gasoline pressure stoves, Primus kerosene stoves, canned heat, wood fires.
 - **Evidence:** EQ-EXP-0030, EQ-EXP-0031, EQ-EXP-0032; SRC-EXP-001, SRC-EXP-003, SRC-EXP-004.
 - **Artwork:** pump-up tank stoves with folding legs.
-- **Adventure design:** fuel is motor gasoline or kerosene; "safety" stoves were pressurised gasoline appliances (MIS-081).
+- **Adventure design:** fuel is motor gasoline or kerosene; "safety" stoves were pressurised gasoline appliances (MIS-104).
 - **Equipment availability:** `anachronistic`.
 - **Confidence:** period stoves `independently-corroborated`; cartridge date `unverified`.
 - **Raised by:** survival-and-expedition.
@@ -906,7 +905,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Period alternative:** fibre- or nickel-cased dry-cell flashlights; gasoline and carbide lamps; candles.
 - **Evidence:** EQ-EXP-0039; SRC-EXP-001 (p. 518).
 - **Artwork:** tubular metal flashlights; mantle lanterns.
-- **Adventure design:** battery life is open (UQ-059).
+- **Adventure design:** battery life is open (UQ-065).
 - **Equipment availability:** `anachronistic`.
 - **Confidence:** period lights `directly-documented`.
 - **Raised by:** survival-and-expedition.
@@ -932,9 +931,9 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Period alternative:** firemen without masks; one squad with masks.
 - **Evidence:** EQ-PRO-0021; SRC-PRO-007, SRC-PRO-021.
 - **Artwork:** mostly bare-faced firemen.
-- **Adventure design:** smoke is a real hazard; army masks did not protect against carbon monoxide (MIS-043).
+- **Adventure design:** smoke is a real hazard; army masks did not protect against carbon monoxide (MIS-050).
 - **Equipment availability:** squad equipment.
-- **Confidence:** `independently-corroborated` (federal reports; Chicago Fire Department reports unread, UQ-031).
+- **Confidence:** `independently-corroborated` (federal reports; Chicago Fire Department reports unread, UQ-053).
 - **Raised by:** protective-equipment.
 
 ### ANA-063 Weather observations at Midway airport
@@ -955,14 +954,14 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 ### ANA-064 Folding X-frame wheelchair
 
 - **Common depiction:** a folding tubular-steel wheelchair.
-- **Historical issue:** did not exist.
+- **Historical issue:** not found in the 1927 sources read.
 - **Introduction or adoption:** 1930s (Everest & Jennings). The Science Museum source says "the 1930s"; secondary accounts give 1932 or 1933.
 - **Period alternative:** rigid wood or reed invalid chair on large wheels, about 65 lb, shipped by freight.
 - **Evidence:** EQ-MED-0028 (comparative), EQ-MED-0027; SRC-MED-030, SRC-MED-007.
 - **Artwork:** rigid chairs.
 - **Adventure design:** wheelchair users could not use streetcars, L stairs or most buildings without help.
 - **Equipment availability:** `anachronistic`.
-- **Confidence:** decade `directly-documented`; exact year `contradicted` (1932 or 1933).
+- **Confidence:** `unverified` for the date: the record gives `directly-documented`, but the medical workstream reports that its source could not be rechecked in review EQT-041; exact year also `contradicted` (1932 or 1933). The absence of folding chairs from the 1927 sources read stands.
 - **Raised by:** medical-and-scientific.
 
 ### ANA-065 Iron lung
@@ -974,7 +973,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Evidence:** EQ-MED-0036 (comparative); SRC-MED-031.
 - **Artwork and adventure design:** no tank respirators.
 - **Equipment availability:** `anachronistic`.
-- **Confidence:** `directly-documented`.
+- **Confidence:** `unverified` for the 1928 date: the record gives `directly-documented`, but the medical workstream reports that its source could not be rechecked in review EQT-041.
 - **Raised by:** medical-and-scientific.
 
 ### ANA-066 Chicago Fire Department ambulance
@@ -982,12 +981,12 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Common depiction:** a fire department ambulance answers a 1927 call.
 - **Historical issue:** did not exist.
 - **Introduction or adoption:** first six CFD ambulances 1928.
-- **Period alternative:** police patrol wagon, hospital or private ambulance, private car (providers and fees open, UQ-083).
-- **Evidence:** SRC-MED-029 (secondary).
+- **Period alternative:** police patrol wagon, hospital or private ambulance, private car (providers and fees open, UQ-104).
+- **Evidence:** SRC-MED-029 (one secondary blog).
 - **Artwork:** patrol wagons and private ambulances.
 - **Adventure design:** calls go to the operator ("I want an ambulance").
 - **Equipment availability:** not applicable.
-- **Confidence:** `directly-documented` (secondary source).
+- **Confidence:** `weakly-inferred`: one secondary blog, which the medical workstream says needs corroboration.
 - **Raised by:** medical-and-scientific.
 
 ### ANA-067 911 and paramedics
@@ -1007,7 +1006,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 
 - **Common depiction:** an oscilloscope showing waveforms on an engineer's bench.
 - **Historical issue:** at most a laboratory rarity.
-- **Introduction or adoption:** practical commercial oscilloscopes in the 1930s. A U.S. patent on the employment of cathode-ray oscillographs exists (SRC-MED-032); Chicago laboratory use in 1927 is open (UQ-092).
+- **Introduction or adoption:** practical commercial oscilloscopes in the 1930s. A U.S. patent on the employment of cathode-ray oscillographs exists (SRC-MED-032); Chicago laboratory use in 1927 is open (UQ-113).
 - **Period alternative:** moving-coil meters, galvanometers, mechanical oscillographs recording on film.
 - **Evidence:** EQ-MED-0055 (experimental); SRC-MED-032.
 - **Artwork:** recurring character RC-01 uses meters and headphones, not a scope.
@@ -1020,7 +1019,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 
 - **Common depiction:** sterile adhesive strips for every cut.
 - **Historical issue:** overstated.
-- **Introduction or adoption:** Band-Aid 1920, machine-made 1924, sterilised 1939. Whether Chicago drugstores stocked it in 1927 is open (UQ-085).
+- **Introduction or adoption:** Band-Aid 1920, machine-made 1924, sterilised 1939. Whether Chicago drugstores stocked it in 1927 is open (UQ-106).
 - **Period alternative:** gauze, roller bandage, zinc-oxide adhesive plaster from a spool, sterile compresses.
 - **Evidence:** EQ-MED-0021, EQ-MED-0022; SRC-MED-017, SRC-MED-006, SRC-MED-007.
 - **Artwork:** gauze and plaster.
@@ -1060,7 +1059,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Common depiction:** a live heart trace at the bedside.
 - **Historical issue:** did not exist.
 - **Introduction or adoption:** later.
-- **Period alternative:** string-galvanometer ECG in a hospital laboratory, recorded on photographic paper (which hospitals had one is open, UQ-084).
+- **Period alternative:** string-galvanometer ECG in a hospital laboratory, recorded on photographic paper (which hospitals had one is open, UQ-105).
 - **Evidence:** SRC-MED-027.
 - **Artwork:** laboratory apparatus, not bedside screens.
 - **Adventure design:** results come later, on paper.
@@ -1104,7 +1103,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Period alternative:** a plain hardwood or lithographed board with a wooden or metal planchette on felt-tipped legs. Fuld's 1915 design had a glass window.
 - **Evidence:** EQ-CER-0040 (comparative), EQ-CER-0005, EQ-CER-0006; SRC-CER-003, SRC-CER-004, SRC-CER-005; price PR-CER-0002.
 - **Artwork:** no glossy box art, plastic pieces or real trademarks.
-- **Adventure design:** a board is a $1.15 purchase in 1927 Chicago, sold as a parlour game (MIS-100).
+- **Adventure design:** a board is a $1.15 purchase in 1927 Chicago, sold as a parlour game (MIS-106).
 - **Equipment availability:** period boards commercially available; EQ-CER-0040 `anachronistic`.
 - **Confidence:** `weakly-inferred` (record); 1966 date from an encyclopedia article.
 - **Raised by:** occult-and-ceremonial.
@@ -1139,7 +1138,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 
 - **Common depiction:** the "Rider-Waite" deck on sale in ordinary Chicago shops.
 - **Historical issue:** assumes the modern ubiquity of the deck.
-- **Introduction or adoption:** published in London in 1909. U.S. retail availability in 1927 unverified (UQ-145). A Chicago edition of the *Key* existed from 1916 under de Laurence's name.
+- **Introduction or adoption:** published in London in 1909. U.S. retail availability in 1927 unverified (UQ-150). A Chicago edition of the *Key* existed from 1916 under de Laurence's name.
 - **Period alternative:** ordinary playing cards for fortune telling; imported tarots only for occult students.
 - **Evidence:** EQ-CER-0013, EQ-CER-0014; SRC-CER-009, SRC-CER-010, SRC-CER-031.
 - **Artwork:** invent card images.
@@ -1158,7 +1157,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Artwork:** invented or generic sellers.
 - **Adventure design:** use invented sellers in 1927 scenes.
 - **Equipment availability:** small-seller mail order.
-- **Confidence:** `independently-corroborated` for the mail-order trade; Valmor's 1927 line open (UQ-151).
+- **Confidence:** `independently-corroborated` for the mail-order trade; Valmor's 1927 line open (UQ-156).
 - **Raised by:** occult-and-ceremonial.
 
 ### ANA-080 Glowing or desk-globe crystal balls
@@ -1182,7 +1181,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Period alternative:** trumpet, cabinet, automatic writing and talking board.
 - **Evidence:** EQ-CER-0004; SRC-CER-001 (pp. 79–80).
 - **Artwork:** trumpets and cabinets.
-- **Adventure design:** see MIS-107 on mediums and believers.
+- **Adventure design:** see MIS-113 on mediums and believers.
 - **Equipment availability:** slates as conjuring apparatus.
 - **Confidence:** `independently-corroborated`.
 - **Raised by:** occult-and-ceremonial.
@@ -1199,7 +1198,7 @@ Several social anachronisms are filed under their subject: "FBI" (ANA-031), stat
 - **Period alternative:** old flats with shared toilets and stove heat; rooming houses; light-housekeeping rooms with gas plates.
 - **Evidence:** EQ-DOM-0037; SRC-DOM-006 (p. 465), SRC-DOM-024, SRC-DOM-025 (VIS-007, 1941).
 - **Artwork:** do not use 1941 photographs as 1927 references.
-- **Adventure design:** housing follows housing stock and the colour line (MIS-087).
+- **Adventure design:** housing follows housing stock and the colour line (MIS-118).
 - **Equipment availability:** not applicable.
 - **Confidence:** `strongly-inferred`.
 - **Raised by:** domestic-and-institutional.
@@ -1207,7 +1206,7 @@ Several social anachronisms are filed under their subject: "FBI" (ANA-031), stat
 ### ANA-083 Laminated photo-ID press pass on a lanyard
 
 - **Common depiction:** a reporter flashes a photo-ID press pass.
-- **Historical issue:** a later form of credential. A Chicago Police photographer's pass in a university collection is from 1986; the 1927 form is unknown (UQ-071).
+- **Historical issue:** a later form of credential. A Chicago Police photographer's pass in a university collection is from 1986; the 1927 form is unknown (UQ-077).
 - **Introduction or adoption:** not established.
 - **Period alternative:** hat, notebook, a paper card or nothing (unresolved).
 - **Evidence:** EQ-OCC-0008; SRC-OCC-024.
@@ -1229,9 +1228,7 @@ Several social anachronisms are filed under their subject: "FBI" (ANA-031), stat
 - **Confidence:** `directly-documented` (excerpt read).
 - **Raised by:** historical-prices.
 
-### ANA-085 Women's trousers, wristwatches and licences as markers of modernity (cross-reference)
-
-Not a separate anachronism. Three social defaults recur across workstreams and are recorded above: women in trousers in town (ANA-004), every man in a wristwatch (ANA-003) and every adult carrying an identity licence (ANA-034, ANA-047). Together they show a common error: giving 1927 people the documents and dress habits of later decades. Characters in 1927 carried few official identity papers; union, lodge and other cards are an open question (UQ-013).
+Three social defaults recur across workstreams and are recorded above: women in trousers in town (ANA-004), every man in a wristwatch (ANA-003) and every adult carrying an identity licence (ANA-034, ANA-047). Together they show a common error: giving 1927 people the documents and dress habits of later decades. Which identity papers people did carry (union, lodge and other cards) is open (UQ-013).
 
 ---
 
@@ -1273,7 +1270,7 @@ Where sources or workstreams disagree, the entries preserve both sides. Summary:
 | ANA-039 | Flashbulb | 1929 (Vacublitz, search result), about 1930 (GE, search result), about 1930–35 (Sashalite, museum record) |
 | ANA-016 | Thompson M1/M1A1 | 1938 (one secondary source) against wartime (other accounts) |
 | ANA-008 | Plastic football helmet | 1939 or 1940 |
-| ANA-064 | Folding wheelchair | 1932 or 1933 |
+| ANA-064 | Folding wheelchair | 1932 or 1933; source not rechecked in review |
 | ANA-024 | Illinois concealed-carry licence | in force by 1923 (EQ-SEC-0037) against repealed by the 1925 act (firearms, edged-weapons) |
 | ANA-047 | Chicago licensing of drivers | city operator's licence from 1899 (EQ-COM-0072) against city licence for hire only (EQ-TRN-0052); state chauffeur's licence (EQ-OCC-0043) against city for-hire licence |
 | ANA-010 | Ballpoint pen | two records give 1938 (patent) and 1945-10 (first U.S. sale); consistent, but different fields |
