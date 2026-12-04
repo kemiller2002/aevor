@@ -1,0 +1,26 @@
+# Immutable information and reconstructed histories
+Date: 2026-12-04. Status: owner-proposed cosmological foundation; detailed interpretation and implications pending owner review. Companions: natural-laws-and-magical-phenomena.md; opposing-temporal-arrows-experiment-0.1.md; extreme-exploitation-entropy-experiment-0.1.md; campaign-reality-ledger-prototype-0.1.md.
+
+## Owner proposal
+Information is immutable. Beings may secretly tap into it to reconstruct timelines and access them. This offers an alternative to requiring infinitely many parallel universes to exist simultaneously. Preserve this proposal distinctly from the following elaborations; do not assume unlimited access, omniscience, automatic resurrection or a fully specified timeless substrate.
+
+## Candidate interpretation
+Distinguish immutable information from mutable manifestation, relationships and experienced history. An actual event's information may persist after its physical manifestation disappears. A timeline may be reconstructed from underlying information rather than requiring every possible timeline to be continuously instantiated. Existing independently real planes remain part of the setting; do not collapse all planes into reconstructed histories. Distinguish recorded actual histories from counterfactual possibilities; whether unrealized possibilities themselves have immutable information is open. An access mechanism may reveal information, reconstruct a state or history, or establish access to a reconstructed reality; these are distinct capabilities and not automatically equivalent.
+
+## Immutability and change
+If information is immutable yet new events occur, one candidate is immutable historical facts with newly established facts rather than overwriting older records; another is a timeless informational structure in which all actual events have their information. Neither is adopted here. A reconstructed variant may develop a different history without erasing information of its source, but whether this is genuine history alteration, a separate manifestation, or a new plane remains unresolved. Avoid equating record order with universal time. Historical weight might reflect the difficulty of reconstructing or reconciling dependent relationships, not resistance to deleting immutable information.
+
+## Tests required
+1. Destroyed object: distinguish information persistence, access, reconstruction and physical continuity. Reconstruction may require actual components or interface inputs; immutable information is not automatically free matter or energy.
+2. Deceased being: distinguish identical information, identity continuity, consciousness and memory. Copying is not proven resurrection. Multiple manifestations are not automatically one individual.
+3. Historical reconstruction: access an actual earlier state versus a modified counterfactual. Determine whether reconstruction is a view, independent instantiated reality, or original history access; test whether the new reality persists independently after access ends.
+4. Opposing arrows: reconstruct a history with different time orientation; distinguish prediction from historical access. Fixed-point contradiction still requires actual interface semantics; immutable information alone does not solve causal paradoxes.
+5. Entropy: irreversible macroscopic processes can coexist with preserved underlying information; retrieval is not equivalent to thermodynamic reversal. Reconstructing a physical state may require inputs under local laws. No universal entropy law, free energy or compulsory entropy debt adopted.
+6. Scope and access: determine if information includes relationships, laws, unrealized possibilities, future events, consciousness and identity. Access may be limited by actual knowledge, compatibility and conditions rather than artificial quotas. Determine who can access it and why, without presuming all ancient entities know it.
+7. Historical causality: if an event is altered, original information survives under the proposal; define how current manifestation, records and dependent events respond without forced branching or universal fixed history.
+
+## Campaign implications
+A being might know a history no longer manifested or access an earlier configuration of a plane, but could misunderstand its relevance to current reality. The planar shift might alter access to information or reconstructed histories, not necessarily information itself. This is a possibility, not predetermined campaign truth. Keep primordial entities nonomniscient and capable of being undone. Record actual source, interpretation, reconstruction and access events separately in the Campaign Reality Ledger.
+
+## Open design decision
+Is reconstruction limited to histories that actually occurred, or can beings combine immutable information to instantiate histories that never occurred? Is a reconstructed reality independently real, a temporary expression, or an interface to an existing history? No assumption that all possibilities simultaneously exist; no claim that the proposal by itself mathematically excludes infinitely many realities. This is fictional cosmology, not established physical information conservation or proof that reality is a simulation.
