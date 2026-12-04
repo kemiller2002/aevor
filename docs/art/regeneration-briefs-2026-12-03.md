@@ -34,15 +34,11 @@ None of these briefs may show real business names, logos, vehicle badges or iden
 
 ## Corrections after the first run (2026-12-04)
 
-The first run of these briefs (intake batch 2026-12-04; see `reconciliation/batch-2026-12-04-review.md`) drifted in the same ways across images. When rerunning a brief, add the relevant lines below to the end of the prompt.
+The first run of these briefs (intake batch 2026-12-04; see `reconciliation/batch-2026-12-04-review.md`) repeated some of the same problems across images. When rerunning a brief, add the relevant lines below to the end of the prompt.
 
 - Run each brief in its own new conversation. An earlier image in the same conversation acts as a visual input (ART-ORIG-004).
 - No text of any kind: no name plates, captions, labels, age or biography panels, posters or signs.
-- Eleanor Voss: dark chestnut chin-length wavy bob, not ringlets or copper curls.
-- Isaiah Brooks: clean-shaven, no moustache or goatee.
-- Professor Hale: full white beard; half-moon reading glasses indoors, not round glasses.
-- Dr. Lillian Chen: hair in a low bun.
-- Isabel Reyes: small gold drop earrings, not hoops.
+- Hair, facial hair, jewellery and eyewear may vary from image to image (owner, 2026-12-04). Keep each face, age and build recognisable.
 - R-09: the crystal itself does not glow and throws no beam; only the lamp gives light.
 - Skylines: low 1927 masonry buildings only; no setback skyscrapers, spire clusters, Willis-style towers or theatre signs.
 - No masks, idols, crystal balls, mystic posters or glowing symbols as props (ART-ORIG-016).

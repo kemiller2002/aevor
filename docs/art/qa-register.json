@@ -40842,8 +40842,8 @@
         {
           "id": "AEV-ART-INC-0123-D02",
           "category": "character_continuity",
-          "severity": "Major",
-          "remediation": "R3",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.4,
             0.24,
@@ -40853,13 +40853,16 @@
           "location": "",
           "description": "Eleanor has tight auburn ringlets — the exact look the bible decided to correct to a chestnut chin-length bob.",
           "correction": "Chin-length side-parted dark chestnut bob with auburn highlights under the cloche.",
-          "keepUnchanged": "cloche, freckles, burgundy jacket"
+          "keepUnchanged": "cloche, freckles, burgundy jacket",
+          "originalSeverity": "Major",
+          "originalRemediation": "R3",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0123-D03",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R2",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.08,
             0.03,
@@ -40869,13 +40872,16 @@
           "location": "",
           "description": "Isaiah shown with a moustache; R-03 fixes him clean-shaven. Rory (bbox 0.8,0.04,1,0.3) also has a moustache vs bible light stubble.",
           "correction": "Remove moustaches; Isaiah clean-shaven, Rory light stubble.",
-          "keepUnchanged": "spectacles, suits"
+          "keepUnchanged": "spectacles, suits",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R2",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0123-D04",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R2",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.5,
             0.05,
@@ -40885,7 +40891,10 @@
           "location": "",
           "description": "Hale drift: short grey beard and round spectacles rather than full white beard and half-moon glasses.",
           "correction": "Full neatly kept white beard, half-moon glasses (pushed onto forehead per R-08).",
-          "keepUnchanged": "tweed three-piece"
+          "keepUnchanged": "tweed three-piece",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R2",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0123-D05",
@@ -41109,8 +41118,8 @@
         {
           "id": "AEV-ART-INC-0124-D01",
           "category": "character_continuity",
-          "severity": "Major",
-          "remediation": "R2",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0,
             0,
@@ -41120,7 +41129,10 @@
           "location": "",
           "description": "Hair rendered as tight dark curls in a loose updo across all views; bible/brief fix a neat low bun. Curly hair also makes her silhouette overlap Isabel and Eleanor in ensembles.",
           "correction": "Neat low bun of straight dark hair in all views.",
-          "keepUnchanged": "face, spectacles, freckles, coat"
+          "keepUnchanged": "face, spectacles, freckles, coat",
+          "originalSeverity": "Major",
+          "originalRemediation": "R2",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0124-D02",
@@ -41232,7 +41244,7 @@
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: awaiting owner review"
     },
     {
       "assetId": "AEV-ART-INC-0125",
@@ -41387,8 +41399,8 @@
         {
           "id": "AEV-ART-INC-0125-D02",
           "category": "character_continuity",
-          "severity": "Major",
-          "remediation": "R2",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.33,
             0,
@@ -41398,7 +41410,10 @@
           "location": "",
           "description": "Moustache in every view; bible specifies light stubble (and moustache is shared with other cast renderings, eroding distinction).",
           "correction": "Remove moustache; light stubble.",
-          "keepUnchanged": "hair, face shape, waistcoat"
+          "keepUnchanged": "hair, face shape, waistcoat",
+          "originalSeverity": "Major",
+          "originalRemediation": "R2",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0125-D03",
@@ -42394,8 +42409,8 @@
         {
           "id": "AEV-ART-INC-0128-D03",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0,
             0,
@@ -42405,7 +42420,10 @@
           "location": "",
           "description": "Hair dark brown, not sandy.",
           "correction": "Sandy hair colour.",
-          "keepUnchanged": "curl texture"
+          "keepUnchanged": "curl texture",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0128-D04",
@@ -42617,8 +42635,8 @@
         {
           "id": "AEV-ART-INC-0129-D01",
           "category": "character_continuity",
-          "severity": "Major",
-          "remediation": "R2",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.33,
             0,
@@ -42628,7 +42646,10 @@
           "location": "",
           "description": "Moustache in every view vs bible light stubble.",
           "correction": "Remove moustache.",
-          "keepUnchanged": ""
+          "keepUnchanged": "",
+          "originalSeverity": "Major",
+          "originalRemediation": "R2",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0129-D02",
@@ -43600,8 +43621,8 @@
         {
           "id": "AEV-ART-INC-0132-D02",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.3,
             0.22,
@@ -43611,7 +43632,10 @@
           "location": "",
           "description": "Hale wears full round wire spectacles; R-11 and bible specify half-moon reading glasses indoors.",
           "correction": "Replace spectacles with half-moon reading glasses he looks over.",
-          "keepUnchanged": "Face, beard, expression"
+          "keepUnchanged": "Face, beard, expression",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0132-D03",
@@ -43632,8 +43656,8 @@
         {
           "id": "AEV-ART-INC-0132-D04",
           "category": "character_continuity",
-          "severity": "Minor",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.0,
             0.32,
@@ -43643,7 +43667,10 @@
           "location": "",
           "description": "Isabel wears hoops (bible: gold drop earrings), no pencil behind ear, no olive accent; Rory's hair is brown not sandy.",
           "correction": "Swap hoops for drop earrings, add pencil behind ear; lighten Rory's curls to sandy.",
-          "keepUnchanged": "Faces and poses"
+          "keepUnchanged": "Faces and poses",
+          "originalSeverity": "Minor",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0132-D05",
@@ -44014,8 +44041,8 @@
         {
           "id": "AEV-ART-INC-0133-D03",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R2",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.38,
             0.15,
@@ -44025,13 +44052,16 @@
           "location": "",
           "description": "Eleanor's hair is tight auburn ringlets; bible says chestnut chin-length bob, ringlets explicitly corrected.",
           "correction": "Repaint hair as dark chestnut side-parted wavy bob with auburn highlights under the cloche.",
-          "keepUnchanged": "Face, cloche, costume"
+          "keepUnchanged": "Face, cloche, costume",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R2",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0133-D04",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.14,
             0.1,
@@ -44041,7 +44071,10 @@
           "location": "",
           "description": "Isaiah has a goatee; Rory a handlebar moustache; Hale's beard grey not white with round glasses; Lillian has loose curls not a low bun.",
           "correction": "Clean-shave Isaiah; replace Rory's moustache with light stubble; whiten/fill Hale's beard and use half-moon glasses (or none outdoors); put Lillian's hair in a neat low bun.",
-          "keepUnchanged": ""
+          "keepUnchanged": "",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0133-D05",
@@ -44533,8 +44566,8 @@
         {
           "id": "AEV-ART-INC-0135-D02",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R2",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.25,
             0.1,
@@ -44544,7 +44577,10 @@
           "location": "",
           "description": "Hair is tight copper ringlets; bible: dark chestnut chin-length side-parted wavy bob with auburn highlights; ringlets explicitly corrected.",
           "correction": "Repaint hair as a chestnut wavy bob under the cloche.",
-          "keepUnchanged": "Face, cloche, freckles"
+          "keepUnchanged": "Face, cloche, freckles",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R2",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0135-D03",
@@ -44801,8 +44837,8 @@
         {
           "id": "AEV-ART-INC-0136-D02",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.08,
             0.15,
@@ -44812,7 +44848,10 @@
           "location": "",
           "description": "Portrait wears full round spectacles; brief: half-moon reading glasses indoors.",
           "correction": "Change portrait spectacles to half-moon reading glasses (optionally also in vignette pushed to forehead).",
-          "keepUnchanged": "Face, beard"
+          "keepUnchanged": "Face, beard",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0136-D03",
@@ -45158,8 +45197,8 @@
         {
           "id": "AEV-ART-INC-0137-D04",
           "category": "character_continuity",
-          "severity": "Minor",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.05,
             0.13,
@@ -45169,7 +45208,10 @@
           "location": "",
           "description": "Lillian's hair is loose curls in an updo, not a neat low bun; Isaiah has light moustache stubble.",
           "correction": "Neat low bun for Lillian; clean-shave Isaiah.",
-          "keepUnchanged": "Faces"
+          "keepUnchanged": "Faces",
+          "originalSeverity": "Minor",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0137-D05",
@@ -46422,8 +46464,8 @@
         {
           "id": "AEV-ART-INC-0141-D03",
           "category": "brief_compliance",
-          "severity": "Moderate",
-          "remediation": "R2",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.38,
             0.02,
@@ -46433,7 +46475,10 @@
           "location": "",
           "description": "Wardrobe and signature drift: trousers instead of skirt, hoops not drops, no pencil behind ear, drawings not under arm.",
           "correction": "Inpaint gold drop earrings, a pencil behind one ear, rolled drawings under one arm; consider skirt per brief (owner decision).",
-          "keepUnchanged": "face"
+          "keepUnchanged": "face",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R2",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0141-D04",
@@ -47019,8 +47064,8 @@
         {
           "id": "AEV-ART-INC-0143-D01",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.18,
             0.62,
@@ -47030,7 +47075,10 @@
           "location": "",
           "description": "Isaiah has a moustache; R-03 fixes him clean-shaven.",
           "correction": "Inpaint clean-shaven upper lip, keep face.",
-          "keepUnchanged": "face, spectacles"
+          "keepUnchanged": "face, spectacles",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0143-D02",
@@ -47527,8 +47575,8 @@
         {
           "id": "AEV-ART-INC-0145-D01",
           "category": "character_continuity",
-          "severity": "Major",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.0,
             0.0,
@@ -47538,7 +47586,10 @@
           "location": "",
           "description": "Hair colour is bright copper/auburn and tightly curled across all views; bible: dark chestnut chin-length wavy bob with warm auburn highlights only.",
           "correction": "Recolour hair to dark chestnut with auburn highlights and relax curls to soft waves across all five heads (masked correction).",
-          "keepUnchanged": "face, cloche"
+          "keepUnchanged": "face, cloche",
+          "originalSeverity": "Major",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0145-D02",
@@ -47650,7 +47701,7 @@
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: awaiting owner review"
     },
     {
       "assetId": "AEV-ART-INC-0146",
@@ -47863,8 +47914,8 @@
         {
           "id": "AEV-ART-INC-0146-D04",
           "category": "character_continuity",
-          "severity": "Moderate",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.0,
             0.1,
@@ -47874,7 +47925,10 @@
           "location": "",
           "description": "Eleanor without cloche, dark curls, no meter lead.",
           "correction": "Inpaint meter lead in hand; adjust hair to chestnut wavy bob.",
-          "keepUnchanged": ""
+          "keepUnchanged": "",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         },
         {
           "id": "AEV-ART-INC-0146-D05",
@@ -48970,8 +49024,8 @@
         {
           "id": "AEV-ART-INC-0149-D05",
           "category": "character_continuity",
-          "severity": "Minor",
-          "remediation": "R1",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.0,
             0.0,
@@ -48981,7 +49035,10 @@
           "location": "",
           "description": "Loose curly updo instead of neat low bun; no teal accent.",
           "correction": "Optional masked hair/colour correction.",
-          "keepUnchanged": ""
+          "keepUnchanged": "",
+          "originalSeverity": "Minor",
+          "originalRemediation": "R1",
+          "ownerRule": "Allowed variation (owner, 2026-12-04): hair, facial hair, jewellery and eyewear may change between images."
         }
       ],
       "historical": [
