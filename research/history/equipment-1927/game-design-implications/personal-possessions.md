@@ -86,3 +86,12 @@ There should be no encumbrance or consumable bookkeeping for blades, tobacco, in
 - Mending supplies
 
 These appear in description and art only, unless a scene turns on them.
+
+## EQB-007 additions (EQT-060)
+
+Proposals only, following the owner-approved direction in `design/equipment-and-possessions.md`. No statistics.
+
+- **Travelers' cheques and letters of credit (EQ-PER-0062)** change the circumstances of travel: funds are available away from home, and each cashing leaves a signature and a serial number. Proposed as a credential on the sheet when a character travels with one; the paper trail is a narrative opportunity.
+- **A professional's instrument (EQ-PER-0072, -0073)** is assumed occupational kit (OD-GDI-04) and may be a signature possession; a pawned instrument is an obligation in the ledger. An amateur's instrument is texture.
+- **Lunch kit, alarm clock, hair nets, sanitary napkins, chewing tobacco, ink and leads (EQ-PER-0063 to -0070)** have no mechanical representation; they belong to the GM's description list above.
+- **Games, toys and sporting goods (EQ-PER-0071, -0075 to -0080)** enable play and set scenes; a missing chip colour or a name in a glove can give information.

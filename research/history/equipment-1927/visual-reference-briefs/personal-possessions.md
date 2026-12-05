@@ -101,3 +101,16 @@ The descriptions below come from 1926–1928 catalogue page images (records cite
 - Shoulder-strap handbags of later styles.
 - Wristwatches on every man.
 - Readable real brand names on any object.
+
+## EQB-007 additions (EQT-060)
+
+Real products may be named and drawn under ART-ORIG-018, with no logos or advertisements.
+
+- **Lunch kit (EQ-PER-0063).** Black-enamelled tin box with a domed lid holding a vacuum bottle in clips, wire or leather handle; carried with overalls at a plant gate.
+- **Travelers' cheques (EQ-PER-0062).** A small bound book of engraved cheques with two signature lines; no real company names or designs in art.
+- **Alarm clock (EQ-PER-0066).** Round nickel-plated clock about five inches high, bell on the back, white dial, small feet.
+- **Band instruments (EQ-PER-0072).** C melody or alto saxophone in brass or satin silver with a gold bell; long-model cornet; slide trombone. Accurate shapes, no engraved maker's names.
+- **Drums (EQ-PER-0073).** Large shallow bass drum with a painted generic landscape on the head, snare on a folding stand, cymbals on arms, wood block and cowbell; calfskin heads; no hi-hat.
+- **Music stand (EQ-PER-0074).** Spindly nickel folding stand with an open lyre-shaped desk.
+- **Play and sport (EQ-PER-0075 to -0080).** Brown-leather catcher's mitt with a deep pocket; hickory golf clubs in a canvas bag; ash tennis racket in a wooden press; clamp-on roller skates with a key on a string; a red steel coaster wagon with blue disc wheels.
+- **Hair (EQ-PER-0067, -0068).** A fine hair net over a bob; a Marcel iron heating on a gas ring.

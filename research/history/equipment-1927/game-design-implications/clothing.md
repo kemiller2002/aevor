@@ -40,3 +40,12 @@ Recorded in [../owner-decisions.md](../owner-decisions.md); adopted direction in
 - Whether clothing quality should appear on the character sheet at all, or only in description. **Ruling (OD-EQ-04, OD-GDI-03):** clothing is background that the fiction reads socially; routine kit stays with the GM, and the sheet holds only signature possessions, credentials and obligations.
 - Whether reading clothes belongs to an existing investigation skill or to background knowledge. **Ruling (OD-EQ-04):** background, read socially; it can open or close access. Dressing to pass is an ordinary use of an existing skill, not a separate skill.
 - How strictly to hold player characters to period gender norms in dress (women's trousers outside sport). **Ruling (OD-EQ-05):** dress shows the norms accurately; characters may break them, with social consequences in the fiction only.
+
+## EQB-007 additions (EQT-060)
+
+Proposals only, following the owner-approved direction in `design/equipment-and-possessions.md`. No statistics.
+
+- **Uniforms as circumstances (EQ-CLO-0054 to -0057).** A white uniform, a chauffeur's livery, a band or team uniform each creates a circumstance: staff are expected in certain places and are given orders there. Wearing one without the job is ordinary dressing to pass (OD-EQ-04). They impose no resource constraint and need no card.
+- **Jewellery as means and obligation (EQ-CLO-0071 to -0074).** A ring or watch chain can be a signature possession on the sheet. Pawning it is an obligation in the campaign ledger (OD-GDI-03), and an engraved ring or link can give information to an investigator.
+- **Weather footwear (EQ-CLO-0064, -0065).** Rubbers and leggings stay GM-held texture; their absence can contribute to a wet or cold condition, never a counter.
+- **No mechanical representation:** nightwear, bathrobes, maternity clothing, layettes, school dresses, garters, collar buttons, ties, shoe polish and dress patterns. They are description and clue material only.

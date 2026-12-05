@@ -62,3 +62,19 @@ Original written descriptions for text-only artwork briefs, under `docs/website/
 - Bronzeville: the same range of styles; shops on 47th Street and State Street; good suits bought new or slightly used.
 - Gold Coast: evening dress, real furs, tailored clothes; museum-quality detail.
 - Farm visitors from mail-order country: slickers, sheepskin coats, work shoes, catalogue suits.
+
+## EQB-007 additions (EQT-060)
+
+Real products may be named and drawn under ART-ORIG-018, with no logos, badges or advertisements. Lodge emblems on rings stay off art (OD-GDI-08).
+
+- **White uniform and white coat (EQ-CLO-0054).** Calf-length white cotton dress with a low sash waist, patch pockets and plain collar; starched cap and pin for nurses. Men's hip-length white coat buttoned high. Show laundry creases and a slightly gray cast at the hem late in a shift.
+- **Chauffeur (EQ-CLO-0055).** Dark whipcord tunic buttoned to the throat or double-breasted, breeches, polished leather leggings, gauntlets, visored cap with a shiny black peak; long overcoat in winter. No crests. Details are inferred, so keep them plain.
+- **Band uniform (EQ-CLO-0056).** Military-cut tunic with contrasting braid across the chest, striped trousers, peaked cap; invented band names only.
+- **Baseball uniform (EQ-CLO-0057).** Gray or white flannel, pinstriped or plain, short-billed cap, knee pants bloused over striped footless stockings, block letters of an invented team.
+- **Golf (EQ-CLO-0058).** Full tweed plus fours folding over the knee band, diamond-patterned wool hose with a turned-down top.
+- **Night and home (EQ-CLO-0059, -0060).** Women's two-piece pastel pajamas with a neck bow; men's striped pajamas with frog fastenings or a white nightshirt; thick Beacon-cloth bathrobe with a cord.
+- **Children (EQ-CLO-0062, -0063).** Infants in long white dresses well past the feet; schoolgirls in navy middy dresses with braid-trimmed sailor collars and pleated skirts, or cotton print bloomer dresses.
+- **Wet feet (EQ-CLO-0064, -0065).** Glossy black low rubbers over leather shoes; gray felt spats with a side row of buttons on ordinary office men, not only on villains; canvas leggings on outdoor workers.
+- **Small fittings (EQ-CLO-0066 to -0068).** Sleeve garters on clerks and bartenders in shirtsleeves; gold collar buttons visible at the back of a collarless neckband; ready-tied bow ties.
+- **Jewellery (EQ-CLO-0071 to -0074).** A fine curb chain across the vest with a small charm; a slender white-gold solitaire; a long rope of imitation pearls looped once; a black-onyx initial ring. Plain, unbranded settings.
+- **Women's shoes (EQ-CLO-0070).** One-strap slipper or plain pump with a Cuban heel about two inches high, patent or kid.
