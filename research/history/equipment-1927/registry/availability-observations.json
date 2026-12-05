@@ -2329,12 +2329,13 @@
       "date": "1920",
       "population": "Black job seekers",
       "classification": "unverified",
+      "practicalAccess": "unknown",
       "basis": "One large taxicab company employed 250 Black men in repair and upkeep but no Black drivers.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-DOM-005"
       ],
-      "notes": "Employment evidence only; whether cabs refused Black passengers is not documented (open question). Kept `unverified` after review EQT-056 (R3-06): the observation documents a hiring exclusion at one company, which the schema's availability values cannot express, and it says nothing about Black Chicagoans' access to taxis as passengers, which is what a classification here would describe. `unverified` therefore means the passenger question is open, not that the hiring practice is in doubt."
+      "notes": "Employment evidence only; whether cabs refused Black passengers is not documented (open question). Kept `unverified` after review EQT-056 (R3-06): the observation documents a hiring exclusion at one company, which the schema's availability values cannot express, and it says nothing about Black Chicagoans' access to taxis as passengers, which is what a classification here would describe. `unverified` therefore means the passenger question is open, not that the hiring practice is in doubt. practicalAccess `unknown`: passenger access to taxis is undocumented (owner decision 2026-12-05)."
     },
     {
       "workstream": "transportation",
@@ -2344,12 +2345,13 @@
       "date": "1927-11",
       "population": "Black passengers (and Mexican passengers at one line)",
       "classification": "commercially-available",
+      "practicalAccess": "restricted-in-practice",
       "basis": "A Defender investigation reported ticket agents of intercity motor-stage lines seating Black passengers at the rear, refusing them tickets or barring them from a waiting room; one line sold to Mexican passengers only if well dressed, at the rear.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-TRN-050"
       ],
-      "notes": "Practice as reported by the newspaper, not law. Machine transcription; continuation not read. Reclassified from `unverified` to `commercially-available` after review EQT-056 (R3-06): the schema has no value for 'lawfully open, denied in practice'. Tickets were on public sale and, per the report, some lines sold them to Black passengers but seated them at the rear, while some agents refused tickets or barred the waiting room. So the classification records only that the service was sold; it does not mean equal access. `restricted` is not used because it describes a legal position and the Illinois Civil Rights Act forbade the practice; `unverified` is not used because the practice is directly documented."
+      "notes": "Practice as reported by the newspaper, not law. Machine transcription; continuation not read. Reclassified from `unverified` to `commercially-available` after review EQT-056 (R3-06): the schema has no value for 'lawfully open, denied in practice'. Tickets were on public sale and, per the report, some lines sold them to Black passengers but seated them at the rear, while some agents refused tickets or barred the waiting room. So the classification records only that the service was sold; it does not mean equal access. `restricted` is not used because it describes a legal position and the Illinois Civil Rights Act forbade the practice; `unverified` is not used because the practice is directly documented. practicalAccess `restricted-in-practice` (owner decision 2026-12-05): lawfully open, but rear seating, refusals and waiting-room bars were reported."
     }
   ]
 }

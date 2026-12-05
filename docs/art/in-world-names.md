@@ -32,6 +32,17 @@ Owner decision OR-09 (2026-12-03): real cultures' sacred objects are not used as
 | Photographs implying removal from an Indigenous site | **Survey plates** | Glass photographic plates of Great Lakes quarries, shorelines and city excavations. |
 | Serpent-relief amulets | **Lantern-glass pendant** | A small faceted glass pendant in a brass cage; the light inside falls the wrong way. |
 
+## Invented gunmakers (ART-ORIG-017)
+
+Owner decision OD-EQ-11 (2026-12-05): firearm lettering and catalogue-style props use invented makers. These names were screened only against general knowledge, so run the clearance search above before prominent use. Draw the firearms as generic period silhouettes, never as a single identifiable real model.
+
+| Use | Invented maker | Notes |
+|---|---|---|
+| Revolvers and police sidearms | **Ardwell Arms Company** | Old firm; plain blued finish. |
+| Semi-automatic pistols | **Stannick Manufacturing** | Newer firm; flat slide lettering, no logo. |
+| Sporting rifles and shotguns | **Thessaly Sporting Arms** | Hunting and trap guns; engraved receivers kept abstract. |
+| Drum-fed submachine guns (police and gangland scenes) | **Ardwell "Lakeshore" gun** | Generic drum-fed silhouette; no real maker's features. |
+
 ## Rules for lettering
 
 - Generated images carry no readable text. Where lettering is needed, add it afterwards by non-generative hand lettering (ART-ORIG-012 (a)), using the names above.

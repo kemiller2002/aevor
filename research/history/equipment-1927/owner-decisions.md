@@ -1,0 +1,53 @@
+# Owner decisions: equipment program
+
+Decided 2026-12-05. The owner reviewed the decision list in [executive-summary.md](executive-summary.md) §7 and instructed: "Do what you recommend on them." Every decision below is the coordinator's recommendation, adopted on that instruction. Where a decision changes another document, the change is made there and cited here.
+
+These decisions set direction. They do not alter the frozen 0.1 playtest baseline (`design/playtest/aevor-0.1.md`), add numbers, or approve any artwork. Numbered questions come from `research-status.md` (OD-EQ-) and `game-design-implications/README.md` §8 (OD-GDI-).
+
+## Governance
+
+| Decision | Ruling | Recorded in |
+|---|---|---|
+| OD-EQ-19 | Adopted. Aevor is designed for long-running campaigns, not occasional one-shots. | [design/campaign-first-play.md](../../../design/campaign-first-play.md) |
+
+## Mechanics and play direction
+
+All of these are recorded as approved direction in [design/equipment-and-possessions.md](../../../design/equipment-and-possessions.md).
+
+| Decision | Ruling |
+|---|---|
+| OD-GDI-01 | Adopted. The equipment chapter leads with circumstance, information, access and record; most everyday equipment is not represented as items. |
+| OD-GDI-03 | The sheet records signature possessions, credentials and legal standing, and obligations such as instalments, liens and debts. A campaign ledger records possessions that gain history. The GM holds routine kit, consumables and upkeep. |
+| OD-GDI-02, OD-EQ-17 | Money is shown as a character's means and standard of living plus specific obligations. Prices in dollars appear only for significant purchases. The reference wage for labor-time is the NICB unskilled male average, $24.13 a week (49¢ an hour). The Illinois male factory average, $31.12, is given alongside where a skilled worker's view matters. |
+| OD-GDI-04 | Kit that a competent member of the character's occupation routinely has is assumed, and needs no card. *Prepared Focus* establishes an ordinary item outside that occupational norm, within the character's means. |
+| OD-GDI-07, OD-EQ-10, -12, -13, -15 | Period law is setting, surfaced through access, risk and records, never a dice modifier. For Chicago scenes the default is the city line: concealed carry of any knife, razor, dagger, dirk or bowie knife is an offence in itself, and buying a pistol, bowie knife or dirk needs a licensed dealer and a police permit. The 1925 state rules apply on top. The ban on sales of concealable firearms to non-citizens, and blunt weapons as contraband, are setting facts that shape how a character can acquire things. Police characters are not issued a blackjack by default; one may be part of a character's personal kit. Paid fortune-telling is lawful commerce in Chicago (no city provision was found for 1918–28), subject to fraud law; the state position stays open (UQ-148). |
+| OD-GDI-05 | Depletion and equipment effects use conditions and feasibility only, in line with the approved documents. No clocks. |
+| OD-GDI-06 | Weapon kind constrains effects only as 0.1 says. Concealed body armour is a circumstance that can change what is feasible and which condition results. It has no armour value. The combat chapter settles details. |
+| OD-EQ-04 | Clothing is background that the fiction reads socially; it can open or close access. Dressing to pass is an ordinary use of an existing skill, not a separate skill. |
+
+## Policy and content
+
+| Decision | Ruling | Recorded in |
+|---|---|---|
+| OD-GDI-08, OD-EQ-11, -14 | Real product, company, institution and person names may appear in historical prose in rulebooks and adventures, where accurate. Artwork, cards and marketing follow ART-ORIG-015. Plot-bearing businesses and lodges in adventures are invented. Real fraternal orders may be named as history, but their rituals are not given supernatural effect, and their regalia does not appear in art. The invented gunmaker names are approved, and firearm and vehicle art uses generic silhouettes. | ART-ORIG-017 in `docs/website/original-artwork-policy.md`; `docs/art/in-world-names.md` |
+| OD-GDI-09, OD-EQ-05, -06, -07, -16, -18 | **Discrimination:** documented setting, attributed to its sources; never a character penalty or a mechanic. **Religious objects:** no mechanical or protective function. **Devotional objects:** a personal devotional object worn or carried by a character of that faith may appear in art, shown generically and respectfully; ritual and sacred objects of living traditions are not props (ART-ORIG-016 stands). **Period gender norms:** dress shows them accurately; characters may break them, with social consequences in the fiction only. **Skin-whitening products:** may be researched, but never appear in art, play props or marketing. **Racist caricatures in period advertising:** never reproduced in art or product; research describes them in text only. | ART-ORIG-017; `design/equipment-and-possessions.md` |
+| Unnumbered: narcotics, violence, sacramental wine | **Narcotics:** prescription narcotics under the Harrison Act are described as regulated historical medicine, with no dosing or procurement detail. **Violence:** press-reported violence in adventures is depicted at the level a 1927 newspaper reported it, without gore, and real victims are not named in fiction. **Sacramental wine:** shown respectfully as a lawful religious exemption under the Volstead Act, with no mechanics. | `design/equipment-and-possessions.md` |
+| Unnumbered: race-and-access context for RC-03, RC-04, RC-05 | Writers may use the dossier as setting context. It never becomes a character's biography without a change to the character bible. | `docs/art/recurring-character-bible.md` (unchanged) |
+| Unnumbered: police implications | Adopted as setting defaults for 1927 Chicago. The police were motorised but had no radio dispatch. Thompsons were departmental weapons only from November 1927. The force had few policewomen. Black officers are present, but no numbers are invented. | `design/equipment-and-possessions.md` |
+
+## Canon
+
+| Decision | Ruling | Recorded in |
+|---|---|---|
+| OD-EQ-01 | Adopted. Supernatural measuring devices are built on, or adapt, ordinary 1927 instruments and inherit their dependencies. | `design/cosmology/supernatural-equipment-direction.md` |
+| OD-EQ-02 | An instrument anomaly is a common first sign of supernatural conditions, not the mandatory one. Every anomaly keeps a plausible mundane explanation. | as above |
+| OD-EQ-03 | Saturation applies to manufactured focuses. It attaches to a preparation used for a function, so other uses of the same material stay viable. This narrows the exploratory question in `component-saturation.md` for equipment only. | as above |
+| OD-GDI-10 | **RC-01:** owns her portable instruments (meter, insulated tools, notebook, amateur station); laboratory equipment belongs to her employer. **RC-04:** owns her drawing instruments and survey notebook; transits and levels belong to her employer or client. | `docs/art/recurring-character-bible.md` |
+| OD-EQ-09 | RC-01 is unmarried in 1927. She is a US citizen by birth and keeps her citizenship, so her amateur station licence stands. Her call sign is never shown in full in art or text, so it can never match a real 1927 licensee. | `docs/art/recurring-character-bible.md` |
+| OD-EQ-08 | RC-02 Jack Mercer wears an inexpensive strap wristwatch. On a young man in 1927 it reads as modern, which fits the youngest of the core cast (research: EQ-PER-0018). | `docs/art/recurring-character-bible.md` |
+
+## Registry schema
+
+| Question | Ruling |
+|---|---|
+| Availability that is lawfully open but denied in practice (review EQT-056 R3-06) | Availability observations get an optional `practicalAccess` field (`open`, `restricted-in-practice`, `denied-in-practice`, `unknown`). Its note says whom it applies to. The legal classification stays where it is. AV-TRN-0016 and AV-TRN-0017 use it. |

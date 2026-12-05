@@ -714,6 +714,15 @@
         "classification": {
           "$ref": "#/$defs/availability"
         },
+        "practicalAccess": {
+          "enum": [
+            "open",
+            "restricted-in-practice",
+            "denied-in-practice",
+            "unknown"
+          ],
+          "description": "Optional. Access in practice for the stated population, where it differs from or is not captured by the legal or commercial classification (owner decision 2026-12-05). Explain in notes."
+        },
         "basis": {
           "type": "string",
           "minLength": 1

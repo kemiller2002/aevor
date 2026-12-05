@@ -119,3 +119,12 @@ let ``repeated relationships warn`` () =
     let ws = valid () |> withValue "relationships" (parse (sprintf "[%s, %s]" (link "REL-CLO-0001") (link "REL-CLO-0002")))
     Assert.Contains("W015", codes (run [ ws ]))
     Assert.DoesNotContain("W015", codes (run [ valid () ]))
+
+[<Fact>]
+let ``practical access accepts only the documented values`` () =
+    let observation access =
+        sprintf """[{ "id": "AV-CLO-0001", "equipmentId": "EQ-CLO-0001", "region": "Chicago", "date": "1927", "classification": "common",
+                     "practicalAccess": "%s", "basis": "b", "confidence": "directly-documented", "sourceIds": ["SRC-CLO-001"] }]""" access
+    let withAccess access = valid () |> withValue "availabilityObservations" (parse (observation access))
+    Assert.Empty(errors (run [ withAccess "denied-in-practice" ]))
+    Assert.Contains("E001", codes (run [ withAccess "refused" ]))
