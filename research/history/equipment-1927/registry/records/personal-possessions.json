@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "personal-possessions",
   "prefix": "PER",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sources": [
     {
       "id": "SRC-PER-001",
@@ -16,7 +16,7 @@
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
       "archivalId": "archive.org identifier montgomery-ward-catalogue-106-1927 (Google-digitized copy)",
       "geography": "National mail order (Baltimore house edition)",
-      "locator": "Page images read for printed pp. 121 (handkerchiefs, page number cut off, leaf n122), 130, 133, 134, 253, 261-264, 275, 310-312, 322-323, 325-327, 330, 333, 335, 336, 347. Archive.org leaf numbers run one ahead of printed page numbers in this range (for example leaf n134 = p. 133).",
+      "locator": "Page images read for printed pp. 121 (handkerchiefs, page number cut off, leaf n122), 130, 133, 134, 253, 261-264, 275, 310-312, 322-323, 325-327, 330, 333, 335, 336, 347. Archive.org leaf numbers run one ahead of printed page numbers in this range (for example leaf n134 = p. 133). EQT-060 (2026-12-05): p.463 (n466, baseball mitts) inspected as a page image; leaves n131, n263, n268, n285, n286, n327, n335, n465, n468 OCR text only.",
       "summary": "Mail-order catalogue of the Chicago firm. Page images read for wallets, coin purses, key cases, women's bags, brief cases, umbrellas, combs and bob pins, compacts and cosmetics, handkerchiefs, watches, razors and strops, fountain pens and pencils, magnifiers, Bibles, rosaries and prayer books, playing cards, calling cards, diaries, musical instruments, tobacco and pipes, and sewing machines with installment terms.",
       "reliability": "High for what was offered and at what advertised price in spring and summer 1927. Prices were read from page images, not only OCR.",
       "limitations": "Advertised mail-order prices, postage or shipping extra; not proof of ownership or of Chicago store prices. Baltimore edition. Brand names are the catalogue's. Mail-order buyers were weighted toward rural and small-town households.",
@@ -34,7 +34,7 @@
       "url": "https://archive.org/details/catalog1926sear",
       "archivalId": "archive.org identifier catalog1926sear (University of Illinois Urbana-Champaign copy)",
       "geography": "United States, national mail order (Chicago-headquartered firm)",
-      "locator": "Page images read for printed pp. 623 (men's toilet and travel sets) and 625 (toothbrushes, toothpaste, soaps, shaving creams, styptic pencils). Other pages searched by OCR only: p. 713 (cigarette case and match box set, eyeglass chains and reels), p. 685 (watchmakers' eyeglass loupes).",
+      "locator": "Page images read for printed pp. 623 (men's toilet and travel sets) and 625 (toothbrushes, toothpaste, soaps, shaving creams, styptic pencils). Other pages searched by OCR only: p. 713 (cigarette case and match box set, eyeglass chains and reels), p. 685 (watchmakers' eyeglass loupes). EQT-060 (2026-12-05): page images inspected at p.569 (n576, trumpets, trombones, saxophones) and p.570 (n577, drums and traps); other EQT-060 leaves OCR text only (n521, n525, n532, n657, n739). Leaf numbers are archive.org page-image numbers; the searchable text index runs one higher.",
       "summary": "Corroborating national catalogue for the season immediately before 1927. Used for toiletries and grooming kits read from page images, and for OCR leads on smoking accessories and eyeglass chains.",
       "reliability": "High for page-image readings; low for OCR-only leads, which are not used for prices.",
       "limitations": "Late 1926 national offer prices, not Chicago store prices. OCR digits unreliable; no price is taken from OCR alone.",
@@ -309,6 +309,39 @@
       "limitations": "Lists describe 1930-31, after the Binga bank's closure; they confirm names and existence, not 1927 condition. OCR text.",
       "locator": "pp. 136-138, 191-192",
       "geography": "United States"
+    },
+    {
+      "id": "SRC-PER-019",
+      "authorOrInstitution": "The Washington Loan and Trust Co. (advertisement), The Washington Daily News",
+      "title": "\"Wherever You Travel\" travelers' cheques advertisement, The Washington Daily News, 29 June 1927, page 6",
+      "publicationDate": "1927-06-29",
+      "locator": "Image 6; ALTO OCR text read through loc.gov item JSON and tile.loc.gov.",
+      "url": "https://www.loc.gov/resource/sn82016181/1927-06-29/ed-1/?sp=6",
+      "archivalId": "LCCN sn82016181",
+      "geography": "Washington, D.C.",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "summary": "Bank advertisement: travelers' cheques 'provide you with funds in safe, convenient and time-saving form, readily acceptable at any hotel, ticket office, bank or garage. They identify the traveler and protect the hotel manager', sold in $10, $20, $50 and $100 denominations.",
+      "reliability": "Primary advertisement; good for what an ordinary trust company sold and claimed in 1927.",
+      "limitations": "Washington, not Chicago; no fee stated. OCR only."
+    },
+    {
+      "id": "SRC-PER-020",
+      "authorOrInstitution": "American Express Company (advertisement) and Continental Trust Co. (advertisement), Evening Star",
+      "title": "American Express travel department advertisement, Evening Star (Washington), 11 December 1927, page 110; with Continental Trust Co. card, Evening Star, 14 January 1927, page 11",
+      "publicationDate": "1927-12-11",
+      "publicationDateNote": "Two advertisements in the same newspaper, January and December 1927.",
+      "locator": "11 December 1927, image 110; 14 January 1927, image 11 (https://www.loc.gov/resource/sn83045462/1927-01-14/ed-1/?sp=11). ALTO OCR text read through loc.gov item JSON and tile.loc.gov.",
+      "url": "https://www.loc.gov/resource/sn83045462/1927-12-11/ed-1/?sp=110",
+      "archivalId": "LCCN sn83045462",
+      "geography": "Washington, D.C.",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "summary": "American Express travel department (tickets, reservations, tours arranged in advance) with the line 'Always carry American Express Travelers Cheques'; a trust company's card listing 'Foreign Exchange, Commercial Credits, Travelers' Credits, Travelers' Cheques, Acceptance Credits' among its ordinary services.",
+      "reliability": "Primary advertisements; show that travelers' cheques and travelers' credits (letters of credit) were standard bank and express-company products in 1927.",
+      "limitations": "Washington, not Chicago; no fees or terms. OCR only. A Chronicling America search for 'travelers cheques' restricted to Illinois for 1927 returned no pages."
     }
   ],
   "equipment": [
@@ -3737,6 +3770,1143 @@
         "Read the 1928 Social Service Review article in the original; fees for drafts to Mexico in 1927."
       ],
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PER-0062",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Travelers' cheques and letters of credit",
+      "category": "personal-possessions",
+      "subcategory": "money-and-wallets",
+      "description": "Ways of carrying money for a journey without carrying cash. Travelers' cheques were printed cheques bought in advance from a bank or express company, signed once at purchase and again when cashed; a 1927 bank advertisement sold them in $10, $20, $50 and $100 denominations, \"readily acceptable at any hotel, ticket office, bank or garage\", adding that \"they identify the traveler and protect the hotel manager\". American Express advertised its travel department with the line \"Always carry American Express Travelers Cheques\". For larger sums abroad, banks issued a letter of credit (\"travelers' credit\") authorising correspondent banks to pay the holder up to a stated amount; an ordinary trust company listed both among its services.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Bought at banks, express-company offices and some railroad ticket offices; used mainly by middle-class and wealthy travelers.",
+        "basis": "Sold by ordinary trust companies and the American Express Company in 1927 (SRC-PER-019, SRC-PER-020); Chicago banks and the American Express Chicago office presumably sold them, but no Chicago advertisement was read."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-019",
+          "locator": "image 6",
+          "supports": "Denominations, acceptance at hotels, ticket offices, banks and garages; identification of the traveler."
+        },
+        {
+          "sourceId": "SRC-PER-020",
+          "locator": "11 December 1927, image 110; 14 January 1927, image 11",
+          "supports": "American Express travelers cheques; travelers' credits and travelers' cheques as ordinary trust-company services."
+        }
+      ],
+      "unresolvedQuestions": [
+        "The 1927 fee for travelers' cheques (a lead says 75 cents per $100; not verified).",
+        "Which Chicago banks and offices sold them in 1927, and whether Black Chicago banks (EQ-PER-0060) did."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "traveler's checks",
+        "travellers' cheques",
+        "letter of credit",
+        "travelers' credit"
+      ],
+      "typicalOwners": [
+        "business travelers",
+        "tourists going abroad or to resorts",
+        "students sailing for Europe"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "socialAssociations": "A book of cheques marked a traveler with a bank account and the habits of the middle class; working people more often traveled with cash or a money belt.",
+      "legalConsiderations": "The advertisement stresses that cheques 'identify the traveler and protect the hotel manager'; refund and countersignature terms were not read.",
+      "narrativeRelevance": "A cheque cashed in a hotel leaves a signature, a serial number and a date: a trail across the country.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): a letter of credit or book of cheques can be a credential that makes funds available away from home; each cashing is a record."
+    },
+    {
+      "id": "EQ-PER-0063",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Lunch kit and vacuum bottle",
+      "category": "personal-possessions",
+      "subcategory": "bags",
+      "description": "The worker's and schoolchild's lunch container: a black-enamelled tin box with a leather or wire handle and a hinged lid holding a pint vacuum bottle in the lid. Sears' fall 1926 catalogue sold a complete lunch kit with vacuum bottle at $1.38, \"popular with factory, office and outdoor workers, school children and all who carry lunch\", and the empty box separately; Ward's spring 1927 catalogue sold a metal lunch kit with a pint vacuum bottle at $1.58, and both sold American-made vacuum bottles on their own.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Lunch kits and vacuum bottles in both national catalogues (SRC-PER-001, SRC-PER-002); Ward's fall 1926 index lists lunch boxes and dinner boxes (SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n521, OCR only",
+          "supports": "Complete lunch kit with vacuum bottle $1.38 for factory, office and outdoor workers and school children."
+        },
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n335, OCR only",
+          "supports": "Metal lunch kit with pint vacuum bottle $1.58."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n455, OCR only",
+          "supports": "Metal lunch kit with pint vacuum bottle, mahogany finish."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether Chicago factory workers more often carried lunch, bought it from lunch wagons, or ate at saloon-successor lunchrooms in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "dinner pail",
+        "lunch box",
+        "dinner bucket",
+        "thermos"
+      ],
+      "periodTerminology": [
+        "lunch kit",
+        "dinner pail",
+        "vacuum bottle"
+      ],
+      "materials": [
+        "black-enamelled tinplate",
+        "leather handle",
+        "glass vacuum filler in a metal case"
+      ],
+      "typicalOwners": [
+        "factory and outdoor workers",
+        "office workers",
+        "schoolchildren"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "socialAssociations": "Sold for factory, office and outdoor workers and schoolchildren alike; a lunch kit at a plant gate places a person by shift and trade.",
+      "durability": "The glass filler broke easily; refills were sold.",
+      "narrativeRelevance": "A lunch kit left behind at a workplace places its owner there; a vacuum bottle can carry something other than coffee.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): assumed kit for a worker; no representation."
+    },
+    {
+      "id": "EQ-PER-0064",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Bottled writing ink",
+      "category": "personal-possessions",
+      "subcategory": "stationery",
+      "description": "Ink sold in small bottles for filling fountain pens and for dip pens and inkwells, in blue-black, black, red and other colours. Ward's spring 1927 catalogue listed Carter's blue-black fountain pen ink beside its fountain pens and automatic pencils; Sears' fall 1926 catalogue sold \"Carter's New Fountain Pen Ink, a clean, free flowing ink\" on its office-supply page.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "In both national catalogues beside pens (SRC-PER-001, SRC-PER-002); every self-filling pen needed it."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n327, OCR only",
+          "supports": "Carter's blue-black fountain pen ink listed with pens."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n766, OCR only",
+          "supports": "Carter's fountain pen ink, free flowing."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices: not legible in OCR on these leaves."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "fountain pen ink",
+        "writing fluid"
+      ],
+      "materials": [
+        "glass bottle",
+        "iron-gall or aniline dye ink"
+      ],
+      "typicalOwners": [
+        "anyone who wrote with a fountain or dip pen"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "narrativeRelevance": "Ink colour and type can date or match a document; a blot or stain on cuffs tells of writing.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): consumable held by the GM."
+    },
+    {
+      "id": "EQ-PER-0065",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Leads for automatic pencils",
+      "category": "personal-possessions",
+      "subcategory": "stationery",
+      "description": "Thin replacement leads for propelling pencils (EQ-PER-0043), sold in small packages and stored in the pencil's magazine under the cap. Ward's catalogues advertised pencils \"with extra leads in magazine\" or \"under the cap\" and sold extra leads at 25 cents for two packages; Sears likewise sold pens and pencil sets with extra leads in the magazine.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Sold separately and with pencils in national catalogues (SRC-PER-001, SRC-PER-002, SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n437, OCR only",
+          "supports": "Extra leads, two packages 25 cents."
+        },
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n327, OCR only",
+          "supports": "Automatic pencils with extra leads in the magazine or under the cap."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaves n721-n722, OCR only",
+          "supports": "Pencils with eraser and extra leads in magazine."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "graphite and clay lead"
+      ],
+      "typicalOwners": [
+        "owners of automatic pencils: clerks, students, reporters, salesmen"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "narrativeRelevance": "A pencil of the wrong lead size is useless until the stationer's opens.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): consumable held by the GM."
+    },
+    {
+      "id": "EQ-PER-0066",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Alarm clock",
+      "category": "personal-possessions",
+      "subcategory": "timekeeping",
+      "description": "Spring-driven nickel-plated clock about five inches high with a bell on the back or top and an alarm shut-off, the device that got shift workers up before dawn. Ward's spring and fall catalogues sold a bell-on-back alarm clock \"reliable and accurate\" at a bargain price with a white four-inch dial; Sears' fall 1926 catalogue led its clock page with \"The Alarm Clock With a Conscience\", whose copy put reliability first.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Featured in every catalogue read (SRC-PER-001, SRC-PER-002, SRC-CLO-002); shift work and fixed starting times made one necessary."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n285, OCR only",
+          "supports": "Nickel-plated bell-on-back alarm clock with alarm shut-off."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n739, OCR only",
+          "supports": "Alarm clock promoted for absolute reliability."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n325, OCR only",
+          "supports": "Bell-in-back alarm clock at a bargain price."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices: not legible in OCR; check page images."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "alarm",
+        "Big Ben (a popular brand name)"
+      ],
+      "materials": [
+        "nickel-plated steel case",
+        "spring movement",
+        "bell"
+      ],
+      "typicalOwners": [
+        "working households",
+        "rooming-house tenants"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "narrativeRelevance": "An alarm set for 4.30 a.m. on a nightstand tells when someone meant to be somewhere.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0067",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Hair nets",
+      "category": "personal-possessions",
+      "subcategory": "toiletries",
+      "description": "Fine nets of real human hair, matched to the wearer's hair colour, worn over bobbed or long hair to keep it in place at work, in bed or under a hat; cap-shaped or fringe-shaped, single or double mesh. Ward's spring 1927 catalogue sold cap-shape single-mesh human-hair nets at about 9 cents each in black, browns, auburn and blonde; Ward's fall 1926 catalogue grouped \"Hair Pins, Hair Curlers, Hair Nets\" on one page; Sears sold nets under its own brand of \"genuine human hair\".",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Sold by the net in colours in both national catalogues (SRC-PER-001, SRC-PER-002, SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n131, OCR only",
+          "supports": "Human-hair nets, cap and fringe shapes, single and double mesh, about 9 cents."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n189, OCR only",
+          "supports": "Hair pins, curlers and nets on one page."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n135, OCR only",
+          "supports": "Own-brand human-hair nets."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Where the hair for nets came from in 1927 (a lead points to imports from China; not researched)."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "human hair"
+      ],
+      "typicalOwners": [
+        "women",
+        "food and factory workers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "narrativeRelevance": "A torn hair net and a stray hair of a particular colour.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0068",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Curling and Marcel irons",
+      "category": "personal-possessions",
+      "subcategory": "toiletries",
+      "description": "Hand irons heated on a gas flame or stove and used to curl or wave hair at home: the round curling iron, the two-prong waver and the Marcel iron for the deep, regular \"Marcel wave\" that suited the bob. Ward's fall 1926 catalogue sold the old-fashioned curling iron, a nickel-plated two-prong waver and a Marcel iron of polished steel among hair pins and curlers. Beauty shops did Marcel waves and permanent waves professionally.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Several irons in a national catalogue (SRC-CLO-002); Marcelled hairpieces in both catalogues show the style (SRC-PER-001, SRC-PER-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n189, OCR only",
+          "supports": "Curling iron, two-prong waver and Marcel iron."
+        },
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n132, OCR only",
+          "supports": "Marcelled hair goods."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices of home irons and of a Marcel wave or permanent wave in a Chicago beauty shop in 1927.",
+        "Electric curling irons in 1927 catalogues (not found in this search)."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "nickel-plated steel",
+        "wood handles"
+      ],
+      "typicalOwners": [
+        "women with bobbed or waved hair"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "culturalConsiderations": "Hair-straightening and pressing goods sold to Black customers are a separate record (EQ-CLO-0053).",
+      "narrativeRelevance": "The smell of scorched hair in a rooming house before a dance.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0069",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Sanitary napkins",
+      "category": "personal-possessions",
+      "subcategory": "toiletries",
+      "description": "Menstrual pads: the new disposable cellulose napkin, sold under the Kotex name and by the mail-order houses under their own, alongside the older washable cloth napkin. Sears' fall 1926 catalogue sold Kotex as \"the ideal comfort napkin\"; Ward's fall 1926 catalogue sold its own cellulose sanitary napkins, \"more absorbent than cotton\" and disposable, and its spring 1927 catalogue still sold washable birdseye-cotton napkins and sanitary aprons and belts.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Disposable and washable napkins in both national catalogues (SRC-PER-001, SRC-PER-002, SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n264, OCR only",
+          "supports": "Kotex sold by mail order."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n180, OCR only",
+          "supports": "Cellulose sanitary napkins, disposable."
+        },
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n126, OCR only",
+          "supports": "Washable birdseye cotton sanitary napkins."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices: not legible in OCR on these leaves.",
+        "Share of women using disposable rather than washable napkins in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "sanitary pads",
+        "Kotex"
+      ],
+      "materials": [
+        "cellulose wadding",
+        "gauze",
+        "birdseye cotton (washable)"
+      ],
+      "typicalOwners": [
+        "women and girls"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store",
+        "handmade"
+      ],
+      "anachronismWarnings": [
+        "No tampons appear in the catalogues searched; do not show applicator tampons in 1927 scenes without evidence."
+      ],
+      "narrativeRelevance": "Ordinary life; rarely a plot point, but part of an accurate picture of what a woman's handbag and drawer held.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0070",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Plug chewing tobacco",
+      "category": "personal-possessions",
+      "subcategory": "smoking",
+      "description": "Pressed and sweetened tobacco sold in plugs, cut with a knife and chewed; still sold in bulk by mail order in 1926-27. Ward's fall 1926 catalogue sold plug chewing tobacco \"always fresh\" by the butt of six one-pound plugs at about $4.75, with postage charged per plug or per butt, on the same page as pipes and smoking tobacco.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Bulk plugs in a national catalogue (SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n375, OCR only",
+          "supports": "Plug chewing tobacco by the butt of six one-pound plugs."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago ordinances on spitting in streetcars and public places in 1927 (a likely setting fact; not read)."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "plug",
+        "chaw",
+        "chewing tobacco",
+        "twist"
+      ],
+      "typicalOwners": [
+        "men, especially outside offices (inference; no ownership data)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "socialAssociations": "Not documented here; spittoons in public places suggest the habit was still widespread.",
+      "narrativeRelevance": "A cuspidor in a station or police-court lobby; a tobacco stain as a clue.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): consumable; no representation."
+    },
+    {
+      "id": "EQ-PER-0071",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Poker chips, checkerboards and parlour games",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "Chips, boards and boxed games for card and table play at home, in clubs and in back rooms: bone-white and coloured composition poker chips by the hundred with racks, checkerboards and checkers, backgammon, dominoes and novelty games. Sears' fall 1926 games page sold poker chips by the box of 100 with racks next to its playing and fortune-telling cards, a checkerboard in a case and a Hickory Dickory Dock solitaire peg game; Ward's fall 1926 catalogue sold an inlaid wood checkerboard, and its index lists poker chips and dice.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Chips, boards and games in both national catalogues (SRC-PER-002, SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n657, OCR only",
+          "supports": "Poker chips by the 100 and racks; playing cards."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n655, OCR only",
+          "supports": "Checkerboard in case; solitaire peg game; backgammon."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n380 and index leaves n329, n338, OCR only",
+          "supports": "Inlaid wood checkerboard; poker chips and dice in the index."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Illinois and Chicago gambling law as it touched home and club poker in 1927 (security-and-investigation workstream).",
+        "Mah-jongg sets: the 1923-24 craze is not shown in these catalogues; whether sets were still sold in 1927 Chicago."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "counters",
+        "checkers (draughts)"
+      ],
+      "materials": [
+        "clay or composition (chips)",
+        "wood (boards, racks)"
+      ],
+      "typicalOwners": [
+        "households",
+        "clubs and lodges",
+        "card players"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "legalConsiderations": "Owning chips was lawful; gambling with them could fall under Illinois gambling law (not researched here).",
+      "narrativeRelevance": "A rack of chips with one colour missing, a checkers game left half-played: who was here and who left in a hurry.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation beyond enabling play."
+    },
+    {
+      "id": "EQ-PER-0072",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Brass and reed band instruments",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "Cornets, trumpets, trombones, saxophones and clarinets for school, town and dance bands, sold by mail order to amateurs and semi-professionals with a mouthpiece, music lyre and instruction book. Sears' fall 1926 catalogue priced its Supertone C melody saxophone at $64.45 in brass (silver-plated, gold bell, up to $109.45), the E-flat alto at $61.45, the soprano at $54.45, slide trombones from $8.75 to $28.40 and a rotary-change trumpet at $24.95. Ward's fall 1926 catalogue called its B-flat cornet \"our greatest Cornet Bargain\", sold Buffet clarinets and reeds, and offered a 25-year guarantee on its band instruments. Cases came with better instruments or separately. The C melody model let amateurs play from piano sheet music without transposing.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Professional musicians bought from specialist dealers and needed the union card (EQ-OCC-0041).",
+        "basis": "Full ranges with prices in both national catalogues (SRC-PER-002, SRC-CLO-002). Chicago was a centre of instrument retailing (for example Lyon & Healy), not documented here."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "p.569 (n576)",
+          "supports": "Trumpet, trombone and saxophone prices; contents of outfits."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n575, OCR only",
+          "supports": "Cornets with quick change to A; bugles for Boy Scouts at $2.95; C melody saxo-clarinet."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n359, OCR only",
+          "supports": "'Our Leader' B-flat cornet; Buffet clarinet; reeds."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago instrument-store prices and instalment terms in 1927.",
+        "Rental of instruments to school bands in Chicago."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "horn",
+        "sax",
+        "brass",
+        "reeds"
+      ],
+      "periodTerminology": [
+        "C melody saxophone",
+        "low pitch",
+        "quick change to A",
+        "music lyre"
+      ],
+      "materials": [
+        "brass, nickel-plated or silver-plated with gold-plated bells",
+        "grenadilla wood or ebonite (clarinets)",
+        "cane reeds"
+      ],
+      "typicalOwners": [
+        "school and town band members",
+        "amateur dance musicians",
+        "professional musicians (from specialist dealers)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "secondhand",
+        "pawnshop",
+        "rental"
+      ],
+      "socialAssociations": "A saxophone at $61 to $64 cost about two and a half weeks at the NICB unskilled wage ($24.13), and instalment buying is likely but its terms were not read.",
+      "narrativeRelevance": "An instrument in a pawnshop window is a musician out of work; an instrument case is the most ordinary thing to carry through a club's back door.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): a professional's instrument is assumed occupational kit (OD-GDI-04) and can be a signature possession on the sheet; an amateur's is texture.",
+      "artworkBrief": "C melody saxophone in brass or satin silver plate with a gold-plated bell and pearl key touches; slide trombone; long-model cornet. Instrument shapes accurate, no maker's names or engraved marks."
+    },
+    {
+      "id": "EQ-PER-0073",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Drum outfit and traps",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "The dance-band drummer's kit: a large bass drum with pedal beater, a snare drum on a folding stand, cymbals, wood block, cowbell, triangle and the novelty \"traps\" of jazz. Sears' fall 1926 catalogue sold a maple-shell bass drum at $12.95, a home and orchestra snare drum at $5.85 (junior snare $4.45), an adjustable folding drum stand at $1.23, pedals at $3.25 to $6.95, a pair of 12-inch brass cymbals at $2.49, Chinese crash cymbals and tom-toms, wood blocks and snare drum cases at $3.45. Ward's spring 1927 catalogue offered a complete trap drum outfit \"to fill the needs of the professional\" with bass and snare drums, three cymbals, wood block, triangle, tambourine, sand blocks and instruction book.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Separate pieces and complete outfits in both national catalogues (SRC-PER-001, SRC-PER-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "p.570 (n577)",
+          "supports": "Drum, stand, pedal, cymbal and case prices."
+        },
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n268, OCR only",
+          "supports": "Complete trap drum outfit and its contents."
+        }
+      ],
+      "unresolvedQuestions": [
+        "The price of Ward's complete trap drum outfit (OCR suggests about $48; check the page image)."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "traps",
+        "trap set",
+        "drum kit (later term)"
+      ],
+      "periodTerminology": [
+        "trap drum outfit",
+        "traps",
+        "jazz effects"
+      ],
+      "materials": [
+        "maple shells and hoops",
+        "calfskin heads",
+        "brass and Chinese cymbals",
+        "hickory sticks"
+      ],
+      "typicalOwners": [
+        "dance-band and theatre drummers",
+        "school and town bands"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "secondhand"
+      ],
+      "anachronismWarnings": [
+        "The Sears fall 1926 drum page shows no hi-hat or foot-operated cymbal stand; show crash cymbals on holders and a bass drum with pedal.",
+        "Calfskin heads, not plastic."
+      ],
+      "narrativeRelevance": "A trap set has to come in a car or a taxi: a band's drummer is the one who knows the loading doors.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): assumed occupational kit for a working drummer.",
+      "artworkBrief": "Large shallow bass drum with a painted scene on the front head (generic landscape, no names), snare on a folding stand, two cymbals on arms clamped to the bass drum, a wood block and cowbell; calfskin heads, nickel rods."
+    },
+    {
+      "id": "EQ-PER-0074",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Folding music stand",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "Collapsible nickel-plated or japanned steel stand that held sheet music at playing height and folded into a cloth bag. Ward's spring 1927 catalogue sold a nickel-plated music stand with bag, quick-opening with an automatic lock and adjustable to any height, and included a stand and stand case in its students' violin outfits; Ward's fall 1926 catalogue sold collapsible music stands with carrying bags, and Sears' violin outfits included a japanned stand and bag.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Sold separately and in instrument outfits in both national catalogues (SRC-PER-001, SRC-PER-002, SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaves n263-n264, OCR only",
+          "supports": "Nickel-plated quick-opening music stand with bag; stand in students' violin outfit."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n565, OCR only",
+          "supports": "Japanned music stand and bag in violin outfit."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n357, OCR only",
+          "supports": "Collapsible music stands with carrying bags."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Stand lights for dance-band stands (CP-021): not found in these catalogues."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "nickel-plated or japanned steel",
+        "cloth bag"
+      ],
+      "typicalOwners": [
+        "music students",
+        "band and orchestra players"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "narrativeRelevance": "Band stands in a club are where notes and messages can be left among the parts.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0075",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Electric toy train",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "Wind-up and electric toy trains on sectional track, the electric ones running from house current through a transformer. Ward's fall 1926 catalogue offered an extra-large wide-gauge electric train 54 inches long with 13-inch electric-lighted coaches, detailed with dummy ventilators and embossed rivets, as \"the kind of a Train your boys have always wanted\"; Sears sold connectors for running toy electric trains from a light socket.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Electric trains and accessories in national catalogues (SRC-CLO-002, SRC-PER-002); needed household electric service (EQ-DOM-0004)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n398, OCR only",
+          "supports": "54-inch wide-gauge electric train with lighted coaches."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n654, OCR only",
+          "supports": "Connector for running toy electric trains from a socket."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices: not legible in OCR; check page images."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "lithographed and enamelled sheet steel",
+        "cast iron",
+        "electric motor"
+      ],
+      "typicalOwners": [
+        "boys in electrified middle-class homes"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store"
+      ],
+      "socialAssociations": "An electric train under a Christmas tree marked a family with house current and money to spare.",
+      "narrativeRelevance": "A toy train layout fills a basement and a father's evenings.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0076",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Coaster wagon and sled",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "Children's steel coaster wagons with disc wheels, used for play and for hauling groceries, coal and laundry, and wooden or steel-runner sleds for winter. Ward's spring 1927 catalogue sold a coaster wagon \"made throughout of strong sheet steel\" with reinforced sides, steel bolsters and bracing, a red body and blue disc wheels; Sears' fall 1926 catalogue sold sleds.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Wagons and sleds in both national catalogues (SRC-PER-001, SRC-PER-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n286, OCR only",
+          "supports": "All-steel coaster wagon with disc wheels."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n550, OCR only",
+          "supports": "Sleds (cross-reference)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices: not legible in OCR."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "sheet steel",
+        "hardwood",
+        "steel runners"
+      ],
+      "typicalOwners": [
+        "children",
+        "families (hauling)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store",
+        "secondhand"
+      ],
+      "narrativeRelevance": "A child's wagon hauling coal from a rail yard, or anything else no one wants to be seen carrying.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0077",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Baseball glove and catcher's mitt",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "Leather fielders' gloves with webbed thumb and first finger, heavily padded catchers' mitts and first basemen's mitts, often bearing a major-league player's autograph. Ward's spring 1927 catalogue sold catchers' mitts from $1.75 (amateur) to $4.65 (professional) and a $6.65 model endorsed by a New York Yankees catcher, junior mitts at 75 cents and $1.35, first basemen's mitts at $1.35 to $2.95, and fielders' gloves including a full-size professional horsehide model endorsed by a St. Louis Browns outfielder.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Many grades and prices in a national catalogue (SRC-PER-001)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "p.463 (n466)",
+          "supports": "Catchers' and first basemen's mitt prices $0.75-$6.65."
+        },
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n465, OCR only",
+          "supports": "Fielders' gloves, including a player-endorsed horsehide model."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "fielder's glove",
+        "mitt"
+      ],
+      "materials": [
+        "cowhide",
+        "horsehide",
+        "felt padding",
+        "rawhide lacing"
+      ],
+      "typicalOwners": [
+        "boys and young men",
+        "company and amateur teams"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "retail-store",
+        "secondhand"
+      ],
+      "narrativeRelevance": "Every vacant lot in summer; a glove with a name inked inside the cuff.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0078",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Golf clubs",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "Hickory-shafted clubs with forged iron heads and persimmon woods, carried in a canvas and leather bag. Ward's spring 1927 catalogue sold a beginner's outfit of five clubs of standard weight and size with a hooded bag, each club bearing the autograph of a famous professional, with second-growth hickory shafts, leather grips and hand-forged irons, plus a booklet of golf tips; Sears sold canvas golf bags with leather trimmings, wool golf hose and balls.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Outfits and accessories in both national catalogues (SRC-PER-001, SRC-PER-002); public courses in Chicago parks made the game reachable beyond country clubs (not documented here)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "leaf n468, OCR only",
+          "supports": "Five-club outfit with hooded bag; hickory shafts; hand-forged irons."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n532, OCR only",
+          "supports": "Golf bags, hose and balls."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Outfit price: not legible in OCR.",
+        "Green fees on Chicago park-district courses in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "hickory shafts",
+        "forged steel heads",
+        "persimmon (woods)",
+        "leather grips",
+        "canvas bag"
+      ],
+      "typicalOwners": [
+        "middle-class and wealthy men and women",
+        "caddies (borrowed clubs)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "department-store",
+        "secondhand"
+      ],
+      "anachronismWarnings": [
+        "The 1927 catalogue outfit is hickory-shafted throughout; show hickory, not steel shafts (when steel shafts became common is not verified here)."
+      ],
+      "narrativeRelevance": "A golf bag in a car's rumble seat is a reason to be at a club on a weekday.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): background; social access belongs to the club membership, not the clubs."
+    },
+    {
+      "id": "EQ-PER-0079",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Tennis racket",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "Laminated ash racket strung with gut or cheaper silk or cotton, sold by weight (13 1/2 to 14 1/2 ounces), with a press and cover to stop it warping. Sears' fall 1926 catalogue sold rackets at about $2.40 and $6.75 with a choice of weight, presses and canvas covers with a ball pocket; Ward's fall 1926 catalogue offered \"Tennis Rackets, a model to suit every player\".",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Several grades in both national catalogues (SRC-PER-002, SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n532, OCR only",
+          "supports": "Rackets at about $2.40 and $6.75; covers and presses."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n622, OCR only",
+          "supports": "Tennis rackets in several models."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "laminated ash",
+        "gut or silk strings",
+        "leather grip"
+      ],
+      "typicalOwners": [
+        "young men and women",
+        "students"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "department-store"
+      ],
+      "narrativeRelevance": "Tennis in white flannels at a park court or a club; a racket press in a car.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0080",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Roller skates and ice skates",
+      "category": "personal-possessions",
+      "subcategory": "games-and-music",
+      "description": "Clamp-on steel roller skates with ball-bearing wheels for sidewalks, and ice skates either clamped to street shoes or riveted to skating shoes, for winter ponds and park rinks. Ward's fall 1926 catalogue sold ball-bearing sidewalk roller skates for men and boys with rubber-tired options; Sears' fall 1926 catalogue sold ice skates at about $1.75 a pair, ordered by measured shoe length.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Several models in both national catalogues (SRC-PER-002, SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n617, OCR only",
+          "supports": "Ball-bearing sidewalk roller skates for men and boys."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "leaf n525, OCR only",
+          "supports": "Ice skates about $1.75 a pair; how to measure for skates."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago park-district skating rinks and their rules in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "sidewalk skates",
+        "clamp skates",
+        "hockey skates"
+      ],
+      "materials": [
+        "steel",
+        "leather straps",
+        "ball bearings"
+      ],
+      "typicalOwners": [
+        "children",
+        "young people"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store",
+        "secondhand"
+      ],
+      "narrativeRelevance": "A skate key on a string round a child's neck.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
     }
   ],
   "priceObservations": [
@@ -5305,6 +6475,313 @@
       "sourceId": "SRC-PER-003",
       "locator": "p. 513",
       "notes": "Read from the page image. Fall and winter 1928-29: a post-1927 comparison, not a 1927 price."
+    },
+    {
+      "id": "PR-PER-0088",
+      "equipmentId": "EQ-PER-0063",
+      "itemAsListed": "Lunch kit complete, with vacuum bottle",
+      "amount": 1.38,
+      "currency": "USD",
+      "unit": "kit",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "leaf n521",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-PER-0089",
+      "equipmentId": "EQ-PER-0063",
+      "itemAsListed": "Metal lunch kit with pint vacuum bottle",
+      "amount": 1.58,
+      "currency": "USD",
+      "unit": "kit",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-001",
+      "locator": "leaf n335",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-PER-0090",
+      "equipmentId": "EQ-PER-0065",
+      "itemAsListed": "Extra leads for automatic pencils, 2 packages",
+      "amount": 0.25,
+      "currency": "USD",
+      "unit": "2 packages",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-002",
+      "locator": "archive.org text index n437",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-PER-0091",
+      "equipmentId": "EQ-PER-0067",
+      "itemAsListed": "Hair net of human hair, cap shape, single mesh",
+      "amount": 0.09,
+      "currency": "USD",
+      "unit": "net",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-001",
+      "locator": "leaf n131",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-PER-0092",
+      "equipmentId": "EQ-PER-0070",
+      "itemAsListed": "Plug chewing tobacco, butt of six 1-pound plugs",
+      "amount": 4.75,
+      "currency": "USD",
+      "unit": "butt of six plugs",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-002",
+      "locator": "archive.org text index n375",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra. Postage per plug or per butt extra."
+    },
+    {
+      "id": "PR-PER-0093",
+      "equipmentId": "EQ-PER-0072",
+      "itemAsListed": "Supertone C melody saxophone, brass",
+      "amount": 64.45,
+      "currency": "USD",
+      "unit": "instrument",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "p.569 (n576)",
+      "notes": "Read from page image. Postage extra. Silver plated with gold bell $85.65; extra quality $109.45."
+    },
+    {
+      "id": "PR-PER-0094",
+      "equipmentId": "EQ-PER-0072",
+      "itemAsListed": "E flat alto saxophone, brass",
+      "amount": 61.45,
+      "currency": "USD",
+      "unit": "instrument",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "p.569 (n576)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-PER-0095",
+      "equipmentId": "EQ-PER-0072",
+      "itemAsListed": "B flat tenor slide trombone, brass (lowest grade)",
+      "amount": 8.75,
+      "currency": "USD",
+      "unit": "instrument",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "p.569 (n576)",
+      "notes": "Read from page image. Postage extra. Better grades $11.45 and $17.45 in brass."
+    },
+    {
+      "id": "PR-PER-0096",
+      "equipmentId": "EQ-PER-0072",
+      "itemAsListed": "Rotary change trumpet, B flat and A, brass",
+      "amount": 24.95,
+      "currency": "USD",
+      "unit": "instrument",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "p.569 (n576)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-PER-0097",
+      "equipmentId": "EQ-PER-0073",
+      "itemAsListed": "Bass drum, maple shell, with pedal beater (no sticks)",
+      "amount": 12.95,
+      "currency": "USD",
+      "unit": "drum",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "p.570 (n577)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-PER-0098",
+      "equipmentId": "EQ-PER-0073",
+      "itemAsListed": "Home and orchestra snare drum, maple shell, with sticks and instruction book",
+      "amount": 5.85,
+      "currency": "USD",
+      "unit": "drum",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "p.570 (n577)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-PER-0099",
+      "equipmentId": "EQ-PER-0073",
+      "itemAsListed": "Adjustable folding drum stand",
+      "amount": 1.23,
+      "currency": "USD",
+      "unit": "stand",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "p.570 (n577)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-PER-0100",
+      "equipmentId": "EQ-PER-0073",
+      "itemAsListed": "Brass cymbals, 12-inch",
+      "amount": 2.49,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "p.570 (n577)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-PER-0101",
+      "equipmentId": "EQ-PER-0077",
+      "itemAsListed": "Amateur catchers' mitt",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "mitt",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-001",
+      "locator": "p.463 (n466)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-PER-0102",
+      "equipmentId": "EQ-PER-0077",
+      "itemAsListed": "Catchers' mitt endorsed by a New York Yankees catcher",
+      "amount": 6.65,
+      "currency": "USD",
+      "unit": "mitt",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-001",
+      "locator": "p.463 (n466)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-PER-0103",
+      "equipmentId": "EQ-PER-0077",
+      "itemAsListed": "First basemen's mitts",
+      "amount": 1.35,
+      "amountHigh": 2.95,
+      "currency": "USD",
+      "unit": "mitt",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-001",
+      "locator": "p.463 (n466)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-PER-0104",
+      "equipmentId": "EQ-PER-0079",
+      "itemAsListed": "Tennis racket",
+      "amount": 2.4,
+      "currency": "USD",
+      "unit": "racket",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "leaf n532",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra. A better racket at about $6.75 on the same page."
+    },
+    {
+      "id": "PR-PER-0105",
+      "equipmentId": "EQ-PER-0080",
+      "itemAsListed": "Ice skates",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "leaf n525",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
     }
   ],
   "availabilityObservations": [
@@ -5420,6 +6897,36 @@
         "SRC-PER-002"
       ],
       "notes": "Absence in OCR search is weak evidence; licensing or trade practice may explain it."
+    },
+    {
+      "id": "AV-PER-0009",
+      "equipmentId": "EQ-PER-0062",
+      "region": "Washington, D.C.",
+      "date": "1927",
+      "population": "Bank customers and travelers",
+      "classification": "commercially-available",
+      "basis": "Ordinary trust companies and the American Express Company advertised travelers' cheques and travelers' credits as standard services.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-019",
+        "SRC-PER-020"
+      ],
+      "notes": "Not Chicago. A 1927 Chronicling America search limited to Illinois found no such advertisement, which reflects the few Illinois papers digitised for 1927, not absence."
+    },
+    {
+      "id": "AV-PER-0010",
+      "equipmentId": "EQ-PER-0072",
+      "region": "United States (national mail order)",
+      "date": "1926",
+      "population": "Amateur musicians and school bands",
+      "classification": "commercially-available",
+      "basis": "Full ranges of brass and reed instruments with instruction books and guarantees in both mail-order catalogues.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002",
+        "SRC-CLO-002"
+      ],
+      "notes": null
     }
   ],
   "relationships": [
@@ -5552,39 +7059,36 @@
     {
       "id": "REL-PER-0011",
       "from": "EQ-PER-0016",
-      "to": null,
-      "toText": "clothing workstream: watch chains and fobs, vest",
+      "to": "EQ-CLO-0071",
       "type": "compatible-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "sourceIds": [],
-      "note": "Watch chains, fobs and vest watch pockets belong to clothing (jewelry-and-watches); coordinate."
+      "note": "Watch chains, fobs and vest watch pockets belong to clothing (jewelry-and-watches); coordinate. Target set to the clothing record for watch chains and fobs (EQ-CLO-0071) in EQT-060."
     },
     {
       "id": "REL-PER-0012",
       "from": "EQ-PER-0042",
-      "to": null,
-      "toText": "bottled fountain-pen ink",
+      "to": "EQ-PER-0064",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PER-001"
       ],
-      "note": "Fountain pens refilled from bottled ink (Carter's ink, 22 cents for 4 ounces, same page)."
+      "note": "Fountain pens refilled from bottled ink (Carter's ink, 22 cents for 4 ounces, same page). Target set to EQ-PER-0064 (bottled writing ink) in EQT-060."
     },
     {
       "id": "REL-PER-0013",
       "from": "EQ-PER-0043",
-      "to": null,
-      "toText": "pencil leads",
+      "to": "EQ-PER-0065",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PER-001"
       ],
-      "note": "Automatic pencils used replacement leads, 13 cents for 36."
+      "note": "Automatic pencils used replacement leads, 13 cents for 36. Target set to EQ-PER-0065 (leads) in EQT-060."
     },
     {
       "id": "REL-PER-0014",
@@ -5805,6 +7309,259 @@
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "note": "Eye examination instruments were used to fit corrective lenses; reciprocal of REL-MED-0032. How Chicagoans obtained spectacles in 1927 is unresolved."
+    },
+    {
+      "id": "REL-PER-0032",
+      "from": "EQ-PER-0062",
+      "to": "EQ-PER-0006",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-019"
+      ],
+      "note": "Cheques replaced carrying cash in a money belt for travelers with bank accounts."
+    },
+    {
+      "id": "REL-PER-0033",
+      "from": "EQ-PER-0062",
+      "to": "EQ-TRN-0049",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-020"
+      ],
+      "note": "Travel abroad combined a passport with cheques or a letter of credit."
+    },
+    {
+      "id": "REL-PER-0034",
+      "from": "EQ-PER-0062",
+      "to": "EQ-PER-0009",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-019"
+      ],
+      "note": "Bought by bank customers; the same bank kept the checking account."
+    },
+    {
+      "id": "REL-PER-0035",
+      "from": "EQ-PER-0063",
+      "to": "EQ-CLO-0009",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Sold for factory and outdoor workers."
+    },
+    {
+      "id": "REL-PER-0036",
+      "from": "EQ-PER-0063",
+      "to": "EQ-OCC-0025",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Carried by shift workers who punched a time clock."
+    },
+    {
+      "id": "REL-PER-0037",
+      "from": "EQ-PER-0066",
+      "to": "EQ-OCC-0025",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-001"
+      ],
+      "note": "Fixed shift starting times made an alarm clock necessary."
+    },
+    {
+      "id": "REL-PER-0038",
+      "from": "EQ-PER-0067",
+      "to": "EQ-PER-0034",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Hair pins, curlers and nets sold on one page."
+    },
+    {
+      "id": "REL-PER-0039",
+      "from": "EQ-PER-0068",
+      "to": "EQ-PER-0034",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ]
+    },
+    {
+      "id": "REL-PER-0040",
+      "from": "EQ-PER-0069",
+      "to": "EQ-CLO-0025",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001"
+      ],
+      "note": "Sold with sanitary aprons and belts on the women's underwear pages."
+    },
+    {
+      "id": "REL-PER-0041",
+      "from": "EQ-PER-0070",
+      "to": "EQ-PER-0027",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Plug and smoking tobacco sold on the same page."
+    },
+    {
+      "id": "REL-PER-0042",
+      "from": "EQ-PER-0071",
+      "to": "EQ-PER-0051",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Chips and playing cards sold together."
+    },
+    {
+      "id": "REL-PER-0043",
+      "from": "EQ-PER-0072",
+      "to": "EQ-PER-0014",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Musicians carried parts in music cases and rolls."
+    },
+    {
+      "id": "REL-PER-0044",
+      "from": "EQ-PER-0072",
+      "to": "EQ-OCC-0041",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Professional engagements in Chicago needed membership of the musicians' union."
+    },
+    {
+      "id": "REL-PER-0045",
+      "from": "EQ-PER-0072",
+      "to": "EQ-PER-0074",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001",
+        "SRC-PER-002"
+      ],
+      "note": "Music stands sold with instrument outfits."
+    },
+    {
+      "id": "REL-PER-0046",
+      "from": "EQ-PER-0073",
+      "to": "EQ-PER-0072",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Drums and brass on adjoining catalogue pages for band and orchestra."
+    },
+    {
+      "id": "REL-PER-0047",
+      "from": "EQ-PER-0074",
+      "to": "EQ-PER-0055",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001",
+        "SRC-PER-002"
+      ],
+      "note": "Stand included in violin outfits."
+    },
+    {
+      "id": "REL-PER-0048",
+      "from": "EQ-PER-0075",
+      "to": "EQ-DOM-0004",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Electric trains ran from house current."
+    },
+    {
+      "id": "REL-PER-0049",
+      "from": "EQ-PER-0077",
+      "to": "EQ-PRO-0037",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001"
+      ],
+      "note": "Catcher's mitts and catcher's mask and protector on the same page."
+    },
+    {
+      "id": "REL-PER-0050",
+      "from": "EQ-PER-0078",
+      "to": "EQ-CLO-0058",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Golf bags and golf hose listed together."
+    },
+    {
+      "id": "REL-PER-0051",
+      "from": "EQ-PER-0079",
+      "to": "EQ-CLO-0042",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Played in canvas rubber-soled shoes."
+    },
+    {
+      "id": "REL-PER-0052",
+      "from": "EQ-PER-0080",
+      "to": "EQ-PER-0076",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Winter and street play for the same children."
     }
   ],
   "characterProfiles": []

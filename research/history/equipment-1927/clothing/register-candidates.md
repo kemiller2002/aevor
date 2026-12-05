@@ -48,3 +48,28 @@ Workstream `clothing`, 2026-12-04. For the coordinator to merge into `anachronis
 14. Whether the "open galoshes" origin story for "flapper" has period evidence (EQ-CLO-0034).
 15. Montgomery Ward Fall and Winter 1927–28 catalogue and a Sears 1927 catalogue on a reachable digitization.
 16. Check against page images: Ward 1927 straw hats (n208), house dresses (n53–n57), union suits (n142–n150), women's watches (n311; now covered by page-image prices in EQ-PER-0019), mackinaws (Ward 105 n309); MLR Feb 1927 Chicago clothing column.
+
+## EQB-007 additions (EQT-060, 2026-12-05)
+
+### Anachronisms
+
+| Depiction | Issue | Actual date | Period alternative | Evidence | Implications |
+|---|---|---|---|---|---|
+| Uniformed chauffeur with a peaked cap and a 1950s-style plain suit | Period chauffeurs wore a high-buttoned tunic or double-breasted coat with breeches and leggings | Livery of this kind was usual in the 1920s | Tunic, breeches, leather leggings, gauntlets, visored cap (EQ-CLO-0055) | SRC-CLO-018; Sears leggings (SRC-CLO-003, p.345) | Art briefs for CP-019; weakly inferred, so keep details generic |
+
+### Misconceptions
+
+| Popular image | Evidence | Records |
+|---|---|---|
+| Spats marked a gangster or a dandy | Sears sold men's spats at 98 cents on the same page as work rubbers; women wore felt spats too | EQ-CLO-0065 |
+| Nurses' and maids' uniforms were issued by employers | Ward sold white uniform dresses and uniform cloth to the women themselves | EQ-CLO-0054 |
+| Rings and pearls in 1920s pictures are real | Imitation "indestructible" pearl ropes cost $2.98 by mail order; costume jewellery was ordinary | EQ-CLO-0073 |
+
+### Unresolved questions
+
+17. Chauffeur's livery: cut, colour, price and who paid, in 1927 Chicago (EQ-CLO-0055).
+18. Chicago band-uniform makers, and what Chicago dance orchestras wore on the stand (EQ-CLO-0056; CP-021).
+19. Men's white trade coats (barbers, druggists, physicians): makers and prices (EQ-CLO-0054).
+20. Sun helmets and khaki field clothing for expedition staff in 1927 (CP-004): no catalogue source found.
+21. Mourning dress, raccoon coats and parochial school uniforms in 1927 Chicago: not found in the catalogues searched.
+22. Page-image checks for OCR-only prices in EQ-CLO-0059 to EQ-CLO-0075 (notes say which).

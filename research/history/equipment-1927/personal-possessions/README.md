@@ -427,3 +427,21 @@ The full register is in [register-candidates.md](register-candidates.md). Do not
 
 - 0056 Photographs and letters (unverified)
 - 0057 Sewing and mending supplies
+
+## 14. EQB-007 expansion
+
+Task EQT-060, 2026-12-05. Nineteen records (EQ-PER-0062 to EQ-PER-0080), 18 prices, 2 availability observations, 21 new relationships and two new sources (SRC-PER-019, SRC-PER-020). Jewellery went to clothing (EQ-CLO-0071 to EQ-CLO-0074) under the taxonomy. Catalogue evidence is the Ward spring 1927 and fall 1926 and Sears fall 1926 catalogues; Sears pp. 569-570 (band instruments and drums) and Ward p. 463 (mitts) were checked against page images, and everything else is OCR text, as the price notes say.
+
+**Money for travel.** Travelers' cheques and letters of credit (0062): ordinary trust companies sold cheques in $10, $20, $50 and $100 denominations, "readily acceptable at any hotel, ticket office, bank or garage", and listed "travelers' credits" among routine services; American Express told travelers to "always carry" its cheques. Washington newspapers only; a 1927 Illinois search found none, and the fee is unverified.
+
+**Working day.** Lunch kit with vacuum bottle (0063: $1.38 and $1.58), alarm clock (0066), plug chewing tobacco (0070: about $4.75 for six one-pound plugs).
+
+**Writing.** Bottled ink (0064) and pencil leads (0065: 25 cents for two packages), which close the text targets of REL-PER-0012 and REL-PER-0013.
+
+**Grooming.** Hair nets (0067: about 9 cents), curling and Marcel irons (0068), sanitary napkins (0069: Kotex and the mail-order houses' own cellulose napkins beside washable cloth ones).
+
+**Music.** Brass and reed band instruments (0072: a C melody saxophone at $64.45, more than two and a half weeks at the NICB unskilled wage; trombones from $8.75), drum outfit and traps (0073: bass drum $12.95, snare $5.85, cymbals $2.49 a pair), folding music stand (0074). Professional players link to the musicians' union record EQ-OCC-0041.
+
+**Play and sport.** Poker chips, checkerboards and parlour games (0071), electric toy train (0075), coaster wagon and sled (0076), baseball glove and catcher's mitt (0077: $0.75 to $6.65), golf clubs (0078: hickory shafts), tennis racket (0079: about $2.40 and $6.75), roller and ice skates (0080: about $1.75).
+
+**Also changed.** REL-PER-0011 now points to EQ-CLO-0071 (watch chain). Profile links proposed in [profile-links.md](profile-links.md). Not found or not sourced: lighter fluid and flints (REL-PER-0014 stays a text target), a scholar's working library (CP-003), sheet music and stock arrangements, instrument cases priced separately, stand lights, scrapbooks, dice priced separately, mah-jongg sets in 1927, dolls, patent medicines held at home (the MED workstream's EQ-MED-0020 covers the home medicine cabinet), small household tool sets, keys beyond the existing records, luggage tags (transportation) and pawn tickets beyond EQ-PER-0058.

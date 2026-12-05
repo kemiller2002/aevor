@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "workstream": "clothing",
   "prefix": "CLO",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "batches": [
-    "EQB-002"
+    "EQB-002",
+    "EQB-007"
   ],
   "sources": [
     {
@@ -13,7 +14,7 @@
       "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927 (55th anniversary), Baltimore house edition",
       "publicationDate": "1927",
       "publicationDateNote": "Spring and Summer season 1927; 638 pages per archive record.",
-      "locator": "Page images inspected (printed page = scan leaf): p.12 (n15), p.20 (n23), p.26 (n29), p.56 (n59), p.59 (n62), p.134 (n135), p.144 (n145), p.164 (n165), p.170 (n171), p.174 (n175), p.189 (n190), p.206 (n207), p.211 (n212), p.237 (n238, police coat; checked by the coordinator during the EQT-040 fixes, 2026-12-04), p.238 (n239), p.243 (n244), p.311 (n312), lower half of leaf n328. Other leaves searched in OCR text only.",
+      "locator": "Page images inspected (printed page = scan leaf): p.12 (n15), p.20 (n23), p.26 (n29), p.56 (n59), p.59 (n62), p.134 (n135), p.144 (n145), p.164 (n165), p.170 (n171), p.174 (n175), p.189 (n190), p.206 (n207), p.211 (n212), p.237 (n238, police coat; checked by the coordinator during the EQT-040 fixes, 2026-12-04), p.238 (n239), p.243 (n244), p.311 (n312), lower half of leaf n328, p.463 (n466, baseball uniforms and mitts; inspected for EQT-060, 2026-12-05). Other leaves searched in OCR text only.",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
       "archivalId": "archive.org identifier montgomery-ward-catalogue-106-1927 (digitized by Google)",
       "geography": "National mail order (Baltimore house edition)",
@@ -49,13 +50,13 @@
       "title": "Sears, Roebuck and Co. Catalog No. 153, Fall and Winter 1926-27 (University of Illinois copy)",
       "publicationDate": "1926",
       "publicationDateNote": "Volume label \"1926 pt.2 (no.153)\".",
-      "locator": "OCR text searched; leaves n118 (hookless-fastener handbag), n378-n391 (men's suits and overcoats), n695 (men's strap watches), n690 and n720 (eyeglass accessories). No page images inspected.",
+      "locator": "OCR text searched; leaves n118 (hookless-fastener handbag), n378-n391 (men's suits and overcoats), n695 (men's strap watches), n690 and n720 (eyeglass accessories). No page images inspected. EQT-060 (2026-12-05): page images inspected at p.345 (n352, men's rubbers, spats and leggings) and p.439 (n446, collars, garters, collar buttons and cuff links); other EQT-060 leaves (n88, n94, n142-n143, n175, n310, n410, n419, n690, n699, n706, n710) OCR text only. Leaf numbers here are archive.org page-image numbers; the searchable text index runs one higher.",
       "url": "https://archive.org/details/catalog1926sear",
       "archivalId": "archive.org identifier catalog1926sear",
       "geography": "United States, national mail order (Chicago-headquartered firm)",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
-      "accessLevel": "excerpt-read",
+      "accessLevel": "pages-read",
       "summary": "Competing Chicago mail-order catalogue for fall 1926, used as a comparator for wristwatches, fasteners and ready-made tailoring claims.",
       "reliability": "High as a source for what Sears offered; read only through OCR.",
       "limitations": "OCR only. Digits not checked against page images. Fall 1926, not 1927.",
@@ -276,6 +277,38 @@
       "locator": "issues of 22 January, 12 February, 19 February, 5 March and 16 July 1927",
       "geography": "Chicago",
       "archivalId": "dangerouspress.org chicago-defender 1927-01-22, 1927-02-12, 1927-02-19, 1927-03-05, 1927-07-16"
+    },
+    {
+      "id": "SRC-CLO-018",
+      "authorOrInstitution": "United Press, in The Indianapolis Times",
+      "title": "White House horse-drawn vehicle replaced by motor car (news item), The Indianapolis Times, 2 February 1928, page 9",
+      "publicationDate": "1928-02-02",
+      "locator": "Image 9; ALTO OCR text read through loc.gov item JSON and tile.loc.gov.",
+      "url": "https://www.loc.gov/resource/sn82015313/1928-02-02/ed-1/?sp=9",
+      "archivalId": "LCCN sn82015313",
+      "geography": "Washington, D.C. (wire story printed in Indianapolis)",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "summary": "Wire item: the White House's last horse-drawn brougham was replaced by a Ford sedan; the coachman laid away his high silk hat and blue coat with brass buttons and was 'being fitted with a chauffeur's uniform'.",
+      "reliability": "Contemporary news report; shows that a household moving from carriage to car put its driver into a chauffeur's uniform.",
+      "limitations": "One wire item, early 1928, about an exceptional household; says nothing about cut, colour or price of the uniform. OCR only."
+    },
+    {
+      "id": "SRC-CLO-019",
+      "authorOrInstitution": "The Brownsville Herald",
+      "title": "\"Order Band Uniforms\" (Donna, Texas, news item), The Brownsville Herald, 30 October 1927, page 8",
+      "publicationDate": "1927-10-30",
+      "locator": "Image 8; ALTO OCR text read through loc.gov item JSON and tile.loc.gov.",
+      "url": "https://www.loc.gov/resource/sn86063730/1927-10-30/ed-1/?sp=8",
+      "archivalId": "LCCN sn86063730",
+      "geography": "Donna, Texas",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "summary": "A half dozen new band uniforms ordered for the Donna high school band because the band had grown.",
+      "reliability": "Contemporary local news; shows that school bands bought matching uniforms as a group order.",
+      "limitations": "Texas, not Chicago; no supplier, cut or price. OCR only. A 1927 Chronicling America search for 'band uniforms' returned 47 pages, mostly small-town notices of the same kind; only this one was read."
     }
   ],
   "equipment": [
@@ -3620,6 +3653,1371 @@
         "1927 Chicago prices and outlets of Walker and Overton preparations."
       ],
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-CLO-0054",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "White uniform dresses and professional white coats",
+      "category": "clothing",
+      "subcategory": "uniforms",
+      "description": "Washable white cotton dresses and coats worn for work that had to look clean: nurses, physicians' assistants, dentists, beauty-shop and office workers, maids and waitresses. Ward sold a white Indian Head cotton dress at $1.59 \"for the woman whose business or professional duties demand immaculate white\", with kimono sleeves, patch pockets and a sash, and promoted a reversible apron-front dress to \"housekeepers, physicians' assistants and nurses\". The same catalogue sold white cotton cloth by the yard for \"nurses' uniforms, dentists' coats and surgical suits\", so many were made at home or by a uniform maker. Men's white coats for barbers, druggists, dentists and physicians were not found in the catalogues searched and appear to have come from uniform houses and trade suppliers.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Chicago had hospitals, nursing schools, beauty shops and restaurants in numbers; no Chicago advertisement for white uniforms was read.",
+        "basis": "White uniform dresses and uniform cloth in Ward's spring 1927 and fall 1926 catalogues (SRC-CLO-001, SRC-CLO-002); occupational use documented in the nurse and domestic-service records of occupational-equipment."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n57, OCR only",
+          "supports": "White Indian Head dress at $1.59 for women whose duties demand immaculate white."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n56, OCR only",
+          "supports": "Reversible apron-front dress promoted to housekeepers, physicians' assistants and nurses."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n154, OCR only",
+          "supports": "White cloth recommended for nurses' uniforms, dentists' coats and surgical suits."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices and makers of men's white coats (barbers, druggists, physicians) in 1927 Chicago: no catalogue or advertisement read.",
+        "Whether Chicago hospitals issued nurses' uniforms or required students to buy them (see EQ-OCC-0010)."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "white uniform",
+        "nurse's uniform (as a garment)",
+        "office coat"
+      ],
+      "materials": [
+        "Indian Head cotton",
+        "white cotton duck and drill",
+        "broadcloth"
+      ],
+      "typicalOwners": [
+        "nurses and student nurses",
+        "physicians' assistants",
+        "dentists and physicians",
+        "maids and waitresses",
+        "beauty-shop operators"
+      ],
+      "occupationalAssociations": [
+        "medicine",
+        "domestic-service",
+        "restaurant",
+        "beauty culture"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "specialist-dealer",
+        "handmade",
+        "employer-issued"
+      ],
+      "socialAssociations": "White signalled hygiene and training. A white dress worn outside the hospital or shop marked a working woman in a skilled service trade.",
+      "maintenance": "Laundered and starched constantly (inference from the washable white cloth and copy stressing that the dress looks neat however often it is washed).",
+      "narrativeRelevance": "A white coat or uniform lets a character pass through a ward, a dental office or a hotel's service corridor with little question; it also marks them as staff, to be given orders.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): a white uniform is a social-access circumstance in institutions, not an item with an effect.",
+      "artworkBrief": "Knee-to-calf-length white cotton dress, low waist with a self sash, kimono or set-in sleeves, deep patch pockets, plain collar; for a nurse, a starched white cap and training-school pin (see EQ-OCC-0010). Men's version: hip-length white coat with stand or notched collar, buttoned high. No labels."
+    },
+    {
+      "id": "EQ-CLO-0055",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chauffeur's uniform, cap and driving coat",
+      "category": "clothing",
+      "subcategory": "uniforms",
+      "description": "Private chauffeurs employed by wealthy households, hotels and firms wore a uniform. Its usual form is inferred, since no 1927 livery catalogue was read: a dark, high-buttoned tunic or double-breasted coat with matching breeches or trousers, leather leggings or boots, gauntlet gloves and a visored cap, with a long overcoat in winter. A 1928 wire story shows the practice: when the White House replaced its last horse-drawn brougham with a Ford sedan, the old coachman put away his silk hat and brass-buttoned coat and was \"being fitted with a chauffeur's uniform\". Mail order sold the working parts rather than the livery: Sears marketed a short leather-reinforced coat \"designed especially for railroad men, chauffeurs and expressmen\", leather caps for outdoor men, and canvas or leather leggings. Full livery came from uniform makers and tailors and was usually bought by the employer.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Gold Coast, Kenwood and North Shore households, hotels and livery garages.",
+        "basis": "Chauffeuring was an occupation in Chicago (the chauffeur's licence is EQ-OCC-0043); uniform practice is shown by a 1928 wire story and by catalogue garments marketed to chauffeurs. No Chicago uniform-house advertisement was read."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-018",
+          "locator": "image 9",
+          "supports": "A coachman moving to a motor car was fitted with a chauffeur's uniform (Washington, 1928)."
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n410, OCR only",
+          "supports": "Coat designed for railroad men, chauffeurs and expressmen."
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "p.345 (n352)",
+          "supports": "Canvas leggings and puttees for men, $0.87-$1.79."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Cut, colour and price of a chauffeur's livery in 1927 Chicago: uniform-house catalogues (for example Chicago or New York livery makers) not found online.",
+        "Whether owner-drivers or taxi drivers in Chicago wore caps or uniforms by custom or company rule."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "livery",
+        "chauffeur's livery"
+      ],
+      "periodTerminology": [
+        "chauffeur's uniform",
+        "livery",
+        "leggings",
+        "puttees"
+      ],
+      "materials": [
+        "wool serge or whipcord",
+        "leather (leggings, gloves, cap visor)",
+        "sheepskin or leather-reinforced cloth (driving coat)"
+      ],
+      "typicalOwners": [
+        "private chauffeurs",
+        "hotel and livery-garage drivers"
+      ],
+      "occupationalAssociations": [
+        "chauffeuring",
+        "domestic-service"
+      ],
+      "acquisitionChannels": [
+        "employer-issued",
+        "tailor-or-maker",
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "socialAssociations": "Livery marked the wearer as a servant of a particular household; a uniformed driver signalled the employer's wealth more than his own.",
+      "narrativeRelevance": "A uniformed chauffeur waits outside every society event and hears what passengers say; the uniform makes him invisible to them and conspicuous to doormen and police.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): the livery belongs to the employer's household; wearing it is a circumstance of the job, and wearing it without the job is ordinary dressing to pass.",
+      "artworkBrief": "Dark gray or green whipcord tunic buttoned to the throat or double-breasted with plain buttons, breeches with polished leather leggings, gauntlet gloves, flat-topped cap with a shiny black visor; long overcoat with a fur or cloth collar in winter. No crests, badges or company names."
+    },
+    {
+      "id": "EQ-CLO-0056",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Band uniform",
+      "category": "clothing",
+      "subcategory": "uniforms",
+      "description": "Matching uniforms for school, town, fraternal, company and professional bands: by inference from later and earlier practice (no 1927 band-uniform catalogue was read), usually a military-cut tunic with braid or frogging, trousers with a side stripe and a peaked or shako-style cap, bought as a group order. A 1927 Texas item records a high school band ordering \"a half dozen new band uniforms\" because the band had grown, which shows the usual pattern of a group order paid for by the band or its sponsor. What Chicago dance orchestras wore on the stand is not documented here.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "geographicNotes": "Chicago had school, park, fraternal, company and union bands; their uniforms are not documented here.",
+        "basis": "Group purchase documented for a school band in Texas (SRC-CLO-019); no Chicago supplier or price read."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-019",
+          "locator": "image 8",
+          "supports": "A high school band ordered six new band uniforms in October 1927."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago band-uniform makers and prices in 1927 (uniform-house catalogues not found online).",
+        "What Chicago dance orchestras and jazz bands of 1927 wore on the stand: matching suits, tuxedos or costumes (CP-021)."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "bandsman's uniform",
+        "stage costume (dance orchestra)"
+      ],
+      "materials": [
+        "wool serge or broadcloth",
+        "braid and frogging",
+        "brass buttons"
+      ],
+      "typicalOwners": [
+        "school bands",
+        "town and park bands",
+        "fraternal and company bands",
+        "union bands"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "tailor-or-maker",
+        "institution"
+      ],
+      "socialAssociations": "A uniformed band represented a school, lodge, firm or town; matching dress for a dance orchestra signalled a professional engagement.",
+      "narrativeRelevance": "A parade band in uniform can carry anyone into a march past police lines; a missing uniform after an engagement is a small mystery with a short list of suspects.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): no mechanical representation beyond marking membership of a band.",
+      "artworkBrief": "Military-cut tunic in navy, maroon or gray with white or gold braid across the chest, matching trousers with a contrasting side stripe, peaked cap with a plain band; no lettering, crests or real organisation names."
+    },
+    {
+      "id": "EQ-CLO-0057",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Baseball uniform",
+      "category": "clothing",
+      "subcategory": "sportswear",
+      "description": "Flannel shirt and knee-length pants, belt, cap and footless striped stockings, sold complete by mail order to amateur, semi-professional and boys' teams. Ward's spring 1927 catalogue sold a boy's uniform at $2.45, a semi-pro uniform of wool-mixed flannel at $6.25 ($5.95 each for nine or more), a professional-league uniform at $7.95 and a major-league pattern at $9.75, and sewed block letters on the shirt at 10 cents a letter. Uniforms shipped within 24 hours from stock.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Chicago industrial, church, park and semi-professional leagues; no Chicago dealer read.",
+        "basis": "Several grades with team-lot prices in a national catalogue (SRC-CLO-001)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "p.463 (n466)",
+          "supports": "Uniform grades, contents and prices $2.45-$9.75; team lots; lettering at 10 cents a letter."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago sporting-goods dealers' prices and the share of Chicago company and church teams that played in uniform."
+      ],
+      "reviewStatus": "unreviewed",
+      "periodTerminology": [
+        "semi-pro uniform",
+        "athletic flannel",
+        "Philadelphia-style cap"
+      ],
+      "materials": [
+        "wool or wool-mixed athletic flannel",
+        "cotton stockings",
+        "leather belt"
+      ],
+      "typicalOwners": [
+        "amateur and semi-professional teams",
+        "company and church teams",
+        "boys"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "employer-issued"
+      ],
+      "socialAssociations": "Company teams in uniform advertised the employer; a team's lettering identified a firm, parish or neighbourhood.",
+      "narrativeRelevance": "A Sunday game between a factory team and a neighbourhood club is a place where everyone in a district turns up.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): no mechanical representation; it marks which team, firm or parish a character plays for.",
+      "artworkBrief": "Gray or white flannel with pinstripes or plain, buttoned shirt with short sleeves and a small collar, knee pants bloused over striped footless stockings, short-billed cap; block letters of an invented team name only."
+    },
+    {
+      "id": "EQ-CLO-0058",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Golf hose and golf knickers",
+      "category": "clothing",
+      "subcategory": "sportswear",
+      "description": "Heavy wool stockings with patterned turned-down tops, worn with full knickers (plus fours) buckled below the knee, for golf and country walking. Ward's spring 1927 catalogue sold imported English and domestic worsted golf hose in diamond and two-colour patterns; Sears sold all-wool golf hose next to its golf bags; Ward's fall 1926 boys' suits came with an extra pair of \"golf knickers\" to double their life.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Golf hose in both mail-order houses and golf knickers as standard boys' wear (SRC-CLO-001, SRC-CLO-002, SRC-CLO-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n184, OCR only",
+          "supports": "Imported English and domestic worsted golf hose."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n287, OCR only",
+          "supports": "Boys' suit sold with extra golf knickers."
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n532, OCR only",
+          "supports": "All-wool golf hose listed with golf bags."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices: the golf-hose and knicker prices on these leaves were not legible in OCR; check the page images."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "plus fours",
+        "knickers",
+        "golf stockings"
+      ],
+      "materials": [
+        "wool worsted (hose)",
+        "tweed or cassimere (knickers)"
+      ],
+      "typicalOwners": [
+        "golfers",
+        "young men",
+        "boys (knickers as everyday wear)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store"
+      ],
+      "socialAssociations": "On a man, plus fours and patterned hose signalled leisure and the country club; on a boy, knickers were ordinary school dress until long trousers marked growing up.",
+      "narrativeRelevance": "A man in plus fours in the Loop on a weekday is either going to the links or wants to look as if he could.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): background that reads as leisure-class or sporting.",
+      "artworkBrief": "Full tweed knickers fastened below the knee, falling in a loose fold over the band; thick wool hose with a diamond-patterned turned-down top; brogue or two-tone shoes; flat cap or soft felt."
+    },
+    {
+      "id": "EQ-CLO-0059",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Nightwear: pajamas, nightgowns and nightshirts",
+      "category": "clothing",
+      "subcategory": "underwear",
+      "description": "Women wore cotton or rayon nightgowns and, increasingly, two-piece pajamas; men chose between pajamas and the older nightshirt. Ward's spring 1927 catalogue offered women's checked nainsook pajamas at 99 cents and nightgowns of nainsook, batiste, crepe and knit rayon (a striped batiste gown at $1.69), and a men's page headed \"Nightshirts and Pajamas\" with buttonless pajamas, broadcloth and rayon pajamas and nightshirts in the same price band.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Several pages of women's and men's nightwear in national catalogues (SRC-CLO-001, SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n69, OCR only",
+          "supports": "Women's pajamas at 99 cents and nightgowns in nainsook, batiste, crepe."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n251, OCR only",
+          "supports": "Men's nightshirts and pajamas, including buttonless and rayon styles."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n82, OCR only",
+          "supports": "Knit rayon nightgown."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Share of men still wearing nightshirts in 1927; no survey found."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "nainsook",
+        "batiste",
+        "cotton crepe",
+        "knit rayon",
+        "cotton broadcloth",
+        "flannelette (winter)"
+      ],
+      "typicalOwners": [
+        "almost everyone"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store",
+        "handmade"
+      ],
+      "socialAssociations": "Pajamas on women were fashionable and slightly daring; a nightshirt on a man read as old-fashioned or rural.",
+      "narrativeRelevance": "What someone is wearing when the police knock at 3 a.m. tells the officer whether they were in bed.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): no mechanical representation.",
+      "artworkBrief": "Women: loose two-piece pajamas in pastel check or stripe with a bow at the neck, or a sleeveless knee-to-ankle nightgown with lace edging. Men: striped broadcloth pajama jacket with frog fastenings and drawstring trousers, or an ankle-length white nightshirt."
+    },
+    {
+      "id": "EQ-CLO-0060",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Bathrobes and lounging robes",
+      "category": "clothing",
+      "subcategory": "womenswear",
+      "description": "Wraparound robes of blanket cloth, Beacon cloth, eiderdown or corduroy worn over nightwear in cold flats, and finer silk or velveteen \"negligees\" and lounging robes. Sears' fall 1926 catalogue priced a three-quarters-wool eiderdown bathrobe at $6.98 alongside a velour corduroy lounging robe; Ward sold Beacon cloth and figured blanket-cloth bathrobes, and a velveteen corduroy negligee.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Several grades in both national catalogues (SRC-CLO-001, SRC-CLO-002, SRC-CLO-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n94, OCR only",
+          "supports": "Eiderdown bathrobe $6.98; velour corduroy lounging robe."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n72, OCR only",
+          "supports": "Beacon cloth and blanket cloth bathrobes."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n56, OCR only",
+          "supports": "Velveteen corduroy negligee."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "negligee",
+        "kimono",
+        "house robe"
+      ],
+      "materials": [
+        "Beacon cloth (cotton blanket cloth)",
+        "eiderdown",
+        "velour corduroy",
+        "rayon",
+        "silk"
+      ],
+      "typicalOwners": [
+        "women",
+        "men (Beacon cloth robes)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store"
+      ],
+      "narrativeRelevance": "A robe answers the door of a rooming house; its quality says something about the person inside.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): no mechanical representation."
+    },
+    {
+      "id": "EQ-CLO-0061",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Maternity clothing",
+      "category": "clothing",
+      "subcategory": "womenswear",
+      "description": "Garments for pregnancy and nursing sold openly by mail order: maternity corsets of coutil with elastic front panels and side lacings, abdominal belts, nursing brassieres and maternity nightgowns with nursing openings. Ward's spring 1927 catalogue listed a maternity gown at $1.49 with a maternity corset-brassiere and nursing brassiere; Sears' fall 1926 catalogue sold a maternity nightgown at $1.29 \"very practical for hospital use\", several maternity corsets and advised ordering by present waist measure. Day dresses for pregnancy were mostly adapted or home-made; no dedicated maternity frock was found.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Maternity underwear and nightwear sections in both national catalogues (SRC-CLO-001, SRC-CLO-002, SRC-CLO-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n205, OCR only",
+          "supports": "Maternity gown $1.49; maternity corset-brassiere; nursing brassiere."
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n142, OCR only",
+          "supports": "Maternity nightgown $1.29 for hospital use; maternity corsets."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n89, OCR only",
+          "supports": "Maternity garments section."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether ready-made maternity dresses were sold in Chicago department stores in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "coutil",
+        "elastic webbing",
+        "nainsook"
+      ],
+      "typicalOwners": [
+        "pregnant and nursing women"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "handmade"
+      ],
+      "socialAssociations": "The catalogue's note that the nightgown suited hospital use shows that some buyers expected a hospital birth.",
+      "narrativeRelevance": "A packed hospital bag with a maternity gown is a detail of family life that grounds a character's circumstances.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): no mechanical representation."
+    },
+    {
+      "id": "EQ-CLO-0062",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Infant's layette",
+      "category": "clothing",
+      "subcategory": "childrenswear",
+      "description": "The set of clothing and linen prepared for a newborn: long white dresses and slips, flannelette nightgowns and underskirts, a wrapper, bands, diapers, rubber pants, bootees, blankets, soap, talcum and safety pins. Sears' fall 1926 catalogue sold made-up layettes in five combinations; the 30-piece outfit cost $6.79 and included a book, \"How to Take Care of the Baby\". Ward's spring 1927 catalogue also sold layettes, and Sears sold paper patterns for a complete set of infant's long clothes.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Ready-made layettes in both catalogues; patterns for home-made sets (SRC-CLO-001, SRC-CLO-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n143, OCR only",
+          "supports": "30-piece layette $6.79 and its contents."
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n175, OCR only",
+          "supports": "Paper patterns for infants' long clothes."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n205, OCR only",
+          "supports": "Cross-reference to infants' layettes on another page."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "nainsook",
+        "flannelette",
+        "gum rubber (diaper pants)",
+        "cotton diaper cloth"
+      ],
+      "typicalOwners": [
+        "expectant mothers",
+        "families"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "handmade",
+        "borrowed",
+        "inherited"
+      ],
+      "socialAssociations": "Layettes were assembled from gifts, hand-me-downs and home sewing as often as bought whole.",
+      "narrativeRelevance": "A layette bought before a birth is a record of expectation; one never used is a sad clue.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): no mechanical representation."
+    },
+    {
+      "id": "EQ-CLO-0063",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Girls' school dresses and middy dresses",
+      "category": "clothing",
+      "subcategory": "childrenswear",
+      "description": "Girls of 7 to 14 went to school in washable cotton print and bloomer dresses, wool jersey or serge frocks, and the sailor-style middy dress, with a pleated skirt and a braid-trimmed blouse. Sears' fall 1926 page of girls' dresses sold a regulation-style navy all-wool serge middy dress at $3.98, a cotton-print bloomer dress at about $1.98, and wool and velveteen frocks at $4.95-$5.95. Whether any Chicago schools required uniforms is not documented here.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "A full page of girls' dresses in a national catalogue (SRC-CLO-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n88, OCR only",
+          "supports": "Middy dress $3.98, bloomer dress about $1.98, wool frocks $4.95-$5.95 for ages 7-14."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Uniform rules in Chicago Catholic parochial schools in 1927 (none read).",
+        "Whether 'regulation middy' was a gymnasium requirement in Chicago public high schools."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "middy blouse and skirt",
+        "sailor dress",
+        "bloomer dress"
+      ],
+      "materials": [
+        "cotton print",
+        "wool serge",
+        "wool jersey",
+        "velveteen"
+      ],
+      "typicalOwners": [
+        "schoolgirls"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "handmade",
+        "secondhand"
+      ],
+      "narrativeRelevance": "Children are everywhere in a 1927 street scene; a girl's dress dates and places her family as clearly as her father's suit.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): no mechanical representation."
+    },
+    {
+      "id": "EQ-CLO-0064",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Storm rubbers and work rubbers",
+      "category": "clothing",
+      "subcategory": "footwear",
+      "description": "Low rubber overshoes pulled over leather shoes in wet weather: \"storm rubbers\" with a high front, plain low-cut rubbers, rolled-edge rubbers for hard wear and heavy double-sole work rubbers. Sears' fall 1926 catalogue sold men's storm rubbers at $1.15 (with an ankle strap $1.29), hi-cut storm rubbers at $1.85 and extra-high work rubbers at $1.89, and asked buyers to match the rubber to the toe and heel of their shoes from printed diagrams. Lighter than the buckled arctic or galosh (EQ-CLO-0034).",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "A full page of men's and boys' rubbers in a national catalogue (SRC-CLO-003); Ward sold children's storm rubbers (SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "p.345 (n352)",
+          "supports": "Storm rubbers $1.15-$1.85, work rubbers $1.89, fitting by shoe shape."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n232, OCR only",
+          "supports": "Children's and boys' storm rubbers."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "periodTerminology": [
+        "rubbers",
+        "storm rubbers",
+        "overs",
+        "low-cuts"
+      ],
+      "materials": [
+        "rubber",
+        "fleece or cloth lining"
+      ],
+      "typicalOwners": [
+        "almost every adult and child in a Chicago winter"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "socialAssociations": "Leaving rubbers in a hallway or office vestibule was ordinary manners; forgetting them was a standard small comedy.",
+      "narrativeRelevance": "A pair of rubbers left in a vestibule shows who is in the house and roughly what size their feet are.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): part of ordinary winter dress; its absence can be a minor condition in slush, not a tracked item.",
+      "artworkBrief": "Glossy black low rubber shell over a leather shoe, with a high tongue in front or a heel strap; red or gray soles on heavy work rubbers."
+    },
+    {
+      "id": "EQ-CLO-0065",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Spats and leggings",
+      "category": "clothing",
+      "subcategory": "footwear",
+      "description": "Spats were short felt or wool cloth covers buttoned over the instep and ankle of a shoe and strapped under it, for warmth and dress; leggings and puttees covered the lower leg for outdoor work, hunting, motoring and riding. Sears' fall 1926 catalogue sold men's black wool overgaiter spats with ten buttons at 98 cents and women's felt spats in colours, and men's canvas leggings at $1.19 and $1.79 and canvas puttees at 87 cents.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Men's and women's spats and several leggings in a national catalogue (SRC-CLO-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "p.345 (n352)",
+          "supports": "Men's spats 98 cents; canvas leggings $1.19-$1.79; puttees 87 cents."
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n351, OCR only",
+          "supports": "Women's felt spats."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How common spats were on Chicago streets in 1927, against their popular image."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "spatterdashes",
+        "overgaiters",
+        "puttees"
+      ],
+      "materials": [
+        "wool felt",
+        "canvas",
+        "leather (leggings)"
+      ],
+      "typicalOwners": [
+        "businessmen and older men (spats)",
+        "women (felt spats in winter)",
+        "hunters, surveyors, motorists and chauffeurs (leggings)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store"
+      ],
+      "socialAssociations": "At under a dollar, sold beside work rubbers, spats were within reach of clerks (inference from price); they were not only a gangster's affectation.",
+      "misconceptions": [
+        "That spats marked a gangster or a dandy. A 98-cent pair sat on the same mail-order page as work rubbers."
+      ],
+      "narrativeRelevance": "Gray spats over black shoes are a detail a witness remembers.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): background only.",
+      "artworkBrief": "Gray or fawn felt spat covering the instep and ankle, a row of small buttons on the outer side, a strap under the shoe; canvas leggings laced or buckled from ankle to knee."
+    },
+    {
+      "id": "EQ-CLO-0066",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Men's garters and arm bands",
+      "category": "clothing",
+      "subcategory": "accessories",
+      "description": "Men held up their socks with elastic calf garters and took up the long sleeves of their shirts with elastic arm bands. Sears' fall 1926 catalogue sold single-grip and double-grip garters of mercerized cotton or rayon elastic at 21 to 48 cents, and a boxed set of name-brand garters and matching arm bands at 48 cents. Ward sold garters at 23 cents a pair and arm bands of lisle elastic.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Many grades in both national catalogues (SRC-CLO-002, SRC-CLO-003); socks of the period had no elastic tops."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "p.439 (n446)",
+          "supports": "Garters 21-48 cents; garter and arm band set 48 cents."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n180, OCR only",
+          "supports": "Round garters and arm bands; garters 23 cents a pair."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "sock suspenders",
+        "sleeve garters",
+        "sleeve holders"
+      ],
+      "materials": [
+        "elastic webbing (cotton or rayon)",
+        "nickel-plated or rustproof fittings",
+        "satin-faced pads"
+      ],
+      "typicalOwners": [
+        "most men who wore socks and long-sleeved shirts"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "narrativeRelevance": "A man in shirtsleeves with arm bands is a clerk, bartender or card dealer at work.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): no mechanical representation.",
+      "artworkBrief": "Below the knee: a broad elastic band with a hanging clip to the sock top. On the upper arm: a narrow elastic band, sometimes metal-sprung, gathering the shirtsleeve."
+    },
+    {
+      "id": "EQ-CLO-0067",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Collar buttons, cuff links and collar pins",
+      "category": "clothing",
+      "subcategory": "jewelry-and-watches",
+      "description": "Small fittings every man with a detachable collar or French cuffs needed. Sears' fall 1926 catalogue sold collar buttons in sets of six at 20 cents (rolled gold) and 30 cents (gold filled), separable cuff links for soft cuffs at 40 cents, and a solid silver collar pin for soft collars at 25 cents; Ward sold solid 10-karat gold cuff links with engraved initials at $3.25 a pair. Collar buttons were lost constantly and bought by the half dozen.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Several grades in both national catalogues (SRC-CLO-001, SRC-CLO-003); detachable collars needed buttons (EQ-CLO-0005)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "p.439 (n446)",
+          "supports": "Collar buttons six for 20 or 30 cents; separable cuff links 40 cents; silver collar pin 25 cents."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n316, OCR only",
+          "supports": "Solid 10-karat gold cuff links $3.25 a pair."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "studs",
+        "cuff buttons"
+      ],
+      "materials": [
+        "rolled gold plate",
+        "gold filled",
+        "10-karat gold",
+        "sterling silver",
+        "bone or celluloid (cheap studs)"
+      ],
+      "typicalOwners": [
+        "men in collar and tie"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store",
+        "inherited"
+      ],
+      "socialAssociations": "Cheap rolled-gold studs and solid-gold initialled links sat a few inches apart and told an observer which kind of man wore them.",
+      "narrativeRelevance": "An initialled cuff link left at a scene is the classic clue for good reason: they were engraved to order.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): an engraved link can be a clue; otherwise no representation."
+    },
+    {
+      "id": "EQ-CLO-0068",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Neckties and bow ties",
+      "category": "clothing",
+      "subcategory": "accessories",
+      "description": "Four-in-hand ties of silk, rayon mixture or knitted silk and ready-tied bow ties that hooked onto the collar button. Ward's fall 1926 catalogue sold figured and striped silk-mixed ties, heavy knitted silk ties, \"Teck\" ready-made ties and shield bow ties whose wire fastener \"hooks securely on collar button\".",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "A page of ties in a national catalogue (SRC-CLO-002); the tie was part of ordinary male dress (EQ-CLO-0001)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n252, OCR only",
+          "supports": "Silk and rayon ties, knitted ties, Teck and shield bow ties hooking on the collar button."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Tie prices: not legible in OCR for this page."
+      ],
+      "reviewStatus": "unreviewed",
+      "periodTerminology": [
+        "four-in-hand",
+        "Teck",
+        "shield bow tie",
+        "knit tie"
+      ],
+      "materials": [
+        "silk",
+        "rayon mixture",
+        "knitted silk"
+      ],
+      "typicalOwners": [
+        "most men"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store"
+      ],
+      "narrativeRelevance": "A ready-tied bow on a hook versus a hand-tied one is a fine social signal a sharp observer can read.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): background."
+    },
+    {
+      "id": "EQ-CLO-0069",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shoe polish and home shoe repair",
+      "category": "clothing",
+      "subcategory": "tailoring",
+      "description": "Paste and liquid polishes, daubers and brushes, white-shoe cleaners and household shoe-repair outfits with an iron last, hammer, awls, nails and leather. Ward's fall 1926 catalogue sold Shinola paste polish by the box and a polishing set, and home repair outfits with lasts for men's, women's and children's shoes; Sears sold paste and liquid polishes, a liquid white-leather cleaner and repair sets with changeable lasts. Families with work shoes resoled and heeled them at home as well as at the cobbler's.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Shoe-shine stands and repair shops were everywhere in Chicago; not separately sourced.",
+        "basis": "Polishes and repair outfits in both national catalogues (SRC-CLO-002, SRC-CLO-003); street shoe-shine stands were common but are not documented here."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n236, OCR only",
+          "supports": "Shinola paste polish, polishing set, home shoe repair outfit with lasts and tools."
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n355, OCR only",
+          "supports": "Paste and liquid polishes, white-leather cleaner, repair set with changeable lasts."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price of a street shoe shine in Chicago in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "wax paste polish",
+        "liquid dressing",
+        "iron last",
+        "sole leather",
+        "heel nails"
+      ],
+      "typicalOwners": [
+        "households",
+        "working men who resoled their own shoes"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "socialAssociations": "A shine was a mark of respectability; a bootblack's stand was a place of conversation and information.",
+      "narrativeRelevance": "Fresh polish over cracked uppers is the look of a man keeping up appearances.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): maintenance is GM-held texture, never tracked."
+    },
+    {
+      "id": "EQ-CLO-0070",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Women's pumps and strap slippers",
+      "category": "clothing",
+      "subcategory": "footwear",
+      "description": "Low-cut dress shoes with a Cuban or spike heel: the plain pump and the one-strap or T-strap slipper, in patent leather, kid, satin or two-tone combinations, worn with sheer stockings under the shorter skirts of 1927. Sears' fall 1926 catalogue priced a pump with a wood spike heel on a new French last at $7.95; Ward's spring 1927 catalogue offered one-strap slippers with contrasting leather trim among many cheaper styles.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Pages of pumps and strap slippers in both national catalogues (SRC-CLO-001, SRC-CLO-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n310, OCR only",
+          "supports": "Pump with wood spike heel and French last, $7.95."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n154, OCR only",
+          "supports": "One-strap slipper with heather-coloured leather trim for spring 1927."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price range of women's dress shoes in Chicago stores in 1927 (newspaper advertisements not read)."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "opera pump",
+        "strap slipper",
+        "T-strap"
+      ],
+      "materials": [
+        "patent leather",
+        "kid",
+        "satin",
+        "suede"
+      ],
+      "typicalOwners": [
+        "women and girls"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store",
+        "secondhand"
+      ],
+      "socialAssociations": "Heel height and material marked day, office and evening wear; a working woman's single good pair did all three.",
+      "narrativeRelevance": "Heels on a stair or a dance floor; a broken strap that strands someone.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): background.",
+      "artworkBrief": "Low-cut pointed or rounded toe, single strap across the instep with a button or buckle, waisted Cuban heel about two inches; patent black, tan kid or silver satin for evening."
+    },
+    {
+      "id": "EQ-CLO-0071",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Watch chain and fob",
+      "category": "clothing",
+      "subcategory": "jewelry-and-watches",
+      "description": "The chain that secured a pocket watch (EQ-PER-0016): the Waldemar chain ran across the vest from pocket to pocket through a buttonhole, with a bar and often a small knife, charm or lodge emblem on the free end; a short leather or ribbon fob served without a vest. Sears' fall 1926 catalogue sold rolled-gold-plate Waldemar chains from 65 cents and gold-filled chains above; Ward called a Waldemar chain \"no finer gift for a man\". Even overall jackets had an extra buttonhole for a watch chain.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Several grades in both national catalogues (SRC-CLO-002, SRC-CLO-003); work jackets made provision for the chain (SRC-CLO-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n699, OCR only",
+          "supports": "Waldemar chains in rolled gold plate from 65 cents and gold filled."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n404, OCR only",
+          "supports": "Waldemar chains worn across the vest pocket to pocket."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n316, OCR only",
+          "supports": "Overall jacket with an extra buttonhole for a watch chain."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "Albert chain",
+        "vest chain",
+        "fob"
+      ],
+      "materials": [
+        "rolled gold plate",
+        "gold filled",
+        "solid gold",
+        "silver",
+        "leather or grosgrain (fobs)"
+      ],
+      "typicalOwners": [
+        "men with pocket watches"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "inherited",
+        "pawnshop"
+      ],
+      "socialAssociations": "A chain across the vest was the visible half of owning a watch; a lodge charm on it announced membership (see EQ-CER-0021).",
+      "narrativeRelevance": "An empty chain with no watch is a man who has pawned it.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): background; part of a signature watch where one exists.",
+      "artworkBrief": "Fine curb-link chain draped across a buttoned vest between the two lower pockets, a T-bar through a buttonhole, a small charm or penknife hanging at the centre."
+    },
+    {
+      "id": "EQ-CLO-0072",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Diamond engagement ring and wedding ring",
+      "category": "clothing",
+      "subcategory": "jewelry-and-watches",
+      "description": "Engagement rings set with a single diamond (a solitaire) or a cluster in white or yellow gold or platinum, and plain or carved wedding bands, often in matched sets. Sears' fall 1926 catalogue priced an 18-karat white gold solitaire with a quarter-carat diamond at $62.25 and sold diamonds by size with a quality certificate; Ward's catalogues sold engagement and wedding-ring sets, hand-carved platinum and white gold wedding rings engraved with initials free, and offered to remount an \"old-fashioned\" diamond in a new setting.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Diamond and wedding rings with prices and sizes in both national catalogues (SRC-CLO-001, SRC-CLO-002, SRC-CLO-003); jewellers were common in Chicago but none was read."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n690, OCR only",
+          "supports": "18-karat white gold solitaire, quarter-carat diamond, $62.25."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n309, OCR only",
+          "supports": "Platinum and white gold wedding rings, hand carved, initials engraved."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n411-n412, OCR only",
+          "supports": "Engagement and wedding ring sets; remounting old diamonds."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices at Chicago jewellers and on credit (jewellers' instalment terms) in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "solitaire",
+        "engagement ring",
+        "wedding band"
+      ],
+      "materials": [
+        "platinum",
+        "18-karat and 14-karat white gold",
+        "yellow gold",
+        "diamonds"
+      ],
+      "typicalOwners": [
+        "married and engaged women",
+        "some married men"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "specialist-dealer",
+        "pawnshop",
+        "inherited"
+      ],
+      "socialAssociations": "At $62.25 a quarter-carat solitaire cost well over two weeks' pay at the NICB unskilled wage; a ring may well have been the most valuable thing a working-class woman owned, and rings are a staple of pawnshop stock (inference; not quantified).",
+      "narrativeRelevance": "A ring's absence on a married hand, a pawn ticket for it, or an engraving inside the band.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): a signature possession where it carries history; its pawning is an obligation in the ledger, not a number.",
+      "artworkBrief": "Slender white-gold or platinum band with a pierced, engraved head holding one small diamond; a matching narrow band with carved orange-blossom pattern."
+    },
+    {
+      "id": "EQ-CLO-0073",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Costume jewellery: imitation pearls, bead necklaces, bar pins and brooches",
+      "category": "clothing",
+      "subcategory": "jewelry-and-watches",
+      "description": "Inexpensive jewellery worn with the low-waisted dresses of 1927: long ropes and chokers of \"indestructible\" imitation pearls, cut-glass bead necklaces, bar pins at the collar and brooches. Sears' fall 1926 catalogue sold indestructible pearl necklaces 30 inches long at $2.98 and choker styles, with silver clasps; Ward sold glass bead and indestructible pearl necklaces and listed bar pins and brooches among its gift jewellery.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Necklaces, pins and brooches in both national catalogues (SRC-CLO-001, SRC-CLO-002, SRC-CLO-003); dime stores sold cheaper jewellery but were not read for this record."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n706, OCR only",
+          "supports": "Indestructible pearl necklaces, 30 inches at $2.98, and chokers."
+        },
+        {
+          "sourceId": "SRC-CLO-002",
+          "locator": "archive.org text index n182, OCR only",
+          "supports": "Glass bead and indestructible pearl necklaces."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n289 (department index), OCR only",
+          "supports": "Bar pins, pearls and brooches among gift jewellery."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Cultured pearl imports and prices in 1927 Chicago (not researched)."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "pearls",
+        "beads",
+        "bar pin"
+      ],
+      "materials": [
+        "glass",
+        "coated glass or wax-filled beads (imitation pearls)",
+        "sterling silver clasps",
+        "rhinestones"
+      ],
+      "typicalOwners": [
+        "women and girls of all classes"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store"
+      ],
+      "socialAssociations": "A rope of pearls was the signature of 1927 fashion at every price; telling real from imitation took an expert.",
+      "narrativeRelevance": "A broken string of pearls scattered on a floor; a 'pearl' necklace that a pawnbroker will not touch.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): background unless it carries a story.",
+      "artworkBrief": "Long single strand of creamy pearls knotted or looped once, or a tight choker; a narrow rectangular bar pin with small stones at the neckline. No maker's marks."
+    },
+    {
+      "id": "EQ-CLO-0074",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Initial, signet and emblem rings",
+      "category": "clothing",
+      "subcategory": "jewelry-and-watches",
+      "description": "Men's and women's gold rings with an engraved initial on an onyx or gold top, signet rings, and emblem rings bearing a lodge device. Sears' fall 1926 catalogue sold 10- and 14-karat initial and emblem rings and could supply emblems for Masonic, Odd Fellows, Knights of Pythias, Knights of Columbus and other orders; Ward sold men's signet rings in solid 10- and 14-karat white and green gold with an initial engraved free.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Several pages of initial, signet and emblem rings in both national catalogues (SRC-CLO-001, SRC-CLO-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n710, OCR only",
+          "supports": "Initial and emblem rings; emblems for named fraternal orders."
+        },
+        {
+          "sourceId": "SRC-CLO-001",
+          "locator": "leaf n315, OCR only",
+          "supports": "Men's signet rings in solid 10- and 14-karat gold, initials free."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices: legible prices for these rings were not confirmed from page images."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "10-karat and 14-karat gold (yellow, white, green)",
+        "black onyx"
+      ],
+      "typicalOwners": [
+        "lodge members",
+        "young men",
+        "women (initial rings)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "specialist-dealer",
+        "inherited"
+      ],
+      "socialAssociations": "An emblem ring told other members, and everyone else, which lodge a man belonged to.",
+      "culturalConsiderations": "Fraternal orders may be named as history; their emblems do not appear in art (owner decision OD-GDI-08).",
+      "narrativeRelevance": "An initial ring identifies a body; an emblem ring opens a conversation with a stranger.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): membership is a credential recorded on the sheet (EQ-PER-0046); the ring is its visible sign."
+    },
+    {
+      "id": "EQ-CLO-0075",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Paper dress patterns and home dressmaking",
+      "category": "clothing",
+      "subcategory": "tailoring",
+      "description": "Printed tissue-paper patterns in sizes, with the yardage of 36-inch or 54-inch cloth needed, for women's, girls' and infants' garments, sold by mail order and at pattern counters. Sears' fall 1926 catalogue sold its own paper patterns at 17 to 25 cents, including a girl's slip-on dress and a complete set of infants' long clothes, alongside piece goods by the yard (cotton nurse gingham at 15 cents a yard). Home sewing kept clothing costs down for families with a machine and the skill to use it.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Patterns and piece goods across many pages of a national catalogue (SRC-CLO-003); BLS family budgets show cloth purchases (see EQ-CLO-0049)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n175, OCR only",
+          "supports": "Paper patterns 17-25 cents with yardage requirements."
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf n185, OCR only",
+          "supports": "Nurse gingham at 15 cents a yard for dresses, aprons and work shirts."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Butterick, McCall and Pictorial Review pattern prices at Chicago counters in 1927 (not read)."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "tissue paper",
+        "cotton, wool, silk and rayon piece goods"
+      ],
+      "typicalOwners": [
+        "housewives",
+        "dressmakers",
+        "girls learning to sew"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store"
+      ],
+      "socialAssociations": "Home-made clothes could be indistinguishable from bought ones, or obviously not; dressmaking was also paid work done at home.",
+      "narrativeRelevance": "A pattern with a size and a name pencilled on it; a dressmaker who remembers every customer's measurements.",
+      "gameDesignNotes": "Proposal, following the owner-approved direction (clothing is background the fiction reads socially, OD-EQ-04): a sewing skill can make clothing; no item representation."
     }
   ],
   "priceObservations": [
@@ -4785,6 +6183,434 @@
       "sourceId": "SRC-CLO-001",
       "locator": "p.237 (n238)",
       "notes": "Read from page image during the EQT-040 fixes (R1-09). Same price as the 1926-27 listing (PR-CLO-0034). Postage extra."
+    },
+    {
+      "id": "PR-CLO-0069",
+      "equipmentId": "EQ-CLO-0054",
+      "itemAsListed": "White Indian Head dress for professional and home wear",
+      "amount": 1.59,
+      "currency": "USD",
+      "unit": "dress",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "leaf n57",
+      "notes": "Price stated in running copy ('at $1.59'). OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0070",
+      "equipmentId": "EQ-CLO-0057",
+      "itemAsListed": "Boy Champion baseball uniform, complete",
+      "amount": 2.45,
+      "currency": "USD",
+      "unit": "uniform",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "p.463 (n466)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0071",
+      "equipmentId": "EQ-CLO-0057",
+      "itemAsListed": "Semi-Pro baseball uniform, complete (shirt, pants, cap, belt, stockings)",
+      "amount": 6.25,
+      "currency": "USD",
+      "unit": "uniform",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "p.463 (n466)",
+      "notes": "Read from page image. Postage extra. Team lots of nine or more $5.95 each."
+    },
+    {
+      "id": "PR-CLO-0072",
+      "equipmentId": "EQ-CLO-0057",
+      "itemAsListed": "Major League baseball uniform, complete",
+      "amount": 9.75,
+      "currency": "USD",
+      "unit": "uniform",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "p.463 (n466)",
+      "notes": "Read from page image. Postage extra. Professional League grade $7.95."
+    },
+    {
+      "id": "PR-CLO-0073",
+      "equipmentId": "EQ-CLO-0059",
+      "itemAsListed": "Checked nainsook pajamas (women's)",
+      "amount": 0.99,
+      "currency": "USD",
+      "unit": "suit",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "leaf n69",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0074",
+      "equipmentId": "EQ-CLO-0059",
+      "itemAsListed": "Striped batiste nightgown",
+      "amount": 1.69,
+      "currency": "USD",
+      "unit": "gown",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "leaf n69",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0075",
+      "equipmentId": "EQ-CLO-0060",
+      "itemAsListed": "Eiderdown bathrobe, about three-fourths wool",
+      "amount": 6.98,
+      "currency": "USD",
+      "unit": "robe",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf n94",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0076",
+      "equipmentId": "EQ-CLO-0061",
+      "itemAsListed": "New maternity gown, white",
+      "amount": 1.49,
+      "currency": "USD",
+      "unit": "gown",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "leaf n205",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0077",
+      "equipmentId": "EQ-CLO-0061",
+      "itemAsListed": "Maternity nightgown with nursing vents",
+      "amount": 1.29,
+      "currency": "USD",
+      "unit": "gown",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf n142",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0078",
+      "equipmentId": "EQ-CLO-0062",
+      "itemAsListed": "Infant's layette outfit, 30 pieces",
+      "amount": 6.79,
+      "currency": "USD",
+      "unit": "outfit",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf n143",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0079",
+      "equipmentId": "EQ-CLO-0063",
+      "itemAsListed": "Regulation style sailor (middy) dress, navy all-wool serge, ages 7-14",
+      "amount": 3.98,
+      "currency": "USD",
+      "unit": "dress",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf n88",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0080",
+      "equipmentId": "EQ-CLO-0064",
+      "itemAsListed": "'Profile' men's storm rubbers, first quality",
+      "amount": 1.15,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "p.345 (n352)",
+      "notes": "Read from page image. Postage extra. With ankle strap $1.29."
+    },
+    {
+      "id": "PR-CLO-0081",
+      "equipmentId": "EQ-CLO-0064",
+      "itemAsListed": "'Flint Rock' heavy duty work rubbers, extra quality",
+      "amount": 1.89,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "p.345 (n352)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0082",
+      "equipmentId": "EQ-CLO-0065",
+      "itemAsListed": "Men's spats, black part-wool overgaiter, ten buttons",
+      "amount": 0.98,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "p.345 (n352)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0083",
+      "equipmentId": "EQ-CLO-0065",
+      "itemAsListed": "Men's canvas leggings (tan to best brown, lined)",
+      "amount": 1.19,
+      "amountHigh": 1.79,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "p.345 (n352)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0084",
+      "equipmentId": "EQ-CLO-0066",
+      "itemAsListed": "Men's single- and double-grip garters",
+      "amount": 0.21,
+      "amountHigh": 0.48,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "p.439 (n446)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0085",
+      "equipmentId": "EQ-CLO-0066",
+      "itemAsListed": "Men's garter and arm band set, boxed",
+      "amount": 0.48,
+      "currency": "USD",
+      "unit": "set",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "p.439 (n446)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0086",
+      "equipmentId": "EQ-CLO-0067",
+      "itemAsListed": "Collar buttons, set of six, rolled gold",
+      "amount": 0.2,
+      "currency": "USD",
+      "unit": "set of six",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "p.439 (n446)",
+      "notes": "Read from page image. Postage extra. Gold filled, 30 cents."
+    },
+    {
+      "id": "PR-CLO-0087",
+      "equipmentId": "EQ-CLO-0067",
+      "itemAsListed": "Separable cuff links for soft cuffs, gold filled",
+      "amount": 0.4,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "p.439 (n446)",
+      "notes": "Read from page image. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0088",
+      "equipmentId": "EQ-CLO-0067",
+      "itemAsListed": "Separable cuff links, solid 10-karat gold, initial engraved",
+      "amount": 3.25,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "leaf n316",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0089",
+      "equipmentId": "EQ-CLO-0070",
+      "itemAsListed": "Women's pump, wood spike heel, French last",
+      "amount": 7.95,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf n310",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0090",
+      "equipmentId": "EQ-CLO-0071",
+      "itemAsListed": "Waldemar chain, rolled gold plate",
+      "amount": 0.65,
+      "currency": "USD",
+      "unit": "chain",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf n699",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0091",
+      "equipmentId": "EQ-CLO-0072",
+      "itemAsListed": "Solitaire diamond ring, 18-karat white gold, quarter-carat diamond",
+      "amount": 62.25,
+      "currency": "USD",
+      "unit": "ring",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf n690",
+      "notes": "Price stated in running copy ('offer it at $62.25'). OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0092",
+      "equipmentId": "EQ-CLO-0073",
+      "itemAsListed": "Indestructible pearl necklace, 30 inches",
+      "amount": 2.98,
+      "currency": "USD",
+      "unit": "necklace",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf n706",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0093",
+      "equipmentId": "EQ-CLO-0075",
+      "itemAsListed": "Paper pattern (girls' dress; infants' set)",
+      "amount": 0.17,
+      "amountHigh": 0.25,
+      "currency": "USD",
+      "unit": "pattern",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf n175",
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
     }
   ],
   "availabilityObservations": [
@@ -4876,6 +6702,48 @@
         "SRC-CLO-017"
       ],
       "notes": "OCR only; prices not checked against page images. Evidence of period colourism; not a prop to reuse without context. Reclassified from `common` to `commercially-available` after review EQT-056 (R3-07): the evidence is advertising in the Chicago Black press, which proves the products were sold in Chicago, not how many people bought or used them (availability-methodology.md)."
+    },
+    {
+      "id": "AV-CLO-0007",
+      "equipmentId": "EQ-CLO-0055",
+      "region": "Washington, D.C.",
+      "date": "1928-02",
+      "population": "Household drivers moving from carriage to motor car",
+      "classification": "specialist",
+      "basis": "The White House coachman was fitted with a chauffeur's uniform when the last horse-drawn vehicle was replaced by a car.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-018"
+      ],
+      "notes": "One exceptional household; shows the custom, not its prevalence. The coachman is described in the source as an aged Black man who had driven for fifteen years."
+    },
+    {
+      "id": "AV-CLO-0008",
+      "equipmentId": "EQ-CLO-0056",
+      "region": "Donna, Texas",
+      "date": "1927-10",
+      "population": "High school band",
+      "classification": "specialist",
+      "basis": "Uniforms ordered as a group for a growing school band.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-019"
+      ],
+      "notes": "Not Chicago; shows the purchase pattern only."
+    },
+    {
+      "id": "AV-CLO-0009",
+      "equipmentId": "EQ-CLO-0057",
+      "region": "United States (national mail order)",
+      "date": "1927",
+      "population": "Amateur and semi-professional teams",
+      "classification": "commercially-available",
+      "basis": "Complete uniforms in four grades from stock within 24 hours, with team-lot discounts and lettering service.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "notes": null
     }
   ],
   "relationships": [
@@ -4966,15 +6834,14 @@
     {
       "id": "REL-CLO-0008",
       "from": "EQ-CLO-0005",
-      "toText": "Commercial laundry starching and finishing",
-      "to": null,
+      "to": "EQ-CLO-0048",
       "type": "infrastructure",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-CLO-001"
       ],
-      "note": "Stiff linen collars needed starching; \"cleanable\" collars avoided it."
+      "note": "Stiff linen collars needed starching; \"cleanable\" collars avoided it. Target set to the clothing-maintenance record (EQ-CLO-0048), which covers commercial laundry, in EQT-060."
     },
     {
       "id": "REL-CLO-0009",
@@ -5064,6 +6931,326 @@
         "SRC-CLO-016"
       ],
       "note": "Reciprocal: cosmetics and hair preparations sold side by side in the Black press."
+    },
+    {
+      "id": "REL-CLO-0016",
+      "from": "EQ-CLO-0054",
+      "to": "EQ-OCC-0010",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001",
+        "SRC-CLO-002"
+      ],
+      "note": "The white uniform dress is the garment of the nurse's occupational kit."
+    },
+    {
+      "id": "REL-CLO-0017",
+      "from": "EQ-CLO-0054",
+      "to": "EQ-OCC-0044",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "note": "White uniform dresses were also worn by maids and waitresses."
+    },
+    {
+      "id": "REL-CLO-0018",
+      "from": "EQ-CLO-0055",
+      "to": "EQ-OCC-0043",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-018"
+      ],
+      "note": "A paid chauffeur needed the Illinois chauffeur's licence as well as the uniform."
+    },
+    {
+      "id": "REL-CLO-0019",
+      "from": "EQ-CLO-0055",
+      "to": "EQ-TRN-0010",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CLO-018"
+      ],
+      "note": "The uniform belongs to the arrangement of a chauffeur-driven private car."
+    },
+    {
+      "id": "REL-CLO-0020",
+      "from": "EQ-CLO-0055",
+      "to": "EQ-CLO-0065",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Leggings were sold for outdoor workers, motorists and chauffeurs."
+    },
+    {
+      "id": "REL-CLO-0021",
+      "from": "EQ-CLO-0057",
+      "to": "EQ-PRO-0037",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "note": "Uniforms and catcher's mask and protector sold on the same page."
+    },
+    {
+      "id": "REL-CLO-0022",
+      "from": "EQ-CLO-0057",
+      "to": "EQ-PER-0077",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "note": "Uniforms and mitts sold together for team outfitting."
+    },
+    {
+      "id": "REL-CLO-0023",
+      "from": "EQ-CLO-0058",
+      "to": "EQ-PER-0078",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Golf hose listed next to golf bags and clubs."
+    },
+    {
+      "id": "REL-CLO-0024",
+      "from": "EQ-CLO-0059",
+      "to": "EQ-CLO-0060",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "id": "REL-CLO-0025",
+      "from": "EQ-CLO-0061",
+      "to": "EQ-CLO-0024",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "note": "Maternity corset-brassieres were sold on the corset pages."
+    },
+    {
+      "id": "REL-CLO-0026",
+      "from": "EQ-CLO-0062",
+      "to": "EQ-CLO-0037",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "id": "REL-CLO-0027",
+      "from": "EQ-CLO-0063",
+      "to": "EQ-CLO-0037",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "id": "REL-CLO-0028",
+      "from": "EQ-CLO-0064",
+      "to": "EQ-CLO-0034",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Low rubbers and high arctics were the two ways of covering shoes in wet weather."
+    },
+    {
+      "id": "REL-CLO-0029",
+      "from": "EQ-CLO-0064",
+      "to": "EQ-CLO-0012",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Rubbers were sized to the toe and heel of the shoe worn under them."
+    },
+    {
+      "id": "REL-CLO-0030",
+      "from": "EQ-CLO-0065",
+      "to": "EQ-CLO-0012",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Spats were ordered by the size of the shoes they were to be worn with."
+    },
+    {
+      "id": "REL-CLO-0031",
+      "from": "EQ-CLO-0066",
+      "to": "EQ-CLO-0004",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Arm bands took up the sleeves of long-sleeved shirts."
+    },
+    {
+      "id": "REL-CLO-0032",
+      "from": "EQ-CLO-0067",
+      "to": "EQ-CLO-0005",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Collar buttons and collars sold on the same page."
+    },
+    {
+      "id": "REL-CLO-0033",
+      "from": "EQ-CLO-0068",
+      "to": "EQ-CLO-0067",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Ready-tied bow ties hooked onto the collar button."
+    },
+    {
+      "id": "REL-CLO-0034",
+      "from": "EQ-CLO-0012",
+      "to": "EQ-CLO-0069",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002",
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "id": "REL-CLO-0035",
+      "from": "EQ-CLO-0011",
+      "to": "EQ-CLO-0069",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Home repair outfits were sold for heavy shoes."
+    },
+    {
+      "id": "REL-CLO-0036",
+      "from": "EQ-CLO-0070",
+      "to": "EQ-CLO-0026",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "id": "REL-CLO-0037",
+      "from": "EQ-CLO-0071",
+      "to": "EQ-PER-0016",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002",
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "id": "REL-CLO-0038",
+      "from": "EQ-CLO-0074",
+      "to": "EQ-CER-0021",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Emblem rings for named fraternal orders."
+    },
+    {
+      "id": "REL-CLO-0039",
+      "from": "EQ-CLO-0074",
+      "to": "EQ-PER-0046",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "A lodge ring accompanied the membership card."
+    },
+    {
+      "id": "REL-CLO-0040",
+      "from": "EQ-CLO-0075",
+      "to": "EQ-PER-0057",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Sewing from patterns needed the household sewing kit."
+    },
+    {
+      "id": "REL-CLO-0041",
+      "from": "EQ-CLO-0075",
+      "to": "EQ-CLO-0049",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Patterns state yardage of piece goods."
+    },
+    {
+      "id": "REL-CLO-0042",
+      "from": "EQ-CLO-0056",
+      "to": "EQ-PER-0072",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CLO-019"
+      ]
     }
   ],
   "characterProfiles": []

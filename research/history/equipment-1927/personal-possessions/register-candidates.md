@@ -208,3 +208,38 @@ Introduction dates for A-04 and A-06 need to be read from sources.
 Coordinate with medical-and-scientific.
 
 **Record:** EQ-PER-0018.
+
+## D. EQB-007 additions (EQT-060, 2026-12-05)
+
+### A-07 Steel-shafted golf clubs as standard
+
+- **Depiction:** golfers of 1927 with steel-shafted clubs.
+- **Issue:** the catalogue outfit of 1927 was hickory throughout.
+- **Period alternative:** hickory shafts, forged irons, persimmon woods, canvas bag (EQ-PER-0078).
+- **Evidence:** Ward spring 1927, leaf n468 (OCR). When steel shafts became common is a lead (a 1924 rule change), not verified.
+
+### A-08 Modern drum kit with hi-hat and plastic heads
+
+- **Depiction:** a 1927 dance-band drummer with a hi-hat stand and plastic-headed drums.
+- **Period alternative:** bass drum with pedal, snare on a folding stand, cymbals on holders, wood block and traps, calfskin heads (EQ-PER-0073).
+- **Evidence:** Sears fall 1926, p.570 (page image).
+
+### M-10 "Travelers' cheques were a post-war tourist product"
+
+Ordinary trust companies sold them in four denominations in 1927 and advertised them as accepted at hotels, ticket offices, banks and garages (EQ-PER-0062; SRC-PER-019, SRC-PER-020).
+
+### U-16 Travelers' cheque fees and Chicago sellers in 1927
+
+The fee (a lead says 75 cents per $100) and which Chicago banks sold cheques, including whether Black Chicago banks did (EQ-PER-0062, EQ-PER-0060).
+
+### U-17 Sheet music, stock arrangements, instrument cases and stand lights for CP-021
+
+Not found priced in the catalogue pages searched. Lyon & Healy and other Chicago dealers' catalogues are the next leads.
+
+### U-18 Lighter fluid and flints
+
+No 1926-27 catalogue listing was found; REL-PER-0014 stays a text target.
+
+### U-19 Prices that were illegible in OCR
+
+Bottled ink, alarm clocks, sanitary napkins, electric trains, coaster wagons, golf outfits and the Ward trap-drum outfit: check page images (leaves are in the records).

@@ -171,3 +171,21 @@ No clothing law was researched in depth. Impersonation is documented: Chicago or
 5. Chicago Police Department uniform regulations; Army and Navy surplus store advertisements.
 6. Laundry, pressing, shoe repair and tailoring prices; dress-suit rental.
 7. Secondhand markets (Maxwell Street) and pawnshop clothing.
+
+## 11. EQB-007 expansion
+
+Task EQT-060, 2026-12-05. Twenty-two records (EQ-CLO-0054 to EQ-CLO-0075), 25 prices, 3 availability observations, 27 relationships and two new sources (SRC-CLO-018, SRC-CLO-019). Evidence is mainly the Ward spring 1927 and fall 1926 and Sears fall 1926 catalogues, searched in the archive.org OCR text; four catalogue pages were checked against their page images (Sears pp. 345 and 439, Ward p. 463, and the Sears instrument pages used by personal-possessions). Prices from OCR alone say so in their notes. Leaf numbers are archive.org page-image numbers (for Sears 153 the searchable text index runs one higher; Ward 105 citations give the text index).
+
+**Uniforms.** White uniform dresses and professional coats (0054: a white Indian Head dress at $1.59 for women "whose business or professional duties demand immaculate white"; cloth sold for nurses' uniforms and dentists' coats). Chauffeur's uniform (0055, `weakly-inferred`: a 1928 wire story of the White House coachman "being fitted with a chauffeur's uniform", and a Sears coat marketed to chauffeurs; no livery price). Band uniform (0056, `weakly-inferred`: a Texas school band's group order). Baseball uniform (0057: $2.45 to $9.75 complete, page image).
+
+**Sport, night and home.** Golf hose and knickers (0058), nightwear (0059: women's pajamas 99 cents), bathrobes (0060: $6.98 eiderdown).
+
+**Women and children.** Maternity clothing (0061: gowns at $1.29 and $1.49, maternity corsets), an infant's 30-piece layette at $6.79 (0062), girls' school and middy dresses (0063: $3.98 serge middy), women's pumps and strap slippers (0070), and paper dress patterns at 17 to 25 cents (0075).
+
+**Footwear and small fittings.** Storm and work rubbers ($1.15 to $1.89) and spats (98 cents) and leggings (0064, 0065, page image); men's garters and arm bands (0066: 21 to 48 cents); collar buttons at six for 20 cents, cuff links from 40 cents to $3.25 in 10-karat gold (0067); neckties (0068); shoe polish and home shoe repair (0069).
+
+**Jewellery** (the taxonomy places it in clothing): watch chain and fob (0071, closing the text target of REL-PER-0011), diamond engagement and wedding rings (0072: an 18-karat solitaire at $62.25, more than two and a half weeks at the NICB unskilled wage of $24.13), costume jewellery and imitation pearls (0073: a 30-inch rope at $2.98), and initial, signet and emblem rings (0074).
+
+**Findings.** Spats cost 98 cents on the same page as work rubbers: they were ordinary winter dress, not a gangster's mark. Uniforms for nurses and maids were bought by the wearer, by mail order or made at home from catalogue cloth. Chauffeur's livery and band uniforms came from uniform houses whose catalogues were not found online.
+
+**Also changed.** REL-CLO-0008 now points to EQ-CLO-0048 (commercial laundry) instead of a text target. Profile links proposed in [profile-links.md](profile-links.md). Gaps: mourning dress, raccoon coats, school uniforms in parochial schools, sun helmets and khaki field clothing (CP-004), aprons beyond the existing house-dress record, laundry marks, hat boxes and men's white trade coats were not found in the sources searched.
