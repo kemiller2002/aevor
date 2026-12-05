@@ -1,6 +1,6 @@
 # Historical economics: wages, household costs and labor time, Chicago 1927
 
-Status: research baseline, 2026-12-04; reference wage decided 2026-12-05 (OD-EQ-17, §4.1). Workstream `historical-economics` (prefix ECO). Sources are in [registry/records/historical-economics.json](registry/records/historical-economics.json) as `SRC-ECO-NNN`. This file is the yardstick every other workstream uses to compare prices with incomes. It records evidence; it sets no game values.
+Status: research baseline, 2026-12-04; reference wage decided 2026-12-05 (OD-EQ-17, §4.1); wage observations added to the registry 2026-12-05 (EQT-068, §2.12). Workstream `historical-economics` (prefix ECO). Sources are in [registry/records/historical-economics.json](registry/records/historical-economics.json) as `SRC-ECO-NNN`. This file is the yardstick every other workstream uses to compare prices with incomes. It records evidence; it sets no game values.
 
 Companion files:
 
@@ -325,6 +325,16 @@ The study itself prices a servant at $15 a week as $780 a year, nearly 16% of a 
 #### 2.11.11 What was searched and not reached
 
 Lake Carriers' Association annual reports for 1923 to 1928; the University of Chicago's salary records or annual register; a Chicago newspaper reporters' scale or the *Chicago Defender*'s and *International Musician*'s Local 208 and dance-hall scales; *Hotel Monthly*; agency operatives' pay; *Engineering News-Record* and ASCE salary surveys; Ethel M. Smith, "America's Domestic Servant Shortage" (*Current History*, May 1927, cited by Johnson). Al Miller's *Tin Stackers* (1999) and Boothe's 1932 university salary study were seen only in search snippets (SRC-ECO-045, SRC-ECO-046). HathiTrust full-text search returned 403 and the Google Books API was over quota.
+
+### 2.12 Wage observations in the registry (EQT-068)
+
+Since the owner added a `wage` price type on 2026-12-05 ([owner-decisions.md](owner-decisions.md), Registry schema), pay to the person who operates, maintains or supplies a piece of equipment or a service is recorded in the registry as a price observation with `priceType: "wage"`, attached to that equipment record. `unit` gives the period (per hour, week, month, year or day) and the note says whose pay it is. Task EQT-068 retyped PR-COM-0071 (the city's Addressograph operators) and added 42 more, so the registry holds 43 wage observations. They come from sources already in this file and the registry: the Chicago union scales of May 1927 (SRC-ECO-001), the 1927 appropriation ordinance (SRC-ECO-007), the 1926 picture-theatre musicians' settlement (SRC-ECO-028), the 1930 household-employment study (SRC-CHP-004) and the Chicago Commission on Race Relations' 1920 wage records (SRC-DOM-005). Examples: street-car motormen on EQ-TRN-0022, the police projectionists on EQ-DOM-0063, the Sanborn map expert on EQ-COM-0088, police signal operators on EQ-OCC-0002, live-in servants on EQ-DOM-0052.
+
+How they relate to this file:
+
+- **They are not the reference wage.** Labor-time comparisons still use the reference rates of §4.1 (OD-EQ-17). A wage observation says what one trade or post was paid, not what an ordinary buyer earned, so it should not replace the reference wage in a labor-time sum.
+- **They keep the kind of figure** set out in §1: union scales stay contract minimums, appropriated salaries stay rates for posts (some with board or maintenance), and survey medians and placements from other years stay comparators. Each observation's note says which kind it is and gives its date; the 1920 and 1930 figures are not 1927 rates.
+- **Some repeat figures already in §2, others are only in the registry** (for example linemen, elevator operators and constructors, projectionists, telephone operators, typists, fire alarm and police signal operators, the taximeter inspectors, Pullman porters and dining-car men). This section stays the overview of wages by occupation; the registry holds the figure tied to the equipment. Where the two differ, the source decides.
 
 ## 3. Household expenditure
 

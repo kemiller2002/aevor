@@ -5898,6 +5898,23 @@
       "sourceId": "SRC-MED-003",
       "locator": "p. 384; bound price list",
       "notes": "Symon's 5982 $10.00; Glaisher's 5984 $12.00; registering 5971 $40.00."
+    },
+    {
+      "id": "PR-MED-0055",
+      "equipmentId": "EQ-MED-0025",
+      "itemAsListed": "Chauffeur, 5 at $38.00 per week (Municipal Contagious Disease Hospital, Ambulance Division, one meal)",
+      "amount": 38.0,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1927-01-19",
+      "place": "Chicago",
+      "seller": "City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ECO-007",
+      "locator": "appropriation ordinance, Department of Health, Municipal Contagious Disease Hospital, Ambulance Division, about p. 5218",
+      "notes": "Pay of the city's ambulance drivers for contagious cases, with one meal; the ambulance surgeons who rode with them were paid $155 and $175 a month, and a motor truck driver $38.00 a week. Appropriated rate in the 1927 annual appropriation ordinance passed 19 January 1927 (Journal pp. 5171-5306; the Mayor's veto of 26 January changed none of these posts). Read from the archive.org OCR text, so single digits may be wrong; the page is approximate."
     }
   ],
   "availabilityObservations": [

@@ -86,7 +86,8 @@ Opened 2026-12-05 at the owner's request ("Expand out on equipment if possible")
 | EQT-064 | Expand medical, scientific and expedition equipment | 1 | EQB-006 | medical and expedition historian | done | as above | — | EQT-067 | `medical-and-scientific/`, `survival-and-expedition/` | |
 | EQT-065 | Expand domestic, institutional, occult and ceremonial | 1 | EQB-006 | consumer goods and material culture historian | done | as above | — | EQT-067 | `domestic-and-institutional/`, `occult-and-ceremonial/` | |
 | EQT-066 | Link profile possessions, merge registers, rebuild | 1 | EQT-060–065 | coordinator | done | Profiles relinked; registers merged; build clean | FB 1550 not a registry source (UQ-208); lunch-kit price page to recheck | EQT-067 | registry, registers, `reviews/EQT-066-integration.md` | |
-| EQT-067 | Independent review of EQB-007 | 1 | EQT-066 | independent reviewer | done | Spot checks; findings resolved | Axe/hatchet boundary (R4-14); about 80 V.L.&A. prices OCR-only (R4-15); salary priceType needs schema (R4-23) | resolved (§6) | `reviews/EQT-067-review.md`, registry, registers | |
+| EQT-067 | Independent review of EQB-007 | 1 | EQT-066 | independent reviewer | done | Spot checks; findings resolved | Axe/hatchet boundary (R4-14); about 80 V.L.&A. prices OCR-only (R4-15) | resolved (§6) | `reviews/EQT-067-review.md`, registry, registers | |
+| EQT-068 | Wage price observations after the owner's `wage` price type | 1 | EQT-067 (R4-23) | coordinator's research agent | done | PR-COM-0071 retyped; 42 sourced wage observations on equipment records; validator 0 errors, no new warnings; build clean | Taxicab drivers', projectionists' (commercial), telephone-exchange operators', private chauffeurs' and private watchmen's pay not found; Pullman porters' 1927 rate unconfirmed | — | registry records, `historical-economics.md` §2.12 | |
 
 ## Carried over from earlier plans
 

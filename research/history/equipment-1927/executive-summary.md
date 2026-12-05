@@ -10,7 +10,7 @@ The program built a sourced knowledge base of what people in Chicago and the Gre
 
 | Deliverable | What it contains | Where |
 |---|---|---|
-| Equipment registry | **940** equipment records (921 active, 19 merged into survivors), **545** sources, **865** price observations, **193** availability observations, **765** relationships, in 15 workstream files that validate with 0 errors and 38 warnings (validator run recorded in review EQT-067 §6 and repeated for this refresh) | [registry/](registry/), counts in [registry-summary.md](registry/registry-summary.md) |
+| Equipment registry | **940** equipment records (921 active, 19 merged into survivors), **545** sources, **907** price observations (43 of them `wage`), **193** availability observations, **765** relationships, in 15 workstream files that validate with 0 errors and 38 warnings (validator run recorded in review EQT-067 §6 and repeated for this refresh) | [registry/](registry/), counts in [registry-summary.md](registry/registry-summary.md) |
 | Encyclopedia chapters | 13 workstream dossiers; three gap-research dossiers (the 1922 municipal code, police records, race and access); the wage and cost-of-living baseline with the EQT-053 wage additions (§2.11); the price-reading guide and the acquisition guide | `*/README.md`, [municipal-code-1922/](municipal-code-1922/README.md), [police-records/](police-records/README.md), [race-and-access/](race-and-access/README.md), [historical-economics.md](historical-economics.md), [historical-prices/](historical-prices/README.md), [acquisition/](acquisition/README.md) |
 | Character possession profiles | **24** profiles (CP-001 to CP-024), 806 possessions, 802 of them linked to registry records | [character-profiles/](character-profiles/README.md) |
 | Shared registers | **108** anachronisms, **172** misconceptions, **253** unresolved questions (16 priority 1) | [anachronism-register.md](anachronism-register.md), [misconceptions-register.md](misconceptions-register.md), [unresolved-questions.md](unresolved-questions.md) |
@@ -77,7 +77,7 @@ What the expansion changed in the picture:
 - **Confidence and access.** Eight OCR-only sources were lowered to `excerpt-read` (R4-05). Five security records carried forward from the 1923 code text were lowered to `strongly-inferred` (R4-06). Twenty-five medical records now say that their Chicago evidence is a 1921 or 1922 catalogue carried forward (R4-24).
 - **Registers.** ANA-098 (the chauffeur's uniform) and MIS-172 were narrowed to what their sources say (R4-11, R4-17).
 
-Left open: about 80 V.L.&A. prices are still read only from OCR (R4-15, UQ-015), and a salary `priceType` would need a schema change (R4-23). The axe and hatchet records stay separate, linked as alternatives (R4-14; coordinator follow-up). Like the earlier reviews, EQT-067 was a spot check: every record still carries `reviewStatus: unreviewed` ([reviews/EQT-067-review.md](reviews/EQT-067-review.md) §6).
+Left open: about 80 V.L.&A. prices are still read only from OCR (R4-15, UQ-015). R4-23 (the Addressograph salary) was resolved when the owner added a `wage` price type; EQT-068 then added the registry's sourced pay figures (§2). The axe and hatchet records stay separate, linked as alternatives (R4-14; coordinator follow-up). Like the earlier reviews, EQT-067 was a spot check: every record still carries `reviewStatus: unreviewed` ([reviews/EQT-067-review.md](reviews/EQT-067-review.md) §6).
 
 ## 2. Method and evidence quality
 
@@ -102,7 +102,7 @@ Other measures from the registry files:
 - **Availability classification of the 940 records:** 265 `common`, 213 `commercially-available`, 145 `specialist`, 87 `institutional`, 47 `ubiquitous`, 45 `restricted`, 39 `uncommon`, 34 `unverified`, 21 `anachronistic`, 20 `rare`, 14 `obsolete-but-surviving`, 6 `experimental`, 4 `antique-or-collectible`.
 - **Availability observations (193):** 48 `commercially-available`, 36 `common`, 31 `institutional`, 21 `specialist`, 20 `restricted`, 18 `uncommon`, 6 `rare`, 5 `unverified`, 3 `ubiquitous`, 3 `obsolete-but-surviving`, 2 `anachronistic`. These counts follow the EQT-056 and EQT-067 reclassifications. The classification has no value for "lawfully open, denied in practice"; the optional `practicalAccess` field records access in practice ([availability-methodology.md](availability-methodology.md)). Four observations use it: AV-TRN-0016 and AV-TRN-0017 (intercity motor coaches), AV-DOM-0019 (cheap lodging for Black men on South State Street, `restricted-in-practice`, `weakly-inferred`) and AV-SEC-0018 (the pawnbroker's police-reported book: `restricted` as a legal position, `open` in practice to anyone pledging goods).
 - **Source access (545 sources):** 86 read in full, 107 by specific pages, 303 as excerpts or OCR text, 33 from search results only and 16 from catalogue records only.
-- **Prices:** 862 of 865 observations are documented prices; 798 are `directly-documented`.
+- **Prices:** 904 of 907 observations are documented; 840 are `directly-documented`. 43 are `wage` observations (EQT-068): pay of the people who operated, maintained or supplied a piece of equipment or a service, such as Chicago union scales of May 1927 and City of Chicago salaries from the 1927 appropriation ordinance. They are not prices of objects; [historical-economics.md](historical-economics.md) §2.12 explains how they relate to the reference wage.
 - **Character profiles:** 21 `weakly-inferred`, 3 `strongly-inferred` (patrolman, factory worker, railway employee).
 
 **What the four independent reviews found.** A reviewer who had written none of the work re-fetched cited sources and checked them.
@@ -282,7 +282,7 @@ Risks shared by every candidate:
 
 ### 9.2 Prices and wages reference
 
-- **Assets:** 865 price observations (862 documented), the wage and labor-time baseline with the EQT-053 additions, the price-reading and acquisition guides, worked labor-time examples.
+- **Assets:** 907 price observations (904 documented, 43 of them `wage`), the wage and labor-time baseline with the EQT-053 additions, the price-reading and acquisition guides, worked labor-time examples.
 - **Gaps:** Black women's wages (UQ-018); many occupational wages are comparators (UQ-201 to UQ-205, UQ-215); the Chicago-house Ward and 1927 Sears catalogues; telephone tariffs; Loop credit terms.
 - **Depends on:** the decided reference wage (OD-EQ-17: NICB unskilled male, $24.13 a week) and the decided presentation of money (OD-GDI-02).
 - **Risks:** OCR digits; national prices read as Chicago prices; comparators read as 1927 Chicago wages; readers converting to modern dollars, which the program avoids; MIS-022 and MIS-025 show how easily prices and scales are misread.

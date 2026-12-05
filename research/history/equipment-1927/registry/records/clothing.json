@@ -6611,6 +6611,23 @@
       "sourceId": "SRC-CLO-003",
       "locator": "leaf n175",
       "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-CLO-0094",
+      "equipmentId": "EQ-CLO-0048",
+      "itemAsListed": "Chauffeurs, laundry, Chicago",
+      "amount": 37.5,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1927-05-15",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ECO-001",
+      "locator": "Table A, chauffeurs, Chicago, printed p. 142 (PDF p. 146)",
+      "notes": "Union scale of laundry delivery drivers: 83.3 cents an hour, $37.50 for an average 45-hour week (page image checked for historical-economics.md section 2.2; a footnote mark on the rate is not resolved in the OCR). Linen-supply chauffeurs $45.00 and towel-supply $40.00. Union scale (agreed minimum for union members, not average earnings or annual income). Printed page = FRASER PDF page minus 4."
     }
   ],
   "availabilityObservations": [

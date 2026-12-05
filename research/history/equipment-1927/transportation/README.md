@@ -1,6 +1,6 @@
 # Transportation and travel equipment, 1927
 
-Status: first research batch (EQB-003, task EQT-023), 2026-12-04. Historical research, not canon or approved mechanics. Registry file: [`../registry/records/transportation.json`](../registry/records/transportation.json) (81 equipment records, 62 sources, 79 price observations, 18 availability observations, 64 relationships; counts after EQB-007 and review EQT-067, 2026-12-05).
+Status: first research batch (EQB-003, task EQT-023), 2026-12-04. Historical research, not canon or approved mechanics. Registry file: [`../registry/records/transportation.json`](../registry/records/transportation.json) (81 equipment records, 62 sources, 88 price observations, of which 9 are `wage` from EQT-068, 18 availability observations, 64 relationships; counts after EQB-007 and review EQT-067, 2026-12-05).
 
 ## 1. Scope and how this builds on earlier passes
 

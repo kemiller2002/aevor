@@ -302,7 +302,7 @@ Several file names in the review differ from the repository. `armaments.json` is
 | R4-20 | Fixed | The communications brief now asks for invented, indistinct stamp and postal-card designs (ART-ORIG-015). The firearms brief adds "merged into EQ-EXP-0082" to EQ-ARM-0060. | `visual-reference-briefs/communications.md`, `firearms.md` |
 | R4-21 | Fixed | **Security dossier:** now "can be modelled as a condition". **Protective dossier:** now "limited working duration of breathing canisters … there is no clock (OD-GDI-05)". **EQ-CER-0042:** its game-design note now cites ART-ORIG-015 and -018. | `game-design-implications/security-and-investigation.md`, `protective-equipment.md`; `occult-and-ceremonial.json` |
 | R4-22 | Fixed | **Check:** the Feb 1927 OCR reads "ASTROLOGICAL SURVEY FOR YEAR 1926. Give birthdate. $1." **PR-CER-0031:** itemAsListed now quotes that, and its note says the 1927 issue offered the previous year's survey. | `occult-and-ceremonial.json` |
-| R4-23 | Not applied (priceType); note applied | **Not applied:** the schema's `priceType` has no salary or wage value. Every alternative (`fee`, `retail`, `license`) would mislabel the figure, so `estimate` stays. The price's note now says the range is printed, and that `estimate` stands only for lack of a value. A salary price type is a schema question for the owner. **Applied:** the $1,500 grade was confirmed in the OCR (two posts, Department of Health, about p. 5446) and recorded in the note, with the Bureau of Water's $1,740, $1,980 and $2,480 (about p. 5273). | `communications.json` |
+| R4-23 | Resolved by the owner's schema decision (2026-12-05) | **Resolved:** the owner added a `wage` price type (owner-decisions.md, Registry schema), and EQT-068 changed PR-COM-0071 to `wage`, corrected its locators (Bureau of Water about p. 5274; Comptroller about p. 5183; the p. 5446 reading is the 9 February 1927 tax levy's restatement) and recorded the Department of Health's two $1,500 posts as PR-COM-0072. **Before the decision (EQT-067 resolution) — not applied:** the schema's `priceType` has no salary or wage value. Every alternative (`fee`, `retail`, `license`) would mislabel the figure, so `estimate` stays. The price's note now says the range is printed, and that `estimate` stands only for lack of a value. A salary price type is a schema question for the owner. **Applied:** the $1,500 grade was confirmed in the OCR (two posts, Department of Health, about p. 5446) and recorded in the note, with the Bureau of Water's $1,740, $1,980 and $2,480 (about p. 5273). | `communications.json` |
 | R4-24 | Fixed | **Records:** every documented Chicago basis resting on the K&E (1921) or Central Scientific (1922) catalogue now says the evidence dates from 1921 or 1922 and is carried forward for a long-established firm (25 records). **Observations:** AV-MED-0007 and AV-MED-0010 carry the same note. The catalogues were not opened. | `medical-and-scientific.json` |
 
 ### 6.1 Disagreements and corrections to this review
@@ -318,11 +318,12 @@ Several file names in the review differ from the repository. `armaments.json` is
 
 1. **R4-14:** decide whether EQ-EXP-0036 (camp axe) and EQ-EDG-0038 (hatchet and household axe) should merge, or where the line between them falls, and move the Boy Scout axe prices (PR-EDG-0077, PR-EDG-0078, PR-EXP-0076) to match.
 2. **R4-15:** check the remaining V.L.&A. prices, about 80, against page images (UQ-015).
-3. **R4-23:** a salary or wage `priceType` would need a schema change (owner).
+3. ~~**R4-23:** a salary or wage `priceType` would need a schema change (owner).~~ Resolved: the owner added the `wage` price type on 2026-12-05 and EQT-068 applied it (see the R4-23 row above).
 4. **EQ-EDG-0058:** reword the "Trapper" attribution (from R4-01 above).
 5. **Counts:** the README and executive summary still give counts from before these fixes.
 
 ### 6.2 Coordinator follow-up (2026-12-05)
 
 - **R4-14 (axe and hatchet):** kept as two records. EQ-EDG-0038 covers household, trade and camp hatchets and axes; EQ-EXP-0036 covers the camp axe as expedition kit. REL-EDG-0007 (`alternative-to`) already links them, so no merge.
+- **R4-23 (salary price type):** resolved by the owner's schema decision of 2026-12-05 (`priceType: "wage"`). EQT-068 retyped PR-COM-0071 and added 42 sourced wage observations across the registry.
 - **EQ-EDG-0058:** the 'Trapper' is no longer attributed to Wade & Butcher; the description and citation now say the page does not name its maker.

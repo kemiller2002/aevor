@@ -1,6 +1,6 @@
 # Security and investigation, Chicago 1927
 
-Dossier for the `security-and-investigation` workstream (prefix SEC). Records are in [`../registry/records/security-and-investigation.json`](../registry/records/security-and-investigation.json): 68 equipment records (EQ-SEC-0001 to 0068), 34 price observations, 18 availability observations, 66 relationships and 37 sources (counts after EQB-007 and review EQT-067, 2026-12-05).
+Dossier for the `security-and-investigation` workstream (prefix SEC). Records are in [`../registry/records/security-and-investigation.json`](../registry/records/security-and-investigation.json): 68 equipment records (EQ-SEC-0001 to 0068), 36 price observations, of which 2 are `wage` from EQT-068, 18 availability observations, 66 relationships and 37 sources (counts after EQB-007 and review EQT-067, 2026-12-05).
 
 The content is historical and descriptive only. Under section 7 of the methodology, nothing here says how to bypass locks, safes or alarms, make liquor, evade police or conceal crime. The workstream records what existed, who used it, what it cost and what the law said.
 

@@ -4912,6 +4912,42 @@
       "sourceId": "SRC-SEC-007",
       "locator": "p. 487",
       "notes": "National mail-order price; page image read."
+    },
+    {
+      "id": "PR-SEC-0035",
+      "equipmentId": "EQ-SEC-0061",
+      "itemAsListed": "Photographer and Identification Inspector (Police Department)",
+      "amount": 2610.0,
+      "amountHigh": 2760.0,
+      "currency": "USD",
+      "unit": "per year",
+      "priceType": "wage",
+      "date": "1927-01-19",
+      "place": "Chicago",
+      "seller": "City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ECO-007",
+      "locator": "appropriation ordinance, Department of Police, about p. 5193",
+      "notes": "Pay of the police photographer who took identification photographs: $2,610 to July 1 and $2,760 thereafter; the assistant photographer and identification inspector $1,950 and $2,100. Appropriated rate in the 1927 annual appropriation ordinance passed 19 January 1927 (Journal pp. 5171-5306; the Mayor's veto of 26 January changed none of these posts). Read from the archive.org OCR text, so single digits may be wrong; the page is approximate."
+    },
+    {
+      "id": "PR-SEC-0036",
+      "equipmentId": "EQ-SEC-0019",
+      "itemAsListed": "Watchman (City of Chicago), $100.00 and $130.00 per month",
+      "amount": 100.0,
+      "amountHigh": 130.0,
+      "currency": "USD",
+      "unit": "per month",
+      "priceType": "wage",
+      "date": "1927-01-19",
+      "place": "Chicago",
+      "seller": "City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ECO-007",
+      "locator": "appropriation ordinance, Department of Gas and Electricity about p. 5200; Municipal Pier about p. 5236; pipe yards about p. 5269",
+      "notes": "Pay of the city's watchmen, the kind of worker who carried a watchclock (the ordinance does not say which watchmen carried one): laborers as watchmen $100 a month, Municipal Pier and pipe-yard watchmen $130 a month; elsewhere $1,560 a year with one meal (historical-economics.md section 2.11.6). Private night watchmen's pay was not found. Appropriated rate in the 1927 annual appropriation ordinance passed 19 January 1927 (Journal pp. 5171-5306; the Mayor's veto of 26 January changed none of these posts). Read from the archive.org OCR text, so single digits may be wrong; the page is approximate."
     }
   ],
   "availabilityObservations": [
