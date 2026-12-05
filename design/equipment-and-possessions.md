@@ -65,7 +65,7 @@ Law shapes how characters acquire, carry and explain things. It works through ac
 ## 9. Names (OD-GDI-08, OD-EQ-11, -14)
 
 - Real product, company, institution and person names may appear in historical prose in rulebooks and adventures, where accurate.
-- Artwork, cards and marketing follow ART-ORIG-015 and ART-ORIG-017 (`docs/website/original-artwork-policy.md`).
+- Artwork, cards and marketing follow ART-ORIG-015, -017 and -018 (`docs/website/original-artwork-policy.md`). Real firearms, vehicles and similar products may be drawn and named, but never with logos, badges, emblems or advertisements. Businesses, newspapers, landmarks and real people keep invented names in art.
 - Plot-bearing businesses and lodges in adventures are invented.
 - Real fraternal orders may be named as history. Their rituals are never given supernatural effect, and their regalia does not appear in art.
 
