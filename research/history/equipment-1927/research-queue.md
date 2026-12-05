@@ -73,6 +73,21 @@ Opened 2026-12-04 from the executive summary, section 8. Research agents write o
 |---|---|---|---|---|---|---|---|---|---|---|
 | EQT-057 | Propagate owner decisions | 1 | owner decisions (6366542), ART-ORIG-018 (3c6d962) | coordinator | done | Every file in the program that presented OD-EQ- and OD-GDI- questions as pending now gives the ruling and cites `owner-decisions.md`; no registry JSON or schema changed | UQ-148 (state fortune-telling law) stays a research question | — | `research-status.md`, `executive-summary.md`, `game-design-implications/`, `visual-reference-briefs/`, `supernatural-proposals/README.md`, `historical-economics.md`, `availability-methodology.md`, dossiers | — |
 
+## Equipment expansion (EQB-007)
+
+Opened 2026-12-05 at the owner's request ("Expand out on equipment if possible"). Each agent owns its workstreams' files. Possessions in the character profiles are linked afterwards from each agent's `profile-links.md`.
+
+| ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQT-060 | Expand clothing and personal possessions | 1 | EQB-006 | clothing and consumer goods historian | in-progress | New sourced records; gap items; isolated records linked | — | pending | `clothing/`, `personal-possessions/` | |
+| EQT-061 | Expand firearms, edged weapons and protective equipment | 1 | EQB-006 | arms and protective historian | in-progress | as above | — | pending | `firearms/`, `edged-weapons/`, `protective-equipment/` | |
+| EQT-062 | Expand occupational and security equipment | 1 | EQB-006 | occupational historian | in-progress | as above | — | pending | `occupational-equipment/`, `security-and-investigation/` | |
+| EQT-063 | Expand communications and transportation | 1 | EQB-006 | transport and communications historian | in-progress | as above | — | pending | `communications/`, `transportation/` | |
+| EQT-064 | Expand medical, scientific and expedition equipment | 1 | EQB-006 | medical and expedition historian | in-progress | as above | — | pending | `medical-and-scientific/`, `survival-and-expedition/` | |
+| EQT-065 | Expand domestic, institutional, occult and ceremonial | 1 | EQB-006 | consumer goods and material culture historian | in-progress | as above | — | pending | `domestic-and-institutional/`, `occult-and-ceremonial/` | |
+| EQT-066 | Link profile possessions, merge registers, rebuild | 1 | EQT-060–065 | coordinator | queued | Profiles relinked; registers merged; build clean | — | pending | registry, registers | |
+| EQT-067 | Independent review of EQB-007 | 1 | EQT-066 | independent reviewer | queued | Spot checks; findings resolved | — | — | `reviews/` | |
+
 ## Carried over from earlier plans
 
 | ID | Topic | Pri | Origin | Status |
