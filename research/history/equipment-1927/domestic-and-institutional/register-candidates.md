@@ -43,3 +43,28 @@ For the coordinator to merge into the shared registers. Workstream `domestic-and
 13. Ward OCR figures to check against page images: oil stoves, closet outfits, Wardway heating, plumbing and wiring table, carpet sweepers.
 14. Sears Modern Homes 1927 plumbing and heating pages (item record only, SRC-DOM-029).
 15. The Chicago Real Estate Board's 1927 covenant campaign: read the Encyclopedia of Chicago entry (unavailable, HTTP 503) and primary Real Estate Board material before stating it as fact.
+
+## EQB-007 additions (EQT-065)
+
+### Anachronisms
+
+| Depiction | Issue | Actual date | Period alternative | Evidence | Implications |
+|---|---|---|---|---|---|
+| A single city clerk in 1927 living in a boarding house with family-style meals | On the Near North Side the rooming house, with no meals, had replaced the boarding house; Zorbaugh found "not a dozen" boarding houses | Boarding houses declining before 1923 | Furnished room by the week; meals at cheap cafeterias and lunchrooms | SRC-DOM-030 (EQ-DOM-0048, 0061) | Adventures: landladies, not boarding-house tables; meals are eaten out |
+| Coin-operated Automat restaurants in 1927 Chicago | None found in any source read | Unverified for Chicago | Cafeterias and lunchrooms with chalked window menus | SRC-DOM-030, SRC-DOM-031 (EQ-DOM-0061) | Do not assume Automats in Chicago without a source |
+
+### Misconceptions
+
+| Misconception | What the evidence shows | Evidence |
+|---|---|---|
+| Kitchenettes are only a 1930s Chicago phenomenon | A Towertown resident kept a "kitchenette apartment" in the mid-1920s; the 1930s South Side conversions were a later and larger change | SRC-DOM-030 p. 100 (AV-DOM-0020, EQ-DOM-0037) |
+| Wall outlets let appliances plug in anywhere | Ward sold dining-room ceiling fixtures "with convenience outlet" so that appliances need not trail cords across the floor | SRC-DOM-001 (EQ-DOM-0055) |
+| "Hotel room" means a private room | In Hobohemia a 20-75 cent "room" was a cubicle about 6-8 ft by 8-12 ft with wire netting overhead | SRC-DOM-031 (EQ-DOM-0050) |
+
+### Unresolved questions
+
+16. Weekly furnished-room rents in 1927 Chicago by district.
+17. Which Chicago code section forbade gas plates and canned-heat stoves in rooms (Zorbaugh p. 103), and whether it was enforced in 1927.
+18. Hotel linen and laundry practice (Hotel Monthly, Chicago); wall beds; office water coolers; ice cards; household cleaning supplies.
+19. Number and cost of soda fountains in 1927 Chicago.
+20. Ward cash prices for the player piano, sad irons, range boiler and davenport bed (check against page images).

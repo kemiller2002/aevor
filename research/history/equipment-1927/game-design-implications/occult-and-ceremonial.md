@@ -91,3 +91,13 @@ Rory Fenwick's canon is fixed in `docs/art/recurring-character-bible.md`: a form
 - No real person or institution given secret knowledge of genuine magic.
 - No trick methods or ritual instructions in rulebooks (methodology §7).
 - No masquerade or conspiracy explaining the occult market. The cosmology rejects both.
+
+## 6. EQB-007 proposals
+
+These are proposals only. They follow the owner-approved direction in `design/equipment-and-possessions.md`, and none adds statistics or supernatural effects.
+
+- **The paper trail of the occult market.** Mail-order lessons, horoscope orders, dream books and fraud orders (EQ-CER-0044 to 0046, 0052) are clues. They tell who bought what, from whom and with what hope. A returned money order stamped by a fraud order is a strong adventure hook.
+- **Readers as contacts.** A reader's studio (0042) is a location with an appointment book and a client list. Readers may be sincere or fraudulent; neither has real powers.
+- **RC-11 tie-ins.** The magic-dealer trade (0053), spirit-photography controls (0054) and Houdini's cabinet-box (0055) support a debunker's methods at the level of procedure: own plates, marked plates, witnesses and investigator-built restraints. Rulebooks do not describe trick methods.
+- **Fraternal membership.** The Knights Templar uniform (0050) points to membership as a credential and a social network, not as an item. Plot-bearing orders are invented.
+- **Worship.** The Spiritualist hymnal (0041) and Theosophical publications (0051) belong to living traditions. They are possessions and setting details, never sources of threat.

@@ -103,3 +103,22 @@ Candidates for the coordinator to merge into the shared anachronism register, mi
 16. **Chicago test sittings.** Did any Chicago body (newspapers, universities, magicians' societies) run test sittings of mediums in 1927?
 17. **Kennard's Volo board.** Was it made by a Chicago company from 1892? This comes from a tertiary source and is unverified.
 18. **Lodge regalia.** Who supplied lodge regalia in Chicago in 1927, at what prices? Where did Prince Hall and other Black fraternal bodies obtain theirs?
+
+## EQB-007 additions (EQT-065)
+
+### Misconceptions
+
+| Misconception | What the evidence shows | Evidence |
+|---|---|---|
+| The Theosophical Society had left Chicago by 1926 | Staff moved from 826 Oakdale Avenue to Wheaton from late August 1927; in October the Chicago building was for sale and the printing plant was the last to leave | SRC-CER-046 (EQ-CER-0051) |
+| The federal government ignored mail-order occult sellers | The Postmaster General issued a fraud order on 3 November 1927 against a "personal influence" seller of a "Key to the Development of the Inner Forces" and "Radio-Hypnotic Crystals" | SRC-CER-051 (EQ-CER-0046) |
+| Stage magicians claimed supernatural powers | A 1913 magic dealer's catalogue told buyers that magicians, mind readers and handcuff kings needed only practice | SRC-CER-052 (EQ-CER-0053) |
+| The de Laurence *Illustrated Key to the Tarot* was an original Chicago work | Its text is Waite's 1910 *Pictorial Key* | SRC-CER-009 (EQ-CER-0049) |
+
+### Unresolved questions
+
+19. **Fortune-telling law.** What was the legal position of paid fortune-telling in Chicago in 1927, after the 1912 ruling and the 1913 request to the legislature?
+20. **Policy dream books.** Which policy dream books sold in Chicago in 1927, and at what prices?
+21. **AMORC fees.** What did AMORC charge for its 1927 lessons?
+22. **Chicago fraud orders.** Were there 1927 fraud orders against Chicago occult mail-order sellers?
+23. **Luminous paint.** Did the 1927 seance-trade luminous paint contain radium?

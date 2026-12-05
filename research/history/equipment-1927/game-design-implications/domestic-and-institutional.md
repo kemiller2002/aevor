@@ -51,3 +51,12 @@ For long campaigns, a character's home can change over time: a bath installed on
 - Keep historical equipment free of supernatural explanations. Faults in real 1927 utilities had ordinary causes.
 - Historical safety equipment and practices are described, not recommended.
 - Respect the art policy: invented names for hotels, theatres and appliances.
+
+## 7. EQB-007 proposals
+
+These are proposals only. They follow the owner-approved direction in `design/equipment-and-possessions.md`, and none adds statistics.
+
+- **Where a character sleeps.** Housing is a circumstance that changes what is on the record, not an item card. The new records give four options: the furnished room (EQ-DOM-0048), the light-housekeeping room (0049), the men's-hotel cubicle (0050) and lodging with a family (0051). Each answers two questions: who notices the character, and what record exists. A rooming house has a landlady who notices habits but not names; a men's hotel has only a night clerk; a family flat has a household that sees everything.
+- **Witnesses as equipment.** In the lunchroom (0061), the fountain (0062), the projection room (0063) and the hotel (0065), the useful thing in play is a person: a counterman, a projectionist or a desk clerk. Present these as locations with witnesses.
+- **Instalment debt.** The player piano (0058) was sold for $25 down and monthly payments. It is an example of a possession that carries an obligation on the sheet.
+- **Invented lodges.** A lodge hall (0064) is a hireable, keyed meeting room behind a wicket. Use invented lodges for plots, and give no real order a secret purpose.

@@ -268,3 +268,15 @@ The 40 sources are listed in full in the registry file. The most important:
   - No sources at all for Jewish and Orthodox objects.
 
 OCR digits are unreliable. Every price note says whether the page image was checked.
+
+## EQB-007 expansion
+
+Batch EQB-007 (task EQT-065) added 15 records (EQ-CER-0041 to 0055), 14 sources (SRC-CER-042 to 055), 14 price observations (PR-CER-0027 to 0040), 4 availability observations (AV-CER-0008 to 0011) and 14 relationships (REL-CER-0021 to 0034). REL-CER-0003, -0007 and -0009 now point to the new records for luminous paint (0047), the crystal stand and mat (0048) and the 1916 Chicago *Illustrated Key to the Tarot* (0049).
+
+- **Worship.** The National Spiritualist Association's *Spiritualist Hymnal* (0041) is recorded as a book of worship of a living religion.
+- **Readers and their trade.** New records cover the professional reader's studio and its advertising (0042), popular fortune-telling handbooks (0043), the astrological ephemeris (0044) and the policy players' dream book (0045). The dream book is described as part of the policy lottery and is not presented as divination that works. Reader advertising is described in text only; ads are never reproduced in art. The new evidence comes from the February, May and November 1927 issues of *The Occult Digest* (SRC-CER-043 to -045). Private practitioners named in those ads are not named in the records.
+- **Mail-order "personal influence".** Hypnotism and mind-reading courses sold from Chicago, and the Post Office fraud order of 3 November 1927 against a "personal influence" seller (SRC-CER-051), make up record 0046.
+- **Esoteric publishing.** New records cover Theosophical Press books and the press's move from Chicago to Wheaton in autumn 1927 (0051), and correspondence courses from the Rosicrucian Fellowship and AMORC (0052).
+- **Fraternal.** The Knights Templar uniform (0050) is described from the 1910 statutes and the 1925 Chicago parade. It is excluded from art (ART-ORIG-017). Lodge-room furniture is in domestic-and-institutional (EQ-DOM-0064).
+- **Debunking and investigation.** New records cover the dealer trade in stage-magic, mentalism and escape apparatus (0053; no methods), spirit-photography test controls (0054; believer and sceptic accounts side by side) and Houdini's 1924 "Margery" cabinet-box (0055).
+- **Not sourced; no record made.** Spiritualist church equipment beyond the hymnal and EQ-CER-0010; the fortune-teller's parlour as a physical room in Chicago (only advertisements were read); the fees for in-person readings; lodge regalia from Chicago suppliers in 1927; psychical-research instruments beyond the Margery apparatus; Chicago magic dealers of 1927.

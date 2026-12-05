@@ -76,6 +76,19 @@ The commonest error is the over-modern room. Default working-class kitchen, 1927
 - **Theatre (the Aurelian):** ornate auditorium with grilles under the seats; a lobby card promising cool air (no readable brand).
 - **Factory:** electric motors on individual machines, overhead shaft remnants, wired-glass windows, green enamel shade lamps.
 
+## EQB-007 additions (EQ-DOM-0048 to 0065)
+
+- **Furnished room:** iron bed, dresser with tilting mirror, one chair, suitcase under the bed, single drop light. A "Furnished Room" card in the downstairs window, hand-lettered with no other text.
+- **Light-housekeeping room:** a curtained alcove, and a two-burner gas plate on a table joined to a wall cock by a rubber tube.
+- **Men's hotel "cages":** grey partitions about 8 ft high with chicken-wire tops, a numbered door, an iron cot, a caged bulb in the corridor.
+- **Maid's room:** a narrow room off the kitchen, a white iron single bed, a uniform on a hook, a bell box over the door.
+- **Household:** a japanned coal hod by the stove; three sad irons warming on a range; a cord running up from an iron to a ceiling-fixture outlet; frosted pear-shaped bulbs with no printed marks; a tall galvanized range boiler beside the kitchen range; an upright player piano with its roll showing; a davenport opened into a bed.
+- **Office:** a golden-oak roll-top desk with stuffed pigeonholes. No water cooler (not sourced).
+- **Lunchroom and fountain:** prices chalked on the window glass, a long counter with stools, a cook in view of the street; a marble fountain counter with nickel draught arms. No brand signs or advertisements.
+- **Projection room:** two projectors at small ports, a larger spotlight port, asbestos shutters hanging on chains, a rewind bench.
+- **Lodge hall (invented lodges only):** folding chairs, a raised chair, a door with a sliding brass wicket, a lidded ballot box. No real order's emblems or regalia (ART-ORIG-017).
+- **Hotel room:** brass bed, a card of house rules in the mirror frame, stationery with an invented hotel name, an open transom.
+
 ## Common visual anachronisms to avoid
 
 Drum-top refrigerators in early 1927; push-button elevators; air-conditioned hotel rooms; wall outlets and modern switch plates everywhere; 1930s streamlined appliances; 1941 kitchenette photographs used as 1927 references; real hotel, theatre or appliance brand names and badges.

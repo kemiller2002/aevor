@@ -71,6 +71,20 @@ Decided 2026-12-05 (ART-ORIG-017, OD-EQ-06): a personal devotional object worn o
 - **Museum storeroom or dealer's back room.** Wooden crates with stencilled invented numbers, accession tags on string, a cataloguer's desk with ledgers and a magnifier, glass-fronted cases.
 - **Objects.** Show **only** the invented artifacts from `docs/art/in-world-names.md`, for example ring tablets in a crate or the seam-cast bronze on a cataloguer's desk. Use survey plates for excavation photography. Never show real mummies, coffins, temple objects, Benin objects, masks, idols or other real cultures' sacred or funerary objects.
 
+## EQB-007 additions (EQ-CER-0041 to 0055)
+
+- **Spiritualist hymnal:** a plain cloth-bound hymnal open to four-part music, with no real cover lettering. It is a book of worship, never a prop of menace (ART-ORIG-016).
+- **Reader's studio:** a small upstairs office with a cloth-covered table, two chairs, books and rolled charts, and a shaded lamp. Readers' advertisements, window signs and business cards are described in text only and are never reproduced (ART-ORIG-018).
+- **Handbooks, ephemeris and dream books:** thin paper booklets with invented titles; columns of planetary figures; dream words followed by four numbers with a pencilled tally.
+- **Mail-order "personal influence":** a plain envelope of typed lessons and a small boxed glass bead. Use invented names.
+- **Luminous paint:** a small corked bottle and a faint ring of glow on a trumpet's bell in a dark room.
+- **Crystal stand:** a faceted glass stand on a square of glossy black leather.
+- **Knights Templar uniform:** not drawn. Real fraternal regalia does not appear in art (ART-ORIG-017); use an invented order's parade dress.
+- **Theosophical and Rosicrucian publications:** small plain booklets and numbered typed lessons with invented titles and emblems.
+- **Stage-magic apparatus:** a performer's trunk with slates, a handkerchief and nickel handcuffs. Show no methods.
+- **Spirit-photography controls:** a gloved hand scratching initials on a glass plate under a red darkroom lamp.
+- **Houdini's cabinet-box:** a plain wooden box with a hole for the head and two for the arms, with hasps and padlocks.
+
 ## Common visual anachronisms to avoid
 
 1. Branded Ouija boards and plastic planchettes (post-1966).
