@@ -62,7 +62,7 @@ People in 1927 read objects socially:
 
 ### 4. Heirlooms and souvenirs carry story, not power
 
-War swords, bayonets, trench knives, fraternal swords and antique blades sit on walls and in trunks. Aevor is designed for long-running campaigns, not one-shots (owner, 2026-12-03), so inherited objects can hold a family's history across sessions.
+War swords, bayonets, trench knives, fraternal swords and antique blades sit on walls and in trunks. Aevor is designed for long-running campaigns, not one-shots (`design/campaign-first-play.md`, OD-EQ-19), so inherited objects can hold a family's history across sessions.
 
 **Proposal.** Inherited blades are **narrative opportunities**: provenance, debts, lodge connections, a veteran's memory. They have no explicit mechanical representation.
 
@@ -107,9 +107,11 @@ Each entry is a qualitative summary along the dimensions in the brief: reliabili
 | **Ice pick, cleaver, hatchet** (0036-0038) | Household and trade tools, everywhere. Cheap. | No explicit mechanical representation. They enable actions as tools (ice, meat, firewood). |
 | **Machete** (0030) | Rare in Chicago. | None. |
 
-## Questions for the owner (canon and mechanics)
+## Questions for the owner (canon and mechanics), decided 2026-12-05
 
-1. For Chicago scenes, should the game frame knife law by the city line (concealed carry of any knife, razor, dagger, dirk or bowie knife an offence in itself; a permit to buy a bowie knife or dirk), with the state intent rule on top and contraband blunt weapons banned outright? The earlier framing (knives lawful until intent) is the state rule only and is wrong for Chicago. This needs coordination with the firearms workstream's proposals (see OD-GDI-07).
-2. Should police blackjacks appear in canon? Evidence is lacking, and the statute's text gives no officer exemption.
-3. Content guidance: the razor caricature, and how press-reported violence is portrayed in published adventures.
-4. Fraternal orders: whether real orders (Masonic Templars, Odd Fellows, Knights of Columbus) appear by name in game text, given the art ban on real emblems.
+The owner decided these on 2026-12-05 ([../owner-decisions.md](../owner-decisions.md); adopted direction in `design/equipment-and-possessions.md` §7 to §9). The questions are kept as asked, with each ruling after it.
+
+1. For Chicago scenes, should the game frame knife law by the city line (concealed carry of any knife, razor, dagger, dirk or bowie knife an offence in itself; a permit to buy a bowie knife or dirk), with the state intent rule on top and contraband blunt weapons banned outright? The earlier framing (knives lawful until intent) is the state rule only and is wrong for Chicago. This needs coordination with the firearms workstream's proposals (see OD-GDI-07). **Ruling (OD-GDI-07, OD-EQ-12):** yes. The city line is the default for Chicago scenes, the 1925 state rules apply on top, and contraband blunt weapons are a setting fact that shapes acquisition, surfaced through access, risk and records, never a dice modifier.
+2. Should police blackjacks appear in canon? Evidence is lacking, and the statute's text gives no officer exemption. **Ruling (OD-EQ-13):** police characters are not issued a blackjack by default; one may be part of a character's personal kit.
+3. Content guidance: the razor caricature, and how press-reported violence is portrayed in published adventures. **Ruling (OD-EQ-18 and the unnumbered violence item):** racist caricatures from period advertising are never reproduced in art or product and are described in text only; press-reported violence is depicted at the level a 1927 newspaper reported it, without gore, and real victims are not named in fiction.
+4. Fraternal orders: whether real orders (Masonic Templars, Odd Fellows, Knights of Columbus) appear by name in game text, given the art ban on real emblems. **Ruling (OD-EQ-14, OD-GDI-08):** real orders may be named as history; their rituals are not given supernatural effect, their regalia does not appear in art, and plot-bearing lodges are invented.

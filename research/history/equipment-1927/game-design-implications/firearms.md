@@ -121,6 +121,6 @@ The table compares groups in qualitative words only. "Reliability" here means th
 - Do not create a weapons table with tiers of lethality. The evidence supports social, legal and narrative distinctions, and Aevor's simplicity principle argues against equipment math.
 - Keep rules text and flavour text at museum-label level. No operating, loading, maintenance or modification detail, no ammunition making, no tactics.
 - Do not treat 1934 law (tax stamps, machine-gun registration) as 1927 law. See `register-candidates.md`.
-- The ban on sales to aliens is historically important and touches immigrant characters directly. Handle it as period injustice and plot pressure, not as a character-creation restriction, unless the owner decides otherwise.
+- The ban on sales to aliens is historically important and touches immigrant characters directly. Handle it as period injustice and plot pressure, not as a character-creation restriction. The owner confirmed this under OD-EQ-10 (2026-12-05): a setting fact that shapes how a character can acquire things, never a dice modifier.
 - Real gangsters and police officials stay out of play materials and art (ART-ORIG-015 and recurring-character canon). Factions may echo the documented pattern without naming real people.
 - Any supernatural angle on firearms belongs in `supernatural-proposals/`, not here.

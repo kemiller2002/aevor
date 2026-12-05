@@ -1,6 +1,6 @@
 # Executive summary: equipment, material culture and personal possessions, 1927
 
-Task EQT-036, batch EQB-004; refreshed after batch EQB-006 and review EQT-056 (finding R3-01). Status: summary for the project owner, 2026-12-04. Historical research, not approved rules or canon.
+Task EQT-036, batch EQB-004; refreshed after batch EQB-006 and review EQT-056 (finding R3-01). Status: summary for the project owner, 2026-12-04; §7 and the references to owner decisions updated 2026-12-05, after the owner decided every escalated question ([owner-decisions.md](owner-decisions.md)). Historical research, not approved rules or canon.
 
 Every figure below is taken from a file in this directory or from the registry; the file is named where it matters. Registry figures were recomputed with Python over the consolidated files in `registry/` (`equipment.json`, `sources.json`, `price-observations.json`, `availability-observations.json`, `relationships.json`, `character-equipment-profiles.json`) and [registry-summary.md](registry/registry-summary.md), as they stand at commit `c22a4c9` (2026-12-04), after the EQT-055 integration and the EQT-056 fixes. The consolidated files were checked against `registry/records/*.json` and match. Register counts were made over the three register files after the register edits of the same refresh. If the registry is rebuilt, recount before quoting.
 
@@ -129,15 +129,15 @@ Quick anachronism checks for writers and artists: paper money was the large size
 
 ## 4. What this means for game design (proposals only)
 
-The [game design implications report](game-design-implications/README.md) synthesizes thirteen workstream proposal files. **No mechanics are approved.** Its main conclusions:
+The [game design implications report](game-design-implications/README.md) synthesizes thirteen workstream proposal files. **No mechanics are approved.** On 2026-12-05 the owner adopted the report's direction-level recommendations (OD-GDI-01 to -10), recorded in `design/equipment-and-possessions.md`; that sets direction for the equipment chapter but adds no numbers or rules. Its main conclusions:
 
 - Equipment in 1927 was mostly circumstance, access and record, so most of it needs no explicit representation in play.
-- The decisive question about an object is usually "may I, and who will know?", not "how well does it work?". In Chicago that question has a city answer and a state answer (finding 3); the report's §3.7 now states both, and OD-GDI-07 proposes the city line as the default for Chicago scenes (corrected after review EQT-056, R3-02).
+- The decisive question about an object is usually "may I, and who will know?", not "how well does it work?". In Chicago that question has a city answer and a state answer (finding 3); the report's §3.7 now states both, and under OD-GDI-07 the owner adopted the city line as the default for Chicago scenes (corrected after review EQT-056, R3-02; decided 2026-12-05).
 - Paper trails (gun registers, purchase permits, telegram copies, carbons, prescription stubs, baggage checks, pawn tickets) suit long campaigns.
 - No workstream proposes a numerical modifier. Every alternative uses primitives the design already has: feasibility, circumstances, conditions, information and consequences.
-- Discrimination is proposed as documented setting, never a character penalty, pending OD-GDI-09 (report §3.11, retitled as a proposal after R3-13).
+- Discrimination is documented setting, never a character penalty: adopted under OD-GDI-09 on 2026-12-05 (report §3.11).
 
-Where a proposal conflicted with an approved design document, the report sided with the document: depletion as a stated condition rather than a clock; weapon kind constraining effect only as the frozen 0.1 baseline already says; the *Prepared Focus* card unchanged for 0.1 tests. The report relies on the campaign-first direction as a premise until it is recorded in `design/` (OD-EQ-19).
+Where a proposal conflicted with an approved design document, the report sided with the document: depletion as a stated condition rather than a clock; weapon kind constraining effect only as the frozen 0.1 baseline already says; the *Prepared Focus* card unchanged for 0.1 tests. The campaign-first direction the report takes as its premise is now recorded in `design/campaign-first-play.md` (OD-EQ-19).
 
 ## 5. Artwork
 
@@ -145,13 +145,17 @@ The 13 brief files are original written descriptions for artists and reviewers, 
 
 **Policy issues fixed** (ART-ORIG-015 and -016 in `docs/website/original-artwork-policy.md`): real product and company names removed from descriptive text (a camera brand, a refrigerator maker, the submachine-gun make, a pack maker, a plastics trade name, the sleeping-car company); "Red Cross-type" wording removed and the medical cabinet's cross made green; three unapproved invented business names removed; the esoteric society's headquarters renamed generically; insignia excluded from trophy helmets; "hidden under an overcoat" changed to "carried". Review EQT-056 confirmed that no such wording remains in the brief files, and the index's audit now marks these items resolved (R3-12).
 
-**Pending, with the owner:**
+**Decided 2026-12-05** (ART-ORIG-017 in `docs/website/original-artwork-policy.md`; [owner-decisions.md](owner-decisions.md)):
 
-- Whether distinctive real-product silhouettes (the service pistol, imported pistols, the submachine gun, low-priced car types) count as marks: audit items R-1 and R-2, under OD-EQ-11 and OD-GDI-08.
-- Devotional and religious objects in scenes (a storefront church, sacramental wine, household religious pictures, expedition scenes with real cultures): sign-off notes are in the briefs, and the decision is OD-EQ-06 within OD-GDI-09.
-- `docs/art/in-world-names.md` has no approved names for gunmakers, cutlers, sporting-goods houses, telegraph, cab, dairy, oil or railroad companies, fraternal orders or tarot decks. Until there are some, those surfaces stay blank. The approved names still await the clearance search in queue task AEV-ART-FU-0005.
+- Firearms and vehicles are drawn as generic period silhouettes, never as a single identifiable real model, which settles audit items R-1 and R-2 (OD-EQ-11, OD-GDI-08). Firearm lettering uses the invented gunmaker names now in `docs/art/in-world-names.md`.
+- A personal devotional object worn or carried by a character of that faith may appear, shown generically and respectfully (OD-EQ-06). Ritual and sacred objects of living traditions stay excluded under ART-ORIG-016, and a scene set in a real place of worship still needs the owner's sign-off. Expedition scenes with real cultures still need sign-off under ART-ORIG-016.
+- Skin-whitening products and racist caricatures from period advertising never appear in art, props, cards or marketing (OD-EQ-07, OD-EQ-18).
+
+**Still open for artwork:**
+
+- `docs/art/in-world-names.md` now has invented gunmaker names, but none yet for cutlers, sporting-goods houses, telegraph, cab, dairy, oil or railroad companies, fraternal orders or tarot decks. Until there are some, those surfaces stay blank. All the invented names, the gunmakers included, still await the clearance search in queue task AEV-ART-FU-0005.
 - Links to the production queue and ten candidate reference sheets are proposals only (index §6).
-- EQB-006 added material that artists will meet (squad cars, patrol wagons, Black-press advertising, beauty-culture products). The race-and-access entries say they are evidence of the period, not props to reuse without context; skin-whitening products remain OD-EQ-07.
+- EQB-006 added material that artists will meet (squad cars, patrol wagons, Black-press advertising, beauty-culture products). The race-and-access entries say they are evidence of the period, not props to reuse without context.
 
 ## 6. Supernatural proposals
 
@@ -163,61 +167,19 @@ Five proposals connect the mundane research to the existing cosmology drafts in 
 4. materials come through ordinary supply chains;
 5. component saturation works as an equipment lifecycle.
 
-None is canon. The registry accepts `registryClass: "historical"` records only (all 677 are), and the validator rejects anything else, so no fictional or supernatural object has entered it. The file adds no magical law, no statistics, no claims about real companies, and no use of real cultures' sacred objects. Owner decisions OD-EQ-01 to -03 are open.
+Proposals 1, 2 and 5 were decided on 2026-12-05 (OD-EQ-01 to -03) and are recorded as direction in `design/cosmology/supernatural-equipment-direction.md`: instruments are built on ordinary 1927 instruments; an instrument anomaly is a common first sign, not a mandatory one; saturation attaches to a preparation used for a function. Proposals 3 and 4 remain proposals. The registry accepts `registryClass: "historical"` records only (all 677 are), and the validator rejects anything else, so no fictional or supernatural object has entered it. The file adds no magical law, no statistics, no claims about real companies, and no use of real cultures' sacred objects.
 
-## 7. Owner decisions needed
+## 7. Owner decisions (decided 2026-12-05)
 
-[research-status.md](research-status.md) lists OD-EQ-01 to -19, and the [game design report](game-design-implications/README.md) §8 lists OD-GDI-01 to -10. Several overlap. Deduplicated, the 29 numbered questions reduce to 17 decisions. EQB-006 added no numbered decision; the items it reserved for the owner are listed after the tables. Within each group decisions are ordered by how much work they hold up.
+The owner reviewed the decisions this section listed (OD-EQ-01 to -19, OD-GDI-01 to -10 and the unnumbered items EQB-006 reserved) and adopted the coordinator's recommendation on every one: "Do what you recommend on them." The authoritative record, with each ruling and the document it changed, is [owner-decisions.md](owner-decisions.md). In short:
 
-**If only five are decided first:** OD-EQ-19, OD-GDI-01, OD-GDI-08, OD-GDI-09 (especially OD-EQ-06) and OD-EQ-01.
+- **Governance.** Aevor is campaign-first, recorded in `design/campaign-first-play.md` (OD-EQ-19).
+- **Mechanics and play direction** (`design/equipment-and-possessions.md`). Circumstance, information, access and record before item (OD-GDI-01). The sheet holds signature possessions, credentials and obligations; a campaign ledger holds possessions that gain history; the GM holds routine kit (OD-GDI-03). Money is means and standard of living plus obligations, with the NICB unskilled male wage ($24.13 a week, 49¢ an hour) as the labor-time reference and the Illinois male factory average ($31.12) alongside (OD-GDI-02, OD-EQ-17). Occupational kit is assumed; *Prepared Focus* covers an ordinary item outside that norm (OD-GDI-04). Conditions and feasibility only, no clocks (OD-GDI-05). Weapon kind as 0.1 says; concealed body armour is a circumstance with no armour value (OD-GDI-06). Clothing is background read socially (OD-EQ-04). Period law is setting, never a dice modifier, with the Chicago city line as the default for knives and pistols; the alien purchase ban and contraband blunt weapons shape acquisition; no blackjack by default for police; paid fortune-telling is lawful commerce in Chicago (OD-GDI-07, OD-EQ-10, -12, -13, -15).
+- **Policy and content** (ART-ORIG-017; `docs/art/in-world-names.md`; `design/equipment-and-possessions.md`). Real names in historical prose where accurate; art follows ART-ORIG-015 and -017; invented gunmaker names approved; plot-bearing businesses and lodges invented; real fraternal orders named as history only (OD-GDI-08, OD-EQ-11, -14). Discrimination as documented setting; no protective religious objects; personal devotional objects allowed in art, ritual and sacred objects not; period gender norms shown accurately; skin-whitening products and racist caricatures never in art or product (OD-GDI-09, OD-EQ-05 to -07, -16, -18). Narcotics, press-reported violence and sacramental wine have content defaults.
+- **Canon.** Supernatural instruments adapt ordinary 1927 instruments; an anomaly is a common first sign, not the rule; saturation attaches to a preparation used for a function (OD-EQ-01 to -03, `design/cosmology/supernatural-equipment-direction.md`). RC-01 owns her portable instruments, RC-04 her drawing instruments and survey notebook (OD-GDI-10). RC-01 is unmarried, a citizen by birth, and her call sign is never shown in full (OD-EQ-09). RC-02 wears an inexpensive strap wristwatch (OD-EQ-08).
+- **Items EQB-006 reserved.** The race-and-access dossier is setting context for RC-03, RC-04 and RC-05, never biography without a change to the character bible. The police implications are adopted as setting defaults. The schema question (R3-06) is answered by an optional `practicalAccess` field on availability observations, used by AV-TRN-0016 and AV-TRN-0017 ([availability-methodology.md](availability-methodology.md)).
 
-### Canon
-
-| Decision | Question | Holds up |
-|---|---|---|
-| OD-EQ-01 | Are supernatural measuring devices built on ordinary 1927 instruments? | Supernatural proposals; nine supernatural-instrument art tasks that the brief index will not link until it is decided |
-| OD-GDI-10 | Are RC-01's electrical instruments and RC-04's surveying instruments personal or employer property? | RC-01 and RC-04 props; art task AEV-ART-EQ-0003 |
-| OD-EQ-09 | RC-01 Eleanor Voss: her amateur call sign, and her citizenship after marriage under the 1907 Expatriation Act. This is a reviewer lead that still needs a source. | How RC-01's station licence is shown (station licences were barred to aliens) |
-| OD-EQ-08 | Does RC-02 Jack Mercer wear a wristwatch or a pocket watch? | Character bible and RC-02 art |
-| OD-EQ-02 | Should instrument anomalies be the default first sign of supernatural conditions? | Investigation and adventure design |
-| OD-EQ-03 | Does component saturation apply to manufactured focuses, and does it attach to a material, a preparation or a function? | Supernatural equipment markets |
-
-### Mechanics
-
-| Decision | Question | Holds up |
-|---|---|---|
-| OD-GDI-01 | Adopt, as guidance, "circumstance, information, access and record before item", with most equipment unrepresented? | The shape of the equipment chapter |
-| OD-GDI-03 | Which equipment facts go on the sheet or a ledger, and which stay with the GM? | Character sheet; any equipment or ledger card art |
-| OD-GDI-02 with OD-EQ-17 | How is money shown, and which one reference wage is used for labor-time prices (proposed: NICB unskilled, with the Illinois male factory average as the alternative)? | Prices in play; price products |
-| OD-GDI-04 | Where does kit implied by occupation end and the *Prepared Focus* card begin? | The 0.1 card's purpose; card art AEV-ART-CARD-0014 |
-| OD-GDI-07 (with OD-EQ-10, -12, -13, -15) | Use period law as setting framing. For Chicago scenes, the proposed default for knives is the city line (concealed carry of any knife, razor, dagger, dirk or bowie knife an offence in itself; a licensed dealer and police permit to buy a bowie knife, dirk or pistol), with the 1925 state intent and possession rules on top. Decide how play surfaces the alien purchase ban, contraband blunt weapons, police blackjacks by default and paid fortune-telling (EQB-006 found no city fortune-telling provision for 1922–27) | Weapons, police and occult content |
-| OD-GDI-05 | May depletion and equipment effects use anything beyond conditions and feasibility (clocks, advantage)? | Survival and protective-equipment play |
-| OD-GDI-06 | Confirm that weapon kind constrains effect only as 0.1 says; decide what concealed body armor does | Combat text |
-| OD-EQ-04 | Is clothing a skill (dressing to pass) or background? | Clothing guidance |
-
-### Policy and content
-
-| Decision | Question | Holds up |
-|---|---|---|
-| OD-GDI-08 (with OD-EQ-11, -14) | May real product, company, fraternal-order and person names appear in rulebook and adventure text, or does the artwork swap-out extend to play materials? Approve invented gunmaker names; decide whether real fraternal orders may be named. | All published text drawn from the registry; firearms and vehicle art |
-| OD-GDI-09 (with OD-EQ-05, -06, -07, -16, -18) | Confirm the content defaults: discrimination as documented setting, never a character penalty; religious objects with no mechanical function; devotional objects of living traditions in art (OD-EQ-06); period gender norms in dress; skin-whitening products; racist caricatures in period advertising. EQB-006 classified race-and-access observations by legal position only (`restricted` only where law restricted) and left their presentation to this decision | Devotional and religious art now; all social-history content, now including the race-and-access dossier |
-
-Not yet escalated as numbered decisions, but raised in the workstream files: prescription narcotics under the Harrison Act, how press-reported violence is portrayed in published adventures, and how religious communities and sacramental wine are depicted.
-
-### Governance
-
-| Decision | Question | Holds up |
-|---|---|---|
-| OD-EQ-19 | Record the campaign-first direction (long-running campaigns, not one-shots) in a `design/` document so research can cite it | Three game-design files cite only "owner direction"; the report uses it as a premise |
-
-### Items EQB-006 reserved for the owner (not numbered)
-
-From the integration log's owner-reserved list and review EQT-056:
-
-- **Recurring-cast context notes.** The race-and-access dossier (§13) gives setting context for RC-03, RC-04 and RC-05 without adding biography, birthplace or citizenship; whether and how writers use it is the owner's. The occupational-equipment line that had RC-03 in Local 208 now states setting context only, because the character bible assigns RC-03 no union (coordinator correction, research-log).
-- **Police dossier implications** ([police-records/README.md](police-records/README.md) §10): motorised but not radio-dispatched police, departmental Thompsons only from November 1927, the 1928 change of title, few policewomen, Black officers without invented numbers. These are proposals for the owner, not registry changes.
-- **Schema question for the `Aevor.Equipment` owner** (R3-06): the availability vocabulary has no value for "lawfully open, denied in practice". AV-TRN-0017 uses `commercially-available` with an explanatory note, and AV-TRN-0016 stays `unverified`, until a value or qualifier is decided.
-- **OD-EQ-15** now has evidence to decide on: no city fortune-telling provision or enabling power was found for 1918–28.
+The decisions set direction. They do not alter the frozen 0.1 playtest baseline, add numbers or approve any artwork. No owner decision remains open; the state-level fortune-telling position (UQ-148) remains a research question.
 
 ## 8. Research gaps and recommended next batches
 
@@ -255,8 +217,8 @@ Smaller gaps: profiles for clergy, shopkeepers, clerks and children; firefightin
 
 Risks shared by every candidate:
 
-- No game rules are approved, so any player-facing product depends on decisions in section 7.
-- Record titles and dossiers use real brand, company and person names as research shorthand (OD-GDI-08).
+- No game rules are approved. The owner's decisions of 2026-12-05 (section 7) set direction, but a player-facing product still depends on rules not yet written.
+- Record titles and dossiers use real brand, company and person names as research shorthand. Under OD-GDI-08 such names may appear in historical prose where accurate, but artwork, cards and marketing follow ART-ORIG-015 and -017.
 - The research was produced by coordinated agents and spot-checked by independent reviewers. Under the AI transparency policy, a product must describe that accurately.
 - A Chicago-only product sits uneasily with WEB-ID-001's "not exclusively 1927 Chicago".
 
@@ -264,33 +226,33 @@ Risks shared by every candidate:
 
 - **Assets:** 13 workstream dossiers, three gap-research dossiers and the economics files, 677 records, 97 anachronisms, 146 misconceptions, the dependency guide.
 - **Gaps:** carry permits after 1925 are contested (UQ-002); the printed 1922 code is unseen and several city positions rest on absence; 369 Chicago-availability inferences; Baltimore Ward editions; no record-level review and no review of the registers.
-- **Depends on:** OD-GDI-01 and -03 (how equipment appears in play), OD-GDI-07, -08 and -09, the artwork policy for illustrations, and a rights review (ART-ORIG-010).
-- **Risks:** presenting inference as fact; weapons and crime content must stay within the methodology's §7 limits; the race-and-access material needs the OD-GDI-09 defaults and its source attributions kept; the setting focus (WEB-ID-001).
+- **Depends on:** the direction decided under OD-GDI-01, -03, -07, -08 and -09 (`design/equipment-and-possessions.md`), the artwork policy for illustrations, and a rights review (ART-ORIG-010).
+- **Risks:** presenting inference as fact; weapons and crime content must stay within the methodology's §7 limits; the race-and-access material must follow the OD-GDI-09 defaults and keep its source attributions; the setting focus (WEB-ID-001).
 
 ### 9.2 Prices and wages reference
 
 - **Assets:** 590 price observations (587 documented), the wage and labor-time baseline with the EQT-053 additions, the price-reading and acquisition guides, worked labor-time examples.
 - **Gaps:** Black women's wages (UQ-018); many occupational wages are comparators (UQ-201 to UQ-205, UQ-215); the Chicago-house Ward and 1927 Sears catalogues; telephone tariffs; Loop credit terms.
-- **Depends on:** OD-EQ-17 (reference wage) and OD-GDI-02 (how money is shown).
+- **Depends on:** the decided reference wage (OD-EQ-17: NICB unskilled male, $24.13 a week) and the decided presentation of money (OD-GDI-02).
 - **Risks:** OCR digits; national prices read as Chicago prices; comparators read as 1927 Chicago wages; readers converting to modern dollars, which the program avoids; MIS-022 and MIS-025 show how easily prices and scales are misread.
 
 ### 9.3 Character possession kits
 
 - **Assets:** 24 profiles with wage context, signature possessions, absences and variations; 769 linked possessions.
 - **Gaps:** 21 of 24 are `weakly-inferred`; wages for many roles are comparators; no clergy, shopkeeper, clerk or child profile.
-- **Depends on:** OD-GDI-03 and -04 (sheet and *Prepared Focus*), OD-EQ-04, and the recurring-cast decisions OD-EQ-08, OD-EQ-09 and OD-GDI-10.
+- **Depends on:** the decided direction for the sheet and *Prepared Focus* (OD-GDI-03, -04) and clothing (OD-EQ-04), and the recurring-cast rulings OD-EQ-08, OD-EQ-09 and OD-GDI-10, now in the character bible.
 - **Risks:** profiles read as canon or as character sheets (they are neither); barriers of race, gender and citizenship must stay sourced and must not become penalties.
 
 ### 9.4 Art reference packs
 
 - **Assets:** 13 brief files, the visual anachronism checklist, recurring-cast prop notes, and ten candidate reference sheets proposed in the brief index.
 - **Gaps:** firefighting gear and police tunics not researched; the 1927 squad car and patrol wagon are documented in the registry but have no brief yet; no approved in-world names for many trades.
-- **Depends on:** ART-ORIG-002 (text-only briefs: archival photographs and catalogue pages cannot be included), ART-ORIG-015 and -016, OD-EQ-06, OD-EQ-11 with OD-GDI-08, and the AEV-ART-FU-0005 clearance search.
-- **Risks:** the briefs are internal research aids. A saleable pack would need approved original artwork, which needs the full provenance and review process. Product silhouettes may count as marks (audit R-1, R-2).
+- **Depends on:** ART-ORIG-002 (text-only briefs: archival photographs and catalogue pages cannot be included), ART-ORIG-015, -016 and -017, and the AEV-ART-FU-0005 clearance search (which now covers the invented gunmaker names).
+- **Risks:** the briefs are internal research aids. A saleable pack would need approved original artwork, which needs the full provenance and review process. ART-ORIG-017 requires generic silhouettes for firearms and vehicles (audit R-1, R-2).
 
 ### 9.5 GM anachronism and misconception guide
 
 - **Assets:** 97 anachronism entries with period alternatives, 146 misconceptions with evidence and confidence, the 16 priority 1 unresolved questions as "do not depend on this" warnings.
 - **Gaps:** some dates are leads only (the flashbulb, the 1928 fire-department ambulance); six misconceptions are marked `unverified` throughout, one of them (MIS-100) not researched; the registers have not been independently reviewed.
-- **Depends on:** OD-GDI-08 (entries name real products and organizations) and, for the race-and-access entries, OD-GDI-09; otherwise the fewest dependencies of the five.
+- **Depends on:** OD-GDI-08 (decided: real names may appear in historical prose where accurate) and, for the race-and-access entries, the OD-GDI-09 content defaults; otherwise the fewest dependencies of the five.
 - **Risks:** low. Weapons-law entries must stay descriptive. The content may fit the free starter package's GM reference (WEB-START-002) or the website's GM quick reference (WEB-GM-012) better than a paid product. That is a positioning question for the owner, not a finding.

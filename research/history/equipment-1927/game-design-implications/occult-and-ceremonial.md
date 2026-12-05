@@ -72,7 +72,7 @@ Rory Fenwick's canon is fixed in `docs/art/recurring-character-bible.md`: a form
 
 **Proposal 3.2. What his skills do at the table.** With declarative roleplaying, Fenwick's player states that he examines a cabinet's back panel or weighs a trumpet in his hand. The answer gives information about how a sitting was staged (function **I**). His skills should not reveal whether something genuine was also present. That uncertainty is where Aevor's genuine phenomena live (Proposal 1.2).
 
-**Proposal 3.3. Long-campaign use.** The game is built for long-running campaigns; this framing is owner direction (to be recorded in design/; see research-status.md, OD-EQ-19). Fenwick's scrapbook can accumulate across sessions as a record of hoaxes exposed. A campaign could turn on the first sitting he *cannot* explain. This is a narrative proposal only. It does not change his canon or imply that he has seen genuine magic.
+**Proposal 3.3. Long-campaign use.** The game is built for long-running campaigns (`design/campaign-first-play.md`, owner-approved, OD-EQ-19). Fenwick's scrapbook can accumulate across sessions as a record of hoaxes exposed. A campaign could turn on the first sitting he *cannot* explain. This is a narrative proposal only. It does not change his canon or imply that he has seen genuine magic.
 
 ## 4. Campaign-scale proposals
 

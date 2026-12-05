@@ -4,7 +4,7 @@ Workstream `personal-possessions` (PER). **Everything here is a proposal for the
 
 - Equipment should mainly change circumstances and give information rather than add modifiers.
 - Roleplay is declarative.
-- The game is built for long-running campaigns, so possessions should keep their meaning across many sessions.
+- The game is built for long-running campaigns (`design/campaign-first-play.md`), so possessions should keep their meaning across many sessions.
 
 Historical claims are cited by record ID in [`../registry/records/personal-possessions.json`](../registry/records/personal-possessions.json).
 
@@ -21,7 +21,7 @@ Possessions should earn table time in four ways:
 
 There should be no encumbrance or consumable bookkeeping for blades, tobacco, ink or matches.
 
-**Campaign note.** In a long campaign the same possessions recur. A character's watch, pen or Bible accumulates history: repairs, engravings, pawn tickets. A light "possession history" note on the character sheet would serve this better than item statistics.
+**Campaign note.** In a long campaign the same possessions recur. A character's watch, pen or Bible accumulates history: repairs, engravings, pawn tickets. A light "possession history" note on the character sheet would serve this better than item statistics. (Adopted direction, OD-GDI-03: possessions that gain history are kept in a campaign ledger; `design/equipment-and-possessions.md` §2.)
 
 ## 2. Evaluation by item group
 
@@ -64,7 +64,7 @@ There should be no encumbrance or consumable bookkeeping for blades, tobacco, in
 3. **Gendered carrying is a social reality, not a limit on players.** A woman carrying papers in an underarm purse rather than a brief case is historically grounded (EQ-PER-0012). Present it as texture and choice, never as a penalty.
 4. **Money friction.** Use the wage table in the dossier (section 2) so that buying a watch, a violin outfit or a good pen feels like a decision for a wage-earning character. Installments ($4 down, $4 a month) and charge accounts are the period ways to stretch a budget. Pawnshops are plausible but unverified.
 5. **Visible anachronism avoidance.** Item art and descriptions should follow the register's "do not show" list. That list is cheap to apply and protects immersion.
-6. **Religious objects.** Proposal: they are personal and narrative only. They grant no power, protection or detection, and any artwork needs the owner's sign-off. This follows ART-ORIG-016 and the methodology's safety limits.
+6. **Religious objects.** Adopted direction (OD-EQ-16, OD-GDI-09; `design/equipment-and-possessions.md` §8): they are personal and narrative only and grant no power, protection or detection. In artwork, a personal devotional object worn or carried by a character of that faith may appear, shown generically and respectfully; ritual and sacred objects of living traditions stay excluded, and a scene in a real place of worship needs the owner's sign-off (ART-ORIG-016, ART-ORIG-017).
 7. **Recurring-character canon.**
    - RC-02's matchbooks, RC-05's fountain pens, RC-11's deck of cards, and the canonical spectacles and walking stick are canon.
    - The historical records here can supply period detail for scenes.
@@ -72,7 +72,7 @@ There should be no encumbrance or consumable bookkeeping for blades, tobacco, in
 
 ## 4. Items that should have no explicit representation
 
-- Coins and notes, beyond a money total
+- Coins and notes (OD-GDI-02 decided against a money total: money is means and standard of living plus obligations)
 - Combs
 - Bob pins
 - Toothbrushes

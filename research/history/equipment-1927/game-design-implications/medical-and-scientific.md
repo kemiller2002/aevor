@@ -18,7 +18,7 @@ Medical and scientific equipment mostly matters as **access to institutions and 
 | Durability and maintenance | Glass syringes and thermometers break; instruments must be boiled; hard-rubber parts crack; meters need careful handling | **No explicit representation**; a broken thermometer or unsterilized instrument is narrative texture |
 | Environmental suitability | Field surveying and meteorology work outdoors in Chicago weather; mercury barometers do not travel | Circumstance only |
 | Social appropriateness | The black bag instantly signals "doctor"; a woman or Chinese American physician carrying one may meet doubt (to be researched before relying on it) | **Changes circumstances** of social scenes; barriers need sourced research first (register question 14) |
-| Accessibility | Chicago was a national supply centre (Cenco, Mueller, Betz, Bauer & Black, Victor X-Ray, a K&E branch); first-aid supplies and even quack devices were in the Ward catalog | Buying ordinary supplies is not an obstacle in Chicago; prescription-only items and narcotics are (see owner decisions) |
+| Accessibility | Chicago was a national supply centre (Cenco, Mueller, Betz, Bauer & Black, Victor X-Ray, a K&E branch); first-aid supplies and even quack devices were in the Ward catalog | Buying ordinary supplies is not an obstacle in Chicago; prescription-only items and narcotics are (see owner decisions below) |
 | Maintenance and knowledge needs | Reading a blood pressure, a transit or a Wheatstone bridge needs training | The instrument **gives information** only to a trained character; untrained use yields nothing reliable rather than a penalty |
 | Cost | First-aid supplies cost cents to a few dollars; a stethoscope or thermometer a few dollars; a transit or quality microscope months of a worker's wages; an artificial leg several weeks or more | **Resource constraint** only for big items (prosthetic, wheelchair, transit, microscope, X-ray work) |
 | Institutional dependence | No 911; fire department ambulances reportedly only from 1928 (needs corroboration); hospitals, police wagons and private ambulances were reached by telephone | Emergency response is a **circumstance**: who has a telephone, who answers, how long it takes |
@@ -58,9 +58,11 @@ Medical and scientific equipment mostly matters as **access to institutions and 
 
 "House Call", "Ring for an Ambulance", "Readings Don't Lie", "Patent Cure", "Weather Bureau Records".
 
-## Owner decisions needed
+## Owner decisions (decided 2026-12-05)
 
-- Whether a physician's bag appears on the character sheet or is implied by profession.
-- How prescription-only drugs and narcotics under the Harrison Act appear in play (needs sourced research; no dosing or preparation in any game text).
-- Whether barriers facing women and minority physicians are a play element (needs sourced research first).
-- Whether surveying and electrical instruments are personal or employer property for RC-04 and RC-01.
+Recorded in [../owner-decisions.md](../owner-decisions.md); adopted direction in `design/equipment-and-possessions.md`.
+
+- Whether a physician's bag appears on the character sheet or is implied by profession. **Ruling (OD-GDI-04):** implied. Kit a competent member of the occupation routinely has is assumed and needs no card.
+- How prescription-only drugs and narcotics under the Harrison Act appear in play. **Ruling:** described as regulated historical medicine, with no dosing or procurement detail.
+- Whether barriers facing women and minority physicians are a play element. **Ruling (OD-GDI-09):** discrimination is documented setting, attributed to its sources, never a character penalty or a mechanic. The sourced research (UQ-115) is still needed before RC-05 scenes.
+- Whether surveying and electrical instruments are personal or employer property for RC-04 and RC-01. **Ruling (OD-GDI-10):** RC-01 owns her portable instruments (meter, insulated tools, notebook, amateur station), and laboratory equipment is her employer's; RC-04 owns her drawing instruments and survey notebook, and transits and levels belong to her employer or client (`docs/art/recurring-character-bible.md`).

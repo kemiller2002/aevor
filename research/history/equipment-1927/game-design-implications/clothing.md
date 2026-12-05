@@ -33,8 +33,10 @@ Clothing should almost never be tracked item by item. It should work as **circum
 
 "The Tailor's Eye" and "Make It Last" from the passes 12–14 index remain plausible. New candidates: "Slightly Used" (a character turns up looking far more prosperous than they are), "Regulation Coat" (an outsider passes as an officer at a distance), "Sunday Best" (a character with one good suit can attend one formal occasion).
 
-## Owner decisions needed
+## Owner decisions (decided 2026-12-05)
 
-- Whether clothing quality should appear on the character sheet at all, or only in description.
-- Whether reading clothes belongs to an existing investigation skill or to background knowledge.
-- How strictly to hold player characters to period gender norms in dress (women's trousers outside sport), which affects player comfort as well as accuracy.
+Recorded in [../owner-decisions.md](../owner-decisions.md); adopted direction in `design/equipment-and-possessions.md`.
+
+- Whether clothing quality should appear on the character sheet at all, or only in description. **Ruling (OD-EQ-04, OD-GDI-03):** clothing is background that the fiction reads socially; routine kit stays with the GM, and the sheet holds only signature possessions, credentials and obligations.
+- Whether reading clothes belongs to an existing investigation skill or to background knowledge. **Ruling (OD-EQ-04):** background, read socially; it can open or close access. Dressing to pass is an ordinary use of an existing skill, not a separate skill.
+- How strictly to hold player characters to period gender norms in dress (women's trousers outside sport). **Ruling (OD-EQ-05):** dress shows the norms accurately; characters may break them, with social consequences in the fiction only.

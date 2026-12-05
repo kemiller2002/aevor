@@ -6,7 +6,14 @@ Original written descriptions for text-only artwork briefs, 2026-12-04. They fol
 - no real brands, makers' marks, model names, roll-marks, logos or lettering (ART-ORIG-015);
 - no real people, including gangsters and police officials (`docs/art/in-world-names.md`).
 
-`docs/art/in-world-names.md` has no gunmaker or sporting-goods names yet. Until the owner approves invented ones, leave slides, frames, grips and boxes unmarked, or show an illegible stamped line or a generic star or circle stamp. Model names in record titles below are for researchers only and must not appear on the art. Record IDs refer to `registry/records/firearms.json`.
+**Names and silhouettes (decided 2026-12-05, OD-EQ-11 and OD-GDI-08; ART-ORIG-017).** Every firearm is drawn as a generic period silhouette, never as a single identifiable real model: keep the period type (size, finish, how it is carried) and do not copy one maker's signature profile, grip, toggle, finning or furniture. Where lettering is wanted, it uses the invented gunmakers in `docs/art/in-world-names.md`, hand-lettered afterwards (generated images carry no readable text):
+
+- revolvers and police sidearms: **Ardwell Arms Company**;
+- semi-automatic pistols: **Stannick Manufacturing**;
+- sporting rifles and shotguns: **Thessaly Sporting Arms**;
+- drum-fed submachine guns: the **Ardwell "Lakeshore" gun**.
+
+These names still await the clearance search (AEV-ART-FU-0005) before prominent use. There are still no sporting-goods house names, so store-brand guns, shop signs and ammunition labels stay unmarked or illegible. Otherwise leave slides, frames, grips and boxes unmarked, or show an illegible stamped line or a generic star or circle stamp. Model names in record titles below are for researchers only and must not appear on the art. Record IDs refer to `registry/records/firearms.json`.
 
 These briefs are for depiction only. They describe appearance at museum-label level.
 
@@ -32,6 +39,8 @@ These briefs are for depiction only. They describe appearance at museum-label le
 ## Revolvers
 
 ### Police-service .38 revolver (EQ-ARM-0002, -0003, -0004)
+
+Lettering, if any: Ardwell Arms Company.
 
 - **Silhouette.** Medium-sized, rounded frame, 4-6 inch round barrel with a thin front sight blade, cylinder bulging at the centre.
 - **Grip.** Square or round butt with dark chequered walnut or hard-rubber grips.
@@ -63,6 +72,8 @@ These briefs are for depiction only. They describe appearance at museum-label le
 
 ### Pocket automatic (EQ-ARM-0009, -0010)
 
+Lettering, if any: Stannick Manufacturing.
+
 - **Silhouette.** Flat, smooth and rectangular, about hand-length. The slide is rounded at the front and the grips are small and chequered.
 - **Finish.** Blued.
 - **Carry.** Drawn from a vest, trouser or overcoat pocket, or from a desk drawer.
@@ -70,23 +81,25 @@ These briefs are for depiction only. They describe appearance at museum-label le
 
 ### Service .45 automatic (EQ-ARM-0011)
 
-> **Pending owner decision OD-EQ-11.** This entry and the next two (EQ-ARM-0011 to -0013) follow single, identifiable real models. Until the owner decides on invented gunmaker names and generic designs (OD-EQ-11, research-status.md), make distinctive silhouettes generic: keep the period type (size, finish, how it is carried) and do not copy one maker's signature profile, grip, toggle, finning or furniture.
+> **Decided 2026-12-05 (OD-EQ-11; ART-ORIG-017).** The records for this entry and the next two (EQ-ARM-0011 to -0013) are single, identifiable real models. Draw them as generic period silhouettes, as described here, never as the real model. Lettering, if any: Stannick Manufacturing.
 
-- **Silhouette.** Large, squared and heavy, with a long slide, chequered walnut grips and a lanyard ring at the butt.
+- **Silhouette.** A large, heavy, squared military automatic with a long slide, chequered walnut grips and a lanyard ring at the butt. Generic outline: no one maker's grip safety, slide profile or markings.
 - **Carry.** Holstered in a brown leather flap holster on a web or leather belt.
 - **Social signal.** Military, National Guard, veteran. Not the default detective's gun.
 
-### Imported toggle-action pistol (EQ-ARM-0012)
+### Imported war-souvenir pistol (EQ-ARM-0012)
 
-- **Silhouette.** Slim, with a sharply raked grip and a jointed toggle on top. Deep blue, with small straw-coloured parts.
+- **Silhouette.** A slim foreign service pistol with a sharply raked grip. Deep blue, with small straw-coloured parts. Do not draw the record's distinctive top toggle: it identifies one real model.
 - **Where it lives.** A war souvenir in a veteran's drawer, sometimes with a capture tag or discharge papers.
 
 ### Large imported holster-stock pistol (EQ-ARM-0013)
 
-- Magazine ahead of the trigger, with a wooden holster that doubles as a shoulder stock.
+- A large foreign pistol with a wooden holster that doubles as a shoulder stock. Keep the pistol's outline generic: do not draw the record's magazine-ahead-of-the-trigger profile, which identifies one real model.
 - Rare: a collector's or adventurer's object.
 
 ## Rifles
+
+Lettering on rifles and shotguns, if any: Thessaly Sporting Arms; engraved receivers kept abstract.
 
 ### .22 boy's or farm rifle (EQ-ARM-0015)
 
@@ -151,10 +164,10 @@ These briefs are for depiction only. They describe appearance at museum-label le
 
 ### Compact submachine gun of the early 1920s (EQ-ARM-0028)
 
-> **Pending owner decision OD-EQ-11.** This entry follows a single, identifiable real model. Until the owner decides on invented gunmaker names and generic designs (OD-EQ-11, research-status.md), make distinctive silhouettes generic: keep the period type (size, finish, how it is carried) and do not copy one maker's signature profile, grip, toggle, finning or furniture.
+> **Decided 2026-12-05 (OD-EQ-11; ART-ORIG-017).** The record is a single, identifiable real model. Draw a generic period silhouette, never the real model. Lettering on a drum-fed gun, if any: the Ardwell "Lakeshore" gun (`docs/art/in-world-names.md`).
 
-- **Silhouette.** Compact. A finned (ribbed) barrel, a vertical wooden front grip, a pistol grip and a detachable walnut butt-stock.
-- **Magazine.** A straight box magazine below the receiver; a round drum occasionally.
+- **Silhouette.** Compact, in blued steel and walnut: a pistol grip, a wooden front grip and a detachable butt-stock. Keep the outline generic: do not reproduce one real model's finned barrel, grip shapes or stock furniture.
+- **Magazine.** A straight box magazine below the receiver; a round drum occasionally. The invented name is for the drum-fed form; it does not make a drum the default.
 - **Finish.** Blued steel and walnut.
 - **Where it appears.** Rarely. Best in a police armoury rack, a newspaper photograph of a seized arsenal, or a single tense scene. Never as street furniture.
 

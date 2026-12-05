@@ -2,7 +2,7 @@
 
 Workstream `survival-and-expedition`, 2026-12-04. **Proposals only. Nothing here is approved, and nothing sets statistics, modifiers or balance numbers.** Read with `design/foundational-design-principle.md`, `design/character-development-and-mechanical-simplicity.md` and `design/declarative-roleplaying.md`. Period practice is historical; nothing here is survival advice.
 
-Aevor is built for long-running campaigns (owner direction (to be recorded in design/; see research-status.md, OD-EQ-19)). Expedition equipment suits that well: provisioning, fuel, repairs, permits and the people hired to help are obligations that run across sessions, not one-scene bonuses.
+Aevor is built for long-running campaigns (`design/campaign-first-play.md`, owner-approved, OD-EQ-19). Expedition equipment suits that well: provisioning, fuel, repairs, permits and the people hired to help are obligations that run across sessions, not one-scene bonuses.
 
 ## Principles drawn from the evidence
 
@@ -48,7 +48,7 @@ Aevor is built for long-running campaigns (owner direction (to be recorded in de
 4. **Local people as resources and characters.** Guides, interpreters, cooks, foremen and caravan men are represented as relationships with names and interests, not as equipment.
 5. **Maintenance as rhythm.** Drying canvas, replacing mantles, buying cells and carbide, re-proofing tents: between-session upkeep that can be a short scene or skipped as routine competence.
 
-## Optional character hooks (proposals for the owner; canon unchanged)
+## Optional character hooks (proposals; canon unchanged)
 
 - **RC-07 Clara Whitmore (aviator and explorer, expedition planning).** The 1926 Arctic flight kits (radio with hand dynamo, sledge, ten weeks of pemmican, Primus stove, furs, smoke signals) are a documented model for what an aviator-explorer would plan and pack. Her expertise could be framed as knowing the outfit and its weak links. Proposal only.
 - **RC-06 Professor Edmund Hale (battered field glasses, birdwatching).** The binocular record (EQ-EXP-0044) gives price tiers: a good prism glass cost more than a week's skilled wage, so a battered pair suggests long use, inheritance or a past institutional post. Proposal only.
@@ -57,4 +57,4 @@ Aevor is built for long-running campaigns (owner direction (to be recorded in de
 
 - Never present period practice (water filters, down-stream travel, tent proofing recipes, picric dressings, air-cushion preservers) as working survival knowledge in rules text or player aids.
 - Avoid depicting the people of Mongolia, Iraq, Palestine, Egypt, Labrador or Abyssinia as scenery or obstacles. The sources show them as skilled, paid participants.
-- Do not use real brand names in play materials; use in-world names.
+- Do not use real brand names in artwork, cards or marketing; use in-world names (ART-ORIG-015, ART-ORIG-017). Under OD-GDI-08 (decided 2026-12-05) real product and company names may appear in historical prose in rulebooks and adventures where accurate, so this caution, as first written for all play materials, is narrowed to those surfaces.

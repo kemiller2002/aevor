@@ -52,9 +52,11 @@ Security equipment in 1927 mostly does three things. It **creates records**: key
 - "Deputised": townsmen turn out.
 - "Canceled": a prescription or permit is revoked.
 
-## Owner decisions needed
+## Owner decisions (decided 2026-12-05)
 
-- How much of the Prohibition permit system the game should surface. It is historically central and gives good investigative texture, but it is legally dense.
-- Whether institutional contacts (bureau, coroner, insurer) belong to the character sheet as relationships or stay entirely with the GM.
-- How the setting handles player characters who impersonate police, given the legal consequences documented here.
-- The tone for depicting religious communities and sacramental wine. The recommendation is individual actors only, never communities.
+Recorded in [../owner-decisions.md](../owner-decisions.md); adopted direction in `design/equipment-and-possessions.md`.
+
+- How much of the Prohibition permit system the game should surface. **Ruling (OD-GDI-07):** period law is setting, surfaced through access, risk and records, never a dice modifier. How much permit detail appears is left to the writing within that direction.
+- Whether institutional contacts (bureau, coroner, insurer) belong to the character sheet as relationships or stay entirely with the GM. **Ruling (OD-GDI-03), in part:** the sheet records signature possessions, credentials and legal standing, and obligations; a campaign ledger records possessions that gain history; the GM holds routine kit. The ruling does not name institutional contacts, so this question remains open.
+- How the setting handles player characters who impersonate police. **Ruling (OD-GDI-07):** as period law, through access, risk and records; the legal consequences documented here are setting.
+- The tone for depicting religious communities and sacramental wine. **Ruling:** sacramental wine is shown respectfully as a lawful religious exemption under the Volstead Act, with no mechanics. (The recommendation here, individual actors only, never communities, was not separately ruled on and stays a proposal.)
