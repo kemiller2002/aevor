@@ -52,7 +52,7 @@ Medical and scientific equipment mostly matters as **access to institutions and 
 4. **Emergency calls.** Calling for help means finding a telephone and an operator; the GM states how long help takes.
 5. **Instruments as evidence.** Readings, ECG strips, survey notes, Weather Bureau records and meter readings are clues the investigator can request.
 6. **Quackery as story.** Violet rays and radium water appear as frauds and harms, never as working cures.
-7. **Disability with dignity.** Mobility and hearing equipment shapes scenes through access (stairs, crowds, noise), not through numeric penalties.
+7. **Disability with dignity.** Mobility and hearing equipment shapes scenes through access (stairs, crowds, noise), not through numeric penalties. **Adopted (owner, 2026-12-05):** disability and mobility equipment are possessions, shown accurately and respectfully, never a penalty or a joke (`design/equipment-and-possessions.md` §8).
 
 ## Possible cards (illustrative names only, no effects proposed)
 

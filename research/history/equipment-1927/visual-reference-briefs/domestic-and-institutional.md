@@ -58,7 +58,7 @@ The commonest error is the over-modern room. Default working-class kitchen, 1927
 - **Middle-class bungalow:** oak or mahogany-finish dining set, mohair davenport set, radio or phonograph console, floor lamp, printed felt-base rug in kitchen and wool rug in living room.
 - **Wealthy:** walnut period-revival suites, oriental-style carpets (generic patterns), piano, electric refrigerator in a separate pantry, servants' call bells.
 - **Social signals:** number of beds against people; whether the parlor is lived in or kept for show.
-- **Religious pictures (working-class homes).** These are devotional objects of real traditions, displayed in the home rather than worn or carried by a character, so ART-ORIG-017's allowance for personal devotional objects (OD-EQ-06, decided 2026-12-05) does not clearly cover them. They still need owner sign-off under ART-ORIG-016 before any art is made; until then show framed family photographs or plain landscapes instead.
+- **Religious pictures (working-class homes).** Allowed (owner, 2026-12-05, ART-ORIG-018 clarifications): devotional pictures displayed in the family's home may appear, shown generically and respectfully. An altar or sacred setting still needs owner sign-off.
 
 ## Hotels, clubs and transport (EQ-DOM-0035 to 0038, 0046)
 

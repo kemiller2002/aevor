@@ -48,9 +48,10 @@ These record the owner's adoption of the equipment program's recommendations ("D
   - *Dress.* Period gender norms in dress are shown accurately. Characters who break them are shown without caricature.
   - *Excluded imagery.* Skin-whitening products and racist caricatures from period advertising never appear in art, props, cards or marketing.
 - ART-ORIG-018 **Real products in art (owner, 2026-12-05).** The owner decided: "We can use names and drawings of things like firearms and cars. No actual logo or advertisements though." This narrows ART-ORIG-015 and replaces the generic-silhouette and invented-gunmaker requirements of ART-ORIG-017.
-  - Artwork may depict real manufactured products and models accurately, and name them. This covers firearms, vehicles and similar equipment such as cameras, radios and appliances; for example a Thompson submachine gun or a Ford Model T. Plain lettering of a maker's or model's name is allowed.
+  - Artwork may depict real manufactured products and models accurately, and name them. This covers firearms, knives, vehicles and similar equipment such as cameras, radios and appliances; for example a Thompson submachine gun or a Ford Model T. Plain lettering of a maker's or model's name is allowed.
   - Artwork still contains no logos, badges, marque emblems, stylised wordmarks or advertisements: no posters, billboards, packaging artwork, shop signage, or catalogue and advertising illustrations reproduced as art.
   - Businesses, newspapers, hotels, venues, landmarks and real people remain under ART-ORIG-015.
   - The invented gunmaker names in `docs/art/in-world-names.md` remain available for fictional makers.
   - ART-ORIG-010 still applies: get a rights review before commercial release.
+  - *Clarifications (owner, 2026-12-05).* Knives and other cutlery count as products under this rule. Devotional pictures and objects displayed in the home of a character of that faith may appear, shown generically and respectfully, like the personal devotional objects in ART-ORIG-017. Altars, sacred settings and ritual objects still need the owner's sign-off.
 

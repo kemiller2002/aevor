@@ -18,7 +18,7 @@ Only then, if it matters, is a specific item named. Most everyday equipment is n
 | Where | What |
 |---|---|
 | Character sheet | Signature possessions (the objects that define the character); credentials and legal standing (licences, permits, union cards, papers); obligations (instalments, liens, debts). |
-| Campaign ledger | Possessions that gain history over the campaign: a car bought on credit, a camera that took a decisive photograph, an inherited watch. |
+| Campaign ledger | Possessions that gain history over the campaign (a car bought on credit, a camera that took a decisive photograph, an inherited watch) and institutional contacts (the desk sergeant, the hospital registrar). |
 | GM | Routine kit, consumables, upkeep and wear. These appear as texture, clues or complications, never as counts. |
 
 ## 3. Money (OD-GDI-02, OD-EQ-17)
@@ -60,6 +60,7 @@ Law shapes how characters acquire, carry and explain things. It works through ac
 - **Skin-whitening products** and **racist caricatures in period advertising** are researched and described in text only. They never appear in art, props, cards or marketing.
 - **Prescription narcotics** under the Harrison Act are described as regulated historical medicine, with no dosing or procurement detail.
 - **Violence reported in the press** is depicted at the level a 1927 newspaper reported it, without gore. Real victims are not named in fiction.
+- **Disability and mobility equipment** (crutches, wheelchairs, prostheses, hearing aids, spectacles) are possessions, shown accurately and respectfully. They are never a penalty or a joke.
 - **Sacramental wine** is shown respectfully as a lawful religious exemption under the Volstead Act, with no mechanics.
 
 ## 9. Names (OD-GDI-08, OD-EQ-11, -14)

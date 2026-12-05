@@ -42,7 +42,7 @@ All of these are recorded as approved direction in [design/equipment-and-possess
 | OD-EQ-01 | Adopted. Supernatural measuring devices are built on, or adapt, ordinary 1927 instruments and inherit their dependencies. | `design/cosmology/supernatural-equipment-direction.md` |
 | OD-EQ-02 | An instrument anomaly is a common first sign of supernatural conditions, not the mandatory one. Every anomaly keeps a plausible mundane explanation. | as above |
 | OD-EQ-03 | Saturation applies to manufactured focuses. It attaches to a preparation used for a function, so other uses of the same material stay viable. This narrows the exploratory question in `component-saturation.md` for equipment only. | as above |
-| OD-GDI-10 | **RC-01:** owns her portable instruments (meter, insulated tools, notebook, amateur station); laboratory equipment belongs to her employer. **RC-04:** owns her drawing instruments and survey notebook; transits and levels belong to her employer or client. | `docs/art/recurring-character-bible.md` |
+| OD-GDI-10 | **RC-01:** owns her portable instruments (meter, insulated tools, notebook, amateur station); laboratory equipment belongs to her employer. **RC-04:** owns her drawing instruments, survey notebook and any pocket compass or pocket transit; full-size transits and levels belong to her employer or client. | `docs/art/recurring-character-bible.md` |
 | OD-EQ-09 | RC-01 is unmarried in 1927. She is a US citizen by birth and keeps her citizenship, so her amateur station licence stands. Her call sign is never shown in full in art or text, so it can never match a real 1927 licensee. | `docs/art/recurring-character-bible.md` |
 | OD-EQ-08 | RC-02 Jack Mercer wears an inexpensive strap wristwatch. On a young man in 1927 it reads as modern, which fits the youngest of the core cast (research: EQ-PER-0018). | `docs/art/recurring-character-bible.md` |
 
@@ -51,3 +51,16 @@ All of these are recorded as approved direction in [design/equipment-and-possess
 | Question | Ruling |
 |---|---|
 | Availability that is lawfully open but denied in practice (review EQT-056 R3-06) | Availability observations get an optional `practicalAccess` field (`open`, `restricted-in-practice`, `denied-in-practice`, `unknown`). Its note says whom it applies to. The legal classification stays where it is. AV-TRN-0016 and AV-TRN-0017 use it. |
+
+## Follow-up rulings (owner, 2026-12-05)
+
+The propagation pass found five points the rulings above did not cover. The owner approved the coordinator's recommendations on all five ("Yes to all").
+
+| Point | Ruling | Recorded in |
+|---|---|---|
+| Knife makers' names in art | Knives count as products under ART-ORIG-018: real makers may be shown and named, with no logos. | ART-ORIG-018 clarifications |
+| Devotional pictures displayed at home | Allowed, shown generically and respectfully. Altars and sacred settings still need the owner's sign-off. | ART-ORIG-018 clarifications |
+| Where institutional contacts are recorded (OD-GDI-03) | In the campaign ledger, like possessions with history. | `design/equipment-and-possessions.md` §2 |
+| Disability and mobility equipment (OD-GDI-09) | Crutches, wheelchairs, prostheses, hearing aids and spectacles are possessions, shown accurately and respectfully. They are never a penalty or a joke. | `design/equipment-and-possessions.md` §8 |
+| RC-04 pocket instruments | A pocket compass or pocket transit may be her own; full-size instruments are not. | Character bible |
+
