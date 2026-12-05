@@ -37,3 +37,11 @@ Declarative play fits this. A machinist who declares "I measure the shaft" needs
 - **Discrimination shaped who held which kit and credential.** Black musicians' segregated local and Pullman porters' costs are examples. Present them as documented setting, never as character limits or mechanical penalties.
 - **Gaps are not facts.** Private detective licensing, press credentials and police uniform payment are unresolved. The game should not depend on a particular answer until research settles it.
 - **Campaign play.** For long campaigns, ownership matters over time: a character's own tools accumulate and carry history, employer kit comes and goes with the job, and credentials can be lost or revoked. This supports character-history-based play without inventory bookkeeping.
+
+## EQB-007 additions (EQT-062)
+
+These are proposals only, following `design/equipment-and-possessions.md`.
+
+- **Proposal: a musician's instrument is a signature possession; the venue's piano, stands and the recording laboratory are circumstances of place.** See EQ-OCC-0049 to 0056.
+- **Proposal: Sanborn atlases and engineering handbooks give information.** An atlas tells a character about a building to which they have institutional access (EQ-OCC-0064). Handbooks and society membership are background and credentials, not items (EQ-OCC-0061, 0062).
+- **Proposal: seaman's papers are a credential.** The 1915 certificate of service is a credential on the sheet. Do not use the 1936 discharge book (EQ-OCC-0059, 0060).

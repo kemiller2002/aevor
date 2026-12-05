@@ -60,3 +60,11 @@ Recorded in [../owner-decisions.md](../owner-decisions.md); adopted direction in
 - Whether institutional contacts (bureau, coroner, insurer) belong to the character sheet as relationships or stay entirely with the GM. **Ruling (OD-GDI-03), in part:** the sheet records signature possessions, credentials and legal standing, and obligations; a campaign ledger records possessions that gain history; the GM holds routine kit. Follow-up ruling (owner, 2026-12-05): institutional contacts go in the campaign ledger.
 - How the setting handles player characters who impersonate police. **Ruling (OD-GDI-07):** as period law, through access, risk and records; the legal consequences documented here are setting.
 - The tone for depicting religious communities and sacramental wine. **Ruling:** sacramental wine is shown respectfully as a lawful religious exemption under the Volstead Act, with no mechanics. (The recommendation here, individual actors only, never communities, was not separately ruled on and stays a proposal.)
+
+## EQB-007 additions (EQT-062)
+
+These are proposals only, following OD-GDI-07 (period law is setting, surfaced through access, risk and records) and OD-GDI-03 (credentials and legal standing on the sheet; possessions with history in the campaign ledger).
+
+- **Proposal: the pawn and dealer books are paper trails.** EQ-SEC-0057 to 0059 extend proposal 1. Pawning, selling to a second-hand dealer, or garaging a car writes a character's name and description into a book that police read. No tracking is needed beyond "where your name is written down".
+- **Proposal: bail and the bondsman are obligations.** EQ-SEC-0063 suits the obligations section of the sheet: release depends on a bondsman, who is owed.
+- **Proposal: a rogues' gallery photograph is a condition.** Having one makes a character findable. Having one removed is a favour that can be called in (EQ-SEC-0061).

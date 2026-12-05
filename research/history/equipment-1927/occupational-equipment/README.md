@@ -133,3 +133,32 @@ This is the best-documented occupation after the trades. Two Chicago railroads' 
 ## 7. Sources
 
 All sources are listed with their access level in the registry file (SRC-OCC-001 to SRC-OCC-024). Primary sources read: Montgomery Ward Catalogue No. 106 (1927, page images); Starrett Catalog No. 24 (1927, page images and OCR); Moss' Chicago Police Manual (1923, OCR); C&NW rule book (1919, OCR); CM&StP standard code (1923 copy, OCR); BLS Bulletin 457 (1927 scales, text layer); Bureau of Mines Bulletin 131 (1917, OCR); Dietzgen catalogue (1928, OCR); Chicago Tribune, 16 August 1919 (transcription). Secondary sources: Chicago Public Library histories of police signalling; Schryver's 1930 history of the Illinois Training School for Nurses; Chicago Federation of Musicians history; IBM heritage page; a Wikipedia summary of the 1926 Pullman porters' survey. Museum and archive catalogue entries: London Museum, West Virginia Mine Wars Museum, Illinois State Archives, Smithsonian (search result only), Vanderbilt. Repository research: Hawthorne dossier, passes 03 and 05, and the recurring character bible.
+
+## EQB-007 expansion
+
+EQT-062 (2026-12-05) added 24 records, EQ-OCC-0049 to 0072. They fill profile gaps from `gaps.txt` and add everyday working objects. Profile links for the coordinator are in [profile-links.md](profile-links.md).
+
+- **Musicians (CP-021).**
+  - Records: brass instruments (0049), saxophones and clarinets (0050), the dance drummer's outfit (0051), cases (0052), stands and lyres (0053), the venue piano (0054), published dance orchestrations (0055) and the Chicago recording laboratory (0056).
+  - Prices come from page images of Ward 1927 p. 266 and Sears 1926-27 pp. 570-571. Examples: a Concertone alto saxophone at $59.95, about 122 hours at the NICB unskilled rate; a professional drum outfit at $46.75, "unmailable"; wire "jazz drum sticks" at 69 cents a pair.
+  - Orchestrations cost 40-50 cents a copy in publishers' advertisements in The Talking Machine World (OCR).
+  - The recording laboratory is Chicago-documented. Victor moved its Chicago office to 952 North Michigan on 29 January 1927, with a section for "the Chicago recording laboratory". It is treated as institutional and linked to the communications record for phonograph records (EQ-COM-0062).
+- **Reporters (CP-007).** Copy paper and soft pencils (0057), from the Bleyer (1913) and Spencer (1917) textbooks, with Ward pencil prices.
+- **Railway, sea and engineering.**
+  - Switch locks and keys (0058), from the C&NW and CM&StP rule books.
+  - The able seaman's certificate of service and lifeboat man's certificate (0059), under the 1915 Seamen's Act as compiled in 1941.
+  - The 1936 continuous discharge book (0060), recorded as a comparative anachronism.
+  - Engineering handbooks (0061) and society membership (0062), both thin.
+  - Drafting sundries from the Dietzgen catalogue (0063).
+  - Sanborn atlases (0064). The city's appropriation of 19 January 1927 paid for "installation and maintenance of Sanborn Atlases" and a "Sanborn Map Expert" at $3,660.
+- **Service, trades and factory.**
+  - Domestic cleaning supplies (0065, Ward p. 355) and hotel linen and laundry (0066, Hotel Monthly 1923, weak).
+  - Butcher's tools (0067, Ward p. 342), the electric marcel waver (0068, OCR only) and the stenographer's notebook (0069, weak).
+  - The licensed milk wagon (0070, from Moss).
+  - The worker's lunch kit (0071): Sears $1.38 "popular with factory, office and outdoor workers"; Ward $1.78.
+  - The Ward oxy-acetylene welding outfit (0072, $41.85). This answers REL-PRO-0009's suggestion.
+- **New sources.** SRC-OCC-032 to 037: Bleyer, Spencer, the Seamen's Act compilation, Hotel Monthly, Library of Congress Sanborn catalogue records, and the Standard Handbook for Electrical Engineers.
+- **Reused sources.** The Sears 1926-27 catalogue and The Talking Machine World were already registered (SRC-PER-002 and SRC-COM-041), so they are cited there rather than duplicated. Ward (SRC-OCC-001) and Council Proceedings vol. 103 (SRC-OCC-027) were extended.
+- **Links.** Isolated records 0042 and 0046 are now linked. Links were added to records in other files: EQ-EDG-0037, EQ-PRO-0015, EQ-DOM-0023, EQ-DOM-0029, EQ-DOM-0035, EQ-PER-0014, EQ-COM-0036, EQ-COM-0062, EQ-TRN-0017 and EQ-SEC-0057.
+- **Not found.** Railroad employee pass (CP-011), military discharge certificate (CP-018), press credentials, telephone operator's headset, streetcar controller and changer, Pullman porter's kit, music-stand lights, lettering guides, permanent-wave machines, handbook prices and milk-bottle carriers.
+- **Left for the clothing workstream.** Band uniforms (CP-021), white coat (CP-005) and chauffeur's livery (CP-019).

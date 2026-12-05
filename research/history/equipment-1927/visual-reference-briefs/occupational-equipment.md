@@ -57,3 +57,34 @@ Original written descriptions for text-only artwork briefs under `docs/website/o
 - **Fire alarm box.** A small cast-iron box on a post with a glass-fronted pull, distinct in shape from the police box.
 - **Musicians.** The instrument is the musician's own. The piano belongs to the venue. Dinner jackets for evening work (EQ-CLO-0033). No union lettering.
 - **Barbers.** Folding razors on a white towel, a strop hanging from a chair and a jar of combs. No product labels.
+
+## EQB-007 additions (EQ-OCC-0049 to 0072)
+
+Real products may be named in the research under ART-ORIG-018, but art shows no logos, maker's marks or advertisements.
+
+- **Dance band (0049 to 0056).**
+  - Silver-plated trumpet and saxophone with gold-washed bells, a brass trombone, and a black wooden clarinet.
+  - A shallow bass drum with a pedal, a snare on a folding stand, and a cymbal on a clamp arm. The front head is plain or has an invented band name.
+  - Pebble-grain cases with nickel corners. Spindly nickel stands holding dog-eared printed parts.
+  - The upright piano belongs to the room.
+  - Recording room: drapes, one suspended microphone, a booth window. No company marks.
+- **Reporter (0057).** A few sheets of cheap paper folded lengthwise and a soft pencil stub. No notebook.
+- **Railway and sea (0058 to 0060).**
+  - A brass padlock in a switch-stand staple.
+  - A seaman's folded printed certificate in an oilcloth wallet.
+  - No photo discharge book before 1936.
+- **Drafting and engineering (0061 to 0064).**
+  - A thumbed handbook in a limp binding.
+  - An amber French curve and a slotted steel erasing shield.
+  - A huge Sanborn-style atlas with hand-coloured plans and pasted revision slips. No legible real street names.
+- **Service (0065, 0066).**
+  - An oil mop, corn broom, japanned dust pan and a plain-labelled polish can.
+  - A hotel linen room with an invented woven monogram and a steam mangle.
+- **Trades (0067, 0068, 0072).**
+  - A butcher's cleaver and bow saw. No blood.
+  - A nickel marcel iron on a small heater.
+  - Two steel cylinders chained to a wall, with twin hoses to a brass torch and round dark goggles.
+- **Office and factory (0069 to 0071).**
+  - A narrow shorthand pad beside a typewriter.
+  - An enclosed milk wagon with an invented dairy name and wire bottle trays.
+  - A domed black lunch box with a vacuum bottle in the lid.

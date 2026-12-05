@@ -239,3 +239,31 @@ The full entries are in the registry file.
 | SRC-SEC-027 | Search results: ADT history | search only |
 | SRC-SEC-028 | Search results: Chicago police star | search only |
 | SRC-SEC-029 | Mob Museum flask valise | search only |
+
+## EQB-007 expansion
+
+EQT-062 (2026-12-05) added 12 records, EQ-SEC-0057 to 0068. All are historical and descriptive. They record how law and institutions created paper trails, and give no method for evading them.
+
+- **Police paper trails (Moss, 1922 code).**
+  - Pawnbroker's record book and daily police report (0057): $600 licence, $1,000 bond, an ink book with no erasures, and a daily copy to the Superintendent before noon. It links to the pawn ticket, EQ-PER-0058.
+  - Second-hand dealer's record book (0058): the seller's name, age, sex, race and residence, and every serial and automobile part number.
+  - Public garage register (0059): licence and engine numbers, with altered numbers reported to police and the car held for 24 hours.
+- **Ordinary security goods.** Automobile anti-theft tire locks and chains (0060, Ward p. 487 page image, $0.42 to $3.60). The record links to the spare-tire record, EQ-TRN-0042.
+- **Identification.**
+  - Rogues' gallery and identification photographs (0061), from Moss and the Crime Survey. Andy Craig had his picture removed from the gallery through political influence.
+  - REL-SEC-0034 now points to this record instead of text.
+- **Banking.** Bank night depository (0062), documented only for Washington in March 1927. Chicago availability is unknown.
+- **Courts.** Bail bond and the professional bondsman (0063). The Crime Survey says "until 1927 no serious efforts were made to collect forfeiture judgments in Cook County".
+- **Legal categories.** Gambling devices (0064: state penalties and confiscation, and city ss. 1569-1573) and policy tickets (0065: possession an offence, s. 1574). Policy tickets link to the dream books EQ-CER-0016 and 0045. No mechanisms are described.
+- **Prohibition.**
+  - Retail druggist's permit to sell (0066), under Regulations 60.
+  - Padlock injunction (0067), from Schmeckebier: 4,268 injunctions in fiscal 1928.
+  - Federal agent's commission, badge and identification card (0068).
+- **Credentials boundary.**
+  - The Illinois hunting licence already exists as EQ-ARM-0051 in firearms, so it was not duplicated. Farmers' Bulletin 1550 (*Game Laws for the Season 1927-28*) gives the 1927-28 Illinois fees: resident citizen $1 for game and 60 cents for fish; nonresident citizen $10.50 and $1.25. Licences were not issued to aliens, and Illinois raised its fees that year. This is passed to firearms as a register candidate.
+  - Occupational documents (seaman's papers, railway pass) belong to occupational equipment.
+  - A military discharge certificate would belong here, but no source was found.
+  - The patrol wagon is EQ-TRN-0055, linked rather than duplicated.
+- **Sources.** One new source: SRC-SEC-037 (Evening Star, 2 March 1927). Extended sources: SRC-SEC-001, 002, 007, 008 and 009.
+- **Links.** Isolated records 0023, 0038 and 0053 are now linked.
+- **Not found.** Armored car and payroll services (the Library of Congress newspaper search failed repeatedly), and the military discharge certificate.

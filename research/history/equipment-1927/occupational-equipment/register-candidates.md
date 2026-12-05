@@ -37,3 +37,24 @@ For the coordinator to merge into the shared registers. Record IDs refer to `reg
 14. Not yet covered: archaeologists, academics, clergy, librarians, stage performers and illusionists, cash registers, dictating machines.
 15. Resolved (EQT-040): EQ-PER-0017 was merged into EQ-OCC-0030.
 16. Clothing has no record for nurses' uniforms; one is suggested (EQ-OCC-0010 links by text).
+
+## EQB-007 additions (EQT-062)
+
+### Anachronisms
+
+| Depiction | Issue | Actual date | Period alternative | Evidence | Implications |
+|---|---|---|---|---|---|
+| A 1927 merchant seaman with a federal continuous discharge book carrying his photograph | Introduced later | Act approved 25 June 1936; thumbprint identification certificate later still | Able seaman's or lifeboat man's certificate of service issued by the local inspectors (1915 act) | SRC-OCC-034; EQ-OCC-0060 (comparative), EQ-OCC-0059 | Art: no photo discharge book in 1927 scenes. Adventures: a seaman's identity rests on a paper certificate and shipmates. Availability: anachronistic. |
+
+### Misconceptions
+
+7. **Bands owned the pianos they played.** The venue supplied the piano; the musician owned only portable instruments. This is an inference consistent with EQ-OCC-0041. Records: EQ-OCC-0054, 0049-0052.
+8. **Reporters wrote in notebooks.** The textbooks of 1913 and 1917 advise folded copy paper and soft pencils instead. Evidence: SRC-OCC-032, SRC-OCC-033. Record: EQ-OCC-0057.
+
+### Unresolved questions
+
+17. Recording procedure, equipment and session fees at Chicago recording laboratories in 1927; Local 208 and Local 10 rules on recording. (EQ-OCC-0056)
+18. Orchestra stand lights; lettering guides; permanent-wave machines; prices of engineering handbooks. (EQ-OCC-0053, 0063, 0068, 0061)
+19. Railroad employee passes (CP-011) and their conditions in 1927. No source was found.
+20. Licence fee and plate for Chicago milk wagons, and the route driver's kit. (EQ-OCC-0070)
+21. Subscription price of Chicago Sanborn volumes and the correction service. (EQ-OCC-0064)

@@ -125,3 +125,22 @@ Original written descriptions for artists. Under ART-ORIG-015 there are no real 
 - Steel drums stencilled with an invented chemical firm's name and "DENATURED".
 - A station-house desk with a canvas tool bag tagged as evidence.
 - Depict scenes and aftermath only. Do not show the construction or working of stills, or tools in use against locks.
+
+## EQB-007 additions (EQ-SEC-0057 to 0068)
+
+Real names may appear in the research under ART-ORIG-018. Art shows no logos, advertisements, real seals or real people.
+
+- **Record books (0057 to 0059).**
+  - Tall ledgers in clerk's ink on a pawnshop counter behind a brass cage window, and in a second-hand shop.
+  - A garage office register on a high desk, with a mechanic reading a number off an engine block.
+- **Car locks (0060).** A heavy chain through a spare wheel on a rear carrier, closed with a squat padlock.
+- **Rogues' gallery (0061).** Drawers of mounted front and profile card photographs with numbered slates. Use invented faces only.
+- **Night depository (0062).** A small bronze door in a granite bank front at night. No bank name.
+- **Legal categories (0064, 0065, 0067).**
+  - Confiscated cabinets under a tarpaulin with an evidence tag. Mechanisms are not shown.
+  - Small slips of invented numbers.
+  - A padlocked cafe door with a pasted court notice of invented wording.
+- **Credentials (0066, 0068).**
+  - A framed druggist's permit behind a prescription counter.
+  - A leather folder with an invented federal shield and a typed card.
+- **Avoid.** Showing how locks, records or seizures could be defeated.

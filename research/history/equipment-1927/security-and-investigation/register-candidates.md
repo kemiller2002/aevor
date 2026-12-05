@@ -42,3 +42,20 @@ For the coordinator to merge into the shared registers. Record IDs refer to `reg
 12. Later prohibition regulations (Regulations 2 and 3) changes to Form 1403 by 1927. (EQ-SEC-0042)
 13. Resolved (EQT-040): the bond box (99 cents) and bottle capper (79 cents) were checked on page images at printed pp. 337 and 340; the earlier pp. 338 and 341 were leaf numbers. (EQ-SEC-0010, 0048)
 14. Whether any Chicago police or coroner's firearms examiner existed in 1927. (EQ-SEC-0032)
+
+## EQB-007 additions (EQT-062)
+
+### Misconceptions
+
+9. **Anyone could buy an Illinois hunting licence.** Farmers' Bulletin 1550 (1927-28 season) says hunting licences were "not issued to aliens, nor to minors under 16 without written consent of parent or guardian". The fees were $1 for a resident citizen and $10.50 for a nonresident citizen. Evidence: USDA Farmers' Bulletin 1550 (archive.org CAT87205175, excerpt read). For the firearms workstream (EQ-ARM-0051), which holds the hunting licence record. It is not registered as a source here because no SEC record cites it.
+10. **Pawnshops were outside police view.** Every pledge was entered in an ink book and reported to the police daily. Evidence: SRC-SEC-008 pp. 150-153. Records: EQ-SEC-0057, EQ-PER-0058.
+11. **Bail jumping was costly in 1920s Chicago.** Until 1927 Cook County made no serious effort to collect forfeiture judgments. Evidence: SRC-SEC-001 pp. 216-217. Record: EQ-SEC-0063.
+
+### Unresolved questions
+
+15. Did Chicago banks offer night depositories in 1927? (EQ-SEC-0062)
+16. What fees did Chicago professional bondsmen charge in 1927? (EQ-SEC-0063)
+17. What did a 1927 prohibition agent's badge and identification card look like? (EQ-SEC-0068)
+18. How did Chicago police use daily pawn reports, and was there a pawnshop detail? (EQ-SEC-0057)
+19. Armored car and payroll delivery services in Chicago in 1927. No source was read.
+20. Military discharge certificates as civilian identity papers (CP-018). No source was read.
