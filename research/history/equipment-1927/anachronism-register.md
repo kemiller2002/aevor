@@ -6,6 +6,8 @@ Update EQT-032b (2026-12-04): merged the register candidates of the gap studies 
 
 Update after review EQT-056 (2026-12-04, §6.2 items 1, 3 and 5): ANA-096 no longer says the 1903 amendment named railroads (they appear in the text as amended in 1903 and 1911); ANA-066's 1928 date for the first fire department ambulances is qualified as resting on one uncorroborated secondary source; ANA-092 points to the new question on the Douglass National Bank's closing date (UQ-216). ANA-047's confidence line now gives the registry's `weakly-inferred` for the absence of a city private-driver licence (EQ-COM-0072). No entry quoted the old availability classifications changed by that review (AV-TRN-0017, AV-CLO-0006, EQ-PER-0060, EQ-PER-0061).
 
+Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (the equipment expansion, EQT-060 to EQT-065). New entries ANA-098 to ANA-108 are filed under their themes, each with a "Raised by" line naming the workstream. ANA-056, ANA-076 and ANA-082 were updated from candidates that repeated them. Merged registry records are cited by their survivors (for example EQ-COM-0094 for the seaman's certificate). The comparative record EQ-OCC-0060 is added to Appendix A. The mapping from candidates to entries is in [reviews/EQT-066-integration.md](reviews/EQT-066-integration.md).
+
 This is the permanent register of common anachronisms in depictions of the 1920s, both technological and social. Each entry gives the common depiction, the historical issue, the actual introduction or adoption date (with its precision and any conflicting dates), the period alternative, the supporting evidence, the implications for artwork, adventure design and equipment availability, and a confidence value from the scale in [research-methodology.md](research-methodology.md) section 4.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Where a date rests only on a researcher's background knowledge, the entry says so: such a date is a lead, not a citation, and its confidence is `unverified`. The period alternative is often better documented than the later date, and the confidence line says which part is which.
@@ -16,14 +18,14 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 ## Contents
 
-1. [Dress](#1-dress): ANA-001 to ANA-008
-2. [Money and possessions](#2-money-and-possessions): ANA-009 to ANA-015
-3. [Weapons and law](#3-weapons-and-law): ANA-016 to ANA-030; ANA-085, ANA-086
+1. [Dress](#1-dress): ANA-001 to ANA-008; ANA-098
+2. [Money and possessions](#2-money-and-possessions): ANA-009 to ANA-015; ANA-099, ANA-100
+3. [Weapons and law](#3-weapons-and-law): ANA-016 to ANA-030; ANA-085, ANA-086; ANA-101
 4. [Policing and investigation](#4-policing-and-investigation): ANA-031 to ANA-038; ANA-087 to ANA-089
 5. [Communications and photography](#5-communications-and-photography): ANA-039 to ANA-046
-6. [Transport](#6-transport): ANA-047 to ANA-051; ANA-090
-7. [Home and technology](#7-home-and-technology): ANA-052 to ANA-063
-8. [Medicine and science](#8-medicine-and-science): ANA-064 to ANA-074
+6. [Transport](#6-transport): ANA-047 to ANA-051; ANA-090; ANA-102
+7. [Home and technology](#7-home-and-technology): ANA-052 to ANA-063; ANA-103 to ANA-106
+8. [Medicine and science](#8-medicine-and-science): ANA-064 to ANA-074; ANA-107, ANA-108
 9. [Occult and religion](#9-occult-and-religion): ANA-075 to ANA-081
 10. [Social](#10-social): ANA-082 to ANA-084; ANA-091 to ANA-097
 11. [Appendix A: comparative records](#appendix-a-comparative-records)
@@ -128,6 +130,17 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 | ANA-095 | Poro College headquartered in Chicago | Social |
 | ANA-096 | Racial seating signs on Chicago street cars, L platforms or city buses | Social |
 | ANA-097 | A Chinese immigrant with naturalization papers | Social |
+| ANA-098 | A chauffeur in a plain peaked cap and lounge suit | Dress |
+| ANA-099 | Steel-shafted golf clubs as standard | Money and possessions |
+| ANA-100 | A modern drum kit with a hi-hat and plastic heads | Money and possessions |
+| ANA-101 | A federal 'duck stamp' on a 1927 hunter | Weapons and law |
+| ANA-102 | A seaman's photo discharge book in 1927 | Transport |
+| ANA-103 | A single clerk living in a boarding house with family-style meals | Home and technology |
+| ANA-104 | Coin-operated Automats in 1927 Chicago | Home and technology |
+| ANA-105 | Modern fishing and duck-hunting gear | Home and technology |
+| ANA-106 | Chemical insect-repellent sprays | Home and technology |
+| ANA-107 | Green or blue scrubs and disposable paper masks and gowns | Medicine and science |
+| ANA-108 | A white coat on every office physician | Medicine and science |
 
 ---
 
@@ -237,6 +250,19 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Confidence:** `weakly-inferred` for the 1939–40 date (secondary summaries); the leather period alternative `independently-corroborated`.
 - **Raised by:** protective-equipment.
 
+### ANA-098 A chauffeur in a plain peaked cap and lounge suit
+
+- **Common depiction:** a 1927 private chauffeur in a later, plain suit with a peaked cap.
+- **Historical issue:** period livery is inferred to have been a high-buttoned tunic or double-breasted coat with breeches and leather leggings; no 1927 livery catalogue was read.
+- **Introduction or adoption:** livery of this kind is inferred for the 1920s from a 1928 wire story and catalogue leggings; not dated from a 1927 source.
+- **Period alternative:** tunic, breeches, leather leggings, gauntlets and a visored cap, with a long overcoat in winter (EQ-CLO-0055).
+- **Evidence:** EQ-CLO-0055; SRC-CLO-018; Sears leggings (SRC-CLO-003, p. 345).
+- **Artwork:** art briefs for CP-019; keep details generic because the record is weakly inferred.
+- **Adventure design:** the livery marks the chauffeur as an employee; who paid for it is open (UQ-251).
+- **Equipment availability:** not applicable.
+- **Confidence:** `weakly-inferred`.
+- **Raised by:** clothing (EQB-007); merged in EQT-066.
+
 ## 2. Money and possessions
 
 ### ANA-009 Small-size paper money
@@ -329,6 +355,32 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Equipment availability:** catalogue goods reached Chicago by mail; a few early stores only.
 - **Confidence:** `weakly-inferred` (weak sources only).
 - **Raised by:** historical-prices.
+
+### ANA-099 Steel-shafted golf clubs as standard
+
+- **Common depiction:** golfers of 1927 with steel-shafted clubs.
+- **Historical issue:** the 1927 catalogue golf outfit was hickory throughout.
+- **Introduction or adoption:** when steel shafts became common is a lead only (a 1924 rule change), not verified.
+- **Period alternative:** hickory shafts, forged irons, persimmon woods and a canvas bag (EQ-PER-0078).
+- **Evidence:** EQ-PER-0078; Ward spring 1927, leaf n468 (SRC-PER-001, OCR).
+- **Artwork:** hickory clubs in a canvas bag.
+- **Adventure design:** golf as a middle-class pastime with wooden-shafted clubs.
+- **Equipment availability:** not applicable.
+- **Confidence:** period alternative `directly-documented`; date of steel shafts `unverified`.
+- **Raised by:** personal-possessions A-07; merged in EQT-066.
+
+### ANA-100 A modern drum kit with a hi-hat and plastic heads
+
+- **Common depiction:** a 1927 dance-band drummer with a hi-hat stand, tom-toms on a rack and plastic drum heads.
+- **Historical issue:** the 1926-27 catalogue outfits have no hi-hat stand, and heads were calfskin.
+- **Introduction or adoption:** later; the hi-hat's date was not researched.
+- **Period alternative:** bass drum with a pedal, snare on a folding stand, cymbals on holders, wood block and the 'traps', with calfskin heads (EQ-PER-0073).
+- **Evidence:** EQ-PER-0073; Sears fall 1926, p. 570 (SRC-PER-002, page image).
+- **Artwork:** calfskin heads, a large bass drum and traps on the bass-drum hoop.
+- **Adventure design:** drum outfits were marked unmailable and moved by freight or express; a drummer needed transport beyond the street car.
+- **Equipment availability:** not applicable.
+- **Confidence:** period alternative `directly-documented`; later date `unverified`.
+- **Raised by:** personal-possessions A-08; merged in EQT-066.
 
 ## 3. Weapons and law
 
@@ -553,6 +605,19 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Equipment availability:** unaffected.
 - **Confidence:** `strongly-inferred` for 1927 (1923 text, no later amendment found).
 - **Raised by:** municipal-code-1922 AN-5.
+
+### ANA-101 A federal 'duck stamp' on a 1927 hunter
+
+- **Common depiction:** a 1927 duck hunter carrying a federal migratory-bird hunting stamp.
+- **Historical issue:** the federal stamp came with an act of 1934 (background knowledge; the act was not read).
+- **Introduction or adoption:** 1934 (`unverified` here).
+- **Period alternative:** the Illinois hunting licence only (EQ-ARM-0051).
+- **Evidence:** EQ-ARM-0051; SRC-EDG-002 (the state licence).
+- **Artwork:** a 1927 hunter shows a state licence, not a federal stamp.
+- **Adventure design:** a game warden checks the state licence.
+- **Equipment availability:** not applicable.
+- **Confidence:** state licence `strongly-inferred`; the 1934 date `unverified`.
+- **Raised by:** firearms (EQB-007); merged in EQT-066.
 
 ## 4. Policing and investigation
 
@@ -889,6 +954,19 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Confidence:** `directly-documented` (the holding); street enforcement after 1926 not researched.
 - **Raised by:** municipal-code-1922 AN-3.
 
+### ANA-102 A seaman's photo discharge book in 1927
+
+- **Common depiction:** a 1927 merchant seaman with a federal continuous discharge book carrying his photograph.
+- **Historical issue:** the continuous discharge book was introduced by the act approved 25 June 1936; the thumbprint certificate of identification came later still.
+- **Introduction or adoption:** 25 June 1936.
+- **Period alternative:** the able seaman's certificate of service and the lifeboat man's certificate issued by the local inspectors under the 1915 act (EQ-COM-0094).
+- **Evidence:** EQ-OCC-0060 (comparative), EQ-COM-0094; SRC-OCC-034, SRC-COM-042.
+- **Artwork:** no photo discharge book in 1927 scenes.
+- **Adventure design:** a seaman's identity rests on a paper certificate and his shipmates.
+- **Equipment availability:** `anachronistic`.
+- **Confidence:** `strongly-inferred` (statute compilation read as OCR).
+- **Raised by:** occupational-equipment (EQB-007; record EQ-OCC-0059 is now merged into EQ-COM-0094); merged in EQT-066.
+
 ## 7. Home and technology
 
 This theme also covers camp, expedition, industrial and fire-service equipment.
@@ -956,6 +1034,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Adventure design:** appliance use depends on wiring (UQ-010).
 - **Equipment availability:** varies with housing stock.
 - **Confidence:** `weakly-inferred`.
+- **Update (EQT-066):** Ward's 1927 catalogue sold dining-room ceiling fixtures 'with convenience outlet' so that appliances need not trail cords across the floor (SRC-DOM-001; EQ-DOM-0055). Outlets existed but were an added feature, which supports this entry. Raised by domestic-and-institutional (EQB-007 misconception).
 - **Raised by:** domestic-and-institutional.
 
 ### ANA-057 Ozalid (diazo) prints in a 1927 drafting room
@@ -1048,6 +1127,58 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Equipment availability:** not applicable.
 - **Confidence:** `directly-documented`.
 - **Raised by:** medical-and-scientific.
+
+### ANA-103 A single clerk living in a boarding house with family-style meals
+
+- **Common depiction:** a 1927 single city clerk boarding with a landlady who serves meals at a common table.
+- **Historical issue:** on the Near North Side the rooming house, with no meals, had replaced the boarding house; Zorbaugh found 'not a dozen' boarding houses.
+- **Introduction or adoption:** boarding houses were declining before 1923.
+- **Period alternative:** a furnished room by the week; meals at cheap cafeterias and lunchrooms (EQ-DOM-0048, EQ-DOM-0061).
+- **Evidence:** SRC-DOM-030; EQ-DOM-0048, EQ-DOM-0061.
+- **Artwork:** a rented room with a gas plate or none, and a lunchroom counter.
+- **Adventure design:** landladies, not boarding-house tables; meals are eaten out.
+- **Equipment availability:** not applicable.
+- **Confidence:** `directly-documented` for the Near North Side; other districts not studied.
+- **Raised by:** domestic-and-institutional (EQB-007); merged in EQT-066.
+
+### ANA-104 Coin-operated Automats in 1927 Chicago
+
+- **Common depiction:** a Chicago Automat with coin-operated food compartments.
+- **Historical issue:** none was found in any source read for Chicago.
+- **Introduction or adoption:** unverified for Chicago.
+- **Period alternative:** cafeterias and lunchrooms with chalked window menus (EQ-DOM-0061).
+- **Evidence:** SRC-DOM-030, SRC-DOM-031 (absence only); EQ-DOM-0061.
+- **Artwork:** use a cafeteria or lunchroom.
+- **Adventure design:** do not assume Automats in Chicago without a source.
+- **Equipment availability:** not applicable.
+- **Confidence:** `unverified` (absence in the sources read).
+- **Raised by:** domestic-and-institutional (EQB-007); merged in EQT-066.
+
+### ANA-105 Modern fishing and duck-hunting gear
+
+- **Common depiction:** fibreglass rods, spinning reels and monofilament line; plastic decoys and calls.
+- **Historical issue:** these are later materials.
+- **Introduction or adoption:** fibreglass rods and spinning reels in general use after 1945, and plastic decoys later (background knowledge, not cited).
+- **Period alternative:** steel or split-bamboo rods, multiplying casting reels and braided silk line (EQ-EXP-0064, EQ-EXP-0065); painted wooden decoys, about 46 lb a dozen, and wooden calls (EQ-EXP-0069, EQ-EXP-0070).
+- **Evidence:** SRC-EXP-022 (rods, reels, line), SRC-EXP-002 (decoys, calls).
+- **Artwork:** steel or bamboo rods with silk line on a casting reel; heavy wooden decoys carried in a sack or boat.
+- **Adventure design:** decoys are a load to carry; a hunter needs a boat or a helper.
+- **Equipment availability:** not applicable.
+- **Confidence:** period alternatives `directly-documented`; later dates `unverified`.
+- **Raised by:** survival-and-expedition (EQB-007), two candidates merged; merged in EQT-066.
+
+### ANA-106 Chemical insect-repellent sprays
+
+- **Common depiction:** 1920s campers or expedition staff using chemical insect-repellent sprays.
+- **Historical issue:** not period.
+- **Introduction or adoption:** DEET after 1945 (background knowledge, not cited).
+- **Period alternative:** mosquito netting and oil of citronella (EQ-EXP-0080).
+- **Evidence:** EQ-EXP-0080; SRC-EXP-022.
+- **Artwork:** head nets and netting over bunks.
+- **Adventure design:** insects and malaria are real costs of fieldwork.
+- **Equipment availability:** not applicable.
+- **Confidence:** period alternative `directly-documented`; later date `unverified`.
+- **Raised by:** survival-and-expedition (EQB-007); merged in EQT-066.
 
 ## 8. Medicine and science
 
@@ -1193,6 +1324,32 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Confidence:** `directly-documented` for marketing; prevalence `unverified`.
 - **Raised by:** medical-and-scientific (misconception 5; recorded here because it guards against wrongly removing a period object). See MIS-090.
 
+### ANA-107 Green or blue scrubs and disposable paper masks and gowns
+
+- **Common depiction:** 1927 surgeons in coloured scrubs with disposable paper masks and gowns.
+- **Historical issue:** operating linen was white cotton, laundered and sterilised.
+- **Introduction or adoption:** mid-twentieth century and after (background knowledge, not cited).
+- **Period alternative:** white cotton gown, cap and gauze mask (EQ-MED-0057); rubber operating gloves (EQ-MED-0058). See also ANA-070.
+- **Evidence:** EQ-MED-0057; SRC-MED-009.
+- **Artwork:** white operating linen.
+- **Adventure design:** clinical scenes.
+- **Equipment availability:** `anachronistic` for the later items.
+- **Confidence:** period alternative `directly-documented`; later date `unverified`.
+- **Raised by:** medical-and-scientific (EQB-007); merged in EQT-066.
+
+### ANA-108 A white coat on every office physician
+
+- **Common depiction:** every 1927 physician seeing patients in a white coat.
+- **Historical issue:** overstated: hospital house staff and laboratory workers wore whites, but office physicians often wore an ordinary suit.
+- **Introduction or adoption:** not established.
+- **Period alternative:** the white laboratory, office and interne coat for hospital and laboratory work (EQ-MED-0056); a suit in the private office.
+- **Evidence:** EQ-MED-0056; SRC-MED-001, SRC-MED-009.
+- **Artwork:** choose dress by setting.
+- **Adventure design:** a doctor in a suit is as likely as one in a white coat.
+- **Equipment availability:** not applicable.
+- **Confidence:** `weakly-inferred` (catalogue evidence of who bought whites, not a survey of practice).
+- **Raised by:** medical-and-scientific (EQB-007); merged in EQT-066.
+
 ## 9. Occult and religion
 
 ### ANA-075 Parker Brothers Ouija board with plastic planchette
@@ -1219,6 +1376,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Adventure design:** early-1927 adventures place the Society in Chicago, or at Wheaton as a building under construction.
 - **Equipment availability:** not applicable.
 - **Confidence:** `independently-corroborated`.
+- **Update (EQT-066):** the Society's own reports show staff moving from 826 Oakdale Avenue to Wheaton from late August 1927; in October the Chicago building was for sale and the printing plant was the last to leave (SRC-CER-046; EQ-CER-0051). Raised by occult-and-ceremonial (EQB-007 misconception).
 - **Raised by:** occult-and-ceremonial.
 
 ### ANA-077 AMORC headquarters at San Jose
@@ -1301,6 +1459,7 @@ Several social anachronisms are filed under their subject: "FBI" (ANA-031), stat
 - **Adventure design:** housing follows housing stock and the colour line (MIS-118).
 - **Equipment availability:** not applicable.
 - **Confidence:** `strongly-inferred`.
+- **Update (EQT-066), the reverse error:** kitchenettes were not only a 1930s phenomenon. A Towertown resident kept a 'kitchenette apartment' in the mid-1920s (SRC-DOM-030, p. 100; AV-DOM-0020, EQ-DOM-0037). The later South Side conversions were a larger change. Raised by domestic-and-institutional (EQB-007 misconception).
 - **Raised by:** domestic-and-institutional; extended to street and shop scenes from race-and-access RAA-A5 (SRC-CER-019), EQT-032b.
 
 ### ANA-083 Laminated photo-ID press pass on a lanyard
@@ -1445,6 +1604,7 @@ Every `comparative` record in the registry and the entry that covers it.
 | EQ-MED-0028 | Folding X-frame wheelchair | ANA-064 |
 | EQ-MED-0036 | Iron lung | ANA-065 |
 | EQ-OCC-0045 | Radio-dispatched police patrol car | ANA-038 |
+| EQ-OCC-0060 | Continuous discharge book for merchant seamen (1936) | ANA-102 |
 | EQ-PER-0002 | Small-size U.S. paper currency | ANA-009 |
 | EQ-PER-0049 | Ballpoint pen | ANA-010 |
 | EQ-PER-0050 | Windproof hinged-lid pocket lighter | ANA-011 |

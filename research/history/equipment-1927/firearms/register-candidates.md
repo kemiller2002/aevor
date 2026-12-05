@@ -1,5 +1,7 @@
 # Register candidates: firearms
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Anachronism (duck stamp) → ANA-101. Misconceptions → MIS-151, MIS-152, MIS-153. Questions: 16 → UQ-208; 17 → UQ-227; 18 → UQ-228; 19 → UQ-229; 20 → UQ-253; 21 → UQ-230; 22 → UQ-231. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Candidates for the coordinator to merge into the shared registers. Workstream `firearms`, 2026-12-04. Historical and descriptive only. Record and source IDs refer to `registry/records/firearms.json`.
 
 ## Anachronisms

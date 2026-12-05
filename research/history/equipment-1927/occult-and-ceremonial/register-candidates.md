@@ -1,5 +1,7 @@
 # Register candidates: occult and ceremonial
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Misconceptions: Theosophical Society → update to ANA-076; fraud order → MIS-171; stage magicians → MIS-172; de Laurence tarot key → update to MIS-110. Questions: 19 → UQ-148; 20 → UQ-233; 21 → UQ-234; 22 → UQ-235; 23 → UQ-137. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Candidates for the coordinator to merge into the shared anachronism register, misconceptions register and unresolved questions. Record and source IDs refer to [`../registry/records/occult-and-ceremonial.json`](../registry/records/occult-and-ceremonial.json).
 
 ## Anachronisms

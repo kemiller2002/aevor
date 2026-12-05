@@ -218,22 +218,20 @@
       "workstream": "firearms",
       "id": "REL-ARM-0016",
       "from": "EQ-ARM-0001",
-      "to": null,
-      "toText": "Police purchase-permit office and licensed dealer (Chicago ordinance of 1914)",
+      "to": "EQ-SEC-0055",
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-ARM-011"
       ],
-      "note": "1927 continuity not verified."
+      "note": "1927 continuity not verified. EQB-007: now linked to EQ-SEC-0055 (police purchase permit); the dealer licence is EQ-SEC-0056. Former text target: Police purchase-permit office and licensed dealer (Chicago ordinance of 1914)."
     },
     {
       "workstream": "firearms",
       "id": "REL-ARM-0017",
       "from": "EQ-ARM-0035",
-      "to": null,
-      "toText": "Railway express and freight service (ammunition could not go by parcel post)",
+      "to": "EQ-TRN-0078",
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
@@ -241,7 +239,7 @@
         "SRC-ARM-003",
         "SRC-ARM-004"
       ],
-      "note": null
+      "note": "EQT-066: linked to EQ-TRN-0078 (former text target: Railway express and freight service (ammunition could not go by parcel post))."
     },
     {
       "workstream": "firearms",
@@ -325,6 +323,335 @@
       "note": "Police whistle, sold on the same Sears police-goods pages."
     },
     {
+      "workstream": "firearms",
+      "id": "REL-ARM-0024",
+      "from": "EQ-ARM-0043",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0036",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Trap guns shot factory-loaded shells, sold in the same catalogue."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0025",
+      "from": "EQ-ARM-0043",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0049",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Trapshooting needs clay targets."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0026",
+      "from": "EQ-ARM-0049",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0050",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0027",
+      "from": "EQ-ARM-0043",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0046",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-ARM-013"
+      ],
+      "note": "Trap shooting in or near the city was done on licensed club grounds."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0028",
+      "from": "EQ-ARM-0044",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0045",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-ARM-013"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0029",
+      "from": "EQ-ARM-0044",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0037",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Chambered for .22 short only."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0030",
+      "from": "EQ-ARM-0047",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0045",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-ARM-013"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0031",
+      "from": "EQ-ARM-0048",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0046",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0032",
+      "from": "EQ-ARM-0046",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0045",
+      "sourceIds": [
+        "SRC-ARM-013"
+      ],
+      "note": "Club premises in the city needed the same municipal licence."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0033",
+      "from": "EQ-ARM-0051",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": null,
+      "toText": "U.S. citizenship or final naturalisation papers; open season; a parent's written request under sixteen",
+      "sourceIds": [
+        "SRC-EDG-002"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0034",
+      "from": "EQ-ARM-0022",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0051",
+      "sourceIds": [
+        "SRC-EDG-002"
+      ],
+      "note": "Hunting game with any gun in Illinois needed the licence (not owning the gun)."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0035",
+      "from": "EQ-ARM-0024",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0051",
+      "sourceIds": [
+        "SRC-EDG-002"
+      ],
+      "note": "Hunting game with any gun in Illinois needed the licence (not owning the gun)."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0036",
+      "from": "EQ-ARM-0015",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0051",
+      "sourceIds": [
+        "SRC-EDG-002"
+      ],
+      "note": "Hunting game in Illinois needed the licence; farm owners and tenants were exempt on their own land."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0037",
+      "from": "EQ-ARM-0052",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0023",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Shotgun cleaning rods by gauge."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0038",
+      "from": "EQ-ARM-0052",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0015",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Rifle rods and .22 flexible cleaners."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0039",
+      "from": "EQ-ARM-0053",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0001",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "'For cleaning high power rifles, shot guns, revolvers and firearms of all kinds'."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0040",
+      "from": "EQ-ARM-0053",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0052",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0041",
+      "from": "EQ-ARM-0054",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0036",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0042",
+      "from": "EQ-ARM-0055",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0036",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0043",
+      "from": "EQ-ARM-0055",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0054",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0044",
+      "from": "EQ-ARM-0056",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0057",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0045",
+      "from": "EQ-ARM-0056",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-ARM-0038",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0046",
+      "from": "EQ-ARM-0057",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0035",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0047",
+      "from": "EQ-ARM-0059",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0058",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0048",
+      "from": "EQ-ARM-0055",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-CLO-0044",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Shell vests and hunting coats were sold together in the clothing pages."
+    },
+    {
+      "workstream": "firearms",
+      "id": "REL-ARM-0049",
+      "from": "EQ-ARM-0001",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-SEC-0056",
+      "sourceIds": [
+        "SRC-ARM-011"
+      ],
+      "note": "Chicago 1914 ordinance: sale only by a licensed dealer (see REL-ARM-0016 for the buyer's permit)."
+    },
+    {
       "workstream": "occult-and-ceremonial",
       "id": "REL-CER-0001",
       "from": "EQ-CER-0007",
@@ -357,8 +684,8 @@
       "workstream": "occult-and-ceremonial",
       "id": "REL-CER-0003",
       "from": "EQ-CER-0003",
-      "to": null,
-      "toText": "Luminous bands or luminous paint",
+      "to": "EQ-CER-0047",
+      "toText": null,
       "type": "optional-accessory",
       "basis": "documented",
       "confidence": "directly-documented",
@@ -366,7 +693,7 @@
         "SRC-CER-013",
         "SRC-CER-014"
       ],
-      "note": "Luminous bands sold with trumpets."
+      "note": "Luminous bands sold with trumpets. Target recorded as EQ-CER-0047 in EQB-007; former text: Luminous bands or luminous paint"
     },
     {
       "workstream": "occult-and-ceremonial",
@@ -413,15 +740,15 @@
       "workstream": "occult-and-ceremonial",
       "id": "REL-CER-0007",
       "from": "EQ-CER-0011",
-      "to": null,
-      "toText": "Glass stand and black leather mat",
+      "to": "EQ-CER-0048",
+      "toText": null,
       "type": "optional-accessory",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-CER-012"
       ],
-      "note": "Glass pyramid stand and black leather mat sold with crystals."
+      "note": "Glass pyramid stand and black leather mat sold with crystals. Target recorded as EQ-CER-0048 in EQB-007; former text: Glass stand and black leather mat"
     },
     {
       "workstream": "occult-and-ceremonial",
@@ -441,8 +768,8 @@
       "workstream": "occult-and-ceremonial",
       "id": "REL-CER-0009",
       "from": "EQ-CER-0013",
-      "to": null,
-      "toText": "Printed tarot key (e.g. the 1916 Chicago 'Illustrated Key')",
+      "to": "EQ-CER-0049",
+      "toText": null,
       "type": "knowledge",
       "basis": "documented",
       "confidence": "directly-documented",
@@ -450,7 +777,7 @@
         "SRC-CER-009",
         "SRC-CER-031"
       ],
-      "note": "Tarot reading depended on printed keys of card meanings."
+      "note": "Tarot reading depended on printed keys of card meanings. Target recorded as EQ-CER-0049 in EQB-007; former text: Printed tarot key (e.g. the 1916 Chicago 'Illustrated Key')"
     },
     {
       "workstream": "occult-and-ceremonial",
@@ -605,6 +932,208 @@
       "note": "Members carried lodge cards as well as emblem jewellery."
     },
     {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0021",
+      "from": "EQ-CER-0041",
+      "to": "EQ-CER-0010",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CER-042"
+      ],
+      "note": "A hymnal belongs to the furnishings of a Spiritualist church."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0022",
+      "from": "EQ-CER-0042",
+      "to": "EQ-CER-0011",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CER-045",
+        "SRC-CER-012"
+      ],
+      "note": "A reader's studio holds the tools of the reader's method."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0023",
+      "from": "EQ-CER-0044",
+      "to": "EQ-CER-0017",
+      "toText": null,
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CER-048",
+        "SRC-CER-045"
+      ],
+      "note": "Casting a natal horoscope needs an ephemeris for the birth year."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0024",
+      "from": "EQ-CER-0045",
+      "to": "EQ-CER-0016",
+      "toText": null,
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-050"
+      ],
+      "note": "The policy dream book is the dream book with number sets added."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0025",
+      "from": "EQ-CER-0045",
+      "to": null,
+      "toText": "Policy lottery (numbers gambling)",
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CER-050",
+        "SRC-CER-019"
+      ],
+      "note": "Numbers are played on a policy wheel; the racket is not registered as equipment here."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0026",
+      "from": "EQ-CER-0046",
+      "to": "EQ-CER-0031",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CER-043",
+        "SRC-CER-051"
+      ],
+      "note": "Sold by the same mail-order trade and pursued by the same postal fraud orders."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0027",
+      "from": "EQ-CER-0047",
+      "to": "EQ-CER-0009",
+      "toText": null,
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CER-001"
+      ],
+      "note": "Luminous markers were also used to follow objects in dark seances."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0028",
+      "from": "EQ-CER-0049",
+      "to": "EQ-CER-0035",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-009"
+      ],
+      "note": "Published by the Chicago occult mail-order house."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0029",
+      "from": "EQ-CER-0050",
+      "to": "EQ-EDG-0027",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-023"
+      ],
+      "note": "The Templar uniform was worn with the fraternal sword. EQT-066: type changed from part-of, which ran the wrong way; REL-EDG-0015 now records the sword as part of this uniform."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0030",
+      "from": "EQ-CER-0050",
+      "to": "EQ-CER-0021",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CER-021"
+      ],
+      "note": "Members also wore emblem rings and pins."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0031",
+      "from": "EQ-CER-0051",
+      "to": "EQ-CER-0018",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-046"
+      ],
+      "note": "Published by the Society's press at its headquarters."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0032",
+      "from": "EQ-CER-0053",
+      "to": "EQ-CER-0004",
+      "toText": null,
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-052",
+        "SRC-CER-001"
+      ],
+      "note": "Spirit slates were sold by magic dealers."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0033",
+      "from": "EQ-CER-0054",
+      "to": "EQ-CER-0008",
+      "toText": null,
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-054",
+        "SRC-CER-055"
+      ],
+      "note": "Controls used to test spirit photographs."
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "REL-CER-0034",
+      "from": "EQ-CER-0055",
+      "to": "EQ-CER-0009",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-053"
+      ],
+      "note": "A documented example of investigators' apparatus."
+    },
+    {
       "workstream": "clothing",
       "id": "REL-CLO-0001",
       "from": "EQ-CLO-0004",
@@ -699,15 +1228,14 @@
       "workstream": "clothing",
       "id": "REL-CLO-0008",
       "from": "EQ-CLO-0005",
-      "toText": "Commercial laundry starching and finishing",
-      "to": null,
+      "to": "EQ-CLO-0048",
       "type": "infrastructure",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-CLO-001"
       ],
-      "note": "Stiff linen collars needed starching; \"cleanable\" collars avoided it."
+      "note": "Stiff linen collars needed starching; \"cleanable\" collars avoided it. Target set to the clothing-maintenance record (EQ-CLO-0048), which covers commercial laundry, in EQT-060."
     },
     {
       "workstream": "clothing",
@@ -804,6 +1332,367 @@
         "SRC-CLO-016"
       ],
       "note": "Reciprocal: cosmetics and hair preparations sold side by side in the Black press."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0016",
+      "from": "EQ-CLO-0054",
+      "to": "EQ-OCC-0010",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001",
+        "SRC-CLO-002"
+      ],
+      "note": "The white uniform dress is the garment of the nurse's occupational kit."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0017",
+      "from": "EQ-CLO-0054",
+      "to": "EQ-OCC-0044",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "note": "White uniform dresses were also worn by maids and waitresses."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0018",
+      "from": "EQ-CLO-0055",
+      "to": "EQ-OCC-0043",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-018"
+      ],
+      "note": "A paid chauffeur needed the Illinois chauffeur's licence as well as the uniform."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0019",
+      "from": "EQ-CLO-0055",
+      "to": "EQ-TRN-0010",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CLO-018"
+      ],
+      "note": "The uniform belongs to the arrangement of a chauffeur-driven private car."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0020",
+      "from": "EQ-CLO-0055",
+      "to": "EQ-CLO-0065",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Leggings were sold for outdoor workers, motorists and chauffeurs."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0021",
+      "from": "EQ-CLO-0057",
+      "to": "EQ-PRO-0037",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "note": "Uniforms and catcher's mask and protector sold on the same page."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0022",
+      "from": "EQ-CLO-0057",
+      "to": "EQ-PER-0077",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "note": "Uniforms and mitts sold together for team outfitting."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0023",
+      "from": "EQ-CLO-0058",
+      "to": "EQ-PER-0078",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Golf hose listed next to golf bags and clubs."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0024",
+      "from": "EQ-CLO-0059",
+      "to": "EQ-CLO-0060",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0025",
+      "from": "EQ-CLO-0061",
+      "to": "EQ-CLO-0024",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "note": "Maternity corset-brassieres were sold on the corset pages."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0026",
+      "from": "EQ-CLO-0062",
+      "to": "EQ-CLO-0037",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0027",
+      "from": "EQ-CLO-0063",
+      "to": "EQ-CLO-0037",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0028",
+      "from": "EQ-CLO-0064",
+      "to": "EQ-CLO-0034",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Low rubbers and high arctics were the two ways of covering shoes in wet weather."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0029",
+      "from": "EQ-CLO-0064",
+      "to": "EQ-CLO-0012",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Rubbers were sized to the toe and heel of the shoe worn under them."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0030",
+      "from": "EQ-CLO-0065",
+      "to": "EQ-CLO-0012",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Spats were ordered by the size of the shoes they were to be worn with."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0031",
+      "from": "EQ-CLO-0066",
+      "to": "EQ-CLO-0004",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Arm bands took up the sleeves of long-sleeved shirts."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0032",
+      "from": "EQ-CLO-0067",
+      "to": "EQ-CLO-0005",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Collar buttons and collars sold on the same page."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0033",
+      "from": "EQ-CLO-0068",
+      "to": "EQ-CLO-0067",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Ready-tied bow ties hooked onto the collar button."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0034",
+      "from": "EQ-CLO-0012",
+      "to": "EQ-CLO-0069",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002",
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0035",
+      "from": "EQ-CLO-0011",
+      "to": "EQ-CLO-0069",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Home repair outfits were sold for heavy shoes."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0036",
+      "from": "EQ-CLO-0070",
+      "to": "EQ-CLO-0026",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0037",
+      "from": "EQ-CLO-0071",
+      "to": "EQ-PER-0016",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002",
+        "SRC-CLO-003"
+      ]
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0038",
+      "from": "EQ-CLO-0074",
+      "to": "EQ-CER-0021",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Emblem rings for named fraternal orders."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0039",
+      "from": "EQ-CLO-0074",
+      "to": "EQ-PER-0046",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "A lodge ring accompanied the membership card."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0040",
+      "from": "EQ-CLO-0075",
+      "to": "EQ-PER-0057",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Sewing from patterns needed the household sewing kit."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0041",
+      "from": "EQ-CLO-0075",
+      "to": "EQ-CLO-0049",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Patterns state yardage of piece goods."
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0042",
+      "from": "EQ-CLO-0056",
+      "to": "EQ-PER-0072",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CLO-019"
+      ]
+    },
+    {
+      "workstream": "clothing",
+      "id": "REL-CLO-0043",
+      "from": "EQ-CLO-0054",
+      "to": "EQ-MED-0056",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-001",
+        "SRC-MED-001"
+      ],
+      "note": "Women's white uniform dresses against the white drill laboratory and office coat sold by a Chicago laboratory supplier (EQT-066)"
     },
     {
       "workstream": "communications",
@@ -1575,6 +2464,400 @@
       "note": "Reciprocal: Chinese immigrants could not obtain naturalization papers."
     },
     {
+      "workstream": "communications",
+      "id": "REL-COM-0062",
+      "from": "EQ-COM-0020",
+      "to": "EQ-COM-0084",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Battery sets were sold with 'complete antenna equipment'."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0063",
+      "from": "EQ-COM-0020",
+      "to": "EQ-COM-0085",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Five or six tubes per set; Ward warned tubes wear out."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0064",
+      "from": "EQ-COM-0086",
+      "to": "EQ-COM-0020",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "A home-built set instead of a factory set."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0065",
+      "from": "EQ-COM-0086",
+      "to": "EQ-COM-0085",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Kits were sold without tubes."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0066",
+      "from": "EQ-COM-0086",
+      "to": null,
+      "toText": "Circuit diagrams and building instructions in radio magazines",
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Kits built the sets 'now described in radio magazines'."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0067",
+      "from": "EQ-COM-0080",
+      "to": "EQ-ECO-0001",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Mail-order catalogues explained how to figure parcel post."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0068",
+      "from": "EQ-COM-0080",
+      "to": "EQ-TRN-0078",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Ward shipped by parcel post, freight or express."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0069",
+      "from": "EQ-COM-0081",
+      "to": "EQ-COM-0080",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Rural carriers delivered mail-order parcels and newspapers."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0070",
+      "from": "EQ-COM-0083",
+      "to": "EQ-COM-0078",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ECO-026"
+      ],
+      "note": "Tube service for first-class mail; without it, letters went by street and messenger."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0071",
+      "from": "EQ-COM-0093",
+      "to": "EQ-COM-0062",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-041"
+      ],
+      "note": "Studios made the records sold to the public."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0072",
+      "from": "EQ-COM-0096",
+      "to": "EQ-COM-0058",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-046"
+      ],
+      "note": "Home processing instead of a dealer."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0073",
+      "from": "EQ-COM-0096",
+      "to": "EQ-COM-0055",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-046"
+      ],
+      "note": "Developing roll film."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0074",
+      "from": "EQ-COM-0097",
+      "to": null,
+      "toText": "Projection lantern (stereopticon) and screen",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-046"
+      ],
+      "note": "Slides need a lantern and screen."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0075",
+      "from": "EQ-COM-0091",
+      "to": null,
+      "toText": "Theatre wired for synchronised sound",
+      "type": "infrastructure",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-012"
+      ],
+      "note": "Sound films needed wired theatres."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0076",
+      "from": "EQ-COM-0088",
+      "to": "EQ-COM-0012",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Both are institutional reference works on the city."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0077",
+      "from": "EQ-COM-0090",
+      "to": "EQ-COM-0036",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-044"
+      ],
+      "note": "Cylinders were transcribed by a typist."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0078",
+      "from": "EQ-COM-0095",
+      "to": null,
+      "toText": "Bank loan on the veteran's note secured by the certificate",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-043"
+      ],
+      "note": "Loans on the certificate through banks from two years after its date."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0079",
+      "from": "EQ-COM-0087",
+      "to": "EQ-COM-0097",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Two ways of looking at photographs of distant places."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0080",
+      "from": "EQ-COM-0005",
+      "to": "EQ-COM-0002",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Like any subscriber set, it worked on exchange service."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0081",
+      "from": "EQ-COM-0005",
+      "to": "EQ-COM-0006",
+      "type": "superseded-by",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The early cradle handset gave way to the combined handset set after 1927."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0082",
+      "from": "EQ-COM-0013",
+      "to": "EQ-COM-0002",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Toll calls went through the local exchange."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0083",
+      "from": "EQ-COM-0026",
+      "to": "EQ-COM-0020",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Socket-powered sets replaced battery sets where houses had AC current."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0084",
+      "from": "EQ-COM-0027",
+      "to": "EQ-COM-0020",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "The cheapest way to listen, without tubes or batteries."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0085",
+      "from": "EQ-COM-0027",
+      "to": "EQ-COM-0025",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "Crystal sets were heard on head phones."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0086",
+      "from": "EQ-COM-0033",
+      "to": "EQ-COM-0023",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "Portable sets ran on dry batteries."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0087",
+      "from": "EQ-COM-0045",
+      "to": "EQ-COM-0046",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Office filing used both drawers of folders and card indexes."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0088",
+      "from": "EQ-COM-0049",
+      "to": "EQ-COM-0048",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Home stamping instead of ordering printing."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0089",
+      "from": "EQ-COM-0069",
+      "to": "EQ-TRN-0045",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "City guides and road maps were often sold together by map publishers."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0090",
+      "from": "EQ-COM-0070",
+      "to": "EQ-TRN-0049",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The same document recorded in two workstreams."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0091",
+      "from": "EQ-COM-0073",
+      "to": "EQ-PER-0046",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "Union cards were carried with other membership cards."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0092",
+      "from": "EQ-COM-0012",
+      "to": "EQ-COM-0011",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Two ways to find an address: by name in the directory or by telephone listing."
+    },
+    {
+      "workstream": "communications",
+      "id": "REL-COM-0093",
+      "from": "EQ-COM-0008",
+      "to": "EQ-COM-0001",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "A private intercom inside a house or shop, with no exchange."
+    },
+    {
       "workstream": "domestic-and-institutional",
       "id": "REL-DOM-0001",
       "from": "EQ-DOM-0016",
@@ -1774,15 +3057,15 @@
       "workstream": "domestic-and-institutional",
       "id": "REL-DOM-0016",
       "from": "EQ-DOM-0024",
-      "to": null,
-      "toText": "Hot-water supply (range boiler and heating coil, or gas water heater)",
+      "to": "EQ-DOM-0057",
+      "toText": null,
       "type": "requires",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-DOM-003"
       ],
-      "note": "Hot water from a range boiler with a coil in stove, furnace or boiler, or a gas water heater."
+      "note": "Hot water from a range boiler with a coil in stove, furnace or boiler, or a gas water heater. Target recorded as EQ-DOM-0057 in EQB-007."
     },
     {
       "workstream": "domestic-and-institutional",
@@ -1924,6 +3207,300 @@
       "note": "Household telephones are owned by communications; Houghteling counted them with parlor goods."
     },
     {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0028",
+      "from": "EQ-DOM-0049",
+      "to": "EQ-DOM-0011",
+      "toText": null,
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-030"
+      ],
+      "note": "Light housekeeping means cooking on a gas plate."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0029",
+      "from": "EQ-DOM-0048",
+      "to": "EQ-DOM-0061",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-030"
+      ],
+      "note": "Zorbaugh: 'An accompaniment of the rooming-house is the cheap cafeteria and restaurant'."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0030",
+      "from": "EQ-DOM-0050",
+      "to": "EQ-DOM-0048",
+      "toText": null,
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-030",
+        "SRC-DOM-031"
+      ],
+      "note": "Nightly cubicles for casual workers against weekly furnished rooms for clerks."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0031",
+      "from": "EQ-DOM-0051",
+      "to": "EQ-DOM-0059",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-004"
+      ],
+      "note": "Davenports and day beds counted as beds in crowded households."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0032",
+      "from": "EQ-DOM-0052",
+      "to": "EQ-OCC-0044",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-003"
+      ],
+      "note": "The maid's room houses the live-in worker whose uniform and kit are EQ-OCC-0044."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0033",
+      "from": "EQ-DOM-0053",
+      "to": "EQ-DOM-0005",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Hods and stovepipe sold with stoves."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0034",
+      "from": "EQ-DOM-0053",
+      "to": "EQ-DOM-0008",
+      "toText": null,
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "The hod carries coal from bin to stove."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0035",
+      "from": "EQ-DOM-0054",
+      "to": "EQ-DOM-0021",
+      "toText": null,
+      "type": "superseded-by",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Both sold in 1927; the electric iron replaced the sad iron where current was available."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0036",
+      "from": "EQ-DOM-0054",
+      "to": "EQ-DOM-0010",
+      "toText": null,
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Sad irons are heated on a coal range or a laundry stove."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0037",
+      "from": "EQ-DOM-0055",
+      "to": "EQ-DOM-0004",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Fuses, cut-outs and outlets are parts of the house wiring."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0038",
+      "from": "EQ-DOM-0031",
+      "to": "EQ-DOM-0055",
+      "toText": null,
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Small appliances connect by attachment plug to a socket or convenience outlet."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0039",
+      "from": "EQ-DOM-0056",
+      "to": "EQ-DOM-0004",
+      "toText": null,
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Bulbs are the consumable of the fixtures."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0040",
+      "from": "EQ-DOM-0057",
+      "to": "EQ-DOM-0006",
+      "toText": null,
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-003"
+      ],
+      "note": "Hot-water coils in Ward furnaces and boilers heat the range boiler in winter."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0041",
+      "from": "EQ-DOM-0057",
+      "to": "EQ-DOM-0013",
+      "toText": null,
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-003"
+      ],
+      "note": "A gas water heater serves in summer."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0042",
+      "from": "EQ-DOM-0058",
+      "to": "EQ-DOM-0029",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-004"
+      ],
+      "note": "The piano is the costliest piece of parlor furnishing."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0043",
+      "from": "EQ-DOM-0060",
+      "to": "EQ-DOM-0039",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Desks and filing go together in office furnishing."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0044",
+      "from": "EQ-DOM-0063",
+      "to": "EQ-OCC-0017",
+      "toText": null,
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-032"
+      ],
+      "note": "The projection room is worked by an examined, licensed operator."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0045",
+      "from": "EQ-DOM-0064",
+      "to": "EQ-CER-0020",
+      "toText": null,
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-022"
+      ],
+      "note": "Lodge regalia was bought by the lodge and kept in the lodge room."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0046",
+      "from": "EQ-DOM-0065",
+      "to": "EQ-DOM-0035",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-014"
+      ],
+      "note": "The Stevens is the extreme case of the hotel guest room."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0047",
+      "from": "EQ-DOM-0062",
+      "to": "EQ-DOM-0015",
+      "toText": null,
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-033"
+      ],
+      "note": "Fountains used ice or mechanical refrigeration and carbonating supplies."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0048",
+      "from": "EQ-DOM-0065",
+      "to": "EQ-OCC-0066",
+      "type": "maintenance-resource",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-035"
+      ],
+      "note": "Guest-room linen was supplied and laundered by the hotel's linen room and laundry; 1923 hotel-trade evidence applied to 1927 (EQT-066)"
+    },
+    {
       "workstream": "edged-weapons",
       "id": "REL-EDG-0001",
       "from": "EQ-EDG-0024",
@@ -2029,11 +3606,12 @@
       "type": "storage-or-transport",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": null,
-      "toText": "Leather belt sheath (sold with the knife; separately 60-75 cents)",
+      "to": "EQ-EDG-0055",
       "sourceIds": [
-        "SRC-EDG-013"
-      ]
+        "SRC-EDG-013",
+        "SRC-EXP-003"
+      ],
+      "note": "EQB-007: linked to EQ-EDG-0055 (former text target: Leather belt sheath (sold with the knife; separately 60-75 cents))."
     },
     {
       "workstream": "edged-weapons",
@@ -2042,11 +3620,11 @@
       "type": "storage-or-transport",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": null,
-      "toText": "Genuine leather sheath",
+      "to": "EQ-EDG-0055",
       "sourceIds": [
         "SRC-EDG-011"
-      ]
+      ],
+      "note": "EQB-007: linked to EQ-EDG-0055 (former text target: Genuine leather sheath)."
     },
     {
       "workstream": "edged-weapons",
@@ -2069,12 +3647,12 @@
       "type": "requires",
       "basis": "documented",
       "confidence": "strongly-inferred",
-      "to": null,
-      "toText": "Fencing mask and gloves (protective-equipment workstream; no record yet)",
+      "to": "EQ-PRO-0045",
       "sourceIds": [
         "SRC-EDG-020",
         "SRC-EDG-026"
-      ]
+      ],
+      "note": "EQB-007: linked to EQ-PRO-0045 (former text target: Fencing mask and gloves (protective-equipment workstream; no record yet))."
     },
     {
       "workstream": "edged-weapons",
@@ -2096,11 +3674,11 @@
       "type": "part-of",
       "basis": "documented",
       "confidence": "strongly-inferred",
-      "to": null,
-      "toText": "Knights Templar uniform (clothing / occult-and-ceremonial workstreams)",
+      "to": "EQ-CER-0050",
       "sourceIds": [
         "SRC-EDG-023"
-      ]
+      ],
+      "note": "EQT-066: linked to EQ-CER-0050 (former text target: Knights Templar uniform (clothing / occult-and-ceremonial workstreams))."
     },
     {
       "workstream": "edged-weapons",
@@ -2145,21 +3723,21 @@
       "type": "part-of",
       "basis": "inferred",
       "confidence": "weakly-inferred",
-      "to": null,
-      "toText": "Boy Scout uniform and outfit",
+      "to": "EQ-EXP-0071",
       "sourceIds": [
         "SRC-EDG-015"
-      ]
+      ],
+      "note": "EQT-066: linked to EQ-EXP-0071 (former text target: Boy Scout uniform and outfit). The Scout uniform itself is not registered."
     },
     {
       "workstream": "edged-weapons",
       "id": "REL-EDG-0020",
       "from": "EQ-EDG-0037",
-      "type": "part-of",
+      "type": "commonly-carried-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",
-      "to": null,
-      "toText": "Butcher's trade tools (occupational-equipment workstream)"
+      "to": "EQ-EDG-0039",
+      "note": "EQB-007: linked to EQ-EDG-0039 (former text target: Butcher's trade tools (occupational-equipment workstream)). Type changed from part-of to commonly-carried-with, as a cleaver is not part of a knife."
     },
     {
       "workstream": "edged-weapons",
@@ -2197,6 +3775,250 @@
         "SRC-EDG-011",
         "SRC-EDG-012"
       ]
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0024",
+      "from": "EQ-EDG-0040",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0039",
+      "sourceIds": [
+        "SRC-EDG-042",
+        "SRC-CLO-003"
+      ],
+      "note": "Listed together as butchers' knives."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0025",
+      "from": "EQ-EDG-0041",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0011",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Sold together as hunting and skinning knives."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0026",
+      "from": "EQ-EDG-0037",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0044",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Sears four-piece kitchen set includes a cleaver."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0027",
+      "from": "EQ-EDG-0039",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0044",
+      "sourceIds": [
+        "SRC-CLO-003",
+        "SRC-EDG-042"
+      ],
+      "note": "Kitchen sets include a 6-inch butcher knife."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0028",
+      "from": "EQ-EDG-0047",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0001",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Pocket hone for pocketknives and scissors."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0029",
+      "from": "EQ-EDG-0047",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0011",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Round stone for sheath knives."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0030",
+      "from": "EQ-EDG-0047",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0038",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Round stone for axes and hatchets."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0031",
+      "from": "EQ-EDG-0047",
+      "type": "maintenance-resource",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0039",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0032",
+      "from": "EQ-EDG-0054",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0015",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-EDG-012"
+      ],
+      "note": "Chicago retail and national mail-order versions of the one-hand-opening hunting knife."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0033",
+      "from": "EQ-EDG-0054",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0016",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Henckels lock-back hunting knife listed on the same page."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0034",
+      "from": "EQ-EDG-0055",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0058",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0035",
+      "from": "EQ-EDG-0056",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0038",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0036",
+      "from": "EQ-EDG-0057",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EXP-0036",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Belt axes and camp hatchets served the same camp work."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0037",
+      "from": "EQ-EDG-0058",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0012",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Imported and Marble's sheath knives sold side by side."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0038",
+      "from": "EQ-EDG-0059",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0045",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Heavy foil and sabre mask sold for broadsword fencing."
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0039",
+      "from": "EQ-EDG-0059",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0031",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0040",
+      "from": "EQ-EDG-0060",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-EDG-0005",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0041",
+      "from": "EQ-EDG-0052",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0016",
+      "sourceIds": [
+        "SRC-EDG-042"
+      ]
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0042",
+      "from": "EQ-EDG-0048",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-EDG-0010",
+      "sourceIds": [
+        "SRC-EDG-042"
+      ],
+      "note": "Both are cutting tools for floor coverings and paper; the razor-blade utility knife is the newer form."
     },
     {
       "workstream": "survival-and-expedition",
@@ -2575,13 +4397,14 @@
       "workstream": "survival-and-expedition",
       "id": "REL-EXP-0031",
       "from": "EQ-EXP-0056",
+      "to": "EQ-EXP-0081",
       "type": "commonly-carried-with",
       "basis": "documented",
       "confidence": "directly-documented",
-      "toText": "Short-wave radio with hand dynamo (communications workstream)",
       "sourceIds": [
         "SRC-EXP-007"
-      ]
+      ],
+      "note": "Formerly text only; now the expedition emergency radio record (EQB-007)."
     },
     {
       "workstream": "survival-and-expedition",
@@ -2657,6 +4480,584 @@
         "SRC-EXP-001"
       ],
       "note": "Different dry-cell products under a shared word: flashlight cells here, radio B and C batteries and large bell and telephone dry cells in communications. Same carbon-zinc dry-cell type and the same retail channels; kept separate after EQT-041 R2-10."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0038",
+      "from": "EQ-EXP-0061",
+      "to": "EQ-EXP-0002",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-015"
+      ],
+      "note": "Field kit for hot-climate camps."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0039",
+      "from": "EQ-EXP-0062",
+      "to": "EQ-EXP-0002",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-010"
+      ],
+      "note": "At Megiddo the staff lived in tents until the house was built."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0040",
+      "from": "EQ-EXP-0063",
+      "to": "EQ-MED-0044",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-010"
+      ],
+      "note": "Excavation survey and spoil removal on the same site."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0041",
+      "from": "EQ-EXP-0063",
+      "to": "EQ-EXP-0062",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-010"
+      ],
+      "note": "Megiddo expedition plant."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0042",
+      "from": "EQ-EXP-0064",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Fishing tackle category."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0043",
+      "from": "EQ-EXP-0065",
+      "to": "EQ-EXP-0064",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Reel mounted on the rod."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0044",
+      "from": "EQ-EXP-0066",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Fishing tackle category."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0045",
+      "from": "EQ-EXP-0066",
+      "to": "EQ-EXP-0065",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Baits and flies lost in use."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0046",
+      "from": "EQ-EXP-0067",
+      "to": "EQ-EXP-0066",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Fly books and tackle boxes."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0047",
+      "from": "EQ-EXP-0068",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Fishing tackle category."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0048",
+      "from": "EQ-EXP-0069",
+      "to": "EQ-ARM-0024",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-002"
+      ],
+      "note": "Decoys draw ducks within shotgun range."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0049",
+      "from": "EQ-EXP-0069",
+      "to": "EQ-CLO-0044",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-002"
+      ],
+      "note": "Duck hunter's dress."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0050",
+      "from": "EQ-EXP-0070",
+      "to": "EQ-EXP-0069",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-002"
+      ],
+      "note": "Same catalogue page."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0051",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EDG-0006",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Official knife sold with the outfit."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0052",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EXP-0019",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Three woolen blankets for camp."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0053",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EXP-0020",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Poncho or raincoat on the camp list."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0054",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EXP-0042",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Compass optional on the camp list."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0055",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EXP-0026",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Official canteen."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0056",
+      "from": "EQ-EXP-0072",
+      "to": "EQ-EXP-0023",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023",
+        "SRC-EXP-024"
+      ],
+      "note": "Haversack or knapsack."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0057",
+      "from": "EQ-EXP-0072",
+      "to": "EQ-EXP-0071",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Official outfit."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0058",
+      "from": "EQ-EXP-0073",
+      "to": "EQ-EXP-0034",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Individual kit against the nested family outfit."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0059",
+      "from": "EQ-EXP-0073",
+      "to": "EQ-EXP-0071",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Required for hikes."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0060",
+      "from": "EQ-EXP-0074",
+      "to": "EQ-EXP-0006",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Lighter Scout tent."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0061",
+      "from": "EQ-EXP-0075",
+      "to": "EQ-EXP-0071",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Official supply item."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0062",
+      "from": "EQ-EXP-0076",
+      "to": "EQ-EXP-0057",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Belt pouch against the camper's box kit."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0063",
+      "from": "EQ-EXP-0076",
+      "to": "EQ-MED-0019",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Commercial first-aid packets."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0064",
+      "from": "EQ-EXP-0077",
+      "to": "EQ-EXP-0071",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Camp kit list."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0065",
+      "from": "EQ-EXP-0077",
+      "to": "EQ-EXP-0014",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Blankets rolled separately from the suitcase."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0066",
+      "from": "EQ-TRN-0073",
+      "to": "EQ-EXP-0054",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Boating safety. EQT-066: moved from merged EQ-EXP-0078 to its survivor EQ-TRN-0073."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0067",
+      "from": "EQ-TRN-0073",
+      "to": "EQ-EXP-0016",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Ward's air cushion sold as a canoe cushion. EQT-066: moved from merged EQ-EXP-0078 to its survivor EQ-TRN-0073."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0068",
+      "from": "EQ-EXP-0079",
+      "to": "EQ-EXP-0039",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Simple kerosene lantern against the pressure lantern."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0069",
+      "from": "EQ-EXP-0079",
+      "to": "EQ-OCC-0032",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "General lantern class behind railway signal lanterns (answers REL-OCC-0034)."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0070",
+      "from": "EQ-EXP-0080",
+      "to": "EQ-EXP-0012",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Netting hung over cots."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0071",
+      "from": "EQ-EXP-0081",
+      "to": "EQ-EXP-0056",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ],
+      "note": "Emergency signalling after a forced landing."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0072",
+      "from": "EQ-EXP-0081",
+      "to": "EQ-COM-0030",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-008"
+      ],
+      "note": "Operating it needed a trained wireless operator."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0073",
+      "from": "EQ-EXP-0082",
+      "to": "EQ-EXP-0083",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ],
+      "note": "1927 transatlantic emergency equipment."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0074",
+      "from": "EQ-EXP-0083",
+      "to": "EQ-EXP-0058",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ],
+      "note": "Emergency food carried with the boats."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0075",
+      "from": "EQ-EXP-0084",
+      "to": "EQ-EXP-0044",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "Catalogue text contrasts the two."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0076",
+      "from": "EQ-EXP-0018",
+      "to": "EQ-EXP-0019",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Camp lists still asked for blankets rather than a sleeping bag."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0077",
+      "from": "EQ-EXP-0015",
+      "to": "EQ-EXP-0016",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Kapok and air mattresses as alternative camp beds."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0078",
+      "from": "EQ-EXP-0028",
+      "to": "EQ-EXP-0027",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Chemical treatment against boiling."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0079",
+      "from": "EQ-EXP-0032",
+      "to": "EQ-EXP-0030",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Solid fuel against the gasoline stove."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0080",
+      "from": "EQ-EXP-0043",
+      "to": "EQ-EXP-0042",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Direction-finding aids."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0081",
+      "from": "EQ-EXP-0051",
+      "to": "EQ-EXP-0050",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Winter travel on snow."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0082",
+      "from": "EQ-EXP-0059",
+      "to": "EQ-EXP-0060",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Dried foods appear on ration lists."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0083",
+      "from": "EQ-EXP-0049",
+      "to": "EQ-EXP-0046",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Climbing equipment."
     },
     {
       "workstream": "medical-and-scientific",
@@ -3107,6 +5508,437 @@
       "note": "Portable meters in an electrician's or engineer's kit (see also REL-OCC-0021)."
     },
     {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0035",
+      "from": "EQ-MED-0056",
+      "to": "EQ-OCC-0009",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Physician's office and hospital dress."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0036",
+      "from": "EQ-MED-0056",
+      "to": "EQ-OCC-0010",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Hospital whites alongside nursing staff."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0037",
+      "from": "EQ-MED-0057",
+      "to": "EQ-MED-0058",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-009",
+        "SRC-MED-010"
+      ],
+      "note": "Operating dress."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0038",
+      "from": "EQ-MED-0057",
+      "to": "EQ-MED-0015",
+      "type": "maintenance-resource",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Gowns and dressings sterilised before use."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0039",
+      "from": "EQ-MED-0058",
+      "to": "EQ-PRO-0029",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Household rubber gloves were the heavier domestic counterpart."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0040",
+      "from": "EQ-MED-0059",
+      "to": "EQ-MED-0009",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Battery-lit sets beside the head mirror and specula."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0041",
+      "from": "EQ-MED-0059",
+      "to": "EQ-EXP-0038",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Dry cells of flashlight type in the handle."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0042",
+      "from": "EQ-MED-0061",
+      "to": "EQ-MED-0060",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Same sickroom page."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0043",
+      "from": "EQ-MED-0061",
+      "to": "EQ-MED-0026",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Home nursing equipment."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0044",
+      "from": "EQ-MED-0062",
+      "to": "EQ-MED-0066",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Sold with remedial claims of the patent-medicine kind."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0045",
+      "from": "EQ-MED-0063",
+      "to": "EQ-MED-0031",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Supporters advertised 'for hernia' on the page next to trusses."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0046",
+      "from": "EQ-MED-0064",
+      "to": "EQ-MED-0063",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Same page."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0047",
+      "from": "EQ-MED-0035",
+      "to": "EQ-MED-0066",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Radithor was a proprietary remedy sold on claims."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0048",
+      "from": "EQ-MED-0065",
+      "to": "EQ-MED-0009",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Nose and throat spraying, also done in office practice."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0049",
+      "from": "EQ-MED-0067",
+      "to": "EQ-OCC-0009",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-042"
+      ],
+      "note": "A prescribing physician had to be registered."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0050",
+      "from": "EQ-MED-0067",
+      "to": "EQ-SEC-0042",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-042"
+      ],
+      "note": "Parallel federal paperwork: narcotic registration and the liquor prescription book."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0051",
+      "from": "EQ-MED-0067",
+      "to": "EQ-MED-0014",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-042"
+      ],
+      "note": "Regulated injectable drugs; no dosing given."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0052",
+      "from": "EQ-MED-0068",
+      "to": "EQ-MED-0039",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-001"
+      ],
+      "note": "Same catalogue section; faster, less precise."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0053",
+      "from": "EQ-MED-0068",
+      "to": "EQ-MED-0067",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-001",
+        "SRC-MED-042"
+      ],
+      "note": "A druggist's prescription counter."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0054",
+      "from": "EQ-MED-0069",
+      "to": "EQ-OCC-0013",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Drafting-room instrument from the same catalogue."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0055",
+      "from": "EQ-MED-0070",
+      "to": "EQ-MED-0042",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Field-party equipment."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0056",
+      "from": "EQ-MED-0071",
+      "to": "EQ-MED-0043",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "The level is read against a leveling rod."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0057",
+      "from": "EQ-MED-0071",
+      "to": "EQ-MED-0042",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Ranging poles and plumb bob used with the transit."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0058",
+      "from": "EQ-MED-0072",
+      "to": "EQ-EXP-0042",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Pace-and-compass reconnaissance."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0059",
+      "from": "EQ-MED-0073",
+      "to": "EQ-MED-0047",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-001"
+      ],
+      "note": "Recording version of the aneroid."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0060",
+      "from": "EQ-MED-0074",
+      "to": "EQ-MED-0050",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-001"
+      ],
+      "note": "Wet-and-dry-bulb readings at weather stations."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0061",
+      "from": "EQ-MED-0075",
+      "to": "EQ-MED-0005",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Not a clinical thermometer."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0062",
+      "from": "EQ-MED-0076",
+      "to": "EQ-MED-0050",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Co-operative observers measured rainfall."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0063",
+      "from": "EQ-MED-0077",
+      "to": "EQ-MED-0038",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-001"
+      ],
+      "note": "Heating glassware on the bench."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0064",
+      "from": "EQ-MED-0078",
+      "to": "EQ-MED-0037",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Clinical laboratory work."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0065",
+      "from": "EQ-MED-0078",
+      "to": "EQ-MED-0040",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Colorimetric and spectroscopic analysis share the laboratory."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0066",
+      "from": "EQ-MED-0012",
+      "to": "EQ-MED-0011",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-026"
+      ],
+      "note": "Both X-ray apparatus (shoe fluoroscope and medical X-ray)."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0067",
+      "from": "EQ-MED-0055",
+      "to": "EQ-MED-0052",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-032"
+      ],
+      "note": "Laboratory waveform work in 1927 relied mostly on mechanical oscillographs and galvanometers."
+    },
+    {
       "workstream": "occupational-equipment",
       "id": "REL-OCC-0001",
       "from": "EQ-SEC-0035",
@@ -3304,14 +6136,14 @@
       "workstream": "occupational-equipment",
       "id": "REL-OCC-0017",
       "from": "EQ-OCC-0010",
-      "to": null,
-      "toText": "Nurses' uniforms and caps as garments: clothing workstream (no CLO record yet; suggest one)",
+      "to": "EQ-CLO-0054",
       "type": "commonly-carried-with",
       "basis": "documented",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-OCC-019"
-      ]
+      ],
+      "note": "EQT-066: linked to EQ-CLO-0054 (former text target: Nurses' uniforms and caps as garments: clothing workstream (no CLO record yet; suggest one))."
     },
     {
       "workstream": "occupational-equipment",
@@ -3519,11 +6351,11 @@
       "workstream": "occupational-equipment",
       "id": "REL-OCC-0034",
       "from": "EQ-OCC-0032",
-      "to": null,
-      "toText": "Portable lanterns as a general lighting class: survival-and-expedition workstream (EXP lighting)",
+      "to": "EQ-EXP-0079",
       "type": "commonly-carried-with",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "EQT-066: linked to EQ-EXP-0079 (former text target: Portable lanterns as a general lighting class: survival-and-expedition workstream (EXP lighting)). The cold-blast kerosene lantern stands for the general class."
     },
     {
       "workstream": "occupational-equipment",
@@ -3816,6 +6648,364 @@
       "note": "The union card as the carried credential of membership; no 1927 card was read."
     },
     {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0058",
+      "from": "EQ-PER-0072",
+      "to": "EQ-OCC-0052",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Ward sold cornet, trumpet and trombone cases on the same page. EQT-066: moved from merged EQ-OCC-0049 to its survivor EQ-PER-0072."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0060",
+      "from": "EQ-PER-0072",
+      "to": "EQ-PER-0074",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002",
+        "SRC-OCC-001"
+      ],
+      "note": "Music racks for saxophones and clarinets (Sears p. 571); lyre included with Ward saxophones. EQT-066: moved from merged EQ-OCC-0050 to its survivor EQ-PER-0072. EQT-066: moved from merged EQ-OCC-0053 to its survivor EQ-PER-0074."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0061",
+      "from": "EQ-PER-0073",
+      "to": "EQ-OCC-0052",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Hard-fibre snare drum case and drum bags (Sears p. 570, OCR). EQT-066: moved from merged EQ-OCC-0051 to its survivor EQ-PER-0073."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0062",
+      "from": "EQ-OCC-0055",
+      "to": "EQ-PER-0074",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-041",
+        "SRC-PER-002"
+      ],
+      "note": "Orchestra parts are read from stands; inference. EQT-066: moved from merged EQ-OCC-0053 to its survivor EQ-PER-0074."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0063",
+      "from": "EQ-OCC-0055",
+      "to": "EQ-PER-0014",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-041"
+      ],
+      "note": "Sheet-music case as a carrier for a musician’s parts; inference."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0065",
+      "from": "EQ-OCC-0054",
+      "to": "EQ-DOM-0029",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Venue piano versus the domestic parlour piano; inference."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0066",
+      "from": "EQ-OCC-0057",
+      "to": "EQ-OCC-0008",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-032",
+        "SRC-OCC-033"
+      ],
+      "note": "Copy paper and soft pencils as the reporter’s working kit (textbooks of 1913 and 1917)."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0067",
+      "from": "EQ-OCC-0058",
+      "to": "EQ-OCC-0035",
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-004",
+        "SRC-OCC-005"
+      ],
+      "note": "Switch-lock duties are set by the rule book."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0068",
+      "from": "EQ-OCC-0060",
+      "to": "EQ-COM-0094",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-034"
+      ],
+      "note": "After 1936 a seaman held both the rating certificate and the discharge book; comparative. EQT-066: moved from merged EQ-OCC-0059 to its survivor EQ-COM-0094."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0069",
+      "from": "EQ-OCC-0061",
+      "to": "EQ-OCC-0012",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-037",
+        "SRC-OCC-001"
+      ],
+      "note": "Handbook and slide rule as the engineer’s desk kit; inference."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0070",
+      "from": "EQ-OCC-0063",
+      "to": "EQ-OCC-0011",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-008"
+      ],
+      "note": "Dietzgen student outfits pair the irregular curve with drawing instruments."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0071",
+      "from": "EQ-OCC-0063",
+      "to": "EQ-OCC-0013",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-008"
+      ],
+      "note": "Same outfits include triangles, scales and protractors."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0072",
+      "from": "EQ-COM-0088",
+      "to": null,
+      "toText": "Installation and correction of atlases; the city's Sanborn map expert and map draftsmen (Bureau of Maps and Plats)",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Appropriation of 19 January 1927. EQT-066: moved from merged EQ-OCC-0064 to its survivor EQ-COM-0088."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0073",
+      "from": "EQ-OCC-0065",
+      "to": "EQ-DOM-0023",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Sweepers and hand cleaning supplies sold side by side by mail; used together in household cleaning (inference)."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0074",
+      "from": "EQ-OCC-0065",
+      "to": "EQ-OCC-0044",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Servant’s working dress and cleaning kit; inference."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0075",
+      "from": "EQ-OCC-0066",
+      "to": "EQ-DOM-0035",
+      "type": "infrastructure",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-035"
+      ],
+      "note": "Hotel building services (laundry plant, steam) support the linen room; inference."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0076",
+      "from": "EQ-OCC-0067",
+      "to": "EQ-EDG-0037",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Ward sold the butchers’ cleaver with butcher cutlery and saws (p. 342). Resolves the text target of REL-EDG-0020 from this side."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0077",
+      "from": "EQ-PER-0068",
+      "to": "EQ-OCC-0048",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Marcel waving and hot pressing as different hair techniques; inference. EQT-066: moved from merged EQ-OCC-0068 to its survivor EQ-PER-0068."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0078",
+      "from": "EQ-OCC-0069",
+      "to": "EQ-COM-0036",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Shorthand notes are transcribed on the office typewriter; inference."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0079",
+      "from": "EQ-PER-0063",
+      "to": "EQ-OCC-0026",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Sears: lunch kit 'Popular with factory, office and outdoor workers'; EQ-OCC-0026 records that factory workers brought their own lunch. EQT-066: moved from merged EQ-OCC-0071 to its survivor EQ-PER-0063."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0080",
+      "from": "EQ-OCC-0072",
+      "to": "EQ-PRO-0015",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "The Ward outfit includes a pair of welding goggles. Answers REL-PRO-0009, which suggested an EQ-OCC welding record."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0081",
+      "from": "EQ-OCC-0070",
+      "to": "EQ-TRN-0017",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Milk wagons were licensed vehicles; the delivery wagon record holds the vehicle."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0082",
+      "from": "EQ-OCC-0046",
+      "to": "EQ-SEC-0057",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Junk dealing and pawnbroking were separately licensed trades in the code printed by Moss, each with its own record book; inference that a dealer held one licence or the other."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0083",
+      "from": "EQ-OCC-0042",
+      "to": "EQ-EDG-0024",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "The barber’s working razor is the object the edged-weapons record treats in its legal and popular aspects; inference."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0084",
+      "from": "EQ-OCC-0054",
+      "to": "EQ-DOM-0058",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-002",
+        "SRC-DOM-001"
+      ],
+      "note": "The venue's piano, supplied by the theatre, hotel or dance hall, against the upright or player piano a family owned; both were sold as the same catalogue goods (EQT-066)"
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0085",
+      "from": "EQ-OCC-0067",
+      "to": "EQ-EDG-0039",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Ward's 1927 butchers' tools section sold forged butcher knives with the saws, cleaver and steel (EQT-066)"
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "REL-OCC-0086",
+      "from": "EQ-OCC-0067",
+      "to": "EQ-EDG-0040",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Ward's 1927 butchers' tools section sold forged boning and sticking knives and a three-piece butchering set (EQT-066)"
+    },
+    {
       "workstream": "personal-possessions",
       "id": "REL-PER-0001",
       "from": "EQ-PER-0004",
@@ -3955,41 +7145,38 @@
       "workstream": "personal-possessions",
       "id": "REL-PER-0011",
       "from": "EQ-PER-0016",
-      "to": null,
-      "toText": "clothing workstream: watch chains and fobs, vest",
+      "to": "EQ-CLO-0071",
       "type": "compatible-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "sourceIds": [],
-      "note": "Watch chains, fobs and vest watch pockets belong to clothing (jewelry-and-watches); coordinate."
+      "note": "Watch chains, fobs and vest watch pockets belong to clothing (jewelry-and-watches); coordinate. Target set to the clothing record for watch chains and fobs (EQ-CLO-0071) in EQT-060."
     },
     {
       "workstream": "personal-possessions",
       "id": "REL-PER-0012",
       "from": "EQ-PER-0042",
-      "to": null,
-      "toText": "bottled fountain-pen ink",
+      "to": "EQ-PER-0064",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PER-001"
       ],
-      "note": "Fountain pens refilled from bottled ink (Carter's ink, 22 cents for 4 ounces, same page)."
+      "note": "Fountain pens refilled from bottled ink (Carter's ink, 22 cents for 4 ounces, same page). Target set to EQ-PER-0064 (bottled writing ink) in EQT-060."
     },
     {
       "workstream": "personal-possessions",
       "id": "REL-PER-0013",
       "from": "EQ-PER-0043",
-      "to": null,
-      "toText": "pencil leads",
+      "to": "EQ-PER-0065",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PER-001"
       ],
-      "note": "Automatic pencils used replacement leads, 13 cents for 36."
+      "note": "Automatic pencils used replacement leads, 13 cents for 36. Target set to EQ-PER-0065 (leads) in EQT-060."
     },
     {
       "workstream": "personal-possessions",
@@ -4230,6 +7417,280 @@
       "note": "Eye examination instruments were used to fit corrective lenses; reciprocal of REL-MED-0032. How Chicagoans obtained spectacles in 1927 is unresolved."
     },
     {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0032",
+      "from": "EQ-PER-0062",
+      "to": "EQ-PER-0006",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-019"
+      ],
+      "note": "Cheques replaced carrying cash in a money belt for travelers with bank accounts."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0033",
+      "from": "EQ-PER-0062",
+      "to": "EQ-TRN-0049",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-020"
+      ],
+      "note": "Travel abroad combined a passport with cheques or a letter of credit."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0034",
+      "from": "EQ-PER-0062",
+      "to": "EQ-PER-0009",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-019"
+      ],
+      "note": "Bought by bank customers; the same bank kept the checking account."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0035",
+      "from": "EQ-PER-0063",
+      "to": "EQ-CLO-0009",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Sold for factory and outdoor workers."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0036",
+      "from": "EQ-PER-0063",
+      "to": "EQ-OCC-0025",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Carried by shift workers who punched a time clock."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0037",
+      "from": "EQ-PER-0066",
+      "to": "EQ-OCC-0025",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-001"
+      ],
+      "note": "Fixed shift starting times made an alarm clock necessary."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0038",
+      "from": "EQ-PER-0067",
+      "to": "EQ-PER-0034",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Hair pins, curlers and nets sold on one page."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0039",
+      "from": "EQ-PER-0068",
+      "to": "EQ-PER-0034",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ]
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0040",
+      "from": "EQ-PER-0069",
+      "to": "EQ-CLO-0025",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001"
+      ],
+      "note": "Sold with sanitary aprons and belts on the women's underwear pages."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0041",
+      "from": "EQ-PER-0070",
+      "to": "EQ-PER-0027",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Plug and smoking tobacco sold on the same page."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0042",
+      "from": "EQ-PER-0071",
+      "to": "EQ-PER-0051",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Chips and playing cards sold together."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0043",
+      "from": "EQ-PER-0072",
+      "to": "EQ-PER-0014",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-002"
+      ],
+      "note": "Musicians carried parts in music cases and rolls."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0044",
+      "from": "EQ-PER-0072",
+      "to": "EQ-OCC-0041",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Professional engagements in Chicago needed membership of the musicians' union."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0045",
+      "from": "EQ-PER-0072",
+      "to": "EQ-PER-0074",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001",
+        "SRC-PER-002"
+      ],
+      "note": "Music stands sold with instrument outfits."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0046",
+      "from": "EQ-PER-0073",
+      "to": "EQ-PER-0072",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Drums and brass on adjoining catalogue pages for band and orchestra."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0047",
+      "from": "EQ-PER-0074",
+      "to": "EQ-PER-0055",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001",
+        "SRC-PER-002"
+      ],
+      "note": "Stand included in violin outfits."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0048",
+      "from": "EQ-PER-0075",
+      "to": "EQ-DOM-0004",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Electric trains ran from house current."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0049",
+      "from": "EQ-PER-0077",
+      "to": "EQ-PRO-0037",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-001"
+      ],
+      "note": "Catcher's mitts and catcher's mask and protector on the same page."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0050",
+      "from": "EQ-PER-0078",
+      "to": "EQ-CLO-0058",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Golf bags and golf hose listed together."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0051",
+      "from": "EQ-PER-0079",
+      "to": "EQ-CLO-0042",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Played in canvas rubber-soled shoes."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0052",
+      "from": "EQ-PER-0080",
+      "to": "EQ-PER-0076",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-002"
+      ],
+      "note": "Winter and street play for the same children."
+    },
+    {
       "workstream": "protective-equipment",
       "id": "REL-PRO-0001",
       "from": "EQ-PRO-0019",
@@ -4276,29 +7737,27 @@
       "workstream": "protective-equipment",
       "id": "REL-PRO-0004",
       "from": "EQ-PRO-0020",
-      "to": null,
-      "toText": "Replacement canister (six-hour limit)",
+      "to": "EQ-PRO-0060",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PRO-008"
       ],
-      "note": null
+      "note": "EQB-007: linked to EQ-PRO-0060 (former text target: Replacement canister (six-hour limit))."
     },
     {
       "workstream": "protective-equipment",
       "id": "REL-PRO-0005",
       "from": "EQ-PRO-0021",
-      "to": null,
-      "toText": "Replacement canister (four-hour limit)",
+      "to": "EQ-PRO-0060",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PRO-008"
       ],
-      "note": null
+      "note": "EQB-007: linked to EQ-PRO-0060 (former text target: Replacement canister (four-hour limit))."
     },
     {
       "workstream": "protective-equipment",
@@ -4319,15 +7778,14 @@
       "workstream": "protective-equipment",
       "id": "REL-PRO-0007",
       "from": "EQ-PRO-0022",
-      "to": null,
-      "toText": "State or company mine rescue station with trained team and oxygen supply",
+      "to": "EQ-PRO-0061",
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PRO-010"
       ],
-      "note": null
+      "note": "EQB-007: linked to EQ-PRO-0061 (former text target: State or company mine rescue station with trained team and oxygen supply)."
     },
     {
       "workstream": "protective-equipment",
@@ -4348,15 +7806,14 @@
       "workstream": "protective-equipment",
       "id": "REL-PRO-0009",
       "from": "EQ-PRO-0015",
-      "to": null,
-      "toText": "Oxy-acetylene welding and cutting outfit (occupational-equipment workstream; suggest an EQ-OCC trades record)",
+      "to": "EQ-OCC-0072",
       "type": "part-of",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PRO-002"
       ],
-      "note": null
+      "note": "EQT-066: linked to EQ-OCC-0072 (former text target: Oxy-acetylene welding and cutting outfit (occupational-equipment workstream; suggest an EQ-OCC trades record))."
     },
     {
       "workstream": "protective-equipment",
@@ -4490,15 +7947,14 @@
       "workstream": "protective-equipment",
       "id": "REL-PRO-0019",
       "from": "EQ-PRO-0007",
-      "to": null,
-      "toText": "WWI soldier's kit (clothing or firearms workstream for uniforms)",
+      "to": "EQ-CLO-0019",
       "type": "part-of",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-PRO-001"
       ],
-      "note": null
+      "note": "EQB-007: linked to EQ-CLO-0019 (former text target: WWI soldier's kit (clothing or firearms workstream for uniforms))."
     },
     {
       "workstream": "protective-equipment",
@@ -4540,6 +7996,185 @@
         "SRC-PRO-006"
       ],
       "note": null
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0023",
+      "from": "EQ-PRO-0045",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0031",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Sold together on one fencing page."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0024",
+      "from": "EQ-PRO-0046",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-PRO-0045",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0025",
+      "from": "EQ-PRO-0047",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-PRO-0038",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Boxing gloves and helmet on the same page."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0026",
+      "from": "EQ-PRO-0049",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0036",
+      "sourceIds": [
+        "SRC-PRO-004",
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0027",
+      "from": "EQ-PRO-0049",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0034",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0028",
+      "from": "EQ-PRO-0048",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0049",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Aluminum protector sold 'for football players'."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0029",
+      "from": "EQ-PRO-0050",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-PRO-0037",
+      "sourceIds": [
+        "SRC-PRO-004"
+      ],
+      "note": "Comparable padded goalkeeping and catching gear in another sport."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0030",
+      "from": "EQ-PRO-0051",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0036",
+      "sourceIds": [
+        "SRC-PRO-004"
+      ]
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0031",
+      "from": "EQ-PRO-0053",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-OCC-0016",
+      "sourceIds": [
+        "SRC-PRO-003"
+      ],
+      "note": "Ward's climber set included two knee pads."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0032",
+      "from": "EQ-PRO-0055",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0043",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Sold for trap and rifle shooters."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0033",
+      "from": "EQ-PRO-0056",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0043",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Sold for shotgun barrels by gauge."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0034",
+      "from": "EQ-PRO-0059",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0021",
+      "sourceIds": [
+        "SRC-PRO-021"
+      ],
+      "note": "Rescue squads used both."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0035",
+      "from": "EQ-PRO-0059",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-PRO-0032",
+      "sourceIds": [
+        "SRC-PRO-021"
+      ],
+      "note": "Part of the firefighter's working equipment."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0036",
+      "from": "EQ-PRO-0061",
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": null,
+      "toText": "Mine-rescue and first-aid training given by the stations",
+      "sourceIds": [
+        "SRC-PRO-010"
+      ]
     },
     {
       "workstream": "security-and-investigation",
@@ -4946,13 +8581,14 @@
       "workstream": "security-and-investigation",
       "id": "REL-SEC-0034",
       "from": "EQ-SEC-0026",
-      "toText": "Front and profile identification photographs (communications workstream, COM)",
+      "to": "EQ-SEC-0061",
       "type": "requires",
       "basis": "documented",
       "confidence": "independently-corroborated",
       "sourceIds": [
         "SRC-SEC-001"
-      ]
+      ],
+      "note": "Repointed by EQT-062 from text to the rogues’ gallery record."
     },
     {
       "workstream": "security-and-investigation",
@@ -5053,13 +8689,14 @@
       "workstream": "security-and-investigation",
       "id": "REL-SEC-0045",
       "from": "EQ-SEC-0008",
-      "toText": "Railroad freight delivery from Cincinnati (transportation workstream, TRN)",
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-SEC-007"
-      ]
+      ],
+      "to": "EQ-TRN-0078",
+      "note": "EQT-066: linked to EQ-TRN-0078 (former text target: Railroad freight delivery from Cincinnati (transportation workstream, TRN)). The delivery ran from Cincinnati."
     },
     {
       "workstream": "security-and-investigation",
@@ -5084,6 +8721,293 @@
       "sourceIds": [
         "SRC-SEC-001"
       ]
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0048",
+      "from": "EQ-SEC-0057",
+      "to": "EQ-PER-0058",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "The ordinance requires a memorandum (pawn ticket) to the pledger for each entry."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0049",
+      "from": "EQ-SEC-0058",
+      "to": "EQ-SEC-0057",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Second-hand dealing and pawnbroking were separate licensed trades, each with its own record."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0050",
+      "from": "EQ-SEC-0059",
+      "to": "EQ-TRN-0050",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "The garage register records each car’s state licence number."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0051",
+      "from": "EQ-SEC-0059",
+      "to": "EQ-TRN-0047",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Public garages that stored cars kept the register."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0052",
+      "from": "EQ-SEC-0060",
+      "to": "EQ-TRN-0042",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-007"
+      ],
+      "note": "Tire locks and chains secure the spare on its carrier."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0053",
+      "from": "EQ-SEC-0060",
+      "to": "EQ-SEC-0006",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-007"
+      ],
+      "note": "A lock chain with its own padlock versus a separate padlock; inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0054",
+      "from": "EQ-SEC-0061",
+      "to": "EQ-SEC-0026",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-SEC-008",
+        "SRC-SEC-001"
+      ],
+      "note": "Bertillon measurements were filed with front and profile photographs."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0055",
+      "from": "EQ-SEC-0061",
+      "to": "EQ-SEC-0040",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Criminal identification files versus voluntary civil identification; inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0056",
+      "from": "EQ-SEC-0062",
+      "to": "EQ-SEC-0008",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-037"
+      ],
+      "note": "Overnight deposit at the bank versus keeping takings in the office safe; inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0057",
+      "from": "EQ-SEC-0063",
+      "to": "EQ-SEC-0041",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-001"
+      ],
+      "note": "Bonds and sureties’ affidavits were sworn documents; whether notarised in Cook County is not shown. Inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0058",
+      "from": "EQ-SEC-0063",
+      "to": "EQ-SEC-0022",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-001"
+      ],
+      "note": "Bail ends custody; inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0059",
+      "from": "EQ-SEC-0065",
+      "to": "EQ-CER-0016",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Dream books guided policy play; the slips were the illegal part. Resolves the text target of REL-CER-0018 from this side."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0060",
+      "from": "EQ-SEC-0065",
+      "to": "EQ-CER-0045",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Policy players’ dream book."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0061",
+      "from": "EQ-SEC-0064",
+      "to": "EQ-SEC-0052",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Both are property defined as unlawful by statute and subject to seizure; inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0062",
+      "from": "EQ-SEC-0066",
+      "to": "EQ-SEC-0044",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-002"
+      ],
+      "note": "Prescription whiskey was sold through permitted retail druggists."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0063",
+      "from": "EQ-SEC-0066",
+      "to": "EQ-SEC-0050",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-002"
+      ],
+      "note": "Drugstores also sold excepted preparations; inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0064",
+      "from": "EQ-SEC-0067",
+      "to": "EQ-SEC-0006",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-009"
+      ],
+      "note": "The injunction’s popular name came from the padlocked door; the physical lock is an inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0065",
+      "from": "EQ-SEC-0067",
+      "to": "EQ-SEC-0048",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-009"
+      ],
+      "note": "Domestic bottling supplies were lawful; selling made premises a nuisance. Inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0066",
+      "from": "EQ-SEC-0068",
+      "to": "EQ-SEC-0035",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-009"
+      ],
+      "note": "Federal agent’s credentials versus the city police star."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0067",
+      "from": "EQ-SEC-0038",
+      "to": "EQ-PER-0009",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-SEC-007"
+      ],
+      "note": "A check protector is used on checks from the checkbook; inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0068",
+      "from": "EQ-SEC-0023",
+      "to": "EQ-TRN-0055",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Prisoners were moved in the patrol wagon; restraints for transfer. Inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0069",
+      "from": "EQ-SEC-0053",
+      "to": "EQ-SEC-0058",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "Ordinary tools in a dealer’s stock versus the same tools as statutory burglar’s tools: intent decides. Inference."
     },
     {
       "workstream": "transportation",
@@ -5548,6 +9472,339 @@
         "SRC-OCC-003"
       ],
       "note": "The patrol wagon was summoned through the box system (documented for the system from 1880; continuity to the 1927 motor patrols inferred)."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0038",
+      "from": "EQ-TRN-0028",
+      "to": "EQ-COM-0094",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-042"
+      ],
+      "note": "Lifeboats had to be manned by certificated lifeboat men."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0039",
+      "from": "EQ-TRN-0046",
+      "to": "EQ-TRN-0057",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Gasoline was sold at filling stations."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0040",
+      "from": "EQ-TRN-0002",
+      "to": "EQ-TRN-0058",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Oil was drained and topped up regularly."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0041",
+      "from": "EQ-TRN-0060",
+      "to": "EQ-TRN-0061",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Locking caps protected the motometer."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0042",
+      "from": "EQ-TRN-0076",
+      "to": "EQ-TRN-0022",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-057"
+      ],
+      "note": "Transfers belonged to the street car fare system."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0043",
+      "from": "EQ-TRN-0077",
+      "to": "EQ-TRN-0026",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-056"
+      ],
+      "note": "Tickets of the suburban services."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0044",
+      "from": "EQ-TRN-0075",
+      "to": "EQ-TRN-0009",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Meters fitted to taxicabs."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0045",
+      "from": "EQ-TRN-0072",
+      "to": "EQ-TRN-0073",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Outboards clamped to rowboats."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0046",
+      "from": "EQ-TRN-0059",
+      "to": null,
+      "toText": "Denatured alcohol (see security workstream EQ-SEC-0054)",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-051"
+      ],
+      "note": "Alcohol evaporated and was replenished through winter."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0047",
+      "from": "EQ-TRN-0074",
+      "to": "EQ-TRN-0027",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-020"
+      ],
+      "note": "Automobiles accompanied a passenger on the lake steamer."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0048",
+      "from": "EQ-TRN-0079",
+      "to": "EQ-TRN-0045",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Route guides described the named highways."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0049",
+      "from": "EQ-TRN-0080",
+      "to": "EQ-TRN-0014",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Accessories for bicycles."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0050",
+      "from": "EQ-TRN-0081",
+      "to": "EQ-TRN-0032",
+      "type": "infrastructure",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Planes flew from airfields."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0051",
+      "from": "EQ-TRN-0066",
+      "to": "EQ-TRN-0038",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Carrying luggage on the car instead of checking it by rail."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0052",
+      "from": "EQ-TRN-0064",
+      "to": "EQ-TRN-0001",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "A required fitting, often replaced as an accessory."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0053",
+      "from": "EQ-TRN-0068",
+      "to": "EQ-TRN-0044",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-002"
+      ],
+      "note": "Two ways to keep warm in an open or unheated car."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0054",
+      "from": "EQ-TRN-0004",
+      "to": "EQ-TRN-0001",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The next price class above the Ford and Chevrolet."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0055",
+      "from": "EQ-TRN-0005",
+      "to": "EQ-TRN-0004",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Price classes of new cars."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0056",
+      "from": "EQ-TRN-0021",
+      "to": "EQ-TRN-0019",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Dining cars ran on the same long-distance trains as sleepers."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0057",
+      "from": "EQ-TRN-0023",
+      "to": "EQ-TRN-0022",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-057"
+      ],
+      "note": "Separate fares; no transfer between L and street car in 1927."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0058",
+      "from": "EQ-TRN-0025",
+      "to": "EQ-TRN-0022",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Motor coaches on boulevards competed with street cars."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0059",
+      "from": "EQ-TRN-0024",
+      "to": "EQ-TRN-0018",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-057"
+      ],
+      "note": "Interurban and steam railroad served the same corridors (North Shore fare equal to steam roads)."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0060",
+      "from": "EQ-TRN-0026",
+      "to": "EQ-TRN-0001",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-056"
+      ],
+      "note": "Automobiles took commuters from the trains."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0061",
+      "from": "EQ-TRN-0035",
+      "to": "EQ-TRN-0036",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Hand luggage choices."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0062",
+      "from": "EQ-TRN-0037",
+      "to": null,
+      "toText": "Hats (clothing workstream)",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Hats travelled in hatboxes."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0063",
+      "from": "EQ-TRN-0053",
+      "to": "EQ-TRN-0050",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The city tag was carried with the state plate."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0064",
+      "from": "EQ-TRN-0056",
+      "to": "EQ-TRN-0018",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Intercity buses competed with day coaches."
     }
   ]
 }

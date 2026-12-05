@@ -277,6 +277,61 @@
       "notes": "Court summaries; the session law was not read. Citizenship, not race, was the legal line; no weapons law read names race. Proof of citizenship would have been naturalization papers for the foreign-born (EQ-COM-0071); that dealers asked for them is not documented."
     },
     {
+      "workstream": "firearms",
+      "id": "AV-ARM-0019",
+      "equipmentId": "EQ-ARM-0045",
+      "region": "Chicago",
+      "date": "1923",
+      "classification": "restricted",
+      "basis": "Moss (1923) quotes 1922 code ss. 1226-1227: discharge of firearms in the city lawful only on licensed gallery, gun-club or rifle-club premises; minors there with consent.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PRO-020"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "AV-ARM-0020",
+      "equipmentId": "EQ-ARM-0051",
+      "region": "Illinois",
+      "date": "1921",
+      "population": "Non-naturalised immigrants",
+      "classification": "restricted",
+      "basis": "More than 225,000 people paid for a hunting licence each year (1921 joint resolution); licences limited by law to citizens and naturalised persons.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-039",
+        "SRC-EDG-002"
+      ],
+      "notes": "Legal exclusion under s. 40 of the 1919 game code; recorded as classification restricted. No evidence read on enforcement."
+    },
+    {
+      "workstream": "firearms",
+      "id": "AV-ARM-0021",
+      "equipmentId": "EQ-ARM-0039",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store listed moulded belt, flap and spring shoulder holsters for revolvers and automatic pistols by make and barrel length.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "firearms",
+      "id": "AV-ARM-0022",
+      "equipmentId": "EQ-ARM-0038",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store listed leather and canvas gun cases from about $1.15 to $24.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
       "workstream": "occult-and-ceremonial",
       "id": "AV-CER-0001",
       "equipmentId": "EQ-CER-0005",
@@ -384,6 +439,67 @@
       "notes": null
     },
     {
+      "workstream": "occult-and-ceremonial",
+      "id": "AV-CER-0008",
+      "equipmentId": "EQ-CER-0017",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Readers of Chicago occult monthlies",
+      "classification": "commercially-available",
+      "basis": "Chicago astrologers advertised yearly surveys at $1 (February) and natal charts at $10 (November) in a Chicago monthly.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-043",
+        "SRC-CER-045"
+      ],
+      "notes": null
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "AV-CER-0009",
+      "equipmentId": "EQ-CER-0016",
+      "region": "Chicago",
+      "date": "1927-05",
+      "population": "General readers",
+      "classification": "commercially-available",
+      "basis": "A 50-cent dream book in a Chicago monthly's book list.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-044"
+      ],
+      "notes": null
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "AV-CER-0010",
+      "equipmentId": "EQ-CER-0051",
+      "region": "Chicago and Wheaton, Illinois",
+      "date": "1927-10",
+      "population": "Theosophists and inquirers",
+      "classification": "specialist",
+      "basis": "Theosophical Press moved from Chicago to Wheaton in late 1927 and sold by mail.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-046"
+      ],
+      "notes": null
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "AV-CER-0011",
+      "equipmentId": "EQ-CER-0046",
+      "region": "Chicago",
+      "date": "1927-02",
+      "population": "Readers of Chicago occult monthlies",
+      "classification": "commercially-available",
+      "basis": "Chicago sellers advertised hypnotism and mind-reading courses.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-043"
+      ],
+      "notes": null
+    },
+    {
       "workstream": "clothing",
       "id": "AV-CLO-0001",
       "equipmentId": "EQ-CLO-0046",
@@ -477,6 +593,51 @@
         "SRC-CLO-017"
       ],
       "notes": "OCR only; prices not checked against page images. Evidence of period colourism; not a prop to reuse without context. Reclassified from `common` to `commercially-available` after review EQT-056 (R3-07): the evidence is advertising in the Chicago Black press, which proves the products were sold in Chicago, not how many people bought or used them (availability-methodology.md)."
+    },
+    {
+      "workstream": "clothing",
+      "id": "AV-CLO-0007",
+      "equipmentId": "EQ-CLO-0055",
+      "region": "Washington, D.C.",
+      "date": "1928-02",
+      "population": "Household drivers moving from carriage to motor car",
+      "classification": "specialist",
+      "basis": "The White House coachman was fitted with a chauffeur's uniform when the last horse-drawn vehicle was replaced by a car.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-018"
+      ],
+      "notes": "One exceptional household; shows the custom, not its prevalence. The coachman is described in the source as an aged Black man who had driven for fifteen years."
+    },
+    {
+      "workstream": "clothing",
+      "id": "AV-CLO-0008",
+      "equipmentId": "EQ-CLO-0056",
+      "region": "Donna, Texas",
+      "date": "1927-10",
+      "population": "High school band",
+      "classification": "specialist",
+      "basis": "Uniforms ordered as a group for a growing school band.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-019"
+      ],
+      "notes": "Not Chicago; shows the purchase pattern only."
+    },
+    {
+      "workstream": "clothing",
+      "id": "AV-CLO-0009",
+      "equipmentId": "EQ-CLO-0057",
+      "region": "United States (national mail order)",
+      "date": "1927",
+      "population": "Amateur and semi-professional teams",
+      "classification": "commercially-available",
+      "basis": "Complete uniforms in four grades from stock within 24 hours, with team-lot discounts and lettering service.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-001"
+      ],
+      "notes": null
     },
     {
       "workstream": "communications",
@@ -915,6 +1076,67 @@
       "notes": "OCR only; advertiser names illegible. No evidence of refusal to sell goods; the barrier was housing credit."
     },
     {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0018",
+      "equipmentId": "EQ-DOM-0048",
+      "region": "Chicago, Near North Side",
+      "date": "1923",
+      "population": "Residents of the rooming-house district north of Chicago Avenue",
+      "classification": "common",
+      "basis": "1,139 rooming and lodging houses with 23,007 residents; 71% of houses in the 90-block census area kept roomers.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-030"
+      ],
+      "notes": "Census of rooming houses, November 1923, and the Illinois Lodging House Register, reported by Zorbaugh (1929)."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0019",
+      "equipmentId": "EQ-DOM-0050",
+      "region": "Chicago, South State Street (22nd to 30th streets)",
+      "date": "1923",
+      "population": "Black homeless and casual workingmen",
+      "classification": "commercially-available",
+      "practicalAccess": "restricted-in-practice",
+      "basis": "Anderson names the Douglas Hotel on State Street between 22nd and 30th streets as 'a colored man's lodging-house' and places Black homeless men along State Street in the 'Black Belt'.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-DOM-031"
+      ],
+      "notes": "Applies to Black men seeking cheap lodging. The source shows separate lodging for Black men; it does not state that other houses refused them, so the barrier is inferred from the segregated pattern, not from a documented refusal."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0020",
+      "equipmentId": "EQ-DOM-0037",
+      "region": "Chicago, Near North Side (Towertown)",
+      "date": "1926",
+      "population": "Bohemian residents of the Towertown studio district",
+      "classification": "commercially-available",
+      "basis": "Zorbaugh describes a resident who 'keeps a vermilion kitchenette apartment', showing kitchenette apartments in use on the Near North Side before 1929.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-030"
+      ],
+      "notes": "Supports the existing finding that kitchenettes existed in 1920s Chicago apartment buildings; it says nothing about the 1930s mass conversions on the South Side."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0021",
+      "equipmentId": "EQ-DOM-0051",
+      "region": "Chicago",
+      "date": "1924",
+      "population": "Families of regularly employed unskilled laborers (Houghteling sample of 467)",
+      "classification": "common",
+      "basis": "100 of 467 families (21.4%) took boarders.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-023"
+      ],
+      "notes": "Fieldwork 1924; published 1927; repository summary of the survey."
+    },
+    {
       "workstream": "edged-weapons",
       "id": "AV-EDG-0001",
       "equipmentId": "EQ-EDG-0001",
@@ -1146,6 +1368,45 @@
       ]
     },
     {
+      "workstream": "edged-weapons",
+      "id": "AV-EDG-0017",
+      "equipmentId": "EQ-EDG-0054",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "Listed with prices by a Chicago sporting-goods store among sportsmen's knives.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "AV-EDG-0018",
+      "equipmentId": "EQ-EDG-0038",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store listed belt and camp axes from $1.50 to $3.50.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "edged-weapons",
+      "id": "AV-EDG-0019",
+      "equipmentId": "EQ-EDG-0031",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "specialist",
+      "basis": "A Chicago sporting-goods store sold imported French foils, broadswords, masks, plastrons and gloves.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
       "workstream": "survival-and-expedition",
       "id": "AV-EXP-0001",
       "equipmentId": "EQ-EXP-0003",
@@ -1304,6 +1565,52 @@
       "notes": "Existence documented in Britain only (SRC-EXP-014)."
     },
     {
+      "workstream": "survival-and-expedition",
+      "id": "AV-EXP-0012",
+      "equipmentId": "EQ-EXP-0071",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Boy Scouts and their families",
+      "classification": "common",
+      "basis": "BSA Supply Department service station at 37 South Wabash Avenue; Chicago Council camp kit list.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023",
+        "SRC-EXP-024"
+      ],
+      "notes": null
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "AV-EXP-0013",
+      "equipmentId": "EQ-EXP-0077",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Chicago Boy Scouts",
+      "classification": "common",
+      "basis": "Chicago Council camps June 27-August 20, by boat from Chicago.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "notes": "Attendance and fees were not recorded; whether every troop and neighbourhood had equal access was not researched."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "AV-EXP-0014",
+      "equipmentId": "EQ-EXP-0063",
+      "region": "Megiddo, Palestine",
+      "date": "1927",
+      "population": "Oriental Institute expedition",
+      "classification": "institutional",
+      "basis": "Installed by the expedition.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-010"
+      ],
+      "notes": null
+    },
+    {
       "workstream": "medical-and-scientific",
       "id": "AV-MED-0001",
       "equipmentId": "EQ-MED-0029",
@@ -1428,6 +1735,36 @@
       "notes": null
     },
     {
+      "workstream": "medical-and-scientific",
+      "id": "AV-MED-0009",
+      "equipmentId": "EQ-MED-0067",
+      "region": "United States (including Chicago)",
+      "date": "1919",
+      "population": "Physicians, dentists, veterinarians, druggists",
+      "classification": "restricted",
+      "basis": "Registration and special tax required to prescribe, dispense or deal; transfers only on official order forms.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-042"
+      ],
+      "notes": "Legal classification only; the registry gives no procurement detail (owner decision on narcotics)."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "AV-MED-0010",
+      "equipmentId": "EQ-MED-0056",
+      "region": "Chicago",
+      "date": "1922",
+      "population": "Laboratory and medical buyers",
+      "classification": "commercially-available",
+      "basis": "Sold by Central Scientific Co., Chicago.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-001"
+      ],
+      "notes": null
+    },
+    {
       "workstream": "occupational-equipment",
       "id": "AV-OCC-0001",
       "equipmentId": "EQ-OCC-0018",
@@ -1530,6 +1867,36 @@
       "sourceIds": [
         "SRC-OCC-007"
       ]
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "AV-OCC-0008",
+      "equipmentId": "EQ-PER-0072",
+      "region": "United States (mail order), read against Chicago wages",
+      "date": "1927",
+      "population": "working dance musicians and amateurs",
+      "classification": "commercially-available",
+      "basis": "An alto saxophone at $59.95 by mail is about 122 hours at the NICB unskilled rate (49 cents) or about 1.9 weeks of the Illinois male factory average ($31.12).",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "notes": "Labour-time comparison only; reference wages from historical-economics.md section 4.1 (owner decision OD-GDI-02). No evidence of who bought on credit. EQT-066: moved from merged EQ-OCC-0050 to its survivor EQ-PER-0072."
+    },
+    {
+      "workstream": "occupational-equipment",
+      "id": "AV-OCC-0009",
+      "equipmentId": "EQ-OCC-0072",
+      "region": "United States (mail order)",
+      "date": "1927",
+      "population": "garage and repair-shop owners, farmers",
+      "classification": "specialist",
+      "basis": "Ward sold the outfit by parcel post for 'garages, repair shops, saw mills, factories and on farms'; at $41.85 it is about 85 hours at the NICB rate.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "notes": "Cylinders and gas were a separate, unpriced dependency."
     },
     {
       "workstream": "personal-possessions",
@@ -1651,6 +2018,38 @@
         "SRC-PER-002"
       ],
       "notes": "Absence in OCR search is weak evidence; licensing or trade practice may explain it."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "AV-PER-0009",
+      "equipmentId": "EQ-PER-0062",
+      "region": "Washington, D.C.",
+      "date": "1927",
+      "population": "Bank customers and travelers",
+      "classification": "commercially-available",
+      "basis": "Ordinary trust companies and the American Express Company advertised travelers' cheques and travelers' credits as standard services.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-019",
+        "SRC-PER-020"
+      ],
+      "notes": "Not Chicago. A 1927 Chronicling America search limited to Illinois found no such advertisement, which reflects the few Illinois papers digitised for 1927, not absence."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "AV-PER-0010",
+      "equipmentId": "EQ-PER-0072",
+      "region": "United States (national mail order)",
+      "date": "1926",
+      "population": "Amateur musicians and school bands",
+      "classification": "commercially-available",
+      "basis": "Full ranges of brass and reed instruments with instruction books and guarantees in both mail-order catalogues.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-002",
+        "SRC-CLO-002"
+      ],
+      "notes": null
     },
     {
       "workstream": "protective-equipment",
@@ -1861,6 +2260,59 @@
         "SRC-PRO-026"
       ],
       "notes": "Lead only."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "AV-PRO-0015",
+      "equipmentId": "EQ-PRO-0013",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store sold 'Autoglas' automobile eye protectors and shooting glasses.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "AV-PRO-0016",
+      "equipmentId": "EQ-PRO-0017",
+      "region": "United States",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "Sears offered 'The Gem Respirator or Dust Protector' and 'Dustite' respirators for threshermen, millers and farmers by mail.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "notes": "Leaf 746; prices not legible in the OCR."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "AV-PRO-0017",
+      "equipmentId": "EQ-PRO-0034",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store listed leather football helmets from $3.00 to $8.00.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "AV-PRO-0018",
+      "equipmentId": "EQ-PRO-0045",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "specialist",
+      "basis": "A Chicago sporting-goods store sold imported French fencing masks, plastrons (including ladies') and gloves.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
     },
     {
       "workstream": "security-and-investigation",
@@ -2102,6 +2554,22 @@
         "SRC-SEC-008"
       ],
       "notes": "Added in the EQT-040 fixes when EQ-OCC-0003 was merged into this record."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "AV-SEC-0018",
+      "equipmentId": "EQ-SEC-0057",
+      "region": "Chicago",
+      "date": "1923",
+      "population": "persons pledging goods",
+      "classification": "restricted",
+      "practicalAccess": "open",
+      "basis": "Anyone could pledge, but every pledge was entered with a description of the person and reported to the police daily.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "notes": "1922 code as printed in Moss; the record-keeping fell on the pawnbroker, not the customer."
     },
     {
       "workstream": "transportation",
@@ -2352,6 +2820,21 @@
         "SRC-TRN-050"
       ],
       "notes": "Practice as reported by the newspaper, not law. Machine transcription; continuation not read. Reclassified from `unverified` to `commercially-available` after review EQT-056 (R3-06): the schema has no value for 'lawfully open, denied in practice'. Tickets were on public sale and, per the report, some lines sold them to Black passengers but seated them at the rear, while some agents refused tickets or barred the waiting room. So the classification records only that the service was sold; it does not mean equal access. `restricted` is not used because it describes a legal position and the Illinois Civil Rights Act forbade the practice; `unverified` is not used because the practice is directly documented. practicalAccess `restricted-in-practice` (owner decision 2026-12-05): lawfully open, but rear seating, refusals and waiting-room bars were reported."
+    },
+    {
+      "workstream": "transportation",
+      "id": "AV-TRN-0018",
+      "equipmentId": "EQ-TRN-0030",
+      "region": "United States",
+      "date": "1927-06",
+      "classification": "common",
+      "basis": "Contract air mail business rose 19.3 per cent in June 1927 over May, after Lindbergh's flight; the carried weight rose from about 1.03 million pounds (FY1927) to 1.86 million (FY1928).",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-TRN-060",
+        "SRC-COM-006"
+      ],
+      "notes": "Supports the 1927 air mail boom; Chicago was the hub of the routes."
     }
   ]
 }

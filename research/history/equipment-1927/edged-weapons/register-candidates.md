@@ -1,5 +1,7 @@
 # Register candidates: edged weapons
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Misconceptions: spring-opening knives → update to MIS-034; letter opener → MIS-150. Questions: butchers' knives (items 1 and 2) → UQ-226; fencing clubs → UQ-020; illegible jobber prices → UQ-015. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Candidates for the coordinator to merge into the shared registers. Workstream `edged-weapons`, 2026-12-04. Historical, descriptive and legal only. Record and source IDs refer to `registry/records/edged-weapons.json`.
 
 ## Anachronisms

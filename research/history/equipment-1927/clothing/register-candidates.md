@@ -1,5 +1,7 @@
 # Clothing: candidates for the shared registers
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Anachronism (chauffeur livery) → ANA-098. Misconceptions: spats → MIS-147; white uniforms → MIS-158 (with the opposing 1930 evidence); rings and pearls → MIS-148. Questions: 17 → UQ-251; 18 → UQ-212; 19 → UQ-252; 20 and 21 → UQ-253; 22 → UQ-015. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Workstream `clothing`, 2026-12-04. For the coordinator to merge into `anachronism-register.md`, `misconceptions-register.md` and `unresolved-questions.md`. Record IDs refer to [`../registry/records/clothing.json`](../registry/records/clothing.json).
 
 ## Anachronisms

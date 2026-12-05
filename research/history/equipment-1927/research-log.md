@@ -67,3 +67,16 @@ Chronological record of batches, merges and coordinator decisions. Newest last.
   - RC-04 may own a pocket compass or pocket transit.
   Recorded in `owner-decisions.md`, ART-ORIG-018, `design/equipment-and-possessions.md` and the character bible.
 - Scene sign-offs (owner, 2026-12-05): every brief scene that was waiting under ART-ORIG-016 and -017 is signed off as briefed. Scope and conditions are in `owner-decisions.md`.
+
+## 2026-12-05 — EQB-007 integration (EQT-066)
+
+- One integrator merged the six EQB-007 workstream additions. No new web research. Full record: [reviews/EQT-066-integration.md](reviews/EQT-066-integration.md).
+- Cross-workstream duplicates: 11 records merged (`mergedInto` set, evidence and references moved to the survivor), following the EQT-040 precedent. Most were occupational-equipment records that duplicated personal-possessions or communications records written in parallel (band instruments, drums, music stands, recording studio, seaman's certificate, Sanborn atlases, lunch kit). Related but distinct records were kept and linked with 5 new relationships.
+- Seaman's certificate (EQ-COM-0094): description corrected from the 1915 Seamen's Act text already in the registry. The 18-month service rule applies to the Great Lakes rating, not the ocean rating (3 years).
+- Lunch kit (EQ-PER-0063): the two readings of the same catalogue price conflict ($1.78 from the page image, $1.58 from OCR). The page-image reading is kept; the OCR price is marked `contradicted`. Needs a recheck.
+- 8 text-target relationships now point at records; others stay as text, with reasons in the review.
+- 32 character-profile possessions linked to records (CP-001, -004, -005, -007, -008, -009, -012, -013, -014, -017, -019 to -024), with partial-match caveats kept.
+- Hunting licence facts from Farmers' Bulletin 1550 were not added to EQ-ARM-0051: the bulletin is not a registry source. It stays a lead in UQ-208.
+- Shared registers: ANA-098 to ANA-108, MIS-147 to MIS-172 and UQ-217 to UQ-253 added (new section 20 in unresolved-questions.md); several existing entries updated. The candidate files are marked as merged.
+- Build: the consolidated registry files had not been rebuilt since EQB-006 and are now current. Validator: 0 errors, 38 warnings. The five new warnings are W013 prices dated before 1915, each with a note explaining why it is kept.
+

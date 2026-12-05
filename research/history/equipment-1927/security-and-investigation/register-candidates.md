@@ -1,5 +1,7 @@
 # Register candidates: security and investigation
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Misconceptions: 9 → MIS-152 and UQ-208 (Farmers' Bulletin 1550 is not a registry source, so it is kept as a lead); 10 → MIS-156; 11 → MIS-157. Questions: 15 → UQ-240; 16 → UQ-241; 17 → UQ-242; 18 → UQ-243; 19 → UQ-244; 20 → UQ-209. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 For the coordinator to merge into the shared registers. Record IDs refer to `registry/records/security-and-investigation.json`.
 
 ## Anachronisms

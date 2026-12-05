@@ -3036,7 +3036,7 @@
       "canonicalName": "Brass instruments for band and dance orchestra (cornet, trumpet, trombone)",
       "category": "occupational-equipment",
       "subcategory": "entertainment",
-      "description": "The brass section of a 1927 dance band or brass band: B-flat trumpet, trumpet cornet and slide trombone, sold with mouthpiece and music lyre. Ward's spring 1927 catalogue offered its own 'Concertone' line, 'made especially for us by one of the leading European manufacturers': a professional B-flat trumpet with rotary change to A at $19.95 in brass, $21.65 nickel-plated and $29.55 silver-plated with a gold bell; a long-model trumpet at $12.85; a trumpet cornet at $12.45; and a professional B-flat trombone at $14.95 (cheaper trombone $8.65). Ward's copy says professional orchestra players preferred the long trumpet for its tone 'and adaptability to the tricks which make modern dance music'. Ownership: the musician owned the instrument (inference, consistent with EQ-OCC-0041). At the NICB unskilled rate of 49 cents an hour the professional trumpet cost about 41 hours' pay.",
+      "description": "Merged into EQ-PER-0072 (EQT-066). The brass section of a 1927 dance band or brass band: B-flat trumpet, trumpet cornet and slide trombone, sold with mouthpiece and music lyre. Ward's spring 1927 catalogue offered its own 'Concertone' line, 'made especially for us by one of the leading European manufacturers': a professional B-flat trumpet with rotary change to A at $19.95 in brass, $21.65 nickel-plated and $29.55 silver-plated with a gold bell; a long-model trumpet at $12.85; a trumpet cornet at $12.45; and a professional B-flat trombone at $14.95 (cheaper trombone $8.65). Ward's copy says professional orchestra players preferred the long trumpet for its tone 'and adaptability to the tricks which make modern dance music'. Ownership: the musician owned the instrument (inference, consistent with EQ-OCC-0041). At the NICB unskilled rate of 49 cents an hour the professional trumpet cost about 41 hours' pay.",
       "introduction": {
         "date": null,
         "note": "Established instruments; the dance-band trumpet displacing the cornet is a 1920s trend not dated here."
@@ -3097,7 +3097,8 @@
       ],
       "narrativeRelevance": "A musician's instrument is personal property that carries history and can be pawned, lost or stolen.",
       "gameDesignNotes": "Proposal (following design/equipment-and-possessions.md): a professional musician's instrument is assumed occupational kit and a candidate signature possession; no statistics.",
-      "artworkBrief": "Silver-plated trumpet with an engraved gold-washed bell and pearl valve caps, and a brass slide trombone with a lyre clip; worn lacquer at the grip points; no legible maker's engraving."
+      "artworkBrief": "Silver-plated trumpet with an engraved gold-washed bell and pearl valve caps, and a brass slide trombone with a lyre clip; worn lacquer at the grip points; no legible maker's engraving.",
+      "mergedInto": "EQ-PER-0072"
     },
     {
       "id": "EQ-OCC-0050",
@@ -3107,7 +3108,7 @@
       "canonicalName": "Saxophones and clarinets for dance orchestra",
       "category": "occupational-equipment",
       "subcategory": "entertainment",
-      "description": "Reed instruments of the 1920s dance band. Ward's spring 1927 catalogue called its Concertone C melody saxophone the 'Most Popular Instrument', at $63.45 in brass and $84.65 silver-plated with gold bell, comparing it with instruments 'selling elsewhere for $90 or more'; an E-flat alto cost $59.95 ($78.95 silver), a B-flat tenor $63.45 and a straight soprano $54.45. Three saxophone reeds cost 45 cents. French clarinets ran from $14.35 (Albert system, 15 keys) to $34.85 (Boehm system); clarinets came in B-flat 'for both band and orchestra', A for orchestra and C for playing piano music without transposing. Sears sold saxophone and clarinet reeds by the half dozen (59 to 69 cents) and music racks for saxophones. An alto saxophone at $59.95 was about 122 hours at the NICB unskilled rate, two and a half weeks of a $24.13 wage.",
+      "description": "Merged into EQ-PER-0072 (EQT-066). Reed instruments of the 1920s dance band. Ward's spring 1927 catalogue called its Concertone C melody saxophone the 'Most Popular Instrument', at $63.45 in brass and $84.65 silver-plated with gold bell, comparing it with instruments 'selling elsewhere for $90 or more'; an E-flat alto cost $59.95 ($78.95 silver), a B-flat tenor $63.45 and a straight soprano $54.45. Three saxophone reeds cost 45 cents. French clarinets ran from $14.35 (Albert system, 15 keys) to $34.85 (Boehm system); clarinets came in B-flat 'for both band and orchestra', A for orchestra and C for playing piano music without transposing. Sears sold saxophone and clarinet reeds by the half dozen (59 to 69 cents) and music racks for saxophones. An alto saxophone at $59.95 was about 122 hours at the NICB unskilled rate, two and a half weeks of a $24.13 wage.",
       "introduction": {
         "date": null,
         "note": "Saxophone patented in the 1840s (background, not sourced here); its dance-band vogue is shown by the 1927 catalogue copy."
@@ -3160,7 +3161,8 @@
         "mail-order",
         "specialist-dealer"
       ],
-      "artworkBrief": "Curved alto saxophone in satin silver with a gold-washed bell and mother-of-pearl key touches, on a neck cord; a black wooden clarinet with nickel-silver keys. No maker marks."
+      "artworkBrief": "Curved alto saxophone in satin silver with a gold-washed bell and mother-of-pearl key touches, on a neck cord; a black wooden clarinet with nickel-silver keys. No maker marks.",
+      "mergedInto": "EQ-PER-0072"
     },
     {
       "id": "EQ-OCC-0051",
@@ -3170,7 +3172,7 @@
       "canonicalName": "Dance drummer's outfit (drums and traps)",
       "category": "occupational-equipment",
       "subcategory": "entertainment",
-      "description": "The drummer's kit of a 1927 theatre or dance orchestra: a bass drum played with a pedal, a snare drum on an adjustable stand, cymbals on holders, a wood block and 'traps' (small effects). Sears's 1926-27 catalogue offered a Supertone 'Professional Drum Outfit' at $46.75, 'For theater, concert and professional dance drummers', said usually to sell for $75.00 and up: a 4 x 14-inch all-metal separate-tension snare drum with silk and wire snares, a 12 x 26-inch mahogany bass drum, a nickel-plated adjustable drum stand, a two-tone wood block, a 13-inch crash cymbal and holder, a folding pedal beater with spurs, a 12-inch spun-brass cymbal, hickory sticks and an instruction book. A 'Tango' outfit for 'the dance or home orchestra' cost $27.95, a cast-aluminium professional snare $24.95 and a bass drum alone $17.95. The outfits were marked 'Unmailable', so they went by freight or express. Drummers' supplies on the next page included wire 'jazz drum sticks' ('Something to give that real jazz effect') at 69 cents a pair, calfskin heads from $1.49 and snares. The professional outfit was about 95 hours at the NICB unskilled rate.",
+      "description": "Merged into EQ-PER-0073 (EQT-066). The drummer's kit of a 1927 theatre or dance orchestra: a bass drum played with a pedal, a snare drum on an adjustable stand, cymbals on holders, a wood block and 'traps' (small effects). Sears's 1926-27 catalogue offered a Supertone 'Professional Drum Outfit' at $46.75, 'For theater, concert and professional dance drummers', said usually to sell for $75.00 and up: a 4 x 14-inch all-metal separate-tension snare drum with silk and wire snares, a 12 x 26-inch mahogany bass drum, a nickel-plated adjustable drum stand, a two-tone wood block, a 13-inch crash cymbal and holder, a folding pedal beater with spurs, a 12-inch spun-brass cymbal, hickory sticks and an instruction book. A 'Tango' outfit for 'the dance or home orchestra' cost $27.95, a cast-aluminium professional snare $24.95 and a bass drum alone $17.95. The outfits were marked 'Unmailable', so they went by freight or express. Drummers' supplies on the next page included wire 'jazz drum sticks' ('Something to give that real jazz effect') at 69 cents a pair, calfskin heads from $1.49 and snares. The professional outfit was about 95 hours at the NICB unskilled rate.",
       "introduction": {
         "date": null,
         "note": "The pedal-played bass drum and trap set were established by the mid-1920s, as the catalogue shows; earlier dating not researched."
@@ -3223,7 +3225,8 @@
         "mail-order",
         "specialist-dealer"
       ],
-      "artworkBrief": "Large shallow bass drum with natural-finish hoops and a painted front head (invented band name or plain), a pedal at its foot, a snare on a folding stand, a cymbal on an arm clamped to the bass-drum hoop, a wood block; wire brushes on the snare."
+      "artworkBrief": "Large shallow bass drum with natural-finish hoops and a painted front head (invented band name or plain), a pedal at its foot, a snare on a folding stand, a cymbal on an arm clamped to the bass-drum hoop, a wood block; wire brushes on the snare.",
+      "mergedInto": "EQ-PER-0073"
     },
     {
       "id": "EQ-OCC-0052",
@@ -3288,7 +3291,7 @@
       "canonicalName": "Music stands and instrument music racks (lyres)",
       "category": "occupational-equipment",
       "subcategory": "entertainment",
-      "description": "Stands for orchestra parts and small lyres that clip to an instrument for marching or busking. Sears's 1926-27 catalogue (OCR) listed an 'Automatic' nickel-plated steel music stand, extending to 4 feet 10 inches and folding to 16 inches, at $1.39, and an ordinary japanned stand at 69 cents; music racks for band instruments cost 27 cents (brass) or 33 cents (nickel) for cornets, upright horns and saxophones, 73 cents for clarinet and 49 to 58 cents for slide trombone (page image). Ward's trumpets and saxophones came with a music lyre. Stand lights were not found in the catalogues searched. Stands in theatres, hotels and dance halls were presumably venue property (inference).",
+      "description": "Merged into EQ-PER-0074 (EQT-066). Stands for orchestra parts and small lyres that clip to an instrument for marching or busking. Sears's 1926-27 catalogue (OCR) listed an 'Automatic' nickel-plated steel music stand, extending to 4 feet 10 inches and folding to 16 inches, at $1.39, and an ordinary japanned stand at 69 cents; music racks for band instruments cost 27 cents (brass) or 33 cents (nickel) for cornets, upright horns and saxophones, 73 cents for clarinet and 49 to 58 cents for slide trombone (page image). Ward's trumpets and saxophones came with a music lyre. Stand lights were not found in the catalogues searched. Stands in theatres, hotels and dance halls were presumably venue property (inference).",
       "introduction": {
         "date": null,
         "note": null
@@ -3328,7 +3331,8 @@
         "mail-order",
         "specialist-dealer"
       ],
-      "artworkBrief": "Spindly folding nickel stands with a slotted desk holding dog-eared parts; a small lyre clipped above a cornet's bell."
+      "artworkBrief": "Spindly folding nickel stands with a slotted desk holding dog-eared parts; a small lyre clipped above a cornet's bell.",
+      "mergedInto": "EQ-PER-0074"
     },
     {
       "id": "EQ-OCC-0054",
@@ -3434,7 +3438,7 @@
       "canonicalName": "Commercial recording laboratory (Chicago, 1927)",
       "category": "occupational-equipment",
       "subcategory": "entertainment",
-      "description": "Record companies recorded in Chicago in 1927. The Victor company's Chicago district office moved on 29 January 1927 to 952 North Michigan Avenue, where 'One section will be used as the Chicago recording laboratory', to record 'Middle Western artists and musical organizations'. Brunswick-Balke-Collender had its general offices at 623-633 South Wabash Avenue and advertised its electrically recorded 'Light-Ray' records as new; its Chicago race record department reported 50,000 sales of one Vocalion record in a month. Columbia sent a 'recording expedition' to Chicago. The equipment (microphones, amplifiers, cutting lathes and wax masters) belonged to the companies; musicians came to it. The equipment itself is not described in the sources read.",
+      "description": "Merged into EQ-COM-0093 (EQT-066). Record companies recorded in Chicago in 1927. The Victor company's Chicago district office moved on 29 January 1927 to 952 North Michigan Avenue, where 'One section will be used as the Chicago recording laboratory', to record 'Middle Western artists and musical organizations'. Brunswick-Balke-Collender had its general offices at 623-633 South Wabash Avenue and advertised its electrically recorded 'Light-Ray' records as new; its Chicago race record department reported 50,000 sales of one Vocalion record in a month. Columbia sent a 'recording expedition' to Chicago. The equipment (microphones, amplifiers, cutting lathes and wax masters) belonged to the companies; musicians came to it. The equipment itself is not described in the sources read.",
       "introduction": {
         "date": null,
         "note": "Electrical recording was being sold to dealers as new in January 1927 (SRC-COM-041); its introduction date was not researched."
@@ -3476,7 +3480,8 @@
       ],
       "infrastructureDependencies": "Electric power and the record company’s studio.",
       "narrativeRelevance": "A recording date is an appointment with an institution that leaves a durable record: the disc, the company ledger and the musicians' pay.",
-      "artworkBrief": "A plain room hung with drapes, musicians grouped close round a single suspended microphone, a small window into a booth with a turntable lathe; no company names or logos."
+      "artworkBrief": "A plain room hung with drapes, musicians grouped close round a single suspended microphone, a small window into a booth with a turntable lathe; no company names or logos.",
+      "mergedInto": "EQ-COM-0093"
     },
     {
       "id": "EQ-OCC-0057",
@@ -3592,7 +3597,7 @@
       "canonicalName": "Able seaman's certificate of service and lifeboat man's certificate",
       "category": "occupational-equipment",
       "subcategory": "maritime",
-      "description": "The federal papers of a merchant seaman under the Seamen's Act of 1915. A man was rated able seaman at 19 or over with three years' deck service at sea or on the Great Lakes, or, for service on the Great Lakes and smaller lakes, bays or sounds, with eighteen months'. On proof by affidavit and examination, a board of local inspectors issued a 'certificate of service' which was 'retained by him' and accepted as prima facie evidence of the rating; the board kept a record of certificates issued. Passenger vessels needed a set number of certificated lifeboat men for each boat or raft. These were the seaman's own documents (CP-012 'seaman's papers'). The continuous discharge book came only in 1936 (EQ-OCC-0060).",
+      "description": "Merged into EQ-COM-0094 (EQT-066). The federal papers of a merchant seaman under the Seamen's Act of 1915. A man was rated able seaman at 19 or over with three years' deck service at sea or on the Great Lakes, or, for service on the Great Lakes and smaller lakes, bays or sounds, with eighteen months'. On proof by affidavit and examination, a board of local inspectors issued a 'certificate of service' which was 'retained by him' and accepted as prima facie evidence of the rating; the board kept a record of certificates issued. Passenger vessels needed a set number of certificated lifeboat men for each boat or raft. These were the seaman's own documents (CP-012 'seaman's papers'). The continuous discharge book came only in 1936 (EQ-OCC-0060).",
       "introduction": {
         "date": "1915",
         "note": "Seamen’s Act, Public No. 302, 63d Congress (as compiled in SRC-OCC-034)."
@@ -3627,7 +3632,8 @@
         "government-issued"
       ],
       "narrativeRelevance": "A seaman's papers are his standing: they prove a rating and can be lost, borrowed or forged.",
-      "artworkBrief": "A folded printed certificate with a typed name and a board's stamp, worn soft at the folds, kept in an oilcloth wallet; no real seals."
+      "artworkBrief": "A folded printed certificate with a typed name and a board's stamp, worn soft at the folds, kept in an oilcloth wallet; no real seals.",
+      "mergedInto": "EQ-COM-0094"
     },
     {
       "id": "EQ-OCC-0060",
@@ -3811,7 +3817,7 @@
       "canonicalName": "Sanborn fire-insurance atlases of Chicago",
       "category": "occupational-equipment",
       "subcategory": "science-and-engineering",
-      "description": "Large bound atlases of building-by-building plans, made for fire insurers by the Sanborn Map Company and kept up to date with pasted correction slips. The Library of Congress holds Chicago volumes and sheets dated 1920 to 1927, for example Vol. E (1925, 77 sheets, bound) and a 1927 sheet for the North Central Business District. The city's appropriation of 19 January 1927 paid for 'Installation and maintenance of Sanborn Atlases' in the Fire Department and the Bureau of Maps and Plats and for 'Maintenance of Sanborn atlases' for the Committee on Buildings and Zoning, and employed a 'Sanborn Map Expert' at $3,660 a year, beside map draftsmen paid $2,040 to $2,940. They were office reference tools of insurers, city departments and architects (CP-023), not personal property.",
+      "description": "Merged into EQ-COM-0088 (EQT-066). Large bound atlases of building-by-building plans, made for fire insurers by the Sanborn Map Company and kept up to date with pasted correction slips. The Library of Congress holds Chicago volumes and sheets dated 1920 to 1927, for example Vol. E (1925, 77 sheets, bound) and a 1927 sheet for the North Central Business District. The city's appropriation of 19 January 1927 paid for 'Installation and maintenance of Sanborn Atlases' in the Fire Department and the Bureau of Maps and Plats and for 'Maintenance of Sanborn atlases' for the Committee on Buildings and Zoning, and employed a 'Sanborn Map Expert' at $3,660 a year, beside map draftsmen paid $2,040 to $2,940. They were office reference tools of insurers, city departments and architects (CP-023), not personal property.",
       "introduction": {
         "date": null,
         "note": "Sanborn Chicago volumes predate 1897 in the Library of Congress listing."
@@ -3850,7 +3856,8 @@
       ],
       "narrativeRelevance": "An atlas shows what a building was made of, its walls, openings and neighbours: information an investigator can get only where an atlas is kept.",
       "gameDesignNotes": "Proposal (following design/equipment-and-possessions.md, circumstance and information): an institutional resource that gives information to characters with access to an office that holds it.",
-      "artworkBrief": "A huge bound atlas open on a slanted table, hand-coloured plans in pink, yellow and blue with pasted-over revision slips; no company name or real street names legible."
+      "artworkBrief": "A huge bound atlas open on a slanted table, hand-coloured plans in pink, yellow and blue with pasted-over revision slips; no company name or real street names legible.",
+      "mergedInto": "EQ-COM-0088"
     },
     {
       "id": "EQ-OCC-0065",
@@ -3990,7 +3997,7 @@
       "canonicalName": "Electric marcel waver and curling irons",
       "category": "occupational-equipment",
       "subcategory": "retail",
-      "description": "Heated irons for waving and curling hair, used in beauty shops and at home. Ward's 1927 catalogue (OCR only) offered an electric 'Marcel Waver' for 105-120 volt current and a separate heater for those who preferred 'the old style curling iron', claiming the user could 'marcel your hair with the ease of an expert'. The pressing irons and combs of Black beauty culture are recorded in EQ-OCC-0048 and EQ-CLO-0053. Permanent-waving machines were not found in the catalogues searched.",
+      "description": "Merged into EQ-PER-0068 (EQT-066). Heated irons for waving and curling hair, used in beauty shops and at home. Ward's 1927 catalogue (OCR only) offered an electric 'Marcel Waver' for 105-120 volt current and a separate heater for those who preferred 'the old style curling iron', claiming the user could 'marcel your hair with the ease of an expert'. The pressing irons and combs of Black beauty culture are recorded in EQ-OCC-0048 and EQ-CLO-0053. Permanent-waving machines were not found in the catalogues searched.",
       "introduction": {
         "date": null,
         "note": null
@@ -4022,7 +4029,8 @@
         "mail-order",
         "specialist-dealer"
       ],
-      "artworkBrief": "A nickel-plated marcel iron with wooden handles resting on a small electric heater; a client's hair in deep regular waves."
+      "artworkBrief": "A nickel-plated marcel iron with wooden handles resting on a small electric heater; a client's hair in deep regular waves.",
+      "mergedInto": "EQ-PER-0068"
     },
     {
       "id": "EQ-OCC-0069",
@@ -4117,7 +4125,7 @@
       "canonicalName": "Worker's lunch kit and dinner pail",
       "category": "occupational-equipment",
       "subcategory": "factory",
-      "description": "Factory, office and outdoor workers carried lunch from home in a tin box or pail, often with a vacuum bottle. Sears's 1926-27 catalogue (OCR) sold a 'Leader' lunch kit, complete with a pint vacuum bottle, at $1.38, 'Popular with factory, office and outdoor workers, school children and all who carry lunch'. Ward's 1927 catalogue sold a black-enamelled metal lunch kit with a pint vacuum bottle at $1.78, with the owner's initials in gold free, pitched at school lunches. At Hawthorne and similar plants workers brought their own lunch (EQ-OCC-0026).",
+      "description": "Merged into EQ-PER-0063 (EQT-066). Factory, office and outdoor workers carried lunch from home in a tin box or pail, often with a vacuum bottle. Sears's 1926-27 catalogue (OCR) sold a 'Leader' lunch kit, complete with a pint vacuum bottle, at $1.38, 'Popular with factory, office and outdoor workers, school children and all who carry lunch'. Ward's 1927 catalogue sold a black-enamelled metal lunch kit with a pint vacuum bottle at $1.78, with the owner's initials in gold free, pitched at school lunches. At Hawthorne and similar plants workers brought their own lunch (EQ-OCC-0026).",
       "introduction": {
         "date": null,
         "note": null
@@ -4164,7 +4172,8 @@
         "mail-order",
         "retail-store"
       ],
-      "artworkBrief": "A domed black lunch box with a wire handle and a vacuum bottle clipped in the lid, scuffed and dented, carried at the shift change; initials scratched in."
+      "artworkBrief": "A domed black lunch box with a wire handle and a vacuum bottle clipped in the lid, scuffed and dented, carried at the shift change; initials scratched in.",
+      "mergedInto": "EQ-PER-0063"
     },
     {
       "id": "EQ-OCC-0072",
@@ -4795,7 +4804,7 @@
     },
     {
       "id": "PR-OCC-0034",
-      "equipmentId": "EQ-OCC-0049",
+      "equipmentId": "EQ-PER-0072",
       "itemAsListed": "Concertone Professional B-Flat Trumpet with rotary change to A, brass (551 F 886)",
       "amount": 19.95,
       "currency": "USD",
@@ -4808,11 +4817,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 266",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0049 to its survivor EQ-PER-0072."
     },
     {
       "id": "PR-OCC-0035",
-      "equipmentId": "EQ-OCC-0049",
+      "equipmentId": "EQ-PER-0072",
       "itemAsListed": "Same, silver plated, gold plated bell (851 F 888)",
       "amount": 29.55,
       "currency": "USD",
@@ -4825,11 +4834,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 266",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0049 to its survivor EQ-PER-0072."
     },
     {
       "id": "PR-OCC-0036",
-      "equipmentId": "EQ-OCC-0049",
+      "equipmentId": "EQ-PER-0072",
       "itemAsListed": "Professional B-Flat Trombone, brass (551 F 812)",
       "amount": 14.95,
       "currency": "USD",
@@ -4842,11 +4851,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 266",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0049 to its survivor EQ-PER-0072."
     },
     {
       "id": "PR-OCC-0037",
-      "equipmentId": "EQ-OCC-0049",
+      "equipmentId": "EQ-PER-0072",
       "itemAsListed": "B-Flat Trumpet Cornet, brass (551 F 964)",
       "amount": 12.45,
       "currency": "USD",
@@ -4859,11 +4868,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 266",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0049 to its survivor EQ-PER-0072."
     },
     {
       "id": "PR-OCC-0038",
-      "equipmentId": "EQ-OCC-0050",
+      "equipmentId": "EQ-PER-0072",
       "itemAsListed": "Concertone E-Flat Alto Saxophone, brass (551 F 649)",
       "amount": 59.95,
       "currency": "USD",
@@ -4876,11 +4885,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 266",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0050 to its survivor EQ-PER-0072."
     },
     {
       "id": "PR-OCC-0039",
-      "equipmentId": "EQ-OCC-0050",
+      "equipmentId": "EQ-PER-0072",
       "itemAsListed": "Concertone C Melody Saxophone, brass (551 F 646)",
       "amount": 63.45,
       "currency": "USD",
@@ -4893,11 +4902,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 266",
-      "notes": "National mail-order price, shipping extra; read from the page image. Catalogue compares with instruments 'selling elsewhere for $90 or more'."
+      "notes": "National mail-order price, shipping extra; read from the page image. Catalogue compares with instruments 'selling elsewhere for $90 or more'. EQT-066: moved from merged EQ-OCC-0050 to its survivor EQ-PER-0072."
     },
     {
       "id": "PR-OCC-0040",
-      "equipmentId": "EQ-OCC-0050",
+      "equipmentId": "EQ-PER-0072",
       "itemAsListed": "B-Flat Tenor Saxophone, brass (551 F 653)",
       "amount": 63.45,
       "currency": "USD",
@@ -4910,11 +4919,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 266",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0050 to its survivor EQ-PER-0072."
     },
     {
       "id": "PR-OCC-0041",
-      "equipmentId": "EQ-OCC-0050",
+      "equipmentId": "EQ-PER-0072",
       "itemAsListed": "Triomphe Genuine French Clarinet, Boehm system (551 F 520)",
       "amount": 34.85,
       "currency": "USD",
@@ -4927,11 +4936,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 266",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0050 to its survivor EQ-PER-0072."
     },
     {
       "id": "PR-OCC-0042",
-      "equipmentId": "EQ-OCC-0050",
+      "equipmentId": "EQ-PER-0072",
       "itemAsListed": "Triomphe Genuine French Clarinet, Albert system (551 F 525)",
       "amount": 14.35,
       "currency": "USD",
@@ -4944,11 +4953,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 266",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0050 to its survivor EQ-PER-0072."
     },
     {
       "id": "PR-OCC-0043",
-      "equipmentId": "EQ-OCC-0051",
+      "equipmentId": "EQ-PER-0073",
       "itemAsListed": "Supertone Professional Drum Outfit (12F964 1/4)",
       "amount": 46.75,
       "currency": "USD",
@@ -4961,11 +4970,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PER-002",
       "locator": "p. 570",
-      "notes": "National mail-order price, unmailable, freight or express extra; read from the page image."
+      "notes": "National mail-order price, unmailable, freight or express extra; read from the page image. EQT-066: moved from merged EQ-OCC-0051 to its survivor EQ-PER-0073."
     },
     {
       "id": "PR-OCC-0044",
-      "equipmentId": "EQ-OCC-0051",
+      "equipmentId": "EQ-PER-0073",
       "itemAsListed": "Supertone Tango Drum Outfit (12F961 1/4)",
       "amount": 27.95,
       "currency": "USD",
@@ -4978,11 +4987,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PER-002",
       "locator": "p. 570",
-      "notes": "National mail-order price, unmailable, freight or express extra; read from the page image."
+      "notes": "National mail-order price, unmailable, freight or express extra; read from the page image. EQT-066: moved from merged EQ-OCC-0051 to its survivor EQ-PER-0073."
     },
     {
       "id": "PR-OCC-0045",
-      "equipmentId": "EQ-OCC-0051",
+      "equipmentId": "EQ-PER-0073",
       "itemAsListed": "Jazz Drum Sticks (wire brushes), per pair (12F9129)",
       "amount": 0.69,
       "currency": "USD",
@@ -4995,7 +5004,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PER-002",
       "locator": "p. 571",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0051 to its survivor EQ-PER-0073."
     },
     {
       "id": "PR-OCC-0046",
@@ -5050,7 +5059,7 @@
     },
     {
       "id": "PR-OCC-0049",
-      "equipmentId": "EQ-OCC-0053",
+      "equipmentId": "EQ-PER-0074",
       "itemAsListed": "Automatic music stand, nickel plated steel (12F5375)",
       "amount": 1.39,
       "currency": "USD",
@@ -5063,11 +5072,11 @@
       "confidence": "strongly-inferred",
       "sourceId": "SRC-PER-002",
       "locator": "p. 566 (leaf n573)",
-      "notes": "National mail-order price; OCR only, page image not checked, digits may be wrong."
+      "notes": "National mail-order price; OCR only, page image not checked, digits may be wrong. EQT-066: moved from merged EQ-OCC-0053 to its survivor EQ-PER-0074."
     },
     {
       "id": "PR-OCC-0050",
-      "equipmentId": "EQ-OCC-0053",
+      "equipmentId": "EQ-PER-0074",
       "itemAsListed": "Music rack for cornets, upright horns and saxophones, brass (12F7070)",
       "amount": 0.27,
       "currency": "USD",
@@ -5080,7 +5089,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PER-002",
       "locator": "p. 571",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0053 to its survivor EQ-PER-0074."
     },
     {
       "id": "PR-OCC-0051",
@@ -5237,7 +5246,7 @@
     },
     {
       "id": "PR-OCC-0060",
-      "equipmentId": "EQ-OCC-0071",
+      "equipmentId": "EQ-PER-0063",
       "itemAsListed": "Metal Lunch Kit with Pint Vacuum Bottle (557 F 8240)",
       "amount": 1.78,
       "currency": "USD",
@@ -5250,7 +5259,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-001",
       "locator": "p. 334",
-      "notes": "National mail-order price, shipping extra; read from the page image."
+      "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0071 to its survivor EQ-PER-0063."
     },
     {
       "id": "PR-OCC-0061",
@@ -5404,7 +5413,7 @@
     },
     {
       "id": "AV-OCC-0008",
-      "equipmentId": "EQ-OCC-0050",
+      "equipmentId": "EQ-PER-0072",
       "region": "United States (mail order), read against Chicago wages",
       "date": "1927",
       "population": "working dance musicians and amateurs",
@@ -5414,7 +5423,7 @@
       "sourceIds": [
         "SRC-OCC-001"
       ],
-      "notes": "Labour-time comparison only; reference wages from historical-economics.md section 4.1 (owner decision OD-GDI-02). No evidence of who bought on credit."
+      "notes": "Labour-time comparison only; reference wages from historical-economics.md section 4.1 (owner decision OD-GDI-02). No evidence of who bought on credit. EQT-066: moved from merged EQ-OCC-0050 to its survivor EQ-PER-0072."
     },
     {
       "id": "AV-OCC-0009",
@@ -5613,14 +5622,14 @@
     {
       "id": "REL-OCC-0017",
       "from": "EQ-OCC-0010",
-      "to": null,
-      "toText": "Nurses' uniforms and caps as garments: clothing workstream (no CLO record yet; suggest one)",
+      "to": "EQ-CLO-0054",
       "type": "commonly-carried-with",
       "basis": "documented",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-OCC-019"
-      ]
+      ],
+      "note": "EQT-066: linked to EQ-CLO-0054 (former text target: Nurses' uniforms and caps as garments: clothing workstream (no CLO record yet; suggest one))."
     },
     {
       "id": "REL-OCC-0018",
@@ -5811,11 +5820,11 @@
     {
       "id": "REL-OCC-0034",
       "from": "EQ-OCC-0032",
-      "to": null,
-      "toText": "Portable lanterns as a general lighting class: survival-and-expedition workstream (EXP lighting)",
+      "to": "EQ-EXP-0079",
       "type": "commonly-carried-with",
       "basis": "inferred",
-      "confidence": "weakly-inferred"
+      "confidence": "weakly-inferred",
+      "note": "EQT-066: linked to EQ-EXP-0079 (former text target: Portable lanterns as a general lighting class: survival-and-expedition workstream (EXP lighting)). The cold-blast kerosene lantern stands for the general class."
     },
     {
       "id": "REL-OCC-0035",
@@ -6086,7 +6095,7 @@
     },
     {
       "id": "REL-OCC-0058",
-      "from": "EQ-OCC-0049",
+      "from": "EQ-PER-0072",
       "to": "EQ-OCC-0052",
       "type": "storage-or-transport",
       "basis": "documented",
@@ -6094,24 +6103,12 @@
       "sourceIds": [
         "SRC-OCC-001"
       ],
-      "note": "Ward sold cornet, trumpet and trombone cases on the same page."
-    },
-    {
-      "id": "REL-OCC-0059",
-      "from": "EQ-OCC-0050",
-      "to": "EQ-OCC-0052",
-      "type": "storage-or-transport",
-      "basis": "documented",
-      "confidence": "directly-documented",
-      "sourceIds": [
-        "SRC-OCC-001"
-      ],
-      "note": "Saxophone and clarinet cases and bags, Ward p. 266."
+      "note": "Ward sold cornet, trumpet and trombone cases on the same page. EQT-066: moved from merged EQ-OCC-0049 to its survivor EQ-PER-0072."
     },
     {
       "id": "REL-OCC-0060",
-      "from": "EQ-OCC-0050",
-      "to": "EQ-OCC-0053",
+      "from": "EQ-PER-0072",
+      "to": "EQ-PER-0074",
       "type": "optional-accessory",
       "basis": "documented",
       "confidence": "directly-documented",
@@ -6119,11 +6116,11 @@
         "SRC-PER-002",
         "SRC-OCC-001"
       ],
-      "note": "Music racks for saxophones and clarinets (Sears p. 571); lyre included with Ward saxophones."
+      "note": "Music racks for saxophones and clarinets (Sears p. 571); lyre included with Ward saxophones. EQT-066: moved from merged EQ-OCC-0050 to its survivor EQ-PER-0072. EQT-066: moved from merged EQ-OCC-0053 to its survivor EQ-PER-0074."
     },
     {
       "id": "REL-OCC-0061",
-      "from": "EQ-OCC-0051",
+      "from": "EQ-PER-0073",
       "to": "EQ-OCC-0052",
       "type": "storage-or-transport",
       "basis": "documented",
@@ -6131,12 +6128,12 @@
       "sourceIds": [
         "SRC-PER-002"
       ],
-      "note": "Hard-fibre snare drum case and drum bags (Sears p. 570, OCR)."
+      "note": "Hard-fibre snare drum case and drum bags (Sears p. 570, OCR). EQT-066: moved from merged EQ-OCC-0051 to its survivor EQ-PER-0073."
     },
     {
       "id": "REL-OCC-0062",
       "from": "EQ-OCC-0055",
-      "to": "EQ-OCC-0053",
+      "to": "EQ-PER-0074",
       "type": "requires",
       "basis": "inferred",
       "confidence": "weakly-inferred",
@@ -6144,7 +6141,7 @@
         "SRC-COM-041",
         "SRC-PER-002"
       ],
-      "note": "Orchestra parts are read from stands; inference."
+      "note": "Orchestra parts are read from stands; inference. EQT-066: moved from merged EQ-OCC-0053 to its survivor EQ-PER-0074."
     },
     {
       "id": "REL-OCC-0063",
@@ -6157,18 +6154,6 @@
         "SRC-COM-041"
       ],
       "note": "Sheet-music case as a carrier for a musician’s parts; inference."
-    },
-    {
-      "id": "REL-OCC-0064",
-      "from": "EQ-OCC-0056",
-      "to": "EQ-COM-0062",
-      "type": "compatible-with",
-      "basis": "documented",
-      "confidence": "directly-documented",
-      "sourceIds": [
-        "SRC-COM-041"
-      ],
-      "note": "The recording laboratory makes the masters for phonograph records sold to the public."
     },
     {
       "id": "REL-OCC-0065",
@@ -6211,14 +6196,14 @@
     {
       "id": "REL-OCC-0068",
       "from": "EQ-OCC-0060",
-      "to": "EQ-OCC-0059",
+      "to": "EQ-COM-0094",
       "type": "commonly-carried-with",
       "basis": "documented",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-OCC-034"
       ],
-      "note": "After 1936 a seaman held both the rating certificate and the discharge book; comparative."
+      "note": "After 1936 a seaman held both the rating certificate and the discharge book; comparative. EQT-066: moved from merged EQ-OCC-0059 to its survivor EQ-COM-0094."
     },
     {
       "id": "REL-OCC-0069",
@@ -6259,7 +6244,7 @@
     },
     {
       "id": "REL-OCC-0072",
-      "from": "EQ-OCC-0064",
+      "from": "EQ-COM-0088",
       "to": null,
       "toText": "Installation and correction of atlases; the city's Sanborn map expert and map draftsmen (Bureau of Maps and Plats)",
       "type": "maintenance-resource",
@@ -6268,7 +6253,7 @@
       "sourceIds": [
         "SRC-OCC-027"
       ],
-      "note": "Appropriation of 19 January 1927."
+      "note": "Appropriation of 19 January 1927. EQT-066: moved from merged EQ-OCC-0064 to its survivor EQ-COM-0088."
     },
     {
       "id": "REL-OCC-0073",
@@ -6320,7 +6305,7 @@
     },
     {
       "id": "REL-OCC-0077",
-      "from": "EQ-OCC-0068",
+      "from": "EQ-PER-0068",
       "to": "EQ-OCC-0048",
       "type": "alternative-to",
       "basis": "inferred",
@@ -6328,7 +6313,7 @@
       "sourceIds": [
         "SRC-OCC-001"
       ],
-      "note": "Marcel waving and hot pressing as different hair techniques; inference."
+      "note": "Marcel waving and hot pressing as different hair techniques; inference. EQT-066: moved from merged EQ-OCC-0068 to its survivor EQ-PER-0068."
     },
     {
       "id": "REL-OCC-0078",
@@ -6344,7 +6329,7 @@
     },
     {
       "id": "REL-OCC-0079",
-      "from": "EQ-OCC-0071",
+      "from": "EQ-PER-0063",
       "to": "EQ-OCC-0026",
       "type": "part-of",
       "basis": "documented",
@@ -6352,7 +6337,7 @@
       "sourceIds": [
         "SRC-PER-002"
       ],
-      "note": "Sears: lunch kit 'Popular with factory, office and outdoor workers'; EQ-OCC-0026 records that factory workers brought their own lunch."
+      "note": "Sears: lunch kit 'Popular with factory, office and outdoor workers'; EQ-OCC-0026 records that factory workers brought their own lunch. EQT-066: moved from merged EQ-OCC-0071 to its survivor EQ-PER-0063."
     },
     {
       "id": "REL-OCC-0080",
@@ -6401,6 +6386,43 @@
         "SRC-OCC-001"
       ],
       "note": "The barber’s working razor is the object the edged-weapons record treats in its legal and popular aspects; inference."
+    },
+    {
+      "id": "REL-OCC-0084",
+      "from": "EQ-OCC-0054",
+      "to": "EQ-DOM-0058",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PER-002",
+        "SRC-DOM-001"
+      ],
+      "note": "The venue's piano, supplied by the theatre, hotel or dance hall, against the upright or player piano a family owned; both were sold as the same catalogue goods (EQT-066)"
+    },
+    {
+      "id": "REL-OCC-0085",
+      "from": "EQ-OCC-0067",
+      "to": "EQ-EDG-0039",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Ward's 1927 butchers' tools section sold forged butcher knives with the saws, cleaver and steel (EQT-066)"
+    },
+    {
+      "id": "REL-OCC-0086",
+      "from": "EQ-OCC-0067",
+      "to": "EQ-EDG-0040",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-001"
+      ],
+      "note": "Ward's 1927 butchers' tools section sold forged boning and sticking knives and a three-piece butchering set (EQT-066)"
     }
   ],
   "characterProfiles": []

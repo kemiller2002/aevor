@@ -1,5 +1,7 @@
 # Register candidates: survival and expedition
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Anachronisms: rods, reels and line with decoys and calls → ANA-105; repellent sprays → ANA-106. Misconceptions: 9 → MIS-169; 10 → MIS-170. Questions: 5 → UQ-067; 14 → UQ-015; 16 → UQ-245; 17 → UQ-208; 18 → UQ-246; 19 → UQ-247. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Candidates for the coordinator to merge into the shared registers. Workstream `survival-and-expedition`, 2026-12-04. Everything here is historical. Period practice is not survival advice.
 
 No comparative (post-1927) equipment records were created, so there are no comparative records to list. The dates below marked "background knowledge, not cited" are leads to verify.

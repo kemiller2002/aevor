@@ -6,6 +6,8 @@ Update EQT-032b (2026-12-04): merged the register candidates of `municipal-code-
 
 Update after review EQT-056 (2026-12-04, §6.2 item 4): UQ-001 is narrowed to whether ordinary sheath knives (and, by the same words, blackjacks) were weapons "of like character" under s. 1255; new question UQ-216 records the conflict over the Douglass National Bank's closing date; UQ-003, and the confidence lines of ANA-047 and MIS-080, now give the registry's confidence for the absence of a city private-driver licence (`weakly-inferred`, EQ-COM-0072).
 
+Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (the equipment expansion, EQT-060 to EQT-065). New questions UQ-217 to UQ-253 are in section 20, grouped by workstream. Candidates that repeated an existing question were folded into it with an "Update (EQT-066)" line (UQ-015, UQ-020, UQ-053, UQ-067, UQ-109, UQ-117, UQ-137, UQ-148, UQ-164, UQ-168, UQ-208, UQ-209, UQ-210, UQ-212); where the new records answer part of a question, the status line says so. The priority 1 summary is now section 21. The candidate-to-entry mapping is in [reviews/EQT-066-integration.md](reviews/EQT-066-integration.md).
+
 Each entry gives the question, why it matters for Aevor, the best lead (source or archive), the workstream that raised it with the original candidate number, a priority and a status.
 
 - **Priority 1:** blocks core rulebook, character-creation or common-scene decisions (law, policing, wages, everyday infrastructure), or content guidance.
@@ -36,7 +38,8 @@ Candidate numbers refer to each workstream's `register-candidates.md` ("Q" is th
 17. [Police records](#17-police-records): UQ-186 to UQ-189
 18. [Race and access](#18-race-and-access): UQ-190 to UQ-200, and UQ-216 (added after review EQT-056)
 19. [Wages and character profiles](#19-wages-and-character-profiles): UQ-201 to UQ-215
-20. [Priority 1 summary](#20-priority-1-summary)
+20. [Equipment expansion (EQB-007)](#20-equipment-expansion-eqb-007): UQ-217 to UQ-253
+21. [Priority 1 summary](#21-priority-1-summary)
 
 Recurring leads. Many questions turn on the same few sources, which would answer several at once:
 
@@ -193,6 +196,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** clothing Q16; firearms Q14; survival-and-expedition Q14, Q15; security-and-investigation Q13; transportation Q15; domestic-and-institutional Q13; occult-and-ceremonial Q10, Q11.
 - **Priority:** 2
 - **Status:** open.
+- **EQB-007 additions (EQT-066):** domestic-and-institutional: Ward cash prices for the player piano, sad irons, range boiler and davenport bed; edged-weapons: the linoleum knife No. 424 and the fisherman's knife in the jobber OCR; personal-possessions: bottled ink, alarm clocks, sanitary napkins, electric trains, coaster wagons, golf outfits and the Ward trap-drum outfit; protective-equipment: Spalding goalkeepers' leg guards, ankle supporters and boxers' head guards; transportation: a clean Goodrich automobile tariff; clothing: OCR-only prices in EQ-CLO-0059 to EQ-CLO-0075; and the Ward 1927 lunch kit ($1.78 page image against $1.58 OCR, PR-PER-0089). Survival-and-expedition Q14 (fishing tackle) is partly answered from the Ward Spring 1927 OCR (SRC-EXP-022); page images still unchecked.
 
 ### UQ-016 Introduction dates of post-1927 items that rest on background knowledge
 
@@ -242,6 +246,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** edged-weapons Q8; protective-equipment Q11.
 - **Priority:** 3
 - **Status:** open.
+- **Update (EQT-066):** partly answered. A Chicago dealer, Von Lengerke & Antoine, sold French fencing masks ($2.50 and $3.75), foils and gloves in its 1926 catalogue (EQ-PRO-0045, EQ-EDG-0031; SRC-EXP-003). Still open: clubs and salles d'armes, and lesson costs (also raised by edged-weapons, EQB-007).
 
 ### UQ-021 Lodge regalia and fraternal swords
 
@@ -547,6 +552,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** protective-equipment Q3 and Q10.
 - **Priority:** 2
 - **Status:** open.
+- **Update (EQT-066):** protective-equipment (EQB-007) adds life belts and life lines (EQ-PRO-0059) and replacement mask canisters (EQ-PRO-0060) to the list to check in the 1926-27 reports.
 
 ### UQ-054 Illinois Occupational Disease Act enforcement
 
@@ -675,6 +681,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** survival-and-expedition Q5.
 - **Priority:** 3
 - **Status:** open.
+- **Update (EQT-066):** partly answered. The Boy Scouts' Supply Department sold the official canteen at $2.75 in June 1927 (SRC-EXP-023); Ward's cold-blast lantern price is garbled in the OCR (EQ-EXP-0079).
 
 ### UQ-068 Pack baskets in the upper Midwest
 
@@ -1059,6 +1066,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** medical-and-scientific Q9.
 - **Priority:** 2
 - **Status:** open.
+- **Update (EQT-066):** partly answered. Federal registration, the special tax and official order forms under the 1919 regulations are recorded in EQ-MED-0067 (SRC-MED-042). Open: whether those rules were unchanged in 1927 (medical-and-scientific 16), and the Illinois syringe question.
 
 ### UQ-110 Chicago Weather Bureau office
 
@@ -1133,6 +1141,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** transportation Q3.
 - **Priority:** 2
 - **Status:** open. Municipal-code-1922 (README §3.4) confirms a licensed taximeter regime in 1927 (ss. 3958, 3963, amended 1924 and 1926) but did not read the fares.
+- **Update (EQT-066):** the city employed two taximeter inspectors and tested 8,394 taximeters in 1926 (EQ-TRN-0075), but the 1927 fares were still not found (transportation 16).
 
 ### UQ-118 Hertz Driv-Ur-Self rates
 
@@ -1315,6 +1324,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** personal-possessions U-15.
 - **Priority:** 3
 - **Status:** open.
+- **Update (EQT-066):** occult-and-ceremonial (EQB-007) Q23 asks the same of the luminous paint and bands sold to the seance trade (EQ-CER-0047).
 
 ## 12. Security and investigation
 
@@ -1418,6 +1428,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** occult-and-ceremonial Q1.; municipal-code-1922 (README §4) (EQT-032b).
 - **Priority:** 1
 - **Status:** open, narrowed. Municipal-code-1922 (README §4): no city fortune-telling provision or enabling power was found, 1918-28 (the May 1923 restatement of city powers has no such clause, SRC-SEC-033; the 1911 section had been ruled beyond the city's power in 1912, SRC-CER-033). A weak inference is that there was no valid city ordinance. The state session laws were not searched; whether the 1922 code still printed a section is UQ-183.
+- **Update (EQT-066):** raised again by occult-and-ceremonial (EQB-007) Q19, after the 1912 ruling and the 1913 request to the legislature. No new evidence.
 
 ### UQ-149 De Laurence, Scott & Co. in 1927
 
@@ -1564,6 +1575,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** domestic-and-institutional Q3.
 - **Priority:** 2
 - **Status:** open.
+- **Update (EQT-066):** domestic-and-institutional (EQB-007) Q18 adds ice cards (the window cards that told the iceman how much to leave).
 
 ### UQ-165 Price of the GE refrigerator
 
@@ -1600,6 +1612,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** domestic-and-institutional Q9.
 - **Priority:** 2
 - **Status:** open.
+- **Update (EQT-066):** partly answered. Hotel guest rooms by class are recorded in EQ-DOM-0065 (Stevens Hotel, apartment hotels, men's hotels at 20-75 cents), and hotel linen rooms and laundries in EQ-OCC-0066 (1923 hotel trade journal). Open: furnishing and rates of ordinary commercial hotels, and linen practice in 1927 Chicago (domestic-and-institutional 18).
 
 ### UQ-169 Movie-palace cooling
 
@@ -1987,6 +2000,7 @@ Questions from the EQT-053 additions in historical-prices ([historical-economics
 - **Raised by:** character-profiles (EQT-030) Q4.
 - **Priority:** 3
 - **Status:** open.
+- **Update (EQT-066):** partly answered. EQ-ARM-0051 records the 1919 game code: $1 for a resident with the clerk's fee, $10.50 for a nonresident, expiry on 31 March, citizens and naturalised persons only. The security workstream's EQB-007 candidates report that USDA Farmers' Bulletin 1550 (*Game Laws for the Season 1927-28*) gives the same $1 and $10.50 for citizens, says licences were not issued to aliens or to minors under 16 without a parent's consent, and that Illinois raised its fees that year. The bulletin is not a registry source; register it and read it before citing these figures. Open: whether the 1919 sections stood unchanged in 1927 (firearms 16; survival-and-expedition 17).
 
 ### UQ-209 Veterans' discharge papers and adjusted compensation certificates
 
@@ -1996,6 +2010,7 @@ Questions from the EQT-053 additions in historical-prices ([historical-economics
 - **Raised by:** character-profiles (EQT-030) Q5.
 - **Priority:** 3
 - **Status:** open.
+- **Update (EQT-066):** partly answered for the certificate: EQ-COM-0095 records that a bank could lend on the veteran's note secured by it two years after its date, so loans on 1925 certificates became possible in 1927. The discharge certificate itself is still unsourced (security-and-investigation 20; communications profile links, CP-018).
 
 ### UQ-210 Railway employee passes
 
@@ -2005,6 +2020,7 @@ Questions from the EQT-053 additions in historical-prices ([historical-economics
 - **Raised by:** character-profiles (EQT-030) Q6.
 - **Priority:** 3
 - **Status:** open.
+- **Update (EQT-066):** raised again by occupational-equipment 19 and transportation 18 for CP-011; no source was found.
 
 ### UQ-211 Race and ethnicity of Pullman, hotel, chauffeur and police workforces
 
@@ -2023,6 +2039,7 @@ Questions from the EQT-053 additions in historical-prices ([historical-economics
 - **Raised by:** character-profiles (EQT-054) Q2 and Q3 (merged); registry gap list.
 - **Priority:** 3
 - **Status:** open.
+- **Update (EQT-066):** partly answered. Instruments, drums, cases and stands now have records with 1926-27 mail-order prices (EQ-PER-0072, EQ-PER-0073, EQ-OCC-0052, EQ-PER-0074), and band uniforms a weakly inferred record (EQ-CLO-0056). Open: Chicago dealers and instalment terms, stock and special arrangements beyond the published orchestrations (EQ-OCC-0055), stand lights, and who paid for uniforms (personal-possessions U-17; occupational-equipment 18; clothing 18).
 
 ### UQ-213 Countries of origin of foreign-born live-in servants
 
@@ -2051,7 +2068,344 @@ Questions from the EQT-053 additions in historical-prices ([historical-economics
 - **Priority:** 2
 - **Status:** open.
 
-## 20. Priority 1 summary
+## 20. Equipment expansion (EQB-007)
+
+Questions raised by the EQB-007 expansion (EQT-060 to EQT-065) that no existing question covers. Record IDs are survivors after the EQT-066 merges.
+
+### UQ-217 Pneumatic tube mail in Chicago during 1927
+
+- **Question:** Did the Chicago postal pneumatic tube service run at any time in 1927, after its suspension in 1926?
+- **Why it matters:** Loop mail speed in 1927 scenes (MIS-163; EQ-COM-0083).
+- **Best lead:** City Council journals 1927-28; Post Office annual reports.
+- **Raised by:** communications (EQB-007) Q1.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-218 Local letter rate and Chicago deliveries per day
+
+- **Question:** What was the 1927 drop-letter (local) rate, and how many deliveries a day did Chicago districts get?
+- **Why it matters:** Timing of letters inside the city (EQ-COM-0076, EQ-COM-0082).
+- **Best lead:** Postal Laws and Regulations; Post Office annual reports.
+- **Raised by:** communications (EQB-007) Q2.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-219 Telephotograph stations and charges in Chicago
+
+- **Question:** Where in Chicago could a picture be sent by telephotograph in 1927, and at what charge?
+- **Why it matters:** Press and police use of transmitted pictures (EQ-COM-0092).
+- **Best lead:** AT&T and Bell Laboratories reports; trade press.
+- **Raised by:** communications (EQB-007) Q3.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-220 Chicago theatres wired for sound in 1927
+
+- **Question:** Which Chicago theatres were wired for Vitaphone or sound-on-film in 1927?
+- **Why it matters:** Picture-house scenes and musicians' work (MIS-164; EQ-COM-0091; CP-021).
+- **Best lead:** Exhibitors Herald (Chicago); Film Daily Year Book; Talking Machine World.
+- **Raised by:** communications (EQB-007) Q4.
+- **Priority:** 2
+- **Status:** open (new).
+
+### UQ-221 Recording sessions in Chicago: procedure, fees and pay
+
+- **Question:** How did 1927 Chicago recording sessions run, what did the companies pay musicians, and what did Locals 10 and 208 rule on recording?
+- **Why it matters:** Musician characters' income and recording scenes (CP-021; EQ-COM-0093).
+- **Best lead:** Talking Machine World; union minutes; discographies.
+- **Raised by:** communications (EQB-007) Q5; occupational-equipment 17 (merged).
+- **Priority:** 2
+- **Status:** open (new).
+
+### UQ-222 Prices of dictating machines, addressing machines and lantern equipment
+
+- **Question:** What did dictating machines, addressing machines and projection lanterns cost in 1927?
+- **Why it matters:** Office and lecture scenes (EQ-COM-0089, EQ-COM-0090, EQ-COM-0097).
+- **Best lead:** Maker catalogues (Dictaphone, Ediphone, Addressograph, Bausch & Lomb).
+- **Raised by:** communications (EQB-007) Q6.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-223 Weekly furnished-room rents by district
+
+- **Question:** What did furnished rooms let for by the week in 1927 Chicago, district by district?
+- **Why it matters:** Housing costs for single characters (EQ-DOM-0048; CP-004, CP-012, CP-019 link to it).
+- **Best lead:** Zorbaugh's tables; 1927 classified advertising.
+- **Raised by:** domestic-and-institutional 16.
+- **Priority:** 2
+- **Status:** open (new). One range is recorded: $5 to $7 a week, cheaper on the West Side (SRC-ECO-010).
+
+### UQ-224 Gas plates and canned heat in rented rooms
+
+- **Question:** Which Chicago code section forbade gas plates and canned-heat stoves in rooms (Zorbaugh p. 103), and was it enforced in 1927?
+- **Why it matters:** Cooking in rooming houses (EQ-DOM-0049).
+- **Best lead:** Municipal Code 1922 (UQ-183); fire prevention bureau reports.
+- **Raised by:** domestic-and-institutional 17.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-225 Soda fountains in 1927 Chicago
+
+- **Question:** How many soda fountains did Chicago have in 1927, and what did an installation cost?
+- **Why it matters:** Drugstore and confectionery scenes (EQ-DOM-0062).
+- **Best lead:** Soda Fountain trade journal; maker catalogues (Liquid Carbonic, Chicago).
+- **Raised by:** domestic-and-institutional 19.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-226 Butchers' and packing-house knives in Chicago
+
+- **Question:** What did Chicago supply houses charge for butchers' and packing-house knives in 1927, and which knives did the packing houses issue and which did workers buy?
+- **Why it matters:** Stock Yards workers' kit (EQ-EDG-0039, EQ-EDG-0040, EQ-OCC-0067).
+- **Best lead:** Union Stock Yards suppliers; Chicago hardware jobbers' catalogues; packing-house rules.
+- **Raised by:** edged-weapons (EQB-007) items 1 and 2 (merged).
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-227 Shooting-gallery licence in the 1922 code
+
+- **Question:** Were the gallery-licence sections of the 1905 code (ch. LVIII: $25 fee, frontage consents) carried into the 1922 code? Moss quotes only ss. 1226-1227.
+- **Why it matters:** Whether EQ-ARM-0045's fee stood in 1927 (MIS-151).
+- **Best lead:** Municipal Code 1922 (UQ-183).
+- **Raised by:** firearms 17.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-228 Starter and theatrical blank pistols
+
+- **Question:** Were starter (track) pistols and theatrical blank pistols sold in 1926-27, and by whom? None was found in the Ward, Sears, Spalding or Von Lengerke & Antoine text searched.
+- **Why it matters:** Theatre and sports scenes; EQ-ARM-0058 records blank cartridges only.
+- **Best lead:** Spalding and Iver Johnson catalogues; theatrical supply houses.
+- **Raised by:** firearms 18.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-229 Tear-gas devices in 1926-27
+
+- **Question:** Who made and sold tear-gas devices in 1926-27, and did the Chicago police hold any?
+- **Why it matters:** EQ-ARM-0061 is `unverified`; police and robbery scenes. Recorded descriptively only.
+- **Best lead:** Federal Laboratories and Lake Erie Chemical company histories; police annual reports (UQ-186).
+- **Raised by:** firearms 19.
+- **Priority:** 2
+- **Status:** open (new).
+
+### UQ-230 Chicago gun clubs and rifle clubs
+
+- **Question:** What were the names, dues and membership of Chicago gun and rifle clubs in 1927?
+- **Why it matters:** Club membership for sporting characters (EQ-ARM-0046; CP-013).
+- **Best lead:** NRA and Amateur Trapshooting Association records; Chicago newspapers (search failed from this environment).
+- **Raised by:** firearms 21.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-231 Toy cap pistols and the Chicago prohibition
+
+- **Question:** Were toy cap pistols sold at retail in Chicago in 1927, and was the city's toy-pistol prohibition (s. 1229) enforced?
+- **Why it matters:** Children's toys and street scenes (EQ-ARM-0062).
+- **Best lead:** Retail toy advertising; police reports.
+- **Raised by:** firearms 22.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-232 Dental, optometric and diagnostic equipment: sources and prices
+
+- **Question:** Which 1920s dental supply and optical catalogues survive, and what did a dentist's chair and engine, an optometrist's trial case, the electric diagnostic set and clinical laboratory outfits cost?
+- **Why it matters:** Dentist and optometrist characters; physician's kit prices (EQ-MED-0059, EQ-MED-0078).
+- **Best lead:** S. S. White and Ritter catalogues; American Optical catalogues.
+- **Raised by:** medical-and-scientific 17, 18, 19 (merged).
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-233 Policy dream books on sale in Chicago
+
+- **Question:** Which policy dream books sold in Chicago in 1927, and at what prices?
+- **Why it matters:** Policy scenes (EQ-CER-0045, EQ-CER-0016).
+- **Best lead:** *Defender* advertising; Schlabach (SRC-CER-028).
+- **Raised by:** occult-and-ceremonial 20.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-234 AMORC lesson fees in 1927
+
+- **Question:** What did AMORC charge for its 1927 correspondence lessons?
+- **Why it matters:** Esoteric-society membership costs (EQ-CER-0052).
+- **Best lead:** AMORC publications of 1927.
+- **Raised by:** occult-and-ceremonial 21.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-235 Fraud orders against Chicago occult sellers
+
+- **Question:** Were there 1927 Post Office fraud orders against Chicago occult mail-order sellers?
+- **Why it matters:** MIS-171; the Chicago mail-order occult trade (EQ-CER-0046).
+- **Best lead:** Postmaster General annual reports; fraud order lists.
+- **Raised by:** occult-and-ceremonial 22.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-236 Milk wagon licence and the route driver's kit
+
+- **Question:** What licence fee and plate did a Chicago milk wagon carry in 1927, and what was the route driver's kit?
+- **Why it matters:** Delivery scenes (EQ-OCC-0070).
+- **Best lead:** Municipal Code 1922 (UQ-183); dairy company records.
+- **Raised by:** occupational-equipment 20.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-237 Sanborn atlas subscription and correction service
+
+- **Question:** What did a subscription to the Chicago Sanborn volumes and the correction service cost?
+- **Why it matters:** Insurance and drafting-room scenes (EQ-COM-0088; CP-023).
+- **Best lead:** Sanborn Map Company records; city appropriation ordinances.
+- **Raised by:** occupational-equipment 21.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-238 Travelers' cheque fees and Chicago sellers
+
+- **Question:** What did travelers' cheques cost to buy in 1927 (a lead says 75 cents per $100), and which Chicago banks sold them, including Black-owned banks?
+- **Why it matters:** CP-017; MIS-149 (EQ-PER-0062, EQ-PER-0060).
+- **Best lead:** Bank advertising; American Express records.
+- **Raised by:** personal-possessions U-16.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-239 Replacement gas-mask canisters: prices and stockists
+
+- **Question:** What did replacement canisters for the Bureau of Mines Universal and fireman's masks cost, and who stocked them?
+- **Why it matters:** Mine and fire scenes (EQ-PRO-0060).
+- **Best lead:** Mine Safety Appliances catalogues; Bureau of Mines reports.
+- **Raised by:** protective-equipment (EQB-007) item 4.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-240 Night depositories at Chicago banks
+
+- **Question:** Did Chicago banks offer night depositories in 1927?
+- **Why it matters:** Business-closing and robbery scenes (EQ-SEC-0062).
+- **Best lead:** Bank advertising; safe makers' catalogues.
+- **Raised by:** security-and-investigation 15.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-241 Professional bondsmen's fees
+
+- **Question:** What did Chicago professional bondsmen charge in 1927?
+- **Why it matters:** Court and arrest scenes (EQ-SEC-0063; MIS-157).
+- **Best lead:** Illinois Crime Survey (SRC-SEC-001); court records.
+- **Raised by:** security-and-investigation 16.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-242 A prohibition agent's badge and identification card
+
+- **Question:** What did a 1927 federal prohibition agent's badge and identification card look like?
+- **Why it matters:** Prohibition scenes and art briefs (EQ-SEC-0068).
+- **Best lead:** Bureau of Prohibition records; museum examples.
+- **Raised by:** security-and-investigation 17.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-243 Police use of the daily pawn reports
+
+- **Question:** How did the Chicago police use the daily pawn reports, and was there a pawnshop detail?
+- **Why it matters:** Investigations that trace stolen goods (EQ-SEC-0057; MIS-156; UQ-008).
+- **Best lead:** Police annual reports (UQ-186); Illinois Crime Survey.
+- **Raised by:** security-and-investigation 18.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-244 Armoured car and payroll delivery services
+
+- **Question:** Did armoured-car and payroll delivery services operate in Chicago in 1927, and how?
+- **Why it matters:** Robbery scenes; no source was read.
+- **Best lead:** Brink's company history; Chicago newspapers.
+- **Raised by:** security-and-investigation 19.
+- **Priority:** 2
+- **Status:** open (new).
+
+### UQ-245 Owasippe camps: attendance, fees and access
+
+- **Question:** How many Chicago boys attended the Owasippe camps in 1927, at what fees, and did all troops have equal access?
+- **Why it matters:** Youth characters and Scout settings (EQ-EXP-0077).
+- **Best lead:** Chicago Council, Boy Scouts of America annual reports.
+- **Raised by:** survival-and-expedition 16.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-246 Very signal pistols in Chicago
+
+- **Question:** Were Very signal pistols sold to civilians in Chicago in 1927, and how did the city's pistol rules treat them?
+- **Why it matters:** Marine and surplus props (EQ-EXP-0082). Recorded as a legal question only.
+- **Best lead:** Municipal Code 1922 (UQ-183); surplus dealers' advertising.
+- **Raised by:** survival-and-expedition 18.
+- **Priority:** 3
+- **Status:** partly answered: war-surplus signal pistols were sold by national mail order without cartridges in 1927 (EQ-EXP-0082, from merged EQ-ARM-0060; SRC-ARM-035). The city's legal treatment is open.
+
+### UQ-247 Megiddo's Décauville railway
+
+- **Question:** What gauge, track length and supplier did the Megiddo Décauville railway have?
+- **Why it matters:** Expedition art and logistics (EQ-EXP-0063; CP-004).
+- **Best lead:** Oriental Institute Communications and field records.
+- **Raised by:** survival-and-expedition 19.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-248 Express company and rates in 1927
+
+- **Question:** Which express company served Chicago in 1927, and what were its rates?
+- **Why it matters:** Shipping guns, drums and goods that could not be mailed (EQ-TRN-0078; REL-ARM-0017).
+- **Best lead:** Interstate Commerce Commission reports and express tariffs; the American Railway Express Company is the coordinator's guess at the carrier, not a finding.
+- **Raised by:** transportation 17.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-249 The Lincoln Highway near Chicago
+
+- **Question:** What was the Lincoln Highway's route near Chicago in 1927, from a read source?
+- **Why it matters:** Motor-touring scenes (EQ-TRN-0079).
+- **Best lead:** Lincoln Highway Association guides (1924, 1927 editions).
+- **Raised by:** transportation 19.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-250 Canoe prices and boat liveries
+
+- **Question:** What did canoes cost in 1927, and where around Chicago could boats be hired?
+- **Why it matters:** Lake and river scenes (EQ-TRN-0073).
+- **Best lead:** Old Town catalogues; Chicago park and forest preserve reports.
+- **Raised by:** transportation 21.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-251 Chauffeur's livery: cut, colour, price and who paid
+
+- **Question:** What did a 1927 Chicago chauffeur's livery look like, what did it cost, and who paid for it?
+- **Why it matters:** CP-019; ANA-098 (EQ-CLO-0055 is weakly inferred).
+- **Best lead:** Uniform makers' catalogues; employment advertising.
+- **Raised by:** clothing 17.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-252 Men's white trade coats
+
+- **Question:** Who made and sold men's white coats for barbers, druggists and physicians in 1927 Chicago, and at what prices?
+- **Why it matters:** Trade dress (EQ-CLO-0054).
+- **Best lead:** Uniform houses; barber and druggist supply catalogues.
+- **Raised by:** clothing 19.
+- **Priority:** 3
+- **Status:** partly answered: a Chicago laboratory supplier sold a white drill laboratory coat at $3.00 about 1922 (EQ-MED-0056; SRC-MED-001). Barbers' and druggists' coats are open.
+
+### UQ-253 Everyday items not found in the 1926-27 catalogues searched
+
+- **Question:** Where can these be documented for 1927: gun cabinets and wall racks; safety (steel-toe) shoes; motoring dusters (possibly obsolete by 1927, unverified); orchestra stand lights, lettering guides and permanent-wave machines; wall beds and office water coolers; lighter fluid and flints; sun helmets and khaki field clothing for expedition staff; mourning dress, raccoon coats and parochial school uniforms?
+- **Why it matters:** Each is a profile possession, a text target or a common prop that has no source yet (REL-PER-0014 stays a text target; CP-004 field clothing; CP-021 stand lights).
+- **Best lead:** Specialist catalogues (Spalding, Abercrombie & Fitch, Dietzgen, beauty-supply and office-supply houses); Chicago department-store advertising.
+- **Raised by:** firearms 20; protective-equipment (EQB-007) items 1 and 2; occupational-equipment 18; domestic-and-institutional 18; personal-possessions U-18; clothing 20 and 21.
+- **Priority:** 3
+- **Status:** open (new).
+
+## 21. Priority 1 summary
 
 | ID | Question | Status |
 |---|---|---|

@@ -3836,7 +3836,7 @@
       "canonicalName": "Lunch kit and vacuum bottle",
       "category": "personal-possessions",
       "subcategory": "bags",
-      "description": "The worker's and schoolchild's lunch container: a black-enamelled tin box with a leather or wire handle and a hinged lid holding a pint vacuum bottle in the lid. Sears' fall 1926 catalogue sold a complete lunch kit with vacuum bottle at $1.38, \"popular with factory, office and outdoor workers, school children and all who carry lunch\", and the empty box separately; Ward's spring 1927 catalogue sold a metal lunch kit with a pint vacuum bottle at $1.58, and both sold American-made vacuum bottles on their own.",
+      "description": "The worker's and schoolchild's lunch container: a black-enamelled tin box with a leather or wire handle and a hinged lid holding a pint vacuum bottle in the lid. Sears' fall 1926 catalogue sold a complete lunch kit with vacuum bottle at $1.38, \"popular with factory, office and outdoor workers, school children and all who carry lunch\", and the empty box separately; Ward's spring 1927 catalogue sold a metal lunch kit with a pint vacuum bottle at $1.58, and both sold American-made vacuum bottles on their own. Read from the page image, Ward's 1927 catalogue (p. 334) priced its black-enamelled metal kit with a pint vacuum bottle at $1.78, with the owner's initials in gold free, and pitched it at school lunches; the $1.58 read from the OCR of the same listing (PR-PER-0089) is probably a misreading. At Hawthorne and similar plants workers brought their own lunch (EQ-OCC-0026). (Evidence from merged EQ-OCC-0071, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -3864,10 +3864,16 @@
           "sourceId": "SRC-CLO-002",
           "locator": "archive.org text index n455, OCR only",
           "supports": "Metal lunch kit with pint vacuum bottle, mahogany finish."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 334 (leaf n335), page image",
+          "supports": "Metal lunch kit with vacuum bottle, $1.78 (carried over from merged EQ-OCC-0071)."
         }
       ],
       "unresolvedQuestions": [
-        "Whether Chicago factory workers more often carried lunch, bought it from lunch wagons, or ate at saloon-successor lunchrooms in 1927."
+        "Whether Chicago factory workers more often carried lunch, bought it from lunch wagons, or ate at saloon-successor lunchrooms in 1927.",
+        "Ward 1927 lunch kit price: $1.78 on the page image (PR-OCC-0060, occupational workstream) against $1.58 from the OCR (PR-PER-0089). Recheck leaf n335 (EQT-066)."
       ],
       "reviewStatus": "unreviewed",
       "alternativeNames": [
@@ -3899,7 +3905,11 @@
       "socialAssociations": "Sold for factory, office and outdoor workers and schoolchildren alike; a lunch kit at a plant gate places a person by shift and trade.",
       "durability": "The glass filler broke easily; refills were sold.",
       "narrativeRelevance": "A lunch kit left behind at a workplace places its owner there; a vacuum bottle can carry something other than coffee.",
-      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): assumed kit for a worker; no representation."
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): assumed kit for a worker; no representation.",
+      "occupationalAssociations": [
+        "factory worker",
+        "labourer"
+      ]
     },
     {
       "id": "EQ-PER-0064",
@@ -4138,7 +4148,7 @@
       "canonicalName": "Curling and Marcel irons",
       "category": "personal-possessions",
       "subcategory": "toiletries",
-      "description": "Hand irons heated on a gas flame or stove and used to curl or wave hair at home: the round curling iron, the two-prong waver and the Marcel iron for the deep, regular \"Marcel wave\" that suited the bob. Ward's fall 1926 catalogue sold the old-fashioned curling iron, a nickel-plated two-prong waver and a Marcel iron of polished steel among hair pins and curlers. Beauty shops did Marcel waves and permanent waves professionally.",
+      "description": "Hand irons heated on a gas flame or stove and used to curl or wave hair at home: the round curling iron, the two-prong waver and the Marcel iron for the deep, regular \"Marcel wave\" that suited the bob. Ward's fall 1926 catalogue sold the old-fashioned curling iron, a nickel-plated two-prong waver and a Marcel iron of polished steel among hair pins and curlers. Beauty shops did Marcel waves and permanent waves professionally. Ward's 1927 catalogue (OCR only) offered an electric 'Marcel Waver' for 105-120 volt current, with a separate heater for those who preferred 'the old style curling iron', claiming the user could 'marcel your hair with the ease of an expert'; its prices were not read reliably. Permanent-waving machines were not found in the catalogues searched. The pressing irons and combs of Black beauty culture are EQ-OCC-0048 and EQ-CLO-0053. (Evidence from merged EQ-OCC-0068, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -4161,6 +4171,11 @@
           "sourceId": "SRC-PER-001",
           "locator": "leaf n132, OCR only",
           "supports": "Marcelled hair goods."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 517 (leaf n530), OCR only",
+          "supports": "Electric marcel waver and curling-iron heater (carried over from merged EQ-OCC-0068)."
         }
       ],
       "unresolvedQuestions": [
@@ -4173,7 +4188,8 @@
         "wood handles"
       ],
       "typicalOwners": [
-        "women with bobbed or waved hair"
+        "women with bobbed or waved hair",
+        "beauty shops"
       ],
       "acquisitionChannels": [
         "mail-order",
@@ -4181,7 +4197,11 @@
       ],
       "culturalConsiderations": "Hair-straightening and pressing goods sold to Black customers are a separate record (EQ-CLO-0053).",
       "narrativeRelevance": "The smell of scorched hair in a rooming house before a dance.",
-      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation.",
+      "occupationalAssociations": [
+        "hairdresser",
+        "beauty culturist"
+      ]
     },
     {
       "id": "EQ-PER-0069",
@@ -4372,7 +4392,7 @@
       "canonicalName": "Brass and reed band instruments",
       "category": "personal-possessions",
       "subcategory": "games-and-music",
-      "description": "Cornets, trumpets, trombones, saxophones and clarinets for school, town and dance bands, sold by mail order to amateurs and semi-professionals with a mouthpiece, music lyre and instruction book. Sears' fall 1926 catalogue priced its Supertone C melody saxophone at $64.45 in brass (silver-plated, gold bell, up to $109.45), the E-flat alto at $61.45, the soprano at $54.45, slide trombones from $8.75 to $28.40 and a rotary-change trumpet at $24.95. Ward's fall 1926 catalogue called its B-flat cornet \"our greatest Cornet Bargain\", sold Buffet clarinets and reeds, and offered a 25-year guarantee on its band instruments. Cases came with better instruments or separately. The C melody model let amateurs play from piano sheet music without transposing.",
+      "description": "Cornets, trumpets, trombones, saxophones and clarinets for school, town and dance bands, sold by mail order to amateurs and semi-professionals with a mouthpiece, music lyre and instruction book. Sears' fall 1926 catalogue priced its Supertone C melody saxophone at $64.45 in brass (silver-plated, gold bell, up to $109.45), the E-flat alto at $61.45, the soprano at $54.45, slide trombones from $8.75 to $28.40 and a rotary-change trumpet at $24.95. Ward's fall 1926 catalogue called its B-flat cornet \"our greatest Cornet Bargain\", sold Buffet clarinets and reeds, and offered a 25-year guarantee on its band instruments. Cases came with better instruments or separately. The C melody model let amateurs play from piano sheet music without transposing. Ward's spring 1927 catalogue (page image) sold its own 'Concertone' brass, 'made especially for us by one of the leading European manufacturers': a professional B-flat trumpet with rotary change to A at $19.95 in brass and $29.55 silver-plated with a gold bell, a long-model trumpet at $12.85, a trumpet cornet at $12.45 and a professional trombone at $14.95; its copy said orchestra players preferred the long trumpet for its tone 'and adaptability to the tricks which make modern dance music'. Professional musicians owned their own instruments (inference, consistent with EQ-OCC-0041); cases are EQ-OCC-0052. Ward priced the Concertone E-flat alto saxophone at $59.95, the C melody ('Most Popular Instrument') and B-flat tenor at $63.45 and French clarinets from $14.35 (Albert system) to $34.85 (Boehm system); Sears sold saxophone and clarinet reeds by the half dozen at 59 to 69 cents. An alto saxophone at $59.95 was about 122 hours at the NICB unskilled rate. (Evidence from merged EQ-OCC-0049 and EQ-OCC-0050, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -4400,6 +4420,16 @@
           "sourceId": "SRC-CLO-002",
           "locator": "archive.org text index n359, OCR only",
           "supports": "'Our Leader' B-flat cornet; Buffet clarinet; reeds."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 266 (leaf n267), page image",
+          "supports": "Concertone trumpets, cornet and trombones; saxophones and Triomphe clarinets; prices and catalogue copy (carried over from merged EQ-OCC-0049 and EQ-OCC-0050)."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "p. 571 (leaf n578), page image",
+          "supports": "Saxophone and clarinet reeds, reed cases, mouthpieces (carried over from merged EQ-OCC-0050)."
         }
       ],
       "unresolvedQuestions": [
@@ -4439,7 +4469,11 @@
       "socialAssociations": "A saxophone at $61 to $64 cost about two and a half weeks at the NICB unskilled wage ($24.13), and instalment buying is likely but its terms were not read.",
       "narrativeRelevance": "An instrument in a pawnshop window is a musician out of work; an instrument case is the most ordinary thing to carry through a club's back door.",
       "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): a professional's instrument is assumed occupational kit (OD-GDI-04) and can be a signature possession on the sheet; an amateur's is texture.",
-      "artworkBrief": "C melody saxophone in brass or satin silver plate with a gold-plated bell and pearl key touches; slide trombone; long-model cornet. Instrument shapes accurate, no maker's names or engraved marks."
+      "artworkBrief": "C melody saxophone in brass or satin silver plate with a gold-plated bell and pearl key touches; slide trombone; long-model cornet. Instrument shapes accurate, no maker's names or engraved marks.",
+      "occupationalAssociations": [
+        "musician",
+        "bandleader"
+      ]
     },
     {
       "id": "EQ-PER-0073",
@@ -4449,7 +4483,7 @@
       "canonicalName": "Drum outfit and traps",
       "category": "personal-possessions",
       "subcategory": "games-and-music",
-      "description": "The dance-band drummer's kit: a large bass drum with pedal beater, a snare drum on a folding stand, cymbals, wood block, cowbell, triangle and the novelty \"traps\" of jazz. Sears' fall 1926 catalogue sold a maple-shell bass drum at $12.95, a home and orchestra snare drum at $5.85 (junior snare $4.45), an adjustable folding drum stand at $1.23, pedals at $3.25 to $6.95, a pair of 12-inch brass cymbals at $2.49, Chinese crash cymbals and tom-toms, wood blocks and snare drum cases at $3.45. Ward's spring 1927 catalogue offered a complete trap drum outfit \"to fill the needs of the professional\" with bass and snare drums, three cymbals, wood block, triangle, tambourine, sand blocks and instruction book.",
+      "description": "The dance-band drummer's kit: a large bass drum with pedal beater, a snare drum on a folding stand, cymbals, wood block, cowbell, triangle and the novelty \"traps\" of jazz. Sears' fall 1926 catalogue sold a maple-shell bass drum at $12.95, a home and orchestra snare drum at $5.85 (junior snare $4.45), an adjustable folding drum stand at $1.23, pedals at $3.25 to $6.95, a pair of 12-inch brass cymbals at $2.49, Chinese crash cymbals and tom-toms, wood blocks and snare drum cases at $3.45. Ward's spring 1927 catalogue offered a complete trap drum outfit \"to fill the needs of the professional\" with bass and snare drums, three cymbals, wood block, triangle, tambourine, sand blocks and instruction book. Sears also sold complete outfits (page image): the Supertone 'Professional Drum Outfit' at $46.75, 'For theater, concert and professional dance drummers', with a 4 x 14-inch separate-tension snare drum, a 12 x 26-inch mahogany bass drum, stand, two-tone wood block, crash cymbal and holder, folding pedal and instruction book, and a 'Tango' outfit for 'the dance or home orchestra' at $27.95. Outfits were marked 'Unmailable' and went by freight or express. Wire 'jazz drum sticks' ('Something to give that real jazz effect') cost 69 cents a pair. (Evidence from merged EQ-OCC-0051, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -4472,6 +4506,11 @@
           "sourceId": "SRC-PER-001",
           "locator": "leaf n268, OCR only",
           "supports": "Complete trap drum outfit and its contents."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "p. 570 (leaf n577), upper half, page image; p. 571 (leaf n578)",
+          "supports": "Supertone professional and Tango outfits, contents, prices, unmailable; jazz drum sticks (carried over from merged EQ-OCC-0051)."
         }
       ],
       "unresolvedQuestions": [
@@ -4509,17 +4548,20 @@
       ],
       "narrativeRelevance": "A trap set has to come in a car or a taxi: a band's drummer is the one who knows the loading doors.",
       "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): assumed occupational kit for a working drummer.",
-      "artworkBrief": "Large shallow bass drum with a painted scene on the front head (generic landscape, no names), snare on a folding stand, two cymbals on arms clamped to the bass drum, a wood block and cowbell; calfskin heads, nickel rods."
+      "artworkBrief": "Large shallow bass drum with a painted scene on the front head (generic landscape, no names), snare on a folding stand, two cymbals on arms clamped to the bass drum, a wood block and cowbell; calfskin heads, nickel rods.",
+      "occupationalAssociations": [
+        "musician"
+      ]
     },
     {
       "id": "EQ-PER-0074",
       "recordKind": "type",
       "registryClass": "historical",
       "temporalClass": "primary",
-      "canonicalName": "Folding music stand",
+      "canonicalName": "Folding music stand and instrument music rack (lyre)",
       "category": "personal-possessions",
       "subcategory": "games-and-music",
-      "description": "Collapsible nickel-plated or japanned steel stand that held sheet music at playing height and folded into a cloth bag. Ward's spring 1927 catalogue sold a nickel-plated music stand with bag, quick-opening with an automatic lock and adjustable to any height, and included a stand and stand case in its students' violin outfits; Ward's fall 1926 catalogue sold collapsible music stands with carrying bags, and Sears' violin outfits included a japanned stand and bag.",
+      "description": "Collapsible nickel-plated or japanned steel stand that held sheet music at playing height and folded into a cloth bag. Ward's spring 1927 catalogue sold a nickel-plated music stand with bag, quick-opening with an automatic lock and adjustable to any height, and included a stand and stand case in its students' violin outfits; Ward's fall 1926 catalogue sold collapsible music stands with carrying bags, and Sears' violin outfits included a japanned stand and bag. Sears's 1926-27 catalogue listed an 'Automatic' nickel-plated steel stand, extending to 4 feet 10 inches and folding to 16 inches, at $1.39 and a japanned stand at 69 cents (OCR), and music racks (lyres) that clip to the instrument for marching: 27 cents in brass or 33 cents nickel for cornets, upright horns and saxophones, 73 cents for clarinet and 49 to 58 cents for slide trombone (page image). Ward's trumpets and saxophones came with a lyre. Stand lights were not found in the catalogues searched; stands in theatres, hotels and dance halls were presumably venue property (inference). (Evidence from merged EQ-OCC-0053, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -4547,6 +4589,16 @@
           "sourceId": "SRC-CLO-002",
           "locator": "archive.org text index n357, OCR only",
           "supports": "Collapsible music stands with carrying bags."
+        },
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "p. 571 (leaf n578), page image; p. 566 (leaf n573), OCR",
+          "supports": "Music racks with prices (image); folding music stands with prices (OCR) (carried over from merged EQ-OCC-0053)."
+        },
+        {
+          "sourceId": "SRC-OCC-001",
+          "locator": "p. 266 (leaf n267)",
+          "supports": "Music lyre included with trumpets and saxophones (carried over from merged EQ-OCC-0053)."
         }
       ],
       "unresolvedQuestions": [
@@ -4566,7 +4618,11 @@
         "specialist-dealer"
       ],
       "narrativeRelevance": "Band stands in a club are where notes and messages can be left among the parts.",
-      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+      "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation.",
+      "alternativeNames": [
+        "music lyre",
+        "music rack"
+      ]
     },
     {
       "id": "EQ-PER-0075",
@@ -6505,10 +6561,10 @@
       "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "contradicted",
       "sourceId": "SRC-PER-001",
       "locator": "leaf n335",
-      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra. EQT-066: the occupational workstream read the same listing from the page image as $1.78 (PR-OCC-0060); this OCR figure is probably a misreading."
     },
     {
       "id": "PR-PER-0090",

@@ -4998,15 +4998,14 @@
     {
       "id": "REL-PRO-0009",
       "from": "EQ-PRO-0015",
-      "to": null,
-      "toText": "Oxy-acetylene welding and cutting outfit (occupational-equipment workstream; suggest an EQ-OCC trades record)",
+      "to": "EQ-OCC-0072",
       "type": "part-of",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PRO-002"
       ],
-      "note": null
+      "note": "EQT-066: linked to EQ-OCC-0072 (former text target: Oxy-acetylene welding and cutting outfit (occupational-equipment workstream; suggest an EQ-OCC trades record))."
     },
     {
       "id": "REL-PRO-0010",

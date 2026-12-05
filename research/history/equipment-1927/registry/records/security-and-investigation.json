@@ -5627,13 +5627,14 @@
     {
       "id": "REL-SEC-0045",
       "from": "EQ-SEC-0008",
-      "toText": "Railroad freight delivery from Cincinnati (transportation workstream, TRN)",
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-SEC-007"
-      ]
+      ],
+      "to": "EQ-TRN-0078",
+      "note": "EQT-066: linked to EQ-TRN-0078 (former text target: Railroad freight delivery from Cincinnati (transportation workstream, TRN)). The delivery ran from Cincinnati."
     },
     {
       "id": "REL-SEC-0046",

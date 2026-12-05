@@ -1,5 +1,7 @@
 # Register candidates: medical and scientific equipment
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Anachronisms: scrubs → ANA-107; white coat → ANA-108. Misconceptions: 8 → MIS-168; 9 → update to MIS-093. Questions: 16 → UQ-109; 17 to 19 → UQ-232. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Candidates for the shared registers. The coordinator merges them. Workstream `medical-and-scientific`, 2026-12-04.
 
 ## Anachronisms

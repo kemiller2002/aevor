@@ -26,24 +26,45 @@ Update after review EQT-056 (2026-12-04, §6.2 items 1, 2 and 5): MIS-138 no lon
 
 Folded into existing entries rather than added: municipal MC-1 (MIS-033), MC-4 (MIS-038), MC-6 and MC-7 (MIS-055); police MIS-044 update; historical-prices (EQT-053) musicians' scale (MIS-025); character-profiles "Farm families lacked cars" (MIS-079) and "Black and white servants were paid alike" (MIS-068).
 
+Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (the equipment expansion, EQT-060 to EQT-065). New entries MIS-147 to MIS-172 are filed under their themes (provenance in the table below). Merged registry records are cited by their survivors. The full mapping is in [reviews/EQT-066-integration.md](reviews/EQT-066-integration.md).
+
+| New entry | Candidate(s) |
+|---|---|
+| MIS-147, MIS-148 | clothing (EQB-007) spats; rings and pearls |
+| MIS-149 | personal-possessions M-10 |
+| MIS-150 | edged-weapons (EQB-007) letter opener |
+| MIS-151, MIS-152, MIS-153 | firearms (EQB-007); MIS-152 also security-and-investigation 9 (Farmers' Bulletin 1550, kept as a lead) |
+| MIS-154, MIS-155 | protective-equipment (EQB-007) |
+| MIS-156, MIS-157 | security-and-investigation 10, 11 |
+| MIS-158 | clothing (EQB-007) white uniforms, with the opposing 1930 evidence from EQ-OCC-0044 |
+| MIS-159, MIS-160 | occupational-equipment 7, 8 |
+| MIS-161 to MIS-164 | communications (EQB-007) |
+| MIS-165, MIS-166 | transportation TRN-M7, TRN-M8 |
+| MIS-167 | domestic-and-institutional (EQB-007) hotel room |
+| MIS-168 | medical-and-scientific 8 |
+| MIS-169, MIS-170 | survival-and-expedition 9, 10 |
+| MIS-171, MIS-172 | occult-and-ceremonial (EQB-007) fraud order; stage magicians |
+
+Folded into existing entries rather than added: edged-weapons spring-opening knives (MIS-034); occult-and-ceremonial de Laurence tarot key (MIS-110); medical-and-scientific 9, the vapor bath cabinet (MIS-093). Three candidates repeated anachronisms and went to that register: domestic-and-institutional kitchenettes (ANA-082) and wall outlets (ANA-056), and occult-and-ceremonial Theosophical Society move (ANA-076).
+
 Each entry gives the popular misconception, what the evidence shows, the supporting record and source IDs, a confidence value (scale in [research-methodology.md](research-methodology.md) section 4) and the implication for Aevor. Where sources disagree, both sides are kept. Where a popular claim was not tested, the entry says so rather than correcting it. Implications are proposals for writers and designers; nothing here approves mechanics or canon.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Related registers: [anachronism-register.md](anachronism-register.md) and [unresolved-questions.md](unresolved-questions.md).
 
 ## Contents
 
-1. [Dress and appearance](#1-dress-and-appearance): MIS-001 to MIS-015
-2. [Money, prices and possessions](#2-money-prices-and-possessions): MIS-016 to MIS-028
-3. [Weapons and law](#3-weapons-and-law): MIS-029 to MIS-046; MIS-121 to MIS-125
-4. [Protective equipment and safety](#4-protective-equipment-and-safety): MIS-047 to MIS-054
-5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063; MIS-126, MIS-127
-6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068; MIS-128 to MIS-136
-7. [Communications and photography](#7-communications-and-photography): MIS-069 to MIS-078
-8. [Transport and travel](#8-transport-and-travel): MIS-079 to MIS-084
-9. [Home and housing](#9-home-and-housing): MIS-085 to MIS-089
-10. [Medicine and science](#10-medicine-and-science): MIS-090 to MIS-097
-11. [Outdoors and expedition](#11-outdoors-and-expedition): MIS-098 to MIS-105; MIS-137
-12. [Occult and religion](#12-occult-and-religion): MIS-106 to MIS-116
+1. [Dress and appearance](#1-dress-and-appearance): MIS-001 to MIS-015; MIS-147, MIS-148
+2. [Money, prices and possessions](#2-money-prices-and-possessions): MIS-016 to MIS-028; MIS-149, MIS-150
+3. [Weapons and law](#3-weapons-and-law): MIS-029 to MIS-046; MIS-121 to MIS-125; MIS-151 to MIS-153
+4. [Protective equipment and safety](#4-protective-equipment-and-safety): MIS-047 to MIS-054; MIS-154, MIS-155
+5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063; MIS-126, MIS-127; MIS-156, MIS-157
+6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068; MIS-128 to MIS-136; MIS-158 to MIS-160
+7. [Communications and photography](#7-communications-and-photography): MIS-069 to MIS-078; MIS-161 to MIS-164
+8. [Transport and travel](#8-transport-and-travel): MIS-079 to MIS-084; MIS-165, MIS-166
+9. [Home and housing](#9-home-and-housing): MIS-085 to MIS-089; MIS-167
+10. [Medicine and science](#10-medicine-and-science): MIS-090 to MIS-097; MIS-168
+11. [Outdoors and expedition](#11-outdoors-and-expedition): MIS-098 to MIS-105; MIS-137; MIS-169, MIS-170
+12. [Occult and religion](#12-occult-and-religion): MIS-106 to MIS-116; MIS-171, MIS-172
 13. [Social](#13-social): MIS-117 to MIS-120; MIS-138 to MIS-146
 
 | ID | Misconception | Theme |
@@ -194,6 +215,32 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 | MIS-144 | Discrimination ran only between white and Black | Social |
 | MIS-145 | Mexican Chicagoans were all transient farm workers | Social |
 | MIS-146 | Hair straightening and skin whitening were imposed only by white advertisers | Social |
+| MIS-147 | Spats marked a gangster or a dandy | Dress |
+| MIS-148 | Rings and pearls in 1920s pictures are real | Dress |
+| MIS-149 | Travelers' cheques were a post-war tourist product | Money |
+| MIS-150 | A letter opener is a knife | Money |
+| MIS-151 | City people could not shoot anywhere lawfully | Weapons |
+| MIS-152 | Hunting was open to anyone with a gun | Weapons |
+| MIS-153 | Cartridge belts were everyday hunting dress in the city | Weapons |
+| MIS-154 | No one protected their hearing or eyes in the 1920s | Protective |
+| MIS-155 | Boxers wore head guards in fights | Protective |
+| MIS-156 | Pawnshops were outside police view | Policing |
+| MIS-157 | Bail jumping was costly in 1920s Chicago | Policing |
+| MIS-158 | Nurses' and maids' white uniforms were always issued by employers | Work |
+| MIS-159 | Bands owned the pianos they played | Work |
+| MIS-160 | Reporters wrote in notebooks | Work |
+| MIS-161 | The penny postcard | Communications |
+| MIS-162 | A 2-cent Lindbergh stamp | Communications |
+| MIS-163 | Downtown Chicago mail went by pneumatic tube | Communications |
+| MIS-164 | Silent films until 1929 | Communications |
+| MIS-165 | A transfer took you anywhere in Chicago | Transport |
+| MIS-166 | Cars came with heaters, wipers and bumpers | Transport |
+| MIS-167 | "Hotel room" means a private room | Home |
+| MIS-168 | Narcotics were unregulated before the 1930s | Medicine |
+| MIS-169 | Explorers called for help by radio from anywhere | Outdoors |
+| MIS-170 | Field glasses meant prism binoculars | Outdoors |
+| MIS-171 | The federal government ignored mail-order occult sellers | Occult |
+| MIS-172 | Stage magicians claimed supernatural powers | Occult |
 
 ---
 
@@ -319,6 +366,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `unverified`.
 - **Implication for Aevor:** do not state the origin story as fact.
 
+### MIS-147 Spats marked a gangster or a dandy
+
+- **Misconception:** spats were a costume signal of the gangster or the fop.
+- **Evidence:** Sears sold men's spats at 98 cents on the same page as work rubbers, and women wore felt spats too.
+- **Records and sources:** EQ-CLO-0065; SRC-CLO-003.
+- **Confidence:** `directly-documented` (catalogue).
+- **Implication for Aevor:** spats are ordinary cold-weather dress, not a villain's mark.
+
+### MIS-148 Rings and pearls in 1920s pictures are real
+
+- **Misconception:** the pearls and brooches worn in 1927 were genuine.
+- **Evidence:** imitation 'indestructible' pearl ropes cost $2.98 by mail order, and glass beads, bar pins and brooches were ordinary gift jewellery.
+- **Records and sources:** EQ-CLO-0073; SRC-CLO-003, SRC-CLO-001.
+- **Confidence:** `directly-documented` (catalogue).
+- **Implication for Aevor:** a pearl rope says little about wealth; a jeweller can tell.
+
 ## 2. Money, prices and possessions
 
 ### MIS-016 1920s money was one uniform kind of greenback
@@ -427,6 +490,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Implication for Aevor:** fencing goods through junk dealers, second-hand dealers or pawnshops has rules and police records to evade; pawnbroking practice beyond the ordinance is open (UQ-008).
 - **Raised by:** original entry (EQT-032); ordinance detail from municipal-code-1922 (README §6), EQT-032b.
 
+### MIS-149 Travelers' cheques were a post-war tourist product
+
+- **Misconception:** travellers' cheques arrived with mass tourism after the Second World War.
+- **Evidence:** ordinary trust companies sold them in four denominations in 1927 and advertised them as accepted at hotels, ticket offices, banks and garages.
+- **Records and sources:** EQ-PER-0062; SRC-PER-019, SRC-PER-020.
+- **Confidence:** `directly-documented`.
+- **Implication for Aevor:** a 1927 traveller (CP-017) can carry cheques; the fee and the Chicago sellers are open (UQ-238).
+
+### MIS-150 A letter opener is a knife
+
+- **Misconception:** the 1927 letter opener was a bladed weapon on the desk.
+- **Evidence:** the period desk article was usually blunt, of bone or brass, and sold in stationery and desk sets.
+- **Records and sources:** EQ-EDG-0051; SRC-EDG-011, SRC-CLO-003.
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** a letter opener is an office object, not a concealed weapon.
+
 ## 3. Weapons and law
 
 ### MIS-029 Anyone could order a pistol from the Sears catalogue
@@ -477,6 +556,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-EDG-0015, EQ-EDG-0017; SRC-EDG-012, SRC-EDG-010.
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** an automatic knife is a legal mail-order item.
+- **Update (EQT-066):** in 1926 the Chicago dealer Von Lengerke & Antoine catalogued a Wade & Butcher press-button self-opener at $1.75 and a KA-BAR fly-open knife at $5.00 as sportsmen's knives (SRC-EXP-003, p. 105; EQ-EDG-0054). Raised by edged-weapons (EQB-007).
 
 ### MIS-035 "Automatic" means machine gun
 
@@ -617,6 +697,30 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `weakly-inferred` (the profile's confidence; no source read for the discharge rule).
 - **Implication for Aevor:** a veteran's rifle at home needs an explanation (a sporting rifle, surplus bought later, MIS-046); his discharge certificate is the likelier keepsake (UQ-209).
 
+### MIS-151 City people could not shoot anywhere lawfully
+
+- **Misconception:** firing a gun anywhere inside Chicago was illegal.
+- **Evidence:** Chicago licensed shooting galleries, rifle ranges and gun clubs ($25 a year under the 1905 code). Firing was lawful on those premises, and minors could shoot there with a parent's consent; Moss's 1923 manual quotes the same rules from the 1922 code.
+- **Records and sources:** EQ-ARM-0045; SRC-ARM-013, SRC-PRO-020.
+- **Confidence:** `independently-corroborated` for the rules; their 1927 form is inferred.
+- **Implication for Aevor:** a licensed gallery or club is a lawful place to shoot (CP-013).
+
+### MIS-152 Hunting was open to anyone with a gun
+
+- **Misconception:** anyone could hunt in Illinois without papers.
+- **Evidence:** Illinois required a hunting licence (1919 game code, and earlier). It cost a resident $1 with the clerk's fee, expired on 31 March, and was issued only to citizens and naturalised persons; applicants under sixteen needed a parent's request. The security workstream also reports that USDA Farmers' Bulletin 1550 gives the 1927-28 terms (licences not issued to aliens; $1 resident, $10.50 nonresident). That bulletin is not a registry source, so it is recorded as a lead (UQ-208).
+- **Records and sources:** EQ-ARM-0051; SRC-EDG-002, SRC-EDG-039.
+- **Confidence:** `strongly-inferred` for 1927.
+- **Implication for Aevor:** a hunting character carries a sworn licence; the citizenship rule is law, not a character penalty.
+
+### MIS-153 Cartridge belts were everyday hunting dress in the city
+
+- **Misconception:** city hunters wore cartridge belts as their usual kit.
+- **Evidence:** a Chicago dealer sold shell bags, shell vests and shell boxes as well as belts, and ammunition could not go by parcel post, so it moved by express or over the counter.
+- **Records and sources:** EQ-ARM-0054, EQ-ARM-0055, EQ-ARM-0056; SRC-EXP-003; REL-ARM-0017.
+- **Confidence:** `weakly-inferred` (what hunters wore is not counted).
+- **Implication for Aevor:** shells in a bag or vest are as likely as a belt.
+
 ## 4. Protective equipment and safety
 
 ### MIS-047 Gangsters routinely wore bullet-proof vests
@@ -682,6 +786,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-PRO-0034, EQ-PRO-0040; SRC-PRO-004.
 - **Confidence:** `directly-documented` for purpose; impact protection `unverified`.
 - **Implication for Aevor:** see ANA-008.
+
+### MIS-154 No one protected their hearing or eyes in the 1920s
+
+- **Misconception:** hearing and eye protection did not exist for civilians.
+- **Evidence:** in 1926 a Chicago dealer sold celluloid ear protectors for trap and rifle shooters ($1.00 a pair) and amber shooting and motoring glasses said to be used by highway motor police. Use was optional and probably uncommon.
+- **Records and sources:** EQ-PRO-0055, EQ-PRO-0013; SRC-EXP-003.
+- **Confidence:** `directly-documented` (sale); use `weakly-inferred`.
+- **Implication for Aevor:** protection was available to those who chose it, not required.
+
+### MIS-155 Boxers wore head guards in fights
+
+- **Misconception:** 1920s boxers fought in head guards.
+- **Evidence:** head guards were gymnasium sparring equipment.
+- **Records and sources:** EQ-PRO-0047; SRC-EXP-003.
+- **Confidence:** `directly-documented` (catalogue).
+- **Implication for Aevor:** a bout is bare-headed; a gym is where head guards appear.
 
 ## 5. Policing, investigation and Prohibition
 
@@ -773,6 +893,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** CP-008; SRC-OCC-030 (pp. 129-134, 255), SRC-OCC-027, SRC-SEC-036 (pp. 1696-1697), SRC-OCC-029, SRC-ECO-007, SRC-SEC-001 (p. 680).
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** women officers existed but were few and scattered, doing morals, juvenile and women's cases. Their uniform, arms and arrest powers are open (UQ-189).
+
+### MIS-156 Pawnshops were outside police view
+
+- **Misconception:** a pawned item vanished from police sight.
+- **Evidence:** every pledge was entered in an ink book and reported to the police daily under the city code.
+- **Records and sources:** EQ-SEC-0057, EQ-PER-0058; SRC-SEC-008 (pp. 150-153).
+- **Confidence:** `directly-documented` (the rule); its use is open (UQ-243).
+- **Implication for Aevor:** a pawn trail is a real lead for investigators.
+
+### MIS-157 Bail jumping was costly in 1920s Chicago
+
+- **Misconception:** a defendant who skipped bail lost the money.
+- **Evidence:** until 1927 Cook County made no serious effort to collect forfeiture judgments.
+- **Records and sources:** EQ-SEC-0063; SRC-SEC-001 (pp. 216-217).
+- **Confidence:** `directly-documented` (Illinois Crime Survey).
+- **Implication for Aevor:** professional bondsmen and fugitives had little to fear from forfeiture; 1927 is when that began to change.
 
 ## 6. Work and occupations
 
@@ -889,6 +1025,30 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `directly-documented` for 1930 (later evidence); not checked for 1927.
 - **Implication for Aevor:** household servants in 1927 scenes vary by origin; do not default to one group. Their countries of origin are open (UQ-213).
 
+### MIS-158 Nurses' and maids' white uniforms were always issued by employers
+
+- **Misconception:** the employer supplied every white uniform.
+- **Evidence:** Ward sold white uniform dresses and uniform cloth to the women themselves, and much uniform cloth was made up at home. On the other side, resident household employees in Chicago frequently had uniforms and laundry provided (1930 study).
+- **Records and sources:** EQ-CLO-0054, EQ-OCC-0044; SRC-CLO-001, SRC-CLO-002, SRC-CHP-004.
+- **Confidence:** `independently-corroborated` that both happened; the shares are unknown.
+- **Implication for Aevor:** ask who paid; for a live-in servant it was often the employer, for a nurse or waitress often herself.
+
+### MIS-159 Bands owned the pianos they played
+
+- **Misconception:** a dance band brought its own piano.
+- **Evidence:** the venue supplied the piano; the musician owned only portable instruments. This is an inference consistent with the union and profile evidence.
+- **Records and sources:** EQ-OCC-0054, EQ-PER-0072, EQ-OCC-0052; EQ-OCC-0041.
+- **Confidence:** `weakly-inferred`.
+- **Implication for Aevor:** a pianist plays whatever the venue has (CP-021).
+
+### MIS-160 Reporters wrote in notebooks
+
+- **Misconception:** the 1920s reporter took notes in a bound notebook.
+- **Evidence:** the textbooks of 1913 and 1917 advise folded copy paper and soft pencils instead.
+- **Records and sources:** EQ-OCC-0057; SRC-OCC-032, SRC-OCC-033.
+- **Confidence:** `strongly-inferred` for 1927 Chicago.
+- **Implication for Aevor:** a reporter (CP-007) has folded sheets in a pocket and several soft pencils.
+
 ## 7. Communications and photography
 
 ### MIS-069 Everyone had a telephone
@@ -971,6 +1131,38 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** see ANA-039.
 
+### MIS-161 The penny postcard
+
+- **Misconception:** any postcard went for a penny in 1927.
+- **Evidence:** in 1927 a private picture postcard needed 2 cents; only the government postal card was a penny. Private cards went back to 1 cent on 1 July 1928.
+- **Records and sources:** EQ-COM-0077; SRC-COM-037, SRC-COM-039.
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** postage on a picture card is 2 cents in 1927.
+
+### MIS-162 A 2-cent Lindbergh stamp
+
+- **Misconception:** the 1927 Lindbergh stamp was an ordinary letter stamp.
+- **Evidence:** the Post Office issued the Lindbergh commemorative in the 10-cent air mail value only.
+- **Records and sources:** EQ-COM-0076; SRC-TRN-062.
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** a Lindbergh stamp means air mail.
+
+### MIS-163 Downtown Chicago mail went by pneumatic tube
+
+- **Misconception:** the Loop's mail still moved by pneumatic tube in 1927.
+- **Evidence:** the tube service was suspended in 1926 and the City Council was asking for its return. Whether it ran at any time in 1927 is open (UQ-217).
+- **Records and sources:** EQ-COM-0083; SRC-ECO-026.
+- **Confidence:** `directly-documented` (suspension).
+- **Implication for Aevor:** no tube mail in 1927 scenes unless a source shows it.
+
+### MIS-164 Silent films until 1929
+
+- **Misconception:** every 1927 film show was silent.
+- **Evidence:** Vitaphone sound programmes were a commercial success by mid-1927; which Chicago theatres were wired is open (UQ-220).
+- **Records and sources:** EQ-COM-0091; SRC-COM-012.
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** a 1927 picture house may run synchronised sound shorts or features.
+
 ## 8. Transport and travel
 
 ### MIS-079 1927 Chicago was a car city
@@ -1023,6 +1215,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** most new cars were bought on time; repossession and the finance company's lien are real.
 
+### MIS-165 A transfer took you anywhere in Chicago
+
+- **Misconception:** one fare with a transfer covered street car, L and bus.
+- **Evidence:** Surface Lines transfers worked between street cars only; one fare with transfers between street car, L and bus was a 1927 proposal.
+- **Records and sources:** EQ-TRN-0076; SRC-TRN-057.
+- **Confidence:** `strongly-inferred`.
+- **Implication for Aevor:** changing from street car to L meant a second fare.
+
+### MIS-166 Cars came with heaters, wipers and bumpers
+
+- **Misconception:** a 1927 car was delivered fully equipped.
+- **Evidence:** many such items were accessories bought afterwards from mail-order and accessory dealers.
+- **Records and sources:** EQ-TRN-0062, EQ-TRN-0063, EQ-TRN-0068; SRC-TRN-028.
+- **Confidence:** `independently-corroborated` for the accessory trade; what came standard varied by make.
+- **Implication for Aevor:** a cheap car may lack bumpers, wipers or heater.
+
 ## 9. Home and housing
 
 ### MIS-085 Every 1920s city home had electricity
@@ -1065,6 +1273,14 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** a house's fittings show what its owner could afford.
 
+### MIS-167 "Hotel room" means a private room
+
+- **Misconception:** any hotel lodging was a room with walls and a door.
+- **Evidence:** in Hobohemia a 20-75 cent 'room' was a cubicle about 6-8 ft by 8-12 ft with wire netting overhead.
+- **Records and sources:** EQ-DOM-0050; SRC-DOM-031.
+- **Confidence:** `directly-documented`.
+- **Implication for Aevor:** a cheap men's hotel gives no privacy and little security.
+
 ## 10. Medicine and science
 
 ### MIS-090 Shoe-store X-ray machines are 1950s only
@@ -1098,6 +1314,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-MED-0034; SRC-MED-007, SRC-MED-025.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** mainstream retailers sold such devices.
+- **Update (EQT-066):** Ward also sold a folding vapor bath cabinet in 1927 with claims for reducing and for Bright's disease; these are advertising claims, not therapy (EQ-MED-0062; SRC-MED-007). Raised by medical-and-scientific 9 (EQB-007).
 
 ### MIS-094 Mercury blood-pressure instruments were known to be inaccurate
 
@@ -1130,6 +1347,14 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-EXP-0027; SRC-EXP-004.
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** expedition water is a hazard.
+
+### MIS-168 Narcotics were unregulated before the 1930s
+
+- **Misconception:** anyone could handle narcotics freely before federal drug laws of the 1930s.
+- **Evidence:** from 1915 the Harrison Act required federal registration, a special tax and official order forms for every lawful handler. Recorded as regulated medicine only, with no dosing or procurement detail.
+- **Records and sources:** EQ-MED-0067; SRC-MED-042.
+- **Confidence:** `directly-documented` (the 1919 regulations); unchanged in 1927 is inferred (UQ-109).
+- **Implication for Aevor:** a physician's narcotic stock is a registered, recorded matter.
 
 ## 11. Outdoors and expedition
 
@@ -1205,6 +1430,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `weakly-inferred` (the profiles' confidence).
 - **Implication for Aevor:** expedition kit comes with a sponsor, conditions and records (MIS-101).
 
+### MIS-169 Explorers called for help by radio from anywhere
+
+- **Misconception:** an expedition in trouble could radio for help.
+- **Evidence:** expedition radios were improvised emergency outfits with hand dynamos or small petrol generators and kite aerials, useful only if someone was listening.
+- **Records and sources:** EQ-EXP-0081; SRC-EXP-007, SRC-EXP-008.
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** radio contact is uncertain and slow; a lost party may wait weeks (ANA-046).
+
+### MIS-170 Field glasses meant prism binoculars
+
+- **Misconception:** a 1927 owner's field glass was a prism binocular.
+- **Evidence:** the cheap Galilean field glass ($5.95 at Ward in 1927) was the ordinary owner's glass; a Zeiss prism glass cost $72.
+- **Records and sources:** EQ-EXP-0084, EQ-EXP-0044; SRC-EXP-001 (p. 327).
+- **Confidence:** `strongly-inferred`.
+- **Implication for Aevor:** prism binoculars mark a well-off or professional owner.
+
 ## 12. Occult and religion
 
 ### MIS-106 Ouija boards were regarded as dangerous or demonic in 1927
@@ -1246,6 +1487,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-CER-0013; SRC-CER-009, SRC-CER-010.
 - **Confidence:** `strongly-inferred`.
 - **Implication for Aevor:** Chicago occult publishing reprinted others' work.
+- **Update (EQT-066):** the 1916 Chicago book now has its own record, EQ-CER-0049, which records the text as Waite's 1910 *Pictorial Key*. Raised again by occult-and-ceremonial (EQB-007).
 
 ### MIS-111 1920s grimoires were rare manuscripts
 
@@ -1294,6 +1536,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-CER-0022; SRC-CER-021.
 - **Confidence:** `directly-documented` (object); the rest is a program rule.
 - **Implication for Aevor:** keep real religious objects out of protective mechanics; any supernatural proposal belongs in `supernatural-proposals/`.
+
+### MIS-171 The federal government ignored mail-order occult sellers
+
+- **Misconception:** occult mail-order sellers operated without federal interference.
+- **Evidence:** the Postmaster General issued a fraud order on 3 November 1927 against a 'personal influence' seller of a 'Key to the Development of the Inner Forces' and 'Radio-Hypnotic Crystals'.
+- **Records and sources:** EQ-CER-0046; SRC-CER-051.
+- **Confidence:** `directly-documented`.
+- **Implication for Aevor:** a mail-order occult business could be cut off from the mails.
+
+### MIS-172 Stage magicians claimed supernatural powers
+
+- **Misconception:** magicians, mind readers and escape artists presented their acts as real powers.
+- **Evidence:** a 1913 magic dealer's catalogue told buyers that magicians, mind readers and handcuff kings needed only practice, and sold the apparatus openly.
+- **Records and sources:** EQ-CER-0053; SRC-CER-052.
+- **Confidence:** `directly-documented` (trade catalogue).
+- **Implication for Aevor:** the trade sold method openly; a mentalist's act is a craft.
 
 ## 13. Social
 

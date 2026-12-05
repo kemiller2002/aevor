@@ -1,5 +1,7 @@
 # Register candidates: domestic and institutional
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Anachronisms → ANA-103 (boarding house) and ANA-104 (Automats). Misconceptions: kitchenettes → update to ANA-082; wall outlets → update to ANA-056; hotel room → MIS-167. Questions: 16 → UQ-223; 17 → UQ-224; 18 → UQ-168 (hotel linen), UQ-164 (ice cards) and UQ-253 (wall beds, water coolers), with household cleaning supplies answered by EQ-OCC-0065; 19 → UQ-225; 20 → UQ-015. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 For the coordinator to merge into the shared registers. Workstream `domestic-and-institutional` (DOM), 2026-12-04. Record IDs refer to `registry/records/domestic-and-institutional.json`.
 
 ## Anachronisms

@@ -5689,11 +5689,11 @@
       "type": "part-of",
       "basis": "documented",
       "confidence": "strongly-inferred",
-      "to": null,
-      "toText": "Knights Templar uniform (clothing / occult-and-ceremonial workstreams)",
+      "to": "EQ-CER-0050",
       "sourceIds": [
         "SRC-EDG-023"
-      ]
+      ],
+      "note": "EQT-066: linked to EQ-CER-0050 (former text target: Knights Templar uniform (clothing / occult-and-ceremonial workstreams))."
     },
     {
       "id": "REL-EDG-0016",
@@ -5734,11 +5734,11 @@
       "type": "part-of",
       "basis": "inferred",
       "confidence": "weakly-inferred",
-      "to": null,
-      "toText": "Boy Scout uniform and outfit",
+      "to": "EQ-EXP-0071",
       "sourceIds": [
         "SRC-EDG-015"
-      ]
+      ],
+      "note": "EQT-066: linked to EQ-EXP-0071 (former text target: Boy Scout uniform and outfit). The Scout uniform itself is not registered."
     },
     {
       "id": "REL-EDG-0020",

@@ -3662,7 +3662,7 @@
       "canonicalName": "White uniform dresses and professional white coats",
       "category": "clothing",
       "subcategory": "uniforms",
-      "description": "Washable white cotton dresses and coats worn for work that had to look clean: nurses, physicians' assistants, dentists, beauty-shop and office workers, maids and waitresses. Ward sold a white Indian Head cotton dress at $1.59 \"for the woman whose business or professional duties demand immaculate white\", with kimono sleeves, patch pockets and a sash, and promoted a reversible apron-front dress to \"housekeepers, physicians' assistants and nurses\". The same catalogue sold white cotton cloth by the yard for \"nurses' uniforms, dentists' coats and surgical suits\", so many were made at home or by a uniform maker. Men's white coats for barbers, druggists, dentists and physicians were not found in the catalogues searched and appear to have come from uniform houses and trade suppliers.",
+      "description": "Washable white cotton dresses and coats worn for work that had to look clean: nurses, physicians' assistants, dentists, beauty-shop and office workers, maids and waitresses. Ward sold a white Indian Head cotton dress at $1.59 \"for the woman whose business or professional duties demand immaculate white\", with kimono sleeves, patch pockets and a sash, and promoted a reversible apron-front dress to \"housekeepers, physicians' assistants and nurses\". The same catalogue sold white cotton cloth by the yard for \"nurses' uniforms, dentists' coats and surgical suits\", so many were made at home or by a uniform maker. Men's white coats for barbers, druggists, dentists and physicians were not found in the catalogues searched and appear to have come from uniform houses and trade suppliers. A white drill laboratory and office coat sold by a Chicago laboratory supplier is recorded as EQ-MED-0056.",
       "introduction": {
         "date": null,
         "note": null
@@ -7251,6 +7251,19 @@
       "sourceIds": [
         "SRC-CLO-019"
       ]
+    },
+    {
+      "id": "REL-CLO-0043",
+      "from": "EQ-CLO-0054",
+      "to": "EQ-MED-0056",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-CLO-001",
+        "SRC-MED-001"
+      ],
+      "note": "Women's white uniform dresses against the white drill laboratory and office coat sold by a Chicago laboratory supplier (EQT-066)"
     }
   ],
   "characterProfiles": []

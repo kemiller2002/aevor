@@ -1,5 +1,7 @@
 # Register candidates: protective equipment
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Misconceptions: hearing and eyes → MIS-154; head guards → MIS-155. Questions: safety shoes and motoring dusters → UQ-253; Fire Department lists → UQ-053; canister prices → UQ-239; Spalding OCR prices → UQ-015. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Candidates for the coordinator to merge into the shared registers. Workstream `protective-equipment`, 2026-12-04. Historical protective claims are historical; nothing here is safety advice.
 
 ## Anachronisms

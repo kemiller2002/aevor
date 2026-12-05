@@ -3898,7 +3898,7 @@
       ],
       "category": "domestic-and-institutional",
       "subcategory": "hotel",
-      "description": "What a hotel room offered depended on the hotel's class. The Stevens (opened April 1927) gave each of its 3,000 rooms a bath and had elevators with automatic landing control and its own plant (EQ-DOM-0035, -0036). A Near North Side resident told Zorbaugh he lived in 'a twenty-apartment hotel' and knew one neighbour. At the other end, men's hotels let cubicles at 20-75 cents, the better ones providing stationery and desks in the lobby (EQ-DOM-0050). Hotels supplied linen and towels and laundered them; how and at what cost in 1927 Chicago was not found.",
+      "description": "What a hotel room offered depended on the hotel's class. The Stevens (opened April 1927) gave each of its 3,000 rooms a bath and had elevators with automatic landing control and its own plant (EQ-DOM-0035, -0036). A Near North Side resident told Zorbaugh he lived in 'a twenty-apartment hotel' and knew one neighbour. At the other end, men's hotels let cubicles at 20-75 cents, the better ones providing stationery and desks in the lobby (EQ-DOM-0050). Hotels supplied linen and towels and laundered them; how and at what cost in 1927 Chicago was not found. The hotel's linen room and laundry are recorded as EQ-OCC-0066 (1923 hotel-trade evidence).",
       "introduction": {
         "date": null,
         "note": "Not dated."
@@ -4720,7 +4720,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-CER-022",
       "locator": "Altars, Nos. 2541-2543",
-      "notes": "Read from OCR text; page image not checked, digits may be wrong. Catalogue of about 1910."
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. Catalogue of about 1910; supporting evidence for 1927 (EQT-066)."
     },
     {
       "id": "PR-DOM-0045",
@@ -5643,6 +5643,18 @@
         "SRC-DOM-033"
       ],
       "note": "Fountains used ice or mechanical refrigeration and carbonating supplies."
+    },
+    {
+      "id": "REL-DOM-0048",
+      "from": "EQ-DOM-0065",
+      "to": "EQ-OCC-0066",
+      "type": "maintenance-resource",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-OCC-035"
+      ],
+      "note": "Guest-room linen was supplied and laundered by the hotel's linen room and laundry; 1923 hotel-trade evidence applied to 1927 (EQT-066)"
     }
   ],
   "characterProfiles": []

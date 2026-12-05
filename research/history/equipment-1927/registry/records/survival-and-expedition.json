@@ -3760,7 +3760,7 @@
       "canonicalName": "Canoe paddle and rowing oars",
       "category": "survival-and-expedition",
       "subcategory": "boating-gear",
-      "description": "Hand-made canoe paddles and white ash oars with oarlocks, sold with steel rowboats ($23.95-$33.95) on Ward's 1927 boating page. The same page advertised an inflatable air cushion as 'fine ... as a canoe cushion or life preserver'. The canoes themselves (Old Town and others, also handled by the BSA Supply Department) belong with transportation.",
+      "description": "Merged into EQ-TRN-0073 (EQT-066). Hand-made canoe paddles and white ash oars with oarlocks, sold with steel rowboats ($23.95-$33.95) on Ward's 1927 boating page. The same page advertised an inflatable air cushion as 'fine ... as a canoe cushion or life preserver'. The canoes themselves (Old Town and others, also handled by the BSA Supply Department) belong with transportation.",
       "introduction": {
         "date": "1927",
         "circa": false,
@@ -3801,7 +3801,8 @@
       ],
       "misconceptions": [
         "An air cushion sold as a 'life preserver' was not an approved lifesaving device (compare EQ-EXP-0054)."
-      ]
+      ],
+      "mergedInto": "EQ-TRN-0073"
     },
     {
       "id": "EQ-EXP-0079",
@@ -3958,7 +3959,7 @@
       "canonicalName": "Very signal pistol",
       "category": "survival-and-expedition",
       "subcategory": "signaling-and-lifesaving",
-      "description": "Wide-bore pistol firing coloured signal cartridges (Very lights) for night signalling at sea and from aircraft. Byrd's 1927 transatlantic flight carried 'Very's pistols for night signalling' and 'Very pistol lights to attract attention of passing steamers at night'. Marine and aviation equipment rather than personal kit.",
+      "description": "Wide-bore pistol firing coloured signal cartridges (Very lights) for night signalling at sea and from aircraft. Byrd's 1927 transatlantic flight carried 'Very's pistols for night signalling' and 'Very pistol lights to attract attention of passing steamers at night'. Marine and aviation equipment rather than personal kit. War-surplus signal pistols were also sold by mail: Bannerman's 1927 catalogue offered brass 'Very' signal pistols, Mark IV, at $3.85 each or $40 a dozen, adding that it had no cartridges for them, and an antique British naval signal pistol as a 'rare specimen' at $10.85. Without cartridges these were souvenirs and display pieces. (Evidence from merged EQ-ARM-0060, EQT-066.)",
       "introduction": {
         "date": "1927",
         "circa": false,
@@ -3967,8 +3968,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "basis": "Aviation and marine supply (SRC-EXP-007)."
+        "chicagoAvailability": "inferred",
+        "basis": "Aviation and marine supply (SRC-EXP-007). War-surplus pistols were sold by national mail order in 1927 (SRC-ARM-035, read on the page images), so Chicago availability is inferred from mail order."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -3976,6 +3977,16 @@
           "sourceId": "SRC-EXP-007",
           "locator": "c. p. 227; pp. 249-250",
           "supports": "Very's pistols and lights carried for night signalling"
+        },
+        {
+          "sourceId": "SRC-ARM-035",
+          "locator": "p. 121",
+          "supports": "Mark IV brass signal pistol, $3.85, no cartridges (carried over from merged EQ-ARM-0060)."
+        },
+        {
+          "sourceId": "SRC-ARM-036",
+          "locator": "p. 115",
+          "supports": "Antique British signal pistol, $10.85 (carried over from merged EQ-ARM-0060)."
         }
       ],
       "unresolvedQuestions": [
@@ -3984,12 +3995,15 @@
       "reviewStatus": "unreviewed",
       "alternativeNames": [
         "Very pistol",
-        "flare pistol"
+        "flare pistol",
+        "Verey pistol"
       ],
       "typicalOwners": [
         "ships",
         "aviators",
-        "military"
+        "military",
+        "ex-servicemen and collectors (surplus)",
+        "boat owners"
       ],
       "acquisitionChannels": [
         "specialist-dealer",
@@ -6382,7 +6396,7 @@
     },
     {
       "id": "REL-EXP-0066",
-      "from": "EQ-EXP-0078",
+      "from": "EQ-TRN-0073",
       "to": "EQ-EXP-0054",
       "type": "commonly-carried-with",
       "basis": "inferred",
@@ -6390,11 +6404,11 @@
       "sourceIds": [
         "SRC-EXP-022"
       ],
-      "note": "Boating safety."
+      "note": "Boating safety. EQT-066: moved from merged EQ-EXP-0078 to its survivor EQ-TRN-0073."
     },
     {
       "id": "REL-EXP-0067",
-      "from": "EQ-EXP-0078",
+      "from": "EQ-TRN-0073",
       "to": "EQ-EXP-0016",
       "type": "commonly-carried-with",
       "basis": "documented",
@@ -6402,7 +6416,7 @@
       "sourceIds": [
         "SRC-EXP-022"
       ],
-      "note": "Ward's air cushion sold as a canoe cushion."
+      "note": "Ward's air cushion sold as a canoe cushion. EQT-066: moved from merged EQ-EXP-0078 to its survivor EQ-TRN-0073."
     },
     {
       "id": "REL-EXP-0068",

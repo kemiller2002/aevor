@@ -4085,7 +4085,7 @@
       "canonicalName": "Steel rowboat, oars and paddle",
       "category": "transportation",
       "subcategory": "watercraft",
-      "description": "Pressed-steel rowboats that could not sink (Ward's 'Cantsink', shipped from Goshen, Indiana) cost $23.95 for 12 feet to $35.80 for 16 feet in 1927; oars were $2.80-$3.98 a pair, oarlocks 27-45 cents and a canoe paddle $1.58.",
+      "description": "Pressed-steel rowboats that could not sink (Ward's 'Cantsink', shipped from Goshen, Indiana) cost $23.95 for 12 feet to $35.80 for 16 feet in 1927; oars were $2.80-$3.98 a pair, oarlocks 27-45 cents and a canoe paddle $1.58. The paddles were hand-made and the oars white ash. The same page advertised an inflatable air cushion as 'fine ... as a canoe cushion or life preserver'. Canoes (Old Town and others) were also handled by the Boy Scouts' Supply Department. (Evidence from merged EQ-EXP-0078, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -4104,12 +4104,31 @@
           "sourceId": "SRC-TRN-028",
           "locator": "leaf n454 (catalogue p. 451), page image read",
           "supports": "Rowboats, oars, oarlocks, paddle; freight $2.60 per 100 lb for 150 miles."
+        },
+        {
+          "sourceId": "SRC-EXP-022",
+          "locator": "p. 451",
+          "supports": "Canoe paddle, oars, oarlocks, rowboats, air cushion claim (carried over from merged EQ-EXP-0078)."
+        },
+        {
+          "sourceId": "SRC-EXP-023",
+          "locator": "Supply Department advertisement",
+          "supports": "Old Town canoes handled (carried over from merged EQ-EXP-0078)."
         }
       ],
       "unresolvedQuestions": [
         "Canoes themselves were not found on the pages read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "canoe paddle",
+        "rowing oars"
+      ],
+      "typicalOwners": [
+        "canoeists",
+        "summer cottagers",
+        "anglers"
+      ]
     },
     {
       "id": "EQ-TRN-0074",

@@ -1,5 +1,7 @@
 # Register candidates: occupational equipment
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Anachronism (discharge book) → ANA-102. Misconceptions: 7 → MIS-159; 8 → MIS-160. Questions: 17 → UQ-221; 18 → UQ-253 and UQ-212; 19 → UQ-210; 20 → UQ-236; 21 → UQ-237. Records cited here that were merged in EQT-066: EQ-OCC-0049 and -0050 → EQ-PER-0072; -0051 → EQ-PER-0073; -0053 → EQ-PER-0074; -0056 → EQ-COM-0093; -0059 → EQ-COM-0094; -0064 → EQ-COM-0088; -0068 → EQ-PER-0068; -0071 → EQ-PER-0063. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 For the coordinator to merge into the shared registers. Record IDs refer to `registry/records/occupational-equipment.json`.
 
 ## Anachronisms

@@ -5288,13 +5288,13 @@
       "from": "EQ-CER-0050",
       "to": "EQ-EDG-0027",
       "toText": null,
-      "type": "part-of",
+      "type": "commonly-carried-with",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-EDG-023"
       ],
-      "note": "The sword is part of the Templar uniform (records REL-EDG-0015 from the other side as text)."
+      "note": "The Templar uniform was worn with the fraternal sword. EQT-066: type changed from part-of, which ran the wrong way; REL-EDG-0015 now records the sword as part of this uniform."
     },
     {
       "id": "REL-CER-0030",

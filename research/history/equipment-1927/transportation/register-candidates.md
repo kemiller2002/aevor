@@ -1,5 +1,7 @@
 # Transportation register candidates
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Misconceptions: TRN-M7 → MIS-165; TRN-M8 → MIS-166. Questions: 16 → UQ-117; 17 → UQ-248; 18 → UQ-210; 19 → UQ-249; 20 → UQ-015; 21 → UQ-250. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Workstream: transportation (TRN), EQB-003 / EQT-023, 2026-12-04. Candidates for the coordinator to merge into the shared registers. Source IDs refer to `../registry/records/transportation.json`.
 
 ## Anachronisms

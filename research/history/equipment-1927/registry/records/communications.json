@@ -4426,7 +4426,7 @@
       "canonicalName": "Sanborn fire-insurance atlas",
       "category": "communications",
       "subcategory": "reference-and-directories",
-      "description": "Large bound atlases of the city at block scale showing every building's outline, construction, height and use, kept up to date by pasted correction slips. The City of Chicago's 1927 budget paid for 'installation and maintenance of Sanborn atlases' in the Fire Department, the Committee on Buildings and Zoning and the Bureau of Maps and Plats, which employed a 'Sanborn Map Expert' at $3,660 a year.",
+      "description": "Large bound atlases of the city at block scale showing every building's outline, construction, height and use, kept up to date by pasted correction slips. The City of Chicago's 1927 budget paid for 'installation and maintenance of Sanborn atlases' in the Fire Department, the Committee on Buildings and Zoning and the Bureau of Maps and Plats, which employed a 'Sanborn Map Expert' at $3,660 a year. The city also employed map draftsmen at $2,040 to $2,940 a year. The Library of Congress holds Chicago volumes and sheets dated 1920 to 1927, for example Vol. E (1925, 77 sheets, bound) and a 1927 sheet for the North Central Business District. The atlases were office reference tools of insurers, city departments and architects (CP-023), not personal property. (Evidence from merged EQ-OCC-0064, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -4455,12 +4455,28 @@
           "sourceId": "SRC-OCC-027",
           "locator": "appropriations of 19 January 1927 (about pp. 5130-5240)",
           "supports": "Sanborn atlas maintenance in three city bodies; Sanborn Map Expert post."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "appropriation ordinance, 19 January 1927 (about pp. 5177-5254; OCR)",
+          "supports": "Sanborn map expert and map draftsmen salaries (carried over from merged EQ-OCC-0064)."
+        },
+        {
+          "sourceId": "SRC-OCC-036",
+          "locator": "sanborn01790_076; sanborn01790_189",
+          "supports": "Chicago volumes and sheets of 1925 and 1927 (catalogue records; carried over from merged EQ-OCC-0064)."
         }
       ],
       "unresolvedQuestions": [
         "Public access to the atlases (library, insurance offices) and the edition current in 1927 were not researched."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "map draftsman",
+        "insurance underwriter",
+        "architect",
+        "fire officer"
+      ]
     },
     {
       "id": "EQ-COM-0089",
@@ -4637,7 +4653,7 @@
       "canonicalName": "Commercial recording studio (electrical recording laboratory)",
       "category": "communications",
       "subcategory": "sound-recording",
-      "description": "By 1927 records were made electrically with microphones and amplifiers. The record companies recorded in Chicago both in permanent rooms and on field trips: Victor's new Chicago offices on Lake Shore Drive, opposite the Drake Hotel, had a section 'used as the Chicago recording laboratory' for Middle Western artists, and a Columbia recording expedition recorded Paul Ash, Ruth Etting and others in Chicago.",
+      "description": "By 1927 records were made electrically with microphones and amplifiers. The record companies recorded in Chicago both in permanent rooms and on field trips: Victor's new Chicago offices on Lake Shore Drive, opposite the Drake Hotel, had a section 'used as the Chicago recording laboratory' for Middle Western artists, and a Columbia recording expedition recorded Paul Ash, Ruth Etting and others in Chicago. Victor's Chicago district office moved on 29 January 1927 to 952 North Michigan Avenue, where 'One section will be used as the Chicago recording laboratory'. Brunswick-Balke-Collender had its general offices at 623-633 South Wabash Avenue and advertised its electrically recorded 'Light-Ray' records as new; its Chicago race record department reported 50,000 sales of one Vocalion record in a month. An OKeh Record ball was held under Local 208's auspices in 1926. The microphones, amplifiers, cutting lathes and wax masters belonged to the companies and musicians came to them; the equipment itself is not described in the sources read. (Evidence from merged EQ-OCC-0056, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -4667,6 +4683,21 @@
           "sourceId": "SRC-COM-041",
           "locator": "January-June 1927 volume, OCR text",
           "supports": "Victor Chicago recording laboratory; Columbia recording expedition to Chicago; OKeh recording laboratories."
+        },
+        {
+          "sourceId": "SRC-COM-041",
+          "locator": "15 February 1927, p. 110 (OCR)",
+          "supports": "Victor Chicago recording laboratory at 952 North Michigan Avenue (carried over from merged EQ-OCC-0056)."
+        },
+        {
+          "sourceId": "SRC-COM-041",
+          "locator": "15 January 1927, pp. 7 and 101 (OCR)",
+          "supports": "Brunswick in Chicago; electrical recording; race record department (carried over from merged EQ-OCC-0056)."
+        },
+        {
+          "sourceId": "SRC-CHP-010",
+          "locator": "p. 43",
+          "supports": "OKeh Record ball under Local 208 auspices, 1926 (carried over from merged EQ-OCC-0056)."
         }
       ],
       "unresolvedQuestions": [
@@ -4682,7 +4713,7 @@
       "canonicalName": "Seaman's certificate of service (able seaman) and lifeboat man's certificate",
       "category": "communications",
       "subcategory": "identity-documents",
-      "description": "Under the Seamen's Act of 1915 an able seaman had to be 19 or older with 18 months' deck service at sea or on the Great Lakes (12 months for school-ship graduates or on examination). Local boards of steamboat inspectors issued a certificate of service, which the seaman kept as evidence of his rating. The act also required certificated lifeboat men for each boat or raft on passenger vessels.",
+      "description": "The federal papers of a merchant seaman under s. 13 of the Seamen's Act of 1915. A man was rated able seaman for service on the seas at 19 or over with three years' deck service at sea or on the Great Lakes; for service on the Great Lakes and the smaller lakes, bays or sounds, eighteen months' deck service sufficed. Graduates of approved school ships could be rated after twelve months' service at sea, and a man found competent on examination after twelve months on deck, but men rated by examination could make up no more than a quarter of the able seamen a vessel needed. On proof by affidavit and examination a board of local inspectors issued a 'certificate of service', which was 'retained by him' and accepted as prima facie evidence of his rating; the board kept a record of certificates issued. Passenger vessels also needed a set number of certificated lifeboat men for each boat or raft. These were the seaman's own documents (CP-012 'seaman's papers'). The continuous discharge book came only in 1936 (EQ-OCC-0060). (Description corrected and merged with EQ-OCC-0059 in EQT-066 against the statute text: the eighteen-month rule applies to the Great Lakes rating, not to the sea rating.)",
       "introduction": {
         "date": "1915-03-04",
         "note": "Seamen's Act."
@@ -4691,7 +4722,8 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Federal statute (SRC-COM-042); local boards' presence in Chicago not read."
+        "basis": "Federal statute (SRC-COM-042); local boards' presence in Chicago not read.",
+        "geographicNotes": "The eighteen-month rating applied to service on the Great Lakes and smaller lakes, bays or sounds."
       },
       "typicalOwners": [
         "Great Lakes seamen (CP-012)"
@@ -4708,12 +4740,22 @@
           "sourceId": "SRC-COM-042",
           "locator": "s. 13, pp. 1169-1170; index pp. 1181-1182",
           "supports": "Able seaman qualifications; certificate of service; certificated lifeboat men."
+        },
+        {
+          "sourceId": "SRC-OCC-034",
+          "locator": "Public No. 302, 63d Congress, s. 13, as compiled (OCR)",
+          "supports": "Able seaman rating rules (three years for the seas, eighteen months for the Great Lakes); certificate of service; lifeboat men (carried over from merged EQ-OCC-0059)."
         }
       ],
       "unresolvedQuestions": [
         "Changes after 1915 and the form of the certificate in 1927; discharges and continuous discharge books (lead: later legislation)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "sailor",
+        "deckhand",
+        "able seaman"
+      ]
     },
     {
       "id": "EQ-COM-0095",

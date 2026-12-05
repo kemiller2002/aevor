@@ -1,5 +1,7 @@
 # Register candidates: communications
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. Misconceptions → MIS-161 to MIS-164. Questions 1 to 6 → UQ-217 to UQ-222 (5 merged with occupational-equipment 17 as UQ-221). Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Candidates for the coordinator to merge into the shared registers. Workstream `communications`, 2026-12-04. Record IDs refer to `registry/records/communications.json`.
 
 ## Anachronisms

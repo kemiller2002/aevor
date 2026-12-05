@@ -108,9 +108,9 @@
             "note": "$60 and up; needed house current."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-CLO-0072",
             "label": "Jewellery (rings, pearls, brooches)",
-            "note": "Not registered in the equipment registry. No 1927 Chicago jewellery prices were researched."
+            "note": "Partial: EQ-CLO-0072 covers engagement and wedding rings, including diamond solitaires at catalogue prices. A socialite's genuine pearls and fine brooches are not registered; EQ-CLO-0073 is the imitation pearls and costume brooches of ordinary buyers and is not her grade. No 1927 Chicago jewellers' prices were researched."
           }
         ],
         "household": [
@@ -827,9 +827,9 @@
             "note": "Sold to women for hiking and riding as well (95 cents to $3.59)."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-EXP-0061",
             "label": "Sun helmet and field clothing",
-            "note": "Not registered in the equipment registry. Tropical field dress was not researched; do not invent its details."
+            "note": "Partial: EQ-EXP-0061 covers the sun helmet only (1916 outfitter's prices). Khaki field clothing is not registered; do not invent its details."
           }
         ],
         "occupational": [
@@ -868,9 +868,9 @@
         ],
         "household": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-DOM-0048",
             "label": "Rented rooms or flat near the institution",
-            "note": "Not registered in the equipment registry. No housing source for museum or university staff was read."
+            "note": "Partial: EQ-DOM-0048 records the furnished room let by the week (Near North Side, mid-1920s). No housing source for museum or university staff was read, and an unfurnished flat is not registered."
           },
           {
             "equipmentId": "EQ-COM-0068",
@@ -912,9 +912,14 @@
             "note": "At Megiddo the staff lived in tents until the house was built (SRC-EXP-010)."
           },
           {
-            "equipmentId": null,
-            "label": "Expedition house and light railway with dump cars",
-            "note": "Not registered in the equipment registry. Chicago House, Luxor (occupied 1924) and Megiddo's spoil railway are documented in expedition-logistics.md; not registry items."
+            "equipmentId": "EQ-EXP-0062",
+            "label": "Expedition house",
+            "note": "Chicago House, Luxor (occupied 1924); at Megiddo the staff lived in tents until a house was built. Owned by the institution (see also expedition-logistics.md)."
+          },
+          {
+            "equipmentId": "EQ-EXP-0063",
+            "label": "Light railway with dump cars",
+            "note": "Megiddo's Décauville spoil railway; expedition plant worked by paid local labour (see also expedition-logistics.md)."
           },
           {
             "equipmentId": "EQ-DOM-0043",
@@ -1063,9 +1068,9 @@
             "note": "For winter house calls."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-MED-0056",
             "label": "White office or hospital coat",
-            "note": "Not registered in the equipment registry. Clinical coats were not researched in the clothing workstream."
+            "note": "White drill laboratory coat $3.00 from a Chicago laboratory supplier about 1922. Office physicians often wore an ordinary suit; whites were usual for hospital and laboratory work."
           }
         ],
         "occupational": [
@@ -1496,9 +1501,9 @@
             "note": null
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-OCC-0057",
             "label": "Soft pencils and folded copy paper",
-            "note": "Not registered in the equipment registry. Named in EQ-OCC-0008 but not registered as separate items."
+            "note": "Textbooks of 1913 and 1917 advise folded copy paper and soft pencils rather than a notebook; six Dixon pencils cost 23 to 25 cents in 1927. Also named in EQ-OCC-0008."
           },
           {
             "equipmentId": "EQ-PER-0016",
@@ -1838,9 +1843,9 @@
             "note": null
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-TRN-0055",
             "label": "Patrol wagon",
-            "note": "Not registered in the equipment registry. The wagon answering the signal box is described in EQ-OCC-0002 but not registered as a vehicle."
+            "note": "The motor patrol wagon that answered the signal box (EQ-OCC-0002); the city bought GMC patrols at $4,367.40 each in December 1926. Department property."
           }
         ],
         "travel": [
@@ -1933,9 +1938,9 @@
             "note": null
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-PER-0063",
             "label": "Lunch pail or packed lunch",
-            "note": "Not registered in the equipment registry. Workers brought their own lunch (EQ-OCC-0026); lunch pails were not registered."
+            "note": "Metal lunch kit with pint vacuum bottle, $1.38 (Sears) to $1.78 (Ward 1927). Workers brought their own lunch (EQ-OCC-0026)."
           }
         ],
         "clothing": [
@@ -2608,9 +2613,9 @@
         ],
         "occupational": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-COM-0094",
             "label": "Seaman's papers",
-            "note": "Not registered in the equipment registry. Seamen's documents (certificates, discharges) were not researched."
+            "note": "Certificate of service as able seaman (three years' deck service for the seas, eighteen months for the Great Lakes rating) and lifeboat man's certificate, issued by the local inspectors and kept by the seaman. No photo discharge book until 1936 (EQ-OCC-0060)."
           },
           {
             "equipmentId": "EQ-OCC-0036",
@@ -2642,9 +2647,9 @@
         ],
         "household": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-DOM-0048",
             "label": "Furnished room ashore between ships",
-            "note": "Not registered in the equipment registry. Furnished rooms usually ran $5 to $7 a week, cheaper on the West Side (SRC-ECO-010); seamen's lodging was not researched."
+            "note": "Furnished rooms usually ran $5 to $7 a week, cheaper on the West Side (SRC-ECO-010). Seamen's own lodging was not researched."
           }
         ],
         "occasionallyAccessible": [
@@ -2796,9 +2801,9 @@
         ],
         "occupational": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-ARM-0051",
             "label": "State hunting licence",
-            "note": "Not registered in the equipment registry. Hunting licences applied in every state but were not researched (survival dossier)."
+            "note": "Illinois licence under the 1919 game code: $1 for a resident (75 cents plus a 25-cent clerk's fee), expiring 31 March, issued only to citizens and naturalised persons. Whether the 1919 terms stood in 1927 is open."
           }
         ],
         "personallyOwned": [
@@ -2859,9 +2864,9 @@
         ],
         "employerOrInstitution": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-ARM-0045",
             "label": "Gun club or licensed shooting gallery",
-            "note": "Not registered in the equipment registry. The 1905 Chicago code allowed discharge only in licensed galleries and clubs (SRC-ARM-013); club facilities were not researched."
+            "note": "Chicago licensed shooting galleries, rifle ranges and gun clubs ($25 a year under the 1905 code) and allowed firing only on such premises. Club membership is EQ-ARM-0046."
           }
         ],
         "travel": [
@@ -3071,9 +3076,9 @@
             "note": "Not registered in the equipment registry. Hired men lived with the family; the 1922-24 survey included them (SRC-CHP-001)."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-COM-0081",
             "label": "Rural free delivery and the country doctor",
-            "note": "Not registered in the equipment registry. Rural mail service was not researched; the country doctor travelled by car with bag and vial case (CP-005, medical dossier)."
+            "note": "Partial: EQ-COM-0081 covers rural free delivery only. The country doctor travelled by car with bag and vial case (CP-005, medical dossier) and is not a single registry item."
           }
         ],
         "travel": [
@@ -3716,9 +3721,9 @@
             "note": null
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-PER-0062",
             "label": "Travellers' cheques or letter of credit",
-            "note": "Not registered in the equipment registry. Not researched."
+            "note": "Sold by banks and express companies in $10 to $100 denominations in 1927; the fee and the Chicago sellers are open."
           }
         ]
       },
@@ -3954,9 +3959,9 @@
         ],
         "clothing": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-CLO-0055",
             "label": "Chauffeur's livery and cap",
-            "note": "Not registered in the equipment registry. Uniform livery was not registered; who paid for it is unresearched."
+            "note": "EQ-CLO-0055 is weakly inferred: no 1927 livery catalogue was read. Who paid for the livery is unresearched."
           },
           {
             "equipmentId": "EQ-CLO-0003",
@@ -4010,9 +4015,9 @@
         ],
         "household": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-DOM-0048",
             "label": "Room over the garage or rented room",
-            "note": "Not registered in the equipment registry. Chauffeurs' housing was not researched."
+            "note": "Partial: EQ-DOM-0048 covers the rented room. No source read documents a chauffeur's room over a private garage; garage space alone is EQ-TRN-0047."
           },
           {
             "equipmentId": "EQ-DOM-0014",
@@ -4248,9 +4253,9 @@
             "note": "Every Stevens room had a bath."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-OCC-0066",
             "label": "Hotel linens and laundry",
-            "note": "Not registered in the equipment registry. Not researched."
+            "note": "Hotel property, run by the housekeeper's department; evidence is a 1923 hotel trade journal, applied to 1927 by inference. The guest room is EQ-DOM-0065."
           }
         ],
         "travel": [
@@ -4353,9 +4358,9 @@
             "note": "Not found in the mail-order catalogues read; bought from a tailor or clothier, rented or borrowed (EQ-CLO-0033)."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-CLO-0056",
             "label": "Band uniforms or matching stage costume",
-            "note": "Not registered in the equipment registry. Matching jackets or costumes for a named band or revue are not documented here; who paid for them is unknown."
+            "note": "EQ-CLO-0056 is weakly inferred (no 1927 band-uniform catalogue read). Matching jackets or costumes for a named band or revue are not documented; who paid for them is unknown."
           },
           {
             "equipmentId": "EQ-CLO-0001",
@@ -4405,19 +4410,19 @@
             "note": "Violins led many 1920s dance and theatre orchestras; Ward outfits $5.55 to $45.00. A professional's instrument was probably bought elsewhere (inference)."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-PER-0072",
             "label": "Brass and reed instruments (cornet or trumpet, trombone, saxophone, clarinet)",
-            "note": "Not registered in the equipment registry. No record for band instruments, their makers, prices or cases. The core of the 1927 dance band is a registry gap."
+            "note": "Owned by the musician. Ward 1927: trumpet $19.95, trombone $14.95, alto saxophone $59.95, clarinets $14.35 to $34.85; Sears 1926 C melody saxophone $64.45."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-PER-0073",
             "label": "Drum set and traps",
-            "note": "Not registered in the equipment registry. No record for drums, traps or their trunks; drummers needed transport beyond the street car (inference)."
+            "note": "Sears professional outfit $46.75 (1926), marked unmailable; drummers needed transport beyond the street car (inference)."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-OCC-0052",
             "label": "Instrument cases for brass and reeds",
-            "note": "Not registered in the equipment registry. Only banjo and violin cases are priced in the registry."
+            "note": "Ward 1927 saxophone cases $6.45 to $7.75, trumpet and cornet cases $4.65 to $6.25; Sears trombone and cornet cases from $1.49."
           },
           {
             "equipmentId": "EQ-PER-0014",
@@ -4430,9 +4435,9 @@
             "note": "Institutional credential held by the individual. Rules on dues, work permits and closed shops in 1927 are unresolved."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-OCC-0055",
             "label": "Stock and special arrangements (sheet music)",
-            "note": "Not registered in the equipment registry. Published dance orchestrations and hand-copied arrangements are not recorded."
+            "note": "Partial: EQ-OCC-0055 covers published stock orchestrations (40 to 50 cents a copy in early 1927). Hand-copied special arrangements are not recorded."
           }
         ],
         "personallyOwned": [
@@ -4506,9 +4511,9 @@
             "note": null
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-COM-0093",
             "label": "Recording studio and its equipment",
-            "note": "Not registered in the equipment registry. Recording dates for race-record companies happened in Chicago (an OKeh ball was held under Local 208's auspices in 1926, SRC-CHP-010), but studio equipment is not recorded."
+            "note": "Company property: Victor's Chicago recording laboratory (1927) and Brunswick's Chicago offices; an OKeh ball was held under Local 208's auspices in 1926 (SRC-CHP-010). The studio equipment itself is not described in the sources read."
           },
           {
             "equipmentId": "EQ-PER-0010",
@@ -4518,14 +4523,14 @@
         ],
         "employerOrInstitution": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-OCC-0054",
             "label": "Venue piano",
-            "note": "Not registered in the equipment registry. Pianos were supplied by venues (inference recorded in EQ-OCC-0041); no record for theatre, cabaret or dance-hall pianos."
+            "note": "Supplied by the venue (inference, also in EQ-OCC-0041). No 1927 source describes a Chicago venue's piano; the household piano is EQ-DOM-0058."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-PER-0074",
             "label": "Music stands and stand lights",
-            "note": "Not registered in the equipment registry. No record for orchestra stands; presumed venue property (inference)."
+            "note": "Partial: EQ-PER-0074 covers stands and instrument lyres; stand lights were not found. Stands at venues were presumably venue property (inference)."
           },
           {
             "equipmentId": "EQ-DOM-0045",
@@ -4734,14 +4739,14 @@
             "note": "Plausible for field and test work."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-OCC-0061",
             "label": "Engineering handbooks and trade journals",
-            "note": "Not registered in the equipment registry. A personal working library (handbooks, society journals) is not recorded; the same gap as CP-003."
+            "note": "Partial: EQ-OCC-0061 covers reference handbooks (Standard Handbook for Electrical Engineers, 5th edition 1922); price not found. Trade and society journals are not registered."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-OCC-0062",
             "label": "Engineering society membership",
-            "note": "Not registered in the equipment registry. Society dues and certificates are not recorded; SRC-CHP-005 surveyed members of the societies."
+            "note": "A credential listed after the engineer's name (AIEE, Western Society of Engineers and others). SRC-CHP-005 surveyed members of the societies; 1927 dues and certificates were not found."
           }
         ],
         "personallyOwned": [
@@ -5022,9 +5027,9 @@
             "note": "Plausible for engineering and map draftsmen."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-OCC-0063",
             "label": "Lettering guides, French curves, erasers and erasing shields",
-            "note": "Not registered in the equipment registry. Small drafting supplies beyond those in EQ-OCC-0011 and -0013."
+            "note": "Partial: irregular curves, erasing shields, erasers and lettering pens from the Chicago firm Dietzgen; lettering guides were not found. Beyond EQ-OCC-0011 and -0013."
           },
           {
             "equipmentId": "EQ-PER-0057",
@@ -5120,9 +5125,9 @@
             "note": "Surveying instruments, used by the city's survey division (rodmen and engineers) and not by the draftsman."
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-COM-0088",
             "label": "Sanborn fire-insurance atlases",
-            "note": "Not registered in the equipment registry. The city appropriated money for installing and maintaining Sanborn atlases and employed a Sanborn map expert (SRC-ECO-007, p. 5233)."
+            "note": "Office reference volumes kept up to date with pasted correction slips; the city paid for installing and maintaining them and employed a Sanborn map expert (SRC-ECO-007, p. 5233; SRC-OCC-027)."
           },
           {
             "equipmentId": "EQ-COM-0036",
@@ -5276,9 +5281,9 @@
             "note": null
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-OCC-0065",
             "label": "Cleaning cloths, brushes, polish and soap",
-            "note": "Not registered in the equipment registry. Household cleaning supplies are not recorded as a category."
+            "note": "Partial: mops, brooms, brushes, polish and dust cloths (Ward 1927), bought by the employer (inference); laundry and toilet soap are not in this record."
           },
           {
             "equipmentId": "EQ-OCC-0044",
@@ -5320,9 +5325,9 @@
         ],
         "household": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-DOM-0052",
             "label": "Servant's room in the employer's house or flat",
-            "note": "Not registered in the equipment registry. The registry has no record for servants' quarters. Employers' homes in the 1930 study ranged from 4 rooms and 1 bath to 28 rooms and 12 baths; one employer had never had a room for a servant (SRC-CHP-004, pp. 4, 27)."
+            "note": "A maid's room off the kitchen (Ward's 1927 Winsted bungalow). Employers' homes in the 1930 study ranged from 4 rooms and 1 bath to 28 rooms and 12 baths; one employer had never had a room for a servant (SRC-CHP-004, pp. 4, 27)."
           },
           {
             "equipmentId": "EQ-DOM-0027",

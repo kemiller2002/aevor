@@ -79,13 +79,13 @@ Opened 2026-12-05 at the owner's request ("Expand out on equipment if possible")
 
 | ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EQT-060 | Expand clothing and personal possessions | 1 | EQB-006 | clothing and consumer goods historian | in-progress | New sourced records; gap items; isolated records linked | — | pending | `clothing/`, `personal-possessions/` | |
-| EQT-061 | Expand firearms, edged weapons and protective equipment | 1 | EQB-006 | arms and protective historian | in-progress | as above | — | pending | `firearms/`, `edged-weapons/`, `protective-equipment/` | |
-| EQT-062 | Expand occupational and security equipment | 1 | EQB-006 | occupational historian | in-progress | as above | — | pending | `occupational-equipment/`, `security-and-investigation/` | |
-| EQT-063 | Expand communications and transportation | 1 | EQB-006 | transport and communications historian | in-progress | as above | — | pending | `communications/`, `transportation/` | |
-| EQT-064 | Expand medical, scientific and expedition equipment | 1 | EQB-006 | medical and expedition historian | in-progress | as above | — | pending | `medical-and-scientific/`, `survival-and-expedition/` | |
-| EQT-065 | Expand domestic, institutional, occult and ceremonial | 1 | EQB-006 | consumer goods and material culture historian | in-progress | as above | — | pending | `domestic-and-institutional/`, `occult-and-ceremonial/` | |
-| EQT-066 | Link profile possessions, merge registers, rebuild | 1 | EQT-060–065 | coordinator | queued | Profiles relinked; registers merged; build clean | — | pending | registry, registers | |
+| EQT-060 | Expand clothing and personal possessions | 1 | EQB-006 | clothing and consumer goods historian | done | New sourced records; gap items; isolated records linked | — | pending | `clothing/`, `personal-possessions/` | |
+| EQT-061 | Expand firearms, edged weapons and protective equipment | 1 | EQB-006 | arms and protective historian | done | as above | — | pending | `firearms/`, `edged-weapons/`, `protective-equipment/` | |
+| EQT-062 | Expand occupational and security equipment | 1 | EQB-006 | occupational historian | done | as above | — | pending | `occupational-equipment/`, `security-and-investigation/` | |
+| EQT-063 | Expand communications and transportation | 1 | EQB-006 | transport and communications historian | done | as above | — | pending | `communications/`, `transportation/` | |
+| EQT-064 | Expand medical, scientific and expedition equipment | 1 | EQB-006 | medical and expedition historian | done | as above | — | pending | `medical-and-scientific/`, `survival-and-expedition/` | |
+| EQT-065 | Expand domestic, institutional, occult and ceremonial | 1 | EQB-006 | consumer goods and material culture historian | done | as above | — | pending | `domestic-and-institutional/`, `occult-and-ceremonial/` | |
+| EQT-066 | Link profile possessions, merge registers, rebuild | 1 | EQT-060–065 | coordinator | done | Profiles relinked; registers merged; build clean | FB 1550 not a registry source (UQ-208); lunch-kit price page to recheck | pending | registry, registers, `reviews/EQT-066-integration.md` | |
 | EQT-067 | Independent review of EQB-007 | 1 | EQT-066 | independent reviewer | queued | Spot checks; findings resolved | — | — | `reviews/` | |
 
 ## Carried over from earlier plans

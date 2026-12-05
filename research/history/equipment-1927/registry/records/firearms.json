@@ -3729,7 +3729,8 @@
       "unresolvedQuestions": [
         "Amendments to the hunting-licence sections between 1921 and 1927 were not checked; the 1925 and 1927 session laws were not found online.",
         "Federal migratory-bird hunting stamps date from 1934 and must not appear in 1927 scenes (anachronism; not separately registered).",
-        "Hunting licences of Indiana, Wisconsin and Michigan, where Chicago hunters also went, were not researched."
+        "Hunting licences of Indiana, Wisconsin and Michigan, where Chicago hunters also went, were not researched.",
+        "1927-28 fees: the security workstream's EQB-007 register candidates report that USDA Farmers' Bulletin 1550 (Game Laws for the Season 1927-28) gives the Illinois resident citizen's hunting licence as $1 and the nonresident citizen's as $10.50, not issued to aliens or to minors under 16 without a parent's or guardian's consent, and that Illinois raised its fees that year. The bulletin is not a registry source, so these figures are not cited here; register it and check the fees against the 1919 code (EQT-066, UQ register)."
       ],
       "reviewStatus": "unreviewed"
     },
@@ -4155,7 +4156,7 @@
       ],
       "category": "firearms",
       "subcategory": "accessories-and-cases",
-      "description": "A short, large-bore pistol for firing coloured signal flares, introduced for naval and military signalling. Bannerman's 1927 catalogue offered surplus brass 'Very' signal pistols, Mark IV, 25 mm, with heavy brass barrel and frame and a half-octagon 4-inch barrel, weighing 30 ounces, at $3.85 each or $40 a dozen, adding 'We have no 25 m/m cartridges'; and an antique British naval signal pistol with a belt attachment as a 'rare specimen' at $10.85. Without cartridges they were souvenirs and display pieces.",
+      "description": "Merged into EQ-EXP-0082 (EQT-066). A short, large-bore pistol for firing coloured signal flares, introduced for naval and military signalling. Bannerman's 1927 catalogue offered surplus brass 'Very' signal pistols, Mark IV, 25 mm, with heavy brass barrel and frame and a half-octagon 4-inch barrel, weighing 30 ounces, at $3.85 each or $40 a dozen, adding 'We have no 25 m/m cartridges'; and an antique British naval signal pistol with a belt attachment as a 'rare specimen' at $10.85. Without cartridges they were souvenirs and display pieces.",
       "introduction": {
         "date": "1880",
         "note": "Approximate (signal pistols of this pattern date from the late nineteenth century).",
@@ -4201,7 +4202,8 @@
         "Marine signal pistols and cartridges sold for Great Lakes vessels in 1927 were not found in a source read.",
         "The Bannerman edition date is the uploader's."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "mergedInto": "EQ-EXP-0082"
     },
     {
       "id": "EQ-ARM-0061",
@@ -5393,7 +5395,7 @@
     },
     {
       "id": "PR-ARM-0064",
-      "equipmentId": "EQ-ARM-0060",
+      "equipmentId": "EQ-EXP-0082",
       "itemAsListed": "Very brass signal pistol, Mark IV, 25 mm",
       "amount": 3.85,
       "currency": "USD",
@@ -5406,11 +5408,11 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-035",
       "locator": "p. 121",
-      "notes": "Read on the page image. $40.00 a dozen. Catalogue date is the uploader's."
+      "notes": "Read on the page image. $40.00 a dozen. Catalogue date is the uploader's. EQT-066: moved from merged EQ-ARM-0060 to its survivor EQ-EXP-0082."
     },
     {
       "id": "PR-ARM-0065",
-      "equipmentId": "EQ-ARM-0060",
+      "equipmentId": "EQ-EXP-0082",
       "itemAsListed": "Antique British signal pistol, naval pattern",
       "amount": 10.85,
       "currency": "USD",
@@ -5423,7 +5425,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-036",
       "locator": "p. 115",
-      "notes": "Read on the page image. Collector's item."
+      "notes": "Read on the page image. Collector's item. EQT-066: moved from merged EQ-ARM-0060 to its survivor EQ-EXP-0082."
     },
     {
       "id": "PR-ARM-0066",
@@ -6032,8 +6034,7 @@
     {
       "id": "REL-ARM-0017",
       "from": "EQ-ARM-0035",
-      "to": null,
-      "toText": "Railway express and freight service (ammunition could not go by parcel post)",
+      "to": "EQ-TRN-0078",
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
@@ -6041,7 +6042,7 @@
         "SRC-ARM-003",
         "SRC-ARM-004"
       ],
-      "note": null
+      "note": "EQT-066: linked to EQ-TRN-0078 (former text target: Railway express and freight service (ammunition could not go by parcel post))."
     },
     {
       "id": "REL-ARM-0018",

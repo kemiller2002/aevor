@@ -1,5 +1,7 @@
 # Personal possessions: candidates for the shared registers
 
+> **Merged (EQT-066, 2026-12-05):** the EQB-007 additions in this file are now in the shared registers. A-07 → ANA-099; A-08 → ANA-100; M-10 → MIS-149; U-16 → UQ-238; U-17 → UQ-212; U-18 → UQ-253; U-19 → UQ-015. Details: [../reviews/EQT-066-integration.md](../reviews/EQT-066-integration.md).
+
 Workstream `personal-possessions` (PER). These are proposals for the coordinator to copy into the shared anachronism, misconceptions and unresolved-questions registers. This agent has not edited those registers. Record IDs refer to [`../registry/records/personal-possessions.json`](../registry/records/personal-possessions.json).
 
 ## A. Anachronisms
