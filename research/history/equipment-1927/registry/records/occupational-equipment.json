@@ -1106,6 +1106,11 @@
           "sourceId": "SRC-OCC-001",
           "locator": "women's apparel section (OCR, leaf n56)",
           "supports": "Copy addressed to housekeepers, physicians' assistants and nurses who send to Ward's every year."
+        },
+        {
+          "sourceId": "SRC-MED-046",
+          "locator": "leaves n1571-n1575",
+          "supports": "About 1930-31, most Chicago hospitals listed special (private-duty) nurses at $7 a duty, several at $7 for 12 hours and $8 for 24 (UQ-176)."
         }
       ],
       "unresolvedQuestions": [

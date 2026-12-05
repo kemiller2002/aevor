@@ -5994,6 +5994,81 @@
       "note": "Laboratory waveform work in 1927 relied mostly on mechanical oscillographs and galvanometers."
     },
     {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0068",
+      "from": "EQ-MED-0079",
+      "to": "EQ-MED-0001",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-010"
+      ],
+      "note": "EQT-070: the physician took the emergency bag on house calls."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0069",
+      "from": "EQ-MED-0079",
+      "to": "EQ-OCC-0009",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "EQT-070: the practitioner's office, licence and kit behind the fee."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0070",
+      "from": "EQ-MED-0081",
+      "to": "EQ-MED-0079",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-043",
+        "SRC-ECO-009"
+      ],
+      "note": "EQT-070: the dispensary served people 'not financially able to pay for private medical care'; Houghteling's budget allows 25 cents a month a person where public physicians and nurses are used."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0071",
+      "from": "EQ-MED-0080",
+      "to": "EQ-DOM-0041",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "EQT-070: the ward bed and its furnishings."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0072",
+      "from": "EQ-MED-0080",
+      "to": "EQ-MED-0025",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-046"
+      ],
+      "note": "EQT-070: several Chicago hospitals listed an ambulance fee alongside their bed rates (about 1930-31)."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "REL-MED-0073",
+      "from": "EQ-MED-0081",
+      "to": "EQ-MED-0080",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-043"
+      ],
+      "note": "EQT-070: Presbyterian took 613 bed patients from the dispensary in 1929, 337 free and 276 part-pay."
+    },
+    {
       "workstream": "occupational-equipment",
       "id": "REL-OCC-0001",
       "from": "EQ-SEC-0035",
@@ -9063,6 +9138,71 @@
         "SRC-SEC-008"
       ],
       "note": "Ordinary tools in a dealer’s stock versus the same tools as statutory burglar’s tools: intent decides. Inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0070",
+      "from": "EQ-SEC-0069",
+      "to": "EQ-SEC-0036",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-030"
+      ],
+      "note": "EQT-070: from 1920 a Chicago agency or private detective needed the city licence."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0071",
+      "from": "EQ-SEC-0069",
+      "to": "EQ-SEC-0020",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-039"
+      ],
+      "note": "EQT-070: a store could protect itself with agency detectives (documented) or with watchmen and guards; the comparison is an inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0072",
+      "from": "EQ-SEC-0069",
+      "to": "EQ-OCC-0007",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "EQT-070: the operative's working kit; that record is itself an inference."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0073",
+      "from": "EQ-SEC-0070",
+      "to": "EQ-SEC-0063",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-001"
+      ],
+      "note": "EQT-070: in the branch courts the 'regular' lawyers worked alongside bailiffs and professional bondsmen, and the Survey suspected a connection between them (pp. 407-409); the bail bond court opened on 1 April 1927 (pp. 410-411)."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "REL-SEC-0074",
+      "from": "EQ-SEC-0070",
+      "to": null,
+      "toText": "Municipal Court of Chicago and its branch (police) courts",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-001",
+        "SRC-SEC-038"
+      ],
+      "note": "EQT-070: no registry record covers the court itself; the fee schedule has a Municipal Court section and the Survey describes the branch courts."
     },
     {
       "workstream": "transportation",

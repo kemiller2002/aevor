@@ -255,3 +255,7 @@ Surgery and childbirth were the large costs. One surgical bill of $350 was about
   - a part-pay hospital bed carries the charity's means test;
   - a store detective holding a special patrolman's commission was paid by an agency, not by the city.
 - Free and part-pay institutions (the dispensary, Cook County Hospital, the Legal Aid Society, the court-appointed lawyer) were the normal route for the poor. They are a source of access, waiting and paperwork, not a gap in the setting.
+
+## Integration
+
+Checked and applied in EQT-070 (2026-12-05), with corrections; the register candidates were merged as ANA-109, MIS-173 to MIS-176 and UQ-254 to UQ-261. This README is left as EQT-069 wrote it. Corrections and final IDs are in [../reviews/EQT-070-integration.md](../reviews/EQT-070-integration.md).

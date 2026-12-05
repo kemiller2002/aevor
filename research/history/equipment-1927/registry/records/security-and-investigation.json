@@ -569,6 +569,160 @@
       "limitations": "Washington, not Chicago. OCR text only; the page image was not checked. Says nothing about how the depository worked.",
       "locator": "p. 24 (sequence 24 of the issue), OCR",
       "geography": "Washington, D.C."
+    },
+    {
+      "id": "SRC-SEC-038",
+      "authorOrInstitution": "Illinois State Bar Association",
+      "title": "Proceedings of the Illinois State Bar Association, Forty-Fourth Annual Meeting, Chicago, May 27 and 28, 1920: report of the Committee on Fees and Schedule of Charges (Schedule of Fees as Guide to New Members of the Bar; Schedule for Cook County)",
+      "publicationDate": "1920",
+      "publicationDateNote": "Meeting of 27-28 May 1920; the archive.org item's metadata gives 1922, the year of the bound volume or its scan record.",
+      "sourceType": "primary-periodical",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/annualreportill00assogoog",
+      "summary": "Recommended minimum fees, adopted as a 33 1/3 per cent increase over the previous schedule. The statewide schedule (p. 82) has columns for first-, second- and third-class counties; its felony defence line is $75, $75 and $135 plus per diem. The Cook County schedule (pp. 86-90) explains that the third-class column, and the Municipal Court section, give 'the average charge in Cook County' found by the Cook sub-committee's inquiries, as a reasonable minimum for an attorney of at least five years' experience. Cook items read: office work $25-100 a day, trial work $25-200 a day; Circuit or Superior Court retainer $75 and trial per diem $75; divorce or separate maintenance, default $100, with contest $135 plus per diem; defence in misdemeanour cases $50 plus per diem; probate of will (no contest) $50; simple estate, entire proceedings, $135 without a will and $145 with one; habeas corpus $135; Municipal Court first-class retainer $35 and per diem $75, fourth-class (under $200) retainer and per diem $25 each; statement of claim $15, affidavit of merits $7.50; simplest will or codicil $15; deed or mortgage $7.50; lease $10; legal advice without consultation of authorities $7.50; abstract examination $25 minimum; incorporation $75; collections 15 per cent on the first $300, 8 per cent to $1,000, 4 per cent above, $5 minimum.",
+      "reliability": "Official bar-association recommendation, drawn for Cook County from inquiries among practising lawyers.",
+      "limitations": "1920, seven years before 1927, near the post-war price peak; recommended minimums, not fees actually charged. The Cook schedule has no felony line: on p. 88 a $135 figure stands against 'Sci Facias', where the state schedule has the felony line, so the felony figure is taken from the third-class column of p. 82, which the Cook foreword equates with Cook averages. OCR has digit errors; every figure used was read on the page images (leaves n94, n98-n102).",
+      "locator": "pp. 82, 86-90 (archive.org leaves n94, n98-n102)",
+      "geography": "Illinois; Cook County"
+    },
+    {
+      "id": "SRC-SEC-039",
+      "authorOrInstitution": "Appellate Court of Illinois, First District (via Caselaw Access Project)",
+      "title": "Komorowski v. Boston Store, 263 Ill. App. 88 (1931)",
+      "publicationDate": "1931-10-19",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-05",
+      "url": "https://static.case.law/ill-app/263/cases/0088-01.json",
+      "summary": "False-arrest suit over an arrest of 23 September 1920 in the Boston Store, Chicago. The store put in evidence its written contract with the McGuire & White Detective Agency, dated 3 September 1907 and running two years: the agency supplied two detectives from 8 a.m. to 6 p.m. each working day to protect the store from shoplifters and thieves, not under the store's control, and the store agreed 'to pay McGuire & White $10 a day for each working day'. There was evidence that the contract was continued by oral agreement until 1923. The detective was assigned and paid by the agency and was also a special patrolman appointed by the superintendent of police under Chicago Code s. 1921, at the agency's request; the court held he was not a regular police officer, though 'technically' a special patrolman had a policeman's powers.",
+      "reliability": "Appellate opinion quoting a contract in evidence.",
+      "limitations": "The rate is that of the 1907 contract; that it still applied in 1920 rests on testimony that the contract was continued. One store's long-term contract, not an agency rate schedule. Earlier appeals: 243 Ill. App. 251 (1927); 341 Ill. 126 (1930).",
+      "locator": "CAP case id 3259508",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-SEC-040",
+      "authorOrInstitution": "American Bankers Association",
+      "title": "Journal of the American Bankers Association, vol. 15 no. 3 (September 1922): protective notice on the Burns agency",
+      "publicationDate": "1922-09",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_american-bankers-association-aba-banking-journal_1922-09_15_3",
+      "summary": "Cases outside the rules of the Protective Committee would, if desired, be investigated at the bank's expense by the William J. Burns International Detective Agency 'at actual cost to the Association, viz.: $8 per day and expenses for each investigator.'",
+      "reliability": "The association's own notice of its contract terms.",
+      "limitations": "National, at-cost rate to a large client, not a retail rate. Read in the archive.org OCR text only; printed page not established.",
+      "locator": "archive.org leaf n19",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-SEC-041",
+      "authorOrInstitution": "Daily Worker (Chicago)",
+      "title": "Daily Worker, 23 October 1924",
+      "publicationDate": "1924-10-23",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/per_daily-worker_1924-10-23_2_184",
+      "summary": "Prints what it presents as a letter from the Thiel detective agency offering operatives: 'An arrangement could be made to handle it for so much per day per operative. The rate per day would be ten dollars and expenses.' The paper also alleges that a government informant sold information to the Thiel agency at $26 a day.",
+      "reliability": "Communist Party paper exposing labour spying; partisan. The letter's authenticity was not tested.",
+      "limitations": "Partisan; OCR text only; where the letter was written was not established.",
+      "locator": "archive.org leaf n2",
+      "geography": "United States (published in Chicago)"
+    },
+    {
+      "id": "SRC-SEC-042",
+      "authorOrInstitution": "Arthur Train",
+      "title": "Courts and Criminals (New York: Charles Scribner's Sons; first published 1912, this printing 1922)",
+      "publicationDate": "1922",
+      "publicationDateNote": "Archive.org item dated 1922; the book was first published in 1912, and the passage describes New York practice of that time.",
+      "sourceType": "secondary-popular",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/courtsandcrimin00traigoog",
+      "summary": "A private person could have an out-of-work man shadow a suspect 'for about $5 a day and expenses. The agencies usually charge from $6 to $8 (and up), and prefer two men to one'. A suspect on the move needed a national agency.",
+      "reliability": "By a former New York assistant district attorney; informed but anecdotal.",
+      "limitations": "New York, about 1912. OCR text only. The 1912 first-edition date was not checked in this copy.",
+      "locator": "pp. 99-100",
+      "geography": "New York"
+    },
+    {
+      "id": "SRC-SEC-043",
+      "authorOrInstitution": "Commission of Inquiry, Interchurch World Movement",
+      "title": "Public Opinion and the Steel Strike: Supplementary Reports of the Investigators to the Commission of Inquiry (New York: Harcourt, Brace, 1921)",
+      "publicationDate": "1921",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/publicopinionste00inte",
+      "summary": "On labour-spy agencies: one agency had an annual retainer of $125,000 from a single client, a clothing manufacturer; one paid income tax of $258,000 for 1918; firms named include Sherman Service, Corporations Auxiliary and Thiel. A confessed Akron operative, dismissed 30 October 1920, says his 'Salary connected with this was $110.00 per month', with expenses of $10-15 a month, and that 'Wages are on a $3.00 a day' basis.",
+      "reliability": "Investigators' report for a church commission sympathetic to the strikers; reproduces documents and statements.",
+      "limitations": "Not Chicago; partisan context; OCR text only.",
+      "locator": "pp. 3-4, 55-56 (archive.org leaves n19-n20, n77-n78)",
+      "geography": "United States (Akron, Ohio)"
+    },
+    {
+      "id": "SRC-SEC-044",
+      "authorOrInstitution": "Reginald Heber Smith (Carnegie Foundation for the Advancement of Teaching)",
+      "title": "Justice and the Poor (Bulletin 13, New York, 1919)",
+      "publicationDate": "1919",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/justiceandpoora00smitgoog",
+      "summary": "Table of minimum costs in an ordinary civil case: Chicago Municipal Court $3.50 (p. 25). Legal aid commissions: the Chicago organisation charged $716.25 in commissions on $18,628.99 collected for clients in 1915 (other cities' figures are for 1916).",
+      "reliability": "Standard national survey of legal aid and court costs.",
+      "limitations": "1919, with Chicago figures from 1915-1917; OCR text only.",
+      "locator": "p. 25 (leaf n47); commissions table at leaf n190",
+      "geography": "Chicago and United States"
+    },
+    {
+      "id": "SRC-SEC-045",
+      "authorOrInstitution": "Supreme Court of Illinois (via Caselaw Access Project)",
+      "title": "People ex rel. Chicago Bar Ass'n v. Olson, 322 Ill. 210 (1926)",
+      "publicationDate": "1926-06-16",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-05",
+      "url": "https://static.case.law/ill/322/cases/0210-01.json",
+      "summary": "Disbarment of a Chicago lawyer. Findings include: in two small suits tried on 24 December 1923 his fees were contingent at one-half of the amount recovered; on 15 May 1924 a deserted wife seeking support paid him $5 and later $5 more; at the hearing of her abandonment charge (continued to 18 July 1924) an agreement provided that the husband would pay '$100 attorney's fee, $25 court costs and $100 at the time of the decree', with $5 a week for the child; a $50 cheque was later handed to the lawyer, who filed nothing.",
+      "reliability": "Findings of fact in a Supreme Court disciplinary opinion.",
+      "limitations": "Facts about a lawyer found guilty of misconduct; not typical practice.",
+      "locator": "CAP case id 5173142",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-SEC-046",
+      "authorOrInstitution": "Appellate Court of Illinois and Supreme Court of Illinois (via Caselaw Access Project)",
+      "title": "Cook County divorce and separate-maintenance opinions awarding solicitor's fees, 1924-1929: Kelley v. Kelley, 233 Ill. App. 203 (1924); McCormick v. McCormick, 243 Ill. App. 55 (1926); Knaack v. Knaack, 245 Ill. App. 1 (1927); Walz v. Walz, 325 Ill. 553 (1927); Egan v. Egan, 244 Ill. App. 497 (1927); Scheuer v. Scheuer, 247 Ill. App. 463 (1928); Crysler v. Crysler, 330 Ill. 74 (1928); Smith v. Smith, 334 Ill. 370 (1929)",
+      "publicationDate": "1929",
+      "publicationDateNote": "Compiled from opinions dated 1924-1929; the date given is the latest. The fee orders themselves date from 1922 to 1926 or later.",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-05",
+      "url": "https://static.case.law/ill-app/245/cases/0001-01.json",
+      "summary": "Solicitor's fees ordered for wives in Cook County cases: Kelley $50 in the decree of 16 May 1922 and $75 on 23 January 1923; McCormick $200 (superior court decree of 20 January 1925); Knaack $100, and later $200 to defend an appeal (decree of 29 December 1925 and after); Walz $200 (circuit court decree of 28 June 1924); Egan $2,500 temporary fees (1926, with $1,000 a month alimony, a wealthy party); Scheuer $50 pendente lite (order of 18 October 1926); Crysler $700 (superior court); Smith $1,500 (agreed decree of October 1922).",
+      "reliability": "Court orders recited in appellate opinions, each read in the CAP text.",
+      "limitations": "Appealed cases skew towards contested and better-off parties. The URL is that of Knaack; the other opinions are in CAP volumes ill-app 233 (0203-01), 243 (0055-01), 244 (0497-01), 247 (0463-01) and ill 325 (0553-01), 330 (0074-01), 334 (0370-01).",
+      "locator": "CAP volumes and case files listed in limitations",
+      "geography": "Cook County"
+    },
+    {
+      "id": "SRC-SEC-047",
+      "authorOrInstitution": "Appellate Court of Illinois and Supreme Court of Illinois (via Caselaw Access Project)",
+      "title": "People v. Greenberg, 222 Ill. App. 243 (1921); People v. Johnson, 222 Ill. App. 248 (1921); People v. Kyle, 341 Ill. 31 (1930)",
+      "publicationDate": "1930",
+      "publicationDateNote": "Opinions of 1 November 1921 and 25 October 1930; the date given is the latest.",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-05",
+      "url": "https://static.case.law/ill-app/222/cases/0243-01.json",
+      "summary": "Municipal Court of Chicago larceny judgments: Greenberg (8 January 1920) was sentenced to three months in the House of Correction, a $100 fine 'and costs of suit, taxed at $6.50, the same to be paid or worked out at the rate of $1.50 per day'; Johnson to 90 days, a $10 fine and costs taxed at $6.50. In Kyle (Supreme Court, 1930) a fine and costs were likewise to be worked out at $1.50 a day.",
+      "reliability": "Judgments recited in appellate opinions.",
+      "limitations": "Few cases; costs vary by case. Johnson is at https://static.case.law/ill-app/222/cases/0248-01.json and Kyle at https://static.case.law/ill/341/cases/0031-01.json.",
+      "locator": "CAP case ids 5466309, 5465348, 5250816",
+      "geography": "Chicago"
     }
   ],
   "equipment": [
@@ -2621,7 +2775,7 @@
       "canonicalName": "Private detective agency credentials and municipal licence",
       "category": "security-and-investigation",
       "subcategory": "credentials",
-      "description": "In 1927 Illinois had no state licensing of private detectives; state regulation began in 1937. Chicago's earlier ordinance requiring a $100 annual licence for anyone furnishing special or private detectives for hire was held void in City of Chicago v. O'Brien (1915) because the Cities and Villages Act gave no such power. The legislature's 1919 amendment of the Act (clause 91) empowered city councils 'to tax, license and regulate ... detective agencies, private detectives'; the 1922 Chicago Municipal Code contains a section on detective agencies whose terms were not read. Agencies issued their own identification cards and badges to operatives; the Illinois Crime Survey reports that about half of Illinois counties hired private detectives for state's attorneys. The licence terms are now known from the 1920 ordinance and its 1926 amendment (see availability basis); the printed 1922 wording was not seen.",
+      "description": "In 1927 Illinois had no state licensing of private detectives; state regulation began in 1937. Chicago's earlier ordinance requiring a $100 annual licence for anyone furnishing special or private detectives for hire was held void in City of Chicago v. O'Brien (1915) because the Cities and Villages Act gave no such power. The legislature's 1919 amendment of the Act (clause 91) empowered city councils 'to tax, license and regulate ... detective agencies, private detectives'; the 1922 Chicago Municipal Code contains a section on detective agencies whose terms were not read. Agencies issued their own identification cards and badges to operatives; the Illinois Crime Survey reports that about half of Illinois counties hired private detectives for state's attorneys. The licence terms are now known from the 1920 ordinance and its 1926 amendment (see availability basis); the printed 1922 wording was not seen. An agency's store detective could also hold a special patrolman's appointment, made by the superintendent of police at the agency's request under Chicago Code s. 1921; he stayed the agency's paid employee and was not a regular police officer (SRC-SEC-039; agency rates in EQ-SEC-0069).",
       "introduction": {
         "date": null,
         "note": "Municipal licensing power from 1919 (or earlier, unverified); state licensing 1937."
@@ -2674,6 +2828,11 @@
           "sourceId": "SRC-SEC-032",
           "locator": "pp. 3047-3048",
           "supports": "31 March 1926: strike-duty rule; ss. 1042, 1043 and 1045 repealed."
+        },
+        {
+          "sourceId": "SRC-SEC-039",
+          "locator": "263 Ill. App. 88",
+          "supports": "Store detective employed and paid by the McGuire & White agency held a special patrolman's appointment made at the agency's request (arrest of 1920)."
         }
       ],
       "unresolvedQuestions": [
@@ -4116,7 +4275,7 @@
       "canonicalName": "Bail bond and the professional bondsman",
       "category": "security-and-investigation",
       "subcategory": "credentials",
-      "description": "A defendant could be released before trial on a bond that guaranteed his appearance. The Illinois Crime Survey found that in Chicago defendants often obtained continuances by failing to appear and forfeiting the bond, relying on the courts to set the forfeiture aside later, and that 'until 1927 no serious efforts were made to collect forfeiture judgments in Cook County'; 'In consequence the professional bondsman had a safe and lucrative business, and the criminal with enough money to pay for the service never remained in jail to await his trial.' This is recorded as a historical institution.",
+      "description": "A defendant could be released before trial on a bond that guaranteed his appearance. The Illinois Crime Survey found that in Chicago defendants often obtained continuances by failing to appear and forfeiting the bond, relying on the courts to set the forfeiture aside later, and that 'until 1927 no serious efforts were made to collect forfeiture judgments in Cook County'; 'In consequence the professional bondsman had a safe and lucrative business, and the criminal with enough money to pay for the service never remained in jail to await his trial.' This is recorded as a historical institution. The Municipal Court's bail bond court opened on 1 April 1927; by February 1928 it had issued 576 writs of scire facias on forfeited bonds without collecting a judgment (SRC-SEC-001, pp. 410-411). Bondsmen's fees were not found (UQ-241).",
       "introduction": {
         "date": null,
         "note": "Collection of forfeitures began to be pursued in Cook County in 1927 (SRC-SEC-001)."
@@ -4133,6 +4292,11 @@
           "sourceId": "SRC-SEC-001",
           "locator": "pp. 216-217",
           "supports": "Bond forfeitures; no serious collection until 1927; the professional bondsman."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "pp. 410-411",
+          "supports": "Bond court opened 1 April 1927; scire facias issued and judgments uncollected to February 1928."
         }
       ],
       "unresolvedQuestions": [
@@ -4350,6 +4514,145 @@
       ],
       "gameDesignNotes": "Proposal (following design/equipment-and-possessions.md and OD-GDI-07): period law is setting, surfaced through access, risk and records; no statistics.",
       "artworkBrief": "A small leather folder with an invented federal shield badge and a typed card; no real eagle or seal."
+    },
+    {
+      "id": "EQ-SEC-0069",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Private detective agency services",
+      "alternativeNames": [
+        "store detective service",
+        "shadowing",
+        "operatives for hire"
+      ],
+      "category": "security-and-investigation",
+      "subcategory": "professional-services",
+      "description": "Hire of operatives from a private detective agency, billed per operative per day plus expenses. The one Chicago charge found is a store contract: the McGuire & White Detective Agency supplied the Boston Store with two detectives, 8 a.m. to 6 p.m. each working day, for $10 a day for the pair, under a contract of 1907 that testimony said was continued orally until 1923. The agency assigned and paid the detective, who also held a special patrolman's appointment from the superintendent of police, made at the agency's request. Comparators: $8 a day and expenses per investigator from the Burns agency to the American Bankers Association (1922, at cost); $10 a day and expenses in a purported Thiel letter printed by the Daily Worker (1924, partisan); $6-8 and up, two men preferred, in New York about 1912. Industrial spying was a large part of the trade: one agency held a $125,000 annual retainer (Interchurch report, 1921). No Chicago charge to a private client (divorce evidence, shadowing, retainers) was found. Licensing is in EQ-SEC-0036.",
+      "introduction": {
+        "date": null,
+        "note": "Agencies long established; Chicago licensed detectives and agencies from 1920 (EQ-SEC-0036)."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago agency practice from SRC-SEC-039 (contract in force to 1923) and the 1920 licensing ordinance (EQ-SEC-0036); rates elsewhere from SRC-SEC-040, SRC-SEC-041 and SRC-SEC-042. No 1927 Chicago rate was found."
+      },
+      "occupationalAssociations": [
+        "private detective",
+        "store detective",
+        "agency operative"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "socialAssociations": "Department stores, banks and employers were the main documented clients; much agency work was labour spying.",
+      "legalConsiderations": "Agencies needed the city licence from 1920 (EQ-SEC-0036). A store detective with a special patrolman's appointment had, technically, a policeman's powers at his fixed place, but was not a regular police officer (SRC-SEC-039).",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-SEC-039",
+          "locator": "263 Ill. App. 88",
+          "supports": "Chicago store-detective contract, $10 a day for two detectives; detective paid by the agency and appointed special patrolman."
+        },
+        {
+          "sourceId": "SRC-SEC-040",
+          "locator": "archive.org leaf n19",
+          "supports": "Burns agency $8 a day and expenses per investigator (1922)."
+        },
+        {
+          "sourceId": "SRC-SEC-042",
+          "locator": "pp. 99-100",
+          "supports": "Agencies $6-8 and up; two men preferred; private hire about $5 a day (New York, about 1912)."
+        },
+        {
+          "sourceId": "SRC-SEC-043",
+          "locator": "pp. 3-4",
+          "supports": "Scale of agency labour-spy work; $125,000 retainer."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Rates charged by Chicago agencies to private clients in 1927 (divorce evidence, shadowing, retainers) (UQ-257).",
+        "Pay of agency operatives in Chicago (UQ-205)."
+      ],
+      "reviewStatus": "unreviewed",
+      "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
+    },
+    {
+      "id": "EQ-SEC-0070",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Attorney's services",
+      "alternativeNames": [
+        "lawyer's fee",
+        "solicitor's fee",
+        "retainer"
+      ],
+      "category": "security-and-investigation",
+      "subcategory": "professional-services",
+      "description": "Legal services by a Chicago lawyer. The Illinois State Bar Association's 1920 schedule gives recommended minimums for Cook County: legal advice $7.50; simplest will $15; deed or mortgage $7.50; lease $10; default divorce $100, contested $135 plus per diem; misdemeanour defence $50 plus per diem; felony defence $135 plus per diem (Cook average column of the state schedule); Municipal Court retainers $25-35; Circuit or Superior Court retainer $75; collections on a 15/8/4 per cent scale. What courts ordered husbands to pay wives' solicitors in Cook County ran from $50 to $200 in ordinary cases (1922-1926 orders) and up to $700-2,500 for wealthy parties. A 1924 agreed divorce provided a $100 attorney's fee and $25 court costs; contingent fees of one-half are recorded. In the Municipal Court's branch courts a few 'regular' lawyers took defendants 'probably unable to pay more than a couple of dollars'; the Illinois Crime Survey proposed 'some modified form of the public defender system' for that court, so none was working there. Court costs in a petty larceny case were taxed at $6.50, and unpaid fines and costs were worked off at $1.50 a day. The Chicago legal aid organisation charged commissions on money it collected (about 3.8 per cent in 1915).",
+      "introduction": {
+        "date": null,
+        "note": "Bar fee schedules from at least 1916; the 1920 schedule is the latest found before a 1933 Chicago Bar Association foreclosure schedule (dossier only)."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Cook County schedule (SRC-SEC-038), fees in Cook County court records (SRC-SEC-045, SRC-SEC-046, SRC-SEC-047) and the Municipal Court in 1927-28 (SRC-SEC-001)."
+      },
+      "occupationalAssociations": [
+        "lawyer",
+        "defence lawyer",
+        "court 'regular'"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "legalConsiderations": "In divorce and separate maintenance the court could order the husband to pay the wife's solicitor's fees.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-SEC-038",
+          "locator": "pp. 82, 86-90",
+          "supports": "Cook County fee schedule, 1920 (page images read)."
+        },
+        {
+          "sourceId": "SRC-SEC-046",
+          "locator": "see source limitations for case files",
+          "supports": "Solicitor's fees ordered in Cook County divorce cases, 1922-1926 orders."
+        },
+        {
+          "sourceId": "SRC-SEC-045",
+          "locator": "322 Ill. 210",
+          "supports": "1924 agreed divorce: $100 attorney's fee, $25 court costs; contingent fees of one-half."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "pp. 407-409",
+          "supports": "'Regular' lawyers in the branch courts and 'a couple of dollars'; public defender proposed for the Municipal Court."
+        },
+        {
+          "sourceId": "SRC-SEC-047",
+          "locator": "222 Ill. App. 243, 248",
+          "supports": "Municipal Court costs taxed at $6.50; worked off at $1.50 a day."
+        },
+        {
+          "sourceId": "SRC-SEC-044",
+          "locator": "p. 25; commissions table",
+          "supports": "Chicago Municipal Court minimum civil cost $3.50; legal aid commissions in 1915."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Any 1927 bar fee schedule for Cook County (UQ-256).",
+        "Date the Cook County Public Defender's office began (UQ-254).",
+        "Chicago legal aid fees in the 1920s (UQ-258).",
+        "Professional bondsmen's fees (UQ-241)."
+      ],
+      "reviewStatus": "unreviewed",
+      "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
     }
   ],
   "priceObservations": [
@@ -4948,6 +5251,251 @@
       "sourceId": "SRC-ECO-007",
       "locator": "appropriation ordinance, Department of Gas and Electricity about p. 5200; Municipal Pier about p. 5236; pipe yards about p. 5269",
       "notes": "Pay of the city's watchmen, the kind of worker who carried a watchclock (the ordinance does not say which watchmen carried one): laborers as watchmen $100 a month, Municipal Pier and pipe-yard watchmen $130 a month; elsewhere $1,560 a year with one meal (historical-economics.md section 2.11.6). Private night watchmen's pay was not found. Appropriated rate in the 1927 annual appropriation ordinance passed 19 January 1927 (Journal pp. 5171-5306; the Mayor's veto of 26 January changed none of these posts). Read from the archive.org OCR text, so single digits may be wrong; the page is approximate."
+    },
+    {
+      "id": "PR-SEC-0037",
+      "equipmentId": "EQ-SEC-0069",
+      "itemAsListed": "Two store detectives, 8 a.m. to 6 p.m.: 'pay McGuire & White $10 a day for each working day'",
+      "amount": 10.0,
+      "currency": "USD",
+      "unit": "per working day (two detectives)",
+      "priceType": "fee",
+      "date": "1920-09-23",
+      "place": "Chicago",
+      "seller": "McGuire & White Detective Agency",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-SEC-039",
+      "locator": "263 Ill. App. 88",
+      "notes": "Rate of the written contract of 3 September 1907, which testimony said was continued orally until 1923; dated here to the arrest of 23 September 1920 that the court found the continued contract covered. About $5 per detective-day; 20.4 hours of NICB unskilled pay for the pair."
+    },
+    {
+      "id": "PR-SEC-0038",
+      "equipmentId": "EQ-SEC-0069",
+      "itemAsListed": "$8 per day and expenses for each investigator",
+      "amount": 8.0,
+      "currency": "USD",
+      "unit": "per day per investigator, plus expenses",
+      "priceType": "fee",
+      "date": "1922-09",
+      "place": "United States",
+      "seller": "William J. Burns International Detective Agency",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-040",
+      "locator": "archive.org leaf n19",
+      "notes": "Comparator. At-cost contract rate offered through the American Bankers Association; the bank paid. OCR text."
+    },
+    {
+      "id": "PR-SEC-0039",
+      "equipmentId": "EQ-SEC-0069",
+      "itemAsListed": "The rate per day would be ten dollars and expenses",
+      "amount": 10.0,
+      "currency": "USD",
+      "unit": "per day per operative, plus expenses",
+      "priceType": "fee",
+      "date": "1924-10-23",
+      "place": "United States (letter printed in Chicago)",
+      "seller": "Thiel Detective Service Co.",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-SEC-041",
+      "locator": "archive.org leaf n2",
+      "notes": "Comparator; partisan source; the letter's authenticity and place of writing were not established."
+    },
+    {
+      "id": "PR-SEC-0040",
+      "equipmentId": "EQ-SEC-0069",
+      "itemAsListed": "The agencies usually charge from $6 to $8 (and up)",
+      "amount": 6.0,
+      "amountHigh": 8.0,
+      "currency": "USD",
+      "unit": "per day per man, plus expenses",
+      "priceType": "fee",
+      "date": "1912",
+      "place": "New York",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-SEC-042",
+      "locator": "pp. 99-100",
+      "notes": "Comparator. Kept despite the 1912 date (W013) because it is the only source read that separates an agency's rate from the about $5 a day and expenses of a man hired directly, The passage was read in the 1922 printing; whether it was revised from 1912 was not checked."
+    },
+    {
+      "id": "PR-SEC-0041",
+      "equipmentId": "EQ-SEC-0069",
+      "itemAsListed": "Salary connected with this was $110.00 per month (labour spy); expenses $10.00 to $15.00 per month",
+      "amount": 110.0,
+      "currency": "USD",
+      "unit": "per month",
+      "priceType": "wage",
+      "date": "1920",
+      "place": "Akron, Ohio",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-SEC-043",
+      "locator": "pp. 55-56",
+      "notes": "Comparator. Pay to the operative (a confessed inside spy dismissed 30 October 1920), not the agency's charge; his statement, printed by a partisan inquiry."
+    },
+    {
+      "id": "PR-SEC-0042",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "Legal Advice without consultation of authorities, at least",
+      "amount": 7.5,
+      "currency": "USD",
+      "unit": "per consultation",
+      "priceType": "fee",
+      "date": "1920-05-27",
+      "place": "Cook County",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-038",
+      "locator": "p. 90 (leaf n102)",
+      "notes": "Recommended minimum in the 1920 Cook County schedule (page image read). 1920 rates, converted to 1927 labour time without deflation. 15.3 hours of NICB pay."
+    },
+    {
+      "id": "PR-SEC-0043",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "Drawing Will or Codicil in its simplest form, at least",
+      "amount": 15.0,
+      "currency": "USD",
+      "unit": "per instrument",
+      "priceType": "fee",
+      "date": "1920-05-27",
+      "place": "Cook County",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-038",
+      "locator": "p. 90 (leaf n102)",
+      "notes": "Recommended minimum in the 1920 Cook County schedule (page image read). 1920 rates, converted to 1927 labour time without deflation. 30.6 hours of NICB pay."
+    },
+    {
+      "id": "PR-SEC-0044",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "Divorce or Separate Maintenance, Default, at least",
+      "amount": 100.0,
+      "currency": "USD",
+      "unit": "per case",
+      "priceType": "fee",
+      "date": "1920-05-27",
+      "place": "Cook County",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-038",
+      "locator": "p. 87 (leaf n99)",
+      "notes": "Recommended minimum in the 1920 Cook County schedule (page image read). 1920 rates, converted to 1927 labour time without deflation. With contest, $135 plus per diem. About 4.1 weeks of NICB pay, 3.2 weeks of Illinois factory pay."
+    },
+    {
+      "id": "PR-SEC-0045",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "Defense in Cases of Misdemeanors, in addition to per diem, at least",
+      "amount": 50.0,
+      "currency": "USD",
+      "unit": "per case, plus per diem",
+      "priceType": "fee",
+      "date": "1920-05-27",
+      "place": "Cook County",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-038",
+      "locator": "p. 88 (leaf n100)",
+      "notes": "Recommended minimum in the 1920 Cook County schedule (page image read). 1920 rates, converted to 1927 labour time without deflation."
+    },
+    {
+      "id": "PR-SEC-0046",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "Defense in Case of Felonies, in addition to per diem, at least (3rd class counties)",
+      "amount": 135.0,
+      "currency": "USD",
+      "unit": "per case, plus per diem",
+      "priceType": "fee",
+      "date": "1920-05-27",
+      "place": "Cook County",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-SEC-038",
+      "locator": "p. 82 (leaf n94); foreword p. 86 (leaf n98)",
+      "notes": "Third-class-county column of the state schedule, which the Cook schedule's foreword says gives the average charge in Cook County; the Cook schedule itself prints no felony line. 1920 rate."
+    },
+    {
+      "id": "PR-SEC-0047",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "Examining Abstract of Title, per item thereof, minimum fee for total Abstract, at least",
+      "amount": 25.0,
+      "currency": "USD",
+      "unit": "per abstract (minimum)",
+      "priceType": "fee",
+      "date": "1920-05-27",
+      "place": "Cook County",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-038",
+      "locator": "p. 90 (leaf n102)",
+      "notes": "Recommended minimum in the 1920 Cook County schedule (page image read). 1920 rates, converted to 1927 labour time without deflation."
+    },
+    {
+      "id": "PR-SEC-0048",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "Retainer, fourth class cases, over $200 same as 1st class, under $200 (Municipal Court of Chicago)",
+      "amount": 25.0,
+      "currency": "USD",
+      "unit": "per case",
+      "priceType": "fee",
+      "date": "1920-05-27",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-038",
+      "locator": "p. 89 (leaf n101)",
+      "notes": "Recommended minimum in the 1920 Cook County schedule (page image read). 1920 rates, converted to 1927 labour time without deflation. Per diem also $25; first-class retainer $35 and per diem $75."
+    },
+    {
+      "id": "PR-SEC-0049",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "$100 attorney's fee, $25 court costs (agreed divorce)",
+      "amount": 100.0,
+      "currency": "USD",
+      "unit": "per case",
+      "priceType": "fee",
+      "date": "1924",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-045",
+      "locator": "322 Ill. 210",
+      "notes": "Agreement made at the hearing of an abandonment charge (continued to 18 July 1924): the husband was to pay the wife's lawyer's fee, $25 court costs and $100 on account of alimony. The lawyer was later disbarred for other conduct."
+    },
+    {
+      "id": "PR-SEC-0050",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "Solicitor's fees ordered for the wife in Cook County divorce and separate-maintenance cases",
+      "amount": 50.0,
+      "amountHigh": 200.0,
+      "currency": "USD",
+      "unit": "per case",
+      "priceType": "fee",
+      "date": "1926",
+      "place": "Cook County",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-046",
+      "locator": "see source limitations for case files",
+      "notes": "Range of ordinary orders ($50 Scheuer, October 1926; $75 Kelley, 1923; $100 and $200 Knaack, 1926; $200 Walz, June 1924, and McCormick, January 1925). Dated to 1926 as the year of the latest ordinary order; wealthy parties $700 (Crysler) to $2,500 (Egan, temporary)."
+    },
+    {
+      "id": "PR-SEC-0051",
+      "equipmentId": "EQ-SEC-0070",
+      "itemAsListed": "Costs of suit, taxed at $6.50 (Municipal Court larceny case)",
+      "amount": 6.5,
+      "currency": "USD",
+      "unit": "per case",
+      "priceType": "fee",
+      "date": "1920-01-08",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-047",
+      "locator": "222 Ill. App. 243 (also 248)",
+      "notes": "Court costs, not a lawyer's fee; recorded with legal services because they fell on the defendant. Unpaid fines and costs were worked out in the House of Correction at $1.50 a day."
     }
   ],
   "availabilityObservations": [
@@ -5958,6 +6506,66 @@
         "SRC-SEC-008"
       ],
       "note": "Ordinary tools in a dealer’s stock versus the same tools as statutory burglar’s tools: intent decides. Inference."
+    },
+    {
+      "id": "REL-SEC-0070",
+      "from": "EQ-SEC-0069",
+      "to": "EQ-SEC-0036",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-030"
+      ],
+      "note": "EQT-070: from 1920 a Chicago agency or private detective needed the city licence."
+    },
+    {
+      "id": "REL-SEC-0071",
+      "from": "EQ-SEC-0069",
+      "to": "EQ-SEC-0020",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-SEC-039"
+      ],
+      "note": "EQT-070: a store could protect itself with agency detectives (documented) or with watchmen and guards; the comparison is an inference."
+    },
+    {
+      "id": "REL-SEC-0072",
+      "from": "EQ-SEC-0069",
+      "to": "EQ-OCC-0007",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "EQT-070: the operative's working kit; that record is itself an inference."
+    },
+    {
+      "id": "REL-SEC-0073",
+      "from": "EQ-SEC-0070",
+      "to": "EQ-SEC-0063",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-001"
+      ],
+      "note": "EQT-070: in the branch courts the 'regular' lawyers worked alongside bailiffs and professional bondsmen, and the Survey suspected a connection between them (pp. 407-409); the bail bond court opened on 1 April 1927 (pp. 410-411)."
+    },
+    {
+      "id": "REL-SEC-0074",
+      "from": "EQ-SEC-0070",
+      "to": null,
+      "toText": "Municipal Court of Chicago and its branch (police) courts",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-001",
+        "SRC-SEC-038"
+      ],
+      "note": "EQT-070: no registry record covers the court itself; the fee schedule has a Municipal Court section and the Survey describes the branch courts."
     }
   ],
   "characterProfiles": []

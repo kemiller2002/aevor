@@ -1,5 +1,7 @@
 # Proposed registry changes from professional fees (EQT-069)
 
+> **Applied (EQT-070, 2026-12-05).** Checked and applied with corrections; the text below is EQT-069's proposal as written. Final IDs: SRC-SEC-038 to -047, EQ-SEC-0069 and -0070, PR-SEC-0037 to -0051, REL-SEC-0070 to -0074; SRC-MED-043 to -051, EQ-MED-0079 to -0081, PR-MED-0056 to -0066, REL-MED-0068 to -0073. Corrections include dates (PR-SEC-NEW-1, -13, -14, -15; PR-MED-NEW-6, -7, -8), the felony fee's place (Cook County), special-nurse rates, the Fall River source, and claims not found in the sources (Presbyterian 1928 cost, Fifield '2nd ed.'). Not registered: SRC-SEC-NEW-2, -8, -9; SRC-MED-NEW-8, -11. See [../reviews/EQT-070-integration.md](../reviews/EQT-070-integration.md).
+
 These are proposals only. This workstream did not edit `registry/records/*.json` or any shared register. An integration agent should review them and assign final IDs.
 
 **Provisional IDs.** Provisional IDs (`SRC-SEC-NEW-n`, `SRC-MED-NEW-n`, `EQ-SEC-NEW-n`, `EQ-MED-NEW-n`, `PR-SEC-NEW-n`, `PR-MED-NEW-n`) replace real ones. The next free IDs on 2026-12-05 are:

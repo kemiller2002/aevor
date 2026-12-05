@@ -49,6 +49,17 @@ Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (th
 
 Folded into existing entries rather than added: edged-weapons spring-opening knives (MIS-034); occult-and-ceremonial de Laurence tarot key (MIS-110); medical-and-scientific 9, the vapor bath cabinet (MIS-093). Three candidates repeated anachronisms and went to that register: domestic-and-institutional kitchenettes (ANA-082) and wall outlets (ANA-056), and occult-and-ceremonial Theosophical Society move (ANA-076).
 
+Update EQT-070 (2026-12-05): merged the register candidates of the professional-fees study (EQT-069), checked against the sources in [reviews/EQT-070-integration.md](reviews/EQT-070-integration.md). New entries MIS-173 to MIS-176; MIS-055 and MIS-139 updated.
+
+| New entry | Candidate(s) |
+|---|---|
+| MIS-173 | professional-fees "$25 a day plus expenses" and "a lone licensed private eye" (merged; the licence part repeats MIS-055 and ANA-034) |
+| MIS-174 | professional-fees "a poor defendant had a public defender" |
+| MIS-175 | professional-fees "hospital care was either full-price or charity" |
+| MIS-176 | professional-fees "doctors' fees were set on a sliding scale", narrowed to what the Committee on the Costs of Medical Care says |
+
+Folded into existing entries: the store detective's police powers (MIS-055); the hospital admission exclusions in the access note (MIS-139).
+
 Each entry gives the popular misconception, what the evidence shows, the supporting record and source IDs, a confidence value (scale in [research-methodology.md](research-methodology.md) section 4) and the implication for Aevor. Where sources disagree, both sides are kept. Where a popular claim was not tested, the entry says so rather than correcting it. Implications are proposals for writers and designers; nothing here approves mechanics or canon.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Related registers: [anachronism-register.md](anachronism-register.md) and [unresolved-questions.md](unresolved-questions.md).
@@ -59,12 +70,12 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 2. [Money, prices and possessions](#2-money-prices-and-possessions): MIS-016 to MIS-028; MIS-149, MIS-150
 3. [Weapons and law](#3-weapons-and-law): MIS-029 to MIS-046; MIS-121 to MIS-125; MIS-151 to MIS-153
 4. [Protective equipment and safety](#4-protective-equipment-and-safety): MIS-047 to MIS-054; MIS-154, MIS-155
-5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063; MIS-126, MIS-127; MIS-156, MIS-157
+5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063; MIS-126, MIS-127; MIS-156, MIS-157; MIS-173, MIS-174
 6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068; MIS-128 to MIS-136; MIS-158 to MIS-160
 7. [Communications and photography](#7-communications-and-photography): MIS-069 to MIS-078; MIS-161 to MIS-164
 8. [Transport and travel](#8-transport-and-travel): MIS-079 to MIS-084; MIS-165, MIS-166
 9. [Home and housing](#9-home-and-housing): MIS-085 to MIS-089; MIS-167
-10. [Medicine and science](#10-medicine-and-science): MIS-090 to MIS-097; MIS-168
+10. [Medicine and science](#10-medicine-and-science): MIS-090 to MIS-097; MIS-168; MIS-175, MIS-176
 11. [Outdoors and expedition](#11-outdoors-and-expedition): MIS-098 to MIS-105; MIS-137; MIS-169, MIS-170
 12. [Occult and religion](#12-occult-and-religion): MIS-106 to MIS-116; MIS-171, MIS-172
 13. [Social](#13-social): MIS-117 to MIS-120; MIS-138 to MIS-146
@@ -243,6 +254,10 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 | MIS-170 | Field glasses meant prism binoculars | Outdoors |
 | MIS-171 | The federal government ignored mail-order occult sellers | Occult |
 | MIS-172 | Mind-reading and escape apparatus was sold as real power | Occult |
+| MIS-173 | A 1920s private detective charged "$25 a day plus expenses" | Policing |
+| MIS-174 | A poor defendant in 1927 Chicago had a public defender | Policing |
+| MIS-175 | Hospital care was either full-price or charity | Medicine |
+| MIS-176 | Doctors set their fees by the patient's income | Medicine |
 
 ---
 
@@ -815,6 +830,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `independently-corroborated`; s. 3118 in 1927 `strongly-inferred`.
 - **Implication for Aevor:** investigators carry agency cards, act as private citizens, and gain no right to carry a gun from their licence; a police-pattern uniform worn in public is a disguise that breaks city law.
 - **Raised by:** original entry (EQT-032); city licence, uniform and weapons points from municipal-code-1922 MC-6 and MC-7, EQT-032b.
+- **Update (EQT-070):** "no police powers" holds for the detective licence, not for every agency man. An agency's store detective could also be appointed a special patrolman by the superintendent of police at the agency's request under Code s. 1921; the Appellate Court said such a man "technically" had a policeman's powers and duties, but was not a regular police officer and was paid by the agency (*Komorowski v. Boston Store*, 263 Ill. App. 88, 1931, on a 1920 arrest; SRC-SEC-039, EQ-SEC-0036). Raised by professional-fees (EQT-069) misconception candidate 3.
 
 ### MIS-056 The police ran the police call boxes
 
@@ -911,6 +927,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-SEC-0063; SRC-SEC-001 (pp. 216-217).
 - **Confidence:** `directly-documented` (Illinois Crime Survey).
 - **Implication for Aevor:** professional bondsmen and fugitives had little to fear from forfeiture; 1927 is when that began to change.
+
+### MIS-173 A 1920s private detective charged "$25 a day plus expenses"
+
+- **Misconception:** a 1927 private eye, working alone, charged $25 a day plus expenses.
+- **Evidence:** agencies billed per operative per day, plus expenses: "from $6 to $8 (and up)", two men preferred (New York, about 1912); $8 a day and expenses per investigator from the Burns agency, at cost, to members of the American Bankers Association (1922); "ten dollars and expenses" in a purported Thiel letter printed by the *Daily Worker* (1924, partisan). The one Chicago figure is the Boston Store's contract with McGuire & White: $10 a day for two store detectives (1907 terms, continued to 1923). Much of the trade was agency work for employers, including labour spying; one agency had a $125,000 annual retainer from a single client (1921 report). The EQT-069 researcher found "$25 a day and expenses" in pre-1930 full-text searches only as the fee of experts and consultants, and dated the private-eye use to the late 1930s and after; those sources are dossier-only (`professional-fees/sources.md`) and were not rechecked in EQT-070.
+- **Records and sources:** EQ-SEC-0069, EQ-SEC-0036; SRC-SEC-039, SRC-SEC-040, SRC-SEC-041, SRC-SEC-042, SRC-SEC-043.
+- **Confidence:** agency rates `independently-corroborated` (comparators plus one Chicago contract); the later origin of the $25 figure `unverified`.
+- **Implication for Aevor:** around 1927 a hired agency man cost roughly 16-20 hours of unskilled pay a day before expenses, and agencies preferred to send two; a lone licensed eye at $25 a day belongs to later fiction.
+
+### MIS-174 A poor defendant in 1927 Chicago had a public defender
+
+- **Misconception:** a poor defendant in a 1927 Chicago police court was given a public defender.
+- **Evidence:** the Illinois Crime Survey found the Municipal Court's branch courts served by "regulars", lawyers who took defendants "probably unable to pay more than a couple of dollars"; in the Harrison Street branch at least half a dozen worked most of the represented cases. It proposed "some modified form of the public defender system", an office under the chief justice "to defend the indigent", so none was working in that court. When the county's public defender office began was not established (UQ-254), and assigned counsel in the felony courts was not researched.
+- **Records and sources:** EQ-SEC-0070; SRC-SEC-001 (pp. 407-409).
+- **Confidence:** `directly-documented` for the Municipal Court in 1927-28.
+- **Implication for Aevor:** a poor defendant finds a "regular" in the court corridor, paid what the defendant has, with ties to bailiffs and bondsmen that the Survey suspected but could not prove.
 
 ## 6. Work and occupations
 
@@ -1358,6 +1390,22 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `directly-documented` (the 1919 regulations); unchanged in 1927 is inferred (UQ-109).
 - **Implication for Aevor:** a physician's narcotic stock is a registered, recorded matter.
 
+### MIS-175 Hospital care was either full-price or charity
+
+- **Misconception:** a 1927 hospital patient either paid the full rate or was a charity case.
+- **Evidence:** at Presbyterian Hospital in 1927, 33 per cent of the 11,402 patients admitted paid in full, 52 per cent paid part and 15 per cent paid nothing; by days of treatment the shares were 35, 41 and 24 per cent. Patients sent up from its dispensary in 1929 paid anything from 50 cents a day up to "the ward rate of $4.00 a day to cover all expenses". The hospital's own cost was $7.93 a patient-day, above its ward rate.
+- **Records and sources:** EQ-MED-0080, EQ-MED-0081; SRC-MED-043, SRC-MED-045.
+- **Confidence:** `directly-documented` (one large hospital; the 1929 ward rate applied to 1927 is inferred).
+- **Implication for Aevor:** a hospital stay was often a means-tested part-payment, not a choice between paying in full and charity.
+
+### MIS-176 Doctors set their fees by the patient's income
+
+- **Misconception:** a general practitioner in the 1920s charged each patient according to income on a sliding scale.
+- **Evidence:** the Committee on the Costs of Medical Care (1932, data of 1928-31) found that fees "for an office call, a house visit, or a night call do not vary greatly in a given locality", that the old adjustable scale had "long since ceased to be an unmixed blessing", and that the specialist was "the only practitioner who commonly receives financial benefit from the survival of the sliding scale"; hospitals used a downward scale for patients unable to pay. Local societies fixed going rates: $2 an office call and $3 a house visit in Cincinnati (1920) and Fall River (1919), $2.00 a call in a downstate Illinois fee bill (1921). Free and part-pay care came mainly through dispensaries and hospitals.
+- **Records and sources:** EQ-MED-0079, EQ-MED-0081; SRC-CHP-002 (p. 215), SRC-MED-047, SRC-MED-048, SRC-MED-051.
+- **Confidence:** `directly-documented` nationally (excerpt read); no Chicago fee bill was found (UQ-255).
+- **Implication for Aevor:** a family doctor's call had a going rate in the neighbourhood; a reduced fee was a favour, while a celebrated specialist might charge the rich much more.
+
 ## 11. Outdoors and expedition
 
 ### MIS-098 An air cushion is a life preserver
@@ -1608,6 +1656,7 @@ Entries MIS-138 to MIS-146 come from the race-and-access study (EQT-052). Discri
 - **Records and sources:** SRC-DOM-005 (pp. 310-323); SRC-TRN-050; EQ-TRN-0056 (AV-TRN-0017).
 - **Confidence:** `directly-documented` (1920-21; 1927 for intercity buses, as reported).
 - **Implication for Aevor:** present evasion by institution and place, not a uniform colour bar.
+- **Update (EQT-070):** hospital admission is another case. A directory of about 1930-31 records Mother Cabrini Memorial Hospital (Chicago) accepting all classes of patients "except contagious and colored people, except on emergency", Ravenswood Hospital excluding "colored people unless for first aid service in accidental cases", and St Francis Hospital, Blue Island, "Colored patients not admitted" (SRC-MED-046; EQ-MED-0080). Other hospitals' entries were not checked for admission practice. Raised by professional-fees (EQT-069) access note.
 
 ### MIS-140 Victims of discrimination had no recourse
 

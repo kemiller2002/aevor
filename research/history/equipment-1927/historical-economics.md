@@ -1,6 +1,6 @@
 # Historical economics: wages, household costs and labor time, Chicago 1927
 
-Status: research baseline, 2026-12-04; reference wage decided 2026-12-05 (OD-EQ-17, §4.1); wage observations added to the registry 2026-12-05 (EQT-068, §2.12). Workstream `historical-economics` (prefix ECO). Sources are in [registry/records/historical-economics.json](registry/records/historical-economics.json) as `SRC-ECO-NNN`. This file is the yardstick every other workstream uses to compare prices with incomes. It records evidence; it sets no game values.
+Status: research baseline, 2026-12-04; reference wage decided 2026-12-05 (OD-EQ-17, §4.1); wage observations added to the registry 2026-12-05 (EQT-068, §2.12); professional fees 2026-12-05 (EQT-069 and EQT-070, §2.13). Workstream `historical-economics` (prefix ECO). Sources are in [registry/records/historical-economics.json](registry/records/historical-economics.json) as `SRC-ECO-NNN`. This file is the yardstick every other workstream uses to compare prices with incomes. It records evidence; it sets no game values.
 
 Companion files:
 
@@ -283,7 +283,13 @@ No wage for hotel maids, bellmen, clerks or cooks, in Chicago or Illinois, was f
 
 #### 2.11.6 Private detectives and watchmen
 
-No pay for private detectives or agency operatives was found; Illinois did not license them in 1927 (see UQ-075), and nothing in the sources read records an agency's rates. Substitutes:
+No Chicago pay for private detectives or agency operatives was found. Illinois did not license them in 1927, though Chicago did from 1920 (EQ-SEC-0036). What agencies **charged** is now partly documented (EQT-069, checked in EQT-070; §2.13):
+
+- **Agency charge (Chicago):** the McGuire & White agency billed the Boston Store $10 a day for two store detectives, 8 a.m. to 6 p.m., under a contract of 1907 that testimony said was continued orally to 1923, about $5 per detective-day (SRC-SEC-039; PR-SEC-0037). This is a charge, not the detective's wage; his share is unknown.
+- **Agency charges (comparators):** $6-8 "and up" a man a day plus expenses, New York about 1912 (SRC-SEC-042); $8 a day and expenses per investigator, Burns agency to the American Bankers Association, 1922 (SRC-SEC-040); "ten dollars and expenses" in a purported Thiel letter, 1924, partisan source (SRC-SEC-041).
+- **Operative's pay (comparator):** a confessed Akron labour spy, $110 a month plus $10-15 expenses, 1920 (SRC-SEC-043; PR-SEC-0041; UQ-205).
+
+Substitutes for the wage:
 
 - Chicago's 1927 appropriation ordinance paid civilian investigators $1,740 (Board of Election Commissioners, ten posts) and $1,680 to $1,980 (law clerks and investigators, Law Department), with chief investigators at $3,000 (SRC-ECO-007).
 - Police detectives in twelve large cities averaged $2,589.49 in 1925 (SRC-ECO-031). Chicago patrolmen are in section 2.7.
@@ -335,6 +341,26 @@ How they relate to this file:
 - **They are not the reference wage.** Labor-time comparisons still use the reference rates of §4.1 (OD-EQ-17). A wage observation says what one trade or post was paid, not what an ordinary buyer earned, so it should not replace the reference wage in a labor-time sum.
 - **They keep the kind of figure** set out in §1: union scales stay contract minimums, appropriated salaries stay rates for posts (some with board or maintenance), and survey medians and placements from other years stay comparators. Each observation's note says which kind it is and gives its date; the 1920 and 1930 figures are not 1927 rates.
 - **Some repeat figures already in §2, others are only in the registry** (for example linemen, elevator operators and constructors, projectionists, telephone operators, typists, fire alarm and police signal operators, the taximeter inspectors, Pullman porters and dining-car men). This section stays the overview of wages by occupation; the registry holds the figure tied to the equipment. Where the two differ, the source decides.
+
+### 2.13 Professional fees: detectives, lawyers and doctors (EQT-069, EQT-070)
+
+What Chicagoans paid a detective agency, a lawyer or a doctor is in [professional-fees/README.md](professional-fees/README.md), researched in EQT-069 and checked against its sources in EQT-070 ([reviews/EQT-070-integration.md](reviews/EQT-070-integration.md)). The registry holds the checked figures as `fee` price observations (and `wage` for salaried staff) on EQ-SEC-0069 (agency services), EQ-SEC-0070 (attorney's services), EQ-MED-0079 (physician's call), EQ-MED-0080 (hospital bed) and EQ-MED-0081 (dispensary visit). In NICB hours (§4.1, 49 cents an hour):
+
+| Service | Charge | Kind | Hours |
+|---|---|---|---|
+| Agency store detectives | $10 a day for two (about $5 a man) | Charge, Chicago (contract 1907-1923) | 20.4 for the pair |
+| Agency operative | $6-10 a man a day plus expenses | Charge, comparators 1912-1924 | 12-20 plus expenses |
+| Lawyer: advice; simplest will | $7.50; $15 | Recommended minimum, Cook County 1920 | 15.3; 30.6 |
+| Lawyer: default divorce | $100 (court-ordered fees $50-200 in ordinary cases, 1922-1926) | Recommended minimum, Cook County 1920; court orders | 204 (4.1 weeks) |
+| Lawyer: misdemeanour; felony defence | $50; $135, each plus per diem | Recommended minimum, Cook County 1920 | 102; 276 |
+| Municipal Court "regular" | "a couple of dollars" | Charge, Chicago 1927-28 | about 4 |
+| Doctor: office call; house visit | $2; $3 | Comparators (Cincinnati 1920, Fall River 1919) | 4.1; 6.1 |
+| Doctor: broken leg (1924) | $350, plus $870.50 nurses and hospital | Charge, Chicago court record | 714 (14.5 weeks) |
+| Dispensary visit | 50 cents adult; free if unable to pay | Charge, Chicago (stated 1929) | 1 |
+| Hospital ward | $4 a day (Presbyterian, 1929); most wards $3-5 (1930-31) | Charge, Chicago | 8.2 a day |
+| Special nurse | $7 a duty ($8 for 24 hours at some hospitals) | Charge, Chicago 1930-31 | 14.3 |
+
+The 1920 schedule was set near the post-war price peak and is converted without deflation, so it probably overstates the 1927 burden a little. No 1927 Chicago fee bill for doctors, no 1927 bar schedule, no Chicago operative's wage and no bondsman's fee were found (UQ-254 to UQ-261, UQ-205, UQ-241).
 
 ## 3. Household expenditure
 
@@ -476,7 +502,7 @@ Which profiles can now use better figures (proposals for the character-profiles 
 | CP-012 Great Lakes seaman (named weakest) | Ocean able seamen $15.06 a week, 1926 (Douglas) | The Lake Carriers' 1934 minimum scale: deckhand $72, deck watch $85.50, wheelsman $99, fireman $96, coal passer $67.50 a month with meals and quarters (later evidence); the association's statement that its 1923 scale ran unchanged through 1928; Shipping Board ocean scale January 1927 (AB $62.50, OS $47.50, fireman $65), which confirms Douglas. A 7- to 8-month season and the savings plan bear on annual income. | Comparator (later lake evidence; 1927 ocean) | 2.11.4 |
 | CP-020 Hotel employee (named weakest) | Illinois department-store women $16.07; janitress $1,440 a year (substitutes) | Hotel cash pay roll per head, November 1928: $17.34 national, $17.20 East North Central, excluding board, room and tips; Chicago private-house chambermaids 1930: nearly three-fourths of resident white chambermaids got $20 or more a week with room and board. | Comparator (hotel average, 1928); substitute (private service, 1930) | 2.11.5, 2.11.8 |
 | CP-003 University professor | None; senior high teacher $2,580 (comparator) | 1926-27 averages by rank: professor $3,798 (all) and $4,620 (large institutions), associate $3,256 / $3,547, assistant $2,669 / $2,833, instructor $1,941 / $2,000; median outside earnings $522. | Direct but national | 2.11.2 |
-| CP-006 Private investigator | Patrolman and general clerk (bracket) | Chicago civilian investigators $1,680 to $1,980, chiefs $3,000 (1927); police detectives in 12 cities $2,589.49 (1925); city watchmen $100 to $130 a month (1927) for the night-watch end of the trade. Still no agency figure. | Substitute | 2.11.6 |
+| CP-006 Private investigator | Patrolman and general clerk (bracket) | Chicago civilian investigators $1,680 to $1,980, chiefs $3,000 (1927); police detectives in 12 cities $2,589.49 (1925); city watchmen $100 to $130 a month (1927) for the night-watch end of the trade. Agency charges, not wages: McGuire & White billed about $5 per detective-day (Chicago store contract, 1907-1923); comparators $6-10 a man a day plus expenses (1912-1924). No Chicago operative's wage. | Substitute; charge | 2.11.6, 2.13 |
 | CP-013 Hunter, and CP-015 Expedition leader | No guide figures | What a sportsman paid for a guide in 1927: $2.50 a day per guide (Ontario camp), $6.00 a day per party, $10 a day all-inclusive (Maryland). Useful as costs the hunter or expedition paid, not as a guide's wage. | Charge | 2.11.7 |
 | CP-021 Black jazz or dance-band musician | Theatre musicians $60 to $90 (1924); same scale about 1920 | Local 10 picture-theatre settlement 1926: $87 a week, $90 in the third year; seasons of 10 to 44 weeks in outlying houses (1928); symphony $84 to $90 (1928). Still no Local 208, dance-hall or cabaret scale; Local 208's scale was lower than Local 10's in 1960. | Comparator (Local 10 theatre work) | 2.11.9 |
 | CP-022 Engineer | City engineers 1927; national 1929 median | Adds the Board of Local Improvements range (junior $2,820 to $3,480, assistant $3,720 to $4,140) and the 12-city 1925 engineers' average $3,219.12. The profile's figures stand. | Direct (city); comparator | 2.11.10 |

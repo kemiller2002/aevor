@@ -1,5 +1,7 @@
 # Register candidates from professional fees (EQT-069)
 
+> **Merged (EQT-070, 2026-12-05):** checked and merged into the shared registers. Misconceptions: "$25 a day" and "lone licensed private eye" → MIS-173 (licence part already in MIS-055 and ANA-034); store detective → update to MIS-055 (and ANA-034); public defender → MIS-174; full-price or charity → MIS-175; sliding scale → MIS-176 (narrowed: the quoted phrase "largely a thing of the past" was not found in the CCMC text; the entry quotes what was read). Anachronisms: state licence → update to ANA-034; hospital insurance → ANA-109 (the plan rates in the candidate were not found and are not used). Access and exclusion → update to MIS-139 (Ravenswood added). Questions: 1 → UQ-254; 2 → UQ-255; 3 → UQ-256; 4 → UQ-257; 5 → update to UQ-205; 6 → update to UQ-241; 7 → UQ-258; 8 → UQ-259; 9 → UQ-260; 10 → UQ-261; 11 → update to UQ-104. Provisional source IDs here map to registry IDs as listed in [../reviews/EQT-070-integration.md](../reviews/EQT-070-integration.md).
+
 These are candidates for the shared misconception, anachronism and unresolved-question registers. This workstream did not edit those registers; a register owner should review each one. Source IDs are the provisional ones in `proposed-registry-changes.md`.
 
 ## Misconceptions

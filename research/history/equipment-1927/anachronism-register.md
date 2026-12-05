@@ -10,6 +10,8 @@ Update after review EQT-067 (2026-12-05): ANA-098 narrowed to what its only sour
 
 Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (the equipment expansion, EQT-060 to EQT-065). New entries ANA-098 to ANA-108 are filed under their themes, each with a "Raised by" line naming the workstream. ANA-056, ANA-076 and ANA-082 were updated from candidates that repeated them. Merged registry records are cited by their survivors (for example EQ-COM-0094 for the seaman's certificate). The comparative record EQ-OCC-0060 is added to Appendix A. The mapping from candidates to entries is in [reviews/EQT-066-integration.md](reviews/EQT-066-integration.md).
 
+Update EQT-070 (2026-12-05): merged the register candidates of the professional-fees study (EQT-069), checked against the sources in [reviews/EQT-070-integration.md](reviews/EQT-070-integration.md). New entry ANA-109 (hospital insurance). The state-licence candidate repeated ANA-034 and is folded into it with an "Update (EQT-070)" line, which also records the special patrolman's appointment.
+
 This is the permanent register of common anachronisms in depictions of the 1920s, both technological and social. Each entry gives the common depiction, the historical issue, the actual introduction or adoption date (with its precision and any conflicting dates), the period alternative, the supporting evidence, the implications for artwork, adventure design and equipment availability, and a confidence value from the scale in [research-methodology.md](research-methodology.md) section 4.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Where a date rests only on a researcher's background knowledge, the entry says so: such a date is a lead, not a citation, and its confidence is `unverified`. The period alternative is often better documented than the later date, and the confidence line says which part is which.
@@ -27,7 +29,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 5. [Communications and photography](#5-communications-and-photography): ANA-039 to ANA-046
 6. [Transport](#6-transport): ANA-047 to ANA-051; ANA-090; ANA-102
 7. [Home and technology](#7-home-and-technology): ANA-052 to ANA-063; ANA-103 to ANA-106
-8. [Medicine and science](#8-medicine-and-science): ANA-064 to ANA-074; ANA-107, ANA-108
+8. [Medicine and science](#8-medicine-and-science): ANA-064 to ANA-074; ANA-107 to ANA-109
 9. [Occult and religion](#9-occult-and-religion): ANA-075 to ANA-081
 10. [Social](#10-social): ANA-082 to ANA-084; ANA-091 to ANA-097
 11. [Appendix A: comparative records](#appendix-a-comparative-records)
@@ -143,6 +145,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 | ANA-106 | Chemical insect-repellent sprays | Home and technology |
 | ANA-107 | Green or blue scrubs and disposable paper masks and gowns | Medicine and science |
 | ANA-108 | A white coat on every office physician | Medicine and science |
+| ANA-109 | Hospital insurance paying a 1927 Chicago hospital bill | Medicine and science |
 
 ---
 
@@ -675,6 +678,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Equipment availability:** no state credential.
 - **Confidence:** `independently-corroborated`.
 - **Raised by:** security-and-investigation; answers occupational-equipment's question (UQ-075); city licence terms added from municipal-code-1922 AN-6 (README §5), EQT-032b.
+- **Update (EQT-070):** raised again by professional-fees (EQT-069) because fee scenes may invoke it; no change to the licence position. One qualification to "no police powers": an agency's store detective could also be appointed a special patrolman by the superintendent of police at the agency's request (Code s. 1921), with a policeman's powers at his post while remaining the agency's paid employee (*Komorowski v. Boston Store*, 1931, on a 1920 arrest; SRC-SEC-039, EQ-SEC-0036; MIS-055).
 
 ### ANA-035 Tamper-evident evidence bags and chain-of-custody forms
 
@@ -1351,6 +1355,19 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Equipment availability:** not applicable.
 - **Confidence:** `weakly-inferred` (catalogue evidence of who bought whites, not a survey of practice).
 - **Raised by:** medical-and-scientific (EQB-007); merged in EQT-066.
+
+### ANA-109 Hospital insurance paying a 1927 Chicago hospital bill
+
+- **Common depiction:** a 1927 patient's hospital stay is paid by a hospital insurance or group prepayment plan.
+- **Historical issue:** the Committee on the Costs of Medical Care, writing in 1932 from data of 1928-31, treats group payment for hospital care as new: groups of hospitals "have introduced hospital insurance schemes", one of them "introduced more than a year ago by six hospitals in San Antonio", and proprietary associations offering hospital insurance had been formed "in recent years". No Chicago plan was found for 1927.
+- **Introduction or adoption:** about 1930-32 for the plans the Committee describes (p. 433); the first Chicago plan was not dated.
+- **Period alternative:** the patient, family, employer or a charity paid the hospital directly, at full, part-pay or free rates (EQ-MED-0080); out-patient care at a dispensary (EQ-MED-0081). Fraternal and works sick benefits were not researched (UQ-261).
+- **Evidence:** SRC-CHP-002 (p. 433 and Part VIII); EQ-MED-0080; SRC-MED-045.
+- **Artwork:** not applicable.
+- **Adventure design:** a 1927 hospital bill falls on the patient, the family, an employer or a charity's means test.
+- **Equipment availability:** `anachronistic` as a Chicago service in 1927 (inferred).
+- **Confidence:** `weakly-inferred` (the Committee's description of the plans as recent, and no 1927 Chicago evidence found); the start dates are not established.
+- **Raised by:** professional-fees (EQT-069) anachronism candidate 2; narrowed in EQT-070 (the candidate's plan rates were not found in the text read and are not used).
 
 ## 9. Occult and religion
 

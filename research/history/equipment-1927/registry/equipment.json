@@ -28563,12 +28563,22 @@
           "sourceId": "SRC-SEC-001",
           "locator": "p. 680",
           "supports": "Juveniles taken in the patrol wagon."
+        },
+        {
+          "sourceId": "SRC-MED-046",
+          "locator": "leaves n1571-n1575",
+          "supports": "Chicago hospital ambulance fees, about 1930-31."
+        },
+        {
+          "sourceId": "SRC-ECO-007",
+          "locator": "1927 appropriation ordinance, Police Ambulance Division",
+          "supports": "Chief surgeon $3,900 and 18 police surgeons at $2,100 (PR-MED-0064)."
         }
       ],
       "unresolvedQuestions": [
         "Police department and Cook County Hospital ambulance numbers in 1927.",
         "Role of funeral homes' combination cars as ambulances in Chicago (a common pattern elsewhere; not verified).",
-        "Fees charged by private ambulances."
+        "Fees charged by private ambulances in 1927. Hospital ambulance fees are known only from about 1930-31 (Augustana $10, Washington Boulevard $6-15, Jackson Park $8 for the first mile plus mileage; SRC-MED-046; UQ-104)."
       ],
       "reviewStatus": "unreviewed",
       "typicalOwners": [
@@ -31332,6 +31342,184 @@
       ]
     },
     {
+      "workstream": "medical-and-scientific",
+      "id": "EQ-MED-0079",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Physician's office call and house call",
+      "alternativeNames": [
+        "doctor's visit",
+        "house visit",
+        "night call"
+      ],
+      "category": "medical-and-scientific",
+      "subcategory": "professional-services",
+      "description": "A private physician's charge for an office consultation or a visit to the patient's home. No 1927 Chicago fee bill was found. Comparators read: $2 office and $3 house visit in Cincinnati (NICB, 1920) and Fall River (local society vote, 1919); a downstate Illinois county fee bill kept $2.00 a call, with $1.50-2.00 allowed locally (1921); rural Iowa schedules set $1 office, $2 day and $3 night calls plus mileage (1920). Chicago court records give about ten visits for about $25 (1922), a physician's bill of $25 in a fatal injury case (1925), and $350 for a broken leg (1924), held reasonable. The Committee on the Costs of Medical Care found that office, house-visit and night-call fees 'do not vary greatly in a given locality', while the sliding scale survived mainly with specialists; its national average charge for a confinement was $95.01 (1928-31). Free and low-fee dispensaries were the alternative for those who could not pay (EQ-MED-0081).",
+      "introduction": {
+        "date": null,
+        "note": "Long established."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago physicians' bills in court records (SRC-MED-049). The 1927 Chicago fee level is inferred from comparators (SRC-MED-047, SRC-MED-048, SRC-MED-050, SRC-MED-051)."
+      },
+      "occupationalAssociations": [
+        "physician",
+        "general practitioner"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-047",
+          "locator": "p. 8",
+          "supports": "$2 office, $3 house visit; company doctors $2 (Cincinnati, 1920)."
+        },
+        {
+          "sourceId": "SRC-MED-048",
+          "locator": "section V, Fall River",
+          "supports": "$2 office call, $3 house visit (Fall River, 1919)."
+        },
+        {
+          "sourceId": "SRC-MED-051",
+          "locator": "p. 502",
+          "supports": "$2.00 a call (Randolph County, Illinois, 1921)."
+        },
+        {
+          "sourceId": "SRC-MED-050",
+          "locator": "leaf n70",
+          "supports": "Rural Iowa schedule, 1920."
+        },
+        {
+          "sourceId": "SRC-MED-049",
+          "locator": "237 Ill. App. 488; 242 Ill. App. 524; 332 Ill. 611",
+          "supports": "Chicago physicians' bills, 1922-1925."
+        },
+        {
+          "sourceId": "SRC-CHP-002",
+          "locator": "pp. 106, 215",
+          "supports": "Call fees stable within a locality; sliding scale mainly among specialists; average charges per case."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago Medical Society or branch society fee bill in force in 1927 (UQ-255).",
+        "Lodge and company practice terms in Chicago (UQ-261)."
+      ],
+      "reviewStatus": "unreviewed",
+      "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "EQ-MED-0080",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Hospital ward bed and private room",
+      "alternativeNames": [
+        "ward rate",
+        "private room",
+        "part-pay bed"
+      ],
+      "category": "medical-and-scientific",
+      "subcategory": "hospital-care",
+      "description": "The daily charge for a bed in a Chicago hospital. Rates printed about 1930-31: wards mostly $3-5 a day ($2-3 at Alexian Brothers, $5 at the new Billings), private rooms $5-20; special nurses extra, most often $7 a duty, with $8 for a 24-hour duty at some hospitals; operating-room and ambulance fees extra. Presbyterian Hospital's 'ward rate of $4.00 a day to cover all expenses' (1929) was the top of a part-pay scale that ran down to 50 cents. In 1927 only a third of Presbyterian's 11,402 patients paid in full: 52 per cent paid part and 15 per cent nothing, and the hospital's own cost was $7.93 a patient-day. Cook County Hospital is listed with 3,300 beds and no rates. Several Chicago-area hospitals stated that they excluded Black patients except in emergencies (Mother Cabrini, Ravenswood) or altogether (St Francis, Blue Island).",
+      "introduction": {
+        "date": null,
+        "note": "Long established."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Presbyterian's 1927 admissions and pay mix (SRC-MED-045); rates from SRC-MED-043 (1929) and SRC-MED-046 (about 1930-31), so 1927 rates are inferred as similar."
+      },
+      "culturalConsiderations": "Stated racial exclusion at some hospitals (SRC-MED-046); Provident Hospital is covered in race-and-access. Discrimination is documented setting, never a mechanic (owner decisions).",
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-046",
+          "locator": "leaves n1571-n1575",
+          "supports": "Chicago hospital daily rates, special-nurse and ambulance fees, stated exclusions, about 1930-31."
+        },
+        {
+          "sourceId": "SRC-MED-043",
+          "locator": "leaf n25",
+          "supports": "Presbyterian ward rate $4.00 a day; part-pay down to 50 cents (1929)."
+        },
+        {
+          "sourceId": "SRC-MED-045",
+          "locator": "leaf n12",
+          "supports": "1927 admissions, pay mix and cost per patient-day."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago ward and private-room rates printed for 1927 itself (UQ-259).",
+        "When group hospital insurance first reached Chicago (ANA-109)."
+      ],
+      "reviewStatus": "unreviewed",
+      "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "EQ-MED-0081",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Dispensary visit",
+      "alternativeNames": [
+        "free dispensary",
+        "clinic visit",
+        "out-patient department"
+      ],
+      "category": "medical-and-scientific",
+      "subcategory": "professional-services",
+      "description": "An out-patient visit to a Chicago free or low-fee dispensary. The Central Free Dispensary of Rush Medical College, at Presbyterian Hospital, admitted working people who could not afford private care for 50 cents an adult, 35 cents a child and 15 cents an infant, free to those who could not pay (scale stated in the 1929 report). It recorded 107,187 visits in 1927, 15.8 per cent free; in 1926 patients' 'small fees' brought in $79,618.32. Unpaid physicians staffed the clinics, and patients needing a bed could be passed to the hospital at part-pay or free. Houghteling's budget for Chicago unskilled families allows for health '25 cents a month and up for each person' where public physicians and nurses are used.",
+      "introduction": {
+        "date": null,
+        "note": "Long established."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "1927 attendance (SRC-MED-043) and 1926 fee income (SRC-MED-044); the fee scale is stated in the 1929 report."
+      },
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-043",
+          "locator": "leaves n25-n26, n30",
+          "supports": "Fee scale; 1927 visits and free share; referral of bed patients to Presbyterian."
+        },
+        {
+          "sourceId": "SRC-MED-044",
+          "locator": "leaves n15, n18",
+          "supports": "1926 visits and fee income."
+        },
+        {
+          "sourceId": "SRC-ECO-009",
+          "locator": null,
+          "supports": "Budget allowance of 25 cents a month and up a person where public physicians and nurses are used (Appendix A, about p. 184)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Fees at other Chicago dispensaries (Michael Reese, Northwestern University, Cook County Hospital) in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
+    },
+    {
       "workstream": "occupational-equipment",
       "id": "EQ-OCC-0001",
       "recordKind": "category",
@@ -31881,6 +32069,11 @@
           "sourceId": "SRC-OCC-001",
           "locator": "women's apparel section (OCR, leaf n56)",
           "supports": "Copy addressed to housekeepers, physicians' assistants and nurses who send to Ward's every year."
+        },
+        {
+          "sourceId": "SRC-MED-046",
+          "locator": "leaves n1571-n1575",
+          "supports": "About 1930-31, most Chicago hospitals listed special (private-duty) nurses at $7 a duty, several at $7 for 12 hours and $8 for 24 (UQ-176)."
         }
       ],
       "unresolvedQuestions": [
@@ -45129,7 +45322,7 @@
       "canonicalName": "Private detective agency credentials and municipal licence",
       "category": "security-and-investigation",
       "subcategory": "credentials",
-      "description": "In 1927 Illinois had no state licensing of private detectives; state regulation began in 1937. Chicago's earlier ordinance requiring a $100 annual licence for anyone furnishing special or private detectives for hire was held void in City of Chicago v. O'Brien (1915) because the Cities and Villages Act gave no such power. The legislature's 1919 amendment of the Act (clause 91) empowered city councils 'to tax, license and regulate ... detective agencies, private detectives'; the 1922 Chicago Municipal Code contains a section on detective agencies whose terms were not read. Agencies issued their own identification cards and badges to operatives; the Illinois Crime Survey reports that about half of Illinois counties hired private detectives for state's attorneys. The licence terms are now known from the 1920 ordinance and its 1926 amendment (see availability basis); the printed 1922 wording was not seen.",
+      "description": "In 1927 Illinois had no state licensing of private detectives; state regulation began in 1937. Chicago's earlier ordinance requiring a $100 annual licence for anyone furnishing special or private detectives for hire was held void in City of Chicago v. O'Brien (1915) because the Cities and Villages Act gave no such power. The legislature's 1919 amendment of the Act (clause 91) empowered city councils 'to tax, license and regulate ... detective agencies, private detectives'; the 1922 Chicago Municipal Code contains a section on detective agencies whose terms were not read. Agencies issued their own identification cards and badges to operatives; the Illinois Crime Survey reports that about half of Illinois counties hired private detectives for state's attorneys. The licence terms are now known from the 1920 ordinance and its 1926 amendment (see availability basis); the printed 1922 wording was not seen. An agency's store detective could also hold a special patrolman's appointment, made by the superintendent of police at the agency's request under Chicago Code s. 1921; he stayed the agency's paid employee and was not a regular police officer (SRC-SEC-039; agency rates in EQ-SEC-0069).",
       "introduction": {
         "date": null,
         "note": "Municipal licensing power from 1919 (or earlier, unverified); state licensing 1937."
@@ -45182,6 +45375,11 @@
           "sourceId": "SRC-SEC-032",
           "locator": "pp. 3047-3048",
           "supports": "31 March 1926: strike-duty rule; ss. 1042, 1043 and 1045 repealed."
+        },
+        {
+          "sourceId": "SRC-SEC-039",
+          "locator": "263 Ill. App. 88",
+          "supports": "Store detective employed and paid by the McGuire & White agency held a special patrolman's appointment made at the agency's request (arrest of 1920)."
         }
       ],
       "unresolvedQuestions": [
@@ -46651,7 +46849,7 @@
       "canonicalName": "Bail bond and the professional bondsman",
       "category": "security-and-investigation",
       "subcategory": "credentials",
-      "description": "A defendant could be released before trial on a bond that guaranteed his appearance. The Illinois Crime Survey found that in Chicago defendants often obtained continuances by failing to appear and forfeiting the bond, relying on the courts to set the forfeiture aside later, and that 'until 1927 no serious efforts were made to collect forfeiture judgments in Cook County'; 'In consequence the professional bondsman had a safe and lucrative business, and the criminal with enough money to pay for the service never remained in jail to await his trial.' This is recorded as a historical institution.",
+      "description": "A defendant could be released before trial on a bond that guaranteed his appearance. The Illinois Crime Survey found that in Chicago defendants often obtained continuances by failing to appear and forfeiting the bond, relying on the courts to set the forfeiture aside later, and that 'until 1927 no serious efforts were made to collect forfeiture judgments in Cook County'; 'In consequence the professional bondsman had a safe and lucrative business, and the criminal with enough money to pay for the service never remained in jail to await his trial.' This is recorded as a historical institution. The Municipal Court's bail bond court opened on 1 April 1927; by February 1928 it had issued 576 writs of scire facias on forfeited bonds without collecting a judgment (SRC-SEC-001, pp. 410-411). Bondsmen's fees were not found (UQ-241).",
       "introduction": {
         "date": null,
         "note": "Collection of forfeitures began to be pursued in Cook County in 1927 (SRC-SEC-001)."
@@ -46668,6 +46866,11 @@
           "sourceId": "SRC-SEC-001",
           "locator": "pp. 216-217",
           "supports": "Bond forfeitures; no serious collection until 1927; the professional bondsman."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "pp. 410-411",
+          "supports": "Bond court opened 1 April 1927; scire facias issued and judgments uncollected to February 1928."
         }
       ],
       "unresolvedQuestions": [
@@ -46890,6 +47093,147 @@
       ],
       "gameDesignNotes": "Proposal (following design/equipment-and-possessions.md and OD-GDI-07): period law is setting, surfaced through access, risk and records; no statistics.",
       "artworkBrief": "A small leather folder with an invented federal shield badge and a typed card; no real eagle or seal."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "EQ-SEC-0069",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Private detective agency services",
+      "alternativeNames": [
+        "store detective service",
+        "shadowing",
+        "operatives for hire"
+      ],
+      "category": "security-and-investigation",
+      "subcategory": "professional-services",
+      "description": "Hire of operatives from a private detective agency, billed per operative per day plus expenses. The one Chicago charge found is a store contract: the McGuire & White Detective Agency supplied the Boston Store with two detectives, 8 a.m. to 6 p.m. each working day, for $10 a day for the pair, under a contract of 1907 that testimony said was continued orally until 1923. The agency assigned and paid the detective, who also held a special patrolman's appointment from the superintendent of police, made at the agency's request. Comparators: $8 a day and expenses per investigator from the Burns agency to the American Bankers Association (1922, at cost); $10 a day and expenses in a purported Thiel letter printed by the Daily Worker (1924, partisan); $6-8 and up, two men preferred, in New York about 1912. Industrial spying was a large part of the trade: one agency held a $125,000 annual retainer (Interchurch report, 1921). No Chicago charge to a private client (divorce evidence, shadowing, retainers) was found. Licensing is in EQ-SEC-0036.",
+      "introduction": {
+        "date": null,
+        "note": "Agencies long established; Chicago licensed detectives and agencies from 1920 (EQ-SEC-0036)."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago agency practice from SRC-SEC-039 (contract in force to 1923) and the 1920 licensing ordinance (EQ-SEC-0036); rates elsewhere from SRC-SEC-040, SRC-SEC-041 and SRC-SEC-042. No 1927 Chicago rate was found."
+      },
+      "occupationalAssociations": [
+        "private detective",
+        "store detective",
+        "agency operative"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "socialAssociations": "Department stores, banks and employers were the main documented clients; much agency work was labour spying.",
+      "legalConsiderations": "Agencies needed the city licence from 1920 (EQ-SEC-0036). A store detective with a special patrolman's appointment had, technically, a policeman's powers at his fixed place, but was not a regular police officer (SRC-SEC-039).",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-SEC-039",
+          "locator": "263 Ill. App. 88",
+          "supports": "Chicago store-detective contract, $10 a day for two detectives; detective paid by the agency and appointed special patrolman."
+        },
+        {
+          "sourceId": "SRC-SEC-040",
+          "locator": "archive.org leaf n19",
+          "supports": "Burns agency $8 a day and expenses per investigator (1922)."
+        },
+        {
+          "sourceId": "SRC-SEC-042",
+          "locator": "pp. 99-100",
+          "supports": "Agencies $6-8 and up; two men preferred; private hire about $5 a day (New York, about 1912)."
+        },
+        {
+          "sourceId": "SRC-SEC-043",
+          "locator": "pp. 3-4",
+          "supports": "Scale of agency labour-spy work; $125,000 retainer."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Rates charged by Chicago agencies to private clients in 1927 (divorce evidence, shadowing, retainers) (UQ-257).",
+        "Pay of agency operatives in Chicago (UQ-205)."
+      ],
+      "reviewStatus": "unreviewed",
+      "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "EQ-SEC-0070",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Attorney's services",
+      "alternativeNames": [
+        "lawyer's fee",
+        "solicitor's fee",
+        "retainer"
+      ],
+      "category": "security-and-investigation",
+      "subcategory": "professional-services",
+      "description": "Legal services by a Chicago lawyer. The Illinois State Bar Association's 1920 schedule gives recommended minimums for Cook County: legal advice $7.50; simplest will $15; deed or mortgage $7.50; lease $10; default divorce $100, contested $135 plus per diem; misdemeanour defence $50 plus per diem; felony defence $135 plus per diem (Cook average column of the state schedule); Municipal Court retainers $25-35; Circuit or Superior Court retainer $75; collections on a 15/8/4 per cent scale. What courts ordered husbands to pay wives' solicitors in Cook County ran from $50 to $200 in ordinary cases (1922-1926 orders) and up to $700-2,500 for wealthy parties. A 1924 agreed divorce provided a $100 attorney's fee and $25 court costs; contingent fees of one-half are recorded. In the Municipal Court's branch courts a few 'regular' lawyers took defendants 'probably unable to pay more than a couple of dollars'; the Illinois Crime Survey proposed 'some modified form of the public defender system' for that court, so none was working there. Court costs in a petty larceny case were taxed at $6.50, and unpaid fines and costs were worked off at $1.50 a day. The Chicago legal aid organisation charged commissions on money it collected (about 3.8 per cent in 1915).",
+      "introduction": {
+        "date": null,
+        "note": "Bar fee schedules from at least 1916; the 1920 schedule is the latest found before a 1933 Chicago Bar Association foreclosure schedule (dossier only)."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Cook County schedule (SRC-SEC-038), fees in Cook County court records (SRC-SEC-045, SRC-SEC-046, SRC-SEC-047) and the Municipal Court in 1927-28 (SRC-SEC-001)."
+      },
+      "occupationalAssociations": [
+        "lawyer",
+        "defence lawyer",
+        "court 'regular'"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "legalConsiderations": "In divorce and separate maintenance the court could order the husband to pay the wife's solicitor's fees.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-SEC-038",
+          "locator": "pp. 82, 86-90",
+          "supports": "Cook County fee schedule, 1920 (page images read)."
+        },
+        {
+          "sourceId": "SRC-SEC-046",
+          "locator": "see source limitations for case files",
+          "supports": "Solicitor's fees ordered in Cook County divorce cases, 1922-1926 orders."
+        },
+        {
+          "sourceId": "SRC-SEC-045",
+          "locator": "322 Ill. 210",
+          "supports": "1924 agreed divorce: $100 attorney's fee, $25 court costs; contingent fees of one-half."
+        },
+        {
+          "sourceId": "SRC-SEC-001",
+          "locator": "pp. 407-409",
+          "supports": "'Regular' lawyers in the branch courts and 'a couple of dollars'; public defender proposed for the Municipal Court."
+        },
+        {
+          "sourceId": "SRC-SEC-047",
+          "locator": "222 Ill. App. 243, 248",
+          "supports": "Municipal Court costs taxed at $6.50; worked off at $1.50 a day."
+        },
+        {
+          "sourceId": "SRC-SEC-044",
+          "locator": "p. 25; commissions table",
+          "supports": "Chicago Municipal Court minimum civil cost $3.50; legal aid commissions in 1915."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Any 1927 bar fee schedule for Cook County (UQ-256).",
+        "Date the Cook County Public Defender's office began (UQ-254).",
+        "Chicago legal aid fees in the 1920s (UQ-258).",
+        "Professional bondsmen's fees (UQ-241)."
+      ],
+      "reviewStatus": "unreviewed",
+      "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
     },
     {
       "workstream": "transportation",

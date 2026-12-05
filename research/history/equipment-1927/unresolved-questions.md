@@ -10,6 +10,8 @@ Update after review EQT-067 (2026-12-05): UQ-229 narrowed to makers and civilian
 
 Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (the equipment expansion, EQT-060 to EQT-065). New questions UQ-217 to UQ-253 are in section 20, grouped by workstream. Candidates that repeated an existing question were folded into it with an "Update (EQT-066)" line (UQ-015, UQ-020, UQ-053, UQ-067, UQ-109, UQ-117, UQ-137, UQ-148, UQ-164, UQ-168, UQ-208, UQ-209, UQ-210, UQ-212); where the new records answer part of a question, the status line says so. The priority 1 summary is now section 21. The candidate-to-entry mapping is in [reviews/EQT-066-integration.md](reviews/EQT-066-integration.md).
 
+Update EQT-070 (2026-12-05): merged the register candidates of the professional-fees study (EQT-069), checked against the sources in [reviews/EQT-070-integration.md](reviews/EQT-070-integration.md). New questions UQ-254 to UQ-261 are in a new section 21; the priority 1 summary is now section 22. UQ-104, UQ-175, UQ-176, UQ-205 and UQ-241 carry "Update (EQT-070)" lines; candidates 5, 6 and 11 were folded into UQ-205, UQ-241 and UQ-104.
+
 Each entry gives the question, why it matters for Aevor, the best lead (source or archive), the workstream that raised it with the original candidate number, a priority and a status.
 
 - **Priority 1:** blocks core rulebook, character-creation or common-scene decisions (law, policing, wages, everyday infrastructure), or content guidance.
@@ -41,7 +43,8 @@ Candidate numbers refer to each workstream's `register-candidates.md` ("Q" is th
 18. [Race and access](#18-race-and-access): UQ-190 to UQ-200, and UQ-216 (added after review EQT-056)
 19. [Wages and character profiles](#19-wages-and-character-profiles): UQ-201 to UQ-215
 20. [Equipment expansion (EQB-007)](#20-equipment-expansion-eqb-007): UQ-217 to UQ-253
-21. [Priority 1 summary](#21-priority-1-summary)
+21. [Professional fees (EQT-069)](#21-professional-fees-eqt-069): UQ-254 to UQ-261
+22. [Priority 1 summary](#22-priority-1-summary)
 
 Recurring leads. Many questions turn on the same few sources, which would answer several at once:
 
@@ -1023,6 +1026,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** medical-and-scientific Q4.
 - **Priority:** 2
 - **Status:** partly answered for the police side by police-records (README §2, §8): the 1927 budget has a Police Ambulance Division of a chief surgeon and 18 police surgeons (SRC-OCC-027 p. 5429), and patrol wagons carried people, including juveniles (SRC-SEC-001 p. 680; EQ-MED-0025, EQ-TRN-0055). Ambulance numbers, other providers and fees remain open.
+- **Update (EQT-070):** hospital ambulance fees from a directory of about 1930-31: Augustana $10; Washington Boulevard $6-15; Jackson Park $8 for the first mile plus mileage; American Hospital by distance (SRC-MED-046; PR-MED-0066). 1927 fees and private operators remain open. Raised by professional-fees (EQT-069) Q11.
 
 ### UQ-105 ECG and X-ray installations
 
@@ -1680,6 +1684,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** historical-prices Q3.; historical-prices (EQT-053) Q7 (University of Chicago salaries) folded in; character-profiles (EQT-030) Q1 (EQT-032b).
 - **Priority:** 2
 - **Status:** partly answered by historical-prices (EQT-053; historical-economics.md §2.11.2): national college salaries by rank for 1926-27 (professors $3,798 overall, $4,620 at men's and coeducational institutions of over 1,000 students; SRC-ECO-027 pp. 134-136); physicians' 1929 incomes (mean about $5,300, median $3,827; SRC-CHP-002). Open: lawyers; Chicago figures, including the University of Chicago's 1927 salaries (leads: the president's reports and annual register; Boothe 1932, SRC-ECO-046, search-result only).
+- **Update (EQT-070):** lawyers' fees, though not incomes, are now documented for Cook County: the 1920 bar schedule and court-ordered fees of 1922-1926 (EQ-SEC-0070; SRC-SEC-038, SRC-SEC-046; [professional-fees/README.md](professional-fees/README.md) §3). Lawyers' incomes remain open.
 
 ### UQ-176 Private-duty nurses' fees
 
@@ -1688,7 +1693,8 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Burgess, *Nurses, Patients and Pocketbooks* (1928); the archive.org copy is lending-only.
 - **Raised by:** historical-prices Q4.
 - **Priority:** 3
-- **Status:** open.
+- **Status:** partly answered (hospital special nurses, about 1930-31; see update).
+- **Update (EQT-070):** partly answered for hospital special nurses: about 1930-31 most Chicago hospitals listed them at $7 a duty, several at $7 for 12 hours and $8 for 24 (SRC-MED-046; PR-MED-0059; EQ-OCC-0010). Rates for nursing in the home, and for 1927 itself, remain open.
 
 ### UQ-177 Domestic servants' wages
 
@@ -1974,7 +1980,8 @@ Questions from the EQT-053 additions in historical-prices ([historical-economics
 - **Best lead:** La Follette committee hearings, 1936-37, for retrospective rates; agency records.
 - **Raised by:** historical-prices (EQT-053) Q5; character-profiles (EQT-030) Q1, investigators part.
 - **Priority:** 2
-- **Status:** open.
+- **Status:** partly answered (comparators only; see update).
+- **Update (EQT-070):** partly answered, by comparators only: a confessed Akron labour spy was paid $110 a month plus $10-15 expenses in 1920 (SRC-SEC-043; PR-SEC-0041). The only Chicago figure is what an agency billed, about $5 per detective-day under the Boston Store contract (SRC-SEC-039); the operative's share is unknown. Raised by professional-fees (EQT-069) Q5.
 
 ### UQ-206 Hunting and fishing guides' rates and season earnings
 
@@ -2298,6 +2305,7 @@ Questions raised by the EQB-007 expansion (EQT-060 to EQT-065) that no existing 
 - **Raised by:** security-and-investigation 16.
 - **Priority:** 3
 - **Status:** open (new).
+- **Update (EQT-070):** still open. Context: the Municipal Court's bail bond court opened on 1 April 1927 and by February 1928 had issued 576 writs of scire facias without collecting a judgment (SRC-SEC-001, pp. 410-411; EQ-SEC-0063). Raised again by professional-fees (EQT-069) Q6.
 
 ### UQ-242 A prohibition agent's badge and identification card
 
@@ -2407,7 +2415,83 @@ Questions raised by the EQB-007 expansion (EQT-060 to EQT-065) that no existing 
 - **Priority:** 3
 - **Status:** open (new).
 
-## 21. Priority 1 summary
+## 21. Professional fees (EQT-069)
+
+Questions raised by the professional-fees study ([professional-fees/README.md](professional-fees/README.md)) that no existing question covers.
+
+### UQ-254 When the Cook County Public Defender's office began
+
+- **Question:** When did Cook County first have a public defender, and did it serve the Municipal Court's branch courts?
+- **Why it matters:** Court scenes (MIS-174; EQ-SEC-0070). The Crime Survey (1929) proposed one for the Municipal Court, so none was working there in 1927-28; nothing read gives a start date.
+- **Best lead:** Laws of Illinois (session laws) 1929-1931; Cook County Board proceedings; Chicago Bar Association records.
+- **Raised by:** professional-fees (EQT-069) Q1.
+- **Priority:** 2
+- **Status:** open (new).
+
+### UQ-255 A Chicago physicians' fee bill in force in 1927
+
+- **Question:** Did the Chicago Medical Society or a Chicago branch society publish a fee bill in force in 1927, and what did it set for office calls, house calls and night calls?
+- **Why it matters:** Doctor scenes and household costs (EQ-MED-0079). Only comparators were found: Cincinnati and Fall River (1919-20), downstate Illinois (1921) and Iowa (1920).
+- **Best lead:** Chicago Medical Society Bulletin and Illinois Medical Journal, 1924-1929; branch society minutes.
+- **Raised by:** professional-fees (EQT-069) Q2.
+- **Priority:** 2
+- **Status:** open (new).
+
+### UQ-256 A 1927 Illinois or Chicago bar fee schedule
+
+- **Question:** Did the Illinois State Bar Association or the Chicago Bar Association revise the 1920 Cook County fee schedule before 1933?
+- **Why it matters:** Lawyers' fees in 1927 (EQ-SEC-0070); the 1920 schedule was set near the post-war price peak.
+- **Best lead:** ISBA Proceedings 1924-1929; Chicago Bar Association Record.
+- **Raised by:** professional-fees (EQT-069) Q3.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-257 Chicago detective agencies' charges to private clients
+
+- **Question:** What did Chicago agencies charge private clients in the 1920s for shadowing, divorce evidence and retainers?
+- **Why it matters:** Investigator characters and their clients (EQ-SEC-0069; MIS-173). The only Chicago figure is a long-term store contract.
+- **Best lead:** Illinois appellate opinions on agency fee suits (CAP); Chicago newspaper advertising; La Follette committee hearings.
+- **Raised by:** professional-fees (EQT-069) Q4.
+- **Priority:** 2
+- **Status:** open (new).
+
+### UQ-258 Chicago legal aid fees in the 1920s
+
+- **Question:** Did the Chicago legal aid organisation still charge commissions on collections in 1927, and at what rate?
+- **Why it matters:** Access to law for the poor (EQ-SEC-0070). In 1915 it took $716.25 on $18,628.99 collected (SRC-SEC-044).
+- **Best lead:** Annual reports of the Legal Aid Bureau of the United Charities of Chicago, 1920s.
+- **Raised by:** professional-fees (EQT-069) Q7.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-259 Chicago hospital rates printed for 1927
+
+- **Question:** What ward and private-room rates did Chicago hospitals print for 1927 itself?
+- **Why it matters:** Hospital costs (EQ-MED-0080); the rates found date from 1929-31.
+- **Best lead:** Hospital annual reports of 1926-1928 (Presbyterian, St Luke's, Michael Reese, Wesley); American Medical Association hospital lists.
+- **Raised by:** professional-fees (EQT-069) Q8.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-260 Chicago dental fees
+
+- **Question:** What did a Chicago dentist charge in 1927 for an examination, a filling or an extraction?
+- **Why it matters:** Household costs and dentist characters. Only the CCMC national average of $18.59 a dental case (1928-31) was found.
+- **Best lead:** Chicago Dental Society publications; dental college infirmary reports; newspaper advertising by 'painless' dentists.
+- **Raised by:** professional-fees (EQT-069) Q9.
+- **Priority:** 3
+- **Status:** open (new).
+
+### UQ-261 Lodge, company and works sick-benefit practice in Chicago
+
+- **Question:** On what terms did Chicago lodges, unions and employers provide doctors or sick benefits in 1927?
+- **Why it matters:** How working families paid for care (EQ-MED-0079; ANA-109). The Central Free Dispensary lists firms whose employees used it; terms were not found.
+- **Best lead:** Fraternal society constitutions; Illinois Department of Labor reports; the CCMC volumes on industrial medical service.
+- **Raised by:** professional-fees (EQT-069) Q10.
+- **Priority:** 3
+- **Status:** open (new).
+
+## 22. Priority 1 summary
 
 | ID | Question | Status |
 |---|---|---|
