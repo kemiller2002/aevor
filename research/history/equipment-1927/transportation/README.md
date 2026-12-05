@@ -188,3 +188,17 @@ All sources are in the registry file with access levels. Key primary runs (archi
 4. Chicago newspapers 1927 for used-car classifieds, Hertz rates, taxi fares, lake steamer fares (Goodrich, Graham & Morton).
 5. Page images of the Ward catalogue to confirm garbled prices.
 6. Sears spring 1927 catalogue (Henry Ford artifact 2020.0.1.56, pass 12) for auto accessories and luggage.
+
+## EQB-007 expansion
+
+Task EQT-063 (2026-12-05) added EQ-TRN-0057 to EQ-TRN-0081, sources SRC-TRN-051 to SRC-TRN-062, prices PR-TRN-0057 to PR-TRN-0079, AV-TRN-0018 and relationships REL-TRN-0038 to REL-TRN-0064. SRC-TRN-028 (Ward 106) is now `pages-read` for the pages listed in its locator.
+
+- **Motorist accessories (Ward 106 page images pp. 486, 490, 493, 497).** Motometer, locking and ornamental radiator caps, bumpers and fender guards, windshield cleaners, horns, spotlights, running-board carriers and auto trunks, seat covers, clocks, shock absorbers, windshield wings and visors. Car heaters and radiator covers from Ward 105 OCR only (no price).
+- **Fuel and upkeep.** Filling stations (Chicago Council permits; 11,728 pumps tested in 1926), motor oil, alcohol anti-freeze.
+- **City transit.** Taximeters (8,394 tested; two city inspectors), street car transfers (a January 1927 plan proposed transfers between surface, elevated and bus lines, which did not yet exist), commutation tickets.
+- **Water.** Outboard motor ($118.75) and steel rowboats from Ward 106 p. 451; automobiles carried by Goodrich steamers from Municipal Pier and by railway car ferries (Madison launched 19 January 1927; Sainte Marie at the Straits).
+- **Roads and air.** The Lincoln Highway; used and new light biplanes from Aviation classifieds ($700 Jenny to $1,650 Waco); air mail growth after Lindbergh (AV-TRN-0018).
+- **Freight and express** and bicycle accessories.
+- **Relationships.** Links added for the previously isolated records (car price classes, dining car, L, interurban, motor coach, commuter train, suitcase, hatbox, city tag, intercity bus).
+
+Gaps not sourced: taxicab fare schedule, employee passes (CP-011), red caps, parking meters (no 1927 Chicago evidence), Pullman ticket details, buggies, canoes (only a paddle), the Lincoln Highway route near Chicago, and the name of the 1927 express company.

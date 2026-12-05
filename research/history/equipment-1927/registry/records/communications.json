@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "communications",
   "prefix": "COM",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sources": [
     {
       "id": "SRC-COM-001",
@@ -16,7 +16,7 @@
       "summary": "National mail-order catalogue of a Chicago-headquartered firm; this scan is the Baltimore house edition. Pages viewed as scan images: radio sets and equipment (leaf n421), radio power units and batteries (leaf n425), cameras and film (leaf n474, p. 471), phonographs and records (leaf n261, p. 260), office supplies, rebuilt typewriter, hectograph and carbon paper (leaf n337, p. 336), portable typewriters and filing cabinets (leaf n338, p. 337), farm-line and private-line telephones (leaf n533, p. 520), fountain pens (leaf n326, p. 325).",
       "reliability": "High for what a large mail-order house offered and charged in spring 1927. Prices were read from page images rather than OCR text, but small digits on a scanned page can still be misread.",
       "limitations": "National mail-order prices, not Chicago store prices; Ward's Chicago address does not make its catalogue a local retail record. Catalogue copy is advertising. The printed page number on the radio leaf was not legible beyond '18'. Leaves were located with the archive.org OCR search, which is unreliable, then checked on the image.",
-      "locator": "leaves n261, n326, n337, n338, n421, n425, n474, n533 (archive.org scan numbering)",
+      "locator": "leaves n261, n326, n337, n338, n421, n425, n474, n533 (archive.org scan numbering); EQB-007: leaves n305-n306 (parcel post), n336 (stereoscopes), n424 (radio tubes, antenna, kits).",
       "geography": "National mail order (Baltimore house edition)",
       "conflicts": "Edition: the archive.org scan is the Baltimore house edition (cover line 'Catalogue 106 BALTIMORE'; freight and parcel-post rates 'from Baltimore'; goods 'Shipped from our Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-012, SRC-EXP-001, SRC-TRN-028, SRC-CER-021, SRC-MED-007, SRC-DOM-001, SRC-ARM-004), describe it as mail order from Chicago; this copy follows the corrected edition. The 1927 Chicago-house edition was not read, so whether its list prices were identical is unverified (likely, not shown). Access levels differ between copies because each workstream records what its own researcher examined."
     },
@@ -521,6 +521,156 @@
       "reliability": "Official federal compilation.",
       "limitations": "A 1917 compilation; that these sections were still in force in 1927 is a strongly-inferred step, not read in a 1927 text. OCR text.",
       "locator": "pp. 9-10, 14-16",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-COM-037",
+      "authorOrInstitution": "Windham County Observer (Putnam, Conn.)",
+      "title": "Post office notice of new postal rates (1 April 1925)",
+      "publicationDate": "1925-04-01",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://www.loc.gov/resource/sn92051419/1925-04-01/ed-1/?sp=2",
+      "summary": "Notice of the rates in force from April 1925: no change in first-class rates except private mailing and souvenir cards; government postal cards stay 1 cent; post cards, picture cards and souvenir cards cost 2 cents to mail; registered mail 15 cents and 20 cents, return receipts 3 cents; special delivery up to 2 lb 10 cents, 2-10 lb 15 cents, over 10 lb 20 cents (old rate 10 cents regardless of weight); parcel post unchanged except a 2-cent transit charge on each parcel; special handling 25 cents; insured mail up to $5 5 cents, $5-25 8 cents, $25-50 10 cents, $50-100 25 cents.",
+      "reliability": "A local post office's notice of a federal rate act, printed in a newspaper.",
+      "limitations": "Read as Library of Congress OCR text (ALTO), not the page image; the registry figure '$30' is probably an OCR error for $50 (compare SRC-COM-038).",
+      "locator": "p. 2 (Chronicling America image 2)",
+      "geography": "United States (national rates)"
+    },
+    {
+      "id": "SRC-COM-038",
+      "authorOrInstitution": "The West Virginia News (Ronceverte, W. Va.)",
+      "title": "Summary of the new postal rates (11 April 1925)",
+      "publicationDate": "1925-04-11",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://www.loc.gov/resource/sn85059663/1925-04-11/ed-1/?sp=1",
+      "summary": "Third-class rate 1.5 cents per 2 oz; fourth class (parcel post) unchanged except a delivery charge of 2 cents on each parcel prepaid in stamps; registry fee 15 cents for indemnity to $50 and 20 cents to $100, return receipt 3 cents; domestic money-order fees raised for small amounts and cut for large; special delivery on letters unchanged, on parcels 10, 15 and 20 cents by weight; special handling 25 cents for carriage with letter mail.",
+      "reliability": "Newspaper summary of a federal act.",
+      "limitations": "LOC OCR text, not page image.",
+      "locator": "p. 1",
+      "geography": "United States (national rates)"
+    },
+    {
+      "id": "SRC-COM-039",
+      "authorOrInstitution": "The Carbon County News (Red Lodge, Mont.)",
+      "title": "New postal rates became effective Sunday, July 1st (5 July 1928)",
+      "publicationDate": "1928-07-05",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://www.loc.gov/resource/sn84036285/1928-07-05/ed-1/?sp=1",
+      "summary": "From 1 July 1928 private post cards were cut to 1 cent, 'placing them again on parity with the regular government postal cards'; no change on first-class postage or government postal cards; the 2-cent service charge on parcel post was abolished and folded into first-pound rates (local and zones 1-2, 7 cents first pound); parcels mailed on rural routes 2 cents less in the first three zones.",
+      "reliability": "Newspaper summary of a federal act; dates the end of the 1925-1928 rates.",
+      "limitations": "LOC OCR text; a 1928 source used to bound 1927 practice.",
+      "locator": "p. 1",
+      "geography": "United States (national rates)"
+    },
+    {
+      "id": "SRC-COM-040",
+      "authorOrInstitution": "American Telephone and Telegraph Company",
+      "title": "Bell Telephone Quarterly, vol. 6 no. 2 (April 1927): review of 1926",
+      "publicationDate": "1927-04",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_bell-telephone-magazine_1927-04_6_2",
+      "summary": "Annual review of the Bell System for 1926: 'progress was made in extending the telephotograph service by which pictures are sent over telephone wires. At the end of the year a daily service was maintained across the continent', with Atlanta and Los Angeles nearly ready; a northern transcontinental line to open early in 1927.",
+      "reliability": "Company house journal; reliable for its own services, promotional in tone.",
+      "limitations": "OCR text; does not name the cities served in 1926 apart from those quoted.",
+      "locator": "opening review of the year (OCR offset about 6,000)",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-COM-041",
+      "authorOrInstitution": "Bill Bros. Publishing Co.",
+      "title": "The Talking Machine World, vol. 23 (January-June 1927)",
+      "publicationDate": "1927",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/talkingmachinewo23bill",
+      "summary": "Phonograph and radio trade monthly. Reports Victor's new Chicago offices on Lake Shore Drive opposite the Drake Hotel, one section 'used as the Chicago recording laboratory' for Middle Western artists; a Columbia recording expedition to Chicago recording Paul Ash, Ruth Etting and others; T. G. Rockwell of Columbia's Chicago office moving to the OKeh recording laboratories in New York; Brunswick Panatrope.",
+      "reliability": "Trade journal; good for company facilities and personnel, promotional for its advertisers.",
+      "limitations": "OCR of a bound half-year volume; issue dates of individual items not pinned from the OCR running heads.",
+      "locator": "half-year volume, OCR text (Victor item in the February 1927 pages by running head)",
+      "geography": "United States; Chicago items"
+    },
+    {
+      "id": "SRC-COM-042",
+      "authorOrInstitution": "U.S. Congress",
+      "title": "Seamen's Act, 4 March 1915, ch. 153, 38 Stat. 1164 (United States Statutes at Large, vol. 38 pt. 1)",
+      "publicationDate": "1915-03-04",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://tile.loc.gov/storage-services/service/ll/llsl/llsl-c63/llsl-c63.pdf",
+      "summary": "S. 13 (pp. 1169-1170): able seamen must be 19 or older with 18 months' deck service at sea or on the Great Lakes (12 months for school-ship graduates or on examination); local boards of steamboat inspectors issue a 'certificate of service' which the seaman retains as prima facie evidence of his rating. S. 14 (pp. 1181-1182 index): certificated lifeboat men required for each boat or raft; certificate of efficiency.",
+      "reliability": "The statute itself.",
+      "limitations": "Read in the Library of Congress PDF's OCR text, whose two-column layout is garbled; amendments after 1915 not read.",
+      "locator": "pp. 1169-1170; index pp. 1181-1182",
+      "geography": "United States, including the Great Lakes"
+    },
+    {
+      "id": "SRC-COM-043",
+      "authorOrInstitution": "U.S. Congress",
+      "title": "World War Adjusted Compensation Act, 19 May 1924, ch. 157, 43 Stat. 121 (United States Statutes at Large, vol. 43 pt. 1)",
+      "publicationDate": "1924-05-19",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://tile.loc.gov/storage-services/service/ll/llsl/llsl-c68/llsl-c68.pdf",
+      "summary": "Title V: the Secretary of War or of the Navy to issue each eligible veteran, without cost, a non-participating 'adjusted service certificate' with the face value of a 20-year endowment; banks authorised, 'after the expiration of two years after the date of the certificate', to lend to the veteran on his promissory note secured by the certificate up to its loan basis; an Adjusted Service Certificate Fund in the Treasury.",
+      "reliability": "The statute itself.",
+      "limitations": "LOC PDF OCR, layout garbled; later amendments and the number of certificates issued were not read.",
+      "locator": "Title V, ss. 501-505 (about pp. 124-127)",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-COM-044",
+      "authorOrInstitution": "Popular Mechanics Co. (Chicago)",
+      "title": "Popular Mechanics, vol. 48 no. 2 (August 1927)",
+      "publicationDate": "1927-08",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_popular-mechanics_1927-08_48_2",
+      "summary": "'Edison's Greatest Invention Half Century Old': photograph of Edison with one of his first phonographs 'and one of his dictating machines, which grew out of the original invention'.",
+      "reliability": "Popular monthly published in Chicago.",
+      "limitations": "OCR text; caption only, no prices.",
+      "locator": "article on the phonograph's 50th anniversary",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-COM-045",
+      "authorOrInstitution": "Popular Mechanics Co. (Chicago)",
+      "title": "Popular Mechanics, vol. 48 no. 4 (October 1927)",
+      "publicationDate": "1927-10",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_popular-mechanics_1927-10_48_4",
+      "summary": "'Chart harbor by Dictaphone to insure accuracy': Army engineers sounding New York harbour have the leadsman's calls 'registered on Dictaphone'.",
+      "reliability": "Popular monthly.",
+      "limitations": "OCR text; a novel use, not ordinary office practice.",
+      "locator": "news item",
+      "geography": "New York"
+    },
+    {
+      "id": "SRC-COM-046",
+      "authorOrInstitution": "Eastman Kodak Company",
+      "title": "How to Make Good Pictures: A Book for the Amateur Photographer (12th edition)",
+      "publicationDate": "1922",
+      "sourceType": "primary-manual",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/howtomakegoodpic00eastiala",
+      "summary": "Kodak's amateur handbook: developing roll film, printing on Velox developing-out paper (special, regular and contrast grades) in three trays, Brownie enlarging cameras, and making lantern slides (pp. 155-158), 'one of the simplest branches of amateur photography' whose projection apparatus 'does not entail a great outlay'.",
+      "reliability": "Manufacturer's handbook, frequently reissued.",
+      "limitations": "A 1922 edition, so evidence for 1927 is an inference; OCR text; prices not taken from it.",
+      "locator": "pp. 115-121 (printing), 155-158 (lantern slides)",
       "geography": "United States"
     }
   ],
@@ -3715,6 +3865,965 @@
         "The 1926 or 1927 edition of the rules; how many Chicagoans held a certificate in 1927."
       ],
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0076",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "First-class letter postage and postage stamps",
+      "category": "communications",
+      "subcategory": "postal",
+      "description": "Letters went for 2 cents an ounce in 1927; the 1925 rate act left first-class letters unchanged and so did the July 1928 act. The Post Office issued about 16,000 million ordinary stamps and 3,146 million stamped envelopes and wrappers in the year to 30 June 1927. The Lindbergh commemorative of June 1927 was an air mail stamp printed in the 10-cent value only.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National rate, 1925 notice and 1928 summary (SRC-COM-037, SRC-COM-039); 2 cents an ounce quoted in Congress (SRC-TRN-061); national volumes (SRC-COM-006). No Chicago-specific notice read; Chicago produced about a tenth of US postal revenue according to the City Council in 1926 (SRC-ECO-026)."
+      },
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "infrastructureDependencies": "Post offices, street letter boxes and city delivery (EQ-COM-0082).",
+      "misconceptions": [
+        "A Lindbergh 2-cent stamp: the Post Office refused requests for one; the commemorative was 10 cents (SRC-TRN-062)."
+      ],
+      "narrativeRelevance": "Letters, postmarks and stamps are cheap, dated, traceable records.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): postage is never tracked; a postmark or stamp gives information (date, place).",
+      "artworkBrief": "A plain white envelope with a small red 2-cent stamp and a round wavy-line postmark; no real postmark text.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-061",
+          "locator": "report of House debate on contract air mail",
+          "supports": "'air mail at 10 cents an ounce and regular mail at 2 cents an ounce'."
+        },
+        {
+          "sourceId": "SRC-COM-037",
+          "locator": "p. 2",
+          "supports": "First-class rates unchanged in 1925 except private and souvenir cards."
+        },
+        {
+          "sourceId": "SRC-COM-039",
+          "locator": "p. 1",
+          "supports": "No change on first-class postage in 1928."
+        },
+        {
+          "sourceId": "SRC-COM-006",
+          "locator": "Table 374, p. 354 (OCR text)",
+          "supports": "Stamps and stamped envelopes issued, year ended 30 June 1927."
+        },
+        {
+          "sourceId": "SRC-TRN-062",
+          "locator": "news item",
+          "supports": "Lindbergh commemorative printed in 10-cent denomination only, sheets of fifty."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Weight steps above one ounce and the drop-letter (local) rate in Chicago were not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0077",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Government postal card and private picture post card",
+      "category": "communications",
+      "subcategory": "postal",
+      "description": "Two kinds of card went through the mails. The government postal card, with its stamp printed on it, cost 1 cent. A private mailing card, picture card or souvenir card cost 2 cents from April 1925 until 1 July 1928, when it went back to 1 cent. About 1,834 million government postal cards were issued in the year to June 1927.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National rates (SRC-COM-037, SRC-COM-039) and volumes (SRC-COM-006)."
+      },
+      "misconceptions": [
+        "The 'penny postcard' in 1927: a picture postcard needed 2 cents; only the plain government card was a penny."
+      ],
+      "narrativeRelevance": "Picture cards from resorts and lake steamers are cheap souvenirs and dated messages.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation; a postcard can carry a clue or an alibi.",
+      "artworkBrief": "A plain buff government card with a printed 1-cent stamp beside a tinted picture card of an invented lakeside pavilion; no real publisher's marks.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-037",
+          "locator": "p. 2",
+          "supports": "Postal cards 1 cent; post, picture and souvenir cards 2 cents from April 1925."
+        },
+        {
+          "sourceId": "SRC-COM-039",
+          "locator": "p. 1",
+          "supports": "Private post cards back to 1 cent from 1 July 1928, 'again on parity' with postal cards; size limits."
+        },
+        {
+          "sourceId": "SRC-COM-006",
+          "locator": "Table 374, p. 354 (OCR text)",
+          "supports": "Postal cards issued."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago view-card publishers and prices of picture cards were not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0078",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Special delivery and special handling",
+      "category": "communications",
+      "subcategory": "postal",
+      "description": "For 10 cents above postage a special-delivery letter was carried by messenger from the receiving office; from 1925 parcels paid 10, 15 or 20 cents by weight. 'Special handling' (25 cents) sent a parcel with the letter mail without special delivery at the end.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "1925 rate notices (SRC-COM-037, SRC-COM-038)."
+      },
+      "narrativeRelevance": "An urgent letter that arrives the same day by messenger, without a telegram.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): changes circumstances (speed) at a small cost the GM holds.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-037",
+          "locator": "p. 2",
+          "supports": "Special delivery rates by weight; old rate 10 cents."
+        },
+        {
+          "sourceId": "SRC-COM-038",
+          "locator": "p. 1",
+          "supports": "Letters unchanged; parcels 10, 15, 20 cents; special handling 25 cents."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Delivery hours and messenger practice in Chicago were not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0079",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Registered, insured and C.O.D. mail",
+      "category": "communications",
+      "subcategory": "postal",
+      "description": "Registration (15 cents for indemnity to $50, 20 cents to $100; return receipt 3 cents) gave a signed chain of custody. Parcels could be insured (5 cents to $5 up to 25 cents to $100) or sent collect on delivery. In the year to June 1927 the Post Office registered about 65 million paid domestic pieces, insured about 133 million parcels and handled about 50 million C.O.D. pieces.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Rates from 1925 notices (SRC-COM-037, SRC-COM-038); volumes (SRC-COM-006)."
+      },
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "narrativeRelevance": "A registry receipt and return card prove that something was sent and signed for: a record that outlasts the letter.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): gives information (proof of dispatch and receipt); never a counter.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-038",
+          "locator": "p. 1",
+          "supports": "Registry 15 and 20 cents; return receipt 3 cents."
+        },
+        {
+          "sourceId": "SRC-COM-037",
+          "locator": "p. 2",
+          "supports": "Registry and insured-mail fees."
+        },
+        {
+          "sourceId": "SRC-COM-006",
+          "locator": "Table 374, p. 354 (OCR text)",
+          "supports": "Registered, insured and C.O.D. volumes, 1927."
+        }
+      ],
+      "unresolvedQuestions": [
+        "The 1925 notices disagree on the 15-cent indemnity limit ($50 in SRC-COM-038; '$30' in SRC-COM-037, probably OCR)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0080",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Parcel post",
+      "category": "communications",
+      "subcategory": "postal",
+      "description": "Parcels went by the Post Office at zone rates from the mailing office. Ward's spring 1927 chart (from Baltimore) ran from 7 cents for one pound in the local zone and zones 1-2 to 11 cents in zone 6; ten pounds cost 12 cents locally, 16 cents in zones 1-2, 45 cents in zone 4 and 83 cents in zone 6. The rates included the 2-cent service charge added in 1925 and abolished in July 1928. Mail-order houses asked customers to add up shipping weights from the catalogue and send stamps' worth in cash.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward rate chart and instructions (SRC-COM-001); 1925 and 1928 acts (SRC-COM-038, SRC-COM-039)."
+      },
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "infrastructureDependencies": "Post offices, railway mail and city or rural delivery.",
+      "narrativeRelevance": "Mail order reached every household that had a post office address; parcels leave a sender's name and a postmark.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): an ordinary purchase by mail is assumed within means; the delay and the paper trail matter, not the postage.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-001",
+          "locator": "leaves n305-n306 (catalogue pp. 304-305), page images read",
+          "supports": "'How to Figure Parcel Post Charges'; rate chart by zone from Baltimore; regular mail carrier delivers orders."
+        },
+        {
+          "sourceId": "SRC-COM-038",
+          "locator": "p. 1",
+          "supports": "2-cent charge on each parcel from 1925."
+        },
+        {
+          "sourceId": "SRC-COM-039",
+          "locator": "p. 1",
+          "supports": "1928 zone rates and abolition of the service charge."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Zone charts from Chicago (Ward's and Sears's home city) were not read; the scan is the Baltimore house edition."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0081",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Rural free delivery",
+      "category": "communications",
+      "subcategory": "postal",
+      "description": "Rural free delivery, begun in 1897, brought letters, newspapers and mail-order parcels to roadside boxes on farm routes; the farmer posted letters and parcels with the carrier. Mail-order catalogues told customers that 'your regular mail carrier will deliver your orders', and from July 1928 parcels mailed on rural routes paid 2 cents less in the near zones.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "not-available",
+        "geographicNotes": "A rural service: Chicago addresses had city delivery (EQ-COM-0082).",
+        "basis": "Federal service (SRC-COM-006); mail-order and rate evidence (SRC-COM-001, SRC-COM-039)."
+      },
+      "typicalOwners": [
+        "Farm households (CP-014)"
+      ],
+      "narrativeRelevance": "The rural carrier is the farm's daily link to town, newspaper and catalogue.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): an institutional contact in the campaign ledger (the carrier), not an item.",
+      "artworkBrief": "A galvanised round-topped roadside mailbox on a post by a gravel road, flag raised, a small car or buggy approaching.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-006",
+          "locator": "Table 373, p. 354 (OCR text)",
+          "supports": "Free city delivery from 1863, rural free delivery from 1897; routes and costs."
+        },
+        {
+          "sourceId": "SRC-COM-001",
+          "locator": "leaf n306",
+          "supports": "Parcels delivered by the regular mail carrier; illustration of a roadside box."
+        },
+        {
+          "sourceId": "SRC-COM-039",
+          "locator": "p. 1",
+          "supports": "Rural-route parcel discount from July 1928."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Route counts for 1927 are in Table 373 but the OCR columns are scrambled; not quoted. Rural routes in outer Cook County were not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0082",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "City free delivery (letter carriers)",
+      "category": "communications",
+      "subcategory": "postal",
+      "description": "City free delivery, begun in 1863, served 2,812 post offices with 50,117 carriers at 30 June 1927. City residents received mail at the door and posted letters in street boxes.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National statistics (SRC-COM-006); Chicago's share inferred."
+      },
+      "narrativeRelevance": "A known carrier on a known round: a witness and a source of neighbourhood information.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-006",
+          "locator": "Table 373, p. 354 (OCR text)",
+          "supports": "Offices and carriers with city delivery, 1927."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Number of daily deliveries in Chicago in 1927 was not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0083",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Chicago postal pneumatic tube service (suspended)",
+      "category": "communications",
+      "subcategory": "postal",
+      "description": "Chicago had an underground pneumatic tube system for first-class mail, operated under franchise by the Chicago Postal Pneumatic Tube Co. In 1926 it was not running: the City Council, noting that New York and Boston had restored their tubes, asked the Postmaster General to fund resumption, and in 1927-28 passed an ordinance extending the company's franchise privileges. Whether mail moved by tube in Chicago in 1927 was not established.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "unverified",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Council resolution and franchise ordinance only."
+      },
+      "infrastructureDependencies": "Tubes under downtown streets between post office stations.",
+      "misconceptions": [
+        "That 1927 downtown Chicago mail moved by tube: in 1926 it did not."
+      ],
+      "narrativeRelevance": "A disused tunnel network under the Loop is documented setting; its use in 1927 is not.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ECO-026",
+          "locator": "vol. 102, resolution of Alderman Arvey (about p. 4320) and index",
+          "supports": "Franchise expired; Council asks for resumption of tube service for first-class mail; ten per cent of US postal revenue produced in Chicago."
+        },
+        {
+          "sourceId": "SRC-SEC-036",
+          "locator": "vol. 104 index, ordinance pp. 1599-2000",
+          "supports": "Extension of franchise privileges of the Chicago Postal Pneumatic Tube Co., passed."
+        }
+      ],
+      "unresolvedQuestions": [
+        "When Chicago tube service stopped and whether it resumed before 1930 (Post Office annual reports not reached)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0084",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Radio antenna (aerial) equipment and lightning arrester",
+      "category": "communications",
+      "subcategory": "radio",
+      "description": "A battery set needed an outdoor aerial: copper wire strung between insulators on the roof or between poles, a lead-in, a ground clamp on a water pipe and a lightning arrester. Ward's 'complete antenna equipment' (four 6-inch stand-off insulators, a lightning arrester, ground clamp, two porcelain insulators, 125 feet of aerial wire, 30 feet of connecting wire, screws and instructions) cost $2.29 in 1927; the arrester alone 79 cents.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-COM-001); outfits shipped with Ward's own sets."
+      },
+      "materials": [
+        "copper wire",
+        "porcelain",
+        "glass"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "environmentalLimitations": "Exposed to storms; the arrester guarded the set and house against lightning.",
+      "narrativeRelevance": "A roof aerial announces a radio household to the street.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation; texture of the setting.",
+      "artworkBrief": "A thin wire strung between two short poles over a flat tar roof, white insulators at each end, a lead-in down the brick wall to a window.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-001",
+          "locator": "leaf n424 (catalogue p. 421), page image read",
+          "supports": "Antenna outfit contents and prices; arrester; copper wire 47-79 cents per 100-150 ft; loop antenna $5.95."
+        },
+        {
+          "sourceId": "SRC-COM-001",
+          "locator": "leaves n421-n422",
+          "supports": "'Complete antenna equipment' included with complete sets; 'You simply erect your antenna'."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago ordinances or fire-underwriter rules on roof aerials and arresters were not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0085",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Radio receiving tubes (valves)",
+      "category": "communications",
+      "subcategory": "radio",
+      "description": "Vacuum tubes were the consumable heart of a radio. Ward sold its own Airline tubes in 1927: the general-purpose 6-volt 201-A type and the 199 dry-cell types at $1.39, power tubes for the last audio stage at $1.75-$2.95, and Cunningham tubes at 15 per cent off list ($1.70 for the 301-A). Adapters fitted new tubes to old sockets; Ward sold a tube tester and a 'booster' to rejuvenate run-down tubes ($3.59 each) and warned that tubes 'eventually wear out'.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-COM-001)."
+      },
+      "materials": [
+        "glass",
+        "metal",
+        "Bakelite or Isolantite base"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "durability": "Filaments burned out and emission fell with use; tubes were fragile in shipping.",
+      "narrativeRelevance": "A dead tube silences the set until a replacement is found.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): maintenance held by the GM; a failure is a complication, never a count.",
+      "artworkBrief": "A row of five clear glass bulbs with grey internal elements standing in sockets on a wooden baseboard.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-001",
+          "locator": "leaf n424 (radio section), page image read",
+          "supports": "Tube types, prices, adapters, tester, booster, guarantee wording."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Retail tube prices in Chicago radio shops were not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0086",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Radio parts and kits for home-built receivers",
+      "category": "communications",
+      "subcategory": "radio",
+      "description": "Building a set from parts was still a hobby in 1927. Ward sold a tuned-radio-frequency kit (coils, three low-loss condensers, brackets and diagram) for $7.45 'to build any of the 5-tube TRF sets now described in radio magazines', Victoreen superheterodyne parts for $26.69 (retail value $33.50), audio transformers from $1.99, Bakelite and hard-rubber panels, and cabinets from $7.45.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-COM-001)."
+      },
+      "typicalOwners": [
+        "Radio hobbyists",
+        "Amateur operators (EQ-COM-0030)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "narrativeRelevance": "A home-built set marks a technically minded character, such as RC-01.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): within the occupational norm of an electrical character; otherwise Prepared Focus.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-001",
+          "locator": "leaf n424 (catalogue p. 421), page image read",
+          "supports": "Kits, parts, transformers, panels and cabinets with prices."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many Chicago listeners built their own sets in 1927 is not known."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0087",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Stereoscope and stereographic views",
+      "category": "communications",
+      "subcategory": "photography",
+      "description": "The hand stereoscope (hood, lenses and sliding card holder on a handle) was still sold in 1927 with sets of colored stereo views: Ward's engraved-hood model cost $1.15 and the plain one 99 cents, with sets of 25 views at 29 cents, including 'Tour of Chicago', 'Starved Rock and Dells of Wisconsin', the Life of Christ, comic situations and 'Actual Scenes of the World War' from government photographs.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-COM-001)."
+      },
+      "materials": [
+        "stained hardwood",
+        "aluminium hood",
+        "glass lenses",
+        "card"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "inherited",
+        "secondhand"
+      ],
+      "socialAssociations": "Parlour entertainment of an older generation; cheap enough for children.",
+      "narrativeRelevance": "A box of views in a parlour can show places a character has never been.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "artworkBrief": "A wooden stereoscope with a velvet-edged hood and a twin-picture card on its wire holder, lying on a lace table runner.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-001",
+          "locator": "leaf n336 (catalogue p. 335), page image read",
+          "supports": "Stereoscopes, view sets and prices."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether door-to-door view companies still canvassed Chicago in 1927 was not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0088",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Sanborn fire-insurance atlas",
+      "category": "communications",
+      "subcategory": "reference-and-directories",
+      "description": "Large bound atlases of the city at block scale showing every building's outline, construction, height and use, kept up to date by pasted correction slips. The City of Chicago's 1927 budget paid for 'installation and maintenance of Sanborn atlases' in the Fire Department, the Committee on Buildings and Zoning and the Bureau of Maps and Plats, which employed a 'Sanborn Map Expert' at $3,660 a year.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "City of Chicago appropriation ordinance of 19 January 1927 (SRC-OCC-027)."
+      },
+      "typicalOwners": [
+        "Insurance companies and agents",
+        "City departments",
+        "Real-estate and architectural offices"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "subscription-or-service"
+      ],
+      "narrativeRelevance": "The atlas shows what a building is made of and what it was used for: a key research document for investigators (CP-023).",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): gives information; access is through an institution (circumstance first).",
+      "artworkBrief": "An elephant-folio atlas open on a slanted table, hand-coloured block plans in pink, yellow and blue, correction slips pasted over some lots; invented street names.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "appropriations of 19 January 1927 (about pp. 5130-5240)",
+          "supports": "Sanborn atlas maintenance in three city bodies; Sanborn Map Expert post."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Public access to the atlases (library, insurance offices) and the edition current in 1927 were not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0089",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Addressing machine (Addressograph type)",
+      "category": "communications",
+      "subcategory": "writing-and-office",
+      "description": "Offices with long mailing lists or payrolls printed names and addresses from embossed metal plates on an addressing machine. The City of Chicago's 1927 budget carried 'Addressograph Operator' posts at $1,740-$2,480 a year in the Comptroller's pay-roll division, the Health Department and other bureaus.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "City budget posts (SRC-OCC-027)."
+      },
+      "occupationalAssociations": [
+        "Clerks",
+        "Mailing departments"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "narrativeRelevance": "A plate file is a list of names and addresses that can be stolen or read.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): employer equipment; gives information.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "appropriations of 19 January 1927",
+          "supports": "Addressograph operator posts and salaries in several departments."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Machine prices and the makers' Chicago presence were not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0090",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Dictating machine (phonograph-type)",
+      "category": "communications",
+      "subcategory": "writing-and-office",
+      "description": "A wax-cylinder recorder for letters: the executive dictated into a mouthpiece and a typist played the cylinder back through ear tubes. Popular Mechanics in 1927 described Edison's dictating machines as growing out of his phonograph and showed Army engineers recording harbour soundings on a Dictaphone.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "1927 periodical evidence of use (SRC-COM-044, SRC-COM-045); office sales channel inferred."
+      },
+      "occupationalAssociations": [
+        "Executives",
+        "Stenographers and typists"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "narrativeRelevance": "A cylinder can hold a dictated letter that no typist has yet transcribed.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): employer equipment; a recording is information.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-044",
+          "locator": "phonograph anniversary article",
+          "supports": "Edison dictating machine grew out of the phonograph."
+        },
+        {
+          "sourceId": "SRC-COM-045",
+          "locator": "news item",
+          "supports": "Dictaphone used to record soundings."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices, Chicago dealers and how common the machines were in Chicago offices."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0091",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Sound motion pictures (Vitaphone and sound-on-film)",
+      "category": "communications",
+      "subcategory": "film",
+      "description": "Synchronised sound films reached commercial use in 1926-27. Photo-Era in June 1927 said the Vitaphone (sound on disc) had 'made the biggest commercial success' and was 'no longer simply a novelty', with De Forest's Phonofilm and the new Fox-Case Movietone (sound on film) behind it. The Literary Digest in February 1927 showed an operatic act 'being screened and Vitaphoned'.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National periodicals (SRC-COM-012, SRC-TRN-039); Chicago theatres not checked."
+      },
+      "infrastructureDependencies": "A theatre wired with synchronised projector, amplifiers and loudspeakers.",
+      "misconceptions": [
+        "That all films were silent until 1929: sound shorts and features were showing from 1926-27, though most films and theatres were still silent."
+      ],
+      "narrativeRelevance": "A novelty programme in a downtown picture palace.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): setting texture only.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-012",
+          "locator": "June 1927, 'A New Speaking Film'",
+          "supports": "Vitaphone commercial success; Phonofilm; Movietone."
+        },
+        {
+          "sourceId": "SRC-TRN-039",
+          "locator": "Science and Invention section",
+          "supports": "Photograph of an act being filmed and Vitaphoned."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which Chicago theatres were wired for sound in 1927, and when The Jazz Singer opened in Chicago."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0092",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Telephotograph service (pictures over telephone wires)",
+      "category": "communications",
+      "subcategory": "telegraph",
+      "description": "The Bell System sent photographs over telephone lines; by the end of 1926 it ran a daily service across the continent and was adding Atlanta and Los Angeles. Newspapers used it for news pictures; it was not a household service.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "AT&T review of 1926 (SRC-COM-040)."
+      },
+      "anachronismWarnings": [
+        "Do not show a newsroom 'wirephoto' receiver as routine; the transmission of pictures by wire in 1927 was a telephone-company service between a few cities."
+      ],
+      "narrativeRelevance": "A photograph can reach Chicago from New York the same day, through the telephone company.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): institutional access only; gives information.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-040",
+          "locator": "review of 1926",
+          "supports": "Telephotograph service extended; daily transcontinental service."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether Chicago was a station in 1927 and what newspapers paid (lead: the 1924 inaugural stations)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0093",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Commercial recording studio (electrical recording laboratory)",
+      "category": "communications",
+      "subcategory": "sound-recording",
+      "description": "By 1927 records were made electrically with microphones and amplifiers. The record companies recorded in Chicago both in permanent rooms and on field trips: Victor's new Chicago offices on Lake Shore Drive, opposite the Drake Hotel, had a section 'used as the Chicago recording laboratory' for Middle Western artists, and a Columbia recording expedition recorded Paul Ash, Ruth Etting and others in Chicago.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Trade-journal reports (SRC-COM-041)."
+      },
+      "typicalOwners": [
+        "Record companies"
+      ],
+      "occupationalAssociations": [
+        "Musicians (CP-021)",
+        "Recording engineers"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "narrativeRelevance": "A recording date produces a dated, labelled record of who played: a lasting trace.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): an institution reached through contacts (campaign ledger).",
+      "artworkBrief": "A draped room with heavy curtains on the walls, a single microphone on a stand, musicians grouped close, a small window to a control booth; no real company names.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-041",
+          "locator": "January-June 1927 volume, OCR text",
+          "supports": "Victor Chicago recording laboratory; Columbia recording expedition to Chicago; OKeh recording laboratories."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Recording fees and how session musicians were paid under Local 10 and Local 208 rules; Brunswick's and OKeh's Chicago studios in 1927."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0094",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Seaman's certificate of service (able seaman) and lifeboat man's certificate",
+      "category": "communications",
+      "subcategory": "identity-documents",
+      "description": "Under the Seamen's Act of 1915 an able seaman had to be 19 or older with 18 months' deck service at sea or on the Great Lakes (12 months for school-ship graduates or on examination). Local boards of steamboat inspectors issued a certificate of service, which the seaman kept as evidence of his rating. The act also required certificated lifeboat men for each boat or raft on passenger vessels.",
+      "introduction": {
+        "date": "1915-03-04",
+        "note": "Seamen's Act."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Federal statute (SRC-COM-042); local boards' presence in Chicago not read."
+      },
+      "typicalOwners": [
+        "Great Lakes seamen (CP-012)"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "Federal rating requirement for crews of US vessels including Great Lakes ships.",
+      "narrativeRelevance": "A seaman's certificate records name, nationality, age and service: identity on the waterfront.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): a credential recorded on the character sheet.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-042",
+          "locator": "s. 13, pp. 1169-1170; index pp. 1181-1182",
+          "supports": "Able seaman qualifications; certificate of service; certificated lifeboat men."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Changes after 1915 and the form of the certificate in 1927; discharges and continuous discharge books (lead: later legislation)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0095",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Adjusted service certificate (World War veterans' bonus)",
+      "category": "communications",
+      "subcategory": "identity-documents",
+      "description": "The World War Adjusted Compensation Act of 1924 gave each eligible veteran, on application, a non-participating certificate with the face value of a 20-year endowment, issued without cost by the War or Navy Department. Two years after the date of the certificate a bank could lend the veteran money on his note secured by it, so loans on certificates issued in 1925 became possible in 1927.",
+      "introduction": {
+        "date": "1924-05-19",
+        "note": "Act; certificates issued from 1925."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Held by World War veterans who applied; not a general possession.",
+        "basis": "Statute (SRC-COM-043); numbers held not read."
+      },
+      "typicalOwners": [
+        "World War veterans (CP-018)"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "narrativeRelevance": "A paper asset maturing in the 1940s that a veteran could borrow against from 1927: an obligation on the sheet if he does.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): a credential and possible obligation (a loan against it) recorded on the sheet; no money tally.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-043",
+          "locator": "Title V, ss. 501-505",
+          "supports": "Certificate, face value, two-year loan provision, fund."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many Chicago veterans held certificates and what bank loans on them were made in 1927; the discharge certificate itself was not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0096",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Home developing and printing (film tank and developing-out paper)",
+      "category": "communications",
+      "subcategory": "photography",
+      "description": "Amateurs who did not use a dealer's photofinishing developed roll film in a daylight film tank and printed contact prints on developing-out paper (Kodak's Velox in special, regular and contrast grades) in three trays under a weak light; Brownie enlarging cameras made enlargements by daylight. Kodak's handbook set out the whole process for amateurs.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Kodak handbook of 1922 (SRC-COM-046), assumed still current in 1927."
+      },
+      "infrastructureDependencies": "Water, a dark corner or safe light, chemicals.",
+      "narrativeRelevance": "A character who develops his own film controls who sees the negatives.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): within a photographer's assumed kit; otherwise Prepared Focus.",
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-046",
+          "locator": "pp. 115-121",
+          "supports": "Developing, Velox printing, enlarging cameras."
+        }
+      ],
+      "unresolvedQuestions": [
+        "1927 prices for tanks, paper and chemicals (lead: Ward 1927 camera pages, Kodakery)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0097",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Lantern slides and lantern projection",
+      "category": "communications",
+      "subcategory": "photography",
+      "description": "Glass lantern slides projected by a 'magic lantern' or stereopticon were the standard medium for illustrated lectures in churches, clubs, schools and businesses. Kodak's handbook treated slide making as a simple amateur pursuit whose projection apparatus 'does not entail a great outlay'.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Kodak handbook (SRC-COM-046)."
+      },
+      "narrativeRelevance": "A set of slides from a lecture is a portable, projectable record of photographs.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-046",
+          "locator": "pp. 155-158",
+          "supports": "Making lantern slides; projection for an evening's entertainment."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Lantern and slide prices in 1927; lantern-lecture venues in Chicago."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -4643,6 +5752,296 @@
       "sourceId": "SRC-OCC-027",
       "locator": "about p. 5326",
       "notes": "Council Finance Committee order of 26 January 1927; institutional maintenance contract, not a retail price. OCR text; page image not checked."
+    },
+    {
+      "id": "PR-COM-0055",
+      "equipmentId": "EQ-COM-0076",
+      "itemAsListed": "Regular (first-class) mail",
+      "amount": 0.02,
+      "currency": "USD",
+      "unit": "per ounce",
+      "priceType": "fee",
+      "date": "1927-02",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-061",
+      "locator": "House debate report",
+      "notes": "Quoted in Congress, February 1927; OCR text."
+    },
+    {
+      "id": "PR-COM-0056",
+      "equipmentId": "EQ-COM-0077",
+      "itemAsListed": "Postal card (government furnished)",
+      "amount": 0.01,
+      "currency": "USD",
+      "unit": "each, postage included",
+      "priceType": "fee",
+      "date": "1925-04",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "independently-corroborated",
+      "sourceId": "SRC-COM-037",
+      "locator": "p. 2",
+      "notes": "Rate unchanged through 1927 and 1928 (SRC-COM-039). LOC OCR text."
+    },
+    {
+      "id": "PR-COM-0057",
+      "equipmentId": "EQ-COM-0077",
+      "itemAsListed": "Post cards, picture cards and souvenir cards",
+      "amount": 0.02,
+      "currency": "USD",
+      "unit": "postage per card",
+      "priceType": "fee",
+      "date": "1925-04",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "independently-corroborated",
+      "sourceId": "SRC-COM-037",
+      "locator": "p. 2",
+      "notes": "In force April 1925 to 30 June 1928 (SRC-COM-039). LOC OCR text."
+    },
+    {
+      "id": "PR-COM-0058",
+      "equipmentId": "EQ-COM-0078",
+      "itemAsListed": "Special delivery, letters and parcels up to 2 pounds",
+      "amount": 0.1,
+      "currency": "USD",
+      "unit": "in addition to postage",
+      "priceType": "fee",
+      "date": "1925-04",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "independently-corroborated",
+      "sourceId": "SRC-COM-037",
+      "locator": "p. 2",
+      "notes": "LOC OCR text."
+    },
+    {
+      "id": "PR-COM-0059",
+      "equipmentId": "EQ-COM-0078",
+      "itemAsListed": "Special handling of parcels",
+      "amount": 0.25,
+      "currency": "USD",
+      "unit": "in addition to postage",
+      "priceType": "fee",
+      "date": "1925-04",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-038",
+      "locator": "p. 1",
+      "notes": "LOC OCR text."
+    },
+    {
+      "id": "PR-COM-0060",
+      "equipmentId": "EQ-COM-0079",
+      "itemAsListed": "Registry fee, indemnity up to $50",
+      "amount": 0.15,
+      "currency": "USD",
+      "unit": "in addition to postage",
+      "priceType": "fee",
+      "date": "1925-04",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "independently-corroborated",
+      "sourceId": "SRC-COM-038",
+      "locator": "p. 1",
+      "notes": "LOC OCR text; SRC-COM-037 reads $30 for the same fee."
+    },
+    {
+      "id": "PR-COM-0061",
+      "equipmentId": "EQ-COM-0080",
+      "itemAsListed": "Parcel post, 1 pound, zones 1-2 (to 150 miles)",
+      "amount": 0.07,
+      "currency": "USD",
+      "unit": "per parcel",
+      "priceType": "fee",
+      "date": "1927",
+      "place": "United States (from Baltimore)",
+      "seller": "Post Office Department (Ward chart)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n306, page image read",
+      "notes": "Includes the 2-cent service charge."
+    },
+    {
+      "id": "PR-COM-0062",
+      "equipmentId": "EQ-COM-0080",
+      "itemAsListed": "Parcel post, 10 pounds, zone 4 (301-600 miles)",
+      "amount": 0.45,
+      "currency": "USD",
+      "unit": "per parcel",
+      "priceType": "fee",
+      "date": "1927",
+      "place": "United States (from Baltimore)",
+      "seller": "Post Office Department (Ward chart)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n306, page image read",
+      "notes": "Includes the 2-cent service charge."
+    },
+    {
+      "id": "PR-COM-0063",
+      "equipmentId": "EQ-COM-0084",
+      "itemAsListed": "Complete antenna equipment",
+      "amount": 2.29,
+      "currency": "USD",
+      "unit": "outfit",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n424, p. 421",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-COM-0064",
+      "equipmentId": "EQ-COM-0084",
+      "itemAsListed": "'Storm King' lightning arrester",
+      "amount": 0.79,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n424, p. 421",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-COM-0065",
+      "equipmentId": "EQ-COM-0085",
+      "itemAsListed": "Airline AX-201-A tube, 6-volt, storage-battery type",
+      "amount": 1.39,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n424",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-COM-0066",
+      "equipmentId": "EQ-COM-0085",
+      "itemAsListed": "Airline tube tester",
+      "amount": 3.59,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n424",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-COM-0067",
+      "equipmentId": "EQ-COM-0086",
+      "itemAsListed": "Airline tuned radio frequency kit",
+      "amount": 7.45,
+      "currency": "USD",
+      "unit": "kit",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n424, p. 421",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-COM-0068",
+      "equipmentId": "EQ-COM-0086",
+      "itemAsListed": "Victoreen superheterodyne parts (kit for 201-A tubes)",
+      "amount": 26.69,
+      "currency": "USD",
+      "unit": "kit",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n424, p. 421",
+      "notes": "Retail value given as $33.50. Page image read."
+    },
+    {
+      "id": "PR-COM-0069",
+      "equipmentId": "EQ-COM-0087",
+      "itemAsListed": "Stereoscope with engraved hood",
+      "amount": 1.15,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n336, p. 335",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-COM-0070",
+      "equipmentId": "EQ-COM-0087",
+      "itemAsListed": "Colored stereoscopic views, set of 25 ('Tour of Chicago' and others)",
+      "amount": 0.29,
+      "currency": "USD",
+      "unit": "set of 25",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-001",
+      "locator": "leaf n336, p. 335",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-COM-0071",
+      "equipmentId": "EQ-COM-0089",
+      "itemAsListed": "Addressograph Operator (City of Chicago salary)",
+      "amount": 1740.0,
+      "amountHigh": 2480.0,
+      "currency": "USD",
+      "unit": "per year",
+      "priceType": "estimate",
+      "date": "1927-01-19",
+      "place": "Chicago",
+      "seller": "City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "locator": "appropriations of 19 January 1927",
+      "notes": "Not a machine price: the operator's salary, a measure of the machine's institutional use. Range $1,740 to $2,480 (senior operator). OCR text."
     }
   ],
   "availabilityObservations": [
@@ -5518,6 +6917,368 @@
         "SRC-COM-036"
       ],
       "note": "Reciprocal: Chinese immigrants could not obtain naturalization papers."
+    },
+    {
+      "id": "REL-COM-0062",
+      "from": "EQ-COM-0020",
+      "to": "EQ-COM-0084",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Battery sets were sold with 'complete antenna equipment'."
+    },
+    {
+      "id": "REL-COM-0063",
+      "from": "EQ-COM-0020",
+      "to": "EQ-COM-0085",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Five or six tubes per set; Ward warned tubes wear out."
+    },
+    {
+      "id": "REL-COM-0064",
+      "from": "EQ-COM-0086",
+      "to": "EQ-COM-0020",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "A home-built set instead of a factory set."
+    },
+    {
+      "id": "REL-COM-0065",
+      "from": "EQ-COM-0086",
+      "to": "EQ-COM-0085",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Kits were sold without tubes."
+    },
+    {
+      "id": "REL-COM-0066",
+      "from": "EQ-COM-0086",
+      "to": null,
+      "toText": "Circuit diagrams and building instructions in radio magazines",
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Kits built the sets 'now described in radio magazines'."
+    },
+    {
+      "id": "REL-COM-0067",
+      "from": "EQ-COM-0080",
+      "to": "EQ-ECO-0001",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Mail-order catalogues explained how to figure parcel post."
+    },
+    {
+      "id": "REL-COM-0068",
+      "from": "EQ-COM-0080",
+      "to": "EQ-TRN-0078",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Ward shipped by parcel post, freight or express."
+    },
+    {
+      "id": "REL-COM-0069",
+      "from": "EQ-COM-0081",
+      "to": "EQ-COM-0080",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Rural carriers delivered mail-order parcels and newspapers."
+    },
+    {
+      "id": "REL-COM-0070",
+      "from": "EQ-COM-0083",
+      "to": "EQ-COM-0078",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-ECO-026"
+      ],
+      "note": "Tube service for first-class mail; without it, letters went by street and messenger."
+    },
+    {
+      "id": "REL-COM-0071",
+      "from": "EQ-COM-0093",
+      "to": "EQ-COM-0062",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-041"
+      ],
+      "note": "Studios made the records sold to the public."
+    },
+    {
+      "id": "REL-COM-0072",
+      "from": "EQ-COM-0096",
+      "to": "EQ-COM-0058",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-046"
+      ],
+      "note": "Home processing instead of a dealer."
+    },
+    {
+      "id": "REL-COM-0073",
+      "from": "EQ-COM-0096",
+      "to": "EQ-COM-0055",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-046"
+      ],
+      "note": "Developing roll film."
+    },
+    {
+      "id": "REL-COM-0074",
+      "from": "EQ-COM-0097",
+      "to": null,
+      "toText": "Projection lantern (stereopticon) and screen",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-046"
+      ],
+      "note": "Slides need a lantern and screen."
+    },
+    {
+      "id": "REL-COM-0075",
+      "from": "EQ-COM-0091",
+      "to": null,
+      "toText": "Theatre wired for synchronised sound",
+      "type": "infrastructure",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-012"
+      ],
+      "note": "Sound films needed wired theatres."
+    },
+    {
+      "id": "REL-COM-0076",
+      "from": "EQ-COM-0088",
+      "to": "EQ-COM-0012",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Both are institutional reference works on the city."
+    },
+    {
+      "id": "REL-COM-0077",
+      "from": "EQ-COM-0090",
+      "to": "EQ-COM-0036",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-044"
+      ],
+      "note": "Cylinders were transcribed by a typist."
+    },
+    {
+      "id": "REL-COM-0078",
+      "from": "EQ-COM-0095",
+      "to": null,
+      "toText": "Bank loan on the veteran's note secured by the certificate",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-043"
+      ],
+      "note": "Loans on the certificate through banks from two years after its date."
+    },
+    {
+      "id": "REL-COM-0079",
+      "from": "EQ-COM-0087",
+      "to": "EQ-COM-0097",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Two ways of looking at photographs of distant places."
+    },
+    {
+      "id": "REL-COM-0080",
+      "from": "EQ-COM-0005",
+      "to": "EQ-COM-0002",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Like any subscriber set, it worked on exchange service."
+    },
+    {
+      "id": "REL-COM-0081",
+      "from": "EQ-COM-0005",
+      "to": "EQ-COM-0006",
+      "type": "superseded-by",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The early cradle handset gave way to the combined handset set after 1927."
+    },
+    {
+      "id": "REL-COM-0082",
+      "from": "EQ-COM-0013",
+      "to": "EQ-COM-0002",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Toll calls went through the local exchange."
+    },
+    {
+      "id": "REL-COM-0083",
+      "from": "EQ-COM-0026",
+      "to": "EQ-COM-0020",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-COM-001"
+      ],
+      "note": "Socket-powered sets replaced battery sets where houses had AC current."
+    },
+    {
+      "id": "REL-COM-0084",
+      "from": "EQ-COM-0027",
+      "to": "EQ-COM-0020",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "The cheapest way to listen, without tubes or batteries."
+    },
+    {
+      "id": "REL-COM-0085",
+      "from": "EQ-COM-0027",
+      "to": "EQ-COM-0025",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "Crystal sets were heard on head phones."
+    },
+    {
+      "id": "REL-COM-0086",
+      "from": "EQ-COM-0033",
+      "to": "EQ-COM-0023",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "Portable sets ran on dry batteries."
+    },
+    {
+      "id": "REL-COM-0087",
+      "from": "EQ-COM-0045",
+      "to": "EQ-COM-0046",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Office filing used both drawers of folders and card indexes."
+    },
+    {
+      "id": "REL-COM-0088",
+      "from": "EQ-COM-0049",
+      "to": "EQ-COM-0048",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Home stamping instead of ordering printing."
+    },
+    {
+      "id": "REL-COM-0089",
+      "from": "EQ-COM-0069",
+      "to": "EQ-TRN-0045",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "City guides and road maps were often sold together by map publishers."
+    },
+    {
+      "id": "REL-COM-0090",
+      "from": "EQ-COM-0070",
+      "to": "EQ-TRN-0049",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The same document recorded in two workstreams."
+    },
+    {
+      "id": "REL-COM-0091",
+      "from": "EQ-COM-0073",
+      "to": "EQ-PER-0046",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "Union cards were carried with other membership cards."
+    },
+    {
+      "id": "REL-COM-0092",
+      "from": "EQ-COM-0012",
+      "to": "EQ-COM-0011",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Two ways to find an address: by name in the directory or by telephone listing."
+    },
+    {
+      "id": "REL-COM-0093",
+      "from": "EQ-COM-0008",
+      "to": "EQ-COM-0001",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [],
+      "note": "A private intercom inside a house or shop, with no exchange."
     }
   ],
   "characterProfiles": []

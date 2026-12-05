@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "workstream": "transportation",
   "prefix": "TRN",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "batches": [
-    "EQB-003"
+    "EQB-003",
+    "EQB-007"
   ],
   "sources": [
     {
@@ -412,15 +413,16 @@
       "title": "Montgomery Ward & Co. Catalogue No. 106, Spring and Summer 1927",
       "publicationDate": "1927",
       "sourceType": "primary-catalog",
-      "accessLevel": "excerpt-read",
-      "accessed": "2026-12-04",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-05",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
       "summary": "National mail-order catalogue (Baltimore house edition; Chicago head office). Riverside cord tires (30 x 3.5 $7.98 against $11.50-11.85 for named makes bought from dealers; 32 x 4 $13.95 against $18.50-19.25); tire chains (30 x 3.5 about $2.90 a pair); inner-tube patch outfits and reliners; motoring goggles (about 35 cents to $2.59); wardrobe trunk headline $25; steamer and dress trunks about $9 to $45; suitcases and Gladstone bags; Hawthorne bicycles (Scout $24.95, Dolly Varden $26.85); freight estimates by distance.",
       "reliability": "Primary national mail-order catalogue published in Chicago.",
-      "limitations": "Read as archive.org OCR full text (djvu.txt), not checked against page images. OCR digits and table columns are unreliable; figures are recorded with that caveat. Prices with garbled digits are omitted or flagged; page numbers in the OCR and the index disagree.",
+      "limitations": "Read as archive.org OCR full text (djvu.txt), not checked against page images. OCR digits and table columns are unreliable; figures are recorded with that caveat. Prices with garbled digits are omitted or flagged; page numbers in the OCR and the index disagree. EQB-007: the pages listed in the locator were read as page images; other prices remain OCR-only.",
       "archivalId": "montgomery-ward-catalogue-106-1927",
       "geography": "National mail order (Baltimore house edition; Chicago head office)",
-      "publicationDateNote": "Spring and Summer 1927 season."
+      "publicationDateNote": "Spring and Summer 1927 season.",
+      "locator": "EQB-007 page images read: leaves n454 (p. 451, boats and outboard), n499 (p. 486), n503 (p. 490), n506 (p. 493), n510 (p. 497) (automobile accessories); other figures from OCR text as noted on each observation."
     },
     {
       "id": "SRC-TRN-029",
@@ -748,6 +750,186 @@
       "limitations": "Machine-generated transcription, garbled in places (company names partly corrupted); national edition; the continuation on page 2 was not found; page images not inspected.",
       "locator": "front page, 'Exposes Bus Segregation in Chicago'; porters' petition item (page not given)",
       "geography": "Chicago"
+    },
+    {
+      "id": "SRC-TRN-051",
+      "authorOrInstitution": "Class Journal Co. (Chicago)",
+      "title": "Motor Age, vol. 51 no. 13 (31 March 1927)",
+      "publicationDate": "1927-03-31",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_motor-age_1927-03-31_51_13",
+      "summary": "Garage and dealer weekly published in Chicago. Prints a Bureau of Standards table 'for anti-freeze mixtures' and notes that alcohol evaporates from the radiator and must be replenished; denatured (180-proof) alcohol is the usual base.",
+      "reliability": "Trade weekly; technical items reliable.",
+      "limitations": "OCR text.",
+      "locator": "anti-freeze table and note",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-TRN-052",
+      "authorOrInstitution": "Class Journal Co. (Chicago)",
+      "title": "Motor Age, vol. 51 no. 20 (19 May 1927)",
+      "publicationDate": "1927-05-19",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_motor-age_1927-05-19_51_20",
+      "summary": "Trade advertisement: 'Last winter PYRO outsold all other anti-freeze' products, sold to garages in gallon cans with dealer display material.",
+      "reliability": "Advertisement; sales claim is promotional.",
+      "limitations": "OCR text; no price read.",
+      "locator": "advertisement",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-TRN-053",
+      "authorOrInstitution": "Class Journal Co. (Chicago)",
+      "title": "Motor Age, vol. 52 no. 14 (6 October 1927)",
+      "publicationDate": "1927-10-06",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_motor-age_1927-10-06_52_14",
+      "summary": "News: financing arranged to build the Lincoln Highway gap from Wendover, Utah, to Ely, Nev.; Victory and Lincoln highways in the West; Moto-Meter company financial item.",
+      "reliability": "Trade weekly.",
+      "limitations": "OCR text.",
+      "locator": "news pages",
+      "geography": "United States (western states)"
+    },
+    {
+      "id": "SRC-TRN-054",
+      "authorOrInstitution": "Popular Mechanics Co. (Chicago)",
+      "title": "Popular Mechanics, vol. 47 no. 3 (March 1927)",
+      "publicationDate": "1927-03",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_popular-mechanics_1927-03_47_3",
+      "summary": "Illustrated item on the car ferry 'Sainte Marie', 'built to keep the route between' Mackinaw City and St. Ignace open in winter, with its bow plow raised against the ice jam in the St. Mary's River.",
+      "reliability": "Popular monthly; caption-level detail.",
+      "limitations": "OCR text.",
+      "locator": "photograph and caption",
+      "geography": "Straits of Mackinac, Michigan"
+    },
+    {
+      "id": "SRC-TRN-055",
+      "authorOrInstitution": "Simmons-Boardman Publishing Co.",
+      "title": "Railway Age, vol. 82 no. 4 (22 January 1927)",
+      "publicationDate": "1927-01-22",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_railway-age_1927-01-22_82_4",
+      "summary": "Traffic news: 'The Grand Trunk launched its second new steel car ferry, the Madison, at Manitowoc, Wis., on January 19.'",
+      "reliability": "Trade weekly.",
+      "limitations": "OCR text.",
+      "locator": "Traffic news column",
+      "geography": "Lake Michigan"
+    },
+    {
+      "id": "SRC-TRN-056",
+      "authorOrInstitution": "Simmons-Boardman Publishing Co.",
+      "title": "Railway Age, vol. 82 no. 19 (9 April 1927)",
+      "publicationDate": "1927-04-09",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_railway-age_1927-04-09_82_19",
+      "summary": "Survey of suburban passenger traffic: some roads report decreases 'even among monthly ticket passengers, who pay a very low rate', because of automobile competition, though not in congested districts; competing buses charge less than single-trip fares but more than the monthly ticket rate.",
+      "reliability": "Trade weekly; railway viewpoint.",
+      "limitations": "OCR text; not Chicago-specific.",
+      "locator": "suburban traffic article (about p. 1116)",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-TRN-057",
+      "authorOrInstitution": "McGraw-Hill Publishing Co.",
+      "title": "Electric Railway Journal, vol. 69 pt. 1 (January-June 1927)",
+      "publicationDate": "1927",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/electricrailwayj691mcgrrich",
+      "summary": "A plan submitted to Chicago's Mayor and City Council on 8 January 1927 proposed unifying surface lines, rapid transit and feeder buses 'on the basis of one fare with transfers from one class of service to the other'; Chicago Surface Lines annual figures to 31 January 1927; North Shore Line interstate fare Loop-Milwaukee raised to $3.06 with intrastate commutation rates unaffected; Globe Ticket Co. listed among suppliers of tickets and transfers.",
+      "reliability": "Trade journal; reliable for company and franchise news.",
+      "limitations": "OCR of a bound half-year volume; issue dates for items inferred from running text.",
+      "locator": "half-year volume, news sections and buyers' guide",
+      "geography": "Chicago and other cities"
+    },
+    {
+      "id": "SRC-TRN-058",
+      "authorOrInstitution": "Aviation Publishing Corp.",
+      "title": "Aviation, vol. 22 no. 1 (3 January 1927)",
+      "publicationDate": "1927-01-03",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_aviation-week-space-technology_1927-01-03_22_1",
+      "summary": "Classified advertisement: 'Jennie $700; Canuck (new) $1,000; used Waco Nines from $1,650 up'; notes on dealers and war-surplus aircraft.",
+      "reliability": "Advertisements; asking prices only.",
+      "limitations": "OCR text; advertiser's location not read reliably.",
+      "locator": "classified advertisements",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-TRN-059",
+      "authorOrInstitution": "Aviation Publishing Corp.",
+      "title": "Aviation, vol. 22 no. 4 (24 January 1927)",
+      "publicationDate": "1927-01-24",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_aviation-week-space-technology_1927-01-24_22_4",
+      "summary": "Classified: '1926 Waco-Dual-Hartzell, $1,400', Embry-Riddle Co., Waco distributors, Lunken Airport, Cincinnati; Jenny without motor $225. News: new air mail rate of 10 cents per half ounce effective 1 February.",
+      "reliability": "Advertisements and news.",
+      "limitations": "OCR text.",
+      "locator": "classified advertisements; air mail news",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-TRN-060",
+      "authorOrInstitution": "Aviation Publishing Corp.",
+      "title": "Aviation, vol. 23 no. 8 (22 August 1927)",
+      "publicationDate": "1927-08-22",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_aviation-week-space-technology_1927-08-22_23_8",
+      "summary": "Post Office figures: contract air mail business in June 1927 rose 19.3 per cent over May; six of twelve routes performed 100 per cent service in July.",
+      "reliability": "Trade weekly reporting Post Office statistics.",
+      "limitations": "OCR text.",
+      "locator": "air mail news",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-TRN-061",
+      "authorOrInstitution": "Aviation Publishing Corp.",
+      "title": "Aviation, vol. 22 no. 7 (14 February 1927)",
+      "publicationDate": "1927-02-14",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_aviation-week-space-technology_1927-02-14_22_7",
+      "summary": "Report of House debate on air mail: 'air mail at 10 cents an ounce and regular mail at 2 cents an ounce'; contract terms by postage collected.",
+      "reliability": "Trade weekly report of debate.",
+      "limitations": "OCR text; the 10-cent ounce figure differs from the half-ounce rate reported in SRC-TRN-059.",
+      "locator": "air mail legislation report",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-TRN-062",
+      "authorOrInstitution": "Aviation Publishing Corp.",
+      "title": "Aviation, vol. 23 no. 2 (11 July 1927)",
+      "publicationDate": "1927-07-11",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/sim_aviation-week-space-technology_1927-07-11_23_2",
+      "summary": "'Only Ten Cent Lindbergh Stamps Issued': the Post Office refused requests for a two-cent stamp commemorating Lindbergh's flight; the commemorative was printed in the 10-cent air mail denomination only.",
+      "reliability": "Trade weekly.",
+      "limitations": "OCR text.",
+      "locator": "news item",
+      "geography": "United States"
     }
   ],
   "equipment": [
@@ -3305,6 +3487,945 @@
         "Did the Illinois Commerce Commission act on the November 1927 complaint?"
       ],
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0057",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Filling station (gasoline service station)",
+      "category": "transportation",
+      "subcategory": "fuel",
+      "description": "Roadside and corner filling stations with curb pumps, underground tanks and a driveway across the sidewalk sold gasoline, oil and air. In Chicago each driveway needed a City Council permit (16 feet wide was usual), work on tanks could be stopped by order, and the City even leased city land for a station at $75 a month. In 1926 city inspectors tested 11,728 gasoline pumps and automatic measuring devices.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "City Council proceedings 1926-27 (SRC-OCC-027)."
+      },
+      "infrastructureDependencies": "Underground tanks, tank-wagon delivery, a sidewalk driveway permit.",
+      "legalConsiderations": "Chicago Council permits for driveways and tanks; frontage consents.",
+      "narrativeRelevance": "An attendant sees every car that fills up: a witness on a road out of the city.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): fuel is assumed within means; the station is a place and a witness.",
+      "artworkBrief": "A small brick station with a canopy, two tall glass-topped pumps at the kerb, a white-capped attendant; no brand signs.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "orders and permits; Mayor's annual message",
+          "supports": "Driveway permits for filling stations; stop order on tank work; city land lease $75 a month; 11,728 pumps tested."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Number of filling stations in Chicago in 1927 and brands present (lead: Illinois Secretary of State report, Motor Age)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0058",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Motor oil (bulk and canned)",
+      "category": "transportation",
+      "subcategory": "fuel",
+      "description": "Motorists bought oil by the quart at stations or in bulk by mail. Ward's own Runrite motor oil cost 55 cents a gallon in a 50-gallon barrel, 64 cents in a 15-gallon drum and 70 cents in a 5-gallon can in spring 1927. The Model T and other cars of the period needed frequent topping up and draining.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order"
+      ],
+      "narrativeRelevance": "Routine running cost of a car.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): never tracked; assumed within means.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n475, OCR text",
+          "supports": "Runrite oil prices by container."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago station prices per quart were not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0059",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Anti-freeze (denatured alcohol and proprietary mixtures)",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Winter driving needed anti-freeze in the radiator. Denatured (180-proof) alcohol was the usual base; the Bureau of Standards published mixture tables and warned that alcohol evaporates and must be topped up. Proprietary products such as Pyro were sold to garages in gallon cans.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Trade journal (SRC-TRN-051, SRC-TRN-052); Chicago winter use inferred."
+      },
+      "environmentalLimitations": "Alcohol boiled off in warm spells; neglect meant a cracked block.",
+      "misconceptions": [
+        "Ethylene-glycol 'permanent' anti-freeze was available but most motorists used alcohol."
+      ],
+      "narrativeRelevance": "A frozen radiator stops a car on a winter night.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): a winter complication only, never a resource count.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-051",
+          "locator": "anti-freeze table",
+          "supports": "Bureau of Standards table; alcohol evaporates."
+        },
+        {
+          "sourceId": "SRC-TRN-052",
+          "locator": "advertisement",
+          "supports": "Proprietary anti-freeze sold through garages."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices in Chicago; whether Prohibition-era controls on denatured alcohol affected supply (see the security workstream's denatured-alcohol record EQ-SEC-0054)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0060",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Radiator thermometer (Boyce Moto-Meter)",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "A thermometer in the radiator cap, read from the driver's seat, showed whether the engine was overheating. Ward sold Boyce Moto-Meters at $2.55, $5.40 and $7.40 (list $3.50 to $10) in spring 1927, with a lamp to light the dial at night for $2.75.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "manufacturers": [
+        {
+          "name": "Moto-Meter Co. (Boyce Moto-Meter)",
+          "sourceIds": [
+            "SRC-TRN-028"
+          ]
+        }
+      ],
+      "narrativeRelevance": "A shiny radiator fitting easily unscrewed by thieves.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "artworkBrief": "A round chrome-rimmed glass dial on top of the radiator cap with a red column; no maker's name.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n503 (catalogue p. 490), page image read",
+          "supports": "Motometer models and list prices; motometer light."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Theft of radiator ornaments and motometers in Chicago (lead: locking caps on the same page)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0061",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Locking radiator cap and radiator ornament",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Radiator caps that locked with a key protected the motometer from theft; winged and figure caps and 'radiator wings' decorated the car. Ward priced locking caps at $2.50-$3.25, a winged cap at $2.75-$3.25, the Rotascope (a revolving wind indicator) at $1.85 and radiator wings at 37-45 cents.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "narrativeRelevance": "A car's ornaments say something about its owner.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n503 (catalogue p. 490), page image read",
+          "supports": "Locking caps, winged caps, Rotascope, radiator wings."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0062",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Bumpers and fender guards",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Many cheaper cars came without bumpers; owners fitted them. Ward sold front bumpers for Ford, Chevrolet and Star cars at $5.45, rear fender guards at $5.45 a pair and large-car bumpers at $8.45-$11.95.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "narrativeRelevance": "Bent bumpers record a car's collisions.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n499 (catalogue p. 486), page image read",
+          "supports": "Bumper and fender guard prices."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0063",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Windshield cleaner (hand, vacuum and electric wipers)",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Wipers were still often an accessory. Ward offered a hand-operated cleaner for 24 cents, vacuum wipers worked by engine suction at $1.49, a Folberth automatic at $2.79 and an electric wiper at $3.15 ('generally sell for $6.50 or more'). Motor Age in January 1927 noted automatic wipers and rear-view mirrors as standard on some makes.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028); Motor Age (SRC-TRN-015)."
+      },
+      "environmentalLimitations": "Vacuum wipers slowed when the engine laboured.",
+      "narrativeRelevance": "Rain and sleet make night driving blind without one.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n499 (catalogue p. 486), page image read",
+          "supports": "Windshield cleaners and prices."
+        },
+        {
+          "sourceId": "SRC-TRN-015",
+          "locator": "show report",
+          "supports": "Automatic wipers and rear-view mirrors as standard equipment on some 1927 makes."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which Chicago-sold cars had wipers as standard."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0064",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Automobile horn and warning signal",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Chicago's police rules required every motor vehicle to carry a horn or bell. Ward sold vibrator horns at $1.47, motor-driven horns at $2.45-$3.95, exhaust whistles at $1.35, a four-tone horn at $5.75 and a small siren at 85 cents in 1927.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago rule (SRC-SEC-008) and Ward 1927 (SRC-TRN-028)."
+      },
+      "legalConsiderations": "A warning device was required (Moss' s. 4001).",
+      "narrativeRelevance": "An unfamiliar horn can identify a car in the dark.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 4001",
+          "supports": "Horn or bell required on motor vehicles."
+        },
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n510 (catalogue p. 497), page image read",
+          "supports": "Horns, whistles and sirens with prices."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether private use of sirens was restricted in Chicago (lead: Moss' manual traffic sections)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0065",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Spotlight and auxiliary driving lights",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "A hand-aimed spotlight mounted by the windshield picked out house numbers, road signs and ditches. Ward's Brite-Lite 6-volt spotlight cost $2.85 and drum spotlights $3.98; a cigar lighter was 50 cents. Chicago's rules required white front and red rear lights.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028); Chicago lighting rule (SRC-SEC-008)."
+      },
+      "narrativeRelevance": "A spotlight sweeping a yard from a slow car is noticed.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n506 (catalogue p. 493), page image read",
+          "supports": "Spotlights and cigar lighter."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 4016",
+          "supports": "Lights required on vehicles."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Rules on glaring lights in Chicago."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0066",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Running-board luggage carrier and automobile trunk",
+      "category": "transportation",
+      "subcategory": "luggage",
+      "description": "Touring cars carried baggage outside: a folding gate on the running board (95 cents to $1.35), a running-board trunk ($6.45) or a steel trunk on a rear rack ($16.95, rack $9.95). Ward also sold a 78-cent emergency gasoline can for the running board.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "narrativeRelevance": "Luggage strapped outside a car is visible to anyone on the street.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): luggage is carried within normal means; theft from it is a complication.",
+      "artworkBrief": "A black steel trunk on a rack behind a touring car's spare tire, leather straps; no labels.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n510 (catalogue p. 497), page image read",
+          "supports": "Carriers, trunks, rack, gas can."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0067",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Automobile seat covers",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Slip-over covers protected upholstery: Ward's cost $5.95 for a sedan and $6.25 for a coach, coverall covers $9.95-$14.45, with material by the yard at 39 and 49 cents and seat pads from 79 cents.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "narrativeRelevance": "Covers hide stains, and what is under them.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n503 (catalogue p. 490), page image read",
+          "supports": "Seat covers and prices."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0068",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Car heater and radiator and hood cover",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Most cars of 1927 were unheated. Ward's fall 1926 catalogue sold a register-type heater for Fords, taking warm air from the exhaust manifold, and quilted radiator and hood covers to keep the engine warm in winter; a 'Freezmeter' warned of freezing.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward fall 1926 OCR (SRC-COM-002)."
+      },
+      "environmentalLimitations": "Exhaust heaters could leak fumes.",
+      "narrativeRelevance": "Lap robes and heaters for a winter drive.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-002",
+          "locator": "leaves n648-n649 (catalogue p. 638), OCR text",
+          "supports": "Heater for Fords; radiator and hood covers; Freezmeter."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices: OCR digits were unreliable and the page image at that leaf showed a different page, so no price is recorded."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0069",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Automobile dashboard clock",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Clocks for the dash or rim of the windshield cost $1.95-$2.50 for cheap models, $6.35 for a better one and $11.95 for an eight-day clock at Ward in 1927.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "narrativeRelevance": "A stopped dash clock can fix a time.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n503 (catalogue p. 490), page image read",
+          "supports": "Auto clocks and prices."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0070",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shock absorbers",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Fitted to smooth rough roads; Gabriel snubbers and Lovejoy hydraulic shock absorbers were named equipment in 1927 and Ward sold its own at $5.95 a pair.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028); Motor Age (SRC-TRN-015)."
+      },
+      "narrativeRelevance": "Comfort on unpaved roads beyond the city.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n499 (catalogue p. 486), page image read",
+          "supports": "Shock absorbers $5.95 a pair."
+        },
+        {
+          "sourceId": "SRC-TRN-015",
+          "locator": "show report",
+          "supports": "Lovejoy and Gabriel shock absorbers."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0071",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Windshield wings, visors and sun shades",
+      "category": "transportation",
+      "subcategory": "motorist-equipment",
+      "description": "Glass wings at the sides of the windshield cut draughts on open cars ($5.95 a pair, $3.45 for Fords); visors over the windshield cost $1.49-$3.05 and sun shades $1.59-$2.19.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "narrativeRelevance": "Open-car driving in wind and sun.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n510 (catalogue p. 497), page image read",
+          "supports": "Windshield wings and visors."
+        },
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n503 (catalogue p. 490), page image read",
+          "supports": "Sun shades."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0072",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Outboard motor",
+      "category": "transportation",
+      "subcategory": "watercraft",
+      "description": "A detachable motor clamped to a rowboat's stern. Ward's Neptune Twin of 1927, about 2.75 horsepower and 42 pounds, with magneto or battery ignition, pushed an average rowboat at about 8 miles an hour and cost $118.75 ('sells regularly for $145').",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "environmentalLimitations": "Unsafe on open Lake Michigan in a small boat.",
+      "narrativeRelevance": "Fishing and resort trips on inland lakes and rivers; a quiet way across a lake at night.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): a significant purchase with a recorded price; ownership is a possession, not a statistic.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n454 (catalogue p. 451), page image read",
+          "supports": "Neptune Twin outboard: power, weight, speed, price, freight."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Boat liveries and outboard rentals on Chicago-area lakes and rivers."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0073",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Steel rowboat, oars and paddle",
+      "category": "transportation",
+      "subcategory": "watercraft",
+      "description": "Pressed-steel rowboats that could not sink (Ward's 'Cantsink', shipped from Goshen, Indiana) cost $23.95 for 12 feet to $35.80 for 16 feet in 1927; oars were $2.80-$3.98 a pair, oarlocks 27-45 cents and a canoe paddle $1.58.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028)."
+      },
+      "narrativeRelevance": "A boat on a resort lake or in a lagoon of the parks.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): a significant purchase with a recorded price.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n454 (catalogue p. 451), page image read",
+          "supports": "Rowboats, oars, oarlocks, paddle; freight $2.60 per 100 lb for 150 miles."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Canoes themselves were not found on the pages read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0074",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Automobile carriage by lake steamer and railway car ferry",
+      "category": "transportation",
+      "subcategory": "watercraft",
+      "description": "Goodrich steamers from Chicago's Municipal Pier carried tourists' automobiles, charged by wheelbase, if accompanied by a full-fare passenger and delivered an hour before sailing. Across Lake Michigan and the Straits of Mackinac, railway car ferries ran year round: the Grand Trunk launched its steel car ferry Madison at Manitowoc on 19 January 1927, and the Mackinac ferry Sainte Marie broke ice to keep the Straits route open.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Goodrich schedule (SRC-DOM-020) for Chicago; car ferry news (SRC-TRN-055, SRC-TRN-054)."
+      },
+      "narrativeRelevance": "A car can cross the lake overnight with its owner aboard.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): travel is a circumstance; no fare tally.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-020",
+          "locator": "automobile rates (OCR text)",
+          "supports": "Tourist automobiles carried from Municipal Pier by wheelbase; conditions."
+        },
+        {
+          "sourceId": "SRC-TRN-055",
+          "locator": "Traffic news",
+          "supports": "Car ferry Madison launched 19 January 1927."
+        },
+        {
+          "sourceId": "SRC-TRN-054",
+          "locator": "photograph and caption",
+          "supports": "Car ferry Sainte Marie in ice."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Automobile rates: the OCR is garbled ('over 140 inches 10.00'); a clean 1927 Goodrich tariff was not found."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0075",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Taximeter",
+      "category": "transportation",
+      "subcategory": "automobiles",
+      "description": "Chicago taxicabs charged by meter. The city employed two taximeter inspectors at $2,280 a year and tested 8,394 taximeters in 1926; fare disputes went to the public vehicle licence commission or the police.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "City budget and Mayor's message (SRC-OCC-027); police manual (SRC-SEC-008)."
+      },
+      "legalConsiderations": "City inspection and sealing of meters.",
+      "narrativeRelevance": "A meter reading and a cab number tie a passenger to a time and route.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): fares assumed within means; the record is information.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "appropriations of 19 January 1927; Mayor's annual message",
+          "supports": "Taximeter inspectors; taximeters tested."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 3950",
+          "supports": "Settlement of fare disputes."
+        }
+      ],
+      "unresolvedQuestions": [
+        "The 1927 Chicago taxicab rate schedule was not found."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0076",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Street car transfer (Chicago Surface Lines)",
+      "category": "transportation",
+      "subcategory": "rail",
+      "description": "A paper slip, punched by the conductor for time and direction, let a passenger change cars on one fare. Chicago Surface Lines gave free transfers between its own lines; a plan put to the City Council in January 1927 proposed one fare with transfers between street cars, the elevated and buses, which did not exist yet. Ticket printers such as the Globe Ticket Co. supplied transfers to transit companies.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago Surface Lines fares (EQ-TRN-0022 sources); unification plan (SRC-TRN-057)."
+      },
+      "misconceptions": [
+        "Transfers from street car to the L were not available in 1927."
+      ],
+      "narrativeRelevance": "A punched transfer fixes a time and place: an alibi or a trace.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): fare assumed; the slip is information.",
+      "artworkBrief": "A narrow paper slip printed with a grid of hours and a street map outline, punched with a small hole; invented line names.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-057",
+          "locator": "news on the Chicago plan of 8 January 1927; buyers' guide",
+          "supports": "One fare with transfers proposed between classes of service; Globe Ticket Co. listed for tickets and transfers."
+        }
+      ],
+      "unresolvedQuestions": [
+        "The appearance of a 1927 CSL transfer and its time limits were not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0077",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Commutation ticket (monthly and multi-ride)",
+      "category": "transportation",
+      "subcategory": "rail",
+      "description": "Suburban railways sold monthly and multi-ride tickets at much lower rates than single trips. Railway Age in April 1927 said even monthly passengers were being lost to automobiles outside the congested districts, and that buses charged less than the single fare but more than the monthly ticket. The North Shore Line's intrastate commutation rates were not affected by its 1927 interstate increase.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Trade press (SRC-TRN-056, SRC-TRN-057); Chicago suburban practice from EQ-TRN-0026."
+      },
+      "narrativeRelevance": "A commuter's ticket shows his suburb and his line.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): fare assumed within means.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-056",
+          "locator": "suburban traffic article",
+          "supports": "Monthly ticket rate low; bus competition."
+        },
+        {
+          "sourceId": "SRC-TRN-057",
+          "locator": "North Shore rate news",
+          "supports": "Intrastate commutation rates unaffected."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Actual Chicago monthly ticket prices (lead: Official Guide, railway tariffs)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0078",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Freight and express shipment",
+      "category": "transportation",
+      "subcategory": "rail",
+      "description": "Goods too heavy for parcel post went by railway freight or express to the customer's station, where charges were paid to the station agent. Ward's 1927 catalogue explained both and quoted freight on boats at $2.60 per 100 pounds for 150 miles. Ammunition could not go by parcel post.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 (SRC-TRN-028; SRC-COM-001)."
+      },
+      "narrativeRelevance": "A shipment leaves a waybill, a consignee and a station.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): routine shipping assumed; the paper trail matters.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-001",
+          "locator": "leaf n305 (catalogue p. 304), OCR and page image",
+          "supports": "Freight and express charges paid to the station agent."
+        },
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n454 (catalogue p. 451), page image read",
+          "supports": "Freight estimates for boats and motors."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Name of the express company in 1927 (American Railway Express) was not confirmed from a read source."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0079",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Lincoln Highway and named trails",
+      "category": "transportation",
+      "subcategory": "maps",
+      "description": "Named transcontinental routes, marked by painted poles and signs, guided motorists before federal numbers. The Lincoln Highway crossed Illinois west of Chicago; in October 1927 Motor Age reported financing to build its gap from Wendover, Utah, to Ely, Nevada, and in December reported snow on the highway in Pennsylvania and garagemen selling chains.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Motor Age (SRC-TRN-053, SRC-TRN-009)."
+      },
+      "narrativeRelevance": "A road west with known towns and garages.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): travel circumstances, not a resource.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-053",
+          "locator": "news",
+          "supports": "Wendover-Ely gap financing."
+        },
+        {
+          "sourceId": "SRC-TRN-009",
+          "locator": "news",
+          "supports": "Snow on the Lincoln Highway; tire chains sold at Ligonier."
+        }
+      ],
+      "unresolvedQuestions": [
+        "The route near Chicago (Chicago Heights, Joliet, Aurora) was not confirmed from a read source in this batch."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0080",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Bicycle accessories (bell, siren, stand, grips)",
+      "category": "transportation",
+      "subcategory": "bicycles",
+      "description": "Ward sold bicycle bells at 28 cents, a siren at 79 cents, a stand at 45 cents and grips at 18 cents in 1927. Chicago's rules forbade carrying a person on the handlebars (fine $1-5).",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Ward 1927 OCR (SRC-TRN-028); Chicago rule (SRC-SEC-008)."
+      },
+      "narrativeRelevance": "A messenger's or delivery boy's bicycle.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): no mechanical representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-028",
+          "locator": "leaf n473, OCR text",
+          "supports": "Bicycle accessory prices."
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "s. 2628",
+          "supports": "No carrying of persons on handlebars."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-TRN-0081",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Light civil airplane (war-surplus and new commercial biplanes)",
+      "category": "transportation",
+      "subcategory": "aircraft",
+      "description": "Private flyers and barnstormers bought war-surplus Jennies and Canucks or new three-seat biplanes such as the Waco 9. Aviation's January 1927 classifieds asked $700 for a Jenny, $1,000 for a new Canuck, $1,650 and up for used Waco Nines, and $1,400 for a 1926 Waco from the Embry-Riddle Co. in Cincinnati.",
+      "introduction": {
+        "date": null,
+        "note": null
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National trade advertisements (SRC-TRN-058, SRC-TRN-059); Chicago airfields (EQ-TRN-0032)."
+      },
+      "legalConsiderations": "Federal licensing of aircraft and pilots under the Air Commerce Act of 1926 was starting.",
+      "narrativeRelevance": "A barnstormer's biplane at an outlying field.",
+      "gameDesignNotes": "Proposal (follows the owner-approved direction in design/equipment-and-possessions.md; not approved mechanics): a significant purchase with a recorded price; not a statistic.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-058",
+          "locator": "classified advertisements",
+          "supports": "Jenny, Canuck and Waco asking prices."
+        },
+        {
+          "sourceId": "SRC-TRN-059",
+          "locator": "classified advertisements",
+          "supports": "1926 Waco $1,400 (Embry-Riddle)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago dealers and hangar rents in 1927."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -4217,6 +5338,402 @@
       "sourceId": "SRC-SEC-036",
       "locator": "pp. 1505-1506",
       "notes": "Finance Committee, 14 December 1927; body only, for the chassis above. OCR text; page image not checked."
+    },
+    {
+      "id": "PR-TRN-0057",
+      "equipmentId": "EQ-TRN-0057",
+      "itemAsListed": "Lease of city land for a filling station",
+      "amount": 75.0,
+      "currency": "USD",
+      "unit": "per month",
+      "priceType": "rental",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "City of Chicago (lessor)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "locator": "Council order (OCR text)",
+      "notes": "A municipal lease, not a typical rent."
+    },
+    {
+      "id": "PR-TRN-0058",
+      "equipmentId": "EQ-TRN-0058",
+      "itemAsListed": "Runrite motor oil, 5-gallon can",
+      "amount": 0.7,
+      "currency": "USD",
+      "unit": "per gallon",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n475, OCR text",
+      "notes": "OCR text only, not checked against the page image; 55 cents a gallon by the barrel."
+    },
+    {
+      "id": "PR-TRN-0059",
+      "equipmentId": "EQ-TRN-0060",
+      "itemAsListed": "Boyce Moto-Meter (list $10)",
+      "amount": 7.4,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n503, p. 490",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0060",
+      "equipmentId": "EQ-TRN-0060",
+      "itemAsListed": "Boyce Moto-Meter, smallest model (list $3.50)",
+      "amount": 2.55,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n503, p. 490",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0061",
+      "equipmentId": "EQ-TRN-0061",
+      "itemAsListed": "Radiator locking cap",
+      "amount": 2.5,
+      "amountHigh": 3.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n503, p. 490",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0062",
+      "equipmentId": "EQ-TRN-0062",
+      "itemAsListed": "Front bumper for Ford, Chevrolet or Star",
+      "amount": 5.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n499, p. 486",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0063",
+      "equipmentId": "EQ-TRN-0063",
+      "itemAsListed": "Vacuum windshield cleaner",
+      "amount": 1.49,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n499, p. 486",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0064",
+      "equipmentId": "EQ-TRN-0063",
+      "itemAsListed": "Electric windshield cleaner",
+      "amount": 3.15,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n499, p. 486",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0065",
+      "equipmentId": "EQ-TRN-0064",
+      "itemAsListed": "Motor-driven horn",
+      "amount": 2.45,
+      "amountHigh": 3.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n510, p. 497",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0066",
+      "equipmentId": "EQ-TRN-0065",
+      "itemAsListed": "Brite-Lite spotlight, 6-volt",
+      "amount": 2.85,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n506, p. 493",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0067",
+      "equipmentId": "EQ-TRN-0066",
+      "itemAsListed": "Folding running-board luggage carrier",
+      "amount": 0.95,
+      "amountHigh": 1.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n510, p. 497",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0068",
+      "equipmentId": "EQ-TRN-0066",
+      "itemAsListed": "Steel automobile trunk",
+      "amount": 16.95,
+      "currency": "USD",
+      "unit": "each, rack extra ($9.95)",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n510, p. 497",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0069",
+      "equipmentId": "EQ-TRN-0067",
+      "itemAsListed": "Slip-over seat covers, sedan",
+      "amount": 5.95,
+      "currency": "USD",
+      "unit": "set",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n503, p. 490",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0070",
+      "equipmentId": "EQ-TRN-0069",
+      "itemAsListed": "Automobile clock",
+      "amount": 1.95,
+      "amountHigh": 11.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n503, p. 490",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0071",
+      "equipmentId": "EQ-TRN-0070",
+      "itemAsListed": "Shock absorbers",
+      "amount": 5.95,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n499, p. 486",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0072",
+      "equipmentId": "EQ-TRN-0071",
+      "itemAsListed": "Windshield wings",
+      "amount": 5.95,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n510, p. 497",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0073",
+      "equipmentId": "EQ-TRN-0072",
+      "itemAsListed": "Neptune Twin outboard motor",
+      "amount": 118.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n454, p. 451",
+      "notes": "Page image read; regular price given as $145; freight 65 cents for 150 miles."
+    },
+    {
+      "id": "PR-TRN-0074",
+      "equipmentId": "EQ-TRN-0073",
+      "itemAsListed": "Cantsink steel rowboat, 12 feet",
+      "amount": 23.95,
+      "amountHigh": 35.8,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n454, p. 451",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0075",
+      "equipmentId": "EQ-TRN-0073",
+      "itemAsListed": "Canoe paddle",
+      "amount": 1.58,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n454, p. 451",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0076",
+      "equipmentId": "EQ-TRN-0078",
+      "itemAsListed": "Freight on boats, 150 miles",
+      "amount": 2.6,
+      "currency": "USD",
+      "unit": "per 100 pounds",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n454, p. 451",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-TRN-0077",
+      "equipmentId": "EQ-TRN-0080",
+      "itemAsListed": "Bicycle bell",
+      "amount": 0.28,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-028",
+      "locator": "leaf n473, OCR text",
+      "notes": "OCR text only, not checked against the page image."
+    },
+    {
+      "id": "PR-TRN-0078",
+      "equipmentId": "EQ-TRN-0081",
+      "itemAsListed": "Jennie (Curtiss JN-4), used",
+      "amount": 700.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "secondhand",
+      "date": "1927-01",
+      "place": "United States",
+      "seller": "advertiser in Aviation classifieds",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-058",
+      "locator": "classified advertisements",
+      "notes": "Asking price; OCR text."
+    },
+    {
+      "id": "PR-TRN-0079",
+      "equipmentId": "EQ-TRN-0081",
+      "itemAsListed": "1926 Waco-Dual-Hartzell",
+      "amount": 1400.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "secondhand",
+      "date": "1927-01",
+      "place": "Cincinnati, Ohio",
+      "seller": "Embry-Riddle Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-059",
+      "locator": "classified advertisements",
+      "notes": "Asking price; OCR text."
     }
   ],
   "availabilityObservations": [
@@ -4452,6 +5969,20 @@
         "SRC-TRN-050"
       ],
       "notes": "Practice as reported by the newspaper, not law. Machine transcription; continuation not read. Reclassified from `unverified` to `commercially-available` after review EQT-056 (R3-06): the schema has no value for 'lawfully open, denied in practice'. Tickets were on public sale and, per the report, some lines sold them to Black passengers but seated them at the rear, while some agents refused tickets or barred the waiting room. So the classification records only that the service was sold; it does not mean equal access. `restricted` is not used because it describes a legal position and the Illinois Civil Rights Act forbade the practice; `unverified` is not used because the practice is directly documented. practicalAccess `restricted-in-practice` (owner decision 2026-12-05): lawfully open, but rear seating, refusals and waiting-room bars were reported."
+    },
+    {
+      "id": "AV-TRN-0018",
+      "equipmentId": "EQ-TRN-0030",
+      "region": "United States",
+      "date": "1927-06",
+      "classification": "common",
+      "basis": "Contract air mail business rose 19.3 per cent in June 1927 over May, after Lindbergh's flight; the carried weight rose from about 1.03 million pounds (FY1927) to 1.86 million (FY1928).",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-TRN-060",
+        "SRC-COM-006"
+      ],
+      "notes": "Supports the 1927 air mail boom; Chicago was the hub of the routes."
     }
   ],
   "relationships": [
@@ -4881,6 +6412,312 @@
         "SRC-OCC-003"
       ],
       "note": "The patrol wagon was summoned through the box system (documented for the system from 1880; continuity to the 1927 motor patrols inferred)."
+    },
+    {
+      "id": "REL-TRN-0038",
+      "from": "EQ-TRN-0028",
+      "to": "EQ-COM-0094",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-042"
+      ],
+      "note": "Lifeboats had to be manned by certificated lifeboat men."
+    },
+    {
+      "id": "REL-TRN-0039",
+      "from": "EQ-TRN-0046",
+      "to": "EQ-TRN-0057",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Gasoline was sold at filling stations."
+    },
+    {
+      "id": "REL-TRN-0040",
+      "from": "EQ-TRN-0002",
+      "to": "EQ-TRN-0058",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Oil was drained and topped up regularly."
+    },
+    {
+      "id": "REL-TRN-0041",
+      "from": "EQ-TRN-0060",
+      "to": "EQ-TRN-0061",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Locking caps protected the motometer."
+    },
+    {
+      "id": "REL-TRN-0042",
+      "from": "EQ-TRN-0076",
+      "to": "EQ-TRN-0022",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-057"
+      ],
+      "note": "Transfers belonged to the street car fare system."
+    },
+    {
+      "id": "REL-TRN-0043",
+      "from": "EQ-TRN-0077",
+      "to": "EQ-TRN-0026",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-056"
+      ],
+      "note": "Tickets of the suburban services."
+    },
+    {
+      "id": "REL-TRN-0044",
+      "from": "EQ-TRN-0075",
+      "to": "EQ-TRN-0009",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Meters fitted to taxicabs."
+    },
+    {
+      "id": "REL-TRN-0045",
+      "from": "EQ-TRN-0072",
+      "to": "EQ-TRN-0073",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Outboards clamped to rowboats."
+    },
+    {
+      "id": "REL-TRN-0046",
+      "from": "EQ-TRN-0059",
+      "to": null,
+      "toText": "Denatured alcohol (see security workstream EQ-SEC-0054)",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-051"
+      ],
+      "note": "Alcohol evaporated and was replenished through winter."
+    },
+    {
+      "id": "REL-TRN-0047",
+      "from": "EQ-TRN-0074",
+      "to": "EQ-TRN-0027",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-020"
+      ],
+      "note": "Automobiles accompanied a passenger on the lake steamer."
+    },
+    {
+      "id": "REL-TRN-0048",
+      "from": "EQ-TRN-0079",
+      "to": "EQ-TRN-0045",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Route guides described the named highways."
+    },
+    {
+      "id": "REL-TRN-0049",
+      "from": "EQ-TRN-0080",
+      "to": "EQ-TRN-0014",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Accessories for bicycles."
+    },
+    {
+      "id": "REL-TRN-0050",
+      "from": "EQ-TRN-0081",
+      "to": "EQ-TRN-0032",
+      "type": "infrastructure",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Planes flew from airfields."
+    },
+    {
+      "id": "REL-TRN-0051",
+      "from": "EQ-TRN-0066",
+      "to": "EQ-TRN-0038",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-TRN-028"
+      ],
+      "note": "Carrying luggage on the car instead of checking it by rail."
+    },
+    {
+      "id": "REL-TRN-0052",
+      "from": "EQ-TRN-0064",
+      "to": "EQ-TRN-0001",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-008"
+      ],
+      "note": "A required fitting, often replaced as an accessory."
+    },
+    {
+      "id": "REL-TRN-0053",
+      "from": "EQ-TRN-0068",
+      "to": "EQ-TRN-0044",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-002"
+      ],
+      "note": "Two ways to keep warm in an open or unheated car."
+    },
+    {
+      "id": "REL-TRN-0054",
+      "from": "EQ-TRN-0004",
+      "to": "EQ-TRN-0001",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The next price class above the Ford and Chevrolet."
+    },
+    {
+      "id": "REL-TRN-0055",
+      "from": "EQ-TRN-0005",
+      "to": "EQ-TRN-0004",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Price classes of new cars."
+    },
+    {
+      "id": "REL-TRN-0056",
+      "from": "EQ-TRN-0021",
+      "to": "EQ-TRN-0019",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Dining cars ran on the same long-distance trains as sleepers."
+    },
+    {
+      "id": "REL-TRN-0057",
+      "from": "EQ-TRN-0023",
+      "to": "EQ-TRN-0022",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-057"
+      ],
+      "note": "Separate fares; no transfer between L and street car in 1927."
+    },
+    {
+      "id": "REL-TRN-0058",
+      "from": "EQ-TRN-0025",
+      "to": "EQ-TRN-0022",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Motor coaches on boulevards competed with street cars."
+    },
+    {
+      "id": "REL-TRN-0059",
+      "from": "EQ-TRN-0024",
+      "to": "EQ-TRN-0018",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-057"
+      ],
+      "note": "Interurban and steam railroad served the same corridors (North Shore fare equal to steam roads)."
+    },
+    {
+      "id": "REL-TRN-0060",
+      "from": "EQ-TRN-0026",
+      "to": "EQ-TRN-0001",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-056"
+      ],
+      "note": "Automobiles took commuters from the trains."
+    },
+    {
+      "id": "REL-TRN-0061",
+      "from": "EQ-TRN-0035",
+      "to": "EQ-TRN-0036",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Hand luggage choices."
+    },
+    {
+      "id": "REL-TRN-0062",
+      "from": "EQ-TRN-0037",
+      "to": null,
+      "toText": "Hats (clothing workstream)",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Hats travelled in hatboxes."
+    },
+    {
+      "id": "REL-TRN-0063",
+      "from": "EQ-TRN-0053",
+      "to": "EQ-TRN-0050",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The city tag was carried with the state plate."
+    },
+    {
+      "id": "REL-TRN-0064",
+      "from": "EQ-TRN-0056",
+      "to": "EQ-TRN-0018",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Intercity buses competed with day coaches."
     }
   ],
   "characterProfiles": []

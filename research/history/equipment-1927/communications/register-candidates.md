@@ -52,3 +52,21 @@ Candidates for the coordinator to merge into the shared registers. Workstream `c
 17. Examples of 1927 Chicago union cards and dues books.
 18. Passport fee and process in 1927, confirmed from State Department regulations (SRC-COM-016 is search-only).
 19. A 1927 Chicago street guide or map and its price (coordinate with transportation, EQ-TRN-0045).
+
+## EQB-007 additions
+
+### Misconceptions
+
+- **"The penny postcard."** In 1927 a picture postcard needed 2 cents; only the government postal card was a penny. Private cards went back to 1 cent on 1 July 1928 (EQ-COM-0077; SRC-COM-037, SRC-COM-039).
+- **"A 2-cent Lindbergh stamp."** The Post Office issued the Lindbergh commemorative in the 10-cent air mail value only (EQ-COM-0076; SRC-TRN-062).
+- **"Downtown Chicago mail went by pneumatic tube."** The tube service was suspended in 1926 and the Council was asking for its return (EQ-COM-0083; SRC-ECO-026).
+- **"Silent films until 1929."** Vitaphone sound programmes were a commercial success by mid-1927 (EQ-COM-0091; SRC-COM-012).
+
+### Unresolved questions
+
+1. Whether Chicago pneumatic tube mail ran at any time in 1927.
+2. The local (drop-letter) rate and Chicago deliveries per day.
+3. Chicago telephotograph stations in 1927 and the charge per picture.
+4. Which Chicago theatres were wired for sound in 1927.
+5. Recording fees and musicians' pay at Chicago studios.
+6. Prices of dictating machines, addressing machines and lantern equipment in 1927.

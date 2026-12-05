@@ -60,3 +60,7 @@ These **give information and reduce uncertainty** for investigation. They are al
 ## 6. Campaign play
 
 The owner-approved direction that Aevor is designed first for long-running campaigns (`design/campaign-first-play.md`, OD-EQ-19) suggests transportation should accumulate meaning over time rather than be re-bought each session. Proposal: a character's car, motorcycle or trunk can carry history (the dent from a chase, the labels from a crossing), debts carry forward until paid, and the year 1927 itself changes the background: the Model T ends in May, Lindbergh flies in May, the transcontinental mail goes private in July and September, and the new low-priced Ford appears in December. A campaign that runs through the year can let these events be seen in the streets.
+
+## 7. EQB-007 additions (proposal)
+
+Proposal, following the owner-approved direction in `design/equipment-and-possessions.md`; not approved mechanics. The new motorist accessories, oil and anti-freeze are setting texture and are assumed within a car owner's means. An outboard motor or a light airplane is a significant purchase with a recorded price. A taxi meter reading, a punched transfer or a freight waybill is information that fixes a time and place.

@@ -68,3 +68,7 @@ Aevor is built for long-running campaigns (project memory). Communications equip
 - **RC-02 Jack Mercer.** A reporter's notebook and pencil, the newsroom telephone and typewriter, and an occasional folding roll-film camera all fit the evidence. If he needs night photographs, a newspaper photographer with a press camera and flash powder is the period answer.
 - **Investigations.** The 1927 information trail runs through operators, telegraph copies, carbons, directories, filing cabinets and photofinishers. Proposal: use these as routes to information, gated by access and connections rather than by a separate skill system.
 - **Pacing.** Proposal: delays (telegram hours, photofinishing days, toll calls booked through an operator) are narrative facts that can be declared and planned around, not timers to track.
+
+## EQB-007 additions (proposal)
+
+Proposal, following the owner-approved direction in `design/equipment-and-possessions.md`; not approved mechanics. Postage, tubes and photographic supplies are never tracked. Postmarks, registry receipts, Sanborn atlases, recordings and dictation cylinders give information. Seaman's and adjusted service certificates are credentials on the character sheet; a loan against an adjusted service certificate is an obligation in the campaign ledger.

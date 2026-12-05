@@ -191,3 +191,17 @@ The full source records are SRC-COM-001 to SRC-COM-034 in the registry file. The
 - Bureau of Standards Circular 95 (SRC-COM-031)
 - Bell Telephone Quarterly, January 1927 (SRC-COM-032)
 - Museum and institutional pages on the mimeograph, the Photostat and xerography (SRC-COM-026 to SRC-COM-028)
+
+## EQB-007 expansion
+
+Task EQT-063 (2026-12-05) added EQ-COM-0076 to EQ-COM-0097, sources SRC-COM-037 to SRC-COM-046, prices PR-COM-0055 to PR-COM-0071 and relationships REL-COM-0062 to REL-COM-0093.
+
+- **Postal service.** First-class postage (2 cents an ounce), the government postal card (1 cent) against the private picture card (2 cents from April 1925 to June 1928), special delivery and special handling, registered, insured and C.O.D. mail, parcel post zone rates from Ward's 1927 chart, rural free delivery and city delivery. Rates come from 1925 and 1928 newspaper notices read as Library of Congress OCR; volumes from the 1929 Statistical Abstract. The Lindbergh commemorative of 1927 was a 10-cent air mail stamp only.
+- **Chicago pneumatic tube mail (EQ-COM-0083).** Not running in 1926: the City Council asked for its resumption and extended the company's franchise. Whether it ran in 1927 is unresolved.
+- **Radio.** Antenna outfit and lightning arrester, receiving tubes, and parts and kits for home-built sets, from page images of Ward 106 p. 421.
+- **Photography and pictures.** Stereoscope and view sets (including a 'Tour of Chicago' set), home developing and printing, lantern slides (Kodak handbook, 1922 edition: inference for 1927).
+- **Offices and institutions.** Sanborn atlases and addressing machines, both documented in Chicago's 1927 budget; dictating machines; the Bell telephotograph service; sound films (Vitaphone, Movietone); recording studios, with Victor's Chicago recording laboratory on Lake Shore Drive.
+- **Documents.** The seaman's certificate of service and lifeboat man's certificate (Seamen's Act 1915), and the veteran's adjusted service certificate (1924 act; bank loans possible from two years after issue).
+- **Relationships.** Links added for the previously isolated records (telephones, radios, filing, printing, maps, passport, union card).
+
+Gaps not sourced: copy paper (CP-007), discharge certificates, a PBX switchboard (the census telephone report was image-only), newspaper and magazine prices, the 1927 local drop-letter rate, and which Chicago theatres had sound.

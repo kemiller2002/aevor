@@ -98,3 +98,21 @@ Running-board tool box, a spare tire on a rear carrier with a cover, tire chains
 ## Documents
 
 Passport (EQ-TRN-0049): a folded sheet or booklet with a photograph and stamps. Registration (EQ-TRN-0050): a paper card and plates. City for-hire licence (EQ-TRN-0052): a badge and a card. Railway tickets: long card or paper tickets with coupons. No driver's licence for private motorists in Illinois.
+
+## EQB-007 additions
+
+Real products may be named under ART-ORIG-018; draw them without logos, badges or advertising.
+
+**Filling station (EQ-TRN-0057).** Tall glass-topped hand pumps at the kerb, a driveway over the sidewalk, a small brick or frame office. No oil-company signs.
+
+**Radiator dressing (EQ-TRN-0060, EQ-TRN-0061).** A round thermometer dial on the radiator cap, sometimes with wings or a figure; locking caps.
+
+**Accessories on open cars (EQ-TRN-0062 to EQ-TRN-0071).** Bolt-on bumpers on cheap cars, a spotlight by the windshield post, glass wings at the windshield sides, a folding gate on the running board, a black steel trunk on a rear rack, quilted covers on radiators in winter.
+
+**Transfers and tickets (EQ-TRN-0076, EQ-TRN-0077).** Narrow paper transfers with a printed grid, punched; monthly tickets as printed card. Invented line names.
+
+**Outboard and rowboat (EQ-TRN-0072, EQ-TRN-0073).** A small two-cylinder motor clamped to the stern of a pressed-steel rowboat.
+
+**Car ferry (EQ-TRN-0074).** A broad black steel ship with a high bow and a stern open for rail cars; in winter, breaking ice.
+
+**Light biplanes (EQ-TRN-0081).** Fabric-covered war-surplus trainers and new three-seat biplanes on grass fields.

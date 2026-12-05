@@ -198,3 +198,21 @@ Workstream `communications`, 2026-12-04. These are original written descriptions
 - **Chicago homes and offices:** company desk stands; many flats without a telephone; drugstore pay stations; battery radios with AC add-ons where the current suited them.
 - **Farms in Illinois, Indiana and Wisconsin:** oak magneto wall sets on party lines; dry-cell radio sets or radios on 32-volt farm plants; spring phonographs.
 - **Newsrooms:** typewriters, carbon paper, desk stands, copy boys and messengers, and photographers with large cameras and flash powder.
+
+## EQB-007 additions
+
+Real products may be named under ART-ORIG-018; draw them without logos or advertising.
+
+**Stamps and postcards (EQ-COM-0076, EQ-COM-0077).** Small red 2-cent letter stamps; a buff government postal card with a printed stamp; a tinted picture card that needs a 2-cent stamp. Postmarks with an invented town name.
+
+**Rural mailbox (EQ-COM-0081).** A galvanised round-topped box on a post by a gravel road, flag up.
+
+**Roof aerial (EQ-COM-0084).** A wire strung between short poles over a flat roof, white insulators, a lead-in to a window and a small arrester on the sill.
+
+**Tubes and home-built sets (EQ-COM-0085, EQ-COM-0086).** Clear glass bulbs standing in a row on a wooden baseboard; coils and condensers wired in the open on the bench.
+
+**Stereoscope (EQ-COM-0087).** A wooden viewer with a hood and a twin-picture card in its wire holder.
+
+**Sanborn atlas (EQ-COM-0088).** An elephant-folio atlas with hand-coloured block plans and pasted correction slips; invented street names.
+
+**Recording studio (EQ-COM-0093).** Draped walls, one microphone on a stand, musicians grouped close, a control-booth window. No company names.

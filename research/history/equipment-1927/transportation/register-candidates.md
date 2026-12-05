@@ -91,3 +91,19 @@ Workstream: transportation (TRN), EQB-003 / EQT-023, 2026-12-04. Candidates for 
 13. Number of horses in Chicago in 1927.
 14. Race and access in Chicago transport services (Pullman porters, hire cars, rentals), not examined in this batch.
 15. Page-image checks of Montgomery Ward Catalogue 106 prices read from OCR (trunks, chains, Gladstone bag).
+
+## EQB-007 additions
+
+### Misconceptions
+
+- **TRN-M7. A transfer took you anywhere in Chicago.** Surface Lines transfers worked between street cars only; one fare with transfers between street car, L and bus was a 1927 proposal (EQ-TRN-0076; SRC-TRN-057).
+- **TRN-M8. Cars came with heaters, wipers and bumpers.** Many were accessories bought afterwards (EQ-TRN-0062, EQ-TRN-0063, EQ-TRN-0068; SRC-TRN-028).
+
+### Unresolved questions
+
+16. The 1927 Chicago taxicab rate schedule (meters were inspected, EQ-TRN-0075, but the fares were not found).
+17. The express company's name and rates in 1927.
+18. Railway and transit employee passes (CP-011).
+19. The Lincoln Highway's route near Chicago, from a read source.
+20. A clean 1927 Goodrich automobile tariff (OCR garbled).
+21. Canoe prices and boat liveries in the Chicago area.
