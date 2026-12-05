@@ -83,7 +83,7 @@ The owner adopted the coordinator's recommendation ("Do your recommendation and 
 
 | Item | Ruling | Recorded in |
 |---|---|---|
-| 1 to 7 (vehicle types, street furniture, dress silhouettes, households by class, paper trail and credentials, seance and debunking props, protective gear as worn) | Accepted as internal reference only: text-briefed, unlettered, priority 3. | `docs/art/production-queue.json`, AEV-ART-FU-0013 to -0019 |
+| 1 to 7 (vehicle types, street furniture, dress silhouettes, households by class, paper trail and credentials, seance and debunking props, protective gear as worn) | Accepted as internal reference only: text-briefed, unlettered, priority 3. | `docs/art/production-queue.json`, AEV-ART-FU-0026 to -0032 |
 | 8 (physician's bag open; expedition outfit laid out) | Accepted as wider scope for the existing tasks, not new tasks. | AEV-ART-EQ-0006 and AEV-ART-EQ-0005 briefs |
 | 9 (equipment or ledger cards) | Deferred until the card and ledger design exists. | — |
 | 10 (weapons at rest) | Deferred until the combat chapter exists. | — |
