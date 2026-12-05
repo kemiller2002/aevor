@@ -98,3 +98,12 @@ Chronological record of batches, merges and coordinator decisions. Newest last.
 - **Other changes:** REL-COM-0090 and the duplicate PR-OCC-0061 were removed, and four relationships and one availability observation were added.
 - **Left open:** a merge or boundary decision for the axe and hatchet records (R4-14); about 80 V.L.&A. prices still OCR-only (R4-15); and a salary `priceType`, which is a schema question (R4-23, not applied).
 - Validator: 0 errors, 38 warnings (unchanged set). `build` and `build --check` are clean. Not committed.
+
+## 2026-12-05 — Summary documents refreshed after EQB-007
+
+- The summary documents still gave pre-batch counts. Every figure was recounted with Python from `registry/records/*.json` and the three register files at commit `bc027fa`, after EQT-066, EQT-067 and the coordinator's follow-up, and checked against `registry/registry-summary.md`. No registry JSON, register or review file was changed.
+- Counting convention kept from the earlier summaries and the registry summary: equipment totals include merged records, with the active number beside them. Now: 940 equipment records (921 active, 19 merged), 545 sources, 865 price observations, 193 availability observations, 764 relationships, 24 profiles with 806 possessions (802 linked). Registers: 108 anachronisms, 172 misconceptions, 253 unresolved questions (16 priority 1, unchanged). Active records with no relationship: 167 (224 before EQB-007).
+- EQB-007 added 263 equipment records (11 merged as duplicates, so 252 active), 59 sources, 275 price observations, 34 availability observations and 333 relationships.
+- `executive-summary.md`: all counts; new §1.2 on EQB-007 (coverage and unsourced gaps by workstream, the EQT-066 integration and the EQT-067 review and fixes); EQT-067 added to the review sections; five quick anachronism checks from ANA-099, -100, -102, -103 and -107; new §8.2 on gaps EQB-007 could not source (next batches renumbered §8.3). §7 (owner decisions) unchanged; its mention of `practicalAccess` names only the two transport observations, while four now use the field (§2 lists them).
+- `research-status.md`: EQB-007 row and a paragraph of totals. `equipment-relationships/README.md`: all counts and tables, changed chains, and a new §3.9 on EQB-007 paper trails, services and kits. Workstream README header counts (twelve dossiers) and the `character-profiles/README.md` possession counts and unregistered list updated.
+- `build --check` exit 0 after the edits. Not committed.

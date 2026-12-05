@@ -1,6 +1,6 @@
 # Protective equipment, Chicago 1927
 
-Status: first research pass, 2026-12-04. Workstream `protective-equipment`, prefix PRO. Registry file: [`../registry/records/protective-equipment.json`](../registry/records/protective-equipment.json) (44 equipment records, 32 sources, 33 price observations, 14 availability observations, 22 relationships). Unreviewed.
+Status: first research pass, 2026-12-04. Workstream `protective-equipment`, prefix PRO. Registry file: [`../registry/records/protective-equipment.json`](../registry/records/protective-equipment.json) (61 equipment records, 32 sources, 55 price observations, 18 availability observations, 36 relationships; counts after EQB-007 and review EQT-067, 2026-12-05). Unreviewed.
 
 **Historical protective claims are historical.** This dossier describes what people in 1927 owned, believed and were told about protective equipment. It does not say that any of it protected anyone, or would protect anyone today. Where a period source recommends a practice, that is recorded as a period recommendation, not as advice.
 

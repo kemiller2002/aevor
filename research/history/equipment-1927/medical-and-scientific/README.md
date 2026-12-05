@@ -1,6 +1,6 @@
 # Medical and scientific equipment, Chicago 1927
 
-Status: first research pass, batch EQB-003, 2026-12-04. Unreviewed. Workstream `medical-and-scientific`, prefix MED. Registry file: [`../registry/records/medical-and-scientific.json`](../registry/records/medical-and-scientific.json) (55 equipment records, 41 sources, 36 price observations, 8 availability observations, 34 relationships).
+Status: first research pass, batch EQB-003, 2026-12-04. Unreviewed. Workstream `medical-and-scientific`, prefix MED. Registry file: [`../registry/records/medical-and-scientific.json`](../registry/records/medical-and-scientific.json) (78 equipment records, 42 sources, 54 price observations, 10 availability observations, 67 relationships; counts after EQB-007 and review EQT-067, 2026-12-05).
 
 This dossier covers the objects of medicine and science: what they were, who owned them, what they cost and what they depended on. It does not repeat the institutional history in [`../../chicago-1927/medicine-consciousness-and-death.md`](../../chicago-1927/medicine-consciousness-and-death.md) (hospitals, coroner, capabilities), [`../../chicago-1927/ryerson-physical-laboratory-research.md`](../../chicago-1927/ryerson-physical-laboratory-research.md) or [`../../chicago-1927/hawthorne-works-industrial-research.md`](../../chicago-1927/hawthorne-works-industrial-research.md), and it does not set game mechanics (see [`../game-design-implications/medical-and-scientific.md`](../game-design-implications/medical-and-scientific.md)).
 

@@ -666,6 +666,19 @@
       "note": "Both are single-barrel shotguns: the trap gun is the high-grade clay-target version sold by a Chicago dealer, the plain single-barrel the cheap field gun. Added by EQT-067 (review R4-13)."
     },
     {
+      "workstream": "firearms",
+      "id": "REL-ARM-0051",
+      "from": "EQ-ARM-0061",
+      "to": "EQ-TRN-0054",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "The mayor's message of 3 November 1926 says Chicago police squad cars were 'equipped with shotguns, tear gas bombs'. Squad-car equipment only; not evidence of issue to individual patrolmen. Added after the EQB-007 summary refresh."
+    },
+    {
       "workstream": "occult-and-ceremonial",
       "id": "REL-CER-0001",
       "from": "EQ-CER-0007",

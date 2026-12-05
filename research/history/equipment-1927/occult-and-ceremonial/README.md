@@ -1,6 +1,6 @@
 # Occult and ceremonial equipment, 1927
 
-Workstream `occult-and-ceremonial` (prefix CER). Registry: [`../registry/records/occult-and-ceremonial.json`](../registry/records/occult-and-ceremonial.json): 40 equipment records, 41 sources, 26 price observations, 7 availability observations and 20 relationships. Register candidates: [`register-candidates.md`](register-candidates.md).
+Workstream `occult-and-ceremonial` (prefix CER). Registry: [`../registry/records/occult-and-ceremonial.json`](../registry/records/occult-and-ceremonial.json): 55 equipment records, 55 sources, 40 price observations, 11 availability observations and 34 relationships (counts after EQB-007 and review EQT-067, 2026-12-05). Register candidates: [`register-candidates.md`](register-candidates.md).
 
 This dossier builds on the repository's Chicago occult research and does not repeat it:
 
@@ -248,7 +248,7 @@ The legal setting was thin:
 
 ## Sources
 
-The 40 sources are listed in full in the registry file. The most important:
+The 55 sources are listed in full in the registry file. The most important (EQB-007 sources are in the EQB-007 expansion section):
 
 - **Strongest evidence.**
   - Montgomery Ward catalogue No. 106, 1927, pp. 314, 328 and 330 (SRC-CER-021; page images read).

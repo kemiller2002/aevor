@@ -1,6 +1,6 @@
 # Occupational equipment, Chicago 1927
 
-Status: first research pass, 2026-12-04. Workstream `occupational-equipment`, prefix OCC. Registry file: [`../registry/records/occupational-equipment.json`](../registry/records/occupational-equipment.json) (45 equipment records, 24 sources, 33 price observations, 7 availability observations, 46 relationships). Unreviewed. Historical and descriptive only. Nothing here is Aevor canon or an approved mechanic.
+Status: first research pass, 2026-12-04. Workstream `occupational-equipment`, prefix OCC. Registry file: [`../registry/records/occupational-equipment.json`](../registry/records/occupational-equipment.json) (72 equipment records, 11 of them merged into survivors; 37 sources, 62 price observations, 9 availability observations, 84 relationships; counts after EQB-007 and review EQT-067, 2026-12-05). Unreviewed. Historical and descriptive only. Nothing here is Aevor canon or an approved mechanic.
 
 ## 1. Scope
 

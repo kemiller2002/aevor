@@ -2,13 +2,13 @@
 
 Workstream `edged-weapons` (prefix EDG), research queue item EQT-020, 2026-12-04.
 
-The registry is `../registry/records/edged-weapons.json`:
+The registry is `../registry/records/edged-weapons.json` (counts after EQB-007 and review EQT-067, 2026-12-05):
 
-- 41 sources;
-- 38 equipment records;
-- 46 price observations;
-- 16 availability observations;
-- 23 relationships.
+- 43 sources;
+- 60 equipment records;
+- 78 price observations;
+- 19 availability observations;
+- 43 relationships.
 
 Law is treated in depth in [`law-and-regulation.md`](law-and-regulation.md). Candidates for the shared registers are in [`register-candidates.md`](register-candidates.md).
 

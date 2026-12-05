@@ -1,8 +1,8 @@
 # Executive summary: equipment, material culture and personal possessions, 1927
 
-Task EQT-036, batch EQB-004; refreshed after batch EQB-006 and review EQT-056 (finding R3-01). Status: summary for the project owner, 2026-12-04; §7 and the references to owner decisions updated 2026-12-05, after the owner decided every escalated question ([owner-decisions.md](owner-decisions.md)). Historical research, not approved rules or canon.
+Task EQT-036, batch EQB-004; refreshed after batch EQB-006 and review EQT-056 (finding R3-01), and again after batch EQB-007 and review EQT-067. Status: summary for the project owner, 2026-12-04; §7 and the references to owner decisions updated 2026-12-05, after the owner decided every escalated question ([owner-decisions.md](owner-decisions.md)); counts, coverage, gaps and reviews refreshed 2026-12-05 after EQB-007. Historical research, not approved rules or canon.
 
-Every figure below is taken from a file in this directory or from the registry; the file is named where it matters. Registry figures were recomputed with Python over the consolidated files in `registry/` (`equipment.json`, `sources.json`, `price-observations.json`, `availability-observations.json`, `relationships.json`, `character-equipment-profiles.json`) and [registry-summary.md](registry/registry-summary.md), as they stand at commit `c22a4c9` (2026-12-04), after the EQT-055 integration and the EQT-056 fixes. The consolidated files were checked against `registry/records/*.json` and match. Register counts were made over the three register files after the register edits of the same refresh. If the registry is rebuilt, recount before quoting.
+Every figure below is taken from a file in this directory or from the registry; the file is named where it matters. Registry figures were recomputed with Python over `registry/records/*.json` as they stand at commit `bc027fa` (2026-12-05), after the EQT-066 integration, the EQT-067 fixes and the coordinator's follow-up, and checked against [registry-summary.md](registry/registry-summary.md); `build --check` confirms that the consolidated files in `registry/` match the record files. Equipment counts follow the convention of the registry summary and of earlier versions of this summary: they include merged records, which keep their IDs and point at a survivor through `mergedInto`, and the number of active records is given beside them. Register counts were made over the three register files at the same commit. If the registry is rebuilt, recount before quoting.
 
 ## 1. What was produced
 
@@ -10,17 +10,17 @@ The program built a sourced knowledge base of what people in Chicago and the Gre
 
 | Deliverable | What it contains | Where |
 |---|---|---|
-| Equipment registry | **677** equipment records (669 active, 8 merged into survivors), **486** sources, **590** price observations, **159** availability observations, **431** relationships, in 15 workstream files that validate with 0 errors and 33 warnings (validator run recorded in review EQT-056 §6) | [registry/](registry/), counts in [registry-summary.md](registry/registry-summary.md) |
+| Equipment registry | **940** equipment records (921 active, 19 merged into survivors), **545** sources, **865** price observations, **193** availability observations, **765** relationships, in 15 workstream files that validate with 0 errors and 38 warnings (validator run recorded in review EQT-067 §6 and repeated for this refresh) | [registry/](registry/), counts in [registry-summary.md](registry/registry-summary.md) |
 | Encyclopedia chapters | 13 workstream dossiers; three gap-research dossiers (the 1922 municipal code, police records, race and access); the wage and cost-of-living baseline with the EQT-053 wage additions (§2.11); the price-reading guide and the acquisition guide | `*/README.md`, [municipal-code-1922/](municipal-code-1922/README.md), [police-records/](police-records/README.md), [race-and-access/](race-and-access/README.md), [historical-economics.md](historical-economics.md), [historical-prices/](historical-prices/README.md), [acquisition/](acquisition/README.md) |
-| Character possession profiles | **24** profiles (CP-001 to CP-024), 804 possessions, 769 of them linked to registry records | [character-profiles/](character-profiles/README.md) |
-| Shared registers | **97** anachronisms, **146** misconceptions, **216** unresolved questions (16 priority 1) | [anachronism-register.md](anachronism-register.md), [misconceptions-register.md](misconceptions-register.md), [unresolved-questions.md](unresolved-questions.md) |
+| Character possession profiles | **24** profiles (CP-001 to CP-024), 806 possessions, 802 of them linked to registry records | [character-profiles/](character-profiles/README.md) |
+| Shared registers | **108** anachronisms, **172** misconceptions, **253** unresolved questions (16 priority 1) | [anachronism-register.md](anachronism-register.md), [misconceptions-register.md](misconceptions-register.md), [unresolved-questions.md](unresolved-questions.md) |
 | Artwork reference | 13 brief files and an index with a visual anachronism checklist and a policy audit | [visual-reference-briefs/](visual-reference-briefs/README.md) |
 | Game design report | 13 workstream proposal files and a synthesis; proposals only | [game-design-implications/](game-design-implications/README.md) |
 | Supernatural proposals | 5 proposals, kept outside the registry | [supernatural-proposals/](supernatural-proposals/README.md) |
-| Dependency guide | How the 431 relationships connect objects, services and law | [equipment-relationships/](equipment-relationships/README.md) |
-| Independent reviews | Three reviews with resolution records: EQT-040 and EQT-041 cover all fourteen research workstreams; EQT-056 covers the EQB-004 synthesis (profiles, design report, brief index, dependency guide, this summary) and all of EQB-006. The three shared registers have not been independently reviewed. | [reviews/](reviews/) |
+| Dependency guide | How the 765 relationships connect objects, services and law | [equipment-relationships/](equipment-relationships/README.md) |
+| Independent reviews | Four reviews with resolution records: EQT-040 and EQT-041 cover all fourteen research workstreams; EQT-056 covers the EQB-004 synthesis (profiles, design report, brief index, dependency guide, this summary) and all of EQB-006; EQT-067 covers the EQB-007 expansion and its integration (EQT-066), including the register entries EQB-007 added. The shared registers have not been reviewed as a whole. | [reviews/](reviews/) |
 
-By time: 594 records are `primary` (in use in 1927), 63 `supporting` (older but still circulating) and 20 `comparative` (later; kept only to catch anachronisms, all listed in the anachronism register).
+By time: 848 records are `primary` (in use in 1927), 71 `supporting` (older but still circulating) and 21 `comparative` (later; kept only to catch anachronisms, all listed in the anachronism register). One of the 21, the ballpoint EQ-COM-0044, is a merged record; its survivor EQ-PER-0049 is also `comparative`.
 
 ### 1.1 Batch EQB-006: the gap research
 
@@ -40,54 +40,95 @@ The owner asked for the research gaps in section 8 of the first version of this 
 
 **Character profiles CP-021 to CP-024.** The musician profile fills the RC-03 gap of the first summary as context only: Local 208, the separate Black musicians' local, had about 325 members and the same scale as the white local about 1920 (SRC-DOM-005 p. 418), but no 1920s Local 208 scale was found (UQ-203). The engineer and draftsman profiles rest on city salaries (junior engineers $2,820 to $3,480, draftsmen $2,040 to $3,480 a year, appropriated 1927, SRC-ECO-007) and a national 1929 median; the servant profile on a 1930 Chicago survey (SRC-CHP-004). They are `weakly-inferred`, consistent with the canon of the recurring cast (review EQT-056 §1).
 
+### 1.2 Batch EQB-007: the equipment expansion
+
+Six research tasks (EQT-060 to EQT-065) widened the thirteen research workstreams on 2026-12-05. Each filled gaps named in the character profiles, added everyday objects the first waves had missed, and linked records that had no relationships. One integrator merged the results (EQT-066), and an independent reviewer checked them (EQT-067). The registry gained 263 equipment records (252 active after 11 cross-workstream duplicates were merged), 59 sources, 275 price observations, 34 availability observations and 333 relationships. Of the 263 records, 254 are `primary`, 8 `supporting` and 1 `comparative` (the 1936 continuous discharge book, EQ-OCC-0060). Each workstream README has an "EQB-007 expansion" section with the detail.
+
+| Task | Workstream | New active records | Main additions | Not sourced |
+|---|---|---:|---|---|
+| EQT-060 | Clothing | 22 | White uniforms and professional coats; chauffeur's and band uniforms (both `weakly-inferred`); maternity, infants' and girls' clothing; rubbers, spats and leggings; collar buttons, cuff links, garters; jewellery (watch chains, engagement rings, costume pearls, emblem rings); paper patterns | Mourning dress, raccoon coats, parochial school uniforms, laundry marks, hat boxes, men's white trade coats |
+| EQT-060 | Personal possessions | 19 | Travellers' cheques; lunch kit and vacuum bottle; alarm clock; ink and pencil leads; hair nets, curling irons, sanitary napkins; band instruments, drums and music stands; toys, games and sports goods (hickory-shafted golf clubs) | Lighter fluid and flints, a scholar's library (CP-003), sheet music, mah-jongg sets in 1927, dolls |
+| EQT-061 | Firearms | 19 | Trap and gallery guns; shooting galleries and gun clubs under the 1905 code; the Illinois hunting licence (EQ-ARM-0051); targets, traps, cleaning kit, cartridge belts and shell boxes; blank cartridges; tear gas (police holding documented after EQT-067); toy pistols, which Chicago prohibited | Starter pistols, civilian tear-gas devices, gun cabinets, whether the 1919 game code and 1905 gallery chapter still stood in 1927, Chicago gun-club rolls |
+| EQT-061 | Edged weapons | 22 | Butchers', kitchen and trade knives; letter openers; press-button and fly-open knives sold openly in Chicago in 1926 (EQ-EDG-0054); sheaths and hones; axes; a practice broadsword | Stock Yards supply-house prices, several garbled OCR prices, Chicago fencing clubs |
+| EQT-061 | Protective equipment | 17 | Fencing, boxing, football, hockey and other sports protection; shooters' ear and hand protectors; workers' knee pads; beekeeper's veil; fireman's life belt; gas-mask canisters; Illinois state mine rescue stations | Safety shoes, motoring dusters, a Chicago Fire Department equipment list, canister prices |
+| EQT-062 | Occupational equipment | 15 | Band cases, venue piano and dance orchestrations (CP-021); reporters' copy paper (CP-007); switch locks; engineering handbooks and society membership; drafting supplies; cleaning supplies and hotel linen; butchers' tools; milk wagon; oxy-acetylene outfit | Railroad employee pass (CP-011), military discharge certificate (CP-018), press credentials, operator's headset, Pullman porter's kit, permanent-wave machines |
+| EQT-062 | Security and investigation | 12 | Police paper trails from the 1922 code: pawnbroker's and second-hand dealer's books, garage register; rogues' gallery; tire locks; bank night depository; bail bonds; gambling devices and policy tickets; druggist's liquor permit, padlock injunction, prohibition agent's credentials | Armoured car and payroll services, the discharge certificate |
+| EQT-063 | Communications | 22 | Postal services and rates, parcel post, rural delivery; Chicago pneumatic tube mail (not running in 1926); radio aerials, tubes and kits; stereoscopes, home developing, lantern slides; Sanborn atlases, addressing and dictating machines; recording studios; seaman's certificate; veteran's adjusted service certificate | Discharge certificates, PBX switchboards, newspaper prices, the 1927 drop-letter rate, which theatres had sound |
+| EQT-063 | Transportation | 25 | Motorists' accessories; filling stations, motor oil and anti-freeze; taximeters, street car transfers and commutation tickets; outboard motors and rowboats; car ferries; the Lincoln Highway; light aircraft; freight and express | Taxicab fares, employee passes, red caps, parking meters, Pullman ticket details, the 1927 express company's name |
+| EQT-064 | Medical and scientific | 23 | Clinical whites, gowns and gloves; diagnostic sets; home nursing goods; proprietary medicines; Harrison Act registration and order forms; prescription balance; surveying and weather instruments | Dentist's equipment, optometrist's trial case, seismograph, prescription blanks |
+| EQT-064 | Survival and expedition | 23 | Sun helmet, expedition house and light railway (CP-004); fishing tackle; duck decoys and calls; Boy Scout outfit and the Owasippe camp list; lantern, netting, citronella; expedition short-wave radio; signal pistol; field glass | Duck blinds, signal mirrors, the Boy Scout uniform as a garment, civilian sale of signal pistols, several prices |
+| EQT-065 | Domestic and institutional | 18 | Furnished and light-housekeeping rooms, men's hotel cubicles, lodgers, maid's rooms (Zorbaugh, Anderson); coal hods, sad irons, fuses and outlets, bulbs, water heaters, pianos, day beds, desks; lunchrooms, soda fountains, projection rooms, lodge halls, hotel rooms | Ice cards, Murphy beds, water coolers, classroom furniture, church halls, Automats in Chicago (none found), several Ward cash prices |
+| EQT-065 | Occult and ceremonial | 15 | The Spiritualist hymnal; readers' studios and handbooks; ephemerides; policy dream books; mail-order "personal influence" courses and a 1927 fraud order; Theosophical Press; Rosicrucian courses; Knights Templar uniform; stage-magic apparatus; spirit-photography test controls | Spiritualist church equipment beyond the hymnal, a reader's parlour as a room, fees for readings, Chicago lodge-regalia suppliers, Chicago magic dealers |
+
+What the expansion changed in the picture:
+
+- **Ordinary Chicago now has evidence.** The fall and winter 1926 catalogue of Von Lengerke & Antoine, a Chicago sporting-goods house (SRC-EXP-003), gives `documented` Chicago availability to many sporting arms, knives and sporting goods that had rested on national mail order. Zorbaugh and Anderson document how single men and women lived: rented rooms with no meals, lunchrooms and cafeterias, cubicle hotels (EQ-DOM-0048 to -0050, EQ-DOM-0061).
+- **Paper trails multiplied.** The 1922 code required pawnbrokers, second-hand dealers and public garages to keep books and report to the police (EQ-SEC-0057 to -0059). Narcotics were a matter of federal registration and order forms (EQ-MED-0067). The hunting licence went to citizens and naturalised persons only (EQ-ARM-0051).
+- **Profile gaps closed.** Of the 35 profile possessions that had no registry record, 31 are now linked, and two possessions were added with links (CP-004's house and railway were split; CP-013 gained a gun-club membership). Four possessions still have no record: CP-003's personal library, CP-011's employee pass, CP-014's hired man and CP-018's discharge certificate.
+- **Isolation fell.** Active records with no relationship fell from 224 of 669 to 166 of 921 (see the [dependency guide](equipment-relationships/README.md) §7).
+
+**Integration (EQT-066).** Eleven records written in parallel by two workstreams were merged into survivors, following the EQT-040 precedent: band instruments, saxophones, drums and music stands into personal possessions; the recording laboratory, seaman's certificate and Sanborn atlases into communications; the lunch kit and curling irons into personal possessions; the war-surplus signal pistol into survival and expedition; the canoe paddle into transportation. The seaman's certificate (EQ-COM-0094) was corrected from the 1915 Seamen's Act. Seven relationships that pointed at text now point at records, and 32 profile possessions were linked (EQT-067 added a 33rd). The registers gained ANA-098 to ANA-108, MIS-147 to MIS-172 and UQ-217 to UQ-253; no new question is priority 1 ([reviews/EQT-066-integration.md](reviews/EQT-066-integration.md)).
+
+**Review EQT-067 and its resolution.** An independent reviewer checked the batch and the integration against the sources. About 60 prices were checked: 56 were correct, 2 were misread or misattributed, 1 was attached to the wrong record, and 1 conflict was settled. There were no blockers, 11 should-fix findings (R4-01 to R4-11) and 13 notes (R4-12 to R4-24). The integrator rechecked each finding against the source before changing anything, and corrected the review where the source disagreed with it (§6.1). The main fixes:
+
+- **Knife law.** Two knife records had repeated the error EQT-056 corrected; they now give the Chicago rule first (s. 1248: concealed carry of any knife was an offence in itself), with the state intent test on top (R4-02; EQ-EDG-0039, EQ-EDG-0054).
+- **Tear gas.** EQ-ARM-0061 now records the 1926 evidence that Chicago squad cars carried "tear gas bombs" (R4-03).
+- **Prices read from page images.** The V.L.&A. skinning knife is $15.00, not $5.00 (R4-01); the 12-gauge shell cases run $19.36 to $24.70 and moved to the shells record (R4-08); the lunch-kit conflict was a misreading, since the $1.58 belongs to the next item on the page, a laundry case (R4-07).
+- **Confidence and access.** Eight OCR-only sources were lowered to `excerpt-read` (R4-05). Five security records carried forward from the 1923 code text were lowered to `strongly-inferred` (R4-06). Twenty-five medical records now say that their Chicago evidence is a 1921 or 1922 catalogue carried forward (R4-24).
+- **Registers.** ANA-098 (the chauffeur's uniform) and MIS-172 were narrowed to what their sources say (R4-11, R4-17).
+
+Left open: about 80 V.L.&A. prices are still read only from OCR (R4-15, UQ-015), and a salary `priceType` would need a schema change (R4-23). The axe and hatchet records stay separate, linked as alternatives (R4-14; coordinator follow-up). Like the earlier reviews, EQT-067 was a spot check: every record still carries `reviewStatus: unreviewed` ([reviews/EQT-067-review.md](reviews/EQT-067-review.md) §6).
+
 ## 2. Method and evidence quality
 
 **Method.** Each claim records what the source shows, where and when, and how sure the researcher is, on a fixed confidence scale ([research-methodology.md](research-methodology.md)). Existence is kept apart from availability: a record states separately whether the object existed, whether a Chicagoan could get it, and how common it was ([availability-methodology.md](availability-methodology.md)). Prices stay in 1927 dollars and are compared with documented wages, not with inflation calculators.
 
-**Confidence of the 677 equipment records** ([registry-summary.md](registry/registry-summary.md)):
+**Confidence of the 940 equipment records** (921 active and 19 merged; [registry-summary.md](registry/registry-summary.md)):
 
 | Confidence | Records | Share |
 |---|---:|---:|
-| directly-documented | 297 | 44% |
-| independently-corroborated | 193 | 29% |
-| strongly-inferred | 112 | 17% |
-| weakly-inferred | 52 | 8% |
-| unverified | 22 | 3% |
+| directly-documented | 471 | 50% |
+| independently-corroborated | 234 | 25% |
+| strongly-inferred | 150 | 16% |
+| weakly-inferred | 62 | 7% |
+| unverified | 22 | 2% |
 | contradicted | 1 | under 1% |
 
-Shares are rounded and sum to 101%.
+Shares are rounded. Among the 921 active records alone the counts are 466, 232, 140, 62, 20 and 1.
 
 Other measures from the registry files:
 
-- **Chicago availability:** 214 `documented`, 369 `inferred`, 67 `unknown`, 27 `not-available` (all 677 records). Most Chicago availability is an inference from national evidence.
-- **Availability classification of the 677 records:** 184 `common`, 151 `commercially-available`, 98 `specialist`, 64 `institutional`, 35 `uncommon`, 32 `unverified`, 30 `restricted`, 22 `ubiquitous`, 20 `rare`, 20 `anachronistic`, 13 `obsolete-but-surviving`, 4 `experimental`, 4 `antique-or-collectible`.
-- **Availability observations (159):** 33 `common`, 29 `institutional`, 29 `commercially-available`, 18 `uncommon`, 16 `restricted`, 15 `specialist`, 6 `rare`, 5 `unverified`, 3 `ubiquitous`, 3 `obsolete-but-surviving`, 2 `anachronistic`. These counts follow the EQT-056 reclassifications. The schema has no value for "lawfully open, denied in practice"; where that is what a source shows, the observation note says so (AV-TRN-0016, AV-TRN-0017).
-- **Source access (486 sources):** 86 read in full, 102 by specific pages, 250 as excerpts or OCR text, 33 from search results only and 15 from catalogue records only.
-- **Prices:** 587 of 590 observations are documented prices; 539 are `directly-documented`.
+- **Chicago availability:** 302 `documented`, 532 `inferred`, 73 `unknown`, 33 `not-available` (all 940 records; among the 921 active, 299, 518, 72 and 32). Most Chicago availability is still an inference from national evidence.
+- **Availability classification of the 940 records:** 265 `common`, 213 `commercially-available`, 145 `specialist`, 87 `institutional`, 47 `ubiquitous`, 45 `restricted`, 39 `uncommon`, 34 `unverified`, 21 `anachronistic`, 20 `rare`, 14 `obsolete-but-surviving`, 6 `experimental`, 4 `antique-or-collectible`.
+- **Availability observations (193):** 48 `commercially-available`, 36 `common`, 31 `institutional`, 21 `specialist`, 20 `restricted`, 18 `uncommon`, 6 `rare`, 5 `unverified`, 3 `ubiquitous`, 3 `obsolete-but-surviving`, 2 `anachronistic`. These counts follow the EQT-056 and EQT-067 reclassifications. The classification has no value for "lawfully open, denied in practice"; the optional `practicalAccess` field records access in practice ([availability-methodology.md](availability-methodology.md)). Four observations use it: AV-TRN-0016 and AV-TRN-0017 (intercity motor coaches), AV-DOM-0019 (cheap lodging for Black men on South State Street, `restricted-in-practice`, `weakly-inferred`) and AV-SEC-0018 (the pawnbroker's police-reported book: `restricted` as a legal position, `open` in practice to anyone pledging goods).
+- **Source access (545 sources):** 86 read in full, 107 by specific pages, 303 as excerpts or OCR text, 33 from search results only and 16 from catalogue records only.
+- **Prices:** 862 of 865 observations are documented prices; 798 are `directly-documented`.
 - **Character profiles:** 21 `weakly-inferred`, 3 `strongly-inferred` (patrolman, factory worker, railway employee).
 
-**What the three independent reviews found.** A reviewer who had written none of the work re-fetched cited sources and checked them.
+**What the four independent reviews found.** A reviewer who had written none of the work re-fetched cited sources and checked them.
 
 - **EQT-040** (priority 1 workstreams): 37 spot checks. 28 confirmed, 6 partly confirmed, 1 contradicted, 2 could not be accessed. No critical findings; 4 major, 15 minor, 5 observations. "No individual price or statistic was found to be misreported."
 - **EQT-041** (priority 2 workstreams): 40 spot checks. 26 confirmed, 7 partly confirmed, 1 where the quotation was right but a ranking drawn from it was not, 2 not confirmed as worded, 3 could not be accessed, 1 not applicable. No critical findings; 3 major, 12 minor, 5 observations.
 - **EQT-056** (EQB-004 synthesis and EQB-006): 59 checks. 48 confirmed, 7 partly, 1 stale, 3 wrong. No critical findings; 3 major, 11 minor. All are now resolved (section 1.1).
+- **EQT-067** (EQB-007 and its integration): about 60 prices checked, 56 correct, 2 misread or misattributed, 1 on the wrong record, 1 conflict settled; 25 records read in full against their sources. No blockers; 11 should-fix findings and 13 notes. All are resolved or recorded as open (section 1.2).
 
 **What they fixed.** The first two reviews found the same two systemic errors, and both were fixed:
 
 1. **The Montgomery Ward catalogues read are Baltimore house editions, not Chicago editions** (R1-01, R2-01). Every Ward source now says so. Records whose Chicago availability rested only on mail order were lowered from `documented` to `inferred`, including records the reviews had not listed (20 more in the priority 2 pass alone). Some `ubiquitous` ratings based on catalogue pages were lowered to `common`.
 2. **Workstreams compared prices with different wages**, several with one teamsters' local's $37.50–$46 scale or an unsourced $40 week (R1-03, R2-02). All now use the reference rates in [historical-economics.md](historical-economics.md) §4.1.
 
-The reviews also found a missing 1914 Chicago ordinance covering bowie knives and dirks (R2-03, added, and since shown by EQB-006 to have been carried into the 1922 code), a misdated submachine-gun price (R2-05), a misread expedition figure (R2-04) and an unsupported claim that Sears and Ward ran Chicago stores (R1-06). Eight duplicate records were merged, and conflicts over carry permits and driver licensing were reconciled ([research-log.md](research-log.md)). EQT-056's fixes are listed in section 1.1.
+The reviews also found a missing 1914 Chicago ordinance covering bowie knives and dirks (R2-03, added, and since shown by EQB-006 to have been carried into the 1922 code), a misdated submachine-gun price (R2-05), a misread expedition figure (R2-04) and an unsupported claim that Sears and Ward ran Chicago stores (R1-06). Eight duplicate records were merged, and conflicts over carry permits and driver licensing were reconciled ([research-log.md](research-log.md)). EQT-056's fixes are listed in section 1.1 and EQT-067's in section 1.2. EQT-067 found no systemic error of the R1-01 kind; its findings were single misreadings, two knife records that had missed the EQT-056 correction, and confidence or access levels set too high.
 
 **Known weaknesses that remain.**
 
 - **Ward editions.** Whether the Chicago-house 1927 Ward catalogue had the same list prices is unverified. No 1927 Sears catalogue was read (UQ-014).
-- **Mail-order inference.** 369 records rest on `inferred` Chicago availability. A national catalogue shows something could be ordered, not that Chicagoans owned it.
+- **Mail-order inference.** 532 records rest on `inferred` Chicago availability. A national catalogue shows something could be ordered, not that Chicagoans owned it.
+- **Older and OCR-only catalogue evidence.** About 80 prices from the 1926 V.L.&A. catalogue are read only from OCR (R4-15, UQ-015). Twenty-five medical and scientific records rest for Chicago on 1921 or 1922 catalogues carried forward to 1927 (R4-24). Several EQB-007 records use catalogues of about 1910 to 1916 as supporting evidence, and say so.
 - **Inaccessible sources.** HathiTrust and Google Books are blocked from this environment, so the printed 1922 *Chicago Municipal Code* has not been seen (its text is known through Moss), nor have several wage sources (historical-economics.md §2.11.11). The Chicago Police annual reports for the 1920s were not found online at all. Library of Congress newspaper pages are reachable by another route: `chroniclingamerica.loc.gov` returns a redirect, but `loc.gov` item JSON and `tile.loc.gov` ALTO text work, and the *Chicago Whip* of 1927 was read that way by EQT-052 and rechecked by review EQT-056. Claims resting on Library of Congress pages that the earlier reviews could not reach are therefore unconfirmed, not wrong, and can now be rechecked: a Black-owned clothing chain's advertisement (EQ-CLO-0046), a fur fashion show and the electric refrigerator's 1927 arrival (EQ-DOM-0018). The folding wheelchair (EQ-MED-0028) and the iron lung (EQ-MED-0036) rest on web pages the review could not reach.
 - **OCR digits.** Most text was read as OCR. Digits not checked against page images are flagged in the price notes. The 1922 penalty for concealed carry is read in Moss as "shall be fined $200 for each offense"; a lost "not exceeding" cannot be ruled out until the code page is seen (R3-04).
 - **Absence as evidence.** Several EQB-006 answers rest on not finding something in the sources searched: no city licence for private drivers, no city carry permit, no fortune-telling provision, no amendment of the weapons sections to 1928. They are held at `strongly-inferred` or `weakly-inferred` accordingly.
-- **Record-level review.** The reviews were spot checks. All 677 records still carry `reviewStatus: unreviewed`, and the shared registers have had no independent review.
-- **Thin areas.** Many wages are comparators from other places or years, not 1927 Chicago figures (historical-economics.md §2.11). 224 active records have no relationships yet.
+- **Record-level review.** The reviews were spot checks. All 940 records still carry `reviewStatus: unreviewed`. The shared registers have not been reviewed as a whole; EQT-067 checked only the entries EQB-007 added.
+- **Thin areas.** Many wages are comparators from other places or years, not 1927 Chicago figures (historical-economics.md §2.11). 166 active records have no relationships yet.
 
 ## 3. Twelve findings that matter most for 1927 Chicago
 
@@ -125,7 +166,7 @@ The reviews also found a missing 1914 Chicago ordinance covering bowie knives an
 11. **Discrimination in 1927 Chicago was practice against the law, and Black Chicago had its own institutions.** The Illinois Civil Rights Act forbade discrimination in public accommodation, with damages of $25 to $500; managers evaded it by delay, refusal, overcharging and screened tables, and civil suits sometimes won $100 to $300 (SRC-DOM-005, 1919–21 evidence carried to 1927 as inference). Street cars and the L were open; some intercity motor coaches seated Black passengers at the rear or refused them tickets (EQ-TRN-0056; MIS-139; ANA-096). Most large lenders would not lend on Black-owned or occupied property. The Binga State Bank and the Douglass National Bank, Black-owned insurers, Provident Hospital, Poro College's Chicago branch and the musicians' Local 208 operated in 1927 (EQ-PER-0059, EQ-PER-0060, EQ-OCC-0041, EQ-OCC-0048; MIS-142; ANA-092). For some goods and papers the legal line was citizenship, not race: handgun sales to aliens were barred, and Chinese laborers carried a certificate of residence (EQ-COM-0075). ([race-and-access/README.md](race-and-access/README.md) §2)
 12. **The 1927 police were motorised but not radio-dispatched.** In 1926 the department had 207 Fords and 33 Cadillacs, the Cadillacs "fully equipped with shotguns, tear gas bombs"; on 25 May 1927 the Council authorised 20 more seven-passenger Cadillac touring cars at $3,974.50 for squad work, each with siren, spotlights, gong and gun rack (EQ-TRN-0054). Motor patrol wagons were summoned through the call-box system (EQ-TRN-0055; REL-TRN-0037, `strongly-inferred` for 1927). Use "Superintendent of Police" for 1927 scenes; the title became "Commissioner" in January 1928. About 30 policewomen served; Black officers served, in numbers not found (UQ-188). ([police-records/README.md](police-records/README.md) §2–§7)
 
-Quick anachronism checks for writers and artists: paper money was the large size until July 1929 (EQ-PER-0001); no flashbulbs (EQ-COM-0057); no ballpoint pens (EQ-PER-0049); no hard hats on building sites; no zips on most garments (ANA-001); no police radio cars before 1929 (EQ-OCC-0045); no racial seating signs on Chicago street cars or the L (ANA-096); the Binga bank open, not failed (ANA-092). The full list is in the [anachronism register](anachronism-register.md).
+Quick anachronism checks for writers and artists: paper money was the large size until July 1929 (EQ-PER-0001); no flashbulbs (EQ-COM-0057); no ballpoint pens (EQ-PER-0049); no hard hats on building sites; no zips on most garments (ANA-001); no police radio cars before 1929 (EQ-OCC-0045); no racial seating signs on Chicago street cars or the L (ANA-096); the Binga bank open, not failed (ANA-092); hickory-shafted golf clubs, not steel (EQ-PER-0078; ANA-099); calfskin drum heads and no hi-hat stand in a dance drummer's outfit (EQ-PER-0073; ANA-100); a seaman's paper certificate of service, not a photo discharge book, which dates from 1936 (EQ-COM-0094, EQ-OCC-0060; ANA-102); a single clerk on the Near North Side in a furnished room with meals eaten out, not at a boarding-house table (EQ-DOM-0048, EQ-DOM-0061; ANA-103); white cotton operating gowns, caps and gauze masks, not coloured scrubs or paper (EQ-MED-0057; ANA-107). The full list is in the [anachronism register](anachronism-register.md).
 
 ## 4. What this means for game design (proposals only)
 
@@ -167,7 +208,7 @@ Five proposals connect the mundane research to the existing cosmology drafts in 
 4. materials come through ordinary supply chains;
 5. component saturation works as an equipment lifecycle.
 
-Proposals 1, 2 and 5 were decided on 2026-12-05 (OD-EQ-01 to -03) and are recorded as direction in `design/cosmology/supernatural-equipment-direction.md`: instruments are built on ordinary 1927 instruments; an instrument anomaly is a common first sign, not a mandatory one; saturation attaches to a preparation used for a function. Proposals 3 and 4 remain proposals. The registry accepts `registryClass: "historical"` records only (all 677 are), and the validator rejects anything else, so no fictional or supernatural object has entered it. The file adds no magical law, no statistics, no claims about real companies, and no use of real cultures' sacred objects.
+Proposals 1, 2 and 5 were decided on 2026-12-05 (OD-EQ-01 to -03) and are recorded as direction in `design/cosmology/supernatural-equipment-direction.md`: instruments are built on ordinary 1927 instruments; an instrument anomaly is a common first sign, not a mandatory one; saturation attaches to a preparation used for a function. Proposals 3 and 4 remain proposals. The registry accepts `registryClass: "historical"` records only (all 940 are), and the validator rejects anything else, so no fictional or supernatural object has entered it. The file adds no magical law, no statistics, no claims about real companies, and no use of real cultures' sacred objects.
 
 ## 7. Owner decisions (decided 2026-12-05)
 
@@ -192,12 +233,22 @@ The decisions set direction. They do not alter the frozen 0.1 playtest baseline,
 | 3. Laws of Illinois, 1923–1927 | Not attempted in EQB-006 | The 1925 act's full text and carry exemptions (UQ-002); machine-gun law (UQ-033); edged-weapon law (UQ-042); amendments of the Civil Rights Act after 1911 (UQ-192) |
 | 4. Race and access | Filled in large part (EQT-052): law and evasion, transport, retail, credit and insurance, institutions, papers, policing | Loop hotels in 1927 (UQ-190); taxicab refusals (UQ-191); charge accounts by race (UQ-193); Chinese Chicago (UQ-195); barriers for minority and women physicians (UQ-115, needed before RC-05 scenes); Black women's wages (UQ-018); the Douglass National Bank's closing date (UQ-216) |
 | 5. Missing wage sources | Filled with labelled comparators and substitutes (EQT-053) | The Lake Carriers' Association wage cards of 1923–28 (UQ-201); Local 208 and Local 10 scales (UQ-203); Chicago reporters' salaries (UQ-202); hotel wages by grade (UQ-204); detective operatives' pay (UQ-205); private-sector engineers and draftsmen (UQ-215) |
-| 6. Musician profile for RC-03 | Filled as context (CP-021), with engineer, drafter and servant profiles (CP-022 to CP-024) | Band instruments have no registry record (UQ-212); women in drafting rooms (UQ-214) |
+| 6. Musician profile for RC-03 | Filled as context (CP-021), with engineer, drafter and servant profiles (CP-022 to CP-024); EQB-007 added records for band instruments, drums, cases, stands and uniforms (EQ-PER-0072 to -0074, EQ-OCC-0052, EQ-CLO-0056) | Chicago dealers, instalment terms and who paid for band uniforms (UQ-212, partly answered); women in drafting rooms (UQ-214) |
 | 7. Catalogues read from page images | Not attempted | A 1927 Sears catalogue and a Chicago-house or fall 1927 Ward catalogue (UQ-014) |
 | 8. Utilities | Not attempted | Household electricity by district and current (UQ-010); Illinois Bell tariffs (UQ-088); utility service in the Black districts (UQ-197) |
 | 9. Chicago newspapers, 1927 | Partly opened: the *Whip* and *Defender* pages were read through `loc.gov` item JSON and `tile.loc.gov` ALTO (EQT-052) | Recheck the claims that the earlier reviews could not reach (EQ-CLO-0046, EQ-DOM-0018); Loop charge-account terms; local prices |
 
-### 8.2 Recommended next batches
+### 8.2 What EQB-007 could not source
+
+The expansion was asked to fill gaps, and each workstream README lists what it could not source (section 1.2 gives them by workstream). The gaps that matter most for play and art:
+
+- **Papers people carried.** No source was found for a railroad employee pass (CP-011), a military discharge certificate (CP-018) or press credentials. These are the profile possessions that still have no record, with CP-003's personal library and CP-014's hired man.
+- **Chicago prices and dealers.** Taxicab fares, Stock Yards supply-house knife prices, Chicago dealers and instalment terms for band instruments (UQ-212), lodge-regalia suppliers, magic dealers, gun-club dues and fees for readings. Many EQB-007 prices are national mail-order prices, and some are wholesale.
+- **Dress.** Mourning dress, raccoon coats, men's white trade coats, chauffeur's livery in detail (UQ-251) and the Boy Scout uniform as a garment.
+- **Institutions and services.** Armoured car and payroll services, the name of the 1927 express company, which Chicago theatres had sound, whether the pneumatic tube mail ran in 1927 (EQ-COM-0083), a Chicago Fire Department equipment list, dentists' offices.
+- **Absences to respect.** No Automat was found in Chicago (ANA-104) and no parking meter; do not assume either without a source.
+
+### 8.3 Recommended next batches
 
 | Batch | What it would settle | Lead |
 |---|---|---|
@@ -205,11 +256,11 @@ The decisions set direction. They do not alter the frozen 0.1 playtest baseline,
 | 2. Laws of Illinois, 1923–1927 | Carry permits after 1925 (UQ-002, priority 1 and contested); machine-gun law (UQ-033); edged-weapon amendments (UQ-042); Civil Rights Act amendments (UQ-192) | Session laws (the 1925 volume was not found on archive.org); Illinois appellate reports |
 | 3. Library or archive requests for blocked sources | The printed 1922 code and its chapter list (UQ-183, UQ-185, the s. 1253 wording); the Chicago Police annual reports (UQ-186), which would also answer UQ-004, UQ-184 and UQ-187 | HathiTrust and Google Books are blocked from this environment: a library request, another digitization, or work from an environment that can reach them; Municipal Reference Library |
 | 4. Wage records | Lake Carriers' wage cards (UQ-201); Local 208 scales (UQ-203); reporters (UQ-202); hotel wages (UQ-204) | Lake Carriers' Association annual reports; *International Musician*; *Chicago Defender*; *Editor & Publisher*; *Hotel Monthly* |
-| 5. Catalogues read from page images | A 1927 Sears catalogue and a Chicago-house or fall 1927 Ward catalogue (UQ-014); the basis of 369 inferred Chicago availabilities | archive.org, university digitizations |
+| 5. Catalogues read from page images | A 1927 Sears catalogue and a Chicago-house or fall 1927 Ward catalogue (UQ-014); the basis of 532 inferred Chicago availabilities; the about 80 V.L.&A. prices still read only from OCR (R4-15, UQ-015) | archive.org, university digitizations |
 | 6. Utilities | UQ-010, UQ-088, UQ-197 | Commonwealth Edison 1927 report; Illinois Commerce Commission orders |
-| 7. Register review and linking | An independent review of the three shared registers, which no review has covered; linking work on the 224 isolated records | [equipment-relationships/README.md](equipment-relationships/README.md) §7 |
+| 7. Register review and linking | An independent review of the three shared registers as a whole (EQT-067 checked only the EQB-007 additions); linking work on the 166 isolated records | [equipment-relationships/README.md](equipment-relationships/README.md) §7 |
 
-Smaller gaps: profiles for clergy, shopkeepers, clerks and children; firefighting protective equipment; the flashbulb introduction date; corroboration of the 1928 fire-department ambulance date (ANA-066, UQ-104); 35 profile possessions with no registry record ([character-profiles/README.md](character-profiles/README.md)).
+Smaller gaps: profiles for clergy, shopkeepers, clerks and children; firefighting protective equipment beyond the fireman's life belt (EQ-PRO-0059); the flashbulb introduction date; corroboration of the 1928 fire-department ambulance date (ANA-066, UQ-104); 4 profile possessions with no registry record ([character-profiles/README.md](character-profiles/README.md)); the salary `priceType` question (R4-23), which needs a schema decision.
 
 ## 9. Commercial product opportunities: an evaluation, not a recommendation
 
@@ -224,21 +275,21 @@ Risks shared by every candidate:
 
 ### 9.1 Period equipment sourcebook (1927 Chicago and the Great Lakes)
 
-- **Assets:** 13 workstream dossiers, three gap-research dossiers and the economics files, 677 records, 97 anachronisms, 146 misconceptions, the dependency guide.
-- **Gaps:** carry permits after 1925 are contested (UQ-002); the printed 1922 code is unseen and several city positions rest on absence; 369 Chicago-availability inferences; Baltimore Ward editions; no record-level review and no review of the registers.
+- **Assets:** 13 workstream dossiers, three gap-research dossiers and the economics files, 940 records (921 active), 108 anachronisms, 172 misconceptions, the dependency guide.
+- **Gaps:** carry permits after 1925 are contested (UQ-002); the printed 1922 code is unseen and several city positions rest on absence; 532 Chicago-availability inferences; Baltimore Ward editions; no record-level review and no review of the registers as a whole.
 - **Depends on:** the direction decided under OD-GDI-01, -03, -07, -08 and -09 (`design/equipment-and-possessions.md`), the artwork policy for illustrations, and a rights review (ART-ORIG-010).
 - **Risks:** presenting inference as fact; weapons and crime content must stay within the methodology's §7 limits; the race-and-access material must follow the OD-GDI-09 defaults and keep its source attributions; the setting focus (WEB-ID-001).
 
 ### 9.2 Prices and wages reference
 
-- **Assets:** 590 price observations (587 documented), the wage and labor-time baseline with the EQT-053 additions, the price-reading and acquisition guides, worked labor-time examples.
+- **Assets:** 865 price observations (862 documented), the wage and labor-time baseline with the EQT-053 additions, the price-reading and acquisition guides, worked labor-time examples.
 - **Gaps:** Black women's wages (UQ-018); many occupational wages are comparators (UQ-201 to UQ-205, UQ-215); the Chicago-house Ward and 1927 Sears catalogues; telephone tariffs; Loop credit terms.
 - **Depends on:** the decided reference wage (OD-EQ-17: NICB unskilled male, $24.13 a week) and the decided presentation of money (OD-GDI-02).
 - **Risks:** OCR digits; national prices read as Chicago prices; comparators read as 1927 Chicago wages; readers converting to modern dollars, which the program avoids; MIS-022 and MIS-025 show how easily prices and scales are misread.
 
 ### 9.3 Character possession kits
 
-- **Assets:** 24 profiles with wage context, signature possessions, absences and variations; 769 linked possessions.
+- **Assets:** 24 profiles with wage context, signature possessions, absences and variations; 802 linked possessions.
 - **Gaps:** 21 of 24 are `weakly-inferred`; wages for many roles are comparators; no clergy, shopkeeper, clerk or child profile.
 - **Depends on:** the decided direction for the sheet and *Prepared Focus* (OD-GDI-03, -04) and clothing (OD-EQ-04), and the recurring-cast rulings OD-EQ-08, OD-EQ-09 and OD-GDI-10, now in the character bible.
 - **Risks:** profiles read as canon or as character sheets (they are neither); barriers of race, gender and citizenship must stay sourced and must not become penalties.
@@ -252,7 +303,7 @@ Risks shared by every candidate:
 
 ### 9.5 GM anachronism and misconception guide
 
-- **Assets:** 97 anachronism entries with period alternatives, 146 misconceptions with evidence and confidence, the 16 priority 1 unresolved questions as "do not depend on this" warnings.
-- **Gaps:** some dates are leads only (the flashbulb, the 1928 fire-department ambulance); six misconceptions are marked `unverified` throughout, one of them (MIS-100) not researched; the registers have not been independently reviewed.
+- **Assets:** 108 anachronism entries with period alternatives, 172 misconceptions with evidence and confidence, the 16 priority 1 unresolved questions as "do not depend on this" warnings.
+- **Gaps:** some dates are leads only (the flashbulb, the 1928 fire-department ambulance); six misconceptions are marked `unverified` throughout, one of them (MIS-100) not researched; the registers have not been reviewed as a whole (EQT-067 checked only the EQB-007 additions).
 - **Depends on:** OD-GDI-08 (decided: real names may appear in historical prose where accurate) and, for the race-and-access entries, the OD-GDI-09 content defaults; otherwise the fewest dependencies of the five.
 - **Risks:** low. Weapons-law entries must stay descriptive. The content may fit the free starter package's GM reference (WEB-START-002) or the website's GM quick reference (WEB-GM-012) better than a paid product. That is a positioning question for the owner, not a finding.
