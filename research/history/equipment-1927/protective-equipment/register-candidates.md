@@ -24,6 +24,11 @@ Candidates for the coordinator to merge into the shared registers. Workstream `p
 7. **"A soft leather flying or football helmet was a crash helmet."** It protected against cold, wind and abrasion. Evidence of impact protection was not found. SRC-PRO-004.
 8. **Zeglin vest price.** $80 (Dean 1920) against $800 (Wikipedia). Preserve both. Dean is the stronger source.
 
+EQB-007 additions (2026-12-05):
+
+- **"No one protected their hearing or eyes in the 1920s."** In 1926 a Chicago dealer sold celluloid ear protectors for trap and rifle shooters ($1.00 a pair). It also sold amber 'Autoglas' shooting and motoring glasses, said to be used by highway motor police (SRC-EXP-003; EQ-PRO-0055, EQ-PRO-0013). Use was optional and probably uncommon.
+- **"Boxers wore head guards in fights."** Head guards were gymnasium sparring equipment (EQ-PRO-0047).
+
 ## Unresolved questions
 
 1. Chicago newspaper reports, 1920–1929, of bullet-proof vest demonstrations, sales or police purchases. Library of Congress pages were blocked from this environment. Hits exist in the Indianapolis Times (1924-08-20 p. 1), the Bismarck Tribune and others (SRC-PRO-028). Chicago Tribune archive or Chicago Public Library microfilm is needed.
@@ -40,3 +45,11 @@ Candidates for the coordinator to merge into the shared registers. Workstream `p
 12. George F. Harding Jr. armor collection: visible to the public in 1927?
 13. Spalding's 1927 "Oxygen Mask" and "Oxygen Helmet": what they were and who used them.
 14. Language barriers in safety instruction for immigrant workers (figure caption in SRC-PRO-013); race and access to protective equipment were not addressed by any source read.
+
+EQB-007 additions (2026-12-05):
+
+- Safety shoes (steel-toe or reinforced work shoes) in 1927: none found in the Sears 153, Ward 105/106 or Von Lengerke & Antoine OCR searched.
+- Motoring dusters in 1926-27 catalogues: not found. The garment may be largely obsolete by 1927; this is unverified.
+- Chicago Fire Department equipment lists (life belts, masks, canisters) for 1926-27.
+- Prices of replacement gas-mask canisters and who stocked them.
+- Spalding prices that are garbled in the OCR: goalkeepers' leg guards, ankle supporters and boxers' head guards.

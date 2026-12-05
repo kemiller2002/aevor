@@ -124,3 +124,17 @@ The table compares groups in qualitative words only. "Reliability" here means th
 - The ban on sales to aliens is historically important and touches immigrant characters directly. Handle it as period injustice and plot pressure, not as a character-creation restriction. The owner confirmed this under OD-EQ-10 (2026-12-05): a setting fact that shapes how a character can acquire things, never a dice modifier.
 - Real gangsters and police officials stay out of play materials and art (ART-ORIG-015 and recurring-character canon). Factions may echo the documented pattern without naming real people.
 - Any supernatural angle on firearms belongs in `supernatural-proposals/`, not here.
+
+## EQB-007 additions (proposal only, 2026-12-05)
+
+These proposals follow the owner-approved direction in `design/equipment-and-possessions.md`. They are not approved.
+
+- **Places and credentials, not items.**
+  - Treat these as circumstances, places or credentials on the campaign ledger:
+    - licensed shooting galleries and gun clubs (EQ-ARM-0045, -0046);
+    - the Illinois hunting licence (EQ-ARM-0051).
+  - They tell the table where shooting is lawful and who may hunt. Do not attach marksmanship rules to them.
+- **The licence's citizenship condition** (EQ-ARM-0051) is setting law, under OD-EQ-10: a fact that shapes access, never a dice modifier.
+- **Range commodities and cleaning kit** (EQ-ARM-0047 to -0057) are routine kit or scene dressing. Never track them.
+- **Signal pistols, saluting cannon and blanks** (EQ-ARM-0058 to -0060) are noise and misreading in the fiction only.
+- **Tear gas** (EQ-ARM-0061) appears only as a documented circumstance, never as a carried item, until a period source supports it.

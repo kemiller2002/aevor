@@ -92,6 +92,33 @@ These briefs describe appearance at museum-label level. They show objects at res
 - **Settings.** Police evidence table with tagged exhibits, newspaper-wrapped bundles on a desk being unwrapped by officers, a museum-style exhibit. Not in use.
 - **Avoid.** Construction details; improvised versions.
 
+## EQB-007 additions (2026-12-05)
+
+Show no maker's tang stamps, etched trademarks or logos (ART-ORIG-018).
+
+- **Kitchen and trade knives (EQ-EDG-0039 to -0046, -0048 to -0050, -0053).**
+  - **Butcher knife:** a wide, worn blade with a beech handle and brass rivets. The packing-house version has a cord-wrapped grip.
+  - **Cook's knife:** a triangular blade with an ebony handle.
+  - **Carving set:** stag-handled carver, fork and steel in a grey-lined box.
+  - **Steak set:** cream celluloid handles.
+  - **Linoleum knife:** a short hooked blade in a burnt-wood handle.
+  - **Shoe knife:** square-pointed.
+  - **Putty knife:** a flat blade.
+- **Letter opener (EQ-EDG-0051).**
+  - A blunt bone or brass blade on a desk blotter beside an inkwell.
+  - Or a folding opener with nickel-silver bolsters.
+- **Press-button knife (EQ-EDG-0054).**
+  - A slim stag-handled folder with a small button on the bolster.
+  - Shown in a sporting-goods display case beside other hunting knives, not in a street-fight pose.
+- **Sheath and English knives (EQ-EDG-0055, -0058).**
+  - Stitched cowhide belt sheaths.
+  - Long Sheffield clip-point blades with stag handles and double guards.
+- **Axes (EQ-EDG-0056, -0057).**
+  - A long double-bitted axe with a laced leather blade sheath.
+  - A small belt axe with its steel guard folded over the edge.
+- **Practice broadsword (EQ-EDG-0059).** A blunt 35-inch blade with a nickel bell guard and a corded handle. Shown with mesh masks and leather plastrons (EQ-PRO-0045, -0046).
+
+
 ## Occupational implements (EQ-EDG-0030, -0036 to -0038)
 
 - **Ice pick.** A short wooden handle with a long steel spike. Shown beside an icebox with tongs, or in a bartender's hand over a block of ice.

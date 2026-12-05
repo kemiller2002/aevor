@@ -55,6 +55,28 @@ Not yet researched in detail. Until the Chicago Fire Department is checked, show
 - **Catcher's gear.** Black welded-wire cage mask with tan leather pads, a puffy quilted khaki chest protector, fibre leg guards with leather knee cups.
 - **Boxing gloves.** Laced wine or tan leather gloves, sold in pairs of pairs for home sparring; a boy's set hanging on a bedroom hook.
 
+## EQB-007 sporting and industrial additions (2026-12-05)
+
+Real makers may be named in text under ART-ORIG-018. Show no logos or trademarks.
+
+- **Fencing (EQ-PRO-0045, -0046).**
+  - A rounded black mesh mask with a quilted white bib.
+  - An olive-leather plastron with a quilted front and adjustable straps.
+  - The ladies' double plastron is a period detail.
+- **Boxing helmet (EQ-PRO-0047).**
+  - A tan cowhide cap of straps and padded, perforated ear-flaps with a strap under the chin.
+  - Gym setting only.
+- **Football pants (EQ-PRO-0049).** Canvas duck pants bulked out by felt hip, kidney and knee pads and fibre thigh guards, worn with a leather head harness (EQ-PRO-0034).
+- **Hockey goalkeeper (EQ-PRO-0050).** White leather leg guards with roll knee pads and wing pads, and stuffed horsehide gauntlets.
+- **Shooter's protection (EQ-PRO-0055, -0056).** Small celluloid ear plugs, and a laced leather sleeve on a shotgun barrel.
+- **Workers' knee pads (EQ-PRO-0053).** Square felt-padded leather pads strapped over work trousers on a cement finisher.
+- **Bee veil (EQ-PRO-0058).** Net hanging from a wide hat brim.
+- **Fire rescue (EQ-PRO-0059, -0060).**
+  - A heavy belt with a snap hook and a coil of manila line.
+  - A boxy canister slung on the chest below a mask.
+- **Mine rescue station (EQ-PRO-0061).** A brick station in a small coal town with apparatus racks and a trained crew. Downstate, not Chicago.
+
+
 ## Motoring and aviation (EQ-PRO-0040 to EQ-PRO-0042)
 
 - **Flying helmet.** Close brown leather cap with ear flaps, buckled chin strap, short fur trim, goggles on the brow; leather coat. A wealthy amateur or a mail pilot.

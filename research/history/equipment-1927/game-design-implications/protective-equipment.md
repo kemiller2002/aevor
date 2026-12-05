@@ -42,3 +42,10 @@ Aevor is built for long-running campaigns (project memory). The proposals below 
 - Do not present any historical claim of protection as a statement about real-world safety in rules text or flavour text.
 - Keep firearm-related content descriptive. Armor tests are recorded here only as historical outcomes.
 - Possible supernatural parallels, such as wards against unseen "gases", belong in `supernatural-proposals/`, not here.
+
+## EQB-007 additions (proposal only, 2026-12-05)
+
+These proposals follow the owner-approved direction in `design/equipment-and-possessions.md`. They are not approved.
+
+- **Sports protection** (EQ-PRO-0045 to -0057) is club and gym context. It has no armour value in play.
+- **Mine rescue stations and canister time limits** (EQ-PRO-0060, -0061) are institutions and circumstances that set what is feasible in the fiction. They are not tracked consumables.

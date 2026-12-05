@@ -191,6 +191,35 @@ These briefs are for depiction only. They describe appearance at museum-label le
 - A light, simple boy's gun with a slim tinned or blued barrel and a pale wood stock.
 - In a child's hands in a vacant lot or yard.
 
+### EQB-007 additions (2026-12-05)
+
+Real makers may be named under ART-ORIG-018. Show no logos, trademarks, engraved maker marks or advertisements.
+
+- **Trap gun (EQ-ARM-0043).**
+  - A long single barrel with a raised ventilated rib.
+  - Figured, checkered walnut, a rubber recoil pad and an engraved frame.
+  - Shown at a club ground with a scatter of broken clay targets.
+- **Shooting gallery (EQ-ARM-0044, -0045, -0047).**
+  - A narrow storefront with a counter and .22 pump rifles on chains.
+  - Behind it, a painted iron backdrop with rows of ducks and pipes and a bell target, all under bare bulbs.
+  - Generic signage only.
+- **Clay targets and traps (EQ-ARM-0049, -0050).**
+  - Dark saucers stacked in a barrel.
+  - A spring trap on a plank, or a hand-held trap.
+- **Shell vest, bag and box (EQ-ARM-0055, -0056).**
+  - An olive-drab duck vest with closed loops.
+  - A tan duck bag on a belt.
+  - A lead-grey steel box with a hasp lock and a lift-out tray.
+- **Hunting licence (EQ-ARM-0051).**
+  - A small printed card with blanks filled in by hand (age, height, weight, hair) and an expiry date of March 31.
+  - No real seal, names or numbers.
+- **Signal pistol (EQ-ARM-0060).**
+  - A stubby brass pistol with a fat, half-octagonal barrel and dark grips.
+  - A den-wall souvenir.
+- **Saluting cannon (EQ-ARM-0059).**
+  - A toy-sized black cannon on a two-wheeled iron carriage at a yacht-club rail.
+- **Tear gas (EQ-ARM-0061).** Do not depict specific devices. The evidence does not support a period design.
+
 ## Regional and social notes for art
 
 - **City.** Guns mostly out of sight. A bulge under a coat, a drawer, a holster on a policeman. Gun ownership shown openly marks police, guards or criminals.

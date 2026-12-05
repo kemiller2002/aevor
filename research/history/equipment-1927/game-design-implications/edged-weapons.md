@@ -115,3 +115,11 @@ The owner decided these on 2026-12-05 ([../owner-decisions.md](../owner-decision
 2. Should police blackjacks appear in canon? Evidence is lacking, and the statute's text gives no officer exemption. **Ruling (OD-EQ-13):** police characters are not issued a blackjack by default; one may be part of a character's personal kit.
 3. Content guidance: the razor caricature, and how press-reported violence is portrayed in published adventures. **Ruling (OD-EQ-18 and the unnumbered violence item):** racist caricatures from period advertising are never reproduced in art or product and are described in text only; press-reported violence is depicted at the level a 1927 newspaper reported it, without gore, and real victims are not named in fiction.
 4. Fraternal orders: whether real orders (Masonic Templars, Odd Fellows, Knights of Columbus) appear by name in game text, given the art ban on real emblems. **Ruling (OD-EQ-14, OD-GDI-08):** real orders may be named as history; their rituals are not given supernatural effect, their regalia does not appear in art, and plot-bearing lodges are invented.
+
+## EQB-007 additions (proposal only, 2026-12-05)
+
+These proposals follow the owner-approved direction in `design/equipment-and-possessions.md`. They are not approved.
+
+- **Kitchen and trade knives** (EQ-EDG-0039 to -0053) are occupational kit for butchers, packing-house workers, cooks and tradesmen. They are held by the GM and never tracked. Their presence is ordinary and gives no hint of threat.
+- **Press-button and fly-open knives** (EQ-EDG-0054) are period sporting goods. Do not mark them as contraband or give them special rules.
+- **Letter openers** (EQ-EDG-0051) are desk dressing and possible clues.

@@ -270,5 +270,48 @@ The Crime Survey (SRC-EDG-004, pp. 607-609) gives the share of Cook County murde
 | firearms | EQ-ARM-0020 and -0019, the rifles for bayonets | REL-EDG-0008, -0009 |
 | firearms | Shared law: `../firearms/law-and-regulation.md` | — |
 | occult-and-ceremonial | EQ-CER-0020 fraternal regalia | REL-EDG-0016, -0017 |
-| protective-equipment | Fencing mask (no record yet) | REL-EDG-0013, toText |
+| protective-equipment | EQ-PRO-0045 fencing mask, EQ-PRO-0046 plastron | REL-EDG-0013 (converted from text in EQB-007), REL-EDG-0038 |
 | security-and-investigation | EQ-SEC-0037 pistol licence; police equipment | Context only |
+
+## EQB-007 expansion
+
+Task EQT-061, 2026-12-05. Historical and descriptive only: no use, sharpening-technique, modification, manufacture or acquisition guidance (methodology section 7).
+
+- **New records (22): EQ-EDG-0039 to EQ-EDG-0060.**
+  - **Trade and kitchen knives:**
+    - butcher knife (0039); boning and sticking knives (0040); skinning knife (0041);
+    - cook's knife (0042); bread knife (0043); kitchen set and paring knife (0044);
+    - carving set (0045); steak set (0046);
+    - linoleum, roofing-paper and oilcloth knife (0048); paperhanger's and putty knives (0049);
+    - shoe knife (0050); sloyd and manual-training knife (0053).
+  - **Desk:** letter opener and paper knife (0051).
+  - **Sporting and pocket:**
+    - fisherman's saw-back knife (0052);
+    - press-button and fly-open knives sold in Chicago in 1926 (0054);
+    - imported English sheath knives (0058);
+    - 'So Handy' pocket-knife tool kit (0060).
+  - **Accessories:** sharpening stones and hones (0047); leather knife sheath (0055).
+  - **Axes:** double-bitted axe (0056); safety pocket axe (0057).
+  - **Fencing:** bell-guard practice broadsword (0059).
+- **New sources:**
+  - SRC-EDG-042: John Russell Cutlery Co. pages in a Joseph Woodwell Company jobber catalogue, 1927.
+  - SRC-EDG-043: Landers, Frary & Clark pages in the Albany Hardware & Iron Co. catalogue, 1927.
+  - Both are wholesale prices per dozen or per set. Their OCR was read; their page images were not.
+- **Reused sources:** Von Lengerke & Antoine (SRC-EXP-003), Sears 153 (SRC-CLO-003) and Ward 105/106.
+- **Source updates:**
+  - SRC-EDG-002 now also covers the 1919 game code (hunting licences, used by EQ-ARM-0051).
+  - SRC-EDG-039 now records the 1921 resolution on the number of paying hunters.
+- **Prices.** 32 new observations, including fencing foils and glove (EQ-EDG-0031) and belt axes (EQ-EDG-0038), with Chicago prices.
+- **Availability and links.**
+  - 3 availability observations.
+  - 19 new relationships.
+  - Converted text targets:
+    - REL-EDG-0010 and -0011 now point to the sheath record (0055);
+    - REL-EDG-0013 now points to EQ-PRO-0045;
+    - REL-EDG-0020 now points to the butcher knife (0039), with its type changed to `commonly-carried-with`.
+- **Key finding.** A Chicago sporting-goods store openly sold button-opening and fly-open locking knives in 1926 as sportsmen's knives (EQ-EDG-0054). This sits alongside Ward's 'Fly-Lock' (EQ-EDG-0015) and keeps the later "switchblade" image out of 1927.
+- **Chicago availability.** It is `documented` only where Von Lengerke & Antoine lists the item. Trade and kitchen knives rest on jobbers and national mail order, so for them it is `inferred`.
+- **Gaps not closed:**
+  - Chicago retail prices for butchers' and packing-house knives (Stock Yards supply houses);
+  - several garbled OCR prices (linoleum knife, fisherman's knife);
+  - Chicago fencing clubs.

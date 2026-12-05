@@ -51,6 +51,11 @@ Candidates for the coordinator to merge into the shared registers. Workstream `e
    - Razors, by contrast, were largely Sheffield and German.
    - Evidence: SRC-EDG-011.
 
+EQB-007 additions (2026-12-05):
+
+- **"Spring-opening knives were illicit gangster weapons in 1927."** In 1926 the Chicago dealer Von Lengerke & Antoine catalogued a Wade & Butcher press-button self-opener at $1.75 and a KA-BAR fly-open knife at $5.00 as sportsmen's knives (SRC-EXP-003, p. 105; EQ-EDG-0054). Federal restriction came in 1958 (EQ-EDG-0017, already registered).
+- **"A letter opener is a knife."** The period desk article was usually blunt, made of bone or brass, and sold in stationery and desk sets (SRC-EDG-011, SRC-CLO-003; EQ-EDG-0051).
+
 ## Unresolved questions
 
 1. **Chicago Municipal Code of 1922.** Did s. 2454 (concealed "knife", "razor", "dagger") and s. 2460 (knuckles) survive unchanged into 1927? This gap is shared with firearms.
@@ -69,3 +74,10 @@ Candidates for the coordinator to merge into the shared registers. Workstream `e
 14. **The razor caricature.** A scholarly or museum source on the history of the caricature is needed, to support content guidance.
 15. **Surplus prices.** What did Bannerman and Chicago surplus stores charge for bayonets and trench knives in 1926-28? The Bannerman 1927 pages with blades were not seen.
 16. **The 1914 weapons-sale ordinance in 1927.** Did the 1914 ordinance's purchase permit and dealer licence for bowie knives and dirks survive into the Municipal Code of 1922 and stand in 1927? Was it enforced against knife sellers, and did anyone treat a sheath hunting knife as a "bowie knife"? Shared with the firearms workstream (EQT-041, R2-03).
+
+EQB-007 additions (2026-12-05):
+
+- Chicago retail and supply-house prices for butchers' and packing-house knives. Union Stock Yards suppliers and Chicago hardware jobbers were not read.
+- Which knives the packing houses issued and which ones workers bought for themselves.
+- Chicago fencing clubs and salles d'armes, 1927.
+- Prices that are illegible in the jobber OCR: the linoleum knife No. 424 and the fisherman's knife. Checking them needs page images.

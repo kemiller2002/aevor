@@ -186,3 +186,45 @@ Repository research relied on: `../../great-lakes-1927/research-pass-05-everyday
 - Library of Congress newspaper pages could not be opened from this environment (Cloudflare challenge). Newspaper evidence on 1920s vest demonstrations is therefore only leads. This is the largest gap.
 - Catalog OCR is scrambled. Wards and Sears prices are recorded only where the figure sat beside its item, and are flagged.
 - Chicago Fire Department and Chicago Police annual reports, National Safety Council *Proceedings* and *National Safety News* of the 1920s, Illinois Department of Labor annual reports, and a 1920s Mine Safety Appliances or Bullard catalog were not reached. See `register-candidates.md`.
+
+## EQB-007 expansion
+
+Task EQT-061, 2026-12-05. Historical and descriptive only.
+
+- **New records (17): EQ-PRO-0045 to EQ-PRO-0061.**
+  - **Sports protection:**
+    - fencing: mask (0045) and plastron (0046), coordinated with EQ-EDG-0031 and EQ-EDG-0059;
+    - boxing helmet (0047), as gym context only;
+    - athletic supporter and abdominal protector (0048);
+    - football padded pants (0049);
+    - ice hockey goalkeeper's guards and gloves (0050);
+    - soccer and field-hockey shin guards (0051);
+    - athletic knee pads (0052);
+    - eye protector for spectacle wearers (0054);
+    - athletic braces and supporters (0057).
+  - **Shooting:** shooter's ear protector (0055); shooter's hand protector and finger guard (0056).
+  - **Industrial and institutional:**
+    - workers' knee pads (0053);
+    - beekeeper's veil (0058);
+    - fireman's life belt and life line (0059);
+    - replacement gas-mask canister (0060);
+    - Illinois state mine rescue stations (0061).
+- **Sources.** No new sources.
+  - Reused: Von Lengerke & Antoine (SRC-EXP-003), Spalding (SRC-PRO-004, locator extended), Sears 153 (SRC-CLO-003), Ward 105/106, TP 300, the 1927 Coal Report and the D.C. fire report.
+  - SRC-PRO-020 (Moss 1923) now also records the firearms and toy-pistol ordinances that the firearms workstream uses.
+- **Prices.** 22 new observations, including:
+  - Chicago prices for leather football helmets ($3-$8) on EQ-PRO-0034;
+  - Sears and Chicago goggles on EQ-PRO-0013.
+- **Availability and links.**
+  - 4 availability observations, including Sears dust respirators on EQ-PRO-0017.
+  - 14 new relationships.
+  - Converted text targets:
+    - REL-PRO-0004 and -0005 now point to the canister record (0060);
+    - REL-PRO-0007 now points to the mine rescue stations record (0061);
+    - REL-PRO-0019 now points to EQ-CLO-0019.
+- **Gaps not closed** (see `register-candidates.md`):
+  - safety shoes;
+  - motoring dusters;
+  - a Chicago Fire Department equipment list;
+  - gas-mask canister prices;
+  - Spalding prices that are garbled in the OCR.
