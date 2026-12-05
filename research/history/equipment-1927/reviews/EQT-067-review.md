@@ -321,3 +321,8 @@ Several file names in the review differ from the repository. `armaments.json` is
 3. **R4-23:** a salary or wage `priceType` would need a schema change (owner).
 4. **EQ-EDG-0058:** reword the "Trapper" attribution (from R4-01 above).
 5. **Counts:** the README and executive summary still give counts from before these fixes.
+
+### 6.2 Coordinator follow-up (2026-12-05)
+
+- **R4-14 (axe and hatchet):** kept as two records. EQ-EDG-0038 covers household, trade and camp hatchets and axes; EQ-EXP-0036 covers the camp axe as expedition kit. REL-EDG-0007 (`alternative-to`) already links them, so no merge.
+- **EQ-EDG-0058:** the 'Trapper' is no longer attributed to Wade & Butcher; the description and citation now say the page does not name its maker.
