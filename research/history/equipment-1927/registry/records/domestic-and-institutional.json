@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "workstream": "domestic-and-institutional",
   "prefix": "DOM",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "batches": [
-    "EQB-003"
+    "EQB-003",
+    "EQB-007"
   ],
   "sources": [
     {
@@ -458,6 +459,72 @@
       "summary": "Item record lists page images including 'Plumbing' (pp. 112-113), 'Heating' (pp. 114-115), 'Cabinets' (p. 109) and interior views of 15 models; cover house the Glen Falls.",
       "reliability": "Catalogue record only.",
       "limitations": "Page images not read; no text layer. A lead for plumbing, heating and interior views."
+    },
+    {
+      "id": "SRC-DOM-030",
+      "authorOrInstitution": "Harvey Warren Zorbaugh (University of Chicago Press)",
+      "title": "The Gold Coast and the Slum: A Sociological Study of Chicago's Near North Side",
+      "publicationDate": "1929",
+      "publicationDateNote": "Fieldwork 1923-1926 (rooming-house census of November 1923; Illinois Lodging House Register).",
+      "locator": "pp. 7-9 (district map text), 69-75 (ch. IV, The World of Furnished Rooms), 100, 103 (Towertown), 140s-150s (slum case record)",
+      "url": "https://archive.org/details/goldcoastslumsoc00zorb",
+      "archivalId": "archive.org identifier goldcoastslumsoc00zorb",
+      "geography": "Chicago, Near North Side",
+      "accessed": "2026-12-05",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "pages-read",
+      "summary": "Chicago School study of the Near North Side. Chapter IV describes the rooming-house district: 1,139 rooming and lodging houses holding 23,007 people (Illinois Lodging House Register); 71% of houses in the 90-block census area kept roomers; roomers 52% single men, 10% single women, 38% couples; turnover every four months; 'Furnished Rooms' and 'Rooms To Rent' cards; no dining room, parlor or telephone; rent by the week; light-housekeeping rooms; the tenement law against gas plates and canned-heat stoves; cheap cafeterias along Clark and State streets; a 'kitchenette apartment' in Towertown.",
+      "reliability": "Contemporary sociological fieldwork in Chicago, with census counts and quoted interviews. Strong for the Near North Side in the mid-1920s.",
+      "limitations": "Read as the archive.org OCR text, not page images. One district only. Interview documents are selected for vividness. Rents are not tabulated in the passages read."
+    },
+    {
+      "id": "SRC-DOM-031",
+      "authorOrInstitution": "Nels Anderson, for the Chicago Council of Social Agencies (University of Chicago Press)",
+      "title": "The Hobo: The Sociology of the Homeless Man",
+      "publicationDate": "1923",
+      "locator": "pp. 3-35 (Hobohemia defined; ch. III, The Lodging-House: The Homeless Man at Home; restaurants and lunchrooms)",
+      "url": "https://archive.org/details/hobosociologyofh00ande",
+      "archivalId": "archive.org identifier hobosociologyofh00ande",
+      "geography": "Chicago (West Madison, South State and North Clark streets)",
+      "accessed": "2026-12-05",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "pages-read",
+      "summary": "Chicago study of homeless men. Hobohemia's lodging offered 'a bed in a single room for fifty cents to location on the floor of an empty loft for a dime'; men's hotels charged 20-75 cents, the Mohawk 40-70 cents with stationery and desks; cheap-hotel 'rooms' were cubicles ('cages') 6-8 by 8-12 feet with thin steel or board walls about 8 feet high and wire netting overhead, furnished with a bed, sometimes a chair or stand; flophouses offered floor or bare bunks. Hobohemian lunchrooms charged half or a third of Loop prices; menus chalked on windows; 'A Full Meal for Ten Cents'.",
+      "reliability": "Contemporary fieldwork in Chicago by a participant observer, published for the Council of Social Agencies.",
+      "limitations": "Read as OCR text. Fieldwork about 1921-22, before 1927 prices. Names of hotels and restaurants are reported as of then."
+    },
+    {
+      "id": "SRC-DOM-032",
+      "authorOrInstitution": "F. H. Richardson (Chalmers Publishing Company, New York)",
+      "title": "Richardson's Handbook of Projection (the Blue Book of Projection), fifth edition, vol. I",
+      "publicationDate": "1927-03",
+      "publicationDateNote": "First printing March 1927; second printing January 1928.",
+      "locator": "title page and foreword; question index (fire hazard, ports, fuses); pp. 308-317 (observation and lens ports, spot light port, port fire shutters, vent flue); advertisement pages (Chicago lamp maker)",
+      "url": "https://archive.org/details/richardsonshandb01fhri",
+      "archivalId": "archive.org identifier richardsonshandb01fhri (Media History Digital Library)",
+      "geography": "United States (national trade handbook)",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-manual",
+      "accessLevel": "pages-read",
+      "summary": "The standard 1927 handbook for theatre managers and projectionists. It says all projection rooms are now fireproof; every observation, lens and spot-light port should have a fire shutter of asbestos mill board or 16-gauge sheet metal, hung on fused lines so that it drops the instant fire starts; it attacks state laws limiting port sizes; it gives the spot-light port as 16-18 inches across with its centre about 4 ft 6 in above the floor; and it treats the vent flue, fuses and a fuse tester as projection-room equipment. Advertisements include a projector lamp made in Chicago.",
+      "reliability": "Primary trade manual of the period by the leading projection authority; strong for the equipment and practice it describes.",
+      "limitations": "Read as OCR text. National, not Chicago-specific; the author argues with regulators, so his account of the law is partisan. Operating instructions are not reproduced here."
+    },
+    {
+      "id": "SRC-DOM-033",
+      "authorOrInstitution": "D. O. Haynes & Co., New York",
+      "title": "The Soda Fountain: An Illustrated Monthly Publication for the Soda Fountain Trade, vol. XX (1921)",
+      "publicationDate": "1921",
+      "locator": "January-March 1921 issues (trade news, fixture contracts, editorial on fountain prices)",
+      "url": "https://archive.org/details/bub_gb_SfPNAAAAMAAJ",
+      "archivalId": "archive.org identifier bub_gb_SfPNAAAAMAAJ (Google Books scan)",
+      "geography": "United States (national trade journal)",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "summary": "Trade journal of the soda-fountain business. The 1921 volume reports new confectionery and soda shops whose 'fixtures and fountain' cost $15,000, discusses a dispenser's saving on 'a soda fountain costing' four figures, and lists fountain makers and Chicago suppliers attending trade meetings.",
+      "reliability": "Primary trade journal; good for what the trade bought and discussed.",
+      "limitations": "Searched as OCR text (Google scan); figures not checked against page images; 1921, six years before 1927; no Chicago fountain counts."
     }
   ],
   "equipment": [
@@ -2644,6 +2711,1245 @@
         "Shape, metal and colour of the 1927 Chicago dog tag; how strictly the licence was enforced."
       ],
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0048",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Furnished room in a rooming house",
+      "alternativeNames": [
+        "furnished room",
+        "rented room",
+        "room in a rooming-house"
+      ],
+      "periodTerminology": [
+        "furnished rooms",
+        "rooms to rent",
+        "roomer",
+        "rooming-house",
+        "landlady",
+        "his week was up"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "housing",
+      "description": "A single furnished room let by the week in a converted old residence or flat, with shared bath and toilet down the hall and no meals. Zorbaugh's mid-1920s census of the Near North Side found 1,139 rooming and lodging houses holding 23,007 people; 71% of houses in the better rooming district kept roomers, and the roomers were 52% single men, 10% single women and 38% couples, most of them clerks, stenographers and other white-collar workers. The rooming-house had replaced the boarding-house: it had no dining room, no parlor and often no telephone, and the whole population turned over about every four months.",
+      "introduction": {
+        "date": null,
+        "note": "Long established; Zorbaugh traces the Near North Side conversions from the post-1871 mansion district."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Near North Side (Dearborn, Clark, La Salle streets), and rooming districts on the South and West sides along transport lines.",
+        "basis": "Zorbaugh's census and the Illinois Lodging House Register count over a thousand rooming houses on the Near North Side alone, one of three such districts (SRC-DOM-030)."
+      },
+      "materials": [
+        "iron or wooden bed",
+        "dresser with mirror",
+        "chair",
+        "carpet or worn rug",
+        "gas or electric light"
+      ],
+      "typicalOwners": [
+        "Renters: single office workers, music students, couples, men between jobs",
+        "Keepers: landladies and small operators who lease whole houses"
+      ],
+      "acquisitionChannels": [
+        "rental"
+      ],
+      "socialAssociations": "Anonymity. Zorbaugh's informants describe a world where nobody knows a neighbour's name, landlords do not ask whether couples are married, and a roomer can leave 'when his week was up' without a forwarding address.",
+      "infrastructureDependencies": "Shared bath and toilet; landlord-supplied heat and light; meals at nearby cafeterias and lunchrooms.",
+      "legalConsiderations": "Lodging houses were entered in the Illinois Lodging House Register, which Zorbaugh used. Zorbaugh reports that a tenement law forbade gas plates and canned-heat stoves in Towertown studios.",
+      "documentedUse": "A census worker in 1923 found 30% of houses with cards in the windows; rooms seldom stayed vacant more than a day.",
+      "misconceptions": [
+        "That a single city worker in 1927 lived in a boarding-house with meals. Zorbaugh found not a dozen boarding-houses in the district; rooming without board had replaced them."
+      ],
+      "narrativeRelevance": "A room taken by the week under any name is the easiest place in the city to disappear, and the hardest place to trace someone: the landlady knows the roomer only as 'the man who typewrites on the third floor'.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a circumstance and a record. It gives a character an address with almost no paper trail, and gives investigators a landlady as a witness who notices habits but not names. No item card.",
+      "artworkBrief": "Third-floor back room of an old stone-front house: iron bedstead with a thin white spread, dresser with a tilting mirror and a framed photograph, one straight chair, a suitcase under the bed, a single drop light or gas bracket, a card reading 'Furnished Room' propped in the front window downstairs.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-030",
+          "locator": "pp. 7-9, 69-75",
+          "supports": "Counts of houses and roomers, composition, turnover, absence of boarding-houses, window cards, anonymity"
+        },
+        {
+          "sourceId": "SRC-DOM-024",
+          "locator": "housing types; room inventories",
+          "supports": "Housekeeping room and rooming-house as 1927 housing types"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Weekly rents for furnished rooms in 1927 Chicago by district; Zorbaugh does not tabulate them in the pages read. Leads: Chicago Tribune classified pages; Trotter, The Housing of Non-Family Women in Chicago (1921).",
+        "Was rooming-house access restricted for Black renters on the Near North Side, and what did South Side rooming houses offer? Not documented in the pages read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0049",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Light-housekeeping room",
+      "alternativeNames": [
+        "housekeeping room",
+        "light-housekeeping apartment"
+      ],
+      "periodTerminology": [
+        "light housekeeping",
+        "housekeeping rooms",
+        "gas plate"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "housing",
+      "description": "A furnished room, or a room and alcove, let with the right to cook simple meals on a gas plate, with shared bath and toilet. Zorbaugh mentions 'a few weeks in a light-housekeeping room on La Salle Street' and a slum family of eight in one room and an alcove cooking on 'an inadequate gas plate'. The repository's housing pass describes the layout: bed and dresser on one side, table and hotplate on the other, facilities off a common hall.",
+      "introduction": {
+        "date": null,
+        "note": "Established before 1927; not dated further."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": null,
+        "basis": "Zorbaugh documents light-housekeeping rooms on La Salle Street and one-room family housing with gas plates on the Near North Side (SRC-DOM-030); the housing pass records the type (SRC-DOM-024)."
+      },
+      "materials": [
+        "bed",
+        "dresser",
+        "table",
+        "two-burner gas plate on a rubber tube",
+        "oilcloth"
+      ],
+      "typicalOwners": [
+        "Couples and small families renting by the week",
+        "Single workers who cooked to save money"
+      ],
+      "acquisitionChannels": [
+        "rental"
+      ],
+      "infrastructureDependencies": "Gas cock and gas plate (EQ-DOM-0011); landlord-supplied gas or a coin meter (not confirmed); shared bathroom.",
+      "legalConsiderations": "Zorbaugh notes residents' complaint about 'the enforcement of a tenement law that forbids gas plates and sterno stoves' in Towertown, so cooking in rooms could break housing rules.",
+      "narrativeRelevance": "The smell of cooking on a gas plate, the rubber tube to the gas cock, and the risk the landlord takes by allowing it.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a circumstance of a location; no explicit mechanical representation.",
+      "artworkBrief": "A narrow room with a curtained alcove; on a deal table by the window a black two-burner gas plate joined by a red rubber tube to a brass cock on the wall; a kettle, two cups, a loaf in paper.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-030",
+          "locator": "pp. 100, 103 and slum case record",
+          "supports": "Light-housekeeping rooms on La Salle Street; family cooking on a gas plate; tenement law against gas plates and sterno stoves"
+        },
+        {
+          "sourceId": "SRC-DOM-024",
+          "locator": "layout of the housekeeping room",
+          "supports": "Bed, dresser, table and hotplate, facilities off a common hall"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which Chicago code section forbade gas plates in rooms, and was it enforced in 1927? Zorbaugh gives no citation."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0050",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Cheap men's hotel cubicle ('cage') and flophouse",
+      "alternativeNames": [
+        "workingmen's hotel",
+        "cubicle hotel",
+        "flop"
+      ],
+      "periodTerminology": [
+        "cage",
+        "cubicle",
+        "flop",
+        "flophouse",
+        "two-bit hotel",
+        "Hobohemia"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "hotel",
+      "description": "The lodging of Chicago's homeless and casual workingmen. Anderson (1923) put the range at 'a bed in a single room for fifty cents to location on the floor of an empty loft for a dime'. Commercial men's hotels charged 25-75 cents; the better ones (the Mohawk, 40-70 cents) provided stationery and desks in the lobby; semi-charitable houses charged 20 cents or less. The 'room' was a cubicle, 6-8 feet wide and 8-12 feet long, walled with thin steel or matched boards about 8 feet high and topped with wire netting, furnished with a bed and sometimes a chair or stand. Flophouses sold the right to lie on the floor or a bare wooden bunk in a warm room.",
+      "introduction": {
+        "date": null,
+        "note": "Anderson dates the commercial men's hotel system in Chicago from the Harvey-McGuire hotels; the Ideal opened in 1884."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "West Madison Street, South State Street (22nd-30th streets for Black lodgers), North Clark Street.",
+        "basis": "Anderson estimates 25,000-30,000 beds in hotels in the Hobohemian areas, full from December to May (SRC-DOM-031)."
+      },
+      "materials": [
+        "steel or board partitions",
+        "wire netting ceiling",
+        "iron cot",
+        "thin mattress"
+      ],
+      "typicalOwners": [
+        "Seasonal and casual labourers",
+        "the \"home guard\" of permanent residents",
+        "old and disabled men"
+      ],
+      "acquisitionChannels": [
+        "rental"
+      ],
+      "socialAssociations": "Shabbier men in the 25-cent houses, men with collars and creased trousers in the 40-70 cent hotels (Anderson). Segregated: Anderson names a lodging-house for Black men on South State Street.",
+      "infrastructureDependencies": "Night clerk, lockers or checked bundles, washrooms; nearby lunchrooms and employment agencies.",
+      "documentedUse": "Anderson estimates Chicago's homeless men at 30,000 in good times to 75,000 in hard times, about a third of them permanent residents (the 'home guard').",
+      "misconceptions": [
+        "That 'hotel' in 1920s Chicago meant private rooms. In Hobohemia it often meant a cubicle with a wire-mesh top."
+      ],
+      "narrativeRelevance": "A place where a man pays nightly in cash, sleeps behind a partition anyone can hear through, and leaves no record but a clerk's memory.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a circumstance with a price that matters to characters living on wages; no item card.",
+      "artworkBrief": "A long dim loft divided by grey-painted partitions about eight feet high, each cell topped with chicken-wire; a numbered door ajar shows an iron cot and a hook for a coat; a single bulb in a wire cage over the corridor.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-031",
+          "locator": "pp. 27-31",
+          "supports": "Price range, hotel types, cubicle dimensions and furnishings, flophouses, capacity"
+        }
+      ],
+      "unresolvedQuestions": [
+        "1927 rates; Anderson's figures are from about 1921-22."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0051",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Lodgers and boarders in the family flat",
+      "alternativeNames": [
+        "taking boarders",
+        "taking lodgers",
+        "the boarder"
+      ],
+      "periodTerminology": [
+        "boarder",
+        "lodger",
+        "roomer",
+        "taking lodgers"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "housing",
+      "description": "A working-class family letting a bed, a room or a bed in the parlor to a boarder (with meals) or lodger (bed only) to help pay rent. In Houghteling's 1924 sample of 467 regularly employed laborers' families, 100 (21.4%) took boarders, and more than half the families already had fewer beds than people. Zorbaugh says that rising rents had reduced the old boarding-house keeper to 'the simpler employment of taking lodgers'.",
+      "introduction": {
+        "date": null,
+        "note": "Long-standing household strategy."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": null,
+        "basis": "Houghteling's 1924 Chicago sample: 21.4% of families took boarders (SRC-DOM-023, SRC-DOM-004)."
+      },
+      "materials": [
+        "cot",
+        "day bed or davenport",
+        "folding screen"
+      ],
+      "typicalOwners": [
+        "Laborers' families, often immigrant",
+        "Widows renting rooms"
+      ],
+      "acquisitionChannels": [
+        "rental"
+      ],
+      "socialAssociations": "Overcrowding and loss of privacy; social workers counted boarders as a sign of strain on the budget.",
+      "narrativeRelevance": "The boarder in the front room sees who comes and goes, and is a stranger inside a family's home.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a circumstance of a household; no explicit mechanical representation.",
+      "artworkBrief": "A front parlor after dark: a davenport opened as a bed with a grey blanket, a man's jacket on the back of a chair, a curtain hung across the doorway to the kitchen.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-023",
+          "locator": "S1 summary",
+          "supports": "100 of 467 families (21.4%) took boarders, 1924"
+        },
+        {
+          "sourceId": "SRC-DOM-004",
+          "locator": "pp. 116-117 (as cited in EQ-DOM-0027)",
+          "supports": "Beds per person in the same sample"
+        },
+        {
+          "sourceId": "SRC-DOM-030",
+          "locator": "pp. 72-73",
+          "supports": "Boarding-house keeper reduced to taking lodgers"
+        }
+      ],
+      "unresolvedQuestions": [
+        "What a lodger paid a family in 1927 Chicago."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0052",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Maid's room (servant's room) in a house or flat",
+      "alternativeNames": [
+        "servant's room",
+        "maid's room"
+      ],
+      "periodTerminology": [
+        "maid's room",
+        "back bedroom",
+        "servants' quarters"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "housing",
+      "description": "A small bedroom for a live-in domestic servant, placed off the kitchen or rear entry so that the servant can reach the work rooms without passing through the family's. Ward's 1927 Wardway 'Winsted' bungalow (6 rooms and bath, $2,015 in materials) has 'two main bedrooms and a maid's room, which connects with kitchen'. Large apartments and Gold Coast houses had fuller servants' quarters; the housing pass lists them as a research target.",
+      "introduction": {
+        "date": null,
+        "note": "Long established."
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Middle-class bungalows and flats; larger provision on the Gold Coast and in apartment buildings.",
+        "basis": "A maid's room appears in a 1927 national mail-order house plan (SRC-DOM-003); the room belongs to employers' housing, not to the average worker's. No Chicago count was found."
+      },
+      "materials": [
+        "narrow iron or wooden bed",
+        "small dresser",
+        "chair",
+        "hooks behind the door"
+      ],
+      "typicalOwners": [
+        "Employers' households; used by live-in maids and cooks"
+      ],
+      "occupationalAssociations": [
+        "domestic service"
+      ],
+      "acquisitionChannels": [
+        "employer-issued"
+      ],
+      "socialAssociations": "A servant's room put the worker on call at all hours and inside the employer's home; its placement by the kitchen marks the household's lines of class.",
+      "narrativeRelevance": "The maid's room off the kitchen is where a servant hears the back door, the delivery men and the household's arguments.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a circumstance attached to a domestic-service character's employment (see EQ-OCC-0044); no item card.",
+      "artworkBrief": "A narrow room behind the kitchen with one window onto the back porch: a white iron single bed, a small painted dresser, a uniform and apron on a hook, a devotional picture shown generically, a bell or buzzer box over the door.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-003",
+          "locator": "'The Winsted', 6 rooms and bath",
+          "supports": "Maid's room connecting with the kitchen; $2,015 kit price"
+        },
+        {
+          "sourceId": "SRC-DOM-024",
+          "locator": "H07 luxury apartment",
+          "supports": "Servants' rooms in luxury apartments flagged as a research target"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many Chicago households had a live-in servant in 1927, and how many servants were Black women from the South? Leads: 1930 census occupation tables; Women's Bureau studies of household employment.",
+        "Chauffeurs' rooms over private garages (character profile CP-019) were not documented in any source read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0053",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Coal hod (coal scuttle) and stove accessories",
+      "alternativeNames": [
+        "coal scuttle",
+        "coal bucket"
+      ],
+      "periodTerminology": [
+        "hod",
+        "scuttle",
+        "stovepipe",
+        "damper",
+        "lid lifter",
+        "poker"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "heating",
+      "description": "The carrying pail for coal between bin or cellar and stove, and the small kit that went with a coal stove: stovepipe, elbows, dampers, poker, lid lifter and shovel. Ward sold japanned and galvanized hods about 18 inches long, open or funnel-mouthed, corrugated or plain, and stovepipe by the crate. A Ward customer reported keeping two stoves going on 3 to 5 scuttles in 24 hours.",
+      "introduction": {
+        "date": null,
+        "note": "Long established."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Stove heat served 86.7% of Houghteling's families (EQ-DOM-0005), and every stove needed a hod; hods sold for well under a dollar by mail (SRC-DOM-001, SRC-DOM-002)."
+      },
+      "materials": [
+        "japanned sheet steel",
+        "galvanized steel",
+        "wire bail handle"
+      ],
+      "typicalOwners": [
+        "Nearly every stove-heated household"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "department-store"
+      ],
+      "maintenance": "Ashes carried out daily; stovepipe cleaned of soot.",
+      "narrativeRelevance": "The trips to the cellar with the hod set the rhythm of a winter day in a cold-water flat.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: no explicit mechanical representation; texture of household labour.",
+      "artworkBrief": "A black japanned hod with a funnel lip beside a nickel-trimmed parlor stove; a short shovel stuck in the coal; a poker on a hook; a length of blue-black stovepipe running to the chimney thimble.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-001",
+          "locator": "stove-supplies page (stovepipe and hods)",
+          "supports": "Japanned and galvanized coal hods and stovepipe, 1927 prices; customer letter on scuttles per day"
+        },
+        {
+          "sourceId": "SRC-DOM-002",
+          "locator": "stove-supplies page",
+          "supports": "Galvanized hods, 1926-27 prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0054",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Sad irons and stove-heated flatirons",
+      "alternativeNames": [
+        "flatiron",
+        "sad iron",
+        "Mrs. Potts' iron"
+      ],
+      "periodTerminology": [
+        "sad iron",
+        "flat iron",
+        "Mrs. Potts irons",
+        "iron stand",
+        "ironing board"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "laundry",
+      "description": "Solid irons heated on a stove and used in rotation, still sold alongside electric irons in 1927. Ward's spring 1927 catalogue indexes 'Mrs. Potts Flat Irons' (p. 353), sells sets of three irons with a detachable handle and stand, ironing boards and covers, and a four-hole 'Laundry Stove with Sad Iron Heating Firepot' with brackets to hold the irons against the firepot.",
+      "introduction": {
+        "date": null,
+        "note": "Nineteenth-century design; detachable-handle irons date from the 1870s (not verified here)."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Still listed by national mail order in 1927 (SRC-DOM-001). Households without electric service (EQ-DOM-0001; about 29% of Houghteling's families) had to iron this way."
+      },
+      "materials": [
+        "cast iron",
+        "nickel plate",
+        "wooden handle"
+      ],
+      "typicalOwners": [
+        "Households without electricity",
+        "households that could not afford an electric iron",
+        "laundresses"
+      ],
+      "occupationalAssociations": [
+        "laundress",
+        "domestic service"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "inherited"
+      ],
+      "narrativeRelevance": "Ironing day on a coal stove in summer heat is a measure of who has the electric.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: no explicit mechanical representation.",
+      "artworkBrief": "Three pointed black irons warming on a stove top, one detachable wooden handle, a cloth-covered ironing board between two chairs, a pile of damp sprinkled shirts in a basket.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-001",
+          "locator": "index ('Mrs. Potts Flat Irons 353'); laundry pages; laundry stove",
+          "supports": "Sad-iron sets, ironing boards and a laundry stove with sad-iron heating firepot sold in 1927"
+        },
+        {
+          "sourceId": "SRC-DOM-004",
+          "locator": "pp. 116-117",
+          "supports": "Share of families without electric light"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices of the iron sets and the laundry stove could not be read reliably from the OCR text."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0055",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Plug fuses, attachment plugs and convenience outlets",
+      "alternativeNames": [
+        "fuse plug",
+        "attachment plug",
+        "convenience outlet",
+        "lamp-socket plug"
+      ],
+      "periodTerminology": [
+        "plug fuse",
+        "cut-out",
+        "entrance switch",
+        "attachment plug",
+        "convenience outlet",
+        "drop cord"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "lighting",
+      "description": "The small parts that connected appliances to 1927 house wiring and protected it. Ward's 1927 catalogue sold a main-line two-pole cut-out switch on a porcelain base taking two plug fuses (125 volts, 30 amperes), branch cut-outs, outlet boxes and receptacles, appliances supplied with a cord and 'attachment plug', and ceiling fixtures 'with convenience outlet', advertised because an outlet over the dining table 'does away with the danger of tripping over cords and upsetting appliances'. The sale of fixtures with built-in outlets suggests many rooms had no wall outlet, and that toasters and irons were often plugged in overhead.",
+      "introduction": {
+        "date": null,
+        "note": "Edison-base plug fuses and screw-in attachment plugs were established before 1927; not dated further here."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "National mail-order listing (SRC-DOM-001); every wired dwelling (EQ-DOM-0001) had fuses."
+      },
+      "materials": [
+        "porcelain",
+        "brass",
+        "mica window (fuses)",
+        "rubber-covered cord"
+      ],
+      "typicalOwners": [
+        "Every wired household"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "department-store"
+      ],
+      "maintenance": "A blown fuse was replaced by screwing in a new one; spare fuses were household stock.",
+      "infrastructureDependencies": "House wiring (EQ-DOM-0004) and electric service (EQ-DOM-0001).",
+      "misconceptions": [
+        "That 1927 rooms had wall outlets as standard. Ward sold ceiling fixtures with outlets to avoid cords, and appliance plugs fitted lamp sockets; the general position is still unresolved."
+      ],
+      "anachronismWarnings": [
+        "Do not show modern grounded three-pin outlets or circuit breakers in 1927 dwellings."
+      ],
+      "narrativeRelevance": "A blown fuse plunges a flat into darkness; a cord running up to the ceiling fixture is how the iron gets its current.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: texture and circumstance; a blown fuse is a complication, not a mechanic.",
+      "artworkBrief": "A brown twisted cord running from an electric iron up to a two-way socket in a ceiling fixture over a kitchen table; in the cellar, a porcelain cut-out block with two screw-in fuses showing little mica windows.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-001",
+          "locator": "electrical supplies page (index 'Fuse Plugs 511'); lighting fixtures pages",
+          "supports": "Plug fuses, cut-outs, outlet boxes, attachment plugs, fixtures with convenience outlets and the stated reason for them"
+        },
+        {
+          "sourceId": "SRC-DOM-007",
+          "locator": "pp. 211-212",
+          "supports": "Typical 1927 home connected load 475-874 watts"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How common were wall (baseboard) outlets in Chicago flats wired before and after 1920? Leads: Chicago electrical code of 1927; Electrical World."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0056",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Incandescent lamp bulbs (Mazda type)",
+      "alternativeNames": [
+        "light bulb",
+        "Mazda lamp",
+        "tungsten lamp"
+      ],
+      "periodTerminology": [
+        "Mazda",
+        "tungsten",
+        "inside frosted",
+        "daylight bulb",
+        "nitrogen bulb"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "lighting",
+      "description": "Tungsten-filament bulbs for 105-120 volt household current, sold clear, inside-frosted, round and decorative-coloured. Ward's 1927 catalogue sold genuine Mazda bulbs of General Electric make post-paid, in sizes from about 25 to 100 watts, and a 'Daylight' Mazda at about 50 cents for 60 watts and 75 cents for 100 watts, with bulbs for 32-volt farm plants listed separately. With an average home connected load of 475-874 watts (BLS), a flat burned a handful of bulbs.",
+      "introduction": {
+        "date": null,
+        "note": "Tungsten lamps from about 1907-1911; inside-frosted lamps were advertised as new in 1927 (not dated further)."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "National mail-order listing (SRC-DOM-001); every wired dwelling used them."
+      },
+      "materials": [
+        "glass",
+        "tungsten filament",
+        "brass Edison base"
+      ],
+      "typicalOwners": [
+        "Every wired household"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "department-store"
+      ],
+      "infrastructureDependencies": "Electric service at 105-120 volts (or a 32-volt farm plant).",
+      "narrativeRelevance": "A 25-watt bulb in a rooming-house hall, a 100-watt daylight bulb at a draughtsman's desk.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: no explicit mechanical representation; lighting is a circumstance.",
+      "artworkBrief": "Pear-shaped bulbs with a frosted or clear envelope and a small glass tip on the older clear type; brass screw bases; no printed brand marks.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-001",
+          "locator": "light-bulb page (index 'Light Bulbs 511')",
+          "supports": "Mazda bulbs by wattage and voltage, post-paid; daylight bulb prices"
+        },
+        {
+          "sourceId": "SRC-DOM-007",
+          "locator": "pp. 211-212",
+          "supports": "Typical connected load in 1927 homes"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago retail bulb prices in 1927."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0057",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Range boiler and water heater (domestic hot-water supply)",
+      "alternativeNames": [
+        "range boiler",
+        "hot-water tank",
+        "gas water heater",
+        "water front"
+      ],
+      "periodTerminology": [
+        "range boiler",
+        "water front",
+        "water coil",
+        "gas heater"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "sanitation",
+      "description": "Hot water for a bathroom or sink came from an upright range boiler (storage tank) heated by a water front or coil in the kitchen range, a coil in the furnace or boiler, or a separate gas water heater. Wardway's 1927 heating pages explain that every Ward furnace and boiler had openings for a hot-water coil for winter use, that a gas heater served in summer, and that a range boiler could be connected to a kitchen range where gas was not available; gas heaters and coils were extra. Ward's general catalogue indexed range boilers, couplings, stands and range water fronts (p. 649).",
+      "introduction": {
+        "date": null,
+        "note": "Nineteenth-century arrangement; not dated further."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Sold by national mail order for kit houses (SRC-DOM-003, SRC-DOM-001); only households with a bathroom (42.5% of Houghteling's families, EQ-DOM-0024) needed one."
+      },
+      "materials": [
+        "galvanized steel tank",
+        "copper or iron coil",
+        "cast-iron water front"
+      ],
+      "typicalOwners": [
+        "Owners of houses and better flats with bathrooms"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "infrastructureDependencies": "Plumbing, a range or furnace with coil, or gas service for a water heater.",
+      "narrativeRelevance": "No hot water without the stove lit: in summer the gas heater has to be lit by hand with a match.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a circumstance of a dwelling; no explicit mechanical representation.",
+      "artworkBrief": "A tall grey galvanized cylinder on a cast-iron stand beside a kitchen range, two pipes running into the range's firebox; a small round gas heater with a pilot window on the wall beside it.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-003",
+          "locator": "p. 93 (range boiler and heater in connection with furnace)",
+          "supports": "Coils in furnace and boiler, summer gas heater, range connection, heaters and coils extra"
+        },
+        {
+          "sourceId": "SRC-DOM-001",
+          "locator": "index ('Range Boilers 649', 'Range Water Fronts')",
+          "supports": "Range boilers and fittings sold by mail in 1927"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices of range boilers and gas water heaters in 1927 (OCR of p. 649 not legible in the text layer)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0058",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Upright piano and player piano in the home",
+      "alternativeNames": [
+        "player piano",
+        "pianola",
+        "piano player"
+      ],
+      "periodTerminology": [
+        "player piano",
+        "music rolls",
+        "piano bench",
+        "expression control"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "furniture",
+      "description": "The upright piano, often a foot-pumped player piano with paper music rolls, was the parlor's most expensive piece of furniture. In Houghteling's 1924 sample 20.2% of Chicago laborers' families had a piano. Ward's spring 1927 catalogue sold Windsor player pianos with expression control, automatic tracking and balanced pedals, claimed equal to 'most Player Pianos offered at $600.00 and more', shipped from a factory near Chicago with bench and music rolls included, 'only $25' down and the balance monthly, and piano benches with a lid compartment for sheet music.",
+      "introduction": {
+        "date": null,
+        "note": "Player pianos were sold widely from the 1900s; not dated further."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": null,
+        "basis": "Houghteling's Chicago survey: 20.2% of laborers' families had a piano (SRC-DOM-004); Ward sold player pianos on time payments from a factory near Chicago (SRC-DOM-001)."
+      },
+      "materials": [
+        "veneered mahogany or walnut case",
+        "ivory keys",
+        "paper music rolls",
+        "pneumatic action"
+      ],
+      "typicalOwners": [
+        "One in five laborers' families (1924)",
+        "most middle-class parlors"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "secondhand",
+        "inherited"
+      ],
+      "socialAssociations": "Respectability and instalment debt at once; a piano being moved out marks a repossession.",
+      "documentedUse": "Ward offered a free music-roll bulletin of ballads, classics and dance numbers.",
+      "narrativeRelevance": "A player piano lets a family without a pianist fill the parlor with the latest song, and a repossession van takes it away.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a household possession that can carry an instalment obligation on the sheet (OD-GDI-03); no statistics.",
+      "artworkBrief": "A tall dark upright with a sliding panel above the keys opened to show a turning paper roll, a fringed shawl and framed photographs on top, a bench with a hinged lid, a child pumping the pedals.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-004",
+          "locator": "pp. 116-117 (comforts table, as cited in EQ-DOM-0029)",
+          "supports": "20.2% of families had a piano, 1924"
+        },
+        {
+          "sourceId": "SRC-DOM-001",
+          "locator": "player piano page (p. 306 per page text)",
+          "supports": "Windsor player pianos, features, $25 down, comparison with $600 players, benches, music rolls"
+        }
+      ],
+      "unresolvedQuestions": [
+        "The cash price of the 1927 Windsor player piano is not legible in the OCR text.",
+        "Chicago was a major piano-making centre; factory output and retail prices in 1927 were not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0059",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Davenport bed and day bed",
+      "alternativeNames": [
+        "bed davenport",
+        "day bed",
+        "studio couch"
+      ],
+      "periodTerminology": [
+        "davenport bed",
+        "day bed",
+        "bed-davenport"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "furniture",
+      "description": "A sofa that opened into a bed, or a couch-like day bed, used to sleep an extra person in a parlor or to make a one-room apartment serve day and night. Ward's 1926-27 catalogue sold long and medium davenport beds with removable spring cushions over a coil or fabric bed spring, opening to a double bed about 72 inches long. A Washington furnishing column of April 1927 planned a 'one-room, kitchen and bath apartment' around a day bed against the long wall. Houghteling counted davenports and day beds among the beds of crowded laborers' families.",
+      "introduction": {
+        "date": null,
+        "note": "Folding sofa beds were sold from the late nineteenth century; not dated further."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "National mail-order listing (SRC-DOM-002); counted as beds in the Chicago survey (SRC-DOM-004)."
+      },
+      "materials": [
+        "hardwood frame",
+        "velour or tapestry cover",
+        "coil springs",
+        "cotton mattress"
+      ],
+      "typicalOwners": [
+        "Crowded working-class families",
+        "one-room apartment dwellers",
+        "families with boarders"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store",
+        "secondhand"
+      ],
+      "misconceptions": [
+        "That the fold-into-the-wall bed was the usual space-saving bed. The sources read show davenport and day beds; wall beds were not found in the sources read."
+      ],
+      "narrativeRelevance": "Whoever sleeps on the davenport is the last to bed and the first disturbed.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: no explicit mechanical representation.",
+      "artworkBrief": "A three-cushion davenport in worn plum velour, its seat pulled forward to show folded bedding inside; by day the same piece with cushions squared and an antimacassar.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-002",
+          "locator": "living-room furniture pages (davenport beds)",
+          "supports": "Davenport beds with coil or cable bed springs; dimensions"
+        },
+        {
+          "sourceId": "SRC-DOM-014",
+          "locator": "same page: 'Furnishing the Home: The One-Room Apartment'",
+          "supports": "Day bed as the bed of a one-room apartment, April 1927"
+        },
+        {
+          "sourceId": "SRC-DOM-004",
+          "locator": "pp. 116-117",
+          "supports": "Davenports and day beds counted as beds"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Were wall beds (fold-away beds) used in Chicago apartment hotels and kitchenettes in 1927? No source read.",
+        "Ward davenport-bed prices: the OCR price table could not be matched to pieces."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0060",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Office desks: roll-top and flat-top",
+      "alternativeNames": [
+        "roll-top desk",
+        "flat-top desk",
+        "bankers' desk"
+      ],
+      "periodTerminology": [
+        "roll top",
+        "pigeonholes",
+        "pedestal",
+        "flat top"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "office",
+      "description": "Oak office desks with a tambour roll top over pigeonholes, or a flat top on two pedestals of drawers. Ward's spring 1927 catalogue sold 'Bankers' style' roll-top desks of genuine oak with five-ply veneer tops, 48, 54 and 60 inches long with 6, 7 or 8 pigeonholes, and smaller roll-tops, shipped from Jasper, Indiana.",
+      "introduction": {
+        "date": null,
+        "note": "Roll-top desks were standard from the 1880s; not dated further."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Standard office furniture; national mail-order prices (SRC-DOM-001)."
+      },
+      "materials": [
+        "quartered or plain oak",
+        "five-ply veneer top",
+        "brass lock"
+      ],
+      "typicalOwners": [
+        "Offices of every size",
+        "doctors, lawyers, small businesses",
+        "home studies"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "secondhand"
+      ],
+      "socialAssociations": "The roll-top locks: what lies in its pigeonholes is private.",
+      "narrativeRelevance": "A locked roll-top in a dead man's office is a whole investigation.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a feature of an office location; the lock is a circumstance, not a mechanic.",
+      "artworkBrief": "Golden-oak roll-top desk with the tambour half raised over a rank of pigeonholes stuffed with papers, a spike file, a desk telephone, a green-shaded lamp, a swivel chair on casters.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-001",
+          "locator": "office furniture page (roll-top desks)",
+          "supports": "Bankers' style roll-top desks, sizes and prices, shipped from Jasper, Indiana"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Office water coolers and bottled-water delivery in 1927 Chicago offices: no source found."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0061",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Cheap lunchroom, cafeteria and restaurant",
+      "alternativeNames": [
+        "lunchroom",
+        "cafeteria",
+        "beanery",
+        "eating house"
+      ],
+      "periodTerminology": [
+        "lunchroom",
+        "cafeteria",
+        "bill of fare",
+        "Home Cooking"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "restaurant",
+      "description": "The places where single workers ate. Anderson found Hobohemian restaurants serving meals at a half or a third of Loop prices, with food displayed in the windows, cooking done in sight of the street, menus chalked on the glass, and offers of 'A Full Meal for Ten Cents'. Zorbaugh notes that 'the cheap cafeteria and restaurant', scores of them along Clark and State streets and Chicago Avenue, were the necessary companion of the rooming-house.",
+      "introduction": {
+        "date": null,
+        "note": "Long established; not dated further."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": null,
+        "basis": "Documented in two Chicago neighbourhood studies (SRC-DOM-030, SRC-DOM-031)."
+      },
+      "materials": [
+        "marble or wood counter",
+        "stools",
+        "steam table",
+        "chalked window menus"
+      ],
+      "typicalOwners": [
+        "Restaurant keepers; used by roomers, workingmen and clerks"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "socialAssociations": "Segregation and exclusion in Chicago restaurants were not researched here.",
+      "documentedUse": "A West Madison Street menu about 1922: hamburger and one egg, baked beans, liver and onions at 10 cents; roast pork 25 cents; T-bone steak 30 cents.",
+      "narrativeRelevance": "The counterman who serves the same roomer every morning is a better witness than the landlady.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location circumstance; meals are not tracked (OD-GDI-02).",
+      "artworkBrief": "A narrow lunchroom with a plate-glass window chalked with prices, pans of stew in the window, a long counter with round stools, coffee urns, a cook in a white cap working in view of the street.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-031",
+          "locator": "pp. 33-35",
+          "supports": "Restaurant and lunchroom prices, window menus, displays"
+        },
+        {
+          "sourceId": "SRC-DOM-030",
+          "locator": "p. 71 n. 5",
+          "supports": "Cheap cafeterias and restaurants accompanying the rooming-house district"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether automat-style coin-operated restaurants operated in Chicago in 1927: not found in the sources read; do not assume them.",
+        "Which Chicago restaurants refused or segregated Black customers in 1927 (practicalAccess not recorded for want of a source read)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0062",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Soda fountain (counter and apparatus)",
+      "alternativeNames": [
+        "soda fountain",
+        "fountain counter"
+      ],
+      "periodTerminology": [
+        "fountain",
+        "dispenser",
+        "soda jerk",
+        "fountain supplies"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "restaurant",
+      "description": "The counter, refrigerated syrup and ice-cream cabinets, carbonated-water draught arms and back bar of a drugstore or confectionery fountain. The trade journal The Soda Fountain reported in 1921 new confectionery-and-soda shops whose 'fixtures and fountain will cost $15,000', and discussed the dispenser's saving on 'a soda fountain costing' a four-figure sum.",
+      "introduction": {
+        "date": null,
+        "note": "Nineteenth-century apparatus; not dated further."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "A national trade with its own monthly journal (SRC-DOM-033); fountains are not counted for Chicago in any source read."
+      },
+      "materials": [
+        "marble counter",
+        "nickel or German-silver draught arms",
+        "mechanically or ice-cooled cabinets",
+        "glassware"
+      ],
+      "typicalOwners": [
+        "Druggists and confectioners"
+      ],
+      "occupationalAssociations": [
+        "retail",
+        "pharmacy"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "socialAssociations": "A respectable meeting place for young people under Prohibition.",
+      "narrativeRelevance": "The drugstore fountain, with its telephone booth and directory, is where much of a city's ordinary business is done.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location circumstance; no item card.",
+      "artworkBrief": "A long white marble counter with a row of nickel draught arms, glass syrup jars, a mirrored back bar with stacked glasses, wire-backed stools, a fountain clerk in a white jacket and paper cap; no brand signs.",
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-033",
+          "locator": "January-March 1921 issues",
+          "supports": "Cost of fountains and fixtures; national trade"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Number and cost of soda fountains in 1927 Chicago; leads: The Soda Fountain 1927 volume, Chicago Retail Druggists' Association."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0063",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Motion-picture projection room (booth)",
+      "alternativeNames": [
+        "projection booth",
+        "operating room"
+      ],
+      "periodTerminology": [
+        "projection room",
+        "booth",
+        "port",
+        "fire shutter",
+        "vent flue",
+        "spot light port"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "theater",
+      "description": "The fireproof room at the back of a theatre from which film was projected. Richardson's 1927 handbook says that 'all projection rooms are fireproof'; every observation port, lens port and spot-light port should have a fire shutter of asbestos mill board or 16-gauge sheet metal, hung on lines fitted with fuses so that it drops the instant a fire starts; the room needs a vent flue; and the spot-light port should be 16-18 inches across with its centre about 4 ft 6 in from the floor. It held two projectors with arc lamps, rewind bench, film cabinets, fuse panel and generator or rectifier.",
+      "introduction": {
+        "date": null,
+        "note": "Enclosed fireproof booths date from the nitrate-film fire regulations of the 1900s-1910s; not dated further here."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Every motion-picture theatre had one (SRC-DOM-032); Chicago examined and licensed its projectionists (EQ-OCC-0017)."
+      },
+      "materials": [
+        "brick or concrete walls",
+        "asbestos board",
+        "sheet steel",
+        "plate glass in observation ports"
+      ],
+      "typicalOwners": [
+        "Theatres and movie palaces"
+      ],
+      "occupationalAssociations": [
+        "projectionist (licensed moving-picture operator)"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "legalConsiderations": "Richardson objects to state laws limiting port sizes. Chicago examined moving-picture operators (EQ-OCC-0017).",
+      "culturalConsiderations": null,
+      "narrativeRelevance": "A locked, fireproof room with a view of the whole house through its ports, and a man who must stay at his machines.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location with access limits and a witness; no statistics.",
+      "artworkBrief": "A cramped grey room, two tall projectors aimed through small square ports, a third larger port for the spotlight, heavy asbestos shutters hanging above each port on chains, a rewind bench with reels, a metal film cabinet, a vent hood overhead.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-032",
+          "locator": "pp. 308-317",
+          "supports": "Fireproof rooms, ports, fire shutters and fuses, spot-light port, vent flue"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago code requirements for projection booths in 1927."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0064",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Lodge hall fittings and paraphernalia (fraternal meeting room)",
+      "alternativeNames": [
+        "lodge room",
+        "lodge hall"
+      ],
+      "periodTerminology": [
+        "lodge room",
+        "ballot box",
+        "wicket",
+        "door alarm",
+        "altar",
+        "lodge lantern"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "club",
+      "description": "The furniture and fittings of a fraternal lodge room, bought by the lodge from regalia houses: ballot boxes, a door 'alarm' (knocker) and a wicket in the door through which the guard spoke, bells and gongs, altars, banners and emblem lanterns for the street front. Henderson-Ames of Kalamazoo's Odd Fellows catalogue (about 1910) prices ballot boxes from 45 cents to over $4, door-alarm knockers at $1.30-1.80, metal wickets at $1.00-1.85, bronzed altars at $10.50-22.00, and painted square lodge lanterns at $5.25. Many lodges rented halls in office buildings, such as Chicago's Masonic Temple, which also let offices to businesses.",
+      "introduction": {
+        "date": null,
+        "note": "Long established; the catalogue read dates from about 1910."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "Lodge furniture was bought by lodges from specialist regalia houses (SRC-CER-022); fraternal membership was widespread (EQ-CER-0020, EQ-CER-0021)."
+      },
+      "materials": [
+        "oak or walnut",
+        "nickel-plated metal",
+        "bronzed cast metal",
+        "painted glass"
+      ],
+      "typicalOwners": [
+        "Fraternal lodges (Masonic, Odd Fellows, Knights of Pythias, Prince Hall and other Black orders, ethnic benefit societies)"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "institution"
+      ],
+      "culturalConsiderations": "Real orders may be named as history, but their rituals are given no supernatural effect, and their regalia and emblems do not appear in art (ART-ORIG-017). Plot-bearing lodges in adventures are invented.",
+      "narrativeRelevance": "The wicket, the knock and the ballot box decide who gets in; a rented lodge hall is a meeting place that can be hired by anyone with a key.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location circumstance for an invented lodge; membership is a credential on the sheet (OD-GDI-03); no supernatural or mechanical effect.",
+      "artworkBrief": "An invented lodge only: a rented upstairs hall with rows of folding chairs, a raised chair at one end, a small door with a sliding brass wicket, a lidded ballot box on a stand, a painted lantern with an invented emblem over the street door. No real order's emblem or regalia.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-CER-022",
+          "locator": "ballot boxes; door alarms and wickets; bells and gongs; altars; lodge beacon lights",
+          "supports": "Lodge room furniture and fittings with prices"
+        },
+        {
+          "sourceId": "SRC-CER-006",
+          "locator": "imprint",
+          "supports": "An occult publisher with offices in Chicago's Masonic Temple building, 1909"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which Chicago halls were rented by lodges in 1927, and at what rent; where Black lodges met in Bronzeville."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0065",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Hotel guest room equipment (commercial, residential and men's hotels)",
+      "alternativeNames": [
+        "hotel room"
+      ],
+      "periodTerminology": [
+        "room with bath",
+        "transom",
+        "call bell",
+        "writing room"
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "hotel",
+      "description": "What a hotel room offered depended on the hotel's class. The Stevens (opened April 1927) gave each of its 3,000 rooms a bath and had elevators with automatic landing control and its own plant (EQ-DOM-0035, -0036). A Near North Side resident told Zorbaugh he lived in 'a twenty-apartment hotel' and knew one neighbour. At the other end, men's hotels let cubicles at 20-75 cents, the better ones providing stationery and desks in the lobby (EQ-DOM-0050). Hotels supplied linen and towels and laundered them; how and at what cost in 1927 Chicago was not found.",
+      "introduction": {
+        "date": null,
+        "note": "Not dated."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": null,
+        "basis": "Chicago hotels of every class are documented (SRC-DOM-014, SRC-DOM-030, SRC-DOM-031)."
+      },
+      "materials": [
+        "brass or enamelled iron bed",
+        "dresser",
+        "writing table",
+        "hotel linen"
+      ],
+      "typicalOwners": [
+        "Travellers, permanent residents of apartment hotels, workingmen"
+      ],
+      "acquisitionChannels": [
+        "rental"
+      ],
+      "socialAssociations": "Hotel class sorted guests by money and, in practice, by race; the latter was not documented in the sources read for this record.",
+      "narrativeRelevance": "Room numbers, registers, maids and laundry marks make a hotel room one of the most recorded places a character can stay.",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a circumstance and a source of records (register, laundry, telephone switchboard); no item card.",
+      "artworkBrief": "A mid-priced 1927 hotel room: brass bed with white spread, a dresser with a card of house rules tucked in the mirror frame, a writing table with hotel stationery (invented name), an open transom over the door, a bathroom door ajar showing white tile.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-014",
+          "locator": "p. 21",
+          "supports": "Stevens Hotel: 3,000 rooms, 5,000 guests, opened April 1927"
+        },
+        {
+          "sourceId": "SRC-DOM-030",
+          "locator": "ch. II (Gold Coast interview)",
+          "supports": "Residence in a twenty-apartment hotel"
+        },
+        {
+          "sourceId": "SRC-DOM-031",
+          "locator": "pp. 28-30",
+          "supports": "Men's hotel prices; stationery and desks at the Mohawk"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Hotel linen, towel and laundry practice and cost in 1927 Chicago (character profile CP-020). Leads: Hotel Monthly (published in Chicago); Hotel World.",
+        "Room rates at Chicago commercial hotels in 1927.",
+        "Which Chicago hotels refused Black guests in 1927; no source read."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -3203,6 +4509,253 @@
       "sourceId": "SRC-DOM-001",
       "locator": "plumbing section",
       "notes": "OCR shows '19=' and '21°' beside two outfit names; cents not legible."
+    },
+    {
+      "id": "PR-DOM-0033",
+      "equipmentId": "EQ-DOM-0050",
+      "itemAsListed": "Bed in a men's hotel ('a bed in a single room' to 'the floor of an empty loft')",
+      "amount": 0.1,
+      "amountHigh": 0.5,
+      "currency": "USD",
+      "unit": "night",
+      "priceType": "rental",
+      "date": "1923",
+      "place": "Chicago (Hobohemia)",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-031",
+      "locator": "p. 27",
+      "notes": "Range across all lodging types, about 1921-22 fieldwork."
+    },
+    {
+      "id": "PR-DOM-0034",
+      "equipmentId": "EQ-DOM-0050",
+      "itemAsListed": "Room and bed at the Mohawk (Harvey-Dammarell system)",
+      "amount": 0.4,
+      "amountHigh": 0.7,
+      "currency": "USD",
+      "unit": "night",
+      "priceType": "rental",
+      "date": "1923",
+      "place": "Chicago, West Madison Street district",
+      "seller": "Mohawk hotel",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-031",
+      "locator": "p. 29",
+      "notes": "The better men's hotels charged 40-70 cents; 25-cent houses for poorer men; semi-charitable houses 20 cents or less."
+    },
+    {
+      "id": "PR-DOM-0035",
+      "equipmentId": "EQ-DOM-0061",
+      "itemAsListed": "'A Full Meal for Ten Cents' (hamburger and one egg, baked beans, liver and onions)",
+      "amount": 0.1,
+      "currency": "USD",
+      "unit": "dish",
+      "priceType": "retail",
+      "date": "1923",
+      "place": "Chicago, Madison Street near Desplaines",
+      "seller": "James Restaurant",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-031",
+      "locator": "pp. 33-34",
+      "notes": "Window bill of fare quoted by Anderson; fieldwork about 1921-22."
+    },
+    {
+      "id": "PR-DOM-0036",
+      "equipmentId": "EQ-DOM-0053",
+      "itemAsListed": "Coal hods, 18 in.: japanned to extra-heavy galvanized funnel type",
+      "amount": 0.4,
+      "amountHigh": 0.98,
+      "currency": "USD",
+      "unit": "each, shipping extra",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-001",
+      "locator": "stove-supplies page",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong."
+    },
+    {
+      "id": "PR-DOM-0037",
+      "equipmentId": "EQ-DOM-0053",
+      "itemAsListed": "Heavy and extra-heavy galvanized coal hods",
+      "amount": 0.54,
+      "amountHigh": 0.75,
+      "currency": "USD",
+      "unit": "each, shipping extra",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-002",
+      "locator": "stove-supplies page",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong."
+    },
+    {
+      "id": "PR-DOM-0038",
+      "equipmentId": "EQ-DOM-0055",
+      "itemAsListed": "Main-line two-pole cut-out switch, porcelain base, takes two plug fuses, 125 V 30 A",
+      "amount": 0.42,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-001",
+      "locator": "electrical supplies page (63 F 4305 area)",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong."
+    },
+    {
+      "id": "PR-DOM-0039",
+      "equipmentId": "EQ-DOM-0055",
+      "itemAsListed": "Four-light dining-room fixture with convenience outlet",
+      "amount": 7.85,
+      "currency": "USD",
+      "unit": "each, bulbs not included",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-001",
+      "locator": "lighting fixtures page (663 F 8137)",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. The same fixture without the outlet is listed next to it; its price is not legible."
+    },
+    {
+      "id": "PR-DOM-0040",
+      "equipmentId": "EQ-DOM-0056",
+      "itemAsListed": "'Daylight' Mazda bulb, 60 watt (100 watt at 75 cents)",
+      "amount": 0.5,
+      "amountHigh": 0.75,
+      "currency": "USD",
+      "unit": "each, post-paid",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-001",
+      "locator": "light-bulb page (63 F 5001-5002)",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. Ward paid transport on genuine Mazda bulbs."
+    },
+    {
+      "id": "PR-DOM-0041",
+      "equipmentId": "EQ-DOM-0060",
+      "itemAsListed": "'Bankers' style' oak roll-top desk, 48 to 60 in., 6 to 8 pigeonholes",
+      "amount": 33.99,
+      "amountHigh": 41.95,
+      "currency": "USD",
+      "unit": "each, freight extra from Jasper, Indiana",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-001",
+      "locator": "office furniture page (266 F 214-216)",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. 48 in. $33.99; 54 in. $37.95; 60 in. $41.95."
+    },
+    {
+      "id": "PR-DOM-0042",
+      "equipmentId": "EQ-DOM-0062",
+      "itemAsListed": "'Fixtures and fountain' for a new confectionery and soda shop",
+      "amount": 15000.0,
+      "currency": "USD",
+      "unit": "installation",
+      "priceType": "retail",
+      "date": "1921",
+      "place": "South Dakota (trade news)",
+      "seller": "Combination Fountain Co. (through an Iowa agent)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-033",
+      "locator": "trade news, early 1921",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. Outside Chicago and six years before 1927; an example of a large installation, not a typical one."
+    },
+    {
+      "id": "PR-DOM-0043",
+      "equipmentId": "EQ-DOM-0064",
+      "itemAsListed": "Ballot boxes for lodge rooms, oak or walnut, semi-secret to large full-secret",
+      "amount": 0.45,
+      "amountHigh": 4.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1910",
+      "place": "United States (Kalamazoo regalia house)",
+      "seller": "Henderson-Ames Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CER-022",
+      "locator": "Ballot Boxes, Nos. 500-507",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. Catalogue of about 1910; supporting evidence for 1927."
+    },
+    {
+      "id": "PR-DOM-0044",
+      "equipmentId": "EQ-DOM-0064",
+      "itemAsListed": "Bronzed lodge altar, 32 to 36 in. high",
+      "amount": 10.5,
+      "amountHigh": 22.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1910",
+      "place": "United States (Kalamazoo regalia house)",
+      "seller": "Henderson-Ames Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CER-022",
+      "locator": "Altars, Nos. 2541-2543",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. Catalogue of about 1910."
+    },
+    {
+      "id": "PR-DOM-0045",
+      "equipmentId": "EQ-DOM-0064",
+      "itemAsListed": "Door alarm (three-link knocker), nickel",
+      "amount": 1.3,
+      "amountHigh": 1.8,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1910",
+      "place": "United States (Kalamazoo regalia house)",
+      "seller": "Henderson-Ames Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CER-022",
+      "locator": "Door Alarms, Nos. 569-571",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. Catalogue of about 1910; wickets $1.00-1.85."
+    },
+    {
+      "id": "PR-DOM-0046",
+      "equipmentId": "EQ-DOM-0052",
+      "itemAsListed": "'The Winsted' bungalow kit, 6 rooms and bath with maid's room (materials only)",
+      "amount": 2015.0,
+      "currency": "USD",
+      "unit": "house kit, excluding heating, lighting, plumbing and masonry",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co. (Wardway Homes)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-003",
+      "locator": "'The Winsted'",
+      "notes": "Read from OCR text; page image not checked, digits may be wrong."
     }
   ],
   "availabilityObservations": [
@@ -3448,6 +5001,63 @@
         "SRC-CLO-016"
       ],
       "notes": "OCR only; advertiser names illegible. No evidence of refusal to sell goods; the barrier was housing credit."
+    },
+    {
+      "id": "AV-DOM-0018",
+      "equipmentId": "EQ-DOM-0048",
+      "region": "Chicago, Near North Side",
+      "date": "1923",
+      "population": "Residents of the rooming-house district north of Chicago Avenue",
+      "classification": "common",
+      "basis": "1,139 rooming and lodging houses with 23,007 residents; 71% of houses in the 90-block census area kept roomers.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-030"
+      ],
+      "notes": "Census of rooming houses, November 1923, and the Illinois Lodging House Register, reported by Zorbaugh (1929)."
+    },
+    {
+      "id": "AV-DOM-0019",
+      "equipmentId": "EQ-DOM-0050",
+      "region": "Chicago, South State Street (22nd to 30th streets)",
+      "date": "1923",
+      "population": "Black homeless and casual workingmen",
+      "classification": "commercially-available",
+      "practicalAccess": "restricted-in-practice",
+      "basis": "Anderson names the Douglas Hotel on State Street between 22nd and 30th streets as 'a colored man's lodging-house' and places Black homeless men along State Street in the 'Black Belt'.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-DOM-031"
+      ],
+      "notes": "Applies to Black men seeking cheap lodging. The source shows separate lodging for Black men; it does not state that other houses refused them, so the barrier is inferred from the segregated pattern, not from a documented refusal."
+    },
+    {
+      "id": "AV-DOM-0020",
+      "equipmentId": "EQ-DOM-0037",
+      "region": "Chicago, Near North Side (Towertown)",
+      "date": "1926",
+      "population": "Bohemian residents of the Towertown studio district",
+      "classification": "commercially-available",
+      "basis": "Zorbaugh describes a resident who 'keeps a vermilion kitchenette apartment', showing kitchenette apartments in use on the Near North Side before 1929.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-030"
+      ],
+      "notes": "Supports the existing finding that kitchenettes existed in 1920s Chicago apartment buildings; it says nothing about the 1930s mass conversions on the South Side."
+    },
+    {
+      "id": "AV-DOM-0021",
+      "equipmentId": "EQ-DOM-0051",
+      "region": "Chicago",
+      "date": "1924",
+      "population": "Families of regularly employed unskilled laborers (Houghteling sample of 467)",
+      "classification": "common",
+      "basis": "100 of 467 families (21.4%) took boarders.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-023"
+      ],
+      "notes": "Fieldwork 1924; published 1927; repository summary of the survey."
     }
   ],
   "relationships": [
@@ -3635,15 +5245,15 @@
     {
       "id": "REL-DOM-0016",
       "from": "EQ-DOM-0024",
-      "to": null,
-      "toText": "Hot-water supply (range boiler and heating coil, or gas water heater)",
+      "to": "EQ-DOM-0057",
+      "toText": null,
       "type": "requires",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-DOM-003"
       ],
-      "note": "Hot water from a range boiler with a coil in stove, furnace or boiler, or a gas water heater."
+      "note": "Hot water from a range boiler with a coil in stove, furnace or boiler, or a gas water heater. Target recorded as EQ-DOM-0057 in EQB-007."
     },
     {
       "id": "REL-DOM-0017",
@@ -3772,6 +5382,267 @@
         "SRC-DOM-004"
       ],
       "note": "Household telephones are owned by communications; Houghteling counted them with parlor goods."
+    },
+    {
+      "id": "REL-DOM-0028",
+      "from": "EQ-DOM-0049",
+      "to": "EQ-DOM-0011",
+      "toText": null,
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-030"
+      ],
+      "note": "Light housekeeping means cooking on a gas plate."
+    },
+    {
+      "id": "REL-DOM-0029",
+      "from": "EQ-DOM-0048",
+      "to": "EQ-DOM-0061",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-030"
+      ],
+      "note": "Zorbaugh: 'An accompaniment of the rooming-house is the cheap cafeteria and restaurant'."
+    },
+    {
+      "id": "REL-DOM-0030",
+      "from": "EQ-DOM-0050",
+      "to": "EQ-DOM-0048",
+      "toText": null,
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-030",
+        "SRC-DOM-031"
+      ],
+      "note": "Nightly cubicles for casual workers against weekly furnished rooms for clerks."
+    },
+    {
+      "id": "REL-DOM-0031",
+      "from": "EQ-DOM-0051",
+      "to": "EQ-DOM-0059",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-004"
+      ],
+      "note": "Davenports and day beds counted as beds in crowded households."
+    },
+    {
+      "id": "REL-DOM-0032",
+      "from": "EQ-DOM-0052",
+      "to": "EQ-OCC-0044",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-003"
+      ],
+      "note": "The maid's room houses the live-in worker whose uniform and kit are EQ-OCC-0044."
+    },
+    {
+      "id": "REL-DOM-0033",
+      "from": "EQ-DOM-0053",
+      "to": "EQ-DOM-0005",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Hods and stovepipe sold with stoves."
+    },
+    {
+      "id": "REL-DOM-0034",
+      "from": "EQ-DOM-0053",
+      "to": "EQ-DOM-0008",
+      "toText": null,
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "The hod carries coal from bin to stove."
+    },
+    {
+      "id": "REL-DOM-0035",
+      "from": "EQ-DOM-0054",
+      "to": "EQ-DOM-0021",
+      "toText": null,
+      "type": "superseded-by",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Both sold in 1927; the electric iron replaced the sad iron where current was available."
+    },
+    {
+      "id": "REL-DOM-0036",
+      "from": "EQ-DOM-0054",
+      "to": "EQ-DOM-0010",
+      "toText": null,
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Sad irons are heated on a coal range or a laundry stove."
+    },
+    {
+      "id": "REL-DOM-0037",
+      "from": "EQ-DOM-0055",
+      "to": "EQ-DOM-0004",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Fuses, cut-outs and outlets are parts of the house wiring."
+    },
+    {
+      "id": "REL-DOM-0038",
+      "from": "EQ-DOM-0031",
+      "to": "EQ-DOM-0055",
+      "toText": null,
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Small appliances connect by attachment plug to a socket or convenience outlet."
+    },
+    {
+      "id": "REL-DOM-0039",
+      "from": "EQ-DOM-0056",
+      "to": "EQ-DOM-0004",
+      "toText": null,
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Bulbs are the consumable of the fixtures."
+    },
+    {
+      "id": "REL-DOM-0040",
+      "from": "EQ-DOM-0057",
+      "to": "EQ-DOM-0006",
+      "toText": null,
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-003"
+      ],
+      "note": "Hot-water coils in Ward furnaces and boilers heat the range boiler in winter."
+    },
+    {
+      "id": "REL-DOM-0041",
+      "from": "EQ-DOM-0057",
+      "to": "EQ-DOM-0013",
+      "toText": null,
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-003"
+      ],
+      "note": "A gas water heater serves in summer."
+    },
+    {
+      "id": "REL-DOM-0042",
+      "from": "EQ-DOM-0058",
+      "to": "EQ-DOM-0029",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-004"
+      ],
+      "note": "The piano is the costliest piece of parlor furnishing."
+    },
+    {
+      "id": "REL-DOM-0043",
+      "from": "EQ-DOM-0060",
+      "to": "EQ-DOM-0039",
+      "toText": null,
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-001"
+      ],
+      "note": "Desks and filing go together in office furnishing."
+    },
+    {
+      "id": "REL-DOM-0044",
+      "from": "EQ-DOM-0063",
+      "to": "EQ-OCC-0017",
+      "toText": null,
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-032"
+      ],
+      "note": "The projection room is worked by an examined, licensed operator."
+    },
+    {
+      "id": "REL-DOM-0045",
+      "from": "EQ-DOM-0064",
+      "to": "EQ-CER-0020",
+      "toText": null,
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-022"
+      ],
+      "note": "Lodge regalia was bought by the lodge and kept in the lodge room."
+    },
+    {
+      "id": "REL-DOM-0046",
+      "from": "EQ-DOM-0065",
+      "to": "EQ-DOM-0035",
+      "toText": null,
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-014"
+      ],
+      "note": "The Stevens is the extreme case of the hotel guest room."
+    },
+    {
+      "id": "REL-DOM-0047",
+      "from": "EQ-DOM-0062",
+      "to": "EQ-DOM-0015",
+      "toText": null,
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-033"
+      ],
+      "note": "Fountains used ice or mechanical refrigeration and carbonating supplies."
     }
   ],
   "characterProfiles": []

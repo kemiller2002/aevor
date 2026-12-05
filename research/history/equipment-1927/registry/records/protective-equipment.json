@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "protective-equipment",
   "prefix": "PRO",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sources": [
     {
       "id": "SRC-PRO-001",
@@ -63,7 +63,7 @@
       "summary": "Retail sporting goods catalog. Store list includes a Chicago store at 211 South State Street. Read OCR excerpts for football head helmets (Nos. ZH, ZHN, SO, M, NC, O, G) with prices, nose guard, Morrill nose masks and rubber mouthpiece, shin guards, boxing gloves (sets of four), and an aviation section with leather and fur-lined helmets, hard molded sole-leather helmets, goggles, face masks and an 'Oxygen Mask'.",
       "reliability": "High for what Spalding offered and its list prices in July 1927.",
       "limitations": "OCR excerpt; some digits and model letters garbled. Prices are Spalding's own list prices, at the top of the market. Baseball catchers' gear and fencing equipment are not in this fall catalog.",
-      "locator": "football helmets p. 6; nose masks and mouthpieces section; boxing gloves section; aviation clothing p. 80 and following",
+      "locator": "football helmets p. 6; nose masks and mouthpieces section; boxing gloves section; aviation clothing p. 80 and following; EQB-007: ice hockey pp. 44-45 (goalkeepers' gloves and leg guards); soccer shin guards; football pants; braces and supporters; index (boxers' head guards p. 57)",
       "geography": "United States; Chicago store listed"
     },
     {
@@ -293,11 +293,12 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/mosschicagopolic00mossrich",
-      "summary": "Manual of law, ordinances and department rules for Chicago police. Searched the OCR text for armor, vests, helmets, shields and gas masks: none found as police equipment. Rules require officers to keep revolvers ready and describe searching suspects.",
+      "summary": "Manual of law, ordinances and department rules for Chicago police. Searched the OCR text for armor, vests, helmets, shields and gas masks: none found as police equipment. Rules require officers to keep revolvers ready and describe searching suspects. EQB-007: the city-ordinance section quotes the 1922 code on firearms and fireworks: s. 1226 (discharge of firearms only on licensed gallery, gun-club or rifle-club premises), s. 1227 (minors there with consent) and s. 1229 (toy pistols, toy guns and their ammunition prohibited).",
       "reliability": "Good for what the 1923 rules say; a negative search result is weak evidence.",
       "limitations": "OCR keyword search plus reading of the general-rules pages, not a full reading; 1923, four years before 1927.",
       "geography": "Chicago",
-      "conflicts": "Same scan as SRC-OCC-003 and SRC-SEC-008. Compiler's name harmonized from the archive.org record (creator 'Moss, Stewart P'; publisher 'Chicago : Flood')."
+      "conflicts": "Same scan as SRC-OCC-003 and SRC-SEC-008. Compiler's name harmonized from the archive.org record (creator 'Moss, Stewart P'; publisher 'Chicago : Flood').",
+      "locator": "general rules pages; city ordinances ss. 1226-1229 (pp. 126-128)"
     },
     {
       "id": "SRC-PRO-021",
@@ -2839,6 +2840,865 @@
         "government-issued"
       ],
       "narrativeRelevance": "A real precedent for researchers and inventors testing protection by firing at it, with official conclusions that it was impractical."
+    },
+    {
+      "id": "EQ-PRO-0045",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fencing mask (foil and sabre)",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "A wire-mesh mask covering the face, with padded bib and back strap. Von Lengerke & Antoine of Chicago sold imported French masks: a 'heavy fencing foil and sabre mask' of fine mesh that 'covers all parts', with padded spring and padded throat protection ($3.75), and a lighter foil mask with front and rear protection and double-padded front ($2.50). The foil, broadsword and glove are recorded in the edged-weapons workstream (EQ-EDG-0031, EQ-EDG-0059).",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "steel wire mesh",
+        "leather",
+        "padded canvas bib"
+      ],
+      "typicalOwners": [
+        "athletic-club, university and school fencers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "import"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation; club scene dressing.",
+      "artworkBrief": "A rounded black mesh face cage with a quilted white canvas bib at the throat and a spring band over the back of the head.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 89",
+          "supports": "Heavy foil and sabre mask; foil mask; prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago fencing clubs in 1927 not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0046",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fencing plastron (padded fencing jacket front)",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "A padded protector for the fencer's chest and sword arm: an olive-leather front with flexible quilted felt padding and a fabric-lined back, fastened by adjustable stock-leather straps and loops. Von Lengerke & Antoine of Chicago sold men's single ($4.50) and double ($5.50) plastrons and a ladies' double plastron ($6.00), so women fenced in Chicago clubs as well.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "leather",
+        "quilted felt",
+        "fabric"
+      ],
+      "typicalOwners": [
+        "fencers (men and women)"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 89",
+          "supports": "Plastrons: construction and prices, including a ladies' model"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0047",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Boxing helmet (sparring head guard)",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "A leather sparring helmet: 7-ounce tan cowhide sewn with waxed cord, two wide straps over the crown, a front piece coming down over the eyebrows, perforated ear pieces lined with white asbestos felt, and an elastic chin strap with a nickel slip buckle ($5.00 at Von Lengerke & Antoine, Chicago). Spalding listed boxers' head guards in its 1927 catalogue. Worn in gymnasium sparring, not in professional bouts.",
+      "introduction": {
+        "date": "1910",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "cowhide",
+        "asbestos felt",
+        "elastic"
+      ],
+      "typicalOwners": [
+        "amateur boxers",
+        "gymnasium members",
+        "trainers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "misconceptions": [
+        "Professional prize fights in 1927 were fought without head guards; head guards belong to the gym."
+      ],
+      "narrativeRelevance": "Gym equipment: context for a boxing-gym setting (a character profile mentions one), not a fighting aid.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation; gym scene dressing.",
+      "artworkBrief": "A tan leather cap of straps and padded ear-flaps with laced seams and a strap under the chin; worn with laced boxing gloves.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "about p. 69",
+          "supports": "Boxing helmet description and price"
+        },
+        {
+          "sourceId": "SRC-PRO-004",
+          "locator": "index 'Head Harness ... Boxers' 57'",
+          "supports": "Spalding listed boxers' head guards"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Spalding's head-guard price was not read cleanly."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0048",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Athletic supporter and abdominal protector",
+      "alternativeNames": [
+        "jock strap",
+        "suspensory"
+      ],
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "Groin protection for athletes: padded aluminum abdominal protectors on a 6-inch elastic belt 'for football players' ($3.50; narrow belt $3.00), an aluminum cup to wear under an ordinary jock strap ($2.25), elastic jockey-strap suspensories and three-button snap supporters ($1.25), and the 'Black Tom' wrestling supporter, 'the only safe supporter for wrestlers and boxers' ($1.50), all at Von Lengerke & Antoine of Chicago.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "aluminum",
+        "felt padding",
+        "elastic webbing"
+      ],
+      "typicalOwners": [
+        "football players",
+        "boxers",
+        "wrestlers",
+        "athletes"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "retail-store",
+        "mail-order"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 86",
+          "supports": "Abdominal protectors, cup, supporters and prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0049",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Football padded pants (hip, kidney and thigh pads)",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "Canvas (army duck) football pants with built-in protection: a kidney and spine pad, felt hip pads, fibre thigh guards and felt knee pads. Von Lengerke & Antoine of Chicago described pants with a pad 'to protect end of spine', 'extra long white felt hip pads' and 'extra large white felt knee pads'; Spalding's 8-ounce duck pants with fibre hip pads, solid thigh guards and felt knee pads cost $15.00 a pair, or $10.50 without hip and kidney pads; Sears sold football pants with hip, kidney and thigh pads by mail.",
+      "introduction": {
+        "date": "1905",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "army duck",
+        "felt",
+        "fibre",
+        "leather"
+      ],
+      "typicalOwners": [
+        "school, college and club football players"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "about p. 75",
+          "supports": "Padded football pants: hip, kidney, spine and knee pads"
+        },
+        {
+          "sourceId": "SRC-PRO-004",
+          "locator": "football pants section",
+          "supports": "Pants with fibre hip pads, thigh guards and knee pads, prices"
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 530",
+          "supports": "Football pants with hip, kidney and thigh pads"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Von Lengerke & Antoine prices for the pants are lost in the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0050",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Ice hockey goalkeeper's leg guards and gloves",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "Padded protection for the hockey goalkeeper: a goalkeeper's glove of chocolate horsehide with tufted palm, leather finger pads and hair stuffing; goalkeepers' leg guards of white leather with heavy roll knee pads, wing pads over calf and shin, ankle pads and a thigh pad (Spalding's patented design); and a felt body protector with padded leather 'stomach protection'. Spalding listed them on its July 1927 ice-hockey pages, with field-hockey goalkeepers' gloves and leg guards.",
+      "introduction": {
+        "date": "1910",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Spalding's July 1927 catalogue (SRC-PRO-004) lists a Chicago store at 211 South State Street, but its pages are national list prices; Chicago availability is inferred. Von Lengerke & Antoine of Chicago offered 'complete equipment for ice hockey. Write for prices.'"
+      },
+      "materials": [
+        "horsehide",
+        "leather",
+        "hair stuffing",
+        "felt"
+      ],
+      "typicalOwners": [
+        "hockey goalkeepers (school, club, professional)"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-004",
+          "locator": "pp. 44-45 (ice hockey, July 5, 1927)",
+          "supports": "Goalkeeper's gloves, leg guards and body protector"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 89",
+          "supports": "Ice hockey equipment available on request"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices for the leg guards are garbled in the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0051",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Soccer and field hockey shin guards",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "Light shin protection worn under or over stockings: Spalding's soccer shin guards, canvas-covered with reed padding and a leather tongue, worn inside the stockings ($1.35 a pair); field-hockey guards of black leather cloth with six canes, ankle pads and instep straps, sold by Von Lengerke & Antoine of Chicago with a genuine-leather pattern 'used by the star English players'.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "canvas",
+        "reed or cane",
+        "leather"
+      ],
+      "typicalOwners": [
+        "soccer players (ethnic and works clubs)",
+        "field-hockey players (women's colleges and schools)"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "culturalConsiderations": "Soccer in Chicago was largely played by immigrant and ethnic clubs; field hockey was mainly a women's college and school game.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-004",
+          "locator": "soccer section",
+          "supports": "Soccer shin guards No. G, $1.35 a pair"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 89",
+          "supports": "Field hockey shin guards"
+        }
+      ],
+      "unresolvedQuestions": [
+        "The Von Lengerke & Antoine field-hockey price is ambiguous in the OCR and not recorded."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0052",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Athletic knee pads (basketball and roll pads)",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "Padded knee protectors for basketball and indoor games: Ward's 'Padded Roll Knee Pads', a hair-stuffed roll faced with black leather on top and bottom elastic bands, 'used by many of the leading basketball teams', at $1.09 a pair plus postage; Spalding also listed knee pads.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (Ward 105, Baltimore house edition, SRC-PRO-003) and Spalding (SRC-PRO-004). Chicago availability inferred."
+      },
+      "materials": [
+        "leather",
+        "hair",
+        "elastic"
+      ],
+      "typicalOwners": [
+        "basketball players",
+        "athletes"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-003",
+          "locator": "leaf 620",
+          "supports": "Padded roll knee pads, $1.09 a pair"
+        },
+        {
+          "sourceId": "SRC-PRO-004",
+          "locator": "braces and supporters section",
+          "supports": "Knee pads"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0053",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Workers' knee pads (cotton pickers', cement workers', linemen's)",
+      "category": "protective-equipment",
+      "subcategory": "industrial-protection",
+      "description": "Leather knee pads padded with heavy felt, about 7 by 7 inches, with an adjusting strap, sold by Sears for 'cotton pickers' and also 'for cement workers or others who kneel at their work'. Ward sold linemen's climber sets with two knee pads.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-CLO-003, SRC-PRO-003). Chicago availability inferred."
+      },
+      "materials": [
+        "leather",
+        "felt"
+      ],
+      "typicalOwners": [
+        "cement finishers",
+        "floor layers",
+        "linemen",
+        "farm workers"
+      ],
+      "occupationalAssociations": [
+        "cement and concrete work",
+        "floor laying",
+        "telephone and power line work"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): occupational kit.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 1074",
+          "supports": "Cotton pickers' knee pads, also for cement workers"
+        },
+        {
+          "sourceId": "SRC-PRO-003",
+          "locator": "leaf 468",
+          "supports": "Linemen's climber strap set with two knee pads"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price not legible in the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0054",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Athletic eye protector for spectacle wearers",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "A guard for basketball and other players who wore glasses: a cage of black-enamelled light steel wire with hair-stuffed leather padding on a 0.75-inch elastic head strap, 'designed principally for players who wear glasses' and said not to interfere with vision ($3.50 at Von Lengerke & Antoine, Chicago).",
+      "introduction": {
+        "date": "1920",
+        "note": "Approximate; not researched.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "steel wire",
+        "leather",
+        "hair",
+        "elastic"
+      ],
+      "typicalOwners": [
+        "athletes who wore spectacles"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 78 (basketball)",
+          "supports": "Description and price"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Introduction date unknown."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0055",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shooter's ear protector (Elliott celluloid ear plug)",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "A celluloid ear plug 'provided with canal and by-ways' and held in place by two soft rubber discs, one size, sold 'for trap and rifle shooters and all subjected to harsh and shrill noises' to protect the ear drum ($1.00 a pair postpaid at Von Lengerke & Antoine, Chicago).",
+      "introduction": {
+        "date": "1910",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "celluloid",
+        "rubber"
+      ],
+      "typicalOwners": [
+        "trapshooters",
+        "rifle shooters",
+        "workers in noisy trades"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "misconceptions": [
+        "Hearing protection existed in 1927 but was rarely used; most shooters wore none."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "about p. 29",
+          "supports": "Description, users and price"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0056",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shooter's hand protector and finger guard",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "Leather sleeves laced onto a shotgun barrel 'to protect the hand from heated or very cold barrels' (Heikes' hand protector, 6-inch $1.25, 9-inch $1.50), a kid-chamois shooting glove, and soft rubber finger guards against bruising on the trigger guard (35 cents), sold by Von Lengerke & Antoine of Chicago to trapshooters.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "leather",
+        "kid chamois",
+        "rubber"
+      ],
+      "typicalOwners": [
+        "trapshooters"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "about p. 39",
+          "supports": "Heikes' hand protector, prices"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "about p. 27",
+          "supports": "Soft rubber finger guards"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0057",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Athletic braces and supporters (ankle, wrist, thumb, knee)",
+      "category": "protective-equipment",
+      "subcategory": "sports-protection",
+      "description": "Leather and elastic supports against sprains: thumb-and-wrist supporters of strap leather for right or left hand ($1.00 at Von Lengerke & Antoine, Chicago), Spalding's tan-leather ankle supporters with no seam at the ankle, sheepskin braces, rubber and elastic bandages and knee braces 'molded to fit knee', with liniments for 'charlie horse, bruises and bumps'.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. Spalding (SRC-PRO-004) for further types."
+      },
+      "materials": [
+        "leather",
+        "elastic",
+        "rubber"
+      ],
+      "typicalOwners": [
+        "athletes",
+        "trainers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "retail-store"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 78 area (basketball)",
+          "supports": "Thumb and wrist supporter, $1.00"
+        },
+        {
+          "sourceId": "SRC-PRO-004",
+          "locator": "'Braces and Supporters' and trainers' supplies",
+          "supports": "Ankle supporters, knee braces, bandages"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Spalding prices garbled in the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0058",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Beekeeper's veil and gloves",
+      "category": "protective-equipment",
+      "subcategory": "industrial-protection",
+      "description": "Net veils worn over a hat to protect a beekeeper's face and neck, with gloves, sold by Ward in 1927 as separate 'Protector Veils, Bee' and as part of beginners' outfits with hive, smoker, veil and directions.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (Ward 106, Baltimore house edition, SRC-PRO-002). Chicago availability inferred."
+      },
+      "materials": [
+        "wire or cotton netting",
+        "cloth"
+      ],
+      "typicalOwners": [
+        "beekeepers (rural and suburban)"
+      ],
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation; rural scene dressing.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-002",
+          "locator": "leaf 617; index 'Protector Veils, Bee 604'",
+          "supports": "Bee veil in a beekeeping outfit; index entry"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price not extracted."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0059",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fireman's life belt and life line",
+      "category": "protective-equipment",
+      "subcategory": "industrial-protection",
+      "description": "A heavy belt with a snap hook, worn by firemen and rescue squads, and a rope life line for lowering people or tying a man in while working at height or in smoke. The Washington, D.C. fire department reported for 1927-28 that its rescue squad used 'life belts and life lines ... in rescue work six times', alongside gas masks.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Documented for the Washington, D.C. fire department (SRC-PRO-021); Chicago Fire Department use is inferred, not documented."
+      },
+      "materials": [
+        "leather or webbing",
+        "steel snap hook",
+        "manila rope"
+      ],
+      "typicalOwners": [
+        "fire departments"
+      ],
+      "occupationalAssociations": [
+        "firemen",
+        "rescue squads"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): institutional equipment; circumstance only.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-021",
+          "locator": "rescue squad report (p. 4)",
+          "supports": "'Life belts and life lines were used in rescue work six times'"
+        }
+      ],
+      "unresolvedQuestions": [
+        "No Chicago Fire Department equipment list was read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0060",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Replacement gas-mask canister (Bureau of Mines Universal and Fireman's)",
+      "category": "protective-equipment",
+      "subcategory": "industrial-protection",
+      "description": "The filter canister of a canister gas mask, which had to be replaced after use. The Bureau of Mines stated that its 'Universal' canister, about 7 pounds, was good for six hours' use and the lighter 'Fireman's' canister, about 4 pounds, for four hours, and that neither supplied oxygen. Spare canisters were consumables a fire department or mine had to keep and date.",
+      "introduction": {
+        "date": "1921",
+        "note": "Approximate (Universal mask developed after the war).",
+        "circa": true
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Bureau of Mines Technical Paper 300 (SRC-PRO-008). Chicago use inferred."
+      },
+      "materials": [
+        "sheet metal",
+        "activated charcoal",
+        "chemical absorbents",
+        "hopcalite"
+      ],
+      "typicalOwners": [
+        "fire departments",
+        "mines",
+        "chemical plants"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "maintenance": "Replace after use or when time limit reached; record hours used.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): institutional consumable; a time limit the GM can use in fiction, no tracked mechanic.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-008",
+          "locator": "pp. 1-3 (introduction, limitations); p. 5 (weights)",
+          "supports": "Canister weights and use limits; no oxygen"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Canister prices were not found."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0061",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Illinois state mine rescue stations",
+      "category": "protective-equipment",
+      "subcategory": "industrial-protection",
+      "description": "Fixed stations of the Illinois Department of Mines and Minerals, each with a superintendent, rescue apparatus and a trained crew, which answered calls to mine fires and explosions and trained miners (and women and children) in first aid. In 1927 there were six: La Salle, Springfield, Benton, Eldorado, Du Quoin and Herrin.",
+      "introduction": {
+        "date": "1910",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "not-available",
+        "geographicNotes": "Coal-field towns of northern, central and southern Illinois.",
+        "basis": "Illinois Coal Report 1927 (SRC-PRO-010). There was no station in Chicago; the nearest was La Salle."
+      },
+      "occupationalAssociations": [
+        "mine rescue crews",
+        "coal miners"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "infrastructureDependencies": "Rail links to the coal fields; telephone call-out.",
+      "narrativeRelevance": "A mine disaster draws the station crew and its oxygen apparatus; useful downstate settings.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): an institution and place (circumstance); no item mechanics.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-010",
+          "locator": "front matter list of stations; Report of Mine Rescue and First Aid Division",
+          "supports": "Six stations, superintendents, calls and training"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Station founding dates were not read; 1910 is approximate."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -3405,6 +4265,382 @@
       "sourceId": "SRC-PRO-002",
       "locator": "p. ~268",
       "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+    },
+    {
+      "id": "PR-PRO-0034",
+      "equipmentId": "EQ-PRO-0045",
+      "itemAsListed": "Heavy fencing foil and sabre mask, French",
+      "amount": 3.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 89",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0035",
+      "equipmentId": "EQ-PRO-0045",
+      "itemAsListed": "Fencing foil mask, French make",
+      "amount": 2.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 89",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0036",
+      "equipmentId": "EQ-PRO-0046",
+      "itemAsListed": "Fencing plastron, men's single",
+      "amount": 4.5,
+      "amountHigh": 5.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 89",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Men's double $5.50."
+    },
+    {
+      "id": "PR-PRO-0037",
+      "equipmentId": "EQ-PRO-0046",
+      "itemAsListed": "Fencing plastron, ladies' double",
+      "amount": 6.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 89",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0038",
+      "equipmentId": "EQ-PRO-0047",
+      "itemAsListed": "Boxing helmet, 7-oz. tan cowhide, asbestos felt lined",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 69",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0039",
+      "equipmentId": "EQ-PRO-0048",
+      "itemAsListed": "Aluminum abdominal protector, 6-inch elastic belt",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 86",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0040",
+      "equipmentId": "EQ-PRO-0048",
+      "itemAsListed": "Aluminum cup only, for ordinary jock strap",
+      "amount": 2.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 86",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0041",
+      "equipmentId": "EQ-PRO-0048",
+      "itemAsListed": "'Black Tom' wrestling supporter",
+      "amount": 1.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 86",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0042",
+      "equipmentId": "EQ-PRO-0049",
+      "itemAsListed": "Football pants No. 4P, 8-oz. duck, fibre hip pad, thigh guards, knee pads",
+      "amount": 15.0,
+      "currency": "USD",
+      "unit": "per pair",
+      "priceType": "retail",
+      "date": "1927-07",
+      "place": "United States (Spalding list price; stores included Chicago)",
+      "seller": "A. G. Spalding & Bros.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PRO-004",
+      "locator": "football pants section",
+      "notes": "A. G. Spalding & Bros. catalogue, prices in effect July 5, 1927; OCR text, digits not checked against page images. No. NDT without hip and kidney pads $10.50."
+    },
+    {
+      "id": "PR-PRO-0043",
+      "equipmentId": "EQ-PRO-0050",
+      "itemAsListed": "Ice hockey goal keepers' glove No. GHF",
+      "amount": 15.0,
+      "currency": "USD",
+      "unit": "per pair",
+      "priceType": "retail",
+      "date": "1927-07",
+      "place": "United States (Spalding list price; stores included Chicago)",
+      "seller": "A. G. Spalding & Bros.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PRO-004",
+      "locator": "p. 44",
+      "notes": "A. G. Spalding & Bros. catalogue, prices in effect July 5, 1927; OCR text, digits not checked against page images. Price from the summary of this page; OCR layout uncertain."
+    },
+    {
+      "id": "PR-PRO-0044",
+      "equipmentId": "EQ-PRO-0051",
+      "itemAsListed": "Soccer shin guards No. G, canvas covered, reed padding",
+      "amount": 1.35,
+      "currency": "USD",
+      "unit": "per pair",
+      "priceType": "retail",
+      "date": "1927-07",
+      "place": "United States (Spalding list price; stores included Chicago)",
+      "seller": "A. G. Spalding & Bros.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PRO-004",
+      "locator": "soccer section",
+      "notes": "A. G. Spalding & Bros. catalogue, prices in effect July 5, 1927; OCR text, digits not checked against page images."
+    },
+    {
+      "id": "PR-PRO-0045",
+      "equipmentId": "EQ-PRO-0052",
+      "itemAsListed": "Padded roll knee pads",
+      "amount": 1.09,
+      "currency": "USD",
+      "unit": "per pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "National mail order (Montgomery Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PRO-003",
+      "locator": "leaf 620",
+      "notes": "Ward catalogue No. 105, fall and winter 1926-27, Baltimore house edition; OCR only. Postage 8 cents a pair extra."
+    },
+    {
+      "id": "PR-PRO-0046",
+      "equipmentId": "EQ-PRO-0054",
+      "itemAsListed": "Eye protector for players who wear glasses",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 78",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0047",
+      "equipmentId": "EQ-PRO-0055",
+      "itemAsListed": "Elliott ear protector, celluloid, per pair postpaid",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "per pair",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 29",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0048",
+      "equipmentId": "EQ-PRO-0056",
+      "itemAsListed": "Heikes' hand protector, regular length, 12, 16 and 20 gauge",
+      "amount": 1.25,
+      "amountHigh": 1.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 39",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Extra length (9 in.) $1.50."
+    },
+    {
+      "id": "PR-PRO-0049",
+      "equipmentId": "EQ-PRO-0056",
+      "itemAsListed": "Soft rubber finger guard",
+      "amount": 0.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 27",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0050",
+      "equipmentId": "EQ-PRO-0057",
+      "itemAsListed": "Thumb and wrist supporter, strap leather",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 78 area",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0051",
+      "equipmentId": "EQ-PRO-0013",
+      "itemAsListed": "'Wind, Dust and Sun Glasses' imitation-shell goggles, 1.75-in. lenses",
+      "amount": 0.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "National mail order (Sears, Roebuck and Co.)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf 746",
+      "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order. Amber, smoke or clear glass."
+    },
+    {
+      "id": "PR-PRO-0052",
+      "equipmentId": "EQ-PRO-0013",
+      "itemAsListed": "'Autoglas' automobile eye protector and shooting glasses, amber",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "per pair",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 112",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Catalogue: 'used extensively by all Highway Motor Police and by the world's best trapshooters'."
+    },
+    {
+      "id": "PR-PRO-0053",
+      "equipmentId": "EQ-PRO-0034",
+      "itemAsListed": "Stall & Dean football helmet, black harness leather, asbestos felt lined",
+      "amount": 8.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 80",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0054",
+      "equipmentId": "EQ-PRO-0034",
+      "itemAsListed": "College football helmet",
+      "amount": 4.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 80",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0055",
+      "equipmentId": "EQ-PRO-0034",
+      "itemAsListed": "Boys' football head helmet",
+      "amount": 3.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 80",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
     }
   ],
   "availabilityObservations": [
@@ -3603,6 +4839,55 @@
         "SRC-PRO-026"
       ],
       "notes": "Lead only."
+    },
+    {
+      "id": "AV-PRO-0015",
+      "equipmentId": "EQ-PRO-0013",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store sold 'Autoglas' automobile eye protectors and shooting glasses.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "AV-PRO-0016",
+      "equipmentId": "EQ-PRO-0017",
+      "region": "United States",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "Sears offered 'The Gem Respirator or Dust Protector' and 'Dustite' respirators for threshermen, millers and farmers by mail.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "notes": "Leaf 746; prices not legible in the OCR."
+    },
+    {
+      "id": "AV-PRO-0017",
+      "equipmentId": "EQ-PRO-0034",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store listed leather football helmets from $3.00 to $8.00.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "AV-PRO-0018",
+      "equipmentId": "EQ-PRO-0045",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "specialist",
+      "basis": "A Chicago sporting-goods store sold imported French fencing masks, plastrons (including ladies') and gloves.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
     }
   ],
   "relationships": [
@@ -3649,28 +4934,26 @@
     {
       "id": "REL-PRO-0004",
       "from": "EQ-PRO-0020",
-      "to": null,
-      "toText": "Replacement canister (six-hour limit)",
+      "to": "EQ-PRO-0060",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PRO-008"
       ],
-      "note": null
+      "note": "EQB-007: linked to EQ-PRO-0060 (former text target: Replacement canister (six-hour limit))."
     },
     {
       "id": "REL-PRO-0005",
       "from": "EQ-PRO-0021",
-      "to": null,
-      "toText": "Replacement canister (four-hour limit)",
+      "to": "EQ-PRO-0060",
       "type": "consumable",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PRO-008"
       ],
-      "note": null
+      "note": "EQB-007: linked to EQ-PRO-0060 (former text target: Replacement canister (four-hour limit))."
     },
     {
       "id": "REL-PRO-0006",
@@ -3689,15 +4972,14 @@
     {
       "id": "REL-PRO-0007",
       "from": "EQ-PRO-0022",
-      "to": null,
-      "toText": "State or company mine rescue station with trained team and oxygen supply",
+      "to": "EQ-PRO-0061",
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-PRO-010"
       ],
-      "note": null
+      "note": "EQB-007: linked to EQ-PRO-0061 (former text target: State or company mine rescue station with trained team and oxygen supply)."
     },
     {
       "id": "REL-PRO-0008",
@@ -3848,15 +5130,14 @@
     {
       "id": "REL-PRO-0019",
       "from": "EQ-PRO-0007",
-      "to": null,
-      "toText": "WWI soldier's kit (clothing or firearms workstream for uniforms)",
+      "to": "EQ-CLO-0019",
       "type": "part-of",
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-PRO-001"
       ],
-      "note": null
+      "note": "EQB-007: linked to EQ-CLO-0019 (former text target: WWI soldier's kit (clothing or firearms workstream for uniforms))."
     },
     {
       "id": "REL-PRO-0020",
@@ -3895,6 +5176,171 @@
         "SRC-PRO-006"
       ],
       "note": null
+    },
+    {
+      "id": "REL-PRO-0023",
+      "from": "EQ-PRO-0045",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0031",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Sold together on one fencing page."
+    },
+    {
+      "id": "REL-PRO-0024",
+      "from": "EQ-PRO-0046",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-PRO-0045",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-PRO-0025",
+      "from": "EQ-PRO-0047",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-PRO-0038",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Boxing gloves and helmet on the same page."
+    },
+    {
+      "id": "REL-PRO-0026",
+      "from": "EQ-PRO-0049",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0036",
+      "sourceIds": [
+        "SRC-PRO-004",
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-PRO-0027",
+      "from": "EQ-PRO-0049",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0034",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-PRO-0028",
+      "from": "EQ-PRO-0048",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0049",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Aluminum protector sold 'for football players'."
+    },
+    {
+      "id": "REL-PRO-0029",
+      "from": "EQ-PRO-0050",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-PRO-0037",
+      "sourceIds": [
+        "SRC-PRO-004"
+      ],
+      "note": "Comparable padded goalkeeping and catching gear in another sport."
+    },
+    {
+      "id": "REL-PRO-0030",
+      "from": "EQ-PRO-0051",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0036",
+      "sourceIds": [
+        "SRC-PRO-004"
+      ]
+    },
+    {
+      "id": "REL-PRO-0031",
+      "from": "EQ-PRO-0053",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-OCC-0016",
+      "sourceIds": [
+        "SRC-PRO-003"
+      ],
+      "note": "Ward's climber set included two knee pads."
+    },
+    {
+      "id": "REL-PRO-0032",
+      "from": "EQ-PRO-0055",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0043",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Sold for trap and rifle shooters."
+    },
+    {
+      "id": "REL-PRO-0033",
+      "from": "EQ-PRO-0056",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0043",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Sold for shotgun barrels by gauge."
+    },
+    {
+      "id": "REL-PRO-0034",
+      "from": "EQ-PRO-0059",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0021",
+      "sourceIds": [
+        "SRC-PRO-021"
+      ],
+      "note": "Rescue squads used both."
+    },
+    {
+      "id": "REL-PRO-0035",
+      "from": "EQ-PRO-0059",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-PRO-0032",
+      "sourceIds": [
+        "SRC-PRO-021"
+      ],
+      "note": "Part of the firefighter's working equipment."
+    },
+    {
+      "id": "REL-PRO-0036",
+      "from": "EQ-PRO-0061",
+      "type": "knowledge",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": null,
+      "toText": "Mine-rescue and first-aid training given by the stations",
+      "sourceIds": [
+        "SRC-PRO-010"
+      ]
     }
   ],
   "characterProfiles": []

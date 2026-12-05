@@ -306,3 +306,37 @@ The detail is in [`law-and-regulation.md`](law-and-regulation.md).
   - the Homicide in Chicago dataset, for weapon types.
 - **Prices.** All prices are OCR readings without page-image checks.
 - **Things that are not known.** No source read quantifies household gun ownership, the share of revolvers against automatics in crime, or the police department's own armament.
+
+## EQB-007 expansion
+
+Task EQT-061, 2026-12-05. Historical and descriptive only: no operating, modification, manufacture or acquisition guidance (methodology section 7).
+
+- **New records (20): EQ-ARM-0043 to EQ-ARM-0062.**
+  - **Sporting and target arms:** single-barrel trap gun (0043); .22 short gallery rifle (0044).
+  - **Places and credentials:**
+    - licensed shooting gallery, rifle range and gun club (0045), under 1905 code ch. LVIII, a $25 annual licence;
+    - gun and rifle club membership (0046);
+    - Illinois hunting licence (0051), under the 1919 game code ss. 39-42. The fee was 75 cents plus 25 cents for residents and $10.50 for non-residents. Licences went to citizens and naturalised persons only.
+  - **Range commodities:** iron gallery targets (0047), paper targets (0048), clay targets (0049), clay-target traps (0050).
+  - **Care and carrying:** cleaning rods (0052); Hoppe's solvent and cleaning pack (0053); cartridge belts (0054); shell bags and vests (0055); shell boxes and cases (0056); factory cartridge and shell boxes (0057).
+  - **Noise and signal items:** blank cartridges (0058); saluting cannon (0059); war-surplus signal pistols (0060, from Bannerman page images).
+  - **Restricted or uncertain:** tear-gas devices (0061, classified `unverified`, category only); toy pistols, which Chicago prohibited (0062).
+- **Chicago evidence.** Most new records rest on the Von Lengerke & Antoine Chicago catalogue of fall and winter 1926 (SRC-EXP-003, reused). That makes Chicago availability `documented` for sporting goods for the first time in this dossier.
+- **New sources:**
+  - SRC-ARM-035 and SRC-ARM-036: Bannerman, read on page images.
+  - SRC-ARM-013: locator extended to the gallery chapter.
+  - SRC-EDG-002 and SRC-EDG-039 (edged-weapons file): extended to cover the game code and the 1921 hunter count.
+- **Prices.** 40 new price observations, including:
+  - gun cases and holsters on EQ-ARM-0038 and EQ-ARM-0039;
+  - the gallery licence fee, dated 1905, which raises a W013 warning.
+- **Availability and links.**
+  - 4 new availability observations.
+  - 26 new relationships, plus REL-ARM-0016 converted from text to EQ-SEC-0055.
+  - REL-ARM-0049 links handguns to the dealer licence EQ-SEC-0056.
+- **Profile links.** See `profile-links.md` (CP-013).
+- **Gaps not closed** (added to `register-candidates.md`):
+  - starter and track pistols;
+  - civilian tear-gas devices;
+  - gun cabinets;
+  - continuity of the 1919 game code and the 1905 gallery chapter to 1927;
+  - Chicago gun-club rolls and dues.

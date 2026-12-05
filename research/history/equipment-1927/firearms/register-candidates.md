@@ -16,6 +16,7 @@ Candidates for the coordinator to merge into the shared registers. Workstream `f
 | Plastic or polymer grips, stocks or holsters | Not period | Post-1927 (background knowledge, lead) | Walnut, hard rubber, pearl; leather holsters | SRC-ARM-007 (period materials) | **Art** |
 | Nylon shoulder holsters; modern scoped hunting rifles with variable optics | Not period | Post-1927 (background knowledge, lead) | Leather; factory-mounted fixed telescopes on expensive imported rifles only | SRC-ARM-007 | **Art** |
 | Plastic shotgun shells | Paper tubes and brass heads in 1927 | Plastic shells much later (background knowledge, lead) | Paper-cased shells sold by box and case | SRC-ARM-004 | **Art:** red or other coloured paper tubes, brass bases |
+| Federal migratory-bird hunting stamp ('duck stamp') on a 1927 hunter | Federal act of 1934 (background knowledge; not read) | 1934 | Illinois hunting licence only (EQ-ARM-0051) | SRC-EDG-002 (state licence) | **Art and adventures:** a 1927 duck hunter shows a state licence, not a federal stamp |
 
 ## Misconceptions
 
@@ -58,6 +59,12 @@ Candidates for the coordinator to merge into the shared registers. Workstream `f
    - That surplus Springfield rifles were sold cheaply to anyone.
    - No source read supports these claims. Record them as unverified.
 
+EQB-007 additions (2026-12-05):
+
+- **"City people could not shoot anywhere lawfully."** Chicago licensed shooting galleries, rifle ranges and gun clubs ($25 a year under the 1905 code). Firing was lawful on those premises, and minors could shoot there with consent (SRC-ARM-013; Moss 1923, SRC-PRO-020). Record EQ-ARM-0045.
+- **"Hunting was open to anyone with a gun."** Illinois required a licence from 1919 or earlier. It was issued only to citizens and naturalised persons (SRC-EDG-002). Record EQ-ARM-0051.
+- **"Cartridge belts were everyday hunting dress in the city."** Chicago hunters bought shell bags, vests and boxes as much as belts (SRC-EXP-003). Ammunition could not be mailed, so it moved by express or over the counter.
+
 ## Unresolved questions
 
 1. Were the 1914 Chicago dealer-licence and purchase-permit sections in the Municipal Code of 1922, and enforced in 1927?
@@ -80,3 +87,13 @@ Candidates for the coordinator to merge into the shared registers. Workstream `f
 13. Exact introduction dates for the Colt Police Positive Special, Smith & Wesson Military & Police, Colt .32 pocket automatic and Remington Model 24. The records use the earliest date seen in sources read.
 14. Page-image checks for all OCR prices (Ward 106, Sears 157, Stoeger 1925).
 15. Were the 1905 rules (500-round household limit, fire-marshal licence, discharge ban, minor-sales ban) carried unchanged into 1927?
+
+EQB-007 additions (2026-12-05):
+
+16. Did the hunting-licence sections of the 1919 game code (fees, the citizenship condition, the March 31 expiry) stand unchanged in 1927? The 1925 and 1927 session laws were not found online.
+17. Were the gallery-licence sections of the 1905 code (ch. LVIII: $25 fee, frontage consents) carried into the 1922 code? Moss quotes only ss. 1226-1227.
+18. Starter (track) pistols and theatrical blank pistols: no 1926-27 catalogue listing was found in the Ward, Sears, Spalding or Von Lengerke & Antoine OCR searched.
+19. Civilian and police tear-gas devices: who made and sold them in 1926-27, and whether Chicago police held any (EQ-ARM-0061 is `unverified`).
+20. Gun cabinets and wall racks: none found in the catalogues read.
+21. Chicago gun-club and rifle-club names, dues and membership in 1927. Newspaper full-text search failed from this environment.
+22. Retail toy cap-pistol listings and enforcement of the Chicago toy-pistol prohibition (s. 1229).

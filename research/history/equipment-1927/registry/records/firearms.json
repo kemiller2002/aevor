@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "firearms",
   "prefix": "ARM",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sources": [
     {
       "id": "SRC-ARM-001",
@@ -190,7 +190,7 @@
       "authorOrInstitution": "City of Chicago (compiled under the direction of the City Council)",
       "title": "The Revised Municipal Code of Chicago of 1905",
       "publicationDate": "1905",
-      "locator": "ch. XXIV ss. 882-883; ch. XXX ss. 956-959 (pp. 274-275); ch. LXXII ss. 2454-2463 (pp. 687-689)",
+      "locator": "ch. XXIV ss. 882-883; ch. XXX ss. 956-959 (pp. 274-275); ch. LXXII ss. 2454-2463 (pp. 687-689); ch. LVIII ss. 2066-2070 (pp. 546-547), shooting galleries, rifle ranges and gun clubs (EQB-007)",
       "url": "https://archive.org/details/revisedmunicipa00masogoog",
       "geography": "Chicago",
       "accessed": "2026-12-04",
@@ -524,6 +524,38 @@
       "limitations": "One entry read; the act itself (Laws 1925, p. 339) was not read.",
       "locator": "entry for Senate Bill 348 (1925)",
       "geography": "Chicago"
+    },
+    {
+      "id": "SRC-ARM-035",
+      "authorOrInstitution": "Francis Bannerman Sons, New York",
+      "title": "Bannerman's Catalogue of Military Goods (1927 edition as uploaded), page 121: 'Very brass signal pistols, Mark IV' (image)",
+      "publicationDate": "1927",
+      "publicationDateNote": "Date taken from the archive.org upload title ('1927 Bannerman Catalogue'); the edition date was not checked against a title page.",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/1927BannermanCatalogueOfMilitaryGoods-Part16",
+      "locator": "image 1927121cMarkIvBrassSignalPistol.jpg (p. 121)",
+      "geography": "New York (national mail order)",
+      "summary": "Catalogue entry, read on the page image: 'Very brass signal pistols, Mark IV', 25 mm, brass barrel and frame, half-octagon 4-inch barrel, 30 ounces, $3.85 each or $40.00 a dozen, with the note 'We have no 25 m/m cartridges'.",
+      "reliability": "Primary dealer catalogue; the price was read on the image, not OCR.",
+      "limitations": "Edition date is the uploader's. A war-surplus dealer's stock shows what was offered by mail, not what Chicago buyers owned."
+    },
+    {
+      "id": "SRC-ARM-036",
+      "authorOrInstitution": "Francis Bannerman Sons, New York",
+      "title": "Bannerman's Catalogue of Military Goods (1927 edition as uploaded), page 115: 'Antique British signal pistol' (image)",
+      "publicationDate": "1927",
+      "publicationDateNote": "Date taken from the archive.org upload title; not checked against a title page.",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/1927BannermanCatalogueOfMilitaryGoods-Part11",
+      "locator": "image 1927115aBritishSignalPistol.jpg (p. 115)",
+      "geography": "New York (national mail order)",
+      "summary": "Catalogue entry, read on the page image: an 'antique British signal pistol', gun-metal barrel and frame, walnut stock, belt attachment for a naval officer, 2.5-inch barrel, 'rare specimen', $10.85.",
+      "reliability": "Primary dealer catalogue; read on the image.",
+      "limitations": "Edition date is the uploader's. One collector's item."
     }
   ],
   "equipment": [
@@ -3233,6 +3265,1042 @@
         "Exact introduction dates of the Model 1928 and of the M1/M1A1."
       ],
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0043",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Single-barrel trap gun",
+      "category": "firearms",
+      "subcategory": "shotguns",
+      "description": "A high-grade 12-gauge single-barrel shotgun built for clay-target (trap) shooting: long full-choke barrel (30-34 inches) with a raised ventilated or matted rib, ejector, recoil pad and a straight or Monte Carlo stock fitted to the shooter. Von Lengerke & Antoine of Chicago sold Ithaca, Parker and L. C. Smith single-barrel trap guns from $95 to $250 and more, and a cheaper Iver Johnson 'Champion' single gun with matted rib for trap work. It was a club shooter's gun, not a farm or defence gun.",
+      "introduction": {
+        "date": "1915",
+        "note": "Approximate; the 1926 catalogue describes the Parker and redesigned Ithaca models as new.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. Prices of $95-$250 against an unskilled wage of about $24 a week put it beyond ordinary means."
+      },
+      "materials": [
+        "blued steel barrel",
+        "walnut stock",
+        "hard rubber or rubber recoil pad"
+      ],
+      "typicalOwners": [
+        "trapshooting club members",
+        "well-off sportsmen"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "socialAssociations": "An expensive, engraved sporting gun; signals club membership and money.",
+      "legalConsiderations": "A long gun: the Chicago pistol permit and the 1927 federal mailing ban on concealable arms did not apply. Discharge in the city was lawful only on licensed gallery, gun-club or rifle-club premises (EQ-ARM-0045).",
+      "narrativeRelevance": "Belongs to the gun-club world of trapshooting tournaments, score cards and club grounds outside the city.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no explicit mechanical representation; a signature possession or a sign of a character's means and club access.",
+      "artworkBrief": "A long, slim single-barrel shotgun with a raised ventilated rib running the barrel's length, a beaver-tail fore-end, finely checkered walnut and a rubber recoil pad; engraved frame. Real makers may be named under ART-ORIG-018, with no logos or engraved trademarks.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 2 (Ithaca, Parker, L. C. Smith single-barrel trap guns); p. 7 (Iver Johnson Champion matted-rib trap gun)",
+          "supports": "Models, specifications and prices"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 2 (Monte Carlo stocks for trap shooting)",
+          "supports": "Dealer stocked Ithaca guns with Monte Carlo stocks for trap shooting"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Introduction date of the single-barrel trap gun type is approximate (the catalogue calls the Ithaca and Parker models 'new'); not researched further.",
+        "No Chicago gun club membership lists or trap-club rules for 1927 were read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0044",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Gallery rifle (.22 short slide-action 'gallery special')",
+      "category": "firearms",
+      "subcategory": "sporting-rifles",
+      "description": "A .22 rimfire repeating rifle chambered for the .22 short cartridge only and sold for shooting galleries, where a long magazine and low-powered ammunition suited rapid target work at short range. Von Lengerke & Antoine of Chicago listed the Remington No. 12B 'Gallery Special' (24-inch octagon barrel, 15-shot magazine for .22 shorts) at $22.85, or $27.10 with nickel-plated fittings.",
+      "introduction": {
+        "date": "1909",
+        "note": "Approximate (Remington Model 12 series); not verified from a source read.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. Bought by gallery operators and target shooters rather than households."
+      },
+      "materials": [
+        "blued steel",
+        "walnut stock"
+      ],
+      "typicalOwners": [
+        "shooting-gallery operators",
+        "target shooters"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "legalConsiderations": "Long gun; used lawfully in the city only on licensed gallery, rifle-range or gun-club premises (EQ-ARM-0045).",
+      "narrativeRelevance": "The rifle chained to the counter of an arcade gallery is a period scene: anyone with a dime could shoot.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no explicit mechanical representation; part of the shooting gallery as a place (circumstance).",
+      "artworkBrief": "A slim .22 pump rifle with an octagonal barrel, a short wooden slide handle under the barrel and a plain walnut pistol-grip stock; gallery guns often show bright worn metal and a nickel-plated receiver.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 12",
+          "supports": "Remington No. 12B 'Gallery Special', chambered for .22 short only; prices"
+        },
+        {
+          "sourceId": "SRC-ARM-013",
+          "locator": "ch. LVIII ss. 2066-2070, pp. 546-547",
+          "supports": "Chicago licensed shooting galleries in which such rifles were used"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Introduction date (Remington Model 12, about 1909) is background knowledge, not checked against a source; treat as approximate."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0045",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Licensed shooting gallery, rifle range and gun club (Chicago)",
+      "category": "firearms",
+      "subcategory": "ranges-and-licences",
+      "description": "Chicago licensed every 'shooting gallery, rifle range, gun club or other place where firearms are discharged'. Under the 1905 code an operator applied to the mayor and paid the city collector an annual licence fee of $25; the mayor had the premises inspected for safe targets and butts, a gallery could not open in a mainly residential block without the written consent of a majority of frontage owners, and operating unlicensed carried a fine of $10-$100. The city otherwise prohibited firing any gun, pistol or other firearm in the city except on such licensed premises, and minors could shoot there with their parents' or guardians' consent. Moss's 1923 police manual quotes the discharge and minors sections (1922 code ss. 1226-1227) in the same words, so the scheme was still in force in the 1920s.",
+      "introduction": {
+        "date": "1905",
+        "note": "1905 Revised Municipal Code; the ordinance may be older.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "1905 code ch. LVIII (licensing) and ch. XXIV (discharge) (SRC-ARM-013); 1922 code ss. 1226-1227 as quoted by Moss, 1923 (SRC-PRO-020). Classified by legal position (licensed premises only); galleries themselves were commercial amusements open to the public."
+      },
+      "typicalOwners": [
+        "gallery and amusement operators",
+        "gun and rifle clubs"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "socialAssociations": "Arcade galleries were cheap public amusements; rifle and gun clubs were membership bodies.",
+      "legalConsiderations": "See description. A licence attached to premises, not to a person; it was not a carry or purchase permit.",
+      "narrativeRelevance": "The one place in the city where gunfire was lawful and unremarkable: useful for practice, cover noise, meetings, or a character's ordinary hobby.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): treat as a circumstance and a place (OD-GDI-01): where shooting is lawful and leaves no police record; no rules for marksmanship practice.",
+      "artworkBrief": "A narrow storefront gallery: a counter with chained .22 rifles, a painted iron backdrop with rows of moving ducks, pipes and a bell target, electric bulbs, a cashier's box. Generic signage only.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-013",
+          "locator": "ch. LVIII ss. 2066-2070, pp. 546-547",
+          "supports": "Licence requirement, $25 annual fee, inspection, frontage consents, penalty"
+        },
+        {
+          "sourceId": "SRC-ARM-013",
+          "locator": "ch. XXIV ss. 882-883",
+          "supports": "Discharge only on licensed premises; minors permitted there with consent"
+        },
+        {
+          "sourceId": "SRC-PRO-020",
+          "locator": "City ordinances, Firearms, ss. 1226-1227 (pp. 126-127)",
+          "supports": "Same discharge and minors rules quoted from the 1922 code"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether the 1922 code kept the $25 licence fee and frontage-consent rule (Moss quotes only the discharge and minors sections) is unverified.",
+        "No list or count of licensed Chicago galleries or clubs for 1927 was found; council journals for 1926-27 were not searched for gallery licences."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0046",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Gun club, rifle club and target-shooting membership",
+      "category": "firearms",
+      "subcategory": "ranges-and-licences",
+      "description": "Organised shooting in and around Chicago ran through clubs: trapshooting clubs throwing clay targets, rifle and revolver clubs on indoor and outdoor ranges, school and Scout rifle teams affiliated to the National Rifle Association. The Chicago dealer Von Lengerke & Antoine sold a single-shot .22 'Armory' rifle 'particularly adapted to the requirements of N. R. A. Clubs, High School Teams, Military Academies, Boy Scouts', N. R. A. indoor targets 'used by Rifle and Revolver Clubs, Police Departments', and free club score cards with its traps. Club premises in the city needed the municipal licence (EQ-ARM-0045).",
+      "introduction": {
+        "date": "1905",
+        "note": "Date of the Chicago licensing chapter, not of club shooting.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. Membership itself is not documented by any roll or fee read."
+      },
+      "typicalOwners": [
+        "sportsmen",
+        "police and guard pistol shooters",
+        "high-school and Scout rifle teams"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "socialAssociations": "Trapshooting clubs drew prosperous men; school and Scout teams reached boys.",
+      "narrativeRelevance": "A club gives a character a lawful place to shoot, a social circle and a membership card.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): a credential and an institutional contact (campaign ledger), not an item; no mechanical effect on marksmanship.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 13 (Ideal single-shot Armory model)",
+          "supports": "Rifle marketed to N.R.A. clubs, high-school teams, academies and Boy Scouts"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 18 (paper rifle and pistol targets)",
+          "supports": "Targets used by rifle and revolver clubs and police departments"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 42 (traps)",
+          "supports": "Traps for 'small clubs'; club score cards furnished free"
+        },
+        {
+          "sourceId": "SRC-ARM-013",
+          "locator": "ch. LVIII ss. 2066-2070",
+          "supports": "Gun and rifle clubs licensed by the city"
+        }
+      ],
+      "unresolvedQuestions": [
+        "No Chicago gun-club dues, membership lists or 1927 club names were found; newspaper full-text search failed from this environment.",
+        "NRA affiliation rules and fees for 1927 were not read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0047",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Iron gallery targets (bell, self-setting and moving-object targets)",
+      "category": "firearms",
+      "subcategory": "ranges-and-licences",
+      "description": "Cast and plate-iron targets for .22 gallery and outdoor shooting: a 12-inch round target with an open bull's-eye that rang a gong and reset itself ($3.00); a steel bell target reset by rope from the stand ($4.25); iron targets with six or eight birds, stars and pipes that fell back when hit ($2.50-$3.50); and a 'self-painting' steel plate target that rang a bell. These are the fixtures of the arcade shooting gallery.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate; such targets were old stock by 1926.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "cast iron",
+        "steel plate"
+      ],
+      "typicalOwners": [
+        "gallery operators",
+        "clubs",
+        "country-house owners"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no explicit mechanical representation; scene dressing for galleries and amusement parks.",
+      "artworkBrief": "A heavy round iron plate painted white with black rings and a hole in the centre, a bell behind it; a row of small iron birds and clay pipes hinged on a bar.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 31 (Standard gallery targets)",
+          "supports": "Descriptions and prices of iron gallery targets"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Large moving-target gallery outfits for amusement parks were not found in a catalogue read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0048",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Paper rifle and pistol targets",
+      "category": "firearms",
+      "subcategory": "ranges-and-licences",
+      "description": "Printed card and paper targets sold by the hundred: standard shooting-gallery targets, N. R. A. 25-yard and 50-foot indoor targets with one or several bull's-eyes, and the dealer's own 12-ring gallery target ($1.00 a hundred), with gummed target pasters in white and black to patch shot holes. The catalogue says they were 'used by Rifle and Revolver Clubs, Police Departments and private practice, both on Indoor and Outdoor ranges'.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "card",
+        "paper"
+      ],
+      "typicalOwners": [
+        "clubs",
+        "police ranges",
+        "target shooters"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "narrativeRelevance": "A shot-through target card is a small, plausible clue to where and how well someone practises.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): possible information object (a clue), otherwise no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 18",
+          "supports": "Paper targets, pasters and their users; prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Individual N.R.A. target prices are garbled in the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0049",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Clay targets ('blue rocks', 'Black Diamond', 'White Flyer')",
+      "category": "firearms",
+      "subcategory": "ranges-and-licences",
+      "description": "Breakable saucer-shaped targets thrown from a trap for shotgun shooting. Von Lengerke & Antoine were agents for 'Black Diamond' and 'White Flyer' targets, packed 594 and 570 to a barrel, at about $4.60 a barrel collected at the store or $5.10 delivered to a freight depot, and sold them 'without any guarantee whatsoever' against breakage. 'Blue Rocks' is used in the same catalogue for the targets thrown by a small hand trap.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "pitch and clay composition"
+      ],
+      "typicalOwners": [
+        "trapshooting clubs",
+        "sportsmen"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "infrastructureDependencies": "A trap, open ground away from houses, and in the city a licensed club ground (EQ-ARM-0045).",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no explicit mechanical representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 42",
+          "supports": "Brands, packing per barrel, prices, breakage note"
+        }
+      ],
+      "unresolvedQuestions": [
+        "The factory price line is garbled in the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0050",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Clay-target trap (hand trap and practice trap)",
+      "category": "firearms",
+      "subcategory": "ranges-and-licences",
+      "description": "Spring devices that throw clay targets. The Chicago catalogue lists the Dupont hand trap, held in the hands and released by a trigger, 6 pounds, 'an ideal practice trap' ($5.00); a 12-ounce 'Little Joker' for throwing Blue Rocks 'on private grounds, in camp, or on board yachts'; practice traps for 'small clubs or home use'; and the 'Western' automatic trap, sold outright and not leased.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "steel",
+        "spring steel",
+        "wood"
+      ],
+      "typicalOwners": [
+        "clubs",
+        "sportsmen"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no explicit mechanical representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 42",
+          "supports": "Trap types, uses and prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Several trap prices are garbled or ambiguous in the OCR (the $10.50 and $7.50 figures cannot be assigned with confidence)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0051",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Illinois hunting licence",
+      "periodTerminology": [
+        "hunting license",
+        "hunter's license"
+      ],
+      "category": "firearms",
+      "subcategory": "ranges-and-licences",
+      "description": "Under the Illinois game code of 1919 no one could hunt or kill protected game, wild animals, frogs, wild fowl or birds 'with a gun, or by any other means' without a licence, and only in season. Applications went to any county, city or village clerk, sworn, stating age, height, weight, hair colour, occupation, residence and birthplace. The resident fee was 75 cents plus a 25-cent clerk's fee; non-residents paid $10 plus 50 cents. Licences expired on 31 March each year. They were issued only to U.S. citizens (residents and non-residents) and to naturalised persons and their minor children, who had to show their final naturalisation papers; applicants under sixteen needed a parent's or guardian's written request. Farm owners and tenants and their resident children could hunt their own land without one. A 1921 joint resolution of the General Assembly records 'more than 225,000 of our citizens paying one dollar for the privilege to hunt each year'.",
+      "introduction": {
+        "date": "1919",
+        "note": "Game code of 1919 (licences existed earlier; first Illinois licence date not researched)."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Laws of Illinois 1919, game code ss. 39-42 (SRC-EDG-002); 1921 joint resolution (SRC-EDG-039). State law applying in Chicago; city clerks issued licences. Whether the 1919 provisions were unchanged in 1927 is inferred, not checked against the 1925 or 1927 session laws."
+      },
+      "typicalOwners": [
+        "hunters",
+        "trappers (separate trapping licence)"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "See description. The citizenship condition barred aliens who had not completed naturalisation from licensed hunting by law, a legal (not practical) restriction.",
+      "culturalConsiderations": "The citizenship rule bore on Chicago's large immigrant population; it is recorded as law, not as a character penalty.",
+      "narrativeRelevance": "A dated, sworn paper with height, weight and hair colour: a credential that places a character, and a check a game warden could make.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): a credential on the character sheet (OD-GDI-03) for a hunting character; legal standing, not a mechanic. Never a penalty for immigrant characters beyond what the fiction records.",
+      "artworkBrief": "A small printed card or folded form with the state seal, blanks filled in by hand (name, age, height, weight, hair, residence), a clerk's signature and an expiry date of March 31. No real names or numbers.",
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-002",
+          "locator": "game code, Article 5(a) ss. 39-42 ('Animals and Birds', pp. 37-38)",
+          "supports": "Requirement, eligibility, application, fees, expiry, farm exemption"
+        },
+        {
+          "sourceId": "SRC-EDG-039",
+          "locator": "joint resolution on the Division of Game and Fish, pp. 872-873",
+          "supports": "More than 225,000 paying one dollar a year to hunt"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Amendments to the hunting-licence sections between 1921 and 1927 were not checked; the 1925 and 1927 session laws were not found online.",
+        "Federal migratory-bird hunting stamps date from 1934 and must not appear in 1927 scenes (anachronism; not separately registered).",
+        "Hunting licences of Indiana, Wisconsin and Michigan, where Chicago hunters also went, were not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0052",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Gun cleaning rods and brushes",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Rods, wipers and brushes sold separately as a commodity for keeping barrels clean: a seamless brass shotgun rod with an oil can and screwdriver in the handle ($1.75-$2.00), three-jointed birchwood shotgun rods with swab, scratch brush and wiper, four-jointed brass rifle rods packed in canvas bags for the coat pocket (45 cents), cheap twisted coppered-wire rifle rods with a bristle end (20 cents), and flexible cord cleaners for .22 rifles. Some rifles came packed 'with a cleaning rod'.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. Mail-order houses also sold them (not separately recorded here)."
+      },
+      "materials": [
+        "brass",
+        "steel",
+        "birchwood",
+        "bristle",
+        "canvas"
+      ],
+      "typicalOwners": [
+        "gun owners"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "retail-store"
+      ],
+      "maintenance": "Itself a maintenance resource. This record describes the commodity only.",
+      "narrativeRelevance": "A rod and patches in a coat pocket or gun case is ordinary sporting kit; fouling or a fresh cleaning can be a clue.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit held by the GM (OD-GDI-03); never tracked.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 36",
+          "supports": "Shotgun and rifle cleaning rods, kinds and prices"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 15",
+          "supports": "Flexible .22 rifle cleaner; rifle packed with a cleaning rod"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Mail-order (Sears, Ward) cleaning-rod prices were not extracted in this pass."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0053",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Hoppe's No. 9 nitro powder solvent and gun cleaning pack",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "A bottled bore solvent for 'high power rifles, shot guns, revolvers and firearms of all kinds', sold in 2-ounce bottles (35 cents), and a boxed 'gun cleaning pack' with solvent, a can of gun oil, a tube of gun grease and rifle cleaning patches (90 cents). With gun oil in cans and pocket oilers on the same page, it shows gun care as a small retail commodity.",
+      "introduction": {
+        "date": "1903",
+        "note": "Approximate; not verified from a source read.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "glass bottle",
+        "tin can",
+        "cloth patches"
+      ],
+      "typicalOwners": [
+        "gun owners"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "retail-store"
+      ],
+      "narrativeRelevance": "A distinctive smell on hands or a cloth; a small domestic sign that someone keeps guns.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no explicit representation; possible sensory clue.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 39",
+          "supports": "Solvent and pack contents and prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Introduction date (1903) is background knowledge, not checked against a source."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0054",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Cartridge belt (leather and canvas, shotgun and rifle)",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Waist belts with loops for shells or cartridges. The Chicago catalogue lists heavy leather shotgun-shell belts with shoulder straps for 10, 12 and 16 gauge ($1.40), embossed bridle-leather belts with stitched loops for .32-.45 cartridges, 3-inch belts for heavy rifle cartridges ($2.30), narrow belts for .22-.45 ($1.25), and canvas belts with web loops. Surplus military cartridge belts were also on sale by mail (Bannerman).",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "leather",
+        "canvas duck",
+        "webbing"
+      ],
+      "typicalOwners": [
+        "hunters",
+        "trap shooters"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "military-surplus"
+      ],
+      "socialAssociations": "Field gear for hunting; a loaded cartridge belt in town would look theatrical or alarming.",
+      "misconceptions": [
+        "Cartridge belts worn in the city are a western-film image; Chicago hunters carried shells in coat pockets, shell bags or boxes."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine hunting kit; no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "pp. 45-46",
+          "supports": "Leather and canvas cartridge belts and prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices for the canvas belts are lost in the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0055",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shell bag and shell vest (trap shooter's)",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Carriers for loose shotgun shells. Trap shooters' shell bags of tan duck or soft leather on a belt held a box of 25 shells and folded into a pocket (40 cents to $2.00); russet leather shoulder bags held 75-200 rounds; an army-duck shell vest in olive drab had closed loops for about 60 shells.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "duck",
+        "leather",
+        "khaki webbing"
+      ],
+      "typicalOwners": [
+        "trap shooters",
+        "duck hunters"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 43",
+          "supports": "Trap shooters' shell bags and prices"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 47",
+          "supports": "Leather shell bags, 50-200 rounds"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "about p. 54",
+          "supports": "Canvas shell vest K2001"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Shell-vest price not legible in the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0056",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shotgun shell box and ammunition carrying case",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Lockable metal boxes for carrying boxed shells to the field or club: the 'Hobart' lead-coated steel shell case holding eight boxes of shells, with a hinged tray for cleaning rod, oil and rags, a hasp lock, and a recessed handle so it could serve as a seat ($5.00); a watertight olive-drab steel box for 150 shells in three compartments ($3.50); an all-metal box for 225 shells with a lock ($4.50); and a painted tin box for 200.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "lead-coated steel",
+        "tin plate",
+        "enamel"
+      ],
+      "typicalOwners": [
+        "trap shooters",
+        "duck hunters"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "narrativeRelevance": "A locked steel box that looks like a small tool case; contents explained by a gun case beside it.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 47",
+          "supports": "Shell cases and boxes, capacities and prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0057",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Factory cartridge and shell box (retail ammunition packaging)",
+      "category": "firearms",
+      "subcategory": "ammunition-commerce",
+      "description": "How ammunition reached the buyer: factory-loaded shotgun shells 'packed 25 in a box, 500 in a case'; centre-fire pistol and rifle cartridges in boxes of 50 (some military calibres in boxes of 20); .22 rimfire in boxes of 50 sold by the hundred and thousand. Prices were quoted per 100 and per case, with makers' named loads (Remington 'Nitro Club', Winchester 'Repeater' and 'Leader', U.S. 'Ajax'). Primers, percussion caps and blank cartridges are marked 'Cannot be sent by mail', so ammunition went by express or was bought over the counter.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. See EQ-ARM-0035 for ammunition as a category."
+      },
+      "materials": [
+        "printed pasteboard",
+        "paper wrap"
+      ],
+      "typicalOwners": [
+        "gun owners"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "retail-store",
+        "mail-order"
+      ],
+      "legalConsiderations": "Not mailable; express or counter sale (see REL-ARM-0017).",
+      "narrativeRelevance": "A torn box end or a dealer's sales slip is a traceable trace of purchase.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): a possible clue (information); counts of rounds are not tracked (OD-GDI-05).",
+      "artworkBrief": "Small pasteboard boxes, two-colour printed labels with calibre and load in large type, end flaps; a wooden case for 500 shells. Real makers' names may be shown under ART-ORIG-018 but no logos or trademarks.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "pp. 29-35",
+          "supports": "Packing quantities, per-100 and per-case prices, mailing restriction"
+        },
+        {
+          "sourceId": "SRC-ARM-004",
+          "locator": "ammunition pages (OCR)",
+          "supports": "Mail-order ammunition sold by the box"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Box-label designs were not examined (no page images)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0058",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Blank cartridges (pistol, rifle and saluting)",
+      "category": "firearms",
+      "subcategory": "ammunition-commerce",
+      "description": "Cartridges 'loaded with best black powder, but without ball', marked 'EXTRA LOUD', in .22 and .32 rimfire, .32 and .38 Smith & Wesson and Colt, .44 and .45 pistol calibres, .45-70 and .30 rifle calibres, and 10 and 12 gauge cannon blanks. The Chicago dealer noted they 'cannot be sent by mail'. Ten- and twelve-gauge saluting blanks sold by the box for about $1.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "typicalOwners": [
+        "theatres",
+        "track officials",
+        "yachtsmen",
+        "celebrants"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "legalConsiderations": "Chicago prohibited discharging any firearm in the city outside licensed premises (EQ-ARM-0045) and possessing toy pistols for discharge (EQ-ARM-0062); a blank is still a discharge.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation; noise and fright in the fiction only.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 29 (blank cartridges)",
+          "supports": "Calibres, description, mailing restriction"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 31 (blank cartridges for saluting)",
+          "supports": "Saluting blank prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices for individual pistol blanks are lost in the OCR.",
+        "Track starters' pistols and theatrical blank-firing pistols were not found in a 1926-27 catalogue read (see register-candidates.md)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0059",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Breech-loading saluting cannon (10-gauge, for blank charges)",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "A small signal or saluting gun: a 12-inch rolled-steel barrel firing 10-gauge blank shells, on a japanned cast-iron carriage with two wheels, 17 inches long overall, sold 'for saluting and celebrating' at $11.55 (Winchester make). Used on yachts, at regattas and starting lines, and on holidays.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "rolled steel",
+        "cast iron"
+      ],
+      "typicalOwners": [
+        "yacht clubs",
+        "regatta committees"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "legalConsiderations": "Discharge in the city fell under the firearms and fireworks sections of the city code; the mayor could permit public fireworks displays (Moss, s. 1229).",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): scene dressing (a starting gun at a regatta); no representation.",
+      "artworkBrief": "A toy-sized black cannon on a two-wheeled iron carriage with spoked wheels, blued barrel, on a yacht-club veranda rail.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 31",
+          "supports": "Description and price; blank charges sold separately"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Use at Chicago yacht clubs in 1927 was not documented in a source read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0060",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Signal pistol (Very pistol), war surplus",
+      "alternativeNames": [
+        "Very pistol",
+        "flare pistol",
+        "Verey pistol"
+      ],
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "A short, large-bore pistol for firing coloured signal flares, introduced for naval and military signalling. Bannerman's 1927 catalogue offered surplus brass 'Very' signal pistols, Mark IV, 25 mm, with heavy brass barrel and frame and a half-octagon 4-inch barrel, weighing 30 ounces, at $3.85 each or $40 a dozen, adding 'We have no 25 m/m cartridges'; and an antique British naval signal pistol with a belt attachment as a 'rare specimen' at $10.85. Without cartridges they were souvenirs and display pieces.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate (signal pistols of this pattern date from the late nineteenth century).",
+        "circa": true
+      },
+      "availability": {
+        "classification": "obsolete-but-surviving",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Bannerman 1927 catalogue (SRC-ARM-035, -036), read on the page images; New York war-surplus dealer selling by mail. Chicago availability is inferred from national mail order."
+      },
+      "materials": [
+        "brass",
+        "gun metal",
+        "walnut"
+      ],
+      "typicalOwners": [
+        "ex-servicemen",
+        "collectors",
+        "boat owners"
+      ],
+      "acquisitionChannels": [
+        "military-surplus",
+        "mail-order"
+      ],
+      "narrativeRelevance": "A brass war souvenir on a den wall that looks far more dangerous than it is.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): scene dressing or a misread object (a clue); no representation.",
+      "artworkBrief": "A stubby pistol with a fat, half-octagonal brass barrel that tips down to load, a brass frame and dark wooden grips with a lanyard ring; heavy and bright.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-035",
+          "locator": "p. 121",
+          "supports": "Mark IV brass signal pistol: description, $3.85, no cartridges"
+        },
+        {
+          "sourceId": "SRC-ARM-036",
+          "locator": "p. 115",
+          "supports": "Antique British signal pistol, $10.85"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Marine signal pistols and cartridges sold for Great Lakes vessels in 1927 were not found in a source read.",
+        "The Bannerman edition date is the uploader's."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0061",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Tear-gas devices ('tear gas bombs') in 1920s policing and crime",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Lachrymatory (tear-producing) gases came out of the First World War. The Bureau of Mines in 1921 described the 'lachrymator (tear producing) and sternutator (sneezing) gases of war' as irritants. The phrase 'tear gas bombs were hurled' appears in a 1925 Chicago Tribune front-page news summary whose context is illegible in the OCR (it may not concern Chicago). What was sold, to whom, and whether pocket tear-gas devices were marketed to civilians for protection in Chicago in 1927 is not established by any source read. Described here only as a historical category.",
+      "introduction": {
+        "date": "1918",
+        "note": "Wartime use; civilian police use date not established.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "unverified",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Existence of war tear gases documented (SRC-PRO-007). Chicago newspaper mention (SRC-EDG-028) is a garbled OCR fragment. No catalogue, price or law on civilian sale was read."
+      },
+      "typicalOwners": [
+        "police departments (unverified)",
+        "banks and guards (unverified)"
+      ],
+      "acquisitionChannels": [
+        "unknown"
+      ],
+      "misconceptions": [
+        "Tear gas was not standard issue for 1927 Chicago patrolmen in any source read; do not assume it."
+      ],
+      "narrativeRelevance": "Appears in press reports of strikes, riots and robberies; treat as rare and institutional.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): treat as a circumstance (an irritant cloud that changes what is feasible) and never as a carried item without a documented source.",
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-007",
+          "locator": "section on Group 3, irritating gases (page not recorded)",
+          "supports": "Lachrymator and sternutator gases of war described"
+        },
+        {
+          "sourceId": "SRC-EDG-028",
+          "locator": "front-page news summary (OCR fragment)",
+          "supports": "The phrase 'tear gas bombs were hurled' in a 1925 Chicago Tribune news summary; context not legible"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Who made and sold tear-gas grenades, shells and pen-type devices in 1926-27, and whether Chicago police held them, is unresolved. Leads: Lake Erie Chemical Company and Federal Laboratories (background knowledge, not read).",
+        "No Illinois or Chicago law on civilian tear-gas devices before 1928 was found."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-ARM-0062",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Toy pistol and toy gun firing caps (Chicago prohibition)",
+      "category": "firearms",
+      "subcategory": "accessories-and-cases",
+      "description": "Toy pistols and guns 'in which any explosive substance can be used' were a recognised class in Chicago law. The city forbade selling, lending or furnishing them to minors (1905 code s. 883), and the 1922 code s. 1229, as quoted by Moss in 1923, forbade anyone to discharge, or possess for that purpose, 'any toy pistol, toy gun, bombs, rockets ... or ammunition therefor' anywhere in the city, with fines of $5-$200. No Sears or Ward 1926-27 listing of cap pistols was found in the OCR searched.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago code: 1905 s. 883 (SRC-ARM-013); 1922 s. 1229 as quoted in Moss 1923 (SRC-PRO-020). Classified by legal position."
+      },
+      "typicalOwners": [
+        "children"
+      ],
+      "acquisitionChannels": [
+        "retail-store"
+      ],
+      "legalConsiderations": "See description.",
+      "narrativeRelevance": "A child's cap pistol is itself a city offence: a small, very 1920s complication.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation; legal texture only.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-ARM-013",
+          "locator": "ch. XXIV s. 883",
+          "supports": "No sale or loan of toy firearms using explosives to minors"
+        },
+        {
+          "sourceId": "SRC-PRO-020",
+          "locator": "City ordinances, Fireworks, s. 1229 (p. 127)",
+          "supports": "Discharge or possession for discharge of toy pistols and guns prohibited in the city"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Retail toy cap-pistol prices for 1926-27 were not found in the catalogue OCR searched; Ward and Sears toy pages may list them under other names.",
+        "Enforcement around the Fourth of July is not documented in a source read."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -3756,6 +4824,692 @@
       "sourceId": "SRC-SEC-036",
       "locator": "pp. 1245, 1404",
       "notes": "Same Council order; institutional purchase. OCR text; page image not checked. Magazine cases at $6.00 were also ordered."
+    },
+    {
+      "id": "PR-ARM-0031",
+      "equipmentId": "EQ-ARM-0043",
+      "itemAsListed": "Ithaca One-Barrel Trap, Victory Grade Ejector",
+      "amount": 95.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 2",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0032",
+      "equipmentId": "EQ-ARM-0043",
+      "itemAsListed": "L. C. Smith Single Barrel Trap Gun",
+      "amount": 130.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 2",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Higher grades $178 (OCR) to $250 and above."
+    },
+    {
+      "id": "PR-ARM-0033",
+      "equipmentId": "EQ-ARM-0043",
+      "itemAsListed": "Parker single barrel trap gun",
+      "amount": 140.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 2",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0034",
+      "equipmentId": "EQ-ARM-0044",
+      "itemAsListed": "Remington No. 12B 'Gallery Special'",
+      "amount": 22.85,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 12",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. OCR reads the price as \"B2285\"."
+    },
+    {
+      "id": "PR-ARM-0035",
+      "equipmentId": "EQ-ARM-0044",
+      "itemAsListed": "Remington No. 12BN 'Gallery Special', nickel-plated trimmings",
+      "amount": 27.1,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 12",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0036",
+      "equipmentId": "EQ-ARM-0045",
+      "itemAsListed": "Annual licence fee, shooting gallery, rifle range or gun club",
+      "amount": 25.0,
+      "currency": "USD",
+      "unit": "per year",
+      "priceType": "license",
+      "date": "1905",
+      "place": "Chicago",
+      "seller": "City of Chicago (city collector)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-013",
+      "locator": "ch. LVIII s. 2067, p. 546",
+      "notes": "Statutory fee in the 1905 Revised Municipal Code. Its continuation in the 1922 code was not checked; the price is dated to the code, not to 1927."
+    },
+    {
+      "id": "PR-ARM-0037",
+      "equipmentId": "EQ-ARM-0047",
+      "itemAsListed": "Standard gallery target, round 12-inch iron, open bull's-eye, ringing gong, self-setting",
+      "amount": 3.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 31",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0038",
+      "equipmentId": "EQ-ARM-0047",
+      "itemAsListed": "Quackenbush steel bell target, reset by rope",
+      "amount": 4.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 31",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0039",
+      "equipmentId": "EQ-ARM-0047",
+      "itemAsListed": "Iron target, six falling objects (birds, stars, pipes)",
+      "amount": 2.5,
+      "amountHigh": 3.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 31",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Eight-object version $3.50."
+    },
+    {
+      "id": "PR-ARM-0040",
+      "equipmentId": "EQ-ARM-0048",
+      "itemAsListed": "'V. L. & A.' gallery paper targets for pistol and rifle, 12 rings",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "per 100",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 18",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0041",
+      "equipmentId": "EQ-ARM-0049",
+      "itemAsListed": "'Black Diamond' or 'White Flyer' targets, per barrel, F. O. B. store",
+      "amount": 4.6,
+      "amountHigh": 5.1,
+      "currency": "USD",
+      "unit": "per barrel (570-594 targets)",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 42",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Upper figure is the price F. O. B. freight depot."
+    },
+    {
+      "id": "PR-ARM-0042",
+      "equipmentId": "EQ-ARM-0050",
+      "itemAsListed": "The Dupont hand trap",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 42",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0043",
+      "equipmentId": "EQ-ARM-0050",
+      "itemAsListed": "White Flyer practice trap",
+      "amount": 4.1,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 42",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Price assignment from OCR layout; uncertain."
+    },
+    {
+      "id": "PR-ARM-0044",
+      "equipmentId": "EQ-ARM-0051",
+      "itemAsListed": "Hunting licence, resident of Illinois (fee 75 cents plus clerk's fee 25 cents)",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "per licence year (to 31 March)",
+      "priceType": "license",
+      "date": "1919",
+      "place": "Illinois (county, city or village clerk)",
+      "seller": "County, city or village clerk",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-002",
+      "locator": "game code s. 41, p. 37",
+      "notes": "Statutory fee 75 cents plus 25-cent clerk's fee. The 1921 resolution (SRC-EDG-039) confirms that hunters paid one dollar. Dated to the 1919 act; 1927 continuity inferred."
+    },
+    {
+      "id": "PR-ARM-0045",
+      "equipmentId": "EQ-ARM-0051",
+      "itemAsListed": "Hunting licence, non-resident of Illinois (fee $10 plus clerk's fee 50 cents)",
+      "amount": 10.5,
+      "currency": "USD",
+      "unit": "per licence year",
+      "priceType": "license",
+      "date": "1919",
+      "place": "Illinois",
+      "seller": "County, city or village clerk",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-002",
+      "locator": "game code s. 41, p. 37",
+      "notes": "Statutory fee. 1927 continuity inferred."
+    },
+    {
+      "id": "PR-ARM-0046",
+      "equipmentId": "EQ-ARM-0052",
+      "itemAsListed": "The 'Powers' brass shotgun cleaning rod with oil can and screwdriver",
+      "amount": 1.75,
+      "amountHigh": 2.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 36",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0047",
+      "equipmentId": "EQ-ARM-0052",
+      "itemAsListed": "Four-jointed brass rifle cleaning rod in canvas bag",
+      "amount": 0.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 36",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0048",
+      "equipmentId": "EQ-ARM-0052",
+      "itemAsListed": "Twisted coppered-wire rifle cleaning rod with bristle end",
+      "amount": 0.2,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 36",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0049",
+      "equipmentId": "EQ-ARM-0053",
+      "itemAsListed": "Hoppe's Nitro Powder Solvent No. 9, 2-oz. bottle",
+      "amount": 0.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 39",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0050",
+      "equipmentId": "EQ-ARM-0053",
+      "itemAsListed": "Hoppe's Gun Cleaning Pack (solvent, oil, grease, patches)",
+      "amount": 0.9,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 39",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0051",
+      "equipmentId": "EQ-ARM-0054",
+      "itemAsListed": "Leather cartridge belt with shoulder straps, 10, 12 and 16 gauge",
+      "amount": 1.4,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 45",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0052",
+      "equipmentId": "EQ-ARM-0054",
+      "itemAsListed": "Bridle-leather belt, 3 inches wide, for heavy rifle cartridges",
+      "amount": 2.3,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 45",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0053",
+      "equipmentId": "EQ-ARM-0054",
+      "itemAsListed": "Leather belt, 1.5 inches wide, plain buckle, .22-.45 calibres",
+      "amount": 1.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 45",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0054",
+      "equipmentId": "EQ-ARM-0055",
+      "itemAsListed": "Trap shooters' shell bag, 15-oz. tan duck, belt sewn on",
+      "amount": 0.8,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 43",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0055",
+      "equipmentId": "EQ-ARM-0055",
+      "itemAsListed": "Trap shooters' shell bag, soft bag leather",
+      "amount": 2.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 43",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0056",
+      "equipmentId": "EQ-ARM-0055",
+      "itemAsListed": "'Uncle John' trap shooters' shell bag, army duck, holds 25 shells",
+      "amount": 0.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 43",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0057",
+      "equipmentId": "EQ-ARM-0055",
+      "itemAsListed": "Russet leather shell bag with shoulder strap, 75 to 200 rounds",
+      "amount": 2.75,
+      "amountHigh": 6.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 47",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0058",
+      "equipmentId": "EQ-ARM-0056",
+      "itemAsListed": "Hobart shot gun shell case, holds 8 boxes, tray, lock",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 47",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0059",
+      "equipmentId": "EQ-ARM-0056",
+      "itemAsListed": "'V. L. & A. Hobart' steel shell box, 150 shells",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 47",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0060",
+      "equipmentId": "EQ-ARM-0056",
+      "itemAsListed": "'V. L. & A. Kennedy' all-metal shell box, 225 shells",
+      "amount": 4.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 47",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0061",
+      "equipmentId": "EQ-ARM-0057",
+      "itemAsListed": "12 gauge factory-loaded shells, case of 500 (20 boxes of 25)",
+      "amount": 19.55,
+      "amountHigh": 22.38,
+      "currency": "USD",
+      "unit": "per case of 500",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 35",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Range across loads in one table; digits uncertain."
+    },
+    {
+      "id": "PR-ARM-0062",
+      "equipmentId": "EQ-ARM-0058",
+      "itemAsListed": "Blank cartridges for saluting, 10 gauge, per box",
+      "amount": 0.95,
+      "currency": "USD",
+      "unit": "per box",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 31",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Box quantity lost in OCR; 12 gauge $1.05."
+    },
+    {
+      "id": "PR-ARM-0063",
+      "equipmentId": "EQ-ARM-0059",
+      "itemAsListed": "Winchester breech-loading cannon for saluting and celebrating",
+      "amount": 11.55,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 31",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0064",
+      "equipmentId": "EQ-ARM-0060",
+      "itemAsListed": "Very brass signal pistol, Mark IV, 25 mm",
+      "amount": 3.85,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "military-surplus",
+      "date": "1927",
+      "place": "New York (national mail order)",
+      "seller": "Francis Bannerman Sons",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-035",
+      "locator": "p. 121",
+      "notes": "Read on the page image. $40.00 a dozen. Catalogue date is the uploader's."
+    },
+    {
+      "id": "PR-ARM-0065",
+      "equipmentId": "EQ-ARM-0060",
+      "itemAsListed": "Antique British signal pistol, naval pattern",
+      "amount": 10.85,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "military-surplus",
+      "date": "1927",
+      "place": "New York (national mail order)",
+      "seller": "Francis Bannerman Sons",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-036",
+      "locator": "p. 115",
+      "notes": "Read on the page image. Collector's item."
+    },
+    {
+      "id": "PR-ARM-0066",
+      "equipmentId": "EQ-ARM-0038",
+      "itemAsListed": "Gun case, heavy orange leather, hinged partition, flannel lined",
+      "amount": 9.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 46",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0067",
+      "equipmentId": "EQ-ARM-0038",
+      "itemAsListed": "Gun case, oil-tanned dark brown leather, billiard-cloth lined, hand sewn",
+      "amount": 24.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 46",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0068",
+      "equipmentId": "EQ-ARM-0038",
+      "itemAsListed": "Gun case, heavy coarse canvas, leather reinforced, pocket for cleaning rod",
+      "amount": 1.15,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 47",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0069",
+      "equipmentId": "EQ-ARM-0039",
+      "itemAsListed": "Heiser moulded holster, revolvers 5.5-7.5 in. barrels",
+      "amount": 5.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 44",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-ARM-0070",
+      "equipmentId": "EQ-ARM-0039",
+      "itemAsListed": "Heiser safety-strap belt holster for automatics (.25 Colt)",
+      "amount": 3.0,
+      "amountHigh": 3.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 44",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
     }
   ],
   "availabilityObservations": [
@@ -4013,6 +5767,57 @@
         "SRC-ARM-010"
       ],
       "notes": "Court summaries; the session law was not read. Citizenship, not race, was the legal line; no weapons law read names race. Proof of citizenship would have been naturalization papers for the foreign-born (EQ-COM-0071); that dealers asked for them is not documented."
+    },
+    {
+      "id": "AV-ARM-0019",
+      "equipmentId": "EQ-ARM-0045",
+      "region": "Chicago",
+      "date": "1923",
+      "classification": "restricted",
+      "basis": "Moss (1923) quotes 1922 code ss. 1226-1227: discharge of firearms in the city lawful only on licensed gallery, gun-club or rifle-club premises; minors there with consent.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PRO-020"
+      ]
+    },
+    {
+      "id": "AV-ARM-0020",
+      "equipmentId": "EQ-ARM-0051",
+      "region": "Illinois",
+      "date": "1921",
+      "population": "Non-naturalised immigrants",
+      "classification": "restricted",
+      "basis": "More than 225,000 people paid for a hunting licence each year (1921 joint resolution); licences limited by law to citizens and naturalised persons.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EDG-039",
+        "SRC-EDG-002"
+      ],
+      "notes": "Legal exclusion under s. 40 of the 1919 game code; recorded as classification restricted. No evidence read on enforcement."
+    },
+    {
+      "id": "AV-ARM-0021",
+      "equipmentId": "EQ-ARM-0039",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store listed moulded belt, flap and spring shoulder holsters for revolvers and automatic pistols by make and barrel length.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "AV-ARM-0022",
+      "equipmentId": "EQ-ARM-0038",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store listed leather and canvas gun cases from about $1.15 to $24.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
     }
   ],
   "relationships": [
@@ -4215,15 +6020,14 @@
     {
       "id": "REL-ARM-0016",
       "from": "EQ-ARM-0001",
-      "to": null,
-      "toText": "Police purchase-permit office and licensed dealer (Chicago ordinance of 1914)",
+      "to": "EQ-SEC-0055",
       "type": "infrastructure",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-ARM-011"
       ],
-      "note": "1927 continuity not verified."
+      "note": "1927 continuity not verified. EQB-007: now linked to EQ-SEC-0055 (police purchase permit); the dealer licence is EQ-SEC-0056. Former text target: Police purchase-permit office and licensed dealer (Chicago ordinance of 1914)."
     },
     {
       "id": "REL-ARM-0017",
@@ -4313,6 +6117,309 @@
         "SRC-ARM-002"
       ],
       "note": "Police whistle, sold on the same Sears police-goods pages."
+    },
+    {
+      "id": "REL-ARM-0024",
+      "from": "EQ-ARM-0043",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0036",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Trap guns shot factory-loaded shells, sold in the same catalogue."
+    },
+    {
+      "id": "REL-ARM-0025",
+      "from": "EQ-ARM-0043",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0049",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Trapshooting needs clay targets."
+    },
+    {
+      "id": "REL-ARM-0026",
+      "from": "EQ-ARM-0049",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0050",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0027",
+      "from": "EQ-ARM-0043",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0046",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-ARM-013"
+      ],
+      "note": "Trap shooting in or near the city was done on licensed club grounds."
+    },
+    {
+      "id": "REL-ARM-0028",
+      "from": "EQ-ARM-0044",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0045",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-ARM-013"
+      ]
+    },
+    {
+      "id": "REL-ARM-0029",
+      "from": "EQ-ARM-0044",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0037",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Chambered for .22 short only."
+    },
+    {
+      "id": "REL-ARM-0030",
+      "from": "EQ-ARM-0047",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0045",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-ARM-013"
+      ]
+    },
+    {
+      "id": "REL-ARM-0031",
+      "from": "EQ-ARM-0048",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0046",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0032",
+      "from": "EQ-ARM-0046",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0045",
+      "sourceIds": [
+        "SRC-ARM-013"
+      ],
+      "note": "Club premises in the city needed the same municipal licence."
+    },
+    {
+      "id": "REL-ARM-0033",
+      "from": "EQ-ARM-0051",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": null,
+      "toText": "U.S. citizenship or final naturalisation papers; open season; a parent's written request under sixteen",
+      "sourceIds": [
+        "SRC-EDG-002"
+      ]
+    },
+    {
+      "id": "REL-ARM-0034",
+      "from": "EQ-ARM-0022",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0051",
+      "sourceIds": [
+        "SRC-EDG-002"
+      ],
+      "note": "Hunting game with any gun in Illinois needed the licence (not owning the gun)."
+    },
+    {
+      "id": "REL-ARM-0035",
+      "from": "EQ-ARM-0024",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0051",
+      "sourceIds": [
+        "SRC-EDG-002"
+      ],
+      "note": "Hunting game with any gun in Illinois needed the licence (not owning the gun)."
+    },
+    {
+      "id": "REL-ARM-0036",
+      "from": "EQ-ARM-0015",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0051",
+      "sourceIds": [
+        "SRC-EDG-002"
+      ],
+      "note": "Hunting game in Illinois needed the licence; farm owners and tenants were exempt on their own land."
+    },
+    {
+      "id": "REL-ARM-0037",
+      "from": "EQ-ARM-0052",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0023",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Shotgun cleaning rods by gauge."
+    },
+    {
+      "id": "REL-ARM-0038",
+      "from": "EQ-ARM-0052",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0015",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Rifle rods and .22 flexible cleaners."
+    },
+    {
+      "id": "REL-ARM-0039",
+      "from": "EQ-ARM-0053",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0001",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "'For cleaning high power rifles, shot guns, revolvers and firearms of all kinds'."
+    },
+    {
+      "id": "REL-ARM-0040",
+      "from": "EQ-ARM-0053",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0052",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0041",
+      "from": "EQ-ARM-0054",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0036",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0042",
+      "from": "EQ-ARM-0055",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0036",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0043",
+      "from": "EQ-ARM-0055",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-ARM-0054",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0044",
+      "from": "EQ-ARM-0056",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0057",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0045",
+      "from": "EQ-ARM-0056",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-ARM-0038",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0046",
+      "from": "EQ-ARM-0057",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0035",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0047",
+      "from": "EQ-ARM-0059",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-ARM-0058",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-ARM-0048",
+      "from": "EQ-ARM-0055",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-CLO-0044",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Shell vests and hunting coats were sold together in the clothing pages."
+    },
+    {
+      "id": "REL-ARM-0049",
+      "from": "EQ-ARM-0001",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-SEC-0056",
+      "sourceIds": [
+        "SRC-ARM-011"
+      ],
+      "note": "Chicago 1914 ordinance: sale only by a licensed dealer (see REL-ARM-0016 for the buyer's permit)."
     }
   ],
   "characterProfiles": []

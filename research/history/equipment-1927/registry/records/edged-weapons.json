@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "edged-weapons",
   "prefix": "EDG",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sources": [
     {
       "id": "SRC-EDG-001",
@@ -22,16 +22,16 @@
     {
       "id": "SRC-EDG-002",
       "authorOrInstitution": "State of Illinois, 51st General Assembly",
-      "title": "Laws of the State of Illinois 1919: 'An Act to revise the law in relation to deadly weapons' (Senate Bill No. 92)",
+      "title": "Laws of the State of Illinois 1919: 'An Act to revise the law in relation to deadly weapons' (Senate Bill No. 92); also the game code of 1919 (hunting licences)",
       "publicationDate": "1919",
       "sourceType": "primary-legislation",
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/lawsofstateofill1919illi",
-      "summary": "Full act. S. 1: unlawful 'to carry or possess or sell, loan or give, to any person, any blackjack, slung-shot, sand-club, sand-bag, metal knuckles, bludgeon, or to carry or possess, with intent to use the same unlawfully against another, a dagger, dirk, billy, dangerous knife, razor, stiletto or any other dangerous or deadly weapon or instrument of like character.' S. 2: no sale to minors of pistol, revolver, derringer, bowie knife, dirk. S. 3: dealers' register. S. 4: concealed carry of firearms needs a written licence. S. 5 exempts officers from s. 4 only. S. 6: s. 1 and s. 4 violations fined $100-1,000 and/or up to a year in jail. S. 7: felony for certain ex-convicts. S. 8 repeals the 1881 act. Filed 11 July 1919; became law without the governor's signature.",
+      "summary": "Full act. S. 1: unlawful 'to carry or possess or sell, loan or give, to any person, any blackjack, slung-shot, sand-club, sand-bag, metal knuckles, bludgeon, or to carry or possess, with intent to use the same unlawfully against another, a dagger, dirk, billy, dangerous knife, razor, stiletto or any other dangerous or deadly weapon or instrument of like character.' S. 2: no sale to minors of pistol, revolver, derringer, bowie knife, dirk. S. 3: dealers' register. S. 4: concealed carry of firearms needs a written licence. S. 5 exempts officers from s. 4 only. S. 6: s. 1 and s. 4 violations fined $100-1,000 and/or up to a year in jail. S. 7: felony for certain ex-convicts. S. 8 repeals the 1881 act. Filed 11 July 1919; became law without the governor's signature. EQB-007: the same volume's game code, Article 5(a) ss. 39-42, requires a hunting licence, limits licences to citizens and naturalised persons and their minor children, sets fees (resident 75 cents plus 25 cents clerk's fee; non-resident $10 plus 50 cents), makes licences expire on 31 March, and exempts farm owners and tenants on their own land.",
       "reliability": "Session-law text; high.",
       "limitations": "Read in OCR text. Repealed and replaced in 1925 (SRC-EDG-040); s. 1 was re-enacted in the same words.",
-      "locator": "Criminal Code, pp. 431-433",
+      "locator": "Criminal Code, pp. 431-433; game code ss. 39-42, pp. 37-38 (hunting licences)",
       "geography": "Illinois"
     },
     {
@@ -569,10 +569,11 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/lawsofstateofill1921illi",
-      "summary": "Searched for any amendment to the 1919 deadly weapons act; none found.",
+      "summary": "Searched for any amendment to the 1919 deadly weapons act; none found. EQB-007: a joint resolution on the Division of Game and Fish records 'more than 225,000 of our citizens paying one dollar for the privilege to hunt each year'.",
       "reliability": "Session laws; high.",
       "limitations": "Negative search in OCR only.",
-      "geography": "Illinois"
+      "geography": "Illinois",
+      "locator": "Criminal Code titles (negative search); joint resolution on the Division of Game and Fish, pp. 872-873"
     },
     {
       "id": "SRC-EDG-040",
@@ -602,6 +603,37 @@
       "limitations": "1914. Whether these sections survived into the Municipal Code of 1922 and were in force in 1927 was not verified. Read from the archive.org OCR text of pp. 186-187; page images not checked. The same proceedings are the firearms workstream's SRC-ARM-011.",
       "locator": "pp. 186-187 (meeting of May 11, 1914)",
       "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EDG-042",
+      "authorOrInstitution": "John Russell Cutlery Co. (pages from a Joseph Woodwell Company hardware catalogue)",
+      "title": "John Russell Cutlery Co.: 1927 (catalogue pages of butcher, kitchen, trade and pocket knives as listed by the Joseph Woodwell Company)",
+      "publicationDate": "1927",
+      "publicationDateNote": "Date from the archive.org item title; the pages carry the Joseph Woodwell Company name and page numbers in the 600s.",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/JRussell1927",
+      "locator": "OCR text; sections 'Butcher Knives', 'Sticking Knives', 'Boning Knives', 'Skinning Knives', 'Cooks Knives', 'Bread Knives', 'Shoe Knives', 'Sloyd Knives', 'Manual Training Knives', 'Oil Cloth Knives', 'Paper Hangers Knives', 'Putty Knives', pocket knives",
+      "geography": "United States (wholesale hardware trade)",
+      "summary": "Jobber's pages of Russell 'Green River' and professional cutlery priced per dozen: cord-handled professional butcher knives (8-14 in., $10.50-$25.00 a dozen), beech-handled butcher, sticking, boning and skinning knives, French (Sabatier pattern) cook's knives, bread, butter and cheese knives, five- and six-piece kitchen sets ($4.00 and $8.00 a set), shoe and shirt-cutters' knives, sloyd and manual-training knives, a burnt-wood-handled knife 'particularly adapted to cutting linoleum and roofing paper', paper hangers' and putty knives, and a fisherman's saw-back lock-back pocketknife.",
+      "reliability": "Primary trade catalogue; wholesale prices.",
+      "limitations": "OCR only; several prices garbled. Wholesale prices per dozen are not retail prices. Place of the Woodwell company not checked from the pages read."
+    },
+    {
+      "id": "SRC-EDG-043",
+      "authorOrInstitution": "Landers, Frary & Clark, New Britain, Connecticut (pages in the Albany Hardware & Iron Co. catalogue)",
+      "title": "Landers, Frary & Clark Cutlery: 1927 (pages from the 1927 catalogue of the Albany Hardware & Iron Co.)",
+      "publicationDate": "1927",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-05",
+      "url": "https://archive.org/details/LandersFraryClark1927",
+      "locator": "OCR text; catalogue pp. 228-229 (putty, oil cloth and paper knives), p. 329 (carvers), p. 336 (bread knives), table cutlery and steak sets",
+      "geography": "United States (wholesale hardware trade)",
+      "summary": "Landers, Frary & Clark ('Universal') cutlery as listed by an Albany hardware jobber in 1927: putty knives, an oil cloth knife, paper knives (No. 23R, polished stained handles), three-piece carving sets in lined boxes ($6.00 a set and up), steak sets of six knives and six forks ($8.50-$15.00 a set), bread knives ($4.20 a dozen) and kitchen knives.",
+      "reliability": "Primary trade catalogue; wholesale prices.",
+      "limitations": "OCR only. Wholesale, not retail."
     }
   ],
   "equipment": [
@@ -2691,6 +2723,1213 @@
         "campers"
       ],
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0039",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Butcher knife (professional and household)",
+      "alternativeNames": [
+        "meat knife",
+        "slicer"
+      ],
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "A broad, straight fixed-blade knife of 6 to 14 inches for cutting meat, the commonest heavy kitchen and shop knife. The professional pattern had a hand-forged carbon-steel blade and a wrapped cord or riveted beech handle and was sold by the dozen to meat shops and packing houses; Russell's cord-handled professional butcher knives were listed at $10.50-$25.00 a dozen wholesale. Sears sold 'Diamond A' household and butcher knives by mail at 28 cents (6-inch) and 35 cents (7-inch), up to 95 cents for 12 inches. In a city built on meat-packing it was an everyday tool of butchers, packing-house workers and cooks.",
+      "introduction": {
+        "date": "1840",
+        "note": "Approximate; a long-established form.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's wholesale listing (SRC-EDG-042) and Sears national mail order (SRC-CLO-003). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source. Butchers' tools appear in Ward's 1927 index (SRC-EDG-012, index 'Butchers' Tools 342')."
+      },
+      "materials": [
+        "carbon steel",
+        "stainless steel (some)",
+        "beech, cocobolo or cord-wrapped handle"
+      ],
+      "typicalOwners": [
+        "butchers",
+        "packing-house workers",
+        "cooks",
+        "households"
+      ],
+      "occupationalAssociations": [
+        "retail butchers",
+        "meat packers",
+        "restaurant cooks"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "employer-issued"
+      ],
+      "legalConsiderations": "An ordinary tool. Under the 1919 Illinois deadly-weapons act (SRC-EDG-002) carrying a 'dangerous knife' was an offence only with intent to use it unlawfully against another.",
+      "narrativeRelevance": "The knife every kitchen and every packing-house worker had; a weapon of opportunity, not a carried weapon.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit for butcher, cook or packing-house characters; held by the GM (OD-GDI-03).",
+      "artworkBrief": "A plain wide blade, slightly curved at the tip, with a pale beech handle and three brass rivets; the packing-house version has a cord-wrapped grip and a long, worn, much-sharpened blade.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "section 'Butcher Knives' (Woodwell p. 614 area)",
+          "supports": "Professional cord-handled and beech-handled butcher knives, sizes and prices per dozen"
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 543",
+          "supports": "'Genuine Diamond A' butcher knives by length and price"
+        },
+        {
+          "sourceId": "SRC-EDG-012",
+          "locator": "index entry 'Butchers' Tools 342'",
+          "supports": "Ward sold butchers' tools in 1927"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago retail hardware and meat-trade supply prices were not found; the Union Stock Yards supply houses are a research lead."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0040",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Boning and sticking knives (packing-house knives)",
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "Narrow-bladed trade knives of the slaughterhouse and meat shop: the sticking knife, double-edged at the point, used to bleed hogs and cattle; the boning knife, a stiff, narrow 5-6 inch blade for taking meat off the bone; and curved skinning knives. Russell listed beech-handled sticking and boning knives with hand-forged high-carbon blades by the dozen, and Sears offered a 'Diamond A' sticking knife by mail.",
+      "introduction": {
+        "date": "1840",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's wholesale listing (SRC-EDG-042); Sears (SRC-CLO-003). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "carbon steel",
+        "beechwood handle"
+      ],
+      "typicalOwners": [
+        "packing-house workers",
+        "butchers",
+        "farmers at hog-killing time"
+      ],
+      "occupationalAssociations": [
+        "Union Stock Yards and packing-house trades",
+        "retail butchers"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "employer-issued"
+      ],
+      "culturalConsiderations": "Ties to the Stock Yards, its immigrant workforce and its strikes.",
+      "narrativeRelevance": "The specialist knives of the Back of the Yards; a worker carrying one to or from work is unremarkable.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): occupational kit for a packing-house character; no separate representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "sections 'Sticking Knives' and 'Boning Knives'",
+          "supports": "Descriptions: sticking knife 'point is sharp on both sides'; heavy-gauge boning knife"
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 543",
+          "supports": "'Genuine Diamond A' sticking knife among butcher knives"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices garbled in the OCR.",
+        "Which knives packing houses issued and which workers bought for themselves was not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0041",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Skinning knife (butcher's, hunter's and trapper's)",
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "A short fixed blade with a broad, upswept curved edge for taking hides off carcasses and pelts. Russell listed a 6-inch beech-handled skinning knife 'will take a keen razor edge' at $7.50 a dozen wholesale; Sears sold a 'Diamond A' skinning knife; and the Chicago dealer Von Lengerke & Antoine sold its own hand-made skinning knives of Jessop silver steel with stag handles and laced sheaths ($5.00) alongside Wade & Butcher 'Trapper' knives for 'dressing skins and furs'.",
+      "introduction": {
+        "date": "1840",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "carbon steel",
+        "beech or stag handle",
+        "leather sheath"
+      ],
+      "typicalOwners": [
+        "butchers",
+        "trappers",
+        "hunters"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "retail-store",
+        "mail-order"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit; no representation.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "section 'Skinning Knives'",
+          "supports": "Description and price per dozen"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 103",
+          "supports": "Dealer's hand-made skinning knives and Wade & Butcher 'Trapper'"
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 543",
+          "supports": "'Genuine Diamond A' skinning knife"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0042",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Cook's knife (French or Sabatier pattern)",
+      "alternativeNames": [
+        "French cook's knife",
+        "chef's knife"
+      ],
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "The chef's knife of hotel and restaurant kitchens: a broad, tapering, triangular blade with a bolster and riveted ebony-wood handle, in lengths from 4 to 14 inches. Russell listed a 'French Sabatier pattern' cook's knife, hand-forged from high-carbon crucible steel, from about $12.50 to $44.00 a dozen wholesale, and an 'Cooks' ebonwood-handled pattern at $10.80.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's wholesale listing (SRC-EDG-042). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "carbon steel",
+        "ebony wood",
+        "brass rivets"
+      ],
+      "typicalOwners": [
+        "hotel and restaurant cooks",
+        "chefs"
+      ],
+      "occupationalAssociations": [
+        "hotel, restaurant and club kitchens"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "employer-issued"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit for a cook character.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "section 'Cooks Knives'",
+          "supports": "Pattern, construction and per-dozen prices by length"
+        }
+      ],
+      "unresolvedQuestions": [
+        "The 4-inch price is garbled in the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0043",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Bread knife (scalloped or wavy edge)",
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "A long, thin household knife with a scalloped or wavy edge for cutting bread and cake without crushing it. Landers, Frary & Clark listed a beech-handled 10-inch bread knife with 'scalloped edge steel blade' at $4.20 a dozen wholesale; Russell listed a 'Lightning' bread knife, 'the finest cakes can be cut without crumbling'.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobbers' wholesale listings (SRC-EDG-043, -042). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "steel",
+        "beech or mahogany-finish handle"
+      ],
+      "typicalOwners": [
+        "households",
+        "bakers"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "department-store",
+        "mail-order"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): domestic scene dressing.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-043",
+          "locator": "p. 336",
+          "supports": "Bread knife No. 2A, 10 in., price per dozen"
+        },
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "section 'Bread Knives'",
+          "supports": "'Lightning' bread knife"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0044",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Kitchen knife set and paring knife",
+      "alternativeNames": [
+        "kitchen set",
+        "paring knife",
+        "vegetable knife"
+      ],
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "Household knives sold together: Russell's five-piece stainless set (8-inch slicer, 7-inch spatula, 6-inch butcher knife, pot fork and paring knife) boxed at $4.00 a set wholesale, and a six-piece set at $8.00; Sears's four-piece kitchen set of kitchen saw, cleaver, 6-inch butcher knife and 3-inch paring knife at $1.29 by mail. The small paring knife for vegetables and fruit was in every kitchen drawer.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's listing (SRC-EDG-042) and Sears (SRC-CLO-003). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "carbon or stainless steel",
+        "wood handles"
+      ],
+      "typicalOwners": [
+        "households"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "retail-store"
+      ],
+      "narrativeRelevance": "Stainless steel kitchen knives were a 1920s novelty worth naming in a well-off kitchen.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): domestic scene dressing; never tracked.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "kitchen sets Nos. 3059 and 300",
+          "supports": "Set contents and per-set prices"
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 543",
+          "supports": "Four-piece kitchen set $1.29"
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 542",
+          "supports": "Household and paring knives"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0045",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Carving set (carver, fork and steel)",
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "The dining-room set used to carve a roast at table: a long carving knife, a two-tined fork with a guard and a sharpening steel, often stag- or ivory-handled in a cloth-lined box; game sets and steak sets were smaller. Landers, Frary & Clark's 'Universal' beef carvers with stag handles were listed in three-piece sets from $6.00 a set wholesale, and Sears sold carving sets by mail. A common wedding present.",
+      "introduction": {
+        "date": "1850",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's listing (SRC-EDG-043); Sears (SRC-CLO-003). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "steel",
+        "stag horn",
+        "celluloid ('ivoroy')",
+        "nickel-plated fittings"
+      ],
+      "typicalOwners": [
+        "households",
+        "hotels and clubs"
+      ],
+      "acquisitionChannels": [
+        "department-store",
+        "retail-store",
+        "mail-order"
+      ],
+      "socialAssociations": "A boxed carving set is a respectable-household possession and a gift.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): domestic scene dressing.",
+      "artworkBrief": "A long, slim carving knife, a guarded two-tine fork and a round steel with matching stag handles, lying in a fitted box lined with grey cloth.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-043",
+          "locator": "p. 329",
+          "supports": "'Universal' three-piece beef carvers, stag handles, dome boxes, prices per set"
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 542",
+          "supports": "Carving sets by mail"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Sears carving-set prices were not extracted cleanly from the OCR."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0046",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Steak knife and fork set (table cutlery)",
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "Table cutlery sold in sets of six knives and six forks, with pointed steak blades of stainless ('Resistain') steel and handles of celluloid made to look like ivory ('ivoroy'). Landers, Frary & Clark listed such steak sets at $8.50 to $15.00 a set wholesale in 1927.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's listing (SRC-EDG-043). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "stainless steel",
+        "celluloid handles"
+      ],
+      "typicalOwners": [
+        "households",
+        "restaurants"
+      ],
+      "acquisitionChannels": [
+        "department-store",
+        "retail-store"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): domestic scene dressing.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-043",
+          "locator": "steak-set pages (Nos. V7500R, V7120R, V7220)",
+          "supports": "Set composition, materials and prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0047",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Sharpening stones, pocket hones and axe stones",
+      "category": "edged-weapons",
+      "subcategory": "accessories",
+      "description": "Abrasive stones for keeping knife and axe edges: combination Carborundum stones (coarse and fine sides) in three sizes ($1.00-$1.75), pocket stones in leather cases, a 'sportsman's round stone' for axes, hatchets, sheath knives and gaffs, a Boy Scout stone (65 cents) and a 20-cent pocket hone for pocketknives and scissors, all on one page of the Chicago dealer Von Lengerke & Antoine.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate (Carborundum abrasive from the 1890s).",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "silicon carbide (Carborundum)",
+        "natural stone",
+        "leather case"
+      ],
+      "typicalOwners": [
+        "hunters",
+        "campers",
+        "Boy Scouts",
+        "households",
+        "tradesmen"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "retail-store",
+        "mail-order"
+      ],
+      "maintenance": "Itself a maintenance resource.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit; never tracked.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 112",
+          "supports": "Kinds, uses and prices of sharpening stones"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Butchers' steels were seen in carving-set listings but not priced separately."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0048",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Linoleum, roofing-paper and oilcloth knife",
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "A short, stiff, hooked or curved trade blade in a wooden handle for cutting floor linoleum, oilcloth and tar roofing paper. Russell listed a burnt-wood-handled knife 'particularly adapted to cutting linoleum and roofing paper' (No. 424, 2.75-inch crucible-steel blade) under 'oil cloth knives' and 'scraping knives'; Landers, Frary & Clark listed an 'oil cloth knife'. Linoleum floors were standard in 1920s kitchens and bathrooms.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobbers' listings (SRC-EDG-042, -043). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "crucible steel",
+        "burnt-wood handle"
+      ],
+      "typicalOwners": [
+        "floor layers",
+        "roofers",
+        "furniture and department-store workers"
+      ],
+      "occupationalAssociations": [
+        "linoleum layers",
+        "roofers"
+      ],
+      "acquisitionChannels": [
+        "retail-store"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): occupational kit.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "section 'Oil Cloth Knives / Scraping Knives', No. 424",
+          "supports": "'Particularly adapted to cutting linoleum and roofing paper'"
+        },
+        {
+          "sourceId": "SRC-EDG-043",
+          "locator": "p. 229",
+          "supports": "'Oil cloth knife'"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices are illegible or implausible in the OCR and are not recorded."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0049",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Paperhanger's knife and putty knife",
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "Flat-bladed trade knives of decorators and glaziers: the paper hangers' knife with a round-point blade for trimming wallpaper, and putty knives, stiff or 'elastic' (flexible), for glazing and filling. Russell listed paper hangers' knives at $4.50 a dozen and putty knives from $5.60; Landers, Frary & Clark's plain putty knife was $2.00 a dozen; and a putty knife was part of the tool selection at Von Lengerke & Antoine in Chicago.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. Wholesale prices from jobbers (SRC-EDG-042, -043)."
+      },
+      "materials": [
+        "steel",
+        "cocobolo or burnt-wood handle"
+      ],
+      "typicalOwners": [
+        "paperhangers",
+        "painters",
+        "glaziers",
+        "householders"
+      ],
+      "occupationalAssociations": [
+        "painters and decorators",
+        "glaziers"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): occupational kit.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "sections 'Paper Hangers Knives' and 'Putty Knives'",
+          "supports": "Types and per-dozen prices"
+        },
+        {
+          "sourceId": "SRC-EDG-043",
+          "locator": "p. 228",
+          "supports": "Putty knife No. 1, $2.00 a dozen"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "about p. 93 (tools)",
+          "supports": "Putty knife, crucible steel blade, sold singly"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago retail price of the putty knife not legible."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0050",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Shoe knife (shoemaker's and leather-cutter's knife)",
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "Square-pointed, single-bevel knives of the shoemaker and leather worker, in the 'old put' pattern, with shirt-cutters' knives and replacement blades listed beside them. Russell's shoe knives were $3.50 and $3.30 a dozen wholesale. Every shoe-repair shop, a fixture of Chicago's neighbourhoods, used them.",
+      "introduction": {
+        "date": "1840",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's listing (SRC-EDG-042). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "crucible steel",
+        "stained wood handle"
+      ],
+      "typicalOwners": [
+        "shoemakers and cobblers",
+        "harness makers"
+      ],
+      "occupationalAssociations": [
+        "shoe repair"
+      ],
+      "acquisitionChannels": [
+        "retail-store"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): occupational kit.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "section 'Shoe Knives, Old Put Pattern and Shirt Cutters Knives'",
+          "supports": "Pattern and per-dozen prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0051",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Letter opener and paper knife",
+      "alternativeNames": [
+        "paper knife",
+        "paper cutter"
+      ],
+      "category": "edged-weapons",
+      "subcategory": "desk-and-domestic",
+      "description": "Blunt desk blades for slitting envelopes and uncut book pages: bone letter openers packed in boxed stationery sets (Ward 1926-27), a brass letter opener in a brushed-brass desk set with blotter holder and inkwell, and a folding 'letter opener knife' with German-silver bolsters (89 cents) in Sears's 1926-27 catalogue; Landers, Frary & Clark listed paper knives by the dozen. In fiction it is the classic weapon of opportunity on a desk.",
+      "introduction": {
+        "date": "1850",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-CLO-003, SRC-EDG-011) and a jobber (SRC-EDG-043). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "bone",
+        "brass",
+        "steel",
+        "celluloid",
+        "wood"
+      ],
+      "typicalOwners": [
+        "office workers",
+        "households",
+        "writers"
+      ],
+      "acquisitionChannels": [
+        "department-store",
+        "mail-order",
+        "retail-store"
+      ],
+      "misconceptions": [
+        "A letter opener is usually blunt; it was a desk accessory and a gift, not a knife sold as a weapon."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): desk scene dressing; a possible clue.",
+      "artworkBrief": "A slim bone or brass blade with a decorative handle lying on a blotter beside an inkwell; or a folding opener with a long blunt blade and nickel-silver bolsters.",
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 537",
+          "supports": "Folding 'letter opener knife', 89 cents"
+        },
+        {
+          "sourceId": "SRC-CLO-003",
+          "locator": "leaf 768",
+          "supports": "Desk set including letter opener"
+        },
+        {
+          "sourceId": "SRC-EDG-011",
+          "locator": "leaf 452",
+          "supports": "Boxed stationery with bone letter opener"
+        },
+        {
+          "sourceId": "SRC-EDG-043",
+          "locator": "p. 229",
+          "supports": "Paper knives No. 23R"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0052",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fisherman's knife (saw-back, lock-back folding knife)",
+      "category": "edged-weapons",
+      "subcategory": "pocket-and-sporting-knives",
+      "description": "A folding knife for anglers: one clip-point blade with a saw-toothed back for scaling fish, locked open by a back spring, with a brown bone handle, 5 inches long, sold with a pocket case. Russell listed it as 'Fishermans' among pocket knives sold by the dozen.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's listing (SRC-EDG-042). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "steel",
+        "bone handle",
+        "brass liners"
+      ],
+      "typicalOwners": [
+        "anglers"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "pocket knives, 'Fishermans' (lock back, saw back)",
+          "supports": "Description"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price garbled in the OCR (reads 'SIS 00')."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0053",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Sloyd and manual-training knife",
+      "category": "edged-weapons",
+      "subcategory": "trade-and-kitchen-knives",
+      "description": "Short, fixed-blade whittling knives used in school manual-training (sloyd) woodworking classes, with polished composition or wooden handles and closed ferrules. Russell's pages list R. Murphy sloyd knives and 'manual training knives' ($4.50 a dozen for a 2.5-inch blade) with extension-blade handles.",
+      "introduction": {
+        "date": "1890",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Jobber's listing (SRC-EDG-042). Chicago availability is inferred: the evidence is a hardware jobber's wholesale catalogue and national mail order, not a Chicago source."
+      },
+      "materials": [
+        "steel",
+        "composition or wood handle"
+      ],
+      "typicalOwners": [
+        "schoolchildren",
+        "woodcarvers"
+      ],
+      "occupationalAssociations": [
+        "manual-training teachers"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "retail-store"
+      ],
+      "narrativeRelevance": "A schoolboy's whittling knife: a modest, plausible blade.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EDG-042",
+          "locator": "sections 'Sloyd Knives' and 'Manual Training Knives'",
+          "supports": "Types and price"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago Board of Education purchase records not searched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0054",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Press-button and fly-open folding knives (Chicago retail, 1926)",
+      "alternativeNames": [
+        "self-opening knife",
+        "spring knife"
+      ],
+      "category": "edged-weapons",
+      "subcategory": "pocket-and-sporting-knives",
+      "description": "Folding sporting knives whose blade opened by a button or a flick and locked. Von Lengerke & Antoine of Chicago listed a Wade & Butcher 'Press Button Self Opener' ('by pressing button knife opens and locks itself'; stag handle, 4-inch clip blade, $1.75) and a KA-BAR 'Grizzly' 'quick fly-open knife' that 'can be opened with one hand without removing glove', its blade locked open or closed ($5.00), beside Henckels lock-back and Marble's safety knives. This is direct evidence that such knives were sold openly over a Chicago counter in 1926 as hunting knives.",
+      "introduction": {
+        "date": "1900",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. Ward's 'Fly-Lock' (EQ-EDG-0015) is the national mail-order counterpart."
+      },
+      "materials": [
+        "steel",
+        "stag or buckhorn handle",
+        "nickel-silver bolsters"
+      ],
+      "typicalOwners": [
+        "hunters",
+        "sportsmen"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "legalConsiderations": "Not singled out by the 1919 or 1925 Illinois deadly-weapons acts read (SRC-EDG-002, SRC-EDG-040); the 'dangerous knife' clause turned on intent to use against another. Federal restriction came only in 1958 (EQ-EDG-0017).",
+      "misconceptions": [
+        "The 'switchblade' as a sinister, banned gang weapon is a 1950s image; in 1926 Chicago it was catalogued as a sportsman's convenience."
+      ],
+      "anachronismWarnings": [
+        "Do not use the word 'switchblade' in 1927 dialogue as a legal category; the 1958 federal act is anachronistic (EQ-EDG-0017)."
+      ],
+      "narrativeRelevance": "A gloved hunter's knife that opens with one hand: a period object that later fiction misreads.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no special representation; legal texture only (law is setting, OD-GDI-02).",
+      "artworkBrief": "A slim stag-handled folding knife about 5 inches closed, with a small round button on the bolster and a clip-point blade; or a heavier buckhorn knife with nickel-silver bolsters. No maker's tang stamp shown.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 105",
+          "supports": "Wade & Butcher press-button knife; KA-BAR Grizzly fly-open knife; prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether any Chicago ordinance named spring or button knives before 1927 was not found; none appears in the code sections read."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0055",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Leather knife sheath (belt sheath for hunting knives)",
+      "category": "edged-weapons",
+      "subcategory": "accessories",
+      "description": "A belt sheath of stitched or riveted leather for a fixed-blade knife: the tube sheath and the open-top sheath with a snap strap. Marble's knives came with a sheath, but Von Lengerke & Antoine of Chicago also sold Marble's sheaths separately in 4.5- to 8-inch lengths (60 and 75 cents); English and KA-BAR knives came in heavy cowhide sheaths with belt slots, and the dealer's own hand-made knives in black or tan bridle-leather sheaths laced with rawhide.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "leather",
+        "rawhide lacing",
+        "rivets"
+      ],
+      "typicalOwners": [
+        "hunters",
+        "campers",
+        "Boy Scouts"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): part of the knife; never tracked.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 104",
+          "supports": "'Hunting knife sheaths ... we can supply these sheaths separately', prices"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 103",
+          "supports": "Sheaths furnished with English and dealer-made knives"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0056",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Double-bitted axe (camp and woods axe)",
+      "category": "edged-weapons",
+      "subcategory": "occupational-implements",
+      "description": "An axe with two cutting edges on one head, the woodsman's and lumberjack's pattern. Marble's double-bitted axe, 'a great favorite with campers, forest rangers, prospectors, guides', with a 28-inch handle, 2.5 pounds, was $3.50 at Von Lengerke & Antoine in Chicago, with a sheath and spare handles sold separately.",
+      "introduction": {
+        "date": "1850",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "steel",
+        "hickory"
+      ],
+      "typicalOwners": [
+        "lumbermen",
+        "campers",
+        "guides"
+      ],
+      "occupationalAssociations": [
+        "lumbering"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "retail-store"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit.",
+      "artworkBrief": "A long-handled axe with a symmetrical head bearing a blade on each side, a leather blade sheath laced over one edge.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 113",
+          "supports": "Marble's double-bitted axe: description, price, sheath and extra handles"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0057",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Safety pocket axe (folding-guard belt axe)",
+      "category": "edged-weapons",
+      "subcategory": "occupational-implements",
+      "description": "A small belt axe, 11-12 inches long and about 20-27 ounces, whose hinged steel guard closes over the edge so it can be carried on the belt or in a pocket. Marble's safety pocket axes were listed at Von Lengerke & Antoine, Chicago, at about $2.25 to $4.50 with leather sheaths; Marble's Boy Scout axe ($1.50), the Boy Scout axe with nail puller ($1.75) and a KA-BAR belt axe ($3.00) were on the same page.",
+      "introduction": {
+        "date": "1898",
+        "note": "Approximate (Marble's safety axe, late 1890s; background knowledge).",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "steel",
+        "hickory or steel handle",
+        "leather sheath"
+      ],
+      "typicalOwners": [
+        "hunters",
+        "campers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit.",
+      "artworkBrief": "A small hand axe with a hinged steel blade guard folded over the edge, nickel or blued head, short handle.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 113",
+          "supports": "Marble's safety pocket axes, sizes and prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Several prices on this page are garbled in the OCR; the range is approximate."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0058",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Imported English sheath knife (Sheffield hunting knife)",
+      "category": "edged-weapons",
+      "subcategory": "pocket-and-sporting-knives",
+      "description": "Sheffield-made fixed-blade hunting knives sold in Chicago as premium sporting knives: the 'Manitou' ('made in England, from the finest razor steel'; 6-8 inch blades, $3.50-$4.00), Wade & Butcher's 'Guide' with a stag handle and swaged clip point ($2.00-$2.50 with sheath) and 'Trapper', and Joseph Rodgers's 'Pioneer' with double guard ($5.00-$6.00).",
+      "introduction": {
+        "date": "1850",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "Sheffield steel",
+        "stag",
+        "leather sheath"
+      ],
+      "typicalOwners": [
+        "hunters",
+        "outdoorsmen"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "import"
+      ],
+      "socialAssociations": "An imported knife signals a serious or well-off sportsman.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 103",
+          "supports": "'Manitou', Wade & Butcher 'Guide' and 'Trapper'"
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 104",
+          "supports": "Rodgers 'Pioneer' and 'Masterpiece'"
+        }
+      ],
+      "unresolvedQuestions": [
+        "None significant."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0059",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Bell-guard fencing broadsword (practice sabre)",
+      "category": "edged-weapons",
+      "subcategory": "sporting-blades",
+      "description": "A blunt practice sword for broadsword or sabre fencing: a 35-inch blade, 4-inch nickel bell guard, removable pommel and long French curved corded handle, sold by the pair ($10.00) by Von Lengerke & Antoine of Chicago, which described fencing as 'rapidly gaining favor in this country' and sold imported French foils, masks, plastrons and gloves.",
+      "introduction": {
+        "date": "1880",
+        "note": "Approximate.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "steel blade",
+        "nickel bell guard",
+        "cord-wrapped handle"
+      ],
+      "typicalOwners": [
+        "athletic-club and university fencers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "misconceptions": [
+        "A practice broadsword is blunt; it is not a dueling weapon."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation; club scene dressing.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 89",
+          "supports": "Bell guard broadswords: description, price per pair; fencing gaining favour"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago fencing clubs and salles d'armes in 1927 were not researched."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-EDG-0060",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "'So Handy' pocket-knife tool kit",
+      "category": "edged-weapons",
+      "subcategory": "pocket-and-sporting-knives",
+      "description": "A jack-knife with cocobolo handle and interchangeable tools (chisel, rule, cap lifter, file, screwdriver, reamer and gimlets) that fit into the handle, in a 3 x 4.5 inch black leather pouch weighing 5 ounces, sold by Von Lengerke & Antoine of Chicago 'for motorists, campers and fishermen' at $2.00.",
+      "introduction": {
+        "date": "1920",
+        "note": "Approximate; not researched.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27."
+      },
+      "materials": [
+        "steel",
+        "cocobolo",
+        "leather pouch"
+      ],
+      "typicalOwners": [
+        "motorists",
+        "campers",
+        "anglers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "about p. 93 (tools)",
+          "supports": "Description and price"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Introduction date unknown; approximate."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -3484,6 +4723,557 @@
       "sourceId": "SRC-EDG-021",
       "locator": "p. 299",
       "notes": "Accessory, not a sword. Catalog date is the uploader's and unverified. Checked against the page image."
+    },
+    {
+      "id": "PR-EDG-0047",
+      "equipmentId": "EQ-EDG-0039",
+      "itemAsListed": "Russell professional butcher knife No. 21012, cord-wrapped handle, 8 in.",
+      "amount": 10.5,
+      "amountHigh": 25.0,
+      "currency": "USD",
+      "unit": "per dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "United States (hardware jobber catalogue; place not checked)",
+      "seller": "Joseph Woodwell Company (John Russell Cutlery Co. goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-042",
+      "locator": "'Butcher Knives'",
+      "notes": "Jobber's wholesale price per dozen (Joseph Woodwell Company pages of a 1927 John Russell Cutlery Co. compilation); OCR digits not checked against page images. Range 8-14 in.: $10.50, $15.35, $20.20, $25.00 a dozen."
+    },
+    {
+      "id": "PR-EDG-0048",
+      "equipmentId": "EQ-EDG-0039",
+      "itemAsListed": "Genuine Diamond 'A' butcher knife, 6-inch blade",
+      "amount": 0.28,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "National mail order (Sears, Roebuck and Co.)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf 543",
+      "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order. 7-inch 35 cents; to 12-inch 95 cents."
+    },
+    {
+      "id": "PR-EDG-0049",
+      "equipmentId": "EQ-EDG-0041",
+      "itemAsListed": "Russell skinning knife No. 012, 6 in., beechwood handle",
+      "amount": 7.5,
+      "currency": "USD",
+      "unit": "per dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "United States (hardware jobber catalogue; place not checked)",
+      "seller": "Joseph Woodwell Company (John Russell Cutlery Co. goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-042",
+      "locator": "'Skinning Knives'",
+      "notes": "Jobber's wholesale price per dozen (Joseph Woodwell Company pages of a 1927 John Russell Cutlery Co. compilation); OCR digits not checked against page images."
+    },
+    {
+      "id": "PR-EDG-0050",
+      "equipmentId": "EQ-EDG-0041",
+      "itemAsListed": "V. L. & A. hand-made skinning knife, 4-5 in. blades, with sheath",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 103",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Price assignment uncertain in the OCR layout (hunting knives in the same block $15.00)."
+    },
+    {
+      "id": "PR-EDG-0051",
+      "equipmentId": "EQ-EDG-0042",
+      "itemAsListed": "Russell No. 08 cook's knife, French Sabatier pattern, 5 in.",
+      "amount": 12.5,
+      "amountHigh": 44.0,
+      "currency": "USD",
+      "unit": "per dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "United States (hardware jobber catalogue; place not checked)",
+      "seller": "Joseph Woodwell Company (John Russell Cutlery Co. goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-042",
+      "locator": "'Cooks Knives'",
+      "notes": "Jobber's wholesale price per dozen (Joseph Woodwell Company pages of a 1927 John Russell Cutlery Co. compilation); OCR digits not checked against page images. Range 5-14 in.; 8 in. $20.00, 10 in. $28.00, 14 in. $44.00."
+    },
+    {
+      "id": "PR-EDG-0052",
+      "equipmentId": "EQ-EDG-0043",
+      "itemAsListed": "Bread knife No. 2A, beech handle, scalloped edge, 10 in.",
+      "amount": 4.2,
+      "currency": "USD",
+      "unit": "per dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "Albany, New York (hardware jobber)",
+      "seller": "Albany Hardware & Iron Co. (Landers, Frary & Clark goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-043",
+      "locator": "p. 336",
+      "notes": "Wholesale price in the 1927 catalogue of the Albany Hardware & Iron Co. (Landers, Frary & Clark pages); OCR digits not checked against page images. Higher grade $12.00 a dozen (OCR)."
+    },
+    {
+      "id": "PR-EDG-0053",
+      "equipmentId": "EQ-EDG-0044",
+      "itemAsListed": "Russell kitchen set No. 3059, 5 pieces, stainless blades, boxed",
+      "amount": 4.0,
+      "currency": "USD",
+      "unit": "per set",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "United States (hardware jobber catalogue; place not checked)",
+      "seller": "Joseph Woodwell Company (John Russell Cutlery Co. goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-042",
+      "locator": "No. 3059",
+      "notes": "Jobber's wholesale price per dozen (Joseph Woodwell Company pages of a 1927 John Russell Cutlery Co. compilation); OCR digits not checked against page images. Six-piece polished-steel set No. 300, $8.00 a set."
+    },
+    {
+      "id": "PR-EDG-0054",
+      "equipmentId": "EQ-EDG-0044",
+      "itemAsListed": "Four-piece kitchen set (saw, cleaver, butcher knife, paring knife)",
+      "amount": 1.29,
+      "currency": "USD",
+      "unit": "per set",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "National mail order (Sears, Roebuck and Co.)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf 543",
+      "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order."
+    },
+    {
+      "id": "PR-EDG-0055",
+      "equipmentId": "EQ-EDG-0045",
+      "itemAsListed": "'Universal' beef carvers No. 04300, 3-piece set, stag handles, 8 in.",
+      "amount": 6.0,
+      "currency": "USD",
+      "unit": "per set",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "Albany, New York (hardware jobber)",
+      "seller": "Albany Hardware & Iron Co. (Landers, Frary & Clark goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-043",
+      "locator": "p. 329",
+      "notes": "Wholesale price in the 1927 catalogue of the Albany Hardware & Iron Co. (Landers, Frary & Clark pages); OCR digits not checked against page images. Higher grades to about $12.00 a set."
+    },
+    {
+      "id": "PR-EDG-0056",
+      "equipmentId": "EQ-EDG-0046",
+      "itemAsListed": "Steak set No. V7220, 6 knives and 6 forks, 'ivoroy' cream handles",
+      "amount": 8.5,
+      "amountHigh": 15.0,
+      "currency": "USD",
+      "unit": "per set",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "Albany, New York (hardware jobber)",
+      "seller": "Albany Hardware & Iron Co. (Landers, Frary & Clark goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-043",
+      "locator": "steak-set page",
+      "notes": "Wholesale price in the 1927 catalogue of the Albany Hardware & Iron Co. (Landers, Frary & Clark pages); OCR digits not checked against page images. Nos. V7500R and V7120R $15.00 a set."
+    },
+    {
+      "id": "PR-EDG-0057",
+      "equipmentId": "EQ-EDG-0047",
+      "itemAsListed": "Carborundum combination stone, 8 x 2 x 1 in.",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 112",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. 6 x 2 x 1 in. $1.25."
+    },
+    {
+      "id": "PR-EDG-0058",
+      "equipmentId": "EQ-EDG-0047",
+      "itemAsListed": "Pocket hone for pocket knives and scissors",
+      "amount": 0.2,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 112",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-EDG-0059",
+      "equipmentId": "EQ-EDG-0049",
+      "itemAsListed": "Russell paper hangers' knife No. 15, round point",
+      "amount": 4.5,
+      "currency": "USD",
+      "unit": "per dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "United States (hardware jobber catalogue; place not checked)",
+      "seller": "Joseph Woodwell Company (John Russell Cutlery Co. goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-042",
+      "locator": "'Paper Hangers Knives'",
+      "notes": "Jobber's wholesale price per dozen (Joseph Woodwell Company pages of a 1927 John Russell Cutlery Co. compilation); OCR digits not checked against page images."
+    },
+    {
+      "id": "PR-EDG-0060",
+      "equipmentId": "EQ-EDG-0049",
+      "itemAsListed": "Putty knife No. 1, round handle, stiff blade",
+      "amount": 2.0,
+      "currency": "USD",
+      "unit": "per dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "Albany, New York (hardware jobber)",
+      "seller": "Albany Hardware & Iron Co. (Landers, Frary & Clark goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-043",
+      "locator": "p. 228",
+      "notes": "Wholesale price in the 1927 catalogue of the Albany Hardware & Iron Co. (Landers, Frary & Clark pages); OCR digits not checked against page images."
+    },
+    {
+      "id": "PR-EDG-0061",
+      "equipmentId": "EQ-EDG-0050",
+      "itemAsListed": "Shoe knives Nos. 3 and 4, old put pattern",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "per dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "United States (hardware jobber catalogue; place not checked)",
+      "seller": "Joseph Woodwell Company (John Russell Cutlery Co. goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-042",
+      "locator": "'Shoe Knives'",
+      "notes": "Jobber's wholesale price per dozen (Joseph Woodwell Company pages of a 1927 John Russell Cutlery Co. compilation); OCR digits not checked against page images. No. 4 $3.30."
+    },
+    {
+      "id": "PR-EDG-0062",
+      "equipmentId": "EQ-EDG-0051",
+      "itemAsListed": "Letter opener knife, German silver bolsters and guard",
+      "amount": 0.89,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "National mail order (Sears, Roebuck and Co.)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-003",
+      "locator": "leaf 537",
+      "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order."
+    },
+    {
+      "id": "PR-EDG-0063",
+      "equipmentId": "EQ-EDG-0051",
+      "itemAsListed": "Paper knives No. 23R, polished stained handles",
+      "amount": 3.6,
+      "currency": "USD",
+      "unit": "per dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "Albany, New York (hardware jobber)",
+      "seller": "Albany Hardware & Iron Co. (Landers, Frary & Clark goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-043",
+      "locator": "p. 229",
+      "notes": "Wholesale price in the 1927 catalogue of the Albany Hardware & Iron Co. (Landers, Frary & Clark pages); OCR digits not checked against page images. Price per dozen from the summary of this page; OCR layout uncertain."
+    },
+    {
+      "id": "PR-EDG-0064",
+      "equipmentId": "EQ-EDG-0053",
+      "itemAsListed": "Manual training knife No. 2HM, 2.5 in. blade",
+      "amount": 4.5,
+      "currency": "USD",
+      "unit": "per dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "United States (hardware jobber catalogue; place not checked)",
+      "seller": "Joseph Woodwell Company (John Russell Cutlery Co. goods)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-042",
+      "locator": "'Manual Training Knives'",
+      "notes": "Jobber's wholesale price per dozen (Joseph Woodwell Company pages of a 1927 John Russell Cutlery Co. compilation); OCR digits not checked against page images."
+    },
+    {
+      "id": "PR-EDG-0065",
+      "equipmentId": "EQ-EDG-0054",
+      "itemAsListed": "Wade & Butcher Press Button Self Opener, stag handle, 4 in. blade",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 105",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-EDG-0066",
+      "equipmentId": "EQ-EDG-0054",
+      "itemAsListed": "KA-BAR 'Grizzly' fly-open knife, buckhorn handle",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 105",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-EDG-0067",
+      "equipmentId": "EQ-EDG-0055",
+      "itemAsListed": "Marble's tube sheath, 4.5, 5 and 6-inch lengths, sold separately",
+      "amount": 0.6,
+      "amountHigh": 0.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 104",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Longer lengths 75 cents."
+    },
+    {
+      "id": "PR-EDG-0068",
+      "equipmentId": "EQ-EDG-0056",
+      "itemAsListed": "Marble's double-bitted axe, 28 in. handle",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 113",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Sheath $1.25 (OCR)."
+    },
+    {
+      "id": "PR-EDG-0069",
+      "equipmentId": "EQ-EDG-0057",
+      "itemAsListed": "Marble's safety pocket axe",
+      "amount": 2.25,
+      "amountHigh": 4.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 113",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Range approximate from OCR."
+    },
+    {
+      "id": "PR-EDG-0070",
+      "equipmentId": "EQ-EDG-0058",
+      "itemAsListed": "'Manitou' English sheath knife, 6-8 in. blade",
+      "amount": 3.5,
+      "amountHigh": 4.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 103",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-EDG-0071",
+      "equipmentId": "EQ-EDG-0058",
+      "itemAsListed": "Wade & Butcher 'Guide', 5 in. blade, with sheath",
+      "amount": 2.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 103",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-EDG-0072",
+      "equipmentId": "EQ-EDG-0058",
+      "itemAsListed": "Rodgers 'Pioneer' knife, 5 in. blade",
+      "amount": 5.0,
+      "amountHigh": 6.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 104",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. 6 in. blade $6.00."
+    },
+    {
+      "id": "PR-EDG-0073",
+      "equipmentId": "EQ-EDG-0059",
+      "itemAsListed": "Bell guard broadswords, 35 in. blade",
+      "amount": 10.0,
+      "currency": "USD",
+      "unit": "per pair",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 89",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-EDG-0074",
+      "equipmentId": "EQ-EDG-0060",
+      "itemAsListed": "'So Handy' pocket knife tool kit, in leather pouch",
+      "amount": 2.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "about p. 93",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-EDG-0075",
+      "equipmentId": "EQ-EDG-0031",
+      "itemAsListed": "Bell guard fencing foils, 35 in. blade",
+      "amount": 7.5,
+      "currency": "USD",
+      "unit": "per pair",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 89",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. OCR; foils with figure-8 guards $3.50 and $5.00 a pair."
+    },
+    {
+      "id": "PR-EDG-0076",
+      "equipmentId": "EQ-EDG-0031",
+      "itemAsListed": "Fencing glove, French mocha leather, patent-leather gauntlet",
+      "amount": 2.25,
+      "currency": "USD",
+      "unit": "per glove",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 89",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+    },
+    {
+      "id": "PR-EDG-0077",
+      "equipmentId": "EQ-EDG-0038",
+      "itemAsListed": "Marble's Boy Scout axe, 20 oz.",
+      "amount": 1.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 113",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Sheath with belt loop 75 cents."
+    },
+    {
+      "id": "PR-EDG-0078",
+      "equipmentId": "EQ-EDG-0038",
+      "itemAsListed": "Boy Scout axe, hand forged, with nail puller and sheath",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
+      "seller": "Von Lengerke & Antoine",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 113",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
     }
   ],
   "availabilityObservations": [
@@ -3701,6 +5491,42 @@
         "SRC-EDG-030",
         "SRC-EDG-040"
       ]
+    },
+    {
+      "id": "AV-EDG-0017",
+      "equipmentId": "EQ-EDG-0054",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "Listed with prices by a Chicago sporting-goods store among sportsmen's knives.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "AV-EDG-0018",
+      "equipmentId": "EQ-EDG-0038",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "A Chicago sporting-goods store listed belt and camp axes from $1.50 to $3.50.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "AV-EDG-0019",
+      "equipmentId": "EQ-EDG-0031",
+      "region": "Chicago",
+      "date": "1926",
+      "classification": "specialist",
+      "basis": "A Chicago sporting-goods store sold imported French foils, broadswords, masks, plastrons and gloves.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
     }
   ],
   "relationships": [
@@ -3800,11 +5626,12 @@
       "type": "storage-or-transport",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": null,
-      "toText": "Leather belt sheath (sold with the knife; separately 60-75 cents)",
+      "to": "EQ-EDG-0055",
       "sourceIds": [
-        "SRC-EDG-013"
-      ]
+        "SRC-EDG-013",
+        "SRC-EXP-003"
+      ],
+      "note": "EQB-007: linked to EQ-EDG-0055 (former text target: Leather belt sheath (sold with the knife; separately 60-75 cents))."
     },
     {
       "id": "REL-EDG-0011",
@@ -3812,11 +5639,11 @@
       "type": "storage-or-transport",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": null,
-      "toText": "Genuine leather sheath",
+      "to": "EQ-EDG-0055",
       "sourceIds": [
         "SRC-EDG-011"
-      ]
+      ],
+      "note": "EQB-007: linked to EQ-EDG-0055 (former text target: Genuine leather sheath)."
     },
     {
       "id": "REL-EDG-0012",
@@ -3837,12 +5664,12 @@
       "type": "requires",
       "basis": "documented",
       "confidence": "strongly-inferred",
-      "to": null,
-      "toText": "Fencing mask and gloves (protective-equipment workstream; no record yet)",
+      "to": "EQ-PRO-0045",
       "sourceIds": [
         "SRC-EDG-020",
         "SRC-EDG-026"
-      ]
+      ],
+      "note": "EQB-007: linked to EQ-PRO-0045 (former text target: Fencing mask and gloves (protective-equipment workstream; no record yet))."
     },
     {
       "id": "REL-EDG-0014",
@@ -3916,11 +5743,11 @@
     {
       "id": "REL-EDG-0020",
       "from": "EQ-EDG-0037",
-      "type": "part-of",
+      "type": "commonly-carried-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",
-      "to": null,
-      "toText": "Butcher's trade tools (occupational-equipment workstream)"
+      "to": "EQ-EDG-0039",
+      "note": "EQB-007: linked to EQ-EDG-0039 (former text target: Butcher's trade tools (occupational-equipment workstream)). Type changed from part-of to commonly-carried-with, as a cleaver is not part of a knife."
     },
     {
       "id": "REL-EDG-0021",
@@ -3955,6 +5782,231 @@
         "SRC-EDG-011",
         "SRC-EDG-012"
       ]
+    },
+    {
+      "id": "REL-EDG-0024",
+      "from": "EQ-EDG-0040",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0039",
+      "sourceIds": [
+        "SRC-EDG-042",
+        "SRC-CLO-003"
+      ],
+      "note": "Listed together as butchers' knives."
+    },
+    {
+      "id": "REL-EDG-0025",
+      "from": "EQ-EDG-0041",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0011",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Sold together as hunting and skinning knives."
+    },
+    {
+      "id": "REL-EDG-0026",
+      "from": "EQ-EDG-0037",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0044",
+      "sourceIds": [
+        "SRC-CLO-003"
+      ],
+      "note": "Sears four-piece kitchen set includes a cleaver."
+    },
+    {
+      "id": "REL-EDG-0027",
+      "from": "EQ-EDG-0039",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0044",
+      "sourceIds": [
+        "SRC-CLO-003",
+        "SRC-EDG-042"
+      ],
+      "note": "Kitchen sets include a 6-inch butcher knife."
+    },
+    {
+      "id": "REL-EDG-0028",
+      "from": "EQ-EDG-0047",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0001",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Pocket hone for pocketknives and scissors."
+    },
+    {
+      "id": "REL-EDG-0029",
+      "from": "EQ-EDG-0047",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0011",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Round stone for sheath knives."
+    },
+    {
+      "id": "REL-EDG-0030",
+      "from": "EQ-EDG-0047",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0038",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Round stone for axes and hatchets."
+    },
+    {
+      "id": "REL-EDG-0031",
+      "from": "EQ-EDG-0047",
+      "type": "maintenance-resource",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0039",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-EDG-0032",
+      "from": "EQ-EDG-0054",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0015",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-EDG-012"
+      ],
+      "note": "Chicago retail and national mail-order versions of the one-hand-opening hunting knife."
+    },
+    {
+      "id": "REL-EDG-0033",
+      "from": "EQ-EDG-0054",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0016",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Henckels lock-back hunting knife listed on the same page."
+    },
+    {
+      "id": "REL-EDG-0034",
+      "from": "EQ-EDG-0055",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0058",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-EDG-0035",
+      "from": "EQ-EDG-0056",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0038",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-EDG-0036",
+      "from": "EQ-EDG-0057",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EXP-0036",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Belt axes and camp hatchets served the same camp work."
+    },
+    {
+      "id": "REL-EDG-0037",
+      "from": "EQ-EDG-0058",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0012",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Imported and Marble's sheath knives sold side by side."
+    },
+    {
+      "id": "REL-EDG-0038",
+      "from": "EQ-EDG-0059",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0045",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "Heavy foil and sabre mask sold for broadsword fencing."
+    },
+    {
+      "id": "REL-EDG-0039",
+      "from": "EQ-EDG-0059",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EDG-0031",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-EDG-0040",
+      "from": "EQ-EDG-0060",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-EDG-0005",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ]
+    },
+    {
+      "id": "REL-EDG-0041",
+      "from": "EQ-EDG-0052",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EDG-0016",
+      "sourceIds": [
+        "SRC-EDG-042"
+      ]
+    },
+    {
+      "id": "REL-EDG-0042",
+      "from": "EQ-EDG-0048",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-EDG-0010",
+      "sourceIds": [
+        "SRC-EDG-042"
+      ],
+      "note": "Both are cutting tools for floor coverings and paper; the razor-blade utility knife is the newer form."
     }
   ],
   "characterProfiles": []
