@@ -41,16 +41,16 @@ Persistent queue for the equipment program. Any agent may resume from here. Stat
 | EQT-030 | Twenty character possession profiles | 2 | EQT-010–017 | coordinator | done | CP-001–020 validated; links to RC profiles without canon change | — | none | `character-profiles/`, `registry/records/character-profiles.json` | 9777545 |
 | EQT-031 | Relationship registry and dependency guide | 2 | EQT-010–025 | coordinator | done | Cross-workstream relationships; guide | — | none | `equipment-relationships/` | |
 | EQT-032 | Shared registers: anachronisms, misconceptions, unresolved | 1 | each workstream | coordinator | done | Candidates merged and deduplicated | — | none | registers | d611def |
-| EQT-033 | Game design implications report | 2 | EQT-010–025 | game systems analyst | done (proposals; owner decisions OD-GDI-01–10 pending) | Synthesis of workstream proposals against design principles | — | none | `game-design-implications/README.md` | bdab843 |
-| EQT-034 | Supernatural equipment proposals | 3 | EQT-033 | game systems analyst | done (draft; owner decisions OD-EQ-01–03 pending) | Proposals consistent with `design/cosmology/`; separate from registry | — | none | `supernatural-proposals/` | 37df034 |
-| EQT-035 | Visual reference brief index | 2 | each workstream | artwork continuity analyst | done (owner decisions OD-EQ-06, OD-EQ-11 pending) | Index; production queue linkage proposals | — | none | `visual-reference-briefs/README.md` | bdab843 |
+| EQT-033 | Game design implications report | 2 | EQT-010–025 | game systems analyst | done (proposals; owner decisions OD-GDI-01–10 decided 2026-12-05) | Synthesis of workstream proposals against design principles | — | none | `game-design-implications/README.md` | bdab843 |
+| EQT-034 | Supernatural equipment proposals | 3 | EQT-033 | game systems analyst | done (draft; owner decisions OD-EQ-01–03 decided 2026-12-05: Proposals 1, 2 and 5 adopted) | Proposals consistent with `design/cosmology/`; separate from registry | — | none | `supernatural-proposals/` | 37df034 |
+| EQT-035 | Visual reference brief index | 2 | each workstream | artwork continuity analyst | done (owner decisions OD-EQ-06, OD-EQ-11 decided 2026-12-05) | Index; production queue linkage proposals | — | none | `visual-reference-briefs/README.md` | bdab843 |
 | EQT-036 | Executive summary and product opportunities | 2 | all | coordinator | done (product opportunities evaluated, not committed) | Summary; supplements evaluated, not committed | — | none | `executive-summary.md` | |
 
 ## Review (EQB-005)
 
 | ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EQT-040 | Independent review of EQB-002 | 1 | EQT-010–017 | independent reviewer | done (findings resolved; R1-21 to owner) | Spot-check sources; findings recorded and resolved | — | — | `reviews/` | 8be4ae5, 578b3e1 |
+| EQT-040 | Independent review of EQB-002 | 1 | EQT-010–017 | independent reviewer | done (findings resolved; R1-21 decided as OD-EQ-09, 2026-12-05) | Spot-check sources; findings recorded and resolved | — | — | `reviews/` | 8be4ae5, 578b3e1 |
 | EQT-041 | Independent review of EQB-003 | 1 | EQT-020–025 | independent reviewer | done (findings resolved) | as above | — | — | `reviews/` | 65ed013, f766053 |
 
 ## Gap research (EQB-006)
@@ -66,6 +66,12 @@ Opened 2026-12-04 from the executive summary, section 8. Research agents write o
 | EQT-054 | Further character profiles: musician (RC-03 context), engineer, drafter, domestic servant | 2 | EQT-030 | coordinator | done | CP-021 onward, validated; linked to RC profiles without canon change | — | pending | `character-profiles/`, `registry/records/character-profiles.json` | de5c05c |
 | EQT-055 | Integrate proposed registry changes from EQT-050–052 | 1 | EQT-050–052 | coordinator | done | Changes applied; validate clean; registers updated | — | pending | workstream registry files | c331cf8 |
 | EQT-056 | Independent review of EQB-004 synthesis and EQB-006 | 1 | EQT-030–036, EQT-050–055 | independent reviewer | done (findings resolved) | Spot-checks; findings recorded and resolved | — | — | `reviews/` | 8bf7c8e, c22a4c9 |
+
+## Owner decisions (2026-12-05)
+
+| ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQT-057 | Propagate owner decisions | 1 | owner decisions (6366542), ART-ORIG-018 (3c6d962) | coordinator | done | Every file in the program that presented OD-EQ- and OD-GDI- questions as pending now gives the ruling and cites `owner-decisions.md`; no registry JSON or schema changed | UQ-148 (state fortune-telling law) stays a research question | — | `research-status.md`, `executive-summary.md`, `game-design-implications/`, `visual-reference-briefs/`, `supernatural-proposals/README.md`, `historical-economics.md`, `availability-methodology.md`, dossiers | — |
 
 ## Carried over from earlier plans
 

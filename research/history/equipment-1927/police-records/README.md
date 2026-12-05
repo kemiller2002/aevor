@@ -219,7 +219,9 @@ What the sources read show, and no more:
 
 New questions are in [register-candidates.md](register-candidates.md).
 
-## 10. Implications for Aevor (proposals only, for the owner)
+## 10. Implications for Aevor (adopted 2026-12-05)
+
+The owner adopted these as setting defaults for 1927 Chicago on 2026-12-05 ([owner-decisions.md](../owner-decisions.md), "Police implications"; `design/equipment-and-possessions.md` §7). Police characters are also not issued a blackjack by default; one may be part of a character's personal kit (OD-EQ-13).
 
 - **Police are motorised, but not by radio.** A 1927 squad is a big touring car with a siren, gong, spotlights and a rack of long guns, sent from the station. The station learns of a crime by telephone, call box or teletype. Nothing reaches a car once it has left.
 - **The Thompson enters the police inventory only in late 1927, and in small numbers.** Do not equip 1927 police scenes before November with departmental Thompsons.

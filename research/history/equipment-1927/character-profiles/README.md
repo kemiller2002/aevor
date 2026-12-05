@@ -87,7 +87,7 @@ Wage figures are weekly unless stated. "Derived" means arithmetic on a documente
 
 ## 5. Recurring cast: historical context only
 
-These links supply period context. They assign no possession to any character and change no canon in [docs/art/recurring-character-bible.md](../../../../docs/art/recurring-character-bible.md).
+These links supply period context. They assign no possession to any character and change no canon in [docs/art/recurring-character-bible.md](../../../../docs/art/recurring-character-bible.md). Separately, the owner decided three recurring-character questions on 2026-12-05 and recorded them in the bible ([owner-decisions.md](../owner-decisions.md)): RC-01 owns her portable instruments (meter, insulated tools, notebook, amateur station) while laboratory equipment is her employer's, she is unmarried and a citizen by birth, and her call sign is never shown in full (OD-GDI-10, OD-EQ-09); RC-02 wears an inexpensive strap wristwatch (OD-EQ-08); RC-04 owns her drawing instruments and survey notebook, while transits and levels belong to her employer or client (OD-GDI-10). The race-and-access dossier is setting context for RC-03, RC-04 and RC-05, never biography.
 
 | Character | Profiles | Context supplied |
 |---|---|---|

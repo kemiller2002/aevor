@@ -10,7 +10,7 @@ General rule: 1927 camping gear is heavy, khaki or white, made of canvas, wood, 
 - **Auto tent (0004).** Khaki canvas draped from the roof of a car down to pegs on the ground, making a lean-to on one side of the car.
 - **Wall tent (0002).** A long white or khaki ridge tent with straight walls about four feet high, guy ropes to wooden pegs, a stovepipe or none, a camp table under a fly. At an excavation, several in a row on bare ground with packing crates outside.
 - **Baker tent (0007).** An open-fronted canvas lean-to with a sloping roof facing a log fire, blankets on boughs inside, woods behind.
-- **Mongolian expedition camp (0010).** Round, pale felt tents on a wide steppe with laden camels kneeling nearby. Keep the tents plain and functional; no specific clan, religious or decorative motifs. **Real culture:** depictions of a real people's dwellings and objects need owner sign-off under ART-ORIG-016 (OD-EQ-06) before any art is made.
+- **Mongolian expedition camp (0010).** Round, pale felt tents on a wide steppe with laden camels kneeling nearby. Keep the tents plain and functional; no specific clan, religious or decorative motifs. **Real culture:** depictions of a real people's dwellings and objects still need owner sign-off under ART-ORIG-016 before any art is made; the 2026-12-05 decisions did not change this.
 - **Wear.** Water stains, mildew spots, mended corners, faded khaki, rope frayed at the pegs.
 
 ## Bedding (0012 to 0021)
@@ -62,7 +62,7 @@ General rule: 1927 camping gear is heavy, khaki or white, made of canvas, wood, 
 
 ## Expedition scenes
 
-> **Owner sign-off needed.** The scenes below depict real peoples (Mongolian caravan men, Middle Eastern excavation workers). Depictions of real cultures, and any sacred or ceremonial object in them, need owner sign-off under ART-ORIG-016 (OD-EQ-06) before any art is made.
+> **Owner sign-off needed.** The scenes below depict real peoples (Mongolian caravan men, Middle Eastern excavation workers). Depictions of real cultures, and any sacred or ceremonial object in them, still need owner sign-off under ART-ORIG-016 before any art is made. The 2026-12-05 decisions (OD-EQ-06, ART-ORIG-017) allow only personal devotional objects worn or carried by a character; they do not cover real-culture scenes.
 
 - A line of loaded camels crossing gravel desert ahead of two dusty trucks.
 - A schooner at anchor off a rocky northern shore, a power boat alongside, a radio aerial strung between masts.

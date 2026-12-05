@@ -21,7 +21,7 @@ Sources are in [sources.md](sources.md) (final registry IDs, assigned during int
 11. [Community institutions and businesses](#11-community-institutions-and-businesses)
 12. [Other communities: Mexican, Chinese and European immigrant Chicago](#12-other-communities-mexican-chinese-and-european-immigrant-chicago)
 13. [Context for the recurring cast](#13-context-for-the-recurring-cast)
-14. [Content default (proposal only)](#14-content-default-proposal-only)
+14. [Content default (decided 2026-12-05)](#14-content-default-decided-2026-12-05)
 15. [Questions answered](#15-questions-answered)
 16. [Gaps and leads](#16-gaps-and-leads)
 
@@ -222,9 +222,9 @@ Context only. Canon in [docs/art/recurring-character-bible.md](../../../../docs/
 - **RC-04 Isabel Reyes** (Mexican American draftswoman). The bible says not to infer her birthplace, citizenship or accent. The documented context of Mexican Chicago in 1927–28 (§12) is available to writers who want it; nothing in it should be assumed about her.
 - **RC-05 Dr. Lillian Chen** (Chinese American physician). Chinese exclusion law (§10) applied to Chinese immigrants; it is not evidence about her status, which canon leaves open. Barriers to minority physicians' hospital privileges remain UQ-115: the only hospital evidence read is Provident's Black staff (§11) and a 1938 refusal of the elevator to two Black physicians going to a medical society meeting at a downtown club (SRC-CER-019, p. 552, later).
 
-## 14. Content default (proposal only)
+## 14. Content default (decided 2026-12-05)
 
-The game-design synthesis proposes, as a shared content default pending owner decision OD-GDI-09, that **discrimination is documented setting, never a character penalty** ([game-design-implications/README.md](../game-design-implications/README.md) §3.11). This dossier records that as a proposal only and supports it with the evidence above:
+The game-design synthesis proposed, as a shared content default, that **discrimination is documented setting, never a character penalty** ([game-design-implications/README.md](../game-design-implications/README.md) §3.11). The owner adopted it on 2026-12-05 as OD-GDI-09: discrimination is documented setting, attributed to its sources, never a character penalty or a mechanic ([owner-decisions.md](../owner-decisions.md); `design/equipment-and-possessions.md` §8). The owner also ruled that writers may use this dossier as setting context for RC-03, RC-04 and RC-05, but it never becomes a character's biography without a change to the character bible. The evidence above supports the default:
 
 - What the record shows is circumstance: a refused table, a back seat on a bus, a loan declined, an insurer's cancellation, a usher's steer to the balcony. These can shape a scene's circumstances or open a narrative path (a lawsuit, a Black-owned alternative, a press exposé). They are not modifiers on a character.
 - The record also shows remedies and institutions. A design that represents barriers should represent these too.

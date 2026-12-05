@@ -1,21 +1,21 @@
 # Visual reference brief: transportation, 1927
 
-Workstream TRN, 2026-12-04. Original written descriptions for artists. No real brands, badges, marque emblems, hood ornaments or signature radiator shapes: every vehicle is a generic type, and any lettering uses in-world names (docs/art/in-world-names.md). Record IDs refer to `../registry/records/transportation.json`.
+Workstream TRN, 2026-12-04. Original written descriptions for artists. Under ART-ORIG-018 (owner, 2026-12-05) real vehicles may be drawn accurately and named, including identifiable models; badges, marque emblems, mascots, stylised wordmarks and advertising art stay out. Businesses (cab, dairy, coal, railroad and steamship companies) stay under ART-ORIG-015, so their lettering uses in-world names (docs/art/in-world-names.md) or stays blank. As first written (2026-12-04), this brief drew every vehicle as a generic type; that remains an acceptable choice, not a requirement. Record IDs refer to `../registry/records/transportation.json`.
 
 ## General rules
 
-- Draw vehicles as types, not makes. Radiators are plain rectangular shells with a vertical honeycomb or slatted core; no recognisable grille outline, emblem, script or mascot.
+- Vehicles may be drawn as types or as accurate real makes and models (ART-ORIG-018). Either way: no emblem, radiator script, badge or mascot. A generic radiator is a plain rectangular shell with a vertical honeycomb or slatted core.
 - Black dominates cheap cars, but by 1927 lacquer finishes in dark blue, maroon, green and grey were common on medium and dearer cars, and the December 1927 low-priced cars came in several colours (SRC-TRN-009).
 - Licence plates: plain stamped steel with numbers and a state abbreviation; no real plate design.
 - Period dirt: unpaved side streets, horse dung, coal smoke, wet cobbles and wood-block paving. Cars carry mud on fenders and running boards.
 
 ## Automobiles
 
-> **Pending owner decision OD-EQ-11 (by extension).** The two low-priced car entries below follow single, identifiable real models. Until the owner decides how far generic designs must go, make distinctive silhouettes generic: keep the period proportions and do not copy one maker's radiator, body line or wheel pattern.
+> **Resolved 2026-12-05 (ART-ORIG-018).** The two low-priced car entries below are single, identifiable real models, the Ford Model T and Model A. Real vehicles may be drawn accurately and named. Still excluded: badges, marque emblems, stylised wordmarks (including radiator script) and advertising art. Taxi, delivery and other company names on doors are businesses and still use invented names or stay blank (ART-ORIG-015).
 
-**Low-priced car, old type (EQ-TRN-0002).** Tall, narrow and upright. A short hood, a tall flat windshield, a high square passenger body, thin wire or wooden-spoked wheels with narrow tires, separate curved fenders joined by a running board. Touring cars have a folding fabric top and side curtains with small celluloid windows; sedans are boxy and tall. Black enamel, nickel or black radiator shell. Wear: dents, faded top fabric, a tool box on the running board, a spare tire at the back.
+**Ford Model T, the old low-priced type (EQ-TRN-0002).** Tall, narrow and upright. A short hood, a tall flat windshield, a high square passenger body, thin wire or wooden-spoked wheels with narrow tires, separate curved fenders joined by a running board. Touring cars have a folding fabric top and side curtains with small celluloid windows; sedans are boxy and tall. Black enamel, nickel or black radiator shell. Wear: dents, faded top fabric, a tool box on the running board, a spare tire at the back.
 
-**Low-priced car, new type (EQ-TRN-0003; only from December 1927).** Lower and rounder than the old type, a slightly longer hood, a rounded radiator shell, wire wheels, colours such as dark green, blue-grey or brown. Do not use before December 1927.
+**Ford Model A, the new low-priced type (EQ-TRN-0003; only from December 1927).** Lower and rounder than the old type, a slightly longer hood, a rounded radiator shell, wire wheels, colours such as dark green, blue-grey or brown. Do not use before December 1927.
 
 **Medium-priced car (EQ-TRN-0004).** Longer hood (six cylinders), closed sedan body with a visor over the windshield, wooden-spoke or disc wheels, nickel bumpers, a trunk rack at the back, cowl lamps. Two-tone lacquer possible. Signals: a salaried household, a doctor, a sales manager.
 

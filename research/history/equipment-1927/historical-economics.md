@@ -1,6 +1,6 @@
 # Historical economics: wages, household costs and labor time, Chicago 1927
 
-Status: research baseline, 2026-12-04. Workstream `historical-economics` (prefix ECO). Sources are in [registry/records/historical-economics.json](registry/records/historical-economics.json) as `SRC-ECO-NNN`. This file is the yardstick every other workstream uses to compare prices with incomes. It records evidence; it sets no game values.
+Status: research baseline, 2026-12-04; reference wage decided 2026-12-05 (OD-EQ-17, §4.1). Workstream `historical-economics` (prefix ECO). Sources are in [registry/records/historical-economics.json](registry/records/historical-economics.json) as `SRC-ECO-NNN`. This file is the yardstick every other workstream uses to compare prices with incomes. It records evidence; it sets no game values.
 
 Companion files:
 
@@ -419,6 +419,8 @@ Express a price as the hours, days or weeks a named worker needed to earn it:
 3. Labor time = price ÷ rate. Give two decimals for hours; minutes for small items.
 4. State that the result is derived, that a scale is a maximum for steady work, and that annual income was reduced by lost time (NICB and the Women's Bureau assumed 50 weeks at best; building trades less).
 5. Do not compare across years or cities without saying so. Prefer Chicago 1927 prices with Chicago 1927 wages.
+
+**Reference wage for play (owner decision OD-EQ-17, 2026-12-05).** Where one labor-time figure is wanted, for example for significant purchases in play, use the NICB average for unskilled men: **$24.13 a week, 49 cents an hour**, third quarter 1927 (§2.6, SRC-ECO-013). Where a skilled worker's view matters, give the Illinois male factory average, **$31.12 a week** (August to October 1927, SRC-ECO-013, Table 8), alongside it. The ruling is recorded in [owner-decisions.md](owner-decisions.md) and `design/equipment-and-possessions.md` §3. The NICB figure is a national average of earnings, not a Chicago scale, so step 5 above still applies: say so when the comparison matters, and keep using the occupation-specific rates in §2 where a particular worker's view is wanted.
 
 Reference rates used below (all documented above): carpenter $1.50 an hour (union scale); hod carrier $0.90 (union scale); bindery woman $0.568 (union scale, lowest grade, $25.00 a week); NICB unskilled male $0.49 (national average earnings); senior patrolman $46.63 a week (derived from appropriated salary).
 

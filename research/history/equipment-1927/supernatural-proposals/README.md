@@ -1,6 +1,6 @@
 # Supernatural equipment proposals
 
-Status: **proposals only**, 2026-12-04 (EQT-034). Nothing here is canon, an approved mechanic, or a historical claim. Nothing here enters the historical registry: `registry/` accepts `registryClass: "historical"` records only, and the validator rejects anything else.
+Status: **Proposals 1, 2 and 5 decided 2026-12-05**; Proposals 3 and 4 remain proposals. Written 2026-12-04 (EQT-034). The owner adopted Proposals 1, 2 and 5 as direction (OD-EQ-01 to -03, [owner-decisions.md](../owner-decisions.md#canon)), recorded in `design/cosmology/supernatural-equipment-direction.md`. That direction adds no magical law, energy currency or mechanic, and the device catalog in `magical-instruments-and-manufacturing.md` stays a draft. Nothing here is an approved mechanic or a historical claim. Nothing here enters the historical registry: `registry/` accepts `registryClass: "historical"` records only, and the validator rejects anything else.
 
 This document builds on established and draft cosmology. It does not add magical laws. It connects the mundane equipment researched in this program to the fictional instruments already proposed in:
 
@@ -17,7 +17,7 @@ The approved constraints it works within are: fundamental laws are static and co
 |---|---|---|
 | Historically documented mundane equipment | `registry/` and workstream dossiers | A portable galvanometer sold by a laboratory supplier |
 | Historically plausible fictional equipment | This directory only | An ordinary but fictional maker's surveying compass in an adventure |
-| Canonical Aevor supernatural equipment | `design/` once the owner approves it | None approved yet |
+| Canonical Aevor supernatural equipment | `design/` once the owner approves it | No device approved yet; the direction in `design/cosmology/supernatural-equipment-direction.md` governs how devices are built |
 | Proposed supernatural equipment | This directory and the cosmology drafts | The Overlap Compass (I-001) |
 
 ## Proposal 1: supernatural instruments are built on 1927 instruments
@@ -39,7 +39,7 @@ The draft catalog already treats calibration, reference standards and maintenanc
 
 **Why this fits:** it makes supernatural capability depend on the same institutions, costs and skills as 1927 science, which is the adoption model in `magic-adoption-and-commercialization.md`. It gives ordinary experts such as RC-01 Eleanor Voss (electrical engineer) a role without granting anyone powers.
 
-**What it would need from the owner:** confirmation that supernatural measurement uses or adapts ordinary instruments, rather than requiring unique artifacts. No mechanic is proposed.
+**Decided 2026-12-05 (OD-EQ-01):** adopted. Supernatural measuring devices are built on, or adapt, ordinary 1927 instruments and inherit their dependencies (`design/cosmology/supernatural-equipment-direction.md` §1). The parent-instrument table above remains a proposal for the draft catalog. No mechanic is proposed.
 
 ## Proposal 2: supernatural interference with ordinary equipment is a measurable condition, not a curse
 
@@ -48,6 +48,8 @@ Ordinary equipment can show anomalies near unusual conditions: a compass that di
 - **It fits** `fundamental-epistemic-limits.md` and `obsolescence-and-fallibility.md` in spirit: instruments are fallible, and the anomaly may also be a mundane fault. Every anomaly should have a plausible mundane explanation available too (`historical-worldbuilding-methodology.md`, "Mystery diversity").
 - **It uses the historical record:** the workstream dossiers document each device's ordinary failure modes (battery drain, plate fogging, magnetic deviation from steel and electrical wiring, atmospheric radio interference). A GM can then present a supernatural reading that looks like a familiar fault until someone checks.
 - **Design direction (proposal):** an instrument reading should give information or reduce uncertainty, in line with the game design workstream options. It should not add a modifier.
+
+**Decided 2026-12-05 (OD-EQ-02):** an instrument anomaly is a common first sign of supernatural conditions, not the mandatory one, and adventures should vary how mysteries begin. Every anomaly keeps a plausible mundane explanation (`design/cosmology/supernatural-equipment-direction.md` §2).
 
 ## Proposal 3: obsolete supernatural technologies survive in mundane disguise
 
@@ -63,7 +65,7 @@ Example (fictional): the residual market for O02 long-burning prepared lamps sit
 
 `component-saturation.md` (accepted) says widely used components can become ineffective through use. An equipment-side proposal: commercially standardized focuses or reagents, if any are ever sold, face saturation as they sell. Standardization would then be self-limiting, and practitioners would favour unusual, custom or historical objects. This gives a reason, inside the established cosmology, why supernatural equipment does not become a mass-market product line, without adding a rule of universal rarity.
 
-**Open question for the owner:** whether saturation attaches to a material, a preparation or a function (the accepted decision leaves this open). The proposal works under any of the three, with different consequences for equipment markets.
+**Decided 2026-12-05 (OD-EQ-03):** saturation applies to manufactured focuses and, for equipment, attaches to a **preparation used for a function**. A standardised, mass-sold preparation loses effectiveness for that function as it spreads; other preparations of the same material, and other functions, stay viable. This narrows the open question in `component-saturation.md` for equipment only (`design/cosmology/supernatural-equipment-direction.md` §3).
 
 ## Historically plausible fictional equipment
 
@@ -80,10 +82,10 @@ Adventures may invent ordinary objects that did not exist but could have: a fict
 - No claim that any real company, institution or person made or used supernatural equipment.
 - No use of real cultures' sacred objects as supernatural equipment (ART-ORIG-016).
 
-## Owner decisions needed
+## Owner decisions (decided 2026-12-05)
 
-1. Do supernatural measuring devices adapt ordinary 1927 instruments (Proposal 1)?
-2. Should instrument anomalies be the default way supernatural conditions first appear in investigations (Proposal 2)?
-3. Does component saturation apply to manufactured focuses (Proposal 5)?
+1. Do supernatural measuring devices adapt ordinary 1927 instruments (Proposal 1)? **Yes (OD-EQ-01).**
+2. Should instrument anomalies be the default way supernatural conditions first appear in investigations (Proposal 2)? **A common first sign, not the mandatory one; every anomaly keeps a mundane explanation (OD-EQ-02).**
+3. Does component saturation apply to manufactured focuses (Proposal 5)? **Yes, attached to a preparation used for a function (OD-EQ-03).**
 
-These are listed in `research-status.md`. Until the owner decides, the proposals stay drafts.
+Recorded in [owner-decisions.md](../owner-decisions.md#canon) and `design/cosmology/supernatural-equipment-direction.md`. Proposals 3 and 4 were not escalated and remain proposals.

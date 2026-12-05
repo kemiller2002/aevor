@@ -3,17 +3,10 @@
 Original written descriptions for text-only artwork briefs, 2026-12-04. They follow `docs/website/original-artwork-policy.md`:
 
 - no third-party images as inputs;
-- no real brands, makers' marks, model names, roll-marks, logos or lettering (ART-ORIG-015);
+- no logos, emblems, stylised wordmarks or advertising art (ART-ORIG-018); plain lettering of a maker's or model's name is allowed;
 - no real people, including gangsters and police officials (`docs/art/in-world-names.md`).
 
-**Names and silhouettes (decided 2026-12-05, OD-EQ-11 and OD-GDI-08; ART-ORIG-017).** Every firearm is drawn as a generic period silhouette, never as a single identifiable real model: keep the period type (size, finish, how it is carried) and do not copy one maker's signature profile, grip, toggle, finning or furniture. Where lettering is wanted, it uses the invented gunmakers in `docs/art/in-world-names.md`, hand-lettered afterwards (generated images carry no readable text):
-
-- revolvers and police sidearms: **Ardwell Arms Company**;
-- semi-automatic pistols: **Stannick Manufacturing**;
-- sporting rifles and shotguns: **Thessaly Sporting Arms**;
-- drum-fed submachine guns: the **Ardwell "Lakeshore" gun**.
-
-These names still await the clearance search (AEV-ART-FU-0005) before prominent use. There are still no sporting-goods house names, so store-brand guns, shop signs and ammunition labels stay unmarked or illegible. Otherwise leave slides, frames, grips and boxes unmarked, or show an illegible stamped line or a generic star or circle stamp. Model names in record titles below are for researchers only and must not appear on the art. Record IDs refer to `registry/records/firearms.json`.
+**Real models (decided 2026-12-05, OD-EQ-11 as changed by ART-ORIG-018).** Real firearms may be drawn accurately and named, including single identifiable models such as the Colt .45 automatic, the Luger, the Mauser holster-stock pistol and the Thompson submachine gun. Plain lettering of a maker's or model's name is allowed (hand-lettered afterwards; generated images carry no readable text). Still excluded: logos, emblems and stylised wordmarks on the gun or its grips, and advertisements, catalogue illustrations, posters or packaging artwork reproduced as art. Gun shops and sporting-goods houses are businesses and stay under ART-ORIG-015: leave their signs blank or use invented names. The invented gunmakers in `docs/art/in-world-names.md` (Ardwell Arms Company, Stannick Manufacturing, Thessaly Sporting Arms, the Ardwell "Lakeshore" gun) are optional, for fictional makers a story needs; they still await the clearance search (AEV-ART-FU-0005). Record IDs refer to `registry/records/firearms.json`.
 
 These briefs are for depiction only. They describe appearance at museum-label level.
 
@@ -39,8 +32,6 @@ These briefs are for depiction only. They describe appearance at museum-label le
 ## Revolvers
 
 ### Police-service .38 revolver (EQ-ARM-0002, -0003, -0004)
-
-Lettering, if any: Ardwell Arms Company.
 
 - **Silhouette.** Medium-sized, rounded frame, 4-6 inch round barrel with a thin front sight blade, cylinder bulging at the centre.
 - **Grip.** Square or round butt with dark chequered walnut or hard-rubber grips.
@@ -72,34 +63,30 @@ Lettering, if any: Ardwell Arms Company.
 
 ### Pocket automatic (EQ-ARM-0009, -0010)
 
-Lettering, if any: Stannick Manufacturing.
-
 - **Silhouette.** Flat, smooth and rectangular, about hand-length. The slide is rounded at the front and the grips are small and chequered.
 - **Finish.** Blued.
 - **Carry.** Drawn from a vest, trouser or overcoat pocket, or from a desk drawer.
 - **Social signal.** Detective, businessman, bank teller.
 
-### Service .45 automatic (EQ-ARM-0011)
+### Colt .45 automatic, Model of 1911 (EQ-ARM-0011)
 
-> **Decided 2026-12-05 (OD-EQ-11; ART-ORIG-017).** The records for this entry and the next two (EQ-ARM-0011 to -0013) are single, identifiable real models. Draw them as generic period silhouettes, as described here, never as the real model. Lettering, if any: Stannick Manufacturing.
+> **Resolved 2026-12-05 (ART-ORIG-018).** This entry and the next two (EQ-ARM-0011 to -0013) are single, identifiable real models. They may be drawn accurately and named; no logos, emblems or advertising art.
 
-- **Silhouette.** A large, heavy, squared military automatic with a long slide, chequered walnut grips and a lanyard ring at the butt. Generic outline: no one maker's grip safety, slide profile or markings.
+- **Silhouette.** Large, squared and heavy, with a long slide, chequered walnut grips and a lanyard ring at the butt.
 - **Carry.** Holstered in a brown leather flap holster on a web or leather belt.
 - **Social signal.** Military, National Guard, veteran. Not the default detective's gun.
 
-### Imported war-souvenir pistol (EQ-ARM-0012)
+### Luger (Parabellum) pistol, imported (EQ-ARM-0012)
 
-- **Silhouette.** A slim foreign service pistol with a sharply raked grip. Deep blue, with small straw-coloured parts. Do not draw the record's distinctive top toggle: it identifies one real model.
+- **Silhouette.** Slim, with a sharply raked grip and a jointed toggle on top. Deep blue, with small straw-coloured parts.
 - **Where it lives.** A war souvenir in a veteran's drawer, sometimes with a capture tag or discharge papers.
 
-### Large imported holster-stock pistol (EQ-ARM-0013)
+### Mauser holster-stock pistol (EQ-ARM-0013)
 
-- A large foreign pistol with a wooden holster that doubles as a shoulder stock. Keep the pistol's outline generic: do not draw the record's magazine-ahead-of-the-trigger profile, which identifies one real model.
+- Magazine ahead of the trigger, with a wooden holster that doubles as a shoulder stock.
 - Rare: a collector's or adventurer's object.
 
 ## Rifles
-
-Lettering on rifles and shotguns, if any: Thessaly Sporting Arms; engraved receivers kept abstract.
 
 ### .22 boy's or farm rifle (EQ-ARM-0015)
 
@@ -162,12 +149,12 @@ Lettering on rifles and shotguns, if any: Thessaly Sporting Arms; engraved recei
 
 ## Automatic weapons
 
-### Compact submachine gun of the early 1920s (EQ-ARM-0028)
+### Thompson submachine gun, Model of 1921 (EQ-ARM-0028)
 
-> **Decided 2026-12-05 (OD-EQ-11; ART-ORIG-017).** The record is a single, identifiable real model. Draw a generic period silhouette, never the real model. Lettering on a drum-fed gun, if any: the Ardwell "Lakeshore" gun (`docs/art/in-world-names.md`).
+> **Resolved 2026-12-05 (ART-ORIG-018).** The Thompson may be drawn accurately and named; no logos, emblems or advertising art. The invented Ardwell "Lakeshore" gun is available only where a story needs a fictional model.
 
-- **Silhouette.** Compact, in blued steel and walnut: a pistol grip, a wooden front grip and a detachable butt-stock. Keep the outline generic: do not reproduce one real model's finned barrel, grip shapes or stock furniture.
-- **Magazine.** A straight box magazine below the receiver; a round drum occasionally. The invented name is for the drum-fed form; it does not make a drum the default.
+- **Silhouette.** Compact. A finned (ribbed) barrel, a vertical wooden front grip, a pistol grip and a detachable walnut butt-stock.
+- **Magazine.** A straight box magazine below the receiver; a round drum occasionally.
 - **Finish.** Blued steel and walnut.
 - **Where it appears.** Rarely. Best in a police armoury rack, a newspaper photograph of a seized arsenal, or a single tense scene. Never as street furniture.
 

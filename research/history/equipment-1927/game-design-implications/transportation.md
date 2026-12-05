@@ -55,7 +55,7 @@ These **give information and reduce uncertainty** for investigation. They are al
 - **Disaster history.** The *Eastland* dead were mostly young working people and families. Use the history as setting and memory, not spectacle.
 - **Access was unequal.** Credit, telephone listings and references controlled who could buy or rent a car; race and access in transport services were not examined in this batch. Present such limits as documented setting where evidence supports them, never as character limits or mechanical penalties.
 - **Gaps are not facts.** Taxi fares, rental rates, registration fees, lake fares and the airport's dedication date are unresolved. Do not build anything that depends on them until research settles them.
-- **Brands.** In artwork, cards and marketing, vehicles are generic period silhouettes with in-world company names (ART-ORIG-015, ART-ORIG-017). Under OD-GDI-08 (decided 2026-12-05) historical prose in rulebooks and adventures may name real makes where accurate; plot-bearing businesses are invented.
+- **Brands.** In artwork, real vehicles may be drawn and named, without badges, marque emblems or advertising art (ART-ORIG-018); cab, delivery and other companies are businesses and use in-world names (ART-ORIG-015). Under OD-GDI-08 (decided 2026-12-05) historical prose in rulebooks and adventures may name real makes where accurate; plot-bearing businesses are invented.
 
 ## 6. Campaign play
 

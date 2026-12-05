@@ -4,11 +4,11 @@ Original written descriptions for text-only artwork briefs, 2026-12-04. They fol
 
 - no third-party images as inputs;
 - no real brands, makers' marks, etched blade names, model names or lettering (ART-ORIG-015);
-- no real fraternal emblems, insignia or uniforms identifiable to a real order;
+- no real fraternal emblems, insignia, regalia or uniforms identifiable to a real order (ART-ORIG-017, OD-EQ-14, decided 2026-12-05);
 - no real people;
 - no sacred objects of real cultures as props (ART-ORIG-016).
 
-`docs/art/in-world-names.md` has no cutlery or regalia names yet. Until the owner approves invented ones, leave tangs, bolsters, blades and boxes unmarked, or show an illegible stamped line. Maker names in record titles are for researchers only and must not appear on the art. Record IDs refer to `registry/records/edged-weapons.json`.
+`docs/art/in-world-names.md` has no cutlery or regalia names yet. ART-ORIG-018 (owner, 2026-12-05) lets art depict and name real firearms, vehicles and similar manufactured products in plain lettering, without logos or advertising art; it does not name cutlery, so until that is confirmed leave tangs, bolsters, blades and boxes unmarked, or show an illegible stamped line. Fraternal regalia stays out of art whatever the maker (ART-ORIG-017). Maker names in record titles are for researchers only and must not appear on the art. Record IDs refer to `registry/records/edged-weapons.json`.
 
 These briefs describe appearance at museum-label level. They show objects at rest: on counters, in hands at work, on walls, in parades. They do not depict attacks or concealment techniques.
 

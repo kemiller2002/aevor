@@ -131,7 +131,7 @@ Moss (corrected June 1923) still prints the old s. 1265 text. **For 1927: strong
 
 ## 4. Fortune-tellers, clairvoyants, astrologers and mediums (OD-EQ-15, UQ-148)
 
-**Status: open; no city provision found for 1922-1927.**
+**Status: no city provision found for 1922-1927.** The owner decided OD-EQ-15 on 2026-12-05 on this evidence: paid fortune-telling is treated as lawful commerce in Chicago, subject to fraud law ([owner-decisions.md](../owner-decisions.md)). The state position, and the printed code itself, remain open research questions (UQ-148).
 - The 1911 code s. 1988 penalised fortune-telling. On 17 December 1912 the Law Department reported a ruling that the section was beyond the city's power (SRC-CER-033). On 14 February 1913 the Council asked the legislature for the power (SRC-CER-034).
 - The Council's May 1923 bill restating its powers under art. V s. 1 of the Cities and Villages Act has **no fortune-telling clause**.
 - Journal full-text search, 1918-1928: the only hit is "fortune telling machines" (1920), a coin-operated amusement device.

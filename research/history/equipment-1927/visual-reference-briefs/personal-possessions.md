@@ -1,6 +1,6 @@
 # Visual reference brief: personal possessions, Chicago 1927
 
-Workstream `personal-possessions` (PER). This brief is text-only, as required by ART-ORIG-002: it embeds no third-party images and points to no reference images. Real brands, maker marks, trademarks and names must not be shown (ART-ORIG-015). Where a sign or label is needed, use an invented name from `docs/art/in-world-names.md`. Sacred objects of real cultures must not be used as props (ART-ORIG-016). Any depiction of rosaries, scriptures or other devotional items needs the owner's sign-off, and must be respectful and part of a character's ordinary life.
+Workstream `personal-possessions` (PER). This brief is text-only, as required by ART-ORIG-002: it embeds no third-party images and points to no reference images. Logos, trademarks and advertising art must not be shown, and businesses keep invented names (ART-ORIG-015); real manufactured products such as watches, pens and cameras may be drawn accurately and named in plain lettering (ART-ORIG-018). Where a shop sign or label is needed, use an invented name from `docs/art/in-world-names.md`. Sacred objects of real cultures must not be used as props (ART-ORIG-016). Under ART-ORIG-017 a personal devotional object worn or carried by a character of that faith may appear, shown generically and respectfully, as part of a character's ordinary life; ritual and sacred objects, and scenes in real places of worship, still need the owner's sign-off.
 
 The descriptions below come from 1926–1928 catalogue page images (records cited in the registry). Where a detail is inferred rather than read, it is marked as inferred.
 
@@ -30,7 +30,7 @@ The descriptions below come from 1926–1928 catalogue page images (records cite
 
 - **Men's pocket watch.** An open-face watch in a pale yellow gold-filled or silver-grey nickel case. Bold Arabic numerals, a small seconds dial, a bow ring on a chain to the vest. It is the default for men of every age.
 - **Railroad watch.** A heavier, plain watch with very bold numerals and a minute track.
-- **Strap watch.** A small cushion, square or octagonal case on a wide dark leather strap, sometimes with luminous painted hands. Show it on younger men only.
+- **Strap watch.** A small cushion, square or octagonal case on a wide dark leather strap, sometimes with luminous painted hands. Show it on younger men only. RC-02 Jack Mercer wears an inexpensive one (OD-EQ-08, decided 2026-12-05; `docs/art/recurring-character-bible.md`).
 - **Bracelet watch.** A tiny engraved white-gold octagon or rectangle on black silk ribbon or a thin expansion band. A nurse's watch has a second hand.
 
 ## Smoking
@@ -75,10 +75,10 @@ The descriptions below come from 1926–1928 catalogue page images (records cite
 
 ## Faith, games and music
 
-**Owner sign-off required.**
+**Personal devotional objects (decided 2026-12-05).** Under ART-ORIG-017 (OD-EQ-06), a personal devotional object worn or carried by a character of that faith may appear, shown generically and respectfully. Owner sign-off is no longer needed for these. Never show them as props, trophies, curiosities or protection against the supernatural (ART-ORIG-016).
 
-- **Pocket Bible.** A small black leather or cloth book with gilt edges and gold-stamped initials. Show it only with the owner's approval, as a person's own belonging in a pocket or on a table, and never as a prop, trophy or protection against the supernatural (ART-ORIG-016).
-- **Rosary and First Communion items.** Show these only with the owner's approval, as a person's own belongings in an everyday setting. Never show them as trophies, curiosities or protection against the supernatural.
+- **Pocket Bible.** A small black leather or cloth book with gilt edges and gold-stamped initials, as a person's own belonging in a pocket or on a table.
+- **Rosary and First Communion keepsakes.** As a person's own belongings in an everyday setting. A First Communion ceremony itself is a scene in a real place of worship and still needs the owner's sign-off.
 
 **Games and instruments.**
 

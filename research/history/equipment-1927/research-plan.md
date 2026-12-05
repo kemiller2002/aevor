@@ -86,4 +86,4 @@ Scope documented; major categories represented; significant variations identifie
 
 ## Escalation
 
-Routine research decisions are made within the program. Decisions that would alter Aevor canon, game mechanics, governance or commercial commitments go to the owner, recorded in `research-status.md` under "Owner decisions needed".
+Routine research decisions are made within the program. Decisions that would alter Aevor canon, game mechanics, governance or commercial commitments go to the owner, listed in `research-status.md`. The owner's rulings are recorded in [owner-decisions.md](owner-decisions.md); all escalated questions were decided on 2026-12-05.
