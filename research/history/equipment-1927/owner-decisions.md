@@ -64,3 +64,15 @@ The propagation pass found five points the rulings above did not cover. The owne
 | Disability and mobility equipment (OD-GDI-09) | Crutches, wheelchairs, prostheses, hearing aids and spectacles are possessions, shown accurately and respectfully. They are never a penalty or a joke. | `design/equipment-and-possessions.md` §8 |
 | RC-04 pocket instruments | A pocket compass or pocket transit may be her own; full-size instruments are not. | Character bible |
 
+## Scene sign-offs (owner, 2026-12-05)
+
+The owner signed off ("I sign off") on every artwork scene in the briefs that was waiting for sign-off under ART-ORIG-016 and ART-ORIG-017:
+
+- the storefront church (occult-and-ceremonial);
+- the religious-objects images in their own communities' use (occult-and-ceremonial §46: First Communion set, altar vessels, sick-call set, devotional print);
+- the First Communion ceremony (personal-possessions);
+- sacramental wine in a sacristy (security-and-investigation);
+- the Mongolian expedition camp and the caravan and excavation scenes (survival-and-expedition), linked to art tasks AEV-ART-ACT-0011 and -0014.
+
+The sign-off covers these scenes as briefed, with the briefs' conditions: shown researched and respectfully, never as threat or curio. It does not extend to sacred or ceremonial objects as props: excavations still show survey plates and invented artifacts only. New scenes of real places of worship or real cultures need their own sign-off. Approval of finished images is still separate (ART-ORIG-009).
+

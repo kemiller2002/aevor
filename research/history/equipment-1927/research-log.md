@@ -66,3 +66,4 @@ Chronological record of batches, merges and coordinator decisions. Newest last.
   - disability and mobility equipment are possessions, shown respectfully and never as a penalty;
   - RC-04 may own a pocket compass or pocket transit.
   Recorded in `owner-decisions.md`, ART-ORIG-018, `design/equipment-and-possessions.md` and the character bible.
+- Scene sign-offs (owner, 2026-12-05): every brief scene that was waiting under ART-ORIG-016 and -017 is signed off as briefed. Scope and conditions are in `owner-decisions.md`.

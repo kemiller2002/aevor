@@ -78,7 +78,7 @@ The descriptions below come from 1926–1928 catalogue page images (records cite
 **Personal devotional objects (decided 2026-12-05).** Under ART-ORIG-017 (OD-EQ-06), a personal devotional object worn or carried by a character of that faith may appear, shown generically and respectfully. Owner sign-off is no longer needed for these. Never show them as props, trophies, curiosities or protection against the supernatural (ART-ORIG-016).
 
 - **Pocket Bible.** A small black leather or cloth book with gilt edges and gold-stamped initials, as a person's own belonging in a pocket or on a table.
-- **Rosary and First Communion keepsakes.** As a person's own belongings in an everyday setting. A First Communion ceremony itself is a scene in a real place of worship and still needs the owner's sign-off.
+- **Rosary and First Communion keepsakes.** As a person's own belongings in an everyday setting. A First Communion ceremony itself is a scene in a real place of worship; owner sign-off given 2026-12-05 for it, shown respectfully.
 
 **Games and instruments.**
 
