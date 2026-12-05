@@ -644,8 +644,10 @@
             "consumable",
             "fee",
             "license",
-            "estimate"
-          ]
+            "estimate",
+            "wage"
+          ],
+          "description": "wage: pay to a person who operates, maintains or supplies the equipment or service (wage, salary or piece rate), not a price of the object. State the period in unit (per hour, week, month or year) and say in notes whose pay it is (owner decision 2026-12-05)."
         },
         "date": {
           "$ref": "#/$defs/isoDate"

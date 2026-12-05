@@ -128,3 +128,9 @@ let ``practical access accepts only the documented values`` () =
     let withAccess access = valid () |> withValue "availabilityObservations" (parse (observation access))
     Assert.Empty(errors (run [ withAccess "denied-in-practice" ]))
     Assert.Contains("E001", codes (run [ withAccess "refused" ]))
+
+[<Fact>]
+let ``wage is an accepted price type`` () =
+    let withType kind = valid () |> withText "priceObservations/0/priceType" kind
+    Assert.Empty(errors (run [ withType "wage" ]))
+    Assert.Contains("E001", codes (run [ withType "salary-band" ]))

@@ -51,6 +51,7 @@ All of these are recorded as approved direction in [design/equipment-and-possess
 | Question | Ruling |
 |---|---|
 | Availability that is lawfully open but denied in practice (review EQT-056 R3-06) | Availability observations get an optional `practicalAccess` field (`open`, `restricted-in-practice`, `denied-in-practice`, `unknown`). Its note says whom it applies to. The legal classification stays where it is. AV-TRN-0016 and AV-TRN-0017 use it. |
+| A price type for pay (review EQT-067 R4-23) | **Owner, 2026-12-05: "Change the format and add it. Go back through the records and add what you can."** Price observations get a `wage` price type: pay to a person who operates, maintains or supplies the equipment or service (wage, salary or piece rate), not a price of the object. `unit` gives the period and the note says whose pay it is. Existing records were swept for sourced pay figures (EQT-068). |
 
 ## Follow-up rulings (owner, 2026-12-05)
 
