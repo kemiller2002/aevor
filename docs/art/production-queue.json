@@ -3882,7 +3882,7 @@
       "title": "Expedition equipment",
       "priority": 2,
       "status": "planned",
-      "brief": "Independently depict Expedition equipment using original text-only Aevor brief; expand before generation.",
+      "brief": "Independently depict Expedition equipment using original text-only Aevor brief; expand before generation. Expanded scope (owner, 2026-12-05): include the expedition outfit laid out (research/history/equipment-1927/visual-reference-briefs/survival-and-expedition.md).",
       "usage": [
         "website",
         "publishing"
@@ -3913,7 +3913,7 @@
       "title": "Medical equipment",
       "priority": 2,
       "status": "planned",
-      "brief": "Independently depict Medical equipment using original text-only Aevor brief; expand before generation.",
+      "brief": "Independently depict Medical equipment using original text-only Aevor brief; expand before generation. Expanded scope (owner, 2026-12-05): include a physician's bag shown open (research/history/equipment-1927/visual-reference-briefs/medical-and-scientific.md).",
       "usage": [
         "website",
         "publishing"
@@ -5233,6 +5233,139 @@
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-04"
+    },
+    {
+      "id": "AEV-ART-FU-0026",
+      "title": "Reference sheet: generic vehicle types",
+      "brief": "Internal reference only, text-only and unlettered. Unbadged type sheet: old and new low-priced cars, medium and luxury cars, taxicab, light truck, horse wagon, streetcar, L car, motorcycle with sidecar, bicycle. Real models may be drawn but without badges or emblems (ART-ORIG-018). Expand the brief from research/history/equipment-1927/visual-reference-briefs/transportation.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0027",
+      "title": "Reference sheet: street furniture and public communication",
+      "brief": "Internal reference only, text-only and unlettered. Police signal box, fire alarm box, pay station, newsstand, alarm gong, gas pump with visible-measure cylinder; unlettered. Expand the brief from research/history/equipment-1927/visual-reference-briefs/occupational-equipment.md, communications.md, security-and-investigation.md, transportation.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0028",
+      "title": "Reference sheet: dress silhouettes",
+      "brief": "Internal reference only, text-only and unlettered. Men's business, work, winter and rain dress; women's day frock, house dress, cloche, rainwear and furs; children. Silhouettes only, no faces of real people. Expand the brief from research/history/equipment-1927/visual-reference-briefs/clothing.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0029",
+      "title": "Reference sheet: households by class",
+      "brief": "Internal reference only, text-only and unlettered. A working-class kitchen and front room against a bungalow and a wealthy interior. Expand the brief from research/history/equipment-1927/visual-reference-briefs/domestic-and-institutional.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0030",
+      "title": "Reference sheet: paper trail and credentials",
+      "brief": "Internal reference only, text-only and unlettered. Generic police star, private agency wallet and shield, telegram in window envelope, carbons, baggage check, prescription stub book, warehouse certificate, licence card. Lettering hand-added with invented names only. Expand the brief from research/history/equipment-1927/visual-reference-briefs/security-and-investigation.md, communications.md, transportation.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0031",
+      "title": "Reference sheet: seance and debunking props",
+      "brief": "Internal reference only, text-only and unlettered. Cabinet, trumpet, slates, a generic talking board, crystal, investigator's control kit; for RC-11 scenes. No real trademarks or order emblems. Expand the brief from research/history/equipment-1927/visual-reference-briefs/occult-and-ceremonial.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0032",
+      "title": "Reference sheet: protective gear as actually worn",
+      "brief": "Internal reference only, text-only and unlettered. Goggles on foreheads, respirators round necks, a rescue squad in masks beside unmasked bystanders. Expand the brief from research/history/equipment-1927/visual-reference-briefs/protective-equipment.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
     }
   ],
   "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md",
@@ -5245,7 +5378,8 @@
     "batches": {
       "baseline-2026-12-02": "The original queue. Every one of these tasks was reconciled on 2026-12-03 (`reconciliation: done`): existing images were matched, holds were lifted and briefs were written. Reconciled does not mean produced or approved. See `reconciliationOutcome` and `status` for what is still needed.",
       "followup-2026-12-03": "New tasks added on 2026-12-03 for work the reconciliation found: reviews, searches, the character sheets that had no slot, exports and the deferred print decision.",
-      "followup-2026-12-04": "New tasks added on 2026-12-04 from the review of intake batch 2026-12-04: one correction task per recommended attempt (each placed just before the slot it serves), a provenance check, the INC-0139 skyline fix and an owner question on temporal displacement."
+      "followup-2026-12-04": "New tasks added on 2026-12-04 from the review of intake batch 2026-12-04: one correction task per recommended attempt (each placed just before the slot it serves), a provenance check, the INC-0139 skyline fix and an owner question on temporal displacement.",
+      "followup-2026-12-05": "Internal reference sheets AEV-ART-FU-0026 to -0032, accepted by the owner on 2026-12-05 from the equipment research's brief index (research/history/equipment-1927/visual-reference-briefs/README.md §6.2). Internal use only; not approved artwork."
     },
     "neverDone": "No task is approved yet. Approval comes only from the owner and is recorded in approval-register.json; never infer it."
   }

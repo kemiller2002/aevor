@@ -17,7 +17,7 @@ The owner approved these names on 2026-12-03 ("Names look good"). These names ar
 | "The Jazz Singer", Al Jolson, Vitaphone | Film **"The Midnight Canary"**, star **Lew Ardmore**, sound system **Vox-Lumen** | Marquee and posters. |
 | Tribune Tower, Wrigley Building | **The Clarion Tower**: a stepped limestone tower with a bronze lantern crown. Avoid flying buttresses and a white terracotta clock tower. | Skyline and street scenes. |
 | Empire State Building, Willis/Sears Tower | Remove. Both are wrong era or wrong city. | Use only a low, period skyline. |
-| Ford Model T and other identifiable vehicles | Generic 1920s sedans, trucks and taxis with no badges, marque emblems or signature grilles | Applies to every vehicle. |
+| Ford Model T and other identifiable vehicles | Real models may be drawn accurately and named (ART-ORIG-018, 2026-12-05), but without badges, marque emblems or stylised wordmarks | Applies to every vehicle. Taxi and delivery-company names on doors are businesses and still use invented names. |
 
 ## Invented artifacts (ART-ORIG-016)
 
@@ -31,6 +31,17 @@ Owner decision OR-09 (2026-12-03): real cultures' sacred objects are not used as
 | Carved idols in crates or display cases | **The Calder fragment** | A fist-sized piece of pale stone with an impossible joint: two faces meet at an angle that changes as you walk round it. |
 | Photographs implying removal from an Indigenous site | **Survey plates** | Glass photographic plates of Great Lakes quarries, shorelines and city excavations. |
 | Serpent-relief amulets | **Lantern-glass pendant** | A small faceted glass pendant in a brass cage; the light inside falls the wrong way. |
+
+## Invented gunmakers (ART-ORIG-017)
+
+Owner decision OD-EQ-11 (2026-12-05), as changed by ART-ORIG-018 the same day: real firearms may be drawn and named, without logos or advertisements. These invented makers are optional, for fictional firms in stories and props. They were screened only against general knowledge, so run the clearance search above before prominent use.
+
+| Use | Invented maker | Notes |
+|---|---|---|
+| Revolvers and police sidearms | **Ardwell Arms Company** | Old firm; plain blued finish. |
+| Semi-automatic pistols | **Stannick Manufacturing** | Newer firm; flat slide lettering, no logo. |
+| Sporting rifles and shotguns | **Thessaly Sporting Arms** | Hunting and trap guns; engraved receivers kept abstract. |
+| Fictional submachine gun | **Ardwell "Lakeshore" gun** | Only where a story needs a fictional model; a real Thompson may be shown instead. |
 
 ## Rules for lettering
 

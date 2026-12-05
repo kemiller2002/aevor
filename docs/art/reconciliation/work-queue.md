@@ -7,6 +7,7 @@ This page is generated from `docs/art/production-queue.json`. The JSON is canoni
 - **Old (reconciled):** the 150 tasks of the original queue (`queueBatch: "baseline-2026-12-02"`). Each one carries `reconciliation: "done"`, meaning the 2026-12-03 reconciliation matched existing images, lifted holds and wrote briefs for it. **Reconciled is not finished:** `reconciliationOutcome` and `status` say what is still needed.
 - **New 12-03:** 12 tasks added on 2026-12-03 (`queueBatch: "followup-2026-12-03"`, IDs `AEV-ART-FU-NNNN`) for work the reconciliation found.
 - **New 12-04:** 13 tasks added on 2026-12-04 (`queueBatch: "followup-2026-12-04"`) from the review of intake batch 2026-12-04: corrections of the recommended attempts, a provenance check, a skyline fix and one owner question.
+- **Reference sheets 12-05:** 7 internal reference sheets (`queueBatch: "followup-2026-12-05"`, AEV-ART-FU-0026 to -0032) accepted by the owner from the equipment research's brief index. They are unsequenced, priority 3 and internal only. The same decision widened AEV-ART-EQ-0005 (expedition outfit laid out) and AEV-ART-EQ-0006 (physician's bag open).
 
 No task is approved. Approval comes only from the owner, through `approval-register.json`.
 
