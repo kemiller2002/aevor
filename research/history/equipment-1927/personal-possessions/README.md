@@ -434,7 +434,7 @@ Task EQT-060, 2026-12-05. Nineteen records (EQ-PER-0062 to EQ-PER-0080), 18 pric
 
 **Money for travel.** Travelers' cheques and letters of credit (0062): ordinary trust companies sold cheques in $10, $20, $50 and $100 denominations, "readily acceptable at any hotel, ticket office, bank or garage", and listed "travelers' credits" among routine services; American Express told travelers to "always carry" its cheques. Washington newspapers only; a 1927 Illinois search found none, and the fee is unverified.
 
-**Working day.** Lunch kit with vacuum bottle (0063: $1.38 and $1.58), alarm clock (0066), plug chewing tobacco (0070: about $4.75 for six one-pound plugs).
+**Working day.** Lunch kit with vacuum bottle (0063: Sears $1.38; Ward $1.78 on the page image, where the $1.58 once read from the OCR is the adjacent laundry case, corrected in EQT-067), alarm clock (0066), plug chewing tobacco (0070: about $4.75 for six one-pound plugs).
 
 **Writing.** Bottled ink (0064) and pencil leads (0065: 25 cents for two packages), which close the text targets of REL-PER-0012 and REL-PER-0013.
 

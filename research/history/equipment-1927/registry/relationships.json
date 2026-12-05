@@ -652,6 +652,20 @@
       "note": "Chicago 1914 ordinance: sale only by a licensed dealer (see REL-ARM-0016 for the buyer's permit)."
     },
     {
+      "workstream": "firearms",
+      "id": "REL-ARM-0050",
+      "from": "EQ-ARM-0043",
+      "to": "EQ-ARM-0022",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-ARM-003"
+      ],
+      "note": "Both are single-barrel shotguns: the trap gun is the high-grade clay-target version sold by a Chicago dealer, the plain single-barrel the cheap field gun. Added by EQT-067 (review R4-13)."
+    },
+    {
       "workstream": "occult-and-ceremonial",
       "id": "REL-CER-0001",
       "from": "EQ-CER-0007",
@@ -2815,17 +2829,6 @@
     },
     {
       "workstream": "communications",
-      "id": "REL-COM-0090",
-      "from": "EQ-COM-0070",
-      "to": "EQ-TRN-0049",
-      "type": "compatible-with",
-      "basis": "inferred",
-      "confidence": "strongly-inferred",
-      "sourceIds": [],
-      "note": "The same document recorded in two workstreams."
-    },
-    {
-      "workstream": "communications",
       "id": "REL-COM-0091",
       "from": "EQ-COM-0073",
       "to": "EQ-PER-0046",
@@ -4021,6 +4024,19 @@
       "note": "Both are cutting tools for floor coverings and paper; the razor-blade utility knife is the newer form."
     },
     {
+      "workstream": "edged-weapons",
+      "id": "REL-EDG-0043",
+      "from": "EQ-EDG-0058",
+      "to": "EQ-EDG-0011",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "The imported Sheffield sheath knife is the premium kind of the general hunting and sheath knife. Added by EQT-067 (review R4-13)."
+    },
+    {
       "workstream": "survival-and-expedition",
       "id": "REL-EXP-0001",
       "from": "EQ-EXP-0002",
@@ -5058,6 +5074,32 @@
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "note": "Climbing equipment."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0084",
+      "from": "EQ-EXP-0065",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Reels and line are items within the fishing-tackle category record. Added by EQT-067 (review R4-13)."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "REL-EXP-0085",
+      "from": "EQ-EXP-0067",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Creels, fly books and tackle boxes are items within the fishing-tackle category record. Added by EQT-067 (review R4-13)."
     },
     {
       "workstream": "medical-and-scientific",

@@ -6,6 +6,8 @@ Update EQT-032b (2026-12-04): merged the register candidates of the gap studies 
 
 Update after review EQT-056 (2026-12-04, §6.2 items 1, 3 and 5): ANA-096 no longer says the 1903 amendment named railroads (they appear in the text as amended in 1903 and 1911); ANA-066's 1928 date for the first fire department ambulances is qualified as resting on one uncorroborated secondary source; ANA-092 points to the new question on the Douglass National Bank's closing date (UQ-216). ANA-047's confidence line now gives the registry's `weakly-inferred` for the absence of a city private-driver licence (EQ-COM-0072). No entry quoted the old availability classifications changed by that review (AV-TRN-0017, AV-CLO-0006, EQ-PER-0060, EQ-PER-0061).
 
+Update after review EQT-067 (2026-12-05): ANA-098 narrowed to what its only source says (a 1928 report that a formal household fitted its driver with "a chauffeur's uniform"); it no longer asserts a tunic-and-breeches livery.
+
 Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (the equipment expansion, EQT-060 to EQT-065). New entries ANA-098 to ANA-108 are filed under their themes, each with a "Raised by" line naming the workstream. ANA-056, ANA-076 and ANA-082 were updated from candidates that repeated them. Merged registry records are cited by their survivors (for example EQ-COM-0094 for the seaman's certificate). The comparative record EQ-OCC-0060 is added to Appendix A. The mapping from candidates to entries is in [reviews/EQT-066-integration.md](reviews/EQT-066-integration.md).
 
 This is the permanent register of common anachronisms in depictions of the 1920s, both technological and social. Each entry gives the common depiction, the historical issue, the actual introduction or adoption date (with its precision and any conflicting dates), the period alternative, the supporting evidence, the implications for artwork, adventure design and equipment availability, and a confidence value from the scale in [research-methodology.md](research-methodology.md) section 4.
@@ -130,7 +132,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 | ANA-095 | Poro College headquartered in Chicago | Social |
 | ANA-096 | Racial seating signs on Chicago street cars, L platforms or city buses | Social |
 | ANA-097 | A Chinese immigrant with naturalization papers | Social |
-| ANA-098 | A chauffeur in a plain peaked cap and lounge suit | Dress |
+| ANA-098 | A household chauffeur shown without a uniform | Dress |
 | ANA-099 | Steel-shafted golf clubs as standard | Money and possessions |
 | ANA-100 | A modern drum kit with a hi-hat and plastic heads | Money and possessions |
 | ANA-101 | A federal 'duck stamp' on a 1927 hunter | Weapons and law |
@@ -250,18 +252,18 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Confidence:** `weakly-inferred` for the 1939–40 date (secondary summaries); the leather period alternative `independently-corroborated`.
 - **Raised by:** protective-equipment.
 
-### ANA-098 A chauffeur in a plain peaked cap and lounge suit
+### ANA-098 A household chauffeur shown without a uniform
 
-- **Common depiction:** a 1927 private chauffeur in a later, plain suit with a peaked cap.
-- **Historical issue:** period livery is inferred to have been a high-buttoned tunic or double-breasted coat with breeches and leather leggings; no 1927 livery catalogue was read.
-- **Introduction or adoption:** livery of this kind is inferred for the 1920s from a 1928 wire story and catalogue leggings; not dated from a 1927 source.
-- **Period alternative:** tunic, breeches, leather leggings, gauntlets and a visored cap, with a long overcoat in winter (EQ-CLO-0055).
-- **Evidence:** EQ-CLO-0055; SRC-CLO-018; Sears leggings (SRC-CLO-003, p. 345).
-- **Artwork:** art briefs for CP-019; keep details generic because the record is weakly inferred.
-- **Adventure design:** the livery marks the chauffeur as an employee; who paid for it is open (UQ-251).
+- **Common depiction:** a 1927 employed household chauffeur shown in his own everyday clothes, as if driving for a household needed no distinct dress.
+- **Historical issue:** narrowed after review EQT-067 (R4-11) to what the source says. The one source read, a United Press item of 2 February 1928, reports only that the White House coachman, on the change from a horse-drawn brougham to a Ford sedan, laid away his silk hat and brass-buttoned coat and "is being fitted with a chauffeur's uniform". That shows a formal household putting its driver into a distinct chauffeur's uniform; it says nothing about the uniform's cut, colour or price, and nothing about chauffeurs who drove for less formal employers.
+- **Introduction or adoption:** not dated; the source is early 1928 and concerns one exceptional household.
+- **Period alternative:** for a formal household, a chauffeur's uniform of some kind. The tunic, breeches and leather leggings described in EQ-CLO-0055 are not established by this source and stay open (UQ-251).
+- **Evidence:** SRC-CLO-018 (loc.gov ALTO text, rechecked by EQT-067); EQ-CLO-0055.
+- **Artwork:** art briefs for CP-019; keep the uniform generic because its details are unknown.
+- **Adventure design:** a uniform marks the chauffeur as an employee; its form and who paid for it are open (UQ-251).
 - **Equipment availability:** not applicable.
-- **Confidence:** `weakly-inferred`.
-- **Raised by:** clothing (EQB-007); merged in EQT-066.
+- **Confidence:** `weakly-inferred` (one 1928 report about one household).
+- **Raised by:** clothing (EQB-007); merged in EQT-066; narrowed in EQT-067.
 
 ## 2. Money and possessions
 

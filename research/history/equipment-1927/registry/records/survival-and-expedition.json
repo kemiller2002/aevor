@@ -45,12 +45,12 @@
       "publicationDate": "1926",
       "sourceType": "primary-catalog",
       "accessLevel": "excerpt-read",
-      "accessed": "2026-12-04",
+      "accessed": "2026-12-05",
       "url": "https://archive.org/details/von-lengerke-antoine-sporting-goods-1926",
       "summary": "Catalogue of a Chicago specialist sporting-goods retailer. Covers eiderdown robes and sleeping bags, point blankets, snowshoes, skis, toboggans, pack sacks, traps, gasoline lanterns and camp stoves, flashlights, compasses, match boxes, binoculars and vacuum bottles. States that tents and sleeping bags are in its separate summer catalogue.",
       "reliability": "Good for which goods a Chicago specialist dealer stocked and at roughly what price tier; it shows the upper end of the market.",
-      "limitations": "Read through archive.org OCR text only; page numbers come from running headers. OCR digits are unreliable, so every price is excerpt-read and some (sun watch, some compasses) are garbled. The summer (tent) catalogue was not found.",
-      "locator": "pp. 51-52, 70-74, 94-96, 99, 125-126",
+      "limitations": "Read mainly through archive.org OCR text; page numbers come from running headers. OCR digits are unreliable, so prices are excerpt-read unless a price note says its page image was checked, and some (sun watch, some compasses) are garbled. EQT-067 checked the page images of pp. 34-35 and 102-103. The summer (tent) catalogue was not found.",
+      "locator": "pp. 2-126 as cited by each record and price (each gives its own page). Archive.org leaves are two-page spreads: leaf n = even page / 2 + 1 (for example pp. 34-35 = n18, pp. 102-103 = n52).",
       "geography": "Chicago"
     },
     {
@@ -355,16 +355,16 @@
       "authorOrInstitution": "Chicago Council, Boy Scouts of America",
       "title": "Owasippe Scout Camps: 1927 promotional booklet",
       "publicationDate": "1927",
-      "locator": "'What to Take', transportation and health sections",
+      "locator": "p. 15 (leaf n14: 'What to Take', camp periods, 'How to Get to Camp', fees), page image read by EQT-067; health and other sections from OCR text only",
       "url": "https://archive.org/details/1927-checaugau-promotional-booklet-20230923-0001",
       "archivalId": "archive.org 1927-checaugau-promotional-booklet-20230923-0001",
       "geography": "Chicago; Owasippe camps near Whitehall, Michigan",
       "accessed": "2026-12-05",
       "sourceType": "primary-advertisement",
-      "accessLevel": "full-text-read",
-      "summary": "The Chicago Council's summer camps. 'What to Take': three woolen blankets, summer uniform, extra shoes, stockings, sweater, poncho or raincoat, pocket knife, Scout handbook, and a Scout mess kit for hikes; optional compass, field glasses, rope, haversack or knapsack. Baggage in a suitcase or telescope with blankets rolled separately. Scouts travelled by Goodrich Transit boat from Chicago on Mondays at 8 a.m.; camp periods ran from June 27 to August 20; the camp was inspected by the Chicago Board of Health and had Red Cross medical supervision.",
+      "accessLevel": "pages-read",
+      "summary": "The Chicago Council's summer camps. 'What to Take' (p. 15): three woolen blankets, summer uniform, extra shoes, stockings, sweater, poncho or raincoat, pocket knife, Scout handbook, and a Scout mess kit for hikes; optional compass, field glasses, rope, haversack or knapsack. Baggage in a suitcase or telescope with blankets rolled separately. Scouts travelled by Goodrich Transit boat from Chicago on Mondays at 8 a.m.; camp periods ran from June 27 to August 20; fees $15.00 for a two-week period including transportation, $7.50 for each additional week, $8.80 for one week only. The camp was inspected by the Chicago Board of Health and had Red Cross medical supervision (OCR).",
       "reliability": "Primary document of the Chicago Council; reliable for what boys were told to bring.",
-      "limitations": "Promotional; describes intended arrangements, not what every boy owned. Camp fees in the booklet were not recorded here."
+      "limitations": "Promotional; describes intended arrangements, not what every boy owned. Only p. 15 was checked against the page image (EQT-067, review R4-05); other sections were read as OCR text."
     }
   ],
   "equipment": [
@@ -3473,10 +3473,10 @@
         "note": "BSA incorporated 1910; prices here from June 1927."
       },
       "availability": {
-        "classification": "common",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "BSA Chicago service station (SRC-EXP-023); Chicago Council camp list (SRC-EXP-024)."
+        "basis": "BSA Chicago service station (SRC-EXP-023); Chicago Council camp list (SRC-EXP-024). Supply advertisements and a kit list prove sale and intended use, not how many boys owned the outfit, so 'common' is not used (EQT-067, review R4-16)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -3727,11 +3727,11 @@
         "note": "Booklet date; the camps opened in 1911."
       },
       "availability": {
-        "classification": "common",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": "Owasippe camps near Whitehall, Michigan, reached from Chicago by lake steamer.",
-        "basis": "Chicago Council booklet (SRC-EXP-024)."
+        "basis": "Chicago Council booklet (SRC-EXP-024): camp periods June 27 to August 20 at $15.00 for two weeks including transportation. Attendance was not recorded, so 'common' is not used (EQT-067, review R4-16)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -5594,14 +5594,14 @@
       "region": "Chicago",
       "date": "1927",
       "population": "Boy Scouts and their families",
-      "classification": "common",
+      "classification": "commercially-available",
       "basis": "BSA Supply Department service station at 37 South Wabash Avenue; Chicago Council camp kit list.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-EXP-023",
         "SRC-EXP-024"
       ],
-      "notes": null
+      "notes": "Changed from 'common' by EQT-067 (review R4-16): supply advertisements and a kit list prove sale, not use by most Scouts."
     },
     {
       "id": "AV-EXP-0013",
@@ -5609,13 +5609,13 @@
       "region": "Chicago",
       "date": "1927",
       "population": "Chicago Boy Scouts",
-      "classification": "common",
+      "classification": "commercially-available",
       "basis": "Chicago Council camps June 27-August 20, by boat from Chicago.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-EXP-024"
       ],
-      "notes": "Attendance and fees were not recorded; whether every troop and neighbourhood had equal access was not researched."
+      "notes": "Fees $15.00 for a two-week period including transportation, $7.50 for each additional week, $8.80 for one week (SRC-EXP-024 p. 15). Attendance was not recorded; whether every troop and neighbourhood had equal access was not researched. Changed from 'common' by EQT-067 (review R4-16)."
     },
     {
       "id": "AV-EXP-0014",
@@ -6588,6 +6588,30 @@
       "basis": "inferred",
       "confidence": "weakly-inferred",
       "note": "Climbing equipment."
+    },
+    {
+      "id": "REL-EXP-0084",
+      "from": "EQ-EXP-0065",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Reels and line are items within the fishing-tackle category record. Added by EQT-067 (review R4-13)."
+    },
+    {
+      "id": "REL-EXP-0085",
+      "from": "EQ-EXP-0067",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Creels, fly books and tackle boxes are items within the fishing-tackle category record. Added by EQT-067 (review R4-13)."
     }
   ],
   "characterProfiles": []

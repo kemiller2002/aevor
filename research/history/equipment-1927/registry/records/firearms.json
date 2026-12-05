@@ -2976,7 +2976,7 @@
       "canonicalName": "Shotgun shells (paper-cased, factory loaded)",
       "category": "firearms",
       "subcategory": "ammunition-commerce",
-      "description": "Factory-loaded shotgun shells with paper tubes and brass bases, sold in boxes of 25 and cases of 500 in 10, 12, 16, 20 and .410 gauge with various shot sizes. Montgomery Ward's 1927 'Red Head' line ran from a low-priced field load to trap loads (97 cents a box of 25 and $18.45 a case of 500 for one 12-gauge trap load, as read in the OCR) and an all-brass shell.",
+      "description": "Factory-loaded shotgun shells with paper tubes and brass bases, sold in boxes of 25 and cases of 500 in 10, 12, 16, 20 and .410 gauge with various shot sizes. Montgomery Ward's 1927 'Red Head' line ran from a low-priced field load to trap loads (97 cents a box of 25 and $18.45 a case of 500 for one 12-gauge trap load, as read in the OCR) and an all-brass shell. In Chicago, Von Lengerke & Antoine priced 12-gauge 'United States' Cartridge Co. 'Ajax' and 'Climax' loads at $19.36 to $24.70 a case of 500 (fall 1926).",
       "introduction": {
         "date": null,
         "note": "Long predates 1927."
@@ -2984,8 +2984,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Mass-market mail-order listings (SRC-ARM-004, SRC-ARM-003)."
+        "chicagoAvailability": "documented",
+        "basis": "Mass-market mail-order listings (SRC-ARM-004, SRC-ARM-003). A Chicago sporting-goods house listed shells by the box and case in 1926 (SRC-EXP-003, pp. 34-35), so Chicago availability is documented (EQT-067)."
       },
       "materials": [
         "paper tube",
@@ -3009,6 +3009,11 @@
           "sourceId": "SRC-ARM-003",
           "locator": null,
           "supports": "Shell tables and shipping rule."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "pp. 34-35 (leaf n18), page image",
+          "supports": "12-gauge factory-loaded shells by the case of 500, Chicago dealer, 1926"
         }
       ],
       "unresolvedQuestions": [],
@@ -3450,7 +3455,7 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. Membership itself is not documented by any roll or fee read."
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, sold equipment made for clubs in its fall and winter 1926 catalogue (SRC-EXP-003): a rifle 'particularly adapted to the requirements of N. R. A. Clubs', targets 'used by Rifle and Revolver Clubs', and traps for 'small clubs' with club score cards; and the city licensed gun clubs (SRC-ARM-013). Clubs in Chicago are therefore documented for 1926-27. Membership itself is not documented by any roll or fee read."
       },
       "typicalOwners": [
         "sportsmen",
@@ -4213,31 +4218,31 @@
       "canonicalName": "Tear-gas devices ('tear gas bombs') in 1920s policing and crime",
       "category": "firearms",
       "subcategory": "accessories-and-cases",
-      "description": "Lachrymatory (tear-producing) gases came out of the First World War. The Bureau of Mines in 1921 described the 'lachrymator (tear producing) and sternutator (sneezing) gases of war' as irritants. The phrase 'tear gas bombs were hurled' appears in a 1925 Chicago Tribune front-page news summary whose context is illegible in the OCR (it may not concern Chicago). What was sold, to whom, and whether pocket tear-gas devices were marketed to civilians for protection in Chicago in 1927 is not established by any source read. Described here only as a historical category.",
+      "description": "Lachrymatory (tear-producing) gases came out of the First World War. The Bureau of Mines in 1921 described the 'lachrymator (tear producing) and sternutator (sneezing) gases of war' as irritants. In Chicago the police held them: Mayor Dever's annual message of 3 November 1926 reported 33 Cadillac cars in police use 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals' (City Council Proceedings, p. 4550). The phrase 'tear gas bombs were hurled' also appears in a 1925 Chicago Tribune front-page news summary whose context is illegible in the OCR. Which devices the police had, who made them, and whether tear-gas devices were sold to civilians in Chicago in 1927 is not established by any source read. Described here only as a historical category.",
       "introduction": {
         "date": "1918",
-        "note": "Wartime use; civilian police use date not established.",
+        "note": "Wartime use; Chicago police held tear gas bombs by November 1926 (SRC-OCC-027 p. 4550); earlier police use not dated.",
         "circa": true
       },
       "availability": {
-        "classification": "unverified",
+        "classification": "institutional",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "basis": "Existence of war tear gases documented (SRC-PRO-007). Chicago newspaper mention (SRC-EDG-028) is a garbled OCR fragment. No catalogue, price or law on civilian sale was read."
+        "chicagoAvailability": "documented",
+        "basis": "Chicago police squad cars carried 'tear gas bombs' in 1926 (mayor's message, SRC-OCC-027 p. 4550), so institutional police availability in Chicago is documented. Existence of war tear gases documented (SRC-PRO-007). The Tribune mention (SRC-EDG-028) is a garbled OCR fragment. No catalogue, price or law on civilian sale was read; civilian availability is unknown."
       },
       "typicalOwners": [
-        "police departments (unverified)",
+        "police departments (Chicago squad cars, 1926)",
         "banks and guards (unverified)"
       ],
       "acquisitionChannels": [
-        "unknown"
+        "institution"
       ],
       "misconceptions": [
-        "Tear gas was not standard issue for 1927 Chicago patrolmen in any source read; do not assume it."
+        "The 1926 Chicago evidence is for equipment carried in squad cars, not individual issue: do not assume every patrolman carried tear gas."
       ],
       "narrativeRelevance": "Appears in press reports of strikes, riots and robberies; treat as rare and institutional.",
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): treat as a circumstance (an irritant cloud that changes what is feasible) and never as a carried item without a documented source.",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-PRO-007",
@@ -4248,10 +4253,15 @@
           "sourceId": "SRC-EDG-028",
           "locator": "front-page news summary (OCR fragment)",
           "supports": "The phrase 'tear gas bombs were hurled' in a 1925 Chicago Tribune news summary; context not legible"
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "p. 4550 (mayor's message, 3 November 1926)",
+          "supports": "33 police Cadillac cars 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals'"
         }
       ],
       "unresolvedQuestions": [
-        "Who made and sold tear-gas grenades, shells and pen-type devices in 1926-27, and whether Chicago police held them, is unresolved. Leads: Lake Erie Chemical Company and Federal Laboratories (background knowledge, not read).",
+        "Who made and sold tear-gas grenades, shells and pen-type devices in 1926-27, and what devices the Chicago police held, is unresolved (UQ-229, UQ-005). Leads: Lake Erie Chemical Company and Federal Laboratories (background knowledge, not read).",
         "No Illinois or Chicago law on civilian tear-gas devices before 1928 was found."
       ],
       "reviewStatus": "unreviewed"
@@ -5343,10 +5353,10 @@
     },
     {
       "id": "PR-ARM-0061",
-      "equipmentId": "EQ-ARM-0057",
-      "itemAsListed": "12 gauge factory-loaded shells, case of 500 (20 boxes of 25)",
-      "amount": 19.55,
-      "amountHigh": 22.38,
+      "equipmentId": "EQ-ARM-0036",
+      "itemAsListed": "'United States' Cartridge Co. smokeless powder factory loaded shells, 12 gauge ('Ajax' and 'Climax' loads), packed 25 in a box, 500 in a case",
+      "amount": 19.36,
+      "amountHigh": 24.7,
       "currency": "USD",
       "unit": "per case of 500",
       "priceType": "retail",
@@ -5356,8 +5366,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 35",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Range across loads in one table; digits uncertain."
+      "locator": "p. 35 (leaf n18)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; 'net' prices; range across the loads in the tables G985 to G993. Read from the page image by EQT-067 (review R4-08): the earlier $19.55-$22.38 came from the OCR, where '$22.38' is a misreading of $22.18 (Western load 860, p. 34). Moved by EQT-067 from the packaging record EQ-ARM-0057 to the shells record EQ-ARM-0036."
     },
     {
       "id": "PR-ARM-0062",
@@ -5820,6 +5830,20 @@
       "sourceIds": [
         "SRC-EXP-003"
       ]
+    },
+    {
+      "id": "AV-ARM-0023",
+      "equipmentId": "EQ-ARM-0061",
+      "region": "Chicago",
+      "date": "1926-11",
+      "population": "Chicago Police Department (squad cars)",
+      "classification": "institutional",
+      "basis": "Mayor Dever's annual message, 3 November 1926: 33 Cadillac cars in police use 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals'.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "notes": "A statement of equipment by the mayor, not an inventory: the type, maker and number of the devices are not given, and nothing shows individual issue to patrolmen. Added by EQT-067 (review R4-03)."
     }
   ],
   "relationships": [
@@ -6421,6 +6445,19 @@
         "SRC-ARM-011"
       ],
       "note": "Chicago 1914 ordinance: sale only by a licensed dealer (see REL-ARM-0016 for the buyer's permit)."
+    },
+    {
+      "id": "REL-ARM-0050",
+      "from": "EQ-ARM-0043",
+      "to": "EQ-ARM-0022",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-ARM-003"
+      ],
+      "note": "Both are single-barrel shotguns: the trap gun is the high-grade clay-target version sold by a Chicago dealer, the plain single-barrel the cheap field gun. Added by EQT-067 (review R4-13)."
     }
   ],
   "characterProfiles": []

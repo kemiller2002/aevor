@@ -2769,7 +2769,7 @@
         "mail-order",
         "employer-issued"
       ],
-      "legalConsiderations": "An ordinary tool. Under the 1919 Illinois deadly-weapons act (SRC-EDG-002) carrying a 'dangerous knife' was an offence only with intent to use it unlawfully against another.",
+      "legalConsiderations": "An ordinary tool, lawful to own and to buy. City level, the default for Chicago scenes (owner decision OD-GDI-07): s. 1248 of the 1922 Municipal Code made it unlawful for any person in the city to carry 'concealed about his person' any 'bowie-knife, dirk, knife, razor or dagger', with no intent element (Moss, SRC-SEC-008 p. 115), so carrying a butcher knife concealed was an offence in itself; in force in 1927 is strongly-inferred (no amendment found). Working use of the knife is not what the section addresses. State level, on top: under the Illinois deadly-weapons acts (1919, SRC-EDG-002; 1925, SRC-EDG-040) carrying a 'dangerous knife' was an offence only with intent to use it unlawfully against another.",
       "narrativeRelevance": "The knife every kitchen and every packing-house worker had; a weapon of opportunity, not a carried weapon.",
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit for butcher, cook or packing-house characters; held by the GM (OD-GDI-03).",
       "artworkBrief": "A plain wide blade, slightly curved at the tip, with a pale beech handle and three brass rivets; the packing-house version has a cord-wrapped grip and a long, worn, much-sharpened blade.",
@@ -2782,13 +2782,18 @@
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 543",
+          "locator": "leaf n542 (OCR text index 543)",
           "supports": "'Genuine Diamond A' butcher knives by length and price"
         },
         {
           "sourceId": "SRC-EDG-012",
           "locator": "index entry 'Butchers' Tools 342'",
           "supports": "Ward sold butchers' tools in 1927"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "p. 115 (s. 1248)",
+          "supports": "Chicago ordinance: concealed carry of any 'bowie-knife, dirk, knife, razor or dagger' unlawful, with no intent element (1922 code numbering)"
         }
       ],
       "unresolvedQuestions": [
@@ -2846,7 +2851,7 @@
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 543",
+          "locator": "leaf n542 (OCR text index 543)",
           "supports": "'Genuine Diamond A' sticking knife among butcher knives"
         }
       ],
@@ -2864,7 +2869,7 @@
       "canonicalName": "Skinning knife (butcher's, hunter's and trapper's)",
       "category": "edged-weapons",
       "subcategory": "trade-and-kitchen-knives",
-      "description": "A short fixed blade with a broad, upswept curved edge for taking hides off carcasses and pelts. Russell listed a 6-inch beech-handled skinning knife 'will take a keen razor edge' at $7.50 a dozen wholesale; Sears sold a 'Diamond A' skinning knife; and the Chicago dealer Von Lengerke & Antoine sold its own hand-made skinning knives of Jessop silver steel with stag handles and laced sheaths ($5.00) alongside Wade & Butcher 'Trapper' knives for 'dressing skins and furs'.",
+      "description": "A short fixed blade with a broad, upswept curved edge for taking hides off carcasses and pelts. Russell listed a 6-inch beech-handled skinning knife 'will take a keen razor edge' at $7.50 a dozen wholesale; Sears sold a 'Diamond A' skinning knife; and the Chicago dealer Von Lengerke & Antoine sold its own hand-made hunting and skinning knives, drawn from 'Jessup Silver Steel' with stag horn caps and hand-laced bridle-leather sheaths, at $15.00 net (its trout knives of the same make were $5.00), alongside a 'Trapper' knife ($3.00 with sheath) designed 'for dressing skins and furs'.",
       "introduction": {
         "date": "1840",
         "note": "Approximate.",
@@ -2901,12 +2906,12 @@
         },
         {
           "sourceId": "SRC-EXP-003",
-          "locator": "p. 103",
-          "supports": "Dealer's hand-made skinning knives and Wade & Butcher 'Trapper'"
+          "locator": "p. 103 (leaf n52), page image",
+          "supports": "Dealer's hand-made hunting and skinning knives at $15.00 net and 'Trapper' knife"
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 543",
+          "locator": "leaf n542 (OCR text index 543)",
           "supports": "'Genuine Diamond A' skinning knife"
         }
       ],
@@ -3069,12 +3074,12 @@
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 543",
+          "locator": "leaf n542 (OCR text index 543)",
           "supports": "Four-piece kitchen set $1.29"
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 542",
+          "locator": "leaf n541 (OCR text index 542)",
           "supports": "Household and paring knives"
         }
       ],
@@ -3130,7 +3135,7 @@
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 542",
+          "locator": "leaf n541 (OCR text index 542)",
           "supports": "Carving sets by mail"
         }
       ],
@@ -3414,7 +3419,7 @@
       ],
       "category": "edged-weapons",
       "subcategory": "desk-and-domestic",
-      "description": "Blunt desk blades for slitting envelopes and uncut book pages: bone letter openers packed in boxed stationery sets (Ward 1926-27), a brass letter opener in a brushed-brass desk set with blotter holder and inkwell, and a folding 'letter opener knife' with German-silver bolsters (89 cents) in Sears's 1926-27 catalogue; Landers, Frary & Clark listed paper knives by the dozen. In fiction it is the classic weapon of opportunity on a desk.",
+      "description": "Blunt desk blades for slitting envelopes and uncut book pages: bone letter openers packed in boxed stationery sets (Ward 1926-27), a brass letter opener in a brushed-brass desk set with blotter holder and inkwell, and a 'letter opener knife' combining a 5-inch letter opener with a small two-inch blade, German-silver bolsters and a handle 'resembling abalone pearl' (89 cents) in Sears's 1926-27 catalogue; Landers, Frary & Clark listed paper knives by the dozen. In fiction it is the classic weapon of opportunity on a desk.",
       "introduction": {
         "date": "1850",
         "note": "Approximate.",
@@ -3444,7 +3449,7 @@
         "retail-store"
       ],
       "misconceptions": [
-        "A letter opener is usually blunt; it was a desk accessory and a gift, not a knife sold as a weapon."
+        "A letter opener is usually blunt; it was a desk accessory and a gift, not a knife sold as a weapon. Sears's 1926 'letter opener knife', though, also had a small two-inch blade, like a penknife."
       ],
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): desk scene dressing; a possible clue.",
       "artworkBrief": "A slim bone or brass blade with a decorative handle lying on a blotter beside an inkwell; or a folding opener with a long blunt blade and nickel-silver bolsters.",
@@ -3452,12 +3457,12 @@
       "citations": [
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 537",
-          "supports": "Folding 'letter opener knife', 89 cents"
+          "locator": "p. 529 (leaf n536)",
+          "supports": "'Letter opener knife' 6F7125 with a two-inch blade and 5-inch opener, 89 cents (page image)"
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 768",
+          "locator": "leaf n767 (OCR text index 768)",
           "supports": "Desk set including letter opener"
         },
         {
@@ -3609,7 +3614,7 @@
         "specialist-dealer",
         "mail-order"
       ],
-      "legalConsiderations": "Not singled out by the 1919 or 1925 Illinois deadly-weapons acts read (SRC-EDG-002, SRC-EDG-040); the 'dangerous knife' clause turned on intent to use against another. Federal restriction came only in 1958 (EQ-EDG-0017).",
+      "legalConsiderations": "City level, the default for Chicago scenes (owner decision OD-GDI-07): s. 1248 of the 1922 Municipal Code made it unlawful to carry 'concealed about his person' any 'bowie-knife, dirk, knife, razor or dagger', with no intent element (Moss, SRC-SEC-008 p. 115), so a press-button or fly-open knife carried concealed in Chicago was an offence in itself, like any other knife; in force in 1927 is strongly-inferred. No city provision naming spring or button knives as such was found. State level, on top: the 1919 and 1925 Illinois deadly-weapons acts read (SRC-EDG-002, SRC-EDG-040) do not single them out, and their 'dangerous knife' clause turned on intent to use it against another. Federal restriction came only in 1958 (EQ-EDG-0017).",
       "misconceptions": [
         "The 'switchblade' as a sinister, banned gang weapon is a 1950s image; in 1926 Chicago it was catalogued as a sportsman's convenience."
       ],
@@ -3617,7 +3622,7 @@
         "Do not use the word 'switchblade' in 1927 dialogue as a legal category; the 1958 federal act is anachronistic (EQ-EDG-0017)."
       ],
       "narrativeRelevance": "A gloved hunter's knife that opens with one hand: a period object that later fiction misreads.",
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no special representation; legal texture only (law is setting, OD-GDI-02).",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no special representation; legal texture only (law is setting, OD-GDI-07).",
       "artworkBrief": "A slim stag-handled folding knife about 5 inches closed, with a small round button on the bolster and a clip-point blade; or a heavier buckhorn knife with nickel-silver bolsters. No maker's tang stamp shown.",
       "confidence": "directly-documented",
       "citations": [
@@ -3625,10 +3630,15 @@
           "sourceId": "SRC-EXP-003",
           "locator": "p. 105",
           "supports": "Wade & Butcher press-button knife; KA-BAR Grizzly fly-open knife; prices"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "p. 115 (s. 1248)",
+          "supports": "Chicago ordinance: concealed carry of any 'bowie-knife, dirk, knife, razor or dagger' unlawful, with no intent element (1922 code numbering)"
         }
       ],
       "unresolvedQuestions": [
-        "Whether any Chicago ordinance named spring or button knives before 1927 was not found; none appears in the code sections read."
+        "No Chicago ordinance naming spring or button knives as such was found; s. 1248 covers concealed carry of any knife (SRC-SEC-008)."
       ],
       "reviewStatus": "unreviewed"
     },
@@ -4756,7 +4766,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-003",
-      "locator": "leaf 543",
+      "locator": "leaf n542 (OCR text index 543)",
       "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order. 7-inch 35 cents; to 12-inch 95 cents."
     },
     {
@@ -4779,8 +4789,8 @@
     {
       "id": "PR-EDG-0050",
       "equipmentId": "EQ-EDG-0041",
-      "itemAsListed": "V. L. & A. hand-made skinning knife, 4-5 in. blades, with sheath",
-      "amount": 5.0,
+      "itemAsListed": "C6757 Skinning Knives—4, 4½, and 5 in. blades (V. L. & A. hand made hunting and skinning knives, with sheath)",
+      "amount": 15.0,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
@@ -4790,8 +4800,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 103",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Price assignment uncertain in the OCR layout (hunting knives in the same block $15.00)."
+      "locator": "p. 103 (leaf n52)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; 'net' price. Read from the page image by EQT-067: C6755 trout knives $5.00 net, C6756 hunting knives $15.00 net, C6757 skinning knives $15.00 net. Corrected from $5.00, which belonged to the trout knives (review EQT-067 R4-01)."
     },
     {
       "id": "PR-EDG-0051",
@@ -4859,7 +4869,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-003",
-      "locator": "leaf 543",
+      "locator": "leaf n542 (OCR text index 543)",
       "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order."
     },
     {
@@ -4985,7 +4995,7 @@
     {
       "id": "PR-EDG-0062",
       "equipmentId": "EQ-EDG-0051",
-      "itemAsListed": "Letter opener knife, German silver bolsters and guard",
+      "itemAsListed": "Letter Opener Knife 6F7125: 'handle resembling abalone pearl. German silver bolsters, brass lined. Two-inch blade and strong 5-inch letter opener'",
       "amount": 0.89,
       "currency": "USD",
       "unit": "each",
@@ -4996,8 +5006,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-003",
-      "locator": "leaf 537",
-      "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order."
+      "locator": "p. 529 (leaf n536)",
+      "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; national mail order. Read from the page image by EQT-067. The 'bolsters and guard' and 8¾-inch length in the earlier wording belong to the adjacent Hunting Knife With Guard 6F7038 ($1.18), not to this item (review EQT-067 R4-10)."
     },
     {
       "id": "PR-EDG-0063",
@@ -6007,6 +6017,18 @@
         "SRC-EDG-042"
       ],
       "note": "Both are cutting tools for floor coverings and paper; the razor-blade utility knife is the newer form."
+    },
+    {
+      "id": "REL-EDG-0043",
+      "from": "EQ-EDG-0058",
+      "to": "EQ-EDG-0011",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-003"
+      ],
+      "note": "The imported Sheffield sheath knife is the premium kind of the general hunting and sheath knife. Added by EQT-067 (review R4-13)."
     }
   ],
   "characterProfiles": []

@@ -48,4 +48,4 @@ Aevor is built for long-running campaigns (project memory). The proposals below 
 These proposals follow the owner-approved direction in `design/equipment-and-possessions.md`. They are not approved.
 
 - **Sports protection** (EQ-PRO-0045 to -0057) is club and gym context. It has no armour value in play.
-- **Mine rescue stations and canister time limits** (EQ-PRO-0060, -0061) are institutions and circumstances that set what is feasible in the fiction. They are not tracked consumables.
+- **Mine rescue stations and the limited working duration of breathing canisters** (EQ-PRO-0060, -0061) are institutions and circumstances that set what is feasible in the fiction. They are not tracked consumables, and there is no clock (OD-GDI-05).

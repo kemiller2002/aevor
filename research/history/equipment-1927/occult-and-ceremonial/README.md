@@ -38,7 +38,7 @@ The general category is EQ-CER-0001. A 1924 account in the Chicago monthly *Psyc
 
 This is the best single snapshot of the equipment in use near 1927.
 
-**Trumpets.** These were mail-order goods. E. A. Eckel of Anderson, Indiana, advertised "Eckel's Standard Trumpet" in nickel silver, aluminium and fibre, with luminous bands extra. The fibre trumpet cost $2.00 (PR-CER-0001; OCR only).
+**Trumpets.** These were mail-order goods. E. A. Eckel of Anderson, Indiana, advertised "Eckel's Standard Trumpet" in nickel silver, aluminium and fibre, with luminous bands extra. The fibre trumpet cost $2.00 (PR-CER-0001; OCR only). In November 1927 he advertised in the Chicago-published *Occult Digest* a three-section aluminium trumpet at $2.50, brass at $2.25 and fibre at $2.00, with luminous bands at 50 cents and luminous paint at 50 cents and $1.00, all by parcel post from Anderson, Indiana (PR-CER-0027 to 0029, read from the page image in EQT-067).
 
 **Slates.** By Houdini's 1924 account slate writing was going out of fashion. He wrote that spirit slates were "now listed in the catalogues of houses dealing in conjuring apparatus", and that mediums had moved to automatic writing, trumpet messages and the Ouija board (SRC-CER-001, pp. 79-80).
 

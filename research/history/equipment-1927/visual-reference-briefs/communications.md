@@ -203,7 +203,7 @@ Workstream `communications`, 2026-12-04. These are original written descriptions
 
 Real products may be named under ART-ORIG-018; draw them without logos or advertising.
 
-**Stamps and postcards (EQ-COM-0076, EQ-COM-0077).** Small red 2-cent letter stamps; a buff government postal card with a printed stamp; a tinted picture card that needs a 2-cent stamp. Postmarks with an invented town name.
+**Stamps and postcards (EQ-COM-0076, EQ-COM-0077).** Small red 2-cent letter stamps with an invented, indistinct design (no real portrait, seal or lettering, ART-ORIG-015); a buff postal card with an invented printed stamp; a tinted picture card that needs a 2-cent stamp. Postmarks with an invented town name.
 
 **Rural mailbox (EQ-COM-0081).** A galvanised round-topped box on a post by a gravel road, flag up.
 

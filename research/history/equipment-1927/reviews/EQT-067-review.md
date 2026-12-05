@@ -1,6 +1,6 @@
 # EQT-067 — Independent review of batch EQB-007 and the EQT-066 integration
 
-**Status:** review complete; findings open for the integrator. No registry or dossier file was edited by this review.
+**Status:** review complete; findings resolved by the integrator on 2026-12-05 (see §6 Resolution). No registry or dossier file was edited by the review itself.
 **Reviewer:** independent review agent (EQT-067)
 **Scope:** the commits `5e0dcf6..HEAD` (EQB-007 batch, about 263 new equipment records with their sources, prices, availability observations and relationships, plus integration commit 9ff4eb9 / EQT-066). Checked against `expand.txt`, `registry/equipment.schema.json`, `owner-decisions.md`, `design/equipment-and-possessions.md`, `docs/website/original-artwork-policy.md` (ART-ORIG-015..018) and `research-methodology.md` §5. Counts in README and executive summary were out of scope.
 
@@ -251,3 +251,73 @@ The K&E (1921) and Central Scientific (1922) Chicago-branch listings are recorde
 - Blockers: 0
 - Should-fix: 11 (R4-01 to R4-11)
 - Notes: 13 (R4-12 to R4-24)
+
+## 6. Resolution
+
+Status: resolved by the integrator, 2026-12-05. Nothing committed. Every finding was checked against its source before any change; where the source differed from the review, the source was followed (§6.1). The edits were made with two scripts kept outside the repository (`fix_registry.py`, `fix_markdown.py`; JSON loaded and dumped with indent 2, key order kept). No other agent's generator script was rerun.
+
+Sources re-read for the fixes (page images unless marked OCR):
+
+- Von Lengerke & Antoine 1926, `von-lengerke-antoine-sporting-goods-1926`: leaves n18 (pp. 34-35) and n52 (pp. 102-103).
+- Montgomery Ward 1927 Baltimore, `montgomery-ward-catalogue-106-1927`: leaf n335 (p. 334).
+- Sears 1926-27, `catalog1926sear`: leaf n536 (p. 529); OCR search text for the Sears lunch kit (text index 522 = leaf n521).
+- *Occult Digest*, November 1927, leaf n49 (p. 46); February 1927 (OCR) for the astrological survey.
+- Owasippe 1927 booklet, `1927-checaugau-promotional-booklet-20230923-0001`: leaf n14 (p. 15).
+- Moss, *Chicago Police Manual* (OCR): s. 1248.
+- Chicago City Council Proceedings vol. 103 (OCR): p. 4550; Addressograph salary lines.
+- *Indianapolis Times*, 2 February 1928, p. 9: loc.gov item JSON and tile.loc.gov full text.
+
+Validation after the fixes: `validate --root /home/user/aevor` gives *15 workstream files, 0 errors, 38 warnings*. The warning set is identical to the one before the fixes. `build` rewrote the consolidated files and `registry-summary.md`, and `build --check` passed (exit 0). Net registry changes:
+
+- prices: 2 removed (PR-PER-0089, PR-OCC-0061);
+- relationships: 1 removed (REL-COM-0090) and 4 added (REL-ARM-0050, REL-EDG-0043, REL-EXP-0084, REL-EXP-0085);
+- availability observations: 1 added (AV-ARM-0023);
+- profile possessions: 1 added (CP-013 → EQ-ARM-0046).
+
+The counts in the README and executive summary were not refreshed. They were outside the review's scope and remain for the next summary pass.
+
+Several file names in the review differ from the repository. `armaments.json` is `firearms.json`, the CER file is `occult-and-ceremonial.json`, and `registers/unresolved-questions` is `unresolved-questions.md`.
+
+| Finding | Outcome | What changed | Files |
+|---|---|---|---|
+| R4-01 | Fixed | **Check:** page image p. 103 confirms C6755 trout knives at $5.00 net and C6756 hunting and C6757 skinning knives at $15.00 net. **Price:** PR-EDG-0050 is now $15.00 (C6757), with the page-image note replacing the uncertainty note. **Record:** EQ-EDG-0041's description now gives $15.00 (trout knives $5.00) and the catalogue's spelling "Jessup Silver Steel". The page does not name a maker for the "Trapper" ($3.00), so the record no longer calls it Wade & Butcher's. | `registry/records/edged-weapons.json` |
+| R4-02 | Fixed | **Check:** s. 1248 re-read in Moss. **Change:** EQ-EDG-0039 and EQ-EDG-0054 now give the city rule first, following OD-GDI-07: concealed carry of any knife was an offence in itself (Moss s. 1248, SRC-SEC-008 p. 115), and its being in force in 1927 is strongly-inferred. The state intent test follows as secondary. SRC-SEC-008 was added to both records' citations. **EQ-EDG-0054:** its game-design note now cites OD-GDI-07, not OD-GDI-02, and its unresolved question was reworded. | `edged-weapons.json` |
+| R4-03 | Fixed | **Check:** vol. 103 p. 4550 (OCR) confirms the quotation and page. **EQ-ARM-0061:** cites SRC-OCC-027 p. 4550. Classification `unverified` became `institutional`, Chicago availability `unknown` became `documented`, and confidence `weakly-inferred` became `directly-documented` for the police holding. The description, owners and misconception were updated: the evidence covers squad-car equipment, not issue to individual patrolmen. Civilian sale stays unknown. **New observation:** the record had no availability observation, so AV-ARM-0023 was added. **Questions:** UQ-229 was narrowed to makers and civilian sale, and its police part was folded into UQ-005. UQ-005, the firearms dossier and the firearms game-design note were updated. | `firearms.json`; `unresolved-questions.md`; `firearms/README.md`; `game-design-implications/firearms.md` |
+| R4-04 | Fixed | **Check:** page image p. 46 confirms Eckel's of Anderson, Indiana, sold by parcel post, and J. M. Simmons of 35 N. Market St. separately for crystals and Ouija boards. The luminous paint is "50c & $1.00" (two sizes), so the smaller price is no longer illegible. **EQ-CER-0047:** the basis no longer says "with a Chicago dealer listed", and Chicago availability `documented` became `inferred` (mail order from Indiana; no Chicago seller found). **EQ-CER-0003:** now gives the 1927 aluminium ($2.50), brass ($2.25) and fibre ($2.00) prices, with brass added to materials. Its "illegible prices" question was removed. **Prices:** PR-CER-0027 and -0028 are marked as checked against the page image. PR-CER-0029 is now $0.50-$1.00. **Source:** SRC-CER-045's summary, locator and limitations were corrected. **Dossier:** occult README updated. | `occult-and-ceremonial.json`; `occult-and-ceremonial/README.md` |
+| R4-05 | Fixed | SRC-DOM-030, -031, -032 and SRC-CER-042, -050, -051, -053, -054 changed from `pages-read` to `excerpt-read`, each with a note in its limitations (methodology §5 applied as written; §5 not amended). **SRC-EXP-024** was set to `pages-read`, not `excerpt-read`: EQT-067 read the page image of p. 15 (leaf n14), which confirmed the kit list, camp periods and travel arrangements. Its locator now limits this to p. 15. The rest is marked OCR, and the camp fees from the same page were added. | `domestic-and-institutional.json`, `occult-and-ceremonial.json`, `survival-and-expedition.json` |
+| R4-06 | Fixed | **SEC records:** EQ-SEC-0057, -0058, -0059, -0064 and -0065 lowered to `strongly-inferred`. Chicago availability stays `documented`, with a note that the 1923 text is Chicago evidence and that its being in force in 1927 is strongly-inferred. This follows EQ-SEC-0055, the EQT-056 R3-03 precedent. **EQ-TRN-0076:** Chicago availability lowered to `inferred`, matching its `strongly-inferred` confidence, and SRC-TRN-001 cited for the transfers. | `security-and-investigation.json`, `transportation.json` |
+| R4-07 | Fixed | **Check:** page image p. 334 confirms the Metal Lunch Kit 557 F 8240 at $1.78 (the review has 57 F 8240) and the Laundry Mailing Case 57 F 8216, "Complete … $1.58". **Price:** PR-PER-0089 removed, not corrected; a corrected copy would duplicate PR-OCC-0060, which already carries $1.78 on EQ-PER-0063. **EQ-PER-0063:** description rewritten, OCR citation removed, and the conflict question closed. **Other files:** the personal-possessions README line and the UQ-015 list were updated. | `personal-possessions.json`; `personal-possessions/README.md`; `unresolved-questions.md` |
+| R4-08 | Fixed, with a correction to the review | **Move:** PR-ARM-0061 moved to EQ-ARM-0036. **Check:** the page image p. 35 does not support "$19.55-22.38". The U.S. Cartridge Co. 12-gauge cases on p. 35 run from $19.36 to $24.70, and "$22.38" was an OCR misreading of $22.18 (Western load 860, p. 34). The price is now $19.36-$24.70 (tables G985-G993), checked against the page image and kept `directly-documented`. **EQ-ARM-0036:** gained the citation, a sentence on the Chicago price, and Chicago availability `documented` (it was `inferred`). | `firearms.json` |
+| R4-09 | Fixed | REL-COM-0090 deleted. | `communications.json` |
+| R4-10 | Fixed | **Check:** page image p. 529 confirms 6F7125 and the adjacent 6F7038. **PR-EDG-0062:** itemAsListed now quotes 6F7125 only. **EQ-EDG-0051:** description and misconception now mention the two-inch blade, and MIS-150 notes the exception. **Locators:** the EDG citations of SRC-CLO-003 now use image leaves, the convention of that source and of the CLO records: "leaf 537" became "p. 529 (leaf n536)", and 542, 543 and 768 became n541, n542 and n767, with the text index kept. | `edged-weapons.json`; `misconceptions-register.md` |
+| R4-11 | Fixed (narrowed, not withdrawn, as instructed) | **Check:** the ALTO text confirms that the White House coachman "is being fitted with a chauffeur's uniform", and no more. **ANA-098:** now "A household chauffeur shown without a uniform", limited to what the source shows. The tunic-and-breeches livery is no longer asserted; it is left to UQ-251, which now cites the narrowed entry. The contents table row was retitled. | `anachronism-register.md`; `unresolved-questions.md` |
+| R4-12 | Fixed | EQ-ARM-0046's basis now names the club material (Armory rifle for N.R.A. clubs, club targets, traps and score cards) and the city licence, not a "listing". | `firearms.json` |
+| R4-13 | Fixed | REL-ARM-0050 (EQ-ARM-0043 alternative-to EQ-ARM-0022); REL-EDG-0043 (EQ-EDG-0058 alternative-to EQ-EDG-0011); REL-EXP-0084 and -0085 (EQ-EXP-0065 and -0067 part-of EQ-EXP-0053). All `inferred`, `strongly-inferred`. | `firearms.json`, `edged-weapons.json`, `survival-and-expedition.json` |
+| R4-14 | Left open | **Decision needed:** whether to merge EQ-EXP-0036 and EQ-EDG-0038, or where to draw the line between them, is a boundary decision for the coordinator. Moving the prices before that decision would only have to be undone. **Current state:** the two records stay linked `alternative-to`, and the Boy Scout axe prices stay where they are. | — |
+| R4-15 | Partly fixed; rest left open | **Done:** SRC-EXP-003's locator now covers pp. 2-126 and gives the leaf rule (leaf = even page / 2 + 1), with the access date updated. Its limitations say which pages were checked against images (pp. 34-35 and 102-103, which corrected R4-01 and R4-08). It stays `excerpt-read`. **Open:** about 80 V.L.&A. prices remain OCR-only (added to UQ-015). | `survival-and-expedition.json`; `unresolved-questions.md` |
+| R4-16 | Fixed | EQ-EXP-0071 and AV-EXP-0012 changed from `common` to `commercially-available`. EQ-EXP-0077 and AV-EXP-0013 (the camp) were changed the same way, with the camp fees read on p. 15. | `survival-and-expedition.json` |
+| R4-17 | Fixed | MIS-172 retitled and narrowed to what the 1913 catalogue shows: dealers sold the effects as tricks. It makes no claim about what performers told audiences. Confidence is split between the catalogue and the trade as a whole. | `misconceptions-register.md` |
+| R4-18 | Fixed | CP-013 gains a second link, "Gun or trap club membership", to EQ-ARM-0046 (its EQ-ARM-0045 link kept), and `firearms/profile-links.md` was updated. | `character-profiles.json`; `firearms/profile-links.md` |
+| R4-19 | Fixed, by removal | PR-OCC-0061 is the same Sears listing as PR-PER-0088: the "Leader" lunch kit 6F4918 at $1.38, OCR text index 522 = leaf n521. EQT-066 had left it on the loser for that reason. Moving it to the survivor would duplicate PR-PER-0088, so it was removed. | `occupational-equipment.json` |
+| R4-20 | Fixed | The communications brief now asks for invented, indistinct stamp and postal-card designs (ART-ORIG-015). The firearms brief adds "merged into EQ-EXP-0082" to EQ-ARM-0060. | `visual-reference-briefs/communications.md`, `firearms.md` |
+| R4-21 | Fixed | **Security dossier:** now "can be modelled as a condition". **Protective dossier:** now "limited working duration of breathing canisters … there is no clock (OD-GDI-05)". **EQ-CER-0042:** its game-design note now cites ART-ORIG-015 and -018. | `game-design-implications/security-and-investigation.md`, `protective-equipment.md`; `occult-and-ceremonial.json` |
+| R4-22 | Fixed | **Check:** the Feb 1927 OCR reads "ASTROLOGICAL SURVEY FOR YEAR 1926. Give birthdate. $1." **PR-CER-0031:** itemAsListed now quotes that, and its note says the 1927 issue offered the previous year's survey. | `occult-and-ceremonial.json` |
+| R4-23 | Not applied (priceType); note applied | **Not applied:** the schema's `priceType` has no salary or wage value. Every alternative (`fee`, `retail`, `license`) would mislabel the figure, so `estimate` stays. The price's note now says the range is printed, and that `estimate` stands only for lack of a value. A salary price type is a schema question for the owner. **Applied:** the $1,500 grade was confirmed in the OCR (two posts, Department of Health, about p. 5446) and recorded in the note, with the Bureau of Water's $1,740, $1,980 and $2,480 (about p. 5273). | `communications.json` |
+| R4-24 | Fixed | **Records:** every documented Chicago basis resting on the K&E (1921) or Central Scientific (1922) catalogue now says the evidence dates from 1921 or 1922 and is carried forward for a long-established firm (25 records). **Observations:** AV-MED-0007 and AV-MED-0010 carry the same note. The catalogues were not opened. | `medical-and-scientific.json` |
+
+### 6.1 Disagreements and corrections to this review
+
+- **R4-08:** the review calls the price correct. It is not: the upper bound $22.38 is an OCR misreading of $22.18 from the facing page, and the p. 35 range is $19.36-$24.70.
+- **R4-07:** the lunch kit's number is 557 F 8240, not 57 F 8240.
+- **R4-04:** the luminous paint is offered in two sizes, 50c and $1.00, so the second price the record called illegible is legible on the page image.
+- **R4-01:** the page does not attribute the "Trapper" to Wade & Butcher; only the "Guide" is so described. EQ-EDG-0058's description still pairs Wade & Butcher's "Guide" with the "Trapper" in a way that can be read as one maker. Left for the edged-weapons owner (§6.2).
+- **§2 spot-check table, ARM rows:** several cite equipment IDs that are really price IDs. For example, "Gallery Special $22.85" is PR-ARM-0034 on EQ-ARM-0044 (EQ-ARM-0034 is the air rifle); the trap guns are PR-ARM-0031 to -0033 on EQ-ARM-0043; the licence prices are PR-ARM-0044 and -0045 on EQ-ARM-0051. The prices themselves were not in dispute.
+- **R4-05 (SRC-EXP-024):** a page image was read, so `pages-read` with a limited locator is the honest level, not `excerpt-read`.
+
+### 6.2 Left open
+
+1. **R4-14:** decide whether EQ-EXP-0036 (camp axe) and EQ-EDG-0038 (hatchet and household axe) should merge, or where the line between them falls, and move the Boy Scout axe prices (PR-EDG-0077, PR-EDG-0078, PR-EXP-0076) to match.
+2. **R4-15:** check the remaining V.L.&A. prices, about 80, against page images (UQ-015).
+3. **R4-23:** a salary or wage `priceType` would need a schema change (owner).
+4. **EQ-EDG-0058:** reword the "Trapper" attribution (from R4-01 above).
+5. **Counts:** the README and executive summary still give counts from before these fixes.

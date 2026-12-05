@@ -5262,23 +5262,6 @@
       "notes": "National mail-order price, shipping extra; read from the page image. EQT-066: moved from merged EQ-OCC-0071 to its survivor EQ-PER-0063."
     },
     {
-      "id": "PR-OCC-0061",
-      "equipmentId": "EQ-OCC-0071",
-      "itemAsListed": "\"Leader\" Lunch Kit, complete with pint vacuum bottle (6F4918)",
-      "amount": 1.38,
-      "currency": "USD",
-      "unit": "each",
-      "priceType": "mail-order",
-      "date": "1926",
-      "place": "United States, national mail order (Sears, Chicago)",
-      "seller": "Sears, Roebuck and Co.",
-      "observationType": "documented",
-      "confidence": "strongly-inferred",
-      "sourceId": "SRC-PER-002",
-      "locator": "p. 516",
-      "notes": "National mail-order price; OCR only, page image not checked, digits may be wrong."
-    },
-    {
       "id": "PR-OCC-0062",
       "equipmentId": "EQ-OCC-0072",
       "itemAsListed": "Lakeside Complete Oxy-Acetylene Welding Outfit (484 F 6550)",

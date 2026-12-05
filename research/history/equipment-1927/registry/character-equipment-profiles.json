@@ -2867,6 +2867,11 @@
             "equipmentId": "EQ-ARM-0045",
             "label": "Gun club or licensed shooting gallery",
             "note": "Chicago licensed shooting galleries, rifle ranges and gun clubs ($25 a year under the 1905 code) and allowed firing only on such premises. Club membership is EQ-ARM-0046."
+          },
+          {
+            "equipmentId": "EQ-ARM-0046",
+            "label": "Gun or trap club membership",
+            "note": "Linked alongside EQ-ARM-0045 (club licensing) by EQT-067 (review R4-18). Membership rolls and dues were not found (UQ-230)."
           }
         ],
         "travel": [

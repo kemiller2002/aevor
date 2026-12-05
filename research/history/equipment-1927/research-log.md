@@ -80,3 +80,21 @@ Chronological record of batches, merges and coordinator decisions. Newest last.
 - Shared registers: ANA-098 to ANA-108, MIS-147 to MIS-172 and UQ-217 to UQ-253 added (new section 20 in unresolved-questions.md); several existing entries updated. The candidate files are marked as merged.
 - Build: the consolidated registry files had not been rebuilt since EQB-006 and are now current. Validator: 0 errors, 38 warnings. The five new warnings are W013 prices dated before 1915, each with a note explaining why it is kept.
 
+
+## 2026-12-05 — EQB-007 review and resolution (EQT-067)
+
+- An independent review of batch EQB-007 and its integration found 0 blockers, 11 should-fix findings (R4-01 to R4-11) and 13 notes (R4-12 to R4-24). Full record and per-finding outcomes: [reviews/EQT-067-review.md](reviews/EQT-067-review.md) §6.
+- Each finding was rechecked against its source before any change: page images on archive.org (V.L.&A. 1926, Ward 1927 Baltimore, Sears 1926-27, *Occult Digest* November 1927, Owasippe booklet), OCR (Moss; Council vol. 103), and loc.gov full text (*Indianapolis Times*, 1928).
+- **Knife law.** EQ-EDG-0039 and -0054 now follow OD-GDI-07: Chicago's s. 1248 made concealed carry of any knife an offence in itself, with the state intent test on top.
+- **Tear gas.** EQ-ARM-0061 now documents Chicago police holdings (squad cars, 1926; SRC-OCC-027 p. 4550). UQ-229 was narrowed and its police part folded into UQ-005.
+- **Prices corrected from page images:**
+  - the V.L.&A. skinning knife ($15.00, not $5.00);
+  - the V.L.&A. 12-gauge shell cases ($19.36-$24.70, moved to the shells record; the review's "correct" was itself wrong, an OCR $22.38 for $22.18);
+  - the Ward lunch kit ($1.78; the $1.58 belonged to the laundry case, so PR-PER-0089 was removed and the conflict closed);
+  - Eckel's trumpets and luminous paint (Indiana mail order, not a Chicago dealer);
+  - the Sears letter opener knife.
+- **Confidence and access.** Eight OCR-only sources were lowered to `excerpt-read`, and SRC-EXP-024 became `pages-read` for p. 15 only. The five SEC records carried forward from the 1923 code were lowered to `strongly-inferred`.
+- **Registers:** ANA-098 was narrowed to what its source says, MIS-172 was narrowed, and MIS-150 was extended.
+- **Other changes:** REL-COM-0090 and the duplicate PR-OCC-0061 were removed, and four relationships and one availability observation were added.
+- **Left open:** a merge or boundary decision for the axe and hatchet records (R4-14); about 80 V.L.&A. prices still OCR-only (R4-15); and a salary `priceType`, which is a schema question (R4-23, not applied).
+- Validator: 0 errors, 38 warnings (unchanged set). `build` and `build --check` are clean. Not committed.

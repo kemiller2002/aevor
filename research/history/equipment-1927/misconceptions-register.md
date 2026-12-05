@@ -26,6 +26,8 @@ Update after review EQT-056 (2026-12-04, §6.2 items 1, 2 and 5): MIS-138 no lon
 
 Folded into existing entries rather than added: municipal MC-1 (MIS-033), MC-4 (MIS-038), MC-6 and MC-7 (MIS-055); police MIS-044 update; historical-prices (EQT-053) musicians' scale (MIS-025); character-profiles "Farm families lacked cars" (MIS-079) and "Black and white servants were paid alike" (MIS-068).
 
+Update after review EQT-067 (2026-12-05): MIS-150 notes that Sears's 1926 letter opener knife also had a small sharp blade; MIS-172 is narrowed to what the 1913 dealer's catalogue shows (dealers sold the effects as tricks) and retitled.
+
 Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (the equipment expansion, EQT-060 to EQT-065). New entries MIS-147 to MIS-172 are filed under their themes (provenance in the table below). Merged registry records are cited by their survivors. The full mapping is in [reviews/EQT-066-integration.md](reviews/EQT-066-integration.md).
 
 | New entry | Candidate(s) |
@@ -240,7 +242,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 | MIS-169 | Explorers called for help by radio from anywhere | Outdoors |
 | MIS-170 | Field glasses meant prism binoculars | Outdoors |
 | MIS-171 | The federal government ignored mail-order occult sellers | Occult |
-| MIS-172 | Stage magicians claimed supernatural powers | Occult |
+| MIS-172 | Mind-reading and escape apparatus was sold as real power | Occult |
 
 ---
 
@@ -501,7 +503,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-150 A letter opener is a knife
 
 - **Misconception:** the 1927 letter opener was a bladed weapon on the desk.
-- **Evidence:** the period desk article was usually blunt, of bone or brass, and sold in stationery and desk sets.
+- **Evidence:** the period desk article was usually blunt, of bone or brass, and sold in stationery and desk sets. One exception: Sears's 1926 "letter opener knife" (89 cents) combined a 5-inch letter opener with a small, sharp two-inch blade, like a penknife (p. 529, page image; EQT-067 R4-10).
 - **Records and sources:** EQ-EDG-0051; SRC-EDG-011, SRC-CLO-003.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** a letter opener is an office object, not a concealed weapon.
@@ -1545,13 +1547,13 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** a mail-order occult business could be cut off from the mails.
 
-### MIS-172 Stage magicians claimed supernatural powers
+### MIS-172 Mind-reading and escape apparatus was sold as real power
 
-- **Misconception:** magicians, mind readers and escape artists presented their acts as real powers.
-- **Evidence:** a 1913 magic dealer's catalogue told buyers that magicians, mind readers and handcuff kings needed only practice, and sold the apparatus openly.
+- **Misconception:** the apparatus of mind-reading, escape and magic acts reached performers as secret, real powers.
+- **Evidence:** a 1913 magic dealer's catalogue told buyers that magicians, mind readers and handcuff kings needed only practice, and sold the apparatus openly as tricks. This is one dealer, and it shows how the trade sold the effects; it does not show what individual performers claimed to their audiences, and some may have presented their acts as genuine (narrowed after review EQT-067, R4-17).
 - **Records and sources:** EQ-CER-0053; SRC-CER-052.
-- **Confidence:** `directly-documented` (trade catalogue).
-- **Implication for Aevor:** the trade sold method openly; a mentalist's act is a craft.
+- **Confidence:** `directly-documented` for the dealer's catalogue; `weakly-inferred` as a statement about the trade as a whole.
+- **Implication for Aevor:** dealers sold the effects as tricks to be practised; what a performer told an audience is a separate question.
 
 ## 13. Social
 

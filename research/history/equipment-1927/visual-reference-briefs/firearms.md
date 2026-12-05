@@ -213,7 +213,7 @@ Real makers may be named under ART-ORIG-018. Show no logos, trademarks, engraved
 - **Hunting licence (EQ-ARM-0051).**
   - A small printed card with blanks filled in by hand (age, height, weight, hair) and an expiry date of March 31.
   - No real seal, names or numbers.
-- **Signal pistol (EQ-ARM-0060).**
+- **Signal pistol (EQ-ARM-0060, merged into EQ-EXP-0082).**
   - A stubby brass pistol with a fat, half-octagonal barrel and dark grips.
   - A den-wall souvenir.
 - **Saluting cannon (EQ-ARM-0059).**

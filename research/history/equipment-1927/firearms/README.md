@@ -320,7 +320,7 @@ Task EQT-061, 2026-12-05. Historical and descriptive only: no operating, modific
   - **Range commodities:** iron gallery targets (0047), paper targets (0048), clay targets (0049), clay-target traps (0050).
   - **Care and carrying:** cleaning rods (0052); Hoppe's solvent and cleaning pack (0053); cartridge belts (0054); shell bags and vests (0055); shell boxes and cases (0056); factory cartridge and shell boxes (0057).
   - **Noise and signal items:** blank cartridges (0058); saluting cannon (0059); war-surplus signal pistols (0060, from Bannerman page images).
-  - **Restricted or uncertain:** tear-gas devices (0061, classified `unverified`, category only); toy pistols, which Chicago prohibited (0062).
+  - **Restricted or uncertain:** tear-gas devices (0061; Chicago police squad cars carried "tear gas bombs" in 1926, so `institutional` with Chicago availability `documented` since EQT-067; makers and civilian sale unknown); toy pistols, which Chicago prohibited (0062).
 - **Chicago evidence.** Most new records rest on the Von Lengerke & Antoine Chicago catalogue of fall and winter 1926 (SRC-EXP-003, reused). That makes Chicago availability `documented` for sporting goods for the first time in this dossier.
 - **New sources:**
   - SRC-ARM-035 and SRC-ARM-036: Bannerman, read on page images.

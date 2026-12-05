@@ -332,6 +332,21 @@
       ]
     },
     {
+      "workstream": "firearms",
+      "id": "AV-ARM-0023",
+      "equipmentId": "EQ-ARM-0061",
+      "region": "Chicago",
+      "date": "1926-11",
+      "population": "Chicago Police Department (squad cars)",
+      "classification": "institutional",
+      "basis": "Mayor Dever's annual message, 3 November 1926: 33 Cadillac cars in police use 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals'.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "notes": "A statement of equipment by the mayor, not an inventory: the type, maker and number of the devices are not given, and nothing shows individual issue to patrolmen. Added by EQT-067 (review R4-03)."
+    },
+    {
       "workstream": "occult-and-ceremonial",
       "id": "AV-CER-0001",
       "equipmentId": "EQ-CER-0005",
@@ -1571,14 +1586,14 @@
       "region": "Chicago",
       "date": "1927",
       "population": "Boy Scouts and their families",
-      "classification": "common",
+      "classification": "commercially-available",
       "basis": "BSA Supply Department service station at 37 South Wabash Avenue; Chicago Council camp kit list.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-EXP-023",
         "SRC-EXP-024"
       ],
-      "notes": null
+      "notes": "Changed from 'common' by EQT-067 (review R4-16): supply advertisements and a kit list prove sale, not use by most Scouts."
     },
     {
       "workstream": "survival-and-expedition",
@@ -1587,13 +1602,13 @@
       "region": "Chicago",
       "date": "1927",
       "population": "Chicago Boy Scouts",
-      "classification": "common",
+      "classification": "commercially-available",
       "basis": "Chicago Council camps June 27-August 20, by boat from Chicago.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-EXP-024"
       ],
-      "notes": "Attendance and fees were not recorded; whether every troop and neighbourhood had equal access was not researched."
+      "notes": "Fees $15.00 for a two-week period including transportation, $7.50 for each additional week, $8.80 for one week (SRC-EXP-024 p. 15). Attendance was not recorded; whether every troop and neighbourhood had equal access was not researched. Changed from 'common' by EQT-067 (review R4-16)."
     },
     {
       "workstream": "survival-and-expedition",
@@ -1717,7 +1732,7 @@
         "SRC-MED-003",
         "SRC-MED-034"
       ],
-      "notes": "Employer ownership more likely than personal ownership."
+      "notes": "Employer ownership more likely than personal ownership. The K&E evidence is from the 1921 catalogue (EQT-067, review R4-24)."
     },
     {
       "workstream": "medical-and-scientific",
@@ -1762,7 +1777,7 @@
       "sourceIds": [
         "SRC-MED-001"
       ],
-      "notes": null
+      "notes": "The Central Scientific evidence is from its 1922 catalogue; carried forward to 1927 for a long-established Chicago firm (EQT-067, review R4-24)."
     },
     {
       "workstream": "occupational-equipment",

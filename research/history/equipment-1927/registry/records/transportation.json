@@ -4230,8 +4230,8 @@
       "availability": {
         "classification": "ubiquitous",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago Surface Lines fares (EQ-TRN-0022 sources); unification plan (SRC-TRN-057)."
+        "chicagoAvailability": "inferred",
+        "basis": "Chicago Surface Lines free transfers between its own lines: 7-cent fare with transfers and May 1927 ride and transfer counts are reported through an earlier repository pass (SRC-TRN-001, secondary); the January 1927 unification plan (SRC-TRN-057) speaks of transfers between classes of service. No 1927 transfer slip or CSL rule was read, so Chicago availability is inferred, matching the record's strongly-inferred confidence (EQT-067, review R4-06)."
       },
       "misconceptions": [
         "Transfers from street car to the L were not available in 1927."
@@ -4245,6 +4245,11 @@
           "sourceId": "SRC-TRN-057",
           "locator": "news on the Chicago plan of 8 January 1927; buyers' guide",
           "supports": "One fare with transfers proposed between classes of service; Globe Ticket Co. listed for tickets and transfers."
+        },
+        {
+          "sourceId": "SRC-TRN-001",
+          "locator": "Chicago Surface Lines fares and May 1927 rides",
+          "supports": "7-cent cash fare with free transfers; transfer counts (secondary repository pass)"
         }
       ],
       "unresolvedQuestions": [

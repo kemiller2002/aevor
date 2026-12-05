@@ -6083,7 +6083,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-027",
       "locator": "appropriations of 19 January 1927",
-      "notes": "Not a machine price: the operator's salary, a measure of the machine's institutional use. Range $1,740 to $2,480 (senior operator). OCR text."
+      "notes": "Not a machine price: the operator's salary, a measure of the machine's institutional use. Range $1,740 to $2,480 (senior operator). OCR text. The salaries are printed in the 1927 appropriation ordinances; 'estimate' is kept only because the schema has no salary or wage price type (EQT-067, review R4-23). The same volume (OCR) also lists Addressograph operators at $1,500 (two posts, Department of Health, about p. 5446) and at $1,740 and $1,980 under a senior operator at $2,480 (Bureau of Water, about p. 5273)."
     }
   ],
   "availabilityObservations": [
@@ -7281,16 +7281,6 @@
       "confidence": "weakly-inferred",
       "sourceIds": [],
       "note": "City guides and road maps were often sold together by map publishers."
-    },
-    {
-      "id": "REL-COM-0090",
-      "from": "EQ-COM-0070",
-      "to": "EQ-TRN-0049",
-      "type": "compatible-with",
-      "basis": "inferred",
-      "confidence": "strongly-inferred",
-      "sourceIds": [],
-      "note": "The same document recorded in two workstreams."
     },
     {
       "id": "REL-COM-0091",

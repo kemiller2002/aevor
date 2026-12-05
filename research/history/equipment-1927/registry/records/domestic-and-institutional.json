@@ -472,10 +472,10 @@
       "geography": "Chicago, Near North Side",
       "accessed": "2026-12-05",
       "sourceType": "secondary-scholarly",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Chicago School study of the Near North Side. Chapter IV describes the rooming-house district: 1,139 rooming and lodging houses holding 23,007 people (Illinois Lodging House Register); 71% of houses in the 90-block census area kept roomers; roomers 52% single men, 10% single women, 38% couples; turnover every four months; 'Furnished Rooms' and 'Rooms To Rent' cards; no dining room, parlor or telephone; rent by the week; light-housekeeping rooms; the tenement law against gas plates and canned-heat stoves; cheap cafeterias along Clark and State streets; a 'kitchenette apartment' in Towertown.",
       "reliability": "Contemporary sociological fieldwork in Chicago, with census counts and quoted interviews. Strong for the Near North Side in the mid-1920s.",
-      "limitations": "Read as the archive.org OCR text, not page images. One district only. Interview documents are selected for vividness. Rents are not tabulated in the passages read."
+      "limitations": "Read as the archive.org OCR text, not page images. One district only. Interview documents are selected for vividness. Rents are not tabulated in the passages read. Access level set to excerpt-read by EQT-067 (review R4-05): OCR text only, not page images (research-methodology §5)."
     },
     {
       "id": "SRC-DOM-031",
@@ -488,10 +488,10 @@
       "geography": "Chicago (West Madison, South State and North Clark streets)",
       "accessed": "2026-12-05",
       "sourceType": "secondary-scholarly",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Chicago study of homeless men. Hobohemia's lodging offered 'a bed in a single room for fifty cents to location on the floor of an empty loft for a dime'; men's hotels charged 20-75 cents, the Mohawk 40-70 cents with stationery and desks; cheap-hotel 'rooms' were cubicles ('cages') 6-8 by 8-12 feet with thin steel or board walls about 8 feet high and wire netting overhead, furnished with a bed, sometimes a chair or stand; flophouses offered floor or bare bunks. Hobohemian lunchrooms charged half or a third of Loop prices; menus chalked on windows; 'A Full Meal for Ten Cents'.",
       "reliability": "Contemporary fieldwork in Chicago by a participant observer, published for the Council of Social Agencies.",
-      "limitations": "Read as OCR text. Fieldwork about 1921-22, before 1927 prices. Names of hotels and restaurants are reported as of then."
+      "limitations": "Read as OCR text. Fieldwork about 1921-22, before 1927 prices. Names of hotels and restaurants are reported as of then. Access level set to excerpt-read by EQT-067 (review R4-05): OCR text only, not page images (research-methodology §5)."
     },
     {
       "id": "SRC-DOM-032",
@@ -505,10 +505,10 @@
       "geography": "United States (national trade handbook)",
       "accessed": "2026-12-05",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "The standard 1927 handbook for theatre managers and projectionists. It says all projection rooms are now fireproof; every observation, lens and spot-light port should have a fire shutter of asbestos mill board or 16-gauge sheet metal, hung on fused lines so that it drops the instant fire starts; it attacks state laws limiting port sizes; it gives the spot-light port as 16-18 inches across with its centre about 4 ft 6 in above the floor; and it treats the vent flue, fuses and a fuse tester as projection-room equipment. Advertisements include a projector lamp made in Chicago.",
       "reliability": "Primary trade manual of the period by the leading projection authority; strong for the equipment and practice it describes.",
-      "limitations": "Read as OCR text. National, not Chicago-specific; the author argues with regulators, so his account of the law is partisan. Operating instructions are not reproduced here."
+      "limitations": "Read as OCR text. National, not Chicago-specific; the author argues with regulators, so his account of the law is partisan. Operating instructions are not reproduced here. Access level set to excerpt-read by EQT-067 (review R4-05): OCR text only, not page images (research-methodology §5)."
     },
     {
       "id": "SRC-DOM-033",

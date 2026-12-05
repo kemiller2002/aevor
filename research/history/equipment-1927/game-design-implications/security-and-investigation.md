@@ -67,4 +67,4 @@ These are proposals only, following OD-GDI-07 (period law is setting, surfaced t
 
 - **Proposal: the pawn and dealer books are paper trails.** EQ-SEC-0057 to 0059 extend proposal 1. Pawning, selling to a second-hand dealer, or garaging a car writes a character's name and description into a book that police read. No tracking is needed beyond "where your name is written down".
 - **Proposal: bail and the bondsman are obligations.** EQ-SEC-0063 suits the obligations section of the sheet: release depends on a bondsman, who is owed.
-- **Proposal: a rogues' gallery photograph is a condition.** Having one makes a character findable. Having one removed is a favour that can be called in (EQ-SEC-0061).
+- **Proposal: a rogues' gallery photograph can be modelled as a condition.** Having one makes a character findable. Having one removed is a favour that can be called in (EQ-SEC-0061).

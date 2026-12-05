@@ -1101,10 +1101,10 @@
     {
       "workstream": "firearms",
       "id": "PR-ARM-0061",
-      "equipmentId": "EQ-ARM-0057",
-      "itemAsListed": "12 gauge factory-loaded shells, case of 500 (20 boxes of 25)",
-      "amount": 19.55,
-      "amountHigh": 22.38,
+      "equipmentId": "EQ-ARM-0036",
+      "itemAsListed": "'United States' Cartridge Co. smokeless powder factory loaded shells, 12 gauge ('Ajax' and 'Climax' loads), packed 25 in a box, 500 in a case",
+      "amount": 19.36,
+      "amountHigh": 24.7,
       "currency": "USD",
       "unit": "per case of 500",
       "priceType": "retail",
@@ -1114,8 +1114,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 35",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Range across loads in one table; digits uncertain."
+      "locator": "p. 35 (leaf n18)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; 'net' prices; range across the loads in the tables G985 to G993. Read from the page image by EQT-067 (review R4-08): the earlier $19.55-$22.38 came from the OCR, where '$22.38' is a misreading of $22.18 (Western load 860, p. 34). Moved by EQT-067 from the packaging record EQ-ARM-0057 to the shells record EQ-ARM-0036."
     },
     {
       "workstream": "firearms",
@@ -1770,8 +1770,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CER-045",
-      "locator": "display advertisement",
-      "notes": "Read from OCR text; page image not checked, digits may be wrong."
+      "locator": "p. 46 (leaf n49)",
+      "notes": "Read from the page image by EQT-067: 'Aluminum Three Section $2.50, Brass 2.25, Fiber 2.00 ... By Parcel Post'."
     },
     {
       "workstream": "occult-and-ceremonial",
@@ -1788,15 +1788,15 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CER-045",
-      "locator": "display advertisement",
-      "notes": "Read from OCR text; page image not checked, digits may be wrong."
+      "locator": "p. 46 (leaf n49)",
+      "notes": "Read from the page image by EQT-067: 'Luminous Bands .50'."
     },
     {
       "workstream": "occult-and-ceremonial",
       "id": "PR-CER-0029",
       "equipmentId": "EQ-CER-0047",
-      "itemAsListed": "Luminous paint, bottle (larger size)",
-      "amount": 1.0,
+      "itemAsListed": "Luminous Paint, bottle, 50c & $1.00",
+      "amount": 0.5,
       "currency": "USD",
       "unit": "bottle",
       "priceType": "mail-order",
@@ -1806,8 +1806,9 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CER-045",
-      "locator": "display advertisement",
-      "notes": "Read from OCR text; page image not checked, digits may be wrong. The smaller bottle's price is illegible."
+      "locator": "p. 46 (leaf n49)",
+      "notes": "Read from the page image by EQT-067: 'Luminous Paint, bottle ... 50c & $1.00' (two sizes). The smaller bottle's price, illegible in the OCR, is 50 cents.",
+      "amountHigh": 1.0
     },
     {
       "workstream": "occult-and-ceremonial",
@@ -1831,7 +1832,7 @@
       "workstream": "occult-and-ceremonial",
       "id": "PR-CER-0031",
       "equipmentId": "EQ-CER-0017",
-      "itemAsListed": "Astrological survey for the year (give birthdate)",
+      "itemAsListed": "ASTROLOGICAL SURVEY FOR YEAR 1926. Give birthdate.",
       "amount": 1.0,
       "currency": "USD",
       "unit": "reading",
@@ -1843,7 +1844,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-CER-043",
       "locator": "small advertisements",
-      "notes": "Read from OCR text; page image not checked, digits may be wrong."
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. The February 1927 issue was offering the survey for the previous year, 1926 (wording corrected by EQT-067, review R4-22)."
     },
     {
       "workstream": "occult-and-ceremonial",
@@ -4977,7 +4978,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-OCC-027",
       "locator": "appropriations of 19 January 1927",
-      "notes": "Not a machine price: the operator's salary, a measure of the machine's institutional use. Range $1,740 to $2,480 (senior operator). OCR text."
+      "notes": "Not a machine price: the operator's salary, a measure of the machine's institutional use. Range $1,740 to $2,480 (senior operator). OCR text. The salaries are printed in the 1927 appropriation ordinances; 'estimate' is kept only because the schema has no salary or wage price type (EQT-067, review R4-23). The same volume (OCR) also lists Addressograph operators at $1,500 (two posts, Department of Health, about p. 5446) and at $1,740 and $1,980 under a senior operator at $2,480 (Bureau of Water, about p. 5273)."
     },
     {
       "workstream": "domestic-and-institutional",
@@ -6700,7 +6701,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-003",
-      "locator": "leaf 543",
+      "locator": "leaf n542 (OCR text index 543)",
       "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order. 7-inch 35 cents; to 12-inch 95 cents."
     },
     {
@@ -6725,8 +6726,8 @@
       "workstream": "edged-weapons",
       "id": "PR-EDG-0050",
       "equipmentId": "EQ-EDG-0041",
-      "itemAsListed": "V. L. & A. hand-made skinning knife, 4-5 in. blades, with sheath",
-      "amount": 5.0,
+      "itemAsListed": "C6757 Skinning Knives—4, 4½, and 5 in. blades (V. L. & A. hand made hunting and skinning knives, with sheath)",
+      "amount": 15.0,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
@@ -6736,8 +6737,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 103",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Price assignment uncertain in the OCR layout (hunting knives in the same block $15.00)."
+      "locator": "p. 103 (leaf n52)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; 'net' price. Read from the page image by EQT-067: C6755 trout knives $5.00 net, C6756 hunting knives $15.00 net, C6757 skinning knives $15.00 net. Corrected from $5.00, which belonged to the trout knives (review EQT-067 R4-01)."
     },
     {
       "workstream": "edged-weapons",
@@ -6809,7 +6810,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-003",
-      "locator": "leaf 543",
+      "locator": "leaf n542 (OCR text index 543)",
       "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order."
     },
     {
@@ -6943,7 +6944,7 @@
       "workstream": "edged-weapons",
       "id": "PR-EDG-0062",
       "equipmentId": "EQ-EDG-0051",
-      "itemAsListed": "Letter opener knife, German silver bolsters and guard",
+      "itemAsListed": "Letter Opener Knife 6F7125: 'handle resembling abalone pearl. German silver bolsters, brass lined. Two-inch blade and strong 5-inch letter opener'",
       "amount": 0.89,
       "currency": "USD",
       "unit": "each",
@@ -6954,8 +6955,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-003",
-      "locator": "leaf 537",
-      "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; OCR text only; national mail order."
+      "locator": "p. 529 (leaf n536)",
+      "notes": "Sears, Roebuck catalogue No. 153, fall and winter 1926-27; national mail order. Read from the page image by EQT-067. The 'bolsters and guard' and 8¾-inch length in the earlier wording belong to the adjacent Hunting Knife With Guard 6F7038 ($1.18), not to this item (review EQT-067 R4-10)."
     },
     {
       "workstream": "edged-weapons",
@@ -10772,24 +10773,6 @@
     },
     {
       "workstream": "occupational-equipment",
-      "id": "PR-OCC-0061",
-      "equipmentId": "EQ-OCC-0071",
-      "itemAsListed": "\"Leader\" Lunch Kit, complete with pint vacuum bottle (6F4918)",
-      "amount": 1.38,
-      "currency": "USD",
-      "unit": "each",
-      "priceType": "mail-order",
-      "date": "1926",
-      "place": "United States, national mail order (Sears, Chicago)",
-      "seller": "Sears, Roebuck and Co.",
-      "observationType": "documented",
-      "confidence": "strongly-inferred",
-      "sourceId": "SRC-PER-002",
-      "locator": "p. 516",
-      "notes": "National mail-order price; OCR only, page image not checked, digits may be wrong."
-    },
-    {
-      "workstream": "occupational-equipment",
       "id": "PR-OCC-0062",
       "equipmentId": "EQ-OCC-0072",
       "itemAsListed": "Lakeside Complete Oxy-Acetylene Welding Outfit (484 F 6550)",
@@ -12494,24 +12477,6 @@
       "sourceId": "SRC-PER-002",
       "locator": "leaf n521",
       "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
-    },
-    {
-      "workstream": "personal-possessions",
-      "id": "PR-PER-0089",
-      "equipmentId": "EQ-PER-0063",
-      "itemAsListed": "Metal lunch kit with pint vacuum bottle",
-      "amount": 1.58,
-      "currency": "USD",
-      "unit": "kit",
-      "priceType": "mail-order",
-      "date": "1927",
-      "place": "United States, national mail order (Ward, Baltimore house edition)",
-      "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
-      "confidence": "contradicted",
-      "sourceId": "SRC-PER-001",
-      "locator": "leaf n335",
-      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra. EQT-066: the occupational workstream read the same listing from the page image as $1.78 (PR-OCC-0060); this OCR figure is probably a misreading."
     },
     {
       "workstream": "personal-possessions",

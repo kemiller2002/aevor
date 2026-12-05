@@ -663,10 +663,10 @@
       "geography": "United States (national denomination)",
       "accessed": "2026-12-05",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "The denomination's congregational hymnal with words and music. Front matter prints the N.S.A. Declaration of Principles and the definitions adopted 9 October 1914 and 24 October 1919, and says that J. M. Peebles gave the plates of 'The Spiritual Harp', from which songs were included. Hymn no. 1 is 'Lead, Kindly Light'.",
       "reliability": "Primary denominational publication; authoritative for what the N.S.A. issued for services.",
-      "limitations": "Copyright 1911 but this printing includes 1919 definitions, so it is a later printing; date of printing not stated. Library of Congress copy from the Houdini collection. Read as OCR text."
+      "limitations": "Copyright 1911 but this printing includes 1919 definitions, so it is a later printing; date of printing not stated. Library of Congress copy from the Houdini collection. Read as OCR text. Access level set to excerpt-read by EQT-067 (review R4-05): OCR text only, not page images (research-methodology §5)."
     },
     {
       "id": "SRC-CER-043",
@@ -705,16 +705,16 @@
       "authorOrInstitution": "The Occult Digest (Chicago)",
       "title": "The Occult Digest, vol. 3 no. 11, November 1927",
       "publicationDate": "1927-11",
-      "locator": "display advertisements",
+      "locator": "display advertisements; p. 46 (leaf n49) checked against the page image by EQT-067",
       "url": "https://archive.org/details/IAPSOP-occult_digest_v3_n11_nov_1927",
       "archivalId": "archive.org identifier IAPSOP-occult_digest_v3_n11_nov_1927",
       "geography": "Chicago (publisher); national advertisers",
       "accessed": "2026-12-05",
       "sourceType": "primary-periodical",
       "accessLevel": "excerpt-read",
-      "summary": "Chicago occult monthly. Advertisements: E. A. Eckel of Anderson, Indiana, 'Standard Trumpets' in aluminium $2.50, brass $2.25 and fibre $2.00, luminous bands 50 cents and luminous paint by the bottle (one size $1.00), by parcel post, with a Chicago dealer listed beside him; an astrologer at 1904 North Clark Street charging $10.00 for 'mathematical and clerical work on each natal horoscope' with no charge for interpretation; horoscope readings at ten dollars from California; an astrology course with the offer to 'open your own studio'; a school of character analysis on North State Street.",
+      "summary": "Chicago occult monthly. Advertisements: E. A. Eckel of Anderson, Indiana, 'Standard Trumpets' in aluminium (three section) $2.50, brass $2.25 and fibre $2.00, luminous bands 50 cents and luminous paint by the bottle at 50 cents and $1.00, by parcel post (p. 46); on the same page, a separate advertisement of J. M. Simmons, 35 N. Market St., Chicago, for imported crystals ($2.00, $4.00, $5.00) and hardwood Ouija boards ($1.15); an astrologer at 1904 North Clark Street charging $10.00 for 'mathematical and clerical work on each natal horoscope' with no charge for interpretation; horoscope readings at ten dollars from California; an astrology course with the offer to 'open your own studio'; a school of character analysis on North State Street.",
       "reliability": "Primary advertisements from a Chicago periodical.",
-      "limitations": "Advertisers' claims only. Read as OCR text; one luminous-paint price is illegible."
+      "limitations": "Advertisers' claims only. Read as OCR text, except p. 46, whose page image EQT-067 read (trumpets, luminous bands and paint, the Simmons advertisement)."
     },
     {
       "id": "SRC-CER-046",
@@ -791,10 +791,10 @@
       "geography": "Kansas City, Missouri",
       "accessed": "2026-12-05",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "A dream book for policy players. Each dream subject has meanings and a set of numbers to play, for example 'GIG - To ride in a gig signifies wealth and knowledge. 3, 14, 31, 46'. The preface defends dream interpretation.",
       "reliability": "Primary example of the genre.",
-      "limitations": "1892 and Kansas City, so supporting evidence only for 1927 Chicago. Read as OCR text. Library of Congress copyright copy."
+      "limitations": "1892 and Kansas City, so supporting evidence only for 1927 Chicago. Read as OCR text. Library of Congress copyright copy. Access level set to excerpt-read by EQT-067 (review R4-05): OCR text only, not page images (research-methodology §5)."
     },
     {
       "id": "SRC-CER-051",
@@ -807,10 +807,10 @@
       "geography": "United States (mail) and Brussels, Belgium",
       "accessed": "2026-12-05",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Federal fraud order of 3 November 1927 forbidding delivery of mail and payment of money orders to a mail-order 'personal influence' business operating from Brussels, Belgium. The memorandum of 27 October 1927 finds that it sold 'A Key to the Development of the Inner Forces', a 'Complete System' and so-called 'Radio-Hypnotic Crystals', representing that they would give buyers 'tremendous influence over others'; that the representations were false and fraudulent; that an earlier fraud order had been issued on 15 March 1916 against the same seller at London; and quotes a sales letter asking the reader to send $7.50.",
       "reliability": "Primary federal administrative record; authoritative for the government's finding.",
-      "limitations": "Read as OCR text of a typescript with stamps. The seller was abroad; the order shows the federal response to the mail-order trade, not a Chicago business."
+      "limitations": "Read as OCR text of a typescript with stamps. The seller was abroad; the order shows the federal response to the mail-order trade, not a Chicago business. Access level set to excerpt-read by EQT-067 (review R4-05): OCR text only, not page images (research-methodology §5)."
     },
     {
       "id": "SRC-CER-052",
@@ -839,10 +839,10 @@
       "geography": "Boston and New York",
       "accessed": "2026-12-05",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Houdini's pamphlet on the 1924 Scientific American committee sittings with the medium 'Margery'. He describes the electric bell-box and the 'cabinet-box' he built, 'entirely closed except openings for the medium's neck and arms', brought to Boston for the sittings beginning 25 August 1924, and the committee's later arguments over its fastenings.",
       "reliability": "Primary account by a committee member and partisan; strong for the apparatus he built and used.",
-      "limitations": "Houdini was a combatant in the dispute; the medium's side is not represented. Methods alleged are not reproduced here. Read as OCR text."
+      "limitations": "Houdini was a combatant in the dispute; the medium's side is not represented. Methods alleged are not reproduced here. Read as OCR text. Access level set to excerpt-read by EQT-067 (review R4-05): OCR text only, not page images (research-methodology §5)."
     },
     {
       "id": "SRC-CER-054",
@@ -855,10 +855,10 @@
       "geography": "United Kingdom and United States",
       "accessed": "2026-12-05",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "A believer's defence of the Crewe medium William Hope after Harry Price's 1922 accusation of fraud. Doyle describes his own test practice: bringing his own packet of plates, opening it and marking the plates in the dark room, loading them into the carrier himself; and reproduces 'marked plate' results.",
       "reliability": "Primary advocacy by a committed Spiritualist; good for the controls believers used and claimed.",
-      "limitations": "Advocacy, not neutral; read beside the exposures (SRC-CER-001). Read as OCR text."
+      "limitations": "Advocacy, not neutral; read beside the exposures (SRC-CER-001). Read as OCR text. Access level set to excerpt-read by EQT-067 (review R4-05): OCR text only, not page images (research-methodology §5)."
     },
     {
       "id": "SRC-CER-055",
@@ -1020,7 +1020,7 @@
       "canonicalName": "Spirit trumpet (seance trumpet)",
       "category": "occult-and-ceremonial",
       "subcategory": "spiritualism",
-      "description": "A light conical horn, usually in sections, of aluminium, nickel silver or fibre, through which spirit voices were said to speak in the dark ('trumpet seance', 'independent voice'). Painted or applied luminous bands let sitters follow it. E. A. Eckel of Anderson, Indiana advertised 'Eckel's Standard Trumpet' in nickel silver, aluminium and fibre, with luminous bands extra, in Chicago's Psychic Power in 1923 and 1924; the fibre trumpet was $2.00.",
+      "description": "A light conical horn, usually in sections, of aluminium, brass, nickel silver or fibre, through which spirit voices were said to speak in the dark ('trumpet seance', 'independent voice'). Painted or applied luminous bands let sitters follow it. E. A. Eckel of Anderson, Indiana advertised 'Eckel's Standard Trumpet' in nickel silver, aluminium and fibre, with luminous bands extra, in Chicago's Psychic Power in 1923 and 1924; the fibre trumpet was $2.00. In November 1927 he advertised in the Chicago-published Occult Digest a three-section aluminium trumpet at $2.50, brass at $2.25 and fibre at $2.00, by parcel post.",
       "introduction": {
         "date": "1923",
         "note": "Earliest dated advertisement read; the trumpet seance is older (Houdini quotes earlier accounts of trumpets in cabinet seances)."
@@ -1048,15 +1048,20 @@
           "sourceId": "SRC-CER-001",
           "locator": "p. 115 (OCR lines around 6340-6370); Davenport chapter",
           "supports": "Trumpets in seances and in an alleged fraud."
+        },
+        {
+          "sourceId": "SRC-CER-045",
+          "locator": "Nov 1927, p. 46 (leaf n49), page image read (EQT-067)",
+          "supports": "Eckel's trumpets in 1927: aluminium three-section $2.50, brass $2.25, fibre $2.00, by parcel post"
         }
       ],
       "unresolvedQuestions": [
-        "Nickel-silver and aluminium prices illegible in OCR; page images not checked.",
         "Whether Chicago shops (as opposed to mail order) stocked trumpets in 1927 is unverified."
       ],
       "reviewStatus": "unreviewed",
       "materials": [
         "aluminium",
+        "brass",
         "nickel silver",
         "fibre (pressed paper)",
         "luminous paint"
@@ -3230,7 +3235,7 @@
       "legalConsiderations": "Chicago's ordinance punishing fortune-telling for money (Municipal Code s. 1988) was reported by the city's Law Department in 1912 to have been held beyond the city's powers; in 1913 the Council asked the General Assembly for power to prohibit fortune-telling and its advertising (SRC-CER-033, SRC-CER-034). The position in 1927 was not confirmed.",
       "culturalConsiderations": "Readers ranged from sincere practitioners to frauds; do not present any reading as accurate, and do not treat all readers as swindlers.",
       "narrativeRelevance": "A reader's appointment book and mailing list record who came for advice and what they feared.",
-      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location and contact; readings have no supernatural effect in play. The advertising is described in text only and is never reproduced in art (ART-ORIG-016, -018).",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location and contact; readings have no supernatural effect in play. The advertising is described in text only and is never reproduced in art (ART-ORIG-015, -018).",
       "artworkBrief": "A small upstairs office: a table with a dark cloth, two chairs, a shelf of books and rolled charts, a shaded lamp, a curtain over the door. No reproduced advertisements, signs or real names.",
       "confidence": "directly-documented",
       "citations": [
@@ -3526,7 +3531,7 @@
       ],
       "category": "occult-and-ceremonial",
       "subcategory": "spiritualism",
-      "description": "Phosphorescent paint, and bands painted with it, sold to mark objects such as seance trumpets so that they could be seen in a darkened room. The trumpet maker E. A. Eckel of Anderson, Indiana advertised in a Chicago monthly in November 1927 luminous bands at 50 cents and luminous paint by the bottle (one size $1.00), alongside his trumpets. Luminous markers were also used by investigators to follow mediums and objects in the dark (EQ-CER-0009).",
+      "description": "Phosphorescent paint, and bands painted with it, sold to mark objects such as seance trumpets so that they could be seen in a darkened room. The trumpet maker E. A. Eckel of Anderson, Indiana advertised in a Chicago monthly in November 1927 luminous bands at 50 cents and luminous paint by the bottle at 50 cents and $1.00, by parcel post, alongside his trumpets. Luminous markers were also used by investigators to follow mediums and objects in the dark (EQ-CER-0009).",
       "introduction": {
         "date": null,
         "note": "Not dated."
@@ -3534,9 +3539,9 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Sold by mail through a Chicago monthly, with a Chicago dealer listed (SRC-CER-045)."
+        "basis": "Sold by parcel post from Anderson, Indiana, through an advertisement in a Chicago-published monthly (SRC-CER-045, p. 46); no Chicago seller or stockist was found. The Chicago dealer on the same page, J. M. Simmons of 35 N. Market St., advertised crystals and Ouija boards, not luminous paint or trumpets (corrected by EQT-067, review R4-04)."
       },
       "materials": [
         "phosphorescent pigment in varnish"
@@ -3557,8 +3562,8 @@
       "citations": [
         {
           "sourceId": "SRC-CER-045",
-          "locator": "display advertisements",
-          "supports": "Luminous bands 50 cents and luminous paint by the bottle"
+          "locator": "Nov 1927, p. 46 (leaf n49), page image read (EQT-067)",
+          "supports": "Luminous bands 50 cents and luminous paint by the bottle at 50 cents and $1.00, from Anderson, Indiana"
         },
         {
           "sourceId": "SRC-CER-013",
@@ -4529,8 +4534,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CER-045",
-      "locator": "display advertisement",
-      "notes": "Read from OCR text; page image not checked, digits may be wrong."
+      "locator": "p. 46 (leaf n49)",
+      "notes": "Read from the page image by EQT-067: 'Aluminum Three Section $2.50, Brass 2.25, Fiber 2.00 ... By Parcel Post'."
     },
     {
       "id": "PR-CER-0028",
@@ -4546,14 +4551,14 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CER-045",
-      "locator": "display advertisement",
-      "notes": "Read from OCR text; page image not checked, digits may be wrong."
+      "locator": "p. 46 (leaf n49)",
+      "notes": "Read from the page image by EQT-067: 'Luminous Bands .50'."
     },
     {
       "id": "PR-CER-0029",
       "equipmentId": "EQ-CER-0047",
-      "itemAsListed": "Luminous paint, bottle (larger size)",
-      "amount": 1.0,
+      "itemAsListed": "Luminous Paint, bottle, 50c & $1.00",
+      "amount": 0.5,
       "currency": "USD",
       "unit": "bottle",
       "priceType": "mail-order",
@@ -4563,8 +4568,9 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CER-045",
-      "locator": "display advertisement",
-      "notes": "Read from OCR text; page image not checked, digits may be wrong. The smaller bottle's price is illegible."
+      "locator": "p. 46 (leaf n49)",
+      "notes": "Read from the page image by EQT-067: 'Luminous Paint, bottle ... 50c & $1.00' (two sizes). The smaller bottle's price, illegible in the OCR, is 50 cents.",
+      "amountHigh": 1.0
     },
     {
       "id": "PR-CER-0030",
@@ -4586,7 +4592,7 @@
     {
       "id": "PR-CER-0031",
       "equipmentId": "EQ-CER-0017",
-      "itemAsListed": "Astrological survey for the year (give birthdate)",
+      "itemAsListed": "ASTROLOGICAL SURVEY FOR YEAR 1926. Give birthdate.",
       "amount": 1.0,
       "currency": "USD",
       "unit": "reading",
@@ -4598,7 +4604,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-CER-043",
       "locator": "small advertisements",
-      "notes": "Read from OCR text; page image not checked, digits may be wrong."
+      "notes": "Read from OCR text; page image not checked, digits may be wrong. The February 1927 issue was offering the survey for the previous year, 1926 (wording corrected by EQT-067, review R4-22)."
     },
     {
       "id": "PR-CER-0032",

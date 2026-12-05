@@ -2456,7 +2456,7 @@
       "canonicalName": "Shotgun shells (paper-cased, factory loaded)",
       "category": "firearms",
       "subcategory": "ammunition-commerce",
-      "description": "Factory-loaded shotgun shells with paper tubes and brass bases, sold in boxes of 25 and cases of 500 in 10, 12, 16, 20 and .410 gauge with various shot sizes. Montgomery Ward's 1927 'Red Head' line ran from a low-priced field load to trap loads (97 cents a box of 25 and $18.45 a case of 500 for one 12-gauge trap load, as read in the OCR) and an all-brass shell.",
+      "description": "Factory-loaded shotgun shells with paper tubes and brass bases, sold in boxes of 25 and cases of 500 in 10, 12, 16, 20 and .410 gauge with various shot sizes. Montgomery Ward's 1927 'Red Head' line ran from a low-priced field load to trap loads (97 cents a box of 25 and $18.45 a case of 500 for one 12-gauge trap load, as read in the OCR) and an all-brass shell. In Chicago, Von Lengerke & Antoine priced 12-gauge 'United States' Cartridge Co. 'Ajax' and 'Climax' loads at $19.36 to $24.70 a case of 500 (fall 1926).",
       "introduction": {
         "date": null,
         "note": "Long predates 1927."
@@ -2464,8 +2464,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Mass-market mail-order listings (SRC-ARM-004, SRC-ARM-003)."
+        "chicagoAvailability": "documented",
+        "basis": "Mass-market mail-order listings (SRC-ARM-004, SRC-ARM-003). A Chicago sporting-goods house listed shells by the box and case in 1926 (SRC-EXP-003, pp. 34-35), so Chicago availability is documented (EQT-067)."
       },
       "materials": [
         "paper tube",
@@ -2489,6 +2489,11 @@
           "sourceId": "SRC-ARM-003",
           "locator": null,
           "supports": "Shell tables and shipping rule."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "pp. 34-35 (leaf n18), page image",
+          "supports": "12-gauge factory-loaded shells by the case of 500, Chicago dealer, 1926"
         }
       ],
       "unresolvedQuestions": [],
@@ -2940,7 +2945,7 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Von Lengerke & Antoine, a Chicago specialist sporting-goods house, listed it in its fall and winter 1926 catalogue (SRC-EXP-003), so Chicago availability is documented for 1926-27. Membership itself is not documented by any roll or fee read."
+        "basis": "Von Lengerke & Antoine, a Chicago sporting-goods house, sold equipment made for clubs in its fall and winter 1926 catalogue (SRC-EXP-003): a rifle 'particularly adapted to the requirements of N. R. A. Clubs', targets 'used by Rifle and Revolver Clubs', and traps for 'small clubs' with club score cards; and the city licensed gun clubs (SRC-ARM-013). Clubs in Chicago are therefore documented for 1926-27. Membership itself is not documented by any roll or fee read."
       },
       "typicalOwners": [
         "sportsmen",
@@ -3718,31 +3723,31 @@
       "canonicalName": "Tear-gas devices ('tear gas bombs') in 1920s policing and crime",
       "category": "firearms",
       "subcategory": "accessories-and-cases",
-      "description": "Lachrymatory (tear-producing) gases came out of the First World War. The Bureau of Mines in 1921 described the 'lachrymator (tear producing) and sternutator (sneezing) gases of war' as irritants. The phrase 'tear gas bombs were hurled' appears in a 1925 Chicago Tribune front-page news summary whose context is illegible in the OCR (it may not concern Chicago). What was sold, to whom, and whether pocket tear-gas devices were marketed to civilians for protection in Chicago in 1927 is not established by any source read. Described here only as a historical category.",
+      "description": "Lachrymatory (tear-producing) gases came out of the First World War. The Bureau of Mines in 1921 described the 'lachrymator (tear producing) and sternutator (sneezing) gases of war' as irritants. In Chicago the police held them: Mayor Dever's annual message of 3 November 1926 reported 33 Cadillac cars in police use 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals' (City Council Proceedings, p. 4550). The phrase 'tear gas bombs were hurled' also appears in a 1925 Chicago Tribune front-page news summary whose context is illegible in the OCR. Which devices the police had, who made them, and whether tear-gas devices were sold to civilians in Chicago in 1927 is not established by any source read. Described here only as a historical category.",
       "introduction": {
         "date": "1918",
-        "note": "Wartime use; civilian police use date not established.",
+        "note": "Wartime use; Chicago police held tear gas bombs by November 1926 (SRC-OCC-027 p. 4550); earlier police use not dated.",
         "circa": true
       },
       "availability": {
-        "classification": "unverified",
+        "classification": "institutional",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "basis": "Existence of war tear gases documented (SRC-PRO-007). Chicago newspaper mention (SRC-EDG-028) is a garbled OCR fragment. No catalogue, price or law on civilian sale was read."
+        "chicagoAvailability": "documented",
+        "basis": "Chicago police squad cars carried 'tear gas bombs' in 1926 (mayor's message, SRC-OCC-027 p. 4550), so institutional police availability in Chicago is documented. Existence of war tear gases documented (SRC-PRO-007). The Tribune mention (SRC-EDG-028) is a garbled OCR fragment. No catalogue, price or law on civilian sale was read; civilian availability is unknown."
       },
       "typicalOwners": [
-        "police departments (unverified)",
+        "police departments (Chicago squad cars, 1926)",
         "banks and guards (unverified)"
       ],
       "acquisitionChannels": [
-        "unknown"
+        "institution"
       ],
       "misconceptions": [
-        "Tear gas was not standard issue for 1927 Chicago patrolmen in any source read; do not assume it."
+        "The 1926 Chicago evidence is for equipment carried in squad cars, not individual issue: do not assume every patrolman carried tear gas."
       ],
       "narrativeRelevance": "Appears in press reports of strikes, riots and robberies; treat as rare and institutional.",
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): treat as a circumstance (an irritant cloud that changes what is feasible) and never as a carried item without a documented source.",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-PRO-007",
@@ -3753,10 +3758,15 @@
           "sourceId": "SRC-EDG-028",
           "locator": "front-page news summary (OCR fragment)",
           "supports": "The phrase 'tear gas bombs were hurled' in a 1925 Chicago Tribune news summary; context not legible"
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "p. 4550 (mayor's message, 3 November 1926)",
+          "supports": "33 police Cadillac cars 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals'"
         }
       ],
       "unresolvedQuestions": [
-        "Who made and sold tear-gas grenades, shells and pen-type devices in 1926-27, and whether Chicago police held them, is unresolved. Leads: Lake Erie Chemical Company and Federal Laboratories (background knowledge, not read).",
+        "Who made and sold tear-gas grenades, shells and pen-type devices in 1926-27, and what devices the Chicago police held, is unresolved (UQ-229, UQ-005). Leads: Lake Erie Chemical Company and Federal Laboratories (background knowledge, not read).",
         "No Illinois or Chicago law on civilian tear-gas devices before 1928 was found."
       ],
       "reviewStatus": "unreviewed"
@@ -3955,7 +3965,7 @@
       "canonicalName": "Spirit trumpet (seance trumpet)",
       "category": "occult-and-ceremonial",
       "subcategory": "spiritualism",
-      "description": "A light conical horn, usually in sections, of aluminium, nickel silver or fibre, through which spirit voices were said to speak in the dark ('trumpet seance', 'independent voice'). Painted or applied luminous bands let sitters follow it. E. A. Eckel of Anderson, Indiana advertised 'Eckel's Standard Trumpet' in nickel silver, aluminium and fibre, with luminous bands extra, in Chicago's Psychic Power in 1923 and 1924; the fibre trumpet was $2.00.",
+      "description": "A light conical horn, usually in sections, of aluminium, brass, nickel silver or fibre, through which spirit voices were said to speak in the dark ('trumpet seance', 'independent voice'). Painted or applied luminous bands let sitters follow it. E. A. Eckel of Anderson, Indiana advertised 'Eckel's Standard Trumpet' in nickel silver, aluminium and fibre, with luminous bands extra, in Chicago's Psychic Power in 1923 and 1924; the fibre trumpet was $2.00. In November 1927 he advertised in the Chicago-published Occult Digest a three-section aluminium trumpet at $2.50, brass at $2.25 and fibre at $2.00, by parcel post.",
       "introduction": {
         "date": "1923",
         "note": "Earliest dated advertisement read; the trumpet seance is older (Houdini quotes earlier accounts of trumpets in cabinet seances)."
@@ -3983,15 +3993,20 @@
           "sourceId": "SRC-CER-001",
           "locator": "p. 115 (OCR lines around 6340-6370); Davenport chapter",
           "supports": "Trumpets in seances and in an alleged fraud."
+        },
+        {
+          "sourceId": "SRC-CER-045",
+          "locator": "Nov 1927, p. 46 (leaf n49), page image read (EQT-067)",
+          "supports": "Eckel's trumpets in 1927: aluminium three-section $2.50, brass $2.25, fibre $2.00, by parcel post"
         }
       ],
       "unresolvedQuestions": [
-        "Nickel-silver and aluminium prices illegible in OCR; page images not checked.",
         "Whether Chicago shops (as opposed to mail order) stocked trumpets in 1927 is unverified."
       ],
       "reviewStatus": "unreviewed",
       "materials": [
         "aluminium",
+        "brass",
         "nickel silver",
         "fibre (pressed paper)",
         "luminous paint"
@@ -6204,7 +6219,7 @@
       "legalConsiderations": "Chicago's ordinance punishing fortune-telling for money (Municipal Code s. 1988) was reported by the city's Law Department in 1912 to have been held beyond the city's powers; in 1913 the Council asked the General Assembly for power to prohibit fortune-telling and its advertising (SRC-CER-033, SRC-CER-034). The position in 1927 was not confirmed.",
       "culturalConsiderations": "Readers ranged from sincere practitioners to frauds; do not present any reading as accurate, and do not treat all readers as swindlers.",
       "narrativeRelevance": "A reader's appointment book and mailing list record who came for advice and what they feared.",
-      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location and contact; readings have no supernatural effect in play. The advertising is described in text only and is never reproduced in art (ART-ORIG-016, -018).",
+      "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location and contact; readings have no supernatural effect in play. The advertising is described in text only and is never reproduced in art (ART-ORIG-015, -018).",
       "artworkBrief": "A small upstairs office: a table with a dark cloth, two chairs, a shelf of books and rolled charts, a shaded lamp, a curtain over the door. No reproduced advertisements, signs or real names.",
       "confidence": "directly-documented",
       "citations": [
@@ -6505,7 +6520,7 @@
       ],
       "category": "occult-and-ceremonial",
       "subcategory": "spiritualism",
-      "description": "Phosphorescent paint, and bands painted with it, sold to mark objects such as seance trumpets so that they could be seen in a darkened room. The trumpet maker E. A. Eckel of Anderson, Indiana advertised in a Chicago monthly in November 1927 luminous bands at 50 cents and luminous paint by the bottle (one size $1.00), alongside his trumpets. Luminous markers were also used by investigators to follow mediums and objects in the dark (EQ-CER-0009).",
+      "description": "Phosphorescent paint, and bands painted with it, sold to mark objects such as seance trumpets so that they could be seen in a darkened room. The trumpet maker E. A. Eckel of Anderson, Indiana advertised in a Chicago monthly in November 1927 luminous bands at 50 cents and luminous paint by the bottle at 50 cents and $1.00, by parcel post, alongside his trumpets. Luminous markers were also used by investigators to follow mediums and objects in the dark (EQ-CER-0009).",
       "introduction": {
         "date": null,
         "note": "Not dated."
@@ -6513,9 +6528,9 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Sold by mail through a Chicago monthly, with a Chicago dealer listed (SRC-CER-045)."
+        "basis": "Sold by parcel post from Anderson, Indiana, through an advertisement in a Chicago-published monthly (SRC-CER-045, p. 46); no Chicago seller or stockist was found. The Chicago dealer on the same page, J. M. Simmons of 35 N. Market St., advertised crystals and Ouija boards, not luminous paint or trumpets (corrected by EQT-067, review R4-04)."
       },
       "materials": [
         "phosphorescent pigment in varnish"
@@ -6536,8 +6551,8 @@
       "citations": [
         {
           "sourceId": "SRC-CER-045",
-          "locator": "display advertisements",
-          "supports": "Luminous bands 50 cents and luminous paint by the bottle"
+          "locator": "Nov 1927, p. 46 (leaf n49), page image read (EQT-067)",
+          "supports": "Luminous bands 50 cents and luminous paint by the bottle at 50 cents and $1.00, from Anderson, Indiana"
         },
         {
           "sourceId": "SRC-CER-013",
@@ -21937,7 +21952,7 @@
         "mail-order",
         "employer-issued"
       ],
-      "legalConsiderations": "An ordinary tool. Under the 1919 Illinois deadly-weapons act (SRC-EDG-002) carrying a 'dangerous knife' was an offence only with intent to use it unlawfully against another.",
+      "legalConsiderations": "An ordinary tool, lawful to own and to buy. City level, the default for Chicago scenes (owner decision OD-GDI-07): s. 1248 of the 1922 Municipal Code made it unlawful for any person in the city to carry 'concealed about his person' any 'bowie-knife, dirk, knife, razor or dagger', with no intent element (Moss, SRC-SEC-008 p. 115), so carrying a butcher knife concealed was an offence in itself; in force in 1927 is strongly-inferred (no amendment found). Working use of the knife is not what the section addresses. State level, on top: under the Illinois deadly-weapons acts (1919, SRC-EDG-002; 1925, SRC-EDG-040) carrying a 'dangerous knife' was an offence only with intent to use it unlawfully against another.",
       "narrativeRelevance": "The knife every kitchen and every packing-house worker had; a weapon of opportunity, not a carried weapon.",
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): routine kit for butcher, cook or packing-house characters; held by the GM (OD-GDI-03).",
       "artworkBrief": "A plain wide blade, slightly curved at the tip, with a pale beech handle and three brass rivets; the packing-house version has a cord-wrapped grip and a long, worn, much-sharpened blade.",
@@ -21950,13 +21965,18 @@
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 543",
+          "locator": "leaf n542 (OCR text index 543)",
           "supports": "'Genuine Diamond A' butcher knives by length and price"
         },
         {
           "sourceId": "SRC-EDG-012",
           "locator": "index entry 'Butchers' Tools 342'",
           "supports": "Ward sold butchers' tools in 1927"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "p. 115 (s. 1248)",
+          "supports": "Chicago ordinance: concealed carry of any 'bowie-knife, dirk, knife, razor or dagger' unlawful, with no intent element (1922 code numbering)"
         }
       ],
       "unresolvedQuestions": [
@@ -22015,7 +22035,7 @@
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 543",
+          "locator": "leaf n542 (OCR text index 543)",
           "supports": "'Genuine Diamond A' sticking knife among butcher knives"
         }
       ],
@@ -22034,7 +22054,7 @@
       "canonicalName": "Skinning knife (butcher's, hunter's and trapper's)",
       "category": "edged-weapons",
       "subcategory": "trade-and-kitchen-knives",
-      "description": "A short fixed blade with a broad, upswept curved edge for taking hides off carcasses and pelts. Russell listed a 6-inch beech-handled skinning knife 'will take a keen razor edge' at $7.50 a dozen wholesale; Sears sold a 'Diamond A' skinning knife; and the Chicago dealer Von Lengerke & Antoine sold its own hand-made skinning knives of Jessop silver steel with stag handles and laced sheaths ($5.00) alongside Wade & Butcher 'Trapper' knives for 'dressing skins and furs'.",
+      "description": "A short fixed blade with a broad, upswept curved edge for taking hides off carcasses and pelts. Russell listed a 6-inch beech-handled skinning knife 'will take a keen razor edge' at $7.50 a dozen wholesale; Sears sold a 'Diamond A' skinning knife; and the Chicago dealer Von Lengerke & Antoine sold its own hand-made hunting and skinning knives, drawn from 'Jessup Silver Steel' with stag horn caps and hand-laced bridle-leather sheaths, at $15.00 net (its trout knives of the same make were $5.00), alongside a 'Trapper' knife ($3.00 with sheath) designed 'for dressing skins and furs'.",
       "introduction": {
         "date": "1840",
         "note": "Approximate.",
@@ -22071,12 +22091,12 @@
         },
         {
           "sourceId": "SRC-EXP-003",
-          "locator": "p. 103",
-          "supports": "Dealer's hand-made skinning knives and Wade & Butcher 'Trapper'"
+          "locator": "p. 103 (leaf n52), page image",
+          "supports": "Dealer's hand-made hunting and skinning knives at $15.00 net and 'Trapper' knife"
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 543",
+          "locator": "leaf n542 (OCR text index 543)",
           "supports": "'Genuine Diamond A' skinning knife"
         }
       ],
@@ -22242,12 +22262,12 @@
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 543",
+          "locator": "leaf n542 (OCR text index 543)",
           "supports": "Four-piece kitchen set $1.29"
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 542",
+          "locator": "leaf n541 (OCR text index 542)",
           "supports": "Household and paring knives"
         }
       ],
@@ -22304,7 +22324,7 @@
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 542",
+          "locator": "leaf n541 (OCR text index 542)",
           "supports": "Carving sets by mail"
         }
       ],
@@ -22594,7 +22614,7 @@
       ],
       "category": "edged-weapons",
       "subcategory": "desk-and-domestic",
-      "description": "Blunt desk blades for slitting envelopes and uncut book pages: bone letter openers packed in boxed stationery sets (Ward 1926-27), a brass letter opener in a brushed-brass desk set with blotter holder and inkwell, and a folding 'letter opener knife' with German-silver bolsters (89 cents) in Sears's 1926-27 catalogue; Landers, Frary & Clark listed paper knives by the dozen. In fiction it is the classic weapon of opportunity on a desk.",
+      "description": "Blunt desk blades for slitting envelopes and uncut book pages: bone letter openers packed in boxed stationery sets (Ward 1926-27), a brass letter opener in a brushed-brass desk set with blotter holder and inkwell, and a 'letter opener knife' combining a 5-inch letter opener with a small two-inch blade, German-silver bolsters and a handle 'resembling abalone pearl' (89 cents) in Sears's 1926-27 catalogue; Landers, Frary & Clark listed paper knives by the dozen. In fiction it is the classic weapon of opportunity on a desk.",
       "introduction": {
         "date": "1850",
         "note": "Approximate.",
@@ -22624,7 +22644,7 @@
         "retail-store"
       ],
       "misconceptions": [
-        "A letter opener is usually blunt; it was a desk accessory and a gift, not a knife sold as a weapon."
+        "A letter opener is usually blunt; it was a desk accessory and a gift, not a knife sold as a weapon. Sears's 1926 'letter opener knife', though, also had a small two-inch blade, like a penknife."
       ],
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): desk scene dressing; a possible clue.",
       "artworkBrief": "A slim bone or brass blade with a decorative handle lying on a blotter beside an inkwell; or a folding opener with a long blunt blade and nickel-silver bolsters.",
@@ -22632,12 +22652,12 @@
       "citations": [
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 537",
-          "supports": "Folding 'letter opener knife', 89 cents"
+          "locator": "p. 529 (leaf n536)",
+          "supports": "'Letter opener knife' 6F7125 with a two-inch blade and 5-inch opener, 89 cents (page image)"
         },
         {
           "sourceId": "SRC-CLO-003",
-          "locator": "leaf 768",
+          "locator": "leaf n767 (OCR text index 768)",
           "supports": "Desk set including letter opener"
         },
         {
@@ -22792,7 +22812,7 @@
         "specialist-dealer",
         "mail-order"
       ],
-      "legalConsiderations": "Not singled out by the 1919 or 1925 Illinois deadly-weapons acts read (SRC-EDG-002, SRC-EDG-040); the 'dangerous knife' clause turned on intent to use against another. Federal restriction came only in 1958 (EQ-EDG-0017).",
+      "legalConsiderations": "City level, the default for Chicago scenes (owner decision OD-GDI-07): s. 1248 of the 1922 Municipal Code made it unlawful to carry 'concealed about his person' any 'bowie-knife, dirk, knife, razor or dagger', with no intent element (Moss, SRC-SEC-008 p. 115), so a press-button or fly-open knife carried concealed in Chicago was an offence in itself, like any other knife; in force in 1927 is strongly-inferred. No city provision naming spring or button knives as such was found. State level, on top: the 1919 and 1925 Illinois deadly-weapons acts read (SRC-EDG-002, SRC-EDG-040) do not single them out, and their 'dangerous knife' clause turned on intent to use it against another. Federal restriction came only in 1958 (EQ-EDG-0017).",
       "misconceptions": [
         "The 'switchblade' as a sinister, banned gang weapon is a 1950s image; in 1926 Chicago it was catalogued as a sportsman's convenience."
       ],
@@ -22800,7 +22820,7 @@
         "Do not use the word 'switchblade' in 1927 dialogue as a legal category; the 1958 federal act is anachronistic (EQ-EDG-0017)."
       ],
       "narrativeRelevance": "A gloved hunter's knife that opens with one hand: a period object that later fiction misreads.",
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no special representation; legal texture only (law is setting, OD-GDI-02).",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no special representation; legal texture only (law is setting, OD-GDI-07).",
       "artworkBrief": "A slim stag-handled folding knife about 5 inches closed, with a small round button on the bolster and a clip-point blade; or a heavier buckhorn knife with nickel-silver bolsters. No maker's tang stamp shown.",
       "confidence": "directly-documented",
       "citations": [
@@ -22808,10 +22828,15 @@
           "sourceId": "SRC-EXP-003",
           "locator": "p. 105",
           "supports": "Wade & Butcher press-button knife; KA-BAR Grizzly fly-open knife; prices"
+        },
+        {
+          "sourceId": "SRC-SEC-008",
+          "locator": "p. 115 (s. 1248)",
+          "supports": "Chicago ordinance: concealed carry of any 'bowie-knife, dirk, knife, razor or dagger' unlawful, with no intent element (1922 code numbering)"
         }
       ],
       "unresolvedQuestions": [
-        "Whether any Chicago ordinance named spring or button knives before 1927 was not found; none appears in the code sections read."
+        "No Chicago ordinance naming spring or button knives as such was found; s. 1248 covers concealed carry of any knife (SRC-SEC-008)."
       ],
       "reviewStatus": "unreviewed"
     },
@@ -26296,10 +26321,10 @@
         "note": "BSA incorporated 1910; prices here from June 1927."
       },
       "availability": {
-        "classification": "common",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "BSA Chicago service station (SRC-EXP-023); Chicago Council camp list (SRC-EXP-024)."
+        "basis": "BSA Chicago service station (SRC-EXP-023); Chicago Council camp list (SRC-EXP-024). Supply advertisements and a kit list prove sale and intended use, not how many boys owned the outfit, so 'common' is not used (EQT-067, review R4-16)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -26556,11 +26581,11 @@
         "note": "Booklet date; the camps opened in 1911."
       },
       "availability": {
-        "classification": "common",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": "Owasippe camps near Whitehall, Michigan, reached from Chicago by lake steamer.",
-        "basis": "Chicago Council booklet (SRC-EXP-024)."
+        "basis": "Chicago Council booklet (SRC-EXP-024): camp periods June 27 to August 20 at $15.00 for two weeks including transportation. Attendance was not recorded, so 'common' is not used (EQT-067, review R4-16)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -27911,7 +27936,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago lab supply catalog (SRC-MED-001) and Betz list (SRC-MED-010)."
+        "basis": "Chicago lab supply catalog (SRC-MED-001) and Betz list (SRC-MED-010). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -29179,7 +29204,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Sold by a Chicago laboratory supply house (SRC-MED-001)."
+        "basis": "Sold by a Chicago laboratory supply house (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -29265,7 +29290,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001)."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -29329,7 +29354,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001)."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -29397,7 +29422,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001)."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -29452,7 +29477,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago trade catalog (SRC-MED-001)."
+        "basis": "Chicago trade catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -29508,7 +29533,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": "K&E's Chicago branch at 516-20 S. Dearborn St.",
-        "basis": "K&E catalog with Chicago branch (SRC-MED-003); Gurley manual (SRC-MED-004)."
+        "basis": "K&E catalog with Chicago branch (SRC-MED-003); Gurley manual (SRC-MED-004). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -29605,7 +29630,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "K&E Chicago branch (SRC-MED-003)."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -29705,7 +29730,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "K&E catalog with Chicago branch (SRC-MED-002, SRC-MED-003)."
+        "basis": "K&E catalog with Chicago branch (SRC-MED-002, SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -29770,7 +29795,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "K&E catalog (SRC-MED-003)."
+        "basis": "K&E catalog (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -29815,7 +29840,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001)."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -29867,7 +29892,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001); Weather Bureau stations used the type."
+        "basis": "Chicago laboratory catalog (SRC-MED-001); Weather Bureau stations used the type. Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -29919,7 +29944,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001)."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -30076,7 +30101,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001)."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -30130,7 +30155,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001)."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -30273,7 +30298,7 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Sold by a Chicago laboratory supplier (SRC-MED-001) and a Boston surgical supplier (SRC-MED-009)."
+        "basis": "Sold by a Chicago laboratory supplier (SRC-MED-001) and a Boston surgical supplier (SRC-MED-009). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -30836,7 +30861,7 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago laboratory supplier (SRC-MED-001)."
+        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -30877,7 +30902,7 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E's Chicago branch at 516-20 S. Dearborn St. (SRC-MED-003)."
+        "basis": "K&E's Chicago branch at 516-20 S. Dearborn St. (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -30919,7 +30944,7 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E Chicago branch (SRC-MED-003)."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -30968,7 +30993,7 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E Chicago branch (SRC-MED-003)."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -31009,7 +31034,7 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E Chicago branch (SRC-MED-003)."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -31054,7 +31079,7 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago laboratory supplier (SRC-MED-001)."
+        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -31097,7 +31122,7 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago laboratory supplier (SRC-MED-001)."
+        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -31197,7 +31222,7 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E Chicago branch (SRC-MED-003)."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -31238,7 +31263,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago laboratory supplier (SRC-MED-001)."
+        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -38594,7 +38619,7 @@
       "canonicalName": "Lunch kit and vacuum bottle",
       "category": "personal-possessions",
       "subcategory": "bags",
-      "description": "The worker's and schoolchild's lunch container: a black-enamelled tin box with a leather or wire handle and a hinged lid holding a pint vacuum bottle in the lid. Sears' fall 1926 catalogue sold a complete lunch kit with vacuum bottle at $1.38, \"popular with factory, office and outdoor workers, school children and all who carry lunch\", and the empty box separately; Ward's spring 1927 catalogue sold a metal lunch kit with a pint vacuum bottle at $1.58, and both sold American-made vacuum bottles on their own. Read from the page image, Ward's 1927 catalogue (p. 334) priced its black-enamelled metal kit with a pint vacuum bottle at $1.78, with the owner's initials in gold free, and pitched it at school lunches; the $1.58 read from the OCR of the same listing (PR-PER-0089) is probably a misreading. At Hawthorne and similar plants workers brought their own lunch (EQ-OCC-0026). (Evidence from merged EQ-OCC-0071, EQT-066.)",
+      "description": "The worker's and schoolchild's lunch container: a black-enamelled tin box with a leather or wire handle and a hinged lid holding a pint vacuum bottle in the lid. Sears' fall 1926 catalogue sold a 'Leader' complete lunch kit with vacuum bottle at $1.38, \"popular with factory, office and outdoor workers, school children and all who carry lunch\", and the empty box separately. Ward's spring 1927 catalogue (p. 334, read from the page image) priced its black-enamelled metal kit with a pint vacuum bottle (557 F 8240) at $1.78, with the owner's initials in gold free, and pitched it at school lunches; both sold American-made vacuum bottles on their own. At Hawthorne and similar plants workers brought their own lunch (EQ-OCC-0026). (Evidence from merged EQ-OCC-0071, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -38614,24 +38639,18 @@
           "supports": "Complete lunch kit with vacuum bottle $1.38 for factory, office and outdoor workers and school children."
         },
         {
-          "sourceId": "SRC-PER-001",
-          "locator": "leaf n335, OCR only",
-          "supports": "Metal lunch kit with pint vacuum bottle $1.58."
-        },
-        {
           "sourceId": "SRC-CLO-002",
           "locator": "archive.org text index n455, OCR only",
           "supports": "Metal lunch kit with pint vacuum bottle, mahogany finish."
         },
         {
           "sourceId": "SRC-OCC-001",
-          "locator": "p. 334 (leaf n335), page image",
-          "supports": "Metal lunch kit with vacuum bottle, $1.78 (carried over from merged EQ-OCC-0071)."
+          "locator": "p. 334 (leaf n335), page image (rechecked by EQT-067)",
+          "supports": "Metal lunch kit with pint vacuum bottle 557 F 8240, $1.78; the $1.58 beside it is the Laundry Mailing Case 57 F 8216."
         }
       ],
       "unresolvedQuestions": [
-        "Whether Chicago factory workers more often carried lunch, bought it from lunch wagons, or ate at saloon-successor lunchrooms in 1927.",
-        "Ward 1927 lunch kit price: $1.78 on the page image (PR-OCC-0060, occupational workstream) against $1.58 from the OCR (PR-PER-0089). Recheck leaf n335 (EQT-066)."
+        "Whether Chicago factory workers more often carried lunch, bought it from lunch wagons, or ate at saloon-successor lunchrooms in 1927."
       ],
       "reviewStatus": "unreviewed",
       "alternativeNames": [
@@ -46364,9 +46383,9 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text."
+        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text. The ordinance text is documented for 1923 (Chicago-specific); that it was still in force in 1927 is strongly-inferred (no amendment found), as for the other 1922-code records (EQT-056 R3-03; confidence lowered by EQT-067, review R4-06)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
@@ -46409,9 +46428,9 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text."
+        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text. The ordinance text is documented for 1923 (Chicago-specific); that it was still in force in 1927 is strongly-inferred (no amendment found), as for the other 1922-code records (EQT-056 R3-03; confidence lowered by EQT-067, review R4-06)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
@@ -46452,9 +46471,9 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text."
+        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text. The ordinance text is documented for 1923 (Chicago-specific); that it was still in force in 1927 is strongly-inferred (no amendment found), as for the other 1922-code records (EQT-056 R3-03; confidence lowered by EQT-067, review R4-06)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
@@ -46684,9 +46703,9 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text."
+        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text. The ordinance text is documented for 1923 (Chicago-specific); that it was still in force in 1927 is strongly-inferred (no amendment found), as for the other 1922-code records (EQT-056 R3-03; confidence lowered by EQT-067, review R4-06)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
@@ -46723,9 +46742,9 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text."
+        "basis": "Chicago ordinance (1922 code) as printed in Moss (SRC-SEC-008), applied to 1927 by inference from the 1923 text. The ordinance text is documented for 1923 (Chicago-specific); that it was still in force in 1927 is strongly-inferred (no amendment found), as for the other 1922-code records (EQT-056 R3-03; confidence lowered by EQT-067, review R4-06)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
@@ -50245,8 +50264,8 @@
       "availability": {
         "classification": "ubiquitous",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Chicago Surface Lines fares (EQ-TRN-0022 sources); unification plan (SRC-TRN-057)."
+        "chicagoAvailability": "inferred",
+        "basis": "Chicago Surface Lines free transfers between its own lines: 7-cent fare with transfers and May 1927 ride and transfer counts are reported through an earlier repository pass (SRC-TRN-001, secondary); the January 1927 unification plan (SRC-TRN-057) speaks of transfers between classes of service. No 1927 transfer slip or CSL rule was read, so Chicago availability is inferred, matching the record's strongly-inferred confidence (EQT-067, review R4-06)."
       },
       "misconceptions": [
         "Transfers from street car to the L were not available in 1927."
@@ -50260,6 +50279,11 @@
           "sourceId": "SRC-TRN-057",
           "locator": "news on the Chicago plan of 8 January 1927; buyers' guide",
           "supports": "One fare with transfers proposed between classes of service; Globe Ticket Co. listed for tickets and transfers."
+        },
+        {
+          "sourceId": "SRC-TRN-001",
+          "locator": "Chicago Surface Lines fares and May 1927 rides",
+          "supports": "7-cent cash fare with free transfers; transfer counts (secondary repository pass)"
         }
       ],
       "unresolvedQuestions": [

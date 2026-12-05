@@ -6,6 +6,8 @@ Update EQT-032b (2026-12-04): merged the register candidates of `municipal-code-
 
 Update after review EQT-056 (2026-12-04, §6.2 item 4): UQ-001 is narrowed to whether ordinary sheath knives (and, by the same words, blackjacks) were weapons "of like character" under s. 1255; new question UQ-216 records the conflict over the Douglass National Bank's closing date; UQ-003, and the confidence lines of ANA-047 and MIS-080, now give the registry's confidence for the absence of a city private-driver licence (`weakly-inferred`, EQ-COM-0072).
 
+Update after review EQT-067 (2026-12-05): UQ-229 narrowed to makers and civilian sale, its police part answered and folded into UQ-005 (SRC-OCC-027 p. 4550); UQ-251 cites ANA-098 as narrowed; the Ward lunch-kit price conflict in UQ-015's EQB-007 list is closed (PR-PER-0089 removed).
+
 Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (the equipment expansion, EQT-060 to EQT-065). New questions UQ-217 to UQ-253 are in section 20, grouped by workstream. Candidates that repeated an existing question were folded into it with an "Update (EQT-066)" line (UQ-015, UQ-020, UQ-053, UQ-067, UQ-109, UQ-117, UQ-137, UQ-148, UQ-164, UQ-168, UQ-208, UQ-209, UQ-210, UQ-212); where the new records answer part of a question, the status line says so. The priority 1 summary is now section 21. The candidate-to-entry mapping is in [reviews/EQT-066-integration.md](reviews/EQT-066-integration.md).
 
 Each entry gives the question, why it matters for Aevor, the best lead (source or archive), the workstream that raised it with the original candidate number, a priority and a status.
@@ -98,7 +100,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Best lead:** Chicago Police Department annual reports; City Council proceedings; Cook County jail records.
 - **Raised by:** firearms Q5 (part); protective-equipment Q2; security-and-investigation Q3.
 - **Priority:** 2
-- **Status:** partly answered by police-records (README §3.4; EQ-ARM-0027, EQ-ARM-0028, EQ-PRO-0033): the 33 Cadillac squad cars of 1926 carried "shotguns, tear gas bombs" (SRC-OCC-027 p. 4550) and the 1926-27 squad cars had gun racks; the Council authorised five Thompsons in November 1927 (SRC-SEC-036 pp. 1245, 1404; ANA-089). No body armour or shields appear in the 1927-28 budgets (absence, not proof). Open: total holdings of shotguns and any Thompsons held by other routes; restraints and the Cook County jail.
+- **Status:** partly answered by police-records (README §3.4; EQ-ARM-0027, EQ-ARM-0028, EQ-PRO-0033): the 33 Cadillac squad cars of 1926 carried "shotguns, tear gas bombs" (SRC-OCC-027 p. 4550; now also on EQ-ARM-0061, EQT-067, which folds the police part of UQ-229 in here) and the 1926-27 squad cars had gun racks; the Council authorised five Thompsons in November 1927 (SRC-SEC-036 pp. 1245, 1404; ANA-089). No body armour or shields appear in the 1927-28 budgets (absence, not proof). Open: total holdings of shotguns and any Thompsons held by other routes; restraints and the Cook County jail.
 
 ### UQ-006 The 1927 Chicago police star and detectives' identification
 
@@ -196,7 +198,7 @@ Questions raised by two or more workstreams, or raised by one and answered in pa
 - **Raised by:** clothing Q16; firearms Q14; survival-and-expedition Q14, Q15; security-and-investigation Q13; transportation Q15; domestic-and-institutional Q13; occult-and-ceremonial Q10, Q11.
 - **Priority:** 2
 - **Status:** open.
-- **EQB-007 additions (EQT-066):** domestic-and-institutional: Ward cash prices for the player piano, sad irons, range boiler and davenport bed; edged-weapons: the linoleum knife No. 424 and the fisherman's knife in the jobber OCR; personal-possessions: bottled ink, alarm clocks, sanitary napkins, electric trains, coaster wagons, golf outfits and the Ward trap-drum outfit; protective-equipment: Spalding goalkeepers' leg guards, ankle supporters and boxers' head guards; transportation: a clean Goodrich automobile tariff; clothing: OCR-only prices in EQ-CLO-0059 to EQ-CLO-0075; and the Ward 1927 lunch kit ($1.78 page image against $1.58 OCR, PR-PER-0089). Survival-and-expedition Q14 (fishing tackle) is partly answered from the Ward Spring 1927 OCR (SRC-EXP-022); page images still unchecked.
+- **EQB-007 additions (EQT-066):** domestic-and-institutional: Ward cash prices for the player piano, sad irons, range boiler and davenport bed; edged-weapons: the linoleum knife No. 424 and the fisherman's knife in the jobber OCR; personal-possessions: bottled ink, alarm clocks, sanitary napkins, electric trains, coaster wagons, golf outfits and the Ward trap-drum outfit; protective-equipment: Spalding goalkeepers' leg guards, ankle supporters and boxers' head guards; transportation: a clean Goodrich automobile tariff; clothing: OCR-only prices in EQ-CLO-0059 to EQ-CLO-0075. The Ward 1927 lunch kit conflict is closed (EQT-067, review R4-07): the page image shows the kit at $1.78 (557 F 8240); the $1.58 read from the OCR belongs to the adjacent Laundry Mailing Case (57 F 8216), and PR-PER-0089 was removed. EQT-067 also checked the Von Lengerke & Antoine 1926 catalogue (SRC-EXP-003) against page images at pp. 34-35 and 102-103 (one shell range and one knife price corrected); its other prices, about 80, remain OCR-only (review EQT-067 R4-15). Survival-and-expedition Q14 (fishing tackle) is partly answered from the Ward Spring 1927 OCR (SRC-EXP-022); page images still unchecked.
 
 ### UQ-016 Introduction dates of post-1927 items that rest on background knowledge
 
@@ -2180,14 +2182,14 @@ Questions raised by the EQB-007 expansion (EQT-060 to EQT-065) that no existing 
 - **Priority:** 3
 - **Status:** open (new).
 
-### UQ-229 Tear-gas devices in 1926-27
+### UQ-229 Tear-gas devices in 1926-27: makers and civilian sale
 
-- **Question:** Who made and sold tear-gas devices in 1926-27, and did the Chicago police hold any?
-- **Why it matters:** EQ-ARM-0061 is `unverified`; police and robbery scenes. Recorded descriptively only.
+- **Question:** Who made and sold tear-gas devices in 1926-27, and were any sold to civilians in Chicago? (Whether the Chicago police held any is answered; what they held is part of UQ-005.)
+- **Why it matters:** EQ-ARM-0061; police, bank and robbery scenes. Recorded descriptively only.
 - **Best lead:** Federal Laboratories and Lake Erie Chemical company histories; police annual reports (UQ-186).
 - **Raised by:** firearms 19.
 - **Priority:** 2
-- **Status:** open (new).
+- **Status:** partly answered (EQT-067, review R4-03): the Chicago police held tear gas, since Mayor Dever's message of 3 November 1926 reported the 33 police Cadillacs "fully equipped with shotguns, tear gas bombs" (SRC-OCC-027 p. 4550; EQ-ARM-0061, now `institutional`, Chicago availability `documented`; AV-ARM-0023). Police holdings are followed under UQ-005. Open: makers, device types and any civilian sale.
 
 ### UQ-230 Chicago gun clubs and rifle clubs
 
@@ -2381,7 +2383,7 @@ Questions raised by the EQB-007 expansion (EQT-060 to EQT-065) that no existing 
 ### UQ-251 Chauffeur's livery: cut, colour, price and who paid
 
 - **Question:** What did a 1927 Chicago chauffeur's livery look like, what did it cost, and who paid for it?
-- **Why it matters:** CP-019; ANA-098 (EQ-CLO-0055 is weakly inferred).
+- **Why it matters:** CP-019; ANA-098, narrowed in EQT-067 to the one 1928 report that a formal household fitted its driver with "a chauffeur's uniform" (EQ-CLO-0055 is weakly inferred).
 - **Best lead:** Uniform makers' catalogues; employment advertising.
 - **Raised by:** clothing 17.
 - **Priority:** 3

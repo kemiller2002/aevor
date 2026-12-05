@@ -3836,7 +3836,7 @@
       "canonicalName": "Lunch kit and vacuum bottle",
       "category": "personal-possessions",
       "subcategory": "bags",
-      "description": "The worker's and schoolchild's lunch container: a black-enamelled tin box with a leather or wire handle and a hinged lid holding a pint vacuum bottle in the lid. Sears' fall 1926 catalogue sold a complete lunch kit with vacuum bottle at $1.38, \"popular with factory, office and outdoor workers, school children and all who carry lunch\", and the empty box separately; Ward's spring 1927 catalogue sold a metal lunch kit with a pint vacuum bottle at $1.58, and both sold American-made vacuum bottles on their own. Read from the page image, Ward's 1927 catalogue (p. 334) priced its black-enamelled metal kit with a pint vacuum bottle at $1.78, with the owner's initials in gold free, and pitched it at school lunches; the $1.58 read from the OCR of the same listing (PR-PER-0089) is probably a misreading. At Hawthorne and similar plants workers brought their own lunch (EQ-OCC-0026). (Evidence from merged EQ-OCC-0071, EQT-066.)",
+      "description": "The worker's and schoolchild's lunch container: a black-enamelled tin box with a leather or wire handle and a hinged lid holding a pint vacuum bottle in the lid. Sears' fall 1926 catalogue sold a 'Leader' complete lunch kit with vacuum bottle at $1.38, \"popular with factory, office and outdoor workers, school children and all who carry lunch\", and the empty box separately. Ward's spring 1927 catalogue (p. 334, read from the page image) priced its black-enamelled metal kit with a pint vacuum bottle (557 F 8240) at $1.78, with the owner's initials in gold free, and pitched it at school lunches; both sold American-made vacuum bottles on their own. At Hawthorne and similar plants workers brought their own lunch (EQ-OCC-0026). (Evidence from merged EQ-OCC-0071, EQT-066.)",
       "introduction": {
         "date": null,
         "note": null
@@ -3856,24 +3856,18 @@
           "supports": "Complete lunch kit with vacuum bottle $1.38 for factory, office and outdoor workers and school children."
         },
         {
-          "sourceId": "SRC-PER-001",
-          "locator": "leaf n335, OCR only",
-          "supports": "Metal lunch kit with pint vacuum bottle $1.58."
-        },
-        {
           "sourceId": "SRC-CLO-002",
           "locator": "archive.org text index n455, OCR only",
           "supports": "Metal lunch kit with pint vacuum bottle, mahogany finish."
         },
         {
           "sourceId": "SRC-OCC-001",
-          "locator": "p. 334 (leaf n335), page image",
-          "supports": "Metal lunch kit with vacuum bottle, $1.78 (carried over from merged EQ-OCC-0071)."
+          "locator": "p. 334 (leaf n335), page image (rechecked by EQT-067)",
+          "supports": "Metal lunch kit with pint vacuum bottle 557 F 8240, $1.78; the $1.58 beside it is the Laundry Mailing Case 57 F 8216."
         }
       ],
       "unresolvedQuestions": [
-        "Whether Chicago factory workers more often carried lunch, bought it from lunch wagons, or ate at saloon-successor lunchrooms in 1927.",
-        "Ward 1927 lunch kit price: $1.78 on the page image (PR-OCC-0060, occupational workstream) against $1.58 from the OCR (PR-PER-0089). Recheck leaf n335 (EQT-066)."
+        "Whether Chicago factory workers more often carried lunch, bought it from lunch wagons, or ate at saloon-successor lunchrooms in 1927."
       ],
       "reviewStatus": "unreviewed",
       "alternativeNames": [
@@ -6548,23 +6542,6 @@
       "sourceId": "SRC-PER-002",
       "locator": "leaf n521",
       "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
-    },
-    {
-      "id": "PR-PER-0089",
-      "equipmentId": "EQ-PER-0063",
-      "itemAsListed": "Metal lunch kit with pint vacuum bottle",
-      "amount": 1.58,
-      "currency": "USD",
-      "unit": "kit",
-      "priceType": "mail-order",
-      "date": "1927",
-      "place": "United States, national mail order (Ward, Baltimore house edition)",
-      "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
-      "confidence": "contradicted",
-      "sourceId": "SRC-PER-001",
-      "locator": "leaf n335",
-      "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra. EQT-066: the occupational workstream read the same listing from the page image as $1.78 (PR-OCC-0060); this OCR figure is probably a misreading."
     },
     {
       "id": "PR-PER-0090",

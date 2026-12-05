@@ -137,4 +137,4 @@ These proposals follow the owner-approved direction in `design/equipment-and-pos
 - **The licence's citizenship condition** (EQ-ARM-0051) is setting law, under OD-EQ-10: a fact that shapes access, never a dice modifier.
 - **Range commodities and cleaning kit** (EQ-ARM-0047 to -0057) are routine kit or scene dressing. Never track them.
 - **Signal pistols, saluting cannon and blanks** (EQ-ARM-0058 to -0060) are noise and misreading in the fiction only.
-- **Tear gas** (EQ-ARM-0061) appears only as a documented circumstance, never as a carried item, until a period source supports it.
+- **Tear gas** (EQ-ARM-0061) appears only as a documented circumstance, never as a carried item, until a period source supports it. The documented circumstance is institutional: Chicago police squad cars carried "tear gas bombs" in 1926 (SRC-OCC-027 p. 4550).
