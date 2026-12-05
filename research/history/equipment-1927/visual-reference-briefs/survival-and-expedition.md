@@ -68,6 +68,19 @@ General rule: 1927 camping gear is heavy, khaki or white, made of canvas, wood, 
 - A schooner at anchor off a rocky northern shore, a power boat alongside, a radio aerial strung between masts.
 - An excavation with dozens of local workers carrying baskets, a light railway of tip cars, foremen in headcloths, two Western staff in sun helmets with notebooks. Show the workers as skilled people at work.
 
+## EQB-007 additions (EQ-EXP-0061 to 0084)
+
+Real products may be drawn and named in plain lettering under ART-ORIG-018, with no logos, badges or advertisements.
+
+- **Sun helmet (0061).** A domed white or khaki pith or cork helmet with a wide brim and a cloth band, ventilated at the crown; on expedition staff, never as costume shorthand for a nationality.
+- **Expedition house and light railway (0062, 0063).** A low mud-brick or stone house with a courtyard and workrooms, tents still pitched nearby; on the dig, narrow portable track with small steel V-shaped tip cars, a turntable and a spoil chute down the slope, workers emptying baskets into the cars. Covered by the excavation sign-off: survey plates and invented artifacts only.
+- **Fishing (0064 to 0068).** A tubular steel or split-bamboo rod with a small nickel casting reel; a woven willow creel on a canvas strap; a leather fly wallet; a hinged japanned tackle box; a wooden-framed landing net and a dented minnow bucket.
+- **Decoys and calls (0069, 0070).** Painted wooden mallard decoys, heavy, strung on lines with lead weights; a turned wooden duck call on a cord round a hunter's neck.
+- **Scout outfit (0071 to 0077).** A boy in khaki shirt, shorts and stockings with a broad-brimmed campaign hat, a canvas haversack, an aluminium mess kit and felt-covered canteen, a rolled grey or khaki blanket; semaphore flags in two colours. No BSA emblem or badges in art. Owasippe scenes: a lake steamer at a pier, boys with suitcases and blanket rolls.
+- **Boating and camp (0078 to 0080).** A varnished wooden paddle; ash oars in iron oarlocks; a tin cold-blast lantern with a wire guard and glass globe; mosquito netting hung over a cot.
+- **Emergency outfit (0081 to 0083).** A box kite lifting a thin wire aerial above a downed aircraft on ice or water, a small generator or hand-cranked dynamo, a canvas-covered set; a fat-barrelled flare pistol; a grey rubberised-fabric boat.
+- **Galilean field glass (0084).** Short, stubby twin tubes with large eyecups and no prism humps, often leather-covered and worn; compare the humped prism binocular of 0044.
+
 ## Common anachronisms to avoid
 
 Nylon, bright synthetic colours, aluminium frame packs, propane cylinders, LED or plastic lights, inflatable life jackets, modern climbing harnesses and helmets, freeze-dried food pouches.

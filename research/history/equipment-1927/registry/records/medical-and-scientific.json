@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "workstream": "medical-and-scientific",
   "prefix": "MED",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "batches": [
-    "EQB-003"
+    "EQB-003",
+    "EQB-007"
   ],
   "sources": [
     {
@@ -16,11 +17,11 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/LaboratoryApparatusForChemicalIndustrialMetallurgicalBacteriological",
-      "summary": "557-page trade catalog of Central Scientific Co., 460 East Ohio Street, Chicago (cable address CENCO). Lists Pyrex and 'resistance grade' beakers with prices, Spencer microscopes (Cenco states it is agent for Spencer Lens Co.), analytical balances made for Cenco by Voland & Sons, autoclaves and sterilizers, aneroid and Weather Bureau-type mercurial barometers, anemometers, galvanometers, Leeds & Northrup Wheatstone bridges, spectroscopes, and Bausch & Lomb and Zeiss optical instruments.",
+      "summary": "557-page trade catalog of Central Scientific Co., 460 East Ohio Street, Chicago (cable address CENCO). Lists Pyrex and 'resistance grade' beakers with prices, Spencer microscopes (Cenco states it is agent for Spencer Lens Co.), analytical balances made for Cenco by Voland & Sons, autoclaves and sterilizers, aneroid and Weather Bureau-type mercurial barometers, anemometers, galvanometers, Leeds & Northrup Wheatstone bridges, spectroscopes, and Bausch & Lomb and Zeiss optical instruments. EQB-007 additions: white drill laboratory coat $3.00 (pp. 14-15); torsion \"Solution or Prescription\" balance no. 530, 120 g capacity, 2 mg sensitivity; recording barometer (barograph) no. 908 $50.00 with charts at $3.00 a box (a year's supply); hygrometers of the dial, hair, Mason wet-and-dry-bulb and hygrodeik types; Bunsen burners for coal gas, acetylene and other gases. Several OCR prices on these pages are garbled and were not used.",
       "reliability": "Primary Chicago trade catalog; prices are the seller's list prices to laboratories and institutions.",
-      "limitations": "Read as archive.org OCR text (djvu.txt), not page images; digits and column alignment are unreliable. Dated c. 1922 by the archive record; 1927 prices may differ. Sections read: title pages, beakers (Pyrex), microscopes, balances, barometers, anemometers, galvanometers, Wheatstone bridges, spectroscopes.",
+      "limitations": "Read as archive.org OCR text (djvu.txt), not page images; digits and column alignment are unreliable. Dated c. 1922 by the archive record; 1927 prices may differ. Sections read: title pages, beakers (Pyrex), microscopes, balances, barometers, anemometers, galvanometers, Wheatstone bridges, spectroscopes. EQB-007 also read: laboratory coats, torsion balances, Bunsen burners, recording barometer and hygrometer pages.",
       "publicationDateNote": "Archive record gives 'c. 1922'.",
-      "locator": "Front matter; beakers nos. 1124-1134; balances nos. 450-471 and Cenco model; barometers nos. 881-900; microscopes nos. 8528-8546; galvanometers F4453-F4458; bridge F4743A; spectroscopes 12590-12604",
+      "locator": "Front matter; beakers nos. 1124-1134; balances nos. 450-471 and Cenco model; barometers nos. 881-900; microscopes nos. 8528-8546; galvanometers F4453-F4458; bridge F4743A; spectroscopes 12590-12604; EQB-007: pp. 14-15 (laboratory coats and gowns); pp. 33-35 (torsion prescription and solution balances); c. p. 100 (Bunsen burners); pp. 51-52 (recording barometer no. 908); pp. 294-295 (hygrometers)",
       "archivalId": "archive.org LaboratoryApparatusForChemicalIndustrialMetallurgicalBacteriological",
       "geography": "Chicago, Illinois"
     },
@@ -49,10 +50,10 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/CatalogueOfKeuffelAndEsserCo36Edition1921",
-      "summary": "Same edition as SRC-MED-002 with a price list bound in. Title page gives the Chicago branch as 516-20 S. Dearborn Street. Price list: Brunton pocket transit 5368-1 $30.00, sling case $3.80; engineer's transits nos. 5040-5077 about $315-$380 (one special model $845); levels and builder's transits nos. 5107-5129N $63-$190; hand levels $6.25-$32; Abney level $28.",
+      "summary": "Same edition as SRC-MED-002 with a price list bound in. Title page gives the Chicago branch as 516-20 S. Dearborn Street. Price list: Brunton pocket transit 5368-1 $30.00, sling case $3.80; engineer's transits nos. 5040-5077 about $315-$380 (one special model $845); levels and builder's transits nos. 5107-5129N $63-$190; hand levels $6.25-$32; Abney level $28. EQB-007 additions (bound price list, letter-spaced OCR collapsed for reading): planimeters no. 4210 $18.50 to N4262 $195.00; rain gauges no. 5980 (Howard) $6.50, 5982 (Symon) $10.00, 5984 (Glaisher) $12.00, 5971 registering $40.00; pedometers 6900 $5.50, 6901 $6.00, passometer 6905 $7.00, odometer 6910 $18.00; leveling rods 6250 $30.00 down to $17.50 (6252); plumb bobs about $1.25-$5.80; band chains from $7.55 (7660); measuring chains from $4.00 (7786A).",
       "reliability": "Primary manufacturer's price list.",
       "limitations": "Read as archive.org OCR text (djvu.txt), not page images; digits and column alignment are unreliable. Text is letter-spaced; prices were read after removing spaces, and page images were not checked. The price list is undated within the scan and may be a later revision than 1921.",
-      "locator": "Title page; bound price list pp. 30-32 (transits, levels, Brunton, compasses, hand levels)",
+      "locator": "Title page; bound price list pp. 30-32 (transits, levels, Brunton, compasses, hand levels); EQB-007: pp. 251-260 (planimeters), 384 (rain gauges), 394 (pedometers and odometers), 395-405 (leveling rods, ranging poles), 406-407 (plumb bobs), 448-455 (band chains, measuring chains, chaining arrows) and the matching bound price-list entries",
       "archivalId": "archive.org CatalogueOfKeuffelAndEsserCo36Edition1921",
       "geography": "Hoboken NJ; Chicago branch 516-20 S. Dearborn St."
     },
@@ -113,10 +114,10 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "summary": "National mail-order catalog (Baltimore house edition; Chicago head office). Drug and sickroom pages list Johnson & Johnson 'Red Cross' gauze and absorbent cotton, zinc oxide adhesive plaster, roller bandages, fountain syringes and hot water bottles, a one-minute nursery fever thermometer in hard rubber case ($1.15), trusses, crutches (rock maple, made to measure, $1.98 a pair; a higher grade pair about $11.9x), wheel chairs (drop-arm reclining chair about $34.65-$40.35 by tire type, shipped by freight; free wheel chair catalogue offered), a speaking tube 'for the deaf', violet ray machines marketed for home or professional use with instructions for '88 common ailments', and radio 'B' battery meters and a Jewel pattern 140 combination voltmeter.",
+      "summary": "National mail-order catalog (Baltimore house edition; Chicago head office). Drug and sickroom pages list Johnson & Johnson 'Red Cross' gauze and absorbent cotton, zinc oxide adhesive plaster, roller bandages, fountain syringes and hot water bottles, a one-minute nursery fever thermometer in hard rubber case ($1.15), trusses, crutches (rock maple, made to measure, $1.98 a pair; a higher grade pair about $11.9x), wheel chairs (drop-arm reclining chair about $34.65-$40.35 by tire type, shipped by freight; free wheel chair catalogue offered), a speaking tube 'for the deaf', violet ray machines marketed for home or professional use with instructions for '88 common ailments', and radio 'B' battery meters and a Jewel pattern 140 combination voltmeter. EQB-007 additions: hot-water bottles and combination fountain syringes about $1.75-$2.39; aluminium hot-water bottle $1.49; folding vapor bath cabinet \"with alcohol stove\" (claims for reducing flesh, colds and Bright's disease) $12.69 double thickness; enamelled bed pans; invalid back rest about $2.59-$3.39; rubber gloves and atomizers (one \"endorsed by the U.S. Health Service\"); abdominal supporters $1.79-$3.95 \"for hernia and floating kidney\"; made-to-measure elastic hosiery $2.10-$10.98; shoulder braces; proprietary remedies such as Miles' Nervine; window, candy and incubator thermometers (Taylor candy thermometer $1.75).",
       "reliability": "Primary national mail-order catalog published in Chicago.",
-      "limitations": "Read as archive.org OCR text (djvu.txt), not page images; digits and column alignment are unreliable. Multi-column OCR scrambles prices and item numbers; every price here needs page-image verification.",
-      "locator": "Drug and sickroom pages (index: thermometers, crutches pp. 271, trusses, wheel chairs); violet ray page; radio accessories page",
+      "limitations": "Read as archive.org OCR text (djvu.txt), not page images; digits and column alignment are unreliable. Multi-column OCR scrambles prices and item numbers; every price here needs page-image verification. EQB-007 pages (268-274, 322) were read in the OCR text; prices marked strongly-inferred where digits were garbled.",
+      "locator": "Drug and sickroom pages (index: thermometers, crutches pp. 271, trusses, wheel chairs); violet ray page; radio accessories page; EQB-007: p. 268 (sickroom supplies, vapor bath cabinet), p. 269 (abdominal supporters, elastic hosiery, shoulder braces), pp. 272-274 (proprietary remedies), p. 322 (household thermometers)",
       "archivalId": "archive.org montgomery-ward-catalogue-106-1927",
       "geography": "National mail order (Baltimore house edition; Chicago head office)"
     },
@@ -145,10 +146,10 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/illustratedcatalo0000vari",
-      "summary": "Boston dealer's catalog 'for physician, surgeon or hospital'. Lists stethoscopes; Baumanometer desk, kit, pocket and wall models and Tycos pocket and office sphygmomanometers; pocket instrument cases; nurses' cases (e.g. Mt. Sinai case with hypodermic syringe, forceps, thermometer, scissors, catheter); emergency bags in black seal grain or walrus grain cowhide with a compartment for a copper sterilizer; obstetrical bags; London hearing horns. Prices were in a separate price list, which notes an 'unstable market'.",
+      "summary": "Boston dealer's catalog 'for physician, surgeon or hospital'. Lists stethoscopes; Baumanometer desk, kit, pocket and wall models and Tycos pocket and office sphygmomanometers; pocket instrument cases; nurses' cases (e.g. Mt. Sinai case with hypodermic syringe, forceps, thermometer, scissors, catheter); emergency bags in black seal grain or walrus grain cowhide with a compartment for a copper sterilizer; obstetrical bags; London hearing horns. Prices were in a separate price list, which notes an 'unstable market'. EQB-007 additions: electric ophthalmoscopes (May, Welch-Allyn) and combination ophthalmoscope-auriscope sets; electric auriscopes and the E.S.I. Co. electric pneumatic otoscope; haemoglobinometers and a Kuttner-Leitz micro-colorimeter; surgeons' operating gowns and caps, interne suits and coats of white duck in military or lapel style, Mayo masks and operating aprons. The copy read has no prices.",
       "reliability": "Primary dealer catalog; Boston, not Chicago.",
       "limitations": "Read as archive.org OCR text (djvu.txt), not page images; digits and column alignment are unreliable. Prices are on an enclosed list not captured in this scan; no prices taken.",
-      "locator": "pp. 27-28, 97 (pocket and nurses' cases); stethoscopes and sphygmomanometers section; p. 396 (leather bags and vial cases); ear section (hearing horns)",
+      "locator": "pp. 27-28, 97 (pocket and nurses' cases); stethoscopes and sphygmomanometers section; p. 396 (leather bags and vial cases); ear section (hearing horns); EQB-007: p. 108 (electric ophthalmoscopes and diagnostic sets), pp. 134-135 (electric auriscopes, pneumatic otoscope), p. 343 (blood and urine testing apparatus), pp. 356-357 (operating gowns, caps, masks, interne suits)",
       "archivalId": "archive.org illustratedcatalo0000vari",
       "geography": "Boston, Massachusetts"
     },
@@ -161,10 +162,10 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/thissliceisyours00betz",
-      "summary": "Mail-order bulletin to physicians; prices good until September 1, 1916. Chicago sales department at 30 E. Randolph Street, plant at Hammond. Offers office outfits on $10 cash, $5 a month. Gives a suggested equipment list for a new physician (diagnostic, wound repair, bone work, obstetric, eye-ear-nose-throat instruments, sutures, dressings, and a vial case of drugs). Prices: stethoscopes $1.25-$4.00; Fosgate mercurial sphygmomanometer $12.00; Record syringes $1.75 (2 cc) to $6.50 (30 cc); Luer all-glass syringes $0.85-$3.50; physicians' bags and cases $4.75-$12.00.",
+      "summary": "Mail-order bulletin to physicians; prices good until September 1, 1916. Chicago sales department at 30 E. Randolph Street, plant at Hammond. Offers office outfits on $10 cash, $5 a month. Gives a suggested equipment list for a new physician (diagnostic, wound repair, bone work, obstetric, eye-ear-nose-throat instruments, sutures, dressings, and a vial case of drugs). Prices: stethoscopes $1.25-$4.00; Fosgate mercurial sphygmomanometer $12.00; Record syringes $1.75 (2 cc) to $6.50 (30 cc); Luer all-glass syringes $0.85-$3.50; physicians' bags and cases $4.75-$12.00. EQB-007 addition: surgeons' operating gloves, medium weight, $0.50 a pair or $4.50 a dozen pairs.",
       "reliability": "Primary mail-order catalog from a firm near Chicago.",
       "limitations": "Read as archive.org OCR text (djvu.txt), not page images; digits and column alignment are unreliable. 1916 is before wartime and postwar inflation; 1927 prices may differ. The drug list is not reproduced here.",
-      "locator": "Cover; new-physician outfit list; p. 24 (physicians' bags); stethoscope and sphygmomanometer page; hypodermic syringes page",
+      "locator": "Cover; new-physician outfit list; p. 24 (physicians' bags); stethoscope and sphygmomanometer page; hypodermic syringes page; EQB-007: surgeons' operating gloves",
       "archivalId": "archive.org thissliceisyours00betz",
       "geography": "Hammond, Indiana and Chicago"
     },
@@ -624,6 +625,23 @@
       "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
       "archivalId": "research/history/equipment-1927/historical-economics.md",
       "geography": "Chicago; Illinois; United States"
+    },
+    {
+      "id": "SRC-MED-042",
+      "authorOrInstitution": "United States Treasury Department, Bureau of Internal Revenue",
+      "title": "Regulations No. 35 relating to the importation, manufacture, production, compounding, sale, dispensing, and giving away of opium or coca leaves, their salts, derivatives, or preparations (revised November 1919)",
+      "publicationDate": "1919",
+      "publicationDateNote": "Revision issued under the Harrison Narcotic Act as amended by the Revenue Act of 1918. Whether amendments between 1919 and 1927 changed the points used here was not checked.",
+      "locator": "Registration, special-tax and order-form articles (excerpts read in OCR)",
+      "url": "https://archive.org/details/regulationsno35r00unit",
+      "archivalId": "archive.org regulationsno35r00unit",
+      "geography": "United States",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "summary": "Every person who imported, manufactured, dealt in, dispensed or prescribed the regulated drugs had to register with the collector of internal revenue and pay an annual special tax: importers and manufacturers $24, wholesale dealers $12, retail dealers $6, physicians, dentists and veterinary surgeons $3. Transfers between registered persons required the official order form issued by the Commissioner, made out in duplicate, and orders had to be kept for two years for inspection. Certain preparations below set limits were exempt; dispensing to patients required a prescription.",
+      "reliability": "Official regulation; authoritative for the rules as revised in 1919.",
+      "limitations": "Excerpts read in OCR, not the whole text. Enforcement passed to the Bureau of Prohibition in April 1927; later amendments were not checked. Recorded only for the registration and record-keeping system; no dosing or procurement detail is taken from it, per owner decision."
     }
   ],
   "equipment": [
@@ -3886,6 +3904,1035 @@
         "A bench oscilloscope with a green trace on an engineer's workbench is a 1930s-1940s image; do not place one in ordinary 1927 use."
       ],
       "artworkBrief": "A long glass tube with a faint glowing spot, mounted on a laboratory bench among coils and batteries."
+    },
+    {
+      "id": "EQ-MED-0056",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "White laboratory, office and interne coat",
+      "category": "medical-and-scientific",
+      "subcategory": "clinical-dress",
+      "description": "Washable white coat worn over ordinary clothes by physicians, laboratory workers, druggists and dentists, and the white duck 'interne suit' of hospital house staff. Chicago's Central Scientific Co. sold a white drill laboratory coat at $3.00 about 1922; Boston's Surgeons & Physicians Supply Co. listed interne suits and coats of white duck in military (high-collar) or lapel style in 1924. Washable whites were part of the period's aseptic and laboratory culture rather than a mark of rank.",
+      "introduction": {
+        "date": "1922",
+        "circa": true,
+        "note": "Earliest catalogue seen in this workstream; the garment is older."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by a Chicago laboratory supplier (SRC-MED-001) and a Boston surgical supplier (SRC-MED-009)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-001",
+          "locator": "pp. 14-15",
+          "supports": "White drill laboratory coat, $3.00; tan covert-cloth coat; operating gown"
+        },
+        {
+          "sourceId": "SRC-MED-009",
+          "locator": "pp. 356-357",
+          "supports": "Interne suits and coats of white duck, military or lapel style"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How many Chicago office physicians (as against hospital staff) wore a white coat in consultation in 1927; period photographs would settle it."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "cotton drill",
+        "cotton duck"
+      ],
+      "typicalOwners": [
+        "physicians",
+        "hospital interns",
+        "laboratory workers",
+        "druggists",
+        "dentists"
+      ],
+      "occupationalAssociations": [
+        "medicine",
+        "pharmacy",
+        "laboratory science"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "employer-issued"
+      ],
+      "maintenance": "Commercial or hospital laundry; starched.",
+      "misconceptions": [
+        "The white coat was not yet a universal badge of every office physician; many consulted in an ordinary suit (see EQ-OCC-0009)."
+      ],
+      "artworkBrief": "Knee-length plain white coat, buttoned, with breast and side pockets; the high-collar military-style interne jacket for hospital scenes. No hospital or maker marks."
+    },
+    {
+      "id": "EQ-MED-0057",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Surgeons' operating gown, cap and gauze mask",
+      "category": "medical-and-scientific",
+      "subcategory": "surgery",
+      "description": "Sterilisable cotton gown tied at the back, cap and gauze face mask worn by surgeons and operating-room nurses. The 1924 Surgeons & Physicians Supply Co. catalogue lists operating gowns and caps, surgeons' gowns of 'Indian Head' cloth, the Mayo mask and operating aprons; Cenco sold a dissecting or operating gown.",
+      "introduction": {
+        "date": "1924",
+        "circa": false,
+        "note": "Catalogue date; masks and gowns were standard operating-room dress well before."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Supplied to hospitals; listed in a Boston catalogue (SRC-MED-009) and by a Chicago supplier (SRC-MED-001)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-009",
+          "locator": "pp. 356-357",
+          "supports": "Operating gowns, caps, Mayo mask, operating aprons"
+        },
+        {
+          "sourceId": "SRC-MED-001",
+          "locator": "pp. 14-15",
+          "supports": "Dissecting or operating gown"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Colour of Chicago operating linen in 1927 (white, or the green and blue later adopted)."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "hospitals"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "specialist-dealer"
+      ],
+      "anachronismWarnings": [
+        "Green or blue surgical scrubs and disposable paper masks are later; 1927 linen is white cotton and gauze."
+      ],
+      "artworkBrief": "White tie-back gown, close cap and a gauze mask over nose and mouth; rubber gloves."
+    },
+    {
+      "id": "EQ-MED-0058",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Surgeons' rubber operating gloves",
+      "category": "medical-and-scientific",
+      "subcategory": "surgery",
+      "description": "Thin rubber gloves for surgery and examination, sold by the pair or dozen pairs and sterilised between uses. Betz (Hammond, Indiana, serving Chicago) listed medium-weight surgeons' gloves at 50 cents a pair or $4.50 a dozen pairs in 1916; Ward's 1927 sickroom page sold rubber gloves to households in sizes 7-9. Distinct from heavier household gloves (EQ-PRO-0029).",
+      "introduction": {
+        "date": "1916",
+        "circa": false,
+        "note": "Catalogue date; surgical rubber gloves came into use in the 1890s."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Surgical-supply catalogue near Chicago (SRC-MED-010) and Ward mail order (SRC-MED-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-010",
+          "locator": "Surgeons' gloves entry",
+          "supports": "Medium weight, $0.50 a pair, $4.50 a dozen pairs"
+        },
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "p. 268",
+          "supports": "Rubber gloves for the sick room, sizes 7, 8, 9"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "surgeons",
+        "physicians",
+        "nurses",
+        "households nursing the sick"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "institution"
+      ],
+      "maintenance": "Washed, powdered and sterilised for reuse; patched or discarded when torn.",
+      "anachronismWarnings": [
+        "Disposable single-use examination gloves are a much later practice."
+      ]
+    },
+    {
+      "id": "EQ-MED-0059",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Electric diagnostic set: ophthalmoscope and otoscope",
+      "category": "medical-and-scientific",
+      "subcategory": "diagnostics",
+      "description": "Battery-handle instrument set in which a small lamp lights the eye (ophthalmoscope) or ear canal (auriscope or otoscope), with interchangeable heads in a case. The 1924 Surgeons & Physicians Supply Co. catalogue lists May's and Welch-Allyn electric ophthalmoscopes, combination ophthalmoscope and auriscope sets, electric auriscopes, and an electric pneumatic otoscope that tested the eardrum's movement with a bulb. It supplemented the head mirror and specula of EQ-MED-0009.",
+      "introduction": {
+        "date": "1924",
+        "circa": false,
+        "note": "Catalogue date; battery-lit instruments appeared before 1920."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Listed by a Boston surgical-supply house (SRC-MED-009); Chicago dealers not checked."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-009",
+          "locator": "p. 108; pp. 134-135",
+          "supports": "Electric ophthalmoscopes and combination sets; electric auriscopes; E.S.I. Co. pneumatic otoscope"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price of a combination set in 1927 (the catalogue copy read has no prices)."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "physicians",
+        "eye, ear, nose and throat specialists"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "infrastructureDependencies": "Dry cells in the handle, replaced from radio or flashlight stock.",
+      "representativeExamples": [
+        {
+          "name": "Welch-Allyn electric ophthalmoscope",
+          "note": "Named in the 1924 catalogue.",
+          "sourceIds": [
+            "SRC-MED-009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EQ-MED-0060",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Hot-water bottle and fountain syringe",
+      "category": "medical-and-scientific",
+      "subcategory": "home-nursing",
+      "description": "Red rubber bottle for warmth in bed or on a sore spot, often sold in combination with tubing and hard-rubber pipes so that the same bag served as a fountain syringe. Ward's 1927 catalogue priced combination outfits at about $1.75 (2-quart) and $2.39 (3-quart) and offered an aluminium bottle 'nearly indestructible' at $1.49. A standard item of the household medicine cupboard.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date; long established."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-MED-007); drugstores everywhere."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "p. 268",
+          "supports": "Combination hot-water bottles and syringes; aluminium bottle"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "rubber",
+        "aluminium"
+      ],
+      "typicalOwners": [
+        "households"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order"
+      ],
+      "durability": "Rubber perished in a few years; the aluminium bottle was sold as an alternative that would not rot."
+    },
+    {
+      "id": "EQ-MED-0061",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Home sickroom furniture: bed pan and invalid back rest",
+      "category": "medical-and-scientific",
+      "subcategory": "home-nursing",
+      "description": "Most illness was nursed at home in 1927. Ward's catalogue sold enamelled steel bed pans (hospital style, with urinal spout or cover) and a folding hardwood back rest with a white duck cover, with or without arm rests, so a patient could sit up in bed. These sat alongside the wheel chairs and crutches of EQ-MED-0026 and EQ-MED-0027.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-MED-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "p. 268",
+          "supports": "Bed pans in white or gray enamel; back rest, about 26 by 22 inches"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "households",
+        "private nurses"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "borrowed"
+      ],
+      "culturalConsiderations": "Home nursing fell largely to women of the household or a hired practical nurse; visiting-nurse services lent equipment in some cities (not checked for Chicago)."
+    },
+    {
+      "id": "EQ-MED-0062",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Folding vapor bath cabinet",
+      "category": "medical-and-scientific",
+      "subcategory": "patent-medicines-and-quack-devices",
+      "description": "Collapsible rubber-lined cabinet, about 27 by 29 inches and 41 inches high, in which the user sat with the head outside while a small alcohol stove produced heat and vapour. Ward's 1927 catalogue sold it at $12.69 (double thickness) with claims that physicians recommended it for 'reducing flesh, as well as for colds and Bright's disease'. The claims are period advertising, not medical fact.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date; home cabinets were sold from the 1890s."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-MED-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "p. 268",
+          "supports": "Vapor bath cabinet with alcohol stove, size, weight and claims"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "households"
+      ],
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "misconceptions": [
+        "The advertised remedial claims (reducing, kidney disease) were unfounded; record them as advertising."
+      ],
+      "environmentalLimitations": "An open alcohol flame inside a rubber-lined cabinet was a fire and scald hazard; described historically only.",
+      "artworkBrief": "A folded dark cabinet like a collapsible screen box; in use, a person's head and shoulders above it in a bedroom."
+    },
+    {
+      "id": "EQ-MED-0063",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Abdominal supporter and shoulder brace",
+      "category": "medical-and-scientific",
+      "subcategory": "mobility-and-prosthetics",
+      "description": "Elastic or laced belt worn to support the abdomen after childbirth or surgery or 'for hernia and floating kidney', and webbing shoulder braces sold to correct posture. Ward's 1927 catalogue priced supporters at $1.79-$3.95 and braces from 65 cents. A mail-order body support alongside the truss (EQ-MED-0031).",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-MED-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "p. 269",
+          "supports": "Abdominal supporters and shoulder braces with prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "adults of both sexes"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "misconceptions": [
+        "'Floating kidney' was a fashionable period diagnosis; the claim is historical."
+      ]
+    },
+    {
+      "id": "EQ-MED-0064",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Elastic hosiery (made to measure)",
+      "category": "medical-and-scientific",
+      "subcategory": "mobility-and-prosthetics",
+      "description": "Elastic stockings, knee caps and anklets for varicose veins and swelling, woven in silk or cotton thread to the customer's own measurements. Ward's 1927 catalogue priced them from $2.10 to $10.98 and gave a measuring chart.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-MED-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "p. 269",
+          "supports": "Elastic hosiery made to measure, silk or cotton, with prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "adults with varicose veins, often women and people who stood at work"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ]
+    },
+    {
+      "id": "EQ-MED-0065",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Nasal and throat atomizer",
+      "category": "medical-and-scientific",
+      "subcategory": "home-nursing",
+      "description": "Hand-squeezed rubber bulb with a hard-rubber or glass tip that sprayed oil or watery solutions into the nose and throat. Ward's 1927 page offered several, one 'endorsed by the U.S. Health Service as a first aid necessity'. Common in the household medicine cupboard and the throat specialist's office.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-MED-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "p. 268",
+          "supports": "Oil and water atomizers; Health Service endorsement claim"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices on the page are garbled in the OCR and were not recorded."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "households",
+        "physicians"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order"
+      ]
+    },
+    {
+      "id": "EQ-MED-0066",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Proprietary (patent) medicines",
+      "category": "medical-and-scientific",
+      "subcategory": "patent-medicines-and-quack-devices",
+      "description": "Branded remedies sold without prescription in drugstores, general stores and by mail: nerve tonics, cough syrups, kidney and liver pills, cod liver oil, laxatives and corn plasters. Ward's 1927 catalogue carried a large drug section (Miles' Nervine, Father John's Medicine, Castoria, Blue-Jay corn plasters among them). After the 1906 Food and Drugs Act labels had to declare certain ingredients, but therapeutic claims were loosely policed. This record is descriptive; it gives no doses or formulas.",
+      "introduction": {
+        "date": "1906",
+        "circa": false,
+        "note": "Federal labelling law; the trade itself is far older."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Mail order (SRC-MED-007); every drugstore. Radithor (EQ-MED-0035) is an extreme case."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "pp. 272-274",
+          "supports": "Proprietary remedies and corn plasters with prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago-specific druggist price lists for 1927 were not found."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "households"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order"
+      ],
+      "legalConsiderations": "Pure Food and Drugs Act 1906 (labelling); narcotic content limits under the Harrison Act (EQ-MED-0067).",
+      "misconceptions": [
+        "Period claims for these products are advertising, not evidence of effect."
+      ]
+    },
+    {
+      "id": "EQ-MED-0067",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Federal narcotic registration and official order forms (Harrison Act)",
+      "category": "medical-and-scientific",
+      "subcategory": "regulation-and-records",
+      "description": "The paperwork that made opium and coca derivatives regulated objects. Under the Harrison Narcotic Act (1914) and Treasury Regulations No. 35 (revised 1919), anyone who imported, made, sold, dispensed or prescribed them registered with the collector of internal revenue and paid an annual special tax (physicians, dentists and veterinarians $3; retail dealers $6; wholesalers $12; importers and manufacturers $24). Transfers between registered persons used the Commissioner's official order form in duplicate, and the records had to be kept two years for inspection. Recorded as regulated historical medicine; no dosing or procurement detail is given.",
+      "introduction": {
+        "date": "1914",
+        "circa": false,
+        "note": "Act of 17 December 1914, in force 1 March 1915; regulations revised 1919."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Federal rule applying in Illinois as everywhere (SRC-MED-042)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-042",
+          "locator": "Registration, special-tax and order-form articles",
+          "supports": "Registration, tax classes and amounts, order forms, two-year retention"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether the special-tax amounts or order-form rules changed between 1919 and 1927.",
+        "Illinois state narcotic law of the period was not checked."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "physicians",
+        "dentists",
+        "veterinarians",
+        "druggists",
+        "wholesale drug houses"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "Enforcement moved from the Bureau of Internal Revenue to the Bureau of Prohibition in April 1927 (Federal Bureau of Narcotics from 1930).",
+      "culturalConsiderations": "Owner decision: narcotics appear only as regulated historical medicine, without dosing or procurement detail.",
+      "gameDesignNotes": "Proposal (OD-GDI-03, OD-GDI-07): a physician's or druggist's federal registration is a credential on the sheet; its records surface through access and record, never a modifier."
+    },
+    {
+      "id": "EQ-MED-0068",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Torsion prescription balance",
+      "category": "medical-and-scientific",
+      "subcategory": "pharmacy-and-laboratory",
+      "description": "Enclosed or open balance on torsion-wire bearings instead of knife edges, used by druggists to weigh prescription ingredients and by laboratories for solutions. Chicago's Central Scientific Co. listed a 'Solution or Prescription' torsion balance (no. 530, 120 g capacity, sensitive to 2 mg) and a cheaper solution balance about 1922. Faster and sturdier than the analytical balance (EQ-MED-0039).",
+      "introduction": {
+        "date": "1922",
+        "circa": false,
+        "note": "Catalogue date; torsion balances were made from the 1880s."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago laboratory supplier (SRC-MED-001)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-001",
+          "locator": "pp. 33-35",
+          "supports": "Torsion solution or prescription balance, capacity and sensitivity"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price: the OCR reads about $60 for no. 530 and $32-35 for the solution balance, but the figures are ambiguous."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "druggists",
+        "laboratories"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ]
+    },
+    {
+      "id": "EQ-MED-0069",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Planimeter",
+      "category": "medical-and-scientific",
+      "subcategory": "surveying",
+      "description": "Hand-traced instrument that measures the area of a plotted figure on a map or plan by following its outline with a tracer arm and reading a rolling wheel. K&E's 1921 catalogue offered polar and roller planimeters from $18.50 (no. 4210) to $195 (no. N4262). Used by engineers, surveyors and draughtsmen to compute areas from plans.",
+      "introduction": {
+        "date": "1921",
+        "circa": false,
+        "note": "Catalogue date; the polar planimeter dates from the 1850s."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "K&E's Chicago branch at 516-20 S. Dearborn St. (SRC-MED-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-003",
+          "locator": "pp. 251-260; bound price list",
+          "supports": "Planimeters and prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "civil engineers",
+        "surveyors",
+        "draughtsmen",
+        "engineering offices"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "employer-issued"
+      ]
+    },
+    {
+      "id": "EQ-MED-0070",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Surveyor's chains, band chains and steel tapes",
+      "category": "medical-and-scientific",
+      "subcategory": "surveying",
+      "description": "Measuring lines for land and construction survey: the traditional Gunter's or engineer's link chain, the steel band chain (a long ribbon tape on an open reel), and steel or linen tapes, used with a set of chaining arrows to count tape lengths. K&E's 1921 price list put band chains from $7.55 (no. 7660) and link measuring chains from about $4.00, with arrows by the set.",
+      "introduction": {
+        "date": "1921",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "K&E Chicago branch (SRC-MED-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-003",
+          "locator": "pp. 417-455; bound price list",
+          "supports": "Steel tapes, band chains, measuring chains, arrows"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Exact price ranges per model: the collapsed OCR of the price list makes model-to-price matching uncertain beyond the low ends recorded."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "surveyors",
+        "civil engineers",
+        "railway and county engineering offices"
+      ],
+      "occupationalAssociations": [
+        "surveying (the chainman of a field party)"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "employer-issued"
+      ],
+      "misconceptions": [
+        "'Chaining' a line in 1927 usually meant a steel band or tape, not the old link chain, though both were sold."
+      ]
+    },
+    {
+      "id": "EQ-MED-0071",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Leveling rods, ranging poles and plumb bobs",
+      "category": "medical-and-scientific",
+      "subcategory": "surveying",
+      "description": "The rodman's equipment: graduated wooden leveling rods with sliding targets read through the level, red-and-white ranging poles painted in one-foot bands to mark lines, and brass or steel plumb bobs. K&E's 1921 price list priced leveling rods at $17.50-$30.00, wooden ranging poles of 6-10 ft from $2.60 and plumb bobs about $1.25-$5.80.",
+      "introduction": {
+        "date": "1921",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "K&E Chicago branch (SRC-MED-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-003",
+          "locator": "pp. 395-407; bound price list",
+          "supports": "Leveling rods, targets, ranging poles, plumb bobs"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "surveyors",
+        "engineering offices"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "employer-issued"
+      ],
+      "artworkBrief": "A tall flat wooden rod with black and red figures and a round sliding target; a striped red-and-white pole; a pointed brass bob on a cord."
+    },
+    {
+      "id": "EQ-MED-0072",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pedometer, passometer and odometer",
+      "category": "medical-and-scientific",
+      "subcategory": "measurement",
+      "description": "Watch-shaped counter worn on the body that registered paces and, set to the wearer's stride, miles walked (to 12 or 50 miles by model); the odometer counted wheel turns. K&E's 1921 price list: pedometers $5.50-$6.00, passometer $7.00, odometer $18.00. Used for reconnaissance pacing and by walkers.",
+      "introduction": {
+        "date": "1921",
+        "circa": false,
+        "note": "Catalogue date; pedometers are much older."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "K&E Chicago branch (SRC-MED-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-003",
+          "locator": "p. 394; bound price list",
+          "supports": "Pedometers 6900-6901, passometer 6905, odometer 6910, descriptions and prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether pedometers were sold by Chicago jewellers or sporting-goods stores (not checked)."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "surveyors",
+        "explorers",
+        "walkers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ],
+      "materials": [
+        "nickel case"
+      ]
+    },
+    {
+      "id": "EQ-MED-0073",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Recording barometer (barograph)",
+      "category": "medical-and-scientific",
+      "subcategory": "meteorology",
+      "description": "Aneroid barometer whose pen draws a week's pressure trace on a paper chart wound round a clockwork drum. Chicago's Central Scientific Co. listed one (no. 908) at $50.00 about 1922, with charts at $3.00 a box, a year's supply. Found in weather stations, schools, ships and some offices.",
+      "introduction": {
+        "date": "1922",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago laboratory supplier (SRC-MED-001)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-001",
+          "locator": "pp. 51-52",
+          "supports": "Recording barometer no. 908 and charts, prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "weather observers",
+        "schools",
+        "ships",
+        "engineering offices"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "institution"
+      ],
+      "maintenance": "Weekly chart change and clock winding; ink for the pen."
+    },
+    {
+      "id": "EQ-MED-0074",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Hygrometer (humidity indicator)",
+      "category": "medical-and-scientific",
+      "subcategory": "meteorology",
+      "description": "Instrument showing the moisture of the air: the dial hair hygrometer, the Mason wet-and-dry-bulb pair of thermometers read with tables, and the hygrodeik, which combined the two with a pointer chart. All were listed by Chicago's Central Scientific Co. about 1922; Ward's 1927 catalogue sold an incubator hygrometer to poultry keepers.",
+      "introduction": {
+        "date": "1922",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago laboratory supplier (SRC-MED-001)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-001",
+          "locator": "pp. 294-295",
+          "supports": "Dial, hair, Mason and hygrodeik hygrometers"
+        },
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "p. 322",
+          "supports": "Incubator hygrometer"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices on the Cenco pages are garbled in the OCR."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "schools",
+        "weather observers",
+        "greenhouses",
+        "poultry keepers",
+        "textile mills"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ]
+    },
+    {
+      "id": "EQ-MED-0075",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Household and trade thermometers",
+      "category": "medical-and-scientific",
+      "subcategory": "measurement",
+      "description": "Ordinary non-clinical thermometers: window and wall thermometers, candy and cooking thermometers, incubator and brooder thermometers, dairy and photographic thermometers. Ward's 1927 page offered a range from under 50 cents, with a Taylor candy thermometer at $1.75. Distinct from the clinical fever thermometer (EQ-MED-0005).",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-MED-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-007",
+          "locator": "p. 322",
+          "supports": "Window, candy, incubator and brooder thermometers with prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "households",
+        "farms",
+        "confectioners"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order"
+      ],
+      "representativeExamples": [
+        {
+          "name": "Taylor candy thermometer",
+          "note": "$1.75 in Ward 1927.",
+          "sourceIds": [
+            "SRC-MED-007"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EQ-MED-0076",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Rain gauge",
+      "category": "medical-and-scientific",
+      "subcategory": "meteorology",
+      "description": "Copper or brass funnel and measuring tube for recording rainfall, from simple graduated gauges (Howard's, Symon's, Glaisher's) to a self-registering gauge in a metal case recording up to 12 inches in hundredths. K&E's 1921 price list: $6.50-$12.00 for the plain gauges and $40.00 for the registering model. Used by Weather Bureau co-operative observers (EQ-MED-0050) and farmers.",
+      "introduction": {
+        "date": "1921",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "K&E Chicago branch (SRC-MED-003)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-003",
+          "locator": "p. 384; bound price list",
+          "supports": "Rain gauge models and prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "weather observers",
+        "farmers",
+        "engineering offices"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "government-issued"
+      ]
+    },
+    {
+      "id": "EQ-MED-0077",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Bunsen burner",
+      "category": "medical-and-scientific",
+      "subcategory": "laboratory",
+      "description": "Brass laboratory gas burner with an adjustable air inlet giving a hot, clean blue flame, fed by rubber tubing from a gas cock. Chicago's Central Scientific Co. listed burners for city coal gas, acetylene and other gases about 1922. Every school, hospital and industrial laboratory had them; without piped gas, alcohol lamps were used.",
+      "introduction": {
+        "date": "1922",
+        "circa": false,
+        "note": "Catalogue date; Bunsen described it in 1855."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago laboratory supplier (SRC-MED-001)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-001",
+          "locator": "c. p. 100",
+          "supports": "Bunsen burners for coal gas and acetylene"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices garbled in the OCR."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "laboratories",
+        "schools",
+        "hospitals",
+        "druggists"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "institution"
+      ],
+      "infrastructureDependencies": "Piped city gas or a gas generator."
+    },
+    {
+      "id": "EQ-MED-0078",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Clinical laboratory outfits: blood and urine testing",
+      "category": "medical-and-scientific",
+      "subcategory": "diagnostics",
+      "description": "Physician's and hospital laboratory apparatus for routine tests: haemoglobinometers and colorimeters for blood, and urinometers, test tubes and reagents for urinalysis. The 1924 Surgeons & Physicians Supply Co. catalogue grouped them, including a Kuttner-Leitz micro-colorimeter. Used with the microscope (EQ-MED-0037).",
+      "introduction": {
+        "date": "1924",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Boston surgical-supply catalogue (SRC-MED-009)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-MED-009",
+          "locator": "p. 343",
+          "supports": "Blood testing and urinalysis apparatus"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices (the copy read has none)."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "physicians",
+        "hospital laboratories"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "institution"
+      ]
     }
   ],
   "priceObservations": [
@@ -4536,6 +5583,321 @@
       "sourceId": "SRC-MED-007",
       "locator": "Catalogue 106, p. 271 (wheel chairs)",
       "notes": "Two catalogue numbers; independent review EQT-041 checked the page image (leaf n272, printed p. 271): $37.35 and $40.35, about 67 lb. Freight extra. Split from PR-MED-0011 (R2-06). The same page lists a wicker rolling chair at $33.30-$46.35 (65 lb), not recorded separately."
+    },
+    {
+      "id": "PR-MED-0037",
+      "equipmentId": "EQ-MED-0056",
+      "itemAsListed": "Laboratory coat, white drill",
+      "amount": 3.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1922",
+      "place": "Chicago",
+      "seller": "Central Scientific Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-001",
+      "locator": "pp. 14-15",
+      "notes": "Central Scientific Co. Catalog C, about 1922. About 12% of a week at the NICB unskilled wage of $24.13 (1927)."
+    },
+    {
+      "id": "PR-MED-0038",
+      "equipmentId": "EQ-MED-0058",
+      "itemAsListed": "Surgeons' gloves, medium weight",
+      "amount": 0.5,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1916",
+      "place": "Hammond, Indiana (Chicago area)",
+      "seller": "Frank S. Betz Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-010",
+      "locator": "Surgeons' gloves entry",
+      "notes": "Per pair; $4.50 a dozen pairs. Frank S. Betz Co., Hammond, Indiana, 1916."
+    },
+    {
+      "id": "PR-MED-0039",
+      "equipmentId": "EQ-MED-0060",
+      "itemAsListed": "Combination hot water bottle and syringe, 2-quart and 3-quart",
+      "amount": 1.75,
+      "amountHigh": 2.39,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-MED-007",
+      "locator": "Catalogue 106, p. 268",
+      "notes": "OCR of the size labels is broken; low figure read against the 2-quart size and $2.39 against the 3-quart."
+    },
+    {
+      "id": "PR-MED-0040",
+      "equipmentId": "EQ-MED-0060",
+      "itemAsListed": "Heavy aluminum hot water bottle, 1 quart",
+      "amount": 1.49,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-007",
+      "locator": "Catalogue 106, p. 268",
+      "notes": "Read clearly."
+    },
+    {
+      "id": "PR-MED-0041",
+      "equipmentId": "EQ-MED-0061",
+      "itemAsListed": "Back rest, white duck cover, with or without armrests",
+      "amount": 2.59,
+      "amountHigh": 3.39,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-MED-007",
+      "locator": "Catalogue 106, p. 268",
+      "notes": "OCR garbled (\"$2259\", \"$339\"); read as $2.59 without and $3.39 with armrests."
+    },
+    {
+      "id": "PR-MED-0042",
+      "equipmentId": "EQ-MED-0062",
+      "itemAsListed": "Vapor Bath Cabinet, double thickness (53 F 955)",
+      "amount": 12.69,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-007",
+      "locator": "Catalogue 106, p. 268",
+      "notes": "Single-thickness model about $8.89 (read in the Portland edition, not recorded separately). Freight or express only."
+    },
+    {
+      "id": "PR-MED-0043",
+      "equipmentId": "EQ-MED-0063",
+      "itemAsListed": "Abdominal supporters",
+      "amount": 1.79,
+      "amountHigh": 3.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-007",
+      "locator": "Catalogue 106, p. 269",
+      "notes": "Range across models."
+    },
+    {
+      "id": "PR-MED-0044",
+      "equipmentId": "EQ-MED-0064",
+      "itemAsListed": "Elastic hosiery made to measure, silk or cotton",
+      "amount": 2.1,
+      "amountHigh": 10.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-007",
+      "locator": "Catalogue 106, p. 269",
+      "notes": "Range from anklets to full stockings."
+    },
+    {
+      "id": "PR-MED-0045",
+      "equipmentId": "EQ-MED-0066",
+      "itemAsListed": "Miles' Nervine",
+      "amount": 0.89,
+      "amountHigh": 1.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-MED-007",
+      "locator": "Catalogue 106, pp. 272-274",
+      "notes": "Two sizes read as 89 cents and $1.00; recorded only as a price of a proprietary remedy (no dose given)."
+    },
+    {
+      "id": "PR-MED-0046",
+      "equipmentId": "EQ-MED-0067",
+      "itemAsListed": "Special tax, physicians, dentists and veterinary surgeons (annual)",
+      "amount": 3.0,
+      "currency": "USD",
+      "unit": "year",
+      "priceType": "license",
+      "date": "1919",
+      "place": "United States",
+      "seller": "Bureau of Internal Revenue",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-042",
+      "locator": "Special-tax article",
+      "notes": "Other classes: retail dealers $6, wholesale dealers $12, importers and manufacturers $24 (1919 regulations)."
+    },
+    {
+      "id": "PR-MED-0047",
+      "equipmentId": "EQ-MED-0069",
+      "itemAsListed": "Planimeters, nos. 4210 to N4262",
+      "amount": 18.5,
+      "amountHigh": 195.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1921",
+      "place": "Hoboken, N.J.; Chicago branch",
+      "seller": "Keuffel & Esser Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-003",
+      "locator": "pp. 251-260; bound price list",
+      "notes": "Range across the polar and roller models. Collapsed OCR of the price list."
+    },
+    {
+      "id": "PR-MED-0048",
+      "equipmentId": "EQ-MED-0070",
+      "itemAsListed": "Band chain no. 7660",
+      "amount": 7.55,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1921",
+      "place": "Hoboken, N.J.; Chicago branch",
+      "seller": "Keuffel & Esser Co.",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-MED-003",
+      "locator": "p. 448; bound price list",
+      "notes": "Cheapest band chain read; longer and better grades cost up to about $22. Link measuring chains from about $4.00 (7786A)."
+    },
+    {
+      "id": "PR-MED-0049",
+      "equipmentId": "EQ-MED-0071",
+      "itemAsListed": "Leveling rods, nos. 6250-6258",
+      "amount": 17.5,
+      "amountHigh": 30.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1921",
+      "place": "Hoboken, N.J.; Chicago branch",
+      "seller": "Keuffel & Esser Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-003",
+      "locator": "pp. 395-405; bound price list",
+      "notes": "Range read in the collapsed OCR."
+    },
+    {
+      "id": "PR-MED-0050",
+      "equipmentId": "EQ-MED-0071",
+      "itemAsListed": "Plumb bobs, nos. 6480-6493",
+      "amount": 1.25,
+      "amountHigh": 5.8,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1921",
+      "place": "Hoboken, N.J.; Chicago branch",
+      "seller": "Keuffel & Esser Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-003",
+      "locator": "pp. 406-407; bound price list",
+      "notes": "Range read in the collapsed OCR."
+    },
+    {
+      "id": "PR-MED-0051",
+      "equipmentId": "EQ-MED-0072",
+      "itemAsListed": "Pedometer no. 6900",
+      "amount": 5.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1921",
+      "place": "Hoboken, N.J.; Chicago branch",
+      "seller": "Keuffel & Esser Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-003",
+      "locator": "p. 394; bound price list",
+      "notes": "No. 6901 $6.00; passometer 6905 $7.00; odometer 6910 $18.00."
+    },
+    {
+      "id": "PR-MED-0052",
+      "equipmentId": "EQ-MED-0073",
+      "itemAsListed": "Recording barometer no. 908",
+      "amount": 50.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1922",
+      "place": "Chicago",
+      "seller": "Central Scientific Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-001",
+      "locator": "pp. 51-52",
+      "notes": "Charts $3.00 a box (a year's supply)."
+    },
+    {
+      "id": "PR-MED-0053",
+      "equipmentId": "EQ-MED-0075",
+      "itemAsListed": "Taylor candy thermometer",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-007",
+      "locator": "Catalogue 106, p. 322",
+      "notes": "Other household thermometers 45-52 cents."
+    },
+    {
+      "id": "PR-MED-0054",
+      "equipmentId": "EQ-MED-0076",
+      "itemAsListed": "Rain gauges, Howard's (5980) to registering (5971)",
+      "amount": 6.5,
+      "amountHigh": 40.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1921",
+      "place": "Hoboken, N.J.; Chicago branch",
+      "seller": "Keuffel & Esser Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-003",
+      "locator": "p. 384; bound price list",
+      "notes": "Symon's 5982 $10.00; Glaisher's 5984 $12.00; registering 5971 $40.00."
     }
   ],
   "availabilityObservations": [
@@ -4652,6 +6014,34 @@
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-MED-028"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-MED-0009",
+      "equipmentId": "EQ-MED-0067",
+      "region": "United States (including Chicago)",
+      "date": "1919",
+      "population": "Physicians, dentists, veterinarians, druggists",
+      "classification": "restricted",
+      "basis": "Registration and special tax required to prescribe, dispense or deal; transfers only on official order forms.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-042"
+      ],
+      "notes": "Legal classification only; the registry gives no procurement detail (owner decision on narcotics)."
+    },
+    {
+      "id": "AV-MED-0010",
+      "equipmentId": "EQ-MED-0056",
+      "region": "Chicago",
+      "date": "1922",
+      "population": "Laboratory and medical buyers",
+      "classification": "commercially-available",
+      "basis": "Sold by Central Scientific Co., Chicago.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-001"
       ],
       "notes": null
     }
@@ -5070,6 +6460,404 @@
         "SRC-MED-033"
       ],
       "note": "Portable meters in an electrician's or engineer's kit (see also REL-OCC-0021)."
+    },
+    {
+      "id": "REL-MED-0035",
+      "from": "EQ-MED-0056",
+      "to": "EQ-OCC-0009",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Physician's office and hospital dress."
+    },
+    {
+      "id": "REL-MED-0036",
+      "from": "EQ-MED-0056",
+      "to": "EQ-OCC-0010",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Hospital whites alongside nursing staff."
+    },
+    {
+      "id": "REL-MED-0037",
+      "from": "EQ-MED-0057",
+      "to": "EQ-MED-0058",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-009",
+        "SRC-MED-010"
+      ],
+      "note": "Operating dress."
+    },
+    {
+      "id": "REL-MED-0038",
+      "from": "EQ-MED-0057",
+      "to": "EQ-MED-0015",
+      "type": "maintenance-resource",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Gowns and dressings sterilised before use."
+    },
+    {
+      "id": "REL-MED-0039",
+      "from": "EQ-MED-0058",
+      "to": "EQ-PRO-0029",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Household rubber gloves were the heavier domestic counterpart."
+    },
+    {
+      "id": "REL-MED-0040",
+      "from": "EQ-MED-0059",
+      "to": "EQ-MED-0009",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Battery-lit sets beside the head mirror and specula."
+    },
+    {
+      "id": "REL-MED-0041",
+      "from": "EQ-MED-0059",
+      "to": "EQ-EXP-0038",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Dry cells of flashlight type in the handle."
+    },
+    {
+      "id": "REL-MED-0042",
+      "from": "EQ-MED-0061",
+      "to": "EQ-MED-0060",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Same sickroom page."
+    },
+    {
+      "id": "REL-MED-0043",
+      "from": "EQ-MED-0061",
+      "to": "EQ-MED-0026",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Home nursing equipment."
+    },
+    {
+      "id": "REL-MED-0044",
+      "from": "EQ-MED-0062",
+      "to": "EQ-MED-0066",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Sold with remedial claims of the patent-medicine kind."
+    },
+    {
+      "id": "REL-MED-0045",
+      "from": "EQ-MED-0063",
+      "to": "EQ-MED-0031",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Supporters advertised 'for hernia' on the page next to trusses."
+    },
+    {
+      "id": "REL-MED-0046",
+      "from": "EQ-MED-0064",
+      "to": "EQ-MED-0063",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Same page."
+    },
+    {
+      "id": "REL-MED-0047",
+      "from": "EQ-MED-0035",
+      "to": "EQ-MED-0066",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Radithor was a proprietary remedy sold on claims."
+    },
+    {
+      "id": "REL-MED-0048",
+      "from": "EQ-MED-0065",
+      "to": "EQ-MED-0009",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Nose and throat spraying, also done in office practice."
+    },
+    {
+      "id": "REL-MED-0049",
+      "from": "EQ-MED-0067",
+      "to": "EQ-OCC-0009",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-042"
+      ],
+      "note": "A prescribing physician had to be registered."
+    },
+    {
+      "id": "REL-MED-0050",
+      "from": "EQ-MED-0067",
+      "to": "EQ-SEC-0042",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-042"
+      ],
+      "note": "Parallel federal paperwork: narcotic registration and the liquor prescription book."
+    },
+    {
+      "id": "REL-MED-0051",
+      "from": "EQ-MED-0067",
+      "to": "EQ-MED-0014",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-042"
+      ],
+      "note": "Regulated injectable drugs; no dosing given."
+    },
+    {
+      "id": "REL-MED-0052",
+      "from": "EQ-MED-0068",
+      "to": "EQ-MED-0039",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-001"
+      ],
+      "note": "Same catalogue section; faster, less precise."
+    },
+    {
+      "id": "REL-MED-0053",
+      "from": "EQ-MED-0068",
+      "to": "EQ-MED-0067",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-001",
+        "SRC-MED-042"
+      ],
+      "note": "A druggist's prescription counter."
+    },
+    {
+      "id": "REL-MED-0054",
+      "from": "EQ-MED-0069",
+      "to": "EQ-OCC-0013",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Drafting-room instrument from the same catalogue."
+    },
+    {
+      "id": "REL-MED-0055",
+      "from": "EQ-MED-0070",
+      "to": "EQ-MED-0042",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Field-party equipment."
+    },
+    {
+      "id": "REL-MED-0056",
+      "from": "EQ-MED-0071",
+      "to": "EQ-MED-0043",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "The level is read against a leveling rod."
+    },
+    {
+      "id": "REL-MED-0057",
+      "from": "EQ-MED-0071",
+      "to": "EQ-MED-0042",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Ranging poles and plumb bob used with the transit."
+    },
+    {
+      "id": "REL-MED-0058",
+      "from": "EQ-MED-0072",
+      "to": "EQ-EXP-0042",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Pace-and-compass reconnaissance."
+    },
+    {
+      "id": "REL-MED-0059",
+      "from": "EQ-MED-0073",
+      "to": "EQ-MED-0047",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-001"
+      ],
+      "note": "Recording version of the aneroid."
+    },
+    {
+      "id": "REL-MED-0060",
+      "from": "EQ-MED-0074",
+      "to": "EQ-MED-0050",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-001"
+      ],
+      "note": "Wet-and-dry-bulb readings at weather stations."
+    },
+    {
+      "id": "REL-MED-0061",
+      "from": "EQ-MED-0075",
+      "to": "EQ-MED-0005",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-007"
+      ],
+      "note": "Not a clinical thermometer."
+    },
+    {
+      "id": "REL-MED-0062",
+      "from": "EQ-MED-0076",
+      "to": "EQ-MED-0050",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-003"
+      ],
+      "note": "Co-operative observers measured rainfall."
+    },
+    {
+      "id": "REL-MED-0063",
+      "from": "EQ-MED-0077",
+      "to": "EQ-MED-0038",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-001"
+      ],
+      "note": "Heating glassware on the bench."
+    },
+    {
+      "id": "REL-MED-0064",
+      "from": "EQ-MED-0078",
+      "to": "EQ-MED-0037",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Clinical laboratory work."
+    },
+    {
+      "id": "REL-MED-0065",
+      "from": "EQ-MED-0078",
+      "to": "EQ-MED-0040",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-009"
+      ],
+      "note": "Colorimetric and spectroscopic analysis share the laboratory."
+    },
+    {
+      "id": "REL-MED-0066",
+      "from": "EQ-MED-0012",
+      "to": "EQ-MED-0011",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-026"
+      ],
+      "note": "Both X-ray apparatus (shoe fluoroscope and medical X-ray)."
+    },
+    {
+      "id": "REL-MED-0067",
+      "from": "EQ-MED-0055",
+      "to": "EQ-MED-0052",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-MED-032"
+      ],
+      "note": "Laboratory waveform work in 1927 relied mostly on mechanical oscillographs and galvanometers."
     }
   ],
   "characterProfiles": []

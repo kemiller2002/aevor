@@ -66,3 +66,10 @@ Recorded in [../owner-decisions.md](../owner-decisions.md); adopted direction in
 - How prescription-only drugs and narcotics under the Harrison Act appear in play. **Ruling:** described as regulated historical medicine, with no dosing or procurement detail.
 - Whether barriers facing women and minority physicians are a play element. **Ruling (OD-GDI-09):** discrimination is documented setting, attributed to its sources, never a character penalty or a mechanic. The sourced research (UQ-115) is still needed before RC-05 scenes.
 - Whether surveying and electrical instruments are personal or employer property for RC-04 and RC-01. **Ruling (OD-GDI-10):** RC-01 owns her portable instruments (meter, insulated tools, notebook, amateur station), and laboratory equipment is her employer's; RC-04 owns her drawing instruments and survey notebook, and transits and levels belong to her employer or client (`docs/art/recurring-character-bible.md`).
+
+## EQB-007 additions (proposals; owner-approved direction only)
+
+- **Proposal (OD-GDI-03):** a physician's, dentist's or druggist's federal narcotic registration (EQ-MED-0067) is a credential on the sheet, like a licence; it surfaces through access and record (inspections, order-form records) and is never a modifier. No dosing or procurement detail in play materials.
+- **Proposal (OD-GDI-04):** white coats, gloves, diagnostic sets and the survey party's rods and chains are occupational norm kit and need no card.
+- **Proposal (OD-GDI-01):** the home sickroom (EQ-MED-0060 to 0065) is circumstance: who nurses whom, and where, rather than items.
+- Possible card names (illustrative only, no effects): "Registered Under the Act", "Run the Chain".

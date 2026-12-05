@@ -186,3 +186,26 @@ See `expedition-logistics.md` for the Field Museum's 1927 programme, the Orienta
 - Not found or not examined: VL&A's summer (tent) catalogue; Sears 1927 camping pages; Marshall Field's sporting goods; Chicago tourist-camp fees; Chicago Daily News coverage of its Abyssinian expedition; fishing-tackle prices; canteen and kerosene-lantern prices.
 - Chronicling America had no useful 1927 Chicago or Great Lakes tourist-camp material.
 - No comparative (post-1927) records were created; anachronisms are listed in `register-candidates.md` without records.
+
+## EQB-007 expansion
+
+Added 2026-12-05 (task EQT-064): EQ-EXP-0061 to 0084, three new sources (SRC-EXP-022 Ward Spring 1927 Portland edition, SRC-EXP-023 Boys' Life June 1927, SRC-EXP-024 Chicago Council Owasippe booklet 1927), extended locators on SRC-EXP-001, -002, -007, -008, -010 and -015, 20 price observations (PR-EXP-0060 to 0079, including new prices for the canteen, wool blanket, axe, flashlight and Zeiss binocular), three availability observations (AV-EXP-0012 to 0014) and 46 relationships (REL-EXP-0038 to 0083). REL-EXP-0031 now points to EQ-EXP-0081 instead of text.
+
+| Group | Records | Main evidence |
+|---|---|---|
+| Expedition context (CP-004) | 0061 sun helmet; 0062 expedition field house; 0063 Décauville light railway with dump cars | A&F 1916; Breasted 1933, pp. 71, 239, 245-246 |
+| Fishing (under the 0053 category) | 0064 rods; 0065 reels and line; 0066 baits and flies; 0067 creel, fly book, tackle box; 0068 landing net and minnow bucket | Ward 1927 (Portland edition), pp. 456-459 |
+| Wildfowling | 0069 wooden duck decoys ($9.85 a dozen); 0070 duck and crow calls | Ward 105, p. 594 |
+| Scouting (a gap) | 0071 Boy Scout camping outfit (category); 0072 haversack; 0073 mess and cook kits; 0074 shelter tent; 0075 signal flags; 0076 first-aid belt pouch; 0077 Owasippe camp kit list | BSA Supply Department ads (Chicago service station, 37 S. Wabash); Chicago Council booklet |
+| Boating and camp | 0078 canoe paddle and oars; 0079 cold-blast kerosene lantern (answers REL-OCC-0034); 0080 mosquito netting and citronella | Ward 1927 Portland edition |
+| Emergency signalling | 0081 expedition short-wave radio outfit (a gap); 0082 Very signal pistol; 0083 inflatable rubber boat | Byrd, Skyward; Amundsen and Ellsworth |
+| Optics | 0084 Galilean field glass ($5.95, against the Zeiss prism glass at $72) | Ward 106, p. 327 (OCR) |
+
+Findings:
+
+- **Scouting was the Chicago boy's outdoor kit.** The BSA had a Chicago service station at 37 South Wabash, and the Chicago Council's camp list asked for three wool blankets, a poncho, a knife and a mess kit, with travel by Goodrich lake steamer. Haversack, mess kit, canteen, blanket, knife and axe bought new came to about $16.80 at June 1927 prices, before the uniform; every item listed came to about $28.50. The unskilled weekly wage was $24.13.
+- **Fishing tackle** ran from a $1.08 steel rod to a $19.95 reel; a working outfit for a boy or a factory hand cost a few dollars.
+- **Expedition radios** were improvised outfits (hand dynamo or small petrol generator, kite aerial). The record sits here because it is expedition emergency kit; ordinary radio is the communications workstream's.
+- The 1927 Ward Portland edition was read in OCR only; Chicago Catalogue 106 was not compared page by page for the fishing pages.
+
+Not sourced in this pass: duck blinds; signal mirrors; field clothing beyond the helmet (clothing workstream); the Boy Scout uniform as a garment (clothing candidate; the outfit category links to it only in prose); the Illinois hunting licence for CP-013 (only a pre-1915 act was found); paddle, oar, lantern, citronella and netting prices (garbled or not printed in the OCR); civilian retail of Very pistols.

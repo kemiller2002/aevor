@@ -17,6 +17,9 @@ No comparative (post-1927) equipment records were created, so there are no compa
 | Inflatable life jackets as standard boat safety | Inflatables were banned on inspected vessels | Regulation of 1920 | Cork or kapok vests; cork ring buoys | SRC-EXP-013 | Art: bulky block vests on steamers; little or nothing in private canoes |
 | Rescue by helicopter or radio beacon; GPS | Did not exist | Much later | Smoke signals, short-wave radio with hand dynamo, caches, search parties, homing pigeons | SRC-EXP-007 | Adventures: a lost party waits weeks |
 | Nylon climbing rope, modern harnesses, mechanical ascenders | Later | After 1927 | Manila or hemp rope tied round the waist; ice axe; nailed boots | SRC-EXP-016 | Art and adventures: falls are far more dangerous |
+| Fibreglass rods, spinning reels, monofilament line | Later | Post-1945 in general use (background knowledge, not cited) | Steel or split-bamboo rods, multiplying casting reels, braided silk line (EQ-EXP-0064, 0065) | SRC-EXP-022 | Art: steel or bamboo rods; silk line on a casting reel. |
+| Chemical insect repellent sprays | Later | DEET after 1945 (background knowledge, not cited) | Mosquito netting and oil of citronella (EQ-EXP-0080) | SRC-EXP-022 | Adventures: insects and malaria are real costs of fieldwork. |
+| Plastic decoys and duck calls | Later | Later (background knowledge, not cited) | Painted wooden decoys, about 46 lb a dozen; wooden calls (EQ-EXP-0069, 0070) | SRC-EXP-002 | Art: heavy wooden decoys carried in a sack or boat. |
 
 ## Misconceptions
 
@@ -28,6 +31,8 @@ No comparative (post-1927) equipment records were created, so there are no compa
 6. **"Camping in the 1920s meant canoes and campfires."** For Chicago customers it mostly meant cars, tourist camps and gasoline stoves. Evidence: SRC-EXP-001.
 7. **"Down-stream always leads to settlements."** Period Forest Service advice (1929), not reliable. Evidence: SRC-EXP-012.
 8. **"Safety" products were safe.** "Safety" gasoline stoves and lanterns were pressurised gasoline appliances. Evidence: SRC-EXP-001.
+9. **"Explorers called for help by radio from anywhere."** Expedition radios were improvised emergency outfits with hand dynamos or small petrol generators and kite aerials, useful only if someone was listening (SRC-EXP-007, SRC-EXP-008).
+10. **"Field glasses meant prism binoculars."** The cheap Galilean field glass ($5.95 at Ward in 1927) was the ordinary owner's glass; a Zeiss prism glass cost $72 (SRC-EXP-001 p. 327).
 
 ## Unresolved questions
 
@@ -35,7 +40,7 @@ No comparative (post-1927) equipment records were created, so there are no compa
 2. Was Halazone sold in the United States, and in Chicago, in 1927?
 3. How long did a three-cell flashlight battery last in 1927 use?
 4. What did a Primus stove cost in Chicago in 1927, and who stocked it?
-5. Kerosene lantern and canteen prices in 1927 Chicago.
+5. Kerosene lantern and canteen prices in 1927 Chicago. Partly answered in EQB-007: canteen $2.75 (BSA, June 1927); the Ward lantern price is garbled in the OCR.
 6. Were pack baskets sold or used in the upper Midwest in 1927?
 7. VL&A's 1927 summer catalogue (tents, sleeping bags): does a copy survive?
 8. Marshall Field & Co. and Sears, Roebuck 1927 camping pages.
@@ -44,5 +49,10 @@ No comparative (post-1927) equipment records were created, so there are no compa
 11. Kapok preserver approval and later restriction history (SRC-EXP-020, search-result-only).
 12. 1927 state rules on campfires and camping in Illinois, Wisconsin, Michigan and Minnesota.
 13. American retail sources for climbing rope, ice axes and crampons in 1927.
-14. Fishing-tackle prices in Ward's and VL&A, from page images.
+14. Fishing-tackle prices in Ward's and VL&A, from page images. Partly answered in EQB-007 from the OCR of the Ward Spring 1927 Portland edition (SRC-EXP-022); page images still unchecked.
 15. Confirm VL&A OCR prices (eiderdown, binoculars, compasses, sun watch) against page images.
+
+16. Size and fees of Chicago boys' attendance at the Owasippe camps in 1927, and whether all troops had equal access.
+17. Illinois hunting licence: form, fee and issuing office in 1927 (only an earlier act was found; CP-013).
+18. Civilian sale of Very signal pistols in Chicago and how city pistol rules treated them.
+19. Gauge, track length and supplier of the Megiddo Décauville railway.

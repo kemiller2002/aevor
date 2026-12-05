@@ -17,6 +17,8 @@ Candidates for the shared registers. The coordinator merges them. Workstream `me
 | Bedside heart monitor with a live trace | Did not exist | Later | String galvanometer ECG in a hospital laboratory, recorded on photographic paper | SRC-MED-027 | |
 | Weather observations at Midway airport in 1927 | Too early | Midway observations from February 1928 | Official observations at the University of Chicago (from 1 Jan 1926) and supplemental at the U.S. Court House | SRC-MED-028 | |
 | Vacuum-tube or transistor wearable hearing aid | Did not exist | Later | Carbon electric aid with separate battery; ear trumpet | SRC-MED-013 | |
+| Green or blue scrubs; disposable paper masks and gowns | Later | Mid-twentieth century and after (background knowledge, not cited) | White cotton gown, cap and gauze mask, laundered and sterilised (EQ-MED-0057) | SRC-MED-009 | Art: white operating linen. |
+| A white coat on every office physician | Overstated | Not established | Hospital house staff and laboratory workers wore whites; office physicians often wore a suit (EQ-MED-0056) | SRC-MED-001; SRC-MED-009 | Art: choose by setting. |
 
 ## Misconceptions
 
@@ -27,6 +29,8 @@ Candidates for the shared registers. The coordinator merges them. Workstream `me
 5. **"Shoe-store X-ray machines are 1950s only."** They were marketed from 1920; but their prevalence in 1927 Chicago is not shown (SRC-MED-026).
 6. **"Before Pyrex, labs used ordinary glass."** Corning's Nonex preceded Pyrex, and US labs had used imported (especially German) laboratory glass; Pyrex launched in 1915 (SRC-MED-019). The wartime-supply story is widely repeated but was not read in a primary source here.
 7. **"Period first aid was basically modern first aid."** 1920s manuals recommend iodine worked into wounds, carbolized petrolatum on burns and mercury-treated antiseptic gauze, all abandoned (SRC-MED-006, SRC-MED-016).
+8. **"Narcotics were unregulated before the 1930s."** From 1915 the Harrison Act required federal registration, a special tax and official order forms for every lawful handler (SRC-MED-042). Described as regulated medicine only; no dosing or procurement detail.
+9. **"The vapor bath cabinet was therapy."** Ward sold it in 1927 with claims for reducing and Bright's disease; these are advertising (SRC-MED-007).
 
 ## Unresolved questions
 
@@ -45,3 +49,8 @@ Candidates for the shared registers. The coordinator merges them. Workstream `me
 13. Archaeological field instruments used by Chicago institutions (Field Museum, Oriental Institute) in 1927.
 14. Barriers to equipment, credit and hospital privileges for women, Black, Chinese American and immigrant physicians in Chicago (needed before RC-05 scenes rely on it).
 15. Whether any Chicago laboratory (Ryerson, Hawthorne, Armour Institute) had a cathode-ray oscillograph in 1927.
+
+16. Whether the Harrison Act special-tax amounts and order-form rules of the 1919 regulations were unchanged in 1927 (SRC-MED-042).
+17. A 1920s dental supply catalogue with prices (dentist's chair, engine, instruments).
+18. A 1920s optometrist's trial case and refraction equipment source.
+19. Prices of the electric diagnostic set and clinical laboratory outfits (the 1924 catalogue copy read has none).

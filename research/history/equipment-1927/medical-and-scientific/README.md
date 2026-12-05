@@ -186,3 +186,25 @@ Catalog records only (leads): General Acoustic Co. 1912 (SRC-MED-012); Sharp & S
 Repository research: SRC-MED-034 to SRC-MED-037.
 
 Not reached in this pass (leads for the next): Sears 1927 drug and first-aid pages; JAMA 1927 advertisements; a 1920s Sharp & Smith or V. Mueller catalog with prices; Spencer Lens and Bausch & Lomb 1927 catalogs; Chicago Tribune ambulance and hospital reporting; Chicago Weather Bureau instrument records; Smithsonian NMAH records (the site refused automated access).
+
+## EQB-007 expansion
+
+Added 2026-12-05 (task EQT-064): EQ-MED-0056 to 0078, one new source (SRC-MED-042), extended locators on SRC-MED-001, -003, -007, -009 and -010, 18 price observations (PR-MED-0037 to 0054), two availability observations (AV-MED-0009, 0010) and 33 relationships (REL-MED-0035 to 0067). Medical records are historical and descriptive only: no doses, procedures or instructions.
+
+| Group | Records | Main evidence |
+|---|---|---|
+| Clinical dress | 0056 white laboratory, office and interne coat (CP-005); 0057 operating gown, cap and mask; 0058 surgeons' rubber gloves | Cenco c. 1922 ($3.00 coat); Surgeons & Physicians Supply 1924; Betz 1916 (50 cents a pair) |
+| Diagnostics | 0059 electric ophthalmoscope and otoscope set; 0078 blood and urine testing outfits | Surgeons & Physicians Supply 1924 (no prices in the copy read) |
+| Home nursing | 0060 hot-water bottle and fountain syringe; 0061 bed pan and back rest; 0065 atomizer; 0063 abdominal supporter and shoulder brace; 0064 elastic hosiery | Ward Catalogue 106, pp. 268-269 |
+| Patent medicine and regulation | 0062 vapor bath cabinet; 0066 proprietary medicines (category, with Radithor 0035 linked as part of it); 0067 Harrison Act registration and official order forms | Ward pp. 268-274; Treasury Regulations No. 35 (1919) |
+| Pharmacy and laboratory | 0068 torsion prescription balance; 0077 Bunsen burner | Cenco c. 1922 |
+| Surveying | 0069 planimeter; 0070 chains, band chains and tapes; 0071 leveling rods, ranging poles, plumb bobs; 0072 pedometer, passometer, odometer | K&E 1921 bound price list (Chicago branch) |
+| Meteorology and measurement | 0073 barograph ($50); 0074 hygrometers; 0075 household thermometers; 0076 rain gauge ($6.50-$40) | Cenco; K&E; Ward p. 322 |
+
+Findings:
+
+- **Narcotics as paperwork.** The Harrison Act system was registration with the collector of internal revenue, an annual special tax ($3 for physicians, dentists and veterinarians; $6 retail dealers; $12 wholesalers; $24 importers and manufacturers) and official order forms kept two years (SRC-MED-042). This answers part of unresolved question 9 and the OCC question on a physician's federal paperwork. The 1919 text was read; 1927 amendments were not checked. Enforcement passed to the Bureau of Prohibition in April 1927.
+- **The home was the sickroom.** Ward's sickroom pages (bed pans, back rests, syringes, atomizers, vapor cabinets) show how much nursing was done at home.
+- **White coats** are documented for laboratories and hospital house staff; how many office physicians wore one in consultation is open.
+
+Not sourced in this pass: dentist's office equipment (no 1920s dental supply catalogue was found online; Ward sold only a home dental mirror at 47 cents and floss); an optometrist's trial case; a seismograph; prescription blanks; engineering handbooks and drafting accessories (CP-022, CP-023), which fit the occupational workstream (EQ-OCC-0011 to 0013). Prices from Cenco and K&E were read in collapsed OCR; ambiguous figures were left out.

@@ -95,3 +95,18 @@ Common visual anachronisms to avoid: folding tubular wheelchairs, plastic syring
 - **RC-05 Dr. Lillian Chen:** her leather bag follows the physician's bag brief (black, grained, brass catch); stethoscope folded in a pocket or bag, not worn round the neck in the street.
 - **RC-01 Eleanor Voss:** her "electrical meter" follows the portable meter or radio battery meter brief.
 - **RC-04 Isabel Reyes:** survey scenes follow the transit and level briefs; instruments are likely her employer's.
+
+## EQB-007 additions (EQ-MED-0056 to 0078)
+
+Real products may be named in plain lettering under ART-ORIG-018, with no logos or advertisements. Medical images are descriptive; no procedures shown in progress beyond what a 1927 photograph would show.
+
+- **White coat (0056).** Knee-length plain white drill coat, buttoned, with breast and side pockets; the high-collared white duck interne jacket for hospital scenes. Fits RC-05 in a hospital or laboratory; in her own office a dark suit is equally correct.
+- **Operating dress (0057, 0058).** White tie-back gown, close white cap, gauze mask, thin tan rubber gloves. No green scrubs.
+- **Diagnostic set (0059).** A fitted case with a cylindrical battery handle and two small lamp heads, one with a lens disc (eye), one with a cone speculum (ear).
+- **Home sickroom (0060 to 0065).** A red rubber hot-water bottle; a white enamelled bed pan; a wooden back rest with a white duck cover propping a patient up in bed; a glass and rubber-bulb atomizer on the washstand.
+- **Vapor bath cabinet (0062).** A dark folding cabinet with a person's head and shoulders above it in a bedroom; a small spirit stove beneath. Treat as period curiosity, not medicine.
+- **Proprietary medicines (0066).** Rows of paper-labelled bottles and boxes on a drugstore shelf; labels unreadable or in-world. No real advertising art and no racist trade cards.
+- **Narcotic paperwork (0067).** A printed government form in duplicate on a druggist's counter, a registration certificate framed on a wall. Never drugs, needles or use.
+- **Pharmacy and laboratory (0068, 0077).** A glass-cased torsion balance on a prescription counter; a brass Bunsen burner on rubber tubing with a blue flame.
+- **Survey field party (0069 to 0072).** A rodman holding a tall flat red-and-black leveling rod with a round target; a red-and-white striped ranging pole; a steel band chain on an open reel and a bundle of chaining arrows; a planimeter tracing a plan on a drawing board; a watch-sized pedometer. Full-size instruments are the employer's (RC-04).
+- **Weather instruments (0073 to 0076).** A barograph with a clockwork drum and inked trace under a glass cover; a pair of wet-and-dry-bulb thermometers; a copper rain gauge in a garden; a window thermometer.

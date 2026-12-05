@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "workstream": "survival-and-expedition",
   "prefix": "EXP",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "batches": [
-    "EQB-003"
+    "EQB-003",
+    "EQB-007"
   ],
   "sources": [
     {
@@ -16,10 +17,10 @@
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
-      "summary": "National mail-order general catalogue (Baltimore house edition; Chicago head office). Camping section pp. 448-453 (tourist, umbrella, auto, wall and scout tents; canvas covers; cots, auto beds, bed rolls, kapok and air mattresses; gasoline stoves, oven, lanterns, carbide lamp; first aid kit, camp axe, waterproofing) and p. 518 (flashlights, batteries, bulbs). Includes parcel-post weight limits and a Chicago customer's auto-tour testimonial.",
+      "summary": "National mail-order general catalogue (Baltimore house edition; Chicago head office). Camping section pp. 448-453 (tourist, umbrella, auto, wall and scout tents; canvas covers; cots, auto beds, bed rolls, kapok and air mattresses; gasoline stoves, oven, lanterns, carbide lamp; first aid kit, camp axe, waterproofing) and p. 518 (flashlights, batteries, bulbs). Includes parcel-post weight limits and a Chicago customer's auto-tour testimonial. EQB-007 addition (p. 327): Zeiss prism binoculars $72.00; French 3½-power field glass $5.95; the text contrasts the narrow field of the plain field glass with the prism binocular.",
       "reliability": "High for prices, sizes, weights and the seller's claims on the pages examined; prices are the seller's own list prices for the season.",
-      "limitations": "Page images read at archive.org (leaves 451-456, 531), not every page of the catalogue. Prices exclude shipping. Performance claims (candle power, burning hours, 'one person can handle it') are advertising.",
-      "locator": "pp. 448-453, 518 (archive.org leaves 451-456, 531)",
+      "limitations": "Page images read at archive.org (leaves 451-456, 531), not every page of the catalogue. Prices exclude shipping. Performance claims (candle power, burning hours, 'one person can handle it') are advertising. Page 327 was read in the OCR text only, not the image.",
+      "locator": "pp. 448-453, 518 (archive.org leaves 451-456, 531); EQB-007: p. 327 (field glasses and binoculars; archive.org leaf 328, OCR text only)",
       "geography": "National mail order (Baltimore house edition; Chicago head office)"
     },
     {
@@ -31,10 +32,10 @@
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/montgomery-ward-catalogue-105",
-      "summary": "National mail-order catalogue (Baltimore house edition; Chicago head office) for the autumn and winter season. Camp furniture and bedding, carbide hunting lamps and calcium carbide, waterproof match box, gasoline lanterns (p. 600); stoves, aluminium cook set, Duluth pack sack, canvas water bags, folding oven (p. 601); skis, ski bindings and snowshoes (p. 606).",
+      "summary": "National mail-order catalogue (Baltimore house edition; Chicago head office) for the autumn and winter season. Camp furniture and bedding, carbide hunting lamps and calcium carbide, waterproof match box, gasoline lanterns (p. 600); stoves, aluminium cook set, Duluth pack sack, canvas water bags, folding oven (p. 601); skis, ski bindings and snowshoes (p. 606). EQB-007 addition (p. 594): wooden duck decoys (mallard, canvasback, bluebill, redhead) $9.85 a dozen, each dozen eight drakes and four hens, about 46 lb, freight or express; Allen's and Ditto duck calls and a Ditto crow call (prices garbled).",
       "reliability": "High for list prices and descriptions on the pages examined.",
-      "limitations": "Page images of three pages only. Prices exclude shipping. Fall-season prices differ slightly from the Spring 1927 catalogue for the same goods.",
-      "locator": "pp. 600, 601, 606",
+      "limitations": "Page images of three pages only. Prices exclude shipping. Fall-season prices differ slightly from the Spring 1927 catalogue for the same goods. Page 594 was read in the OCR text only.",
+      "locator": "pp. 600, 601, 606; EQB-007: p. 594 (archive.org leaf 605: decoys, duck and crow calls; OCR text)",
       "geography": "National mail order (Baltimore house edition; Chicago head office)"
     },
     {
@@ -106,10 +107,10 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/skyward0000rich",
-      "summary": "Byrd's autobiography. Lists the emergency equipment carried on the 1926 Josephine Ford Arctic flight (radio with hand dynamo, sledge, ten weeks of food including pemmican, rubber boat, furs, Primus stove, tent, smoke bombs, medical kit, guns) and the 1925 MacMillan expedition cache.",
+      "summary": "Byrd's autobiography. Lists the emergency equipment carried on the 1926 Josephine Ford Arctic flight (radio with hand dynamo, sledge, ten weeks of food including pemmican, rubber boat, furs, Primus stove, tent, smoke bombs, medical kit, guns) and the 1925 MacMillan expedition cache. EQB-007 addition: for the 1927 transatlantic flight Byrd carried \"a special radio set, as well as a water-proof installation in case of a forced landing; two rubber boats for the crew; ... Very's pistols for night signalling\", a kite to hold up the wireless aerial, repair materials for the boats, and \"Very pistol lights to attract attention of passing steamers at night\".",
       "reliability": "Good for what was packed; Byrd's own account.",
       "limitations": "Read as excerpts around pp. 157-158 and 185-186 only. Byrd's claim to have reached the North Pole in 1926 is disputed by later researchers; this registry uses the book only for the equipment list.",
-      "locator": "pp. 157-158, 185-186",
+      "locator": "pp. 157-158, 185-186; EQB-007: p. 185 (short-wave set with hand dynamo), c. p. 227 and pp. 249-250 (1927 transatlantic flight equipment)",
       "geography": "Spitsbergen; Arctic; Greenland and Ellesmere (1925)"
     },
     {
@@ -121,10 +122,10 @@
       "accessLevel": "full-text-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/firstcrossingofp00amun",
-      "summary": "Account of the 1926 airship Norge flight. The equipment chapter describes the layered flying dress, felt boots, English-made tents and ski dress, spirit-filled compasses, light skis, a ski-toboggan, knapsacks, pemmican and oatmeal biscuits, and the spare-parts lists for the bases.",
+      "summary": "Account of the 1926 airship Norge flight. The equipment chapter describes the layered flying dress, felt boots, English-made tents and ski dress, spirit-filled compasses, light skis, a ski-toboggan, knapsacks, pemmican and oatmeal biscuits, and the spare-parts lists for the bases. EQB-007 addition (pp. 285-289): the emergency wireless outfit for a forced landing used an aerial of 150 m of aluminium cable lifted by a box-kite, a 3 hp \"Douglas\" petrol motor driving the generator, and a two-valve Marconi short-wave receiver for 10-100 m wavelengths, with which the party hoped to hear the New York Times station at Point Barrow.",
       "reliability": "High for the expedition's own equipment choices.",
       "limitations": "Read in an English translation; the chapter covers the airship expedition, not ordinary travel.",
-      "locator": "pp. 236-241",
+      "locator": "pp. 236-241; EQB-007: pp. 285-289 (emergency wireless outfit)",
       "geography": "Norway; Svalbard; Arctic Ocean; Alaska"
     },
     {
@@ -151,10 +152,10 @@
       "accessLevel": "pages-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/orientalinstitut00brea",
-      "summary": "The founder's history of the University of Chicago's Oriental Institute. Covers Chicago House at Luxor (occupied 1924) and the Megiddo expedition (staff in tents from autumn 1925, malaria, light railway with dump cars, local and imported labour, balloon photography).",
+      "summary": "The founder's history of the University of Chicago's Oriental Institute. Covers Chicago House at Luxor (occupied 1924) and the Megiddo expedition (staff in tents from autumn 1925, malaria, light railway with dump cars, local and imported labour, balloon photography). EQB-007 addition: at Megiddo the staff lived in tents from autumn 1925 until the expedition house was built (p. 239); \"a Décauville railway with convenient dump-cars was installed\", with baskets emptied into the cars, a central turntable and chutes on the east slope (p. 245); Chicago House at Luxor was a field house completed in 1924 (p. 71).",
       "reliability": "Good for institutional facts; written by the director.",
       "limitations": "Retrospective (1933) and promotional. Read through the archive.org OCR text of the cited pages.",
-      "locator": "pp. 70-71, 240-247",
+      "locator": "pp. 70-71, 240-247; EQB-007: pp. 239, 245-246 (Megiddo tents, expedition house, Décauville railway)",
       "geography": "Egypt; Palestine"
     },
     {
@@ -226,10 +227,11 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/abercrombiefitch00aber",
-      "summary": "New York expedition and sporting outfitter's catalogue: proofed Baker tents, nested aluminium cook outfits, packs with tump lines, Hudson's Bay blankets, mosquito-proof tent fronts.",
+      "summary": "New York expedition and sporting outfitter's catalogue: proofed Baker tents, nested aluminium cook outfits, packs with tump lines, Hudson's Bay blankets, mosquito-proof tent fronts. EQB-007 addition: \"Stanley\" pith helmet of Chinese pith covered with pongee silk, ventilated sweatband, $3.50; cork helmets covered with khaki, about 9 oz, $3.00-$5.00.",
       "reliability": "Good for the high-end outfitter tier before 1927.",
       "limitations": "1916, so supporting evidence only. Read through OCR text; prices are excerpt-read.",
-      "geography": "New York; national mail order"
+      "geography": "New York; national mail order",
+      "locator": "EQB-007: men's clothing section near p. 149 (sun helmets)"
     },
     {
       "id": "SRC-EXP-016",
@@ -314,6 +316,55 @@
       "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
       "archivalId": "research/history/equipment-1927/historical-economics.md",
       "geography": "Chicago; Illinois; United States"
+    },
+    {
+      "id": "SRC-EXP-022",
+      "authorOrInstitution": "Montgomery Ward & Co.",
+      "title": "Montgomery Ward & Co. catalogue, Spring and Summer 1927 (Portland, Oregon house edition, '55th Anniversary')",
+      "publicationDate": "1927",
+      "publicationDateNote": "Spring and Summer 1927; a regional house edition of the season's general catalogue, with page numbering close to but not identical with Chicago Catalogue 106.",
+      "locator": "pp. 451 (boats, oars, canoe paddle, air cushion), 456-459 (fishing tackle), 360 (cold-blast lantern), 274 (oil of citronella), c. p. 81 (mosquito netting); archive.org leaves = printed page + 4",
+      "url": "https://archive.org/details/montgomerywardca1927mont",
+      "archivalId": "archive.org montgomerywardca1927mont",
+      "geography": "United States (Pacific Northwest house; same national merchandise)",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "summary": "Fishing pages: steel bait rods $1.08-$1.98, telescope steel rods $2.98, split-bamboo casting rods $2.95-$5.45 (agate guides $6.75); Pflueger Supreme level-wind reel $19.95; Shakespeare reels $4.37 and $5.95; South Bend Oreno plugs about 79-87 cents; trout flies 49 cents a dozen; leather fly book 98 cents; aluminium fly and leader box 39 cents; canvas creel 88 cents; split-willow trout baskets; 'Sturdibuilt' tackle boxes; landing nets, floating minnow buckets and English waders (prices partly lost). Boat page: hand-made canoe paddle, white ash oars, oarlocks, steel rowboats $23.95-$33.95, and an air cushion said to be 'fine ... as a canoe cushion or life preserver'. Also a large cold-blast kerosene lantern burning 35 hours, oil of citronella sold 'when fishing or hunting', and mosquito netting described as 'a necessity for campers'.",
+      "reliability": "Primary national mail-order catalogue; prices are catalogue prices before shipping.",
+      "limitations": "Read in archive.org OCR text only, not page images; several prices are garbled and were not used. Regional edition: Chicago Catalogue 106 should carry the same goods at the same or near prices but was not compared page by page."
+    },
+    {
+      "id": "SRC-EXP-023",
+      "authorOrInstitution": "Boy Scouts of America",
+      "title": "Boys' Life, June 1927 (vol. 17, no. 6): advertisements of the BSA Supply Department",
+      "publicationDate": "1927-06",
+      "locator": "Supply Department and uniform advertisements (OCR text)",
+      "url": "https://archive.org/details/sim_boys-life_1927-06_17_6",
+      "archivalId": "archive.org sim_boys-life_1927-06_17_6",
+      "geography": "United States; Chicago service station named",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "summary": "Supply Department, New York, with a Chicago service station at 37 So. Wabash Avenue. Prices: signal flag kit (semaphore and Morse) 45 cents; official axe $1.80; official knife $1.50; official haversack no. 573 $2.50; featherweight shelter tent 84 x 46 x 36 in., $4.90; official khaki wool camp blanket 66 x 84 in., $6.50; first-aid belt pouch 80 cents; Wear-Ever aluminium cook kit $2.25; Upton mess kit $1.75; Wear-Ever aluminium canteen with felt cover $2.75; Eveready three-cell searchlight $3.30; Old Town canoes handled. A uniform outfit (shirt, shorts, belt and stockings) by Sigmund Eisner Co., Red Bank, N.J., with the hat $2.95 extra.",
+      "reliability": "Primary advertising by the official supplier; prices are the Supply Department's.",
+      "limitations": "OCR text of advertisement pages only; the full uniform price was not read clearly. Other 1927 issues (April, November, December) are cited by the edged-weapons workstream and were not re-read here."
+    },
+    {
+      "id": "SRC-EXP-024",
+      "authorOrInstitution": "Chicago Council, Boy Scouts of America",
+      "title": "Owasippe Scout Camps: 1927 promotional booklet",
+      "publicationDate": "1927",
+      "locator": "'What to Take', transportation and health sections",
+      "url": "https://archive.org/details/1927-checaugau-promotional-booklet-20230923-0001",
+      "archivalId": "archive.org 1927-checaugau-promotional-booklet-20230923-0001",
+      "geography": "Chicago; Owasippe camps near Whitehall, Michigan",
+      "accessed": "2026-12-05",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "full-text-read",
+      "summary": "The Chicago Council's summer camps. 'What to Take': three woolen blankets, summer uniform, extra shoes, stockings, sweater, poncho or raincoat, pocket knife, Scout handbook, and a Scout mess kit for hikes; optional compass, field glasses, rope, haversack or knapsack. Baggage in a suitcase or telescope with blankets rolled separately. Scouts travelled by Goodrich Transit boat from Chicago on Mondays at 8 a.m.; camp periods ran from June 27 to August 20; the camp was inspected by the Chicago Board of Health and had Red Cross medical supervision.",
+      "reliability": "Primary document of the Chicago Council; reliable for what boys were told to bring.",
+      "limitations": "Promotional; describes intended arrangements, not what every boy owned. Camp fees in the booklet were not recorded here."
     }
   ],
   "equipment": [
@@ -2954,6 +3005,1089 @@
       "unresolvedQuestions": [],
       "reviewStatus": "unreviewed",
       "gameDesignNotes": "Proposal: provisioning as a campaign-scale resource: what was packed sets how long a party can stay out without resupply."
+    },
+    {
+      "id": "EQ-EXP-0061",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Sun helmet (pith or cork topee)",
+      "category": "survival-and-expedition",
+      "subcategory": "field-clothing",
+      "description": "Lightweight helmet of pith or cork covered in cloth, with a ventilated sweatband, worn against the sun in the tropics and the Near East. Abercrombie & Fitch sold a 'Stanley' pith helmet covered with pongee silk at $3.50 and khaki-covered cork helmets at $3.00-$5.00 in 1916. Expedition staff in Egypt and Palestine wore them; in Chicago it was a specialist outfitter's item.",
+      "introduction": {
+        "date": "1916",
+        "circa": false,
+        "note": "Catalogue date; worn throughout the nineteenth century."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "New York outfitter (SRC-EXP-015); Chicago outfitters likely but not checked."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-015",
+          "locator": "Men's clothing section near p. 149",
+          "supports": "Stanley pith and cork helmets with prices"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether Von Lengerke & Antoine or Marshall Field sold sun helmets in 1927.",
+        "Field clothing beyond the helmet (khaki drill, puttees, boots) for expedition staff belongs with the clothing workstream and was not researched."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "pith",
+        "cork",
+        "pongee silk or khaki cloth"
+      ],
+      "typicalOwners": [
+        "expedition staff",
+        "travellers to hot climates",
+        "colonial officials"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "import"
+      ],
+      "socialAssociations": "Strongly associated with European colonial rule; depict it as expedition kit, without caricature of local people.",
+      "artworkBrief": "Domed white or khaki helmet with a wide brim and puggaree band, ventilated at the crown; worn by an expedition surveyor. No maker marks."
+    },
+    {
+      "id": "EQ-EXP-0062",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Expedition field house (dig house)",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Permanent house built by an excavation for its staff, workrooms, darkroom, library and storerooms, replacing tents. The Oriental Institute's Chicago House at Luxor was completed in 1924 and occupied that October; at Megiddo the staff lived in tents from autumn 1925 until an expedition house was built, with malaria a constant problem. Context record: the institution owned the house; staff lived in it for the season.",
+      "introduction": {
+        "date": "1924",
+        "circa": false,
+        "note": "Chicago House, Luxor, completed summer 1924."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "not-available",
+        "geographicNotes": "Luxor, Egypt; Megiddo, Palestine.",
+        "basis": "Overseas field houses of a Chicago institution (SRC-EXP-010)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-010",
+          "locator": "p. 71; p. 239",
+          "supports": "Chicago House at Luxor; Megiddo staff in tents until the house was built"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Plan, rooms and building cost of the Megiddo house."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "universities and museums (Oriental Institute)"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "narrativeRelevance": "Where an archaeologist character lives and works during a season; the institution, not the character, owns it.",
+      "artworkBrief": "Low mud-brick or stone house with a courtyard, workrooms and a flat roof, tents still pitched nearby; staff at a long table with survey plates. Invented artifacts only."
+    },
+    {
+      "id": "EQ-EXP-0063",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "supporting",
+      "canonicalName": "Décauville light railway with dump cars (excavation)",
+      "category": "survival-and-expedition",
+      "subcategory": "excavation-logistics",
+      "description": "Portable narrow-gauge track with tipping dump-cars used to move spoil away from an excavation. At Megiddo the Oriental Institute 'installed a Décauville railway with convenient dump-cars': workmen emptied baskets into the cars, which ran to a central turntable and tipped down chutes on the east slope. Later a section of track was lowered into the water-tunnel work. Context record: expedition-owned plant worked by paid local labour under Egyptian foremen.",
+      "introduction": {
+        "date": "1925",
+        "circa": false,
+        "note": "Megiddo excavation began 1925; railway described in 1933."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "not-available",
+        "geographicNotes": "Megiddo, Palestine.",
+        "basis": "Overseas excavation of a Chicago institution (SRC-EXP-010)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-010",
+          "locator": "pp. 245-246",
+          "supports": "Décauville railway, dump-cars, turntable, chutes; track in the tunnel"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Gauge, length of track and supplier of the Megiddo railway."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "Decauville railway",
+        "light railway",
+        "portable track"
+      ],
+      "typicalOwners": [
+        "excavation expeditions",
+        "contractors",
+        "quarries"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "import"
+      ],
+      "culturalConsiderations": "Labour was local and paid, under Palestine labour regulations; show workers as employees, not as scenery.",
+      "artworkBrief": "Narrow track across a dig with small steel V-shaped tipping cars, workmen with baskets, a turntable and a spoil heap down the slope; survey staff with a plane table nearby."
+    },
+    {
+      "id": "EQ-EXP-0064",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fishing rod (steel, bamboo or telescope)",
+      "category": "survival-and-expedition",
+      "subcategory": "fishing-and-hunting",
+      "description": "Bait-casting, fly and shore rods for sport and food fishing. Ward's Spring 1927 catalogue sold tubular steel bait rods at $1.08-$1.98, telescoping steel rods at $2.98, and split-bamboo casting rods at $2.95-$5.45 (with agate guides $6.75); bamboo rods for pike and muskellunge cost more. The cheap steel rod was the ordinary man's rod in 1927; split bamboo was the better grade.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-022); Chicago sporting goods stocked tackle (EQ-EXP-0053)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-022",
+          "locator": "p. 456",
+          "supports": "Steel, telescope and split-bamboo rods with prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "anglers",
+        "boys",
+        "farm families"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "anachronismWarnings": [
+        "Fibreglass rods and spinning (fixed-spool) reels in American use are post-war; 1927 rods are steel or bamboo."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0065",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fishing reel and line",
+      "category": "survival-and-expedition",
+      "subcategory": "fishing-and-hunting",
+      "description": "Multiplying bait-casting reels, single-action fly reels and automatic trout reels, with braided silk or linen line. Ward's 1927 catalogue ran from cheap reels about $1 to Shakespeare reels at $4.37 and $5.95 and a Pflueger Supreme level-wind casting reel at $19.95; an automatic trout reel cost $3.95.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-022)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-022",
+          "locator": "p. 457",
+          "supports": "Reels and lines with prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "representativeExamples": [
+        {
+          "name": "Pflueger Supreme",
+          "note": "Level-wind casting reel, $19.95 (Ward 1927).",
+          "sourceIds": [
+            "SRC-EXP-022"
+          ]
+        },
+        {
+          "name": "Shakespeare",
+          "note": "Reels at $4.37 and $5.95 (Ward 1927).",
+          "sourceIds": [
+            "SRC-EXP-022"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "anglers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "maintenance": "Silk line was dried after use to prevent rot; reels oiled."
+    },
+    {
+      "id": "EQ-EXP-0066",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Artificial baits, flies and terminal tackle",
+      "category": "survival-and-expedition",
+      "subcategory": "fishing-and-hunting",
+      "description": "Wooden plugs, spoons, spinners, preserved minnows, trout and bass flies, hooks, sinkers and leaders. Ward's 1927 catalogue sold South Bend Oreno plugs at about 79-87 cents, bass flies at 3 for 39 cents, English trout flies at 3 for 24 cents, assorted trout flies at 49 cents a dozen and preserved minnows at 24 cents.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-022)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-022",
+          "locator": "p. 458",
+          "supports": "Plugs, flies and preserved minnows with prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "anglers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0067",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Creel, fly book and tackle box",
+      "category": "survival-and-expedition",
+      "subcategory": "fishing-and-hunting",
+      "description": "Containers an angler carried: split-willow trout baskets and canvas creels on a shoulder strap, leather fly books and aluminium fly and leader boxes, and hinged metal tackle boxes with trays. Ward's 1927 prices: canvas creel 88 cents, leather fly book 98 cents, aluminium fly box 39 cents.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-022)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-022",
+          "locator": "p. 458",
+          "supports": "Creels, fly book, fly box, tackle boxes with prices"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "anglers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "artworkBrief": "Woven willow creel with a leather-bound lid on a canvas strap; a small leather fly wallet."
+    },
+    {
+      "id": "EQ-EXP-0068",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Landing net and minnow bucket",
+      "category": "survival-and-expedition",
+      "subcategory": "fishing-and-hunting",
+      "description": "Hand landing nets on wooden or steel frames and floating or double minnow buckets for live bait. Both appear on Ward's 1927 fishing pages, with English rubber waders; the prices on the page could not be read reliably in the OCR.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-022)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-022",
+          "locator": "p. 459",
+          "supports": "Landing nets, floating minnow bucket, waders (prices partly lost)"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices: the 8-quart floating minnow bucket reads '$1.2?' with a lost digit."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "anglers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0069",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Wooden duck decoys",
+      "category": "survival-and-expedition",
+      "subcategory": "fishing-and-hunting",
+      "description": "Painted wooden decoys set out on the water to draw wildfowl within shotgun range. Ward's Fall 1926-27 catalogue sold mallard, canvasback, bluebill and redhead decoys at $9.85 a dozen, each dozen 'eight drakes and four hens', about 46 lb, shipped by freight or express, and said they 'will not sink when shot'. Unfinished decoy bodies were sold for home painting.",
+      "introduction": {
+        "date": "1926",
+        "circa": false,
+        "note": "Catalogue date; decoys are much older."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 594",
+          "supports": "Decoys by species, $9.85 a dozen, composition and weight"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether Chicago gunners on the Illinois River and Calumet marshes used mail-order or locally carved decoys."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "duck hunters",
+        "market gunners (by then illegal)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "handmade"
+      ],
+      "legalConsiderations": "Federal Migratory Bird Treaty Act (1918) regulations set seasons and bag limits; live decoys were still lawful in 1927. Not researched further here.",
+      "artworkBrief": "A string of painted wooden mallard decoys bobbing on grey water beside reeds; a hunter in a hunting coat with a shotgun in a punt."
+    },
+    {
+      "id": "EQ-EXP-0070",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Duck call and crow call",
+      "category": "survival-and-expedition",
+      "subcategory": "fishing-and-hunting",
+      "description": "Wooden mouth calls imitating ducks or a crow in distress, used to draw game. Ward's Fall 1926-27 catalogue sold Allen's and 'Ditto' duck calls and a Ditto crow call alongside decoys; the prices are garbled in the OCR.",
+      "introduction": {
+        "date": "1926",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-002)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 594",
+          "supports": "Allen's and Ditto duck calls; Ditto crow call"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices (garbled)."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "hunters"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "representativeExamples": [
+        {
+          "name": "Allen's duck call",
+          "note": "'Made of seasoned wood and will not warp' (Ward 1926-27).",
+          "sourceIds": [
+            "SRC-EXP-002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EQ-EXP-0071",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Boy Scout camping outfit",
+      "category": "survival-and-expedition",
+      "subcategory": "youth-camping",
+      "description": "The standard kit of an American Boy Scout in 1927, sold by the BSA Supply Department (with a Chicago service station at 37 South Wabash Avenue) and by stores: uniform, official knife and axe, haversack, mess kit, canteen, blanket, shelter tent, signal flags and first-aid pouch. The Chicago Council's Owasippe camp list asked for three wool blankets, uniform, poncho or raincoat, pocket knife, handbook and mess kit, with compass, field glasses and haversack optional. The uniform itself belongs with clothing.",
+      "introduction": {
+        "date": "1910",
+        "circa": false,
+        "note": "BSA incorporated 1910; prices here from June 1927."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "BSA Chicago service station (SRC-EXP-023); Chicago Council camp list (SRC-EXP-024)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-023",
+          "locator": "Supply Department advertisements",
+          "supports": "Official items and prices; Chicago service station address"
+        },
+        {
+          "sourceId": "SRC-EXP-024",
+          "locator": "'What to Take'",
+          "supports": "Chicago Council camp kit list"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Full 1927 price of the uniform outfit (shirt, shorts or breeches, belt, stockings; hat $2.95 extra)."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "boys aged 12 and over and their scoutmasters"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "department-store",
+        "secondhand",
+        "borrowed"
+      ],
+      "culturalConsiderations": "Chicago troops met in churches, schools and settlement houses; troops were often organised by congregation or neighbourhood.",
+      "gameDesignNotes": "Proposal (OD-GDI-04): a scout's outfit is assumed kit for a scouting character; only a distinctive item needs a card."
+    },
+    {
+      "id": "EQ-EXP-0072",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Official Boy Scout haversack",
+      "category": "survival-and-expedition",
+      "subcategory": "packs-and-trunks",
+      "description": "Canvas shoulder haversack sold by the BSA Supply Department as no. 573 at $2.50 in June 1927, carried on hikes in place of a full pack.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Advertisement date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "BSA Chicago service station (SRC-EXP-023)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-023",
+          "locator": "Supply Department advertisement",
+          "supports": "Official haversack no. 573, $2.50"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "Boy Scouts"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0073",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Scout mess kit and aluminium cook kit",
+      "category": "survival-and-expedition",
+      "subcategory": "cooking-and-fire",
+      "description": "Individual nesting mess kit (frying pan with folding handle, plate, cup and pot) and a small aluminium cook kit for patrol cooking. The BSA Supply Department sold the Upton mess kit at $1.75 and a Wear-Ever aluminium cook kit at $2.25 in June 1927; the Owasippe camp list required 'Scout mess kit for hikes'.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Advertisement date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "BSA Chicago service station and camp list (SRC-EXP-023, SRC-EXP-024)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-023",
+          "locator": "Supply Department advertisement",
+          "supports": "Upton mess kit $1.75; Wear-Ever cook kit $2.25"
+        },
+        {
+          "sourceId": "SRC-EXP-024",
+          "locator": "'What to Take'",
+          "supports": "Mess kit required for hikes"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "Boy Scouts",
+        "campers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "retail-store"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0074",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Featherweight Scout shelter tent",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Light two-boy shelter tent, 84 by 46 inches and 36 inches high, sold by the BSA Supply Department at $4.90 in June 1927. Lighter than the store 'scout tent' of EQ-EXP-0006.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Advertisement date."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "BSA Chicago service station (SRC-EXP-023)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-023",
+          "locator": "Supply Department advertisement",
+          "supports": "Featherweight shelter tent, size and price"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "Boy Scouts"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0075",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Signal flag kit (semaphore and Morse)",
+      "category": "survival-and-expedition",
+      "subcategory": "signaling-and-lifesaving",
+      "description": "Pair of hand flags with staffs for semaphore and a single flag for wig-wag Morse, part of Scout signalling instruction; the BSA Supply Department sold a kit at 45 cents in June 1927.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Advertisement date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "BSA Chicago service station (SRC-EXP-023)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-023",
+          "locator": "Supply Department advertisement",
+          "supports": "Signal flag kit, 45 cents"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "Boy Scouts",
+        "signal corps trainees"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0076",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Scout first-aid belt pouch",
+      "category": "survival-and-expedition",
+      "subcategory": "first-aid",
+      "description": "Small first-aid kit in a belt pouch sold by the BSA Supply Department at 80 cents in June 1927; the advertised contents included Mercurochrome antiseptic and dressings. Recorded descriptively.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Advertisement date; Mercurochrome was introduced in 1919."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "BSA Chicago service station (SRC-EXP-023)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-023",
+          "locator": "Supply Department advertisement",
+          "supports": "First-aid belt pouch, 80 cents; contents"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Full list of contents (not read clearly)."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "Boy Scouts",
+        "hikers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "anachronismWarnings": [
+        "Mercurochrome is a mercury compound; period first aid, not current advice."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0077",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Organised summer camp kit list (Owasippe, Chicago Council)",
+      "category": "survival-and-expedition",
+      "subcategory": "youth-camping",
+      "description": "What a Chicago boy took to the Chicago Council's Owasippe Scout camps in Michigan in 1927: three woolen blankets, summer uniform, spare shoes and stockings, sweater, poncho or raincoat, pocket knife, handbook and mess kit, packed in a suitcase or 'telescope' with the blankets rolled separately. Scouts sailed from Chicago on the Goodrich Transit boat on Monday mornings; the camp was inspected by the Chicago Board of Health and had Red Cross medical supervision. Context record for the everyday outdoor experience of Chicago boys.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Booklet date; the camps opened in 1911."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Owasippe camps near Whitehall, Michigan, reached from Chicago by lake steamer.",
+        "basis": "Chicago Council booklet (SRC-EXP-024)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-024",
+          "locator": "'What to Take'; transportation; health",
+          "supports": "Kit list, baggage, boat travel, health inspection"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Camp fees and how many boys attended in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "Chicago Boy Scouts"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0078",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Canoe paddle and rowing oars",
+      "category": "survival-and-expedition",
+      "subcategory": "boating-gear",
+      "description": "Hand-made canoe paddles and white ash oars with oarlocks, sold with steel rowboats ($23.95-$33.95) on Ward's 1927 boating page. The same page advertised an inflatable air cushion as 'fine ... as a canoe cushion or life preserver'. The canoes themselves (Old Town and others, also handled by the BSA Supply Department) belong with transportation.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-022)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-022",
+          "locator": "p. 451",
+          "supports": "Canoe paddle, oars, oarlocks, rowboats, air cushion claim"
+        },
+        {
+          "sourceId": "SRC-EXP-023",
+          "locator": "Supply Department advertisement",
+          "supports": "Old Town canoes handled"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Paddle and oar prices (not read in the OCR)."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "canoeists",
+        "summer cottagers",
+        "anglers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "rental"
+      ],
+      "misconceptions": [
+        "An air cushion sold as a 'life preserver' was not an approved lifesaving device (compare EQ-EXP-0054)."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0079",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Cold-blast kerosene lantern",
+      "category": "survival-and-expedition",
+      "subcategory": "lighting",
+      "description": "Tubular tin lantern with a glass globe burning kerosene on a flat wick, the ordinary farm, camp and railway-yard lantern of 1927. Ward's Spring 1927 catalogue offered a large cold-blast model burning about 35 hours on a filling; the price is garbled in the OCR. Cheaper and simpler than the pressure gasoline lantern (EQ-EXP-0039).",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date; the tubular lantern dates from the 1860s-1870s."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-022)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-022",
+          "locator": "p. 360",
+          "supports": "Cold-blast lantern, 35 hours"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price (garbled, '$1.')."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "hurricane lantern",
+        "barn lantern"
+      ],
+      "typicalOwners": [
+        "farm families",
+        "campers",
+        "watchmen",
+        "railway workers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "infrastructureDependencies": "Kerosene from a grocery or filling station."
+    },
+    {
+      "id": "EQ-EXP-0080",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Insect protection: mosquito netting and oil of citronella",
+      "category": "survival-and-expedition",
+      "subcategory": "camp-health",
+      "description": "Cotton mosquito netting hung over cots or hammocks and oil of citronella rubbed on the skin, the 1920s defences against mosquitoes and black flies. Ward's Spring 1927 catalogue called netting 'a necessity for campers' and sold citronella 'when fishing or hunting'. At Megiddo the Oriental Institute's staff suffered malaria in their first season.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-022); expedition experience (SRC-EXP-010)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-022",
+          "locator": "c. p. 81; p. 274",
+          "supports": "Mosquito netting for campers; oil of citronella"
+        },
+        {
+          "sourceId": "SRC-EXP-010",
+          "locator": "p. 239",
+          "supports": "Malaria at Megiddo"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices not recorded."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "campers",
+        "anglers",
+        "expedition staff"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "department-store"
+      ],
+      "anachronismWarnings": [
+        "Chemical repellents of the DEET kind are post-1945."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0081",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Expedition emergency short-wave radio outfit",
+      "category": "survival-and-expedition",
+      "subcategory": "signaling-and-lifesaving",
+      "description": "Portable radio carried by 1920s polar and long-distance flights for use after a forced landing: a short-wave transmitter powered by a hand dynamo or small petrol generator, a receiver, and an aerial lifted by a kite. Byrd's 1926 polar flight carried 'a short-wave radio set operated by a hand dynamo'; the 1927 transatlantic flight a waterproof set with a kite for the aerial. The Norge (1926) carried an outfit with a 3 hp 'Douglas' petrol motor driving the generator, 150 m of aluminium aerial on a box-kite, and a two-valve Marconi short-wave receiver. Ordinary radio sets belong with communications; this record covers only the expedition emergency use.",
+      "introduction": {
+        "date": "1926",
+        "circa": false,
+        "note": "Polar flights of 1926."
+      },
+      "availability": {
+        "classification": "experimental",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Expedition equipment, specially built or adapted (SRC-EXP-007, SRC-EXP-008)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-007",
+          "locator": "p. 185; c. p. 227; pp. 249-250",
+          "supports": "Short-wave set with hand dynamo; waterproof set and kite, 1927"
+        },
+        {
+          "sourceId": "SRC-EXP-008",
+          "locator": "pp. 285-289",
+          "supports": "Emergency wireless outfit: petrol generator, kite aerial, Marconi receiver"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Weight and maker of Byrd's hand-dynamo set."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "expeditions",
+        "long-distance flights"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "handmade"
+      ],
+      "infrastructureDependencies": "Trained wireless operator; a listening station within range.",
+      "narrativeRelevance": "A forced-landing scene turns on whether the kite will fly and anyone is listening."
+    },
+    {
+      "id": "EQ-EXP-0082",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Very signal pistol",
+      "category": "survival-and-expedition",
+      "subcategory": "signaling-and-lifesaving",
+      "description": "Wide-bore pistol firing coloured signal cartridges (Very lights) for night signalling at sea and from aircraft. Byrd's 1927 transatlantic flight carried 'Very's pistols for night signalling' and 'Very pistol lights to attract attention of passing steamers at night'. Marine and aviation equipment rather than personal kit.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Use on the 1927 flight; the Very pistol dates from the 1870s-1880s."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Aviation and marine supply (SRC-EXP-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-007",
+          "locator": "c. p. 227; pp. 249-250",
+          "supports": "Very's pistols and lights carried for night signalling"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Civilian retail sale and price in Chicago (not found)."
+      ],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "Very pistol",
+        "flare pistol"
+      ],
+      "typicalOwners": [
+        "ships",
+        "aviators",
+        "military"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "military-surplus",
+        "institution"
+      ],
+      "legalConsiderations": "Treat as signalling equipment; Chicago's pistol rules (OD-GDI-07) are not established for flare pistols and should not be assumed either way."
+    },
+    {
+      "id": "EQ-EXP-0083",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Inflatable rubber boat (expedition)",
+      "category": "survival-and-expedition",
+      "subcategory": "signaling-and-lifesaving",
+      "description": "Rubberised-fabric boat carried deflated by long-distance aircraft and expeditions as a lifeboat. Byrd's 1927 transatlantic plane carried two, one large enough for four people and the emergency equipment and the other to use as a lifeboat, with materials to repair them.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Documented use in 1927."
+      },
+      "availability": {
+        "classification": "experimental",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Expedition equipment (SRC-EXP-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-007",
+          "locator": "c. p. 227; p. 249",
+          "supports": "Two rubber boats and repair materials"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "expeditions",
+        "long-distance flights"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "military-surplus"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0084",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Galilean field glass",
+      "category": "survival-and-expedition",
+      "subcategory": "optics",
+      "description": "Older, cheaper binocular of two simple telescopes without prisms, with a narrow field. Ward's Spring 1927 catalogue sold a French 3½-power field glass at $5.95 (and a 5-power model) beside Zeiss prism binoculars at $72.00, and its text contrasted the plain glass's narrow field with the prism type. The everyday 'field glass' of birdwatchers, race-goers and campers; the Owasippe camp list named field glasses as optional.",
+      "introduction": {
+        "date": "1927",
+        "circa": false,
+        "note": "Catalogue date; Galilean binoculars date from the nineteenth century."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National mail order (SRC-EXP-001); Chicago Council camp list (SRC-EXP-024)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 327 (OCR text)",
+          "supports": "French field glass $5.95; contrast with prism binocular"
+        },
+        {
+          "sourceId": "SRC-EXP-024",
+          "locator": "'What to Take'",
+          "supports": "Field glasses optional for camp"
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "alternativeNames": [
+        "field glass",
+        "opera glass (small form)",
+        "marine glass"
+      ],
+      "typicalOwners": [
+        "birdwatchers",
+        "campers",
+        "race-goers",
+        "boys"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store",
+        "secondhand"
+      ]
     }
   ],
   "priceObservations": [
@@ -3946,6 +5080,350 @@
       "sourceId": "SRC-EXP-018",
       "locator": "Chicago fuel prices",
       "notes": "Chicago price from repository research; used as the running cost of kerosene pressure stoves."
+    },
+    {
+      "id": "PR-EXP-0060",
+      "equipmentId": "EQ-EXP-0061",
+      "itemAsListed": "\"Stanley\" pith helmet, pongee covered (3B7000)",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1916",
+      "place": "New York",
+      "seller": "Abercrombie & Fitch Co.",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-015",
+      "locator": "Men's clothing section near p. 149",
+      "notes": "Cork helmets covered with khaki $3.00-$5.00. 1916 New York outfitter, OCR."
+    },
+    {
+      "id": "PR-EXP-0061",
+      "equipmentId": "EQ-EXP-0064",
+      "itemAsListed": "Steel bait rods",
+      "amount": 1.08,
+      "amountHigh": 1.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order, Portland house)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 456",
+      "notes": "Range across models; split-bamboo casting rods $2.95-$5.45."
+    },
+    {
+      "id": "PR-EXP-0062",
+      "equipmentId": "EQ-EXP-0064",
+      "itemAsListed": "Split bamboo casting rods",
+      "amount": 2.95,
+      "amountHigh": 5.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order, Portland house)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 456",
+      "notes": "Agate-guide model $6.75."
+    },
+    {
+      "id": "PR-EXP-0063",
+      "equipmentId": "EQ-EXP-0065",
+      "itemAsListed": "Shakespeare reels",
+      "amount": 4.37,
+      "amountHigh": 5.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order, Portland house)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 457",
+      "notes": "Two models."
+    },
+    {
+      "id": "PR-EXP-0064",
+      "equipmentId": "EQ-EXP-0065",
+      "itemAsListed": "Pflueger Supreme level-wind reel",
+      "amount": 19.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order, Portland house)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 457",
+      "notes": "Top of the range; cheap reels about $1."
+    },
+    {
+      "id": "PR-EXP-0065",
+      "equipmentId": "EQ-EXP-0066",
+      "itemAsListed": "Assorted trout flies",
+      "amount": 0.49,
+      "currency": "USD",
+      "unit": "dozen",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order, Portland house)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 458",
+      "notes": "English trout flies 3 for 24 cents; bass flies 3 for 39 cents."
+    },
+    {
+      "id": "PR-EXP-0066",
+      "equipmentId": "EQ-EXP-0066",
+      "itemAsListed": "South Bend Oreno plugs",
+      "amount": 0.79,
+      "amountHigh": 0.87,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order, Portland house)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 458",
+      "notes": "OCR digits slightly uncertain."
+    },
+    {
+      "id": "PR-EXP-0067",
+      "equipmentId": "EQ-EXP-0067",
+      "itemAsListed": "Canvas creel",
+      "amount": 0.88,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order, Portland house)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 458",
+      "notes": "Leather fly book 98 cents; aluminium fly and leader box 39 cents."
+    },
+    {
+      "id": "PR-EXP-0068",
+      "equipmentId": "EQ-EXP-0069",
+      "itemAsListed": "Mallard, canvasback, bluebill and redhead decoys",
+      "amount": 9.85,
+      "currency": "USD",
+      "unit": "dozen",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-002",
+      "locator": "p. 594",
+      "notes": "Eight drakes and four hens; about 46 lb a dozen; freight or express. OCR text."
+    },
+    {
+      "id": "PR-EXP-0069",
+      "equipmentId": "EQ-EXP-0072",
+      "itemAsListed": "Official haversack no. 573",
+      "amount": 2.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-06",
+      "place": "New York; Chicago service station",
+      "seller": "Boy Scouts of America Supply Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-023",
+      "locator": "Supply Department advertisement",
+      "notes": "BSA price."
+    },
+    {
+      "id": "PR-EXP-0070",
+      "equipmentId": "EQ-EXP-0073",
+      "itemAsListed": "Upton mess kit",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-06",
+      "place": "New York; Chicago service station",
+      "seller": "Boy Scouts of America Supply Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-023",
+      "locator": "Supply Department advertisement",
+      "notes": "Wear-Ever aluminium cook kit $2.25."
+    },
+    {
+      "id": "PR-EXP-0071",
+      "equipmentId": "EQ-EXP-0074",
+      "itemAsListed": "Featherweight shelter tent, 84 x 46 x 36 in.",
+      "amount": 4.9,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-06",
+      "place": "New York; Chicago service station",
+      "seller": "Boy Scouts of America Supply Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-023",
+      "locator": "Supply Department advertisement",
+      "notes": "BSA price."
+    },
+    {
+      "id": "PR-EXP-0072",
+      "equipmentId": "EQ-EXP-0075",
+      "itemAsListed": "Signal flag kit (semaphore and Morse)",
+      "amount": 0.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-06",
+      "place": "New York; Chicago service station",
+      "seller": "Boy Scouts of America Supply Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-023",
+      "locator": "Supply Department advertisement",
+      "notes": "BSA price."
+    },
+    {
+      "id": "PR-EXP-0073",
+      "equipmentId": "EQ-EXP-0076",
+      "itemAsListed": "First-aid belt pouch",
+      "amount": 0.8,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-06",
+      "place": "New York; Chicago service station",
+      "seller": "Boy Scouts of America Supply Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-023",
+      "locator": "Supply Department advertisement",
+      "notes": "BSA price."
+    },
+    {
+      "id": "PR-EXP-0074",
+      "equipmentId": "EQ-EXP-0026",
+      "itemAsListed": "Wear-Ever aluminum canteen with felt cover",
+      "amount": 2.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-06",
+      "place": "New York; Chicago service station",
+      "seller": "Boy Scouts of America Supply Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-023",
+      "locator": "Supply Department advertisement",
+      "notes": "BSA price."
+    },
+    {
+      "id": "PR-EXP-0075",
+      "equipmentId": "EQ-EXP-0019",
+      "itemAsListed": "Official khaki wool camp blanket, 66 x 84 in.",
+      "amount": 6.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-06",
+      "place": "New York; Chicago service station",
+      "seller": "Boy Scouts of America Supply Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-023",
+      "locator": "Supply Department advertisement",
+      "notes": "BSA price."
+    },
+    {
+      "id": "PR-EXP-0076",
+      "equipmentId": "EQ-EXP-0036",
+      "itemAsListed": "Official Scout axe",
+      "amount": 1.8,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-06",
+      "place": "New York; Chicago service station",
+      "seller": "Boy Scouts of America Supply Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-023",
+      "locator": "Supply Department advertisement",
+      "notes": "BSA price."
+    },
+    {
+      "id": "PR-EXP-0077",
+      "equipmentId": "EQ-EXP-0037",
+      "itemAsListed": "Eveready three-cell searchlight",
+      "amount": 3.3,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-06",
+      "place": "New York; Chicago service station",
+      "seller": "Boy Scouts of America Supply Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-023",
+      "locator": "Supply Department advertisement",
+      "notes": "BSA price."
+    },
+    {
+      "id": "PR-EXP-0078",
+      "equipmentId": "EQ-EXP-0084",
+      "itemAsListed": "French field glass, 3½ power (46 F 3405)",
+      "amount": 5.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-001",
+      "locator": "Catalogue 106, p. 327 (OCR text)",
+      "notes": "Read in OCR only."
+    },
+    {
+      "id": "PR-EXP-0079",
+      "equipmentId": "EQ-EXP-0044",
+      "itemAsListed": "Zeiss prism binoculars",
+      "amount": 72.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-001",
+      "locator": "Catalogue 106, p. 327 (OCR text)",
+      "notes": "Read in OCR only; about three weeks at the NICB unskilled wage ($24.13)."
     }
   ],
   "availabilityObservations": [
@@ -4095,6 +5573,49 @@
       "sourceIds": [],
       "population": "campers and travellers",
       "notes": "Existence documented in Britain only (SRC-EXP-014)."
+    },
+    {
+      "id": "AV-EXP-0012",
+      "equipmentId": "EQ-EXP-0071",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Boy Scouts and their families",
+      "classification": "common",
+      "basis": "BSA Supply Department service station at 37 South Wabash Avenue; Chicago Council camp kit list.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023",
+        "SRC-EXP-024"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-EXP-0013",
+      "equipmentId": "EQ-EXP-0077",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Chicago Boy Scouts",
+      "classification": "common",
+      "basis": "Chicago Council camps June 27-August 20, by boat from Chicago.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "notes": "Attendance and fees were not recorded; whether every troop and neighbourhood had equal access was not researched."
+    },
+    {
+      "id": "AV-EXP-0014",
+      "equipmentId": "EQ-EXP-0063",
+      "region": "Megiddo, Palestine",
+      "date": "1927",
+      "population": "Oriental Institute expedition",
+      "classification": "institutional",
+      "basis": "Installed by the expedition.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-010"
+      ],
+      "notes": null
     }
   ],
   "relationships": [
@@ -4444,13 +5965,14 @@
     {
       "id": "REL-EXP-0031",
       "from": "EQ-EXP-0056",
+      "to": "EQ-EXP-0081",
       "type": "commonly-carried-with",
       "basis": "documented",
       "confidence": "directly-documented",
-      "toText": "Short-wave radio with hand dynamo (communications workstream)",
       "sourceIds": [
         "SRC-EXP-007"
-      ]
+      ],
+      "note": "Formerly text only; now the expedition emergency radio record (EQB-007)."
     },
     {
       "id": "REL-EXP-0032",
@@ -4520,6 +6042,538 @@
         "SRC-EXP-001"
       ],
       "note": "Different dry-cell products under a shared word: flashlight cells here, radio B and C batteries and large bell and telephone dry cells in communications. Same carbon-zinc dry-cell type and the same retail channels; kept separate after EQT-041 R2-10."
+    },
+    {
+      "id": "REL-EXP-0038",
+      "from": "EQ-EXP-0061",
+      "to": "EQ-EXP-0002",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-015"
+      ],
+      "note": "Field kit for hot-climate camps."
+    },
+    {
+      "id": "REL-EXP-0039",
+      "from": "EQ-EXP-0062",
+      "to": "EQ-EXP-0002",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-010"
+      ],
+      "note": "At Megiddo the staff lived in tents until the house was built."
+    },
+    {
+      "id": "REL-EXP-0040",
+      "from": "EQ-EXP-0063",
+      "to": "EQ-MED-0044",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-010"
+      ],
+      "note": "Excavation survey and spoil removal on the same site."
+    },
+    {
+      "id": "REL-EXP-0041",
+      "from": "EQ-EXP-0063",
+      "to": "EQ-EXP-0062",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-010"
+      ],
+      "note": "Megiddo expedition plant."
+    },
+    {
+      "id": "REL-EXP-0042",
+      "from": "EQ-EXP-0064",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Fishing tackle category."
+    },
+    {
+      "id": "REL-EXP-0043",
+      "from": "EQ-EXP-0065",
+      "to": "EQ-EXP-0064",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Reel mounted on the rod."
+    },
+    {
+      "id": "REL-EXP-0044",
+      "from": "EQ-EXP-0066",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Fishing tackle category."
+    },
+    {
+      "id": "REL-EXP-0045",
+      "from": "EQ-EXP-0066",
+      "to": "EQ-EXP-0065",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Baits and flies lost in use."
+    },
+    {
+      "id": "REL-EXP-0046",
+      "from": "EQ-EXP-0067",
+      "to": "EQ-EXP-0066",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Fly books and tackle boxes."
+    },
+    {
+      "id": "REL-EXP-0047",
+      "from": "EQ-EXP-0068",
+      "to": "EQ-EXP-0053",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Fishing tackle category."
+    },
+    {
+      "id": "REL-EXP-0048",
+      "from": "EQ-EXP-0069",
+      "to": "EQ-ARM-0024",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-002"
+      ],
+      "note": "Decoys draw ducks within shotgun range."
+    },
+    {
+      "id": "REL-EXP-0049",
+      "from": "EQ-EXP-0069",
+      "to": "EQ-CLO-0044",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-002"
+      ],
+      "note": "Duck hunter's dress."
+    },
+    {
+      "id": "REL-EXP-0050",
+      "from": "EQ-EXP-0070",
+      "to": "EQ-EXP-0069",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-002"
+      ],
+      "note": "Same catalogue page."
+    },
+    {
+      "id": "REL-EXP-0051",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EDG-0006",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Official knife sold with the outfit."
+    },
+    {
+      "id": "REL-EXP-0052",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EXP-0019",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Three woolen blankets for camp."
+    },
+    {
+      "id": "REL-EXP-0053",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EXP-0020",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Poncho or raincoat on the camp list."
+    },
+    {
+      "id": "REL-EXP-0054",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EXP-0042",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Compass optional on the camp list."
+    },
+    {
+      "id": "REL-EXP-0055",
+      "from": "EQ-EXP-0071",
+      "to": "EQ-EXP-0026",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Official canteen."
+    },
+    {
+      "id": "REL-EXP-0056",
+      "from": "EQ-EXP-0072",
+      "to": "EQ-EXP-0023",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023",
+        "SRC-EXP-024"
+      ],
+      "note": "Haversack or knapsack."
+    },
+    {
+      "id": "REL-EXP-0057",
+      "from": "EQ-EXP-0072",
+      "to": "EQ-EXP-0071",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Official outfit."
+    },
+    {
+      "id": "REL-EXP-0058",
+      "from": "EQ-EXP-0073",
+      "to": "EQ-EXP-0034",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Individual kit against the nested family outfit."
+    },
+    {
+      "id": "REL-EXP-0059",
+      "from": "EQ-EXP-0073",
+      "to": "EQ-EXP-0071",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Required for hikes."
+    },
+    {
+      "id": "REL-EXP-0060",
+      "from": "EQ-EXP-0074",
+      "to": "EQ-EXP-0006",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Lighter Scout tent."
+    },
+    {
+      "id": "REL-EXP-0061",
+      "from": "EQ-EXP-0075",
+      "to": "EQ-EXP-0071",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Official supply item."
+    },
+    {
+      "id": "REL-EXP-0062",
+      "from": "EQ-EXP-0076",
+      "to": "EQ-EXP-0057",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Belt pouch against the camper's box kit."
+    },
+    {
+      "id": "REL-EXP-0063",
+      "from": "EQ-EXP-0076",
+      "to": "EQ-MED-0019",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-023"
+      ],
+      "note": "Commercial first-aid packets."
+    },
+    {
+      "id": "REL-EXP-0064",
+      "from": "EQ-EXP-0077",
+      "to": "EQ-EXP-0071",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Camp kit list."
+    },
+    {
+      "id": "REL-EXP-0065",
+      "from": "EQ-EXP-0077",
+      "to": "EQ-EXP-0014",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Blankets rolled separately from the suitcase."
+    },
+    {
+      "id": "REL-EXP-0066",
+      "from": "EQ-EXP-0078",
+      "to": "EQ-EXP-0054",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Boating safety."
+    },
+    {
+      "id": "REL-EXP-0067",
+      "from": "EQ-EXP-0078",
+      "to": "EQ-EXP-0016",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Ward's air cushion sold as a canoe cushion."
+    },
+    {
+      "id": "REL-EXP-0068",
+      "from": "EQ-EXP-0079",
+      "to": "EQ-EXP-0039",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Simple kerosene lantern against the pressure lantern."
+    },
+    {
+      "id": "REL-EXP-0069",
+      "from": "EQ-EXP-0079",
+      "to": "EQ-OCC-0032",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "General lantern class behind railway signal lanterns (answers REL-OCC-0034)."
+    },
+    {
+      "id": "REL-EXP-0070",
+      "from": "EQ-EXP-0080",
+      "to": "EQ-EXP-0012",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-022"
+      ],
+      "note": "Netting hung over cots."
+    },
+    {
+      "id": "REL-EXP-0071",
+      "from": "EQ-EXP-0081",
+      "to": "EQ-EXP-0056",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ],
+      "note": "Emergency signalling after a forced landing."
+    },
+    {
+      "id": "REL-EXP-0072",
+      "from": "EQ-EXP-0081",
+      "to": "EQ-COM-0030",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-008"
+      ],
+      "note": "Operating it needed a trained wireless operator."
+    },
+    {
+      "id": "REL-EXP-0073",
+      "from": "EQ-EXP-0082",
+      "to": "EQ-EXP-0083",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ],
+      "note": "1927 transatlantic emergency equipment."
+    },
+    {
+      "id": "REL-EXP-0074",
+      "from": "EQ-EXP-0083",
+      "to": "EQ-EXP-0058",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ],
+      "note": "Emergency food carried with the boats."
+    },
+    {
+      "id": "REL-EXP-0075",
+      "from": "EQ-EXP-0084",
+      "to": "EQ-EXP-0044",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "Catalogue text contrasts the two."
+    },
+    {
+      "id": "REL-EXP-0076",
+      "from": "EQ-EXP-0018",
+      "to": "EQ-EXP-0019",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-024"
+      ],
+      "note": "Camp lists still asked for blankets rather than a sleeping bag."
+    },
+    {
+      "id": "REL-EXP-0077",
+      "from": "EQ-EXP-0015",
+      "to": "EQ-EXP-0016",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Kapok and air mattresses as alternative camp beds."
+    },
+    {
+      "id": "REL-EXP-0078",
+      "from": "EQ-EXP-0028",
+      "to": "EQ-EXP-0027",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Chemical treatment against boiling."
+    },
+    {
+      "id": "REL-EXP-0079",
+      "from": "EQ-EXP-0032",
+      "to": "EQ-EXP-0030",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Solid fuel against the gasoline stove."
+    },
+    {
+      "id": "REL-EXP-0080",
+      "from": "EQ-EXP-0043",
+      "to": "EQ-EXP-0042",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Direction-finding aids."
+    },
+    {
+      "id": "REL-EXP-0081",
+      "from": "EQ-EXP-0051",
+      "to": "EQ-EXP-0050",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Winter travel on snow."
+    },
+    {
+      "id": "REL-EXP-0082",
+      "from": "EQ-EXP-0059",
+      "to": "EQ-EXP-0060",
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Dried foods appear on ration lists."
+    },
+    {
+      "id": "REL-EXP-0083",
+      "from": "EQ-EXP-0049",
+      "to": "EQ-EXP-0046",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "note": "Climbing equipment."
     }
   ],
   "characterProfiles": []

@@ -58,3 +58,10 @@ Aevor is built for long-running campaigns (`design/campaign-first-play.md`, owne
 - Never present period practice (water filters, down-stream travel, tent proofing recipes, picric dressings, air-cushion preservers) as working survival knowledge in rules text or player aids.
 - Avoid depicting the people of Mongolia, Iraq, Palestine, Egypt, Labrador or Abyssinia as scenery or obstacles. The sources show them as skilled, paid participants.
 - In artwork, no logos, trademarks or advertising art, and businesses use in-world names (ART-ORIG-015); real manufactured products may be drawn and named in plain lettering (ART-ORIG-018). Under OD-GDI-08 (decided 2026-12-05) real product and company names may appear in historical prose in rulebooks and adventures where accurate, so this caution, as first written for all play materials, is narrowed to those surfaces.
+
+## EQB-007 additions (proposals; owner-approved direction only)
+
+- **Proposal (OD-GDI-04):** a Boy Scout or former Scout character has the outfit (EQ-EXP-0071) as assumed kit; the Owasippe kit list (0077) is a ready-made picture of what a Chicago boy owned for the outdoors.
+- **Proposal (OD-GDI-05):** an expedition emergency radio (0081) is a feasibility question (is the kite up, is anyone listening), not a roll modifier or a clock.
+- **Proposal (OD-GDI-02):** most fishing and camp items cost under a day's wage and stay with the GM as routine kit; a Zeiss prism glass ($72, about three weeks' unskilled wage) or a $19.95 reel is a significant purchase and may appear in dollars.
+- **Proposal (OD-GDI-10, RC-04):** the expedition house and light railway (0062, 0063) are institutional plant; a character works and lives in them but does not own them.
