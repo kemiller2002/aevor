@@ -1,0 +1,4526 @@
+{
+  "schemaVersion": 1,
+  "workstream": "survival-and-expedition",
+  "prefix": "EXP",
+  "updated": "2026-12-04",
+  "batches": [
+    "EQB-003"
+  ],
+  "sources": [
+    {
+      "id": "SRC-EXP-001",
+      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
+      "title": "Catalogue No. 106, Spring and Summer 1927",
+      "publicationDate": "1927",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/montgomery-ward-catalogue-106-1927",
+      "summary": "National mail-order general catalogue (Baltimore house edition; Chicago head office). Camping section pp. 448-453 (tourist, umbrella, auto, wall and scout tents; canvas covers; cots, auto beds, bed rolls, kapok and air mattresses; gasoline stoves, oven, lanterns, carbide lamp; first aid kit, camp axe, waterproofing) and p. 518 (flashlights, batteries, bulbs). Includes parcel-post weight limits and a Chicago customer's auto-tour testimonial.",
+      "reliability": "High for prices, sizes, weights and the seller's claims on the pages examined; prices are the seller's own list prices for the season.",
+      "limitations": "Page images read at archive.org (leaves 451-456, 531), not every page of the catalogue. Prices exclude shipping. Performance claims (candle power, burning hours, 'one person can handle it') are advertising.",
+      "locator": "pp. 448-453, 518 (archive.org leaves 451-456, 531)",
+      "geography": "National mail order (Baltimore house edition; Chicago head office)"
+    },
+    {
+      "id": "SRC-EXP-002",
+      "authorOrInstitution": "Montgomery Ward & Co., Chicago",
+      "title": "Catalogue No. 105, Fall and Winter 1926-27",
+      "publicationDate": "1926",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/montgomery-ward-catalogue-105",
+      "summary": "National mail-order catalogue (Baltimore house edition; Chicago head office) for the autumn and winter season. Camp furniture and bedding, carbide hunting lamps and calcium carbide, waterproof match box, gasoline lanterns (p. 600); stoves, aluminium cook set, Duluth pack sack, canvas water bags, folding oven (p. 601); skis, ski bindings and snowshoes (p. 606).",
+      "reliability": "High for list prices and descriptions on the pages examined.",
+      "limitations": "Page images of three pages only. Prices exclude shipping. Fall-season prices differ slightly from the Spring 1927 catalogue for the same goods.",
+      "locator": "pp. 600, 601, 606",
+      "geography": "National mail order (Baltimore house edition; Chicago head office)"
+    },
+    {
+      "id": "SRC-EXP-003",
+      "authorOrInstitution": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago",
+      "title": "Sporting Goods (fall and winter catalogue)",
+      "publicationDate": "1926",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/von-lengerke-antoine-sporting-goods-1926",
+      "summary": "Catalogue of a Chicago specialist sporting-goods retailer. Covers eiderdown robes and sleeping bags, point blankets, snowshoes, skis, toboggans, pack sacks, traps, gasoline lanterns and camp stoves, flashlights, compasses, match boxes, binoculars and vacuum bottles. States that tents and sleeping bags are in its separate summer catalogue.",
+      "reliability": "Good for which goods a Chicago specialist dealer stocked and at roughly what price tier; it shows the upper end of the market.",
+      "limitations": "Read through archive.org OCR text only; page numbers come from running headers. OCR digits are unreliable, so every price is excerpt-read and some (sun watch, some compasses) are garbled. The summer (tent) catalogue was not found.",
+      "locator": "pp. 51-52, 70-74, 94-96, 99, 125-126",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-EXP-004",
+      "authorOrInstitution": "Horace Kephart",
+      "title": "Camping and Woodcraft (new edition, two volumes in one)",
+      "publicationDate": "1921",
+      "sourceType": "primary-manual",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/campingwoodcraft00kephrich",
+      "summary": "The standard American camping manual of the period (first edition 1916-17, revised 1921). Covers tent cloths and proofing, tent patterns, packs (including the Duluth pack), bedding, cooking kits, stoves, water, pemmican, flashlights, matches and match boxes, first aid, and cave lighting.",
+      "reliability": "High as evidence of what an experienced period authority recommended and believed; not evidence of what typical campers owned.",
+      "limitations": "The scan is a 1957 printing of the 1921 edition. Kephart's prices refer to the years he wrote. Some advice is now known to be wrong or hazardous (for example tent-proofing with lead acetate, beliefs about malaria and night air) and is recorded here only as period practice.",
+      "publicationDateNote": "First published 1916-17; this is the revised 1921 edition in a later printing.",
+      "locator": "vol. I pp. 70-73, 98-101, ~112-115, 129-130, 156-157, 173-174, 211-213; cave lighting section"
+    },
+    {
+      "id": "SRC-EXP-005",
+      "authorOrInstitution": "Field Museum of Natural History, Chicago",
+      "title": "Annual Report of the Director to the Board of Trustees for the Year 1927 (Report Series vol. VII no. 2)",
+      "publicationDate": "1928-01",
+      "sourceType": "primary-periodical",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/annualreportofdi72fiel",
+      "summary": "Official report of the Chicago museum. Lists 1927 attendance (1,048,546) and sixteen expeditions, including the Second Rawson-MacMillan Subarctic Expedition to Labrador and Baffin Land (vessels Bowdoin, Radio and See-Ko; station near Nain; funding), the Field Museum-Chicago Daily News Abyssinian Expedition, the Borden Alaska-Arctic Expedition, the Field Museum-Oxford Kish excavation, and collecting trips in Madagascar, Argentina, Bolivia and Tanganyika.",
+      "reliability": "High for which expeditions the museum ran, where, when, who paid and how they travelled.",
+      "limitations": "Institutional report: it describes routes, vessels and results, not detailed equipment lists. Read in the archive.org text and the University of Illinois PDF copy.",
+      "locator": "pp. 185-187, 208-210, 213-214",
+      "geography": "Chicago; Labrador; Abyssinia; Iraq; Madagascar; South America; Alaska"
+    },
+    {
+      "id": "SRC-EXP-006",
+      "authorOrInstitution": "Roy Chapman Andrews",
+      "title": "On the Trail of Ancient Man",
+      "publicationDate": "1926",
+      "sourceType": "primary-diary-or-journal",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/ontrailofancient00andr",
+      "summary": "Popular narrative by the leader of the American Museum's Central Asiatic Expeditions in Mongolia (1922-25). Describes the camel caravan used as a moving fuel and food base, Dodge cars and Fulton trucks, costs, labour, Mongol tents and fur sleeping bags, and the shipping of 18 tons of equipment to Peking.",
+      "reliability": "High for the expedition's own logistics as the leader reports them.",
+      "limitations": "Written for a popular audience by an interested party; figures are round. Concerns a New York institution, not Chicago.",
+      "locator": "pp. 7-12, 15-17, 21",
+      "geography": "Mongolia; northern China"
+    },
+    {
+      "id": "SRC-EXP-007",
+      "authorOrInstitution": "Richard E. Byrd",
+      "title": "Skyward",
+      "publicationDate": "1928",
+      "sourceType": "primary-diary-or-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/skyward0000rich",
+      "summary": "Byrd's autobiography. Lists the emergency equipment carried on the 1926 Josephine Ford Arctic flight (radio with hand dynamo, sledge, ten weeks of food including pemmican, rubber boat, furs, Primus stove, tent, smoke bombs, medical kit, guns) and the 1925 MacMillan expedition cache.",
+      "reliability": "Good for what was packed; Byrd's own account.",
+      "limitations": "Read as excerpts around pp. 157-158 and 185-186 only. Byrd's claim to have reached the North Pole in 1926 is disputed by later researchers; this registry uses the book only for the equipment list.",
+      "locator": "pp. 157-158, 185-186",
+      "geography": "Spitsbergen; Arctic; Greenland and Ellesmere (1925)"
+    },
+    {
+      "id": "SRC-EXP-008",
+      "authorOrInstitution": "Roald Amundsen and Lincoln Ellsworth (equipment chapter by Hjalmar Riiser-Larsen)",
+      "title": "First Crossing of the Polar Sea",
+      "publicationDate": "1928",
+      "sourceType": "primary-diary-or-journal",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/firstcrossingofp00amun",
+      "summary": "Account of the 1926 airship Norge flight. The equipment chapter describes the layered flying dress, felt boots, English-made tents and ski dress, spirit-filled compasses, light skis, a ski-toboggan, knapsacks, pemmican and oatmeal biscuits, and the spare-parts lists for the bases.",
+      "reliability": "High for the expedition's own equipment choices.",
+      "limitations": "Read in an English translation; the chapter covers the airship expedition, not ordinary travel.",
+      "locator": "pp. 236-241",
+      "geography": "Norway; Svalbard; Arctic Ocean; Alaska"
+    },
+    {
+      "id": "SRC-EXP-009",
+      "authorOrInstitution": "James Henry Breasted",
+      "title": "The First Expedition of the Oriental Institute of the University of Chicago",
+      "publicationDate": "1920",
+      "sourceType": "primary-periodical",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/jstor-593430",
+      "summary": "Short report in the Journal of the American Oriental Society 40 (1920), pp. 282-285, on the Oriental Institute's 1919-20 reconnaissance: railway from Basra, Ford vans and automobiles lent by British authorities, native wagons, brigands, purchase of antiquities, and inquiry into excavation labour, wage scales and government regulations.",
+      "reliability": "High as the director's own contemporary report.",
+      "limitations": "Seven years before 1927; describes a reconnaissance, not a working excavation.",
+      "locator": "pp. 282-285",
+      "geography": "Iraq; Syria"
+    },
+    {
+      "id": "SRC-EXP-010",
+      "authorOrInstitution": "James Henry Breasted",
+      "title": "The Oriental Institute",
+      "publicationDate": "1933",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/orientalinstitut00brea",
+      "summary": "The founder's history of the University of Chicago's Oriental Institute. Covers Chicago House at Luxor (occupied 1924) and the Megiddo expedition (staff in tents from autumn 1925, malaria, light railway with dump cars, local and imported labour, balloon photography).",
+      "reliability": "Good for institutional facts; written by the director.",
+      "limitations": "Retrospective (1933) and promotional. Read through the archive.org OCR text of the cited pages.",
+      "locator": "pp. 70-71, 240-247",
+      "geography": "Egypt; Palestine"
+    },
+    {
+      "id": "SRC-EXP-011",
+      "authorOrInstitution": "Ava B. Milam, A. Grace Johnson and Ruth McNary Smith",
+      "title": "Camp Cookery: A Cookery and Equipment Handbook for Boy Scouts and Other Campers",
+      "publicationDate": "1918",
+      "sourceType": "primary-manual",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/campcookerycooke00mila",
+      "summary": "Oregon Agricultural College handbook with ration lists per 100 rations and one-month supply lists for one man on a forest trip and on a pack-horse trip.",
+      "reliability": "Good for typical provisioning quantities as recommended by home-economics teachers.",
+      "limitations": "Pacific Northwest, 1918; recommendations, not records of actual trips.",
+      "locator": "ration and supply lists",
+      "geography": "Oregon; western United States"
+    },
+    {
+      "id": "SRC-EXP-012",
+      "authorOrInstitution": "US Department of Agriculture, Radio Service (Forest Service information)",
+      "title": "Housekeepers' Chat: How to Build a Camp Fire",
+      "publicationDate": "1929-07-15",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/howtobuildcampfi1929unit",
+      "summary": "Radio script on campfires: more than 25,000 forest fires in the last year of record traced to careless campers; how to put fires out; burning refuse; advice to the lost.",
+      "reliability": "Good for official attitudes and period advice.",
+      "limitations": "Two years after 1927. Some advice (burning tins, 'you can always reach settlements by traveling down-stream') is period practice and is not reliable today.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EXP-013",
+      "authorOrInstitution": "US Steamboat Inspection Service, Board of Supervising Inspectors",
+      "title": "General Rules and Regulations: Great Lakes (as amended January 1920)",
+      "publicationDate": "1920-01",
+      "sourceType": "primary-legislation",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/greatlakesgenera00unit",
+      "summary": "Federal rules for inspected vessels on the Great Lakes. Rule III sets life-preserver standards: cork, balsa, tule and kapok fillings with buoyancy tests and inspector stamps, children's sizes, ring buoys, and a ban on preservers depending on inflation or loose granulated material.",
+      "reliability": "High for the legal standard on inspected vessels in 1920.",
+      "limitations": "Read through OCR text of Rule III (about pp. 90-93). Applies to inspected passenger and merchant vessels, not private canoes or rowboats. Later amendments up to 1927 were not checked.",
+      "locator": "Rule III, about pp. 90-93",
+      "geography": "Great Lakes"
+    },
+    {
+      "id": "SRC-EXP-014",
+      "authorOrInstitution": "Boots Pure Drug Co. (advertisement)",
+      "title": "Halazone Tablets advertisement, British Journal of Nursing, 13 July 1918, p. vii",
+      "publicationDate": "1918-07-13",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-04",
+      "url": "https://rcnarchive.rcn.org.uk/volumes/61/Volume",
+      "summary": "British advertisement for Halazone water-disinfecting tablets ('Dakin's new water disinfectant'), bottles of 100 for sixpence, aimed at those on active service. The dose printed in the advertisement is not reproduced here (methodology §7).",
+      "reliability": "Good evidence that the tablets existed and were sold in Britain by 1918.",
+      "limitations": "British, wartime; says nothing about American or Chicago sales in 1927. The scanned volume had no text layer; read from a rendered page image.",
+      "locator": "vol. 61, p. 35 of the archive scan (advertisement p. vii)",
+      "archivalId": "Royal College of Nursing Archive, British Journal of Nursing vol. 61",
+      "geography": "Britain"
+    },
+    {
+      "id": "SRC-EXP-015",
+      "authorOrInstitution": "Abercrombie & Fitch Co., New York",
+      "title": "Outfitting catalogue",
+      "publicationDate": "1916",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/abercrombiefitch00aber",
+      "summary": "New York expedition and sporting outfitter's catalogue: proofed Baker tents, nested aluminium cook outfits, packs with tump lines, Hudson's Bay blankets, mosquito-proof tent fronts.",
+      "reliability": "Good for the high-end outfitter tier before 1927.",
+      "limitations": "1916, so supporting evidence only. Read through OCR text; prices are excerpt-read.",
+      "geography": "New York; national mail order"
+    },
+    {
+      "id": "SRC-EXP-016",
+      "authorOrInstitution": "Geoffrey Winthrop Young (editor)",
+      "title": "Mountain Craft",
+      "publicationDate": "1920",
+      "sourceType": "primary-manual",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-04",
+      "url": "https://archive.org/details/mountaincraft00younrich",
+      "summary": "British mountaineering manual. The equipment chapter covers Alpine rope, ice axes, crampons, nailed boots, pitons and glacier glasses, with warnings about worn rope and crampon accidents.",
+      "reliability": "High for what expert British and Alpine climbers used and believed.",
+      "limitations": "British and Alpine; American retail availability is inferred only. Read as an excerpt of the equipment chapter (about pp. 93-96) in OCR text.",
+      "locator": "equipment chapter, about pp. 93-96",
+      "geography": "Britain; Alps"
+    },
+    {
+      "id": "SRC-EXP-017",
+      "authorOrInstitution": "Aevor repository research",
+      "title": "Great Lakes 1927 research pass 05: everyday economics",
+      "publicationDate": null,
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Repository research file giving Chicago wage baselines, including the Hay and Grain Teamsters Local 732 contract scale of $37.50-46 a week (agreement of 28 August 1926, published in the Monthly Labor Review, February 1927).",
+      "reliability": "As reliable as its cited primary sources; used here only for the wage baseline.",
+      "limitations": "Union scale rates, not actual earnings; one occupation only.",
+      "archivalId": "research/history/great-lakes-1927/research-pass-05-everyday-economics.md"
+    },
+    {
+      "id": "SRC-EXP-018",
+      "authorOrInstitution": "Aevor repository research",
+      "title": "Great Lakes 1927 research pass 10: motoring",
+      "publicationDate": null,
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Repository research file on motoring around Chicago, including the service-station gasoline price (16 cents a gallon) and kerosene (12 cents) on 10 May 1927 from the Commercial & Financial Chronicle.",
+      "reliability": "As reliable as its cited sources; used for fuel prices.",
+      "limitations": "One date's quotation; retail prices varied by station and season.",
+      "archivalId": "research/history/great-lakes-1927/research-pass-10-motoring.md"
+    },
+    {
+      "id": "SRC-EXP-019",
+      "authorOrInstitution": "Collector and enthusiast web pages on Coleman history",
+      "title": "Coleman 'Model One' camp stove of 1923 (search result and forum quotation)",
+      "publicationDate": null,
+      "sourceType": "secondary-popular",
+      "accessLevel": "search-result-only",
+      "accessed": "2026-12-04",
+      "url": "https://forum.ih8mud.com/threads/the-coleman-thread.406982/page-9",
+      "summary": "Search results and a forum post quoting a company history say Coleman's first camp stove appeared in 1923.",
+      "reliability": "Low; unverified secondary claim.",
+      "limitations": "Not read as a primary source. Supports only an unresolved question about the introduction date."
+    },
+    {
+      "id": "SRC-EXP-020",
+      "authorOrInstitution": "Maritime History of the Great Lakes (digitised documents)",
+      "title": "Kapok life preserver approval history (search result)",
+      "publicationDate": null,
+      "sourceType": "secondary-popular",
+      "accessLevel": "search-result-only",
+      "accessed": "2026-12-04",
+      "url": "https://images.maritimehistoryofthegreatlakes.ca/125029/page/23",
+      "summary": "Search results point to documents on the approval of kapok life preservers in the early 1900s and later restrictions.",
+      "reliability": "Unknown; the page returned an access error.",
+      "limitations": "Search snippet only. Supports only an unresolved question."
+    },
+    {
+      "id": "SRC-EXP-021",
+      "authorOrInstitution": "Aevor repository (historical-economics workstream)",
+      "title": "Historical economics: wages, household costs and labor time, Chicago 1927 (research/history/equipment-1927/historical-economics.md)",
+      "publicationDate": "2026-12",
+      "sourceType": "repository-research",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-04",
+      "url": null,
+      "summary": "Program wage yardstick (§2.6, §4.1): Illinois male factory wage earners averaged $31.12 a week in August-October 1927 (its SRC-ECO-013, Table 8); NICB unskilled male factory workers averaged $24.13 a week and 49 cents an hour in the third quarter of 1927 (national; SRC-ECO-013). Chicago teamster and chauffeur union scales in May 1927 ranged from $20 to $54 a week (BLS Bulletin 457, §2.2). Union scales and average earnings must not be mixed.",
+      "reliability": "Repository synthesis; depends on its own sources.",
+      "limitations": "Not an original source; use its qualifications. The NICB figure is national, not Chicago.",
+      "archivalId": "research/history/equipment-1927/historical-economics.md",
+      "geography": "Chicago; Illinois; United States"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EQ-EXP-0001",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Camp and tourist tents",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Canvas tents of cotton duck or drill, sold in 1927 in several patterns: wall tents for fixed camps, umbrella and frame 'tourist' tents for motor camping, auto tents pitched against a car, small scout or A tents, and open-fronted Baker or camp-fire tents favoured by woodsmen. Ward's 1927 catalogue gave four pages to them, mostly aimed at motorists.",
+      "introduction": {
+        "date": null,
+        "note": "Canvas tents long predate 1927; the motor-camping patterns are 1910s-1920s."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Von Lengerke & Antoine sold tents from a separate summer catalogue. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "pp. 448-451",
+          "supports": "Range of patterns, sizes and prices offered by national mail order in 1927."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I pp. 70-73, 98-101",
+          "supports": "Tent cloths and patterns recommended by a period authority."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which tent patterns sold most in the Chicago region? No sales figures were found."
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "cotton duck (8-12 oz)",
+        "khaki drill",
+        "paraffin- or wax-proofed cloth",
+        "wooden or steel poles",
+        "steel or wooden pins"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "specialist-dealer",
+        "secondhand",
+        "rental"
+      ],
+      "maintenance": "Canvas had to be dried before packing to avoid mildew and re-proofed periodically; poles, pins and ropes were replaced as lost or broken.",
+      "environmentalLimitations": "Proofed canvas could still leak where touched in rain; wax and oil proofing made cloth flammable.",
+      "narrativeRelevance": "Tent pattern signals the user: motorists in umbrella tents, woodsmen in Baker tents, institutions and fixed camps in wall tents."
+    },
+    {
+      "id": "EQ-EXP-0002",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Wall tent",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Rectangular ridge tent with vertical side walls, sold with poles and stakes in sizes from 7 x 7 ft to 16 x 20 ft. Ward's all-khaki waterproofed 12 oz duck tents weighed about 45 to 145 lb and had to go by freight or express. A cheaper white tent and the khaki-top 'Kool-Dri' version were also offered.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established pattern; in production well before 1927."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 450",
+          "supports": "Sizes, cloth weight, shipping weights, prices; freight or express shipping only."
+        },
+        {
+          "sourceId": "SRC-EXP-010",
+          "locator": "pp. 240-247",
+          "supports": "Megiddo staff lived in tents from autumn 1925 until their house was built."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago-area summer resorts and work camps rent wall tents, and at what rates?"
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "12 oz duck (khaki, waterproofed)",
+        "white duck",
+        "wooden poles"
+      ],
+      "dimensions": "7 x 7 ft to 16 x 20 ft floor (Ward's 1927).",
+      "weight": "About 45 lb (7 x 7) to 145 lb (16 x 20), with poles.",
+      "typicalOwners": [
+        "families at fixed summer camps",
+        "survey and work crews",
+        "excavation staff before permanent housing",
+        "hunting camps"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "rental",
+        "employer-issued"
+      ],
+      "infrastructureDependencies": "Too heavy for parcel post in larger sizes; needed a wagon, car, boat or pack animals.",
+      "gameDesignNotes": "Proposal: a base-camp tent that makes a site habitable for a long stay but fixes the party to it; moving it is a logistics problem, not a carry."
+    },
+    {
+      "id": "EQ-EXP-0003",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Umbrella tent",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Square tourist tent supported by a central pole with folding arms (or an outside frame) so that the walls stood without guy ropes; usually sold with sewn-in floor, front awning and window. Ward's 1927 range ran from the 'Auto-Tour' at $16.98 to the 'Tourist DeLuxe' at $31.95, claiming one person could pitch it in five to ten minutes.",
+      "introduction": {
+        "date": "1920",
+        "note": "Umbrella tents were standard motor-camping goods by the mid-1920s; first introduction date not established.",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01). The catalogue prints a Chicago customer's testimonial of a 14-month auto tour (AV-EXP-0001); that is the seller's own advertising, not independent Chicago evidence."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "pp. 449, 451",
+          "supports": "Models, sizes, prices, pitching claims, awning poles."
+        }
+      ],
+      "unresolvedQuestions": [
+        "When were umbrella tents first sold to American motorists?"
+      ],
+      "reviewStatus": "unreviewed",
+      "dimensions": "7 x 7 ft to 11 x 9 ft (Ward's 1927).",
+      "typicalOwners": [
+        "motor tourists",
+        "families on auto-camping trips"
+      ],
+      "occupationalAssociations": [
+        "travelling salesmen (inferred)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "specialist-dealer"
+      ],
+      "socialAssociations": "Middle-class motor tourism: the owner had a car and spare weeks.",
+      "anachronismWarnings": [
+        "Do not depict aluminium or fibreglass poles or nylon fabric; 1927 umbrella tents were canvas on wood or steel."
+      ],
+      "artworkBrief": "A square khaki canvas tent with a peaked roof, a single central pole visible through the open door, a short awning on two poles, beside a 1920s touring car at a roadside camp."
+    },
+    {
+      "id": "EQ-EXP-0004",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Auto tent (car-side tent)",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Tent designed to use the car as one wall or roof support: the canvas stretched over the car top and down to the ground at the side. Ward's 'Ideal Khaki Rain-Shed' cost $8.98 or $10.65; the 'Special DeLuxe' $18.95 or $26.85; floor cloths extra.",
+      "introduction": {
+        "date": null,
+        "note": "A 1910s-1920s motor-camping pattern."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 449",
+          "supports": "Models, sizes, prices, floor cloths."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "motor tourists"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store"
+      ],
+      "infrastructureDependencies": "A car parked where camping was allowed.",
+      "gameDesignNotes": "Proposal: the cheapest way to sleep on the road if you already own a car; ties shelter to the vehicle."
+    },
+    {
+      "id": "EQ-EXP-0005",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Kamp King tourist tent",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Ward's top-of-range 1927 tourist tent on a steel U-rod frame, 9 x 7 ft at $33.95 or 10 1/2 x 8 1/2 ft at $38.95, endorsed in the catalogue by the store's sporting-goods department manager.",
+      "introduction": {
+        "date": "1927",
+        "note": "Appears in the Spring and Summer 1927 catalogue; earlier existence not checked."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 448",
+          "supports": "Model, frame, sizes and prices."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Was this model sold in earlier or later seasons?"
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "canvas",
+        "steel U-rod frame"
+      ],
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "socialAssociations": "The most expensive tent on the page: about 109-125% of an Illinois male factory worker's average week of $31.12 (see dossier §5)."
+    },
+    {
+      "id": "EQ-EXP-0006",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Scout tent (small A or wedge tent)",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Small khaki ridge tent for one or two people: Ward's 5 x 7 ft at $6.25 and 7 x 7 ft at $8.45, uprights 75 cents extra, advertised to 'scouts, miners, surveyors'.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established pattern."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 451",
+          "supports": "Sizes, prices, advertised users."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "Boy Scouts",
+        "miners",
+        "surveyors",
+        "boys and young men"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store"
+      ],
+      "gameDesignNotes": "Proposal: the cheapest real shelter a working character could buy; small enough to carry with a pack."
+    },
+    {
+      "id": "EQ-EXP-0007",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Baker tent (camp-fire tent)",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Open-fronted lean-to tent with a sloping roof and an awning, pitched facing a fire whose heat reflected inside. Recommended by Kephart for woodsmen; Abercrombie & Fitch sold proofed versions (3 x 7 ft about $13.50 in 1916).",
+      "introduction": {
+        "date": null,
+        "note": "Nineteenth-century woodsman's pattern."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Documented in a manual and a New York outfitter's catalogue; Chicago sale not checked.",
+        "geographicNotes": "North woods and northeastern camping."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I pp. 98-101",
+          "supports": "Pattern and use with a fire."
+        },
+        {
+          "sourceId": "SRC-EXP-015",
+          "locator": "Baker tent listing",
+          "supports": "Proofed versions and 1916 price (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did Chicago outfitters stock Baker tents in 1927?"
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "experienced woodsmen",
+        "hunting and canoe parties"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "handmade"
+      ],
+      "environmentalLimitations": "Open front gives little protection from insects or wind-driven rain; depends on a fire, which carries fire risk."
+    },
+    {
+      "id": "EQ-EXP-0008",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Heavy canvas cover (tarpaulin)",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Plain rectangles of 10, 12 or 15 oz duck with grommets, sold to cover cars, goods and picnics or as tent floor cloths. Ward's 1927 prices ran from $5.45 (10 oz, 9 1/2 x 16 ft) to $43.65 (15 oz, largest).",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 450",
+          "supports": "Cloth weights, sizes, prices, stated uses."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "specialist-dealer",
+        "secondhand"
+      ],
+      "occupationalAssociations": [
+        "teamsters",
+        "farmers",
+        "contractors"
+      ],
+      "gameDesignNotes": "Proposal: a versatile, unglamorous item: shelter, ground cloth, cargo cover or improvised screen."
+    },
+    {
+      "id": "EQ-EXP-0009",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Tent waterproofing and canvas compounds",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Liquid proofings and cements for canvas: Ward's sold 'Rain-Shield' at 45 cents, 'Preservo' at $1.55 a gallon and canvas cement at 45 and 75 cents. Kephart described paraffin, wax and oil-based treatments and warned that linseed-oil proofing was 'dangerously inflammable'. Some period home recipes used toxic lead compounds; this registry does not reproduce them.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 451",
+          "supports": "Products and prices."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I pp. 70-73",
+          "supports": "Methods, flammability warning, home recipes including a lead-based process."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "misconceptions": [
+        "That proofed canvas was safe near a stove or fire: wax and oil treatments increased flammability."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0010",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Mongol felt tent used by expeditions",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Andrews's Central Asiatic Expeditions used tents of the Mongolian type in the field rather than imported canvas, together with fur sleeping bags.",
+      "introduction": {
+        "date": null,
+        "note": "An indigenous form of great age; used by the expedition 1922-25."
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "not-available",
+        "basis": "Used in Mongolia by expeditions that bought them locally; not a Chicago retail item.",
+        "geographicNotes": "Mongolia and northern China."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-006",
+          "locator": "p. 21",
+          "supports": "'We used Mongol tents and fur sleeping bags.'"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Exactly which Mongol tent form (ger or a smaller travelling tent) Andrews meant is not stated on the page read."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "import"
+      ],
+      "culturalConsiderations": "A dwelling of living Mongolian culture; depict as a functional, respected dwelling, not an exotic prop. Artwork should avoid specific sacred or clan decoration.",
+      "gameDesignNotes": "Proposal: shows that experienced expeditions adopted local equipment; local knowledge can be a better resource than imported gear."
+    },
+    {
+      "id": "EQ-EXP-0011",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Tent poles and pins",
+      "category": "survival-and-expedition",
+      "subcategory": "shelter",
+      "description": "Replacement steel tent poles ($1.25 and $1.55) and steel tent pins (89 cents and $1.25 a dozen) sold separately by Ward's in 1927.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 451",
+          "supports": "Prices for poles and pins."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "handmade"
+      ],
+      "maintenance": "Lost and bent pins were the commonest replacement; woodsmen cut wooden pins and poles on site."
+    },
+    {
+      "id": "EQ-EXP-0012",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Folding camp cot",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Wooden or steel folding cot with a cloth bed. Ward's 1927 'Lakeside' single cot was $2.65 (claimed to support 500 lb) and a folding army-style cot $3.45; a telescope double cot was $6.95.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established; army-style cots familiar after the World War."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 452",
+          "supports": "Models and 1927 prices."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "Fall 1926 prices ($2.75, $3.65)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "military-surplus",
+        "secondhand"
+      ],
+      "typicalOwners": [
+        "motor tourists",
+        "fixed summer camps",
+        "work camps"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0013",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Auto bed",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Bed that fitted across or along the seats or running boards of a car so that motorists could sleep in or beside it. Ward's sold several in 1927: 'Auto-Tour' beds $5.95 and $6.45, 'Kar Kamp' $8.45, and a combination bed, table and luggage carrier at $11.95.",
+      "introduction": {
+        "date": null,
+        "note": "1920s motor-camping goods."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 452",
+          "supports": "Models and 1927 prices."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "Fall 1926 models and prices."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which car models these beds fitted is not stated in detail."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "typicalOwners": [
+        "motor tourists"
+      ],
+      "infrastructureDependencies": "A suitable open or closed car."
+    },
+    {
+      "id": "EQ-EXP-0014",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Mattress and bed roll",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Padded mattress with a moisture-proof cover that rolled up with the bedding inside for transport. Ward's 1927 double was $8.95 and a single cot version $4.95.",
+      "introduction": {
+        "date": null,
+        "note": "Bedrolls are older; this commercial form appears in 1920s catalogues."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 452",
+          "supports": "1927 prices."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "Fall 1926 price $9.65."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "handmade"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0015",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Kapok camp mattress and pillow",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Mattresses and pillows filled with kapok, a light, water-resistant plant fibre. Ward's 1927 single was $4.45, double $7.45, 'same as used by the U.S. Navy'; a kapok camp pillow 98 cents.",
+      "introduction": {
+        "date": null,
+        "note": "Kapok was in wide use by the 1910s."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 452",
+          "supports": "1927 prices and Navy claim."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "Fall 1926 prices."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "kapok fibre",
+        "ticking"
+      ],
+      "acquisitionChannels": [
+        "mail-order"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0016",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Rubber air mattress and air cushion",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Rubberised-fabric mattress inflated by mouth or pump; Ward's 1927 collapsible air mattress was $13.95. Smaller 'utility air cushions' at $1.98 and $2.45 were advertised 'as a canoe cushion or life preserver', although the federal Great Lakes vessel rules of 1920 did not allow inflatable preservers on inspected vessels.",
+      "introduction": {
+        "date": null,
+        "note": "Rubberised air beds were sold before the World War."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 452",
+          "supports": "1927 prices and 'life preserver' claim."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "Fall 1926 air cushion prices."
+        },
+        {
+          "sourceId": "SRC-EXP-013",
+          "locator": "Rule III",
+          "supports": "Inflatable preservers not allowed on inspected vessels."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Did any authority test or condemn air cushions sold as preservers for private boats?"
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store"
+      ],
+      "durability": "Rubber perished with age and heat; punctures emptied it.",
+      "misconceptions": [
+        "That a 1920s air cushion was a reliable life preserver: inflatable devices could leak or burst and were barred on inspected vessels."
+      ],
+      "gameDesignNotes": "Proposal: the comfort of an air bed versus its fragility; the cushion-as-preserver claim is a ready-made hazard."
+    },
+    {
+      "id": "EQ-EXP-0017",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Eiderdown sleeping robe",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Large quilted robe (folding into a bag) filled with down. Von Lengerke & Antoine sold Wood's Arctic robes in Chicago at about $52 to $65 (OCR), the 90 x 90 in size weighing 15 3/4 lb, as the 'standard' of north-country surveyors, trappers and prospectors. Kephart noted that 'eiderdown' quilts were really goose down.",
+      "introduction": {
+        "date": null,
+        "note": "Established before 1927."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer (OCR-read catalogue)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 52",
+          "supports": "Models, sizes, weights and prices (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I about p. 112",
+          "supports": "'Eiderdown' was really goose down; expensive."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Confirm prices against page images."
+      ],
+      "reviewStatus": "unreviewed",
+      "manufacturers": [
+        {
+          "name": "Wood (Ottawa)",
+          "note": "Named in the VL&A listing as maker of the Arctic robes (OCR).",
+          "sourceIds": [
+            "SRC-EXP-003"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "surveyors",
+        "trappers",
+        "prospectors",
+        "wealthy sportsmen"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "import"
+      ],
+      "socialAssociations": "Expensive: about 1.7-2.1 weeks of an Illinois male factory worker's average earnings ($31.12).",
+      "misconceptions": [
+        "'Eiderdown' did not usually mean eider-duck down."
+      ],
+      "durability": "Down lost warmth when wet and was hard to dry in the field."
+    },
+    {
+      "id": "EQ-EXP-0018",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Waterproof blanket-lined sleeping bag",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Waterproof outer bag with layers of blanket inside, sold by number of thicknesses. VL&A listed Abercrombie's bag from $9.40 unlined to $59.50 with twelve thicknesses (OCR); a rubberised-cloth bag was $31.70. Abercrombie robes with a 'patented hookless fastener' (an early slide fastener) were also listed.",
+      "introduction": {
+        "date": null,
+        "note": "Established before 1927."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer (OCR-read catalogue)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "pp. 52, 72",
+          "supports": "Models and prices (OCR); hookless fastener."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Confirm the hookless-fastener model's price and date from page images."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "anachronismWarnings": [
+        "No nylon shells or synthetic insulation in 1927."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0019",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Wool point blankets and auto robes",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Heavy wool blankets and travelling rugs. VL&A sold Patrick-Duluth 'point' blankets at $16, auto robes at $10 to $15 (OCR); Abercrombie & Fitch sold Hudson's Bay blankets in 1916. Ordinary wool blankets were the basic camp bedding.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer; plain wool blankets were general goods."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "pp. 51-52",
+          "supports": "Point blankets and auto robes (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-015",
+          "locator": "blanket listings",
+          "supports": "Hudson's Bay blankets (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "department-store",
+        "mail-order",
+        "inherited"
+      ],
+      "culturalConsiderations": "Point blankets carry fur-trade history; avoid depicting specific trade marks."
+    },
+    {
+      "id": "EQ-EXP-0020",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Waterproof camp blanket and poncho",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Rubberised sheet 54 x 72 in, used as a ground sheet or worn as a poncho. Ward's 1927 price $2.95.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established; familiar from military use."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 452",
+          "supports": "Size and 1927 price."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "Fall 1926 price $2.98."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "military-surplus"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0021",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fur sleeping bag and polar furs",
+      "category": "survival-and-expedition",
+      "subcategory": "bedding",
+      "description": "Sleeping bags and coverings of reindeer, polar bear and seal fur carried by Arctic flights and Central Asian expeditions.",
+      "introduction": {
+        "date": null,
+        "note": "Traditional northern materials."
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "not-available",
+        "basis": "Expedition outfitting only; not a Chicago retail item in the sources read.",
+        "geographicNotes": "Arctic, Mongolia."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-007",
+          "locator": "pp. 185-186",
+          "supports": "Reindeer, polar bear and seal furs in the 1926 emergency kit."
+        },
+        {
+          "sourceId": "SRC-EXP-006",
+          "locator": "p. 21",
+          "supports": "Fur sleeping bags in Mongolia."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "import",
+        "institution"
+      ],
+      "culturalConsiderations": "Often bought from or made by Indigenous northern peoples; record the makers rather than erase them."
+    },
+    {
+      "id": "EQ-EXP-0022",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Duluth pack sack",
+      "category": "survival-and-expedition",
+      "subcategory": "packs-and-trunks",
+      "description": "Large flat canvas bag with leather shoulder straps and a head strap (tump line), made in Minnesota for canoe portages and woods work. The Poirier patent pack sold at $6 at VL&A (OCR) and Ward's 'Duluth Pack Sack' at $2.48 in 1926. Kephart said it was made for trappers and timber cruisers.",
+      "introduction": {
+        "date": null,
+        "note": "Patent and makers' dates not checked; well established by 1916."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Von Lengerke & Antoine of Chicago (SRC-EXP-003) and by Ward's national mail order in 1926.",
+        "geographicNotes": "Upper Great Lakes north woods."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 601",
+          "supports": "$2.48."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 71",
+          "supports": "Poirier Patent Pack Sack, $6, 12 oz duck, three sizes (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I pp. 129-130",
+          "supports": "Grades, sizes, head strap, original users."
+        }
+      ],
+      "unresolvedQuestions": [
+        "When was the Poirier patent granted?"
+      ],
+      "reviewStatus": "unreviewed",
+      "manufacturers": [
+        {
+          "name": "Poirier (Duluth)",
+          "note": "Patent pack named by VL&A and Kephart.",
+          "sourceIds": [
+            "SRC-EXP-003",
+            "SRC-EXP-004"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "timber cruisers",
+        "trappers",
+        "canoe parties",
+        "hunters"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "artworkBrief": "A broad, flat, khaki canvas sack with a flap, two leather shoulder straps and a wide head strap across the top, carried on a portage trail beside an overturned canoe."
+    },
+    {
+      "id": "EQ-EXP-0023",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Rucksack and cross-country pack",
+      "category": "survival-and-expedition",
+      "subcategory": "packs-and-trunks",
+      "description": "Smaller frameless packs with shoulder straps. VL&A listed Abercrombie's camp pack ($10.50) and cross-country pack ($9, 18 x 22 in, 2 lb) (OCR); Abercrombie & Fitch sold a 'Gardiner' pack in 1916; the Norge crew carried light knapsacks.",
+      "introduction": {
+        "date": null,
+        "note": "Established before 1927."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer (OCR)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "pp. 71, 73",
+          "supports": "Models and prices (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-008",
+          "locator": "pp. 236-241",
+          "supports": "Light knapsacks on the Norge."
+        },
+        {
+          "sourceId": "SRC-EXP-015",
+          "locator": "pack listings",
+          "supports": "Gardiner pack (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "anachronismWarnings": [
+        "No aluminium external-frame packs, padded hip belts or nylon in 1927."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0024",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Duffle and carry-all bags",
+      "category": "survival-and-expedition",
+      "subcategory": "packs-and-trunks",
+      "description": "Canvas bags for carrying bedding and kit by canoe, car or pack animal: VL&A carry-all bags $10-25 and an Abercrombie 'tote-bag' $10.50 (OCR). Trunks and suitcases belong to the transportation workstream.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer (OCR)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "pp. 71, 73",
+          "supports": "Carry-all and tote bags (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "handmade"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0025",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Canvas water bag",
+      "category": "survival-and-expedition",
+      "subcategory": "water",
+      "description": "Bag of porous duck that kept water cool by evaporation through the cloth; hung on a car or tree. Ward's 1926 prices: 1 gallon 69 cents, 2 gallons 95 cents. Kephart described the same principle.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Ward's; general motoring and camping goods. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 601",
+          "supports": "Sizes and prices."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I pp. 211-212",
+          "supports": "Cooling by evaporation."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store"
+      ],
+      "misconceptions": [
+        "Cool water is not safe water: the bag cooled water but did nothing to purify it."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0026",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Canteen",
+      "category": "survival-and-expedition",
+      "subcategory": "water",
+      "description": "Metal water bottle, often cloth-covered so that wetting the cover cooled it. Kephart mentions wet canteens; army canteens were familiar after the World War. No 1927 Chicago price was found.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Inferred from a manual and wartime familiarity; no 1927 catalogue listing was examined."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I pp. 211-212",
+          "supports": "Wet canteens cool by evaporation."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Find a 1927 Chicago price for a canteen (Ward's or surplus dealers)."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "military-surplus",
+        "mail-order",
+        "specialist-dealer"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0027",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Water treatment by boiling and filtering (period practice)",
+      "category": "survival-and-expedition",
+      "subcategory": "water",
+      "description": "Kephart's 1921 advice was to boil doubtful or stagnant water and that filters 'are not to be depended upon to purify water. At best they only clarify; they do not sterilize it.' This is recorded as period practice and period opinion, not as current guidance.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Boiling needs only a pot and fire. The advice is directly documented in a national period manual (SRC-EXP-004, Kephart); that people commonly followed it, and in Chicago, is an inference. A manual is not evidence that nearly everyone did it (EQT-041 R2-11)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I pp. 211-212",
+          "supports": "Boil stagnant water; filters only clarify."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "misconceptions": [
+        "That a period filter purified water; the period's own authority said it did not."
+      ],
+      "gameDesignNotes": "Proposal: water safety as a circumstance: boiling costs fuel and time; skipping it is a risk the referee may invoke."
+    },
+    {
+      "id": "EQ-EXP-0028",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Halazone water-disinfecting tablets",
+      "category": "survival-and-expedition",
+      "subcategory": "water",
+      "description": "Chlorine-releasing tablets devised in the First World War (attributed to Dakin) and sold in Britain by Boots in 1918 in bottles of 100 for sixpence; the dose printed in the advertisement is not reproduced. American availability in 1927 is not established.",
+      "introduction": {
+        "date": "1917",
+        "note": "The 1918 advertisement cites a British Medical Journal note of May 1917."
+      },
+      "availability": {
+        "classification": "unverified",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Existence by 1918 documented in Britain; no American or Chicago sale in the 1920s was found."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-014",
+          "locator": "advertisement p. vii",
+          "supports": "Name, attribution to Dakin, packaging and British price in 1918 (the printed dose is not reproduced)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Was Halazone sold by American druggists or outfitters in 1927?"
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "unknown"
+      ],
+      "misconceptions": [
+        "That tablets made any water safe: the period dosage was not tested against all contaminants."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0029",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Vacuum bottle",
+      "category": "survival-and-expedition",
+      "subcategory": "water",
+      "description": "Glass-lined insulated bottle for keeping drinks hot or cold, listed by VL&A in several makes and sizes (OCR). Fragile in rough travel.",
+      "introduction": {
+        "date": null,
+        "note": "Sold in America before the World War."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer (OCR)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "pp. 94-95",
+          "supports": "Vacuum bottles listed (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Record 1927 vacuum-bottle prices from a page image."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "department-store",
+        "specialist-dealer",
+        "mail-order"
+      ],
+      "durability": "The glass filler broke if dropped."
+    },
+    {
+      "id": "EQ-EXP-0030",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Gasoline camp stove",
+      "category": "survival-and-expedition",
+      "subcategory": "cooking-and-fire",
+      "description": "Folding pressure stove burning motor gasoline from a small tank, with one to three burners. Ward's 1927 'Lakeside Safety' single was $3.98 (one-quart brass tank, about three hours) and a Prentiss-Wabers three-burner $9.35; VL&A sold Kampkook models at $7-14.30 and a Coleman camp stove at $12.50 (OCR). Ward's noted that such stoves were permitted where open fires were prohibited.",
+      "introduction": {
+        "date": null,
+        "note": "Gasoline camp stoves were sold through the 1910s; Coleman's first model is reported as 1923 (unverified).",
+        "circa": true
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Von Lengerke & Antoine of Chicago (SRC-EXP-003) and by Ward's national mail order."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 453",
+          "supports": "Models, prices, fuel, burn time, fire-rule note, Chicago testimonial."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 601",
+          "supports": "Fall 1926 models and prices."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 74",
+          "supports": "Kampkook and Coleman models and prices (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-019",
+          "locator": null,
+          "supports": "Lead only: Coleman's first camp stove reported as 1923."
+        }
+      ],
+      "unresolvedQuestions": [
+        "When did Coleman first sell a camp stove? (search-result lead: 1923)"
+      ],
+      "reviewStatus": "unreviewed",
+      "manufacturers": [
+        {
+          "name": "Prentiss-Wabers",
+          "note": "Brand named by Ward's.",
+          "sourceIds": [
+            "SRC-EXP-001",
+            "SRC-EXP-002"
+          ]
+        },
+        {
+          "name": "American Gas Machine Co. (Kampkook)",
+          "note": "Kampkook named by VL&A; maker attribution from background knowledge, unverified.",
+          "sourceIds": [
+            "SRC-EXP-003"
+          ]
+        },
+        {
+          "name": "Coleman",
+          "note": "Camp stove listed by VL&A in 1926.",
+          "sourceIds": [
+            "SRC-EXP-003"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "motor tourists",
+        "hunters and fishermen",
+        "families at tourist camps"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "department-store"
+      ],
+      "infrastructureDependencies": "Motor gasoline (16 cents a gallon in Chicago in May 1927).",
+      "environmentalLimitations": "Pressurised gasoline: flare-ups, leaks and fire in or near tents were real hazards. Period practice, recorded historically; not advice for anyone today.",
+      "anachronismWarnings": [
+        "No propane or butane cartridge stoves in 1927."
+      ],
+      "gameDesignNotes": "Proposal: lets a party cook where fires are banned or wood is wet; fuel and the fire hazard are the costs."
+    },
+    {
+      "id": "EQ-EXP-0031",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Kerosene pressure stove (Primus type)",
+      "category": "survival-and-expedition",
+      "subcategory": "cooking-and-fire",
+      "description": "Compact Swedish-pattern stove vaporising kerosene under pressure; the light model weighed about 1 lb. Recommended by Kephart and carried on the 1926 Arctic flights and the 1925 MacMillan cache.",
+      "introduction": {
+        "date": null,
+        "note": "Introduced in the 1890s; standard expedition equipment by 1927."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Documented in a manual and expedition kit lists; no 1927 Chicago listing examined."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I about p. 115",
+          "supports": "Baby and pocket models, weights."
+        },
+        {
+          "sourceId": "SRC-EXP-007",
+          "locator": "pp. 157-158, 185-186",
+          "supports": "Primus stove in the 1925 cache and 1926 emergency kit."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago 1927 price and stockists."
+      ],
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "polar and mountain expeditions",
+        "lightweight campers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "import"
+      ],
+      "infrastructureDependencies": "Kerosene (12 cents a gallon in Chicago in May 1927) and a priming fuel.",
+      "environmentalLimitations": "Pressurised fuel and priming flames: fire and fume hazards in tents. Period practice, recorded historically; not advice for anyone today."
+    },
+    {
+      "id": "EQ-EXP-0032",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Canned-heat stove",
+      "category": "survival-and-expedition",
+      "subcategory": "cooking-and-fire",
+      "description": "Small stove burning jellied alcohol from a tin; VL&A listed a double-burner model (OCR).",
+      "introduction": {
+        "date": null,
+        "note": "Sold before 1927."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer (OCR)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 74",
+          "supports": "Double-burner canned-heat stove listed (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Price and fuel-tin cost in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "department-store"
+      ],
+      "misconceptions": [
+        "Canned heat was sometimes drunk during Prohibition; it is toxic. Mention only as a historical social fact."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0033",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Folding camp oven",
+      "category": "survival-and-expedition",
+      "subcategory": "cooking-and-fire",
+      "description": "Sheet-metal box oven set over a camp stove: Ward's $2.65 (1927) and $2.48 (1926); VL&A's 'Auto-Kamp-Kook' oven $8.90 (OCR).",
+      "introduction": {
+        "date": null,
+        "note": "1910s-1920s."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 453",
+          "supports": "1927 price."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 601",
+          "supports": "1926 price."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 74",
+          "supports": "Higher-priced oven (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0034",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Nested aluminium cook outfit",
+      "category": "survival-and-expedition",
+      "subcategory": "cooking-and-fire",
+      "description": "Pots, pans, plates and cups that nest into one kettle. Ward's 1926 campers' aluminium set $9.75; Abercrombie & Fitch's outfit for two (6 lb 6 oz) $12.65 in 1916 (OCR); Kephart described similar kits.",
+      "introduction": {
+        "date": null,
+        "note": "Aluminium camp kits were sold by 1910."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Ward's. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 601",
+          "supports": "Set and price."
+        },
+        {
+          "sourceId": "SRC-EXP-015",
+          "locator": "cook outfit listing",
+          "supports": "Contents, weight, price (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I about p. 115",
+          "supports": "Nested kits."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "aluminium",
+        "tinned steel (cheaper sets)"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0035",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Waterproof match box",
+      "category": "survival-and-expedition",
+      "subcategory": "cooking-and-fire",
+      "description": "Small screw- or gasket-sealed case keeping matches dry. Ward's 1926 nickelled-brass box 47 cents; VL&A's floating hard-rubber box 75 cents and a shell-sized model 48 cents, sold as 'cheap life insurance' (OCR). Kephart said every woodsman should carry one.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Von Lengerke & Antoine of Chicago (SRC-EXP-003) and by Ward's national mail order."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "47 cents."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 125",
+          "supports": "Models, prices and slogan (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I p. 173",
+          "supports": "Recommended."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "department-store"
+      ],
+      "gameDesignNotes": "Proposal: a small item that removes one specific uncertainty: whether there will be a fire after a wet day."
+    },
+    {
+      "id": "EQ-EXP-0036",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Camp axe (hatchet)",
+      "category": "survival-and-expedition",
+      "subcategory": "cooking-and-fire",
+      "description": "Short-handled axe for firewood and tent pins, sold with a leather sheath. Ward's 1927 price $1.48 with sheath, 75 cents without. As a weapon it belongs to the edged-weapons workstream.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 451",
+          "supports": "Price with and without sheath."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "inherited"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0037",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Flashlight",
+      "category": "survival-and-expedition",
+      "subcategory": "lighting",
+      "description": "Battery-powered tubular hand lamp. Ward's 1927 three-cell focusing flashlight with a 500 ft beam was $1.88 with battery and bulb; VL&A sold three-cell tubular lights at $1.75, a focusing spotlight at $3.25 and an electric lantern at $4 (OCR). Kephart: a camper 'should always carry one'.",
+      "introduction": {
+        "date": null,
+        "note": "Sold in America from about 1899."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Ward's and VL&A."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 518",
+          "supports": "Models and 1927 prices."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 96",
+          "supports": "Models and prices (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I p. 173",
+          "supports": "Recommended for campers."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Realistic battery life of a three-cell light in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "department-store",
+        "specialist-dealer",
+        "retail-store"
+      ],
+      "durability": "Dry cells ran down in hours of continuous use and weakened in cold; bulbs broke.",
+      "anachronismWarnings": [
+        "No LEDs, lithium cells or plastic bodies; cases were fibre or nickel-plated metal."
+      ],
+      "gameDesignNotes": "Proposal: reliable, instant light for a limited time; spare cells are a resource."
+    },
+    {
+      "id": "EQ-EXP-0038",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Flashlight cells and bulbs",
+      "category": "survival-and-expedition",
+      "subcategory": "lighting",
+      "description": "Replacement flashlight batteries (small dry cells) and bulbs. Ward's 1927 cells cost 17 and 21 cents, bulbs 23 cents for two; VL&A cells and bulbs 15 cents each (OCR). Radio B and C batteries and large bell and telephone dry cells are a different product, recorded by communications (EQ-COM-0023).",
+      "introduction": {
+        "date": null,
+        "note": "Standard by the 1910s."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Von Lengerke & Antoine of Chicago (SRC-EXP-003) and by Ward's national mail order."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 518",
+          "supports": "Prices."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 96",
+          "supports": "Prices (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "department-store"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0039",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pressure gasoline lantern",
+      "category": "survival-and-expedition",
+      "subcategory": "lighting",
+      "description": "Lantern burning gasoline under pump pressure through a fragile mantle, giving bright white light. Ward's 1927 'Safety' lantern was $6.79 with built-in pump (claimed 300 candle power, about 13 hours per 1 1/4 pints) and $5.50 without; VL&A's Coleman 'Quick-Lite' was $8.50 (OCR). Mantles were sold in packets.",
+      "introduction": {
+        "date": null,
+        "note": "Gasoline pressure lanterns were sold from the 1910s."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Ward's and VL&A."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 451",
+          "supports": "Price, claimed output and burning time."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "Fall 1926 prices."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 74",
+          "supports": "Quick-Lite and mantles (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "manufacturers": [
+        {
+          "name": "Coleman",
+          "note": "Quick-Lite listed by VL&A.",
+          "sourceIds": [
+            "SRC-EXP-003"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "department-store"
+      ],
+      "maintenance": "Mantles crumbled when jolted and had to be replaced; pumping and priming were routine.",
+      "environmentalLimitations": "Fuel leaks and flare-ups caused fires, especially in tents. Period practice, recorded historically; not advice for anyone today."
+    },
+    {
+      "id": "EQ-EXP-0040",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Carbide lamp (hand lamp and cap lamp)",
+      "category": "survival-and-expedition",
+      "subcategory": "lighting",
+      "description": "Lamp producing acetylene gas from calcium carbide and water, burned at a jet with a reflector. Ward's sold a campers' carbide lamp at $2.65 in 1927 (about 150 ft beam, about 5 hours), a hunters' cap lamp at $4.95 and a hat-worn searchlight at $7.95 in 1926. Kephart recommended carbide lamps, with spare candles, for caves.",
+      "introduction": {
+        "date": null,
+        "note": "Sold from the 1900s; standard in mining."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Ward's. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 451",
+          "supports": "Campers' lamp."
+        },
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "Cap lamp, searchlight and accessories."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "cave lighting section",
+          "supports": "Use in caves; carry spare carbide and candles."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "miners",
+        "night hunters",
+        "cave explorers"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ],
+      "environmentalLimitations": "Acetylene is flammable and the lamp has an open flame; spent carbide residue is caustic. Period practice, recorded historically; not advice for anyone today."
+    },
+    {
+      "id": "EQ-EXP-0041",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Calcium carbide (lamp fuel)",
+      "category": "survival-and-expedition",
+      "subcategory": "lighting",
+      "description": "Grey lumps sold in sealed tins to feed carbide lamps. Ward's 1926: 2 lb can 25 cents. Gives off acetylene in contact with moisture, so tins had to be kept sealed and dry.",
+      "introduction": {
+        "date": null,
+        "note": "Commercial production from the 1890s."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Ward's; also by hardware and mining suppliers (inferred). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 600",
+          "supports": "Price and packaging."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "legalConsiderations": "Transport rules for carbide as freight were not checked."
+    },
+    {
+      "id": "EQ-EXP-0042",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pocket compass",
+      "category": "survival-and-expedition",
+      "subcategory": "navigation",
+      "description": "Small magnetic compass in a watch-shaped or screw-sealed case. VL&A listed Marble's waterproof compasses with revolving or fixed dials at $1.25-1.50 and cheaper models (OCR, partly garbled). The Norge carried spirit-filled compasses to damp the needle.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer (OCR)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 99",
+          "supports": "Models and prices (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-008",
+          "locator": "pp. 236-241",
+          "supports": "Spirit-filled compasses."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Confirm the cheaper compass prices from a page image."
+      ],
+      "reviewStatus": "unreviewed",
+      "manufacturers": [
+        {
+          "name": "Marble's",
+          "note": "Named by VL&A (OCR).",
+          "sourceIds": [
+            "SRC-EXP-003"
+          ]
+        }
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order",
+        "department-store"
+      ],
+      "environmentalLimitations": "Magnetic declination and nearby iron (cars, guns) gave false readings; near the magnetic pole compasses were unreliable."
+    },
+    {
+      "id": "EQ-EXP-0043",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Sun watch (pocket sundial-compass)",
+      "category": "survival-and-expedition",
+      "subcategory": "navigation",
+      "description": "A small pocket instrument listed by VL&A at about 83 cents (OCR uncertain), apparently a sundial combined with a compass.",
+      "introduction": {
+        "date": null,
+        "note": "Date not established."
+      },
+      "availability": {
+        "classification": "uncommon",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "One OCR-read Chicago listing."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 99",
+          "supports": "Listing and price (OCR, uncertain)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Confirm what the item was and its price from a page image."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0044",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Prism binocular (field glass)",
+      "category": "survival-and-expedition",
+      "subcategory": "optics",
+      "description": "Porro-prism binoculars; VL&A sold German Zeiss models at $66 (6 x 30) to $90 (7 x 50) and a cheaper 5x model at $25 (OCR). Older Galilean field glasses were cheaper and widely owned.",
+      "introduction": {
+        "date": null,
+        "note": "Prism binoculars sold from the 1890s."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer (OCR)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 126",
+          "supports": "Models and prices (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Prices of Galilean field glasses and secondhand binoculars in 1927 Chicago."
+      ],
+      "reviewStatus": "unreviewed",
+      "manufacturers": [
+        {
+          "name": "Carl Zeiss",
+          "note": "German maker listed by VL&A.",
+          "sourceIds": [
+            "SRC-EXP-003"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "wealthy sportsmen",
+        "naturalists and birdwatchers",
+        "ship and army officers"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "secondhand",
+        "military-surplus",
+        "import"
+      ],
+      "socialAssociations": "A good prism glass cost more than two weeks of an Illinois male factory worker's average earnings ($31.12); a battered one suggests long use or inheritance.",
+      "artworkBrief": "A pair of black leather-covered prism binoculars with a worn neck strap and scuffed brass at the eyepieces; no maker's name visible."
+    },
+    {
+      "id": "EQ-EXP-0045",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pocket telescope and cheap spyglass",
+      "category": "survival-and-expedition",
+      "subcategory": "optics",
+      "description": "Low-cost optics: VL&A listed 'pocket scopes' at $1-2 and a 6x monocular at $5 (OCR).",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Listed by a Chicago specialist retailer (OCR)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 126",
+          "supports": "Models and prices (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "mail-order"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0046",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Alpine climbing rope",
+      "category": "survival-and-expedition",
+      "subcategory": "rope-and-climbing",
+      "description": "Manila or hemp rope used by roped climbing parties; Mountain Craft recommended 100-120 ft for a party of three and warned never to use for a second season a rope 'on which life may depend'. Natural-fibre ropes of the period could fail in a long fall.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "British manual; American retail availability inferred only. Framed as British evidence: existence and use in Britain and the Alps are directly documented in Mountain Craft (1920, SRC-EXP-016); American and Chicago availability in 1927 is weakly inferred from another region (EQT-041 R2-11).",
+        "geographicNotes": "Alps, Britain; in North America mainly the Rockies, Cascades and Canadian Rockies."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-016",
+          "locator": "about pp. 93-96",
+          "supports": "Materials, length, replacement warning."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Which American outfitters sold climbing rope in 1927?"
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "manila",
+        "hemp"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "import"
+      ],
+      "misconceptions": [
+        "Period natural-fibre rope did not have the strength or stretch of later nylon rope."
+      ],
+      "anachronismWarnings": [
+        "No nylon or kernmantle rope (later)."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0047",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Ice axe",
+      "category": "survival-and-expedition",
+      "subcategory": "rope-and-climbing",
+      "description": "Wooden-shafted axe with a steel pick and adze, used for step-cutting and belays on snow and ice. Mountain Craft named Swiss and Austrian makers.",
+      "introduction": {
+        "date": null,
+        "note": "Nineteenth century."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "British manual; American availability not checked. Framed as British evidence: existence and use in Britain and the Alps are directly documented in Mountain Craft (1920, SRC-EXP-016); American and Chicago availability in 1927 is weakly inferred from another region (EQT-041 R2-11).",
+        "geographicNotes": "Evidence is British and Alpine (1920). American retail sources for 1927 were not found."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-016",
+          "locator": "about pp. 93-96",
+          "supports": "Ice axes and makers."
+        }
+      ],
+      "unresolvedQuestions": [
+        "American availability in 1927."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "import"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0048",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Crampons",
+      "category": "survival-and-expedition",
+      "subcategory": "rope-and-climbing",
+      "description": "Steel spikes strapped to boots for ice: Mountain Craft described Eckenstein crampons (about 3 lb a pair) and lighter eight-point Allgau crampons, and warned of serious accidents from catching the spikes.",
+      "introduction": {
+        "date": null,
+        "note": "Eckenstein design about 1908 (background; not checked)."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "British manual; American availability not checked. Framed as British evidence: existence and use in Britain and the Alps are directly documented in Mountain Craft (1920, SRC-EXP-016); American and Chicago availability in 1927 is weakly inferred from another region (EQT-041 R2-11).",
+        "geographicNotes": "Evidence is British and Alpine (1920). American retail sources for 1927 were not found."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-016",
+          "locator": "about pp. 93-96",
+          "supports": "Types, weights, accident warning."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "import"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0049",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pitons",
+      "category": "survival-and-expedition",
+      "subcategory": "rope-and-climbing",
+      "description": "Iron spikes driven into rock cracks; Mountain Craft described Swedish-iron pitons 6-9 in long as 'occasionally necessary for difficult rock climbs', reflecting British reserve about their use.",
+      "introduction": {
+        "date": null,
+        "note": "In Alpine use before 1914."
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "British manual; American availability not checked. Framed as British evidence: existence and use in Britain and the Alps are directly documented in Mountain Craft (1920, SRC-EXP-016); American and Chicago availability in 1927 is weakly inferred from another region (EQT-041 R2-11).",
+        "geographicNotes": "Evidence is British and Alpine (1920). American retail sources for 1927 were not found."
+      },
+      "confidence": "weakly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-016",
+          "locator": "about pp. 93-96",
+          "supports": "Material, size, attitude."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "import"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0050",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Snowshoes",
+      "category": "survival-and-expedition",
+      "subcategory": "winter-travel",
+      "description": "Wooden frames laced with rawhide. Ward's 1926 Maine models cost $6.25-7.95 for 'lumbermen and timber cruisers'; VL&A sold models from $7.50 (children's) to $12 and a bear-paw pattern at $10 (OCR), with bindings and harness extra.",
+      "introduction": {
+        "date": null,
+        "note": "Indigenous North American technology of great age."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Ward's and VL&A."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 606",
+          "supports": "Models, sizes, prices, users."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 70",
+          "supports": "Models and prices (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "occupationalAssociations": [
+        "lumbermen",
+        "timber cruisers",
+        "trappers",
+        "game wardens"
+      ],
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "handmade"
+      ],
+      "culturalConsiderations": "Developed by Indigenous peoples; many were still made by Indigenous makers."
+    },
+    {
+      "id": "EQ-EXP-0051",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Skis and ski poles",
+      "category": "survival-and-expedition",
+      "subcategory": "winter-travel",
+      "description": "Wooden skis with leather bindings. Ward's 1926 prices: pine $0.75-2.55, ash $3.65-4.65, hickory $4.25-5.85; bindings $1.48; poles 79 cents. VL&A sold skis, wax and boots (OCR). The Norge carried light skis.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established in Scandinavia; popular in the upper Midwest by the 1900s."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Sold by Ward's and VL&A."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-002",
+          "locator": "p. 606",
+          "supports": "Woods and prices."
+        },
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 71",
+          "supports": "Skis, poles, wax (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-008",
+          "locator": "pp. 236-241",
+          "supports": "Light skis on the Norge."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0052",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Toboggan and hand sledge",
+      "category": "survival-and-expedition",
+      "subcategory": "winter-travel",
+      "description": "Toboggans sold for sport and hauling ($12-17.50 at VL&A, OCR); expedition hand sledges for pulling loads: Byrd carried one from Amundsen on the 1926 flight and the Norge carried a ski-toboggan.",
+      "introduction": {
+        "date": null,
+        "note": "Indigenous North American and Arctic origins."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Toboggans listed by a Chicago specialist retailer (OCR)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 71",
+          "supports": "Toboggans (OCR)."
+        },
+        {
+          "sourceId": "SRC-EXP-007",
+          "locator": "pp. 185-186",
+          "supports": "Hand sledge."
+        },
+        {
+          "sourceId": "SRC-EXP-008",
+          "locator": "pp. 236-241",
+          "supports": "Ski-toboggan."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "handmade",
+        "institution"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0053",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fishing tackle and trapping equipment",
+      "category": "survival-and-expedition",
+      "subcategory": "fishing-and-hunting",
+      "description": "Rods, reels, lines and lures for sport and food fishing, and steel traps for fur trapping, were stocked by Chicago sporting-goods firms. This workstream records them as a category only; the pages were seen but not itemised.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "VL&A listed steel traps; Ward's had a fishing section (seen only as headings)."
+      },
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-003",
+          "locator": "p. 72",
+          "supports": "Steel traps listed (OCR)."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Itemise 1927 fishing-tackle prices from Ward's and VL&A page images."
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "specialist-dealer",
+        "department-store"
+      ],
+      "legalConsiderations": "State fishing, hunting and trapping licences and seasons applied; not researched here."
+    },
+    {
+      "id": "EQ-EXP-0054",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Life preserver (cork, balsa or kapok)",
+      "category": "survival-and-expedition",
+      "subcategory": "signaling-and-lifesaving",
+      "description": "Vest or jacket of buoyant blocks or fibre. The 1920 Great Lakes rules for inspected vessels required cork preservers with 5 1/2 lb of cork or kapok preservers with 1 1/2 lb of prime kapok, buoyancy-tested and stamped by an inspector, with children's sizes, and banned preservers depending on inflation or loose granulated material. Historical approval says nothing about whether such a device would protect anyone today.",
+      "introduction": {
+        "date": null,
+        "note": "Cork preservers were nineteenth-century; kapok approved in the early 1900s (lead only)."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Required on inspected vessels, including Lake Michigan passenger steamers; private purchase not checked.",
+        "geographicNotes": "Great Lakes"
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-013",
+          "locator": "Rule III",
+          "supports": "Materials, tests, stamps, ban on inflatables."
+        },
+        {
+          "sourceId": "SRC-EXP-020",
+          "locator": null,
+          "supports": "Lead only: kapok approval history."
+        }
+      ],
+      "unresolvedQuestions": [
+        "When was kapok first approved for American vessels?",
+        "Were approved preservers sold to canoeists in Chicago?"
+      ],
+      "reviewStatus": "unreviewed",
+      "materials": [
+        "cork blocks",
+        "balsa",
+        "tule",
+        "kapok",
+        "canvas cover"
+      ],
+      "acquisitionChannels": [
+        "institution",
+        "specialist-dealer"
+      ],
+      "legalConsiderations": "Federal inspection rules applied to inspected vessels, not to private small boats.",
+      "misconceptions": [
+        "That an inflatable cushion was an approved preserver (see EQ-EXP-0016)."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0055",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Ring buoy",
+      "category": "survival-and-expedition",
+      "subcategory": "signaling-and-lifesaving",
+      "description": "Cork ring life buoy required on inspected vessels under the 1920 Great Lakes rules.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Required on inspected vessels; seen on Chicago piers and steamers (inferred)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-013",
+          "locator": "Rule III",
+          "supports": "Ring buoys required."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "institution"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0056",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Smoke signal canister (expedition)",
+      "category": "survival-and-expedition",
+      "subcategory": "signaling-and-lifesaving",
+      "description": "Smoke bombs carried by Arctic flights and caches in 1925-26 for signalling position to searchers. Recorded historically only; composition and use are not described.",
+      "introduction": {
+        "date": null,
+        "note": "In use before 1925."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "not-available",
+        "basis": "Expedition and military supply; not a retail camping item in the sources read."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-007",
+          "locator": "pp. 157-158, 185-186",
+          "supports": "Smoke bombs in the 1925 cache and 1926 kit."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "institution",
+        "government-issued"
+      ]
+    },
+    {
+      "id": "EQ-EXP-0057",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Camper's first aid kit",
+      "category": "survival-and-expedition",
+      "subcategory": "signaling-and-lifesaving",
+      "description": "Ward's 1927 89-cent metal box with iodine, compress bandage, adhesive plaster, cotton, gauze, finger bandages and a picric-acid burn dressing. Picric acid dressings were period practice; picric acid is toxic and, when dry, explosive, and is not recommended today.",
+      "introduction": {
+        "date": null,
+        "note": "Commercial kits sold from the 1890s."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "Sold by Montgomery Ward's national mail order in its 1927 catalogue (Baltimore house edition read). Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-001",
+          "locator": "p. 451",
+          "supports": "Contents and price."
+        },
+        {
+          "sourceId": "SRC-EXP-007",
+          "locator": "pp. 185-186",
+          "supports": "Medical kit in the 1926 emergency equipment."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "mail-order",
+        "retail-store"
+      ],
+      "misconceptions": [
+        "That period burn dressings were harmless: picric acid was later abandoned."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0058",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pemmican",
+      "category": "survival-and-expedition",
+      "subcategory": "provisions",
+      "description": "Dried pounded meat mixed with fat, sometimes with sugar and raisins; dense, keeping food for sledge and air travel. Byrd's 1926 kit had ten weeks of it; the Norge carried pemmican; Kephart described Hudson's Bay buffalo pemmican and later beef pemmican.",
+      "introduction": {
+        "date": null,
+        "note": "Indigenous North American food adopted by the fur trade."
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "unknown",
+        "basis": "Expedition supply; no Chicago retail listing found."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-007",
+          "locator": "pp. 185-186",
+          "supports": "Ten weeks' supply and ingredients."
+        },
+        {
+          "sourceId": "SRC-EXP-008",
+          "locator": "pp. 236-241",
+          "supports": "Pemmican and oatmeal biscuits."
+        },
+        {
+          "sourceId": "SRC-EXP-004",
+          "locator": "vol. I pp. 156-157",
+          "supports": "Kinds and a Canadian government price."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Could a Chicago buyer obtain pemmican in 1927, and from whom?"
+      ],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "institution",
+        "handmade"
+      ],
+      "culturalConsiderations": "Of Indigenous origin; acknowledge its makers in depiction."
+    },
+    {
+      "id": "EQ-EXP-0059",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Dried and concentrated camp foods",
+      "category": "survival-and-expedition",
+      "subcategory": "provisions",
+      "description": "Light dried foods for packing: dried vegetables (shipped from America to Mongolia by Andrews), pea-soup sausage (erbswurst), dried eggs, condensed milk, rice and flour. Camp Cookery advised dropping tinned goods for dried ones when using pack animals.",
+      "introduction": {
+        "date": null,
+        "note": "Long-established."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "General grocery goods; no 1927 Chicago price examined."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-011",
+          "locator": "supply lists",
+          "supports": "Contents of month's supplies; dried instead of canned with pack animals."
+        },
+        {
+          "sourceId": "SRC-EXP-006",
+          "locator": "p. 21",
+          "supports": "Dried vegetables from America."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "retail-store",
+        "mail-order",
+        "institution"
+      ],
+      "anachronismWarnings": [
+        "No freeze-dried meals (post-1940s)."
+      ]
+    },
+    {
+      "id": "EQ-EXP-0060",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Trip ration lists",
+      "category": "survival-and-expedition",
+      "subcategory": "provisions",
+      "description": "Planned quantities of food for a party and trip length. Camp Cookery gave a month for one man on a forest trip including about 24 lb of flour and 20 lb of bacon; expeditions planned in tons (Andrews shipped 18 tons of equipment to Peking).",
+      "introduction": {
+        "date": null,
+        "note": "Long-established practice."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Planning practice found in manuals and expedition accounts."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-EXP-011",
+          "locator": "supply lists",
+          "supports": "Quantities per month."
+        },
+        {
+          "sourceId": "SRC-EXP-006",
+          "locator": "p. 21",
+          "supports": "Scale of expedition supply."
+        }
+      ],
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
+      "gameDesignNotes": "Proposal: provisioning as a campaign-scale resource: what was packed sets how long a party can stay out without resupply."
+    }
+  ],
+  "priceObservations": [
+    {
+      "id": "PR-EXP-0001",
+      "equipmentId": "EQ-EXP-0005",
+      "itemAsListed": "Kamp King tourist tent, 9 x 7 ft",
+      "amount": 33.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 448",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0002",
+      "equipmentId": "EQ-EXP-0005",
+      "itemAsListed": "Kamp King tourist tent, 10 1/2 x 8 1/2 ft",
+      "amount": 38.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 448",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0003",
+      "equipmentId": "EQ-EXP-0003",
+      "itemAsListed": "Auto-Tour Rainshed umbrella tent, 7 x 7 to 11 x 9 ft",
+      "amount": 16.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 449",
+      "amountHigh": 23.95,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0004",
+      "equipmentId": "EQ-EXP-0003",
+      "itemAsListed": "Tourist DeLuxe umbrella tent, 9 x 7 to 11 x 9 ft",
+      "amount": 26.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 449",
+      "amountHigh": 31.95,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0005",
+      "equipmentId": "EQ-EXP-0004",
+      "itemAsListed": "Ideal Khaki Rain-Shed auto tent, 7 x 7 and 7 x 9 ft",
+      "amount": 8.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 449",
+      "amountHigh": 10.65,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0006",
+      "equipmentId": "EQ-EXP-0004",
+      "itemAsListed": "Special DeLuxe auto tent, 7 x 7 and 7 x 9 ft",
+      "amount": 18.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 449",
+      "amountHigh": 26.85,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0007",
+      "equipmentId": "EQ-EXP-0002",
+      "itemAsListed": "All-khaki waterproofed wall tent, 12 oz duck, with poles and stakes, 7 x 7 to 16 x 20 ft",
+      "amount": 11.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 450",
+      "amountHigh": 42.5,
+      "seller": "Montgomery Ward & Co.",
+      "notes": "Freight or express only; shipping extra."
+    },
+    {
+      "id": "PR-EXP-0008",
+      "equipmentId": "EQ-EXP-0002",
+      "itemAsListed": "Kool-Dri wall tent, 7 x 7 to 11 2/3 x 14 ft",
+      "amount": 10.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 450",
+      "amountHigh": 22.95,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0009",
+      "equipmentId": "EQ-EXP-0008",
+      "itemAsListed": "Heavy canvas cover, 10 oz duck, 9 1/2 x 16 ft to 16 1/3 x 24 ft",
+      "amount": 5.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 450",
+      "amountHigh": 13.65,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0010",
+      "equipmentId": "EQ-EXP-0008",
+      "itemAsListed": "Heavy canvas cover, 15 oz duck, range of sizes",
+      "amount": 7.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 450",
+      "amountHigh": 43.65,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0011",
+      "equipmentId": "EQ-EXP-0003",
+      "itemAsListed": "Rainshed Tourite tent, 9 x 7 to 11 x 9 ft",
+      "amount": 22.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 451",
+      "amountHigh": 28.75,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0012",
+      "equipmentId": "EQ-EXP-0006",
+      "itemAsListed": "Khaki scout tent, 5 x 7 and 7 x 7 ft",
+      "amount": 6.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 451",
+      "amountHigh": 8.45,
+      "seller": "Montgomery Ward & Co.",
+      "notes": "Uprights 75 cents extra."
+    },
+    {
+      "id": "PR-EXP-0013",
+      "equipmentId": "EQ-EXP-0057",
+      "itemAsListed": "First aid kit in metal box",
+      "amount": 0.89,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 451",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0014",
+      "equipmentId": "EQ-EXP-0036",
+      "itemAsListed": "Camp axe with sheath",
+      "amount": 1.48,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 451",
+      "seller": "Montgomery Ward & Co.",
+      "notes": "75 cents without sheath."
+    },
+    {
+      "id": "PR-EXP-0015",
+      "equipmentId": "EQ-EXP-0011",
+      "itemAsListed": "Steel tent pins",
+      "amount": 0.89,
+      "currency": "USD",
+      "unit": "dozen",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 451",
+      "amountHigh": 1.25,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0016",
+      "equipmentId": "EQ-EXP-0039",
+      "itemAsListed": "Safety gasoline lantern with pump in fount",
+      "amount": 6.79,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 451",
+      "seller": "Montgomery Ward & Co.",
+      "notes": "$5.50 without built-in pump; mantles 35 cents for six."
+    },
+    {
+      "id": "PR-EXP-0017",
+      "equipmentId": "EQ-EXP-0040",
+      "itemAsListed": "Campers' carbide lamp",
+      "amount": 2.65,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 451",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0018",
+      "equipmentId": "EQ-EXP-0009",
+      "itemAsListed": "Preservo canvas waterproofing",
+      "amount": 1.55,
+      "currency": "USD",
+      "unit": "gallon",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 451",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0019",
+      "equipmentId": "EQ-EXP-0012",
+      "itemAsListed": "Lakeside single camp cot",
+      "amount": 2.65,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 452",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0020",
+      "equipmentId": "EQ-EXP-0012",
+      "itemAsListed": "Folding army style camp cot",
+      "amount": 3.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 452",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0021",
+      "equipmentId": "EQ-EXP-0013",
+      "itemAsListed": "Auto-Tour bed",
+      "amount": 5.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 452",
+      "amountHigh": 6.45,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0022",
+      "equipmentId": "EQ-EXP-0013",
+      "itemAsListed": "Tourists' combination bed, table and luggage carrier",
+      "amount": 11.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 452",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0023",
+      "equipmentId": "EQ-EXP-0014",
+      "itemAsListed": "Mattress and bed roll, double, moisture-proof",
+      "amount": 8.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 452",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0024",
+      "equipmentId": "EQ-EXP-0015",
+      "itemAsListed": "Kapok mattress, single and double",
+      "amount": 4.45,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 452",
+      "amountHigh": 7.45,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0025",
+      "equipmentId": "EQ-EXP-0016",
+      "itemAsListed": "Collapsible rubber air mattress",
+      "amount": 13.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 452",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0026",
+      "equipmentId": "EQ-EXP-0016",
+      "itemAsListed": "Utility air cushion ('canoe cushion or life preserver')",
+      "amount": 1.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 452",
+      "amountHigh": 2.45,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0027",
+      "equipmentId": "EQ-EXP-0020",
+      "itemAsListed": "Waterproof camp blanket and poncho, 54 x 72 in",
+      "amount": 2.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 452",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0028",
+      "equipmentId": "EQ-EXP-0030",
+      "itemAsListed": "Lakeside Safety camp stove",
+      "amount": 3.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 453",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0029",
+      "equipmentId": "EQ-EXP-0030",
+      "itemAsListed": "Prentiss Wabers three-burner camp stove",
+      "amount": 9.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 453",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0030",
+      "equipmentId": "EQ-EXP-0033",
+      "itemAsListed": "Folding camp oven",
+      "amount": 2.65,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 453",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0031",
+      "equipmentId": "EQ-EXP-0037",
+      "itemAsListed": "3-cell focusing flashlight, 500 ft, with battery and bulb",
+      "amount": 1.88,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 518",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0032",
+      "equipmentId": "EQ-EXP-0038",
+      "itemAsListed": "Flashlight batteries (two sizes)",
+      "amount": 0.17,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 518",
+      "amountHigh": 0.21,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0033",
+      "equipmentId": "EQ-EXP-0038",
+      "itemAsListed": "Mazda flashlight bulbs",
+      "amount": 0.23,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 518",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0034",
+      "equipmentId": "EQ-EXP-0040",
+      "itemAsListed": "Hunters' carbide cap lamp",
+      "amount": 4.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-002",
+      "locator": "p. 600",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0035",
+      "equipmentId": "EQ-EXP-0041",
+      "itemAsListed": "Calcium carbide, 2 lb can",
+      "amount": 0.25,
+      "currency": "USD",
+      "unit": "can",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-002",
+      "locator": "p. 600",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0036",
+      "equipmentId": "EQ-EXP-0035",
+      "itemAsListed": "Waterproof match box, nickelled brass",
+      "amount": 0.47,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-002",
+      "locator": "p. 600",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0037",
+      "equipmentId": "EQ-EXP-0034",
+      "itemAsListed": "Campers' aluminium set",
+      "amount": 9.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-002",
+      "locator": "p. 601",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0038",
+      "equipmentId": "EQ-EXP-0022",
+      "itemAsListed": "Duluth Pack Sack",
+      "amount": 2.48,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-002",
+      "locator": "p. 601",
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0039",
+      "equipmentId": "EQ-EXP-0025",
+      "itemAsListed": "Canvas water bag, 1 and 2 gallons",
+      "amount": 0.69,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-002",
+      "locator": "p. 601",
+      "amountHigh": 0.95,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0040",
+      "equipmentId": "EQ-EXP-0051",
+      "itemAsListed": "Hickory skis",
+      "amount": 4.25,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-002",
+      "locator": "p. 606",
+      "amountHigh": 5.85,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0041",
+      "equipmentId": "EQ-EXP-0050",
+      "itemAsListed": "Snowshoes, Maine model, 11 x 40 to 14 x 46 in",
+      "amount": 6.25,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States (Montgomery Ward mail order)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-002",
+      "locator": "p. 606",
+      "amountHigh": 7.95,
+      "seller": "Montgomery Ward & Co."
+    },
+    {
+      "id": "PR-EXP-0042",
+      "equipmentId": "EQ-EXP-0017",
+      "itemAsListed": "Wood's Arctic Eiderdown Robe, 72 x 84 to 90 x 90 in",
+      "amount": 52,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 52",
+      "amountHigh": 65,
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0043",
+      "equipmentId": "EQ-EXP-0018",
+      "itemAsListed": "Abercrombie's waterproof sleeping bag, unlined to 12 thicknesses",
+      "amount": 9.4,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 52",
+      "amountHigh": 59.5,
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0044",
+      "equipmentId": "EQ-EXP-0019",
+      "itemAsListed": "Patrick-Duluth point blanket",
+      "amount": 16,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 52",
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0045",
+      "equipmentId": "EQ-EXP-0050",
+      "itemAsListed": "VL&A snowshoes, children's to men's",
+      "amount": 7.5,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 70",
+      "amountHigh": 12,
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0046",
+      "equipmentId": "EQ-EXP-0052",
+      "itemAsListed": "Toboggans",
+      "amount": 12,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 71",
+      "amountHigh": 17.5,
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0047",
+      "equipmentId": "EQ-EXP-0022",
+      "itemAsListed": "Poirier Patent Pack Sack",
+      "amount": 6.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 71",
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0048",
+      "equipmentId": "EQ-EXP-0023",
+      "itemAsListed": "Abercrombie cross-country pack",
+      "amount": 9,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 73",
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0049",
+      "equipmentId": "EQ-EXP-0039",
+      "itemAsListed": "Coleman Quick-Lite lantern",
+      "amount": 8.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 74",
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0050",
+      "equipmentId": "EQ-EXP-0030",
+      "itemAsListed": "Coleman camp stove",
+      "amount": 12.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 74",
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0051",
+      "equipmentId": "EQ-EXP-0030",
+      "itemAsListed": "Kampkook gasoline stoves, No. 3 to No. 10",
+      "amount": 7,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 74",
+      "amountHigh": 14.3,
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0052",
+      "equipmentId": "EQ-EXP-0037",
+      "itemAsListed": "Eveready 3-cell tubular flashlight",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 96",
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0053",
+      "equipmentId": "EQ-EXP-0042",
+      "itemAsListed": "Marble's waterproof pocket compass",
+      "amount": 1.25,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 99",
+      "amountHigh": 1.5,
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0054",
+      "equipmentId": "EQ-EXP-0035",
+      "itemAsListed": "Floating hard-rubber match box",
+      "amount": 0.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 125",
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0055",
+      "equipmentId": "EQ-EXP-0044",
+      "itemAsListed": "Zeiss prism binoculars, 6 x 30 to 7 x 50",
+      "amount": 66,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 126",
+      "amountHigh": 90,
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0056",
+      "equipmentId": "EQ-EXP-0045",
+      "itemAsListed": "Pocket scopes",
+      "amount": 1,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "Chicago (33 South Wabash Avenue)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-003",
+      "locator": "p. 126",
+      "amountHigh": 2,
+      "seller": "Von Lengerke & Antoine",
+      "notes": "Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0057",
+      "equipmentId": "EQ-EXP-0034",
+      "itemAsListed": "Aluminium cook outfit for two",
+      "amount": 12.65,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1916",
+      "place": "New York",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-015",
+      "locator": "cook outfit listing",
+      "seller": "Abercrombie & Fitch Co.",
+      "notes": "1916 New York outfitter's price; Read from OCR text only; digits not checked against the page image."
+    },
+    {
+      "id": "PR-EXP-0058",
+      "equipmentId": "EQ-EXP-0030",
+      "itemAsListed": "Motor gasoline as stove fuel",
+      "amount": 0.16,
+      "currency": "USD",
+      "unit": "gallon",
+      "priceType": "consumable",
+      "date": "1927-05-10",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-018",
+      "locator": "Chicago fuel prices",
+      "notes": "Chicago service-station price from repository research; used as the running cost of gasoline stoves and lanterns."
+    },
+    {
+      "id": "PR-EXP-0059",
+      "equipmentId": "EQ-EXP-0031",
+      "itemAsListed": "Kerosene as stove fuel",
+      "amount": 0.12,
+      "currency": "USD",
+      "unit": "gallon",
+      "priceType": "consumable",
+      "date": "1927-05-10",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-EXP-018",
+      "locator": "Chicago fuel prices",
+      "notes": "Chicago price from repository research; used as the running cost of kerosene pressure stoves."
+    }
+  ],
+  "availabilityObservations": [
+    {
+      "id": "AV-EXP-0001",
+      "equipmentId": "EQ-EXP-0003",
+      "region": "United States (Montgomery Ward mail order)",
+      "date": "1927",
+      "classification": "commercially-available",
+      "basis": "Four camping pages of the Spring 1927 Ward's catalogue, aimed at motorists; a Chicago customer's testimonial of a 14-month auto tour.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "population": "car-owning families"
+    },
+    {
+      "id": "AV-EXP-0002",
+      "equipmentId": "EQ-EXP-0030",
+      "region": "Chicago (Von Lengerke & Antoine) and national mail order (Ward)",
+      "date": "1927",
+      "classification": "commercially-available",
+      "basis": "Ward's and VL&A both sold gasoline camp stoves.",
+      "confidence": "independently-corroborated",
+      "sourceIds": [
+        "SRC-EXP-001",
+        "SRC-EXP-003"
+      ],
+      "population": "motor tourists and sportsmen"
+    },
+    {
+      "id": "AV-EXP-0003",
+      "equipmentId": "EQ-EXP-0022",
+      "region": "Upper Great Lakes north woods (Minnesota, Wisconsin, Ontario)",
+      "date": "1926",
+      "classification": "common",
+      "basis": "Named after Duluth; sold to timber cruisers and trappers per the catalogues and Kephart.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-003",
+        "SRC-EXP-004",
+        "SRC-EXP-002"
+      ],
+      "population": "timber cruisers, trappers, canoe parties"
+    },
+    {
+      "id": "AV-EXP-0004",
+      "equipmentId": "EQ-EXP-0010",
+      "region": "Mongolia",
+      "date": "1925",
+      "classification": "commercially-available",
+      "basis": "The Central Asiatic Expeditions used locally obtained Mongol tents.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-006"
+      ],
+      "population": "expedition staff"
+    },
+    {
+      "id": "AV-EXP-0005",
+      "equipmentId": "EQ-EXP-0060",
+      "region": "Mongolia and northern China",
+      "date": "1925",
+      "classification": "institutional",
+      "basis": "Camel caravan as moving fuel and food base; 18 tons of equipment shipped to Peking; insurers refused cars.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-006"
+      ],
+      "population": "expedition",
+      "notes": "Transport and provisioning at expedition scale."
+    },
+    {
+      "id": "AV-EXP-0006",
+      "equipmentId": "EQ-EXP-0021",
+      "region": "Arctic (Spitsbergen base)",
+      "date": "1926",
+      "classification": "rare",
+      "basis": "Byrd's emergency kit carried furs, sledge, pemmican and stove.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ],
+      "population": "aviators and expedition staff"
+    },
+    {
+      "id": "AV-EXP-0007",
+      "equipmentId": "EQ-EXP-0058",
+      "region": "Arctic Ocean (Norge flight)",
+      "date": "1926",
+      "classification": "institutional",
+      "basis": "Pemmican and biscuits in the Norge equipment.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-008"
+      ],
+      "population": "airship crew"
+    },
+    {
+      "id": "AV-EXP-0008",
+      "equipmentId": "EQ-EXP-0002",
+      "region": "Labrador (Second Rawson-MacMillan Subarctic Expedition)",
+      "date": "1927",
+      "classification": "institutional",
+      "basis": "Field Museum expedition with vessels and a station near Nain; tent use not itemised.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-EXP-005"
+      ],
+      "population": "museum expedition staff",
+      "notes": "Shelter details not given in the report; this is inferred from the station and canoe trips."
+    },
+    {
+      "id": "AV-EXP-0009",
+      "equipmentId": "EQ-EXP-0002",
+      "region": "Palestine (Megiddo)",
+      "date": "1925",
+      "classification": "institutional",
+      "basis": "Oriental Institute staff lived in tents from autumn 1925 until the expedition house was built.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-010"
+      ],
+      "population": "excavation staff"
+    },
+    {
+      "id": "AV-EXP-0010",
+      "equipmentId": "EQ-EXP-0054",
+      "region": "Great Lakes inspected vessels",
+      "date": "1920",
+      "classification": "institutional",
+      "basis": "Life preservers of approved materials required on inspected vessels.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-013"
+      ],
+      "population": "passengers and crew"
+    },
+    {
+      "id": "AV-EXP-0011",
+      "equipmentId": "EQ-EXP-0028",
+      "region": "Chicago",
+      "date": "1927",
+      "classification": "unverified",
+      "basis": "No American sale of Halazone found; only a 1918 British advertisement.",
+      "confidence": "unverified",
+      "sourceIds": [],
+      "population": "campers and travellers",
+      "notes": "Existence documented in Britain only (SRC-EXP-014)."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-EXP-0001",
+      "from": "EQ-EXP-0002",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0001",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ]
+    },
+    {
+      "id": "REL-EXP-0002",
+      "from": "EQ-EXP-0003",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0001",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ]
+    },
+    {
+      "id": "REL-EXP-0003",
+      "from": "EQ-EXP-0004",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0001",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ]
+    },
+    {
+      "id": "REL-EXP-0004",
+      "from": "EQ-EXP-0005",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0001",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ]
+    },
+    {
+      "id": "REL-EXP-0005",
+      "from": "EQ-EXP-0006",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0001",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ]
+    },
+    {
+      "id": "REL-EXP-0006",
+      "from": "EQ-EXP-0007",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0001",
+      "sourceIds": [
+        "SRC-EXP-004"
+      ]
+    },
+    {
+      "id": "REL-EXP-0007",
+      "from": "EQ-EXP-0009",
+      "type": "maintenance-resource",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0001",
+      "sourceIds": [
+        "SRC-EXP-001",
+        "SRC-EXP-004"
+      ],
+      "note": "Proofing and cement for tent canvas."
+    },
+    {
+      "id": "REL-EXP-0008",
+      "from": "EQ-EXP-0011",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0002",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ]
+    },
+    {
+      "id": "REL-EXP-0009",
+      "from": "EQ-EXP-0008",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0003",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "Sold as a floor cloth."
+    },
+    {
+      "id": "REL-EXP-0010",
+      "from": "EQ-EXP-0004",
+      "to": "EQ-TRN-0001",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "A motor car (any class; transportation EQ-TRN-0001 to -0007)."
+    },
+    {
+      "id": "REL-EXP-0011",
+      "from": "EQ-EXP-0013",
+      "to": "EQ-TRN-0001",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "A motor car (any class; transportation EQ-TRN-0001 to -0007)."
+    },
+    {
+      "id": "REL-EXP-0012",
+      "from": "EQ-EXP-0014",
+      "type": "compatible-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0012",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "Single cot mattress and bed roll sold for cots."
+    },
+    {
+      "id": "REL-EXP-0013",
+      "from": "EQ-EXP-0016",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "contradicted",
+      "to": "EQ-EXP-0054",
+      "sourceIds": [
+        "SRC-EXP-001",
+        "SRC-EXP-013"
+      ],
+      "note": "Advertised as a life preserver, but inflatable preservers were not allowed on inspected vessels."
+    },
+    {
+      "id": "REL-EXP-0014",
+      "from": "EQ-EXP-0030",
+      "to": "EQ-TRN-0046",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-001",
+        "SRC-EXP-018"
+      ],
+      "note": "Ordinary motor gasoline."
+    },
+    {
+      "id": "REL-EXP-0015",
+      "from": "EQ-EXP-0039",
+      "to": "EQ-TRN-0046",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "Motor gasoline; mantles are a separate consumable with no record."
+    },
+    {
+      "id": "REL-EXP-0016",
+      "from": "EQ-EXP-0031",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "toText": "Kerosene and priming spirit",
+      "sourceIds": [
+        "SRC-EXP-004"
+      ]
+    },
+    {
+      "id": "REL-EXP-0017",
+      "from": "EQ-EXP-0040",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0041",
+      "sourceIds": [
+        "SRC-EXP-002"
+      ]
+    },
+    {
+      "id": "REL-EXP-0018",
+      "from": "EQ-EXP-0038",
+      "type": "consumable",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0037",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "Batteries and bulbs consumed by the flashlight."
+    },
+    {
+      "id": "REL-EXP-0019",
+      "from": "EQ-EXP-0033",
+      "type": "optional-accessory",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0030",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ]
+    },
+    {
+      "id": "REL-EXP-0020",
+      "from": "EQ-EXP-0034",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EXP-0030",
+      "sourceIds": [
+        "SRC-EXP-002"
+      ]
+    },
+    {
+      "id": "REL-EXP-0021",
+      "from": "EQ-EXP-0035",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EXP-0036",
+      "sourceIds": [
+        "SRC-EXP-004"
+      ]
+    },
+    {
+      "id": "REL-EXP-0022",
+      "from": "EQ-EXP-0030",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "toText": "Open camp fire where fires were prohibited",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ]
+    },
+    {
+      "id": "REL-EXP-0023",
+      "from": "EQ-EXP-0027",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "toText": "Fuel and a pot for boiling",
+      "sourceIds": [
+        "SRC-EXP-004"
+      ]
+    },
+    {
+      "id": "REL-EXP-0024",
+      "from": "EQ-EXP-0025",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EXP-0026",
+      "sourceIds": [
+        "SRC-EXP-004",
+        "SRC-EXP-002"
+      ]
+    },
+    {
+      "id": "REL-EXP-0025",
+      "from": "EQ-EXP-0046",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0047",
+      "sourceIds": [
+        "SRC-EXP-016"
+      ]
+    },
+    {
+      "id": "REL-EXP-0026",
+      "from": "EQ-EXP-0048",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0047",
+      "sourceIds": [
+        "SRC-EXP-016"
+      ]
+    },
+    {
+      "id": "REL-EXP-0027",
+      "from": "EQ-EXP-0046",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "toText": "Roped climbing technique learned from guides or clubs",
+      "sourceIds": [
+        "SRC-EXP-016"
+      ]
+    },
+    {
+      "id": "REL-EXP-0028",
+      "from": "EQ-EXP-0052",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0058",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ]
+    },
+    {
+      "id": "REL-EXP-0029",
+      "from": "EQ-EXP-0058",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0031",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ]
+    },
+    {
+      "id": "REL-EXP-0030",
+      "from": "EQ-EXP-0021",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-EXP-0010",
+      "sourceIds": [
+        "SRC-EXP-006"
+      ]
+    },
+    {
+      "id": "REL-EXP-0031",
+      "from": "EQ-EXP-0056",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "toText": "Short-wave radio with hand dynamo (communications workstream)",
+      "sourceIds": [
+        "SRC-EXP-007"
+      ]
+    },
+    {
+      "id": "REL-EXP-0032",
+      "from": "EQ-EXP-0022",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-EXP-0034",
+      "sourceIds": [
+        "SRC-EXP-004"
+      ]
+    },
+    {
+      "id": "REL-EXP-0033",
+      "from": "EQ-EXP-0060",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "toText": "Pack animals, camel caravans, vessels or motor transport to carry supplies",
+      "sourceIds": [
+        "SRC-EXP-006",
+        "SRC-EXP-011"
+      ]
+    },
+    {
+      "id": "REL-EXP-0034",
+      "from": "EQ-EXP-0054",
+      "type": "infrastructure",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "toText": "Federal steamboat inspection and stamping",
+      "sourceIds": [
+        "SRC-EXP-013"
+      ]
+    },
+    {
+      "id": "REL-EXP-0035",
+      "from": "EQ-EXP-0042",
+      "type": "knowledge",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "toText": "Map reading and allowance for magnetic declination",
+      "sourceIds": [
+        "SRC-EXP-008"
+      ]
+    },
+    {
+      "id": "REL-EXP-0036",
+      "from": "EQ-EXP-0050",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "to": "EQ-EXP-0022",
+      "sourceIds": [
+        "SRC-EXP-002"
+      ],
+      "note": "Both sold to timber cruisers."
+    },
+    {
+      "id": "REL-EXP-0037",
+      "from": "EQ-EXP-0038",
+      "to": "EQ-COM-0023",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-EXP-001"
+      ],
+      "note": "Different dry-cell products under a shared word: flashlight cells here, radio B and C batteries and large bell and telephone dry cells in communications. Same carbon-zinc dry-cell type and the same retail channels; kept separate after EQT-041 R2-10."
+    }
+  ],
+  "characterProfiles": []
+}

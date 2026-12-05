@@ -1,0 +1,61 @@
+# Research log
+
+Chronological record of batches, merges and coordinator decisions. Newest last.
+
+## 2026-12-04 — EQB-001 program foundation
+
+- Inspected the repository: design methodology (`design/historical-worldbuilding-methodology.md`), original artwork policy and amendments, in-world names, recurring character bible, Great Lakes passes 01–14, Chicago dossiers, economics notes, everyday-systems and luggage plans, and the F# artwork tooling conventions. No CLAUDE.md or agent governance file exists; conventions were taken from the existing tooling and research files.
+- Decided to extend `research/history/` with `equipment-1927/` rather than restructure the Great Lakes passes, which stay authoritative for what they cover.
+- Decided on one registry file per workstream in `registry/records/`, owned by one agent each, compiled into the six consolidated files the program brief names. This lets agents work in parallel without merge conflicts and keeps one schema for all.
+- Wrote the JSON Schema and an F# validator (`src/Aevor.Equipment`) that interprets the schema itself and adds integrity rules: identifiers, references, chronology, confidence against evidence, price provenance, and exclusion of fictional equipment. Python was available but the repository's tooling convention is F#.
+- The registry forbids game statistics by construction (no fields for them; `additionalProperties: false`), and `gameDesignNotes` are flagged unless labelled as proposals.
+
+## 2026-12-04 — EQB-002 and EQB-003 research waves
+
+- Dispatched fourteen workstream agents (eight Priority 1, six Priority 2/3), each owning one registry file and one directory under the shared schema. All fourteen completed and validate with zero errors: 660 equipment records, 578 price observations, 417 sources, 396 relationships across `registry/records/`.
+- Workstream files were committed as they arrived, marked pre-review. Snapshot commits preserved in-progress files when the repository's stop hook required a clean tree; each workstream's final state is in its own commit.
+- Corrections that surfaced during research: the Theosophical Society moved to Wheaton in 1927, not 1926 (the program brief was wrong; `../chicago-1927/occult-institutions-and-publishing.md` already had the right dates). Illinois had no driver's licence until 1939. The 1925 Illinois deadly weapons act, not the 1919 act, governed in 1927.
+- Known reconciliation items, deferred to EQT-031 and the review rounds: shared sources across workstreams (validator W001, chiefly the Montgomery Ward 1927 catalogue), duplicate records (ballpoint pen, passport, police radio, check writer, police star, railroad watch, dry cells), and cross-workstream relationships recorded as `toText` pending target IDs.
+- Started EQT-030 (character profiles), EQT-032 (shared registers), EQT-033/035 (design report and visual index), EQT-040 and EQT-041 (independent reviews).
+
+## 2026-12-04 — EQB-004 synthesis, reviews and fixes
+
+- EQT-030: twenty character possession profiles CP-001–020 with 620 possessions, 599 linked to registry records. Recurring cast are linked as historical context only, with no canon change. RC-03 has no matching profile, because there is no musician profile (gap).
+- EQT-032: shared registers merged. 84 anachronisms, 120 misconceptions, 182 unresolved questions (14 priority 1).
+- EQT-033 and EQT-035: game-design synthesis and visual brief index. Conflicts with approved design documents were resolved in favour of the approved documents. Owner decisions OD-GDI-01–10 were added.
+- EQT-040 and EQT-041 independent reviews. Neither found critical findings. Both found the same two systemic errors: the Montgomery Ward scans are Baltimore house editions, not Chicago ones, and the wage yardsticks were inconsistent. Both were resolved in the fix passes. All records whose Chicago availability rested only on mail-order evidence were downgraded from documented to inferred, and catalogue-only `ubiquitous` ratings were lowered to `common`. Labor-time comparisons now use the reference rates in `historical-economics.md` §4.1.
+- Merges (methodology §11). The merged record keeps its ID and points at the survivor through `mergedInto` (validator E014/W014):
+  - EQ-COM-0044 → EQ-PER-0049 (ballpoint; 1938 patent, October 1945 US retail)
+  - EQ-COM-0070 → EQ-TRN-0049 (passport)
+  - EQ-OCC-0028 → EQ-SEC-0038 (check writer)
+  - EQ-OCC-0003 → EQ-SEC-0035 (police star)
+  - EQ-PER-0017 → EQ-OCC-0030 (railroad watch)
+  - EQ-CLO-0038 → EQ-PER-0018 and EQ-CLO-0039 → EQ-PER-0019 (wristwatches)
+  - EQ-CLO-0041 → EQ-PER-0038 (spectacles)
+  REL-SEC-0026 and REL-SEC-0038 were removed because they linked only pairs that are now merged. Character profiles were repointed to the survivors.
+- Kept separate and linked: police radio (EQ-COM-0034 narrowed, EQ-OCC-0045), dry cells (EQ-COM-0023 radio, bell and telephone batteries; EQ-EXP-0038 flashlight cells and bulbs), physician (EQ-OCC-0009, EQ-MED-0001), razor, ice pick.
+- Conflicts reconciled:
+  - EQ-SEC-0037: the Illinois concealed-carry licence was repealed with the 1919 act by the 1925 act, so the record is now `contradicted` for 1927.
+  - Driver licensing: Chicago licensed drivers for hire, a state chauffeur's licence covered paid drivers, and the state licensed all drivers only from 1939. Whom the 1899 ordinance covered stays open (UQ-003).
+- Decision: EQ-COM-0072 (Chicago operator's licence) stays in `communications` (identity documents) for now. Moving it to `transportation` would change its identifier, and the gain is small. Revisit when the 1922 Municipal Code is read.
+- Built the consolidated registry: 660 equipment records (8 merged), 426 sources, 581 price observations, 20 profiles. The validator reports 0 errors and 33 warnings (W001 shared URLs by design, W005 COM sources without a URL, W013 pre-1915 prices kept as comparative evidence).
+
+## 2026-12-04 — EQB-006 gap research
+
+- The owner asked for the research gaps in the executive summary (section 8) to be filled. Five tasks ran in parallel: EQT-050 (1922 Chicago Municipal Code), EQT-051 (police records), EQT-052 (race and access), EQT-053 (missing wages) and EQT-054 (CP-021–024).
+- Ownership: the research agents wrote only in their own directories and listed registry changes as proposals. A single integrator (EQT-055) then applied them, so no two agents edited the same registry file.
+- Access limits: HathiTrust page text and Google Books were blocked from the cloud environment. The 1922 code itself was not read; it was reconstructed from Moss's 1923 police manual, which cites code section numbers, cross-checked against court opinions and Council journals. Chicago Police annual reports for the 1920s were not found online; the City Council proceedings substituted for them.
+- Integration (EQT-055): 112 proposals. 92 applied, 17 applied with weaker claims, 3 rejected. This added 17 equipment records, 32 sources and 13 relationships, and changed 54 records and 7 profiles. See reviews/integration-log.md. No records were merged.
+- Coordinator correction: occupational-equipment/README.md no longer says that RC-03 belonged to Local 208. The bible assigns RC-03 no union, so the line now states setting context only.
+- Shared registers updated (EQT-032b): 13 anachronisms, 26 misconceptions and 33 questions added, and question statuses changed.
+- Review EQT-056 (8bf7c8e): 0 critical, 3 major and 11 minor findings across 59 spot checks. All were resolved (c22a4c9 and the following commit). The review was wrong in three places (R3-04, R3-06, R3-09); the resolution records each error against the source. The executive summary and dependency guide were recomputed against the current registry.
+- Coordinator correction: REL-OCC-0054 changed from `alternative-to` to `commonly-carried-with`. A paid driver for hire fell under both the state chauffeur's licence and the city for-hire licence. That both were carried is still an inference.
+
+## 2026-12-05 — Owner decisions
+
+- The owner reviewed the decision list in executive-summary.md §7 and instructed: "Do what you recommend on them." Every open question (OD-EQ-01 to -19, OD-GDI-01 to -10, and the unnumbered items: narcotics, violence, sacramental wine, race-and-access context, police implications, the R3-06 schema question) was decided on the coordinator's recommendation. The record is [owner-decisions.md](owner-decisions.md).
+- Documents created or changed in commit 6366542: `owner-decisions.md`; `design/campaign-first-play.md` (OD-EQ-19); `design/equipment-and-possessions.md` (mechanics, content and naming direction); `design/cosmology/supernatural-equipment-direction.md` (OD-EQ-01 to -03); ART-ORIG-017 in `docs/website/original-artwork-policy.md`; invented gunmaker names in `docs/art/in-world-names.md`; rulings for RC-01, RC-02 and RC-04 in `docs/art/recurring-character-bible.md`; an optional `practicalAccess` field on availability observations in `registry/equipment.schema.json`, used by AV-TRN-0016 and AV-TRN-0017, with a registry test.
+- The same day the owner changed the art ruling on real products (commit 3c6d962, ART-ORIG-018): art may depict and name real firearms, vehicles and similar products, with no logos, badges, emblems or advertisements. The invented gunmaker names became optional.
+- Main rulings: circumstance before item; sheet for signature possessions, credentials and obligations, a campaign ledger for possessions that gain history, routine kit with the GM; money as means plus obligations, with the NICB unskilled male wage ($24.13 a week, 49¢ an hour) as the labor-time reference and the Illinois male factory average ($31.12) alongside; occupational kit assumed, *Prepared Focus* for items outside it; conditions and feasibility only, no clocks; period law as setting, with the Chicago city line for knives and pistols; no default police blackjack; paid fortune-telling lawful in Chicago; discrimination as documented setting, never a penalty; personal devotional objects allowed in art, ritual and sacred objects not; RC-01 unmarried, a citizen, call sign never shown in full; RC-02 a strap wristwatch.
+- EQT-057 propagated the rulings through this directory: research-status.md (decided table), executive-summary.md §4 to §7 and §9, the game design report and workstream files (campaign-first citations, adopted direction), the visual reference briefs (firearm and car notes resolved under ART-ORIG-018; devotional, real-culture and RC prop notes), supernatural-proposals/README.md, historical-economics.md §4.1, availability-methodology.md (`practicalAccess`), and the communications, municipal-code, police-records, race-and-access and character-profiles dossiers. No registry JSON or schema was changed by EQT-057.
+- Still open: the state-level fortune-telling position (UQ-148), a research question. Points the rulings do not cover are noted where they arise: where institutional contacts are recorded (OD-GDI-03), disability equipment (OD-GDI-09), and household religious pictures, which are displayed rather than worn or carried.
