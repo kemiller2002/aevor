@@ -77,3 +77,15 @@ The owner signed off ("I sign off") on every artwork scene in the briefs that wa
 
 The sign-off covers these scenes as briefed, with the briefs' conditions: shown researched and respectfully, never as threat or curio. It does not extend to sacred or ceremonial objects as props: excavations still show survey plates and invented artifacts only. New scenes of real places of worship or real cultures need their own sign-off. Approval of finished images is still separate (ART-ORIG-009).
 
+## Artwork reference sheets (owner, 2026-12-05)
+
+The owner adopted the coordinator's recommendation ("Do your recommendation and merge please") on the ten reference sheets proposed in [visual-reference-briefs/README.md](visual-reference-briefs/README.md) §6.2.
+
+| Item | Ruling | Recorded in |
+|---|---|---|
+| 1 to 7 (vehicle types, street furniture, dress silhouettes, households by class, paper trail and credentials, seance and debunking props, protective gear as worn) | Accepted as internal reference only: text-briefed, unlettered, priority 3. | `docs/art/production-queue.json`, AEV-ART-FU-0013 to -0019 |
+| 8 (physician's bag open; expedition outfit laid out) | Accepted as wider scope for the existing tasks, not new tasks. | AEV-ART-EQ-0006 and AEV-ART-EQ-0005 briefs |
+| 9 (equipment or ledger cards) | Deferred until the card and ledger design exists. | — |
+| 10 (weapons at rest) | Deferred until the combat chapter exists. | — |
+
+Accepting a task approves no artwork; approval of finished images stays with the owner through `docs/art/approval-register.json`.
