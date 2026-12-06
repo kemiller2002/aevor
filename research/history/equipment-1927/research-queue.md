@@ -95,7 +95,7 @@ Opened 2026-12-05 at the owner's request ("Expand out on equipment if possible")
 
 Owner request, 2026-12-06: "Can you handle all of those? Also extend out to luxury items of the time too." Research agents write proposals in their own directories; one integration pass applies them.
 
-| ID | Task | Priority | Depends on | Owner | Status | Done when | Open gaps | Review | Outputs | Notes |
+| ID | Topic | Pri | Depends | Agent | Status | Completion criteria | Evidence gaps | Review | Files | Commit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | EQT-080 | Fee and cost gaps: Chicago medical fee bill, later bar schedule, Legal Aid, detective-agency client charges, bail bond premiums, public defender start date | 1 | EQT-070 | research agent | in-progress | — | — | — | `professional-fees/eqb008/` | |
 | EQT-081 | Verify the OCR-only V.L.&A. prices against page images; answer or narrow the priority-1 questions | 1 | — | verification agent | in-progress | — | — | — | `verification-eqb008/` | |
