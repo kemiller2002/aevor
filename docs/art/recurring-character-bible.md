@@ -20,6 +20,16 @@ The owner's overall rule: the cast must be **striking and engaging**. Profiles a
 | RC-06 | Professor Edmund Hale | 62 | full white beard; flat cap outdoors, half-moon reading glasses indoors | heather tweed |
 | RC-11 | Rory Fenwick | 37 | sandy tight curls; shirtsleeves rolled; a coin walking across his knuckles | mustard |
 
+## Central ensemble — owner direction, 2026-12-05
+
+The central ensemble consists of exactly six characters: Eleanor Voss (RC-01), Jack Mercer (RC-02), Isaiah Brooks (RC-03), Isabel Reyes (RC-04), Dr. Lillian Chen (RC-05), and Professor Edmund Hale (RC-06). The owner explicitly chose to retain Isabel rather than introduce a Hispanic man, and requested recording the resulting roster. Jack and Edmund are the two white men in the recorded roster; this selection was stated as an assumption in the conversation before the owner's request to record it.
+
+Rory Fenwick, Clara Whitmore, Thomas Keane, Dr. Miriam Adler and the identity-pending Protector belong to the wider recurring/supporting cast, not the central six. Their existing profiles remain intact. This distinction supersedes earlier wording implying that Rory is a seventh central character.
+
+For central ensemble artwork, prioritize these six, each appearing once. Smaller groups are appropriate when the narrative calls for them; supporting characters may lead their own scenes without replacing the central cast. Use the individual written profiles and established facial identities, ages, builds and skin tones; do not rely on recent generated scenes as continuity authority.
+
+Recent production review identified drift: Jack appears too old, Eleanor's facial identity and hair have drifted, Isaiah, Isabel and Lillian have been omitted, and Clara and the Protector have been overrepresented. Flag affected ensemble candidates for reconciliation, not automatic rejection or approval. Establish a definitive six-character reference sheet for owner review before further central ensemble production. Do not mark any image approved or registered merely because it was generated.
+
 ## Ensemble and evidence
 Recent six-person ensemble: Eleanor Voss, Jack Mercer (probable fedora investigator), Isaiah Brooks (probable Black male companion), Isabel Reyes, Dr. Lillian Chen, and an older white bearded scholar whose name is not verified. (Owner, 2026-12-03: the ensemble keeps an older gentleman (RC-06) and a Black man (RC-03), and adds RC-11; see the direction above.) Jack and Isaiah are established queue names but individual image matches require review. Do not conflate the scholar with Thomas Keane or Dr. Miriam Adler. Earlier cast also includes Clara Whitmore, Thomas Keane, Dr. Miriam Adler and an identity-pending protector. These are not automatically members of the recent six. Source: production queue CHR-0001–0021; recovery-crosswalk-2026-12-02.md; recovered conversation descriptions and creative feedback. Details marked proposed are new continuity suggestions, not established facts.
 
