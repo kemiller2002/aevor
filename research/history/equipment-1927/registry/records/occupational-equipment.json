@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "occupational-equipment",
   "prefix": "OCC",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-OCC-001",
@@ -563,6 +563,36 @@
       "limitations": "Only the title page, imprint and preface opening were read (OCR). No price was found. Ownership by individual engineers is not shown.",
       "locator": "Title page, imprint and preface (OCR)",
       "geography": "United States"
+    },
+    {
+      "id": "SRC-OCC-038",
+      "authorOrInstitution": "U.S. Department of Agriculture, Bureau of Agricultural Economics",
+      "title": "Average Wages Paid to Hired Farm Labor, by States, July, 1925-1927 (Crops and Markets, vol. 4, no. 7, July 1927)",
+      "publicationDate": "1927-07",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/cropsmarket47unit",
+      "locator": "p. 247 (leaf n16), page image read; Illinois row.",
+      "geography": "Illinois; other states and divisions for comparison",
+      "summary": "Illinois, July 1927: hired farm labour per month with board $44.00 (1926 $45.00, 1925 $43.00); per month without board $56.00; per day with board $2.30; per day without board $2.90. North Central division averages, July 1927: $42.97 a month with board, $56.65 without; $2.32 a day with board, $3.04 without.",
+      "reliability": "Federal statistical series from crop reporters' returns.",
+      "limitations": "July rates (harvest season, higher than winter); state averages of reporters' estimates, not payrolls; the value of board is not stated."
+    },
+    {
+      "id": "SRC-OCC-039",
+      "authorOrInstitution": "City of Chicago (Thompson administration)",
+      "title": "Chicago: Eight Years of Progress",
+      "publicationDate": "1923-01",
+      "publicationDateNote": "Undated pamphlet; text reports the year ending 1922 and the start of 1923.",
+      "url": "https://archive.org/details/chicagoeightyear00chic",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "summary": "Campaign pamphlet of the Thompson administration. Fire Department section: complete motorization finished at the beginning of 1923 with 126 engine companies; horse-drawn companies had needed two drivers plus an engineer; claimed saving of $582,312 a year and maintenance per company cut from $2,250 to $1,150; drill school and fire college. Says the police were 'practically all horse-drawn' in 1915.",
+      "reliability": "Official figures in a partisan election pamphlet; savings claims are advocacy.",
+      "limitations": "Read from archive.org OCR only; page images not checked. Says nothing on 1927 directly."
     }
   ],
   "equipment": [
@@ -2452,6 +2482,11 @@
           "sourceId": "SRC-OCC-001",
           "locator": "p. 595",
           "supports": "Hay forks, hay carriers, grinders with prices."
+        },
+        {
+          "sourceId": "SRC-OCC-038",
+          "locator": "p. 247",
+          "supports": "Wages of the hired farm labour who used the tools, Illinois, July 1927 (PR-OCC-0079 to PR-OCC-0082)."
         }
       ],
       "unresolvedQuestions": [],
@@ -2762,6 +2797,11 @@
           "sourceId": "SRC-OCC-025",
           "locator": "s. 36 passage",
           "supports": "Chauffeur licensing fees still in operation in 1928."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "vol. XV pp. 392-394",
+          "supports": "Chauffeurs' licences and badges a state matter (opinion of 13 October 1926)"
         }
       ],
       "unresolvedQuestions": [
@@ -2778,7 +2818,7 @@
       "acquisitionChannels": [
         "government-issued"
       ],
-      "legalConsiderations": "Motor Vehicle Act ss. 27-29 (1919 text): state licence and metal badge for paid drivers; employers barred from hiring unlicensed chauffeurs. City licence for drivers for hire (EQ-TRN-0052). Private drivers needed no state licence (EQ-TRN-0051). Amendments between 1920 and 1927 not checked."
+      "legalConsiderations": "Motor Vehicle Act ss. 27-29 (1919 text): state licence and metal badge for paid drivers; employers barred from hiring unlicensed chauffeurs. City licence for drivers for hire (EQ-TRN-0052). Private drivers needed no state licence (EQ-TRN-0051). Amendments between 1920 and 1927 not checked. The Corporation Counsel (13 October 1926) confirmed that chauffeurs' licences and badges were a state matter, beyond city regulation (SRC-SEC-060)."
     },
     {
       "id": "EQ-OCC-0044",
@@ -4232,6 +4272,143 @@
         }
       ],
       "artworkBrief": "Two tall steel cylinders chained to a wall, twin hoses to a brass torch, a mechanic in dark round goggles over a glowing seam; no logos."
+    },
+    {
+      "id": "EQ-OCC-0073",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chicago Fire Department motor apparatus",
+      "category": "occupational-equipment",
+      "subcategory": "fire-service",
+      "description": "The city's fire apparatus in 1927: motor pumping engines, motor-drawn hook-and-ladder trucks (including nine quick-raising aerial trucks with 85-foot extension ladders bought in 1926 to replace manually raised straight-frame trucks), squad companies carrying turret pipes, acetylene lights and oxygen apparatus, a 65-foot water tower and a high-pressure wagon. Makers in service included Ahrens-Fox and Seagrave pumpers and Mack pumpers and tractors. The department reported itself 'entirely motorized' in November 1926; complete motorization had been claimed at the beginning of 1923 with 126 engine companies. The department still employed blacksmiths, wheelwrights, wagon makers and carriage painters in its shops in 1927.",
+      "introduction": {
+        "date": "1923",
+        "circa": true,
+        "note": "Date complete motorization was claimed; individual motor pumpers were earlier. The last horse-drawn run was not dated in the sources read."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mayor's annual message of 3 November 1926 and the 1927 appropriation ordinance and council journal (SRC-OCC-027, SRC-ECO-007); 1923 motorization claim (SRC-OCC-039)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "supports": "'Entirely motorized'; aerial trucks, water tower, squad equipment, two-platoon system",
+          "locator": "Journal 3 Nov 1926, pp. 4550-4552"
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "supports": "Painting of Mack tractors, Ahrens-Fox, Seagrave and Mack pumpers",
+          "locator": "Journal 23 Feb 1927, about p. 5621"
+        },
+        {
+          "sourceId": "SRC-ECO-007",
+          "supports": "Fire Department salary list, shop trades and apparatus lines in the 1927 budget",
+          "locator": "Journal 19 Jan 1927, pp. 5196-5198"
+        },
+        {
+          "sourceId": "SRC-OCC-039",
+          "supports": "Motorization completed at the start of 1923; crew and cost changes"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Date of the last horse-drawn run of the Chicago Fire Department (lead: CFD annual reports 1920-1923; Tribune 1922-23).",
+        "Number of engine, truck and squad companies in 1927 (lead: CFD annual report 1927)."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "reviewStatus": "unreviewed",
+      "manufacturers": [
+        {
+          "name": "Ahrens-Fox Fire Engine Co.",
+          "sourceIds": [
+            "SRC-OCC-027"
+          ]
+        },
+        {
+          "name": "Seagrave Corporation",
+          "sourceIds": [
+            "SRC-OCC-027"
+          ]
+        },
+        {
+          "name": "Mack Trucks",
+          "sourceIds": [
+            "SRC-OCC-027"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "City of Chicago Fire Department"
+      ],
+      "occupationalAssociations": [
+        "firemen",
+        "fire engineers (drivers)",
+        "truckmen",
+        "squad men"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "infrastructureDependencies": "Fire alarm telegraph (EQ-OCC-0040, EQ-COM-0015); hydrants and the high-pressure water system.",
+      "misconceptions": [
+        "That Chicago fire engines were still horse-drawn in 1927: the department reported itself entirely motorized by 1926."
+      ],
+      "artworkBrief": "Red motor pumpers and aerial ladder trucks with solid or pneumatic tyres, open driver's seats, brass fittings and hard-suction hose; firemen riding the tailboard and running boards. No department badges or emblems reproduced.",
+      "narrativeRelevance": "Fire scenes arrive by motor apparatus, siren and bell; the station house still has shop trades and a two-platoon roster."
+    },
+    {
+      "id": "EQ-OCC-0074",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fire hose, turret pipes and squad lights (Chicago Fire Department)",
+      "category": "occupational-equipment",
+      "subcategory": "fire-service",
+      "description": "Cotton-jacketed rubber-lined fire hose in 2.5-inch and, from the 1926 purchase, 3-inch sizes; turret (deck) pipes and acetylene lights issued to ten squad companies in 1926 in place of costly 'water lights'. Large buildings over 80 feet had wall hydrants through which the department could feed basement high-pressure pumps.",
+      "introduction": {
+        "date": "1926",
+        "note": "Date of the purchases described; hose and turret pipes are older."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mayor's message, November 1926 (SRC-OCC-027); fire hose line in the 1927 budget (SRC-ECO-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "supports": "3-inch hose at 96c a foot against $1.30 for 2.5-inch; turret pipes and acetylene lights; wall hydrants",
+          "locator": "Journal 3 Nov 1926, pp. 4550-4552"
+        },
+        {
+          "sourceId": "SRC-ECO-007",
+          "supports": "Fire hose as a budget line",
+          "locator": "Journal 19 Jan 1927"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Hose makers supplying Chicago in 1927 (lead: council contract awards in the Journal 1926-27)."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "City of Chicago Fire Department"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "materials": [
+        "cotton jacket",
+        "rubber lining",
+        "brass couplings"
+      ],
+      "artworkBrief": "Flat canvas hose with brass couplings laid across wet pavement; a turret pipe on an apparatus deck; carbide lamps at night scenes."
     }
   ],
   "priceObservations": [
@@ -5562,6 +5739,129 @@
       "sourceId": "SRC-ECO-001",
       "locator": "Table A, teamsters, Chicago, printed p. 153 (PDF p. 157); chauffeurs, milk, printed p. 142 (PDF p. 146)",
       "notes": "Union scale of milk-route wagon drivers: 83.3 cents an hour, $50.00 a week and commission, 60 hours (page image checked for historical-economics.md section 2.2). Route foremen $56.00; milk-truck chauffeurs $54.00 for 60 hours by day and $55.00 for 48 hours by night. Union scale (agreed minimum for union members, not average earnings or annual income). Printed page = FRASER PDF page minus 4."
+    },
+    {
+      "id": "PR-OCC-0079",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hired farm labor, Illinois, per month, with board (July 1927)",
+      "amount": 44.0,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per month",
+      "priceType": "wage",
+      "date": "1927-07",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-038",
+      "locator": "p. 247 (leaf n16)",
+      "notes": "Wage of the hired man who used the farmer's tools (CP-014), not a price of the tools. State average of crop reporters' estimates for July, the harvest season; board in addition. Derived: about $10.15 a week in cash (x 12 / 52), 42% of the NICB unskilled male $24.13. Page image read."
+    },
+    {
+      "id": "PR-OCC-0080",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hired farm labor, Illinois, per month, without board (July 1927)",
+      "amount": 56.0,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per month",
+      "priceType": "wage",
+      "date": "1927-07",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-038",
+      "locator": "p. 247 (leaf n16)",
+      "notes": "Wage of a hired man who boarded himself. The $12 gap from the with-board rate is the reporters' implicit value of board, not a stated price. Page image read."
+    },
+    {
+      "id": "PR-OCC-0081",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hired farm labor, Illinois, per day, with board (July 1927)",
+      "amount": 2.3,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per day",
+      "priceType": "wage",
+      "date": "1927-07",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-038",
+      "locator": "p. 247 (leaf n16)",
+      "notes": "Day rate for casual and harvest hands. Page image read."
+    },
+    {
+      "id": "PR-OCC-0082",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hired farm labor, Illinois, per day, without board (July 1927)",
+      "amount": 2.9,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per day",
+      "priceType": "wage",
+      "date": "1927-07",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-038",
+      "locator": "p. 247 (leaf n16)",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-OCC-0083",
+      "equipmentId": "EQ-OCC-0074",
+      "itemAsListed": "3-inch fire hose (50,000 ft bought)",
+      "amount": 0.96,
+      "currency": "USD",
+      "unit": "foot",
+      "priceType": "wholesale",
+      "date": "1926",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "seller": "contract supplier to the city",
+      "locator": "Journal 3 Nov 1926, pp. 4550-4552",
+      "notes": "City purchase price. OCR only; digits not checked against page image."
+    },
+    {
+      "id": "PR-OCC-0084",
+      "equipmentId": "EQ-OCC-0074",
+      "itemAsListed": "2.5-inch fire hose under the earlier policy",
+      "amount": 1.3,
+      "currency": "USD",
+      "unit": "foot",
+      "priceType": "wholesale",
+      "date": "1926",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "locator": "Journal 3 Nov 1926, pp. 4550-4552",
+      "notes": "Comparison price quoted in the same message. OCR only."
+    },
+    {
+      "id": "PR-OCC-0085",
+      "equipmentId": "EQ-OCC-0073",
+      "itemAsListed": "Fireman, first class",
+      "amount": 2350,
+      "currency": "USD",
+      "unit": "year",
+      "priceType": "wage",
+      "date": "1927",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ECO-007",
+      "amountHigh": 2500,
+      "seller": "City of Chicago",
+      "locator": "Journal 19 Jan 1927, pp. 5196-5198",
+      "notes": "$2,350 to 1 July 1927, then $2,500 (about $45.19-$48.08 a week, against $24.13 for NICB unskilled labour). Figures as given in historical-economics.md s. 2.7."
     }
   ],
   "availabilityObservations": [
@@ -5689,6 +5989,19 @@
         "SRC-OCC-001"
       ],
       "notes": "Cylinders and gas were a separate, unpriced dependency."
+    },
+    {
+      "id": "AV-OCC-0010",
+      "equipmentId": "EQ-OCC-0073",
+      "region": "Chicago",
+      "date": "1926-11",
+      "classification": "institutional",
+      "basis": "'The department is now entirely motorized' (Mayor's annual message).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027",
+        "SRC-OCC-039"
+      ]
     }
   ],
   "relationships": [
@@ -6674,7 +6987,31 @@
         "SRC-OCC-001"
       ],
       "note": "Ward's 1927 butchers' tools section sold forged boning and sticking knives and a three-piece butchering set (EQT-066)"
+    },
+    {
+      "id": "REL-OCC-0087",
+      "from": "EQ-OCC-0073",
+      "type": "infrastructure",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-OCC-0040",
+      "note": "Apparatus was dispatched by the street-box fire alarm telegraph."
+    },
+    {
+      "id": "REL-OCC-0088",
+      "from": "EQ-OCC-0074",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-OCC-0073",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Hose, turret pipes and lights were carried on engines and squad wagons."
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

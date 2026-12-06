@@ -1,5 +1,7 @@
 # Register candidates (EQT-084)
 
+Merged (EQT-086, 2026-12-06): ANA-NEW-1 and -2 are ANA-113 and ANA-114; MIS-NEW-1 and -3 are MIS-185 and MIS-186; MIS-NEW-2 is folded into MIS-009 (composition now directly documented from the advertisements); MIS-024 and MIS-148 updated; UQ-NEW-1 to -4 are UQ-274 to UQ-277 (priority 4 entered as 3). Mapping in [reviews/EQT-086-integration.md](../../reviews/EQT-086-integration.md).
+
 I checked the shared registers for existing entries: `anachronism-register.md`, `misconceptions-register.md` and `unresolved-questions.md`.
 - Related entries found: MIS-024 (instalment cost), MIS-148 (rings and pearls), and ANA-023 with UQ-047 (1918-24 weapons excise).
 - No existing entry covers the 1926 repeal of the jewellery excise, cultured pearls, Hudson seal, or the Spaulding name.

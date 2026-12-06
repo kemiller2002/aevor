@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "protective-equipment",
   "prefix": "PRO",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-PRO-001",
@@ -472,6 +472,21 @@
       "reliability": "Illustrative comparison only.",
       "limitations": "The $40 figure is an illustration, not a measured average. No longer used as a price yardstick in this workstream: review EQT-040 (R1-03) made the reference rates in historical-economics.md section 4.1 the only yardstick. Kept for the record.",
       "geography": "Great Lakes region"
+    },
+    {
+      "id": "SRC-PRO-033",
+      "authorOrInstitution": "Daily Worker (Chicago)",
+      "title": "'Wives of Firemen Are Worst Sufferers Under 24-Hour-Day'",
+      "publicationDate": "1924-01-21",
+      "locator": "p. 4",
+      "url": "https://archive.org/details/per_daily-worker_1924-01-21_1_318",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "pages-read",
+      "summary": "Interview-based article on Chicago firemen: start at $1,640 a year, $2,000 after two and a half years; 24 hours on, 24 off. Firemen 'have to buy our uniforms, pay for bedding at the fire station, buy helmets and rubber coats and fire clothes'; uniform pants $9 or $10; 'the city gives us a hose and axes'; meals away from home about $25 a month, bedding about $4 a month.",
+      "reliability": "Communist Party daily with a labour-grievance purpose; the facts on who paid for gear are specific and plausible but uncorroborated.",
+      "limitations": "1924, three years before the target year; pay rates were raised by 1927 (SRC-ECO-007). Page image checked for the passages used."
     }
   ],
   "equipment": [
@@ -1777,7 +1792,7 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "Issued to fire department rescue squads (SRC-PRO-021 for Washington). Chicago Fire Department holdings not found.",
+        "basis": "Issued to fire department rescue squads (SRC-PRO-021 for Washington). Chicago squads used oxygen apparatus (Paul type, replaced by McCaa type in 1926, four per squad: SRC-OCC-027, EQ-PRO-0062); Chicago holdings of canister masks not found.",
         "geographicNotes": "Washington, D.C. evidence only."
       },
       "confidence": "independently-corroborated",
@@ -2285,16 +2300,22 @@
         "note": "Not dated from sources read."
       },
       "availability": {
-        "classification": "unverified",
-        "existedIn1927": "unknown",
-        "chicagoAvailability": "unknown",
-        "basis": "No source read describes 1920s Chicago firefighter helmets, coats or boots."
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "A 1924 Chicago report says firemen bought their own uniforms, helmets, rubber coats and fire clothes; the city supplied hose and axes (SRC-PRO-033, Daily Worker, partisan). Types, makers and prices of helmets and coats remain unread."
       },
-      "confidence": "unverified",
-      "citations": [],
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-033",
+          "locator": "p. 4",
+          "supports": "Firemen bought helmets, rubber coats and uniforms; pants $9-10"
+        }
+      ],
       "unresolvedQuestions": [
-        "Read Chicago Fire Department annual reports for 1926-1928 and a 1920s fire equipment catalog for helmet, coat and boot types, materials and who paid for them.",
-        "Did Chicago firemen buy their own helmets and coats, or were they issued?"
+        "Helmet and coat types, makers and prices in 1927 Chicago (lead: Fire Engineering 1926-27 advertisements; CFD annual reports).",
+        "Did the 1927 pay rise change who paid for gear?"
       ],
       "reviewStatus": "unreviewed",
       "occupationalAssociations": [
@@ -3699,6 +3720,48 @@
         "Station founding dates were not read; 1910 is approximate."
       ],
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PRO-0062",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Squad company oxygen breathing apparatus (McCaa type)",
+      "category": "protective-equipment",
+      "subcategory": "firefighting",
+      "description": "Self-contained oxygen breathing apparatus carried by Chicago Fire Department squad companies. In 1926 the squads changed from the Paul type to the McCaa type, four McCaa sets to a squad. This was rescue-squad equipment, not every fireman's kit. Described historically only; nothing here says the equipment would protect anyone today.",
+      "introduction": {
+        "date": "1926",
+        "note": "Date the McCaa type replaced the Paul type in Chicago squads."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mayor's message, 3 November 1926 (SRC-OCC-027)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "supports": "Squad oxygen apparatus changed from Paul to McCaa, four per squad",
+          "locator": "Journal 3 Nov 1926, pp. 4550-4552"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How often Chicago squads used the apparatus at fires in 1927 (lead: CFD annual report 1927)."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "reviewStatus": "unreviewed",
+      "typicalOwners": [
+        "Chicago Fire Department squad companies"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "misconceptions": [
+        "That every Chicago fireman had a mask: four sets per squad company (ANA-062, MIS-105)."
+      ]
     }
   ],
   "priceObservations": [
@@ -4280,8 +4343,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0035",
@@ -4297,8 +4360,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0036",
@@ -4315,8 +4378,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Men's double $5.50."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices. Men's double $5.50."
     },
     {
       "id": "PR-PRO-0037",
@@ -4332,8 +4395,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0038",
@@ -4349,8 +4412,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 69",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 75 (leaf n38)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n38 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0039",
@@ -4366,8 +4429,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 86",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 86 (leaf n44)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n44 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0040",
@@ -4383,8 +4446,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 86",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 86 (leaf n44)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n44 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0041",
@@ -4400,8 +4463,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 86",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 86 (leaf n44)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n44 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0042",
@@ -4485,8 +4548,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 78",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 78 (leaf n40)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n40 (EQT-081, 2026-12-06); 'net' prices. No 'net' printed against this price."
     },
     {
       "id": "PR-PRO-0047",
@@ -4502,8 +4565,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 29",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 29 (leaf n15)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n15 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0048",
@@ -4520,8 +4583,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 39",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Extra length (9 in.) $1.50."
+      "locator": "p. 39 (leaf n20)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n20 (EQT-081, 2026-12-06); 'net' prices. Extra length (9 in.) $1.50."
     },
     {
       "id": "PR-PRO-0049",
@@ -4537,8 +4600,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 27",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 27 (leaf n14)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n14 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0050",
@@ -4554,8 +4617,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 78 area",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 78 (leaf n40)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n40 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0051",
@@ -4588,8 +4651,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 112",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Catalogue: 'used extensively by all Highway Motor Police and by the world's best trapshooters'."
+      "locator": "p. 112 (leaf n57)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n57 (EQT-081, 2026-12-06); 'net' prices. Catalogue: 'used extensively by all Highway Motor Police and by the world's best trapshooters'."
     },
     {
       "id": "PR-PRO-0053",
@@ -4605,8 +4668,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 80",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 80 (leaf n41)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n41 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0054",
@@ -4622,8 +4685,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 80",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 80 (leaf n41)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n41 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0055",
@@ -4639,8 +4702,25 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 80",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 80 (leaf n41)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n41 (EQT-081, 2026-12-06); 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0056",
+      "equipmentId": "EQ-PRO-0032",
+      "itemAsListed": "Fireman's uniform pants (bought by the fireman)",
+      "amount": 9,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "retail",
+      "date": "1924-01",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PRO-033",
+      "amountHigh": 10,
+      "locator": "p. 4",
+      "notes": "18-20 hours of unskilled labour at 49c. Page image checked. Helmets and rubber coats also bought by the men; prices not given."
     }
   ],
   "availabilityObservations": [
@@ -5340,7 +5420,42 @@
       "sourceIds": [
         "SRC-PRO-010"
       ]
+    },
+    {
+      "id": "REL-PRO-0037",
+      "from": "EQ-PRO-0062",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-OCC-0073",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Four sets carried by each squad company."
+    },
+    {
+      "id": "REL-PRO-0038",
+      "from": "EQ-PRO-0062",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0021",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Oxygen apparatus versus canister gas mask for fire service."
+    },
+    {
+      "id": "REL-PRO-0039",
+      "from": "EQ-PRO-0032",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-OCC-0073"
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

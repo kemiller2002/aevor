@@ -1,5 +1,7 @@
 # Register candidates (EQT-082)
 
+Merged (EQT-086, 2026-12-06): misconceptions 1-4 are MIS-179 to MIS-182; MIS-125, UQ-085, UQ-209, UQ-210 and UQ-252 updated; new questions 1-7 are UQ-263 to UQ-269. Mapping in [reviews/EQT-086-integration.md](../../reviews/EQT-086-integration.md).
+
 Candidates for the shared registers. The shared registers were checked first (anachronism-register.md, misconceptions-register.md, unresolved-questions.md); this agent did not edit them. A register owner should review each candidate.
 
 ## Anachronisms

@@ -1,5 +1,7 @@
 # Register candidates (EQT-081)
 
+Merged (EQT-086, 2026-12-06): the UQ, ANA and MIS updates are applied with "Update (EQT-086)" lines; UQ-088, UQ-148 answered; UQ-002, UQ-003 answered in substance; the fortune-telling candidate is MIS-178. Mapping in [reviews/EQT-086-integration.md](../reviews/EQT-086-integration.md).
+
 These are updates to existing entries in `unresolved-questions.md`, `anachronism-register.md` and `misconceptions-register.md`, by ID. No new UQ is proposed except where marked. The shared registers were checked before writing this and were not edited.
 
 ## Unresolved questions

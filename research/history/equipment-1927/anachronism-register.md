@@ -12,6 +12,8 @@ Update EQT-066 (2026-12-05): merged the register candidates of batch EQB-007 (th
 
 Update EQT-070 (2026-12-05): merged the register candidates of the professional-fees study (EQT-069), checked against the sources in [reviews/EQT-070-integration.md](reviews/EQT-070-integration.md). New entry ANA-109 (hospital insurance). The state-licence candidate repeated ANA-034 and is folded into it with an "Update (EQT-070)" line, which also records the special patrolman's appointment.
 
+Update EQT-086 (2026-12-06): merged the register candidates of batch EQB-008 (EQT-080 to EQT-085: professional fees second pass, verification, character profiles, thin areas and the two luxury-goods studies), checked against the sources in [reviews/EQT-086-integration.md](reviews/EQT-086-integration.md). New entries ANA-110 to ANA-114. ANA-034 now dates the state detective act to 26 June 1933 (amended 1937); ANA-024, ANA-040, ANA-044, ANA-047, ANA-053, ANA-062 and ANA-104 carry "Update (EQT-086)" lines. Appendix B's ANA-024 row is updated.
+
 This is the permanent register of common anachronisms in depictions of the 1920s, both technological and social. Each entry gives the common depiction, the historical issue, the actual introduction or adoption date (with its precision and any conflicting dates), the period alternative, the supporting evidence, the implications for artwork, adventure design and equipment availability, and a confidence value from the scale in [research-methodology.md](research-methodology.md) section 4.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Where a date rests only on a researcher's background knowledge, the entry says so: such a date is a lead, not a citation, and its confidence is `unverified`. The period alternative is often better documented than the later date, and the confidence line says which part is which.
@@ -23,11 +25,11 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 ## Contents
 
 1. [Dress](#1-dress): ANA-001 to ANA-008; ANA-098
-2. [Money and possessions](#2-money-and-possessions): ANA-009 to ANA-015; ANA-099, ANA-100
+2. [Money and possessions](#2-money-and-possessions): ANA-009 to ANA-015; ANA-099, ANA-100; ANA-113, ANA-114
 3. [Weapons and law](#3-weapons-and-law): ANA-016 to ANA-030; ANA-085, ANA-086; ANA-101
-4. [Policing and investigation](#4-policing-and-investigation): ANA-031 to ANA-038; ANA-087 to ANA-089
+4. [Policing and investigation](#4-policing-and-investigation): ANA-031 to ANA-038; ANA-087 to ANA-089; ANA-110, ANA-111
 5. [Communications and photography](#5-communications-and-photography): ANA-039 to ANA-046
-6. [Transport](#6-transport): ANA-047 to ANA-051; ANA-090; ANA-102
+6. [Transport](#6-transport): ANA-047 to ANA-051; ANA-090; ANA-102; ANA-112
 7. [Home and technology](#7-home-and-technology): ANA-052 to ANA-063; ANA-103 to ANA-106
 8. [Medicine and science](#8-medicine-and-science): ANA-064 to ANA-074; ANA-107 to ANA-109
 9. [Occult and religion](#9-occult-and-religion): ANA-075 to ANA-081
@@ -146,6 +148,11 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 | ANA-107 | Green or blue scrubs and disposable paper masks and gowns | Medicine and science |
 | ANA-108 | A white coat on every office physician | Medicine and science |
 | ANA-109 | Hospital insurance paying a 1927 Chicago hospital bill | Medicine and science |
+| ANA-110 | A bondsman's state licence or posted rate in 1927 Illinois | Policing and investigation |
+| ANA-111 | A Cook County Public Defender before 1 October 1930 | Policing and investigation |
+| ANA-112 | Horse-drawn Chicago fire engines in 1927 | Transport |
+| ANA-113 | "Spaulding-Gorham" as the Chicago jeweller's name in 1927 | Money and possessions |
+| ANA-114 | A federal luxury tax on jewellery, furs, watches or rugs in 1927 | Money and possessions |
 
 ---
 
@@ -387,6 +394,32 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Confidence:** period alternative `directly-documented`; later date `unverified`.
 - **Raised by:** personal-possessions A-08; merged in EQT-066.
 
+### ANA-113 "Spaulding-Gorham" as the Chicago jeweller's name in 1927
+
+- **Common depiction:** the Michigan Avenue and State Street silversmith and jeweller called "Spaulding-Gorham" in a 1927 setting.
+- **Historical issue:** the 1927 jewellery trade press names the firm Spaulding & Co., Chicago (Jewelers' Circular, 16 February 1927, OCR).
+- **Introduction or adoption:** the date of the later change of name was not found.
+- **Period alternative:** Spaulding & Co.
+- **Evidence:** Jewelers' Circular, 16 February 1927, page n40 (OCR; dossier-only, `luxury-goods/personal/sources.md`); EQ-CLO-0079, EQ-DOM-0069.
+- **Artwork:** a period shop sign or box should read "Spaulding & Co."; invented names are safer.
+- **Adventure design:** not applicable.
+- **Equipment availability:** not applicable.
+- **Confidence:** `strongly-inferred` (the 1927 name is documented in OCR only; the date of the change is not).
+- **Raised by:** luxury-goods/personal (EQT-084) ANA-NEW-1.
+
+### ANA-114 A federal luxury tax on jewellery, furs, watches or rugs in 1927
+
+- **Common depiction:** a 1927 jeweller or furrier adding a federal "luxury tax" to the bill, or a character complaining of one.
+- **Historical issue:** the Revenue Act of 1921 taxed jewellery, watches, fitted cases, trunks, rugs and humidors; the Revenue Act of 1924 cut the list but kept 5 per cent on jewellery and watches over $30 ($60 for watches), on art and on humidors; the Revenue Act of 26 February 1926 repealed all of these, and the jewellery trade marked the "abolition, on Feb. 26, 1926, of the jewelry excise tax of 5 per cent". The federal consumer excises left in 1927 were automobiles at 3 per cent (repealed 1928) and pistols and revolvers at 10 per cent. Furs carried no federal excise in 1927.
+- **Introduction or adoption:** excise in force 1 January 1922 to 26 February 1926; the humidor tax from 1919 (Revenue Act of 1918, not read) or 1922 to 26 February 1926.
+- **Period alternative:** import duty under the Tariff of 1922 (jewellery 80 per cent; unset pearls and cut diamonds 20 per cent; Oriental rugs 55 per cent; furs 25 to 50 per cent; perfume 40 cents a pound plus 75 per cent), already in the shop price.
+- **Evidence:** SRC-EDG-005 (Revenue Act of 1921, ss. 900, 904, 905); SRC-CLO-037 (US Code 1926, Title 26 ss. 881-887 with repeal note; Title 19 s. 121); SRC-CLO-034 (Jewelers' Circular, 26 January 1927); EQ-CLO-0079, EQ-CLO-0078, EQ-DOM-0071.
+- **Artwork:** not applicable.
+- **Adventure design:** no federal tax line on a 1927 jewellery or fur bill. Whether Illinois or Chicago taxed luxuries was not found; Illinois had no general sales tax until 1933 (not read for this task).
+- **Equipment availability:** not applicable.
+- **Confidence:** `independently-corroborated` (statute and trade press).
+- **Raised by:** luxury-goods/personal (EQT-084) ANA-NEW-2. Extends ANA-023 and UQ-047 (the same statutes, other schedules).
+
 ## 3. Weapons and law
 
 ### ANA-016 Thompson Model 1928 or wartime M1/M1A1
@@ -505,8 +538,9 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Artwork:** none.
 - **Adventure design:** a character cannot simply "get a carry licence" on 1919 terms; whether some paper permit was obtainable in 1927 is uncertain.
 - **Equipment availability:** affects lawful concealed carry of pistols.
-- **Confidence:** repeal `directly-documented` (case text read); permit practice after 1925 `contradicted` between workstreams.
+- **Confidence:** repeal `directly-documented` (case text read); no lawful carry permit in 1927 `strongly-inferred` (EQT-086); whether papers still circulated in practice remains `contradicted`.
 - **Raised by:** edged-weapons (coordinate with firearms); conflict with security-and-investigation found in merge; city side added from municipal-code-1922 (README §2.1, UQ-new-3), EQT-032b.
+- **Update (EQT-086):** *People v. Sheldon*, 322 Ill. 70 (1926; SRC-ARM-037) quotes s. 4 of the 1925 act: it bans concealed carry of pistols and exempts only peace officers, prison keepers, named railroad and express employees on duty and persons summoned by an officer; it has no licence or permit procedure. The Corporation Counsel applied it in 1926-27 without reference to any permit and on 13 April 1927 refused an exemption to watchmen of a private protective association (SRC-SEC-060). A 1927 licence to carry is therefore anachronistic, and the Crime Survey's "gun-toting permits" had no statutory basis (EQ-SEC-0037, now `strongly-inferred`). Open: whether justices or others still issued papers in practice, and the date in force (1 July 1925 in Sheldon's informations, 3 July in EQ-SEC-0037). Raised by verification (EQT-081).
 
 ### ANA-025 Modern materials and designs on guns, knives and accessories
 
@@ -670,15 +704,16 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** a private detective shows a state licence card; private detectives as state-licensed professionals.
 - **Historical issue:** Illinois had no state licensing of private detectives in 1927.
-- **Introduction or adoption:** state regulation began in 1937. Chicago's 1915 ordinance requiring a $100 licence was held void (*City of Chicago v. O'Brien*, 1915); a 1919 amendment to the Cities and Villages Act empowered city councils to license detective agencies and private detectives (clause 91). Chicago's ordinance of 10 March 1920 (read in full) licensed them through the Mayor after a police investigation: private detective $25, agency of six or fewer operatives $125, larger agency $250; bond $500 or $1,000; applicants US citizens with five citizen references and three years' detective, Secret Service, sheriff's or senior police experience; employees of a licensee needed no licence; uniformed watch and guard firms fell outside it. It became chapter XXIII of the 1922 code (printed text not seen; an amendment of 7 April 1920 not read). The ordinance of 31 March 1926 (read in full) made s. 1034 a strike-duty rule and repealed ss. 1042, 1043 and 1045 (UQ-138).
+- **Introduction or adoption:** the state act 'to provide for licensing and regulating detectives and detective agencies' was approved on 26 June 1933 (L. 1933, p. 469) and amended in 1937 (L. 1937, p. 491); the IDFPR statement that regulation began in 1937 (SRC-SEC-006) matches the amendment. Chicago's 1915 ordinance requiring a $100 licence was held void (*City of Chicago v. O'Brien*, 1915); a 1919 amendment to the Cities and Villages Act empowered city councils to license detective agencies and private detectives (clause 91). Chicago's ordinance of 10 March 1920 (read in full) licensed them through the Mayor after a police investigation: private detective $25, agency of six or fewer operatives $125, larger agency $250; bond $500 or $1,000; applicants US citizens with five citizen references and three years' detective, Secret Service, sheriff's or senior police experience; employees of a licensee needed no licence; uniformed watch and guard firms fell outside it. It became chapter XXIII of the 1922 code (printed text not seen; an amendment of 7 April 1920 not read). The ordinance of 31 March 1926 (read in full) made s. 1034 a strike-duty rule and repealed ss. 1042, 1043 and 1045 (UQ-138).
 - **Period alternative:** an agency's own card or badge, an employer's letter, the city licence certificate (which had to be posted). The 1920 ordinance as read gives no weapons privilege (MIS-055).
-- **Evidence:** EQ-SEC-0036, EQ-OCC-0007; SRC-SEC-006, SRC-SEC-005, SRC-SEC-004; SRC-SEC-030 (1920 ordinance), SRC-SEC-032 (1926 ordinance), SRC-SEC-034, SRC-SEC-035 (clause 91 cases).
+- **Evidence:** EQ-SEC-0036, EQ-OCC-0007; SRC-SEC-006, SRC-SEC-005, SRC-SEC-004; SRC-SEC-030 (1920 ordinance), SRC-SEC-032 (1926 ordinance), SRC-SEC-034, SRC-SEC-035 (clause 91 cases); SRC-SEC-054 (state act of 1933), SRC-SEC-053 (pre-act special-policeman appointments).
 - **Artwork:** agency cards only, with invented agency names.
 - **Adventure design:** police can treat private detectives as civilians; private detectives had no police powers, and a police-like star was an ordinance offence (MIS-055).
 - **Equipment availability:** no state credential.
 - **Confidence:** `independently-corroborated`.
 - **Raised by:** security-and-investigation; answers occupational-equipment's question (UQ-075); city licence terms added from municipal-code-1922 AN-6 (README §5), EQT-032b.
 - **Update (EQT-070):** raised again by professional-fees (EQT-069) because fee scenes may invoke it; no change to the licence position. One qualification to "no police powers": an agency's store detective could also be appointed a special patrolman by the superintendent of police at the agency's request (Code s. 1921), with a policeman's powers at his post while remaining the agency's paid employee (*Komorowski v. Boston Store*, 1931, on a 1920 arrest; SRC-SEC-039, EQ-SEC-0036; MIS-055).
+- **Update (EQT-086):** the start date is corrected from 1937 to the act of 26 June 1933, amended 1937 (professional-fees second pass, EQT-080; SRC-SEC-054, SRC-SEC-053). The warning for 1927 is unchanged: no state licence. Before the act Chicago watch-service men could take a special policeman's appointment from the police department, which stopped making them afterwards (*People v. Jerry*, 1941, on earlier practice). The Corporation Counsel held the city's detective-agency sections (1922 code ss. 1029-1047) valid on 1 August 1924 (SRC-SEC-060; verification, EQT-081).
 
 ### ANA-035 Tamper-evident evidence bags and chain-of-custody forms
 
@@ -773,6 +808,32 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Confidence:** purchase `directly-documented`; absence of earlier departmental guns `strongly-inferred`.
 - **Raised by:** police-records ANA-NEW-2.
 
+### ANA-110 A bondsman's state licence, deposit certificate or posted rate in 1927 Illinois
+
+- **Common depiction:** a 1927 Chicago bail bondsman shows a state licence, or quotes a legal rate posted in his office.
+- **Historical issue:** Illinois first licensed bondsmen and capped their charges by the act of 29 June 1931 (L. 1931, p. 437): $5,000 deposit, a collateral affidavit with each bond, a $25 licence, and a maximum of 10 per cent of the first $100 and 5 per cent of each further $100.
+- **Introduction or adoption:** 1931 (act approved 29 June 1931).
+- **Period alternative:** an unlicensed professional surety or a surety company; charges were unregulated (5 per cent in a Chicago case of 1915, $225 in 1916).
+- **Evidence:** EQ-SEC-0063; SRC-SEC-054 (entry 'Bail Bonds'), SRC-SEC-057 (9 July 1931), SRC-SEC-055 (212 Ill. App. 199), SRC-SEC-059.
+- **Artwork:** no licence certificate or rate card on a 1927 bondsman's wall.
+- **Adventure design:** a 1927 bondsman's price is a bargain, not a legal rate (MIS-177).
+- **Equipment availability:** no state bondsman's licence in 1927.
+- **Confidence:** `independently-corroborated` (statute index and trade-press report of the act; later cases on its operation).
+- **Raised by:** professional-fees, second pass (EQT-080) anachronism candidate 1.
+
+### ANA-111 A Cook County Public Defender before 1 October 1930
+
+- **Common depiction:** a public defender's office, nameplate or staff lawyer in a 1927 Chicago courtroom.
+- **Historical issue:** the Cook County office began operating on 1 October 1930 under a county board appropriation, which the Appellate Court held unauthorised (1933); the General Assembly provided for the office by the Act of 6 July 1933. In 1927 felony defendants had court-assigned counsel, paid by the county in capital cases.
+- **Introduction or adoption:** 1 October 1930 (county); 6 July 1933 (statute).
+- **Period alternative:** counsel assigned by the court; the Legal Aid Bureau of the United Charities for civil matters (MIS-174).
+- **Evidence:** EQ-SEC-0070; SRC-SEC-048 (273 Ill. App. 75), SRC-SEC-049 (August 1939), SRC-SEC-050 (October 1953).
+- **Artwork:** no "Public Defender" door in a 1927 Criminal Court building.
+- **Adventure design:** a poor 1927 defendant depends on assigned counsel (MIS-174).
+- **Equipment availability:** not applicable.
+- **Confidence:** `independently-corroborated` (case text read in full; two later journal accounts).
+- **Raised by:** professional-fees, second pass (EQT-080) anachronism candidate 2; overlaps MIS-174, kept here because courtroom art and scenes may show one.
+
 ## 5. Communications and photography
 
 ### ANA-039 Flashbulbs
@@ -792,14 +853,15 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** dial telephones in every Chicago home or office.
 - **Historical issue:** most Chicago service was manual.
-- **Introduction or adoption:** dial introduced in Chicago in 1923, citywide only in 1960. Which exchanges were dial in 1927 is open (UQ-089).
+- **Introduction or adoption:** first Chicago dial office CENtral cut over at midnight on 9 June 1923 (15,000 of about 669,000 Chicago telephones), STAte later in 1923; the Loop had machine switching in 1927; citywide only in 1960. Which other exchanges were dial in 1927 is open (UQ-089).
 - **Period alternative:** desk stand without a dial; "Number, please" from an operator.
-- **Evidence:** EQ-COM-0003, EQ-COM-0004; SRC-COM-009.
+- **Evidence:** EQ-COM-0003, EQ-COM-0004; SRC-COM-009, SRC-COM-051 (Telephony, 16 June 1923), SRC-COM-052 (Tribune, 29 June 1927).
 - **Artwork:** most desk stands without dials.
 - **Adventure design:** operators connect, delay and remember calls; party lines were shared (MIS-070).
 - **Equipment availability:** dial service limited.
-- **Confidence:** `strongly-inferred`.
+- **Confidence:** `independently-corroborated` (EQT-086).
 - **Raised by:** communications.
+- **Update (EQT-086):** dials are plausible in Loop offices in 1927 and rare elsewhere (thin-areas, EQT-083).
 
 ### ANA-041 Handset ("French") telephones as standard
 
@@ -844,14 +906,15 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** a small table radio plugged into the wall.
 - **Historical issue:** most sets ran on batteries. AC operation needed add-on units and 105–120 V 60-cycle AC.
-- **Introduction or adoption:** add-on units sold in 1927; all-electric sets not documented in this program.
+- **Introduction or adoption:** add-on units sold in 1927; a socket-powered set existed by January 1927, but only at the top of the market (Victor's Victrola-Electrola-Radiola Nine-forty, "operates from electric-light socket", $1,000 list).
 - **Period alternative:** battery set with a wet storage battery and B batteries.
-- **Evidence:** EQ-COM-0026, EQ-COM-0020; SRC-COM-001.
+- **Evidence:** EQ-COM-0026, EQ-COM-0020, EQ-COM-0100; SRC-COM-001, SRC-COM-053 (Saturday Evening Post, 22 January 1927, page image).
 - **Artwork:** battery and wires under the radio table.
 - **Adventure design:** a set dies when the battery is flat. See MIS-071.
 - **Equipment availability:** battery sets common; all-electric sets unestablished.
-- **Confidence:** battery sets `independently-corroborated`; all-electric sets `weakly-inferred`.
+- **Confidence:** battery sets `independently-corroborated`; all-electric sets existed in 1927 `directly-documented`, as costly combinations; cheap all-electric table sets `unverified`.
 - **Raised by:** communications.
+- **Update (EQT-086):** the anachronism stands for ordinary households, which used battery sets and add-on units; the $1,000 combination was 41 weeks of unskilled pay (luxury-goods/lifestyle, EQT-085).
 
 ### ANA-045 Household television
 
@@ -894,6 +957,7 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Equipment availability:** EQ-TRN-0051 `anachronistic`.
 - **Confidence:** state licence date `directly-documented`; city for-hire licence in 1927 `directly-documented` (1925-26 journal entries); state chauffeur's licence in 1927 `strongly-inferred` (1919 text); no state licence for private drivers `directly-documented` (EQ-TRN-0051); no city licence for private drivers `weakly-inferred`, as the registry holds it (EQ-COM-0072: absence in the sources searched, 1922 code chapters unseen; aligned after review EQT-056).
 - **Raised by:** transportation TRN-A1; communications; social anachronism; municipal-code-1922 AN-1 (merged here), EQT-032b.
+- **Update (EQT-086):** the Corporation Counsel advised on 13 October 1926 (vol. XV pp. 392-394; SRC-SEC-060) that Motor Vehicle Act s. 26 left the city power only over trucks, commercial vehicles and vehicles for public hire, and that chauffeurs' licences and badges were a state matter. This explains the absence of a city licence for private drivers; EQ-COM-0072 is now `strongly-inferred` on that point (verification, EQT-081).
 
 ### ANA-048 Ford Model A before December 1927
 
@@ -973,6 +1037,19 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Confidence:** `strongly-inferred` (statute compilation read as OCR).
 - **Raised by:** occupational-equipment (EQB-007; record EQ-OCC-0059 is now merged into EQ-COM-0094); merged in EQT-066.
 
+### ANA-112 Horse-drawn Chicago fire engines in 1927
+
+- **Common depiction:** horse-drawn steamers answering a Chicago alarm in 1927.
+- **Historical issue:** the Chicago Fire Department claimed complete motorization at the start of 1923 and reported itself "entirely motorized" in November 1926.
+- **Introduction or adoption:** motorization complete by 1923 (department's claim); the last horse-drawn run was not dated (UQ-126).
+- **Period alternative:** motor pumpers, aerial trucks and squad cars (Mack, Ahrens-Fox, Seagrave; EQ-OCC-0073).
+- **Evidence:** EQ-OCC-0073; SRC-OCC-039, SRC-OCC-027 (Mayor's message, November 1926).
+- **Artwork:** motor apparatus only; delivery horses remain on the streets (MIS-083).
+- **Adventure design:** not applicable.
+- **Equipment availability:** horse-drawn fire apparatus not in Chicago service.
+- **Confidence:** `directly-documented` (the department's own statements).
+- **Raised by:** thin-areas (EQT-083) anachronism candidate.
+
 ## 7. Home and technology
 
 This theme also covers camp, expedition, industrial and fire-service equipment.
@@ -996,12 +1073,13 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Historical issue:** they cost $180–225, about two months' unskilled pay.
 - **Introduction or adoption:** available in 1927 but uncommon.
 - **Period alternative:** icebox ($17–32 by mail) with ice delivery.
-- **Evidence:** EQ-DOM-0014, EQ-DOM-0016; SRC-DOM-001, SRC-DOM-008, SRC-DOM-010, SRC-DOM-011.
+- **Evidence:** EQ-DOM-0014, EQ-DOM-0016; SRC-DOM-001, SRC-DOM-008, SRC-DOM-010, SRC-DOM-011; SRC-DOM-042 (13 March 1927), SRC-DOM-049 (10 April 1927); AV-DOM-0024.
 - **Artwork:** iceboxes; electric refrigerators signal wealth.
 - **Adventure design:** the iceman is a regular visitor (ice prices open, UQ-164).
 - **Equipment availability:** `uncommon`.
 - **Confidence:** `strongly-inferred`.
 - **Raised by:** domestic-and-institutional.
+- **Update (EQT-086):** first Chicago evidence: a Kelvinator among the fittings of a $16,500 Hubbard Woods house (Chicago Sunday Tribune, 13 March 1927) and "electric refrigeration" in Lincoln Park apartments at $140-200 a month (10 April 1927). In both the refrigerator is a selling point of expensive dwellings (luxury-goods/lifestyle, EQT-085).
 
 ### ANA-054 Push-button self-service passenger elevators
 
@@ -1118,8 +1196,9 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Artwork:** mostly bare-faced firemen.
 - **Adventure design:** smoke is a real hazard; army masks did not protect against carbon monoxide (MIS-050).
 - **Equipment availability:** squad equipment.
-- **Confidence:** `independently-corroborated` (federal reports; Chicago Fire Department reports unread, UQ-053).
+- **Confidence:** `independently-corroborated` (federal reports; Chicago squad companies documented from the Mayor's message of November 1926).
 - **Raised by:** protective-equipment.
+- **Update (EQT-086):** Chicago squad companies carried four McCaa oxygen sets each from 1926, replacing the Paul type (SRC-OCC-027; EQ-PRO-0062). This was squad equipment, not every fireman's kit (thin-areas, EQT-083).
 
 ### ANA-063 Weather observations at Midway airport
 
@@ -1151,14 +1230,15 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 
 - **Common depiction:** a Chicago Automat with coin-operated food compartments.
 - **Historical issue:** none was found in any source read for Chicago.
-- **Introduction or adoption:** unverified for Chicago.
+- **Introduction or adoption:** an Automat company operated in Chicago from about 1917; its commissary was "formerly used" by May 1927 and was sold to Raklios; no automat was found operating in 1927 and no Horn & Hardart in Chicago.
 - **Period alternative:** cafeterias and lunchrooms with chalked window menus (EQ-DOM-0061).
-- **Evidence:** SRC-DOM-030, SRC-DOM-031 (absence only); EQ-DOM-0061.
+- **Evidence:** SRC-DOM-030, SRC-DOM-031 (absence only); SRC-DOM-035 (May 1927 commissary sale), SRC-DOM-036 (1917), SRC-DOM-039 (a 1925 Chicago novel with lunch at automats); EQ-DOM-0061, EQ-DOM-0066.
 - **Artwork:** use a cafeteria or lunchroom.
 - **Adventure design:** do not assume Automats in Chicago without a source.
 - **Equipment availability:** not applicable.
-- **Confidence:** `unverified` (absence in the sources read).
+- **Confidence:** `weakly-inferred` that no automat operated in Chicago in 1927 (the company and its 1917-25 presence are documented; its 1927 closure is inferred from the commissary sale).
 - **Raised by:** domestic-and-institutional (EQB-007); merged in EQT-066.
+- **Update (EQT-086):** evidence from thin-areas (EQT-083) replaces "none was found"; artwork and adventure guidance are unchanged: use a lunchroom (EQ-DOM-0067).
 
 ### ANA-105 Modern fishing and duck-hunting gear
 
@@ -1644,6 +1724,6 @@ Where sources or workstreams disagree, the entries preserve both sides. Summary:
 | ANA-016 | Thompson M1/M1A1 | 1938 (one secondary source) against wartime (other accounts) |
 | ANA-008 | Plastic football helmet | 1939 or 1940 |
 | ANA-064 | Folding wheelchair | 1932 or 1933; source not rechecked in review |
-| ANA-024 | Illinois concealed-carry licence | in force by 1923 (EQ-SEC-0037) against repealed by the 1925 act (firearms, edged-weapons). EQ-SEC-0037 now records the repeal (EQT-055); whether any paper permit survived remains contradicted |
+| ANA-024 | Illinois concealed-carry licence | resolved in law (EQT-086): the 1925 act s. 4 has no permit procedure (*Sheldon*, 1926; Corporation Counsel 1927), so no lawful permit existed in 1927; practice (papers still circulating, Crime Survey) remains contradicted; date in force 1 July 1925 (*Sheldon*) or 3 July 1925 (EQ-SEC-0037) |
 | ANA-047 | Chicago licensing of drivers | city operator's licence from 1899 (EQ-COM-0072) against city licence for hire only (EQ-TRN-0052); state chauffeur's licence (EQ-OCC-0043) against city for-hire licence. Largely resolved by municipal-code-1922 (EQT-050): state chauffeur's licence and city for-hire licence both existed; no private-driver licence found; the 1899 licence probably not in force |
 | ANA-010 | Ballpoint pen | two records give 1938 (patent) and 1945-10 (first U.S. sale); consistent, but different fields |

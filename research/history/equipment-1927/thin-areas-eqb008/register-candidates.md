@@ -1,5 +1,7 @@
 # Register candidates (EQT-083)
 
+Merged (EQT-086, 2026-12-06): ANA-040, ANA-062, ANA-104, MIS-083, MIS-105 and seven UQs updated; new ANA-112, MIS-183, MIS-184 and UQ-270 to UQ-273; the last horse-drawn run is folded into UQ-126. Mapping in [reviews/EQT-086-integration.md](../reviews/EQT-086-integration.md).
+
 Proposals only. The shared registers were read on 2026-12-06 and not edited. Record IDs ending in NEW-n are provisional (see [proposed-registry-changes.md](proposed-registry-changes.md)).
 
 ## Updates to existing entries

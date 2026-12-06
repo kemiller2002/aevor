@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "personal-possessions",
   "prefix": "PER",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-PER-001",
@@ -342,6 +342,141 @@
       "summary": "American Express travel department (tickets, reservations, tours arranged in advance) with the line 'Always carry American Express Travelers Cheques'; a trust company's card listing 'Foreign Exchange, Commercial Credits, Travelers' Credits, Travelers' Cheques, Acceptance Credits' among its ordinary services.",
       "reliability": "Primary advertisements; show that travelers' cheques and travelers' credits (letters of credit) were standard bank and express-company products in 1927.",
       "limitations": "Washington, not Chicago; no fees or terms. OCR only. A Chronicling America search for 'travelers cheques' restricted to Illinois for 1927 returned no pages."
+    },
+    {
+      "id": "SRC-PER-021",
+      "authorOrInstitution": "University of Chicago Press (in R. R. Bowker Co., The Publishers' Trade List Annual)",
+      "title": "Catalogue of Books, 1927-1928 (University of Chicago Press), bound in The Publishers' Trade List Annual, 1927",
+      "publicationDate": "1927",
+      "sourceType": "primary-catalog",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/publisherstradel1927unse",
+      "locator": "University of Chicago Press section: contents p. iii (leaf n6518), p. 26 (n6545), p. 38 (n6557), p. 40 (n6559); page images read.",
+      "geography": "Chicago (publisher); national trade list",
+      "summary": "The Press's 1927-28 list of its publications with net prices. Religion and theology (p. 26): 12mo cloth monographs $1.50 to $2.50 net (e.g. Case, The Social Origins of Christianity, 264 pp., $2.50; Goodspeed, The Formation of the New Testament, cloth $1.50, popular edition $1.00), an 18-page paper pamphlet $0.25. Series (p. 38): Studies in Classical Philology $1.50 a volume; Harper's Assyrian and Babylonian Letters $6.00 a volume; Oriental Institute Publications vols. I and II, 4to boards, $4.00 each; Breasted's Edwin Smith Surgical Papyrus about $15.00; Breasted's Ancient Records of Egypt, 5 vols., 1,774 pp., sold only in sets, $22.00. Language texts (p. 40) $1.00 to $1.50; a set of ten phonograph records for French lessons $12.00.",
+      "reliability": "Publisher's own trade list; net list prices as printed.",
+      "limitations": "List (net) prices of one university press, not retail shop prices, discounts to faculty or secondhand prices. Prices marked * may carry a postage or other condition explained elsewhere in the list (the key was not read). Trade fiction and Catholic publishers' lists in the same annual were not read."
+    },
+    {
+      "id": "SRC-PER-022",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-02-26 (advertisements)",
+      "publicationDate": "1927-02-26",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-02-26_86_49",
+      "summary": "Mandel Brothers men's accessories: Dunhill lighters, plated silver small $10, gold and black leather large $17.50; cigarette case in sterling silver banded with gold $27; sterling belt buckle with black enamel $6; sterling money clip $2.95; amber cigarette holder with solid-gold bands $10; briar pipe $10.",
+      "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "One store's gift selection.",
+      "locator": "image n1; Page image checked for the prices cited.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-PER-023",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-02-11 (advertisements)",
+      "publicationDate": "1927-02-11",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-02-11_86_36",
+      "summary": "Lebolt & Co.: men's strap watches $40 (14-karat white or green gold-filled case, 15-jewel Elgin, Illinois or Waltham movement); 'other nationally known makes—Hamilton, Longines and Vacheron Constantin—up to $300'. Marshall Field & Co. Store for Men on the same page: overcoats $45, $55, $65 and up.",
+      "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "One jeweller's range.",
+      "locator": "page 16 (image n15); Page image checked for the prices cited.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-PER-024",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-04-13 (advertisements)",
+      "publicationDate": "1927-04-13",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-04-13_86_88",
+      "summary": "The Fair toilet goods: Caron 'Nuit de Noël' $26.35; Rigaud 'Un Air Embaumé' $3.00; D'Orsay 'Toujours Fidèle' $5.00; Coty Chypre or L'Origan $1.98. Easter frocks $39.75 and coats $49.75 on the same page.",
+      "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Bottle sizes are not stated, so prices are not comparable between brands.",
+      "locator": "page 22 (image n21); Page image checked for the prices cited.",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-PER-025",
+      "authorOrInstitution": "Condé Nast",
+      "title": "Vogue, 1 May 1927 (Gruen advertisement)",
+      "publicationDate": "1927-05-01",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_vogue_1927-05-01_69_9",
+      "summary": "Gruen Guild diamond wristlets 'priced moderately at $75 upward, with a few extra fine pieces as high as $15,000'. Gruen advertisements in Vogue the same season (15 June 1927) price a Cartouche set with four diamonds at $85, a platinum-top Cartouche at $250, and a wristlet with 28 diamonds in iridium-platinum at $350.",
+      "reliability": "National advertisement by the maker; sold through jewellers nationally.",
+      "limitations": "OCR text only; digits not checked against the page image.",
+      "locator": "page n158 (OCR)",
+      "geography": "United States (comparator)"
+    },
+    {
+      "id": "SRC-PER-026",
+      "authorOrInstitution": "Condé Nast",
+      "title": "Vogue, 1 December 1927 (gift advertisements)",
+      "publicationDate": "1927-12-01",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_vogue_1927-12-01_69_11",
+      "summary": "Douglass lighter, standard $10, leather-covered $7.50-$17.50; Wadsworth-designed cigarette case in solid 14-karat rose gold $165, in sterling $35; International Sterling men's eleven-piece dresser set with razor and shaving brush in a brown buffalo-hide case, $167.",
+      "reliability": "National advertisements.",
+      "limitations": "OCR text only; digits not checked against the page image.",
+      "locator": "pages n141 (lighter and case), n32 (dresser set) (OCR)",
+      "geography": "United States (comparator)"
+    },
+    {
+      "id": "SRC-PER-027",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-04-29 (advertisements)",
+      "publicationDate": "1927-04-29",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-04-29_86_102",
+      "summary": "Sheaffer advertisement: 'Regular Lifetime pen, $8.75', guaranteed for life.",
+      "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "OCR text only; digits not checked against the page image.",
+      "locator": "page n15 (OCR)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-PER-028",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-04-01 (advertisements)",
+      "publicationDate": "1927-04-01",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-04-01_86_78",
+      "summary": "Parker Duofold advertisement: '$7 is the first and last cost', with a 25-year guaranteed point and non-breakable Permanite barrel; Parker service station at 202 S. State St.",
+      "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "OCR text only; digits not checked against the page image. The $5 Junior and Lady Duofold appear in the 11 April 1927 issue (OCR).",
+      "locator": "OCR text",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-PER-029",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-03-11 (advertisements)",
+      "publicationDate": "1927-03-11",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-03-11_86_60",
+      "summary": "Sheaffer desk sets 'prices $10 to $35, complete with Lifetime pens'; de luxe desk-set lamp $75; decorated single sets for ladies' desks $15.",
+      "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "OCR text only; digits not checked against the page image.",
+      "locator": "page n13 (OCR)",
+      "geography": "Chicago"
     }
   ],
   "equipment": [
@@ -1747,10 +1882,14 @@
           "sourceId": "SRC-PER-001",
           "locator": "pp. 275 and 133",
           "supports": "No pocket lighter appears on the 1927 tobacco or men's leather-goods pages."
+        },
+        {
+          "sourceId": "SRC-PER-022",
+          "locator": "image n1",
+          "supports": "Dunhill lighters at Mandel Brothers, Chicago, February 1927: plated silver $10, gold and black leather $17.50"
         }
       ],
       "unresolvedQuestions": [
-        "A 1927 Chicago price for a pocket lighter.",
         "Introduction date of the Ronson automatic lighter (often given as 1926 in popular histories; not read)."
       ],
       "reviewStatus": "unreviewed",
@@ -2761,7 +2900,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Prices of the premium branded pens ($7-$15) at Chicago stationers.",
+        "Chicago stationers' own prices for premium pens (the 1927 Parker $7 and Sheaffer $8.75 figures are makers' national prices in Chicago papers, OCR only).",
         "Communications agent may hold office-writing records; reconcile (fountain pens recorded here per brief)."
       ],
       "reviewStatus": "unreviewed",
@@ -4957,6 +5096,237 @@
       ],
       "narrativeRelevance": "A skate key on a string round a child's neck.",
       "gameDesignNotes": "Proposal, following the owner-approved direction (routine possessions are GM-held texture; Prepared Focus covers ordinary items, OD-GDI-03 and OD-GDI-04): no representation."
+    },
+    {
+      "id": "EQ-PER-0081",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "New scholarly and general books (publishers' list prices)",
+      "alternativeNames": [
+        "working library",
+        "monographs",
+        "professional books"
+      ],
+      "category": "personal-possessions",
+      "subcategory": "books",
+      "description": "New books bought for work and study: scholarly monographs, series volumes, multi-volume sets and pamphlets. The University of Chicago Press's 1927-28 list priced 12mo cloth monographs in religion and theology at $1.50 to $2.50 net and some 'popular editions' at $1.00, an 18-page paper pamphlet at 25 cents, quarto Oriental Institute volumes at $4.00, a two-volume facsimile edition at about $15.00 and Breasted's five-volume Ancient Records of Egypt, sold only in sets, at $22.00. A scholar's or clergyman's personal working library was built from such purchases, review copies, gifts and secondhand books; the expensive reference sets and periodicals were usually the institution's (inference).",
+      "introduction": {
+        "date": null,
+        "note": "Long established; recorded for 1927 prices."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Chicago was the seat of the University of Chicago Press; its list was national.",
+        "basis": "The Chicago publisher's 1927-28 net price list (SRC-PER-021), page images read."
+      },
+      "manufacturers": [
+        {
+          "name": "University of Chicago Press",
+          "note": "Publisher of the list read.",
+          "sourceIds": [
+            "SRC-PER-021"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "University teachers and students (CP-003)",
+        "Clergy (CP-025)",
+        "Professionals: engineers, physicians, lawyers"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "department-store",
+        "mail-order",
+        "specialist-dealer",
+        "secondhand",
+        "institution"
+      ],
+      "socialAssociations": "A shelf of cloth-bound books was a visible marker of education and profession; a $22 set was most of a week of an unskilled man's pay.",
+      "documentedUse": null,
+      "narrativeRelevance": "A personal library is where marginalia, letters and bookplates leave a trail; a borrowed institutional book leaves a library record.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved). Usually assumed kit for scholarly characters; a rare or expensive volume can be a signature possession or a ledger entry.",
+      "artworkBrief": "Rows of plain cloth-bound octavos and duodecimos in dark blue, green and maroon with gilt spine titles, a few paper-covered pamphlets and grey boards of quarto series volumes; no legible real titles or publishers' devices.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-021",
+          "locator": "pp. 26, 38, 40",
+          "supports": "Net prices of monographs, pamphlets, series volumes and sets, 1927-28."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Retail bookshop prices and faculty or clergy discounts in Chicago in 1927 (for example the University's own bookstore, McClurg's, Catholic booksellers).",
+        "Prices of Catholic theological books and the Roman Breviary from Catholic publishers' 1927 lists (Benziger, Pustet) were not read.",
+        "How large a professor's or priest's personal library typically was, and how much of it came by gift, review copy or secondhand purchase."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-PER-0082",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Pay envelope (weekly wages in cash)",
+      "category": "personal-possessions",
+      "subcategory": "money-and-wallets",
+      "description": "A small manila envelope holding a worker's weekly wages in currency and coin, usually with the name, number, hours and amount written or printed on the face. Employers made them up themselves, had their bank do it (some banks free, some for a small fee) or used a payroll service. Chicago Yellow Cab drivers were paid by pay envelope. Payment by check was being urged as the alternative and was adopted by some large firms, including International Harvester in 1926.",
+      "introduction": {
+        "date": "1900",
+        "circa": true,
+        "note": "Long-established; date is approximate and not from a source read."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago court record (SRC-TRN-066) and Chicago payroll delivery figures (SRC-SEC-062); national bank survey (SRC-SEC-061)."
+      },
+      "confidence": "independently-corroborated",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-066",
+          "supports": "Yellow Cab drivers paid by pay envelope"
+        },
+        {
+          "sourceId": "SRC-SEC-061",
+          "supports": "Banks making up pay envelopes; pay checks as alternative",
+          "locator": "pp. 491-492"
+        },
+        {
+          "sourceId": "SRC-SEC-062",
+          "supports": "Half a million pay envelopes a week delivered in Chicago, 1924",
+          "locator": "p. 855"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Share of Chicago wage earners paid in cash versus by check in 1927."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "employer-issued"
+      ],
+      "typicalOwners": [
+        "wage earners"
+      ],
+      "artworkBrief": "Small buff envelope, pencilled name and amount, a few bills and coins; handed out at a pay window on Friday or Saturday."
+    },
+    {
+      "id": "EQ-PER-0083",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Imported French perfume",
+      "alternativeNames": [
+        "French perfume",
+        "extract"
+      ],
+      "periodTerminology": [
+        "imported perfumes",
+        "toilet water"
+      ],
+      "category": "personal-possessions",
+      "subcategory": "toiletries",
+      "description": "Perfumes from the Paris houses, including Coty, Caron, Houbigant, Guerlain, Lenthéric, D'Orsay, Rigaud and Bourjois, sold at State Street department-store toilet-goods counters. In April 1927 The Fair priced Caron's 'Nuit de Noël' at $26.35, against Coty's Chypre or L'Origan at $1.98, so the range ran from a few hours' pay to more than a week's. Chas. A. Stevens sold its own perfumes 'made in France' at $3.50 to $30. Imported perfume paid 40 cents a pound plus 75 per cent duty. The lower Coty prices put a Paris name within reach of office workers.",
+      "introduction": {
+        "date": "1927-01-12",
+        "circa": false,
+        "note": "Earliest 1927 Chicago listing read."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": null,
+        "basis": "Chicago department-store advertisements listing brand names and prices."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-024",
+          "locator": "page 22",
+          "supports": "Brand prices"
+        },
+        {
+          "sourceId": "SRC-CLO-024",
+          "locator": "image n8",
+          "supports": "Brand list at The Fair"
+        },
+        {
+          "sourceId": "SRC-CLO-027",
+          "locator": "page 5",
+          "supports": "Stevens perfumes $3.50-$30"
+        },
+        {
+          "sourceId": "SRC-CLO-037",
+          "locator": "Title 19 s. 121, par. 62",
+          "supports": "Duty on perfumery"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Bottle sizes behind the advertised prices.",
+        "Prices of Guerlain and Chanel No. 5 in Chicago in 1927."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+    },
+    {
+      "id": "EQ-PER-0084",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Precious-metal cigarette case and smoker's accessories (sterling, gold, amber)",
+      "alternativeNames": [
+        "gold cigarette case",
+        "silver cigarette case",
+        "amber holder",
+        "humidor"
+      ],
+      "periodTerminology": [],
+      "category": "personal-possessions",
+      "subcategory": "smoking",
+      "description": "The luxury end of the smoker's kit: cigarette cases in sterling silver or gold, amber holders with gold bands, and humidors. In February 1927 Mandel Brothers sold a sterling cigarette case banded with gold for $27 and an amber cigarette holder with solid-gold bands for $10. National advertisements priced a solid 14-karat rose-gold case at $165 and enamel on 14-karat gold at $150. The Fair sold a furniture humidor at $29.75. Until 26 February 1926 humidors and amber or meerschaum holders and pipes had carried a 10 per cent federal excise, and gold or silver articles one of 5 per cent; neither tax applied in 1927.",
+      "introduction": {
+        "date": "1927-02-26",
+        "circa": false,
+        "note": "Date of the Chicago prices read."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": null,
+        "basis": "Chicago department-store advertisements."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-022",
+          "locator": "image n1",
+          "supports": "Sterling and gold case $27; amber holder $10"
+        },
+        {
+          "sourceId": "SRC-PER-026",
+          "locator": "page n141",
+          "supports": "Gold case $165, sterling $35"
+        },
+        {
+          "sourceId": "SRC-CLO-027",
+          "locator": "page n19",
+          "supports": "Humidor $29.75"
+        },
+        {
+          "sourceId": "SRC-CLO-037",
+          "locator": "Title 26 ss. 881-887",
+          "supports": "Repealed excise on humidors and amber holders"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Whether Chicago women carried gold cigarette cases in 1927."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
     }
   ],
   "priceObservations": [
@@ -6815,6 +7185,321 @@
       "sourceId": "SRC-PER-002",
       "locator": "leaf n525",
       "notes": "OCR text only; page image not checked, so digits may be wrong. Postage extra."
+    },
+    {
+      "id": "PR-PER-0106",
+      "equipmentId": "EQ-PER-0081",
+      "itemAsListed": "The Social Origins of Christianity, by Shirley Jackson Case, 264 pages, 12mo, cloth",
+      "amount": 2.5,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "book",
+      "priceType": "retail",
+      "date": "1927",
+      "place": "Chicago (publisher's national list)",
+      "seller": "University of Chicago Press",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-021",
+      "locator": "p. 26 (leaf n6545)",
+      "notes": "Publisher's net list price, page image read. About 5.1 hours at the NICB unskilled rate of 49 cents."
+    },
+    {
+      "id": "PR-PER-0107",
+      "equipmentId": "EQ-PER-0081",
+      "itemAsListed": "The Formation of the New Testament, by Edgar J. Goodspeed, 210 pages, 12mo: popular edition and cloth",
+      "amount": 1.0,
+      "amountHigh": 1.5,
+      "currency": "USD",
+      "unit": "book",
+      "priceType": "retail",
+      "date": "1927",
+      "place": "Chicago (publisher's national list)",
+      "seller": "University of Chicago Press",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-021",
+      "locator": "p. 26 (leaf n6545)",
+      "notes": "Net list prices; $1.00 popular edition, $1.50 cloth. Page image read."
+    },
+    {
+      "id": "PR-PER-0108",
+      "equipmentId": "EQ-PER-0081",
+      "itemAsListed": "The Function of Death in Human Experience, by George Burman Foster, 18 pages, 8vo, paper",
+      "amount": 0.25,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "pamphlet",
+      "priceType": "retail",
+      "date": "1927",
+      "place": "Chicago (publisher's national list)",
+      "seller": "University of Chicago Press",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-021",
+      "locator": "p. 26 (leaf n6545)",
+      "notes": "Net list price of a paper pamphlet. Page image read."
+    },
+    {
+      "id": "PR-PER-0109",
+      "equipmentId": "EQ-PER-0081",
+      "itemAsListed": "Oriental Institute Publications, vol. I or II, 4to, boards",
+      "amount": 4.0,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "volume",
+      "priceType": "retail",
+      "date": "1927",
+      "place": "Chicago (publisher's national list)",
+      "seller": "University of Chicago Press",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-021",
+      "locator": "p. 38 (leaf n6557)",
+      "notes": "Net list price. Page image read."
+    },
+    {
+      "id": "PR-PER-0110",
+      "equipmentId": "EQ-PER-0081",
+      "itemAsListed": "Ancient Records of Egypt, by James H. Breasted, 5 vols., 1,774 pages, 8vo, cloth, sold only in sets",
+      "amount": 22.0,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "set of 5 volumes",
+      "priceType": "retail",
+      "date": "1927",
+      "place": "Chicago (publisher's national list)",
+      "seller": "University of Chicago Press",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-021",
+      "locator": "p. 38 (leaf n6557)",
+      "notes": "Net list price, marked * in the list (key to the mark not read). 0.91 of a week at the NICB unskilled $24.13; 0.30 of a week at the national professors' average of $3,798 a year (SRC-ECO-027). Page image read."
+    },
+    {
+      "id": "PR-PER-0111",
+      "equipmentId": "EQ-PER-0083",
+      "itemAsListed": "Caron 'Nuit de Noël'",
+      "amount": 26.35,
+      "currency": "USD",
+      "unit": "bottle (size not stated)",
+      "priceType": "retail",
+      "date": "1927-04-13",
+      "place": "Chicago",
+      "seller": "The Fair",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-024",
+      "locator": "page 22",
+      "notes": "Top of the range on the page. Labour time: 54 hours or 1.1 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0112",
+      "equipmentId": "EQ-PER-0083",
+      "itemAsListed": "Coty Chypre or L'Origan",
+      "amount": 1.98,
+      "currency": "USD",
+      "unit": "bottle (size not stated)",
+      "priceType": "retail",
+      "date": "1927-04-13",
+      "place": "Chicago",
+      "seller": "The Fair",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-024",
+      "locator": "page 22",
+      "notes": "Rigaud $3.00 and D'Orsay $5.00 on the same page. Labour time: 4 hours or 0.1 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0113",
+      "equipmentId": "EQ-PER-0083",
+      "itemAsListed": "Stevens perfumes made in France",
+      "amount": 3.5,
+      "amountHigh": 30,
+      "currency": "USD",
+      "unit": "bottle",
+      "priceType": "retail",
+      "date": "1927-03-23",
+      "place": "Chicago",
+      "seller": "Chas. A. Stevens & Bros.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-027",
+      "locator": "page 5",
+      "notes": "Store's own brand. Labour time: 7 hours or 0.1 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour), to 61 hours or 1.2 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0114",
+      "equipmentId": "EQ-PER-0084",
+      "itemAsListed": "Cigarette case in sterling banded with gold",
+      "amount": 27,
+      "currency": "USD",
+      "unit": "case",
+      "priceType": "retail",
+      "date": "1927-02-26",
+      "place": "Chicago",
+      "seller": "Mandel Brothers",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-022",
+      "locator": "image n1",
+      "notes": "Against 69 cents for Ward's leather case (EQ-PER-0023). Labour time: 55 hours or 1.1 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0115",
+      "equipmentId": "EQ-PER-0084",
+      "itemAsListed": "Amber cigarette holder with solid-gold bands",
+      "amount": 10,
+      "currency": "USD",
+      "unit": "holder",
+      "priceType": "retail",
+      "date": "1927-02-26",
+      "place": "Chicago",
+      "seller": "Mandel Brothers",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-022",
+      "locator": "image n1",
+      "notes": "Briar pipe $10 on the same page. Labour time: 20 hours or 0.4 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0116",
+      "equipmentId": "EQ-PER-0084",
+      "itemAsListed": "Cigarette case in solid 14-karat rose gold (Wadsworth design)",
+      "amount": 165,
+      "currency": "USD",
+      "unit": "case",
+      "priceType": "retail",
+      "date": "1927-12-01",
+      "place": "United States (national advertisement)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-026",
+      "locator": "page n141",
+      "notes": "National comparator; sterling version $35. OCR text only; digits not checked against the page image. Labour time: 337 hours or 6.8 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0117",
+      "equipmentId": "EQ-PER-0084",
+      "itemAsListed": "Smoker's humidor",
+      "amount": 29.75,
+      "currency": "USD",
+      "unit": "humidor",
+      "priceType": "retail",
+      "date": "1927-03-23",
+      "place": "Chicago",
+      "seller": "The Fair",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-027",
+      "locator": "page n19",
+      "notes": "Furniture-type humidor stand. OCR text only; digits not checked against the page image. Labour time: 61 hours or 1.2 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0118",
+      "equipmentId": "EQ-PER-0024",
+      "itemAsListed": "Dunhill lighter, plated silver, small",
+      "amount": 10,
+      "amountHigh": 17.5,
+      "currency": "USD",
+      "unit": "lighter",
+      "priceType": "retail",
+      "date": "1927-02-26",
+      "place": "Chicago",
+      "seller": "Mandel Brothers",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-022",
+      "locator": "image n1",
+      "notes": "Large in gold and black leather $17.50. Labour time: 20 hours or 0.4 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour), to 36 hours or 0.7 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0119",
+      "equipmentId": "EQ-PER-0018",
+      "itemAsListed": "Men's strap watch, 14k gold-filled, 15-jewel Elgin, Illinois or Waltham",
+      "amount": 40,
+      "amountHigh": 300,
+      "currency": "USD",
+      "unit": "watch",
+      "priceType": "retail",
+      "date": "1927-02-11",
+      "place": "Chicago",
+      "seller": "Lebolt & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-023",
+      "locator": "page 16",
+      "notes": "Hamilton, Longines and Vacheron Constantin 'up to $300'. Labour time: 82 hours or 1.7 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour), to 612 hours or 12.4 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0120",
+      "equipmentId": "EQ-PER-0019",
+      "itemAsListed": "Gruen diamond wristlets",
+      "amount": 75,
+      "amountHigh": 15000,
+      "currency": "USD",
+      "unit": "watch",
+      "priceType": "retail",
+      "date": "1927-05-01",
+      "place": "United States (national advertisement)",
+      "seller": "Gruen Guild jewellers",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-025",
+      "locator": "page n158",
+      "notes": "National comparator; 'a few extra fine pieces as high as $15,000'. OCR text only; digits not checked against the page image. Labour time: 153 hours or 3.1 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour), to 30,612 hours or 621.6 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour); 12.43 years."
+    },
+    {
+      "id": "PR-PER-0121",
+      "equipmentId": "EQ-PER-0042",
+      "itemAsListed": "Parker Duofold pen",
+      "amount": 7,
+      "currency": "USD",
+      "unit": "pen",
+      "priceType": "retail",
+      "date": "1927-04-01",
+      "place": "Chicago",
+      "seller": "Parker (national advertisement in a Chicago paper)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-028",
+      "locator": "OCR text",
+      "notes": "Junior and Lady Duofold $5 (11 April 1927, OCR). OCR text only; digits not checked against the page image. Labour time: 14 hours or 0.3 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0122",
+      "equipmentId": "EQ-PER-0042",
+      "itemAsListed": "Sheaffer 'Regular Lifetime pen'",
+      "amount": 8.75,
+      "currency": "USD",
+      "unit": "pen",
+      "priceType": "retail",
+      "date": "1927-04-29",
+      "place": "Chicago",
+      "seller": "Sheaffer (national advertisement in a Chicago paper)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-027",
+      "locator": "page n15",
+      "notes": "OCR text only; digits not checked against the page image. Labour time: 18 hours or 0.4 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0123",
+      "equipmentId": "EQ-PER-0042",
+      "itemAsListed": "Sheaffer desk set complete with Lifetime pen",
+      "amount": 10,
+      "amountHigh": 35,
+      "currency": "USD",
+      "unit": "desk set",
+      "priceType": "retail",
+      "date": "1927-03-11",
+      "place": "Chicago",
+      "seller": "Sheaffer (national advertisement in a Chicago paper)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-029",
+      "locator": "page n13",
+      "notes": "De luxe desk-set lamp $75. OCR text only; digits not checked against the page image. Labour time: 20 hours or 0.4 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour), to 71 hours or 1.5 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
     }
   ],
   "availabilityObservations": [
@@ -6960,6 +7645,20 @@
         "SRC-CLO-002"
       ],
       "notes": null
+    },
+    {
+      "id": "AV-PER-0011",
+      "equipmentId": "EQ-PER-0083",
+      "region": "Chicago",
+      "date": "1927-06-30",
+      "population": "Women across classes at the Coty level; the dearest Caron and Guerlain extracts for the wealthy.",
+      "classification": "commercially-available",
+      "basis": "Several State Street department stores advertised imported perfumes by brand.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-024",
+        "SRC-CLO-024"
+      ]
     }
   ],
   "relationships": [
@@ -7595,7 +8294,58 @@
         "SRC-PER-002"
       ],
       "note": "Winter and street play for the same children."
+    },
+    {
+      "id": "REL-PER-0053",
+      "from": "EQ-PER-0082",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-SEC-0071",
+      "sourceIds": [
+        "SRC-SEC-062"
+      ],
+      "note": "Brink's delivered made-up pay envelopes."
+    },
+    {
+      "id": "REL-PER-0054",
+      "from": "EQ-PER-0084",
+      "to": "EQ-PER-0023",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-022"
+      ],
+      "note": "Sterling and gold cases ($27-$165) against leather or nickel cases at 48 cents to $1.69."
+    },
+    {
+      "id": "REL-PER-0055",
+      "from": "EQ-PER-0084",
+      "to": "EQ-PER-0024",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-022"
+      ],
+      "note": "Sold together as men's gifts: Dunhill lighter, sterling case and amber holder."
+    },
+    {
+      "id": "REL-PER-0056",
+      "from": "EQ-PER-0083",
+      "to": "EQ-PER-0035",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-PER-024"
+      ],
+      "note": "Imported perfume as the luxury tier of the cosmetics records."
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

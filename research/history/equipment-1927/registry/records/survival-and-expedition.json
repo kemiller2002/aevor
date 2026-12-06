@@ -2,10 +2,11 @@
   "schemaVersion": 1,
   "workstream": "survival-and-expedition",
   "prefix": "EXP",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "batches": [
     "EQB-003",
-    "EQB-007"
+    "EQB-007",
+    "EQB-008"
   ],
   "sources": [
     {
@@ -44,13 +45,13 @@
       "title": "Sporting Goods (fall and winter catalogue)",
       "publicationDate": "1926",
       "sourceType": "primary-catalog",
-      "accessLevel": "excerpt-read",
+      "accessLevel": "pages-read",
       "accessed": "2026-12-05",
       "url": "https://archive.org/details/von-lengerke-antoine-sporting-goods-1926",
       "summary": "Catalogue of a Chicago specialist sporting-goods retailer. Covers eiderdown robes and sleeping bags, point blankets, snowshoes, skis, toboggans, pack sacks, traps, gasoline lanterns and camp stoves, flashlights, compasses, match boxes, binoculars and vacuum bottles. States that tents and sleeping bags are in its separate summer catalogue.",
       "reliability": "Good for which goods a Chicago specialist dealer stocked and at roughly what price tier; it shows the upper end of the market.",
-      "limitations": "Read mainly through archive.org OCR text; page numbers come from running headers. OCR digits are unreliable, so prices are excerpt-read unless a price note says its page image was checked, and some (sun watch, some compasses) are garbled. EQT-067 checked the page images of pp. 34-35 and 102-103. The summer (tent) catalogue was not found.",
-      "locator": "pp. 2-126 as cited by each record and price (each gives its own page). Archive.org leaves are two-page spreads: leaf n = even page / 2 + 1 (for example pp. 34-35 = n18, pp. 102-103 = n52).",
+      "limitations": "Read mainly through archive.org OCR text; page numbers come from running headers. OCR digits are unreliable, so all cited prices have now been checked against page images; other text is OCR, and some (sun watch, some compasses) are garbled. EQT-067 checked the page images of pp. 34-35 and 102-103; EQT-081 (2026-12-06) checked every cited price against its page image (9 corrections). The summer (tent) catalogue was not found.",
+      "locator": "pp. 2-126 as cited by each record and price (each gives its own page). Archive.org leaves are two-page spreads: leaf n = even page / 2 + 1 (for example pp. 34-35 = n18, pp. 102-103 = n52). (mapping verified by EQT-081 on n2, n7, n18, n52, n64; the hOCR page index equals the leaf number)",
       "geography": "Chicago"
     },
     {
@@ -1183,7 +1184,7 @@
       "canonicalName": "Wool point blankets and auto robes",
       "category": "survival-and-expedition",
       "subcategory": "bedding",
-      "description": "Heavy wool blankets and travelling rugs. VL&A sold Patrick-Duluth 'point' blankets at $16, auto robes at $10 to $15 (OCR); Abercrombie & Fitch sold Hudson's Bay blankets in 1916. Ordinary wool blankets were the basic camp bedding.",
+      "description": "Heavy wool blankets and travelling rugs. VL&A sold Patrick-Duluth 'point' blankets at $15, auto robes at $10 to $15 (OCR); Abercrombie & Fitch sold Hudson's Bay blankets in 1916. Ordinary wool blankets were the basic camp bedding.",
       "introduction": {
         "date": null,
         "note": "Long-established."
@@ -2221,7 +2222,7 @@
       "canonicalName": "Pocket compass",
       "category": "survival-and-expedition",
       "subcategory": "navigation",
-      "description": "Small magnetic compass in a watch-shaped or screw-sealed case. VL&A listed Marble's waterproof compasses with revolving or fixed dials at $1.25-1.50 and cheaper models (OCR, partly garbled). The Norge carried spirit-filled compasses to damp the needle.",
+      "description": "Small magnetic compass in a watch-shaped or screw-sealed case. VL&A listed Marble's waterproof compasses with revolving, stationary or luminous dials at $1.00-2.00 (page image n50). The Norge carried spirit-filled compasses to damp the needle.",
       "introduction": {
         "date": null,
         "note": "Long-established."
@@ -2641,7 +2642,7 @@
       "canonicalName": "Toboggan and hand sledge",
       "category": "survival-and-expedition",
       "subcategory": "winter-travel",
-      "description": "Toboggans sold for sport and hauling ($12-17.50 at VL&A, OCR); expedition hand sledges for pulling loads: Byrd carried one from Amundsen on the 1926 flight and the Norge carried a ski-toboggan.",
+      "description": "Toboggans sold for sport and hauling ($11-17.50 at VL&A, page image n36); expedition hand sledges for pulling loads: Byrd carried one from Amundsen on the 1926 flight and the Norge carried a ski-toboggan.",
       "introduction": {
         "date": null,
         "note": "Indigenous North American and Arctic origins."
@@ -4794,12 +4795,12 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 52",
+      "locator": "p. 52 (leaf n27)",
       "amountHigh": 65,
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n27 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0043",
@@ -4812,29 +4813,29 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 52",
+      "locator": "p. 52 (leaf n27)",
       "amountHigh": 59.5,
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n27 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0044",
       "equipmentId": "EQ-EXP-0019",
       "itemAsListed": "Patrick-Duluth point blanket",
-      "amount": 16,
+      "amount": 15,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 52",
+      "locator": "p. 51 (leaf n26)",
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n26 (EQT-081, 2026-12-06). K1571 Patrick-Duluth \"Point\" blankets $15.00 net (K1570 also $15.00); corrected from $16 (EQT-081)."
     },
     {
       "id": "PR-EXP-0045",
@@ -4847,30 +4848,30 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 70",
+      "locator": "p. 70 (leaf n36)",
       "amountHigh": 12,
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n36 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0046",
       "equipmentId": "EQ-EXP-0052",
-      "itemAsListed": "Toboggans",
-      "amount": 12,
+      "itemAsListed": "'V. L. & A.' Imperial toboggan, sizes 5 to 10",
+      "amount": 11,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 71",
+      "locator": "p. 71 (leaf n36)",
       "amountHigh": 17.5,
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n36 (EQT-081, 2026-12-06). K3654 sizes 5-10: $11.00, 12.00, 13.00, 14.50, 16.00, 17.50; corrected from $12 (EQT-081)."
     },
     {
       "id": "PR-EXP-0047",
@@ -4883,11 +4884,11 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 71",
+      "locator": "p. 71 (leaf n36)",
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n36 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0048",
@@ -4900,11 +4901,11 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 73",
+      "locator": "p. 73 (leaf n37)",
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n37 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0049",
@@ -4917,11 +4918,11 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 74",
+      "locator": "p. 74 (leaf n38)",
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n38 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0050",
@@ -4934,11 +4935,11 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 74",
+      "locator": "p. 74 (leaf n38)",
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n38 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0051",
@@ -4951,12 +4952,12 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 74",
+      "locator": "p. 74 (leaf n38)",
       "amountHigh": 14.3,
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n38 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0052",
@@ -4969,29 +4970,29 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 96",
+      "locator": "p. 96 (leaf n49)",
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n49 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0053",
       "equipmentId": "EQ-EXP-0042",
       "itemAsListed": "Marble's waterproof pocket compass",
-      "amount": 1.25,
+      "amount": 1.0,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 99",
-      "amountHigh": 1.5,
+      "locator": "p. 98 (leaf n50)",
+      "amountHigh": 2.0,
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n50 (EQT-081, 2026-12-06). Marble's Waterproof Compasses C6428-C6433: revolving dial $1.50; stationary $1.25; stationary without bracket $1.00; revolving without bracket $1.25; luminous without bracket $1.75; luminous with bracket and pin $2.00 (EQT-081)."
     },
     {
       "id": "PR-EXP-0054",
@@ -5004,11 +5005,11 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 125",
+      "locator": "p. 125 (leaf n63)",
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n63 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0055",
@@ -5021,17 +5022,17 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 126",
+      "locator": "p. 126 (leaf n64)",
       "amountHigh": 90,
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n64 (EQT-081, 2026-12-06)."
     },
     {
       "id": "PR-EXP-0056",
       "equipmentId": "EQ-EXP-0045",
-      "itemAsListed": "Pocket scopes",
+      "itemAsListed": "Pockescopes",
       "amount": 1,
       "currency": "USD",
       "unit": "each",
@@ -5039,12 +5040,12 @@
       "date": "1926",
       "place": "Chicago (33 South Wabash Avenue)",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 126",
+      "locator": "p. 126 (leaf n64)",
       "amountHigh": 2,
       "seller": "Von Lengerke & Antoine",
-      "notes": "Read from OCR text only; digits not checked against the page image."
+      "notes": "Checked against page image n64 (EQT-081, 2026-12-06). F28206 Sr. 6 power $2.00; F28206A 4½ power $1.50; F28206B Jr. 3 power $1.00."
     },
     {
       "id": "PR-EXP-0057",

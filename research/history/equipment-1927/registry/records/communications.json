@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "communications",
   "prefix": "COM",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-COM-001",
@@ -120,7 +120,7 @@
       "url": "https://www.law.cornell.edu/supremecourt/text/292/151",
       "summary": "Chicago telephone rate case: the Illinois Commerce Commission's 1923 rate order, the injunction, and figures for Chicago telephones (about 690,000 at the end of 1923, 940,000 at the end of 1931, peak about 987,000 in 1929).",
       "reliability": "High for the litigation history and the counts the court accepted.",
-      "limitations": "Opinion read in a modern transcription. Gives no tariff figures for 1927 and nothing on party-line or coin rates.",
+      "limitations": "Opinion read in a modern transcription. Gives no tariff figures; the 1927 Chicago schedule is in the Smith record (SRC-COM-047).",
       "geography": "Chicago"
     },
     {
@@ -672,6 +672,114 @@
       "limitations": "A 1922 edition, so evidence for 1927 is an inference; OCR text; prices not taken from it.",
       "locator": "pp. 115-121 (printing), 155-158 (lantern slides)",
       "geography": "United States"
+    },
+    {
+      "id": "SRC-COM-047",
+      "authorOrInstitution": "Supreme Court of the United States (record filed by the parties)",
+      "title": "Smith v. Illinois Bell Telephone Co., 282 U.S. 133 (1930): Transcript of Record, including Plaintiff's Exhibit 8 (Illinois Bell Telephone Company, Chicago Exchange schedule I.P.U.C. No. 1)",
+      "publicationDate": "1930",
+      "publicationDateNote": "Record printed for the October Term 1930 appeal; the exhibit reproduces tariff sheets issued 1920-1927 with a list of schedule changes to February 1928.",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/micro_IA40386007_0431",
+      "locator": "Plaintiff's Exhibit 8, printed pp. 68-69 (archive.org page images n1266-n1267); rest of record OCR only",
+      "geography": "Chicago",
+      "summary": "Illinois Bell's filed Chicago Exchange rate schedule. Sheet 3 (issued 27 December 1920, effective 1 January 1921): business individual message rate (1 MB) $4.00 a month including 80 outgoing messages, 81-200 at 4c, over 200 at 3.5c; residence individual (1 MR) $3.75 including 75; residence two-party (2 MR) $2.75 including 55, then 4c and 3.5c; message registers 50c a month. Coin-box service: business individual (1 CB) guarantee 20c a day including 4 messages, two-party (2 CB) 15c including 3, residence two-party (2 CR) 12.5c including 2.5, residence four-party (4 CR) 9c including 1.8; extra messages 5c. Sheet 7: residence individual coin box (1 CR) 20c a day including 4 (effective 1 December 1922). Sheet 2 regulations (revised, effective 1 December 1927): a local message is a call of up to 5 minutes; by city ordinance no more than five cents may be charged for a single message within the city; reinstatement $2.00. Front page lists changes since 1 October 1923: hand set rate 50c a month from 4 April 1927 (25c from 16 February 1928), deposits to establish credit (1 September 1927), time-of-day service (1 October 1927), three-slot coin-box equipment and rotation billing (1 December 1927).",
+      "reliability": "High: the company's own filed tariff, reproduced as an exhibit in federal litigation; underlining marks the rates increased over the earlier schedule.",
+      "limitations": "Only printed pp. 68-69 were read from page images; other pages via OCR. The rates in force from 1 October 1923 were collected under an interlocutory injunction against the Commission's reduction order and subject to refund (282 U.S. 133), so a 1927 subscriber's effective cost could later be reduced by refund. The exhibit does not say whether coin boxes were prepay or postpay.",
+      "conflicts": null
+    },
+    {
+      "id": "SRC-COM-048",
+      "authorOrInstitution": "Supreme Court of the United States (record filed by the parties)",
+      "title": "Lindheimer v. Illinois Bell Telephone Co., 292 U.S. 151 (1934): Transcript of Record (Defendant's Exhibit D-12, schedule changes)",
+      "publicationDate": "1933",
+      "publicationDateNote": "Record printed for the 1933-34 appeal; date approximate.",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/micro_IA40386009_0055",
+      "locator": "Defendant's Exhibit D-12 (OCR text)",
+      "geography": "Chicago",
+      "summary": "Lists changes in Illinois Bell's Chicago schedules after 1 October 1923, matching the front page of Plaintiff's Exhibit 8 in the Smith record: hand set charge from April 1927, deposits, time-of-day service, three-slot coin boxes and rotation billing from late 1927; no change to the basic residence message rates.",
+      "reliability": "High: company figures entered in evidence.",
+      "limitations": "Read through OCR only; used as corroboration of SRC-COM-047, not for digits.",
+      "conflicts": null
+    },
+    {
+      "id": "SRC-COM-049",
+      "authorOrInstitution": "The American Legion Weekly",
+      "title": "News item on original discharge certificates held by the Army Finance Office (The American Legion Weekly, vol. 2, no. 48, December 24, 1920)",
+      "publicationDate": "1920-12-24",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_american-legion-weekly_1920-12-24_2_48",
+      "locator": "Leaf n12 (OCR text), item following the additional travel pay notice.",
+      "geography": "United States",
+      "summary": "The Army Finance Office, Washington, had on hand 6,664 original discharge certificates sent in by their owners as verification of claims (additional wartime travel pay), which could not be returned because of wrong or changed addresses; men who had not received back their discharge papers were told to write to the Miscellaneous Accounts Division giving all particulars.",
+      "reliability": "Veterans' organisation weekly reporting an official notice.",
+      "limitations": "1920, not 1927; national; OCR text, page image not checked. Shows that veterans held and mailed their original discharge certificates as proof of service, not the certificate's form."
+    },
+    {
+      "id": "SRC-COM-050",
+      "authorOrInstitution": "National Personnel Records Center (digitised by a private researcher; Internet Archive)",
+      "title": "World War I military record file (U.S. Marine Corps officer), including a 1924 application for Adjusted Compensation",
+      "publicationDate": "1919",
+      "publicationDateNote": "Archive date; the file contains documents from 1917 to 1924 or later.",
+      "sourceType": "primary-military",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/military-records-leon-hollis-caverly-1",
+      "locator": "OCR text of the Adjusted Compensation application (items 8, 16-20) and the service-record book instructions (paras. 3 and 14).",
+      "geography": "United States (New York)",
+      "summary": "The printed War and Navy Department application for Adjusted Compensation (World War Adjusted Compensation Act, 1924) asked the veteran to state the 'Character given on discharge certificate', whether he was or was not discharged for alienage, and whether he had refused to wear the uniform, and required two identifying witnesses; it was mailed in a printed envelope. The Marine Corps service-record book instructions refer to the discharge certificate being prepared at headquarters on expiration of enlistment.",
+      "reliability": "Original government forms in an individual's service file.",
+      "limitations": "One Marine Corps officer's file, not an Army enlisted man's; OCR only, images not checked. Used here only for the wording of the printed form; no detail of the individual is used."
+    },
+    {
+      "id": "SRC-COM-051",
+      "authorOrInstitution": "Telephony (Chicago trade weekly)",
+      "title": "Report of the cutover of Chicago's first machine-switching office (CENtral)",
+      "publicationDate": "1923-06-16",
+      "url": "https://archive.org/details/sim_telephony_1923-06-16_84_24",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "summary": "Chicago's first dial (panel machine-switching) service began at midnight on Saturday 9 June 1923, when the CENtral office, 15,000 telephones and 550 private branch exchange switchboards, moved from 69 West Washington to panel equipment in the Franklin Building, 311 West Washington, with 2,400 trunks to 75 other offices. STAte office (8,500 telephones, 332 PBX boards) to follow later in 1923. The other 654,000 Chicago telephones stayed manual; operators still handled toll and information; subscribers dialled three letters and four figures.",
+      "reliability": "Independent telephone trade weekly; detailed.",
+      "limitations": "1923; OCR only. Exchanges converted 1924-1927 not listed."
+    },
+    {
+      "id": "SRC-COM-052",
+      "authorOrInstitution": "Chicago Daily Tribune (letter to the editor)",
+      "title": "Letter mentioning 'machine switching telephones in the loop'",
+      "publicationDate": "1927-06-29",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-06-29_86_154",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "summary": "A reader's letter refers to the buzz (dial tone) of 'machine switching telephones in the loop', confirming dial service in the Loop in 1927.",
+      "reliability": "Reader's letter.",
+      "limitations": "OCR only; incidental mention."
+    },
+    {
+      "id": "SRC-COM-053",
+      "authorOrInstitution": "Curtis Publishing Co. (Victor Talking Machine Co. advertisement)",
+      "title": "Saturday Evening Post, vol. 199 no. 30 (22 January 1927): Victor 'Victrola with Radiola' advertisement",
+      "publicationDate": "1927-01-22",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_saturday-evening-post_1927-01-22_199_30",
+      "summary": "Victor advertisement for combination instruments: the Orthophonic Victrola-Orthophonic Electrola and Radiola Number Nine-forty, with an eight-tube Radiola Super-Heterodyne, operating 'from electric-light socket', no batteries needed, list price $1,000; Number Nine-fifteen $600; Electrola Number Twelve-twenty-five $625.",
+      "reliability": "Manufacturer's national advertisement with list prices.",
+      "limitations": "National, not Chicago; whether the Nine-fifteen also ran without batteries was not established from the text read; a facing page (n97, OCR only) lists a Number Seven-three at $375, not checked.",
+      "locator": "page n98, printed p. 97 (page image checked)",
+      "geography": "United States"
     }
   ],
   "equipment": [
@@ -758,7 +866,7 @@
       "canonicalName": "Local telephone exchange service in Chicago (Illinois Bell)",
       "category": "communications",
       "subcategory": "telephone",
-      "description": "Subscription to the Chicago telephone network operated by the Illinois Bell Telephone Company, a Bell System operating company. Service was billed monthly under rates set by the Illinois Commerce Commission after litigation over its 1923 rate order. The network counted calls per day for Bell and large independents, linked to toll lines for long distance, and listed subscribers in printed directories.",
+      "description": "Subscription to the Chicago telephone network operated by the Illinois Bell Telephone Company, a Bell System operating company. Service was billed monthly under rates set by the Illinois Commerce Commission after litigation over its 1923 rate order. The network counted calls per day for Bell and large independents, linked to toll lines for long distance, and listed subscribers in printed directories. Its filed Chicago schedule (in force 1921-1927) sold message-rate service: residence individual lines $3.75 a month with 75 calls, two-party $2.75 with 55, business $4.00 with 80, extra calls 4c (3.5c over 200), and coin-box lines on a daily guarantee. These rates were collected under a 1923 injunction, subject to refund (SRC-COM-047).",
       "introduction": {
         "date": null,
         "note": "Chicago had telephone exchanges from the 1870s and 1880s; not dated in this pass."
@@ -785,10 +893,15 @@
           "sourceId": "SRC-COM-007",
           "locator": "pp. 23-26",
           "supports": "Census definitions and 1927 national totals."
+        },
+        {
+          "sourceId": "SRC-COM-047",
+          "locator": "Plaintiff's Exhibit 8, printed pp. 68-69",
+          "supports": "1927 Chicago residence, business and coin-box rates"
         }
       ],
       "unresolvedQuestions": [
-        "What were Illinois Bell's 1927 monthly rates in Chicago for residence and business, individual and party lines?",
+        "Did Illinois Bell offer flat-rate (unlimited) residence service in Chicago in 1927, and what were installation charges?",
         "What share of Chicago households (not people) had a telephone in 1927?"
       ],
       "reviewStatus": "unreviewed",
@@ -811,7 +924,7 @@
       "canonicalName": "Manual (operator) and dial (machine-switching) telephone service in Chicago",
       "category": "communications",
       "subcategory": "telephone",
-      "description": "Two kinds of exchange coexisted in 1927 Chicago. Most subscribers lifted the receiver and gave a number to an operator. Dial (machine-switching) service had been introduced in Chicago in 1923 but was converted exchange by exchange and did not cover the city until 1960. Emergency calls went through the operator rather than a universal number.",
+      "description": "Two kinds of exchange coexisted in 1927 Chicago. Most subscribers lifted the receiver and gave a number to an operator. Dial (machine-switching) service began in Chicago at midnight on 9 June 1923, when the CENtral office (15,000 telephones, 550 PBX boards, 311 West Washington) cut over to Western Electric panel equipment; STAte followed later in 1923. The Loop had machine switching in 1927; most of the city was manual but was converted exchange by exchange and did not cover the city until 1960. Emergency calls went through the operator rather than a universal number.",
       "introduction": {
         "date": "1923",
         "note": "Dial service first introduced in Chicago (SRC-COM-009)."
@@ -822,16 +935,26 @@
         "chicagoAvailability": "documented",
         "basis": "Chicago Public Library account of dial conversion (SRC-COM-009); the repository's economics research independently notes slow dial adoption."
       },
-      "confidence": "strongly-inferred",
+      "confidence": "independently-corroborated",
       "citations": [
         {
           "sourceId": "SRC-COM-009",
           "locator": null,
           "supports": "Dial introduced in Chicago in 1923, citywide only in 1960; emergencies through the operator."
+        },
+        {
+          "sourceId": "SRC-COM-051",
+          "locator": "16 June 1923",
+          "supports": "CENtral office cut over to machine switching, 9 June 1923"
+        },
+        {
+          "sourceId": "SRC-COM-052",
+          "locator": "29 June 1927",
+          "supports": "'Machine switching telephones in the loop', 1927"
         }
       ],
       "unresolvedQuestions": [
-        "Which Chicago exchanges were dial in 1927?",
+        "Which Chicago exchanges besides CENtral and STAte (1923) and the Loop were dial in 1927?",
         "How did a 1927 Chicago directory mark dial and manual exchanges, and what instructions did it print?"
       ],
       "reviewStatus": "unreviewed",
@@ -891,7 +1014,7 @@
       "canonicalName": "Handset desk telephone (early cradle type)",
       "category": "communications",
       "subcategory": "telephone",
-      "description": "A desk telephone in which transmitter and receiver are joined in one handset resting on a cradle. Collector histories date the first Bell System handset mounting to 1927 and an improved one later in 1927, so in 1927 it was a novelty with few installations.",
+      "description": "A desk telephone in which transmitter and receiver are joined in one handset resting on a cradle. Collector histories date the first Bell System handset mounting to 1927 and an improved one later in 1927, so in 1927 it was a novelty with few installations. In Chicago, Illinois Bell charged 50c a month for a hand set from 4 April 1927, cut to 25c on 16 February 1928 (PR-COM-0084).",
       "introduction": {
         "date": "1927",
         "note": "A1 mounting dated to 1927 in collector histories (SRC-COM-019, search result only).",
@@ -909,6 +1032,11 @@
           "sourceId": "SRC-COM-019",
           "locator": null,
           "supports": "Lead: 1927 dates for the A1 and B1 handset mountings."
+        },
+        {
+          "sourceId": "SRC-COM-047",
+          "locator": "Plaintiff's Exhibit 8",
+          "supports": "Hand set charge 50c a month from 4 April 1927, 25c from 16 February 1928"
         }
       ],
       "unresolvedQuestions": [
@@ -1043,7 +1171,7 @@
       "canonicalName": "Party-line telephone service",
       "category": "communications",
       "subcategory": "telephone",
-      "description": "A subscriber line shared by two or more households, each with its own ring. Rural lines in Ward's catalogue were 'bridging' party lines. Whether and how many Chicago city subscribers were on party lines in 1927, and at what rate, was not established in this pass.",
+      "description": "A subscriber line shared by two or more households, each with its own ring. Rural lines in Ward's catalogue were 'bridging' party lines. Chicago city service included two-party residence lines at $2.75 a month (55 calls), and two- and four-party residence coin-box lines at a daily guarantee of 12.5c and 9c (Illinois Bell schedule, SRC-COM-047). How many subscribers used them is not established.",
       "introduction": {
         "date": null,
         "note": null
@@ -1060,6 +1188,11 @@
           "sourceId": "SRC-COM-001",
           "locator": "leaf n533, p. 520",
           "supports": "Rural bridging party lines."
+        },
+        {
+          "sourceId": "SRC-COM-047",
+          "locator": "Plaintiff's Exhibit 8, printed pp. 68-69",
+          "supports": "Two-party residence lines and party-line coin-box guarantees, Chicago 1927"
         }
       ],
       "unresolvedQuestions": [
@@ -1077,7 +1210,7 @@
       "canonicalName": "Coin telephone pay station",
       "category": "communications",
       "subcategory": "telephone",
-      "description": "A public telephone with a coin box in a drugstore, hotel lobby, railway station or booth, used by people without a home telephone. A 1915 Hammond remark suggests Chicago calls cost a nickel, and slugs troubled coin boxes in the 1920s, but neither was read in a primary source.",
+      "description": "A public telephone with a coin box in a drugstore, hotel lobby, railway station or booth, used by people without a home telephone. Illinois Bell's 1927 regulations state that by city ordinance no more than five cents could be charged for a local call within Chicago (up to five minutes). Businesses hosting a coin box paid a daily guarantee (20c a day including four calls, single line), and three-slot coin-box equipment was introduced from 1 December 1927 (SRC-COM-047). Slugs in coin boxes remain unread in a primary source.",
       "introduction": {
         "date": null,
         "note": null
@@ -1099,11 +1232,17 @@
           "sourceId": "SRC-COM-008",
           "locator": null,
           "supports": "Scale of the Chicago telephone network."
+        },
+        {
+          "sourceId": "SRC-COM-047",
+          "locator": "Plaintiff's Exhibit 8, printed pp. 68-69",
+          "supports": "Five-cent local-call limit; coin-box guarantees; three-slot equipment from 1 December 1927"
         }
       ],
       "unresolvedQuestions": [
         "What did a local call from a Chicago pay station cost in 1927?",
-        "Were 1927 Chicago pay stations prepay or postpay?"
+        "Were 1927 Chicago pay stations prepay or postpay?",
+        "Were Chicago coin boxes prepay or postpay in 1927?"
       ],
       "reviewStatus": "unreviewed",
       "typicalOwners": [
@@ -1762,27 +1901,32 @@
       "canonicalName": "All-electric AC radio receiver (socket-powered set)",
       "category": "communications",
       "subcategory": "radio",
-      "description": "Receivers designed to run entirely from AC house current, without batteries or add-on power units. The add-on units in Ward's 1927 catalogue show the industry moving that way, but no all-electric set was documented in this pass.",
+      "description": "Receivers designed to run entirely from AC house current, without batteries or add-on power units. In January 1927 Victor advertised a combination with an eight-tube Radiola Super-Heterodyne that 'operates from electric-light socket', no batteries needed, at $1,000 list (SRC-COM-053); the add-on units in Ward's 1927 catalogue show cheaper sets still depended on batteries or eliminators.",
       "introduction": {
-        "date": null,
-        "note": "Not dated in this pass."
+        "date": "1927-01",
+        "note": "Earliest date documented in this program: Victor's 22 January 1927 advertisement; earlier introduction not researched."
       },
       "availability": {
-        "classification": "uncommon",
+        "classification": "rare",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "basis": "Inferred from the add-on power units in Ward 1927 (SRC-COM-001); no 1927 advertisement for an all-electric set was read."
+        "chicagoAvailability": "inferred",
+        "basis": "A national advertisement offers a socket-powered set only in a $1,000 combination (SRC-COM-053); add-on power units for battery sets in Ward 1927 (SRC-COM-001). No Chicago advertisement for an all-electric set was read."
       },
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-COM-001",
           "locator": "leaf n425",
           "supports": "Add-on AC power units for battery sets."
+        },
+        {
+          "sourceId": "SRC-COM-053",
+          "locator": "page n98",
+          "supports": "Socket-operated Victrola-Electrola-Radiola Nine-forty at $1,000 list"
         }
       ],
       "unresolvedQuestions": [
-        "Find a 1927 advertisement for an all-electric set and its price; when did such sets become common in Chicago?"
+        "Prices of cheaper stand-alone all-electric receivers in 1927 (RCA, Atwater Kent, Crosley), and when such sets became common in Chicago."
       ],
       "reviewStatus": "unreviewed",
       "anachronismWarnings": [
@@ -3679,9 +3823,9 @@
         "classification": "unverified",
         "existedIn1927": "unknown",
         "chicagoAvailability": "unknown",
-        "basis": "No city licence for private drivers was found in the 1922 code sections read through Moss (SRC-SEC-008), in the Council journals 1919-28 (SRC-ARM-014) or in Illinois cases (SRC-COM-035). The city licensed only drivers for hire (1922 code s. 3921; 'Public Motor Operator's license', $3; age 18 from 9 December 1925; SRC-SEC-032). State law licensed paid chauffeurs only (Motor Vehicle Act ss. 27-29, SRC-TRN-048). Chicagology (SRC-COM-017) remains the only source for the 1899 ordinance and city tags; Kluever (SRC-TRN-044) documents for-hire licensing; FHWA (SRC-TRN-037) dates the state licence to 1939. Whether the 1899 general licence survived in a code chapter not read stays unknown."
+        "basis": "No city licence for private drivers was found in the 1922 code sections read through Moss (SRC-SEC-008), in the Council journals 1919-28 (SRC-ARM-014) or in Illinois cases (SRC-COM-035). The city licensed only drivers for hire (1922 code s. 3921; 'Public Motor Operator's license', $3; age 18 from 9 December 1925; SRC-SEC-032). State law licensed paid chauffeurs only (Motor Vehicle Act ss. 27-29, SRC-TRN-048). Chicagology (SRC-COM-017) remains the only source for the 1899 ordinance and city tags; Kluever (SRC-TRN-044) documents for-hire licensing; FHWA (SRC-TRN-037) dates the state licence to 1939. Whether the 1899 general licence survived in a code chapter not read stays unknown. The Corporation Counsel advised on 13 October 1926 that under Motor Vehicle Act s. 26 municipalities kept power only over trucks, commercial vehicles and vehicles for public hire, and that chauffeurs' licences and badges were a state matter (SRC-SEC-060, vol. XV pp. 392-394)."
       },
-      "confidence": "weakly-inferred",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-COM-017",
@@ -3727,6 +3871,11 @@
           "sourceId": "SRC-COM-035",
           "locator": "under-15 rule",
           "supports": "Illinois cases state the age rule and no general licence."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "vol. XV pp. 392-394",
+          "supports": "No city power to license private drivers after Motor Vehicle Act s. 26 (opinion of 13 October 1926)"
         }
       ],
       "unresolvedQuestions": [
@@ -4866,6 +5015,172 @@
         "Lantern and slide prices in 1927; lantern-lecture venues in Chicago."
       ],
       "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0098",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Military discharge certificate (World War)",
+      "alternativeNames": [
+        "discharge papers",
+        "honorable discharge"
+      ],
+      "category": "communications",
+      "subcategory": "identity-documents",
+      "description": "The certificate issued to a soldier, sailor or marine on separation from service, stating among other things the character of his service. Veterans kept the original and sent it in as proof of service when they claimed benefits: in December 1920 the Army Finance Office held 6,664 original discharge certificates that owners had mailed in to verify claims and that could not be returned because of changed addresses. The 1924 application for Adjusted Compensation asked the veteran to state the 'character given on discharge certificate' and whether he had been discharged for alienage.",
+      "introduction": {
+        "date": null,
+        "note": "Issued throughout the period; World War certificates from 1917 to about 1920."
+      },
+      "availability": {
+        "classification": "common",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Held by every discharged World War serviceman, in Chicago as elsewhere.",
+        "basis": "Veterans' weekly report of original certificates mailed as proof (SRC-COM-049) and the 1924 application form (SRC-COM-050). Chicago-specific evidence not read."
+      },
+      "typicalOwners": [
+        "World War veterans (CP-018)"
+      ],
+      "acquisitionChannels": [
+        "government-issued"
+      ],
+      "legalConsiderations": "Proof of honourable service for federal and state benefits; the Adjusted Compensation application asked for the character recorded on it.",
+      "socialAssociations": "Kept with family papers, sometimes framed; its character entry mattered for benefits.",
+      "narrativeRelevance": "Losing it, or mailing it away to support a claim, left a veteran without his proof of service.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved). A credential on the sheet for veteran characters; it supports claims (bonus certificate, preference) and its character entry is a fact the fiction can use.",
+      "artworkBrief": "A large printed certificate on heavy paper with a decorative border, typed or handwritten name and dates, folded in quarters for keeping; no real seal, emblem or signature reproduced.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-049",
+          "locator": "leaf n12",
+          "supports": "Veterans held original discharge certificates and mailed them as proof of claims; 6,664 unreturned in 1920."
+        },
+        {
+          "sourceId": "SRC-COM-050",
+          "locator": "Adjusted Compensation application, items 8 and 17",
+          "supports": "The 1924 form asked for the character given on the discharge certificate and whether discharged for alienage."
+        }
+      ],
+      "unresolvedQuestions": [
+        "The War Department form number and wording of the World War honourable discharge, and of the separate enlisted record.",
+        "Whether Cook County recorded veterans' discharges free of charge, as several states did, and how lost certificates were replaced in 1927.",
+        "Whether the original discharge had to accompany an Adjusted Compensation application or a 1927 bank loan on the certificate (EQ-COM-0095)."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-COM-0099",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Private branch exchange (PBX) switchboard",
+      "category": "communications",
+      "subcategory": "telephone",
+      "description": "A cord switchboard on a firm's or hotel's premises, worked by its own operator, connecting the firm's extensions to one another and to trunks into the telephone company's central office. When Chicago's first dial office (CENtral) cut over in June 1923 it carried 550 PBX switchboards; the STAte office had 332. Hotels and Loop office buildings were the typical users.",
+      "introduction": {
+        "date": "1923",
+        "note": "Evidence date; PBX boards are older."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "PBX counts on two Loop exchanges (SRC-COM-051)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-051",
+          "supports": "550 PBX switchboards on CENtral, 332 on STAte, 1923"
+        }
+      ],
+      "unresolvedQuestions": [
+        "PBX operators' pay in Chicago hotels and offices in 1927.",
+        "Illinois Bell's monthly charge for a PBX board and trunks in 1927."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "reviewStatus": "unreviewed",
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "typicalOwners": [
+        "Loop firms",
+        "hotels",
+        "hospitals",
+        "department stores"
+      ],
+      "occupationalAssociations": [
+        "PBX operator (usually a young woman)"
+      ],
+      "artworkBrief": "Upright wooden cord board with jacks, drop indicators and paired cords; a woman operator with a headset and breastplate transmitter, seated at a hotel desk alcove."
+    },
+    {
+      "id": "EQ-COM-0100",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Radio-phonograph combination console and electrically amplified phonograph",
+      "category": "communications",
+      "subcategory": "sound-recording",
+      "description": "Large walnut cabinets combining an Orthophonic phonograph, an electrical reproducing system (Victor's Electrola, Brunswick's Panatrope) and a radio receiver, sold as the top of the 1927 market: Victor's Number Nine-forty with an eight-tube Radiola Super-Heterodyne, running from the light socket, listed at $1,000; the Nine-fifteen at $600; the Electrola Twelve-twenty-five at $625. Ordinary cabinet phonographs cost a few tens of dollars by mail (EQ-COM-0061).",
+      "alternativeNames": [
+        "Electrola",
+        "Panatrope",
+        "radio-phonograph"
+      ],
+      "periodTerminology": [
+        "Orthophonic Victrola",
+        "Electrola",
+        "Victrola with Radiola"
+      ],
+      "introduction": {
+        "date": "1927-01",
+        "note": "Models and prices as advertised in January 1927."
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National advertising with list prices (SRC-COM-053); a Chicago Tribune advertisement of 21 October 1927 for a Panatrope-radio combination was seen in OCR only."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-COM-053",
+          "locator": "n98",
+          "supports": "Models, list prices and socket operation of the Nine-forty"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago dealers' prices and time terms for combination consoles in 1927.",
+        "Brunswick Panatrope and Atwater Kent console prices from a read page."
+      ],
+      "reviewStatus": "unreviewed",
+      "manufacturers": [
+        {
+          "name": "Victor Talking Machine Co.",
+          "note": "with Radio Corporation of America receivers",
+          "sourceIds": [
+            "SRC-COM-053"
+          ]
+        }
+      ],
+      "materials": [
+        "walnut cabinet"
+      ],
+      "typicalOwners": [
+        "wealthy households"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "department-store"
+      ],
+      "infrastructureDependencies": "An AC lighting circuit for the socket-powered models.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "artworkBrief": "A tall walnut console on turned legs with doors closing over a speaker grille, a lid over the turntable and a small dial panel; no maker's name, dog-and-gramophone trademark or nameplate."
     }
   ],
   "priceObservations": [
@@ -6189,6 +6504,173 @@
       "sourceId": "SRC-ECO-001",
       "locator": "Table A, compositors (book and job), Chicago, printed p. 173 (PDF p. 177)",
       "notes": "Union scale of the compositors who set type in Chicago book and job printing shops: 122.7 cents an hour, $54.00 for a 44-hour week. A footnote mark on the Chicago line was not resolved. OCR text, digits not checked against the page image. The city's own Police Printing Shop paid two compositors the same $54.00 a week and its printer $57.00 (SRC-ECO-007, about p. 5194). Union scale (agreed minimum for union members, not average earnings or annual income). Printed page = FRASER PDF page minus 4."
+    },
+    {
+      "id": "PR-COM-0078",
+      "equipmentId": "EQ-COM-0002",
+      "itemAsListed": "Residence, individual line, message rate (1 MR): $3.75 per month including 75 messages; next 125 at 4c; over 200 at 3.5c",
+      "amount": 3.75,
+      "currency": "USD",
+      "unit": "per month (75 messages included)",
+      "priceType": "rental",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "Illinois Bell Telephone Company",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-COM-047",
+      "locator": "Plaintiff's Exhibit 8, Sheet 3, printed p. 68 (image n1266)",
+      "notes": "Checked against page image n1266. Schedule effective 1 January 1921; the exhibit's list of later changes (to February 1928) shows no change to this rate, so the 1927 date is an inference. Collected under injunction, subject to refund (282 U.S. 133). About 7.7 hours at 49c."
+    },
+    {
+      "id": "PR-COM-0079",
+      "equipmentId": "EQ-COM-0009",
+      "itemAsListed": "Residence, two-party line, message rate (2 MR): $2.75 per month including 55 messages; next 145 at 4c; over 200 at 3.5c",
+      "amount": 2.75,
+      "currency": "USD",
+      "unit": "per month (55 messages included)",
+      "priceType": "rental",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "Illinois Bell Telephone Company",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-COM-047",
+      "locator": "Plaintiff's Exhibit 8, Sheet 3, printed p. 68 (image n1266)",
+      "notes": "Checked against page image n1266. Same schedule and inference as PR-COM-0078. About 5.6 hours at 49c."
+    },
+    {
+      "id": "PR-COM-0080",
+      "equipmentId": "EQ-COM-0002",
+      "itemAsListed": "Business, individual line, message rate (1 MB): $4.00 per month including 80 outgoing messages; 81-200 at 4c; over 200 at 3.5c",
+      "amount": 4.0,
+      "currency": "USD",
+      "unit": "per month (80 messages included)",
+      "priceType": "rental",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "Illinois Bell Telephone Company",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-COM-047",
+      "locator": "Plaintiff's Exhibit 8, Sheet 3, printed p. 68 (image n1266)",
+      "notes": "Checked against page image n1266. Business message trunk (M Trunk) $2.00 a month with no messages included; message registers 50c a month."
+    },
+    {
+      "id": "PR-COM-0081",
+      "equipmentId": "EQ-COM-0010",
+      "itemAsListed": "Business, individual line, coin box service (1 CB): guarantee 20c per day including 4 messages; extra messages 5c",
+      "amount": 0.2,
+      "currency": "USD",
+      "unit": "per day (guarantee, 4 messages included)",
+      "priceType": "rental",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "Illinois Bell Telephone Company",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-COM-047",
+      "locator": "Plaintiff's Exhibit 8, Sheet 3, printed p. 68 (image n1266)",
+      "notes": "Checked against page image n1266. The daily guarantee paid by the business that hosts a coin box (a shop or hotel pay station); two-party business coin box (2 CB) 15c a day including 3. The user paid 5c a call. Coin-box rates were the classes the 1923 Commission order reduced, so these were collected under injunction subject to refund."
+    },
+    {
+      "id": "PR-COM-0082",
+      "equipmentId": "EQ-COM-0009",
+      "itemAsListed": "Residence, four-party line, coin box service (4 CR): guarantee 9c per day including 1.8 messages; extra messages 5c",
+      "amount": 0.09,
+      "currency": "USD",
+      "unit": "per day (guarantee, 1.8 messages included)",
+      "priceType": "rental",
+      "date": "1927",
+      "place": "Chicago",
+      "seller": "Illinois Bell Telephone Company",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-COM-047",
+      "locator": "Plaintiff's Exhibit 8, Sheet 3, printed p. 68 (image n1266)",
+      "notes": "Checked against page image n1266. Underlined in the schedule (an increased rate). Residence two-party coin box (2 CR) 12.5c a day including 2.5 messages; residence individual coin box (1 CR) 20c a day including 4 (Sheet 7, effective 1 December 1922). About $2.70 for a 30-day month before extra calls."
+    },
+    {
+      "id": "PR-COM-0083",
+      "equipmentId": "EQ-COM-0010",
+      "itemAsListed": "Single local message within the city: not more than five cents (city ordinance, as stated in the company's regulations)",
+      "amount": 0.05,
+      "currency": "USD",
+      "unit": "per local message (up to 5 minutes)",
+      "priceType": "consumable",
+      "date": "1927-12-01",
+      "place": "Chicago",
+      "seller": "Illinois Bell Telephone Company",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-047",
+      "locator": "Plaintiff's Exhibit 8, Sheet 2 (Regulations, revised, effective 1 December 1927), printed p. 68 or 69 (images n1266-n1267)",
+      "notes": "Checked against page images n1266-n1267. A local message is a call of up to five minutes. The ordinance itself was not read; the limit is as the company's regulations state it."
+    },
+    {
+      "id": "PR-COM-0084",
+      "equipmentId": "EQ-COM-0005",
+      "itemAsListed": "Hand set (handset telephone), monthly rate: $0.50 from 4 April 1927 (reduced to $0.25 on 16 February 1928)",
+      "amount": 0.5,
+      "currency": "USD",
+      "unit": "per month (in addition to service)",
+      "priceType": "rental",
+      "date": "1927-04-04",
+      "place": "Chicago",
+      "seller": "Illinois Bell Telephone Company",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-047",
+      "locator": "Plaintiff's Exhibit 8, front page (list of schedule changes since 1 October 1923), printed p. 68 (image n1266)",
+      "notes": "Checked against page image n1266; corroborated by Defendant's Exhibit D-12 in the Lindheimer record (SRC-COM-048, OCR). Shows the handset was a chargeable extra in Chicago from April 1927."
+    },
+    {
+      "id": "PR-COM-0085",
+      "equipmentId": "EQ-COM-0100",
+      "itemAsListed": "Orthophonic Victrola-Orthophonic Electrola and Radiola Number Nine-forty",
+      "amount": 1000,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01-22",
+      "place": "United States (list price)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-053",
+      "locator": "page n98",
+      "notes": "Eight-tube Radiola Super-Heterodyne; operates from the light socket. About 41 weeks of unskilled pay."
+    },
+    {
+      "id": "PR-COM-0086",
+      "equipmentId": "EQ-COM-0100",
+      "itemAsListed": "Victrola with Radiola Number Nine-fifteen",
+      "amount": 600,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01-22",
+      "place": "United States (list price)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-053",
+      "locator": "page n98",
+      "notes": null
+    },
+    {
+      "id": "PR-COM-0087",
+      "equipmentId": "EQ-COM-0100",
+      "itemAsListed": "Electrola Number Twelve-twenty-five",
+      "amount": 625,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01-22",
+      "place": "United States (list price)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-053",
+      "locator": "page n98",
+      "notes": null
     }
   ],
   "availabilityObservations": [
@@ -6354,6 +6836,34 @@
       "sourceIds": [
         "SRC-COM-032"
       ]
+    },
+    {
+      "id": "AV-COM-0014",
+      "equipmentId": "EQ-COM-0003",
+      "region": "Chicago",
+      "date": "1923-06",
+      "classification": "uncommon",
+      "population": "telephone subscribers",
+      "basis": "Dial service began on the CENtral office (15,000 telephones) on 9 June 1923; the other 654,000 Chicago telephones stayed manual. The Loop had machine switching in 1927 (SRC-COM-052); the 1927 share is unknown.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-051",
+        "SRC-COM-052"
+      ]
+    },
+    {
+      "id": "AV-COM-0015",
+      "equipmentId": "EQ-COM-0026",
+      "region": "United States",
+      "date": "1927-01",
+      "classification": "rare",
+      "basis": "Victor advertised a socket-operated combination with an eight-tube Radiola at $1,000 list in the Saturday Evening Post (SRC-COM-053).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-053"
+      ],
+      "practicalAccess": "restricted-in-practice",
+      "notes": "Socket operation existed at the top of the market in January 1927; it does not show that cheap all-electric sets were common (ANA-044 stands)."
     }
   ],
   "relationships": [
@@ -7416,7 +7926,67 @@
       "confidence": "weakly-inferred",
       "sourceIds": [],
       "note": "A private intercom inside a house or shop, with no exchange."
+    },
+    {
+      "id": "REL-COM-0094",
+      "from": "EQ-COM-0095",
+      "to": "EQ-COM-0098",
+      "type": "requires",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-COM-050",
+        "SRC-COM-049"
+      ],
+      "note": "The 1924 application asked for the character given on the discharge certificate; whether the certificate itself had to be submitted was not read."
+    },
+    {
+      "id": "REL-COM-0095",
+      "from": "EQ-COM-0099",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-COM-0003",
+      "sourceIds": [
+        "SRC-COM-051"
+      ],
+      "note": "PBX boards were trunked to the central office, manual or dial."
+    },
+    {
+      "id": "REL-COM-0096",
+      "from": "EQ-COM-0026",
+      "to": "EQ-COM-0100",
+      "type": "part-of",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-053"
+      ],
+      "note": "The Nine-forty's Radiola ran from the light socket."
+    },
+    {
+      "id": "REL-COM-0097",
+      "from": "EQ-COM-0100",
+      "to": "EQ-COM-0061",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The ordinary cabinet phonograph at a small fraction of the price."
+    },
+    {
+      "id": "REL-COM-0098",
+      "from": "EQ-COM-0100",
+      "to": "EQ-COM-0062",
+      "type": "consumable",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Records."
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

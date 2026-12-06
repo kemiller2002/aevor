@@ -1,6 +1,6 @@
 # Security and investigation, Chicago 1927
 
-Dossier for the `security-and-investigation` workstream (prefix SEC). Records are in [`../registry/records/security-and-investigation.json`](../registry/records/security-and-investigation.json): 68 equipment records (EQ-SEC-0001 to 0068), 36 price observations, of which 2 are `wage` from EQT-068, 18 availability observations, 66 relationships and 37 sources (counts after EQB-007 and review EQT-067, 2026-12-05).
+Dossier for the `security-and-investigation` workstream (prefix SEC). Records are in [`../registry/records/security-and-investigation.json`](../registry/records/security-and-investigation.json): 71 equipment records (EQ-SEC-0001 to 0071), 64 price observations, of which 5 are `wage`, 19 availability observations, 76 relationships and 65 sources (counts after EQB-008, integration EQT-086, 2026-12-06).
 
 The content is historical and descriptive only. Under section 7 of the methodology, nothing here says how to bypass locks, safes or alarms, make liquor, evade police or conceal crime. The workstream records what existed, who used it, what it cost and what the law said.
 
@@ -47,7 +47,7 @@ Recorded elsewhere:
 
    EQ-SEC-0024 to 0026.
 5. **Forensic science was thin, except for chemistry.** The coroner's chemist was the one fully competent scientific officer. Specimens often arrived "wrapped up like so much beef-steak". A New York firm, founded in 1926, offered forensic ballistics. The courts rejected the "deception test" in 1923 (Frye). Chicago's crime laboratory dates from 1929. EQ-SEC-0028 to 0034.
-6. **No state licensed private detectives in Illinois in 1927.** Chicago's $100 licence ordinance was struck down in 1915 (O'Brien). The legislature gave cities licensing power in 1919, and state licensing began only in 1937. Agency badges and cards were private documents. Wearing anything resembling the police star was an ordinance offence. EQ-SEC-0035 and 0036.
+6. **No state licensed private detectives in Illinois in 1927.** Chicago's $100 licence ordinance was struck down in 1915 (O'Brien). The legislature gave cities licensing power in 1919, and state licensing began only with the act approved 26 June 1933 (amended 1937; corrected from "1937" in EQT-086). Agency badges and cards were private documents. Wearing anything resembling the police star was an ordinance offence. EQ-SEC-0035 and 0036.
 7. **Prohibition was a dense permit and paper system.** It included:
    - numbered prescription books of 100 blanks with stubs, free to physicians holding permits and capped at 100 blanks per 90 days;
    - dual federal and Illinois permits for physicians;
@@ -104,7 +104,7 @@ The swing-through ratchet handcuff was patented in 1912 (SRC-SEC-017), and a sea
 | Credential | Issuer and law | Notes |
 |---|---|---|
 | Police star (EQ-SEC-0035; absorbed occupational EQ-OCC-0003) | Ordinance sect. 3118: wearing the star or uniform without authority, fine $10–$100 | Restricted (institutional issue). Plainclothes officers were told to show the star |
-| Private agency card and badge (EQ-SEC-0036) | Private; city licensing power from 1919; terms of the 1922 code unread | No state licence until 1937 |
+| Private agency card and badge (EQ-SEC-0036) | Private; city licensing power from 1919; terms of the 1922 code unread | No state licence until the 1933 act (amended 1937) |
 | Concealed-pistol licence (EQ-SEC-0037) | As printed in Moss (1923), under the 1919 act: chief of police, on sworn application with two householders' affidavits | Superseded: the 1925 act (in force July 3, 1925) repealed the 1919 act and its licence (People v. Borgeson). Whether any permit was issued in 1927 is contradicted; the Crime Survey mentions justice-of-the-peace "gun toting" permits (ANA-024; UQ-002) |
 
 ### 3.7 Document security (EQ-SEC-0038 to 0041)
@@ -186,7 +186,7 @@ Chicago's 1915 detective licence fee ($100 a year) was void and is not a 1927 fi
 ## 6. Popular image against the evidence
 
 - **"FBI fingerprint files" in 1927.** The body was the Bureau of Investigation's Division of Identification; the name "FBI" dates from 1935.
-- **The state-licensed private eye.** Illinois licensing came in 1937.
+- **The state-licensed private eye.** Illinois licensing came with the act of 26 June 1933 (amended 1937).
 - **The crime lab and the lie detector.** Both are 1929–30s. In 1927 deception tests were excluded by the courts.
 - **Prescription whiskey as a joke loophole.** It was a large, capped and audited legal market.
 - **"Fireproof" safes as burglar-proof.** Fire and burglary ratings were separate, and UL stated that no device gives absolute protection.

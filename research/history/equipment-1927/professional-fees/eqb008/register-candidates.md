@@ -1,5 +1,7 @@
 # Register candidates: professional fees, second pass (EQT-080)
 
+Merged (EQT-086, 2026-12-06): ANA-034 corrected to 1933; MIS-055, MIS-173 and MIS-174 updated; UQ-254 answered; UQ-241, UQ-255 to UQ-258 and UQ-260 updated; new MIS-177, ANA-110, ANA-111 and UQ-262; Q2 folded into UQ-241. Mapping in [reviews/EQT-086-integration.md](../../reviews/EQT-086-integration.md).
+
 These are candidates for the shared misconception, anachronism and unresolved-question registers. This task did not edit those registers; a register owner should review each one. Source IDs are the provisional ones in [proposed-registry-changes.md](proposed-registry-changes.md).
 
 ## Updates to existing entries

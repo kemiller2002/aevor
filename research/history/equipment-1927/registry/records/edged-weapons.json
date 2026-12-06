@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "edged-weapons",
   "prefix": "EDG",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-EDG-001",
@@ -3754,7 +3754,7 @@
       "canonicalName": "Safety pocket axe (folding-guard belt axe)",
       "category": "edged-weapons",
       "subcategory": "occupational-implements",
-      "description": "A small belt axe, 11-12 inches long and about 20-27 ounces, whose hinged steel guard closes over the edge so it can be carried on the belt or in a pocket. Marble's safety pocket axes were listed at Von Lengerke & Antoine, Chicago, at about $2.25 to $4.50 with leather sheaths; Marble's Boy Scout axe ($1.50), the Boy Scout axe with nail puller ($1.75) and a KA-BAR belt axe ($3.00) were on the same page.",
+      "description": "A small belt axe, 11-12 inches long and about 20-27 ounces, whose hinged steel guard closes over the edge so it can be carried on the belt or in a pocket. Marble's safety pocket axes were listed at Von Lengerke & Antoine, Chicago, at $1.79 to $4.50 (sheaths extra, 85 cents to $1.10); Marble's Boy Scout axe ($1.50), the Boy Scout axe with nail puller ($1.75) and a KA-BAR belt axe ($3.00) were on the same page.",
       "introduction": {
         "date": "1898",
         "note": "Approximate (Marble's safety axe, late 1890s; background knowledge).",
@@ -3801,7 +3801,7 @@
       "canonicalName": "Imported English sheath knife (Sheffield hunting knife)",
       "category": "edged-weapons",
       "subcategory": "pocket-and-sporting-knives",
-      "description": "Sheffield-made fixed-blade hunting knives sold in Chicago as premium sporting knives: the 'Manitou' ('made in England, from the finest razor steel'; 6-8 inch blades, $3.50-$4.00), Wade & Butcher's 'Guide' with a stag handle and swaged clip point ($2.00-$2.50 with sheath), a 'Trapper' whose maker the page does not name, and Joseph Rodgers's 'Pioneer' with double guard ($5.00-$6.00).",
+      "description": "Sheffield-made fixed-blade hunting knives sold in Chicago as premium sporting knives: the 'Manitou' ('made in England, from the finest razor steel'; 5-8 inch blades, $3.25-$4.00), Wade & Butcher's 'Guide' with a stag handle and swaged clip point ($2.00-$2.50 with sheath), a 'Trapper' whose maker the page does not name, and Joseph Rodgers's 'Pioneer' with double guard ($5.00-$6.00).",
       "introduction": {
         "date": "1850",
         "note": "Approximate.",
@@ -4921,8 +4921,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 112",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. 6 x 2 x 1 in. $1.25."
+      "locator": "p. 112 (leaf n57)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n57 (EQT-081, 2026-12-06); 'net' prices. 6 x 2 x 1 in. $1.25."
     },
     {
       "id": "PR-EDG-0058",
@@ -4938,8 +4938,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 112",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 112 (leaf n57)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n57 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-EDG-0059",
@@ -5057,8 +5057,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 105",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 105 (leaf n53)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n53 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-EDG-0066",
@@ -5074,13 +5074,13 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 105",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 105 (leaf n53)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n53 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-EDG-0067",
       "equipmentId": "EQ-EDG-0055",
-      "itemAsListed": "Marble's tube sheath, 4.5, 5 and 6-inch lengths, sold separately",
+      "itemAsListed": "Marble's tube sheath, 4¼, 5 and 6-inch lengths, sold separately",
       "amount": 0.6,
       "amountHigh": 0.75,
       "currency": "USD",
@@ -5092,8 +5092,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 104",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Longer lengths 75 cents."
+      "locator": "p. 104 (leaf n53)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n53 (EQT-081, 2026-12-06); 'net' prices. Longer lengths 75 cents. C6789, under 'Hunting Knife Sheaths'; 7-8 in. $0.75."
     },
     {
       "id": "PR-EDG-0068",
@@ -5109,14 +5109,14 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 113",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Sheath $1.25 (OCR)."
+      "locator": "p. 113 (leaf n57)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n57 (EQT-081, 2026-12-06); 'net' prices. Sheath $1.25 (OCR)."
     },
     {
       "id": "PR-EDG-0069",
       "equipmentId": "EQ-EDG-0057",
       "itemAsListed": "Marble's safety pocket axe",
-      "amount": 2.25,
+      "amount": 1.79,
       "amountHigh": 4.5,
       "currency": "USD",
       "unit": "each",
@@ -5127,14 +5127,14 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 113",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Range approximate from OCR."
+      "locator": "p. 113 (leaf n57)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n57 (EQT-081, 2026-12-06); 'net' prices. Range approximate from OCR. C8814 printed $1.79 (possible misprint)."
     },
     {
       "id": "PR-EDG-0070",
       "equipmentId": "EQ-EDG-0058",
-      "itemAsListed": "'Manitou' English sheath knife, 6-8 in. blade",
-      "amount": 3.5,
+      "itemAsListed": "'Manitou' English sheath knife, 5-8 in. blade",
+      "amount": 3.25,
       "amountHigh": 4.0,
       "currency": "USD",
       "unit": "each",
@@ -5145,8 +5145,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 103",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 103 (leaf n52)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n52 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-EDG-0071",
@@ -5162,8 +5162,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 103",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 103 (leaf n52)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n52 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-EDG-0072",
@@ -5180,8 +5180,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 104",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. 6 in. blade $6.00."
+      "locator": "p. 104 (leaf n53)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n53 (EQT-081, 2026-12-06); 'net' prices. 6 in. blade $6.00."
     },
     {
       "id": "PR-EDG-0073",
@@ -5197,8 +5197,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-EDG-0074",
@@ -5214,8 +5214,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 93",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 93 (leaf n47)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n47 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-EDG-0075",
@@ -5231,8 +5231,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. OCR; foils with figure-8 guards $3.50 and $5.00 a pair."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices. OCR; foils with figure-8 guards $3.50 and $5.00 a pair."
     },
     {
       "id": "PR-EDG-0076",
@@ -5248,8 +5248,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-EDG-0077",
@@ -5265,8 +5265,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 113",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Sheath with belt loop 75 cents."
+      "locator": "p. 113 (leaf n57)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n57 (EQT-081, 2026-12-06); 'net' prices. Sheath with belt loop 75 cents."
     },
     {
       "id": "PR-EDG-0078",
@@ -5282,8 +5282,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 113",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 113 (leaf n57)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n57 (EQT-081, 2026-12-06); 'net' prices. No 'net' printed against this price."
     }
   ],
   "availabilityObservations": [
@@ -6031,5 +6031,8 @@
       "note": "The imported Sheffield sheath knife is the premium kind of the general hunting and sheath knife. Added by EQT-067 (review R4-13)."
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

@@ -2,10 +2,11 @@
   "schemaVersion": 1,
   "workstream": "medical-and-scientific",
   "prefix": "MED",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "batches": [
     "EQB-003",
-    "EQB-007"
+    "EQB-007",
+    "EQB-008"
   ],
   "sources": [
     {
@@ -781,6 +782,36 @@
       "limitations": "Downstate rural county; 1921; OCR text only.",
       "locator": "p. 502 (leaves n517-n518)",
       "geography": "Randolph County, Illinois"
+    },
+    {
+      "id": "SRC-MED-052",
+      "authorOrInstitution": "Supreme Court of Illinois (via Caselaw Access Project)",
+      "title": "Burns v. Industrial Commission, 356 Ill. 602 (1934)",
+      "publicationDate": "1934-06-15",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-06",
+      "url": "https://static.case.law/ill/356/cases/0602-01.json",
+      "summary": "Workmen's compensation death claim, Peoria. The attending physician, Dr J. P. Jennings, saw the patient daily from July 1930 and two or three times a day from 18 July until his death on 9 August 1930; he testified 'that the usual charges were three dollars for a day call and five dollars for a night call, and that he estimated his bill ought to be about $225'. The award included $225 for medical and hospital services.",
+      "reliability": "Sworn testimony recited by the Supreme Court.",
+      "limitations": "Peoria, not Chicago; 1930. One physician's statement of 'usual' charges.",
+      "locator": "CAP case id 5805367",
+      "geography": "Peoria, Illinois"
+    },
+    {
+      "id": "SRC-MED-053",
+      "authorOrInstitution": "Illinois State Medical Society (Illinois Medical Journal)",
+      "title": "Illinois Medical Journal 51, no. 4 (April 1927): discussion citing the Central Illinois Radiological Society fee bill",
+      "publicationDate": "1927-04",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_illinois-medical-journal_1927-04_51_4",
+      "summary": "A downstate radiologist: the Central Illinois Radiological Society 'has adopted a fee schedule that applies to all x-ray laboratories outside of Chicago', probably 'not strictly enforced'. 'In the fee bill of the Central Illinois Radiological Society, $5.00 is the charge for x-ray of the foot, ankle, wrist or hand ... For a gastro-intestinal examination the charge is listed at $25.00.' 'The present cost of Coolidge tubes runs from $125.00 to $260.00 a piece with no guarantees.'",
+      "reliability": "Statement by a practising radiologist in the state society's journal, 1927.",
+      "limitations": "OCR text; expressly excludes Chicago. The speaker's name was not recorded.",
+      "locator": "April 1927 issue, discussion on costs of diagnosis",
+      "geography": "Illinois outside Chicago"
     }
   ],
   "equipment": [
@@ -1490,6 +1521,11 @@
           "sourceId": "SRC-MED-011",
           "locator": null,
           "supports": "V. Mueller catalog includes electro-medical and X-ray apparatus (1911)"
+        },
+        {
+          "sourceId": "SRC-MED-053",
+          "locator": "April 1927",
+          "supports": "Downstate x-ray fee bill ($5 extremity, $25 gastro-intestinal) and Coolidge tube prices ($125-260)."
         }
       ],
       "unresolvedQuestions": [
@@ -5145,10 +5181,15 @@
           "sourceId": "SRC-CHP-002",
           "locator": "pp. 106, 215",
           "supports": "Call fees stable within a locality; sliding scale mainly among specialists; average charges per case."
+        },
+        {
+          "sourceId": "SRC-MED-052",
+          "locator": "356 Ill. 602",
+          "supports": "Usual charges of $3 for a day call and $5 for a night call, Peoria, 1930."
         }
       ],
       "unresolvedQuestions": [
-        "Chicago Medical Society or branch society fee bill in force in 1927 (UQ-255).",
+        "Chicago Medical Society or branch society fee bill in force in 1927 (UQ-255); the nearest Illinois figures are downstate (Peoria 1930: $3 day call, $5 night call).",
         "Lodge and company practice terms in Chicago (UQ-261)."
       ],
       "reviewStatus": "unreviewed",
@@ -6425,6 +6466,92 @@
       "sourceId": "SRC-MED-046",
       "locator": "leaf n1571",
       "notes": "Hospital ambulance (Augustana Hospital). Directory of about 1930-31. Other Chicago entries: Washington Boulevard $6-15; Jackson Park $8 for the first mile plus mileage; American Hospital by distance (UQ-104)."
+    },
+    {
+      "id": "PR-MED-0067",
+      "equipmentId": "EQ-MED-0079",
+      "itemAsListed": "Physician's day call ('usual charges')",
+      "amount": 3,
+      "currency": "USD",
+      "unit": "per call",
+      "priceType": "fee",
+      "date": "1930-08",
+      "place": "Peoria, Illinois",
+      "seller": "General practitioner",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-052",
+      "locator": "356 Ill. 602",
+      "notes": "Downstate Illinois comparator. Matches the $3 house call of the existing comparators."
+    },
+    {
+      "id": "PR-MED-0068",
+      "equipmentId": "EQ-MED-0079",
+      "itemAsListed": "Physician's night call ('usual charges')",
+      "amount": 5,
+      "currency": "USD",
+      "unit": "per call",
+      "priceType": "fee",
+      "date": "1930-08",
+      "place": "Peoria, Illinois",
+      "seller": "General practitioner",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-052",
+      "locator": "356 Ill. 602",
+      "notes": "Downstate Illinois comparator. A terminal illness of about five weeks with daily, then two or three daily, calls came to about $225."
+    },
+    {
+      "id": "PR-MED-0069",
+      "equipmentId": "EQ-MED-0011",
+      "itemAsListed": "X-ray of the foot, ankle, wrist or hand (Central Illinois Radiological Society fee bill)",
+      "amount": 5,
+      "currency": "USD",
+      "unit": "per examination",
+      "priceType": "fee",
+      "date": "1927-04",
+      "place": "Illinois outside Chicago",
+      "seller": "X-ray laboratories",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-053",
+      "locator": "Illinois Medical Journal, April 1927",
+      "notes": "Society fee bill, said not to be strictly enforced; expressly not Chicago."
+    },
+    {
+      "id": "PR-MED-0070",
+      "equipmentId": "EQ-MED-0011",
+      "itemAsListed": "Gastro-intestinal x-ray examination (Central Illinois Radiological Society fee bill)",
+      "amount": 25,
+      "currency": "USD",
+      "unit": "per examination",
+      "priceType": "fee",
+      "date": "1927-04",
+      "place": "Illinois outside Chicago",
+      "seller": "X-ray laboratories",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-053",
+      "locator": "Illinois Medical Journal, April 1927",
+      "notes": "As PR-MED-0069."
+    },
+    {
+      "id": "PR-MED-0071",
+      "equipmentId": "EQ-MED-0011",
+      "itemAsListed": "Coolidge x-ray tubes",
+      "amount": 125,
+      "amountHigh": 260,
+      "currency": "USD",
+      "unit": "each, no guarantee",
+      "priceType": "consumable",
+      "date": "1927-04",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-MED-053",
+      "locator": "Illinois Medical Journal, April 1927",
+      "notes": "Tubes wore out and were replaced; the radiologist gives this as a reason for high x-ray fees."
     }
   ],
   "availabilityObservations": [

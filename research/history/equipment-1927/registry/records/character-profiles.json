@@ -2,10 +2,11 @@
   "schemaVersion": 1,
   "workstream": "character-profiles",
   "prefix": "CHP",
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "batches": [
     "EQB-004",
-    "EQB-006"
+    "EQB-006",
+    "EQB-008"
   ],
   "sources": [
     {
@@ -177,6 +178,51 @@
       "summary": "Chicago theatre owners held to a compromise offer of a 5% increase for dissatisfied theatre musicians, which would bring them up to $60 to $90 a week; the original 700 strikers' request for 10% had grown in other cities to demands of up to 50%.",
       "reliability": "National news weekly; the figures are the owners' offer as reported.",
       "limitations": "1924, three years before 1927; theatre (pit) musicians, mostly Local 10, not dance-band or cabaret players; the earlier Time article with the pre-increase range was not reached (its archive URL returned 404). Read through a web-fetch extract of the archive page."
+    },
+    {
+      "id": "SRC-CHP-012",
+      "authorOrInstitution": "Benjamin E. Mays and Joseph W. Nicholson (Institute of Social and Religious Research)",
+      "title": "The Negro's Church",
+      "publicationDate": "1933",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/the-negros-church",
+      "locator": "pp. 185-187 (salaries and parsonages of 588 urban pastors), p. 264, Appendix tables 30-31 (p. 311); OCR text.",
+      "geography": "Twelve cities including Chicago (field work 1930); national comparison",
+      "summary": "Of 588 pastors of 609 urban Black churches in twelve cities (Chicago among five northern cities), 34.4% received under $1,000 in 1930, 35.0% $1,000 to $2,000, 21.3% $2,000 to $3,000, 7.8% $3,000 to $4,000 and 1.5% more; the average was $1,481.52. 334 of 599 churches (55.8%) furnished a parsonage, more often the higher the salary. Some pastors received 'free rent, light and heat, and often free cars and other gifts', others supplemented salary with other work. A comparison table from H. Paul Douglass, 1000 City Churches (1926), shows white city pastors' salaries mostly above $2,000.",
+      "reliability": "Systematic field survey by trained researchers.",
+      "limitations": "1930 data, not 1927; the salary figures are not given for Chicago separately in the passages read; OCR text, digits not checked against page images."
+    },
+    {
+      "id": "SRC-CHP-013",
+      "authorOrInstitution": "U.S. Bureau of the Census",
+      "title": "Fifteenth Census of the United States: 1930. Distribution, Volume I, Retail Distribution, Part 1",
+      "publicationDate": "1933",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/fifteenthcensuso11unit",
+      "locator": "Introductory text, leaves about n26 and n35 (OCR); Illinois table 14 seen but its OCR is unusable.",
+      "geography": "United States, 1929",
+      "summary": "In 1929 the United States had 58,258 drug stores with sales of $1,690,398,682; 3,513 were run by 249 chains (18.5% of sales). Drug stores did 3.44% of all retail business, 'of which one-third to one-half is the sale of drug commodities and the balance is fountain sales, tobacco products, candy, books and miscellaneous merchandise'; 'contrary to general belief, more than 50,000 of the 58,258 drug stores are single-store independents'. Grocery stores sold groceries and seasonal produce, and 'combination stores' added fresh meats. 25,701 stores were operated by Black proprietors, with sales of $101,146,043, chiefly groceries, filling stations, restaurants, cigar stands and drug stores.",
+      "reliability": "Federal census of retail trade.",
+      "limitations": "1929, two years after 1927, and national; Chicago figures were not extracted. Sales are not proprietors' incomes."
+    },
+    {
+      "id": "SRC-CHP-014",
+      "authorOrInstitution": "Earl R. Beckner",
+      "title": "A History of Labor Legislation in Illinois",
+      "publicationDate": "1929",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/historyoflaborle00beck",
+      "locator": "Chapter on child labor legislation, pp. 163, 169, 174-176; OCR text.",
+      "geography": "Illinois",
+      "summary": "The 1903 act prohibited employing children under fourteen at any gainful occupation in a theatre or place of amusement where liquor was sold, or in any mercantile institution, store, office, hotel, laundry, manufacturing establishment, bowling alley, elevator, factory or workshop, or as a messenger or driver therefor (p. 163). A 1910-11 campaign led by the Consumers' League to regulate the street trades, which the Child Labor Law did not cover, failed in committee (p. 169). The 1917 act (Laws of 1917, p. 511) made school authorities issue employment certificates for children of fourteen to sixteen on personal application with a parent, after examining the school record (able to read and write simple English sentences, five years of elementary school, 130 days' attendance in the preceding year), a physician's certificate of physical fitness, proof of age (birth certificate, baptismal certificate, passport, other record, or two physicians' statement) and the employer's statement of the job and hours (pp. 175-176).",
+      "reliability": "Scholarly legislative history (University of Chicago Press) citing the statutes.",
+      "limitations": "Secondary summary; the 1927 text of the statutes and any Chicago ordinance on street trades or newsboys were not read. OCR text."
     }
   ],
   "equipment": [],
@@ -188,7 +234,7 @@
       "id": "CP-001",
       "archetype": "Wealthy socialite (Gold Coast or North Shore household)",
       "summary": "A woman of inherited or married wealth on the Near North Side Gold Coast or the North Shore. Her equipment is distinguished less by objects nobody else could name than by the top grade of everything (genuine fur, silk, a luxury car), by things that need staff to run, and by institutional services (bank vaults, hotels, Pullman compartments, ocean liners) that ordinary Chicagoans rarely entered.",
-      "economicContext": "No income figure for wealthy Chicago households was found in this program; her means are inferred from what she buys, not documented. The useful measure is what her possessions cost in other people's wages. A senior patrolman's appropriated salary was $2,425 a year, $46.63 a week (SRC-ECO-007, derived). Against that: a genuine muskrat coat at $198.98 by mail (Ward, fall 1926; a State Street furrier's price is not documented) was 4.3 weeks of his pay; a Cadillac at $3,190 to $5,500 (pass 11, SRC-TRN-004) was 1.3 to 2.3 years of it; a Kelvinator at $210 to $225 (SRC-DOM-010, SRC-DOM-011) was about nine weeks of unskilled factory pay ($24.13, SRC-ECO-013). A city chauffeur was appropriated $38.00 a week (SRC-ECO-007), so a driver alone cost her household about $1,976 a year (derived, 52 weeks), close to a first-year patrolman's whole salary ($2,065). Cunard Cabin class round trip to Europe was $290 up (SRC-TRN-039). Those running costs, not the purchase prices, are what separated her from the merely comfortable.",
+      "economicContext": "No household income figure was found, but the 1927 income-tax returns give the scale of wealth: of 378,858 Illinois returns, 8,593 (2.3%) reported net income of $25,000 or more, 994 (0.26%) $100,000 or more and 24 a million or more, while 246,639 returns were filed from Chicago (SRC-ECO-049, Tables 9 and 11; returns are not households). Her means are inferred from what she buys. The useful measure is what her possessions cost in other people's wages. A senior patrolman's appropriated salary was $2,425 a year, $46.63 a week (SRC-ECO-007, derived). Against that: a genuine muskrat coat at $198.98 by mail (Ward, fall 1926; a State Street furrier's price is not documented) was 4.3 weeks of his pay; a Cadillac at $3,190 to $5,500 (pass 11, SRC-TRN-004) was 1.3 to 2.3 years of it; a Kelvinator at $210 to $225 (SRC-DOM-010, SRC-DOM-011) was about nine weeks of unskilled factory pay ($24.13, SRC-ECO-013). A city chauffeur was appropriated $38.00 a week (SRC-ECO-007), so a driver alone cost her household about $1,976 a year (derived, 52 weeks), close to a first-year patrolman's whole salary ($2,065). Cunard Cabin class round trip to Europe was $290 up (SRC-TRN-039). Those running costs, not the purchase prices, are what separated her from the merely comfortable.",
       "possessions": {
         "everydayCarry": [
           {
@@ -220,6 +266,11 @@
             "equipmentId": "EQ-PER-0001",
             "label": "Large-size paper currency",
             "note": "All paper money was large-size; small-size notes are 1929 (EQ-PER-0002 is an anachronism)."
+          },
+          {
+            "equipmentId": "EQ-PER-0083",
+            "label": "Imported French perfume",
+            "note": null
           }
         ],
         "clothing": [
@@ -252,6 +303,16 @@
             "equipmentId": "EQ-CLO-0024",
             "label": "Corset-brassiere or girdle",
             "note": "Foundation garments did not vanish in the 1920s (clothing dossier)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0078",
+            "label": "Mink or ermine coat",
+            "note": "Alongside the genuine fur coat (EQ-CLO-0030): mink $695-1,950 in the August sale, $1,250-3,000 regular (Miller & Co., 1927)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0081",
+            "label": "Paris model or imported evening gown",
+            "note": null
           }
         ],
         "occupational": [
@@ -275,7 +336,7 @@
           {
             "equipmentId": "EQ-TRN-0005",
             "label": "Luxury automobile",
-            "note": "LaSalle, Cadillac or Packard class, $2,495 to $5,500 f.o.b.; GMAC terms were advertised even for LaSalles (SRC-TRN-004)."
+            "note": "LaSalle, Cadillac or Packard class, $2,495 to $5,500 f.o.b.; GMAC terms were advertised even for LaSalles (SRC-TRN-004). 1927 list prices $2,585-10,300 (SRC-TRN-014); used Lincolns $450-4,500 in Chicago (SRC-TRN-073)."
           },
           {
             "equipmentId": "EQ-COM-0064",
@@ -291,6 +352,16 @@
             "equipmentId": "EQ-CLO-0072",
             "label": "Jewellery (rings, pearls, brooches)",
             "note": "Partial: EQ-CLO-0072 covers engagement and wedding rings, including diamond solitaires at catalogue prices. A socialite's genuine pearls and fine brooches are not registered; EQ-CLO-0073 is the imitation pearls and costume brooches of ordinary buyers and is not her grade. No 1927 Chicago jewellers' prices were researched."
+          },
+          {
+            "equipmentId": "EQ-CLO-0079",
+            "label": "Platinum and diamond rings, brooches and bracelet",
+            "note": "Refines \"Jewellery (rings, pearls, brooches)\" (EQ-CLO-0072)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0080",
+            "label": "Pearl necklace, natural or cultured",
+            "note": null
           }
         ],
         "household": [
@@ -328,6 +399,31 @@
             "equipmentId": "EQ-OCC-0044",
             "label": "Servants' uniforms and kit",
             "note": "She is the employer here: maids' and chauffeur's working dress. Who paid for it in private households is unresearched."
+          },
+          {
+            "equipmentId": "EQ-DOM-0069",
+            "label": "Sterling flatware and hollowware service",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0070",
+            "label": "Fine china dinner service",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0071",
+            "label": "Oriental rugs",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0072",
+            "label": "Lake Shore Drive or Lincoln Park apartment (rented or co-operative), with maids' rooms",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0100",
+            "label": "Radio-phonograph combination console",
+            "note": null
           }
         ],
         "occasionallyAccessible": [
@@ -350,6 +446,21 @@
             "equipmentId": "EQ-COM-0013",
             "label": "Long-distance telephone service",
             "note": "Charged by distance and time; 1927 Chicago tariffs not found."
+          },
+          {
+            "equipmentId": "EQ-CLO-0082",
+            "label": "Summer fur storage at a department store or furrier",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0075",
+            "label": "Chicago Civic Opera seats",
+            "note": "Box subscriptions not priced (UQ)."
+          },
+          {
+            "equipmentId": "EQ-TRN-0084",
+            "label": "Family speed runabout at the lake",
+            "note": "If a North Shore household."
           }
         ],
         "employerOrInstitution": [
@@ -367,6 +478,11 @@
             "equipmentId": "EQ-SEC-0017",
             "label": "Central station alarm and guard response service",
             "note": "Insurer-graded protection sold to the prosperous and to businesses (SRC-SEC-010)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0076",
+            "label": "Children's private day or boarding school",
+            "note": null
           }
         ],
         "travel": [
@@ -394,6 +510,21 @@
             "equipmentId": "EQ-TRN-0049",
             "label": "United States passport",
             "note": "$10, valid two years (weak evidence)."
+          },
+          {
+            "equipmentId": "EQ-TRN-0083",
+            "label": "Fitted dressing case",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0086",
+            "label": "First-class transatlantic passage",
+            "note": "Alternative to Cabin class."
+          },
+          {
+            "equipmentId": "EQ-TRN-0085",
+            "label": "Twentieth Century Limited to New York",
+            "note": null
           }
         ],
         "emergency": [
@@ -426,6 +557,10 @@
         {
           "name": "Widow living in an apartment hotel",
           "note": "Apartment hotels with kitchenettes existed by 1927 (EQ-DOM-0037). Staff, laundry and meals came with the rent, so she owned clothes, jewellery, a trunk and little furniture."
+        },
+        {
+          "name": "North Shore house (EQT-085)",
+          "note": "A new North Shore house with oil heating and a mechanical refrigerator, as advertised in 1927 ($16,500 in Hubbard Woods; EQ-DOM-0073), with an oil burner on the boiler (EQ-DOM-0074)."
         }
       ],
       "confidence": "weakly-inferred",
@@ -450,7 +585,16 @@
         "SRC-DOM-008",
         "SRC-DOM-010",
         "SRC-TRN-005",
-        "SRC-TRN-043"
+        "SRC-TRN-043",
+        "SRC-ECO-049",
+        "SRC-CLO-022",
+        "SRC-CLO-023",
+        "SRC-DOM-042",
+        "SRC-DOM-048",
+        "SRC-DOM-049",
+        "SRC-TRN-072",
+        "SRC-TRN-073",
+        "SRC-COM-053"
       ],
       "notes": "Documented: individual prices and the wage figures used for comparison. Inferred: the assembly of these items in one household, and every claim about wealthy women's habits; no source on Chicago society households was read. Luxury prices are mostly mail-order or national list prices, which understate what Loop and Michigan Avenue shops charged."
     },
@@ -490,6 +634,21 @@
             "equipmentId": "EQ-PER-0026",
             "label": "Cigars",
             "note": "Price size was a class marker (5-cent against 10-cent and up)."
+          },
+          {
+            "equipmentId": "EQ-PER-0084",
+            "label": "Sterling or gold cigarette case and amber holder",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0024",
+            "label": "Dunhill-type pocket lighter",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0018",
+            "label": "Gold strap wristwatch, as an alternative to the pocket watch",
+            "note": null
           }
         ],
         "clothing": [
@@ -522,6 +681,11 @@
             "equipmentId": "EQ-CLO-0033",
             "label": "Dinner jacket",
             "note": "For dinners and clubs; no 1927 Chicago price found."
+          },
+          {
+            "equipmentId": "EQ-CLO-0047",
+            "label": "Customized or custom-tailored suits",
+            "note": "Rothschild \"customized\" suits $65-95 against \"the $150 custom tailor\" (Tribune, 23 March 1927)."
           }
         ],
         "occupational": [
@@ -588,6 +752,16 @@
             "equipmentId": "EQ-DOM-0019",
             "label": "Electric washing machine",
             "note": "$79.50 to $87.50; often on instalments."
+          },
+          {
+            "equipmentId": "EQ-PER-0084",
+            "label": "Humidor",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0071",
+            "label": "Oriental rug, if prosperous",
+            "note": null
           }
         ],
         "occasionallyAccessible": [
@@ -604,7 +778,7 @@
           {
             "equipmentId": "EQ-TRN-0009",
             "label": "Taxicab",
-            "note": "1.1% of downtown patrons came by cab (SRC-TRN-031)."
+            "note": "1.1% of downtown patrons came by cab (SRC-TRN-031). Yellow Cab, 1927: 45c for the first mile; from 28 October 1927 the meter read 25c for the first fifth of a mile and 10c for each further two-fifths."
           },
           {
             "equipmentId": "EQ-TRN-0019",
@@ -652,6 +826,11 @@
             "equipmentId": "EQ-COM-0042",
             "label": "Photostat service",
             "note": "Institutional, wet and slow."
+          },
+          {
+            "equipmentId": "EQ-COM-0099",
+            "label": "Office private branch exchange (Loop firm switchboard, worked by a company operator)",
+            "note": null
           }
         ],
         "travel": [
@@ -713,7 +892,11 @@
         "SRC-CLO-001",
         "SRC-CLO-004",
         "SRC-DOM-005",
-        "SRC-MED-015"
+        "SRC-MED-015",
+        "SRC-TRN-064",
+        "SRC-COM-051",
+        "SRC-PER-022",
+        "SRC-CLO-027"
       ],
       "notes": "Documented: office equipment prices (Ward 1927), clerical salary medians (1926, national) and the downtown travel survey. Inferred: the executive's own salary and household, which are not documented. Dictating machines and cash registers were not priced in the program and are omitted."
     },
@@ -794,9 +977,9 @@
             "note": null
           },
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-PER-0081",
             "label": "Personal working library",
-            "note": "Not registered in the equipment registry. Books and offprints; no 1927 prices for scholarly books were researched (antiquarian books are EQ-CER-0038)."
+            "note": "Partial match: the record gives publishers' net prices for new scholarly books, 1927-28 (University of Chicago Press: 12mo monographs $1.50 to $2.50, series volumes $4.00, a five-volume set $22.00, pamphlets 25 cents). Offprints, review copies, gifts and secondhand books are not covered; antiquarian books are EQ-CER-0038."
           }
         ],
         "personallyOwned": [
@@ -955,7 +1138,8 @@
         "SRC-CER-037",
         "SRC-EXP-003",
         "SRC-OCC-022",
-        "SRC-ECO-027"
+        "SRC-ECO-027",
+        "SRC-PER-021"
       ],
       "notes": "Documented: equipment prices, teachers' medians, and the qualitative CCMC comparison of physicians' and college teachers' incomes (1929). Not documented: any 1927 professor's salary, faculty housing, or university library equipment. The salary position is the weakest part of this profile."
     },
@@ -1418,14 +1602,16 @@
         "SRC-SEC-009",
         "SRC-DOM-019",
         "SRC-TRN-002",
-        "SRC-OCC-022"
+        "SRC-OCC-022",
+        "SRC-MED-052",
+        "SRC-MED-053"
       ],
-      "notes": "Documented: kit contents and prices (supply-house catalogues 1916 and 1924, Ward 1927) and the prescription-permit system. Income figures are 1929 national figures, two years after 1927. Medical licensing and narcotic law in 1927 Illinois were not researched."
+      "notes": "Documented: kit contents and prices (supply-house catalogues 1916 and 1924, Ward 1927) and the prescription-permit system. Income figures are 1929 national figures, two years after 1927. Medical licensing and narcotic law in 1927 Illinois were not researched. Fee comparators (EQT-080): a Peoria physician's usual charges in 1930 were $3 for a day call and $5 for a night call (SRC-MED-052), which with the existing $2 office and $3 house-call figures supports an inferred Chicago range of $2-3 by day and about $5 at night; a downstate x-ray fee bill of 1927 charged $5 for an extremity film and $25 for a gastro-intestinal series (SRC-MED-053, expressly not Chicago). At about $4,700 a year net and $3 a call he needed about 30 paid calls a week for the net alone (derived arithmetic, not documented)."
     },
     {
       "id": "CP-006",
       "archetype": "Private investigator (one-man office or agency operative)",
-      "summary": "An investigator whose real equipment is information: city and telephone directories, the telephone, notebooks, a typewriter for reports, a camera, transit fares and contacts. He has no star and no state licence, because Illinois did not license private detectives until 1937. A firearm is not part of the default kit: carrying one concealed was illegal without a discretionary licence and was prosecuted.",
+      "summary": "An investigator whose real equipment is information: city and telephone directories, the telephone, notebooks, a typewriter for reports, a camera, transit fares and contacts. He has no star and no state licence, because Illinois did not license private detectives until the act of 1933 (amended 1937). A firearm is not part of the default kit: carrying one concealed was illegal and was prosecuted; the 1925 act had no carry licence, only on-duty exemptions for peace officers and named employees (EQ-SEC-0037).",
       "economicContext": "No private investigator's earnings were found. Two documented figures bracket him: a Chicago patrolman's appropriated salary of $2,065 in his first year and $2,425 after three years ($39.71 to $46.63 a week, SRC-ECO-007), which many investigators had once drawn; and the 1926 median general clerk's $19.38 a week (SRC-CHP-003), which a junior agency operative may have been nearer. Against $40 a week: a folding roll-film camera at $6.35 to $26.45 (Ward 1927) was 0.2 to 0.7 of a week; a roll of film 20 to 44 cents; a rebuilt standard typewriter at $51.25 1.3 weeks; twelve elevated rides $1.20 (SRC-ECO-008, derived). His costs were mostly time, fares and telephone calls, not equipment. Closer substitutes than a clerk: the City of Chicago paid civilian investigators $1,680 to $1,980 and chief investigators $3,000 a year in 1927 (SRC-ECO-007, about pp. 5177-5181); police detectives in twelve cities averaged $2,589.49 in 1925 (SRC-ECO-031, p. 62). Still no private agency operative's pay.",
       "possessions": {
         "everydayCarry": [
@@ -1462,7 +1648,7 @@
           {
             "equipmentId": "EQ-SEC-0036",
             "label": "Agency card or badge",
-            "note": "A private document; it could not resemble the police star (ordinance sect. 3118, fine $10 to $100)."
+            "note": "A private document; it could not resemble the police star (ordinance sect. 3118, fine $10 to $100). No state licence card in 1927: the state act dates from 1933."
           }
         ],
         "clothing": [
@@ -1658,9 +1844,12 @@
         "SRC-TRN-031",
         "SRC-ARM-002",
         "SRC-OCC-022",
-        "SRC-ECO-031"
+        "SRC-ECO-031",
+        "SRC-SEC-052",
+        "SRC-SEC-053",
+        "SRC-SEC-054"
       ],
-      "notes": "Documented: the absence of state licensing (1915 O'Brien decision, 1937 state licensing), the star ordinance, and the prices of his ordinary kit. Not documented: any 1927 Chicago investigator's pay, agency practice or kit; EQ-OCC-0007 itself is a category record holding questions."
+      "notes": "Documented: the absence of state licensing (1915 O'Brien decision, state licensing from the act of 26 June 1933, amended 1937), the star ordinance, and the prices of his ordinary kit. Not documented: any 1927 Chicago investigator's pay, agency practice or kit; EQ-OCC-0007 itself is a category record holding questions. Billing comparator (EQT-080): an Illinois agency billed a county $10 a day per investigator plus expenses in 1930-32 (SRC-SEC-052), about a quarter of his $40 week for one client-day; the difference went to the agency. Before 1933 Chicago watch-service men could get a special policeman's appointment from the police department (SRC-SEC-053, 1941 case on earlier practice)."
     },
     {
       "id": "CP-007",
@@ -1767,7 +1956,7 @@
           {
             "equipmentId": "EQ-TRN-0009",
             "label": "Taxicab on the paper's account",
-            "note": "Whether papers paid cab fares is not documented."
+            "note": "Whether papers paid cab fares is not documented. Metered Yellow Cab: 45c for the first mile; 25c flag for the first fifth of a mile from 28 October 1927."
           },
           {
             "equipmentId": "EQ-SEC-0029",
@@ -1862,7 +2051,8 @@
         "SRC-ECO-035",
         "SRC-ECO-036",
         "SRC-ECO-037",
-        "SRC-ECO-038"
+        "SRC-ECO-038",
+        "SRC-TRN-064"
       ],
       "notes": "Weakest of the urban occupational profiles: no 1927 source on Chicago reporters' kit, pay or credentials was read (occupational dossier). Documented: camera and office equipment prices, flash practice, printers' scale."
     },
@@ -2157,6 +2347,11 @@
             "equipmentId": "EQ-OCC-0026",
             "label": "Employer machines and personal kit",
             "note": "Machines, jigs, gauges and output recorders were the company's."
+          },
+          {
+            "equipmentId": "EQ-PER-0082",
+            "label": "Weekly pay envelope",
+            "note": "Inferred from the archetype (EQT-083): wages in cash in an envelope were the usual plant practice."
           }
         ],
         "personallyOwned": [
@@ -2233,6 +2428,11 @@
             "equipmentId": "EQ-COM-0010",
             "label": "Coin telephone",
             "note": "Only 19.7% of families had a telephone."
+          },
+          {
+            "equipmentId": "EQ-DOM-0067",
+            "label": "Chain lunchroom meal (Thompson's or Raklios)",
+            "note": "Inferred from the archetype (EQT-083); 1927 menu prices not found."
           }
         ],
         "employerOrInstitution": [
@@ -2657,9 +2857,9 @@
         ],
         "travel": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-TRN-0082",
             "label": "Employee pass",
-            "note": "Not registered in the equipment registry. Railroad employee passes were not researched."
+            "note": "Federal law let carriers give free passes to their own employees and families (including furloughed, pensioned and disabled employees, and widows and minor children of those who died in service) and to interchange passes for each other's employees (SRC-TRN-063). How Chicago railroads issued them to shop and yard men in 1927 was not found."
           },
           {
             "equipmentId": "EQ-TRN-0018",
@@ -2706,7 +2906,8 @@
         "SRC-OCC-016",
         "SRC-COM-006",
         "SRC-MED-015",
-        "SRC-PER-001"
+        "SRC-PER-001",
+        "SRC-TRN-063"
       ],
       "notes": "Documented: watch rules in two Chicago railroads' rule books, watch prices, national railroad earnings, street-railway scales. Rule books date from 1919 and 1923; carrying their rules to 1927 is the stated inference. Chicago crafts' 1927 wages and uniform payment rules are unresolved."
     },
@@ -3245,7 +3446,7 @@
           {
             "equipmentId": null,
             "label": "Hired man's labour and keep",
-            "note": "Not registered in the equipment registry. Hired men lived with the family; the 1922-24 survey included them (SRC-CHP-001)."
+            "note": "Not registered in the equipment registry: a hired man is a person, not equipment. His pay is recorded as wage observations on farm hand tools (EQ-OCC-0037), the tools he worked with: Illinois, July 1927, $44.00 a month with board, $56.00 without, $2.30 and $2.90 a day (PR-OCC-0079 to PR-OCC-0082; SRC-OCC-038). $44 a month is about $10.15 a week in cash plus board. Hired men lived with the family; the 1922-24 survey included them (SRC-CHP-001)."
           },
           {
             "equipmentId": "EQ-COM-0081",
@@ -3308,7 +3509,8 @@
         "SRC-TRN-002",
         "SRC-CLO-001",
         "SRC-PER-001",
-        "SRC-ARM-004"
+        "SRC-ARM-004",
+        "SRC-OCC-038"
       ],
       "notes": "Documented: 1922-24 farm living standards for other North Central states (white families only), mail-order farm goods and prices. Inferred: carrying these to a northern Illinois household in 1927. Black farm households are excluded by the survey's design and are not covered here."
     },
@@ -3977,9 +4179,9 @@
         ],
         "occupational": [
           {
-            "equipmentId": null,
+            "equipmentId": "EQ-COM-0098",
             "label": "Discharge certificate",
-            "note": "Not registered in the equipment registry. Military discharge papers were not researched."
+            "note": "Veterans kept the original and mailed it in as proof of service for claims (6,664 unreturnable originals at the Army Finance Office in 1920); the 1924 Adjusted Compensation application asked for the 'character given on discharge certificate' (SRC-COM-049, SRC-COM-050). The form itself was not seen."
           }
         ],
         "personallyOwned": [
@@ -4092,7 +4294,9 @@
         "SRC-ARM-007",
         "SRC-ARM-008",
         "SRC-CLO-003",
-        "SRC-PER-003"
+        "SRC-PER-003",
+        "SRC-COM-049",
+        "SRC-COM-050"
       ],
       "notes": "Documented: surplus mittens by mail, gas-mask misconceptions, Veterans Bureau limb orders, Luger prices. Not documented in sources read: surplus uniform prices, discharge papers, identity tags, veterans' organisations in Chicago, and the 1924 adjusted compensation certificates (a lead, not researched). Black veterans' experience was not researched."
     },
@@ -4208,7 +4412,7 @@
           {
             "equipmentId": "EQ-TRN-0005",
             "label": "Employer's luxury car",
-            "note": null
+            "note": "1927 list prices $2,585-10,300 (SRC-TRN-014); used Lincolns $450-4,500 (SRC-TRN-073)."
           },
           {
             "equipmentId": "EQ-TRN-0010",
@@ -4280,7 +4484,8 @@
         "SRC-TRN-044",
         "SRC-TRN-003",
         "SRC-TRN-028",
-        "SRC-CLO-001"
+        "SRC-CLO-001",
+        "SRC-TRN-073"
       ],
       "notes": "Documented: licensing of chauffeurs (1915-16 lists) and for-hire drivers (1911 ordinance upheld 1913), city and union chauffeur pay, car and accessory prices. Not documented: private chauffeurs' pay, livery, housing, and race and ethnicity of chauffeurs in Chicago."
     },
@@ -5505,6 +5710,11 @@
             "equipmentId": "EQ-DOM-0001",
             "label": "Electric light",
             "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0072",
+            "label": "Servant's room in a large North Side apartment",
+            "note": "Up to three maids' rooms advertised (1927)."
           }
         ],
         "occasionallyAccessible": [
@@ -5574,6 +5784,11 @@
             "equipmentId": "EQ-DOM-0028",
             "label": "Kitchen cabinet",
             "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0016",
+            "label": "Electric refrigerator in a prosperous employer's kitchen",
+            "note": "Chicago-documented in 1927 advertisements of expensive dwellings."
           }
         ],
         "travel": [
@@ -5635,9 +5850,1060 @@
         "SRC-CLO-004",
         "SRC-CLO-012",
         "SRC-DOM-001",
-        "SRC-PER-001"
+        "SRC-PER-001",
+        "SRC-DOM-049"
       ],
       "notes": "The wage brackets are documented for about 1920 and 1930 in Chicago, and 1927 sits between them; neither is a 1927 figure. The race and nativity composition, preferences and conditions come from a 1930 study whose sample over-represents single white women in clubs and classes (the Bureau's own caution). Race is recorded as documented differences in pay and conditions, not as a trait of any worker. The Commission's case of a Florida woman abused by a suburban employer (SRC-DOM-005, pp. 371-372) shows the risk in arrangements where travel and clothes were advanced against wages; it is noted here, not generalised."
+    },
+    {
+      "id": "CP-025",
+      "archetype": "Catholic parish priest (pastor or assistant) in a Chicago parish",
+      "summary": "A Roman Catholic diocesan priest serving a Chicago parish, as pastor or as an assistant. Catholics were the largest religious body in the city; the type is described here with respect for a living tradition and as historical context only. He lives in the parish house, which by church practice belonged to and was furnished by the parish; he received a salary from the parish and at times presents from parishioners (SRC-CLO-020, pp. 1327-1328). He owns his clothing (cassocks, a black street suit, overcoat and hat), his prayer books and personal books, a watch and perhaps a car. The church, its altar furnishings and sacred vessels, the parish registers, the rectory and its furniture belong to the parish. His working day includes Mass, confessions, sick calls at any hour, parish records and, as one priest wrote in 1927, counting collections, directing repairs and 'operating automobiles, electric plants, and gasoline engines' (SRC-CLO-021, p. 410). Religious objects here have no mechanical or protective function.",
+      "economicContext": "No Catholic priest's salary was found for Chicago or for 1927. Comparators, none of them a Catholic or Chicago 1927 figure: Methodist and Congregational ministers' U.S. average $1,826 in 1926 (SRC-ECO-011), $35.12 a week derived; pastors of 609 urban Black churches in twelve cities including Chicago averaged $1,481.52 in 1930, 34.4% under $1,000, and 55.8% of the churches furnished a parsonage (SRC-CHP-012, pp. 185-187). A priest's cash salary came with a furnished house and board, so it understates his living. Labour time against the NICB unskilled reference ($24.13 a week, 49 cents an hour, SRC-ECO-013): a tailor-made cassock from a Chicago dealer at $30 to $45 (1928) was 1.2 to 1.9 weeks; a confessional cloak at $45 to $65, 1.9 to 2.7 weeks (SRC-CLO-020); a 'Missionary's Companion' sick-call set at $17 net to clergy, 0.7 of a week (Benziger 1927, EQ-CER-0026); a Douay Bible at $3.98, about 8 hours (Ward 1927); a Model T touring car at $380, 15.7 weeks. The parish's chalice at $140 to $190 (5.8 to 7.9 weeks) and a portable altar case at $210 (8.7 weeks) show why such things were institutional.",
+      "possessions": {
+        "everydayCarry": [
+          {
+            "equipmentId": "EQ-PER-0016",
+            "label": "Pocket watch",
+            "note": "Sick calls and Mass times ran by the clock; grade not documented."
+          },
+          {
+            "equipmentId": "EQ-PER-0048",
+            "label": "Rosary and pocket prayer book",
+            "note": "Ward 1927: rosaries 78 cents and $1.87, Key of Heaven 95 cents to $1.37. Personal devotional objects, no mechanical function."
+          },
+          {
+            "equipmentId": null,
+            "label": "Breviary",
+            "note": "Not registered in the equipment registry. The Roman Breviary (the Divine Office, recited daily by priests) appears in clergy periodicals read (SRC-CLO-020, p. 1341), but no 1927 edition or price was read."
+          },
+          {
+            "equipmentId": "EQ-PER-0044",
+            "label": "Pocket memorandum book",
+            "note": "Plausible, for sick-call addresses and appointments."
+          },
+          {
+            "equipmentId": "EQ-PER-0008",
+            "label": "Keys to church, sacristy and rectory",
+            "note": "Plausible."
+          },
+          {
+            "equipmentId": "EQ-PER-0004",
+            "label": "Bill fold",
+            "note": null
+          }
+        ],
+        "clothing": [
+          {
+            "equipmentId": "EQ-CLO-0076",
+            "label": "Cassock, short cape and sash",
+            "note": "Proposed record. Tailor-made, $30 to $45, cape $4.75 to $6, sash $4 to $5 (D. B. Hansen & Sons, Chicago, 1928)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0076",
+            "label": "Confessional cloak",
+            "note": "$45 to $65 (same dealer); for long hours in a cold church."
+          },
+          {
+            "equipmentId": "EQ-CLO-0001",
+            "label": "Black suit for the street",
+            "note": "Plausible; the colour and cut conventions and the price of clerical street suits were not researched."
+          },
+          {
+            "equipmentId": "EQ-CLO-0005",
+            "label": "Clerical collar",
+            "note": "Partial: the detachable-collar record covers the collar-and-stud system; the clerical collar itself was not priced."
+          },
+          {
+            "equipmentId": "EQ-CLO-0013",
+            "label": "Black wool overcoat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0006",
+            "label": "Black felt hat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0012",
+            "label": "Black shoes",
+            "note": null
+          }
+        ],
+        "occupational": [
+          {
+            "equipmentId": "EQ-CER-0026",
+            "label": "Sick-call set ('Missionary's Companion')",
+            "note": "Stole, ritual book, oil stock, candle, holy-water bottle and crucifix in a small case, $17 net to clergy (Benziger, 1 January 1927). Whether his own or the parish's is not documented. Shown in art only as a closed case, never opened as a prop (ART-ORIG-016)."
+          },
+          {
+            "equipmentId": "EQ-SEC-0045",
+            "label": "Application for sacramental wine",
+            "note": "Lawful religious exemption under the Volstead Act; the authenticated application was filed with a permitted winery or dealer. No mechanics (owner ruling)."
+          },
+          {
+            "equipmentId": "EQ-CER-0024",
+            "label": "Bible and prayer books",
+            "note": "Douay Bible $3.98 (Ward 1927)."
+          },
+          {
+            "equipmentId": null,
+            "label": "Parish registers (baptisms, marriages, deaths)",
+            "note": "Not registered in the equipment registry. The parish's sacramental records, kept by the priest; their form was not researched. Baptismal certificates drawn from them served as proof of age for child employment certificates (SRC-CHP-014, p. 176)."
+          }
+        ],
+        "personallyOwned": [
+          {
+            "equipmentId": "EQ-PER-0081",
+            "label": "Personal books",
+            "note": "Proposed record. Theology and devotional books; university-press monographs ran $1 to $2.50 in 1927-28. Catholic publishers' prices not read."
+          },
+          {
+            "equipmentId": "EQ-TRN-0002",
+            "label": "Ford Model T or other low-priced car",
+            "note": "Plausible, not assumed: a priest wrote in 1927 that many priests operated automobiles (SRC-CLO-021, p. 410). $380 touring, 1927."
+          },
+          {
+            "equipmentId": "EQ-PER-0028",
+            "label": "Safety razor",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0056",
+            "label": "Photographs and letters from family",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0038",
+            "label": "Spectacles",
+            "note": "If needed."
+          }
+        ],
+        "household": [
+          {
+            "equipmentId": null,
+            "label": "Parish house (rectory), furnished by the parish",
+            "note": "Not registered in the equipment registry. 'The pastor ... live[s] in a house belonging to and furnished by the parish'; furniture should be bought from parish funds (SRC-CLO-020, pp. 1327-1328). Housekeeping arrangements were not researched."
+          },
+          {
+            "equipmentId": "EQ-COM-0001",
+            "label": "Rectory telephone",
+            "note": "Essential for sick calls (inference)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0006",
+            "label": "Central furnace",
+            "note": "Plausible in a parish house; not documented."
+          },
+          {
+            "equipmentId": "EQ-DOM-0001",
+            "label": "Electric light",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0024",
+            "label": "Bathroom",
+            "note": null
+          }
+        ],
+        "occasionallyAccessible": [
+          {
+            "equipmentId": "EQ-TRN-0082",
+            "label": "Railroad pass for a minister of religion",
+            "note": "Proposed record. Federal law permitted carriers to give passes to ministers of religion; whether Chicago carriers did so in 1927, and on what terms, was not found."
+          },
+          {
+            "equipmentId": "EQ-TRN-0018",
+            "label": "Railway coach travel",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0009",
+            "label": "Taxicab on an urgent sick call",
+            "note": "Plausible."
+          },
+          {
+            "equipmentId": "EQ-COM-0016",
+            "label": "Telegrams",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-MED-0079",
+            "label": "Physician met at a sickbed",
+            "note": null
+          }
+        ],
+        "employerOrInstitution": [
+          {
+            "equipmentId": "EQ-CER-0025",
+            "label": "Altar furnishings and sacred vessels",
+            "note": "Parish property: a gilt chalice $140 to $190 net to clergy (Benziger 1927). Not props in art (ART-ORIG-016)."
+          },
+          {
+            "equipmentId": "EQ-CER-0026",
+            "label": "Portable altar case for Mass away from church",
+            "note": "$210 net (Benziger 1927); institutional."
+          },
+          {
+            "equipmentId": "EQ-COM-0036",
+            "label": "Rectory typewriter",
+            "note": "Plausible, for parish correspondence and records."
+          },
+          {
+            "equipmentId": "EQ-DOM-0039",
+            "label": "Parish office files",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-SEC-0008",
+            "label": "Parish safe for records and collections",
+            "note": "Plausible; not documented for Chicago parishes."
+          },
+          {
+            "equipmentId": "EQ-CLO-0076",
+            "label": "Altar boys' cassocks",
+            "note": "Parish-bought: poplin, $5.25 for ages 11-14 (St. Paul dealer, 1927)."
+          }
+        ],
+        "travel": [
+          {
+            "equipmentId": "EQ-TRN-0022",
+            "label": "Street car",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0023",
+            "label": "The L",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0002",
+            "label": "His own car, if he has one",
+            "note": null
+          }
+        ],
+        "emergency": [
+          {
+            "equipmentId": "EQ-CER-0026",
+            "label": "Sick-call set kept ready",
+            "note": "He was the one called to the dying at any hour; religious objects have no mechanical function."
+          },
+          {
+            "equipmentId": "EQ-COM-0001",
+            "label": "Rectory telephone",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Coin telephone",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-OCC-0040",
+            "label": "Street fire alarm box",
+            "note": null
+          }
+        ]
+      },
+      "variations": [
+        {
+          "name": "Protestant minister",
+          "note": "Married, with a household of his own (CP-009 pattern of household goods at a higher grade), often in a parsonage. U.S. average for Methodist and Congregational ministers $1,826 in 1926 (SRC-ECO-011). Owns a Bible (EQ-PER-0047, EQ-CER-0024) and a larger personal library; no cassock. Sacramental wine was available to ministers on the same application (EQ-SEC-0045). Chicago figures by denomination were not found."
+        },
+        {
+          "name": "Black Protestant pastor on the South Side",
+          "note": "Pastors of urban Black churches in twelve cities including Chicago averaged $1,481.52 in 1930; 34.4% received under $1,000, and the likelihood of a parsonage rose with salary (55.8% of churches furnished one). Some received 'free rent, light and heat, and often free cars'; others supplemented their salary with other work (SRC-CHP-012, pp. 185-187). Storefront congregations met in rented shops (EQ-CER-0010). Recorded as documented conditions, not as traits of any pastor."
+        },
+        {
+          "name": "Rabbi",
+          "note": "Rabbis applied for sacramental wine under the same exemption (EQ-SEC-0045). Jewish ceremonial and devotional objects are an unverified record (EQ-CER-0028); congregational pay and housing were not researched, so no possessions are asserted here."
+        }
+      ],
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CLO-020",
+        "SRC-CLO-021",
+        "SRC-CHP-012",
+        "SRC-ECO-011",
+        "SRC-ECO-013",
+        "SRC-CER-020",
+        "SRC-TRN-063",
+        "SRC-PER-021"
+      ],
+      "notes": "Documented: Chicago dealer's cassock prices (1928); church-law practice that the parish house and furniture belonged to the parish and that the pastor drew a salary (1928); Benziger's 1927 church-goods prices; that priests operated automobiles (1927 opinion); the federal pass clause naming ministers of religion. Not found: any Catholic priest's salary, Chicago archdiocesan statutes, mass stipends and stole fees, and household staff of rectories. The type is generic; no individual or parish is described. Living religious tradition: no sacred object is used as a prop in art, and no religious object has a mechanical or protective function (OD-GDI-09)."
+    },
+    {
+      "id": "CP-026",
+      "archetype": "Neighbourhood druggist (proprietor-pharmacist of an independent corner drug store)",
+      "summary": "A registered pharmacist who owns a corner drug store in a residential Chicago neighbourhood. Nationally in 1929 more than 50,000 of 58,258 drug stores were single-store independents, and only one-third to one-half of a drug store's sales were drugs; the rest came from the soda fountain, tobacco, candy, books and sundries (SRC-CHP-013). He compounds prescriptions on a prescription balance, sells patent medicines and toilet goods, runs a soda fountain, keeps the neighbourhood's telephone pay station, and holds federal papers: a narcotic registration under the Harrison Act and, if he sells whiskey on prescription, a federal liquor permit with records the prohibition authorities audit. The store's fixtures, fountain, cash register and safe are his capital, often bought on credit.",
+      "economicContext": "No druggist's income was found. The 1929 Census of Distribution gives national drug-store sales of $1,690,398,682 across 58,258 stores, about $29,000 a store (derived, national, 1929); sales are not income. Capital and running costs as labour time against the NICB unskilled reference ($24.13 a week, SRC-ECO-013) and the Illinois male factory average ($31.12): 'fixtures and fountain' for a new confectionery and soda shop cost $15,000 in a 1921 South Dakota trade report (PR-DOM-0042, a comparator), about 622 weeks of unskilled pay, so fountains were presumably bought on terms (financing not researched); a fireproof safe $40 to $67 (1927 mail order, PR-SEC-0017/0018), 1.7 to 2.8 weeks; a platform scale legal for trade $14.90, 0.6 of a week; the Harrison Act special tax for retail dealers $6 a year (EQ-MED-0067). A Chicago laboratory supplier sold a white drill coat at $3.00 about 1922 (EQ-MED-0056), about 6 hours; a white professional dress was $1.59 by mail in 1927 (EQ-CLO-0054). Against the clerk who served at his fountain, see CP-027 and the NICB clerical figures (SRC-CHP-003).",
+      "possessions": {
+        "everydayCarry": [
+          {
+            "equipmentId": "EQ-PER-0016",
+            "label": "Pocket watch",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0008",
+            "label": "Keys to store, safe and narcotics cabinet",
+            "note": "Plausible; the Harrison Act records had to be kept for inspection (EQ-MED-0067)."
+          },
+          {
+            "equipmentId": "EQ-PER-0042",
+            "label": "Fountain pen",
+            "note": "For the prescription record and the federal reports."
+          },
+          {
+            "equipmentId": "EQ-PER-0004",
+            "label": "Bill fold",
+            "note": null
+          }
+        ],
+        "clothing": [
+          {
+            "equipmentId": "EQ-MED-0056",
+            "label": "White pharmacist's coat",
+            "note": "White drill laboratory coat $3.00 from a Chicago supplier about 1922; druggists' coats specifically are open (UQ-252)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0001",
+            "label": "Suit",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0004",
+            "label": "Dress shirt",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0005",
+            "label": "Detachable collar",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0068",
+            "label": "Necktie",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0066",
+            "label": "Arm bands",
+            "note": "Plausible for counter work."
+          }
+        ],
+        "occupational": [
+          {
+            "equipmentId": "EQ-MED-0068",
+            "label": "Torsion prescription balance",
+            "note": "Central Scientific Co., Chicago, listed a prescription balance about 1922."
+          },
+          {
+            "equipmentId": "EQ-MED-0067",
+            "label": "Federal narcotic registration and order forms",
+            "note": "Annual special tax, retail dealers $6. Regulated historical medicine; no dosing or procurement detail (owner ruling)."
+          },
+          {
+            "equipmentId": "EQ-SEC-0066",
+            "label": "Federal permit to sell liquor on prescription",
+            "note": "If he holds one; retail permits went only to druggists or pharmacists (Regulations 60)."
+          },
+          {
+            "equipmentId": "EQ-SEC-0042",
+            "label": "Liquor prescription blanks and prescription file",
+            "note": "Physicians' prescriptions filled once and kept for audit."
+          },
+          {
+            "equipmentId": "EQ-SEC-0044",
+            "label": "Medicinal whiskey stock",
+            "note": "Illinois druggists sold 172,242 gallons on prescription in fiscal 1928."
+          },
+          {
+            "equipmentId": "EQ-MED-0066",
+            "label": "Patent medicines on the shelves",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-SEC-0050",
+            "label": "Extracts, tonics and toilet preparations",
+            "note": "Lawful when unfit for beverage use; not to be sold for drinking."
+          },
+          {
+            "equipmentId": null,
+            "label": "Illinois pharmacist's certificate of registration",
+            "note": "Not registered in the equipment registry. State registration of pharmacists in 1927 (examination, fee, display) was not researched."
+          }
+        ],
+        "personallyOwned": [
+          {
+            "equipmentId": "EQ-DOM-0062",
+            "label": "Soda fountain",
+            "note": "Owned outright or on a supplier's contract (not researched). Fixtures and fountain for a new South Dakota confectionery: $15,000 (1921 trade report, comparator)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0040",
+            "label": "Cash register, counter cases and shelving",
+            "note": "Partial: the record is a category with no 1927 source (unverified)."
+          },
+          {
+            "equipmentId": "EQ-SEC-0008",
+            "label": "Fire-resistive safe",
+            "note": "$40 to $67 (1927 mail order)."
+          },
+          {
+            "equipmentId": "EQ-PER-0009",
+            "label": "Business checkbook",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-TRN-0001",
+            "label": "Low-priced car or delivery car",
+            "note": "Plausible, not assumed."
+          }
+        ],
+        "household": [
+          {
+            "equipmentId": "EQ-DOM-0001",
+            "label": "Electric light in the flat",
+            "note": "Whether he lived above or behind the store is not documented."
+          },
+          {
+            "equipmentId": "EQ-DOM-0009",
+            "label": "Gas range",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0014",
+            "label": "Icebox",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0020",
+            "label": "Radio",
+            "note": "Plausible at his income."
+          }
+        ],
+        "occasionallyAccessible": [
+          {
+            "equipmentId": "EQ-MED-0079",
+            "label": "Neighbourhood physicians whose prescriptions he fills",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0016",
+            "label": "Telegrams",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-ECO-0002",
+            "label": "Instalment and trade credit",
+            "note": "Fixtures and stock were commonly bought on terms (inference)."
+          },
+          {
+            "equipmentId": "EQ-TRN-0014",
+            "label": "Delivery boy's bicycle",
+            "note": "Plausible; the delivery boy had to be at least 14 for store work under the 1903 act (SRC-CHP-014, p. 163)."
+          }
+        ],
+        "employerOrInstitution": [
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Telephone pay station in the store",
+            "note": "The telephone company's coin box on his premises (inference from the record); the neighbourhood's public telephone."
+          },
+          {
+            "equipmentId": "EQ-SEC-0043",
+            "label": "Physicians' liquor permits and prescription books",
+            "note": "The physicians' credentials he relied on; not his."
+          }
+        ],
+        "travel": [
+          {
+            "equipmentId": "EQ-TRN-0022",
+            "label": "Street car",
+            "note": null
+          }
+        ],
+        "emergency": [
+          {
+            "equipmentId": "EQ-MED-0016",
+            "label": "First-aid outfits and dressings in stock",
+            "note": "Neighbours came to the drug store first (inference)."
+          },
+          {
+            "equipmentId": "EQ-MED-0022",
+            "label": "Bandages and adhesive plaster",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0001",
+            "label": "Store telephone",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-SEC-0018",
+            "label": "Holdup alarm",
+            "note": "Plausible for a cash business; not documented for drug stores."
+          },
+          {
+            "equipmentId": "EQ-DOM-0033",
+            "label": "Hand fire extinguisher",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-OCC-0040",
+            "label": "Street fire alarm box",
+            "note": null
+          }
+        ]
+      },
+      "variations": [
+        {
+          "name": "Neighbourhood grocer",
+          "note": "A grocery store sold groceries with seasonal fruit and vegetables; a 'combination store' added fresh meat (SRC-CHP-013). He needs a scale legal for trade ($14.90 platform scale, Ward 1927, EQ-OCC-0029), a cash register and counters (EQ-DOM-0040), an icebox or cooler, a credit book for regular customers (EQ-COM-0047) and deliveries by boy, coaster wagon (EQ-PER-0076) or horse-drawn wagon (EQ-TRN-0017). No federal permits. No grocer's income was found."
+        },
+        {
+          "name": "Pharmacist employed by a chain",
+          "note": "Chains ran 3,513 of 58,258 drug stores nationally in 1929 with 18.5% of sales, nearly 40% of it by local chains (SRC-CHP-013). As an employee he owns his coat, licence and pen; the fixtures, fountain and permits are the company's. No pharmacist's wage was found."
+        },
+        {
+          "name": "Black proprietor on the South Side",
+          "note": "In 1929, 25,701 stores nationally had Black proprietors, with sales of $101,146,043; drug stores and groceries were among the principal kinds (SRC-CHP-013). Black-owned banks and insurance companies on the South Side (EQ-PER-0059, EQ-PER-0060) were part of the same business district. Chicago numbers and conditions of credit were not researched."
+        }
+      ],
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CHP-013",
+        "SRC-CHP-014",
+        "SRC-ECO-013",
+        "SRC-CHP-003"
+      ],
+      "notes": "Documented: the national structure of drug-store trade in 1929; the federal narcotic and liquor paperwork (existing SEC and MED records); equipment prices from Ward 1927 and trade reports. Not found: druggists' and pharmacists' incomes, the Illinois registration of pharmacists, Chicago drug-store numbers, fountain financing. Narcotics and liquor are described only as regulated commerce, with no dosing or procurement detail."
+    },
+    {
+      "id": "CP-027",
+      "archetype": "Office clerk-typist (young woman in a Loop office)",
+      "summary": "A young woman working as a typist, stenographer or general clerk in a Loop office. In the National Industrial Conference Board's 1926 survey, women outnumbered men among Chicago office employees nearly two to one, and typing was 'an almost exclusively feminine occupation' (SRC-CHP-003). She operates the firm's typewriter, adding machine, files and telephone; she owns her clothes, handbag, fountain pen and perhaps a bracelet watch. She lives with her family or in a furnished room; the Near North Side's roomers in the mid-1920s were mostly clerks, stenographers and other white-collar workers (EQ-DOM-0048). She commutes by L or street car and lunches at a cafeteria or from a packed lunch. Office hours were shorter than factory hours, 'probably between seven and eight per day' (SRC-CHP-003).",
+      "economicContext": "NICB 1926 (eighteen cities including Chicago, national tables): experienced typists, almost all women, were mostly paid $17.50 to $27.50 a week, about half above $20.50; inexperienced typists $13.50 to $23; the commonest salary for women typists was $17.50 or less (experienced) and $13.50 or less (inexperienced); median general clerks $19.38, junior stenographers $21.65, senior stenographers $27.47 (SRC-CHP-003, Tables 13, 14 and 19; OCR, digits unchecked). City of Chicago 1927 appropriations: typists $1,200 to $1,680 a year ($23.08 to $32.31 a week derived), junior stenographers $1,500 to $2,060 (SRC-ECO-007). A typist on $20.50 earned 85% of the NICB unskilled male reference ($24.13). Labour time at $20.50 a week: a silk frock at $8.89, 0.43 of a week; a bracelet watch at $7.35, 0.36; a cloche at $1.98 to $3.45, 0.10 to 0.17; rayon stockings 39 cents a pair (Ward 1927); twelve L rides at $1.20, 5.9% of the week; a furnished room at $5 to $7 a week, a quarter to a third of it (SRC-ECO-010, date of canvass uncertain). A portable typewriter of her own at $50 to $60 would be 2.4 to 2.9 weeks.",
+      "possessions": {
+        "everydayCarry": [
+          {
+            "equipmentId": "EQ-PER-0011",
+            "label": "Handbag",
+            "note": "$1.65 to $3.39 (Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-PER-0005",
+            "label": "Coin purse",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0037",
+            "label": "Handkerchief",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0035",
+            "label": "Compact and lipstick",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0034",
+            "label": "Comb and bob pins",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-PER-0042",
+            "label": "Fountain pen",
+            "note": "$1.15 to $5.00 by mail."
+          },
+          {
+            "equipmentId": "EQ-PER-0063",
+            "label": "Packed lunch, if she does not eat out",
+            "note": null
+          }
+        ],
+        "clothing": [
+          {
+            "equipmentId": "EQ-CLO-0022",
+            "label": "Day dresses for the office",
+            "note": "Silk foulard $8.89; rayon coat dress $6.95 (Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0026",
+            "label": "Stockings",
+            "note": "Rayon 39 cents to silk $1.98 a pair; stockings were a constant expense."
+          },
+          {
+            "equipmentId": "EQ-CLO-0025",
+            "label": "Underwear and slips",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0024",
+            "label": "Corset-brassiere or girdle",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0027",
+            "label": "Cloche hat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0031",
+            "label": "Cloth winter coat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0029",
+            "label": "Raincoat",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0034",
+            "label": "Galoshes",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0045",
+            "label": "Gloves",
+            "note": null
+          }
+        ],
+        "occupational": [
+          {
+            "equipmentId": "EQ-OCC-0069",
+            "label": "Stenographer's notebook and shorthand",
+            "note": "Shorthand was learned at school or business college; tuition not researched."
+          },
+          {
+            "equipmentId": "EQ-PER-0043",
+            "label": "Pencils",
+            "note": null
+          }
+        ],
+        "personallyOwned": [
+          {
+            "equipmentId": "EQ-PER-0019",
+            "label": "Bracelet watch",
+            "note": "Plausible; $7.35 up (Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0040",
+            "label": "Cosmetics",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0037",
+            "label": "Portable typewriter",
+            "note": "Not assumed; $50 to $60."
+          },
+          {
+            "equipmentId": "EQ-PER-0056",
+            "label": "Photographs and letters",
+            "note": null
+          }
+        ],
+        "household": [
+          {
+            "equipmentId": "EQ-DOM-0048",
+            "label": "Furnished room, if living away from family",
+            "note": "Shared bath down the hall, no meals, often no telephone."
+          },
+          {
+            "equipmentId": "EQ-DOM-0011",
+            "label": "Gas hotplate in a light-housekeeping room",
+            "note": "If she cooks for herself."
+          },
+          {
+            "equipmentId": "EQ-DOM-0027",
+            "label": "A shared bed in the family flat, if living at home",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0001",
+            "label": "Electric light",
+            "note": null
+          }
+        ],
+        "occasionallyAccessible": [
+          {
+            "equipmentId": "EQ-DOM-0061",
+            "label": "Cafeteria or lunchroom",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Coin telephone",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0048",
+            "label": "Laundry, cleaning and pressing",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-ECO-0002",
+            "label": "Instalment purchase",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-MED-0081",
+            "label": "Dispensary visit",
+            "note": null
+          }
+        ],
+        "employerOrInstitution": [
+          {
+            "equipmentId": "EQ-COM-0036",
+            "label": "Office typewriter",
+            "note": "The city paid typists $1,200 to $1,680 a year to operate them (PR-COM-0076)."
+          },
+          {
+            "equipmentId": "EQ-COM-0039",
+            "label": "Carbon paper and onionskin",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-OCC-0027",
+            "label": "Desk adding machine",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0045",
+            "label": "Filing cabinets",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0039",
+            "label": "Letter files and card cabinets",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0060",
+            "label": "Office desk",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0001",
+            "label": "Office telephones",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0090",
+            "label": "Dictating machine",
+            "note": "In some offices; specialist."
+          },
+          {
+            "equipmentId": "EQ-COM-0041",
+            "label": "Stencil duplicator",
+            "note": null
+          }
+        ],
+        "travel": [
+          {
+            "equipmentId": "EQ-TRN-0023",
+            "label": "The L",
+            "note": "10 cents cash, 3 tickets for 25 cents."
+          },
+          {
+            "equipmentId": "EQ-TRN-0022",
+            "label": "Street car",
+            "note": "7 cents cash."
+          }
+        ],
+        "emergency": [
+          {
+            "equipmentId": "EQ-MED-0017",
+            "label": "Office first-aid cabinet",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0001",
+            "label": "Office telephone",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Coin telephone",
+            "note": null
+          }
+        ]
+      },
+      "variations": [
+        {
+          "name": "Male clerk",
+          "note": "Men held most of the higher-paid office posts: for senior clerks the NICB found the customary salary for men between $30 and $35 and for women between $20 and $25 (SRC-CHP-003). His route led to head bookkeeper ($41.34 median) or chief clerk ($49.87), CP-002's floor. He wears a suit, detachable collar and arm bands (EQ-CLO-0001, EQ-CLO-0005, EQ-CLO-0066)."
+        },
+        {
+          "name": "City Hall clerk or stenographer",
+          "note": "Appropriated city salaries were higher than the NICB medians: clerks $1,500 to $2,400 a year, junior stenographers $1,500 to $2,060, typists $1,200 to $1,680 (SRC-ECO-007). Posts were civil-service or patronage positions (not researched)."
+        },
+        {
+          "name": "Black woman office worker",
+          "note": "Not researched for Chicago offices in 1927. Black-owned insurance companies and banks on the South Side (EQ-PER-0059, EQ-PER-0060) employed office staff; their numbers and pay were not found. No barrier is asserted without a source."
+        }
+      ],
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CHP-003",
+        "SRC-ECO-007",
+        "SRC-ECO-010",
+        "SRC-ECO-013",
+        "SRC-ECO-008",
+        "SRC-CLO-001"
+      ],
+      "notes": "Documented: 1926 national office salary distributions by sex and occupation, Chicago's sex ratio in office work, 1927 city salaries, Ward 1927 prices, rooming-house population. Inferred: her own salary and living arrangement. Not found: Chicago private-office salaries for 1927, business-college tuition, office dress codes."
+    },
+    {
+      "id": "CP-028",
+      "archetype": "Child of about 10 to 12 in a working-class Chicago family",
+      "summary": "A boy or girl in the upper grades of a public or parish elementary school, living with parents and siblings in a rented flat in a working-class district (the household of CP-009). The child owns little outright: everyday clothes and school shoes, one better outfit, perhaps skates, a ball glove or a pocketknife, and shares a coaster wagon or sled used for hauling groceries, coal and laundry as well as play. The flat, stove, icebox and beds are the family's; the school, the street, the park and the public library are the child's wider equipment. Under Illinois law a child under fourteen could not be employed at any gainful occupation in a store, office, hotel, laundry, factory or workshop, or as a messenger or driver for one; from fourteen to sixteen work needed an employment certificate issued by the school authorities (SRC-CHP-014). The street trades, such as selling newspapers, were outside the state child-labour law when reformers tried and failed to cover them in 1911; their 1927 position was not established. Children's earnings, where there were any, went into the family pool (SRC-ECO-009).",
+      "economicContext": "The child has no wage. Household means are those of CP-009: Illinois male factory average $31.12 a week, NICB unskilled $24.13 (49 cents an hour) in 1927 (SRC-ECO-013); Houghteling's laborers' families of 1924 often had fewer beds than people and took boarders (SRC-ECO-009). Costs of the child's things as hours of the father's work at 49 cents: school shoes $1.89, 3.9 hours; a girls' play suit $1.39, 2.8 hours; a middy dress $3.98 (1926), 8.1 hours (Ward); a boys' two-pants suit at a November 1927 sale $8.50, 17.3 hours; a Barlow knife 35 to 45 cents, under an hour; a first baseman's mitt $1.35 to $2.95, 2.8 to 6.0 hours; ice skates $1.75 (1926), 3.6 hours; a metal lunch kit $1.38 (1926) to $1.78 (1927), 2.8 to 3.6 hours; a Boy Scout haversack $2.50, 5.1 hours; a First Communion set $1.47, 3 hours; a parish altar boy's cassock $5.25 (St. Paul dealer, 1927), bought by the parish. A 20-inch Scout bicycle at $24.95 was 50.9 hours, a full week, so it is not assumed.",
+      "possessions": {
+        "everydayCarry": [
+          {
+            "equipmentId": "EQ-PER-0003",
+            "label": "A few coins",
+            "note": "Pennies and nickels; amounts not documented."
+          },
+          {
+            "equipmentId": "EQ-PER-0037",
+            "label": "Handkerchief",
+            "note": null
+          },
+          {
+            "equipmentId": null,
+            "label": "School books, tablet and pencils",
+            "note": "Not registered in the equipment registry. Whether Chicago families bought elementary textbooks in 1927 or the Board of Education supplied them was not established."
+          },
+          {
+            "equipmentId": "EQ-PER-0063",
+            "label": "Lunch kit, if not going home at noon",
+            "note": "Ward 1927 pitched its $1.78 kit at school lunches."
+          }
+        ],
+        "clothing": [
+          {
+            "equipmentId": "EQ-CLO-0037",
+            "label": "Everyday clothes and school shoes",
+            "note": "Boys' blouse and overalls 59 cents each (Michigan sale, 1927); school shoes $1.89 (Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0036",
+            "label": "Boy's knicker suit for Sunday",
+            "note": "$8.50 two-pants suit, November 1927 sale."
+          },
+          {
+            "equipmentId": "EQ-CLO-0063",
+            "label": "Girl's school or middy dress",
+            "note": "$3.98 (Ward 1926)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0008",
+            "label": "Boy's cloth cap",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0042",
+            "label": "Canvas rubber-soled shoes for play",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0045",
+            "label": "Mittens",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0034",
+            "label": "Galoshes",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-CLO-0046",
+            "label": "Hand-me-downs and secondhand clothing",
+            "note": "Plausible in large families; not documented for children."
+          }
+        ],
+        "occupational": [
+          {
+            "equipmentId": "EQ-PER-0076",
+            "label": "Coaster wagon for errands",
+            "note": "Used 'for hauling groceries, coal and laundry' as well as play (Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-COM-0068",
+            "label": "Newspapers, if selling them",
+            "note": "Not assumed. The legal position of child newspaper sellers in 1927 Chicago was not established."
+          }
+        ],
+        "personallyOwned": [
+          {
+            "equipmentId": "EQ-PER-0080",
+            "label": "Roller skates or ice skates",
+            "note": "Ice skates $1.75 (Sears 1926)."
+          },
+          {
+            "equipmentId": "EQ-PER-0077",
+            "label": "Baseball glove",
+            "note": "Mitts $1.35 to $2.95 (Ward 1927)."
+          },
+          {
+            "equipmentId": "EQ-EDG-0002",
+            "label": "Barlow knife (boy)",
+            "note": "35 to 45 cents (Ward 1927). A tool and a boy's possession; the city rule that concealed carry of any knife is an offence (OD-EQ-12) makes carrying it in a pocket a risk in principle; enforcement against children was not researched."
+          },
+          {
+            "equipmentId": "EQ-PER-0052",
+            "label": "Harmonica",
+            "note": "25 cents up."
+          },
+          {
+            "equipmentId": "EQ-PER-0048",
+            "label": "First Communion prayer book and rosary (Catholic child)",
+            "note": "$1.47 set (Ward 1927). Personal devotional objects; no mechanical function."
+          },
+          {
+            "equipmentId": "EQ-EXP-0072",
+            "label": "Boy Scout haversack, if a Scout",
+            "note": "Not assumed; troop membership and minimum age not researched."
+          }
+        ],
+        "household": [
+          {
+            "equipmentId": "EQ-DOM-0005",
+            "label": "Coal heating stove",
+            "note": "Stove heat in 87% of laborers' families (1924)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0027",
+            "label": "A shared bed",
+            "note": "More than half of laborers' families had fewer beds than one per person (1924)."
+          },
+          {
+            "equipmentId": "EQ-DOM-0014",
+            "label": "Icebox",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0025",
+            "label": "Shared or private water closet",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-DOM-0001",
+            "label": "Electric light or gas light",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0061",
+            "label": "The family phonograph",
+            "note": "40.3% of laborers' families (1924)."
+          }
+        ],
+        "occasionallyAccessible": [
+          {
+            "equipmentId": "EQ-DOM-0042",
+            "label": "Public library",
+            "note": "Branch libraries and the central building; children's use not researched."
+          },
+          {
+            "equipmentId": "EQ-PER-0076",
+            "label": "Sled in winter",
+            "note": "Shared with siblings."
+          },
+          {
+            "equipmentId": "EQ-TRN-0014",
+            "label": "A friend's or brother's bicycle",
+            "note": "Not owned: $24.95 was a week of a laborer's pay."
+          },
+          {
+            "equipmentId": null,
+            "label": "Neighbourhood picture show",
+            "note": "Not registered in the equipment registry. Children's admission prices in Chicago in 1927 were not read."
+          },
+          {
+            "equipmentId": "EQ-MED-0081",
+            "label": "Dispensary visit",
+            "note": null
+          }
+        ],
+        "employerOrInstitution": [
+          {
+            "equipmentId": null,
+            "label": "School building, desks and classroom",
+            "note": "Not registered in the equipment registry. Public or parish school; not researched for this profile."
+          },
+          {
+            "equipmentId": "EQ-EDG-0053",
+            "label": "Manual-training knife in the school shop",
+            "note": "School property; $4.50 a dozen wholesale (1927)."
+          },
+          {
+            "equipmentId": "EQ-CLO-0076",
+            "label": "Altar boy's cassock (Catholic boy)",
+            "note": "Proposed record. Parish-owned; $5.25 for sizes 11-14 (St. Paul dealer, 1927)."
+          }
+        ],
+        "travel": [
+          {
+            "equipmentId": "EQ-TRN-0022",
+            "label": "Street car, with a parent",
+            "note": "Children's fares were not researched."
+          },
+          {
+            "equipmentId": "EQ-PER-0080",
+            "label": "Skates on the sidewalk",
+            "note": null
+          }
+        ],
+        "emergency": [
+          {
+            "equipmentId": "EQ-OCC-0040",
+            "label": "Street fire alarm box",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-COM-0010",
+            "label": "Coin telephone at the drug store",
+            "note": "Only 19.7% of laborers' families had a telephone (1924)."
+          },
+          {
+            "equipmentId": "EQ-MED-0022",
+            "label": "Bandages at home",
+            "note": null
+          },
+          {
+            "equipmentId": "EQ-MED-0081",
+            "label": "Free or low-cost dispensary",
+            "note": null
+          }
+        ]
+      },
+      "variations": [
+        {
+          "name": "Girl",
+          "note": "Middy and school dresses (EQ-CLO-0063), more household work and care of younger children (plausible; not documented here). No pocketknife assumed. At fourteen she faces the same employment-certificate rules as a boy (SRC-CHP-014)."
+        },
+        {
+          "name": "Catholic parish-school child",
+          "note": "First Communion set (EQ-CER-0023, EQ-PER-0048, $1.47 by mail); a boy may serve as altar boy in a parish-owned cassock and surplice ($5.25 and $1.25 up, St. Paul dealer, 1927, SRC-CLO-021). The baptismal certificate later served as proof of age for an employment certificate (SRC-CHP-014, p. 176). Parish-school fees and books were not researched."
+        },
+        {
+          "name": "Fourteen-year-old leaving school for work",
+          "note": "To work in a store, office or factory he or she needed an employment certificate from the school authorities, applied for in person with a parent, on a school record (able to read and write simple English sentences, five years of school, 130 days' attendance in the past year), a physician's certificate of fitness, proof of age and the employer's statement of the job and hours (Laws of 1917; SRC-CHP-014, pp. 175-176). The drug-store delivery boy and the telegraph messenger (EQ-COM-0018) belong here, not at ten to twelve."
+        }
+      ],
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-CHP-014",
+        "SRC-ECO-009",
+        "SRC-ECO-013",
+        "SRC-DOM-004",
+        "SRC-CLO-001",
+        "SRC-CLO-021"
+      ],
+      "notes": "Documented: Illinois child-labour law as summarised in 1929; children's clothing, toys and sporting goods prices (Ward and Sears 1926-27); laborers' household equipment (1924 survey). Chicago forbade selling toy pistols to minors and discharging or possessing them for discharge in the city (EQ-ARM-0062), so a cap pistol is not given. Not found: who paid for textbooks, children's admission and fare prices, the 1927 regulation of child newspaper sellers, parish-school costs, and Black children's schooling conditions (not researched; nothing asserted). The type is generic; no individual child is described."
     }
   ]
 }

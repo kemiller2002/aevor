@@ -1,5 +1,7 @@
 # Register candidates: luxury goods, lifestyle (EQT-085)
 
+Merged (EQT-086, 2026-12-06): ANA-044 and ANA-053 updated; MIS-NEW-1 to -3 are MIS-187 to MIS-189 (the co-op figure corrected to $18,700 from the page image); UQ-094, UQ-168 and UQ-177 updated; UQ-NEW-1, -2 and -4 to -10 are UQ-278 to UQ-286; UQ-NEW-3 folded into UQ-168 and UQ-NEW-11 into UQ-015. Mapping in [reviews/EQT-086-integration.md](../../reviews/EQT-086-integration.md).
+
 I searched the shared registers before writing this: `anachronism-register.md` (to ANA-109), `misconceptions-register.md` (to MIS-176) and `unresolved-questions.md` (to UQ-261). The search terms covered luxury cars, chauffeurs, hotels, radio, refrigerators, fares, clubs, the opera and incomes.
 
 Provisional IDs below are for the integrator to renumber.

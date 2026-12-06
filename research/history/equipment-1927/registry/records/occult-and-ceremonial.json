@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "occult-and-ceremonial",
   "prefix": "CER",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-CER-001",
@@ -919,6 +919,11 @@
           "sourceId": "SRC-CER-012",
           "locator": "p. 41",
           "supports": "Talking boards and crystals sold in Chicago, 1927."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
@@ -947,7 +952,7 @@
         "handmade"
       ],
       "culturalConsiderations": "Spiritualism was a religion for its members, with churches, ordained ministers, hymns and healing. Many sitters were bereaved after the war and the 1918 influenza (repository research). Describe it as a faith, not as gullibility. Fraud by some mediums was real and some were prosecuted; it does not define every believer.",
-      "legalConsiderations": "Chicago's 1911 Code section 1988 punished obtaining money by 'spirit mediumship, palmistry, card reading, astrology' and the like, but the Illinois Supreme Court held it beyond the city's powers on 17 December 1912; the council asked the legislature for power to ban fortune telling for gain in 1913 (SRC-CER-033, SRC-CER-034). The state of the law in 1927 is unresolved. Federal mail-fraud law applied to mail-order sellers (SRC-CER-017).",
+      "legalConsiderations": "Chicago's 1911 Code section 1988 punished obtaining money by 'spirit mediumship, palmistry, card reading, astrology' and the like, but the Illinois Supreme Court held it beyond the city's powers on 17 December 1912; the council asked the legislature for power to ban fortune telling for gain in 1913 (SRC-CER-033, SRC-CER-034). Federal mail-fraud law applied to mail-order sellers (SRC-CER-017). In 1927: Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). This record states the law; it makes no claim that any divination works.",
       "misconceptions": [
         "That all mediums were conscious frauds. Houdini himself distinguished sincere believers from those he accused; Spiritualism also had non-physical services (addresses, messages, healing)."
       ],
@@ -1563,6 +1568,11 @@
           "sourceId": "SRC-CER-008",
           "locator": "publishers' note; p. 371 footnote",
           "supports": "De Laurence supplied crystals at catalogue prices."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
@@ -1595,7 +1605,7 @@
       ],
       "socialAssociations": "A 2-inch crystal ($2.00) was about four hours of unskilled factory pay; a 5-inch ($10.50) about 21 hours, more than two days' work. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week.",
       "culturalConsiderations": "Crystal gazing was practised by occult students and by commercial readers; it was also sold as a parlour novelty (a 'Crystal Ball' question game was advertised in the same pages).",
-      "legalConsiderations": "Commercial fortune telling was the target of Chicago's struck-down 1911 ordinance and the 1913 bill (SRC-CER-033, SRC-CER-034).",
+      "legalConsiderations": "Commercial fortune telling was the target of Chicago's struck-down 1911 ordinance and the 1913 bill (SRC-CER-033, SRC-CER-034). In 1927: Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). This record states the law; it makes no claim that any divination works.",
       "misconceptions": [
         "That crystal balls were large, glowing desk globes. The 1927 Chicago offer ran from 2 to 5 inches; small balls were the norm."
       ],
@@ -1698,6 +1708,11 @@
           "sourceId": "SRC-CER-031",
           "locator": "chapter on the Tarot",
           "supports": "Tarots scarce and relatively expensive."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
@@ -1731,7 +1746,8 @@
       ],
       "narrativeRelevance": "Owning a full tarot deck marked a serious occult student, often with imported books.",
       "artworkBrief": "A small stack of cards with plain patterned backs and simple coloured figures in flat outline, slightly worn corners, kept in a silk wrap; invent original card images rather than reproducing a known deck.",
-      "gameDesignNotes": "Proposal only: knowledge needs (the symbolism) matter more than the object; it may give a character a social signal among occultists."
+      "gameDesignNotes": "Proposal only: knowledge needs (the symbolism) matter more than the object; it may give a character a social signal among occultists.",
+      "legalConsiderations": "Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). This record states the law; it makes no claim that any divination works."
     },
     {
       "id": "EQ-CER-0014",
@@ -1763,6 +1779,11 @@
           "sourceId": "SRC-CER-033",
           "locator": "p. 2793",
           "supports": "'Card reading' listed in Chicago's fortune-telling ordinance."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
@@ -1777,7 +1798,7 @@
         "department-store",
         "mail-order"
       ],
-      "legalConsiderations": "'Card reading' for money was named in Chicago's 1911 ordinance, struck down in 1912 (SRC-CER-033).",
+      "legalConsiderations": "'Card reading' for money was named in Chicago's 1911 ordinance, struck down in 1912 (SRC-CER-033). In 1927: Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). This record states the law; it makes no claim that any divination works.",
       "narrativeRelevance": "The most ordinary divination tool: any kitchen table could become a reading.",
       "artworkBrief": "A worn pack of ordinary playing cards laid in a cross on an oilcloth table, a cup of coffee beside it.",
       "gameDesignNotes": "Proposal only: no explicit mechanical representation."
@@ -1808,6 +1829,11 @@
           "sourceId": "SRC-CER-030",
           "locator": "ch. II and ch. VII",
           "supports": "Cup requirements and the patented Nelros cup."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
@@ -1825,7 +1851,8 @@
       ],
       "narrativeRelevance": "A domestic object that becomes a divination tool only by use, useful for scenes in ordinary kitchens and tea rooms.",
       "artworkBrief": "A plain white wide-mouthed teacup turned upside down on its saucer to drain, then upright with dark leaves clinging to the inside; for the printed variant, a ring of small, original abstract symbols around the inner rim (not real astrological glyph sets copied from a product).",
-      "gameDesignNotes": "Proposal only: no explicit mechanical representation."
+      "gameDesignNotes": "Proposal only: no explicit mechanical representation.",
+      "legalConsiderations": "Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). This record states the law; it makes no claim that any divination works."
     },
     {
       "id": "EQ-CER-0016",
@@ -3232,7 +3259,7 @@
       "acquisitionChannels": [
         "subscription-or-service"
       ],
-      "legalConsiderations": "Chicago's ordinance punishing fortune-telling for money (Municipal Code s. 1988) was reported by the city's Law Department in 1912 to have been held beyond the city's powers; in 1913 the Council asked the General Assembly for power to prohibit fortune-telling and its advertising (SRC-CER-033, SRC-CER-034). The position in 1927 was not confirmed.",
+      "legalConsiderations": "Chicago's ordinance punishing fortune-telling for money (Municipal Code s. 1988) was reported by the city's Law Department in 1912 to have been held beyond the city's powers; in 1913 the Council asked the General Assembly for power to prohibit fortune-telling and its advertising (SRC-CER-033, SRC-CER-034). In 1927: Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). This record states the law; it makes no claim that any divination works.",
       "culturalConsiderations": "Readers ranged from sincere practitioners to frauds; do not present any reading as accurate, and do not treat all readers as swindlers.",
       "narrativeRelevance": "A reader's appointment book and mailing list record who came for advice and what they feared.",
       "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location and contact; readings have no supernatural effect in play. The advertising is described in text only and is never reproduced in art (ART-ORIG-015, -018).",
@@ -3258,6 +3285,11 @@
           "sourceId": "SRC-CER-034",
           "locator": "meeting of 14 February 1913",
           "supports": "Council asks for power to prohibit fortune-telling and its advertising"
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
@@ -3327,10 +3359,16 @@
           "sourceId": "SRC-CER-030",
           "locator": "title",
           "supports": "Tea-leaf fortune-telling handbook (1920s)"
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "unreviewed",
+      "legalConsiderations": "Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). This record states the law; it makes no claim that any divination works."
     },
     {
       "id": "EQ-CER-0044",
@@ -5370,5 +5408,8 @@
       "note": "A documented example of investigators' apparatus."
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

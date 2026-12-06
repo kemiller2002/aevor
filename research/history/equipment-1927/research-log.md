@@ -127,3 +127,39 @@ Chronological record of batches, merges and coordinator decisions. Newest last.
 - Registers: ANA-109; MIS-173 to MIS-176; UQ-254 to UQ-261 in a new section 21 (priority 1 summary now section 22); updates to ANA-034, MIS-055, MIS-139, UQ-104, UQ-175, UQ-176, UQ-205 and UQ-241.
 - `historical-economics.md` §2.11.6 rewritten for agency charges, new §2.13 on professional fees; executive summary (§1.3 and counts), research status and queue updated. Details: [reviews/EQT-070-integration.md](reviews/EQT-070-integration.md).
 - Validator: 0 errors, 39 warnings (one new, W013 on PR-SEC-0040, justified in its note). `build` and `build --check` clean. Not committed.
+
+## 2026-12-06 — EQB-008 integrated (EQT-086)
+
+- Six research folders, none of which had edited the registry, were checked against their sources and applied: EQT-080 `professional-fees/eqb008/`, EQT-081 `verification-eqb008/`, EQT-082 `character-profiles/eqb008/`, EQT-083 `thin-areas-eqb008/`, EQT-084 `luxury-goods/personal/`, EQT-085 `luxury-goods/lifestyle/`.
+- Spot checks were made on page images (archive.org hOCR to locate the line, then a crop of the image) and in the full case opinions. Corrections before applying:
+  - the 1400 Lake Shore Drive top equity is $18,700, not $18,760;
+  - 25 EQT-084 *Tribune* identifiers had a doubled year;
+  - the used-Lincoln seller, Triangle Automobile Company, is now named;
+  - *Weinstein v. Lotsoff* is noted as reversed and remanded.
+- Registry: 34 equipment records, 93 sources, 127 price observations (7 `wage`), 11 availability observations, 48 relationships and CP-025 to CP-028.
+  - One source merge: the 13 March 1927 *Tribune*, SRC-DOM-042. No equipment merges.
+  - Nine V.L.&A. corrections from page images.
+  - The detective-licensing date changed from 1937 to the act of 26 June 1933 everywhere.
+  - EQ-SEC-0037 is no longer `contradicted`.
+  - The fortune-telling evidence is on seven CER records.
+- Registers:
+  - ANA-110 to ANA-114;
+  - MIS-177 to MIS-189;
+  - UQ-262 to UQ-286 in a new §22, with the priority 1 summary now §23;
+  - UQ-002, UQ-003, UQ-088, UQ-148 and UQ-254 answered or answered in substance.
+- Owner documents were not edited. Flags for the owner are in the integration review and in executive summary §7:
+  - fortune telling against OD-GDI-07 and OD-EQ-15;
+  - knives against OD-GDI-07;
+  - blackjacks against OD-EQ-13;
+  - the 1925 act's date in force;
+  - the E010 schema gap.
+- Documents updated:
+  - executive summary (new §1.4 and all counts);
+  - research status and queue;
+  - historical-economics §2.14;
+  - the dependency guide and character-profiles README;
+  - the workstream README counts;
+  - the survival README prices;
+  - an EQT-067 erratum.
+- Details: [reviews/EQT-086-integration.md](reviews/EQT-086-integration.md).
+- Validator: 0 errors, 39 warnings (unchanged set). `build` and `build --check` are clean. Not committed.

@@ -8,6 +8,8 @@ Counts were recomputed with Python over `../registry/records/*.json` at commit `
 
 **Added after this count:** REL-ARM-0051 links tear-gas devices (EQ-ARM-0061) to the police squad car (EQ-TRN-0054), `documented` from the mayor's message of 3 November 1926. It brings the total to 765 relationships (707 between records, 429 `documented`) and the isolated active records to 166. The tables below are as counted at `bc027fa` and do not include it.
 
+**After batch EQB-008 (integration EQT-086, 2026-12-06):** EQB-008 added 48 relationships (47 proposed by the research folders, plus REL-DOM-0062 linking the chain lunchroom, EQ-DOM-0067, to the restaurant record EQ-DOM-0061 as `alternative-to`). With eleven relationships added between `bc027fa` and the EQB-008 baseline, the registry now holds 824 relationships: 760 between two records and 64 to text only; 464 `documented` and 360 `inferred`; confidence `directly-documented` 378, `strongly-inferred` 273, `weakly-inferred` 157, `independently-corroborated` 14, `unverified` 1, `contradicted` 1. There are 979 equipment records (960 active, 19 merged stubs); 795 active records have at least one relationship and 165 have none. The tables and examples below are still as counted at `bc027fa`; EQB-008's links are described in [`../reviews/EQT-086-integration.md`](../reviews/EQT-086-integration.md).
+
 ## 1. What the registry holds
 
 | Measure | Count |

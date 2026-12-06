@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "historical-economics",
   "prefix": "ECO",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-ECO-001",
@@ -739,6 +739,21 @@
       "locator": "s. 3512 as amended (search result)",
       "geography": "Chicago",
       "archivalId": "Caselaw Access Project (Northern Paper Stock Co., 1929)"
+    },
+    {
+      "id": "SRC-ECO-049",
+      "authorOrInstitution": "U.S. Treasury Department, Bureau of Internal Revenue",
+      "title": "Statistics of Income for 1927 (individual and corporation returns)",
+      "publicationDate": "1929",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://www.irs.gov/pub/irs-soi/27soirepar.pdf",
+      "summary": "Individual income-tax returns for 1927. Table 9 (Illinois, printed pp. 105-106): 378,858 returns by net-income class; derived, 88,417 (23.3%) reported $5,000 or more, 32,226 (8.5%) $10,000 or more, 8,593 (2.3%) $25,000 or more, 3,106 (0.8%) $50,000 or more, 994 (0.26%) $100,000 or more and 24 $1,000,000 or more. Table 4: Illinois population 7,296,000, 378,859 returns, net income $2,093,908,574. Table 11 (printed pp. 199-201): returns filed by place, Chicago 246,639, Evanston 8,520, Oak Park 9,355, Winnetka 1,913, Kenilworth 455, Glencoe 886, Highland Park 1,390, Lake Forest 736. Filing requirement under the Revenue Act of 1926 (printed p. 33): single persons with net income of $1,500, married persons $3,500, or anyone with gross income of $5,000.",
+      "reliability": "Official tabulation of filed returns.",
+      "limitations": "Returns, not households or persons: husband and wife could file separately, most wage earners filed no return, and figures are net income as defined for tax. Table 11 gives counts by place, not income classes. The PDF's page numbers run four ahead of the printed pages.",
+      "locator": "Tables 4, 9 and 11; printed pp. 33, 105-106, 199-201 (page images checked except Lake Forest and Highland Park counts, OCR)",
+      "geography": "Illinois; Chicago and suburbs"
     }
   ],
   "equipment": [
@@ -900,5 +915,8 @@
   "priceObservations": [],
   "availabilityObservations": [],
   "relationships": [],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "firearms",
   "prefix": "ARM",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-ARM-001",
@@ -556,6 +556,22 @@
       "summary": "Catalogue entry, read on the page image: an 'antique British signal pistol', gun-metal barrel and frame, walnut stock, belt attachment for a naval officer, 2.5-inch barrel, 'rare specimen', $10.85.",
       "reliability": "Primary dealer catalogue; read on the image.",
       "limitations": "Edition date is the uploader's. One collector's item."
+    },
+    {
+      "id": "SRC-ARM-037",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "People v. Sheldon, 322 Ill. 70 (1926)",
+      "publicationDate": "1926-06-16",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-06",
+      "url": "https://static.case.law/ill/322/cases/0070-01.json",
+      "locator": "322 Ill. 70",
+      "geography": "Illinois (Chicago prosecution)",
+      "summary": "Quotes sections 1 and 4 of the 1925 deadly weapons act (Senate Bill 348; the informations call it 'in effect July 1, 1925'). Section 1 bans carrying or possessing a blackjack, slung-shot, sand-bag, metal knuckles or bludgeon outright, and a dagger, dirk, billy, dangerous knife, razor or stiletto only with intent to use it unlawfully against another. Section 4 bans carrying a concealed pistol, revolver or other firearm on or about the person, exempting peace officers on duty and named railroad and express employees on duty; it contains no permit procedure. Convictions for a loaded revolver on a car seat, charged under s. 1, were reversed because s. 1 does not reach firearms.",
+      "reliability": "High: published state supreme court opinion, Caselaw Access Project text.",
+      "limitations": "The quoted exemptions are as the court printed them; the full session law was not read. The effective date 'July 1, 1925' comes from the charging informations as quoted, not from the court.",
+      "conflicts": "EQ-SEC-0037 gives the act's date in force as July 3, 1925; Sheldon's informations say July 1, 1925. Not resolved."
     }
   ],
   "equipment": [
@@ -3747,7 +3763,7 @@
       "canonicalName": "Gun cleaning rods and brushes",
       "category": "firearms",
       "subcategory": "accessories-and-cases",
-      "description": "Rods, wipers and brushes sold separately as a commodity for keeping barrels clean: a seamless brass shotgun rod with an oil can and screwdriver in the handle ($1.75-$2.00), three-jointed birchwood shotgun rods with swab, scratch brush and wiper, four-jointed brass rifle rods packed in canvas bags for the coat pocket (45 cents), cheap twisted coppered-wire rifle rods with a bristle end (20 cents), and flexible cord cleaners for .22 rifles. Some rifles came packed 'with a cleaning rod'.",
+      "description": "Rods, wipers and brushes sold separately as a commodity for keeping barrels clean: a seamless brass shotgun rod with an oil can and screwdriver in the handle ($1.75-$2.00), three-jointed birchwood shotgun rods with swab, scratch brush and wiper, four-jointed brass rifle rods packed in canvas bags for the coat pocket (45 cents), cheap twisted coppered-wire rifle rods with a bristle end (10 cents), and flexible cord cleaners for .22 rifles. Some rifles came packed 'with a cleaning rod'.",
       "introduction": {
         "date": "1890",
         "note": "Approximate.",
@@ -4851,8 +4867,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 2",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 2 (leaf n2)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n2 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0032",
@@ -4868,8 +4884,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 2",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Higher grades $178 (OCR) to $250 and above."
+      "locator": "p. 2 (leaf n2)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n2 (EQT-081, 2026-12-06); 'net' prices. Higher grades $178 (OCR) to $250 and above. Higher grades: Eagle $178, Crown $250, Monogram $368 (legible on n2)."
     },
     {
       "id": "PR-ARM-0033",
@@ -4885,8 +4901,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 2",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 2 (leaf n2)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n2 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0034",
@@ -4902,8 +4918,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 12",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. OCR reads the price as \"B2285\"."
+      "locator": "p. 12 (leaf n7)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n7 (EQT-081, 2026-12-06); 'net' prices. OCR reads the price as \"B2285\". Printed 'Factory Price....$22.85' (G216B), not 'net'; resolves OCR 'B2285'."
     },
     {
       "id": "PR-ARM-0035",
@@ -4919,8 +4935,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 12",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 12 (leaf n7)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n7 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0036",
@@ -4953,8 +4969,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0038",
@@ -4970,8 +4986,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0039",
@@ -4988,8 +5004,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Eight-object version $3.50."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices. Eight-object version $3.50."
     },
     {
       "id": "PR-ARM-0040",
@@ -5005,8 +5021,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 18",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 18 (leaf n10)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n10 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0041",
@@ -5023,8 +5039,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 42",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Upper figure is the price F. O. B. freight depot."
+      "locator": "p. 42 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices. Upper figure is the price F. O. B. freight depot. $4.60 F.O.B. store; $5.10 F.O.B. freight depot in Chicago; $4.10 F.O.B. factory (G1295B); the catalogue says fixed prices cannot be quoted."
     },
     {
       "id": "PR-ARM-0042",
@@ -5040,14 +5056,14 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 42",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 42 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0043",
       "equipmentId": "EQ-ARM-0050",
       "itemAsListed": "White Flyer practice trap",
-      "amount": 4.1,
+      "amount": 7.5,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
@@ -5057,8 +5073,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 42",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Price assignment from OCR layout; uncertain."
+      "locator": "p. 42 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices. Price assignment from OCR layout; uncertain. Checked against page image n22 (EQT-081): $7.50 net. $4.10 was the F.O.B.-factory barrel price of targets (G1295B). Supersedes EQT-067 review R4 row 7."
     },
     {
       "id": "PR-ARM-0044",
@@ -5109,8 +5125,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 36",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 36 (leaf n19)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n19 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0047",
@@ -5126,14 +5142,14 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 36",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 36 (leaf n19)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n19 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0048",
       "equipmentId": "EQ-ARM-0052",
       "itemAsListed": "Twisted coppered-wire rifle cleaning rod with bristle end",
-      "amount": 0.2,
+      "amount": 0.1,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
@@ -5143,8 +5159,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 36",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 36 (leaf n19)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n19 (EQT-081, 2026-12-06); 'net' prices. Checked against page image n19 (EQT-081): $0.10; the earlier $0.20 was G1046's price."
     },
     {
       "id": "PR-ARM-0049",
@@ -5160,8 +5176,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 39",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 39 (leaf n20)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n20 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0050",
@@ -5177,8 +5193,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 39",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 39 (leaf n20)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n20 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0051",
@@ -5194,8 +5210,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 45",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 45 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0052",
@@ -5211,8 +5227,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 45",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 45 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0053",
@@ -5228,8 +5244,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 45",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 45 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0054",
@@ -5245,8 +5261,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 43",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 43 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0055",
@@ -5262,8 +5278,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 43",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 43 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0056",
@@ -5279,8 +5295,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 43",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 43 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0057",
@@ -5297,8 +5313,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0058",
@@ -5314,8 +5330,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0059",
@@ -5331,8 +5347,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0060",
@@ -5348,8 +5364,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0061",
@@ -5375,7 +5391,7 @@
       "itemAsListed": "Blank cartridges for saluting, 10 gauge, per box",
       "amount": 0.95,
       "currency": "USD",
-      "unit": "per box",
+      "unit": "per box of 25",
       "priceType": "retail",
       "date": "1926",
       "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
@@ -5383,8 +5399,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Box quantity lost in OCR; 12 gauge $1.05."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices. Box quantity lost in OCR; 12 gauge $1.05. 12 gauge $1.05 (G945A)."
     },
     {
       "id": "PR-ARM-0063",
@@ -5400,8 +5416,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0064",
@@ -5451,8 +5467,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 46",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 46 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0067",
@@ -5468,14 +5484,14 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 46",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 46 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0068",
       "equipmentId": "EQ-ARM-0038",
       "itemAsListed": "Gun case, heavy coarse canvas, leather reinforced, pocket for cleaning rod",
-      "amount": 1.15,
+      "amount": 1.75,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
@@ -5485,8 +5501,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices. G1435 canvas \"Victoria\" gun case, $1.75 net (page image n24, EQT-081); the earlier $1.15 was an OCR misreading."
     },
     {
       "id": "PR-ARM-0069",
@@ -5502,8 +5518,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 44",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 44 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0070",
@@ -5520,8 +5536,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 44",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 44 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices. G1314A $3.50 for .32/.380 Colt and other automatics; G1314B $3.00 for .25 Colt."
     }
   ],
   "availabilityObservations": [
@@ -5825,7 +5841,7 @@
       "region": "Chicago",
       "date": "1926",
       "classification": "commercially-available",
-      "basis": "A Chicago sporting-goods store listed leather and canvas gun cases from about $1.15 to $24.",
+      "basis": "A Chicago sporting-goods store listed leather and canvas gun cases from $1.75 to $24.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-EXP-003"
@@ -6472,5 +6488,8 @@
       "note": "The mayor's message of 3 November 1926 says Chicago police squad cars were 'equipped with shotguns, tear gas bombs'. Squad-car equipment only; not evidence of issue to individual patrolmen. Added after the EQB-007 summary refresh."
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }
