@@ -6,7 +6,8 @@
   "batches": [
     "EQB-003",
     "EQB-007",
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ],
   "sources": [
     {
@@ -1124,6 +1125,171 @@
       "limitations": "OCR text; digits not checked against page images.",
       "locator": "Gar Wood advertisements; testimonial page n272",
       "geography": "United States; Chicago (one named owner)"
+    },
+    {
+      "id": "SRC-TRN-076",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-02-18 (advertisements)",
+      "publicationDate": "1927-02-18",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-02-18_86_42",
+      "locator": "page n12",
+      "geography": "Chicago",
+      "summary": "Rates for Hertz Driv-ur-self Service: 18c a mile for large six-cylinder cars, 16c for Chevrolets (minimum 2 miles an hour), 35c an hour extra evenings Saturday and all day Sundays and holidays; weekly $36 and $32 (7 days, 200 miles); gas and oil included; $10 deposit for trips of 24 hours or less.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-TRN-077",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-10-19 (advertisements)",
+      "publicationDate": "1927-10-19",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-10-19_86_250",
+      "locator": "page n15",
+      "geography": "Chicago",
+      "summary": "Hertz Driv-ur-self: '$3.95 pays for a trip of 20 miles, allowing 10 hours, any week day or week night. Gas and oil included.'",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-TRN-078",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Sunday Tribune, 1927-05-29 (advertisements)",
+      "publicationDate": "1927-05-29",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-05-29_86_22",
+      "locator": "page n95",
+      "geography": "Chicago",
+      "summary": "Chicago Tribune's Special Detailed Road Map of Chicagoland, pocket size, five colours: 25c (35c by mail) at the Tribune Public Service Office, 1 S. Dearborn, or the Tribune Tower lobby.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the page image; left edges of some lines are cut in the crop. Publisher's own advertisement."
+    },
+    {
+      "id": "SRC-TRN-079",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-07-29 (advertisements)",
+      "publicationDate": "1927-07-29",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-07-29_86_180",
+      "locator": "page n11",
+      "geography": "Chicago",
+      "summary": "Excursion steamer advertisements: steamer Iroquois daylight cruise 75c round trip daily, Saturday and Sunday round trip $1.50, Benton Harbor and St. Joe 50c (South Haven Line docks, Municipal Pier); steamer Theodore Roosevelt $1.50 round trip Sundays and holidays, $1.25 and $1.75 one way, $3.00 round trip unlimited; a Goodrich Steamship Lines panel adjoins.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the page image. Advertisement boundaries are unclear, so the operator of the Theodore Roosevelt advertisement is not asserted."
+    },
+    {
+      "id": "SRC-TRN-080",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Sunday Tribune, 1927-07-10 (classified advertisements)",
+      "publicationDate": "1927-07-10",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-07-10_86_28",
+      "locator": "page n125",
+      "geography": "Chicago",
+      "summary": "Boats for sale classified: '18 foot canoe. $25.' (private seller, 1530 Holt St.); amphibious motor boat $400; Karl Marx Boat Shop, 2937 Elston Ave.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-TRN-081",
+      "authorOrInstitution": "Railway Age",
+      "title": "N. A. T. Country's Largest Air Transport Line (Railway Age, 14 January 1928)",
+      "publicationDate": "1928-01-14",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_railway-age_1928-01-14_84_2",
+      "summary": "National Air Transport 'Operates night and day mail and express service between New York and Chicago— Carries passengers also between Chicago and Dallas.' Two round trips daily New York (New Brunswick, N.J.)-Chicago via Cleveland; a day plane left New Brunswick at 12:15 p.m. and reached Chicago at 7 p.m.; 1,500,000 miles flown to 31 December 1927.",
+      "reliability": "Contemporary trade-press feature based on company information.",
+      "limitations": "States the position in January 1928; does not list fares. OCR text.",
+      "locator": "Archive leaf n28 (OCR).",
+      "geography": "New York-Chicago; Chicago-Dallas"
+    },
+    {
+      "id": "SRC-TRN-082",
+      "authorOrInstitution": "Railway Age",
+      "title": "The New Chicago Union Station (Railway Age, 4 July 1925)",
+      "publicationDate": "1925-07-04",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_railway-age_1925-07-04_79_1",
+      "summary": "Illustrated description of the station opened in 1925: headhouse and separate passenger concourse; waiting room with an octagonal information counter and four-face clock and twenty double walnut benches seating 450; restaurant with a quick-service lunchroom and a dining room; women's waiting room; barber shop; no men's waiting or smoking room (judged unnecessary and hard to keep clean); a 'Hutchinson' train indicator at each track gate; baggage and mail handled on separate platforms by ramps rather than elevators, with 7 Elwell-Parker burden-carrying electric trucks, 19 electric tractors (12 Mercury, 7 Elwell-Parker), 300 Mercury castor trailers and 50 double-end trailers; a pneumatic tube system in the baggage room.",
+      "reliability": "Detailed engineering description in the leading railway trade weekly.",
+      "limitations": "Opening-year description; later changes not covered. OCR text, figures not checked against page images.",
+      "locator": "pp. 1-30 of the issue (archive leaves n1-n15).",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-TRN-083",
+      "authorOrInstitution": "Railway Age",
+      "title": "Boeing air passenger service (Railway Age, 5 July 1930)",
+      "publicationDate": "1930-07-05",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_railway-age_1930-07-05_89_1",
+      "summary": "Boeing's Chicago-San Francisco passenger planes carried two pilots 'and a stewardess. It is believed that this is the first time in the history of air transportation that the couriers on planes have been women instead of men'; fare $200 Chicago-San Francisco.",
+      "reliability": "Contemporary trade-press report.",
+      "limitations": "1930: evidence for the post-1927 date of stewardesses. OCR text.",
+      "locator": "p. 15 (archive leaf n16).",
+      "geography": "Chicago-San Francisco"
+    },
+    {
+      "id": "SRC-TRN-084",
+      "authorOrInstitution": "Wallace Publishing Co.",
+      "title": "Wallaces Farmer, 7 November 1924 (vol. 49, no. 45)",
+      "publicationDate": "1924-11-07",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_wallaces-farmer_1924-11-07_49_45",
+      "locator": "Lincoln Highway item (OCR text)",
+      "geography": "Illinois",
+      "summary": "The Lincoln Highway entered Illinois at Fulton from Clinton, Iowa, and crossed the state to Chicago Heights.",
+      "reliability": "Farm weekly; route description.",
+      "limitations": "OCR text only; 1924."
+    },
+    {
+      "id": "SRC-TRN-085",
+      "authorOrInstitution": "Public Works Journal Corp.",
+      "title": "Public Works, April 1927 (vol. 58, no. 4)",
+      "publicationDate": "1927-04",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_public-works_1927-04_58_4",
+      "locator": "item on the Ideal Section lighting (OCR text)",
+      "geography": "Lake County, Indiana (Dyer)",
+      "summary": "The lighted 1.5-mile 'Ideal Section' of the Lincoln Highway at Dyer, Lake County, Indiana: the Lincoln Highway Association stopped maintaining the lighting in September 1926 and the town of Dyer took it over; it had cost $132.80 a month.",
+      "reliability": "Municipal engineering journal.",
+      "limitations": "OCR text only."
+    },
+    {
+      "id": "SRC-TRN-086",
+      "authorOrInstitution": "Labor Clarion (San Francisco Labor Council)",
+      "title": "Labor Clarion, 18 November 1927: list of 1928 licence plate colours",
+      "publicationDate": "1927-11-18",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/csfst_004226",
+      "locator": "Plate-colour list (OCR)",
+      "geography": "United States",
+      "summary": "List of state licence plate colours for 1928, including 'Illinois — White on maroon'.",
+      "reliability": "Moderate; newspaper list.",
+      "limitations": "1928 plates, not 1927; OCR."
     }
   ],
   "equipment": [
@@ -1533,7 +1699,7 @@
       "canonicalName": "Drive-yourself rental car (Hertz Driv-Ur-Self)",
       "category": "transportation",
       "subcategory": "automobiles",
-      "description": "Self-drive car hire from stations in Chicago. In January 1927 the Hertz Driv-Ur-Self stations, controlled by Yellow Truck & Coach Mfg. Co. (a General Motors company), announced that after three years of renting 'on an honor basis' they would issue a free registered key to anyone listed in the telephone book or able to give one reference; showing the key at a station was enough to take a car. Hertz-badged cars were built in Chicago by the Yellow companies.",
+      "description": "Self-drive car hire from stations in Chicago. In January 1927 the Hertz Driv-Ur-Self stations, controlled by Yellow Truck & Coach Mfg. Co. (a General Motors company), announced that after three years of renting 'on an honor basis' they would issue a free registered key to anyone listed in the telephone book or able to give one reference; showing the key at a station was enough to take a car. Hertz-badged cars were built in Chicago by the Yellow companies. Rates in February 1927: 18 cents a mile for large six-cylinder cars and 16 cents for Chevrolets (minimum 2 miles an hour), 35 cents an hour extra on Saturday evenings, Sundays and holidays, weekly $36 or $32 for 7 days and 200 miles, gas and oil included, $10 deposit on short trips; in October '$3.95 pays for a trip of 20 miles, allowing 10 hours'. In June the company listed Loop, North Side and South Side stations and advertised itself as 'backed by the Yellow Truck & Coach Manufacturing Company—a subsidiary of the General Motors Corporation'.",
       "introduction": {
         "date": "1918",
         "circa": true,
@@ -1558,14 +1724,27 @@
         {
           "sourceId": "SRC-TRN-045",
           "supports": "Founding and ownership dates (lead only)"
+        },
+        {
+          "sourceId": "SRC-TRN-076",
+          "locator": "page n12",
+          "supports": "1927 Chicago rates"
+        },
+        {
+          "sourceId": "SRC-TRN-077",
+          "locator": "page n15",
+          "supports": "$3.95 example trip"
+        },
+        {
+          "sourceId": "SRC-COM-052",
+          "locator": "page n3",
+          "supports": "Chicago stations; GM backing; phone-book rule"
         }
       ],
       "unresolvedQuestions": [
-        "1927 Chicago rental rates (per mile or per hour) not found.",
-        "Station locations in Chicago in 1927.",
-        "Whether the GM acquisition is 1926 or 1927 (sources differ)."
+        "Exact date of General Motors' acquisition: GM control through Yellow Truck & Coach is documented by January 1927 (SRC-TRN-014) and June 1927 (SRC-COM-052), so it was not later than January 1927; the earlier date is not established from a source read."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "rental"
       ],
@@ -2459,7 +2638,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "1927 lines and fares from Chicago (leads: Goodrich Transit, Graham & Morton, Michigan City excursion boats).",
+        "Goodrich and Graham & Morton fares from Chicago in 1927 (excursion fares documented: Iroquois 75c round trip, $1.50 weekends; Theodore Roosevelt $1.25-$3.00; SRC-TRN-079).",
         "Which steamers ran from the Chicago River in 1927."
       ],
       "reviewStatus": "reviewed",
@@ -2622,19 +2801,37 @@
         {
           "sourceId": "SRC-TRN-024",
           "supports": "Boeing two-passenger cabin"
+        },
+        {
+          "sourceId": "SRC-TRN-081",
+          "locator": "leaf n28",
+          "supports": "In January 1928 NAT carried only mail and express between New York and Chicago, and passengers only between Chicago and Dallas."
+        },
+        {
+          "sourceId": "SRC-TRN-022",
+          "locator": "p. 731 (leaf n30)",
+          "supports": "NAT took over the New York-Chicago air mail from 1 July 1927."
+        },
+        {
+          "sourceId": "SRC-TRN-083",
+          "locator": "p. 15 (leaf n16)",
+          "supports": "Stewardesses first carried in 1930 (Boeing, Chicago-San Francisco), so none in 1927."
         }
       ],
       "unresolvedQuestions": [
         "Boeing San Francisco-Chicago passenger fare in 1927."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
       "misconceptions": [
         "That ordinary travellers flew in 1927. Passenger seats were few and mostly on mail planes."
       ],
-      "artworkBrief": "A small single-engine high-wing monoplane on a grass field, a cabin door with two wicker seats, mail sacks loaded forward, a pilot in leather coat and helmet."
+      "artworkBrief": "A small single-engine high-wing monoplane on a grass field, a cabin door with two wicker seats, mail sacks loaded forward, a pilot in leather coat and helmet.",
+      "anachronismWarnings": [
+        "No scheduled New York-Chicago air passenger service was found for 1927: the route carried mail and express only (SRC-TRN-081)."
+      ]
     },
     {
       "id": "EQ-TRN-0032",
@@ -3191,6 +3388,15 @@
       "acquisitionChannels": [
         "retail-store",
         "subscription-or-service"
+      ],
+      "representativeExamples": [
+        {
+          "name": "Chicago Tribune Special Detailed Road Map of Chicagoland",
+          "note": "Pocket size, five colours; 25c at the Tribune Public Service Office, 35c by mail (May 1927)",
+          "sourceIds": [
+            "SRC-TRN-078"
+          ]
+        }
       ]
     },
     {
@@ -3265,7 +3471,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Chicago garage rents in 1927.",
+        "Chicago garage rents in 1927 beyond one apartment's heated garage at $15 a month (SRC-CLO-029, page n35); Loop parking charges.",
         "Chicago parking rules beyond the Loop half-hour limit."
       ],
       "reviewStatus": "reviewed",
@@ -4581,6 +4787,16 @@
           "sourceId": "SRC-TRN-009",
           "locator": "news",
           "supports": "Snow on the Lincoln Highway; tire chains sold at Ligonier."
+        },
+        {
+          "sourceId": "SRC-TRN-084",
+          "locator": "Lincoln Highway item",
+          "supports": "Route across Illinois from Fulton (Clinton, Iowa) to Chicago Heights (1924)."
+        },
+        {
+          "sourceId": "SRC-TRN-085",
+          "locator": "Ideal Section item",
+          "supports": "Lighted Ideal Section at Dyer, Indiana; lighting handed to the town of Dyer in September 1926."
         }
       ],
       "unresolvedQuestions": [
@@ -4957,6 +5173,69 @@
         "subscription-or-service"
       ],
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+    },
+    {
+      "id": "EQ-TRN-0087",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Union passenger terminal fittings and baggage handling (Chicago Union Station, 1925)",
+      "category": "transportation",
+      "subcategory": "rail travel",
+      "description": "The equipment a traveller met in Chicago's new Union Station: a waiting room with a central information counter and four-face clock and long walnut benches; a quick-service lunchroom and a dining room; a women's waiting room with lavatories; a barber shop; ticket lobby; train gates with an illuminated train indicator at each track; and, out of sight, baggage and mail moved on separate platforms by electric burden trucks, tractors and trailers up and down ramps, with pneumatic tubes in the baggage room.",
+      "introduction": {
+        "date": "1925",
+        "note": "Station opened in 1925 (SRC-TRN-082)."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Chicago Union Station (Canal Street); other Chicago terminals differed.",
+        "basis": "Railway Age description of the opened station (SRC-TRN-082)."
+      },
+      "manufacturers": [
+        {
+          "name": "Elwell-Parker",
+          "note": "electric burden trucks and tractors",
+          "sourceIds": [
+            "SRC-TRN-082"
+          ]
+        },
+        {
+          "name": "Mercury",
+          "note": "electric tractors and castor trailers",
+          "sourceIds": [
+            "SRC-TRN-082"
+          ]
+        },
+        {
+          "name": "Hutchinson",
+          "note": "train indicators",
+          "sourceIds": [
+            "SRC-TRN-082"
+          ]
+        }
+      ],
+      "documentedUse": "Passenger waiting, dining and grooming; train announcement at the gates; mechanical baggage and mail handling (SRC-TRN-082).",
+      "narrativeRelevance": "A common arrival and departure scene: the information counter and clock as meeting place; the train indicator as the cue; baggage handled out of sight by electric trucks.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): setting only; no explicit mechanical representation.",
+      "anachronismWarnings": [
+        "No men's smoking room or men's waiting room in 1925: the planners left them out deliberately."
+      ],
+      "artworkBrief": "Vast travertine waiting room, walnut double benches, an octagonal marble information counter with a four-faced clock on a central pedestal; at the train gates, steel-and-glass vestibule doors with a lettered indicator board between entrance and exit (no real railway emblems).",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-082",
+          "locator": "archive leaves n1-n15",
+          "supports": "Facilities, fittings and baggage-handling equipment."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Equipment of the other Chicago terminals (Dearborn, LaSalle Street, Grand Central, Central, North Western) in 1927."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -5745,7 +6024,7 @@
       "observationType": "documented",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-TRN-043",
-      "notes": "Collector's summary of the 1920 fee; statute not read."
+      "notes": "Collector's summary of the 1920 fee; statute not read. EQT-097: the $10 fee (plus $1 for executing the application) is stated in the World Almanac for 1928, pp. 205-206 (SRC-COM-063, OCR text); the new observations from that source supersede this one, which is kept for its history."
     },
     {
       "id": "PR-TRN-0049",
@@ -6801,6 +7080,165 @@
       "sourceId": "SRC-TRN-071",
       "locator": "page n21",
       "notes": "A proposed fare for a service not yet operating, '50% greater than railroad fare'; the planes cost $28,500 each. OCR text."
+    },
+    {
+      "id": "PR-TRN-0111",
+      "equipmentId": "EQ-TRN-0008",
+      "itemAsListed": "Hertz Driv-ur-self: large six-cylinder cars 18c a mile; Chevrolets 16c a mile (minimum 2 miles an hour)",
+      "amount": 0.16,
+      "currency": "USD",
+      "unit": "per mile",
+      "priceType": "rental",
+      "date": "1927-02-18",
+      "place": "Chicago",
+      "seller": "Hertz Driv-ur-self System",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-076",
+      "locator": "page n12",
+      "notes": "35c an hour extra after 6 p.m. Saturdays and all day Sundays and holidays; 1c off a mile for 50-99 miles a day, 2c for 100 or more; gas and oil included; $10 deposit for trips of 24 hours or less. Digits read from the page image. Labour time: 20 minutes of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 0.18
+    },
+    {
+      "id": "PR-TRN-0112",
+      "equipmentId": "EQ-TRN-0008",
+      "itemAsListed": "Hertz Driv-ur-self weekly rate (7 days, 200 miles): Chevrolets $32, large six-cylinder $36",
+      "amount": 32.0,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "rental",
+      "date": "1927-02-18",
+      "place": "Chicago",
+      "seller": "Hertz Driv-ur-self System",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-076",
+      "locator": "page n12",
+      "notes": "Extra miles over 200 at 16c or 18c. Digits read from the page image. Labour time: 1.3 weeks of NICB unskilled male pay ($24.13 a week; 1.0 weeks at the Illinois male factory average of $31.12).",
+      "amountHigh": 36.0
+    },
+    {
+      "id": "PR-TRN-0113",
+      "equipmentId": "EQ-TRN-0008",
+      "itemAsListed": "Hertz Driv-ur-self example: 20 miles, 10 hours, any week day or week night, gas and oil included",
+      "amount": 3.95,
+      "currency": "USD",
+      "unit": "trip",
+      "priceType": "rental",
+      "date": "1927-10-19",
+      "place": "Chicago",
+      "seller": "Hertz Driv-ur-self System",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-077",
+      "locator": "page n15",
+      "notes": "Digits read from the page image. Labour time: 8 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-TRN-0114",
+      "equipmentId": "EQ-TRN-0045",
+      "itemAsListed": "Chicago Tribune's Special Detailed Road Map of Chicagoland, pocket size, five colours",
+      "amount": 0.25,
+      "currency": "USD",
+      "unit": "map",
+      "priceType": "retail",
+      "date": "1927-05-29",
+      "place": "Chicago",
+      "seller": "Chicago Tribune Public Service Office, 1 S. Dearborn, and Tribune Tower lobby",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-078",
+      "locator": "page n95",
+      "notes": "35c by mail. Digits read from the page image. Labour time: 31 minutes of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-TRN-0115",
+      "equipmentId": "EQ-TRN-0027",
+      "itemAsListed": "Daylight cruise, steamer Iroquois: 75c round trip daily; Saturday and Sunday round trip $1.50",
+      "amount": 0.75,
+      "currency": "USD",
+      "unit": "round trip",
+      "priceType": "retail",
+      "date": "1927-07-29",
+      "place": "Chicago",
+      "seller": "South Haven Line docks, Municipal Pier",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-079",
+      "locator": "page n11",
+      "notes": "Same advertisement: Benton Harbor and St. Joe 50c (weekdays). Digits read from the page image. Labour time: 2 hours of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 1.5
+    },
+    {
+      "id": "PR-TRN-0116",
+      "equipmentId": "EQ-TRN-0027",
+      "itemAsListed": "Steamer Theodore Roosevelt: $1.50 round trip Sundays and holidays; $1.25 one way (10 a.m.), $1.75 one way other service; $3.00 round trip unlimited",
+      "amount": 1.25,
+      "currency": "USD",
+      "unit": "fare",
+      "priceType": "retail",
+      "date": "1927-07-29",
+      "place": "Chicago",
+      "seller": "Municipal Pier docks (operator not asserted; a Goodrich panel adjoins)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-079",
+      "locator": "page n11",
+      "notes": "Digits read from the page image. Labour time: 3 hours of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 3.0
+    },
+    {
+      "id": "PR-TRN-0117",
+      "equipmentId": "EQ-TRN-0047",
+      "itemAsListed": "Heated garage with a South Shore apartment (6833 East End Ave.), '$15, if desired'",
+      "amount": 15.0,
+      "currency": "USD",
+      "unit": "per month (by context)",
+      "priceType": "rental",
+      "date": "1927-04-20",
+      "place": "Chicago",
+      "seller": "H. H. Decker & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-029",
+      "locator": "page n35",
+      "notes": "Apartment $135 a month. Existing source SRC-CLO-029 (same issue); this page was read from its image in EQT-091. Digits read from the page image. Labour time: 31 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-TRN-0118",
+      "equipmentId": "EQ-TRN-0050",
+      "itemAsListed": "Illinois annual registration, passenger vehicle up to 7 persons: 25 hp or less $8; over 25-35 hp $12; over 35-50 hp $20; over 50 hp $25",
+      "amount": 8.0,
+      "amountHigh": 25.0,
+      "currency": "USD",
+      "unit": "per vehicle per year",
+      "priceType": "license",
+      "date": "1926",
+      "place": "Illinois",
+      "seller": "Secretary of State of Illinois",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-029",
+      "locator": "p. 887 (page image n888 checked)",
+      "notes": "Electric $12; motorcycle $4; extra pair of plates $10; lost plates $1; transfer $1; duplicate certificate 50c. 1926 comparator for 1927 (no change found). The $8 fee of a small car (e.g. a Ford at 22.5 hp, inferred) is about 16 hours at 49c."
+    },
+    {
+      "id": "PR-TRN-0119",
+      "equipmentId": "EQ-TRN-0053",
+      "itemAsListed": "Chicago vehicle licence (wheel tax), passenger motor vehicle: 35 hp or less $10; over 35 hp $20",
+      "amount": 10.0,
+      "amountHigh": 20.0,
+      "currency": "USD",
+      "unit": "per vehicle per year",
+      "priceType": "license",
+      "date": "1926",
+      "place": "Chicago",
+      "seller": "City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-029",
+      "locator": "p. 887 (page image n888 checked)",
+      "notes": "Delivery up to 1 ton $15; trucks $30; demonstration cars $10; transfer $1; motorcycles $3; horse vehicles $5-$35. State $8 plus city $10 = $18 a year for a small car, about 37 hours at 49c, 0.75 of a $24.13 NICB week, 0.58 of a $31.12 Illinois male factory week."
     }
   ],
   "availabilityObservations": [
@@ -7902,6 +8340,18 @@
       "confidence": "strongly-inferred",
       "sourceIds": [],
       "note": "Staterooms and parlors were the accommodation of the overnight lake steamers; EQT-087 R5-C-24."
+    },
+    {
+      "id": "REL-TRN-0074",
+      "from": "EQ-TRN-0047",
+      "to": "EQ-DOM-0072",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-029"
+      ],
+      "note": "Better apartments offered a heated garage at extra monthly rent ($15 with a $135 South Shore apartment)."
     }
   ],
   "characterProfiles": []

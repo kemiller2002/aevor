@@ -634,6 +634,51 @@
       "summary": "Landers, Frary & Clark ('Universal') cutlery as listed by an Albany hardware jobber in 1927: putty knives, an oil cloth knife, paper knives (No. 23R, polished stained handles), three-piece carving sets in lined boxes ($6.00 a set and up), steak sets of six knives and six forks ($8.50-$15.00 a set), bread knives ($4.20 a dozen) and kitchen knives.",
       "reliability": "Primary trade catalogue; wholesale prices.",
       "limitations": "OCR only. Wholesale, not retail."
+    },
+    {
+      "id": "SRC-EDG-044",
+      "authorOrInstitution": "Appellate Court of Illinois",
+      "title": "People v. Malega, 255 Ill. App. 474",
+      "publicationDate": "1930-01-06",
+      "sourceType": "primary-legislation",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-06",
+      "url": "https://static.case.law/ill-app/255/cases/0474-01.json",
+      "summary": "Follows People v. Borgeson (1929): the 1919 and 1925 deadly weapons acts repealed by implication the carrying and display portions of Criminal Code s. 56.",
+      "reliability": "High for the statute text and holding quoted; official reported opinion.",
+      "limitations": "Caselaw Access Project OCR text of the reported opinion; statute quoted or summarised by the court, not the session law itself.",
+      "locator": "255 Ill. App. 474",
+      "geography": "Illinois"
+    },
+    {
+      "id": "SRC-EDG-045",
+      "authorOrInstitution": "Perry Mason Company",
+      "title": "Youth's Companion, November 1927 (vol. 101, no. 36)",
+      "publicationDate": "1927-11",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_youths-companion_1927-11_101_36",
+      "locator": "archive.org leaf n57 (OCR text)",
+      "geography": "United States",
+      "summary": "Premium and sale offer: 'The New Fly Lock Pocket Knife', $1.50 postpaid or as a premium for one new subscription; described for Boy Scouts, hunters, woodsmen and trappers, with zylonite handle and leather sheath.",
+      "reliability": "Publisher's own offer; strong for national sale of a Fly Lock knife in late 1927.",
+      "limitations": "OCR text only; page image not checked. Does not name the maker."
+    },
+    {
+      "id": "SRC-EDG-046",
+      "authorOrInstitution": "Hardware Age (David Williams Co.)",
+      "title": "Hardware Age, 12 April 1928 (vol. 121, no. 15)",
+      "publicationDate": "1928-04-12",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_hardware-age-home-improvement-market_1928-04-12_121_15",
+      "locator": "jobbers' stock report, Boston (OCR text)",
+      "geography": "Boston (jobbers' stocks)",
+      "summary": "Boston jobbers' stock quotations: 'Scout Knives—Pocket, $14 per doz. net; Boy Scout, imported, $9.50'; 'outdoor knife with fly lock, $21' per dozen.",
+      "reliability": "Trade journal market report.",
+      "limitations": "OCR text only; Boston, 1928; makers not named."
     }
   ],
   "equipment": [
@@ -4647,7 +4692,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-EDG-014",
       "locator": "p. 371",
-      "notes": "Wholesale per dozen ($1.75 a knife). OCR only; not verified against the page image."
+      "notes": "Wholesale per dozen ($1.75 a knife). Checked against the page image (EQT-095; p. 371 = archive.org image n12): RS 3333 Official Boy Scout and RS S4233 Junior both $21.00 a dozen."
     },
     {
       "id": "PR-EDG-0042",
@@ -4665,7 +4710,7 @@
       "sourceId": "SRC-EDG-014",
       "locator": "p. 371",
       "amountHigh": 40.5,
-      "notes": "Wholesale per dozen. OCR only; not verified against the page image."
+      "notes": "Wholesale per dozen. Checked against the page image (EQT-095; image n12): R1123 $30.00, R1306 $40.50."
     },
     {
       "id": "PR-EDG-0043",
@@ -4681,8 +4726,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EDG-017",
-      "locator": "Boys' Life advertisement",
-      "notes": "Postpaid. OCR only; not verified against the page image."
+      "locator": "p. 48 (archive.org image n47), Remington advertisement",
+      "notes": "Postpaid. Checked against the page image (EQT-095; Boys' Life March 1928 p. 48 = image n47)."
     },
     {
       "id": "PR-EDG-0044",
@@ -5285,6 +5330,74 @@
       "sourceId": "SRC-EXP-003",
       "locator": "p. 113 (leaf n57)",
       "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n57 (EQT-081, 2026-12-06); 'net' prices. No 'net' printed against this price."
+    },
+    {
+      "id": "PR-EDG-0079",
+      "equipmentId": "EQ-EDG-0015",
+      "itemAsListed": "The New Fly Lock Pocket Knife (zylonite handle, leather sheath)",
+      "amount": 1.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927-11",
+      "place": "United States (publisher's mail order, postpaid)",
+      "seller": "Youth's Companion (Perry Mason Company)",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-EDG-045",
+      "locator": "leaf n57",
+      "notes": "OCR text only; page image not checked. Postpaid, or free for one new subscription. Ward 1927 sold its Fly-Lock hunting knife at $2.28 (PR-EDG-0028). Labour time: about 3 hours at 49 cents. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-EDG-0080",
+      "equipmentId": "EQ-EDG-0015",
+      "itemAsListed": "Outdoor knife with fly lock, per dozen",
+      "amount": 21.0,
+      "currency": "USD",
+      "unit": "dozen",
+      "priceType": "wholesale",
+      "date": "1928-04-12",
+      "place": "Boston (jobbers' stocks)",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-EDG-046",
+      "locator": "Boston market report",
+      "notes": "OCR text only. $1.75 a knife at wholesale; the same figure recurs in the 5 July 1928 issue (OCR, not proposed as a source). Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-EDG-0081",
+      "equipmentId": "EQ-EDG-0006",
+      "itemAsListed": "Scout knives, pocket, $14 per doz. net; Boy Scout, imported, $9.50",
+      "amount": 9.5,
+      "amountHigh": 14.0,
+      "currency": "USD",
+      "unit": "dozen",
+      "priceType": "wholesale",
+      "date": "1928-04-12",
+      "place": "Boston (jobbers' stocks)",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-EDG-046",
+      "locator": "Boston market report",
+      "notes": "OCR text only. Net jobbers' prices (79 cents to $1.17 a knife), well below the Albany jobber's $21.00 list for the Remington official knife (PR-EDG-0041). Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-EDG-0082",
+      "equipmentId": "EQ-EDG-0052",
+      "itemAsListed": "Remington fisherman's knives RB1240 and R1613, per dozen",
+      "amount": 13.5,
+      "amountHigh": 18.0,
+      "currency": "USD",
+      "unit": "dozen",
+      "priceType": "wholesale",
+      "date": "1927",
+      "place": "Albany, New York (hardware jobber)",
+      "seller": "Albany Hardware & Iron Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EDG-014",
+      "locator": "p. 371 (image n12)",
+      "notes": "Read from the page image (EQT-095). The source summary gives a range to $24.00 for fisherman's knives; only the two patterns read are entered here."
     }
   ],
   "availabilityObservations": [
@@ -6034,6 +6147,7 @@
   ],
   "characterProfiles": [],
   "batches": [
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ]
 }

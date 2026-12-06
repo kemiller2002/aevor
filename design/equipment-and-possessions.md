@@ -55,6 +55,8 @@ Law shapes how characters acquire, carry and explain things. It works through ac
 ## 8. Content defaults (OD-GDI-09 and related)
 
 - **Discrimination** is documented setting, attributed to its sources. It is never a character penalty or a mechanic.
+- **Credit by race.** Charge accounts and instalment credit for Black customers were unequal and discretionary, store by store, with South Side instalment houses charging more. Show it in scenes, never as a modifier (owner, 2026-12-06).
+- **Occult orders.** No Golden Dawn successor temple existed in 1927 Chicago. Real organised occultism there is AMORC, Theosophy, Spiritualist churches and mail-order dealers; any other order is invented (owner, 2026-12-06).
 - **Religious objects** have no mechanical or protective function.
 - **Period gender norms** are shown accurately in dress. Characters may break them, with social consequences in the fiction only.
 - **Skin-whitening products** and **racist caricatures in period advertising** are researched and described in text only. They never appear in art, props, cards or marketing.

@@ -347,6 +347,21 @@
       "notes": "A statement of equipment by the mayor, not an inventory: the type, maker and number of the devices are not given, and nothing shows individual issue to patrolmen. Added by EQT-067 (review R4-03)."
     },
     {
+      "workstream": "firearms",
+      "id": "AV-ARM-0024",
+      "equipmentId": "EQ-ARM-0061",
+      "region": "United States, with a Chicago branch office",
+      "date": "1926-10",
+      "population": "Banks",
+      "classification": "institutional",
+      "basis": "Federal Laboratories advertised tear-gas installations to banks in banking journals (October 1926, January 1927), listing a Chicago branch office.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-ARM-039"
+      ],
+      "notes": "Commercial sale to institutions other than police is documented; sale to private individuals in Chicago is not."
+    },
+    {
       "workstream": "occult-and-ceremonial",
       "id": "AV-CER-0001",
       "equipmentId": "EQ-CER-0005",
@@ -513,6 +528,21 @@
         "SRC-CER-043"
       ],
       "notes": null
+    },
+    {
+      "workstream": "occult-and-ceremonial",
+      "id": "AV-CER-0012",
+      "equipmentId": "EQ-CER-0035",
+      "region": "Chicago (179 North Michigan Avenue)",
+      "date": "1930",
+      "classification": "specialist",
+      "practicalAccess": "open",
+      "basis": "Hartmann's 1930 directory lists The de Laurence Co. and L. W. de Laurence, author and publisher, at 179 N. Michigan Ave.; the firm also appears as 'DeLaurence co.' in the 1924 Catalog of Copyright Entries.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-057"
+      ],
+      "notes": "1930 address; the same address in 1927 is strongly inferred, not read. Earlier address 1514 Masonic Temple (1909, SRC-CER-006)."
     },
     {
       "workstream": "clothing",
@@ -686,6 +716,22 @@
         "SRC-CLO-029",
         "SRC-CLO-030"
       ]
+    },
+    {
+      "workstream": "clothing",
+      "id": "AV-CLO-0012",
+      "equipmentId": "EQ-CLO-0078",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "the very rich",
+      "classification": "rare",
+      "basis": "Paullin's sold a blended Hudson's Bay sable coat ($1,875 on clearance) in January; a $25,000 Russian sable coat from the Chicago Theater fur show was sold to Mrs. Samuel Insull in July (SRC-CLO-046, SRC-CLO-048). No fur chinchilla coat found in 1927 Tribune full text.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-046",
+        "SRC-CLO-048"
+      ],
+      "notes": "Sable ready-made in Chicago: yes. Chinchilla: not found."
     },
     {
       "workstream": "communications",
@@ -894,6 +940,37 @@
       "notes": "Socket operation existed at the top of the market in January 1927; it does not show that cheap all-electric sets were common (ANA-044 stands)."
     },
     {
+      "workstream": "communications",
+      "id": "AV-COM-0016",
+      "equipmentId": "EQ-COM-0026",
+      "region": "Chicago South Side (Woodlawn)",
+      "date": "1927-11",
+      "population": "households with house current",
+      "classification": "commercially-available",
+      "basis": "Woodlawn Phonograph Co. advertised Sparton light-socket sets from $188 to $375 on terms (SRC-COM-054).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-054"
+      ],
+      "notes": null
+    },
+    {
+      "workstream": "communications",
+      "id": "AV-COM-0017",
+      "equipmentId": "EQ-COM-0091",
+      "region": "Chicago (neighbourhood picture houses)",
+      "date": "1927-05",
+      "classification": "uncommon",
+      "practicalAccess": "open",
+      "basis": "Variety reports Vitaphone at the Capitol (south side) from about February 1927 and at the North Center, and a Vitaphone premiere at the Granada (north side) in April 1927.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-060",
+        "SRC-COM-061"
+      ],
+      "notes": "A handful of named houses by spring 1927; The Jazz Singer reached Chicago in January 1928 (search snippets, not proposed as a source). Loop houses not established."
+    },
+    {
       "workstream": "domestic-and-institutional",
       "id": "AV-DOM-0001",
       "equipmentId": "EQ-DOM-0001",
@@ -928,15 +1005,15 @@
       "id": "AV-DOM-0003",
       "equipmentId": "EQ-DOM-0001",
       "region": "Chicago Lower North District",
-      "date": "1933",
+      "date": "1929",
       "population": "Dependent (relief) families, 113 households",
       "classification": "common",
       "basis": "86% had electricity; some cut off for non-payment.",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "sourceIds": [
         "SRC-DOM-006"
       ],
-      "notes": "Comparative: survey date not stated in passages read, probably early 1930s; dated 1933 as an approximation."
+      "notes": "Comparative. Abbott: '113 families were visited in the Lower North District in 1929' (about pp. 401-402; 86% figure about p. 414). Redated from the 1933 approximation (EQT-096, UQ-025)."
     },
     {
       "workstream": "domestic-and-institutional",
@@ -1093,15 +1170,15 @@
       "id": "AV-DOM-0014",
       "equipmentId": "EQ-DOM-0009",
       "region": "Chicago Lower North District",
-      "date": "1933",
+      "date": "1929",
       "population": "Dependent families, 113 households",
       "classification": "common",
       "basis": "Gas alone for cooking in 55 homes, coal and gas in 25, coal alone in 30.",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "sourceIds": [
         "SRC-DOM-006"
       ],
-      "notes": "Comparative; survey date approximate."
+      "notes": "Comparative; survey made in 1929 (Abbott, about pp. 401-402). Redated from 1933 (EQT-096, UQ-025)."
     },
     {
       "workstream": "domestic-and-institutional",
@@ -1258,6 +1335,100 @@
       ],
       "practicalAccess": "restricted-in-practice",
       "notes": "Advertised as a selling point of expensive houses and apartments, supporting ANA-053."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0025",
+      "equipmentId": "EQ-DOM-0018",
+      "region": "Chicago",
+      "date": "1927-08",
+      "population": "wealthy households",
+      "classification": "uncommon",
+      "basis": "Illinois distributor R. Cooper, Jr., Inc. showed the refrigerator at a salon at 824 Tower Court (advertisement 3 August 1927; an OCR mention on 14 July 1927).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-056"
+      ],
+      "notes": "No price in the advertisement."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0026",
+      "equipmentId": "EQ-DOM-0074",
+      "region": "Chicago",
+      "date": "1927-03",
+      "population": "house owners",
+      "classification": "commercially-available",
+      "basis": "Hardinge installed burners $761 to $1,000 on terms (SRC-CLO-042).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-042"
+      ],
+      "notes": null
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0027",
+      "equipmentId": "EQ-DOM-0035",
+      "region": "Chicago Loop",
+      "date": "1927-02",
+      "population": "Black guests and visitors",
+      "classification": "commercially-available",
+      "practicalAccess": "restricted-in-practice",
+      "basis": "In February 1927 a Palmer House elevator operator told a Black physician attending a medical meeting that hotel rule denied the elevators to Black people 'unless they were accompanied and vouched for by a white person' (Defender, 26 February 1927, p. 3, page image); in March the Drake Hotel declined to entertain the Defender's editor at a banquet (Defender, 5 March 1927). Black guests did attend some functions in Loop hotels in 1927 (for example a Y.W.C.A. club dinner in the Congress Hotel's Gold Room, Defender 26 November 1927), and Illinois civil rights law was enforced against at least one South Side restaurant (Defender, 24 December 1927).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-058",
+        "SRC-DOM-059"
+      ],
+      "notes": "Legal position: open (Illinois civil rights act). Practice: restricted, varying by hotel and occasion. Discrimination is documented setting, attributed to these sources, never a mechanic (owner decision OD-GDI-09). Room bookings by Black guests in Loop hotels are still not documented either way for 1927."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0028",
+      "equipmentId": "EQ-DOM-0029",
+      "region": "Chicago",
+      "date": "1930-04",
+      "population": "All families (842,578)",
+      "classification": "common",
+      "basis": "532,729 families (63.2%) had a radio set: native white head 74.2%, foreign-born white head 54.1%, Negro head 42.6%.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-062"
+      ],
+      "notes": "1930 comparator for 1927; any radio set counted. 1927 ownership was lower: about 6-10 million sets nationally against some 22 million homes (SRC-COM-063, SRC-COM-041); about 7% of Houghteling's 1924 labourers' families (SRC-ECO-009)."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0029",
+      "equipmentId": "EQ-DOM-0029",
+      "region": "Chicago",
+      "date": "1930-04",
+      "population": "Families with a Negro head (about 55,100 families, 23,487 with radio)",
+      "classification": "common",
+      "practicalAccess": "open",
+      "basis": "42.6% of families with a Negro head had a radio set, against 74.2% for native white heads.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-062"
+      ],
+      "notes": "1930 comparator. The gap reflects income, not a sales restriction (no evidence of one); practicalAccess 'open' is inferred."
+    },
+    {
+      "workstream": "historical-economics",
+      "id": "AV-ECO-0001",
+      "equipmentId": "EQ-ECO-0002",
+      "region": "Chicago (Wieboldt's department stores)",
+      "date": "1927-11-21",
+      "classification": "common",
+      "practicalAccess": "open",
+      "basis": "Wieboldt's Deposit Charge Account, opened 21 November 1927 at its three stores; Steinway sold pianos nationally on a small deposit with two years to pay (January 1927).",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ECO-051",
+        "SRC-DOM-061"
+      ],
+      "notes": "The Wieboldt plan is a deposit-and-weekly-payment charge account, related to but not the same as an instalment contract; classification `common` rests on the scale of the stores, not on counts of accounts."
     },
     {
       "workstream": "edged-weapons",
@@ -1734,6 +1905,22 @@
       "notes": null
     },
     {
+      "workstream": "survival-and-expedition",
+      "id": "AV-EXP-0015",
+      "equipmentId": "EQ-EXP-0028",
+      "region": "United States, including Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "American-made halazone and halazone tablets were on the market from several firms by 1923, with Abbott Laboratories of Chicago a maker and stock bought in Chicago tested by the AMA laboratory (SRC-EXP-025); the Girl Scouts recommended Abbott's tablets for hikes in 1926 (SRC-EXP-026); a 1927 petroleum geologists' bulletin recommended them for field parties (search hit, AAPG Bulletin March 1927).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-025",
+        "SRC-EXP-026"
+      ],
+      "population": "Druggists' customers, campers, field parties",
+      "notes": "Answers UQ-064. Price not found."
+    },
+    {
       "workstream": "medical-and-scientific",
       "id": "AV-MED-0001",
       "equipmentId": "EQ-MED-0029",
@@ -1886,6 +2073,37 @@
         "SRC-MED-001"
       ],
       "notes": "The Central Scientific evidence is from its 1922 catalogue; carried forward to 1927 for a long-established Chicago firm (EQT-067, review R4-24)."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "AV-MED-0011",
+      "equipmentId": "EQ-MED-0014",
+      "region": "Illinois",
+      "date": "1927",
+      "population": "General public and medical users",
+      "classification": "specialist",
+      "practicalAccess": "open",
+      "basis": "Illinois first regulated the sale, possession or exchange of hypodermic syringes and needles by an act passed 11 July 1955, described in 1955 as a new law; no earlier Illinois restriction was found.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-056"
+      ],
+      "notes": "Legal position only: no state restriction on retail sale in 1927. Federal Harrison Act rules governed the narcotics, not the instruments. Shown as ordinary medical supplies, with no procurement or dosing detail (owner narcotics ruling)."
+    },
+    {
+      "workstream": "medical-and-scientific",
+      "id": "AV-MED-0012",
+      "equipmentId": "EQ-MED-0013",
+      "region": "Chicago",
+      "date": "1925-12",
+      "classification": "specialist",
+      "basis": "V. Mueller & Co. advertised from Ogden Ave., Van Buren and Honore Streets (in the West Side medical district) as long-standing supplier of surgical instruments, supplies and hospital and office furniture to 'the great hospitals and medical schools of Chicago' (1925), and still at that address in May 1928.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-061"
+      ],
+      "population": "Chicago physicians and hospitals",
+      "notes": "Answers the address part of UQ-103; scale is an advertising claim only."
     },
     {
       "workstream": "occupational-equipment",
@@ -2204,6 +2422,53 @@
       ]
     },
     {
+      "workstream": "personal-possessions",
+      "id": "AV-PER-0012",
+      "equipmentId": "EQ-PER-0038",
+      "region": "Chicago Loop",
+      "date": "1927",
+      "population": "general public",
+      "classification": "common",
+      "basis": "Four Schulte optical stores, The Fair's optical department and Hillman's advertised spectacles with free examination by registered optometrists, $1 to $30 (SRC-CLO-042, SRC-CLO-043).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-042",
+        "SRC-CLO-043"
+      ],
+      "notes": "Resolves the negative mail-order evidence: corrective glasses were bought over the counter in Chicago."
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "AV-PER-0013",
+      "equipmentId": "EQ-PER-0024",
+      "region": "Chicago Loop",
+      "date": "1927-12",
+      "population": "department-store customers",
+      "classification": "commercially-available",
+      "basis": "Ronson lighters at $5 in a State/Wabash department store's Christmas advertisement (SRC-PER-030).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-030"
+      ],
+      "notes": null
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "AV-PER-0014",
+      "equipmentId": "EQ-PER-0041",
+      "region": "Chicago (Loop men's outfitters)",
+      "date": "1927-12",
+      "classification": "commercially-available",
+      "practicalAccess": "open",
+      "basis": "Finchley advertisement in the Chicago Daily Tribune, 15 December 1927, offering walking sticks at $5 and more; Sears sold a hickory cane nationally at $1.19 in 1926-27.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-037",
+        "SRC-PER-002"
+      ],
+      "notes": "Shows supply, not how many men carried one. Fashion use by women is reported in a Tribune advertisement of 16 February 1927 (OCR only), not proposed as a source."
+    },
+    {
       "workstream": "protective-equipment",
       "id": "AV-PRO-0001",
       "equipmentId": "EQ-PRO-0017",
@@ -2465,6 +2730,22 @@
       "sourceIds": [
         "SRC-EXP-003"
       ]
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "AV-PRO-0019",
+      "equipmentId": "EQ-PRO-0001",
+      "region": "Chicago",
+      "date": "1927-04",
+      "population": "Police supply dealers' customers: officers, banks and (by allegation) gangsters",
+      "classification": "specialist",
+      "practicalAccess": "restricted-in-practice",
+      "basis": "Chicago dealers sold vests in 1926-27: A. H. Dunlap of The Detective was 'agent for Thompson machine guns and bullet proof vests' (Tribune, 18 March 1927) and had sold a vest on credit by 1926 (McSwiggin inquest, June 1926); the Police Equipment company said it dealt 'only with officers of the law and banks' (10 April 1927); vests were found with gangsters' arms in April 1927.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PRO-034"
+      ],
+      "notes": "Practical access: dealers presented themselves as selling to police and banks; private and criminal buyers obtained vests all the same. No price or police purchase found."
     },
     {
       "workstream": "security-and-investigation",
@@ -2738,6 +3019,21 @@
         "SRC-SEC-063",
         "SRC-SEC-062"
       ]
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "AV-SEC-0020",
+      "equipmentId": "EQ-SEC-0062",
+      "region": "United States",
+      "date": "1927-05",
+      "classification": "institutional",
+      "basis": "A bankers' trade journal described night depositories as installed by many banks and a recognised banking service by May 1927; town banks in Wisconsin and Ohio announced installations in June 1927 (newspaper search hits).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-066"
+      ],
+      "population": "Business depositors",
+      "notes": "UQ-240 partly answered: national spread documented; no Chicago bank's depository found."
     },
     {
       "workstream": "transportation",

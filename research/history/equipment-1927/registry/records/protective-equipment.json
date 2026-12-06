@@ -487,6 +487,22 @@
       "summary": "Interview-based article on Chicago firemen: start at $1,640 a year, $2,000 after two and a half years; 24 hours on, 24 off. Firemen 'have to buy our uniforms, pay for bedding at the fire station, buy helmets and rubber coats and fire clothes'; uniform pants $9 or $10; 'the city gives us a hose and axes'; meals away from home about $25 a month, bedding about $4 a month.",
       "reliability": "Communist Party daily with a labour-grievance purpose; the facts on who paid for gear are specific and plausible but uncorroborated.",
       "limitations": "1924, three years before the target year; pay rates were raised by 1927 (SRC-ECO-007). Page image checked for the passages used."
+    },
+    {
+      "id": "SRC-PRO-034",
+      "authorOrInstitution": "Chicago Daily Tribune",
+      "title": "Chicago Daily Tribune reports on bullet-proof vests, 1925-1927 (21 June 1925 letter; 3 June 1926 McSwiggin inquest; 18 March 1927 Dunlap suit; 6 April 1927 editorial; 10 April 1927 Weisbrod arrest)",
+      "publicationDate": "1927",
+      "publicationDateNote": "Items dated 1925-06-21, 1926-06-03, 1927-03-18, 1927-04-06 and 1927-04-10.",
+      "locator": "per_chicago-daily-tribune_1925-06-21_84_25 n7; 1926-06-03_85_133 n2; 1927-03-18_86_66 n7; 1927-04-06_86_82 n9 (editorial page); 1927-04-10_86_15 n5",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-03-18_86_66",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "summary": "A reader wrote on 16 June 1925 that 'The police department should adopt immediately the bullet proof vest'. At the McSwiggin inquest (June 1926) witnesses said Assistant State's Attorney McSwiggin had been pressing a man to return 'a bulletproof vest to Al Dunlap, editor of the Detective, who had sold it and received no payment'. On 17 March 1927 Alexander H. Dunlap, 'publisher of The Detective, a magazine, and agent for Thompson machine guns and bullet proof vests', sued Collier's for $500,000 for libel. A Tribune editorial of 6 April 1927 listed a 'bullet-proof vest' among the arms found at a dead gang leader's home and 'three bullet-proof vests' with a machine gun and shotguns in gangsters' rooms in a North Side hotel. On 9 April 1927 police held Louis Weisbrod, 'official of the Police Equipment company', on suspicion of selling a machine gun and 'several bulletproof vests' to a Detroit gangster; he said 'His firm deals only with officers of the law and banks'.",
+      "reliability": "News reports and a reader's letter in the main Chicago daily; the sales claims are allegations or self-descriptions.",
+      "limitations": "OCR text only; page images not checked. No price, design or maker's model is given; no police purchase is reported."
     }
   ],
   "equipment": [
@@ -506,8 +522,8 @@
       "availability": {
         "classification": "uncommon",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Silk vests existed and were offered from 1897 (SRC-PRO-001). A Chicago firm made plated vests for the police trade, but the surviving example is dated only to 'mid-1920s to 1930s' (SRC-PRO-022). That 1920s Chicago buyers could get one is an inference from the maker's location and police-supply business, not from a dated 1927 sale.",
+        "chicagoAvailability": "documented",
+        "basis": "Silk vests existed and were offered from 1897 (SRC-PRO-001). Chicago dealers sold vests in 1926-27: A. H. Dunlap of The Detective, 'agent for Thompson machine guns and bullet proof vests', had sold one on credit by 1926, and the Police Equipment company said it sold 'only to officers of the law and banks' when held in April 1927 on suspicion of selling vests to a Detroit gangster; vests were found in Chicago gangsters' arsenals in April 1927 (SRC-PRO-034). No police purchase and no price were found. These are reports of sale and possession only; they say nothing about how well any vest protected its wearer.",
         "geographicNotes": "Maker in Chicago (Detective Publishing Company). Newspaper leads place demonstrations in Washington, D.C. (1923) and sales claims to Chicago police (1929); neither was read."
       },
       "confidence": "weakly-inferred",
@@ -541,15 +557,20 @@
           "sourceId": "SRC-PRO-028",
           "locator": null,
           "supports": "Lead: 1920s newspaper hits for 'bullet proof vest'."
+        },
+        {
+          "sourceId": "SRC-PRO-034",
+          "locator": "1925-06-21 n7; 1926-06-03 n2; 1927-03-18 n7; 1927-04-06 n9; 1927-04-10 n5 (OCR)",
+          "supports": "Chicago vest dealers (Dunlap of The Detective; the Police Equipment company) and vests found in gangsters' arsenals, 1925-27."
         }
       ],
       "unresolvedQuestions": [
-        "Find and read a 1920s Chicago newspaper report of a vest demonstration or police purchase (Chicago Tribune and Daily News archives, ProQuest, or Chicago Public Library microfilm).",
+        "Answered by EQT-092 (SRC-PRO-034): the Tribune reported Chicago vest sales and seizures in 1925-27. Remaining: any police purchase before 1930, and a price.",
         "Did the Chicago Police Department buy any vests before 1930? No procurement record was found; the 1923 Moss manual mentions none.",
         "Retail price of a plated police vest in the 1920s: not found.",
         "Read the LOC National Photo Company record LC-DIG-hec-43388 (1923 test) and the Papers Past 1929 item."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "alternativeNames": [
         "bullet-proof vest",
         "armored vest",
@@ -4721,6 +4742,23 @@
       "amountHigh": 10,
       "locator": "p. 4",
       "notes": "18-20 hours of unskilled labour at 49c. Page image checked. Helmets and rubber coats also bought by the men; prices not given."
+    },
+    {
+      "id": "PR-PRO-0057",
+      "equipmentId": "EQ-PRO-0040",
+      "itemAsListed": "Oxygen Helmet (soft leather helmets section)",
+      "amount": 35.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-07-05",
+      "place": "United States (Spalding aviation department)",
+      "seller": "A. G. Spalding & Bros.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PRO-004",
+      "locator": "p. 80, 'Spalding Aviators' Equipment' (image n41)",
+      "notes": "Page image checked (EQT-095). Listed beside the Radio Helmet $15 and the Official Army and Navy helmets at $7.50. Labour time: about 71 hours at 49 cents."
     }
   ],
   "availabilityObservations": [
@@ -4968,6 +5006,21 @@
       "sourceIds": [
         "SRC-EXP-003"
       ]
+    },
+    {
+      "id": "AV-PRO-0019",
+      "equipmentId": "EQ-PRO-0001",
+      "region": "Chicago",
+      "date": "1927-04",
+      "population": "Police supply dealers' customers: officers, banks and (by allegation) gangsters",
+      "classification": "specialist",
+      "practicalAccess": "restricted-in-practice",
+      "basis": "Chicago dealers sold vests in 1926-27: A. H. Dunlap of The Detective was 'agent for Thompson machine guns and bullet proof vests' (Tribune, 18 March 1927) and had sold a vest on credit by 1926 (McSwiggin inquest, June 1926); the Police Equipment company said it dealt 'only with officers of the law and banks' (10 April 1927); vests were found with gangsters' arms in April 1927.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PRO-034"
+      ],
+      "notes": "Practical access: dealers presented themselves as selling to police and banks; private and criminal buyers obtained vests all the same. No price or police purchase found."
     }
   ],
   "relationships": [
@@ -5452,10 +5505,35 @@
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "to": "EQ-OCC-0073"
+    },
+    {
+      "id": "REL-PRO-0040",
+      "from": "EQ-PRO-0001",
+      "to": "EQ-ARM-0028",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PRO-034"
+      ],
+      "note": "Same Chicago dealer (A. H. Dunlap, The Detective / Detective Publishing Company) was agent for both in 1927, and the two were found together in gangsters' arsenals (Tribune, April 1927). The same company sold the city its five Thompsons in November 1927 (SRC-SEC-036)."
+    },
+    {
+      "id": "REL-PRO-0041",
+      "from": "EQ-PRO-0040",
+      "to": "EQ-PRO-0042",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PRO-004"
+      ],
+      "note": "Spalding listed an Oxygen Helmet and an Oxygen Mask at $35.00 each on the same aviators' page; that they were used together is inferred from the names, not stated."
     }
   ],
   "characterProfiles": [],
   "batches": [
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ]
 }

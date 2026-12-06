@@ -14,6 +14,8 @@ Update EQT-070 (2026-12-05): merged the register candidates of the professional-
 
 Update EQT-086 (2026-12-06): merged the register candidates of batch EQB-008 (EQT-080 to EQT-085: professional fees second pass, verification, character profiles, thin areas and the two luxury-goods studies), checked against the sources in [reviews/EQT-086-integration.md](reviews/EQT-086-integration.md). New entries ANA-110 to ANA-114. ANA-034 now dates the state detective act to 26 June 1933 (amended 1937); ANA-024, ANA-040, ANA-044, ANA-047, ANA-053, ANA-062 and ANA-104 carry "Update (EQT-086)" lines. Appendix B's ANA-024 row is updated.
 
+Update EQT-097 (2026-12-06): merged the register candidates of batch EQB-009 (EQT-091 to EQT-096, the open-questions answer packages), checked against the sources in [reviews/EQT-097-integration.md](reviews/EQT-097-integration.md). New entries ANA-115 (liquor prescription stub books, EQT-093) and ANA-116 (Illinois plate colours, EQT-096, low priority). Corrected: ANA-014 (Kleenex on sale from 1924, not "around 1930"), ANA-092 (Douglass National Bank receiver 21 May 1932; no longer contradicted) and ANA-052 (on show in Chicago from mid-July 1927). ANA-001, ANA-002, ANA-021, ANA-041, ANA-051, ANA-053, ANA-058 and ANA-078 carry "Update (EQT-097)" lines. Appendix A records the UQ-017 decision; Appendix B adds the *Saltis* date for ANA-024.
+
 This is the permanent register of common anachronisms in depictions of the 1920s, both technological and social. Each entry gives the common depiction, the historical issue, the actual introduction or adoption date (with its precision and any conflicting dates), the period alternative, the supporting evidence, the implications for artwork, adventure design and equipment availability, and a confidence value from the scale in [research-methodology.md](research-methodology.md) section 4.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Where a date rests only on a researcher's background knowledge, the entry says so: such a date is a lead, not a citation, and its confidence is `unverified`. The period alternative is often better documented than the later date, and the confidence line says which part is which.
@@ -29,9 +31,9 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 3. [Weapons and law](#3-weapons-and-law): ANA-016 to ANA-030; ANA-085, ANA-086; ANA-101
 4. [Policing and investigation](#4-policing-and-investigation): ANA-031 to ANA-038; ANA-087 to ANA-089; ANA-110, ANA-111
 5. [Communications and photography](#5-communications-and-photography): ANA-039 to ANA-046
-6. [Transport](#6-transport): ANA-047 to ANA-051; ANA-090; ANA-102; ANA-112
+6. [Transport](#6-transport): ANA-047 to ANA-051; ANA-090; ANA-102; ANA-112; ANA-116
 7. [Home and technology](#7-home-and-technology): ANA-052 to ANA-063; ANA-103 to ANA-106
-8. [Medicine and science](#8-medicine-and-science): ANA-064 to ANA-074; ANA-107 to ANA-109
+8. [Medicine and science](#8-medicine-and-science): ANA-064 to ANA-074; ANA-107 to ANA-109; ANA-115
 9. [Occult and religion](#9-occult-and-religion): ANA-075 to ANA-081
 10. [Social](#10-social): ANA-082 to ANA-084; ANA-091 to ANA-097
 11. [Appendix A: comparative records](#appendix-a-comparative-records)
@@ -153,6 +155,8 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 | ANA-112 | Horse-drawn Chicago fire engines in 1927 | Transport |
 | ANA-113 | "Spaulding-Gorham" as the Chicago jeweller's name in 1927 | Money and possessions |
 | ANA-114 | A federal luxury tax on jewellery, furs, watches or rugs in 1927 | Money and possessions |
+| ANA-115 | Liquor prescription books with duplicate stubs in 1927 | Medicine and science |
+| ANA-116 | Maroon Illinois licence plates in a 1927 scene | Transport |
 
 ---
 
@@ -162,27 +166,29 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 
 - **Common depiction:** zip flies on men's trousers or overalls; zips on dresses; zippered wallets, purses and brief cases.
 - **Historical issue:** in 1926–27 catalogues the slide ("hookless") fastener appears only on bags, a women's overshoe and an expensive sleeping robe. Trousers and overalls have button flies; dresses fasten with snaps, hooks and buttons. Ward's 1927 small leather goods use clasps, snaps, frames, straps and locks.
-- **Introduction or adoption:** hookless fasteners existed before 1927. Ward 1927 sold "Men's and Women's Zipper Bags" at $22.50–$23.50 with "the nationally known patent zipper or hookless fastener feature" (p. 253); Ward 1926–27 sold an automatic-fastening gaiter (p. 220); Sears 1926 offered a hookless-fastener handbag; a hookless fastener was sold on an expensive sleeping robe (SRC-EXP-003, pp. 52, 72). No zip-fly trousers in Ward 1927, Ward 1926–27 or Sears 1926. The date when zip flies became common on American men's trousers was not researched (see UQ-016).
+- **Introduction or adoption:** hookless fasteners existed before 1927. Ward 1927 sold "Men's and Women's Zipper Bags" at $22.50–$23.50 with "the nationally known patent zipper or hookless fastener feature" (p. 253); Ward 1926–27 sold an automatic-fastening gaiter (p. 220); Sears 1926 offered a hookless-fastener handbag; a hookless fastener was sold on an expensive sleeping robe (SRC-EXP-003, pp. 52, 72). No zip-fly trousers in Ward 1927, Ward 1926–27 or Sears 1926. Zip flies became ordinary in the mid-1930s: Business Week (18 July 1936) describes Talon's "buttonless fly" campaign as having changed tailors' practice and claims 8,000,000 "Taloned trousers" (SRC-CLO-050, trade press, excerpt read). The first year zip flies were offered is still open (UQ-016).
 - **Period alternative:** button fly (Ward 1927 p. 238 shows riveted buttons on overalls); side-fastening dresses with snaps, hooks and buttons; kiss-lock frames, snap flaps, drawstrings, buckled straps and small key locks on purses and wallets.
-- **Evidence:** EQ-CLO-0050 (comparative), EQ-CLO-0035, EQ-PER-0004, EQ-PER-0011, EQ-PER-0012, EQ-PER-0013, EQ-PER-0022, EQ-EXP-0017; SRC-CLO-001, SRC-CLO-002, SRC-CLO-003, SRC-PER-001 (pp. 133, 253), SRC-EXP-003.
+- **Evidence:** EQ-CLO-0050 (comparative), EQ-CLO-0035, EQ-PER-0004, EQ-PER-0011, EQ-PER-0012, EQ-PER-0013, EQ-PER-0022, EQ-EXP-0017; SRC-CLO-001, SRC-CLO-002, SRC-CLO-003, SRC-PER-001 (pp. 133, 253), SRC-EXP-003. SRC-CLO-050 (1936 adoption). SRC-PER-035, SRC-PER-036 (Locktite pouch).
 - **Artwork:** no zips on garments except a woman's galosh or gaiter, a premium bag or luggage. A zip on a small personal item should be rare and noticeable.
-- **Adventure design:** a zip gaiter or zipper bag is a fashionable novelty and a mark of money. The 1927 "Locktite" tobacco pouch may have had a slide fastener (unresolved; UQ-131).
+- **Adventure design:** a zip gaiter or zipper bag is a fashionable novelty and a mark of money. The "Locktite" tobacco pouch had a Hookless Fastener Co. slide fastener (Printers' Ink, 15 April 1926; a 1926 advertisement "with the Hookless Fasteners ... $1 and up"); Ward sold it at 63-79 cents in 1927.
 - **Equipment availability:** zip-fly trousers `anachronistic` (EQ-CLO-0050). Zipper bags and gaiters on sale by mail.
 - **Confidence:** absence from garments `strongly-inferred` (catalogue searches, partly OCR); zipper bags and gaiter `directly-documented`.
 - **Raised by:** clothing; personal-possessions A-05; survival-and-expedition.
+- **Update (EQT-097):** zip-fly adoption about 1936 added from EQT-094 (UQ-016 narrowed); the Locktite pouch's slide fastener confirmed by EQT-095 (UQ-131). Confidence for the 1936 adoption `directly-documented` (trade press, excerpt read).
 
 ### ANA-002 Nylon stockings and other synthetic garments
 
 - **Common depiction:** "nylons"; polyester, acrylic or other synthetic clothing.
 - **Historical issue:** nylon was not on the market. Rayon ("artificial silk", regenerated cellulose) was the only man-made fibre in mass use, and it was everywhere.
-- **Introduction or adoption:** after 1927. The nylon date was not taken from a source read in this program.
+- **Introduction or adoption:** after 1927: nylon yarn was in pilot production in 1939 ("Nylon yarn is now being produced in a limited quantity in a pilot plant", *Textile World*, September 1939) and the trade was "awaiting the retail offering nationally of the new nylon stockings" in May 1940 (*Textile Industries*, May 1940). Both trade-press items were read as excerpts in EQT-094; they fall outside the period and are cited here by title and date, not as registry sources.
 - **Period alternative:** silk, rayon, lisle and cotton stockings, seamed; garments of wool, cotton, silk, rayon and linen.
 - **Evidence:** EQ-CLO-0051 (comparative), EQ-CLO-0049, EQ-CLO-0052; SRC-CLO-001 (Ward 1927 p. 189 hosiery materials and fibre labels), SRC-CLO-003.
 - **Artwork:** natural-fibre textures; sheen on silk and rayon.
 - **Adventure design:** dialogue says "silk stockings" or "rayons". See also MIS-011 (synthetic fibres did exist).
 - **Equipment availability:** nylon `anachronistic`.
-- **Confidence:** period fibres `directly-documented`; nylon's introduction date `unverified` (lead).
+- **Confidence:** period fibres `directly-documented`; nylon's introduction (pilot yarn 1939, national retail stockings 1940) `directly-documented` from the trade press (excerpt read).
 - **Raised by:** clothing.
+- **Update (EQT-097):** the nylon date is now taken from the trade press (EQT-094, UQ-016 part); it was "not taken from a source read in this program".
 
 ### ANA-003 Every man wearing a wristwatch
 
@@ -345,15 +351,16 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 ### ANA-014 Boxed paper tissues as handkerchiefs
 
 - **Common depiction:** characters blow their noses on paper tissues from a box.
-- **Historical issue:** the cloth handkerchief was ordinary for everyone in 1927.
-- **Introduction or adoption:** not verified. Popular histories place tissues marketed as disposable handkerchiefs around 1930; confirm from sources (UQ-016).
+- **Historical issue:** the cloth handkerchief was still the ordinary thing in 1927. Disposable tissues existed, but a tissue was a women's toiletry that some used for colds, not a box on every desk or in a man's pocket.
+- **Introduction or adoption:** Kleenex was on sale from 1924. Its maker, Cellucotton Products Co., was a Chicago firm (166 W. Jackson Blvd.). A national advertisement of 25 December 1924 sold it at 25 cents a package as a cold-cream remover and added: "FOR COLDS: It is recommended in place of handkerchiefs for bad colds" (*Mid-Week Pictorial*, page image checked in EQT-094 and in the EQT-097 spot check; SRC-PER-033). By September 1926 it was advertised as "Kleenex 'Kerchiefs" (SRC-PER-034). The earlier lead ("around 1930", popular histories) is wrong for the product's existence; how widely tissues were used for noses in 1927 is not known.
 - **Period alternative:** cotton or linen handkerchief, often initialled; bandanna.
-- **Evidence:** EQ-PER-0037; SRC-PER-001 (p. 121, a wide handkerchief range).
-- **Artwork:** handkerchiefs.
+- **Evidence:** EQ-PER-0037, EQ-PER-0085; SRC-PER-001 (p. 121, a wide handkerchief range), SRC-PER-033, SRC-PER-034.
+- **Artwork:** handkerchiefs. A tissue, if shown, is a flat carton on a dressing table, not on an office desk or in a man's pocket.
 - **Adventure design:** initials and laundry marks make handkerchiefs clues.
-- **Equipment availability:** tissues `anachronistic` as everyday handkerchiefs (date unverified).
-- **Confidence:** handkerchief range `directly-documented`; tissue date `unverified`.
+- **Equipment availability:** tissues `commercially-available` in drug and department stores (EQ-PER-0085; 25 cents, about 31 minutes at the NICB unskilled rate); `uncommon` as anyone's everyday handkerchief. The handkerchief (EQ-PER-0037) is `common`.
+- **Confidence:** handkerchief range `directly-documented`; Kleenex existence and 1924 price `directly-documented`; how widely tissues were used for colds in 1927 `unverified`.
 - **Raised by:** personal-possessions A-06.
+- **Update (EQT-097):** date corrected from EQT-094 (UQ-016 part). The entry said tissues dated from "around 1930"; Kleenex was on sale from 1924 and promoted for colds from 1924. The registry follows: EQ-PER-0085 is the new Kleenex record, and EQ-PER-0037 no longer calls tissues anachronistic. The anachronism is now the box of tissues as everyone's handkerchief, not tissues as such.
 
 ### ANA-015 Sears and Ward retail stores everywhere
 
@@ -492,13 +499,14 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Common depiction:** a border crossing with a Canadian registration certificate.
 - **Historical issue:** Canadian handgun registration began in 1934.
 - **Introduction or adoption:** 1934. Permits to carry pistols from 1892; 1920s possession-permit rules unverified (UQ-039).
-- **Period alternative:** a permit to carry.
-- **Evidence:** SRC-ARM-024 (full text read), SRC-ARM-022 (excerpt).
+- **Period alternative:** a permit to carry. In 1927 Canada required a permit (Form 76) to carry a pistol, revolver, sheath or bowie knife, knuckles or other concealable weapon outside home or shop; sellers sold only to permit holders and kept a record; aliens needed a permit to possess any firearm (Criminal Code, R.S.C. 1927 c. 36 s. 118; SRC-ARM-042, excerpt read). There was a carry permit, not a registration certificate.
+- **Evidence:** SRC-ARM-024 (full text read), SRC-ARM-022 (excerpt), SRC-ARM-042 (1927 Criminal Code, excerpt).
 - **Artwork:** none.
 - **Adventure design:** border scenes use permits, not registration certificates.
 - **Equipment availability:** unaffected.
-- **Confidence:** registration date `directly-documented` (one encyclopedia entry); 1920s permit rules `unverified`.
+- **Confidence:** registration date `directly-documented` (one encyclopedia entry); 1927 permit rules `directly-documented` (statute text, excerpt read).
 - **Raised by:** firearms.
+- **Update (EQT-097):** 1927 Canadian permit rules added from EQT-093 (UQ-039).
 
 ### ANA-022 Federal switchblade law; switchblade stigma
 
@@ -869,12 +877,13 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Historical issue:** handset mountings were new and rare in 1927; the standard type is of 1930.
 - **Introduction or adoption:** A1 mounting about 1927; D1 mounting 1930 (collector histories, search result only).
 - **Period alternative:** desk stand ("candlestick") with a hook-hung receiver.
-- **Evidence:** EQ-COM-0006 (comparative), EQ-COM-0005; SRC-COM-019 (search result only).
+- **Evidence:** EQ-COM-0006 (comparative), EQ-COM-0005; SRC-COM-019 (search result only), SRC-COM-047 (Chicago schedule), SRC-COM-056 (May 1927 filing), SRC-COM-057 (cost to a Bell company).
 - **Artwork:** candlesticks dominate.
 - **Adventure design:** none.
-- **Equipment availability:** handset as standard `anachronistic`; early handset rare.
-- **Confidence:** `weakly-inferred`. Confirm from a Bell System source (UQ-090).
+- **Equipment availability:** handset as standard `anachronistic`. In Chicago the handset was `available` from 4 April 1927 at 50 cents a month extra (about an hour's unskilled pay a month), and rare.
+- **Confidence:** the Chicago offer and charge `directly-documented` (Illinois Bell schedule, SRC-COM-047; suburban and downstate rates filed May 1927, SRC-COM-056); mounting dates `weakly-inferred` (collector histories). "Standard" remains anachronistic.
 - **Raised by:** communications.
+- **Update (EQT-097):** Illinois Bell's Chicago schedule charged 50 cents a month extra for a hand set from 4 April 1927; another Bell company said the hand set cost it $8 more than the ordinary type (SRC-COM-057). From EQT-094 (UQ-090).
 
 ### ANA-042 35 mm cameras as the ordinary camera
 
@@ -1001,15 +1010,16 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 ### ANA-051 Streamlined trains and airliner cabins with stewardesses
 
 - **Common depiction:** streamlined stainless or articulated trains; enclosed airliners with stewardesses.
-- **Historical issue:** streamlined trains are 1930s; stewardesses began in 1930 (lead, not verified). In 1927 an air passenger sat in a small cabin of a mail plane: two seats on Boeing's planes, three on NAT's Chicago–Dallas run.
-- **Introduction or adoption:** 1930s (leads).
+- **Historical issue:** streamlined trains are 1930s; stewardesses began in 1930. In 1927 an air passenger sat in a small cabin of a mail plane: two seats on Boeing's planes, three on NAT's Chicago-Dallas run. There was no scheduled New York-Chicago air passenger service in 1927; that trip is by train (UQ-286).
+- **Introduction or adoption:** stewardesses from 1930: *Railway Age* (5 July 1930) reports that Boeing's Chicago-San Francisco planes carried "a stewardess ... the first time in the history of air transportation that the couriers on planes have been women" (SRC-TRN-083). In January 1928 NAT carried only mail and express between New York and Chicago, and passengers only Chicago-Dallas (SRC-TRN-081). Streamlined trains 1930s (lead).
 - **Period alternative:** heavyweight steel Pullman cars; open-cockpit mail planes with a small cabin.
-- **Evidence:** EQ-TRN-0019; SRC-TRN-018, SRC-TRN-024.
+- **Evidence:** EQ-TRN-0019; SRC-TRN-018, SRC-TRN-024, SRC-TRN-081, SRC-TRN-083.
 - **Artwork:** heavyweight cars; small mail planes.
 - **Adventure design:** a passenger flight is a remarkable event (MIS-082).
 - **Equipment availability:** air seats scarce.
-- **Confidence:** 1927 alternatives `directly-documented`; later dates `unverified`.
+- **Confidence:** 1927 alternatives `directly-documented`; stewardesses from 1930 `directly-documented` (trade press, excerpt read); streamlined-train date `unverified`.
 - **Raised by:** transportation TRN-A5.
+- **Update (EQT-097):** stewardess date and the New York-Chicago point added from EQT-094.
 
 ### ANA-090 A ticket under a city speed limit
 
@@ -1050,6 +1060,19 @@ Related registers: [misconceptions-register.md](misconceptions-register.md) and 
 - **Confidence:** `directly-documented` (the department's own statements).
 - **Raised by:** thin-areas (EQT-083) anachronism candidate.
 
+### ANA-116 Maroon Illinois licence plates in a 1927 scene
+
+- **Common depiction:** a period car with whatever Illinois plate colour the artist found.
+- **Historical issue:** Illinois plate colours changed every year: white on blue in 1926 (search result only), white on maroon for 1928 (SRC-TRN-086). The 1927 colour was not found, so neither of these should be assumed for 1927.
+- **Introduction or adoption:** 1928 plates white on maroon (a November 1927 list of 1928 colours).
+- **Period alternative:** leave the plate colour unstated in prose and art until the 1927 colour is sourced. A Chicago car also carried the city vehicle tag (EQ-TRN-0053).
+- **Evidence:** SRC-TRN-086 (*Labor Clarion*, 18 November 1927, excerpt read); EQ-TRN-0053.
+- **Artwork:** plate colour unstated or indistinct.
+- **Adventure design:** none.
+- **Equipment availability:** unaffected.
+- **Confidence:** 1928 colours `directly-documented` (excerpt); that 1927 differed from both `weakly-inferred`. Low priority; drop the entry if the 1927 colour turns out to match one of them (UQ-116).
+- **Raised by:** EQT-096 (package F, ANA-F-1).
+
 ## 7. Home and technology
 
 This theme also covers camp, expedition, industrial and fire-service equipment.
@@ -1058,14 +1081,15 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 
 - **Common depiction:** a "Monitor Top" refrigerator in a 1927 kitchen or in a scene set before autumn 1927.
 - **Historical issue:** GE's sealed top-unit refrigerator reached the market about mid-1927, and "Monitor Top" is a later nickname.
-- **Introduction or adoption:** 1927 market entry; a Washington advertisement of 31 October 1927 shows it on sale; GE copy of June 1928 says "on the market just one year". The 1927 price and first Chicago sale are open (UQ-165).
+- **Introduction or adoption:** 1927 market entry; a Washington advertisement of 31 October 1927 shows it on sale; GE copy of June 1928 says "on the market just one year". In Chicago the Illinois distributor, R. Cooper, Jr., Inc., showed the refrigerator at a salon at 824 Tower Court from mid-July 1927: the first Tribune mention, on 14 July, is OCR only (seen again in the EQT-097 spot check); a display advertisement of 3 August 1927, read from the page image, calls it "the first completely self-contained refrigerator the world has ever known" (the advertiser's claim, not checked against competitors) and gives no price (SRC-DOM-056). The 1927 price remains open (UQ-165).
 - **Period alternative:** icebox; for the rich, a Frigidaire or Kelvinator with the compressor below. Call the GE model "the General Electric Refrigerator".
-- **Evidence:** EQ-DOM-0018; SRC-DOM-012, SRC-DOM-013.
+- **Evidence:** EQ-DOM-0018; SRC-DOM-012, SRC-DOM-013, SRC-DOM-056.
 - **Artwork:** avoid the drum-top silhouette in early-1927 scenes.
 - **Adventure design:** a brand-new novelty, not a fixture.
 - **Equipment availability:** `uncommon`.
 - **Confidence:** `independently-corroborated`.
 - **Raised by:** domestic-and-institutional.
+- **Update (EQT-097):** Chicago date added from EQT-091: on show in Chicago from mid-July 1927, about three months before the Washington advertisement. The sense of the entry stands: avoid the GE model in scenes before summer 1927 and treat it as a brand-new novelty in late 1927. EQ-DOM-0018's Chicago availability is now `documented`.
 
 ### ANA-053 Electric refrigerators in working-class kitchens
 
@@ -1080,6 +1104,7 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Confidence:** `strongly-inferred`.
 - **Raised by:** domestic-and-institutional.
 - **Update (EQT-086):** first Chicago evidence: a Kelvinator among the fittings of a $16,500 Hubbard Woods house (Chicago Sunday Tribune, 13 March 1927) and "electric refrigeration" in Lincoln Park apartments at $140-200 a month (10 April 1927). In both the refrigerator is a selling point of expensive dwellings (luxury-goods/lifestyle, EQT-085).
+- **Update (EQT-097):** no change. An OCR comparator from EQT-091, a Davis store electric refrigerator "of well known make" at $198 (4 April 1927), fits the $180-225 range; it is not image-checked.
 
 ### ANA-054 Push-button self-service passenger elevators
 
@@ -1138,14 +1163,15 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 
 - **Common depiction:** nylon tents, packs, ropes and sleeping-bag shells; synthetic-fill or zipped mummy sleeping bags; aluminium external-frame packs with padded hip belts; nylon climbing rope, modern harnesses and mechanical ascenders.
 - **Historical issue:** all later.
-- **Introduction or adoption:** nylon at the end of the 1930s; other items after 1927 (background knowledge, not cited: leads).
+- **Introduction or adoption:** nylon at the end of the 1930s: nylon yarn was in pilot production in 1939 ("Nylon yarn is now being produced in a limited quantity in a pilot plant", *Textile World*, September 1939) and the trade was "awaiting the retail offering nationally of the new nylon stockings" in May 1940 (*Textile Industries*, May 1940). Both trade-press items were read as excerpts in EQT-094; they fall outside the period and are cited here by title and date, not as registry sources. Other items after 1927 (background knowledge, not cited: leads).
 - **Period alternative:** cotton duck and drill proofed with wax or paraffin; manila or hemp rope tied round the waist; ice axe and nailed boots; wool blankets, blanket-lined waterproof bags and goose-down robes (one with an early hookless fastener); Duluth pack sack with head strap, rucksack, pack basket (pack baskets unverified, UQ-068).
 - **Evidence:** EQ-EXP-0001, EQ-EXP-0017, EQ-EXP-0018; SRC-EXP-001, SRC-EXP-002, SRC-EXP-003 (pp. 52, 72), SRC-EXP-004, SRC-EXP-016.
 - **Artwork:** heavy, matt khaki or white canvas; thick, hairy natural-fibre rope; blanket rolls; flat canvas sacks with tump lines.
 - **Adventure design:** bedding is bulky and heavy; falls are far more dangerous.
 - **Equipment availability:** synthetic gear `anachronistic`.
-- **Confidence:** period gear `directly-documented`; later dates `unverified`.
+- **Confidence:** period gear `directly-documented`; nylon date `directly-documented` (trade press, excerpt read); other later dates `unverified`.
 - **Raised by:** survival-and-expedition (three rows merged).
+- **Update (EQT-097):** nylon date added from EQT-094.
 
 ### ANA-059 Propane or butane cartridge stoves
 
@@ -1449,6 +1475,19 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 - **Confidence:** `weakly-inferred` (the Committee's description of the plans as recent, and no 1927 Chicago evidence found); the start dates are not established.
 - **Raised by:** professional-fees (EQT-069) anachronism candidate 2; narrowed in EQT-070 (the candidate's plan rates were not found in the text read and are not used).
 
+### ANA-115 Liquor prescription books with duplicate stubs in 1927
+
+- **Common depiction:** a 1927 doctor tears a numbered Form 1403 whisky prescription from a book that keeps a duplicate stub.
+- **Historical issue:** duplicate stubs, monthly return of stubs and serial use came in with the Bureau of Prohibition order of 26 October 1928. The change in force in 1927 was Treasury Decision 3939 (16 October 1926), under which the druggist's name was left blank.
+- **Introduction or adoption:** 26 October 1928 (SRC-MED-055).
+- **Period alternative:** the 1927 Form 1403 with the druggist line blank (EQ-SEC-0042; SRC-MED-054).
+- **Evidence:** EQ-SEC-0042; SRC-MED-054 (*Boston Medical and Surgical Journal*, 21 October 1926), SRC-MED-055 (*New England Journal of Medicine*, 8 November 1928). Both excerpt read.
+- **Artwork:** a single printed prescription blank, not a stub book with carbon duplicates.
+- **Adventure design:** the paper trail on a 1927 liquor prescription is thinner than it became in 1929; no procedural detail beyond the form's appearance.
+- **Equipment availability:** duplicate-stub books `anachronistic` for 1927.
+- **Confidence:** `directly-documented` (medical-journal notices of the orders, excerpt read).
+- **Raised by:** EQT-093 (package C, C-ANA-1).
+
 ## 9. Occult and religion
 
 ### ANA-075 Parker Brothers Ouija board with plastic planchette
@@ -1495,14 +1534,15 @@ This theme also covers camp, expedition, industrial and fire-service equipment.
 
 - **Common depiction:** the "Rider-Waite" deck on sale in ordinary Chicago shops.
 - **Historical issue:** assumes the modern ubiquity of the deck.
-- **Introduction or adoption:** published in London in 1909. U.S. retail availability in 1927 unverified (UQ-150). A Chicago edition of the *Key* existed from 1916 under de Laurence's name.
+- **Introduction or adoption:** published in London in 1909. U.S. retail availability in 1927 unverified (UQ-150). A Chicago edition of the *Key* existed from 1916 under de Laurence's name. De Laurence listed the *Key* at $3.50 in 1916-17 and at $3.50 "with cards" in 1938-42 (SRC-CER-058, SRC-CER-059; OCR, prices held at weakly-inferred). It sold its own cards from Chicago, by mail and from 179 N. Michigan Ave. (1930), not through ordinary shops. Sale of the London deck in Chicago is still unverified (UQ-150).
 - **Period alternative:** ordinary playing cards for fortune telling; imported tarots only for occult students.
-- **Evidence:** EQ-CER-0013, EQ-CER-0014; SRC-CER-009, SRC-CER-010, SRC-CER-031.
+- **Evidence:** EQ-CER-0013, EQ-CER-0014; SRC-CER-009, SRC-CER-010, SRC-CER-031, SRC-CER-058, SRC-CER-059.
 - **Artwork:** invent card images.
 - **Adventure design:** a tarot deck is a specialist object.
 - **Equipment availability:** `uncommon`.
 - **Confidence:** `strongly-inferred`.
 - **Raised by:** occult-and-ceremonial.
+- **Update (EQT-097):** de Laurence prices and Chicago selling added from EQT-095.
 
 ### ANA-079 A Valmor spiritual-supply catalogue
 
@@ -1605,15 +1645,16 @@ Entries ANA-091 to ANA-097 come from the race-and-access study (EQT-052). As the
 ### ANA-092 The Binga State Bank failed, or the Binga Arcade standing, in 1927
 
 - **Common depiction:** a closed or failed Binga State Bank, the Binga Arcade building, or Depression bank-run scenes on State Street in 1927.
-- **Historical issue:** in 1927 the bank was open and active: its board sponsored a lecture series on thrift (March 1927) and Jesse Binga presided. The Binga Arcade was built in 1929. The Binga State Bank closed on 31 July 1930. Drake and Cayton (later) say every bank in the Black district closed within a month, which would include the Douglass National Bank, but the *Negro Year Book 1931-32* (SRC-PER-018) still lists the Douglass bank; its closure date is not settled (review EQT-056, R3-05).
-- **Introduction or adoption:** 1929 (Arcade); 31 July 1930 (Binga bank); Douglass closure date unsettled.
+- **Historical issue:** in 1927 the bank was open and active: its board sponsored a lecture series on thrift (March 1927) and Jesse Binga presided. The Binga Arcade was built in 1929. The Binga State Bank closed on 31 July 1930. Drake and Cayton (later) say every bank in the Black district closed within a month, which would include the Douglass National Bank, but that is wrong for the Douglass National Bank: it survived the 1930 run (1930 clippings report a $300,000 cash shipment; SRC-PER-041) and is still listed in the *Negro Year Book 1931-32* (SRC-PER-018); it closed by board order in 1932, and the Comptroller of the Currency records a receiver appointed on 21 May 1932 (SRC-PER-043, Table 43 p. 260, page image checked in EQT-096 and in the EQT-097 spot check).
+- **Introduction or adoption:** 1929 (Arcade); 31 July 1930 (Binga bank); 21 May 1932 (receiver appointed for the Douglass National Bank).
 - **Period alternative:** an open, busy bank at 35th and State; the Douglass National Bank (Anthony Overton) also open (EQ-PER-0060).
-- **Evidence:** SRC-CLO-017 (*Defender*, 19 February and 5 March 1927); SRC-CER-019 (pp. 82-84, 465-466, later); SRC-PER-018 (p. 138); EQ-PER-0060.
+- **Evidence:** SRC-CLO-017 (*Defender*, 19 February and 5 March 1927); SRC-CER-019 (pp. 82-84, 465-466, later); SRC-PER-018 (p. 138); SRC-PER-041, SRC-PER-042 (1930 and 1932 clippings), SRC-PER-043 (Comptroller 1932); EQ-PER-0060.
 - **Artwork:** no Arcade in 1927; artwork uses in-world names (ART-ORIG-015).
 - **Adventure design:** Drake and Cayton call the later 1920s the "Fat Years" of Black business (SRC-CER-019, later); 1927 South Side banking is open and growing.
 - **Equipment availability:** bank accounts and passbooks at Black-owned banks (EQ-PER-0060).
-- **Confidence:** 1927 activity `directly-documented` (1927 newspapers, machine-read); Arcade date and Binga closure `directly-documented` from a later secondary source; the Douglass closure `contradicted` between SRC-CER-019 and SRC-PER-018 (UQ-216).
+- **Confidence:** 1927 activity `directly-documented` (1927 newspapers, machine-read); Arcade date and Binga closure `directly-documented` from a later secondary source; the Douglass receivership (21 May 1932) `directly-documented` (Comptroller's report, page image); Drake and Cayton's "within a month" does not hold for the Douglass bank (UQ-216 answered; MIS-200).
 - **Raised by:** race-and-access RAA-A2.
+- **Update (EQT-097):** Douglass National Bank closure settled from EQT-096 (UQ-216): receiver appointed 21 May 1932, not 1930. Confidence changed from `contradicted` to `directly-documented`. In 1927, and in 1930-31 scenes, the Douglass bank is open.
 
 ### ANA-093 Black saleswomen at Loop department-store counters
 
@@ -1712,7 +1753,7 @@ Every `comparative` record in the registry and the entry that covers it.
 | EQ-SEC-0034 | Scientific Crime Detection Laboratory | ANA-032 |
 | EQ-TRN-0051 | Illinois state driver's licence | ANA-047 |
 
-Two pairs are duplicates across workstreams: EQ-PER-0049 and EQ-COM-0044 (ballpoint pen), and EQ-OCC-0045 and EQ-COM-0034 (police radio). They are recorded here as one entry each; whether to merge the registry records is a coordinator decision (UQ-017).
+Two pairs are duplicates across workstreams: EQ-PER-0049 and EQ-COM-0044 (ballpoint pen), and EQ-OCC-0045 and EQ-COM-0034 (police radio). They are recorded here as one entry each. Settled in EQT-097 (UQ-017 answered): EQ-COM-0044 is merged into EQ-PER-0049, and the two police-radio records stay separate because their scope differs (car against system), linked by REL-OCC-0048.
 
 ## Appendix B: conflicting dates
 
@@ -1724,6 +1765,6 @@ Where sources or workstreams disagree, the entries preserve both sides. Summary:
 | ANA-016 | Thompson M1/M1A1 | 1938 (one secondary source) against wartime (other accounts) |
 | ANA-008 | Plastic football helmet | 1939 or 1940 |
 | ANA-064 | Folding wheelchair | 1932 or 1933; source not rechecked in review |
-| ANA-024 | Illinois concealed-carry licence | resolved in law (EQT-086): the 1925 act s. 4 has no permit procedure (*Sheldon*, 1926; Corporation Counsel 1927), so no lawful permit existed in 1927; practice (papers still circulating, Crime Survey) remains contradicted; date in force 1 July 1925 (*Sheldon*) or 3 July 1925 (EQ-SEC-0037) |
+| ANA-024 | Illinois concealed-carry licence | resolved in law (EQT-086): the 1925 act s. 4 has no permit procedure (*Sheldon*, 1926; Corporation Counsel 1927), so no lawful permit existed in 1927; practice (papers still circulating, Crime Survey) remains contradicted; date in force 1 July 1925 (*Sheldon*) or 3 July 1925 (EQ-SEC-0037); *People v. Saltis* (1927, SRC-ARM-043) says the bill became law on 3 July 1925, filed by the Governor without signature (EQT-097) |
 | ANA-047 | Chicago licensing of drivers | city operator's licence from 1899 (EQ-COM-0072) against city licence for hire only (EQ-TRN-0052); state chauffeur's licence (EQ-OCC-0043) against city for-hire licence. Largely resolved by municipal-code-1922 (EQT-050): state chauffeur's licence and city for-hire licence both existed; no private-driver licence found; the 1899 licence probably not in force |
 | ANA-010 | Ballpoint pen | two records give 1938 (patent) and 1945-10 (first U.S. sale); consistent, but different fields |

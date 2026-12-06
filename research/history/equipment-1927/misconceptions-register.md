@@ -73,6 +73,19 @@ Update EQT-086 (2026-12-06): merged the register candidates of batch EQB-008 (EQ
 
 Folded into existing entries: luxury-goods/personal MIS-NEW-2 ("Hudson seal was seal fur") into MIS-009, which already covers fur trade names; the composition is now documented from 1927 Chicago advertisements.
 
+Update EQT-097 (2026-12-06): merged the register candidates of batch EQB-009 (EQT-091 to EQT-096, the open-questions answer packages), checked against the sources in [reviews/EQT-097-integration.md](reviews/EQT-097-integration.md). New entries MIS-190 to MIS-200. MIS-015, MIS-018, MIS-020, MIS-030, MIS-046, MIS-056, MIS-088, MIS-089, MIS-096, MIS-132, MIS-149 and MIS-164 carry "Update (EQT-097)" lines.
+
+| Entry | Raised by |
+|---|---|
+| MIS-190 to MIS-192 | EQT-091 (package A) MIS-NEW-A to MIS-NEW-C |
+| MIS-193 | EQT-092 (package B) police uniforms |
+| MIS-194 to MIS-197 | EQT-093 (package C) C-MIS-1 to C-MIS-4 |
+| MIS-198 | EQT-094 (package D) MIS-NEW-1 |
+| MIS-199 | EQT-095 (package E) MIS-NEW-1 |
+| MIS-200 | EQT-096 (package F) MIS-F-1 |
+
+Folded into existing entries: package F's MIS-F-2 (radio ownership) into MIS-088, as the package suggested. Not entered: package B's "Chicago typewriter" caution (absence in OCR is weak; kept as a dialogue caution in UQ-036) and package E's two "considered and not proposed" items.
+
 Each entry gives the popular misconception, what the evidence shows, the supporting record and source IDs, a confidence value (scale in [research-methodology.md](research-methodology.md) section 4) and the implication for Aevor. Where sources disagree, both sides are kept. Where a popular claim was not tested, the entry says so rather than correcting it. Implications are proposals for writers and designers; nothing here approves mechanics or canon.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Related registers: [anachronism-register.md](anachronism-register.md) and [unresolved-questions.md](unresolved-questions.md).
@@ -80,18 +93,18 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ## Contents
 
 1. [Dress and appearance](#1-dress-and-appearance): MIS-001 to MIS-015; MIS-147, MIS-148
-2. [Money, prices and possessions](#2-money-prices-and-possessions): MIS-016 to MIS-028; MIS-149, MIS-150; MIS-185, MIS-186
-3. [Weapons and law](#3-weapons-and-law): MIS-029 to MIS-046; MIS-121 to MIS-125; MIS-151 to MIS-153
+2. [Money, prices and possessions](#2-money-prices-and-possessions): MIS-016 to MIS-028; MIS-149, MIS-150; MIS-185, MIS-186; MIS-190, MIS-191, MIS-197, MIS-199
+3. [Weapons and law](#3-weapons-and-law): MIS-029 to MIS-046; MIS-121 to MIS-125; MIS-151 to MIS-153; MIS-194
 4. [Protective equipment and safety](#4-protective-equipment-and-safety): MIS-047 to MIS-054; MIS-154, MIS-155
-5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063; MIS-126, MIS-127; MIS-156, MIS-157; MIS-173, MIS-174; MIS-177
-6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068; MIS-128 to MIS-136; MIS-158 to MIS-160; MIS-179 to MIS-183
+5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063; MIS-126, MIS-127; MIS-156, MIS-157; MIS-173, MIS-174; MIS-177; MIS-193
+6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068; MIS-128 to MIS-136; MIS-158 to MIS-160; MIS-179 to MIS-183; MIS-195, MIS-198
 7. [Communications and photography](#7-communications-and-photography): MIS-069 to MIS-078; MIS-161 to MIS-164
-8. [Transport and travel](#8-transport-and-travel): MIS-079 to MIS-084; MIS-165, MIS-166; MIS-184, MIS-187, MIS-188
+8. [Transport and travel](#8-transport-and-travel): MIS-079 to MIS-084; MIS-165, MIS-166; MIS-184, MIS-187, MIS-188; MIS-192
 9. [Home and housing](#9-home-and-housing): MIS-085 to MIS-089; MIS-167; MIS-189
-10. [Medicine and science](#10-medicine-and-science): MIS-090 to MIS-097; MIS-168; MIS-175, MIS-176
+10. [Medicine and science](#10-medicine-and-science): MIS-090 to MIS-097; MIS-168; MIS-175, MIS-176; MIS-196
 11. [Outdoors and expedition](#11-outdoors-and-expedition): MIS-098 to MIS-105; MIS-137; MIS-169, MIS-170
 12. [Occult and religion](#12-occult-and-religion): MIS-106 to MIS-116; MIS-171, MIS-172; MIS-178
-13. [Social](#13-social): MIS-117 to MIS-120; MIS-138 to MIS-146
+13. [Social](#13-social): MIS-117 to MIS-120; MIS-138 to MIS-146; MIS-200
 
 | ID | Misconception | Theme |
 |---|---|---|
@@ -284,6 +297,17 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 | MIS-187 | Every luxury car had a list price | Transport |
 | MIS-188 | A luxury car meant a rich owner | Transport |
 | MIS-189 | The rich all owned houses | Home |
+| MIS-190 | Corrective glasses needed a doctor's prescription, or were hard to get | Money |
+| MIS-191 | An "army store" sold war-surplus weapons and helmets | Money |
+| MIS-192 | Renting a car needed a driver's licence, a credit check or a large deposit | Transport |
+| MIS-193 | The city issued Chicago patrolmen their uniforms | Policing |
+| MIS-194 | Most Chicago murders were gangland shootings | Weapons |
+| MIS-195 | Chicago newsboys wore a city badge or licence | Work |
+| MIS-196 | Buying a hypodermic syringe needed a prescription | Medicine |
+| MIS-197 | Small loans in 1927 Illinois were unregulated loan-sharking | Money |
+| MIS-198 | A private nurse at $6 a day was well paid | Work |
+| MIS-199 | Every glowing dial in 1927 was radium paint | Money |
+| MIS-200 | The Douglass National Bank failed with the Binga State Bank in 1930 | Social |
 
 ---
 
@@ -409,6 +433,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-CLO-0034.
 - **Confidence:** `unverified`.
 - **Implication for Aevor:** do not state the origin story as fact.
+- **Update (EQT-097):** period evidence found (EQT-092, UQ-029): "flapper" for a young girl is in print in 1911-13 (Liza Lehmann's song "The Flapper", 1911; Besier, *Lady Patricia*, 1911; Wilson, *Bunker Bean*, 1913), while the unbuckled-galoshes fad is reported only from 1921-22 (*Charleroi Mail* 1 April 1921; *McGill Daily* 22 February 1922, reprinting the *Daily Princetonian*; *Life* 6 April 1922). The two were joked about together, but no period source derives the word from galoshes. The word is older than the fad. Snippet-level evidence (search results, not page images): confidence `weakly-inferred` that the galoshes story is a later folk etymology; confirm on page images before publication.
 
 ### MIS-147 Spats marked a gangster or a dandy
 
@@ -452,6 +477,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-PER-0030, EQ-PER-0028, EQ-EDG-0024; SRC-PER-001 (pp. 322–323), SRC-EDG-011, SRC-EDG-040.
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** a razor in a kit is a shaving tool.
+- **Update (EQT-097):** base rate from EQT-093: cutting or stabbing was 12-14% of Cook County murders in 1926-27 (knife and razor not distinguished; SRC-ARM-008 p. 603, page image read). See MIS-194.
 
 ### MIS-019 A magnifying glass is a detective's affectation
 
@@ -468,6 +494,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-PER-0024; SRC-PER-001 (p. 275), SRC-PER-003 (p. 513).
 - **Confidence:** `strongly-inferred`.
 - **Implication for Aevor:** a lighter marks money or novelty.
+- **Update (EQT-097):** a Loop department store sold "new Ronson lighters" at $5 in December 1927 (SRC-PER-030, page image; EQT-091). $5 is about 10 hours of unskilled pay: a lighter was a gift-counter item, which supports the entry.
 
 ### MIS-021 Fountain pens were costly luxuries
 
@@ -542,7 +569,8 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Evidence:** ordinary trust companies sold them in four denominations in 1927 and advertised them as accepted at hotels, ticket offices, banks and garages.
 - **Records and sources:** EQ-PER-0062; SRC-PER-019, SRC-PER-020.
 - **Confidence:** `directly-documented`.
-- **Implication for Aevor:** a 1927 traveller (CP-017) can carry cheques; the fee and the Chicago sellers are open (UQ-238).
+- **Implication for Aevor:** a 1927 traveller (CP-017) can carry cheques at 75 cents per $100 (American Express, 1927).
+- **Update (EQT-097):** American Express advertised in the Chicago Tribune on 17 July 1927: cheques of $10, $20, $50 and $100 at "75c per $100", sold at about 22,000 banks and at express offices (SRC-PER-031, page image; EQT-091, UQ-238). The fee is no longer open.
 
 ### MIS-150 A letter opener is a knife
 
@@ -570,6 +598,42 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Implication for Aevor:** a fur coat on a clerk's wife may be a weekly debt (see MIS-024 on what "no interest" terms cost).
 - **Raised by:** luxury-goods/personal (EQT-084) MIS-NEW-3.
 
+### MIS-190 Corrective glasses needed a doctor's prescription, or were hard to get
+
+- **Misconception:** spectacles in 1927 came through an oculist's prescription, or were scarce outside the professions; their absence from Ward and Sears shows they were rare.
+- **Evidence:** Chicago optical chains and department stores sold glasses over the counter, with free examinations by "registered optometrists": Schulte, four Loop stores, $5 to $30; The Fair's optical department, double-sight spectacles $1.00; Hillman's, toric glasses complete for $4 (Chicago Tribune, 15 March and 15 May 1927, page images).
+- **Records and sources:** SRC-CLO-042, SRC-CLO-043.
+- **Confidence:** `directly-documented` for Chicago 1927.
+- **Implication for Aevor:** spectacles are an ordinary possession at any income. A $1-$12.50 pair costs 2 to 26 hours of unskilled pay, and the examination is free. This fits the owner's ruling that spectacles are possessions shown accurately.
+- **Raised by:** EQT-091 (package A, MIS-NEW-A; UQ-012).
+
+### MIS-191 An "army store" sold war-surplus weapons and helmets
+
+- **Misconception:** 1920s "army stores" and "army and navy stores" were outlets for military surplus, including helmets, bayonets and trench knives.
+- **Evidence:** the Loop's Barney's Army Store (25 W. Van Buren) advertised camping goods, boots, leather coats, slickers and underwear at cut prices in 1927 (14 July and 3 November, page images; the 14 July prices were rechecked on the page image in the EQT-097 spot check). It did not say the stock was ex-government. No Chicago Tribune advertisement of 1925-29 offered trench knives (0 hits), and none of the 46 "army and navy" plus helmets hits was an advertisement.
+- **Records and sources:** SRC-CLO-040, SRC-CLO-041; EQ-EXP-0082 (national mail-order surplus dealers, a separate channel).
+- **Confidence:** `strongly-inferred` (two advertisements from one store and negative OCR searches; city directories not read).
+- **Implication for Aevor:** in 1927 the name signals cheap, rugged outdoor and work clothing. Military gear may appear, but should not be assumed to be on the shelf.
+- **Raised by:** EQT-091 (package A, MIS-NEW-B; UQ-007).
+
+### MIS-197 Small loans in 1927 Illinois were unregulated loan-sharking
+
+- **Misconception:** anyone lending small sums charged whatever they liked.
+- **Evidence:** from 1 July 1917 the Illinois Small Loans Act licensed and bonded lenders of $300 or less and capped their charge at 3½% a month on unpaid balances. Over 7% a year without a licence was unlawful. Wage assignments had to be in writing (*Snow v. Anderson*, 270 Ill. App. 453, quoting the act approved 14 June 1917; checked in the EQT-097 spot check).
+- **Records and sources:** SRC-ECO-050; further cases in the EQT-093 package README (UQ-178).
+- **Confidence:** `directly-documented` (statute as quoted by the courts).
+- **Implication for Aevor:** licensed small-loan offices were lawful and charged about 42% a year; unlicensed lenders charging more were breaking the law.
+- **Raised by:** EQT-093 (package C, C-MIS-4).
+
+### MIS-199 Every glowing dial in 1927 was radium paint
+
+- **Misconception:** every 1927 luminous watch or clock dial was painted with radium, so a glowing dial means radium.
+- **Evidence:** the *Monthly Labor Review* of April 1926 says the U.S. luminous-compound trade had two main makers; one used radium, and the other, which "manufactures a large proportion of the luminous composition used in this country", used "mesothorium, principally" (SRC-PER-039). Luminous dials were a priced option, not the default: Ingersoll, May 1927, Yankee $1.50 plain and $2.25 Radiolite, Wrist $3.50 plain and $4.00 Radiolite (SRC-PER-038); Hardware Age, February 1926, Tom Tom alarm clock $2.10 with a white dial and $2.75 with a "radium dial" (SRC-PER-040). A seance-trade luminous paint (EQ-CER-0047) was sold in Chicago by a novelty dealer (Felsman, 1924, 50 cents; SRC-CER-063); its composition is not stated.
+- **Records and sources:** EQ-PER-0018, EQ-PER-0016, EQ-PER-0066, EQ-CER-0047; SRC-PER-039, SRC-PER-038, SRC-PER-040, SRC-CER-063.
+- **Confidence:** the industry's materials `directly-documented` (OCR text read); the dial prices are held at `weakly-inferred` in the registry (OCR digits, not checked on the page image). Which brands used which compound is not documented.
+- **Implication for Aevor:** "radium dial" was a sales phrase and the compound varied; many watches had plain dials; a luminous dial cost about 50-75 cents more. The seance paint is described only as something sold, not by what it did. Historical and descriptive only: no preparation or handling detail.
+- **Raised by:** EQT-095 (package E, MIS-NEW-1).
+
 ## 3. Weapons and law
 
 ### MIS-029 Anyone could order a pistol from the Sears catalogue
@@ -585,8 +649,9 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Misconception:** owning a Thompson broke the law.
 - **Evidence:** no federal law in 1927 (ANA-018). No Illinois machine-gun statute was found for 1927, but none was searched successfully (UQ-033).
 - **Records and sources:** EQ-ARM-0028; SRC-ARM-018.
-- **Confidence:** federal position `directly-documented`; state position `unverified`.
+- **Confidence:** federal position `directly-documented`; state position `strongly-inferred` (EQT-093).
 - **Implication for Aevor:** Thompson cases turn on carrying, use and other offences.
+- **Update (EQT-097):** no Illinois machine-gun statute is found before the one cited in 1934 (Smith's Stat. 1933 ch. 38 par. 414a; *People v. McMahon*, 359 Ill. 97; SRC-ARM-045, full text read). Its enactment falls in 1928-33, so it is `strongly-inferred` that Illinois had no machine-gun statute in 1927 (EQT-093, UQ-033). The state position moves from `unverified` to `strongly-inferred`.
 
 ### MIS-031 Tommy guns everywhere
 
@@ -720,6 +785,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** none.
 - **Confidence:** `unverified`.
 - **Implication for Aevor:** do not state it as fact.
+- **Update (EQT-097):** a 1926 advertisement in *The American Rifleman* states that Director of Civilian Marksmanship sales were open to NRA life or annual members ($2 a year) for their own use (SRC-ARM-049, excerpt read; EQT-096, UQ-037). Sales were therefore not open to anyone: NRA membership was a condition. The price is still unverified. Kept descriptive; no purchase procedure beyond the stated condition.
 
 ### MIS-121 Anyone could buy a revolver over the counter in Chicago
 
@@ -785,6 +851,15 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-ARM-0054, EQ-ARM-0055, EQ-ARM-0056; SRC-EXP-003; REL-ARM-0017.
 - **Confidence:** `weakly-inferred` (what hunters wore is not counted).
 - **Implication for Aevor:** shells in a bag or vest are as likely as a belt.
+
+### MIS-194 Most Chicago murders were gangland shootings
+
+- **Misconception:** killing in 1920s Chicago was overwhelmingly gang gunplay.
+- **Evidence:** the Cook County coroner recorded 380 murders in each of 1926 and 1927. Shootings were 63.68% (1926) and 61.84% (1927) of murders; cutting or stabbing 11.84% and 13.68%; blunt instruments about 5%. Gang killings were 30.6% (1926) and 24% (1927) of *gun* murders: about 74 of 380 murders in 1926 and 56 in 1927, one murder in five to seven. Automobiles killed about 150 a year (manslaughter and other homicide), more than knives and blunt instruments together and more than gang shootings. The EQT-097 spot check confirmed that the percentages match 242, 45, 235 and 52 of 380.
+- **Records and sources:** SRC-ARM-008 (*Illinois Crime Survey* p. 603 Table 2, page image read; p. 608).
+- **Confidence:** `directly-documented` (county figures).
+- **Implication for Aevor:** a gun is the commonest murder weapon, but most murders are not gang killings. Knives and razors are a real minority. The automobile is the biggest killer in the homicide figures.
+- **Raised by:** EQT-093 (package C, C-MIS-1).
 
 ## 4. Protective equipment and safety
 
@@ -888,6 +963,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-OCC-0002, EQ-COM-0015; SRC-OCC-003.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** another city department holds the box records and keys.
+- **Update (EQT-097):** the 1927 appropriation (SRC-OCC-027, OCR) puts the boxes' repairers in the Bureau of Fire Alarm and Police Telegraph of the Department of Gas and Electricity (25 telegraph repairers at $3,600, 15 assistants at $3,120). The operators who took the calls were policemen: the Police Signal Division had 115 patrolmen as operators plus 10 more (p. 5193; PR-OCC-0065). Box maintenance was a city department's; the signal desks were police (EQT-093, UQ-076).
 
 ### MIS-057 Fingerprinting instantly identified strangers
 
@@ -1004,6 +1080,15 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Implication for Aevor:** a 1927 bail charge is whatever the bondsman could get; small bonds carried the highest percentage charges, so the cost fell hardest on poor defendants (ANA-110).
 - **Raised by:** professional-fees, second pass (EQT-080) misconception candidate.
 
+### MIS-193 The city issued Chicago patrolmen their uniforms
+
+- **Misconception:** the city outfitted its patrolmen.
+- **Evidence:** in 1927 officers bought their own uniforms, and each new chief's changes were "at the expense of the poor policemen": "the city does not furnish these togs ... they cost every man $10.50. All the city gives the police is the star, shield and club" (Tribune letters, 3 and 13 November 1927, page images). The overcoat cost $55, about 112 hours at the NICB unskilled rate. The city bought stars at $1.75 each (SRC-OCC-027 p. 5080).
+- **Records and sources:** EQ-CLO-0018, EQ-OCC-0001; SRC-CLO-041, SRC-OCC-027; PR-OCC-0086.
+- **Confidence:** `directly-documented` for uniforms, from policemen's family letters rather than department rules (UQ-004 partly answered; the revolver is open).
+- **Implication for Aevor:** a patrolman's uniform is a personal expense, and a new chief's uniform change costs his men money. Compare MIS-183 (firemen).
+- **Raised by:** EQT-092 (package B; UQ-004).
+
 ## 6. Work and occupations
 
 ### MIS-064 Factory workers brought their own tools
@@ -1082,10 +1167,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-132 Lake seamen were paid by the year
 
 - **Misconception:** Great Lakes crews earned an annual wage.
-- **Evidence:** the Lake Carriers' Association's scale for unlicensed men was monthly, with meals and quarters for the season (early-1934 scale in the BLS survey of 1935: wheelsmen $99, deckhands $72 a month). The association said the 1923 scale "continued without change" through 1928, but its figures were not found. Navigation was seasonal; historical-economics.md §2.11.4 gives seven to eight months, but the source as recorded (SRC-ECO-034) gives meals and lodging "for the season" without its length (integration log, CP-012), so the season length lacks a read source.
-- **Records and sources:** CP-012; SRC-ECO-034 (pp. 273-274), SRC-ECO-033.
-- **Confidence:** monthly pay with keep `directly-documented` for 1934-35 (later evidence) and `strongly-inferred` for 1927; the season's length `unverified`.
+- **Evidence:** the Lake Carriers' Association's scale for unlicensed men was monthly, with meals and quarters for the season (early-1934 scale in the BLS survey of 1935: wheelsmen $99, deckhands $72 a month). The association said the 1923 scale "continued without change" through 1928. The 1923 scale (effective 1 May 1923; SRC-OCC-042, page image checked) paid wheelsmen, lookouts, firemen, oilers and water tenders $105 a month, ordinary seamen $77, coal passers $72, boatswains $121 and chief cooks $138-$155 (PR-OCC-0090 to PR-OCC-0092); with SRC-ECO-033 these were the 1927 rates. Navigation was seasonal; historical-economics.md §2.11.4 gives seven to eight months, but the source as recorded (SRC-ECO-034) gives meals and lodging "for the season" without its length (integration log, CP-012), so the season length lacks a read source.
+- **Records and sources:** CP-012; SRC-ECO-034 (pp. 273-274), SRC-ECO-033, SRC-OCC-042; PR-OCC-0090 to PR-OCC-0092.
+- **Confidence:** monthly pay with keep `directly-documented` for 1927 (the 1923 scale plus the 1928 statement that it continued) and for 1934-35; the season's length `unverified`.
 - **Implication for Aevor:** a seaman's year includes an unpaid winter lay-up; what he carried and how he lived then is open (UQ-207).
+- **Update (EQT-097):** 1923 scale figures added from EQT-094 (UQ-207 part). The season's length is still unread.
 
 ### MIS-133 Doctors were rich, and professors earned like them
 
@@ -1187,6 +1273,24 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `strongly-inferred` for 1927 (one partisan 1924 source).
 - **Implication for Aevor:** a fireman's helmet and coat were his own purchase.
 - **Raised by:** thin-areas (EQT-083) misconception candidate 1.
+
+### MIS-195 Chicago newsboys wore a city badge or licence
+
+- **Misconception:** newsboys needed a licence or badge, or girls sold papers as freely as boys.
+- **Evidence:** as of January 1928 Illinois had no street-trades law. Chicago's ordinance barred girls under 18 from selling or distributing newspapers and from other street trades. It set no minimum age and no badge for boys, but barred boys under 14 from street work between 8 p.m. and 5 a.m. Under state law a child under 10 selling on the street could be declared dependent.
+- **Records and sources:** SRC-DOM-060 (McGill, *Child Workers on City Streets*, 1928, p. 56; page image read).
+- **Confidence:** `directly-documented` (law as of 1 January 1928).
+- **Implication for Aevor:** no newsboy badge prop; no newsgirls on Chicago streets; small boys selling after dark are breaking an ordinance.
+- **Raised by:** EQT-093 (package C, C-MIS-2).
+
+### MIS-198 A private nurse at $6 a day was well paid
+
+- **Misconception:** because a trained nurse charged $6 a day, about a skilled tradesman's daily pay, private-duty nurses earned a good living.
+- **Evidence:** Burgess (1928; SRC-MED-057): registered nurses' charges clustered at $6-$7 a day, but the median private-duty nurse earned $1,297 in 1926, about 216 days' work, because cases were irregular and waits between them unpaid. $1,297 a year is about $25 a week, roughly the NICB unskilled male average of $24.13.
+- **Records and sources:** EQ-MED-0080; SRC-MED-057; PR-MED-0072 to PR-MED-0074.
+- **Confidence:** the national survey's figures `directly-documented` as read in the text (the EQT-097 spot check confirmed the $6 median and the $7 three-quarter point); the registry prices are held at `weakly-inferred` until the digits are checked on the page image. Chicago figures open (UQ-176).
+- **Implication for Aevor:** a nurse between cases is short of money, and a patient's family finds her expensive. Both are true at once.
+- **Raised by:** EQT-094 (package D, MIS-NEW-1).
 
 ## 7. Communications and photography
 
@@ -1299,10 +1403,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-164 Silent films until 1929
 
 - **Misconception:** every 1927 film show was silent.
-- **Evidence:** Vitaphone sound programmes were a commercial success by mid-1927; which Chicago theatres were wired is open (UQ-220).
-- **Records and sources:** EQ-COM-0091; SRC-COM-012.
+- **Evidence:** Vitaphone sound programmes were a commercial success by mid-1927; Chicago neighbourhood houses had Vitaphone from early 1927: the Capitol (south side) from about February, the North Center by March, and a Granada premiere in April (*Variety*; SRC-COM-060, SRC-COM-061). Loop houses in 1927 are open (UQ-220).
+- **Records and sources:** EQ-COM-0091; SRC-COM-012, SRC-COM-060, SRC-COM-061.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** a 1927 picture house may run synchronised sound shorts or features.
+- **Update (EQT-097):** Chicago neighbourhood Vitaphone houses added from EQT-095 (UQ-220 narrowed).
 
 ## 8. Transport and travel
 
@@ -1401,6 +1506,15 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Implication for Aevor:** an old luxury car is plausible for a person of modest means; fuel, repairs, garage and any driver were the real barrier (EQ-TRN-0010).
 - **Raised by:** luxury-goods/lifestyle (EQT-085) MIS-NEW-2.
 
+### MIS-192 Renting a car needed a driver's licence, a credit check or a large deposit
+
+- **Misconception:** car rental in the 1920s was formal and document-heavy, or did not exist outside garages.
+- **Evidence:** Hertz Driv-ur-self rented "on a 100% honor basis". If the renter's name was in the telephone book, a car was rented "without further identification"; others gave one reference. A $10 deposit applied to trips of 24 hours or less, and rates were per mile (16c-18c) with gas and oil included (Chicago Tribune, 18 February and 29 June 1927, page images).
+- **Records and sources:** EQ-TRN-0008; SRC-TRN-076, SRC-COM-052, SRC-TRN-014.
+- **Confidence:** `directly-documented`.
+- **Implication for Aevor:** the barrier was a fixed, listed address or a reference, not money or a licence, which matters for transient or unlisted characters. Practical access for people without a telephone listing is a scene matter (OD-GDI-09).
+- **Raised by:** EQT-091 (package A, MIS-NEW-C; UQ-118).
+
 ## 9. Home and housing
 
 ### MIS-085 Every 1920s city home had electricity
@@ -1434,6 +1548,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-DOM-0029; SRC-DOM-004.
 - **Confidence:** `directly-documented` (1924 subset).
 - **Implication for Aevor:** the phonograph is the common household music machine.
+- **Update (EQT-097):** folded in from EQT-096 (candidate MIS-F-2, UQ-011): even in April 1930 only 63.2% of Chicago families had a radio set; by family head, native white 74.2%, foreign-born white 54.1%, Negro 42.6% (1930 Census *Abstract*, Table 53; SRC-DOM-062, page image checked). National 1927 estimates were about 6-10 million sets against about 22 million homes (SRC-COM-063, SRC-COM-041). Chicago 1927 ownership was lower than 1930 (`strongly-inferred`). In 1927 a radio marks a household as comfortable or enthusiastic; immigrant and Black working-class households were less likely to own one.
 
 ### MIS-089 Conveniences came with a new house
 
@@ -1442,6 +1557,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-DOM-0032; SRC-DOM-003.
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** a house's fittings show what its owner could afford.
+- **Update (EQT-097):** no text change (EQT-095): Sears Modern Homes 1927 pp. 112-115 show plumbing outfits by specification number and heating plants by special estimate, consistent with the entry; whether they were extra to the house price is on the unread price sheets (pp. 138-139). Add SRC-DOM-029 once those are read.
 
 ### MIS-167 "Hotel room" means a private room
 
@@ -1514,10 +1630,11 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-096 Before Pyrex, laboratories used ordinary glass
 
 - **Misconception:** laboratory glass was ordinary glass before Pyrex.
-- **Evidence:** Corning's Nonex preceded Pyrex, and U.S. laboratories had used imported (especially German) laboratory glass; Pyrex launched in 1915 (1915 or 1916 is open, UQ-111). The wartime-supply story is widely repeated but was not read in a primary source.
+- **Evidence:** Corning's Nonex preceded Pyrex, and U.S. laboratories had used imported (especially German) laboratory glass; Pyrex launched in 1915 (advertised as laboratory ware in December 1915; UQ-111 answered). The wartime-supply story is widely repeated but was not read in a primary source.
 - **Records and sources:** EQ-MED-0038; SRC-MED-019.
 - **Confidence:** `independently-corroborated` (record); wartime story `unverified`.
 - **Implication for Aevor:** laboratory glass is a specialist product.
+- **Update (EQT-097):** year settled (EQT-094, UQ-111 answered): Pyrex laboratory glass was advertised in *Science* on 31 December 1915 (SRC-MED-058, excerpt read). Pyrex launched in 1915.
 
 ### MIS-097 A filter makes water safe
 
@@ -1550,6 +1667,15 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-MED-0079, EQ-MED-0081; SRC-CHP-002 (p. 215), SRC-MED-047, SRC-MED-048, SRC-MED-051.
 - **Confidence:** `directly-documented` nationally (excerpt read); no Chicago fee bill was found (UQ-255).
 - **Implication for Aevor:** a family doctor's call had a going rate in the neighbourhood; a reduced fee was a favour, while a celebrated specialist might charge the rich much more.
+
+### MIS-196 Buying a hypodermic syringe needed a prescription
+
+- **Misconception:** syringes were restricted like the drugs they injected.
+- **Evidence:** Illinois first regulated the sale and possession of hypodermic syringes and needles by an act passed 11 July 1955, described in 1955 as new. The Harrison Act controlled the narcotics, not the instruments.
+- **Records and sources:** EQ-MED-0014; SRC-MED-056.
+- **Confidence:** `strongly-inferred` (the absence of an earlier law is inferred from a 1955 "new" law).
+- **Implication for Aevor:** a syringe is an ordinary medical-supply purchase. Narcotics remain regulated; no procurement or dosing detail is given (owner ruling).
+- **Raised by:** EQT-093 (package C, C-MIS-3).
 
 ## 11. Outdoors and expedition
 
@@ -1870,3 +1996,12 @@ Entries MIS-138 to MIS-146 come from the race-and-access study (EQT-052). Discri
 - **Implication for Aevor:** treat beauty culture as an industry with its own entrepreneurs and debates; record colourism as context, not as a prop.
 
 Related entries elsewhere: women's trousers, wristwatches and licences (MIS-006, MIS-013, MIS-080; ANA-003, ANA-004, ANA-034, ANA-047) record the habit of giving 1927 people later dress and documents; MIS-052 and ANA-007 record that protective equipment was individual and often refused, with employer mandates only in the 1930s.
+
+### MIS-200 The Douglass National Bank failed with the Binga State Bank in 1930
+
+- **Misconception:** every Black-owned bank in Chicago closed within a month of the Binga State Bank's failure (31 July 1930), so the Douglass National Bank was gone by late 1930.
+- **Evidence:** 1930 clippings report that the Douglass National, a Federal Reserve member, kept its doors open and met a run with a $300,000 cash shipment (SRC-PER-041). In 1932 Anthony Overton retired as president, and the bank borrowed from the RFC and then closed by board order (SRC-PER-042). The Comptroller of the Currency records a receiver appointed on 21 May 1932, capital stock $250,000 (SRC-PER-043, Table 43 p. 260; page image checked in EQT-096 and again in the EQT-097 spot check). The claim comes from Drake and Cayton (SRC-CER-019), a later secondary source.
+- **Records and sources:** EQ-PER-0060; SRC-PER-041, SRC-PER-042, SRC-PER-043, SRC-CER-019, SRC-PER-018. See ANA-092.
+- **Confidence:** `directly-documented` for the receivership date; the 1930 run from clippings (excerpt read).
+- **Implication for Aevor:** in 1927 both banks are open. For 1930-31 scenes the Douglass bank is still open; it is gone from late May 1932.
+- **Raised by:** EQT-096 (package F, MIS-F-1; UQ-216).
