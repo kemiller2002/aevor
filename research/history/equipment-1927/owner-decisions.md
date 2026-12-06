@@ -99,3 +99,12 @@ The EQB-008 research (reviews/EQT-086-integration.md, "For the owner") found evi
 | Fortune-telling (OD-GDI-07, OD-EQ-15) | **Changed.** Paid fortune-telling was a state offence in 1927 under the 1917 Illinois act (fines up to $500; $200 for advertising); ministers and Spiritualist mediums were exempt. Readers still worked openly. In play it is illegal and a risk; enforcement frequency is not documented (UQ-148). | `design/equipment-and-possessions.md` §7 |
 | Knives (OD-GDI-07) | **Kept.** The city line stays the default: concealed carry of any knife is an offence in itself (s. 1248). The 1928 Corporation Counsel reading of the catch-all wording is noted as a grey area for ordinary pocket and hunting knives (UQ-001). | `design/equipment-and-possessions.md` §7 |
 | Blackjacks and police (OD-EQ-13) | **Clarified.** A blackjack may still be part of an officer's personal kit, but the 1925 act banned carrying or possessing one with no officer exemption found: unlawful but tolerated, a risk if exposed. | `design/equipment-and-possessions.md` §7 |
+
+## Setting defaults for unanswerable questions (owner, 2026-12-06)
+
+From the open-question triage (`open-questions-triage/owner-decisions-needed.md`). The owner chose the recommended default on both.
+
+| Question | Ruling | Recorded in |
+|---|---|---|
+| UQ-151: Golden Dawn successors in Chicago | No Golden Dawn successor temple in 1927 Chicago. Real organised occultism there is AMORC, Theosophy, Spiritualist churches and mail-order dealers; any other order in play is invented. | `design/equipment-and-possessions.md` §8 |
+| UQ-193: charge accounts and instalment credit by race | Credit for Black customers is unequal and discretionary, store by store, with South Side instalment houses at higher cost. It is shown in scenes only, never as a game modifier. | `design/equipment-and-possessions.md` §8 |
