@@ -51,7 +51,7 @@
       "title": "Sears, Roebuck and Co. Catalog No. 153, Fall and Winter 1926-27 (University of Illinois copy)",
       "publicationDate": "1926",
       "publicationDateNote": "Volume label \"1926 pt.2 (no.153)\".",
-      "locator": "OCR text searched; leaves n118 (hookless-fastener handbag), n378-n391 (men's suits and overcoats), n695 (men's strap watches), n690 and n720 (eyeglass accessories). No page images inspected. EQT-060 (2026-12-05): page images inspected at p.345 (n352, men's rubbers, spats and leggings) and p.439 (n446, collars, garters, collar buttons and cuff links); other EQT-060 leaves (n88, n94, n142-n143, n175, n310, n410, n419, n690, n699, n706, n710) OCR text only. Leaf numbers here are archive.org page-image numbers; the searchable text index runs one higher.",
+      "locator": "OCR text searched; leaves n118 (hookless-fastener handbag), n378-n391 (men's suits and overcoats), n695 (men's strap watches), n690 and n720 (eyeglass accessories). EQT-060 (2026-12-05): page images inspected at p.345 (n352, men's rubbers, spats and leggings) and p.439 (n446, collars, garters, collar buttons and cuff links); other EQT-060 leaves (n88, n94, n142-n143, n175, n310, n410, n419, n690, n699, n706, n710) OCR text only. Leaf numbers here are archive.org page-image numbers; the searchable text index runs one higher.",
       "url": "https://archive.org/details/catalog1926sear",
       "archivalId": "archive.org identifier catalog1926sear",
       "geography": "United States, national mail order (Chicago-headquartered firm)",
@@ -60,7 +60,7 @@
       "accessLevel": "pages-read",
       "summary": "Competing Chicago mail-order catalogue for fall 1926, used as a comparator for wristwatches, fasteners and ready-made tailoring claims.",
       "reliability": "High as a source for what Sears offered; read only through OCR.",
-      "limitations": "OCR only. Digits not checked against page images. Fall 1926, not 1927.",
+      "limitations": "OCR text except page images n352 and n446 (EQT-060); other digits not checked against page images. Fall 1926, not 1927.",
       "conflicts": "Same scan as SRC-PER-002, which titles it 'Fall and Winter 1926-1927' from the cover text; the volume label reads '1926 pt.2 (no.153)'. Titles harmonized in the EQT-040 fixes. Which Sears house edition this is was not established."
     },
     {
@@ -580,6 +580,36 @@
       "limitations": "OCR text only; digits not checked against the page image. Some rates (decorated china) were illegible and are not used.",
       "locator": "Title 19 s. 121; Title 26 ss. 881-887 (OCR)",
       "geography": "United States"
+    },
+    {
+      "id": "SRC-CLO-038",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-03-16 (advertisements)",
+      "publicationDate": "1927-03-16",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-03-16_86_64/page/n18",
+      "summary": "Mandel Brothers advertisement: 'New French Mourning hats, $15 to $20', Fifth floor.",
+      "reliability": "Retailer's own advertisement in Chicago's leading daily; asking prices on the stated date.",
+      "limitations": "Only the Mandel Brothers advertisement on p. 19 was read (page image n18, EQT-087 and EQT-088).",
+      "locator": "p. 19 (image n18); page image checked for the price cited",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-CLO-039",
+      "authorOrInstitution": "Berrien County Record (Buchanan, Michigan)",
+      "title": "Berrien County Record, 1927-09-08",
+      "publicationDate": "1927-09-08",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://www.buchananlibrary.org/files/c0cedc21d/1927-09-08_BCR.pdf#page=4",
+      "summary": "Boorda's Outlet Store, 111 Main Street, Buchanan, 'Specials For School Opening, Fri.-Sat. Sept. 9-10': men's heavy overalls, $1.75 value, $1.19; men's chambray work shirts, 85c value, 49c.",
+      "reliability": "Small-town retailer's own advertisement; sale prices on the stated days.",
+      "limitations": "A small Michigan town about 90 miles from Chicago; regional comparator, not Chicago. Only p. 4 was read as a page image (EQT-088).",
+      "locator": "PDF p. 4 (page image)",
+      "geography": "Buchanan, Berrien County, Michigan"
     }
   ],
   "equipment": [
@@ -587,7 +617,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [
         "No 1927 Chicago Loop department store suit price yet verified (Chicago Tribune advertisements not reached).",
         "Share of Chicago men owning more than one suit in 1927 unknown."
@@ -683,7 +713,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0002",
       "recordKind": "type",
@@ -737,7 +767,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0003",
       "recordKind": "type",
@@ -794,7 +824,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0004",
       "recordKind": "type",
@@ -857,7 +887,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0005",
       "recordKind": "type",
@@ -932,7 +962,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0006",
       "recordKind": "category",
@@ -1000,7 +1030,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Ward straw-hat prices taken from OCR; check page image n208.",
         "Chicago date-of-change custom for straw hats in 1927 not documented here."
@@ -1063,7 +1093,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0008",
       "recordKind": "type",
@@ -1132,7 +1162,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0009",
       "recordKind": "type",
@@ -1212,7 +1242,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0010",
       "recordKind": "type",
@@ -1228,11 +1258,11 @@
         "note": "Established before 1927."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Regional newspaper price 1927 and national mail order."
+        "basis": "Regional newspaper price 1927 and national mail order. Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "materials": [
         "chambray",
@@ -1251,9 +1281,9 @@
       "confidence": "strongly-inferred",
       "citations": [
         {
-          "sourceId": "SRC-CLO-012",
-          "locator": "Source A",
-          "supports": "Chambray work shirt 49 cents."
+          "sourceId": "SRC-CLO-039",
+          "locator": "PDF p. 4",
+          "supports": "Chambray work shirt 49 cents (85c value), Boorda's, Buchanan, Michigan, September 1927."
         },
         {
           "sourceId": "SRC-CLO-001",
@@ -1266,7 +1296,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0011",
       "recordKind": "type",
@@ -1283,11 +1313,11 @@
         "note": "Established before 1927."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "materials": [
         "chrome-tanned leather (\"elk\")",
@@ -1330,7 +1360,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0012",
       "recordKind": "type",
@@ -1401,7 +1431,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0013",
       "recordKind": "type",
@@ -1472,7 +1502,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0014",
       "recordKind": "type",
@@ -1539,7 +1569,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [
         "Ward mackinaw prices not checked against page image n309."
       ],
@@ -1601,7 +1631,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0016",
       "recordKind": "category",
@@ -1675,7 +1705,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Whether the Chicago Police Department prescribed this pattern in 1927, and the department's uniform rules, not yet found."
       ],
@@ -1743,7 +1773,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Chicago Police Department 1927 uniform regulations, who paid for uniforms, and photograph evidence of cap and tunic patterns.",
         "Uniforms of park police, railway police and private watchmen."
@@ -1806,7 +1836,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Army and Navy surplus store advertisements in Chicago 1927 and their prices.",
         "Illinois National Guard uniform in 1927."
@@ -1860,7 +1890,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Union suit prices not checked against page images."
       ],
@@ -1924,7 +1954,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Relative frequency of belts versus suspenders among Chicago men in 1927."
       ],
@@ -1981,7 +2011,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0022",
       "recordKind": "type",
@@ -2057,7 +2087,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [
         "House dress prices from OCR; check page images n55-n57."
       ],
@@ -2080,11 +2110,11 @@
         "note": "Established before 1927."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Also sold by the yard for home sewing (gingham at 8 cents a yard in a Michigan 1927 advertisement)."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Also sold by the yard for home sewing (gingham at 8 cents a yard in a Michigan 1927 advertisement). Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "materials": [
         "gingham",
@@ -2129,7 +2159,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0024",
       "recordKind": "type",
@@ -2193,7 +2223,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0025",
       "recordKind": "type",
@@ -2213,11 +2243,11 @@
         "note": "Established before 1927."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes."
+        "basis": "National mail-order offer (Ward catalogue; the scan read is the Baltimore house edition), so chicagoAvailability is inferred from mail order, as availability-methodology prescribes. Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "materials": [
         "ribbed cotton",
@@ -2254,7 +2284,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0026",
       "recordKind": "type",
@@ -2274,11 +2304,11 @@
         "note": "Rayon stockings new in the 1920s; silk established."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Ward 1927 national offer; Buchanan, Michigan advertisement September 1927. National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability; no Chicago retail or trade source was read (availability-methodology; review EQT-040, R1-02, applied across the workstream)."
+        "basis": "Ward 1927 national offer; Buchanan, Michigan advertisement September 1927. National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability; no Chicago retail or trade source was read (availability-methodology; review EQT-040, R1-02, applied across the workstream). Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "materials": [
         "silk",
@@ -2319,7 +2349,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0027",
       "recordKind": "type",
@@ -2389,7 +2419,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0028",
       "recordKind": "type",
@@ -2451,7 +2481,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0029",
       "recordKind": "type",
@@ -2513,7 +2543,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0030",
       "recordKind": "category",
@@ -2589,7 +2619,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0031",
       "recordKind": "type",
@@ -2653,7 +2683,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Chicago department store evening dress prices 1927.",
         "Home-sewn and rented evening wear for ordinary women."
@@ -2706,7 +2736,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Chicago dress-suit rental businesses and prices in 1927.",
         "Tailor prices for a dinner suit in Chicago 1927."
@@ -2781,7 +2811,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Whether the link between open galoshes and the word \"flapper\" has period evidence."
       ],
@@ -2838,7 +2868,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0035",
       "recordKind": "item",
@@ -2900,7 +2930,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0036",
       "recordKind": "type",
@@ -2967,7 +2997,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0037",
       "recordKind": "category",
@@ -2979,11 +3009,11 @@
         "note": "Established before 1927."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "National mail order and regional advertisements."
+        "basis": "National mail order and regional advertisements. Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "typicalOwners": [
         "children"
@@ -3016,7 +3046,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Merged into EQ-PER-0018 after review EQT-040 (section 4; R1-07). The earlier upper bound of $22.98 was a truncated reading of p. 311; the page image shows $26.56 (EQ-PER-0018). This record keeps its appearance note and Sears citation."
       ],
@@ -3082,7 +3112,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Women's watch prices from OCR; check page image n311.",
         "Merged into EQ-PER-0019 after review EQT-040 (section 4), which holds page-image prices ($7.35-$48.75) that supersede the OCR range here."
@@ -3133,7 +3163,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Partly answered by race-and-access (EQT-052): Poro College's Chicago branch and tea room advertised in the Whip in November 1927; Walker agents' clubs appear in the 1927 Defender. Still open: Chicago Walker outlets and prices, and Overton Hygienic's product line in 1927.",
         "Lipstick range reconciled with EQ-PER-0035 from the page image of p. 134 (leaf n135) during the EQT-040 fixes: the page runs 27-89 cents across all lipsticks; PER-0035's 27-57 cents covers the metal-case box only. Both are correct."
@@ -3210,7 +3240,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Price of an eye examination and spectacles from a Chicago optician in 1927.",
         "Merged into EQ-PER-0038 after review EQT-040 (R1-24, section 4). Both records rest on the same negative catalogue evidence; the survivor is now classified unverified, as this record was, until an optician or optometry source is read."
@@ -3271,7 +3301,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0042",
       "recordKind": "type",
@@ -3324,7 +3354,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Chicago beach dress rules in 1927 (park district regulations) not researched."
       ],
@@ -3387,7 +3417,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0044",
       "recordKind": "type",
@@ -3440,7 +3470,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Glove prices not extracted."
       ],
@@ -3498,7 +3528,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Maxwell Street and other secondhand markets in 1927: prices and goods.",
         "Pawnshop clothing trade."
@@ -3563,7 +3593,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "unresolvedQuestions": [
         "Chicago alteration prices in 1927, and a custom tailor's own 1927 price list (the $150 figure is a ready-to-wear competitor's claim)."
       ],
@@ -3584,9 +3614,9 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Catalogue ordering instructions; census figures via repository research. National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability; no Chicago retail or trade source was read (availability-methodology; review EQT-040, R1-02, applied across the workstream)."
+        "basis": "Catalogue ordering instructions; census figures via repository research. National mail-order (Ward or Sears) evidence supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02, applied across the workstream). Rothschild & Co. advertised ready-made suits at $65-95 against a $150 custom-tailor price (Chicago Tribune, 23 Mar 1927, SRC-CLO-027)."
       },
       "typicalOwners": [
         "all"
@@ -3621,6 +3651,11 @@
           "sourceId": "SRC-CLO-013",
           "locator": "pass 06 S7",
           "supports": "Chicago clothing industry establishments and workers."
+        },
+        {
+          "sourceId": "SRC-CLO-027",
+          "locator": "page 5 (image n4); humidor page n19 (OCR)",
+          "supports": "Rothschild ready-made suits $65-95, Chicago"
         }
       ]
     },
@@ -3628,7 +3663,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "1927 Chicago prices for laundering a shirt or collar, pressing a suit and half-soling shoes."
       ],
@@ -3677,7 +3712,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0049",
       "recordKind": "category",
@@ -3750,7 +3785,7 @@
       "registryClass": "historical",
       "temporalClass": "comparative",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [
         "Date when zip flies first became common in American men's trousers."
       ],
@@ -3792,7 +3827,7 @@
       "registryClass": "historical",
       "temporalClass": "comparative",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0051",
       "recordKind": "type",
@@ -3827,7 +3862,7 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "unresolvedQuestions": [],
       "id": "EQ-CLO-0052",
       "recordKind": "type",
@@ -3923,7 +3958,7 @@
       "unresolvedQuestions": [
         "1927 Chicago prices and outlets of Walker and Overton preparations."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CLO-0054",
@@ -3967,7 +4002,7 @@
         "Prices and makers of men's white coats (barbers, druggists, physicians) in 1927 Chicago: no catalogue or advertisement read.",
         "Whether Chicago hospitals issued nurses' uniforms or required students to buy them (see EQ-OCC-0010)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "white uniform",
         "nurse's uniform (as a garment)",
@@ -4046,7 +4081,7 @@
         "Cut, colour and price of a chauffeur's livery in 1927 Chicago: uniform-house catalogues (for example Chicago or New York livery makers) not found online.",
         "Whether owner-drivers or taxi drivers in Chicago wore caps or uniforms by custom or company rule."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "livery",
         "chauffeur's livery"
@@ -4113,7 +4148,7 @@
         "Chicago band-uniform makers and prices in 1927 (uniform-house catalogues not found online).",
         "What Chicago dance orchestras and jazz bands of 1927 wore on the stand: matching suits, tuxedos or costumes (CP-021)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "bandsman's uniform",
         "stage costume (dance orchestra)"
@@ -4170,7 +4205,7 @@
       "unresolvedQuestions": [
         "Chicago sporting-goods dealers' prices and the share of Chicago company and church teams that played in uniform."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "semi-pro uniform",
         "athletic flannel",
@@ -4237,7 +4272,7 @@
       "unresolvedQuestions": [
         "Prices: the golf-hose and knicker prices on these leaves were not legible in OCR; check the page images."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "plus fours",
         "knickers",
@@ -4303,7 +4338,7 @@
       "unresolvedQuestions": [
         "Share of men still wearing nightshirts in 1927; no survey found."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "nainsook",
         "batiste",
@@ -4365,7 +4400,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "negligee",
         "kimono",
@@ -4431,7 +4466,7 @@
       "unresolvedQuestions": [
         "Whether ready-made maternity dresses were sold in Chicago department stores in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "coutil",
         "elastic webbing",
@@ -4488,7 +4523,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "nainsook",
         "flannelette",
@@ -4542,7 +4577,7 @@
         "Uniform rules in Chicago Catholic parochial schools in 1927 (none read).",
         "Whether 'regulation middy' was a gymnasium requirement in Chicago public high schools."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "middy blouse and skirt",
         "sailor dress",
@@ -4600,7 +4635,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "rubbers",
         "storm rubbers",
@@ -4660,7 +4695,7 @@
       "unresolvedQuestions": [
         "How common spats were on Chicago streets in 1927, against their popular image."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "spatterdashes",
         "overgaiters",
@@ -4703,11 +4738,11 @@
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Many grades in both national catalogues (SRC-CLO-002, SRC-CLO-003); socks of the period had no elastic tops."
+        "basis": "Many grades in both national catalogues (SRC-CLO-002, SRC-CLO-003); socks of the period had no elastic tops. Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4723,7 +4758,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "sock suspenders",
         "sleeve garters",
@@ -4760,11 +4795,11 @@
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Several grades in both national catalogues (SRC-CLO-001, SRC-CLO-003); detachable collars needed buttons (EQ-CLO-0005)."
+        "basis": "Several grades in both national catalogues (SRC-CLO-001, SRC-CLO-003); detachable collars needed buttons (EQ-CLO-0005). Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4780,7 +4815,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "studs",
         "cuff buttons"
@@ -4819,11 +4854,11 @@
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "A page of ties in a national catalogue (SRC-CLO-002); the tie was part of ordinary male dress (EQ-CLO-0001)."
+        "basis": "A page of ties in a national catalogue (SRC-CLO-002); the tie was part of ordinary male dress (EQ-CLO-0001). Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4836,7 +4871,7 @@
       "unresolvedQuestions": [
         "Tie prices: not legible in OCR for this page."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "four-in-hand",
         "Teck",
@@ -4873,11 +4908,11 @@
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "Shoe-shine stands and repair shops were everywhere in Chicago; not separately sourced.",
-        "basis": "Polishes and repair outfits in both national catalogues (SRC-CLO-002, SRC-CLO-003); street shoe-shine stands were common but are not documented here."
+        "basis": "Polishes and repair outfits in both national catalogues (SRC-CLO-002, SRC-CLO-003); street shoe-shine stands were common but are not documented here. Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4895,7 +4930,7 @@
       "unresolvedQuestions": [
         "Price of a street shoe shine in Chicago in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "wax paste polish",
         "liquid dressing",
@@ -4951,7 +4986,7 @@
       "unresolvedQuestions": [
         "Price range of women's dress shoes in Chicago stores in 1927 (newspaper advertisements not read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "opera pump",
         "strap slipper",
@@ -5016,7 +5051,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "Albert chain",
         "vest chain",
@@ -5084,7 +5119,7 @@
       "unresolvedQuestions": [
         "Average engagement-ring spend in Chicago in 1927, and credit jewellers' interest or carrying charges."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "solitaire",
         "engagement ring",
@@ -5153,7 +5188,7 @@
       "unresolvedQuestions": [
         "A Chicago retail price for cultured pearls in 1927 (national trade evidence is in EQ-CLO-0080)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "pearls",
         "beads",
@@ -5214,7 +5249,7 @@
       "unresolvedQuestions": [
         "Prices: legible prices for these rings were not confirmed from page images."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "10-karat and 14-karat gold (yellow, white, green)",
         "black onyx"
@@ -5271,7 +5306,7 @@
       "unresolvedQuestions": [
         "Butterick, McCall and Pictorial Review pattern prices at Chicago counters in 1927 (not read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "tissue paper",
         "cotton, wool, silk and rayon piece goods"
@@ -5374,7 +5409,7 @@
         "1927 (rather than 1928) Chicago prices; the price of the black street suit and Roman collar that priests wore outside church.",
         "Whether parishes or the priest paid for his cassocks, and whether archdiocesan statutes regulated street dress in Chicago."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CLO-0077",
@@ -5386,8 +5421,8 @@
       "subcategory": "accessories",
       "description": "Black clothing worn after a death: for women a black dress, a mourning hat and veil; for men a black band on the sleeve or hat. Chicago department stores sold 'New French Mourning hats' at $15 to $20 in March 1927. A Tribune sports page of 2 January 1927 mentions mourning bands beside a report of a burial (OCR only; context jumbled). Strict, long Victorian mourning was in decline; the armband was the common man's form.",
       "introduction": {
-        "date": "1927",
-        "note": "Evidence date; custom much older."
+        "date": null,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Evidence date; custom much older); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -5398,23 +5433,23 @@
       "confidence": "strongly-inferred",
       "citations": [
         {
-          "sourceId": "SRC-EDG-029",
+          "sourceId": "SRC-CLO-038",
           "supports": "Mandel Brothers: New French Mourning hats $15 to $20",
-          "locator": "p. 15"
+          "locator": "p. 19 (image n18)"
         }
       ],
       "unresolvedQuestions": [
         "Prices of mourning veils, crepe and armbands in 1927 Chicago (Ward 1927 OCR has no 'mourning' entries).",
         "How long Chicago widows were expected to wear mourning in 1927, by community."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
-      "reviewStatus": "unreviewed",
+      "gameDesignNotes": null,
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "department-store",
         "retail-store",
         "secondhand"
       ],
-      "socialAssociations": "Maxwell Street sold mourning wear secondhand (acquisition README).",
+      "socialAssociations": null,
       "artworkBrief": "Black cloche with a short veil, black coat and dress; men with a black crepe band on the left sleeve. No jewellery claims made."
     },
     {
@@ -5437,11 +5472,11 @@
       ],
       "category": "clothing",
       "subcategory": "outerwear",
-      "description": "Full-length fur coats of costly pelts sold by Chicago furriers and department stores. Mink was the standard luxury fur: Miller & Co. on Michigan Avenue listed regular prices of $1,250 to $3,000 and David Adler $875 to $1,475 in 1927. Ermine ran $850 to $1,750 and was cut to $650 in the August sale. Hudson seal, which was dyed and plucked muskrat sold under a seal name, cost $235 to $425. Raccoon was the college coat at about $195 to $550, and squirrel about $500. Sable and chinchilla belong to the class, but no 1927 Chicago coat price for them was found. Furs were sold in summer 'August sales', on deferred-payment plans with the coat held in the furrier's storage until paid for, and on department-store weekly terms. Dyed coney and marmot imitations (EQ-CLO-0030) gave the look for a tenth of the price.",
+      "description": "Full-length fur coats of costly pelts sold by Chicago furriers and department stores. Mink was the standard luxury fur: Miller & Co. on Michigan Avenue listed regular prices of $1,250 to $3,000 and David Adler $875 to $1,475 in 1927. Ermine was offered at August sale prices of $650 to $1,750. Hudson seal, which was dyed and plucked muskrat sold under a seal name, cost $235 to $575 at Miller's August sale and $345 (formerly $425) at The Fair. Raccoon was the college coat at about $195 to $550, and squirrel about $500. Sable and chinchilla belong to the class, but no 1927 Chicago coat price for them was found. Furs were sold in summer 'August sales', on deferred-payment plans with the coat held in the furrier's storage until paid for, and on department-store weekly terms. Dyed coney and marmot imitations (EQ-CLO-0030) gave the look for a tenth of the price.",
       "introduction": {
-        "date": "1927-01-16",
+        "date": null,
         "circa": false,
-        "note": "Earliest 1927 Chicago price seen; the class long predates 1927."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-01-16) was the evidence date (Earliest 1927 Chicago price seen; the class long predates 1927); dated prices are on the price observations."
       },
       "availability": {
         "classification": "uncommon",
@@ -5482,7 +5517,8 @@
         "Prices of sable and chinchilla coats in Chicago in 1927.",
         "Furriers' interest or carrying charges on deferred payment, if any beyond the advertised 'no interest' plans."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-CLO-0079",
@@ -5505,9 +5541,9 @@
       "subcategory": "jewelry-and-watches",
       "description": "Platinum and white-gold settings with diamonds, emeralds and sapphires, sold by State Street jewellers such as C. D. Peacock, Lebolt & Co. and Spaulding & Co. In June 1927 Lebolt advertised diamond rings at $135 to $25,000, platinum diamond brooches at $135 to $5,000, and fine platinum diamond bracelets at $725 to $16,000. Cheaper 'platinum-top' bracelets ran $40 to $250. Peacock opened a new marble-and-walnut store in the Palmer House building on 6 June 1927 and advertised its 'Peacock Diamond Ring' from $100. Credit jewellers such as Loftis Bros. sold diamonds on weekly payments. There was no federal excise on jewellery in 1927: the 5 per cent tax on jewellery, precious stones and watches had been repealed on 26 February 1926. Imported jewellery paid 80 per cent duty, and cut diamonds paid 20 per cent.",
       "introduction": {
-        "date": "1927-06-16",
+        "date": null,
         "circa": false,
-        "note": "Date of the Lebolt price range; the goods long predate 1927."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-06-16) was the evidence date (Date of the Lebolt price range; the goods long predate 1927); dated prices are on the price observations."
       },
       "availability": {
         "classification": "specialist",
@@ -5558,7 +5594,8 @@
         "How many Chicago households owned jewellery above the old $30 excise threshold.",
         "Which Chicago jewellers sold on credit besides the specialist credit houses."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-CLO-0080",
@@ -5578,11 +5615,11 @@
       ],
       "category": "clothing",
       "subcategory": "jewelry-and-watches",
-      "description": "A strand of real pearls was a leading jewel of the 1920s. Natural pearls were sold in the trade as 'Oriental' pearls. Japanese cultured pearls, made by K. Mikimoto, were sold openly to the American trade in 1927: they won a grand prize at the 1926 Sesqui-Centennial Exposition, and Mikimoto opened a New York office in early 1927. A Dallas lawsuit reported in January 1927 turned on two necklaces sold as Oriental pearls at $1,500 and $1,800. They were resold for $2,600 and $3,600 before being found to be cultured. Testimony said cultured pearls lacked the weight and lustre of natural ones, yet only an expert could tell them apart. Gem-testing laboratories were being set up in Europe for this purpose. Chicago's Lebolt & Co. advertised itself as the city's largest importer of pearls. Imitation 'indestructible' pearls at about $3 (EQ-CLO-0073) gave the look at a tiny fraction of the cost.",
+      "description": "A strand of real pearls was a leading jewel of the 1920s. Natural pearls were sold in the trade as 'Oriental' pearls. Japanese cultured pearls, made by K. Mikimoto, were sold openly to the American trade in 1927. A Dallas lawsuit reported in January 1927 turned on two necklaces sold as Oriental pearls at $1,500 and $1,800. They were resold for $2,600 and $3,600 before being found to be cultured. Testimony said cultured pearls lacked the weight and lustre of natural ones, yet only an expert could tell them apart. Chicago's Lebolt & Co. advertised itself as the city's largest importer of pearls. Imitation 'indestructible' pearls at about $3 (EQ-CLO-0073) gave the look at a tiny fraction of the cost.",
       "introduction": {
-        "date": "1927-01-19",
+        "date": null,
         "circa": false,
-        "note": "Cultured pearls already in American trade by 1926-27; natural pearls long established."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-01-19) was the evidence date (Cultured pearls already in American trade by 1926-27; natural pearls long established); dated prices are on the price observations."
       },
       "availability": {
         "classification": "rare",
@@ -5611,9 +5648,11 @@
       ],
       "unresolvedQuestions": [
         "A Chicago retail price for a natural or cultured pearl necklace in 1927.",
-        "Whether Chicago jewellers stocked cultured pearls openly, and under what name."
+        "Whether Chicago jewellers stocked cultured pearls openly, and under what name.",
+        "Read the Jewelers' Circular issues that report Mikimoto's 1926 Sesqui-Centennial prize, his New York office (early 1927) and the European gem-testing laboratories (27 Apr 1927), and register them (EQT-087 R5-B-03)."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-CLO-0081",
@@ -5635,9 +5674,9 @@
       "subcategory": "womenswear",
       "description": "Imported couture dresses and their American copies. Chicago stores sold 'imported frocks to $145' at Christmas 1927 and 'reproductions of Parisian models' at $29.50 to $75 (Johnson & Harwood, March 1927). In New York, Lord & Taylor priced a Chanel beaded chiffon at $250, other gowns at $75 to $325, a Louiseboulanger frock at $225, and a 'copy of Premet's' evening wrap at $395. The distance between the Paris original, the store copy and the $10 to $20 home-sewn or mail-order version (EQ-CLO-0075) was the point of the purchase.",
       "introduction": {
-        "date": "1927-03-23",
+        "date": null,
         "circa": false,
-        "note": "Earliest 1927 Chicago reference found."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-03-23) was the evidence date (Earliest 1927 Chicago reference found); dated prices are on the price observations."
       },
       "availability": {
         "classification": "uncommon",
@@ -5668,7 +5707,8 @@
         "Prices of Paris model gowns at Marshall Field's or Saks in Chicago in 1927.",
         "Whether Chicago stores bought models under licence or copied them without one."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-CLO-0082",
@@ -5686,9 +5726,9 @@
       "subcategory": "tailoring",
       "description": "Summer storage of fur coats in refrigerated vaults, against moths and heat, offered by department stores and furriers. Marshall Field's advertised fur storage, and one Chicago vault claimed room for 18,000 coats at an average of 28 degrees. Furriers held coats bought on deferred payment in their own storage until paid for. The 1927 storage rate was not found.",
       "introduction": {
-        "date": "1927-05-01",
+        "date": null,
         "circa": false,
-        "note": "Date of the vault advertisement read; the service long predates 1927."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-05-01) was the evidence date (Date of the vault advertisement read; the service long predates 1927); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -5713,7 +5753,8 @@
       "unresolvedQuestions": [
         "Fur storage rates in Chicago in 1927 (a percentage of valuation or a flat fee)."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     }
   ],
   "priceObservations": [
@@ -6691,42 +6732,8 @@
       "notes": "Read from page image. Postage extra. Larger sizes $1.98-$2.79."
     },
     {
-      "id": "PR-CLO-0058",
-      "equipmentId": "EQ-CLO-0038",
-      "itemAsListed": "7-jewel genuine Elgin strap watch, silverine case",
-      "amount": 12.69,
-      "currency": "USD",
-      "unit": "watch",
-      "priceType": "mail-order",
-      "date": "1927",
-      "place": "United States, national mail order (Ward, Baltimore house edition)",
-      "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
-      "confidence": "directly-documented",
-      "sourceId": "SRC-CLO-001",
-      "locator": "p.311",
-      "notes": "Read from page image. Postage extra."
-    },
-    {
-      "id": "PR-CLO-0059",
-      "equipmentId": "EQ-CLO-0038",
-      "itemAsListed": "6-jewel strap watch, silverine (nickel alloy) case, \"A Sturdy Watch\"",
-      "amount": 6.98,
-      "currency": "USD",
-      "unit": "watch",
-      "priceType": "mail-order",
-      "date": "1927",
-      "place": "United States, national mail order (Ward, Baltimore house edition)",
-      "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
-      "confidence": "directly-documented",
-      "sourceId": "SRC-CLO-001",
-      "locator": "p.311",
-      "notes": "Read from page image. Postage extra."
-    },
-    {
       "id": "PR-CLO-0060",
-      "equipmentId": "EQ-CLO-0038",
+      "equipmentId": "EQ-PER-0018",
       "itemAsListed": "Men's strap watches, page range",
       "amount": 3.3,
       "currency": "USD",
@@ -6780,7 +6787,7 @@
     },
     {
       "id": "PR-CLO-0063",
-      "equipmentId": "EQ-CLO-0041",
+      "equipmentId": "EQ-PER-0039",
       "itemAsListed": "Magnifying Reading Glasses (hand lens), \"Good Value\"",
       "amount": 0.39,
       "currency": "USD",
@@ -6854,14 +6861,14 @@
       "currency": "USD",
       "unit": "pair",
       "priceType": "retail",
-      "date": "1927-09",
+      "date": "1927-09-09",
       "place": "Buchanan, Michigan",
       "seller": "Boorda's Outlet Store",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
-      "sourceId": "SRC-CLO-012",
-      "locator": "Source A",
-      "notes": "Repository pass 13; Boorda's Outlet Store sale September 9-10, 1927; pass notes scans not independently inspected."
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-039",
+      "locator": "PDF p. 4",
+      "notes": "Boorda's Outlet Store, Buchanan, Michigan, sale of 9-10 September 1927; '$1.75 value'. Page image read (EQT-088)."
     },
     {
       "id": "PR-CLO-0068",
@@ -7427,10 +7434,10 @@
       "place": "Chicago",
       "observationType": "documented",
       "confidence": "directly-documented",
-      "sourceId": "SRC-EDG-029",
+      "sourceId": "SRC-CLO-038",
       "amountHigh": 20,
       "seller": "Mandel Brothers (State street department store)",
-      "locator": "p. 15",
+      "locator": "p. 19 (image n18)",
       "notes": "Page image checked. 31-41 hours of unskilled labour."
     },
     {
@@ -7472,7 +7479,7 @@
     {
       "id": "PR-CLO-0103",
       "equipmentId": "EQ-CLO-0078",
-      "itemAsListed": "Ermine coats, August sale (regular $850-$1,750)",
+      "itemAsListed": "Ermine coats, August Sale prices $650, $950, $1,250 and $1,750",
       "amount": 650,
       "currency": "USD",
       "unit": "coat",
@@ -7484,12 +7491,13 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-022",
       "locator": "page 12",
-      "notes": "Single sale price. Labour time: 1,327 hours or 26.9 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour); 0.54 years."
+      "notes": "Four sale prices; lowest $650. Page image checked. Labour time: 1,327 to 3,571 hours, or 26.9 to 72.5 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour); 0.54 to 1.45 years.",
+      "amountHigh": 1750
     },
     {
       "id": "PR-CLO-0104",
       "equipmentId": "EQ-CLO-0078",
-      "itemAsListed": "Hudson seal coats, from",
+      "itemAsListed": "Hudson seal coats, August Sale prices $235-$575",
       "amount": 235,
       "currency": "USD",
       "unit": "coat",
@@ -7501,12 +7509,13 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-022",
       "locator": "page 12",
-      "notes": "Hudson seal is dyed muskrat. Labour time: 480 hours or 9.7 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+      "notes": "Hudson seal is dyed muskrat. Labour time: 480 to 1,173 hours, or 9.7 to 23.8 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour).",
+      "amountHigh": 575
     },
     {
       "id": "PR-CLO-0105",
       "equipmentId": "EQ-CLO-0078",
-      "itemAsListed": "Raccoon coats ('Sorority' models), reduced to",
+      "itemAsListed": "Raccoon coats, August Sale prices",
       "amount": 195,
       "currency": "USD",
       "unit": "coat",
@@ -7518,7 +7527,8 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-022",
       "locator": "page 12",
-      "notes": "Regular prices up to $550 stated. Labour time: 398 hours or 8.1 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+      "notes": "Six sale prices, $195 to $550; no regular price stated. Labour time: 398 to 1,122 hours, or 8.1 to 22.8 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour).",
+      "amountHigh": 550
     },
     {
       "id": "PR-CLO-0106",
@@ -7814,7 +7824,7 @@
     },
     {
       "id": "AV-CLO-0003",
-      "equipmentId": "EQ-CLO-0038",
+      "equipmentId": "EQ-PER-0018",
       "region": "United States (mail order)",
       "date": "1927",
       "population": "Men",
@@ -7917,7 +7927,7 @@
       "id": "AV-CLO-0010",
       "equipmentId": "EQ-CLO-0078",
       "region": "Chicago",
-      "date": "1927-06-30",
+      "date": "1927",
       "population": "Wealthy and upper-middle-class women; Hudson seal and raccoon reached salaried households on weekly terms.",
       "classification": "uncommon",
       "basis": "Sold openly by Michigan Avenue furriers and State Street stores, cash or deferred payment; a mink coat cost one to two and a half years of unskilled wages.",
@@ -7933,7 +7943,7 @@
       "id": "AV-CLO-0011",
       "equipmentId": "EQ-CLO-0079",
       "region": "Chicago",
-      "date": "1927-06-30",
+      "date": "1927",
       "population": "Wealthy buyers; engagement-ring buyers of all classes at the low end.",
       "classification": "specialist",
       "basis": "State Street jewellers stocked fine diamond and platinum pieces from about $100 to $25,000; credit jewellers sold diamonds on weekly payments.",
@@ -8022,13 +8032,14 @@
     {
       "id": "REL-CLO-0007",
       "from": "EQ-CLO-0030",
-      "toText": "Furriers' cold storage, cleaning and repair",
-      "to": null,
+      "to": "EQ-CLO-0082",
       "type": "maintenance-resource",
-      "basis": "inferred",
-      "confidence": "weakly-inferred",
-      "sourceIds": [],
-      "note": "Service not documented in sources read; standard practice to be verified."
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-031"
+      ],
+      "note": "Fur storage service documented in EQ-CLO-0082."
     },
     {
       "id": "REL-CLO-0008",

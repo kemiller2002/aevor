@@ -301,12 +301,12 @@
       "title": "Negro Year Book, 1931-1932",
       "publicationDate": "1931",
       "sourceType": "secondary-reference",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/negroyearbookana00workrich",
       "summary": "Pp. 136-137: Black-operated insurance companies in Chicago (Underwriters Mutual, Unity Mutual, Supreme Liberty Life, Pyramid Mutual, Victory Life). P. 138: Douglass National Bank of Chicago. Pp. 191-192: Harmon Awards, 1927: Anthony Overton, Chicago, first award in industry for 'organizing and developing the Douglas National Bank of Chicago, the Overton Hygienic Company and the Victory Life Insurance Company'.",
       "reliability": "Annual reference compiled at Tuskegee Institute.",
-      "limitations": "Lists describe 1930-31, after the Binga bank's closure; they confirm names and existence, not 1927 condition. OCR text.",
+      "limitations": "Lists describe 1930-31, after the Binga bank's closure; they confirm names and existence, not 1927 condition. OCR text. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 136-138, 191-192",
       "geography": "United States"
     },
@@ -460,7 +460,7 @@
       "summary": "Parker Duofold advertisement: '$7 is the first and last cost', with a 25-year guaranteed point and non-breakable Permanite barrel; Parker service station at 202 S. State St.",
       "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
       "limitations": "OCR text only; digits not checked against the page image. The $5 Junior and Lady Duofold appear in the 11 April 1927 issue (OCR).",
-      "locator": "OCR text",
+      "locator": "leaf n17 (OCR)",
       "geography": "Chicago"
     },
     {
@@ -517,7 +517,7 @@
         "Exact dimensions of the large notes were not read in a primary source in this pass; check a Bureau of Engraving and Printing or Treasury description before giving measurements in art briefs.",
         "Which kinds dominated in Chicago pay envelopes and bank tellers' drawers is unknown; national bank notes carried the issuing bank's name, so local Chicago banks' notes are a lead for the security-and-investigation workstream."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "old-size notes",
         "horse blankets (later collectors' slang; not verified as 1927 usage)"
@@ -590,7 +590,7 @@
       "unresolvedQuestions": [
         "A 'series 1928' date printed on small notes can mislead artists and writers into placing them in 1928; confirm whether any were released to the public before July 1929 (the sources read say no)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "currency paper"
       ],
@@ -637,7 +637,7 @@
         "How much gold coin ordinary Chicagoans actually handled is unknown; gold coin may have been concentrated in bank reserves and hoards even though counted as in circulation.",
         "Coin designs in use in 1927 were not read in a primary source in this pass."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "nickel",
         "dime",
@@ -699,7 +699,7 @@
         "Proportion of men who carried a bill fold rather than loose bills or a roll in a trouser pocket is unknown.",
         "Chicago department-store and drugstore prices for bill folds were not found."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "wallet",
         "pocketbook (men's usage)"
@@ -776,7 +776,7 @@
       "unresolvedQuestions": [
         "How many men carried a coin purse rather than loose change is unknown."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "coin purse",
         "change purse",
@@ -837,7 +837,7 @@
       "unresolvedQuestions": [
         "Use by migrant and seasonal workers or immigrants travelling to Chicago is a plausible lead without evidence."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "sheepskin",
         "suede calfskin",
@@ -888,7 +888,7 @@
       "unresolvedQuestions": [
         "How widespread key cases were compared with loose rings of keys is unknown."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "sheepskin",
         "calfskin",
@@ -943,7 +943,7 @@
         "No key ring, key chain or key blank price was found in the catalogue pages read.",
         "Tenement and boarding-house practice (who held keys, landladies' master keys) needs evidence."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "brass",
         "steel",
@@ -996,7 +996,7 @@
         "Share of Chicago wage earners with checking accounts in 1927; whether employers paid by check or cash (pass 06 suggests cash budgets).",
         "Bank charges and minimum balances in 1927 Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "paper",
         "bank stub book"
@@ -1011,7 +1011,7 @@
         "institution"
       ],
       "socialAssociations": "Writing a check marked middle-class standing and a banking relationship.",
-      "legalConsiderations": "Federal deposit insurance did not exist in 1927 (repository dossier chicago-1927/communications-banking-insurance.md).",
+      "legalConsiderations": "Federal deposit insurance did not exist in 1927.",
       "narrativeRelevance": "A check leaves a paper trail through a bank; cash does not.",
       "gameDesignNotes": "Proposal: create a narrative opportunity (records exist) and an institutional dependence.",
       "artworkBrief": "A long bound checkbook with stubs, the top check filled in with ink in a rounded hand, its amount line perforated by a check-writer machine."
@@ -1042,7 +1042,7 @@
         "1927 domestic money-order fee schedule (search results show conflicting schedules of 3 or 5 cents for small orders; dates unknown). Check the 1927 Official Postal Guide or the Postmaster General's annual report.",
         "Use of money orders by Chicago immigrants sending remittances abroad (international money orders) needs evidence."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "mail-order customers",
         "wage earners without bank accounts",
@@ -1091,7 +1091,7 @@
         "Chicago department-store handbag prices in 1927 were not found.",
         "What women actually carried inside (compact, handkerchief, coin purse, keys, streetcar tokens) needs diaries or photographs rather than catalogues."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "periodTerminology": [
         "pouch bag",
         "pouch purse",
@@ -1159,7 +1159,7 @@
       "unresolvedQuestions": [
         "How quickly the underarm style reached working-class Chicago women is unknown."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "underarm bag",
         "envelope purse",
@@ -1219,7 +1219,7 @@
       "unresolvedQuestions": [
         "Which Chicago occupations carried brief cases daily (lawyers, insurance agents, students) needs photographic or memoir evidence."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "briefcase",
         "brief bag"
@@ -1295,7 +1295,7 @@
       "unresolvedQuestions": [
         "How Chicago dance-band and theatre musicians carried parts and arrangements (cases, folios, band books) needs evidence."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "imitation leather",
         "seal-grain cowhide",
@@ -1344,7 +1344,7 @@
         "No shopping bag, market bag or string bag was found in the Ward catalogue pages read; search the catalogue index (pp. 289-303) and grocery advertisements.",
         "Whether Chicago grocers and markets supplied paper bags, and whether immigrant women used baskets and string bags, needs photographs or retail evidence."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "women doing household shopping",
         "children sent on errands"
@@ -1387,7 +1387,7 @@
         "Ownership of watches among Chicago unskilled workers is unknown; the Houghteling household study (pass 06) may record watches or jewelry among possessions.",
         "Prices of the cheapest non-jewelled 'dollar' watches sold by drugstores and dime stores in 1927 were not found."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "watch",
         "timepiece",
@@ -1465,9 +1465,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Merged into EQ-OCC-0030 after review EQT-040 (section 4; R1-05), which holds the occupational standard, the C&NW and CM&StP rules and the inspection. Price ranges reconciled from the page image of p. 312: 21-23 jewel $36.75-$52.75; 19-jewel five-position from $30.50, approved on some roads. This record and PR-PER-0018 stay valid as the possession view."
+        "Merged into EQ-OCC-0030 after review EQT-040 (section 4; R1-05), which holds the occupational standard, the C&NW and CM&StP rules and the inspection. Price ranges reconciled from the page image of p. 312: 21-23 jewel $36.75-$52.75; 19-jewel five-position from $30.50, approved on some roads. EQT-088 (R5-B-06): PR-PER-0018 deleted as a duplicate of PR-OCC-0029, and AV-PER-0007 moved to EQ-OCC-0030."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "nickel alloy or gold-filled case",
         "21-23 jewel movement adjusted to positions, heat, cold and isochronism"
@@ -1506,9 +1506,9 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "About twenty men's strap-watch listings on one page at $6.98-$26.56, beside many more pocket watches (SRC-PER-001). Share of men wearing them in Chicago is unknown."
+        "basis": "About twenty men's strap-watch listings on one page at $6.98-$26.56, beside many more pocket watches (SRC-PER-001). Share of men wearing them in Chicago is unknown. Lebolt & Co. advertised strap watches in Chicago (SRC-PER-023)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1521,6 +1521,11 @@
           "sourceId": "SRC-CLO-003",
           "locator": "leaf n695 (OCR only)",
           "supports": "Sears fall 1926 men's strap watches from $3.30, with wartime sales copy (carried over from merged EQ-CLO-0038)."
+        },
+        {
+          "sourceId": "SRC-PER-023",
+          "locator": "page 16 (image n15); Page image checked for the prices cited.",
+          "supports": "Lebolt strap watches, Chicago"
         }
       ],
       "unresolvedQuestions": [
@@ -1528,7 +1533,7 @@
         "The luminous paint on 'luminous dial' watches was radium-based in this period (background knowledge, not read here); coordinate with medical-and-scientific before writing about it.",
         "Survivor of the merge of EQ-CLO-0038 (review EQT-040, section 4). CLO-0038 had given $6.98-$22.98 for the Ward page; the page image shows a top price of $26.56 (R1-07), as here."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "wristwatch",
         "wrist watch"
@@ -1599,7 +1604,7 @@
         "How many Chicago working women owned a watch; whether employers (hospitals) expected nurses to own one.",
         "Survivor of the merge of EQ-CLO-0039 (review EQT-040, section 4), whose OCR price range (about $12-$35) is superseded by the page-image prices here."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "bracelet watch",
         "wrist watch",
@@ -1662,7 +1667,7 @@
       "unresolvedQuestions": [
         "Tobacconist and drugstore pipe prices in Chicago were not found."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "briar",
         "vulcanite or hard rubber bit",
@@ -1712,7 +1717,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "meerschaum",
         "amber",
@@ -1768,7 +1773,7 @@
       "unresolvedQuestions": [
         "Whether the Locktite fastener was a slide (hookless) fastener is suggested by the drawing and the brand reputation but not stated in the text read; confirm before describing it as a zipper."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "rubberized cloth",
         "leather",
@@ -1829,7 +1834,7 @@
       "unresolvedQuestions": [
         "Whether women carried cigarette cases in Chicago in 1927 needs evidence; the 1928 Sears page sells a 'Lady's Size' lighter but its cases are not gendered."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "nickel-plated metal",
         "enamel",
@@ -1859,7 +1864,7 @@
       "canonicalName": "Pocket cigarette lighter",
       "category": "personal-possessions",
       "subcategory": "smoking",
-      "description": "Small mechanical lighters using a flint wheel and benzine or naphtha. They were not found in Ward's spring 1927 catalogue, but by autumn 1928 Sears sold the Ronson (press the plunger, $4.69, including a junior 'Lady's Size'), the Clark Firefly ($3.98-$4.39), a Bakelite lighter at 98 cents and a 79-cent 'Standard Lighter' ('use benzine for best results'), with spare flints at 16 cents for six. A late-1926 Sears page lists a 'Pocket Lighter' (OCR only).",
+      "description": "Small mechanical lighters using a flint wheel and benzine or naphtha. Chicago department stores sold imported Dunhill lighters at $10 to $17.50 in 1927; they were not found in Ward's spring 1927 catalogue, and by autumn 1928 Sears sold the Ronson (press the plunger, $4.69, including a junior 'Lady's Size'), the Clark Firefly ($3.98-$4.39), a Bakelite lighter at 98 cents and a 79-cent 'Standard Lighter' ('use benzine for best results'), with spare flints at 16 cents for six. A late-1926 Sears page lists a 'Pocket Lighter' (OCR only).",
       "introduction": {
         "date": null,
         "note": "Pocket lighters existed before 1927; the dates of particular models were not verified."
@@ -1867,9 +1872,9 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Sold nationally by 1928 at 79 cents-$4.69 (SRC-PER-003); a 1926 listing is an OCR lead only. Treated as available but less common than matches in 1927."
+        "basis": "Mandel Brothers, Chicago, advertised Dunhill lighters at $10 and $17.50 in February 1927 (SRC-PER-022, page image); sold nationally by mail order by 1928 at 79 cents-$4.69 (SRC-PER-003)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -1892,7 +1897,7 @@
       "unresolvedQuestions": [
         "Introduction date of the Ronson automatic lighter (often given as 1926 in popular histories; not read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "nickel-plated brass",
         "leather or alligator covering",
@@ -1935,7 +1940,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "The form existed from 1892 (SRC-PER-009). How common printed advertising matchbooks were in 1927 Chicago was not documented in a source read; 'common' is an inference from their established form and from the canonical use by RC-02."
+        "basis": "The form existed from 1892 (SRC-PER-009). How common printed advertising matchbooks were in 1927 Chicago was not documented in a source read; 'common' is an inference from their established form."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -1954,7 +1959,7 @@
         "1927 evidence that bars, hotels, diners and businesses gave away printed advertising matchbooks: find dated matchbook covers in a museum collection or trade press (lead).",
         "Prices of matches by the box or carton in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "book matches",
         "match book",
@@ -2011,7 +2016,7 @@
       "unresolvedQuestions": [
         "Chicago cigar-store prices and the share of men smoking cigars versus cigarettes in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "5c size",
         "10c straight",
@@ -2066,7 +2071,7 @@
       "unresolvedQuestions": [
         "Retail price of a pack of manufactured cigarettes in Chicago in 1927 (not found)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "tobacco",
         "tin",
@@ -2116,7 +2121,7 @@
         "Share of Chicago men shaving at home versus at the barber in 1927.",
         "The 'Woman's Safety Razor' was indexed on an unnumbered page (leaf n277) not read in image."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "safety razor",
         "outfit",
@@ -2173,7 +2178,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "Swedish or crucible steel"
       ],
@@ -2219,7 +2224,7 @@
       "unresolvedQuestions": [
         "Whether straight razors were mainly barbers' and older men's tools by 1927 needs evidence beyond catalogue copy."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "open razor",
         "cut-throat razor (British usage)"
@@ -2279,7 +2284,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "horsehide",
         "shell horsehide",
@@ -2332,7 +2337,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "opal glass",
         "silver plate",
@@ -2385,7 +2390,7 @@
       "unresolvedQuestions": [
         "Coordinate with transportation (luggage) on whether these belong with travel kit."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "leather",
         "waterproof fabric",
@@ -2439,7 +2444,7 @@
       "unresolvedQuestions": [
         "'Bobby pin' as a name: the catalogue says 'Bob Pin'; when 'bobby pin' became usual was not established."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "Bob Pin",
         "barrette",
@@ -2499,7 +2504,7 @@
         "Attitudes to visible make-up among older, immigrant and religious Chicago women in 1927 need evidence.",
         "Coordinate with clothing (grooming-and-cosmetics) to avoid duplicate records."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "compact",
         "vanity",
@@ -2561,7 +2566,7 @@
       "unresolvedQuestions": [
         "How common daily tooth-brushing was in working-class Chicago households (school hygiene campaigns are a lead)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "celluloid",
         "bristle",
@@ -2607,7 +2612,7 @@
       "unresolvedQuestions": [
         "When disposable facial tissues began to be sold as handkerchief substitutes; background knowledge puts it around 1930 (not read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "handkerchief",
         "hanky",
@@ -2682,7 +2687,7 @@
         "Frame styles: round wire and tortoise-shell (celluloid) frames and pince-nez are expected; confirm with dated sources.",
         "Survivor of the merge of EQ-CLO-0041 (review EQT-040, R1-24). The two records conflicted (common/inferred/weakly-inferred here; unverified/unknown/unverified in clothing); reconciled to classification unverified until an optician or optometry source is read."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "spectacles",
         "eyeglasses",
@@ -2742,7 +2747,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "glass lens",
         "nickel-plated rim",
@@ -2793,7 +2798,7 @@
       "unresolvedQuestions": [
         "Chicago department-store umbrella prices and umbrella repair trade."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "umbrella",
         "stub umbrella",
@@ -2850,7 +2855,7 @@
         "Find walking sticks in the Ward or Sears 1926-1927 catalogue index (OCR hits for 'cane' in Ward 106 were mostly clothing and furniture) and Chicago department-store advertising.",
         "Fashion use by young men in the 1920s versus support use by the elderly needs evidence."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "malacca",
         "ash",
@@ -2887,9 +2892,9 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Over thirty fountain-pen listings at $1.15-$5.00 (SRC-PER-001), and the catalogue's reference to $7-$15 premium pens. Ownership rates not measured."
+        "basis": "Over thirty fountain-pen listings at $1.15-$5.00 (SRC-PER-001), and the catalogue's reference to $7-$15 premium pens. Ownership rates not measured. Chicago papers advertised Sheaffer, Parker and other pens in spring 1927 (SRC-PER-027, SRC-PER-028, SRC-PER-029)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2897,13 +2902,28 @@
           "sourceId": "SRC-PER-001",
           "locator": "pp. 325-326",
           "supports": "Pen types, materials, women's ribbon pens, professional-woman model, price comparison."
+        },
+        {
+          "sourceId": "SRC-PER-027",
+          "locator": "page n15 (OCR)",
+          "supports": "Sheaffer pen, Chicago advertisement"
+        },
+        {
+          "sourceId": "SRC-PER-028",
+          "locator": "OCR text",
+          "supports": "Parker Duofold, Chicago advertisement"
+        },
+        {
+          "sourceId": "SRC-PER-029",
+          "locator": "page n13 (OCR)",
+          "supports": "Pen and desk set, Chicago advertisement"
         }
       ],
       "unresolvedQuestions": [
         "Chicago stationers' own prices for premium pens (the 1927 Parker $7 and Sheaffer $8.75 figures are makers' national prices in Chicago papers, OCR only).",
         "Communications agent may hold office-writing records; reconcile (fountain pens recorded here per brief)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "fountain pen",
         "self-filler",
@@ -2970,7 +2990,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "automatic pencil",
         "propelling pencil",
@@ -3006,7 +3026,7 @@
       "canonicalName": "Pocket diary, address book and memorandum book",
       "category": "personal-possessions",
       "subcategory": "stationery",
-      "description": "Small books for appointments, addresses and notes: a 1927 pocket diary in coloured art cloth, 96 pages, four days to a page, with a calendar, at 29 cents; a matching pocket address book at 29 cents; and a six-ring loose-leaf pocket memorandum book with imitation-leather cover at 99 cents or $1.15, name stamped in gold for 20 cents extra; scratch pads 13-25 cents for six.",
+      "description": "Small books for appointments, addresses and notes: a 1927 pocket diary in coloured art cloth, 96 pages, four days to a page, with a calendar, at 29 cents; a matching pocket address book at 29 cents; and a six-ring loose-leaf pocket memorandum book with imitation-leather cover at 99 cents or $1.15, name stamped in gold for 20 cents extra; scratch pads 13-25 cents for six. The same Ward lines as office stationery are recorded as EQ-COM-0047.",
       "introduction": {
         "date": null,
         "note": null
@@ -3027,7 +3047,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "diary",
         "address book",
@@ -3089,7 +3109,7 @@
       "unresolvedQuestions": [
         "Business cards (printed with occupation and address) versus social calling cards in 1927 Chicago: find printers' prices and examples."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "calling card",
         "visiting card",
@@ -3145,7 +3165,7 @@
         "Whether union cards were checked on job sites in Chicago in 1927 (closed-shop practice) needs labour-history evidence.",
         "Coordinate with communications (identity-documents) and security-and-investigation (credentials)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "card stock",
         "celluloid sleeve"
@@ -3192,7 +3212,7 @@
       "unresolvedQuestions": [
         "Jewish prayer books and other religious books were not found in the catalogue pages read; Chicago religious booksellers are the likely source."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "India or Bible paper",
         "leather, imitation leather or cloth binding",
@@ -3232,7 +3252,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Sold by a national retailer at under two dollars (SRC-PER-001); Chicago had large Catholic communities (repository religion dossier), but ownership was not measured."
+        "basis": "Sold by a national retailer at under two dollars (SRC-PER-001); ownership was not measured."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -3246,7 +3266,7 @@
         "Parish shops and church-goods dealers in Chicago as the main source; prices there.",
         "Equivalent carried objects in other traditions present in 1927 Chicago (for example Jewish, Orthodox and Protestant practice) need their own sourced records, made respectfully."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "glass or stone beads",
         "gold-plated or rolled-gold chain",
@@ -3300,7 +3320,7 @@
         "A primary 1945 advertisement or the 1938 patent would raise confidence.",
         "Survivor of the merge of EQ-COM-0044 (review EQT-040, section 4; R1-11). COM-0044 gave 1938; this record gave 1945-10. Reconciled on the coordinator's rule: the survivor carries both dates, 1938 (patent, preferred for invention) in introduction.date and 1945-10 for first U.S. retail in the note and description; confidence strongly-inferred because both rest on one reference summary (ANA-010)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "Do not show ballpoint pens, clicky pens or disposable plastic pens in 1927. Use fountain pens, dip pens and pencils."
       ],
@@ -3335,7 +3355,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "Hinged-lid windproof lighters are a 1930s-1940s look; 1927 smokers used matches and a few lever or plunger lighters (EQ-PER-0024)."
       ],
@@ -3372,7 +3392,7 @@
       "unresolvedQuestions": [
         "Gambling law: Illinois and Chicago restrictions on card gambling in 1927 (coordinate with security-and-investigation)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "linen-finish card stock",
         "gilt edges (better decks)"
@@ -3422,7 +3442,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "mouth organ",
         "harmonica",
@@ -3478,7 +3498,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "birch",
         "mahogany",
@@ -3529,7 +3549,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "maple or walnut",
         "calfskin head",
@@ -3583,7 +3603,7 @@
       "unresolvedQuestions": [
         "Music lessons and settlement-house music schools in Chicago (Hull-House) as the route to violins for immigrant children: lead."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "spruce",
         "maple",
@@ -3632,7 +3652,7 @@
         "Oral histories or memoirs of 1920s Chicago describing carried photographs and letters.",
         "Coordinate with communications (photography) for snapshot cameras and studio portraits."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "everyone"
       ],
@@ -3651,17 +3671,17 @@
       "canonicalName": "Sewing kit and household mending supplies",
       "category": "personal-possessions",
       "subcategory": "household-repair",
-      "description": "Needles, thread, thimble, buttons and darning supplies kept at home and sometimes carried while travelling. Clothes were mended rather than replaced in most households. No 1927 price for a sewing kit was read in this pass; Ward's pages on sewing machines (from $32.95 cash or $4 down and $4 a month) show the scale of home sewing.",
+      "description": "Needles, thread, thimble, buttons and darning supplies kept at home and sometimes carried while travelling. Clothes were mended rather than replaced in most households. No 1927 price for a sewing kit was read in this pass; Ward's pages on sewing machines (from $32.95 cash or $4 down and $4 a month) show the scale of home sewing (see EQ-DOM-0077).",
       "introduction": {
         "date": null,
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Inference from the scale of home sewing (sewing machines sold on installments, SRC-PER-001) and household budgets that relied on women's unpaid work (SRC-PER-015). No sewing-kit listing was read."
+        "basis": "Inference from the scale of home sewing (sewing machines sold on installments, SRC-PER-001) and household budgets that relied on women's unpaid work (SRC-PER-015). No sewing-kit listing was read. Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -3680,7 +3700,7 @@
         "Prices of needles, thread, thimbles and travel sewing kits ('housewife') in 1927.",
         "Whether men commonly carried small sewing kits (military habit) is unknown."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "periodTerminology": [
         "housewife (sewing case)",
         "mending basket",
@@ -3750,7 +3770,7 @@
         "What did a 1927 Chicago pawn ticket look like (number, description of goods, amount lent, date, rate)?",
         "Pawn-loan amounts and the pawnshop clothing trade in 1927 (UQ-008)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PER-0059",
@@ -3811,7 +3831,7 @@
       "unresolvedQuestions": [
         "Premium rates and typical policy sizes for industrial insurance from Chicago's Black insurers in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PER-0060",
@@ -3868,7 +3888,7 @@
         "Deposit totals and passbook form of the two banks in 1927.",
         "When did the Douglass National Bank close? SRC-CER-019 (p. 84) implies by August 1930; SRC-PER-018 (1931-32) still lists it."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PER-0061",
@@ -3908,7 +3928,7 @@
       "unresolvedQuestions": [
         "Read the 1928 Social Service Review article in the original; fees for drafts to Mexico in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PER-0062",
@@ -3947,7 +3967,7 @@
         "The 1927 fee for travelers' cheques (a lead says 75 cents per $100; not verified).",
         "Which Chicago banks and offices sold them in 1927, and whether Black Chicago banks (EQ-PER-0060) did."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "traveler's checks",
         "travellers' cheques",
@@ -4008,7 +4028,7 @@
       "unresolvedQuestions": [
         "Whether Chicago factory workers more often carried lunch, bought it from lunch wagons, or ate at saloon-successor lunchrooms in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "dinner pail",
         "lunch box",
@@ -4058,11 +4078,11 @@
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "In both national catalogues beside pens (SRC-PER-001, SRC-PER-002); every self-filling pen needed it."
+        "basis": "In both national catalogues beside pens (SRC-PER-001, SRC-PER-002); every self-filling pen needed it. Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4080,7 +4100,7 @@
       "unresolvedQuestions": [
         "Prices: not legible in OCR on these leaves."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "fountain pen ink",
         "writing fluid"
@@ -4139,7 +4159,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "graphite and clay lead"
       ],
@@ -4167,11 +4187,11 @@
         "note": null
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Featured in every catalogue read (SRC-PER-001, SRC-PER-002, SRC-CLO-002); shift work and fixed starting times made one necessary."
+        "basis": "Featured in every catalogue read (SRC-PER-001, SRC-PER-002, SRC-CLO-002); shift work and fixed starting times made one necessary. Classified `common`, not `ubiquitous`: the basis is supply, and `ubiquitous` needs survey or census evidence of ownership (EQT-087 R5-B-04)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4194,7 +4214,7 @@
       "unresolvedQuestions": [
         "Prices: not legible in OCR; check page images."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "alarm",
         "Big Ben (a popular brand name)"
@@ -4257,7 +4277,7 @@
       "unresolvedQuestions": [
         "Where the hair for nets came from in 1927 (a lead points to imports from China; not researched)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "human hair"
       ],
@@ -4315,7 +4335,7 @@
         "Prices of home irons and of a Marcel wave or permanent wave in a Chicago beauty shop in 1927.",
         "Electric curling irons in 1927 catalogues (not found in this search)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "nickel-plated steel",
         "wood handles"
@@ -4378,7 +4398,7 @@
         "Prices: not legible in OCR on these leaves.",
         "Share of women using disposable rather than washable napkins in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "sanitary pads",
         "Kotex"
@@ -4434,7 +4454,7 @@
       "unresolvedQuestions": [
         "Chicago ordinances on spitting in streetcars and public places in 1927 (a likely setting fact; not read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "plug",
         "chaw",
@@ -4494,7 +4514,7 @@
         "Illinois and Chicago gambling law as it touched home and club poker in 1927 (security-and-investigation workstream).",
         "Mah-jongg sets: the 1923-24 craze is not shown in these catalogues; whether sets were still sold in 1927 Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "counters",
         "checkers (draughts)"
@@ -4569,7 +4589,7 @@
         "Chicago instrument-store prices and instalment terms in 1927.",
         "Rental of instruments to school bands in Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "horn",
         "sax",
@@ -4649,7 +4669,7 @@
       "unresolvedQuestions": [
         "The price of Ward's complete trap drum outfit (OCR suggests about $48; check the page image)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "traps",
         "trap set",
@@ -4737,7 +4757,7 @@
       "unresolvedQuestions": [
         "Stand lights for dance-band stands (CP-021): not found in these catalogues."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "nickel-plated or japanned steel",
         "cloth bag"
@@ -4793,7 +4813,7 @@
       "unresolvedQuestions": [
         "Prices: not legible in OCR; check page images."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "lithographed and enamelled sheet steel",
         "cast iron",
@@ -4847,7 +4867,7 @@
       "unresolvedQuestions": [
         "Prices: not legible in OCR."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "sheet steel",
         "hardwood",
@@ -4900,7 +4920,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "fielder's glove",
         "mitt"
@@ -4961,7 +4981,7 @@
         "Outfit price: not legible in OCR.",
         "Green fees on Chicago park-district courses in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "hickory shafts",
         "forged steel heads",
@@ -5019,7 +5039,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "laminated ash",
         "gut or silk strings",
@@ -5073,7 +5093,7 @@
       "unresolvedQuestions": [
         "Chicago park-district skating rinks and their rules in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "sidewalk skates",
         "clamp skates",
@@ -5162,7 +5182,7 @@
         "Prices of Catholic theological books and the Roman Breviary from Catholic publishers' 1927 lists (Benziger, Pustet) were not read.",
         "How large a professor's or priest's personal library typically was, and how much of it came by gift, review copy or secondhand purchase."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PER-0082",
@@ -5174,9 +5194,9 @@
       "subcategory": "money-and-wallets",
       "description": "A small manila envelope holding a worker's weekly wages in currency and coin, usually with the name, number, hours and amount written or printed on the face. Employers made them up themselves, had their bank do it (some banks free, some for a small fee) or used a payroll service. Chicago Yellow Cab drivers were paid by pay envelope. Payment by check was being urged as the alternative and was adopted by some large firms, including International Harvester in 1926.",
       "introduction": {
-        "date": "1900",
-        "circa": true,
-        "note": "Long-established; date is approximate and not from a source read."
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former unsourced date (1900) was removed. Former note: Long-established; date is approximate and not from a source read."
       },
       "availability": {
         "classification": "ubiquitous",
@@ -5204,8 +5224,8 @@
       "unresolvedQuestions": [
         "Share of Chicago wage earners paid in cash versus by check in 1927."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
-      "reviewStatus": "unreviewed",
+      "gameDesignNotes": null,
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "employer-issued"
       ],
@@ -5232,9 +5252,9 @@
       "subcategory": "toiletries",
       "description": "Perfumes from the Paris houses, including Coty, Caron, Houbigant, Guerlain, Lenthéric, D'Orsay, Rigaud and Bourjois, sold at State Street department-store toilet-goods counters. In April 1927 The Fair priced Caron's 'Nuit de Noël' at $26.35, against Coty's Chypre or L'Origan at $1.98, so the range ran from a few hours' pay to more than a week's. Chas. A. Stevens sold its own perfumes 'made in France' at $3.50 to $30. Imported perfume paid 40 cents a pound plus 75 per cent duty. The lower Coty prices put a Paris name within reach of office workers.",
       "introduction": {
-        "date": "1927-01-12",
+        "date": null,
         "circa": false,
-        "note": "Earliest 1927 Chicago listing read."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-01-12) was the evidence date (Earliest 1927 Chicago listing read); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -5270,7 +5290,8 @@
         "Bottle sizes behind the advertised prices.",
         "Prices of Guerlain and Chanel No. 5 in Chicago in 1927."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-PER-0084",
@@ -5289,9 +5310,9 @@
       "subcategory": "smoking",
       "description": "The luxury end of the smoker's kit: cigarette cases in sterling silver or gold, amber holders with gold bands, and humidors. In February 1927 Mandel Brothers sold a sterling cigarette case banded with gold for $27 and an amber cigarette holder with solid-gold bands for $10. National advertisements priced a solid 14-karat rose-gold case at $165 and enamel on 14-karat gold at $150. The Fair sold a furniture humidor at $29.75. Until 26 February 1926 humidors and amber or meerschaum holders and pipes had carried a 10 per cent federal excise, and gold or silver articles one of 5 per cent; neither tax applied in 1927.",
       "introduction": {
-        "date": "1927-02-26",
+        "date": null,
         "circa": false,
-        "note": "Date of the Chicago prices read."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-02-26) was the evidence date (Date of the Chicago prices read); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -5326,7 +5347,8 @@
       "unresolvedQuestions": [
         "Whether Chicago women carried gold cigarette cases in 1927."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     }
   ],
   "priceObservations": [
@@ -5635,24 +5657,6 @@
       "sourceId": "SRC-PER-001",
       "locator": "p. 311",
       "notes": "Read from the page image. Postage or shipping extra."
-    },
-    {
-      "id": "PR-PER-0018",
-      "equipmentId": "EQ-PER-0017",
-      "itemAsListed": "21-jewel and 23-jewel railroad-grade 16-size watches",
-      "amount": 36.75,
-      "amountHigh": 52.75,
-      "currency": "USD",
-      "unit": "each",
-      "priceType": "mail-order",
-      "date": "1927",
-      "place": "United States (national mail order, Baltimore edition)",
-      "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
-      "confidence": "directly-documented",
-      "sourceId": "SRC-PER-001",
-      "locator": "p. 312",
-      "notes": "Read from the page image; some right-hand column digits partly cut off at the gutter, range checked against fully visible rows."
     },
     {
       "id": "PR-PER-0019",
@@ -6736,7 +6740,7 @@
     },
     {
       "id": "PR-PER-0079",
-      "equipmentId": "EQ-PER-0057",
+      "equipmentId": "EQ-DOM-0077",
       "itemAsListed": "Damascus vibrating-shuttle sewing machine, four-drawer cabinet: cash price; easy-payment price",
       "amount": 32.95,
       "amountHigh": 36.95,
@@ -6750,7 +6754,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PER-001",
       "locator": "p. 347",
-      "notes": "Read from the page image. Easy payment was $4 down and $4 a month; the $4 premium for credit is shown by the two prices. Shipped from Belvidere, Illinois. Context for home sewing, not a sewing-kit price."
+      "notes": "Read from the page image. Easy payment was $4 down and $4 a month; the $4 premium for credit is shown by the two prices. Shipped from Belvidere, Illinois. Moved from EQ-PER-0057 (sewing kit) in EQT-088 (R5-B-12)."
     },
     {
       "id": "PR-PER-0080",
@@ -7463,8 +7467,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-PER-028",
-      "locator": "OCR text",
-      "notes": "Junior and Lady Duofold $5 (11 April 1927, OCR). OCR text only; digits not checked against the page image. Labour time: 14 hours or 0.3 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+      "locator": "leaf n17 (OCR)",
+      "notes": "Parker advertisement '$7 is the first and last cost', Service Station 202 South State Street (1 Apr 1927, leaf n17; located in EQT-088). Junior and Lady Duofold $5 appear in the 11 April 1927 issue (leaf n18, OCR). OCR text only; digits not checked against the page image. Labour time: 14 hours or 0.3 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
     },
     {
       "id": "PR-PER-0122",
@@ -7589,7 +7593,7 @@
     },
     {
       "id": "AV-PER-0007",
-      "equipmentId": "EQ-PER-0017",
+      "equipmentId": "EQ-OCC-0030",
       "region": "United States (national mail order)",
       "date": "1927",
       "population": "Railroad employees",
@@ -7599,7 +7603,7 @@
       "sourceIds": [
         "SRC-PER-001"
       ],
-      "notes": null
+      "notes": "Moved from merged record EQ-PER-0017 to its survivor EQ-OCC-0030 (EQT-088, R5-B-06)."
     },
     {
       "id": "AV-PER-0008",
@@ -7650,7 +7654,7 @@
       "id": "AV-PER-0011",
       "equipmentId": "EQ-PER-0083",
       "region": "Chicago",
-      "date": "1927-06-30",
+      "date": "1927",
       "population": "Women across classes at the Coty level; the dearest Caron and Guerlain extracts for the wealthy.",
       "classification": "commercially-available",
       "basis": "Several State Street department stores advertised imported perfumes by brand.",

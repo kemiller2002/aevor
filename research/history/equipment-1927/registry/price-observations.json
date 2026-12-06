@@ -249,7 +249,7 @@
       "workstream": "firearms",
       "id": "PR-ARM-0014",
       "equipmentId": "EQ-ARM-0016",
-      "itemAsListed": "Winchester slide-action .22 repeating rifle (Models 1890 and 1906)",
+      "itemAsListed": "Winchester Model 1890 .22 slide-action, octagon barrel (560 F 321-323)",
       "amount": 20.65,
       "currency": "USD",
       "unit": "each",
@@ -260,8 +260,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-004",
-      "locator": "Catalogue 106",
-      "notes": "Price read from OCR next to the Winchester listings; attribution to both models uncertain. OCR reading of a scanned catalog; digits not checked against the page image."
+      "locator": "p. 460 (leaf n463)",
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "firearms",
@@ -278,8 +278,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-004",
-      "locator": "Catalogue 106",
-      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+      "locator": "p. 461 (leaf n464)",
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "firearms",
@@ -296,8 +296,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-004",
-      "locator": "Catalogue 106",
-      "notes": "Shipped by freight or express only. OCR reading of a scanned catalog; digits not checked against the page image."
+      "locator": "p. 461 (leaf n464)",
+      "notes": "Shipped by freight or express only. Page image checked (EQT-087)."
     },
     {
       "workstream": "firearms",
@@ -314,8 +314,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-004",
-      "locator": "Catalogue 106",
-      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+      "locator": "p. 461 (leaf n464)",
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "firearms",
@@ -416,7 +416,7 @@
       "amount": 1.0,
       "currency": "USD",
       "unit": "per permit",
-      "priceType": "fee",
+      "priceType": "license",
       "date": "1914",
       "place": "Chicago",
       "seller": "General Superintendent of Police, Chicago",
@@ -424,7 +424,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-011",
       "locator": "pp. 186-187",
-      "notes": "Ordinance of May 11, 1914. Whether the fee was unchanged in 1927 is not verified. Page OCR read alongside page images."
+      "notes": "Ordinance of May 11, 1914. Whether the fee was unchanged in 1927 is not verified. Page OCR read alongside page images. Superseded by the $2 fee of the 1922 code (see EQ-SEC-0055)."
     },
     {
       "workstream": "firearms",
@@ -442,7 +442,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-011",
       "locator": "pp. 186-187",
-      "notes": "Ordinance of May 11, 1914. 1927 continuity not verified."
+      "notes": "Ordinance of May 11, 1914. 1927 continuity not verified. Superseded by $100 under the 1922 code (EQ-SEC-0056)."
     },
     {
       "workstream": "firearms",
@@ -1281,6 +1281,42 @@
       "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices. G1314A $3.50 for .32/.380 Colt and other automatics; G1314B $3.00 for .25 Colt."
     },
     {
+      "workstream": "firearms",
+      "id": "PR-ARM-0071",
+      "equipmentId": "EQ-ARM-0016",
+      "itemAsListed": "Winchester Model 1906 .22 Caliber Repeater (560 F 319)",
+      "amount": 17.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-004",
+      "locator": "p. 460 (leaf n463)",
+      "notes": "Page image checked (EQT-087)."
+    },
+    {
+      "workstream": "firearms",
+      "id": "PR-ARM-0072",
+      "equipmentId": "EQ-ARM-0017",
+      "itemAsListed": "Remington Auto-Loading No. 24 .22 rifle",
+      "amount": 23.54,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-004",
+      "locator": "p. 460 (leaf n463)",
+      "notes": "Page image checked (EQT-087)."
+    },
+    {
       "workstream": "occult-and-ceremonial",
       "id": "PR-CER-0001",
       "equipmentId": "EQ-CER-0003",
@@ -1355,7 +1391,7 @@
     {
       "workstream": "occult-and-ceremonial",
       "id": "PR-CER-0005",
-      "equipmentId": "EQ-CER-0011",
+      "equipmentId": "EQ-CER-0048",
       "itemAsListed": "Glass stand, pyramid style",
       "amount": 1.5,
       "currency": "USD",
@@ -3041,44 +3077,8 @@
     },
     {
       "workstream": "clothing",
-      "id": "PR-CLO-0058",
-      "equipmentId": "EQ-CLO-0038",
-      "itemAsListed": "7-jewel genuine Elgin strap watch, silverine case",
-      "amount": 12.69,
-      "currency": "USD",
-      "unit": "watch",
-      "priceType": "mail-order",
-      "date": "1927",
-      "place": "United States, national mail order (Ward, Baltimore house edition)",
-      "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
-      "confidence": "directly-documented",
-      "sourceId": "SRC-CLO-001",
-      "locator": "p.311",
-      "notes": "Read from page image. Postage extra."
-    },
-    {
-      "workstream": "clothing",
-      "id": "PR-CLO-0059",
-      "equipmentId": "EQ-CLO-0038",
-      "itemAsListed": "6-jewel strap watch, silverine (nickel alloy) case, \"A Sturdy Watch\"",
-      "amount": 6.98,
-      "currency": "USD",
-      "unit": "watch",
-      "priceType": "mail-order",
-      "date": "1927",
-      "place": "United States, national mail order (Ward, Baltimore house edition)",
-      "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
-      "confidence": "directly-documented",
-      "sourceId": "SRC-CLO-001",
-      "locator": "p.311",
-      "notes": "Read from page image. Postage extra."
-    },
-    {
-      "workstream": "clothing",
       "id": "PR-CLO-0060",
-      "equipmentId": "EQ-CLO-0038",
+      "equipmentId": "EQ-PER-0018",
       "itemAsListed": "Men's strap watches, page range",
       "amount": 3.3,
       "currency": "USD",
@@ -3135,7 +3135,7 @@
     {
       "workstream": "clothing",
       "id": "PR-CLO-0063",
-      "equipmentId": "EQ-CLO-0041",
+      "equipmentId": "EQ-PER-0039",
       "itemAsListed": "Magnifying Reading Glasses (hand lens), \"Good Value\"",
       "amount": 0.39,
       "currency": "USD",
@@ -3213,14 +3213,14 @@
       "currency": "USD",
       "unit": "pair",
       "priceType": "retail",
-      "date": "1927-09",
+      "date": "1927-09-09",
       "place": "Buchanan, Michigan",
       "seller": "Boorda's Outlet Store",
       "observationType": "documented",
-      "confidence": "strongly-inferred",
-      "sourceId": "SRC-CLO-012",
-      "locator": "Source A",
-      "notes": "Repository pass 13; Boorda's Outlet Store sale September 9-10, 1927; pass notes scans not independently inspected."
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-039",
+      "locator": "PDF p. 4",
+      "notes": "Boorda's Outlet Store, Buchanan, Michigan, sale of 9-10 September 1927; '$1.75 value'. Page image read (EQT-088)."
     },
     {
       "workstream": "clothing",
@@ -3819,10 +3819,10 @@
       "place": "Chicago",
       "observationType": "documented",
       "confidence": "directly-documented",
-      "sourceId": "SRC-EDG-029",
+      "sourceId": "SRC-CLO-038",
       "amountHigh": 20,
       "seller": "Mandel Brothers (State street department store)",
-      "locator": "p. 15",
+      "locator": "p. 19 (image n18)",
       "notes": "Page image checked. 31-41 hours of unskilled labour."
     },
     {
@@ -3867,7 +3867,7 @@
       "workstream": "clothing",
       "id": "PR-CLO-0103",
       "equipmentId": "EQ-CLO-0078",
-      "itemAsListed": "Ermine coats, August sale (regular $850-$1,750)",
+      "itemAsListed": "Ermine coats, August Sale prices $650, $950, $1,250 and $1,750",
       "amount": 650,
       "currency": "USD",
       "unit": "coat",
@@ -3879,13 +3879,14 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-022",
       "locator": "page 12",
-      "notes": "Single sale price. Labour time: 1,327 hours or 26.9 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour); 0.54 years."
+      "notes": "Four sale prices; lowest $650. Page image checked. Labour time: 1,327 to 3,571 hours, or 26.9 to 72.5 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour); 0.54 to 1.45 years.",
+      "amountHigh": 1750
     },
     {
       "workstream": "clothing",
       "id": "PR-CLO-0104",
       "equipmentId": "EQ-CLO-0078",
-      "itemAsListed": "Hudson seal coats, from",
+      "itemAsListed": "Hudson seal coats, August Sale prices $235-$575",
       "amount": 235,
       "currency": "USD",
       "unit": "coat",
@@ -3897,13 +3898,14 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-022",
       "locator": "page 12",
-      "notes": "Hudson seal is dyed muskrat. Labour time: 480 hours or 9.7 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+      "notes": "Hudson seal is dyed muskrat. Labour time: 480 to 1,173 hours, or 9.7 to 23.8 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour).",
+      "amountHigh": 575
     },
     {
       "workstream": "clothing",
       "id": "PR-CLO-0105",
       "equipmentId": "EQ-CLO-0078",
-      "itemAsListed": "Raccoon coats ('Sorority' models), reduced to",
+      "itemAsListed": "Raccoon coats, August Sale prices",
       "amount": 195,
       "currency": "USD",
       "unit": "coat",
@@ -3915,7 +3917,8 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-022",
       "locator": "page 12",
-      "notes": "Regular prices up to $550 stated. Labour time: 398 hours or 8.1 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+      "notes": "Six sale prices, $195 to $550; no regular price stated. Labour time: 398 to 1,122 hours, or 8.1 to 22.8 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour).",
+      "amountHigh": 550
     },
     {
       "workstream": "clothing",
@@ -4606,7 +4609,7 @@
       "amount": 0.75,
       "currency": "USD",
       "unit": "each",
-      "priceType": "retail",
+      "priceType": "mail-order",
       "date": "1927",
       "place": "United States, national mail order (Ward, Baltimore house edition; not a Chicago store price)",
       "observationType": "documented",
@@ -5141,7 +5144,7 @@
     {
       "workstream": "communications",
       "id": "PR-COM-0053",
-      "equipmentId": "EQ-COM-0070",
+      "equipmentId": "EQ-TRN-0049",
       "itemAsListed": "Passport fee (application plus passport)",
       "amount": 10.0,
       "currency": "USD",
@@ -5659,8 +5662,8 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-COM-047",
-      "locator": "Plaintiff's Exhibit 8, Sheet 3, printed p. 68 (image n1266)",
-      "notes": "Checked against page image n1266. The daily guarantee paid by the business that hosts a coin box (a shop or hotel pay station); two-party business coin box (2 CB) 15c a day including 3. The user paid 5c a call. Coin-box rates were the classes the 1923 Commission order reduced, so these were collected under injunction subject to refund."
+      "locator": "Plaintiff's Exhibit 8, Sheet 3, printed p. 69 (image n1267)",
+      "notes": "Checked against page image n1267. The daily guarantee paid by the business that hosts a coin box (a shop or hotel pay station); two-party business coin box (2 CB) 15c a day including 3. The user paid 5c a call. Coin-box rates were the classes the 1923 Commission order reduced, so these were collected under injunction subject to refund."
     },
     {
       "workstream": "communications",
@@ -5677,8 +5680,8 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-COM-047",
-      "locator": "Plaintiff's Exhibit 8, Sheet 3, printed p. 68 (image n1266)",
-      "notes": "Checked against page image n1266. Underlined in the schedule (an increased rate). Residence two-party coin box (2 CR) 12.5c a day including 2.5 messages; residence individual coin box (1 CR) 20c a day including 4 (Sheet 7, effective 1 December 1922). About $2.70 for a 30-day month before extra calls."
+      "locator": "Plaintiff's Exhibit 8, Sheet 3, printed p. 69 (image n1267)",
+      "notes": "Checked against page image n1267. Underlined in the schedule (an increased rate). Residence two-party coin box (2 CR) 12.5c a day including 2.5 messages; residence individual coin box (1 CR) 20c a day including 4 (Sheet 7, effective 1 December 1922). About $2.70 for a 30-day month before extra calls."
     },
     {
       "workstream": "communications",
@@ -5695,8 +5698,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-047",
-      "locator": "Plaintiff's Exhibit 8, Sheet 2 (Regulations, revised, effective 1 December 1927), printed p. 68 or 69 (images n1266-n1267)",
-      "notes": "Checked against page images n1266-n1267. A local message is a call of up to five minutes. The ordinance itself was not read; the limit is as the company's regulations state it."
+      "locator": "Plaintiff's Exhibit 8, Sheet 2 (Regulations, revised, effective 1 December 1927), printed p. 65 (image n1263)",
+      "notes": "Checked against page image n1263. A local message is a call of up to five minutes. The ordinance itself was not read; the limit is as the company's regulations state it."
     },
     {
       "workstream": "communications",
@@ -5713,8 +5716,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-COM-047",
-      "locator": "Plaintiff's Exhibit 8, front page (list of schedule changes since 1 October 1923), printed p. 68 (image n1266)",
-      "notes": "Checked against page image n1266; corroborated by Defendant's Exhibit D-12 in the Lindheimer record (SRC-COM-048, OCR). Shows the handset was a chargeable extra in Chicago from April 1927."
+      "locator": "Plaintiff's Exhibit 8, front page (list of schedule changes since 1 October 1923), printed p. 64 (image n1262)",
+      "notes": "Checked against page image n1262; corroborated by Defendant's Exhibit D-12 in the Lindheimer record (SRC-COM-048, OCR). Shows the handset was a chargeable extra in Chicago from April 1927."
     },
     {
       "workstream": "communications",
@@ -5903,14 +5906,14 @@
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
-      "date": "1927-04",
+      "date": "1927-06-03",
       "place": "New Jersey (Public Service stores)",
       "seller": "Public Service stores",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-DOM-010",
-      "locator": "Palisadian 1927-04-15 p. 10",
-      "notes": "Small sum down and seventeen months to pay."
+      "locator": "Palisadian 1927-06-03 p. 10",
+      "notes": "Small sum down and seventeen months to pay. The 15 April 1927 notice (p. 10) shows the same $210."
     },
     {
       "workstream": "domestic-and-institutional",
@@ -6108,7 +6111,7 @@
       "date": "1927",
       "place": "United States (seller's estimate)",
       "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-DOM-001",
       "locator": "plumbing section",
@@ -6239,7 +6242,7 @@
       "date": "1927",
       "place": "United States, mail order from Chicago",
       "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-DOM-003",
       "locator": "'Prices for Heating, Plumbing and Wiring' table",
@@ -6258,7 +6261,7 @@
       "date": "1927",
       "place": "United States, mail order from Chicago",
       "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-DOM-003",
       "locator": "price table",
@@ -6350,7 +6353,7 @@
       "date": "1927",
       "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-DOM-001",
       "locator": "plumbing section",
@@ -6392,7 +6395,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-DOM-031",
       "locator": "p. 29",
-      "notes": "The better men's hotels charged 40-70 cents; 25-cent houses for poorer men; semi-charitable houses 20 cents or less."
+      "notes": "The better men's hotels charged 40-70 cents; 25-cent houses for poorer men; semi-charitable houses 20 cents or less. Fieldwork c. 1921-22; published 1923."
     },
     {
       "workstream": "domestic-and-institutional",
@@ -7000,6 +7003,7 @@
       "priceType": "retail",
       "date": "1927-02-06",
       "place": "Chicago (1400 Lake Shore Drive)",
+      "seller": "Elmer A. Claar & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-DOM-048",
@@ -7781,7 +7785,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EDG-012",
-      "locator": "hardware page, leaf n542",
+      "locator": "p. 529 (hardware page, leaf n542)",
       "notes": "Page number partly cut off on the scan. Checked against the page image. Postage extra."
     },
     {
@@ -7799,7 +7803,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EDG-012",
-      "locator": "hardware page, leaf n542",
+      "locator": "p. 529 (hardware page, leaf n542)",
       "notes": "Page number partly cut off. Checked against the page image. Postage extra."
     },
     {
@@ -7817,7 +7821,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EDG-012",
-      "locator": "hardware page, leaf n542",
+      "locator": "p. 529 (hardware page, leaf n542)",
       "notes": "Read from a reduced page image; figure legible but small. Postage extra."
     },
     {
@@ -8166,7 +8170,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-EDG-042",
       "locator": "No. 3059",
-      "notes": "Jobber's wholesale price per dozen (Joseph Woodwell Company pages of a 1927 John Russell Cutlery Co. compilation); OCR digits not checked against page images. Six-piece polished-steel set No. 300, $8.00 a set."
+      "notes": "Jobber's wholesale price per set (Joseph Woodwell Company pages of a 1927 John Russell Cutlery Co. compilation); OCR digits not checked against page images. Six-piece polished-steel set No. 300, $8.00 a set. EQT-088: the OCR reads 'Per Set ... No. 3059 ... $4 00'."
     },
     {
       "workstream": "edged-weapons",
@@ -8697,7 +8701,7 @@
       "workstream": "survival-and-expedition",
       "id": "PR-EXP-0005",
       "equipmentId": "EQ-EXP-0004",
-      "itemAsListed": "Ideal Khaki Rain-Shed auto tent, 7 x 7 and 7 x 9 ft",
+      "itemAsListed": "The Knockabout auto tent, two sizes (460F9512, 460F9513)",
       "amount": 8.98,
       "currency": "USD",
       "unit": "each",
@@ -9943,7 +9947,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-023",
-      "locator": "Supply Department advertisement",
+      "locator": "leaf n34 (Supply Department advertisement)",
       "notes": "BSA price."
     },
     {
@@ -10035,6 +10039,25 @@
       "sourceId": "SRC-EXP-001",
       "locator": "Catalogue 106, p. 327 (OCR text)",
       "notes": "Read in OCR only; about three weeks at the NICB unskilled wage ($24.13)."
+    },
+    {
+      "workstream": "survival-and-expedition",
+      "id": "PR-EXP-0080",
+      "equipmentId": "EQ-EXP-0004",
+      "itemAsListed": "Ideal Khaki Rain-Shed Auto Tent, 7 x 7 and 7 x 9 ft (460F9514, 460F9515)",
+      "amount": 11.95,
+      "amountHigh": 14.95,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-001",
+      "locator": "p. 449 (leaf n452)",
+      "notes": "Page image checked (EQT-087, EQT-088)."
     },
     {
       "workstream": "medical-and-scientific",
@@ -10202,9 +10225,9 @@
       "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-007",
-      "locator": "Catalogue 106, drug pages",
+      "locator": "drug pages, leaf n270 (OCR)",
       "notes": "Taken from OCR text; page image not checked. Multi-column OCR; price attribution likely but should be checked."
     },
     {
@@ -10223,7 +10246,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-MED-007",
-      "locator": "Catalogue 106, crutches",
+      "locator": "crutches, leaf n272 (OCR)",
       "notes": "Taken from OCR text; page image not checked. Shipped from factory; other crutch prices on the page read $4.39, $4.98, $5.57 and about $11.9x (higher grade) but cannot be attributed reliably."
     },
     {
@@ -10259,9 +10282,9 @@
       "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-007",
-      "locator": "Catalogue 106, violet ray page",
+      "locator": "violet ray page, leaf n530 (OCR)",
       "notes": "Taken from OCR text; page image not checked. Prices read as $8.45, $8.95, $11.85 and $12.85 in scrambled columns; the range is approximate."
     },
     {
@@ -10278,9 +10301,9 @@
       "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-007",
-      "locator": "Catalogue 106, first aid needs",
+      "locator": "first aid needs, p. 269 (leaf n270, OCR)",
       "notes": "Taken from OCR text; page image not checked. Column scrambling makes width-price pairing unreliable."
     },
     {
@@ -10353,7 +10376,7 @@
       "date": "1923",
       "place": "United States",
       "seller": "Dictograph Products",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-MED-013",
       "locator": null,
@@ -10411,7 +10434,7 @@
       "place": "Chicago",
       "seller": "Central Scientific Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-001",
       "locator": "no. 8536",
       "notes": "Taken from OCR text; page image not checked. Price row badly garbled; values read as 68.75, 71.00, 80.75, 83.00, 125.00, 140.00."
@@ -10563,7 +10586,7 @@
       "place": "Chicago",
       "seller": "Central Scientific Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-001",
       "locator": "anemometer section",
       "notes": "Taken from OCR text; page image not checked. Partly garbled line."
@@ -10620,7 +10643,7 @@
       "place": "Hoboken, N.J.; Chicago branch",
       "seller": "Keuffel & Esser Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-003",
       "locator": "price list p. 30",
       "notes": "Taken from OCR text; page image not checked. Letter-spaced OCR; one special model $845. Price list may postdate 1921."
@@ -11111,7 +11134,7 @@
       "workstream": "medical-and-scientific",
       "id": "PR-MED-0058",
       "equipmentId": "EQ-MED-0080",
-      "itemAsListed": "Private Rooms, $6.00-$15.00 (General Ward, $4.00-$5.50)",
+      "itemAsListed": "Presbyterian Hospital: Private Rooms, $6.00-$15.00 (General Ward, $4.00-$5.50)",
       "amount": 6.0,
       "amountHigh": 15.0,
       "currency": "USD",
@@ -11229,7 +11252,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ECO-007",
-      "locator": "1927 appropriation ordinance, Police Ambulance Division (page not established)",
+      "locator": "1927 appropriation ordinance, Police Ambulance Division (about p. 5192)",
       "notes": "Pay of the city's police surgeons. Appropriated rate; OCR text (18 x $2,100 = $37,800 as printed)."
     },
     {
@@ -11821,7 +11844,7 @@
     {
       "workstream": "occupational-equipment",
       "id": "PR-OCC-0026",
-      "equipmentId": "EQ-OCC-0028",
+      "equipmentId": "EQ-SEC-0038",
       "itemAsListed": "Todd's Protectograph Check Writer (57 F 7609, 57 F 7610)",
       "amount": 6.75,
       "currency": "USD",
@@ -11913,7 +11936,7 @@
       "workstream": "occupational-equipment",
       "id": "PR-OCC-0031",
       "equipmentId": "EQ-OCC-0037",
-      "itemAsListed": "Hay Forks, two-tine and harpoon",
+      "itemAsListed": "Hay Forks, two-tine and harpoon, and three-tine",
       "amount": 2.2,
       "currency": "USD",
       "unit": "each",
@@ -13219,25 +13242,6 @@
     },
     {
       "workstream": "personal-possessions",
-      "id": "PR-PER-0018",
-      "equipmentId": "EQ-PER-0017",
-      "itemAsListed": "21-jewel and 23-jewel railroad-grade 16-size watches",
-      "amount": 36.75,
-      "amountHigh": 52.75,
-      "currency": "USD",
-      "unit": "each",
-      "priceType": "mail-order",
-      "date": "1927",
-      "place": "United States (national mail order, Baltimore edition)",
-      "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
-      "confidence": "directly-documented",
-      "sourceId": "SRC-PER-001",
-      "locator": "p. 312",
-      "notes": "Read from the page image; some right-hand column digits partly cut off at the gutter, range checked against fully visible rows."
-    },
-    {
-      "workstream": "personal-possessions",
       "id": "PR-PER-0019",
       "equipmentId": "EQ-PER-0018",
       "itemAsListed": "Men's strap watch, 6-jewel Swiss, silverine case",
@@ -14379,7 +14383,7 @@
     {
       "workstream": "personal-possessions",
       "id": "PR-PER-0079",
-      "equipmentId": "EQ-PER-0057",
+      "equipmentId": "EQ-DOM-0077",
       "itemAsListed": "Damascus vibrating-shuttle sewing machine, four-drawer cabinet: cash price; easy-payment price",
       "amount": 32.95,
       "amountHigh": 36.95,
@@ -14393,7 +14397,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PER-001",
       "locator": "p. 347",
-      "notes": "Read from the page image. Easy payment was $4 down and $4 a month; the $4 premium for credit is shown by the two prices. Shipped from Belvidere, Illinois. Context for home sewing, not a sewing-kit price."
+      "notes": "Read from the page image. Easy payment was $4 down and $4 a month; the $4 premium for credit is shown by the two prices. Shipped from Belvidere, Illinois. Moved from EQ-PER-0057 (sewing kit) in EQT-088 (R5-B-12)."
     },
     {
       "workstream": "personal-possessions",
@@ -15147,8 +15151,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-PER-028",
-      "locator": "OCR text",
-      "notes": "Junior and Lady Duofold $5 (11 April 1927, OCR). OCR text only; digits not checked against the page image. Labour time: 14 hours or 0.3 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+      "locator": "leaf n17 (OCR)",
+      "notes": "Parker advertisement '$7 is the first and last cost', Service Station 202 South State Street (1 Apr 1927, leaf n17; located in EQT-088). Junior and Lady Duofold $5 appear in the 11 April 1927 issue (leaf n18, OCR). OCR text only; digits not checked against the page image. Labour time: 14 hours or 0.3 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
     },
     {
       "workstream": "personal-possessions",
@@ -15565,7 +15569,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15583,7 +15587,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15601,7 +15605,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15619,7 +15623,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15637,7 +15641,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15655,7 +15659,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15673,7 +15677,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15691,7 +15695,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15709,7 +15713,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread.",
+      "notes": "Page image checked (EQT-087). Nos. 11-18 range $8.00-$12.00.",
       "amountHigh": 12
     },
     {
@@ -15722,13 +15726,13 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-PRO-002",
-      "locator": null,
-      "notes": "The $3.25 figure appears next to the professional league mask in scrambled OCR columns; assignment to this item is uncertain. Shipping extra. Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "locator": "p. 463 (leaf n466)",
+      "notes": "Shipping extra. Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15740,13 +15744,13 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-PRO-002",
-      "locator": null,
-      "notes": "Assignment of $5.85 to the leg guards is uncertain in scrambled OCR. Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "locator": "p. 463 (leaf n466)",
+      "notes": "Shipping extra. Page image checked (EQT-087)."
     },
     {
       "workstream": "protective-equipment",
@@ -15758,13 +15762,13 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-PRO-002",
       "locator": "p. ~268",
-      "notes": "57 cents printed beside this grade's description; a lower grade shows 37 cents. Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "57 cents printed beside this grade's description; a lower grade shows 37 cents. Taken from archive.org OCR text; page image not checked; digits may be misread. Page not located in EQT-087 or EQT-088."
     },
     {
       "workstream": "protective-equipment",
@@ -15776,13 +15780,13 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-PRO-002",
       "locator": "p. ~268",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread. Page not located in EQT-087 or EQT-088."
     },
     {
       "workstream": "protective-equipment",
@@ -16215,7 +16219,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16232,7 +16236,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16249,7 +16253,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16266,7 +16270,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16283,7 +16287,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16300,7 +16304,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16317,7 +16321,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "Catalog claims usual retail price $2.50 (see next observation)."
     },
     {
@@ -16334,7 +16338,7 @@
       "observationType": "documented",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-SEC-007",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "Comparative retail figure asserted by Ward's copy; advertising claim, not an observed store price."
     },
     {
@@ -16352,7 +16356,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16369,7 +16373,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16386,7 +16390,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16404,7 +16408,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "A larger version listed at 68 cents."
     },
     {
@@ -16422,7 +16426,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "workstream": "security-and-investigation",
@@ -16440,7 +16444,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "Two sizes, $1.30 and $1.70."
     },
     {
@@ -16458,7 +16462,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "Also $5.95 per dozen with a master key."
     },
     {
@@ -16477,7 +16481,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "85 cents nickeled; 98 cents solid brass; $1.10 brass with luminous dial."
     },
     {
@@ -16714,12 +16718,12 @@
       "currency": "USD",
       "unit": "per barrel",
       "priceType": "wholesale",
-      "date": "1924",
+      "date": "1924-11-17",
       "place": "Chicago",
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-SEC-001",
-      "locator": "p. 916",
+      "locator": "p. 915 (leaf n950)",
       "notes": "Chicago Daily News 1924 quoted in the Illinois Crime Survey: $50 a barrel or more, against $35 for production and 'fixing'. Quoted journalism, three years before 1927."
     },
     {
@@ -17328,6 +17332,42 @@
       "notes": "Reported 'about $60,000'. Institutional cost, not a consumer price. OCR only."
     },
     {
+      "workstream": "security-and-investigation",
+      "id": "PR-SEC-0065",
+      "equipmentId": "EQ-SEC-0055",
+      "itemAsListed": "Permit to purchase a concealable weapon (s. 1260)",
+      "amount": 2.0,
+      "currency": "USD",
+      "unit": "per permit",
+      "priceType": "license",
+      "date": "1923",
+      "place": "Chicago",
+      "seller": "City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-008",
+      "locator": "pp. 118-119 (s. 1260)",
+      "notes": "Fee as printed in 1923 (1922 code); in force in 1927 strongly-inferred. OCR text."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "PR-SEC-0066",
+      "equipmentId": "EQ-SEC-0056",
+      "itemAsListed": "Deadly-weapon dealer's licence (ss. 1255-1256)",
+      "amount": 100.0,
+      "currency": "USD",
+      "unit": "per year",
+      "priceType": "license",
+      "date": "1923",
+      "place": "Chicago",
+      "seller": "City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-008",
+      "locator": "p. 117 (ss. 1255-1256)",
+      "notes": "Fee as printed in 1923 (1922 code); in force in 1927 strongly-inferred. OCR text."
+    },
+    {
       "workstream": "transportation",
       "id": "PR-TRN-0001",
       "equipmentId": "EQ-TRN-0003",
@@ -17442,9 +17482,9 @@
       "place": "United States",
       "seller": "Ford Motor Company",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "From repository pass 09 (museum source); f.o.b. factory."
+      "notes": "From repository pass 09 (museum source); f.o.b. factory. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17459,9 +17499,9 @@
       "place": "United States",
       "seller": "f.o.b. Flint",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "Nation's Business advertisement via pass 09."
+      "notes": "Nation's Business advertisement via pass 09. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17476,9 +17516,9 @@
       "place": "United States",
       "seller": "f.o.b. Flint",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "Nation's Business advertisement via pass 09."
+      "notes": "Nation's Business advertisement via pass 09. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17493,9 +17533,9 @@
       "place": "United States",
       "seller": "f.o.b. Flint",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "Chassis only; one-ton chassis $495."
+      "notes": "Chassis only; one-ton chassis $495. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17510,10 +17550,10 @@
       "place": "United States",
       "seller": "General Motors advertisement",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-004",
       "amountHigh": 1995,
-      "notes": "National advertised range via pass 11."
+      "notes": "National advertised range via pass 11. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17528,10 +17568,10 @@
       "place": "United States",
       "seller": "Nash Motors",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-004",
       "amountHigh": 1990,
-      "notes": "Announced 29 June 1927, via pass 11."
+      "notes": "Announced 29 June 1927, via pass 11. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17546,10 +17586,10 @@
       "place": "United States",
       "seller": "General Motors advertisement",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-004",
       "amountHigh": 5500,
-      "notes": "Via pass 11."
+      "notes": "Via pass 11. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17721,6 +17761,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n471 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Freight extra."
     },
     {
@@ -17738,6 +17779,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n471 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -17755,6 +17797,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n471 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -17772,6 +17815,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n478 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -17789,6 +17833,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n478 (OCR)",
       "amountHigh": 11.85,
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Prices Ward's says it paid at dealers; a competitor's claim."
     },
@@ -17807,6 +17852,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n478 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Named brands $18.50-$19.25 in the same comparison."
     },
     {
@@ -17824,7 +17870,8 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
-      "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Table alignment uncertain."
+      "locator": null,
+      "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Table alignment uncertain. Page not located in the OCR in EQT-088."
     },
     {
       "workstream": "transportation",
@@ -17841,6 +17888,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n252 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -17858,6 +17906,7 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n252 (OCR)",
       "amountHigh": 45.0,
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Range assembled from several garbled listings."
     },
@@ -17876,6 +17925,7 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n253 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Price-to-item alignment uncertain."
     },
     {
@@ -17893,6 +17943,7 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n253 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -17908,9 +17959,9 @@
       "place": "New York",
       "seller": "Macy's",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-005",
-      "notes": "Via pass 12."
+      "notes": "Via pass 12. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17925,9 +17976,9 @@
       "place": "New York",
       "seller": "Macy's",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-005",
-      "notes": "Via pass 12."
+      "notes": "Via pass 12. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17942,9 +17993,9 @@
       "place": "Chicago",
       "seller": "Standard Oil of Indiana and competitors",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-003",
-      "notes": "Via pass 10; tank-wagon price 14 cents."
+      "notes": "Via pass 10; tank-wagon price 14 cents. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17976,9 +18027,9 @@
       "place": "Chicago",
       "seller": "Chicago Surface Lines",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-001",
-      "notes": "Via pass 08 (census 1927 fare summary)."
+      "notes": "Via pass 08 (census 1927 fare summary). Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -17993,9 +18044,9 @@
       "place": "Chicago",
       "seller": "Chicago Rapid Transit",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-001",
-      "notes": "Via pass 08."
+      "notes": "Via pass 08. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "workstream": "transportation",
@@ -18607,7 +18658,7 @@
       "workstream": "transportation",
       "id": "PR-TRN-0074",
       "equipmentId": "EQ-TRN-0073",
-      "itemAsListed": "Cantsink steel rowboat, 12 feet",
+      "itemAsListed": "Cantsink steel rowboat, 12 to 16 feet",
       "amount": 23.95,
       "amountHigh": 35.8,
       "currency": "USD",

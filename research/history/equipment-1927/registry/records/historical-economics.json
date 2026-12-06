@@ -836,7 +836,7 @@
         "Read a Chicago-house 1927 Ward or Sears catalogue and its parcel-post rate chart from page images.",
         "How long did delivery to Chicago addresses take, and did Chicagoans use the catalogue mainly for goods unavailable in local stores?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ECO-0002",
@@ -909,7 +909,7 @@
         "Read a Chicago furniture or automobile instalment contract of 1927 and the Illinois statute governing conditional sales.",
         "Typical Chicago repossession practice and frequency."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     }
   ],
   "priceObservations": [],

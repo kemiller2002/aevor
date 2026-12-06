@@ -549,7 +549,7 @@
     {
       "workstream": "clothing",
       "id": "AV-CLO-0003",
-      "equipmentId": "EQ-CLO-0038",
+      "equipmentId": "EQ-PER-0018",
       "region": "United States (mail order)",
       "date": "1927",
       "population": "Men",
@@ -659,7 +659,7 @@
       "id": "AV-CLO-0010",
       "equipmentId": "EQ-CLO-0078",
       "region": "Chicago",
-      "date": "1927-06-30",
+      "date": "1927",
       "population": "Wealthy and upper-middle-class women; Hudson seal and raccoon reached salaried households on weekly terms.",
       "classification": "uncommon",
       "basis": "Sold openly by Michigan Avenue furriers and State Street stores, cash or deferred payment; a mink coat cost one to two and a half years of unskilled wages.",
@@ -676,7 +676,7 @@
       "id": "AV-CLO-0011",
       "equipmentId": "EQ-CLO-0079",
       "region": "Chicago",
-      "date": "1927-06-30",
+      "date": "1927",
       "population": "Wealthy buyers; engagement-ring buyers of all classes at the low end.",
       "classification": "specialist",
       "basis": "State Street jewellers stocked fine diamond and platinum pieces from about $100 to $25,000; credit jewellers sold diamonds on weekly payments.",
@@ -1207,12 +1207,12 @@
       "date": "1924",
       "population": "Families of regularly employed unskilled laborers (Houghteling sample of 467)",
       "classification": "common",
-      "basis": "100 of 467 families (21.4%) took boarders.",
+      "basis": "100 of 467 families (21.4%) had boarders or roomers (Table XXI).",
       "confidence": "directly-documented",
       "sourceIds": [
-        "SRC-DOM-023"
+        "SRC-DOM-004"
       ],
-      "notes": "Fieldwork 1924; published 1927; repository summary of the survey."
+      "notes": "Fieldwork 1924; published 1927. Houghteling p. 48 (Table XXI; leaf n70, OCR), checked in EQT-088."
     },
     {
       "workstream": "domestic-and-institutional",
@@ -1233,7 +1233,7 @@
       "id": "AV-DOM-0023",
       "equipmentId": "EQ-DOM-0071",
       "region": "Chicago",
-      "date": "1927-06-30",
+      "date": "1927",
       "population": "Upper-middle-class and wealthy households; room-size pieces on terms for the salaried.",
       "classification": "specialist",
       "basis": "Department-store rug floors sold Persian and Chinese rugs from $6 mats to $650 room-size Sarouks, some on monthly terms.",
@@ -1562,7 +1562,7 @@
       "workstream": "survival-and-expedition",
       "id": "AV-EXP-0003",
       "equipmentId": "EQ-EXP-0022",
-      "region": "Upper Great Lakes north woods (Minnesota, Wisconsin, Ontario)",
+      "region": "Chicago",
       "date": "1926",
       "classification": "common",
       "basis": "Named after Duluth; sold to timber cruisers and trappers per the catalogues and Kephart.",
@@ -2128,7 +2128,7 @@
     {
       "workstream": "personal-possessions",
       "id": "AV-PER-0007",
-      "equipmentId": "EQ-PER-0017",
+      "equipmentId": "EQ-OCC-0030",
       "region": "United States (national mail order)",
       "date": "1927",
       "population": "Railroad employees",
@@ -2138,7 +2138,7 @@
       "sourceIds": [
         "SRC-PER-001"
       ],
-      "notes": null
+      "notes": "Moved from merged record EQ-PER-0017 to its survivor EQ-OCC-0030 (EQT-088, R5-B-06)."
     },
     {
       "workstream": "personal-possessions",
@@ -2193,7 +2193,7 @@
       "id": "AV-PER-0011",
       "equipmentId": "EQ-PER-0083",
       "region": "Chicago",
-      "date": "1927-06-30",
+      "date": "1927",
       "population": "Women across classes at the Coty level; the dearest Caron and Guerlain extracts for the wealthy.",
       "classification": "commercially-available",
       "basis": "Several State Street department stores advertised imported perfumes by brand.",
@@ -2921,7 +2921,7 @@
       "population": "Chicago Police Department",
       "classification": "institutional",
       "basis": "On 30 November 1927 the Council authorised 114 motorcycles with sidecars from the Excelsior company (Chicago) for the police; the OCR reads $489.25 each, amended on 14 December 1927 to $449.25 from the 'Excelsior Motor Manufacturing and Supply Company'.",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-SEC-036"
       ],

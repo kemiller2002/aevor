@@ -768,3 +768,68 @@ Character profiles have no reviewStatus. Every possession link was resolved (`cp
 | CP-026 | Neighbourhood druggist (proprietor-pharmacist of an independ | 40 | reviewed, no finding |
 | CP-027 | Office clerk-typist (young woman in a Loop office) | 45 | reviewed, no finding |
 | CP-028 | Child of about 10 to 12 in a working-class Chicago family | 40 | reviewed, no finding |
+
+## 9. Resolution (EQT-088)
+
+Status: resolved by the integrator, 2026-12-06. Nothing committed. Each should-fix finding that turned on a source was checked against it before any change. The edits were made with scripts kept outside the repository (`fix_b.py`, `status.py`, `fix_post.py`, `fix_post2.py`; JSON loaded and dumped with indent 2, key order kept, every replacement asserted against the old text). No other agent's script was rerun.
+
+Sources re-read for the fixes (page images unless marked OCR):
+
+- *Chicago Daily Tribune*, 8 Aug 1927, image n11 (Miller & Co.); 16 Mar 1927, image n18 (p. 19, Mandel Brothers mourning hats); 1 Apr 1927, leaf n17 (OCR, Parker); 11 Apr 1927, leaf n18 (OCR, Junior and Lady Duofold).
+- *Berrien County Record*, 8 Sep 1927, PDF p. 4 (Boorda's Outlet Store). The 8 and 22 December URLs return the same file as 8 September (same checksum), so those issues could not be read.
+- Houghteling, *The Income and Standard of Living of Unskilled Laborers in Chicago* (OCR): Table XXI at leaf n70 (p. 48).
+- USDA farm-family survey (SRC-CHP-001, OCR): North Central totals.
+
+Validation after all EQT-088 fixes: *15 workstream files, 0 errors, 39 warnings*, the same set as before. A first run gave E003 for prices moved between files and a new W001 for SRC-CLO-038; both were fixed (the moved prices stay in their own files, pointing at the survivor, as in EQT-066; SRC-CLO-038 uses the page URL). `build` and `build --check` are clean.
+
+Net changes in this group's files: equipment +1 (EQ-DOM-0077); sources +2 (SRC-CLO-038, -039); prices −3 (PR-CLO-0058, -0059, PR-PER-0018); no relationship added or deleted.
+
+| Finding | Outcome | What changed | Files |
+|---|---|---|---|
+| R5-B-01 | Fixed | **Check:** image n11 gives ermine at August Sale prices $1,750, $1,250, $950 and $650; raccoon $550 to $195; Hudson seal $575 to $235. PR-CLO-0103, -0104, -0105 itemAsListed, `amountHigh` (1750, 575, 550) and notes as proposed; labour time recomputed at $24.13 a week and 49 cents an hour ($1,750 = 3,571 hours, 72.5 weeks, 1.45 years; $575 = 1,173 hours, 23.8 weeks; $550 = 1,122 hours, 22.8 weeks). EQ-CLO-0078 description as proposed. | `clothing.json` |
+| R5-B-02 | Fixed | **Check:** the Mandel advertisement is on p. 19 (image n18) of 16 March; the slungshot story is on p. 1. New SRC-CLO-038 (*Tribune* 16 Mar 1927, `pages-read`, URL of image n18); EQ-CLO-0077 and PR-CLO-0100 repointed to it at "p. 19 (image n18)". | `clothing.json` |
+| R5-B-03 | Fixed | Both sentences deleted from EQ-CLO-0080; a new unresolved question names the *Jewelers' Circular* issues to read. | `clothing.json` |
+| R5-B-04 | Fixed | The 13 records `common`, each basis explaining why. | `clothing.json`, `personal-possessions.json` |
+| R5-B-05 | Fixed | The four records Chicago `documented`, with the proposed basis sentences and EQ-PER-0024 description; each now cites the Chicago source (SRC-CLO-027, SRC-PER-023, SRC-PER-022, SRC-PER-027 to -029). | `clothing.json`, `personal-possessions.json` |
+| R5-B-06 | Fixed | PR-CLO-0058 and -0059 deleted; PR-CLO-0060 and AV-CLO-0003 moved to EQ-PER-0018; PR-CLO-0063 to EQ-PER-0039. EQ-PER-0017 (integrator decision): PR-PER-0018 ($36.75, p. 312) deleted as a duplicate of PR-OCC-0029 on the survivor EQ-OCC-0030, and AV-PER-0007 moved to EQ-OCC-0030 with a note; `mergedInto` kept. The prices stay in their own files with the survivor's ID (EQT-066 practice). | `clothing.json`, `personal-possessions.json` |
+| R5-B-07 | Fixed | SRC-CLO-003 limitations and locator as proposed; SRC-PER-018 `excerpt-read`. SRC-PER-004 and -005 kept (note). | `clothing.json`, `personal-possessions.json` |
+| R5-B-08 | Fixed in part | **Check:** the 8 September page image shows Boorda's "Men's heavy Overalls, $1.75 value $1.19" and "Men's chambray Work Shirts, 85c value 49c". New SRC-CLO-039 (*Berrien County Record*, 8 Sep 1927, p. 4); PR-CLO-0067 repointed (locator PDF p. 4, dated 9 September, `directly-documented`, observationType kept `documented`); the EQ-CLO-0010 49-cent citation repointed. **Houghteling:** Table XXI (leaf n70, p. 48, OCR) counts 100 of 467 families "with boarders and roomers"; AV-DOM-0021 now cites SRC-DOM-004 there and says "boarders or roomers"; EQ-DOM-0051 cites the table instead of SRC-DOM-023. EQ-DOM-0044 lowered to `weakly-inferred`, basis saying why. The repository clauses were deleted from EQ-PER-0009, EQ-PER-0048 and EQ-CLO-0077. **Left open:** AV-CLO-0005 (Jerrold overcoats), because the December issues could not be reached. | `clothing.json`, `domestic-and-institutional.json`, `personal-possessions.json` |
+| R5-B-09 | Fixed | EQ-DOM-0058 "pp. 120-121 (Table LXXIV, comforts)"; EQ-DOM-0051 and -0059 "pp. 107-108 (Table LX, beds)"; EQ-DOM-0051 also cites Table XXI (R5-B-08). | `domestic-and-institutional.json` |
+| R5-B-10 | Fixed | The nine records have `introduction.date` null; the note says "In existence by 1927; no introduction date from a source read." and keeps the former date and note. ("In existence", not "long established", because several records in R5-B-21 were recent in 1927.) | `personal-possessions.json`, `domestic-and-institutional.json` |
+| R5-B-11 | Fixed (the alternative) | CP-001 keeps EQ-TRN-0029; the label now says it is the nearest record, and the note says no Cabin-class record exists and first class is EQ-TRN-0086. | `character-profiles.json` |
+| R5-B-12 | Fixed | New EQ-DOM-0077 "Household sewing machine (treadle, in cabinet)", built only from PR-PER-0079's page-image reading (Ward p. 347; `commercially-available`, Chicago `inferred`, `directly-documented`); PR-PER-0079 moved to it (it stays in `personal-possessions.json`). EQ-PER-0057's description points to it; its basis already says no sewing-kit listing was read. | `domestic-and-institutional.json`, `personal-possessions.json` |
+| R5-B-13 | Fixed | The RC-02 clause deleted from EQ-PER-0025's basis; `weakly-inferred` kept. | `personal-possessions.json` |
+| R5-B-14 | Fixed | EQ-DOM-0038 description as proposed; introduction date null with a matching note. | `domestic-and-institutional.json` |
+| R5-B-15 | Fixed | EQ-DOM-0069 cites SRC-PER-022 (image n1), whose summary lists Mandel's sterling accessories; the excise clause was not confirmed and the sentence now reads "Silver plate was the middle-class substitute." | `domestic-and-institutional.json` |
+| R5-B-16 | Fixed | REL-CLO-0007 points at EQ-CLO-0082, `documented`, `directly-documented`, SRC-CLO-031, with the proposed note. | `clothing.json` |
+| R5-B-17 | Fixed; the review was wrong | **Check:** the Parker advertisement is in the 1 April issue at leaf n17 ("$7 is the first and last cost", Service Station 202 South State Street); the review's search missed it. Date, source and confidence kept; PR-PER-0121 and SRC-PER-028 locators "leaf n17 (OCR)"; the note says the $5 Junior and Lady Duofold are in the 11 April issue (leaf n18). | `personal-possessions.json` |
+| R5-B-18 | Fixed | PR-DOM-0008 dated 1927-06-03, locator "Palisadian 1927-06-03 p. 10"; the note says the 15 April notice shows the same $210. | `domestic-and-institutional.json` |
+| R5-B-19 | Applied | EQ-DOM-0018's note says "verified in EQT-087 (ALTO text)", and the matching question was removed. | `domestic-and-institutional.json` |
+| R5-B-20 | Applied | The 20 empty `gameDesignNotes` set to null. | `clothing.json`, `personal-possessions.json`, `domestic-and-institutional.json` |
+| R5-B-21 | Applied | The 36 records (EQ-DOM-0038 under R5-B-14) have `introduction.date` null; the note keeps the former evidence date and says the dated prices are on the price observations. | `clothing.json`, `personal-possessions.json`, `domestic-and-institutional.json` |
+| R5-B-22 | Applied | AV-CLO-0010, -0011, AV-PER-0011, AV-DOM-0023 dated "1927". | as named |
+| R5-B-23 | Applied in part | The derived figures PR-DOM-0019, -0026, -0027 and -0032 now have `observationType` `inferred`. **Not applied:** the 1919 survey averages and the Sargent OCR prices are printed figures carried over one stated step, which the methodology allows (as R5-A-25); one OCR rule across the workstream is for the integrator or owner. | `domestic-and-institutional.json` |
+| R5-B-24 | Applied | PR-DOM-0034 notes "Fieldwork c. 1921-22; published 1923."; PR-DOM-0033 and -0035 already said so. | `domestic-and-institutional.json` |
+| R5-B-25 | Applied | EQ-DOM-0061 and -0062 bases say the classification does not rest on a census. | `domestic-and-institutional.json` |
+| R5-B-26 | Left open | Page images not checked in EQT-088. | — |
+| R5-B-27 | Applied | PR-DOM-0068 seller "Elmer A. Claar & Co.". | `domestic-and-institutional.json` |
+| R5-B-28 | Fixed | **Check:** the USDA OCR gives $1,613.20 total, $671.40 furnished and $941.80 bought, which sum; CP-014 now says $1,613.20. CP-022 "about a quarter of a day" ($2.98 against $65.77 over six days is 0.27). | `character-profiles.json` |
+| R5-B-29 | Left open | Replacing the repository citations needs the primaries the passes cite, read one by one. SRC-ECO-021 to -024 were not removed. | — |
+| R5-B-30 | Applied | CP-006 and CP-012 room-rent notes add "date of canvass uncertain". CP-004 unchanged, as the review says. | `character-profiles.json` |
+
+### 9.1 Disagreements and corrections to this review
+
+- R5-B-17: the review found no pen advertisement in the 1 April OCR; it is at leaf n17. The record's date and source were right; only the locator was vague.
+- R5-B-08: the review proposed three Berrien County Record sources. Only the 8 September page could be read, so one source was added.
+- R5-B-01: the review's figures were confirmed; the labour-time values given here are the recomputed ones.
+
+### 9.2 Left open
+
+- R5-B-08: AV-CLO-0005 (EQ-CLO-0013), until a December 1927 *Berrien County Record* page is read.
+- R5-B-26: EQ-DOM-0073 and EQ-DOM-0076 OCR figures.
+- R5-B-29: repository passes cited beside primary evidence on 26 records; unused SRC-ECO-021 to -024.
+- R5-B-23: one OCR rule for prices across the workstream (integrator or owner).
+
+### 9.3 Record-level status
+
+Of this group's 245 equipment records (244 reviewed in §7, plus EQ-DOM-0077), 215 are `reviewed`, 29 `reviewed-with-findings` (EQ-CLO-0013; EQ-DOM-0073 and -0076; the 26 R5-B-29 records) and 1 `unreviewed`: EQ-DOM-0077, created in EQT-088 and not covered by any review table. Eleven records that had no `reviewStatus` field now have one.

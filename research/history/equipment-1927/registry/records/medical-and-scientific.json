@@ -834,9 +834,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": "Chicago physicians could buy from the Betz Chicago sales department (1916) and from Chicago instrument houses such as V. Mueller and Sharp & Smith.",
-        "basis": "Sold through physicians' supply houses and their mail-order bulletins (SRC-MED-010, SRC-MED-009), not general retail; Betz had a Chicago sales office (SRC-MED-010)."
+        "basis": "Sold through physicians' supply houses and their mail-order bulletins (SRC-MED-010, SRC-MED-009), not general retail; Betz had a Chicago sales office (SRC-MED-010). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-010",
@@ -853,7 +853,7 @@
         "Prices in 1927 Chicago are not documented; the 1924 Boston prices were on a separate list not in the scan.",
         "Did women physicians in Chicago use the same patterns? No gendered marketing seen in the catalogs read."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "doctor's bag",
         "medical bag",
@@ -941,18 +941,18 @@
       "subcategory": "physician-kit",
       "description": "A flat leather roll or folding case holding a small set of instruments for minor procedures: scalpel handle and blades, probes, forceps, scissors, director, needle holder, and in nurses' versions a hypodermic syringe, clinical thermometer and catheter.",
       "introduction": {
-        "date": "1924",
+        "date": null,
         "circa": false,
-        "note": "Dated catalog evidence; the form is older."
+        "note": "Dated catalog evidence; the form is older. EQT-088: In use by 1924 (SRC-MED-009); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "Boston catalog read; Chicago dealers assumed to stock equivalents.",
-        "basis": "Listed in a 1924 Boston physicians' supply catalog (SRC-MED-009); Chicago availability inferred from Chicago supply houses (SRC-MED-010, SRC-MED-011)."
+        "basis": "Listed in a 1924 Boston physicians' supply catalog (SRC-MED-009); Chicago availability inferred from Chicago supply houses (SRC-MED-010, SRC-MED-011). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-009",
@@ -968,7 +968,7 @@
       "unresolvedQuestions": [
         "Prices not captured."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "pocket case",
         "nurses' case",
@@ -1014,9 +1014,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": "Betz Chicago sales department, 30 E. Randolph St.",
-        "basis": "Offered by mail and through the Chicago sales office, with installment terms of $10 cash and $5 a month for office outfits (SRC-MED-010)."
+        "basis": "Offered by mail and through the Chicago sales office, with installment terms of $10 cash and $5 a month for office outfits (SRC-MED-010). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-010",
@@ -1027,7 +1027,7 @@
       "unresolvedQuestions": [
         "What a 1927 Chicago graduate actually bought, and whether hospital appointments supplied instruments instead."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "steel instruments",
         "enamelware",
@@ -1060,9 +1060,9 @@
       "subcategory": "diagnostics",
       "description": "Two-earpiece stethoscope with flexible tubing and a bell or flat chest piece of hard rubber or metal. Catalogs list Cammann, Bowles flat chest piece, reversible-bell and all-metal 'London' types, and obstetric models for the fetal heart.",
       "introduction": {
-        "date": "1916",
+        "date": null,
         "circa": false,
-        "note": "Earliest dated price evidence in this pass; the binaural form is nineteenth-century."
+        "note": "Earliest dated price evidence in this pass; the binaural form is nineteenth-century. EQT-088: In use by 1916 (SRC-MED-010); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
@@ -1092,7 +1092,7 @@
       "unresolvedQuestions": [
         "1927 Chicago retail prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "hard rubber",
         "nickel-plated brass",
@@ -1128,9 +1128,9 @@
       "subcategory": "diagnostics",
       "description": "Mercury-in-glass maximum thermometer read after holding in the mouth or elsewhere, sold in a protective case. Ward's 1927 catalog offers a 'one-minute' nursery fever thermometer in a black hard rubber case with red figures above normal temperature.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Date of the Ward catalog; the type is far older."
+        "note": "Date of the Ward catalog; the type is far older. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "common",
@@ -1155,7 +1155,7 @@
       "unresolvedQuestions": [
         "Proportion of Chicago households owning one."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "glass",
         "mercury",
@@ -1188,18 +1188,18 @@
       "subcategory": "diagnostics",
       "description": "Arm cuff, rubber bulb and gauge for measuring arterial pressure, read with a stethoscope. Two types survived by 1917: the mercurial column and the diaphragm (aneroid) dial. Makers argued against each other's type: Taylor (aneroid Tycos) said mercury had too much inertia; Baum's mercury Baumanometer was sold as the reliable standard.",
       "introduction": {
-        "date": "1916",
+        "date": null,
         "circa": false,
-        "note": "Earliest priced example in this pass; the instruments are older."
+        "note": "Earliest priced example in this pass; the instruments are older. EQT-088: In use by 1916 (SRC-MED-008); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Physicians' supply catalogs 1916 and 1924 (SRC-MED-010, SRC-MED-009); Chicago availability inferred from Betz's Chicago sales office."
+        "basis": "Physicians' supply catalogs 1916 and 1924 (SRC-MED-010, SRC-MED-009); Chicago availability inferred from Betz's Chicago sales office. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-008",
@@ -1220,7 +1220,7 @@
       "unresolvedQuestions": [
         "Share of Chicago general practitioners who owned one in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "glass tube and mercury or brass aneroid gauge",
         "rubber bladder and bulb",
@@ -1258,9 +1258,9 @@
       "subcategory": "diagnostics",
       "description": "Mercury sphygmomanometer by W. A. Baum Co., New York, in desk, kit (portable), pocket and wall-board models with cuff and bulb.",
       "introduction": {
-        "date": "1924",
+        "date": null,
         "circa": false,
-        "note": "Listed in a 1924 catalog; museum example dated 1926-1940. Introduction year not verified from a source read."
+        "note": "Listed in a 1924 catalog; museum example dated 1926-1940. Introduction year not verified from a source read. EQT-088: In use by 1924 (SRC-MED-009); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
@@ -1286,7 +1286,7 @@
         "Introduction year (secondary sources say 1916; not read).",
         "1927 price."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "W. A. Baum Co. Inc., New York",
@@ -1322,18 +1322,18 @@
       "subcategory": "diagnostics",
       "description": "Taylor Instrument Companies' dial-type ('diaphragm') sphygmomanometer, sold in pocket and office types; the company also published blood-pressure handbooks for physicians.",
       "introduction": {
-        "date": "1917",
+        "date": null,
         "circa": false,
-        "note": "Taylor handbook date; product introduction year not verified."
+        "note": "Taylor handbook date; product introduction year not verified. EQT-088: In use by 1917 (SRC-MED-008); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Listed in 1924 Boston catalog (SRC-MED-009); maker's 1917 handbook (SRC-MED-008)."
+        "basis": "Listed in 1924 Boston catalog (SRC-MED-009); maker's 1917 handbook (SRC-MED-008). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-008",
@@ -1349,7 +1349,7 @@
       "unresolvedQuestions": [
         "Price and introduction year."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Taylor Instrument Companies, Rochester, N.Y.",
@@ -1383,18 +1383,18 @@
       "subcategory": "diagnostics",
       "description": "Head mirror and head band, throat mirrors, ear and nasal specula, tongue depressors, diagnostic lamp, Snellen test-type chart and astigmatic clock chart: the office diagnostic set in a general practitioner's equipment list.",
       "introduction": {
-        "date": "1916",
+        "date": null,
         "circa": false,
-        "note": "Betz list."
+        "note": "Betz list. EQT-088: In use by 1916 (SRC-MED-010); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Betz new-physician list with Chicago sales office (SRC-MED-010)."
+        "basis": "Betz new-physician list with Chicago sales office (SRC-MED-010). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-010",
@@ -1405,7 +1405,7 @@
       "unresolvedQuestions": [
         "Electric otoscope and ophthalmoscope use by Chicago GPs in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "nickel-plated steel",
         "glass mirrors",
@@ -1431,16 +1431,16 @@
       "subcategory": "diagnostics",
       "description": "Large laboratory instrument recording the heart's electrical activity photographically. The American version was developed by H. B. Williams and made by Charles Hindle for the Cambridge Instrument Company, Ossining, N.Y. Early machines were 'huge, cumbersome, and difficult to use'.",
       "introduction": {
-        "date": "1920",
+        "date": null,
         "circa": false,
-        "note": "A Cleveland hospital research laboratory bought one in 1920; earlier US installations existed."
+        "note": "A Cleveland hospital research laboratory bought one in 1920; earlier US installations existed. EQT-088: The 1920 date was a hospital purchase (SRC-MED-027), not the introduction."
       },
       "availability": {
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
         "geographicNotes": "Not documented for a specific Chicago hospital in this pass.",
-        "basis": "Museum record: bought for a hospital research laboratory; impact on hospitals only from the end of the 1920s (SRC-MED-027). Repository research lists electrocardiography among 1927 capabilities with varying availability (SRC-MED-035)."
+        "basis": "Museum record: bought for a hospital research laboratory; impact on hospitals only from the end of the 1920s (SRC-MED-027). Repository research lists electrocardiography among 1927 capabilities with varying availability (SRC-MED-035). The repository note (SRC-MED-035) is context only; the 1920 purchase rests on SRC-MED-027."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -1458,7 +1458,7 @@
       "unresolvedQuestions": [
         "Which Chicago hospitals (Billings, Michael Reese, Presbyterian, Cook County) had one in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Cambridge Instrument Company, Ossining, N.Y. (made by Charles Hindle)",
@@ -1494,9 +1494,9 @@
       "subcategory": "diagnostics",
       "description": "Hospital and specialist X-ray installations using hot-cathode (Coolidge) tubes. Victor X-Ray Corporation of Chicago, a General Electric affiliate, made tubes and apparatus at Jackson Boulevard and Robey Street; GE took majority or full control around 1926 and phased out the Victor name by about 1930.",
       "introduction": {
-        "date": "1920",
+        "date": null,
         "circa": false,
-        "note": "Victor X-Ray Corporation formed 1920; X-ray apparatus is older."
+        "note": "Victor X-Ray Corporation formed 1920; X-ray apparatus is older. EQT-088: The 1920 date was the formation of the Victor X-Ray Corporation, not the introduction of X-ray apparatus."
       },
       "availability": {
         "classification": "institutional",
@@ -1531,7 +1531,7 @@
       "unresolvedQuestions": [
         "Number of X-ray installations in Chicago hospitals and private offices in 1927; prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Victor X-Ray Corporation (General Electric affiliate), Chicago",
@@ -1590,7 +1590,7 @@
       "unresolvedQuestions": [
         "Any Chicago shoe store with one in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "shoe retailers"
       ],
@@ -1613,9 +1613,9 @@
       "subcategory": "surgery",
       "description": "Hand instruments for operating and minor surgery: scalpels, hemostatic forceps, needle holders, retractors, bone saws and rongeurs, obstetric forceps, specula. Chicago was a supply centre: V. Mueller & Co. (makers and importers, Ogden Avenue in 1911), Sharp & Smith (catalogs from the 1890s), and Frank S. Betz (Hammond plant, Chicago sales office).",
       "introduction": {
-        "date": "1911",
+        "date": null,
         "circa": false,
-        "note": "Earliest Chicago catalog read; the trade is nineteenth-century."
+        "note": "Earliest Chicago catalog read; the trade is nineteenth-century. EQT-088: In use by 1911 (SRC-MED-011); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
@@ -1650,7 +1650,7 @@
       "unresolvedQuestions": [
         "V. Mueller's 1927 address and size; Sharp & Smith's 1927 status; German import share after the war."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "V. Mueller & Co., Chicago",
@@ -1703,18 +1703,18 @@
       "subcategory": "surgery",
       "description": "Reusable syringe with graduated glass barrel, metal or glass plunger and detachable steel needles, sold in sizes from 1 cc to 30 cc. Catalogs offer 'Record' syringes (metal-and-glass, endorsed 'for the administration of Salvarsan') and Luer all-glass syringes.",
       "introduction": {
-        "date": "1916",
+        "date": null,
         "circa": false,
-        "note": "Betz price list."
+        "note": "Betz price list. EQT-088: In use by 1916 (SRC-MED-010); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Sold by physicians' supply houses (SRC-MED-010) and in nurses' cases (SRC-MED-009)."
+        "basis": "Sold by physicians' supply houses (SRC-MED-010) and in nurses' cases (SRC-MED-009). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-010",
@@ -1731,7 +1731,7 @@
         "Illinois or Chicago rules on retail sale of hypodermic syringes in 1927 (a lead; not verified).",
         "Whether Ward or Sears sold hypodermic syringes to the public in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "Record syringe",
         "Luer syringe",
@@ -1768,18 +1768,18 @@
       "subcategory": "surgery",
       "description": "Boiling-water instrument sterilizers (copper, often fitted into the physician's emergency bag or on an office stand) and steam-pressure autoclaves for dressings and instruments in hospitals and laboratories.",
       "introduction": {
-        "date": "1916",
+        "date": null,
         "circa": false,
-        "note": "Copper sterilizer in Betz office list; Cenco autoclaves 1922."
+        "note": "Copper sterilizer in Betz office list; Cenco autoclaves 1922. EQT-088: In use by 1916 (SRC-MED-001); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago lab supply catalog (SRC-MED-001) and Betz list (SRC-MED-010). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago lab supply catalog (SRC-MED-001) and Betz list (SRC-MED-010). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -1800,7 +1800,7 @@
       "unresolvedQuestions": [
         "Prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "copper",
         "nickel plate",
@@ -1829,9 +1829,9 @@
       "subcategory": "first-aid",
       "description": "Pre-packed sterile dressings in boxes, cases and wall cabinets. Johnson & Johnson sold a wall-hung First Aid Cabinet for workplaces, a Household Accident Case and smaller emergency cases; the American Red Cross had its own First-aid Outfit; Bauer & Black of Chicago sold first aid packets; employers such as the Bell System issued their own kits.",
       "introduction": {
-        "date": "1918",
+        "date": null,
         "circa": false,
-        "note": "Earliest manual read in this pass; J&J kits are older."
+        "note": "Earliest manual read in this pass; J&J kits are older. EQT-088: In use by 1918 (SRC-MED-015); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1872,7 +1872,7 @@
         "Whether an automobile first-aid kit was sold as a distinct product in Chicago in 1927 (the 1925 Red Cross text has an automobile section but no kit).",
         "Retail prices of kits in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Johnson & Johnson, New Brunswick, N.J.",
@@ -1943,9 +1943,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "Sold nationally through druggists and the maker.",
-        "basis": "Maker's manual says 'many thousands' were in use in factories, mines, camps, ships, railways, schools and offices (SRC-MED-015)."
+        "basis": "Maker's manual says 'many thousands' were in use in factories, mines, camps, ships, railways, schools and offices (SRC-MED-015). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-015",
@@ -1956,7 +1956,7 @@
       "unresolvedQuestions": [
         "Whether the No. 1 cabinet was still sold in this form in 1927; price."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Johnson & Johnson",
@@ -1993,9 +1993,9 @@
       "subcategory": "first-aid",
       "description": "Employer-issued kit for telephone company workers in 1927: sterile 1-, 2- and 4-inch compresses, absorbent gauze compress, 1-inch and 2 1/2-inch bandages in paper packages, triangular bandage, and iodine swabs sealed in glass tubes. A list inside showed where each article belonged; used articles were to be replaced promptly.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "1927 manual."
+        "note": "1927 manual. EQT-088: In use by 1927 (SRC-MED-006); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "institutional",
@@ -2015,7 +2015,7 @@
       "unresolvedQuestions": [
         "Kit sizes and case; whether Hawthorne Works used the same kit."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "telephone linemen, installers and plant workers"
       ],
@@ -2039,18 +2039,18 @@
       "subcategory": "first-aid",
       "description": "Single-use packet holding a long gauze bandage with a compress sewn in its centre, a printed triangular bandage showing how to apply it, two safety pins and printed directions. Other makers' packets were on the market.",
       "introduction": {
-        "date": "1925",
+        "date": null,
         "circa": false,
-        "note": "Textbook date."
+        "note": "Textbook date. EQT-088: In use by 1925 (SRC-MED-016); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Red Cross textbook says such packets could be procured and other packets were sold (SRC-MED-016)."
+        "basis": "Red Cross textbook says such packets could be procured and other packets were sold (SRC-MED-016). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-016",
@@ -2061,7 +2061,7 @@
       "unresolvedQuestions": [
         "Retail price and outlets in Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "households",
         "motorists",
@@ -2084,9 +2084,9 @@
       "subcategory": "first-aid",
       "description": "The 1927 Red Cross and Bell System manual's typical home medicine cabinet: boric acid, aromatic spirits of ammonia, tincture of iodine (kept separate as a poison), castor oil, rhubarb and soda, Epsom salts, bicarbonate of soda, petroleum jelly, a hot water bag, adhesive plaster, absorbent cotton and gauze bandages, 'preferably under lock and key and out of reach of children'.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Manual date."
+        "note": "Manual date. EQT-088: In use by 1927 (SRC-MED-006); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "common",
@@ -2111,7 +2111,7 @@
       "unresolvedQuestions": [
         "Actual contents of Chicago working-class medicine shelves (household surveys)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "households"
       ],
@@ -2155,7 +2155,7 @@
         "Was the Band-Aid stocked by Chicago drugstores in 1927, and at what price?",
         "Whether 1927 packaging was a tin or a box."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Johnson & Johnson",
@@ -2184,9 +2184,9 @@
       "subcategory": "first-aid",
       "description": "Bulk dressing materials sold to households, physicians and hospitals: absorbent and sterilized gauze in folded yards and bolts, absorbent cotton in rolls, cotton and gauze roller bandages, triangular bandages, and zinc oxide adhesive plaster on spools.",
       "introduction": {
-        "date": "1918",
+        "date": null,
         "circa": false,
-        "note": "Earliest dated listing read in this pass; the goods are older."
+        "note": "Earliest dated listing read in this pass; the goods are older. EQT-088: In use by 1918 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "common",
@@ -2216,7 +2216,7 @@
       "unresolvedQuestions": [
         "1927 Chicago drugstore prices verified against page images."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Johnson & Johnson ('Red Cross' brand)",
@@ -2266,9 +2266,9 @@
       "subcategory": "first-aid",
       "description": "Small sealed glass tube of tincture of iodine with an applicator, broken open at a scored line; supplied in Bell System kits because iodine in a frequently opened bottle concentrates as the alcohol evaporates and can burn the skin.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Manual date."
+        "note": "Manual date. EQT-088: In use by 1927 (SRC-MED-006); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "institutional",
@@ -2288,7 +2288,7 @@
       "unresolvedQuestions": [
         "Retail availability of iodine swab ampoules in Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "employers",
         "industrial first-aid men"
@@ -2310,9 +2310,9 @@
       "subcategory": "medical-transport",
       "description": "Two-pole canvas carrying stretcher used by ambulance crews, industrial first-aid teams and hospitals; first aid manuals teach four-bearer loading and improvisation from coats or blankets on poles.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Manual date; the type is ancient."
+        "note": "Manual date; the type is ancient. EQT-088: In use by 1927 (SRC-MED-006); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "institutional",
@@ -2332,7 +2332,7 @@
       "unresolvedQuestions": [
         "Commercial stretcher makers and prices; Chicago department-store or mail-order sale."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "canvas",
         "wooden poles",
@@ -2411,7 +2411,7 @@
         "Role of funeral homes' combination cars as ambulances in Chicago (a common pattern elsewhere; not verified).",
         "Fees charged by private ambulances in 1927. Hospital ambulance fees are known only from about 1930-31 (Augustana $10, Washington Boulevard $6-15, Jackson Park $8 for the first mile plus mileage; SRC-MED-046; UQ-104)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "police department",
         "hospitals",
@@ -2439,9 +2439,9 @@
       "subcategory": "mobility-and-prosthetics",
       "description": "Underarm crutches of hard maple with rubber tips, sold by mail order in measured sizes or made to measure; better grades had leather-padded arm pieces.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Ward catalog."
+        "note": "Ward catalog. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "commercially-available",
@@ -2461,7 +2461,7 @@
       "unresolvedQuestions": [
         "Page-image check of prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "hard maple",
         "rubber tips",
@@ -2510,7 +2510,7 @@
       "unresolvedQuestions": [
         "Proportion of disabled Chicagoans with access to one; institutional supply."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "dimensions": "Ward drop-arm chair: back 31 in. above seat, seat 21 in. high, 17 in. between arms, wheels 20 in. and 8 in.",
       "weight": "65 lb (Ward drop-arm chair)",
       "materials": [
@@ -2567,7 +2567,7 @@
         "Exact year (1932 or 1933).",
         "Confirm the date from a second, reachable source (unverified in EQT-041)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "Do not depict folding wheelchairs in 1927 Chicago."
       ]
@@ -2591,9 +2591,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": "Chicago limb makers not identified in this pass.",
-        "basis": "National mail-order maker (SRC-MED-005); veterans' supply through the Veterans Bureau (SRC-MED-005)."
+        "basis": "National mail-order maker (SRC-MED-005); veterans' supply through the Veterans Bureau (SRC-MED-005). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-005",
@@ -2605,7 +2605,7 @@
         "Chicago limb makers in 1927 and Veterans Bureau facilities in Chicago.",
         "Cost relief for industrial amputees under Illinois workers' compensation."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "A. A. Marks, New York",
@@ -2653,9 +2653,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "National maker's price list (SRC-MED-005)."
+        "basis": "National maker's price list (SRC-MED-005). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-005",
@@ -2666,7 +2666,7 @@
       "unresolvedQuestions": [
         "Chicago makers."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "wood",
         "leather",
@@ -2693,9 +2693,9 @@
       "subcategory": "mobility-and-prosthetics",
       "description": "Spring or elastic truss with pads to hold a hernia in place, sold widely by mail order in body sizes; Ward advised consulting a physician before ordering a first truss.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Ward catalog."
+        "note": "Ward catalog. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "common",
@@ -2715,7 +2715,7 @@
       "unresolvedQuestions": [
         "Prices verified against page images."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "spring steel",
         "elastic webbing",
@@ -2772,7 +2772,7 @@
       "unresolvedQuestions": [
         "Prices (OCR illegible)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "japanned metal",
         "hard rubber",
@@ -2829,7 +2829,7 @@
       "unresolvedQuestions": [
         "1927 models and prices; Chicago sales agencies."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "General Acoustic Co. / Dictograph Products, New York",
@@ -2898,7 +2898,7 @@
       "unresolvedQuestions": [
         "Ward prices need page-image verification."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "Bakelite or hard rubber handle",
         "induction coil",
@@ -2953,7 +2953,7 @@
       "unresolvedQuestions": [
         "Chicago druggists or physicians selling it in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Bailey Radium Laboratories, East Orange, N.J.",
@@ -3009,7 +3009,7 @@
       "unresolvedQuestions": [
         "Confirm the date from a second, reachable source (unverified in EQT-041)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "No iron lungs in 1927 Chicago."
       ]
@@ -3033,9 +3033,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Sold by a Chicago laboratory supply house (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Sold by a Chicago laboratory supply house (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -3052,7 +3052,7 @@
         "Leitz and Zeiss import prices in 1927 Chicago.",
         "Second-hand market."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Spencer Lens Co., Buffalo",
@@ -3136,7 +3136,7 @@
       "unresolvedQuestions": [
         "Exact year of Pyrex laboratory ware (1915 or 1916)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Corning Glass Works, Corning, N.Y.",
@@ -3181,9 +3181,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -3194,7 +3194,7 @@
       "unresolvedQuestions": [
         "Page-image verification of prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Voland & Sons (for Central Scientific Co.)",
@@ -3248,9 +3248,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -3266,7 +3266,7 @@
       "unresolvedQuestions": [
         "Spectrographic equipment at Ryerson in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "brass",
         "glass prisms",
@@ -3302,9 +3302,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago trade catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago trade catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -3315,7 +3315,7 @@
       "unresolvedQuestions": [
         "Cenco's 1927 catalog and staff; retail counter access for individuals."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Central Scientific Co., Chicago",
@@ -3357,9 +3357,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": "K&E's Chicago branch at 516-20 S. Dearborn St.",
-        "basis": "K&E catalog with Chicago branch (SRC-MED-003); Gurley manual (SRC-MED-004). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "K&E catalog with Chicago branch (SRC-MED-003); Gurley manual (SRC-MED-004). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-003",
@@ -3380,7 +3380,7 @@
       "unresolvedQuestions": [
         "1927 prices; rental and second-hand market in Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Keuffel & Esser Co.",
@@ -3453,9 +3453,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-003",
@@ -3466,7 +3466,7 @@
       "unresolvedQuestions": [
         "Which levels Chicago building contractors used."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "brass",
         "glass",
@@ -3502,9 +3502,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Manufacturer manual and catalog (SRC-MED-004, SRC-MED-003)."
+        "basis": "Manufacturer manual and catalog (SRC-MED-004, SRC-MED-003). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-004",
@@ -3520,7 +3520,7 @@
       "unresolvedQuestions": [
         "Prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "topographic surveyors",
         "US Geological Survey parties",
@@ -3551,9 +3551,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "K&E catalog with Chicago branch (SRC-MED-002, SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "K&E catalog with Chicago branch (SRC-MED-002, SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-002",
@@ -3569,7 +3569,7 @@
       "unresolvedQuestions": [
         "1927 price."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Keuffel & Esser Co.",
@@ -3615,9 +3615,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "K&E catalog (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "K&E catalog (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-003",
@@ -3628,7 +3628,7 @@
       "unresolvedQuestions": [
         "1927 prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "surveyors",
         "foresters",
@@ -3659,9 +3659,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -3672,7 +3672,7 @@
       "unresolvedQuestions": [
         "Household barometers in 1927 Chicago department stores."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "brass case",
         "enamelled or silvered dial",
@@ -3710,9 +3710,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001); Weather Bureau stations used the type. Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory catalog (SRC-MED-001); Weather Bureau stations used the type. Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -3723,7 +3723,7 @@
       "unresolvedQuestions": [
         "Instrument inventory of the Chicago Weather Bureau office in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "brass tube",
         "mercury",
@@ -3761,9 +3761,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -3774,7 +3774,7 @@
       "unresolvedQuestions": [
         "Price legibility (OCR)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "Weather Bureau",
         "mines (air flow)",
@@ -3818,7 +3818,7 @@
       "unresolvedQuestions": [
         "Instrument list, staff, and public forecast services in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "US Weather Bureau"
       ],
@@ -3849,9 +3849,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Manufacturer catalog through a distributor (SRC-MED-033); Chicago dealers not documented."
+        "basis": "Manufacturer catalog through a distributor (SRC-MED-033); Chicago dealers not documented. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-033",
@@ -3862,7 +3862,7 @@
       "unresolvedQuestions": [
         "US list prices in 1927 (the catalog read is Canadian)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Weston Electrical Instrument Co., Newark, N.J.",
@@ -3915,9 +3915,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -3928,7 +3928,7 @@
       "unresolvedQuestions": [
         "Price legibility (OCR)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Leeds & Northrup, Philadelphia",
@@ -3968,9 +3968,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory catalog (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -3979,7 +3979,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Leeds & Northrup",
@@ -4008,9 +4008,9 @@
       "subcategory": "electrical-measurement",
       "description": "Small panel and pocket voltmeters for checking 'A' and 'B' radio batteries, a 'Jewel' pattern 140 combination voltmeter, and hydrometers for storage batteries, sold by mail order to radio owners in 1927.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Ward catalog."
+        "note": "Ward catalog. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "commercially-available",
@@ -4030,7 +4030,7 @@
       "unresolvedQuestions": [
         "Page-image check of prices; professional radio set analyzers in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "radio owners",
         "amateur radio operators",
@@ -4056,9 +4056,9 @@
       "subcategory": "electrical-measurement",
       "description": "Cathode-ray tube instrument displaying electrical waveforms. In 1927 it was a laboratory device: Western Electric's 1924 patent application (granted 1926) states 'It is not thought that the cathode ray oscillograph, is or will be, much used for accurate measurements'. Mechanical (electromagnetic) oscillographs recording on film were the established tool.",
       "introduction": {
-        "date": "1924",
+        "date": null,
         "circa": false,
-        "note": "Patent filing; experimental tubes earlier."
+        "note": "Patent filing; experimental tubes earlier. EQT-088: The 1924 date was a patent filing, not the introduction."
       },
       "availability": {
         "classification": "experimental",
@@ -4078,7 +4078,7 @@
       "unresolvedQuestions": [
         "Whether any Chicago laboratory (Ryerson, Hawthorne, Armour Institute) had one in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "research laboratories"
       ],
@@ -4108,9 +4108,9 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Sold by a Chicago laboratory supplier (SRC-MED-001) and a Boston surgical supplier (SRC-MED-009). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Sold by a Chicago laboratory supplier (SRC-MED-001) and a Boston surgical supplier (SRC-MED-009). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -4126,7 +4126,7 @@
       "unresolvedQuestions": [
         "How many Chicago office physicians (as against hospital staff) wore a white coat in consultation in 1927; period photographs would settle it."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "cotton drill",
         "cotton duck"
@@ -4172,9 +4172,9 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Supplied to hospitals; listed in a Boston catalogue (SRC-MED-009) and by a Chicago supplier (SRC-MED-001)."
+        "basis": "Supplied to hospitals; listed in a Boston catalogue (SRC-MED-009) and by a Chicago supplier (SRC-MED-001). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-009",
@@ -4190,7 +4190,7 @@
       "unresolvedQuestions": [
         "Colour of Chicago operating linen in 1927 (white, or the green and blue later adopted)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "hospitals"
       ],
@@ -4237,7 +4237,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "surgeons",
         "physicians",
@@ -4272,9 +4272,9 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Listed by a Boston surgical-supply house (SRC-MED-009); Chicago dealers not checked."
+        "basis": "Listed by a Boston surgical-supply house (SRC-MED-009); Chicago dealers not checked. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-009",
@@ -4285,7 +4285,7 @@
       "unresolvedQuestions": [
         "Price of a combination set in 1927 (the catalogue copy read has no prices)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "physicians",
         "eye, ear, nose and throat specialists"
@@ -4314,15 +4314,15 @@
       "subcategory": "home-nursing",
       "description": "Red rubber bottle for warmth in bed or on a sore spot, often sold in combination with tubing and hard-rubber pipes so that the same bag served as a fountain syringe. Ward's 1927 catalogue priced combination outfits at about $1.75 (2-quart) and $2.39 (3-quart) and offered an aluminium bottle 'nearly indestructible' at $1.49. A standard item of the household medicine cupboard.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date; long established."
+        "note": "Catalogue date; long established. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "National mail order (SRC-MED-007); drugstores everywhere."
+        "basis": "National mail order (SRC-MED-007); drugstores everywhere. Classified `common`, not `ubiquitous`: catalogue listings show supply, not ownership (EQT-087 R5-C-18)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4333,7 +4333,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "rubber",
         "aluminium"
@@ -4357,9 +4357,9 @@
       "subcategory": "home-nursing",
       "description": "Most illness was nursed at home in 1927. Ward's catalogue sold enamelled steel bed pans (hospital style, with urinal spout or cover) and a folding hardwood back rest with a white duck cover, with or without arm rests, so a patient could sit up in bed. These sat alongside the wheel chairs and crutches of EQ-MED-0026 and EQ-MED-0027.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "Catalogue date. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "common",
@@ -4376,7 +4376,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "households",
         "private nurses"
@@ -4398,9 +4398,9 @@
       "subcategory": "patent-medicines-and-quack-devices",
       "description": "Collapsible rubber-lined cabinet, about 27 by 29 inches and 41 inches high, in which the user sat with the head outside while a small alcohol stove produced heat and vapour. Ward's 1927 catalogue sold it at $12.69 (double thickness) with claims that physicians recommended it for 'reducing flesh, as well as for colds and Bright's disease'. The claims are period advertising, not medical fact.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date; home cabinets were sold from the 1890s."
+        "note": "Catalogue date; home cabinets were sold from the 1890s. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "commercially-available",
@@ -4417,7 +4417,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "households"
       ],
@@ -4440,9 +4440,9 @@
       "subcategory": "mobility-and-prosthetics",
       "description": "Elastic or laced belt worn to support the abdomen after childbirth or surgery or 'for hernia and floating kidney', and webbing shoulder braces sold to correct posture. Ward's 1927 catalogue priced supporters at $1.79-$3.95 and braces from 65 cents. A mail-order body support alongside the truss (EQ-MED-0031).",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "Catalogue date. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "common",
@@ -4459,7 +4459,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "adults of both sexes"
       ],
@@ -4481,9 +4481,9 @@
       "subcategory": "mobility-and-prosthetics",
       "description": "Elastic stockings, knee caps and anklets for varicose veins and swelling, woven in silk or cotton thread to the customer's own measurements. Ward's 1927 catalogue priced them from $2.10 to $10.98 and gave a measuring chart.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "Catalogue date. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "commercially-available",
@@ -4500,7 +4500,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "adults with varicose veins, often women and people who stood at work"
       ],
@@ -4519,9 +4519,9 @@
       "subcategory": "home-nursing",
       "description": "Hand-squeezed rubber bulb with a hard-rubber or glass tip that sprayed oil or watery solutions into the nose and throat. Ward's 1927 page offered several, one 'endorsed by the U.S. Health Service as a first aid necessity'. Common in the household medicine cupboard and the throat specialist's office.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "Catalogue date. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "common",
@@ -4540,7 +4540,7 @@
       "unresolvedQuestions": [
         "Prices on the page are garbled in the OCR and were not recorded."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "households",
         "physicians"
@@ -4565,10 +4565,10 @@
         "note": "Federal labelling law; the trade itself is far older."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Mail order (SRC-MED-007); every drugstore. Radithor (EQ-MED-0035) is an extreme case."
+        "basis": "Mail order (SRC-MED-007); every drugstore. Radithor (EQ-MED-0035) is an extreme case. Classified `common`, not `ubiquitous`: catalogue listings show supply, not ownership (EQT-087 R5-C-18)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4581,7 +4581,7 @@
       "unresolvedQuestions": [
         "Chicago-specific druggist price lists for 1927 were not found."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "households"
       ],
@@ -4612,9 +4612,9 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Federal rule applying in Illinois as everywhere (SRC-MED-042)."
+        "basis": "Federal rule applying in Illinois as everywhere (SRC-MED-042). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-042",
@@ -4626,7 +4626,7 @@
         "Whether the special-tax amounts or order-form rules changed between 1919 and 1927.",
         "Illinois state narcotic law of the period was not checked."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "physicians",
         "dentists",
@@ -4659,9 +4659,9 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -4672,7 +4672,7 @@
       "unresolvedQuestions": [
         "Price: the OCR reads about $60 for no. 530 and $32-35 for the solution balance, but the figures are ambiguous."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "druggists",
         "laboratories"
@@ -4699,9 +4699,9 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E's Chicago branch at 516-20 S. Dearborn St. (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "K&E's Chicago branch at 516-20 S. Dearborn St. (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-003",
@@ -4710,7 +4710,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "civil engineers",
         "surveyors",
@@ -4740,9 +4740,9 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-003",
@@ -4753,7 +4753,7 @@
       "unresolvedQuestions": [
         "Exact price ranges per model: the collapsed OCR of the price list makes model-to-price matching uncertain beyond the low ends recorded."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "surveyors",
         "civil engineers",
@@ -4788,9 +4788,9 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-003",
@@ -4799,7 +4799,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "surveyors",
         "engineering offices"
@@ -4828,9 +4828,9 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-003",
@@ -4841,7 +4841,7 @@
       "unresolvedQuestions": [
         "Whether pedometers were sold by Chicago jewellers or sporting-goods stores (not checked)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "surveyors",
         "explorers",
@@ -4872,9 +4872,9 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -4883,7 +4883,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "weather observers",
         "schools",
@@ -4932,7 +4932,7 @@
       "unresolvedQuestions": [
         "Prices on the Cenco pages are garbled in the OCR."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "schools",
         "weather observers",
@@ -4955,15 +4955,15 @@
       "subcategory": "measurement",
       "description": "Ordinary non-clinical thermometers: window and wall thermometers, candy and cooking thermometers, incubator and brooder thermometers, dairy and photographic thermometers. Ward's 1927 page offered a range from under 50 cents, with a Taylor candy thermometer at $1.75. Distinct from the clinical fever thermometer (EQ-MED-0005).",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "Catalogue date. EQT-088: In use by 1927 (SRC-MED-007); that is the evidence date, not the introduction date."
       },
       "availability": {
-        "classification": "ubiquitous",
+        "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "National mail order (SRC-MED-007)."
+        "basis": "National mail order (SRC-MED-007). Classified `common`, not `ubiquitous`: catalogue listings show supply, not ownership (EQT-087 R5-C-18)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4974,7 +4974,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "households",
         "farms",
@@ -5012,9 +5012,9 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "K&E Chicago branch (SRC-MED-003). Note (EQT-067, review R4-24): the K&E Chicago-branch evidence is from the 1921 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-003",
@@ -5023,7 +5023,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "weather observers",
         "farmers",
@@ -5052,9 +5052,9 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago."
+        "basis": "Chicago laboratory supplier (SRC-MED-001). Note (EQT-067, review R4-24): the Central Scientific Company evidence is from its 1922 catalogue; carried forward to 1927 because the firm was long established in Chicago. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-001",
@@ -5065,7 +5065,7 @@
       "unresolvedQuestions": [
         "Prices garbled in the OCR."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "laboratories",
         "schools",
@@ -5096,9 +5096,9 @@
         "classification": "specialist",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Boston surgical-supply catalogue (SRC-MED-009)."
+        "basis": "Boston surgical-supply catalogue (SRC-MED-009). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-MED-009",
@@ -5109,7 +5109,7 @@
       "unresolvedQuestions": [
         "Prices (the copy read has none)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "physicians",
         "hospital laboratories"
@@ -5192,7 +5192,7 @@
         "Chicago Medical Society or branch society fee bill in force in 1927 (UQ-255); the nearest Illinois figures are downstate (Peoria 1930: $3 day call, $5 night call).",
         "Lodge and company practice terms in Chicago (UQ-261)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
     },
     {
@@ -5245,7 +5245,7 @@
         "Chicago ward and private-room rates printed for 1927 itself (UQ-259).",
         "When group hospital insurance first reached Chicago (ANA-109)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
     },
     {
@@ -5294,9 +5294,10 @@
         }
       ],
       "unresolvedQuestions": [
-        "Fees at other Chicago dispensaries (Michael Reese, Northwestern University, Cook County Hospital) in 1927."
+        "Fees at other Chicago dispensaries (Michael Reese, Northwestern University, Cook County Hospital) in 1927.",
+        "The fee scale is from the 1929 Rush report; the 1925-26 report (SRC-MED-044) was not opened (EQT-087 R5-C-25)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
     }
   ],
@@ -5458,9 +5459,9 @@
       "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-007",
-      "locator": "Catalogue 106, drug pages",
+      "locator": "drug pages, leaf n270 (OCR)",
       "notes": "Taken from OCR text; page image not checked. Multi-column OCR; price attribution likely but should be checked."
     },
     {
@@ -5478,7 +5479,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-MED-007",
-      "locator": "Catalogue 106, crutches",
+      "locator": "crutches, leaf n272 (OCR)",
       "notes": "Taken from OCR text; page image not checked. Shipped from factory; other crutch prices on the page read $4.39, $4.98, $5.57 and about $11.9x (higher grade) but cannot be attributed reliably."
     },
     {
@@ -5512,9 +5513,9 @@
       "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-007",
-      "locator": "Catalogue 106, violet ray page",
+      "locator": "violet ray page, leaf n530 (OCR)",
       "notes": "Taken from OCR text; page image not checked. Prices read as $8.45, $8.95, $11.85 and $12.85 in scrambled columns; the range is approximate."
     },
     {
@@ -5530,9 +5531,9 @@
       "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-007",
-      "locator": "Catalogue 106, first aid needs",
+      "locator": "first aid needs, p. 269 (leaf n270, OCR)",
       "notes": "Taken from OCR text; page image not checked. Column scrambling makes width-price pairing unreliable."
     },
     {
@@ -5601,7 +5602,7 @@
       "date": "1923",
       "place": "United States",
       "seller": "Dictograph Products",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-MED-013",
       "locator": null,
@@ -5656,7 +5657,7 @@
       "place": "Chicago",
       "seller": "Central Scientific Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-001",
       "locator": "no. 8536",
       "notes": "Taken from OCR text; page image not checked. Price row badly garbled; values read as 68.75, 71.00, 80.75, 83.00, 125.00, 140.00."
@@ -5800,7 +5801,7 @@
       "place": "Chicago",
       "seller": "Central Scientific Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-001",
       "locator": "anemometer section",
       "notes": "Taken from OCR text; page image not checked. Partly garbled line."
@@ -5854,7 +5855,7 @@
       "place": "Hoboken, N.J.; Chicago branch",
       "seller": "Keuffel & Esser Co.",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-MED-003",
       "locator": "price list p. 30",
       "notes": "Taken from OCR text; page image not checked. Letter-spaced OCR; one special model $845. Price list may postdate 1921."
@@ -6318,7 +6319,7 @@
     {
       "id": "PR-MED-0058",
       "equipmentId": "EQ-MED-0080",
-      "itemAsListed": "Private Rooms, $6.00-$15.00 (General Ward, $4.00-$5.50)",
+      "itemAsListed": "Presbyterian Hospital: Private Rooms, $6.00-$15.00 (General Ward, $4.00-$5.50)",
       "amount": 6.0,
       "amountHigh": 15.0,
       "currency": "USD",
@@ -6430,7 +6431,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ECO-007",
-      "locator": "1927 appropriation ordinance, Police Ambulance Division (page not established)",
+      "locator": "1927 appropriation ordinance, Police Ambulance Division (about p. 5192)",
       "notes": "Pay of the city's police surgeons. Appropriated rate; OCR text (18 x $2,100 = $37,800 as printed)."
     },
     {
@@ -7102,18 +7103,6 @@
         "SRC-MED-010"
       ],
       "note": "The bag is one part of the practitioner's wider kit of office, licence and transport (EQT-041 R2-10)."
-    },
-    {
-      "id": "REL-MED-0034",
-      "from": "EQ-MED-0051",
-      "to": "EQ-OCC-0015",
-      "type": "commonly-carried-with",
-      "basis": "inferred",
-      "confidence": "weakly-inferred",
-      "sourceIds": [
-        "SRC-MED-033"
-      ],
-      "note": "Portable meters in an electrician's or engineer's kit (see also REL-OCC-0021)."
     },
     {
       "id": "REL-MED-0035",

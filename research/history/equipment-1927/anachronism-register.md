@@ -1673,7 +1673,7 @@ Entries ANA-091 to ANA-097 come from the race-and-access study (EQT-052). As the
 - **Historical issue:** federal law barred courts from admitting Chinese immigrants to citizenship (s. 14 of the act of 6 May 1882). Chinese laborers had to hold a certificate of residence carrying the holder's photograph, name, residence and occupation (act of 1892 as amended 1893); without one a laborer could be arrested and deported unless residence was proved by "at least one credible white witness".
 - **Introduction or adoption:** bar from 1882; its later repeal was not read and is not dated here. In force in 1927 `strongly-inferred` from a 1917 compilation.
 - **Period alternative:** the certificate of residence (EQ-COM-0075). For U.S.-born Chinese Americans, evidence of birth (not researched).
-- **Evidence:** SRC-COM-036 (pp. 9-10, 14-16); EQ-COM-0075; REL-COM-0060, REL-COM-0061.
+- **Evidence:** SRC-COM-036 (pp. 9-10, 14-16); EQ-COM-0075; REL-COM-0060 (reciprocal REL-COM-0061 deleted as a duplicate in EQT-088).
 - **Artwork:** props and documents.
 - **Adventure design:** do not infer any recurring character's status from this law: canon leaves RC-05's birthplace and citizenship open.
 - **Equipment availability:** not applicable.

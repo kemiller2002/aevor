@@ -2040,3 +2040,66 @@
 | SRC-EXP-022 | reviewed | no |
 | SRC-EXP-023 | reviewed | yes |
 | SRC-EXP-024 | reviewed | yes |
+
+## 7. Resolution (EQT-088)
+
+Status: resolved by the integrator, 2026-12-06. Nothing committed. Each should-fix finding that turned on a source was checked against it before any change. The edits were made with scripts kept outside the repository (`fix_c.py`, `owner.py`, `status.py`, `fix_post.py`; JSON loaded and dumped with indent 2, key order kept, every replacement asserted against the old text). No other agent's script was rerun.
+
+Sources re-read for the fixes (page images unless marked OCR):
+
+- Montgomery Ward 106 (Baltimore): leaves n452 (p. 449, tents) and n454 (p. 451, Cantsink boats); OCR for the bicycle (n471), tire (n478), trunk and bag (n252-n253), drug and first-aid (n270), crutch (n272) and violet-ray (n530) pages.
+- Smith v. Illinois Bell transcript, Plaintiff's Exhibit 8 (`micro_IA40386007_0431`): images n1262 (p. 64), n1263 (p. 65), n1267 (p. 69).
+- *Boys' Life*, June 1927 (`sim_boys-life_1927-06_17_6`): leaves n33 and n34.
+- Von Lengerke & Antoine 1926: leaf n50 (p. 98).
+- Citation dates of every R5-C-03 record (script check): all primary citations are dated before 1926.
+
+Validation after all EQT-088 fixes: *15 workstream files, 0 errors, 39 warnings*, the same set as before. `build` and `build --check` are clean.
+
+Net changes in this group's files: prices +1 (PR-EXP-0080); relationships −7 (REL-COM-0031, -0059, -0061, REL-OCC-0055, REL-MED-0034, REL-EXP-0037, -0071) and +2 (REL-EXP-0086, REL-TRN-0073).
+
+| Finding | Outcome | What changed | Files |
+|---|---|---|---|
+| R5-C-01 | Fixed | **Check:** p. 449: the Knockabout is 460F9512-13 at $8.98 and $10.65; the Ideal Khaki Rain-Shed is 460F9514-15 at $11.95 and $14.95. PR-EXP-0005 itemAsListed "The Knockabout auto tent, two sizes (460F9512, 460F9513)"; new PR-EXP-0080 for the Rain-Shed ($11.95-$14.95, p. 449, leaf n452); EQ-EXP-0004 description as proposed. | `survival-and-expedition.json` |
+| R5-C-02 | Fixed, one record excepted | 61 records have `introduction.date` null; each note keeps the earlier text and adds "In use by <date> (<source>); that is the evidence date, not the introduction date", or a specific explanation (EQ-OCC-0046 ordinance date; EQ-MED-0010 hospital purchase; EQ-MED-0011 company formation; EQ-MED-0055 patent filing; EQ-EXP-0003 no source; EQ-EXP-0082 use on the 1927 flight). No earlier dates from background knowledge were added. **Not applied:** EQ-MED-0050 keeps 1926-01-01, the sourced date of the observation site's move, which is what the record describes. | all five |
+| R5-C-03 | Fixed | The 54 records (EQ-OCC-0058 already `strongly-inferred`) are `strongly-inferred`, each basis saying the 1927 position is inferred from evidence dated before 1926. Chicago `documented` was checked: every such record cites a Chicago document or a Chicago branch (Moss, the C&NW and CM&StP rule books, the Chicago cutover report, Central Scientific, Betz, the K&E Chicago branch), so none was lowered. | `communications.json`, `occupational-equipment.json`, `medical-and-scientific.json`, `survival-and-expedition.json` |
+| R5-C-04 | Fixed | The 12 pass-derived prices `strongly-inferred`, with a note. EQ-COM-0029, -0061, EQ-TRN-0022, -0023 and -0033 `directly-documented` (the remaining primary states the claim); EQ-TRN-0046 `strongly-inferred` (the Chicago gasoline price is from a pass); EQ-TRN-0037 and -0045 `strongly-inferred`. EQ-MED-0010 cites SRC-MED-035 only for context; its basis now says the 1920 purchase rests on SRC-MED-027. | `transportation.json`, `communications.json`, `medical-and-scientific.json` |
+| R5-C-05 | Fixed | EQ-TRN-0029, -0037, -0047, -0048, -0050 and EQ-EXP-0060 Chicago `inferred`, with a basis sentence. EQ-EXP-0060 `common`, its basis pointing to AV-EXP-0005 for the expedition-scale form. Moss was not added to EQ-TRN-0047. | `transportation.json`, `survival-and-expedition.json` |
+| R5-C-06 | Fixed, with one deviation | **Check:** p. 64 has Sheet 16 (effective 4 April 1927, hand set $.50 a month, $.25 from 16 February 1928); p. 65 has the regulations with the five-cent local message; p. 69 the coin-box guarantees. EQ-COM-0005 Chicago `documented`, `directly-documented`, basis rewritten, citation locator p. 64. EQ-COM-0010 Chicago `documented`, `strongly-inferred`, basis rewritten. EQ-COM-0009 `commercially-available`, Chicago `documented`, but **`strongly-inferred`, not `directly-documented`**: the 2 MR rate is in a schedule earlier than 1927 collected under injunction, so its 1927 force is inferred. | `communications.json` |
+| R5-C-07 | Fixed | **Check:** leaf n34 has the "Wear-Ever" canteen No. 1466 at $2.75; leaf n33 the BSA Chicago branch at 37 So. Wabash Avenue. EQ-EXP-0026 description, citation, basis, Chicago `documented` and `directly-documented`; PR-EXP-0074 locator "leaf n34". | `survival-and-expedition.json` |
+| R5-C-08 | Fixed | EQ-EXP-0012 to -0016 and -0020 `directly-documented`, each basis noting that two Ward catalogues are one firm's evidence. EQ-MED-0045 `strongly-inferred` (R5-C-03). | `survival-and-expedition.json`, `medical-and-scientific.json` |
+| R5-C-09 | Fixed | EQ-EXP-0072, -0073, -0075, -0076 `commercially-available`. | `survival-and-expedition.json` |
+| R5-C-10 | Fixed | SRC-OCC-027, SRC-OCC-030, SRC-EXP-010, SRC-EXP-013 and SRC-COM-036 `excerpt-read`, with the limitation note. SRC-TRN-028 stays `pages-read`: its locator already lists the image-read leaves (n454, n499, n503, n506, n510), and it now also says which EQT-088 locators are OCR only. | `occupational-equipment.json`, `survival-and-expedition.json`, `communications.json`, `transportation.json` |
+| R5-C-11 | Fixed | PR-MED-0009, -0012, -0013, -0020, -0028, -0031 `strongly-inferred`. Locators found in the Ward OCR: PR-MED-0009 "drug pages, leaf n270 (OCR)"; PR-MED-0010 "crutches, leaf n272 (OCR)"; PR-MED-0012 "violet ray page, leaf n530 (OCR)"; PR-MED-0013 "first aid needs, p. 269 (leaf n270, OCR)". PR-MED-0017 `observationType` `inferred`. | `medical-and-scientific.json` |
+| R5-C-12 | Fixed | **Check:** pages 64, 65 and 69 as above. PR-COM-0081 and -0082 "printed p. 69 (image n1267)"; PR-COM-0083 "printed p. 65 (image n1263)"; PR-COM-0084 "printed p. 64 (image n1262)"; the notes name the same images. | `communications.json` |
+| R5-C-13 | Fixed, one price left open | Locators from the Ward OCR: PR-TRN-0023 to -0025 leaf n471 (bicycles); PR-TRN-0026 to -0028 leaf n478 (tire comparison table, $7.98, $11.50, $13.95); PR-TRN-0030 and -0031 leaf n252; PR-TRN-0032 and -0033 leaf n253. **Left open:** PR-TRN-0029 (tire chains, $2.90), not found in the OCR; its locator is null and its note says so. | `transportation.json` |
+| R5-C-14 | Fixed | PR-COM-0053 now on EQ-TRN-0049 and PR-OCC-0026 on EQ-SEC-0038 (the prices stay in their own files, as EQT-066 did); EQ-OCC-0028's merge note updated. REL-COM-0031 deleted: repointed to the survivor it would have linked EQ-PER-0049 to EQ-PER-0042, which REL-PER-0016 already does. | `communications.json`, `occupational-equipment.json` |
+| R5-C-15 | Fixed | EQ-TRN-0053 `strongly-inferred` (Chicago is documented by the 1923 ordinance text in Moss). EQ-OCC-0034 Chicago `inferred`; the Pullman figures are attributed to the tertiary summary (SRC-OCC-016) of a 1926 union survey that was not read. | `transportation.json`, `occupational-equipment.json` |
+| R5-C-16 | Fixed | PR-COM-0023 `mail-order`. | `communications.json` |
+| R5-C-17 | Fixed | **Check:** leaf n50 is p. 98: "SUN WATCH A Compass and Sundial combined ... C6379 ... $0.83 net", with Marble's compasses. EQ-EXP-0043 `directly-documented`, description without "apparently" or the OCR caveat, citation "p. 98 (leaf n50)"; EQ-EXP-0042's V.L.&A. citation p. 98 (leaf n50). | `survival-and-expedition.json` |
+| R5-C-18 | Applied in part | The four `ubiquitous` records (EQ-MED-0060, -0066, -0075, EQ-EXP-0079) are `common`. **Not applied** to the `common` records and AV-OCC-0001: availability-methodology lists cheap mail-order listings among the typical evidence for `common`, so lowering them to `commercially-available` would go beyond the written method; R4-16 is applied where a record rests on advertisements alone (R5-C-09). | `medical-and-scientific.json`, `survival-and-expedition.json` |
+| R5-C-19 | Not applied | `priceType` follows each purchase as recorded (an advertised fare is `retail`, a fare schedule `fee`; a city car bought at list is `retail`, hose under contract `wholesale`), and the notes say which. One type for each class is an owner or integrator convention. | — |
+| R5-C-20 | Applied in part | PR-TRN-0074 "Cantsink steel rowboat, 12 to 16 feet" (image n454 checked); PR-OCC-0031 adds "and three-tine"; PR-MED-0058 prefixed "Presbyterian Hospital:"; PR-MED-0064 locator "(about p. 5192)". **Left open:** PR-OCC-0072 (where a musicians' wage belongs). | `transportation.json`, `occupational-equipment.json`, `medical-and-scientific.json` |
+| R5-C-21 | Applied | A script confirmed each pair links the same two records with the same type; the second of each was deleted (REL-COM-0059, -0061, REL-OCC-0055, REL-MED-0034, REL-EXP-0037, -0071) and notes that named them were updated (REL-COM-0053, REL-OCC-0021, the dependency guide, ANA register). REL-COM-0073 basis `inferred`. | `communications.json`, `occupational-equipment.json`, `medical-and-scientific.json`, `survival-and-expedition.json` |
+| R5-C-22 | Applied in part | SRC-EXP-004, -006 and -008 `pages-read`. **Left open:** the duplicate source pairs (SRC-OCC-027/SRC-ECO-007; SRC-OCC-006/SRC-ECO-001; PR-COM-0071/-0072) and URLs or queries for the search-snippet sources. | `survival-and-expedition.json` |
+| R5-C-23 | Applied | EQ-COM-0016 `strongly-inferred`; EQ-COM-0062's Chicago-centre clause (in `culturalConsiderations`) marked as an unsourced inference; EQ-TRN-0052 cites SRC-COM-017 for the 1899 certificates, as EQ-COM-0072 does. EQ-COM-0099 is covered by R5-C-03. | `communications.json`, `transportation.json` |
+| R5-C-24 | Applied | New REL-EXP-0086 (EQ-EXP-0029 vacuum bottle `part-of` EQ-PER-0063 lunch kit) and REL-TRN-0073 (EQ-DOM-0046 stateroom `part-of` EQ-TRN-0027 lake steamer), both `inferred`, `strongly-inferred`. EQ-COM-0047 and EQ-PER-0044 each state the split instead of merging. | `survival-and-expedition.json`, `transportation.json`, `communications.json`, `personal-possessions.json` |
+| R5-C-25 | Applied | EQ-TRN-0083 now has `reviewStatus`; AV-EXP-0003 region "Chicago"; AV-TRN-0013 `strongly-inferred`; EQ-MED-0081 has a question noting that the fee scale is from the 1929 report. | as named |
+| R5-C-26 | Closed by the owner's rulings | EQ-OCC-0004's legal note was rewritten from the 1925 act's s. 1 (no officer exemption found) with the owner's 2026-12-06 blackjack ruling; EQ-OCC-0067 names s. 1248 and the knife grey area (UQ-001). See EQT-087-A §8.1 for the full list. | `occupational-equipment.json` |
+
+### 7.1 Disagreements and corrections to this review
+
+- R5-C-06: EQ-COM-0009 was set to `strongly-inferred`, not `directly-documented` (see the table).
+- R5-C-10: SRC-TRN-028 kept `pages-read` under the review's own condition, since its locator lists the image-checked leaves.
+- R5-C-18: not applied to `common` records, for the methodology reason given.
+- R5-C-02: EQ-MED-0050's date is an establishment date with a source, not an evidence date.
+
+### 7.2 Left open
+
+- R5-C-13: PR-TRN-0029 page (EQ-TRN-0040).
+- R5-C-20: PR-OCC-0072 placement (EQ-OCC-0054).
+- R5-C-22: duplicate source pairs; URLs or queries for the snippet sources.
+- R5-C-19: a `priceType` convention for fares and municipal purchases.
+
+### 7.3 Record-level status
+
+Of this group's 425 equipment records, 423 are `reviewed` and 2 `reviewed-with-findings`: EQ-TRN-0040 (R5-C-13, through PR-TRN-0029) and EQ-OCC-0054 (R5-C-20, through PR-OCC-0072). The table in §6 gave them `reviewed` at equipment level; EQT-088 marks the equipment record because a finding on its price stays open. Prices, availability observations, relationships and sources have no `reviewStatus` field in the schema, so their §6 statuses are not stored.

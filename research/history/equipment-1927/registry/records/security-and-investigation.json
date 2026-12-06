@@ -10,13 +10,13 @@
       "title": "The Illinois Crime Survey",
       "publicationDate": "1929",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/illinoiscrimesur00illi",
       "summary": "Statewide survey of Illinois criminal justice, fieldwork mostly 1926-1928. Read: ch. VII Rural Police Protection (pp. 337-342: sheriffs, private detectives hired by state's attorneys, Illinois Bankers' Association bank guards and Table 2 of bank attacks 1924-1927); ch. VIII The Police (in Chicago) by Vollmer (pp. 357-372: training, signal methods, teletype, records, proposed state identification bureau); ch. IX Coroner (p. 383: sealed specimen containers, McNally chemical laboratory); homicide chapter (pp. 595-596: homicide squad, criminologist, police case files with exhibits); Crime Record Systems (pp. 582-585: fingerprint use, Department of Justice Division of Identification, no Illinois state bureau); penal institutions (pp. 482, 495-496, c. 503: prison identification bureaus taking fingerprints, photographs and Bertillon measurements); Supreme Court review chapter (pp. 126-127: Illinois Prohibition Act section 3 quoted); organized crime chapter (pp. 909-916: breweries, beer running, Sieben Brewery case outcome). EQT-051 read ch. VIII in full (pp. 355-372): the survey began 15 April 1927 and Chief Michael E. Hughes was appointed 14 April 1927 (p. 357); a recruit 'after a brief month's training becomes a full-fledged policeman' (pp. 363-364); detective, traffic, vice, record and identification units (p. 365); 'The teletype is a marked improvement ... alarms are rapidly dispatched to the different police stations; but here they end', the station having no means of reaching the man on the beat (pp. 368-369). Landesco's chapter: 'rifle squads' (p. 917), Detective Bureau squads (p. 951), a 'flivver' squad head killed in 1922 (p. 965), five Detective Bureau squads and nine flivver squads in the April 1924 Cicero election and 'flying' squads in thirty-six automobiles in November 1924 (pp. 1011, 1013). Juvenile chapter: children taken to the Juvenile Detention Home 'in the patrol wagon' (p. 680). EQT-062 read pp. 216-217 (bail forfeitures: 'until 1927 no serious efforts were made to collect forfeiture judgments in Cook County'; the professional bondsman's 'safe and lucrative business') and the Colosimo-era passage in the organized-crime chapter (about p. 847: Andy Craig, 'divekeeper and bondsman', important enough in politics 'to have his picture removed from the rogues' gallery').",
       "reliability": "High. Contemporary, documented survey by named specialists, widely used by historians. Reform advocacy shapes its emphasis.",
-      "limitations": "Read through archive.org OCR text (djvu.txt), not page images; page numbers inferred from OCR page markers and the table of contents. Reflects 1926-1928 conditions and reformers' viewpoints. Quoted newspaper material (Daily News 1924) is secondary within it.",
-      "locator": "pp. 126-127, 337-342, 355-372 (ch. VIII read in full, EQT-051), 383, 482, 495-496, 503, 582-585, 595-596, 680, 909-916, 917, 951, 965, 1011, 1013, 1035; EQT-062: pp. 216-217, about 847",
+      "limitations": "Read through archive.org OCR text (djvu.txt), not page images; page numbers inferred from OCR page markers and the table of contents. Reflects 1926-1928 conditions and reformers' viewpoints. Quoted newspaper material (Daily News 1924) is secondary within it. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
+      "locator": "pp. 126-127, 337-342, 355-372 (ch. VIII read in full, EQT-051), 383, 482, 495-496, 503, 582-585, 595-596, 680, 909-916, 917, 951, 965, 1011, 1013, 1035; EQT-062: pp. 216-217, about 847; EQT-088: pp. 915-916 (leaves n950-n951) read as page images.",
       "geography": "Illinois; Chicago and Cook County",
       "archivalId": "archive.org illinoiscrimesur00illi"
     },
@@ -26,12 +26,12 @@
       "title": "Regulations 60 relative to the manufacture, sale ... and use of intoxicating liquor under Title II of the National Prohibition Act",
       "publicationDate": "1920",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/irs-regulations-intoxicating-liquor-1920",
       "summary": "Federal regulations implementing Title II of the National Prohibition Act, with the Act's text reprinted as an appendix. Read: Articles II-III (permits, Form 1404 applications, Form 1405 permits, warehouse certificates), Article XIII sec. 77 (physicians' prescriptions: Form 1403 books, stubs, Form 1402 record book, pint per ten days), Article VII (sacramental wine), and Act Title II secs. 1, 3, 6, 7, 8, 18, 25, 33 (pp. 69-78). EQT-062 read the permit-to-sell provision: permits to sell intoxicating liquor in quantities of less than 5 wine gallons 'may be obtained only by retail druggists or pharmacists, as outlined in Article XII', with all retail sales made through a pharmacist; applications on Form 1404 in triplicate.",
       "reliability": "High for the 1920 legal framework; authoritative government text.",
-      "limitations": "1920 edition. Superseded in details by the Supplemental (Willis-Campbell) Act of 1921 and later regulations (Regulations 3 and 2 in the later 1920s), which were not read. Read via OCR text.",
+      "limitations": "1920 edition. Superseded in details by the Supplemental (Willis-Campbell) Act of 1921 and later regulations (Regulations 3 and 2 in the later 1920s), which were not read. Read via OCR text. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 5-8, 47-48, 69-78; EQT-062: permits to sell (about p. 17) and Form 1404 application (about p. 10), OCR",
       "geography": "United States",
       "archivalId": "archive.org irs-regulations-intoxicating-liquor-1920"
@@ -42,12 +42,12 @@
       "title": "Kelly's federal prohibition digest, including such citations as may be useful in the trial of cases arising under the National Prohibition Act",
       "publicationDate": "1922",
       "sourceType": "primary-legislation",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/cu31924019900004",
       "summary": "Practitioner's digest reprinting federal prohibition statutes. Read the text of the Act Supplemental to the National Prohibition Act (Willis-Campbell Act, 1921), sec. 2: only spirituous and vinous liquor may be prescribed; limits per ten days; no physician to receive more than 100 prescription blanks in any ninety days.",
       "reliability": "High for statutory text as reprinted.",
-      "limitations": "Reprint, not the Statutes at Large; OCR text only; compiler's full name not captured from OCR.",
+      "limitations": "Reprint, not the Statutes at Large; OCR text only; compiler's full name not captured from OCR. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 204-205",
       "geography": "United States",
       "archivalId": "archive.org cu31924019900004 (Cornell)"
@@ -58,12 +58,12 @@
       "title": "Laws of the State of Illinois enacted by the Fifty-first General Assembly, 1919: Cities and Villages, Powers of Officers (House Bill No. 299, approved June 28, 1919)",
       "publicationDate": "1919",
       "sourceType": "primary-legislation",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/lawsofstateofill1919illi",
       "summary": "Amends section 1 of Article V of the Cities and Villages Act. Clause 91 empowers city councils 'To tax, license and regulate auctioneers, distillers, breweries, lumber yards, livery stables, public scales, ice cream parlors, coffee houses, detective agencies, private detectives, money changers and brokers.'",
       "reliability": "High; official session laws.",
-      "limitations": "OCR text; the printed page number reads 186 in OCR but falls in the run of pp. 279-286 (OCR error for 286). Whether 1919 is the first year detective agencies appear in clause 91 is not established.",
+      "limitations": "OCR text; the printed page number reads 186 in OCR but falls in the run of pp. 279-286 (OCR error for 286). Whether 1919 is the first year detective agencies appear in clause 91 is not established. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 279-286 (clause 91 on p. 286)",
       "geography": "Illinois",
       "archivalId": "archive.org lawsofstateofill1919illi"
@@ -73,10 +73,10 @@
       "authorOrInstitution": "Supreme Court of Illinois (Cooke, J.)",
       "title": "City of Chicago v. O'Brien, 268 Ill. 228 (decided April 22, 1915)",
       "publicationDate": "1915-04-22",
-      "sourceType": "primary-legislation",
+      "sourceType": "primary-government",
       "accessLevel": "full-text-read",
       "accessed": "2026-12-04",
-      "url": "https://cap-redacted-demo.lil.tools/ill/268/cases/0228-01.json",
+      "url": "https://static.case.law/ill/268/cases/0228-01.json",
       "summary": "Chicago ordinance required anyone furnishing special or private detectives for hire to take a city licence, $100 per annum, fine $25-$200. O'Brien was fined $25. The court held the city had no express or implied power to license private detective agencies and declared the ordinance void.",
       "reliability": "High; official reported decision (Caselaw Access Project text).",
       "limitations": "Court decision, not a statute. It shows the legal position in 1915 only; the later 1919 grant of power (SRC-SEC-004) changed the basis.",
@@ -110,7 +110,7 @@
       "summary": "National mail-order catalogue of the Chicago-headquartered firm; this scan is the Baltimore house edition. Page images checked for printed p. 335 (leaf n336: fireproof safes $40.00-$67.00, wall or desk vault $12.45, fireproof steel box $5.45, Todd's Protectograph check writer $6.75 and $17.50), p. 337 (leaf n338: steel bond box 99 cents; the page refers readers to 'Page 335' for safes), p. 340 (leaf n341: improved bottle capper 79 cents) and p. 524 (leaf n536: front door cylinder lock $7.10, lock sets 65 cents-$3.25, safety night latch $1.39, jimmy-proof night lock $2.49 and lock $4.49 'recommended and specified by burglary insurance companies', padlocks 25 cents-$1.70, keyless combination padlock 85 cents-$1.10). EQT-062 (EQB-007) added printed p. 487 (leaf n500, page image): tire lock chains and tire locks.",
       "reliability": "High for what Ward offered and at what national list price. National mail order supports inferred, not documented, Chicago availability.",
       "limitations": "National mail-order prices, freight extra; safes shipped from Cincinnati in 15-20 days. Catalogue shows availability and price, not ownership. Page locators were corrected in the EQT-040 fixes (R1-08): the earlier 'pp. 336, 338, 341' were archive.org leaf numbers, not printed pages; the leaf offset is +1 near pp. 335-341 and +12 near p. 524. Pages 337 and 340 were checked against page images by the coordinator during those fixes.",
-      "locator": "Printed pp. 335 (leaf n336), 337 (leaf n338), 340 (leaf n341) and 524 (leaf n536); all page images.; EQT-062: p. 487 (leaf n500), page image",
+      "locator": "Printed pp. 335 (leaf n336), 337 (leaf n338), 340 (leaf n341) and 523 (leaf n536); all page images.; EQT-062: p. 487 (leaf n500), page image",
       "geography": "National mail order (Baltimore house edition)",
       "archivalId": "archive.org montgomery-ward-catalogue-106-1927",
       "conflicts": "Edition: the archive.org scan is the Baltimore house edition (cover line 'Catalogue 106 BALTIMORE'; freight and parcel-post rates 'from Baltimore'; goods 'Shipped from our Baltimore Store'), as review EQT-040 (R1-01) confirmed. Earlier versions of this source, and some copies in other workstreams (for example SRC-EDG-012, SRC-EXP-001, SRC-TRN-028, SRC-CER-021, SRC-MED-007, SRC-DOM-001, SRC-ARM-004), describe it as mail order from Chicago; this copy follows the corrected edition. The 1927 Chicago-house edition was not read, so whether its list prices were identical is unverified (likely, not shown). Access levels differ between copies because each workstream records what its own researcher examined."
@@ -121,12 +121,12 @@
       "title": "Moss' Chicago Police Manual",
       "publicationDate": "1923",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/mosschicagopolic00mossrich",
       "summary": "Pocket manual for Chicago police: Illinois felonies (burglary, burglar's tools, burglary with explosives, pp. 20-22), concealed-weapon licensing (pp. 75-76), Illinois Prohibition Act 'Search and Seizure', in force July 1, 1921 (pp. 86-93: definition, excepted articles, prescriptions, utensils, stills, search warrants, vehicle seizure), Chicago ordinances on pawnbrokers (pp. 150-151: $600 licence, record book open to police), impersonating police by wearing the star (sect. 3118, p. 156), and advice that plainclothes officers display the star (p. 255). EQT-050 read the city-ordinance part (pp. 100-173) in full OCR and EQT-051 re-read the officer's-knowledge and general-rules pages; Moss quotes ordinances at Chicago Municipal Code of 1922 section numbers (confirmed against Hoigard v. Yellow Cab, 1926, and the 21 March 1923 amending ordinance). City weapons sections: concealed carry s. 1248 (excuse for persons licensed under an Act of the general assembly and sworn peace officers), officers excepted s. 1252, penalty up to $200 s. 1253, possession or sale of slung-shots and metallic knuckles $10-200 s. 1254, deadly-weapon dealer licence from the Mayor at $100 a year ss. 1255-1256, daily sales report s. 1257, sales only to dealers or permit holders s. 1259, purchase permit from the superintendent of police at $2 refused to persons convicted of any crime and to minors s. 1260, window display ban s. 1261, dealer's register s. 1263; toy firearms and air guns ss. 1265-1272; discharge, minors and fireworks ss. 1226-1229, 1235; dogs ss. 1048-1062 (licence $3, muzzling); pawnbrokers ss. 2904-2922 (licence $600, bond $1,000, 3% a month, memorandum to the pledger, daily report to police); peddlers ss. 2930-2937 (badges by class, 'Chicago Wagon Peddler' plate); second-hand dealers ss. 3497-3502; junk dealers ss. 3519-3531 (pre-1926 numbering); police impersonation s. 3118 (uniform as well as star); public-vehicle drivers barred from having a firearm or blackjack s. 3939; city licence tags ss. 2432-2433, 2741; garage registers ss. 253-259. Officer's knowledge pp. 236-237 (revolver nomenclature and use); general rules pp. 255-258 (complete uniform except on detective duty, equipment always ready, revolver kept in good condition, commanders responsible for city property). EQT-062 read further pages: state gambling statute (pp. 80-81); second-hand dealers, s. 3497 (pp. 122-123); gambling devices and policy, ss. 1573-1574 (pp. 130-132); public garages, ss. 253-259 (pp. 133-135); pawnbrokers, ss. 2904-2922 (pp. 150-153); licences issued by the county and city clerks (about pp. 223 and 229); businesses needing Health Department approval before licence, including milk dealers and milk wagons (pp. 240-241); Bertillon identification and homicide-scene routine (pp. 241-242).",
       "reliability": "High as a period police reference; private commercial compilation.",
-      "limitations": "1923 edition; ordinance numbering is the 1922 code as abridged by the compiler. OCR text only. The 1922 printed code itself was not seen; that a section was still in force in 1927 rests on the absence of amendments in the 1923-28 Council journals and indexes (see SRC-ARM-014). Same work as SRC-OCC-003 and SRC-PRO-020 (duplicate entries for the coordinator).",
+      "limitations": "1923 edition; ordinance numbering is the 1922 code as abridged by the compiler. OCR text only. The 1922 printed code itself was not seen; that a section was still in force in 1927 rests on the absence of amendments in the 1923-28 Council journals and indexes (see SRC-ARM-014). Same work as SRC-OCC-003 and SRC-PRO-020 (duplicate entries for the coordinator). EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 20-22, 75-76, 86-93, 100-173 (city ordinances, 1922 code numbering; EQT-050), 150-151, 156, 236-237 (revolver knowledge), 254-258 (general rules); EQT-062: pp. 80-81, 122-123, 130-135, 150-153, about 223 and 229, 240-242",
       "geography": "Chicago and Illinois",
       "archivalId": "archive.org mosschicagopolic00mossrich (Prelinger Library)",
@@ -138,12 +138,12 @@
       "title": "The Bureau of Prohibition: Its History, Activities and Organization (Service Monographs of the United States Government No. 57)",
       "publicationDate": "1929",
       "sourceType": "secondary-institutional",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/bureauofprohibit001615mbp",
       "summary": "Contemporary administrative history. Read: basic-permit tables (in force July 1, 1927 and June 30, 1928, including physicians' permits by state, Illinois 8,761), nineteen states with no retail druggist permits (Indiana among them), sacramental wine 1922-1928 and an official's 1926 statement on diversion, dealcoholizing plants and near-beer output 1921-1927, whisky sold on prescription FY1928 (Illinois 172,242.26 wine gallons), prescription-book rules, Chicago police non-cooperation statement, chemical laboratories (Chicago branch 8,837 samples FY1928), Chicago field division. EQT-062 read pp. 81-82 (the 'so-called \"padlock\" provision', 41 Stat. L. 314: premises closed for up to one year; 4,268 injunctions granted in fiscal 1928) and p. 168 (the Personnel Section 'issues commissions, badges, identification cards, and travel orders').",
       "reliability": "High; contemporary, built from official reports and hearings.",
-      "limitations": "OCR tables partly garbled; some column alignment inferred. Statements by officials are quoted as given and include a period official's generalizing remark about a religious community that is recorded as his claim, not fact.",
+      "limitations": "OCR tables partly garbled; some column alignment inferred. Statements by officials are quoted as given and include a period official's generalizing remark about a religious community that is recorded as his claim, not fact. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 96-99, 107-108, 152 and enforcement-conditions passages; EQT-062: pp. 81-82, 168",
       "geography": "United States; Chicago Division",
       "archivalId": "archive.org bureauofprohibit001615mbp"
@@ -169,7 +169,7 @@
       "authorOrInstitution": "Supreme Court of Illinois (Carter, C.J.)",
       "title": "People v. Jennings, 252 Ill. 534 (decided December 21, 1911)",
       "publicationDate": "1911-12-21",
-      "sourceType": "primary-legislation",
+      "sourceType": "primary-government",
       "accessLevel": "full-text-read",
       "accessed": "2026-12-04",
       "url": "https://static.case.law/ill/252/cases/0534-01.json",
@@ -453,12 +453,12 @@
       "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1919-20 (vol. 89): detective agency ordinance of March 10, 1920",
       "publicationDate": "1920-03-10",
       "sourceType": "primary-government",
-      "accessLevel": "full-text-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/proceedingsofcit89chic",
       "summary": "Full text of the ordinance licensing detective agencies and private detectives: licence issued by the Mayor after a police investigation; fees $25 (private detective), $125 (agency with six or fewer operatives), $250 (more than six); bond $500 (detective) or $1,000 (agency); five citizen references, US citizenship and three years' experience as a detective, in the Secret Service, a sheriff's office or the police above patrolman; certificate posted; officers and patriotic associations exempt; employees of a licensee need no licence (s. 9); confidentiality duty (s. 10); fines $100-200; a firm whose non-office employees all work 'in full uniform' is not a detective agency. No weapons clause was noted.",
       "reliability": "Official Council record of the passed ordinance.",
-      "limitations": "1920 text; amended April 7, 1920 (p. 2521, not read) and carried into the 1922 code as chapter XXIII, whose printed wording was not seen. OCR text.",
+      "limitations": "1920 text; amended April 7, 1920 (p. 2521, not read) and carried into the 1922 code as chapter XXIII, whose printed wording was not seen. OCR text. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 2178-2180",
       "geography": "Chicago"
     },
@@ -468,12 +468,12 @@
       "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1923-24 (vol. 97): detective photo identification card ordinance, January 2 and 23, 1924",
       "publicationDate": "1924-01-02",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/proceedingsofcit97chic",
       "summary": "An ordinance of January 2, 1924 would have required photographic identification cards for detective-agency operatives (amending s. 1043, repealing s. 1034); on January 23, 1924 it was reconsidered and referred back, so it did not take effect.",
       "reliability": "Official Council record.",
-      "limitations": "OCR text; page numbers not recorded in the dossier beyond the meeting dates.",
+      "limitations": "OCR text; page numbers not recorded in the dossier beyond the meeting dates. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "meetings of January 2 and 23, 1924",
       "geography": "Chicago"
     },
@@ -498,12 +498,12 @@
       "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1923 (vol. 95 or 96): Council bill restating the powers in Article V, section 1 of the Cities and Villages Act (May 1923)",
       "publicationDate": "1923-05",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": null,
       "summary": "The power list restated in a May 1923 Council bill includes clause 91 (detective agencies, private detectives) and clause 95 (junk dealers); it contains no fortune-telling power.",
       "reliability": "Official Council record.",
-      "limitations": "Volume (95 or 96) and page not fixed in the dossier; OCR text.",
+      "limitations": "Volume (95 or 96) and page not fixed in the dossier; OCR text. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "the power list (May 1923)",
       "geography": "Chicago",
       "archivalId": "archive.org Journal of the Proceedings series (proceedingsofcit95chic or proceedingsofcit96chic; volume not confirmed)"
@@ -546,12 +546,12 @@
       "title": "Journal of the Proceedings of the City Council of the City of Chicago, vol. 104 (1927-1928): police vehicles, Thompson submachine guns, teletypes and the ordinance of 3 January 1928",
       "publicationDate": "1928",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/proceedingsofcit104chic",
       "summary": "Order passed 25 May 1927 (pp. 286-288): twenty 7-passenger Cadillac touring cars at $3,974.50 each with two spotlights, a siren horn, 'one approved gun rack', a gong transferred from the old car, heater, linoleum floor and reinforced auxiliary seats, less trade-ins of 17 old Cadillacs (T-15 to T-57); two Peerless touring cars at $3,450 equipped the same way; limousines. Report of purchases, 25 July 1927 (about pp. 897-898): Morkrum-Kleinschmidt No. 12 page teletypes for the Department of Police. Finance Committee, 2 November 1927 (p. 1245), passed 46-0 (p. 1404): five Thompson submachine guns 'complete' at $175.00 each, five fifty-round drum magazines at $21.00, five gun carrying cases at $20.00 and five magazine cases at $6.00 from the Detective Publishing Company, 1029 South Wabash Avenue, on the superintendent's recommendation of 27 October 1927. Passed 30 November 1927 (p. 1471): 114 motorcycles with sidecars from the Excelsior company at '$489.25' each, amended 14 December 1927 (p. 1505) to '$449.25' from the 'Excelsior Motor Manufacturing and Supply Company'. Finance Committee, 14 December 1927 (pp. 1505-1506): six International Harvester SF-36 1 1/2-ton chassis at $2,100 and six patrol bodies at $2,262. Policewoman employed at $2,500 from 21 December 1927 (p. 1586). Ordinance of 3 January 1928 (pp. 1696-1697): amends code ss. 3065-3067 and 3084, creates the offices of commissioner of police, deputies and criminologist, and renames the Superintendent of Police the Commissioner. 1928 appropriation (about pp. 1934-1937): Captain 55, Lieutenant 140, Sergeant 599, patrolmen lump sum, 'Policewoman, not to exceed 31', Identification Division, operators 112 + 13.",
       "reliability": "High for what the city authorised and appropriated; official records.",
-      "limitations": "Authorisations, not proof of delivery or use. OCR text; page images not checked; the two motorcycle prices conflict in the OCR.",
+      "limitations": "Authorisations, not proof of delivery or use. OCR text; page images not checked; the two motorcycle prices conflict in the OCR. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 286-288, about 897-898, about 1089, about 1189-1190, 1245, 1404, 1471, 1505-1506, 1586, 1696-1697, about 1934-1937",
       "geography": "Chicago"
     },
@@ -1016,14 +1016,14 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Ward catalogue No. 106 (1927) lists seven grades of door lock and lock set on one page (p. 524, image checked). Hardware of this kind was fitted to virtually every dwelling; 'common' refers to separate purchase of better locks. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02).",
+        "basis": "Ward catalogue No. 106 (1927) lists seven grades of door lock and lock set on one page (p. 523, image checked). Hardware of this kind was fitted to virtually every dwelling; 'common' refers to separate purchase of better locks. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02).",
         "geographicNotes": "Mail-order prices are national; rented flats and rooming houses usually came with whatever the landlord fitted."
       },
       "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 524",
+          "locator": "p. 523 (leaf n536)",
           "supports": "Lock types, finishes, keys and 1927 prices."
         }
       ],
@@ -1031,7 +1031,7 @@
         "What share of Chicago flats had cylinder (pin-tumbler) locks on the street door rather than bit-key locks?",
         "Local hardware-store prices in Chicago against the Ward list."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "lock set",
         "mortise lock",
@@ -1076,14 +1076,14 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Ward 1927 lists it at $7.10 (p. 524), more than ten times the cheapest inside set (SRC-SEC-007). Derived: about 4.7 hours at the Chicago carpenters' union scale of $1.50 an hour (SRC-ECO-001), or about 14.5 hours at the NICB unskilled male average of 49 cents (SRC-ECO-013); historical-economics.md section 4.1. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02).",
+        "basis": "Ward 1927 lists it at $7.10 (p. 523), more than ten times the cheapest inside set (SRC-SEC-007). Derived: about 4.7 hours at the Chicago carpenters' union scale of $1.50 an hour (SRC-ECO-001), or about 14.5 hours at the NICB unskilled male average of 49 cents (SRC-ECO-013); historical-economics.md section 4.1. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02).",
         "geographicNotes": "Middle-class front doors and shops more than tenement doors."
       },
       "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 524",
+          "locator": "p. 523 (leaf n536)",
           "supports": "Description, dimensions, three flat keys, $7.10."
         },
         {
@@ -1095,7 +1095,7 @@
       "unresolvedQuestions": [
         "How common were such locks on Chicago two-flat and apartment street doors?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "cylinder front door lock",
         "flat key"
@@ -1135,20 +1135,20 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Standard interior hardware; Ward's cheapest set at 65 cents (p. 524). 'Ubiquitous' is an inference from its universal fitting in period housing; ownership data were not read. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02). Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
+        "basis": "Standard interior hardware; Ward's cheapest set at 65 cents (p. 523). National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02). Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
       },
       "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 524",
+          "locator": "p. 523 (leaf n536)",
           "supports": "Model, prices 65 cents, $1.69, bathroom set $1.95."
         }
       ],
       "unresolvedQuestions": [
         "Survey data on interior locks in Chicago housing not located."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "skeleton-key lock"
       ],
@@ -1186,20 +1186,20 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Ward 1927 sells it at $1.39 (p. 524) as an everyday household add-on. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
+        "basis": "Ward 1927 sells it at $1.39 (p. 523) as an everyday household add-on. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 524",
+          "locator": "p. 523 (leaf n536)",
           "supports": "Safety Night Latch, $1.39, usual retail $2.50 claimed."
         }
       ],
       "unresolvedQuestions": [
         "Chicago landlord practice on night latches in flats."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "night latch",
         "safety night latch"
@@ -1232,13 +1232,13 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Ward 1927 (p. 524) lists both at $2.49 and $4.49. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
+        "basis": "Ward 1927 (p. 523) lists both at $2.49 and $4.49. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 524",
+          "locator": "p. 523 (leaf n536)",
           "supports": "Two models, prices, insurer endorsement wording."
         },
         {
@@ -1250,7 +1250,7 @@
       "unresolvedQuestions": [
         "Which burglary insurers' schedules actually credited these locks, and by how much?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "jimmy-proof lock",
         "interlocking bolt"
@@ -1300,20 +1300,20 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Ward 1927 'Safety Padlocks' block lists eight padlock types from 25 cents to $1.70 (p. 524, image checked). National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
+        "basis": "Ward 1927 'Safety Padlocks' block lists eight padlock types from 25 cents to $1.70 (p. 523, image checked). National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 524",
+          "locator": "p. 523 (leaf n536)",
           "supports": "Types, materials, prices, uses (garage, barn, spare tire, R.F.D. mail box)."
         }
       ],
       "unresolvedQuestions": [
         "Commercial and warehouse padlock grades sold through Chicago hardware jobbers."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "safety padlock",
         "pin tumbler padlock",
@@ -1355,20 +1355,20 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Ward 1927 p. 524. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
+        "basis": "Ward 1927 p. 523. National mail order (Ward, Baltimore house edition scanned) supports inferred, not documented, Chicago availability (availability-methodology; review EQT-040, R1-02)."
       },
       "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-SEC-007",
-          "locator": "p. 524",
+          "locator": "p. 523 (leaf n536)",
           "supports": "Three variants, 85 cents to $1.10, luminous dial option."
         }
       ],
       "unresolvedQuestions": [
         "Radium-paint dials: the health hazard to dial painters was emerging in 1927-1928; whether padlock dials used the same paint is unverified."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "keyless padlock",
         "radium dial"
@@ -1431,7 +1431,7 @@
         "Chicago dealers' prices for brand-name office safes (Mosler, Herring-Hall-Marvin, Diebold, York, Cary) not found.",
         "Share of 1927 safes on the market that carried UL labels."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "fireproof safe",
         "inner door",
@@ -1506,7 +1506,7 @@
       "unresolvedQuestions": [
         "Domestic uptake unknown."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "wall or desk vault"
       ],
@@ -1556,7 +1556,7 @@
       "unresolvedQuestions": [
         "Prevalence in working-class households."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "bond box",
         "cash box",
@@ -1615,7 +1615,7 @@
         "UL burglary-resistive safe label designations in use by 1927 not read.",
         "Chicago insurance rate schedule for mercantile safe burglary policies."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "burglar-proof safe",
         "money chest",
@@ -1683,7 +1683,7 @@
       "unresolvedQuestions": [
         "Which Chicago banks' vault doors and time locks (makers, dates) are documented?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "productionPeriod": {
         "start": "1874",
         "end": null,
@@ -1749,12 +1749,12 @@
       "unresolvedQuestions": [
         "Which glass and armor products were used; prices of bullet-resisting glass in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "country banks",
         "small-town state banks"
       ],
-      "legalConsiderations": "Bank employees carrying pistols needed no special licence on bank premises in the sources read; carrying concealed outside needed a licence (see EQ-SEC-0037).",
+      "legalConsiderations": "Bank employees carrying pistols needed no special licence on bank premises in the sources read; carrying a concealed pistol off the premises was an offence under s. 4 of the 1925 act unless an on-duty exemption applied; the pre-1925 carry licence had been repealed (EQ-SEC-0037).",
       "narrativeRelevance": "A teller with a pistol in the cash drawer and a shotgun behind the cage is documented Illinois practice, not frontier fiction.",
       "artworkBrief": "Small-town bank interior: oak counter topped by a heavy bronze grille, thick greenish glass panels, a steel plate below the counter; a shotgun rack in the back office."
     },
@@ -1766,7 +1766,7 @@
       "canonicalName": "Bank vault and safe deposit boxes",
       "category": "security-and-investigation",
       "subcategory": "safes-and-vaults",
-      "description": "Banks and safe-deposit companies housed customers' valuables in rented boxes inside vaults. UL tested safe deposit box sections (received in sections of 20 to 50 boxes) to grade their resistance, and bank vault alarm systems could cost $5,000-$10,000 with wiring embedded in concrete walls. In Chicago, safe deposit boxes were the normal place for bonds, deeds and jewelry of the middle and upper classes.",
+      "description": "Banks and safe-deposit companies housed customers' valuables in rented boxes inside vaults. UL tested safe deposit box sections (received in sections of 20 to 50 boxes) to grade their resistance, and bank vault alarm systems could cost $5,000-$10,000 with wiring embedded in concrete walls. In Chicago, safe deposit boxes were a usual place offered by banks for bonds, deeds and jewelry of the middle and upper classes.",
       "introduction": {
         "date": null,
         "note": "Long-established; UL testing from 1921."
@@ -1794,7 +1794,7 @@
         "Annual rental price of a Chicago safe deposit box in 1927.",
         "Rules for access (signature cards, two keys) in Chicago banks in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "safety deposit box",
         "safe deposit vault"
@@ -1841,7 +1841,7 @@
         "Chicago building or fire code limits on barred windows (fire egress) in 1927.",
         "Prices for window guards in Chicago hardware catalogs."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "window guard",
         "steel shutter",
@@ -1893,7 +1893,7 @@
         "Names, addresses and subscriber numbers of Chicago alarm companies in 1927.",
         "Typical installation price for a small Chicago store."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "burglar alarm",
         "local alarm",
@@ -1958,7 +1958,7 @@
         "Which central station companies operated in Chicago in 1927, and where were their offices?",
         "Monthly subscription rates."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "central station",
         "central office",
@@ -2010,7 +2010,7 @@
       "unresolvedQuestions": [
         "How were holdup alarms triggered in 1927 Chicago banks (foot rails, buttons)? Record only what was installed, not how to avoid it."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "holdup alarm",
         "hold-up system"
@@ -2065,7 +2065,7 @@
         "Chicago insurance requirements for watchman service with recording clocks.",
         "No 1927 price found for a watchman's clock with station keys (placeholder price observation PR-SEC-0031 removed)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "watchman's clock",
         "watchclock",
@@ -2121,7 +2121,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Watchmen were a routine occupation in industrial Chicago; Illinois Crime Survey counts watchmen among those killed on duty (homicide chapter)."
+        "basis": "Watchmen were a documented occupation in Chicago: the 1927 city appropriation ordinance pays watchmen (PR-SEC-0036, SRC-ECO-007); Illinois Crime Survey counts watchmen among those killed on duty (homicide chapter)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -2129,13 +2129,18 @@
           "sourceId": "SRC-SEC-001",
           "locator": "pp. 340-342; homicide tables",
           "supports": "Private detectives employed by state's attorneys; watchmen killed on duty; protective associations."
+        },
+        {
+          "sourceId": "SRC-ECO-007",
+          "locator": "appropriation ordinance, Department of Gas and Electricity about p. 5200; Municipal Pier about p. 5236; pipe yards about p. 5269",
+          "supports": "City-employed watchmen in the 1927 appropriation ordinance."
         }
       ],
       "unresolvedQuestions": [
         "Chicago watchman wages in 1927.",
         "Licensing of private guards and special policemen under Chicago ordinance."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "night watchman",
         "special officer",
@@ -2190,7 +2195,7 @@
       "unresolvedQuestions": [
         "What badge or commission card did bank guards carry?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "bank guards",
         "vigilance committee",
@@ -2247,7 +2252,7 @@
         "What handcuffs did the Chicago Police Department issue or require officers to buy in 1927?",
         "Police supply prices for handcuffs in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "handcuffs",
         "bracelets",
@@ -2313,7 +2318,7 @@
         "Cook County Jail and Chicago police use of leg irons and come-alongs in 1927.",
         "Illinois Crime Survey jail chapters mention escape precautions; search for restraint references not completed."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "leg irons",
         "nippers",
@@ -2358,7 +2363,7 @@
       "unresolvedQuestions": [
         "Police-supply price of a complete outfit in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "finger print outfit",
         "inking slab",
@@ -2445,7 +2450,7 @@
         "Size of the Chicago Police Bureau of Identification files in 1927 and any patrolmen detailed to it (five appropriated posts are documented).",
         "Whether Chicago routinely sent cards to Washington in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "finger print record",
         "identification bureau",
@@ -2514,7 +2519,7 @@
       "unresolvedQuestions": [
         "When did the Chicago police stop taking Bertillon measurements of arrestees?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "Bertillon measurements",
         "signaletics",
@@ -2574,7 +2579,7 @@
       "unresolvedQuestions": [
         "Names and number of Chicago police photographers and the criminologist in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "homicide squad",
         "criminologist",
@@ -2628,7 +2633,7 @@
       "unresolvedQuestions": [
         "Form and labelling of the containers (glass jars, seals, labels)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "sealed container",
         "specimen"
@@ -2693,7 +2698,7 @@
       "unresolvedQuestions": [
         "Where Chicago police stored exhibits and seized liquor in 1927; property-room records."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "exhibits",
         "case file",
@@ -2745,7 +2750,7 @@
       "unresolvedQuestions": [
         "Laboratory location and equipment in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "Cook County"
       ],
@@ -2789,7 +2794,7 @@
       "unresolvedQuestions": [
         "Address and staff of the Chicago branch laboratory in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "Bureau of Prohibition (Treasury)"
       ],
@@ -2845,7 +2850,7 @@
         "Whether Chicago police or coroner retained any firearms examiner in 1927.",
         "No firearms examiner or laboratory post appears in the 1927 or 1928 police appropriations."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "forensic ballistics",
         "firearms identification"
@@ -2902,7 +2907,7 @@
       "unresolvedQuestions": [
         "Any use of deception tests by Chicago police or private detectives in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "deception test",
         "systolic blood pressure deception test"
@@ -2952,7 +2957,7 @@
       "unresolvedQuestions": [
         "None for 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "Do not place a Chicago crime laboratory, police firearms comparison microscope or Northwestern forensic courses in 1927."
       ],
@@ -3015,7 +3020,7 @@
         "Did detectives carry identification cards in 1927?",
         "Survivor of the merge of EQ-OCC-0003 (review EQT-040, section 4). The two records classified the star differently (institutional here, restricted in OCC); reconciled to restricted (the ordinance) with an availability observation for institutional issue, as availability-methodology prescribes. 'The 1922 code' and 'the 1923 text' are the same ordinance as printed in Moss (1923)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "star",
         "star number"
@@ -3048,7 +3053,7 @@
       "canonicalName": "Private detective agency credentials and municipal licence",
       "category": "security-and-investigation",
       "subcategory": "credentials",
-      "description": "In 1927 Illinois had no state licensing of private detectives; the state licensing act was approved on 26 June 1933 and amended in 1937. Chicago's earlier ordinance requiring a $100 annual licence for anyone furnishing special or private detectives for hire was held void in City of Chicago v. O'Brien (1915) because the Cities and Villages Act gave no such power. The legislature's 1919 amendment of the Act (clause 91) empowered city councils 'to tax, license and regulate ... detective agencies, private detectives'; the 1922 Chicago Municipal Code contains a section on detective agencies whose terms were not read. Agencies issued their own identification cards and badges to operatives; the Illinois Crime Survey reports that about half of Illinois counties hired private detectives for state's attorneys. The licence terms are now known from the 1920 ordinance and its 1926 amendment (see availability basis); the printed 1922 wording was not seen. An agency's store detective could also hold a special patrolman's appointment, made by the superintendent of police at the agency's request under Chicago Code s. 1921; he stayed the agency's paid employee and was not a regular police officer (SRC-SEC-039; agency rates in EQ-SEC-0069).",
+      "description": "In 1927 Illinois had no state licensing of private detectives; the state licensing act was approved on 26 June 1933 and amended in 1937. Chicago's earlier ordinance requiring a $100 annual licence for anyone furnishing special or private detectives for hire was held void in City of Chicago v. O'Brien (1915) because the Cities and Villages Act gave no such power. The legislature's 1919 amendment of the Act (clause 91) empowered city councils 'to tax, license and regulate ... detective agencies, private detectives'; the 1922 Chicago Municipal Code contains a section on detective agencies. Agencies issued their own identification cards and badges to operatives; the Illinois Crime Survey reports that about half of Illinois counties hired private detectives for state's attorneys. The licence terms are now known from the 1920 ordinance and its 1926 amendment (see availability basis); the printed 1922 wording was not seen. An agency's store detective could also hold a special patrolman's appointment, made by the superintendent of police at the agency's request under Chicago Code s. 1921; he stayed the agency's paid employee and was not a regular police officer (SRC-SEC-039; agency rates in EQ-SEC-0069).",
       "introduction": {
         "date": null,
         "note": "Municipal licensing power from 1919 (or earlier, unverified); state licensing act of 26 June 1933 (amended 1937)."
@@ -3123,7 +3128,7 @@
         "Design of agency badges and cards (Pinkerton's, Burns, Thiel and local agencies) in 1927.",
         "Whether private detectives could carry concealed pistols under the Illinois licence system (EQ-SEC-0037)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "private detective",
         "detective agency",
@@ -3218,7 +3223,7 @@
         "Enactment year and fee of the 1919 licence; number of licences issued by the Chicago police before July 1925.",
         "Date in force of the 1925 act: this record has 3 July 1925 (People v. Niemoth), while the informations in People v. Sheldon say 1 July 1925 (EQT-081; unresolved)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "permit to carry",
         "licence to carry concealed"
@@ -3278,7 +3283,7 @@
         "Prevalence in Chicago offices; other makers (F&E, Paymaster, Hedman).",
         "Survivor of the merge of EQ-OCC-0028 (review EQT-040, section 4). The page was recorded here as p. 336 and in OCC as p. 335; the page image footer reads 335 (leaf n336), corrected here (R1-08)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "check writer",
         "check protector",
@@ -3349,7 +3354,7 @@
       "unresolvedQuestions": [
         "Chicago banks' standard check stock in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "safety paper",
         "PROTOD",
@@ -3397,7 +3402,7 @@
       "unresolvedQuestions": [
         "Chicago civil fingerprint bureaus in 1927; bank or bonding company use of employee fingerprints."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "finger print registration",
         "identification card"
@@ -3438,7 +3443,7 @@
         "Illinois notary statute in force in 1927: appointment, bond, seal requirement and fees.",
         "Prices of notarial seal presses in 1927 stationers' catalogs."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "notarial seal",
         "seal press"
@@ -3486,7 +3491,7 @@
       "unresolvedQuestions": [
         "Whether Form 1403 numbering or appearance changed by 1927 (later regulations not read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "prescription blank",
         "Form 1403",
@@ -3554,7 +3559,7 @@
       "unresolvedQuestions": [
         "How the Illinois Attorney General's permits were administered in Chicago in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "permit to prescribe",
         "Form 1404",
@@ -3617,7 +3622,7 @@
         "Retail price of a pint of prescription whiskey in a Chicago drugstore in 1927.",
         "Which Chicago pharmacies held permits."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "medicinal whiskey",
         "prescription liquor",
@@ -3676,7 +3681,7 @@
       "unresolvedQuestions": [
         "Chicago dealers in sacramental wine and Chicago volumes in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "sacramental wine",
         "altar wine",
@@ -3736,7 +3741,7 @@
         "Retail price of near beer by the bottle in Chicago in 1927.",
         "Brands brewed in Chicago in 1927 (for text, not artwork)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "near beer",
         "cereal beverage",
@@ -3795,7 +3800,7 @@
         "Chicago jeweler or department store advertisements for flasks in 1927, with prices.",
         "Arrest practice for flask possession in Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "hip flask",
         "pocket flask"
@@ -3859,7 +3864,7 @@
       "unresolvedQuestions": [
         "Chicago enforcement against hardware sellers under sec. 18."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "bottle capper",
         "crown caps"
@@ -3914,7 +3919,7 @@
       "unresolvedQuestions": [
         "Trading and prices of warehouse certificates in Chicago in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "warehouse certificate",
         "warehouse receipt",
@@ -3960,7 +3965,7 @@
       "unresolvedQuestions": [
         "Which proprietary tonics were prosecuted in Chicago in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "flavoring extract",
         "tonic",
@@ -4024,7 +4029,7 @@
       "unresolvedQuestions": [
         "Retail prices in Chicago speakeasies in 1927 (glass of beer, shot) from contemporary sources."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "intoxicating liquor",
         "beer running",
@@ -4070,7 +4075,7 @@
       "unresolvedQuestions": [
         "Chicago arrest and seizure statistics for stills in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "still",
         "mash",
@@ -4116,7 +4121,7 @@
       "unresolvedQuestions": [
         "Chicago prosecutions for possession of burglar's tools in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "burglar's tools",
         "picklock",
@@ -4157,7 +4162,7 @@
       "unresolvedQuestions": [
         "Poisoning cases from denatured alcohol in Chicago in 1927 (coroner records)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "denatured alcohol",
         "industrial alcohol",
@@ -4228,7 +4233,7 @@
         "What did the 1927 permit look like, and how many were issued in 1926-27? (Chicago Police annual reports not reached.)",
         "How did dealers and police treat the out-of-city delivery exemption and mail-order purchases in practice?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-SEC-0056",
@@ -4289,7 +4294,7 @@
         "Did dealers, police or courts treat ordinary sheath knives, or blackjacks (not named in s. 1255), as weapons 'of like character' needing the dealer licence?",
         "How many dealer licences were issued in 1926-27?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-SEC-0057",
@@ -4322,7 +4327,7 @@
         "How thoroughly the police used daily pawn reports in 1927; whether a central pawn detail existed.",
         "Number of licensed pawnshops in Chicago in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "Required by city ordinance; failure to keep or report was a licence offence.",
       "occupationalAssociations": [
         "pawnbroker",
@@ -4365,7 +4370,7 @@
       "unresolvedQuestions": [
         "Licence fee and number of second-hand dealers in 1927; enforcement practice."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "City ordinance; the record of the seller's race shows how the law sorted people (see race-and-access proposals).",
       "occupationalAssociations": [
         "second-hand dealer",
@@ -4412,7 +4417,7 @@
       "unresolvedQuestions": [
         "Whether the register was a printed police form; how often police inspected garage registers in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "City ordinance; licence revocation for breach.",
       "occupationalAssociations": [
         "garage keeper",
@@ -4455,7 +4460,7 @@
       "unresolvedQuestions": [
         "Steering and ignition locks fitted by car makers in 1927, and insurers' requirements for them."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "case-hardened steel chain",
         "brass or steel padlock body"
@@ -4507,7 +4512,7 @@
       "unresolvedQuestions": [
         "Size and filing of the Chicago police photograph collection in 1927; whether photographs were shared with other cities by mail."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "police photographer",
         "identification bureau clerk",
@@ -4551,7 +4556,7 @@
       "unresolvedQuestions": [
         "Whether Chicago banks offered night depositories in 1927, and the form of the depositor's bag and key."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "theatre manager",
         "hotel cashier",
@@ -4623,7 +4628,7 @@
         "Bondsmen's charges in Chicago in 1927 itself; the nearest Chicago figures are $75 on $1,500 bail (5 per cent) in 1915 and $225 in 1916 (UQ-241). Beeley, The Bail System in Chicago (1927), not read, is the best lead.",
         "Form of the bond document."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "State criminal procedure; forfeiture judgments were collectable from sureties, though in 1919 only $20,000 of over $1,400,000 forfeited in Chicago was collected. No statute licensed bondsmen or capped their charges in 1927. The act regulating the business of giving bail was approved 29 June 1931 (L. 1931, p. 437): a $5,000 deposit, a collateral affidavit with each bond, a $25 licence, and a maximum of 10 per cent of the first $100 and 5 per cent of each further $100; anyone giving bail for a fee in more than two unrelated cases a month was in the business.",
       "occupationalAssociations": [
         "bondsman",
@@ -4668,7 +4673,7 @@
       "unresolvedQuestions": [
         "Extent of slot machines in Chicago cigar stores and saloons in 1927 and the police response."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "Possession and keeping prohibited by state and city law.",
       "acquisitionChannels": [
         "unknown"
@@ -4706,7 +4711,7 @@
       "unresolvedQuestions": [
         "Policy in Bronzeville in 1927 before the 1930s accounts; police practice on slips."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "City ordinance offence of possession.",
       "gameDesignNotes": "Proposal (following design/equipment-and-possessions.md and OD-GDI-07): period law is setting, surfaced through access, risk and records; no statistics.",
       "artworkBrief": "Small printed slips with columns of numbers (invented), a pencil stub, held in a palm; no real wheel names."
@@ -4746,7 +4751,7 @@
       "unresolvedQuestions": [
         "Number of Chicago drugstores holding permits in 1927; withdrawal limits per quarter."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "Federal permit; revocable.",
       "occupationalAssociations": [
         "pharmacist",
@@ -4793,7 +4798,7 @@
       "unresolvedQuestions": [
         "Chicago padlock cases in 1927 and the form of the posted notice."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "Civil injunction with the effect of a penalty, as Schmeckebier's quoted authority says.",
       "gameDesignNotes": "Proposal (following design/equipment-and-possessions.md and OD-GDI-07): period law is setting, surfaced through access, risk and records; no statistics.",
       "artworkBrief": "A shuttered cafe door with a heavy padlock through a hasp and a printed court notice pasted beside it; passers-by glancing; invented court wording, no real seal."
@@ -4828,7 +4833,7 @@
       "unresolvedQuestions": [
         "Badge and card design in 1927; whether the card carried a photograph."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "Impersonating a federal officer was an offence (federal law, not sourced here).",
       "occupationalAssociations": [
         "prohibition agent"
@@ -4905,7 +4910,7 @@
         "Rates charged by Chicago agencies to private clients in 1927 (divorce evidence, shadowing, retainers) (UQ-257); an Illinois county paid $10 per investigator-day plus expenses in 1930-32.",
         "Pay of agency operatives in Chicago (UQ-205)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics)."
     },
     {
@@ -5000,7 +5005,7 @@
         "Professional bondsmen's fees in 1927 (UQ-241).",
         "Year the capital-case assigned-counsel fee limits were enacted (UQ-262)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "gameDesignNotes": "Proposal only (follows owner-approved direction in design/equipment-and-possessions.md: money as means and obligations, significant purchases read against labour time; no mechanics).",
       "anachronismWarnings": [
         "No Cook County Public Defender before 1 October 1930."
@@ -5057,7 +5062,7 @@
         "Other Chicago armoured car or payroll services in 1927."
       ],
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -5087,7 +5092,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0002",
@@ -5103,7 +5108,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0003",
@@ -5119,7 +5124,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0004",
@@ -5135,7 +5140,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0005",
@@ -5151,7 +5156,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0006",
@@ -5167,7 +5172,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0007",
@@ -5183,7 +5188,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "Catalog claims usual retail price $2.50 (see next observation)."
     },
     {
@@ -5199,7 +5204,7 @@
       "observationType": "documented",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-SEC-007",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "Comparative retail figure asserted by Ward's copy; advertising claim, not an observed store price."
     },
     {
@@ -5216,7 +5221,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0010",
@@ -5232,7 +5237,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0011",
@@ -5248,7 +5253,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0012",
@@ -5265,7 +5270,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "A larger version listed at 68 cents."
     },
     {
@@ -5282,7 +5287,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524"
+      "locator": "p. 523 (leaf n536)"
     },
     {
       "id": "PR-SEC-0014",
@@ -5299,7 +5304,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "Two sizes, $1.30 and $1.70."
     },
     {
@@ -5316,7 +5321,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "Also $5.95 per dozen with a master key."
     },
     {
@@ -5334,7 +5339,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-SEC-007",
       "seller": "Montgomery Ward & Co.",
-      "locator": "p. 524",
+      "locator": "p. 523 (leaf n536)",
       "notes": "85 cents nickeled; 98 cents solid brass; $1.10 brass with luminous dial."
     },
     {
@@ -5557,12 +5562,12 @@
       "currency": "USD",
       "unit": "per barrel",
       "priceType": "wholesale",
-      "date": "1924",
+      "date": "1924-11-17",
       "place": "Chicago",
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-SEC-001",
-      "locator": "p. 916",
+      "locator": "p. 915 (leaf n950)",
       "notes": "Chicago Daily News 1924 quoted in the Illinois Crime Survey: $50 a barrel or more, against $35 for production and 'fixing'. Quoted journalism, three years before 1927."
     },
     {
@@ -6135,6 +6140,40 @@
       "confidence": "strongly-inferred",
       "sourceId": "SRC-SEC-063",
       "notes": "Reported 'about $60,000'. Institutional cost, not a consumer price. OCR only."
+    },
+    {
+      "id": "PR-SEC-0065",
+      "equipmentId": "EQ-SEC-0055",
+      "itemAsListed": "Permit to purchase a concealable weapon (s. 1260)",
+      "amount": 2.0,
+      "currency": "USD",
+      "unit": "per permit",
+      "priceType": "license",
+      "date": "1923",
+      "place": "Chicago",
+      "seller": "City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-008",
+      "locator": "pp. 118-119 (s. 1260)",
+      "notes": "Fee as printed in 1923 (1922 code); in force in 1927 strongly-inferred. OCR text."
+    },
+    {
+      "id": "PR-SEC-0066",
+      "equipmentId": "EQ-SEC-0056",
+      "itemAsListed": "Deadly-weapon dealer's licence (ss. 1255-1256)",
+      "amount": 100.0,
+      "currency": "USD",
+      "unit": "per year",
+      "priceType": "license",
+      "date": "1923",
+      "place": "Chicago",
+      "seller": "City of Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-008",
+      "locator": "p. 117 (ss. 1255-1256)",
+      "notes": "Fee as printed in 1923 (1922 code); in force in 1927 strongly-inferred. OCR text."
     }
   ],
   "availabilityObservations": [
@@ -6475,7 +6514,7 @@
       "id": "REL-SEC-0008",
       "from": "EQ-SEC-0011",
       "to": "EQ-SEC-0012",
-      "type": "requires",
+      "type": "optional-accessory",
       "basis": "documented",
       "confidence": "strongly-inferred",
       "sourceIds": [
@@ -6634,8 +6673,8 @@
     },
     {
       "id": "REL-SEC-0022",
-      "from": "EQ-SEC-0029",
-      "to": "EQ-SEC-0051",
+      "from": "EQ-SEC-0051",
+      "to": "EQ-SEC-0029",
       "type": "storage-or-transport",
       "basis": "documented",
       "confidence": "independently-corroborated",
@@ -6680,7 +6719,7 @@
       "sourceIds": [
         "SRC-SEC-008"
       ],
-      "note": "Carry licence by application to the chief of police."
+      "note": "Pre-1925 only: the 1919 carry licence (by application to the chief of police) was repealed in 1925 and was not available to a 1927 investigator."
     },
     {
       "id": "REL-SEC-0027",
@@ -7018,18 +7057,6 @@
       "note": "Bonds and sureties’ affidavits were sworn documents; whether notarised in Cook County is not shown. Inference."
     },
     {
-      "id": "REL-SEC-0058",
-      "from": "EQ-SEC-0063",
-      "to": "EQ-SEC-0022",
-      "type": "alternative-to",
-      "basis": "inferred",
-      "confidence": "weakly-inferred",
-      "sourceIds": [
-        "SRC-SEC-001"
-      ],
-      "note": "Bail ends custody; inference."
-    },
-    {
       "id": "REL-SEC-0059",
       "from": "EQ-SEC-0065",
       "to": "EQ-CER-0016",
@@ -7067,8 +7094,8 @@
     },
     {
       "id": "REL-SEC-0062",
-      "from": "EQ-SEC-0066",
-      "to": "EQ-SEC-0044",
+      "from": "EQ-SEC-0044",
+      "to": "EQ-SEC-0066",
       "type": "requires",
       "basis": "documented",
       "confidence": "directly-documented",
@@ -7148,18 +7175,6 @@
         "SRC-SEC-008"
       ],
       "note": "Prisoners were moved in the patrol wagon; restraints for transfer. Inference."
-    },
-    {
-      "id": "REL-SEC-0069",
-      "from": "EQ-SEC-0053",
-      "to": "EQ-SEC-0058",
-      "type": "alternative-to",
-      "basis": "inferred",
-      "confidence": "weakly-inferred",
-      "sourceIds": [
-        "SRC-SEC-008"
-      ],
-      "note": "Ordinary tools in a dealer’s stock versus the same tools as statutory burglar’s tools: intent decides. Inference."
     },
     {
       "id": "REL-SEC-0070",

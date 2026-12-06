@@ -880,3 +880,77 @@ No new conflict was found. These items, raised in EQT-086, are still open in the
 | EQ-CER-0053 | reviewed | no |
 | EQ-CER-0054 | reviewed | no |
 | EQ-CER-0055 | reviewed-with-findings (R5-A-29) | no |
+
+## 8. Resolution (EQT-088)
+
+Status: resolved by the integrator, 2026-12-06. Nothing committed. Each should-fix finding that turned on a source was checked against it before any change. The edits were made with scripts kept outside the repository (`fix_a.py`, `owner.py`, `status.py`, `fix_post.py`, `fix_post2.py` in the session scratchpad; JSON loaded and dumped with indent 2, key order kept, every text replacement asserted against the old text). No other agent's script was rerun.
+
+Sources re-read for the fixes (page images unless marked OCR):
+
+- Montgomery Ward 106 (Baltimore), `montgomery-ward-catalogue-106-1927`: leaves n463 (p. 460), n464 (p. 461), n466 (p. 463), n536 (p. 523).
+- Illinois Crime Survey, `illinoiscrimesur00illi`: leaf n950 (p. 915).
+- Moss, *Chicago Police Manual* (OCR): ss. 1255-1256 (p. 117) and s. 1260 (pp. 118-119).
+- John Russell 1927 jobber's compilation (OCR): No. 3059, "Per Set ... $4 00".
+- Von Lengerke & Antoine 1926: leaf n38 (p. 75), as PR-PRO-0038 already records (EQT-081 image check).
+- static.case.law, `ill/268/cases/0228-01.json` (HTTP 200); archive.org metadata of `sixthseventhbook00dela`.
+
+Validation after all EQT-088 fixes: `validate --root /home/user/aevor` gives *15 workstream files, 0 errors, 39 warnings*, the same warning set as before. `build` rewrote the consolidated files and `registry-summary.md`; `build --check` passed (exit 0).
+
+Net changes in this group's files: prices +4 (PR-ARM-0071, -0072, PR-SEC-0065, -0066); sources +1 (SRC-CER-056); relationships −3 (REL-CER-0029, REL-SEC-0058, REL-SEC-0069).
+
+| Finding | Outcome | What changed | Files |
+|---|---|---|---|
+| R5-A-01 | Fixed | The 34 sources changed to `excerpt-read`, each with "EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)." in `limitations`. SRC-SEC-001's locator now records pp. 915-916 (leaves n950-n951) as read from page images. No confidence changed (E011 treats `excerpt-read` as read). | all five |
+| R5-A-02 | Fixed | **Check:** leaf n536 is folio 523. PR-SEC-0001 to -0016 locators "p. 523 (leaf n536)"; EQ-SEC-0001 to -0007 citation locators and bases; SRC-SEC-007 locator. | `security-and-investigation.json` |
+| R5-A-03 | Fixed | **Check:** leaf n463 (p. 460) has the Model 1890 (560 F 321-323) at $20.65, the Model 1906 (560 F 319) at $17.98 and the Remington No. 24 at $23.54; n464 is p. 461. PR-ARM-0014 itemAsListed, locator and note as proposed; new PR-ARM-0071 (Model 1906, $17.98) on EQ-ARM-0016 and PR-ARM-0072 (Remington No. 24, $23.54) on EQ-ARM-0017; PR-ARM-0015 to -0017 locators "p. 461 (leaf n464)" with "Page image checked (EQT-087)."; EQ-ARM-0016 and -0017 citation locators; EQ-ARM-0016's description gives both prices and its "check the page image" question was removed. | `firearms.json` |
+| R5-A-04 | Fixed | **Check:** leaf n950 (folio 915) has "$50 a barrel or more", citing the *Daily News* of 17 November 1924. PR-SEC-0030 locator and date. | `security-and-investigation.json` |
+| R5-A-05 | Fixed | **Check:** Moss (OCR) gives the s. 1260 permit fee of $2 and the ss. 1255-1256 dealer fee of $100. New PR-SEC-0065 ($2, EQ-SEC-0055) and PR-SEC-0066 ($100 a year, EQ-SEC-0056), `license`, 1923, with the proposed note. PR-ARM-0023 retyped `license`; both 1914 prices note that they were superseded. | `security-and-investigation.json`, `firearms.json` |
+| R5-A-06 | Fixed | EQ-SEC-0013 `legalConsiderations` as proposed. | `security-and-investigation.json` |
+| R5-A-07 | Fixed | "whose terms were not read" deleted from EQ-SEC-0036. | `security-and-investigation.json` |
+| R5-A-08 | Fixed | EQ-PRO-0032 classification `specialist`; description sentence replaced as proposed; confidence kept. | `protective-equipment.json` |
+| R5-A-09 | Fixed | The proposed sentence appended to EQ-CER-0042's description. The owner has since ruled on fortune-telling (below). | `occult-and-ceremonial.json` |
+| R5-A-10 | Fixed | EQ-EDG-0039, -0044, -0051 classification `common`, with the EQ-EDG-0001 sentence in each basis. | `edged-weapons.json` |
+| R5-A-11 | Fixed | EQ-ARM-0026 classification `uncommon`; basis points to AV-ARM-0006. | `firearms.json` |
+| R5-A-12 | Fixed | **Check:** leaf n466 (p. 463) shows the mask at $3.25 and leg guard at $5.85. All four prices have the national mail-order `place`; PR-PRO-0030 and -0031 have locator "p. 463 (leaf n466)" and `directly-documented`; PR-PRO-0032 and -0033 note that the page was not located. | `protective-equipment.json` |
+| R5-A-13 | Fixed | The 13 listed relationships had `from` and `to` swapped (REL-ARM-0037 to -0039, -0041, -0042, -0044; REL-EDG-0028 to -0031, -0034; REL-SEC-0022, -0062); REL-CER-0016 retyped `commonly-carried-with`. The dependency guide notes the change. | `firearms.json`, `edged-weapons.json`, `security-and-investigation.json`, `occult-and-ceremonial.json`, `equipment-relationships/README.md` |
+| R5-A-14 | Fixed (the alternative) | REL-SEC-0025 kept, with the proposed "Pre-1925 only ..." note. | `security-and-investigation.json` |
+| R5-A-15 | Fixed | All nine rows as proposed. EQ-PRO-0047's sentence is kept as an inference ("Made for sparring (inference from the catalogue descriptions)"). EQ-SEC-0020 now cites SRC-ECO-007 (PR-SEC-0036's locator) for the city watchmen; EQ-CER-0005 cites SRC-CER-005 for the post-1970 reputation. | `edged-weapons.json`, `protective-equipment.json`, `security-and-investigation.json`, `occult-and-ceremonial.json` |
+| R5-A-16 | Fixed | EQ-CER-0016 cites SRC-CER-044 for PR-CER-0032. New SRC-CER-056 (the 1910 de Laurence edition, archive.org `sixthseventhbook00dela`, `primary-manual`, `catalog-record-only`: only the Library of Congress catalogue record was read), cited by EQ-CER-0036 in its citations, introduction note and basis. | `occult-and-ceremonial.json` |
+| R5-A-17 | Fixed | EQ-PRO-0047 citation locator "p. 75 (leaf n38)". | `protective-equipment.json` |
+| R5-A-18 | Fixed | EQ-PRO-0017 sentence as proposed. | `protective-equipment.json` |
+| R5-A-19 | Fixed | **Check:** the static.case.law URL returns HTTP 200. SRC-SEC-005 URL and type; SRC-SEC-011 type `primary-government`. | `security-and-investigation.json` |
+| R5-A-20 | Fixed | **Check:** the Russell OCR reads "Per Set ... No. 3059 ... $4 00". The unit "per set" stands; "per dozen" removed from PR-EDG-0053's note, with the OCR reading quoted. | `edged-weapons.json` |
+| R5-A-21 | Applied (rename) | PRO `sports-protection` renamed `sporting-protection` (12 records), the taxonomy's wording; EQ-EDG-0058 moved to `hunting-and-sheath-knives`. The other subcategory names stand (the taxonomy calls its lists suggestions); adding them to `equipment-taxonomy.md` is left to the taxonomy's owner. | `protective-equipment.json`, `edged-weapons.json` |
+| R5-A-22 | Applied, except the axes | EQ-EDG-0031 renamed "Fencing foil and glove", pointing to EQ-PRO-0045 for the mask; REL-CER-0029 deleted (REL-EDG-0015 kept); EQ-CER-0016 and -0045 each state the split; PR-CER-0005 (the $1.50 stand) moved to EQ-CER-0048. **Not applied:** the Boy Scout axe prices stay on EQ-EDG-0038, as the coordinator's EQT-067 follow-up decided (axe and hatchet records separate, linked as alternatives). | `edged-weapons.json`, `occult-and-ceremonial.json` |
+| R5-A-23 | Applied | EQ-ARM-0016, -0017 and EQ-EDG-0057 have `introduction.date` null with notes; EQ-EDG-0057 has an unresolved question for the date; EQ-ARM-0043's note says the year is not from a source read. | `firearms.json`, `edged-weapons.json` |
+| R5-A-24 | Not applied | The schema has no value for an institutional purchase or a premium estimate, and each note already says what the figure is. | — |
+| R5-A-25 | No change | As the review says, the step is stated in the notes; a convention is for the owner. | — |
+| R5-A-26 | Applied | REL-SEC-0058 and -0069 deleted; REL-EDG-0021 `part-of`; REL-SEC-0008 `optional-accessory`. REL-ARM-0014, REL-EDG-0022 and REL-SEC-0064 kept as labelled inferences. | `edged-weapons.json`, `security-and-investigation.json` |
+| R5-A-27 | Applied | EQ-CER-0048's description gives the dealer's November address (35 N. Market St.). | `occult-and-ceremonial.json` |
+| R5-A-28 | Applied | PR-PRO-0021 to -0029 notes "Page image checked (EQT-087)."; PR-PRO-0029 adds "Nos. 11-18 range $8.00-$12.00."; PR-EDG-0032 to -0034 locators "p. 529 (hardware page, leaf n542)". | `protective-equipment.json`, `edged-weapons.json` |
+| R5-A-29 | Applied, one part left open | EQ-SEC-0003 sentence deleted; EQ-CER-0055 `rare`; EQ-CER-0010 basis says the 1927 position is strongly-inferred; EQ-CER-0012 marks the seller's trade name; EQ-ARM-0062 basis explains the ban. **Spalding rule:** a catalogue that names the seller's own Chicago store or branch counts as Chicago evidence, as review C accepted for the K&E Chicago branch (R5-C-03); EQ-PRO-0035, -0036, -0038, -0040, -0041, -0042 and -0050 are now Chicago `documented` like EQ-PRO-0034, each basis stating the rule. **Left open:** EQ-PRO-0015 against EQ-PRO-0016 (SRC-PRO-019). | `security-and-investigation.json`, `occult-and-ceremonial.json`, `firearms.json`, `protective-equipment.json` |
+
+### 8.1 Owner rulings applied (§4)
+
+The owner ruled on the three EQT-086 points on 2026-12-06 (`owner-decisions.md`, "Rulings on new legal evidence"). EQT-088 brought the records into line; owner-decisions.md and the design document were not edited.
+
+- **Fortune-telling (changed).** EQ-CER-0001, -0011, -0013, -0014, -0015, -0042 and -0043: `legalConsiderations` add that in play paid fortune-telling is illegal and a risk, readers still worked openly and enforcement frequency is undocumented (UQ-148). EQ-CER-0042's first question is narrowed to enforcement.
+- **Knives (kept).** EQ-EDG-0001, -0011, -0015, -0039, -0054 and EQ-OCC-0067: s. 1248 stays the default, and the 1928 Corporation Counsel reading is noted as a grey area for ordinary pocket and hunting knives (UQ-001). The dagger, bowie knife, razor and sword cane records (EQ-EDG-0022 to -0024, -0032) were left alone: s. 1248 names those weapons, so the grey area does not reach them.
+- **Blackjacks (clarified).** EQ-EDG-0033 (legal note and first question), EQ-OCC-0004 (rewritten from the 1925 act's s. 1, with no officer exemption found; now cites SRC-ARM-037) and REL-EDG-0005.
+- Registers: UQ-001 and UQ-148 have "Update (EQT-088)" lines and new summary rows; MIS-178's implication, the OD-GDI-07 row of the game-design register, the municipal-code study §4 and research-status were updated.
+
+### 8.2 Disagreements and corrections to this review
+
+- R5-A-17: PR-PRO-0038's locator, which the review cites as correct, reads "p. 75 (leaf n38)"; the citation now matches it exactly rather than "pp. 74-75".
+- R5-A-29: the review offered either direction for the Spalding records. EQT-088 raised them to `documented` rather than lowering EQ-PRO-0034, so that the PRO and MED workstreams follow one rule for a catalogue naming a Chicago branch.
+
+### 8.3 Left open
+
+- R5-A-29: EQ-PRO-0015 against EQ-PRO-0016 (one source, two Chicago levels).
+- R5-A-21: whether to add the EDG, ARM, PRO and SEC subcategory lists to `equipment-taxonomy.md`.
+- R5-A-12: the page of the rubber gloves (PR-PRO-0032, -0033).
+- The E010 schema gap (§4) is unchanged.
+
+### 8.4 Record-level status
+
+`reviewStatus` is set from §7 adjusted for this resolution: every finding fixed or not applied with a reason counts as closed. In this group's 310 equipment records, 308 are `reviewed` and 2 `reviewed-with-findings` (EQ-PRO-0015 and EQ-PRO-0016, R5-A-29).

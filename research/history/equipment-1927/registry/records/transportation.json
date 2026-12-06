@@ -423,7 +423,7 @@
       "archivalId": "montgomery-ward-catalogue-106-1927",
       "geography": "National mail order (Baltimore house edition; Chicago head office)",
       "publicationDateNote": "Spring and Summer 1927 season.",
-      "locator": "EQB-007 page images read: leaves n454 (p. 451, boats and outboard), n499 (p. 486), n503 (p. 490), n506 (p. 493), n510 (p. 497) (automobile accessories); other figures from OCR text as noted on each observation."
+      "locator": "EQB-007 page images read: leaves n454 (p. 451, boats and outboard), n499 (p. 486), n503 (p. 490), n506 (p. 493), n510 (p. 497) (automobile accessories); other figures from OCR text as noted on each observation. EQT-087/EQT-088: n454 (p. 451) re-checked as a page image; prices located in OCR in EQT-088 at leaves n252-n253, n471 and n478 are OCR only."
     },
     {
       "id": "SRC-TRN-029",
@@ -1175,7 +1175,7 @@
         "Chicago delivered prices (freight and handling added to f.o.b. prices) for 1927 were not found.",
         "Share of Chicago households owning a car in 1927: no Chicago survey located. Lead: Illinois Secretary of State registration totals by county; 1927 Chicago Association of Commerce traffic survey."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Ford Motor Company",
@@ -1252,7 +1252,7 @@
         "Exact last day of Model T car production in 1927 (commonly given as 26 May, with some later assembly) not confirmed from a primary source here.",
         "Used Model T prices in Chicago in 1927: no dated advertisement located."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "productionPeriod": {
         "start": "1908",
         "end": "1927",
@@ -1315,7 +1315,7 @@
         "Whether a Model A was displayed in Chicago on 2 December 1927 and where: the 46 cities are not listed in the excerpt read.",
         "How many Model A cars were delivered to private buyers before 31 December 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Ford Motor Company",
@@ -1344,8 +1344,8 @@
       "subcategory": "automobiles",
       "description": "Cars priced roughly $850-$2,000 f.o.b. in 1927: Dodge, Oldsmobile, Nash, Studebaker's Erskine and Dictator, Buick, Hudson and others. Six cylinders, closed bodies and four-wheel brakes were common selling points. Bought by professionals, managers and prosperous tradesmen, often on time; reconditioned examples circulated as used cars (EQ-TRN-0007).",
       "introduction": {
-        "date": "1927",
-        "note": "Price class as advertised in 1927."
+        "date": null,
+        "note": "Price class as advertised in 1927. EQT-088: In use by 1927 (SRC-TRN-004); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "uncommon",
@@ -1371,7 +1371,7 @@
       "unresolvedQuestions": [
         "Chicago dealer addresses and actual transaction prices for 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand"
@@ -1388,8 +1388,8 @@
       "subcategory": "automobiles",
       "description": "Packard, Cadillac, LaSalle (introduced March 1927), Lincoln, Pierce-Arrow and others, $2,200-$5,500 and more f.o.b., with custom bodies from coachbuilders. Many were driven by employed chauffeurs (EQ-TRN-0010). Advertised with hundreds of colour and upholstery combinations and GMAC time terms even at this level.",
       "introduction": {
-        "date": "1927",
-        "note": "Price class as advertised in 1927."
+        "date": null,
+        "note": "Price class as advertised in 1927. EQT-088: In use by 1927 (SRC-TRN-004); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "rare",
@@ -1419,7 +1419,7 @@
         "Rolls-Royce (Springfield) and Duesenberg prices in 1927: Motor Age's table says Rolls-Royce did not quote list prices and does not list Duesenberg.",
         "Delivered Chicago prices (freight, tax and extras) as against f.o.b. list prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand",
@@ -1469,7 +1469,7 @@
       "unresolvedQuestions": [
         "Typical Chicago finance-company rates and repossession practice in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "subscription-or-service"
@@ -1517,7 +1517,7 @@
         "Dated 1927 Chicago classified prices for specific used cars.",
         "Whether NADA or the Chicago-based National Used Car Market Report published a valuation guide in 1927 and its figures (the company is listed in Motor Age, January 1927)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand",
@@ -1565,7 +1565,7 @@
         "Station locations in Chicago in 1927.",
         "Whether the GM acquisition is 1926 or 1927 (sources differ)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "rental"
       ],
@@ -1624,7 +1624,7 @@
         "Number of licensed cabs in Chicago in 1927.",
         "Did Chicago cab companies or drivers refuse Black or other minority passengers in 1927? Lead: Defender city edition; Illinois Commerce Commission complaints."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -1667,7 +1667,7 @@
         "Whether Illinois required a state chauffeur's licence in 1927 and its fee: not found. FHWA lists no Illinois chauffeur law before 1939, but the table's footnotes cover only some states.",
         "Chicago chauffeur wages in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "chauffeur",
         "livery driver",
@@ -1723,7 +1723,7 @@
         "1927 Indian and Excelsior-Henderson list prices.",
         "Chicago police motorcycle fleet size before the November 1927 order for 114 machines with sidecars."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Harley-Davidson Motor Company",
@@ -1787,7 +1787,7 @@
       "unresolvedQuestions": [
         "Sidecar price in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand"
@@ -1824,7 +1824,7 @@
         "1927 price and output.",
         "Use by Chicago police or other agencies in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "productionPeriod": {
         "start": "1917",
         "end": "1931",
@@ -1884,7 +1884,7 @@
       "unresolvedQuestions": [
         "Schwinn's 1927 retail prices and output."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Arnold, Schwinn & Co., Chicago",
@@ -1941,7 +1941,7 @@
       "unresolvedQuestions": [
         "Exact 1927 price of the Hawthorne Motobike: OCR digits garbled."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order"
       ],
@@ -1989,7 +1989,7 @@
       "unresolvedQuestions": [
         "Body builders' prices for panel and stake bodies in Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand"
@@ -2036,7 +2036,7 @@
         "Number of horses and horse-drawn vehicles licensed in Chicago in 1927.",
         "Which Chicago dairies still used horse routes in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "employer-issued",
         "secondhand"
@@ -2093,7 +2093,7 @@
       "unresolvedQuestions": [
         "Official Guide fares from Chicago to other cities for 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2140,7 +2140,7 @@
       "unresolvedQuestions": [
         "Pullman Company tariff of berth rates from Chicago for 1927 (lead: Newberry Library Pullman Company records)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2177,7 +2177,7 @@
       "unresolvedQuestions": [
         "Which Chicago routes used the single-room cars in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2213,7 +2213,7 @@
       "unresolvedQuestions": [
         "Typical dining-car meal prices on Chicago trains in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2237,9 +2237,9 @@
         "classification": "ubiquitous",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Ride counts (pass 08), car count and modal survey (ERJ 1927)."
+        "basis": "Ride counts (pass 08), car count and modal survey (ERJ 1927). The repository research pass is a secondary project summary, not independent evidence (EQT-087 R5-C-04)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-TRN-001",
@@ -2257,7 +2257,7 @@
       "unresolvedQuestions": [
         "Route map for 1927; owl service hours."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2284,9 +2284,9 @@
         "classification": "ubiquitous",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Fare summary (pass 08) and modal survey."
+        "basis": "Fare summary (pass 08) and modal survey. The repository research pass is a secondary project summary, not independent evidence (EQT-087 R5-C-04)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-TRN-001",
@@ -2300,7 +2300,7 @@
       "unresolvedQuestions": [
         "Number of cars and stations in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2340,7 +2340,7 @@
       "unresolvedQuestions": [
         "1927 South Shore and North Shore timetables and through fares."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ]
@@ -2389,7 +2389,7 @@
       "unresolvedQuestions": [
         "Motor coach fare in 1927 (believed higher than the street-car fare; not confirmed)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2426,7 +2426,7 @@
         "1927 commutation ticket prices.",
         "Status of Illinois Central suburban electrification in 1927 (background knowledge suggests 1926; not verified here)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ]
@@ -2462,7 +2462,7 @@
         "1927 lines and fares from Chicago (leads: Goodrich Transit, Graham & Morton, Michigan City excursion boats).",
         "Which steamers ran from the Chicago River in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2497,7 +2497,7 @@
       "unresolvedQuestions": [
         "Specific 1927 lifesaving equipment on Chicago excursion boats."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "institution"
       ],
@@ -2526,8 +2526,8 @@
       "availability": {
         "classification": "uncommon",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Shipping-line advertisements in Literary Digest, 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Shipping-line advertisements in Literary Digest, 1927. No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2543,7 +2543,7 @@
       "unresolvedQuestions": [
         "Chicago steamship ticket agencies."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2588,7 +2588,7 @@
       "unresolvedQuestions": [
         "Exact effective date of the 10-cent rate (believed 1 February 1927; not confirmed)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ]
@@ -2627,7 +2627,7 @@
       "unresolvedQuestions": [
         "Boeing San Francisco-Chicago passenger fare in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2671,7 +2671,7 @@
         "Formal dedication date of the Chicago Municipal Airport (commonly given as December 1927; not confirmed from a read source).",
         "Price of a joyride at Chicago fields in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ]
@@ -2694,9 +2694,9 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Mail-order and department-store prices, 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+        "basis": "Mail-order and department-store prices, 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01). The repository research pass is a secondary project summary, not independent evidence (EQT-087 R5-C-04)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-TRN-028",
@@ -2710,7 +2710,7 @@
       "unresolvedQuestions": [
         "Hartmann's 1927 Chicago prices from a page image (the $49.50, $56.50 and $65 figures are OCR only)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store",
@@ -2755,7 +2755,7 @@
       "unresolvedQuestions": [
         "Railway charges for trunks over the free allowance."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store",
@@ -2804,7 +2804,7 @@
       "unresolvedQuestions": [
         "Chicago department-store suitcase prices in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store",
@@ -2849,7 +2849,7 @@
       "unresolvedQuestions": [
         "Size range."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store",
@@ -2873,10 +2873,10 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Department-store advertisement, December 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Department-store advertisement, December 1927. Rests on a repository research pass alone (EQT-087 R5-C-04). No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-TRN-005",
@@ -2886,7 +2886,7 @@
       "unresolvedQuestions": [
         "Cheap fiber hatbox prices in 1927 mail order."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "department-store",
         "mail-order"
@@ -2931,7 +2931,7 @@
         "The 1927 consolidated baggage tariff and excess-weight rates from Chicago.",
         "Red cap tipping practice and pay in Chicago terminals, 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2968,7 +2968,7 @@
       "unresolvedQuestions": [
         "Expected tire mileage in city use."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "retail-store",
@@ -3006,7 +3006,7 @@
       "unresolvedQuestions": [
         "Chicago winter street conditions and snow removal in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "acquisitionChannels": [
         "mail-order",
         "retail-store"
@@ -3042,7 +3042,7 @@
       "unresolvedQuestions": [
         "Exact prices: OCR digits garbled."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "retail-store"
@@ -3078,7 +3078,7 @@
       "unresolvedQuestions": [
         "Prices: OCR garbled."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "retail-store",
@@ -3115,7 +3115,7 @@
       "unresolvedQuestions": [
         "Which tools came with a new car in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "retail-store"
@@ -3151,7 +3151,7 @@
       "unresolvedQuestions": [
         "Prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store"
@@ -3175,9 +3175,9 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Pass 10 map register."
+        "basis": "Pass 10 map register. Rests on a repository research pass alone (EQT-087 R5-C-04)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-TRN-003",
@@ -3187,7 +3187,7 @@
       "unresolvedQuestions": [
         "Whether road maps were free from filling stations in Chicago in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "retail-store",
         "subscription-or-service"
@@ -3211,9 +3211,9 @@
         "classification": "ubiquitous",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Commercial and Financial Chronicle reports (pass 10) and catalogue listings."
+        "basis": "Commercial and Financial Chronicle reports (pass 10) and catalogue listings. The Chicago gasoline price comes from a repository research pass; only the cans are in a primary read (EQT-087 R5-C-04)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-TRN-003",
@@ -3227,7 +3227,7 @@
       "unresolvedQuestions": [
         "Illinois gasoline tax in 1927 (Illinois enacted one in 1927 per background knowledge; not verified)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "retail-store",
         "mail-order"
@@ -3250,8 +3250,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Motor Age news and legal columns, 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Motor Age news and legal columns, 1927. No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -3268,7 +3268,7 @@
         "Chicago garage rents in 1927.",
         "Chicago parking rules beyond the Loop half-hour limit."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "rental"
       ],
@@ -3291,8 +3291,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Trade advertisement, June 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Trade advertisement, June 1927. No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -3304,7 +3304,7 @@
       "unresolvedQuestions": [
         "Chicago garage labour rates (flat-rate schedules) in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer"
       ],
@@ -3343,7 +3343,7 @@
         "Where Chicagoans applied in 1927.",
         "Was a passport needed for travel to Canada in 1927? (Raised by the merged EQ-COM-0070; not verified.)"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "government-issued"
       ],
@@ -3366,8 +3366,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Trade news on wheel taxes and AAA tax averages; registration history from search summaries."
+        "chicagoAvailability": "inferred",
+        "basis": "Trade news on wheel taxes and AAA tax averages; registration history from search summaries. No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -3388,7 +3388,7 @@
         "Illinois 1927 registration fee schedule (by horsepower or weight).",
         "Whether Chicago levied a city vehicle tax in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "government-issued"
       ]
@@ -3422,7 +3422,7 @@
       "unresolvedQuestions": [
         "What Illinois required of paid chauffeurs in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "A 1927 Illinois motorist showing a state driver's licence is an anachronism. Chicago for-hire drivers held city licences instead (EQ-TRN-0052)."
       ],
@@ -3470,12 +3470,17 @@
           "sourceId": "SRC-SEC-008",
           "locator": "s. 3939",
           "supports": "Drivers of public vehicles barred from having a firearm or blackjack."
+        },
+        {
+          "sourceId": "SRC-COM-017",
+          "locator": null,
+          "supports": "1899 operator certificates (secondary; as EQ-COM-0072)"
         }
       ],
       "unresolvedQuestions": [
         "Printed 1922 text of chapter LXXXV; whether a badge was issued with the city licence (fee $3 in 1926 is documented)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "government-issued"
       ],
@@ -3503,7 +3508,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "City tag offences and garage registers in the ordinance as printed in Moss (SRC-SEC-008); state act s. 26 permitting a home-city plate and wheel tax (SRC-TRN-048); a secondary local-history site for 1920-1931 tags (SRC-COM-017). Appearance and fee are not documented."
+        "basis": "City tag offences and garage registers in the ordinance as printed in Moss (SRC-SEC-008); state act s. 26 permitting a home-city plate and wheel tax (SRC-TRN-048); a secondary local-history site for 1920-1931 tags (SRC-COM-017). Appearance and fee are not documented. Chicago is documented by the city ordinance as printed in Moss (1923); the 1927 position is strongly-inferred from it."
       },
       "typicalOwners": [
         "Chicago motor vehicle owners"
@@ -3513,7 +3518,7 @@
       ],
       "legalConsiderations": "Motor Vehicle Act s. 26 (wheel tax; home-city plate). City offences of altering or removing tags (ss. 2432-2433, 2741).",
       "artworkBrief": "A small stamped metal tag fixed above or beside the state number plate, with a number and year. Do not copy any real plate design.",
-      "confidence": "weakly-inferred",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
@@ -3534,7 +3539,7 @@
       "unresolvedQuestions": [
         "What did the 1927 Chicago city tag look like, and what was the wheel-tax fee?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0054",
@@ -3591,7 +3596,7 @@
       "unresolvedQuestions": [
         "How many squad cars did the department run at the end of 1927, and how were they assigned to districts and the Detective Bureau?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0055",
@@ -3649,7 +3654,7 @@
       "unresolvedQuestions": [
         "How many motor patrols served Chicago's districts in 1927, and were any horse-drawn patrols left?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0056",
@@ -3695,7 +3700,7 @@
         "Fares and routes of Chicago intercity motor-stage lines in 1927.",
         "Did the Illinois Commerce Commission act on the November 1927 complaint?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0057",
@@ -3732,7 +3737,7 @@
       "unresolvedQuestions": [
         "Number of filling stations in Chicago in 1927 and brands present (lead: Illinois Secretary of State report, Motor Age)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0058",
@@ -3770,7 +3775,7 @@
       "unresolvedQuestions": [
         "Chicago station prices per quart were not read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0059",
@@ -3813,7 +3818,7 @@
       "unresolvedQuestions": [
         "Prices in Chicago; whether Prohibition-era controls on denatured alcohol affected supply (see the security workstream's denatured-alcohol record EQ-SEC-0054)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0060",
@@ -3856,7 +3861,7 @@
       "unresolvedQuestions": [
         "Theft of radiator ornaments and motometers in Chicago (lead: locking caps on the same page)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0061",
@@ -3888,7 +3893,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0062",
@@ -3920,7 +3925,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0063",
@@ -3960,7 +3965,7 @@
       "unresolvedQuestions": [
         "Which Chicago-sold cars had wipers as standard."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0064",
@@ -4000,7 +4005,7 @@
       "unresolvedQuestions": [
         "Whether private use of sirens was restricted in Chicago (lead: Moss' manual traffic sections)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0065",
@@ -4039,7 +4044,7 @@
       "unresolvedQuestions": [
         "Rules on glaring lights in Chicago."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0066",
@@ -4072,7 +4077,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0067",
@@ -4104,7 +4109,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0068",
@@ -4139,7 +4144,7 @@
       "unresolvedQuestions": [
         "Prices: OCR digits were unreliable and the page image at that leaf showed a different page, so no price is recorded."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0069",
@@ -4171,7 +4176,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0070",
@@ -4208,7 +4213,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0071",
@@ -4245,7 +4250,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0072",
@@ -4284,7 +4289,7 @@
       "unresolvedQuestions": [
         "Boat liveries and outboard rentals on Chicago-area lakes and rivers."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0073",
@@ -4328,7 +4333,7 @@
       "unresolvedQuestions": [
         "Canoes themselves were not found on the pages read."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "canoe paddle",
         "rowing oars"
@@ -4381,7 +4386,7 @@
       "unresolvedQuestions": [
         "Automobile rates: the OCR is garbled ('over 140 inches 10.00'); a clean 1927 Goodrich tariff was not found."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0075",
@@ -4421,7 +4426,7 @@
       "unresolvedQuestions": [
         "Did the city set maximum distance rates in 1927, or only regulate meters and waiting time?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0076",
@@ -4464,7 +4469,7 @@
       "unresolvedQuestions": [
         "The appearance of a 1927 CSL transfer and its time limits were not read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0077",
@@ -4503,7 +4508,7 @@
       "unresolvedQuestions": [
         "Actual Chicago monthly ticket prices (lead: Official Guide, railway tariffs)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0078",
@@ -4542,7 +4547,7 @@
       "unresolvedQuestions": [
         "Name of the express company in 1927 (American Railway Express) was not confirmed from a read source."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0079",
@@ -4581,7 +4586,7 @@
       "unresolvedQuestions": [
         "The route near Chicago (Chicago Heights, Joliet, Aurora) was not confirmed from a read source in this batch."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0080",
@@ -4618,7 +4623,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0081",
@@ -4658,7 +4663,7 @@
       "unresolvedQuestions": [
         "Chicago dealers and hangar rents in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0082",
@@ -4716,7 +4721,7 @@
         "Whether Chicago carriers issued passes or half-fare clergy certificates to ministers of religion in 1927, and on what conditions.",
         "Illinois law on intrastate passes."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0083",
@@ -4737,9 +4742,9 @@
       "subcategory": "luggage",
       "description": "A hand case with a fitted lining of brushes, combs, mirror, bottles and boxes, in celluloid at the low end and in silver, gold or tortoiseshell at the top. In Chicago in 1927 a cowhide traycase with 11 celluloid fittings cost $25, and imported fitted cases for women ran $36.50 to $145. A man's eleven-piece sterling dresser set in a buffalo-hide case was advertised nationally at $167. The 1921 federal excise had taxed fitted toilet cases over $25; it was not in force in 1927.",
       "introduction": {
-        "date": "1927-02-24",
+        "date": null,
         "circa": false,
-        "note": "Date of the Chicago price read."
+        "note": "Date of the Chicago price read. EQT-088: In use by 1927-02-24 (SRC-TRN-068); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "specialist",
@@ -4774,6 +4779,7 @@
       "unresolvedQuestions": [
         "Chicago prices for gold- or silver-fitted cases at Spaulding & Co. or Peacock."
       ],
+      "reviewStatus": "reviewed",
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
     },
     {
@@ -4797,8 +4803,8 @@
         "speed boat"
       ],
       "introduction": {
-        "date": "1927",
-        "note": "Prices as advertised in Motor Boating, January and February 1927."
+        "date": null,
+        "note": "Prices as advertised in Motor Boating, January and February 1927. EQT-088: In use by 1927 (SRC-TRN-074); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "rare",
@@ -4824,7 +4830,7 @@
         "Chicago dealers for Chris-Craft and Gar Wood boats in 1927.",
         "Mooring, harbour and winter storage charges at Chicago Yacht Club and Columbia Yacht Club; club dues."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Chris Smith & Sons Boat Co.",
@@ -4875,8 +4881,8 @@
         "limited"
       ],
       "introduction": {
-        "date": "1927-02",
-        "note": "Fare and running time as reported in February 1927; the train itself dated from 1902 (background, not read)."
+        "date": null,
+        "note": "Fare and running time as reported in February 1927; the train itself dated from 1902 (background, not read). EQT-088: In use by 1927-02 (SRC-TRN-070); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "commercially-available",
@@ -4896,7 +4902,7 @@
         "The total New York-Chicago fare (rail, Pullman and extra fare) for a lower berth, compartment and drawing room in 1927.",
         "Chicago station (LaSalle Street) departure time in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "business travellers",
         "wealthy travellers"
@@ -4922,8 +4928,8 @@
         "saloon"
       ],
       "introduction": {
-        "date": "1927-03",
-        "note": "Fares as advertised in the Chicago Sunday Tribune, 27 March 1927."
+        "date": null,
+        "note": "Fares as advertised in the Chicago Sunday Tribune, 27 March 1927. EQT-088: In use by 1927-03 (SRC-TRN-072); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "rare",
@@ -4943,7 +4949,7 @@
         "Suite and de luxe cabin prices.",
         "Rail and Pullman cost from Chicago to the port, and tips at sea."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "wealthy travellers"
       ],
@@ -5062,9 +5068,9 @@
       "place": "United States",
       "seller": "Ford Motor Company",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "From repository pass 09 (museum source); f.o.b. factory."
+      "notes": "From repository pass 09 (museum source); f.o.b. factory. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0008",
@@ -5078,9 +5084,9 @@
       "place": "United States",
       "seller": "f.o.b. Flint",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "Nation's Business advertisement via pass 09."
+      "notes": "Nation's Business advertisement via pass 09. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0009",
@@ -5094,9 +5100,9 @@
       "place": "United States",
       "seller": "f.o.b. Flint",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "Nation's Business advertisement via pass 09."
+      "notes": "Nation's Business advertisement via pass 09. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0010",
@@ -5110,9 +5116,9 @@
       "place": "United States",
       "seller": "f.o.b. Flint",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "Chassis only; one-ton chassis $495."
+      "notes": "Chassis only; one-ton chassis $495. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0011",
@@ -5126,10 +5132,10 @@
       "place": "United States",
       "seller": "General Motors advertisement",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-004",
       "amountHigh": 1995,
-      "notes": "National advertised range via pass 11."
+      "notes": "National advertised range via pass 11. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0012",
@@ -5143,10 +5149,10 @@
       "place": "United States",
       "seller": "Nash Motors",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-004",
       "amountHigh": 1990,
-      "notes": "Announced 29 June 1927, via pass 11."
+      "notes": "Announced 29 June 1927, via pass 11. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0013",
@@ -5160,10 +5166,10 @@
       "place": "United States",
       "seller": "General Motors advertisement",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-004",
       "amountHigh": 5500,
-      "notes": "Via pass 11."
+      "notes": "Via pass 11. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0014",
@@ -5325,6 +5331,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n471 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Freight extra."
     },
     {
@@ -5341,6 +5348,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n471 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -5357,6 +5365,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n471 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -5373,6 +5382,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n478 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -5389,6 +5399,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n478 (OCR)",
       "amountHigh": 11.85,
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Prices Ward's says it paid at dealers; a competitor's claim."
     },
@@ -5406,6 +5417,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n478 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Named brands $18.50-$19.25 in the same comparison."
     },
     {
@@ -5422,7 +5434,8 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
-      "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Table alignment uncertain."
+      "locator": null,
+      "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Table alignment uncertain. Page not located in the OCR in EQT-088."
     },
     {
       "id": "PR-TRN-0030",
@@ -5438,6 +5451,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n252 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -5454,6 +5468,7 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n252 (OCR)",
       "amountHigh": 45.0,
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Range assembled from several garbled listings."
     },
@@ -5471,6 +5486,7 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n253 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Price-to-item alignment uncertain."
     },
     {
@@ -5487,6 +5503,7 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n253 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -5501,9 +5518,9 @@
       "place": "New York",
       "seller": "Macy's",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-005",
-      "notes": "Via pass 12."
+      "notes": "Via pass 12. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0035",
@@ -5517,9 +5534,9 @@
       "place": "New York",
       "seller": "Macy's",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-005",
-      "notes": "Via pass 12."
+      "notes": "Via pass 12. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0036",
@@ -5533,9 +5550,9 @@
       "place": "Chicago",
       "seller": "Standard Oil of Indiana and competitors",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-003",
-      "notes": "Via pass 10; tank-wagon price 14 cents."
+      "notes": "Via pass 10; tank-wagon price 14 cents. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0037",
@@ -5565,9 +5582,9 @@
       "place": "Chicago",
       "seller": "Chicago Surface Lines",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-001",
-      "notes": "Via pass 08 (census 1927 fare summary)."
+      "notes": "Via pass 08 (census 1927 fare summary). Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0039",
@@ -5581,9 +5598,9 @@
       "place": "Chicago",
       "seller": "Chicago Rapid Transit",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-001",
-      "notes": "Via pass 08."
+      "notes": "Via pass 08. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0040",
@@ -6160,7 +6177,7 @@
     {
       "id": "PR-TRN-0074",
       "equipmentId": "EQ-TRN-0073",
-      "itemAsListed": "Cantsink steel rowboat, 12 feet",
+      "itemAsListed": "Cantsink steel rowboat, 12 to 16 feet",
       "amount": 23.95,
       "amountHigh": 35.8,
       "currency": "USD",
@@ -6956,7 +6973,7 @@
       "population": "Chicago Police Department",
       "classification": "institutional",
       "basis": "On 30 November 1927 the Council authorised 114 motorcycles with sidecars from the Excelsior company (Chicago) for the police; the OCR reads $489.25 each, amended on 14 December 1927 to $449.25 from the 'Excelsior Motor Manufacturing and Supply Company'.",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-SEC-036"
       ],
@@ -7874,6 +7891,17 @@
       "confidence": "strongly-inferred",
       "sourceIds": [],
       "note": "Charges not found."
+    },
+    {
+      "id": "REL-TRN-0073",
+      "from": "EQ-DOM-0046",
+      "to": "EQ-TRN-0027",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Staterooms and parlors were the accommodation of the overnight lake steamers; EQT-087 R5-C-24."
     }
   ],
   "characterProfiles": []

@@ -277,8 +277,8 @@
           },
           {
             "equipmentId": "EQ-TRN-0029",
-            "label": "Transatlantic liner passage, Cabin class",
-            "note": "Cunard Cabin round trip $290 up; the Tourist Third market was students, teachers and business people."
+            "label": "Transatlantic liner passage, Cabin class (nearest record: Tourist Third Cabin)",
+            "note": "Cunard Cabin round trip $290 up; the Tourist Third market was students, teachers and business people. The link is the nearest record: the registry has no Cabin-class record; first class is EQ-TRN-0086 (EQT-088, R5-B-11)."
           },
           {
             "equipmentId": "EQ-TRN-0049",
@@ -1510,7 +1510,7 @@
           {
             "equipmentId": "EQ-DOM-0011",
             "label": "Gas hotplate in a rented room",
-            "note": "Housekeeping rooms; furnished rooms usually $5 to $7 a week (SRC-ECO-010)."
+            "note": "Housekeeping rooms; furnished rooms usually $5 to $7 a week (SRC-ECO-010; date of canvass uncertain)."
           },
           {
             "equipmentId": "EQ-DOM-0014",
@@ -2804,7 +2804,7 @@
           {
             "equipmentId": "EQ-DOM-0048",
             "label": "Furnished room ashore between ships",
-            "note": "Furnished rooms usually ran $5 to $7 a week, cheaper on the West Side (SRC-ECO-010). Seamen's own lodging was not researched."
+            "note": "Furnished rooms usually ran $5 to $7 a week, cheaper on the West Side (SRC-ECO-010; date of canvass uncertain). Seamen's own lodging was not researched."
           }
         ],
         "occasionallyAccessible": [
@@ -3090,7 +3090,7 @@
       "id": "CP-014",
       "archetype": "Rural resident (northern Illinois farm household)",
       "summary": "A farm family whose living came two-fifths from the farm itself. They probably have a car, a farmer-owned magneto telephone on a mutual or party line, a battery radio if prosperous, kerosene lamps, a coal-and-wood range and hand laundry, and they buy by mail from Chicago catalogues. Most farm homes of the period had none of the modern improvements city flats increasingly had.",
-      "economicContext": "No Illinois farm figure was read. The nearest documented evidence is the USDA's survey of 2,886 white farm families in 1922-24: North Central families used goods worth $1,613 a year, of which about 41.6% ($671.40) was furnished by the farm and $941.80 bought; 78.2% used an automobile for household purposes, at an average $119 a year; about one home in twenty was completely modern and almost three-fourths had no modern improvements (SRC-CHP-001; localities in Iowa, Missouri, Kansas and Ohio, not Illinois). Against the $941.80 of purchased goods: a magneto farm telephone at $13.30 to $15.30 (Ward 1927) was 1.5% of a year's purchases; a $67.50 battery radio 7.2%; a $99.85 coal-and-wood range 10.6%; a $380 Model T 40% (derived). Furniture bought averaged only $40.20 a year.",
+      "economicContext": "No Illinois farm figure was read. The nearest documented evidence is the USDA's survey of 2,886 white farm families in 1922-24: North Central families used goods worth $1,613.20 a year, of which about 41.6% ($671.40) was furnished by the farm and $941.80 bought; 78.2% used an automobile for household purposes, at an average $119 a year; about one home in twenty was completely modern and almost three-fourths had no modern improvements (SRC-CHP-001; localities in Iowa, Missouri, Kansas and Ohio, not Illinois). Against the $941.80 of purchased goods: a magneto farm telephone at $13.30 to $15.30 (Ward 1927) was 1.5% of a year's purchases; a $67.50 battery radio 7.2%; a $99.85 coal-and-wood range 10.6%; a $380 Model T 40% (derived). Furniture bought averaged only $40.20 a year.",
       "possessions": {
         "everydayCarry": [
           {
@@ -4810,7 +4810,7 @@
       "id": "CP-022",
       "archetype": "Electrical or industrial engineer",
       "summary": "A college-trained engineer employed by a utility, manufacturer, telephone company or the city. The City of Chicago's 1927 appropriation ordinance gives the salaries of its own electrical engineers and draftsmen in the Department of Gas and Electricity. The engineer owns a slide rule, drawing instruments, handbooks and perhaps a portable meter, and dresses as a professional. The employer owns the laboratory standards, test sets, drafting room, blueprint machines and the plant. Engineering was a salaried profession whose earnings rose steeply with experience.",
-      "economicContext": "Chicago's 1927 appropriation ordinance (SRC-ECO-007, p. 5200) paid its Bureau of Electrical Engineering: electrical engineer in charge $5,340 a year; assistant electrical engineer $3,840; six junior electrical engineers $3,420 each; electrical draftsmen $2,040 to $2,160. Junior engineers elsewhere in the city service also received $3,420 and assistant engineers $3,360 to $3,900 (Bureau of Maps and Plats, p. 5233). These are appropriated rates. Nationally in 1929, engineers' median earned income was $3,412; graduates of 1927-28 had a median of $2,098 and graduates of 1921-24 $3,145; a tenth of 25-year-olds earned under $1,462 (SRC-CHP-005; 1929, national). At the junior city rate of $3,420 ($65.77 a week, derived): a $2.98 slide rule was about a third of a day; an eleven-piece drawing set at $11.75 was 0.18 of a week; a portable typewriter at $50 to $60 was 0.8 to 0.9 of a week; a Wheatstone bridge at $70 (1922 supply-house price) was just over a week. A new graduate at about $2,100 a year earned less than a city patrolman ($2,065 to $2,425).",
+      "economicContext": "Chicago's 1927 appropriation ordinance (SRC-ECO-007, p. 5200) paid its Bureau of Electrical Engineering: electrical engineer in charge $5,340 a year; assistant electrical engineer $3,840; six junior electrical engineers $3,420 each; electrical draftsmen $2,040 to $2,160. Junior engineers elsewhere in the city service also received $3,420 and assistant engineers $3,360 to $3,900 (Bureau of Maps and Plats, p. 5233). These are appropriated rates. Nationally in 1929, engineers' median earned income was $3,412; graduates of 1927-28 had a median of $2,098 and graduates of 1921-24 $3,145; a tenth of 25-year-olds earned under $1,462 (SRC-CHP-005; 1929, national). At the junior city rate of $3,420 ($65.77 a week, derived): a $2.98 slide rule was about a quarter of a day; an eleven-piece drawing set at $11.75 was 0.18 of a week; a portable typewriter at $50 to $60 was 0.8 to 0.9 of a week; a Wheatstone bridge at $70 (1922 supply-house price) was just over a week. A new graduate at about $2,100 a year earned less than a city patrolman ($2,065 to $2,425).",
       "possessions": {
         "everydayCarry": [
           {

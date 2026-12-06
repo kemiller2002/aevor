@@ -131,7 +131,7 @@ Moss (corrected June 1923) still prints the old s. 1265 text. **For 1927: strong
 
 ## 4. Fortune-tellers, clairvoyants, astrologers and mediums (OD-EQ-15, UQ-148)
 
-**Status: no city provision found for 1922-1927.** The owner decided OD-EQ-15 on 2026-12-05 on this evidence: paid fortune-telling is treated as lawful commerce in Chicago, subject to fraud law ([owner-decisions.md](../owner-decisions.md)). The state position, and the printed code itself, remain open research questions (UQ-148).
+**Status: no city provision found for 1922-1927 in this study; superseded.** The owner decided OD-EQ-15 on 2026-12-05 on this evidence (paid fortune-telling as lawful commerce in Chicago, subject to fraud law). EQB-008 then found the 1917 Illinois act and the 1922 code's own sections, ss. 2629-2631, of doubtful validity (UQ-148), and on 2026-12-06 the owner changed the ruling: paid fortune-telling was a state offence in 1927 and is illegal and a risk in play ([owner-decisions.md](../owner-decisions.md), "Rulings on new legal evidence"). The findings below are this study's and are kept as written; where they differ, UQ-148 governs.
 - The 1911 code s. 1988 penalised fortune-telling. On 17 December 1912 the Law Department reported a ruling that the section was beyond the city's power (SRC-CER-033). On 14 February 1913 the Council asked the legislature for the power (SRC-CER-034).
 - The Council's May 1923 bill restating its powers under art. V s. 1 of the Cities and Villages Act has **no fortune-telling clause**.
 - Journal full-text search, 1918-1928: the only hit is "fortune telling machines" (1920), a coin-operated amusement device.
@@ -223,7 +223,7 @@ Moss (corrected June 1923) still prints the old s. 1265 text. **For 1927: strong
 | **UQ-034**: Toman's November 1926 orders | The journal and index entries show orders asking for state legislation. No city ordinance on firearm advertising or silencers was found up to 1928. The existing s. 1261 window-display ban already covered pistols and signs. | Partial (no ordinance found) |
 | **UQ-045**: police blackjacks | The city side only: s. 1252 excepted officers from ss. 1248-1251, and "blackjack" is named only in s. 3939 (drivers for hire). This does not settle the state act's exemption question. | Note only |
 | **UQ-138**: 1922 detective-agency ordinance | The 1920 ordinance text was read: fees $25, $125 or $250; bonds $500 or $1,000; qualifications. It became 1922 chapter XXIII (p. 319). It was rewritten 31 March 1926, when ss. 1042, 1043 and 1045 were repealed and s. 1034 became the strike-duty rule. The 1922 printed text was not seen. | Answered in substance (1920 and 1926 texts directly-documented; 1922 wording inferred) |
-| **UQ-148**: fortune-telling | No city provision or enabling power found, 1918-1928. The state-law side was not searched in the session laws. | Open (weak inference that there was no city ordinance) |
+| **UQ-148**: fortune-telling | No city provision or enabling power found, 1918-1928. The state-law side was not searched in the session laws. | Open here; answered later (EQT-086: 1917 state act; city sections ss. 2629-2631 of doubtful validity). Owner ruling 2026-12-06: illegal in play |
 | Speed limits | City limits were void after *Hoigard* (18 February 1926); state prima facie limits applied. | Verified |
 | Junk dealers | The 19 May 1926 ordinance's licensing was upheld in *Adelman* (20 April 1927). | Verified |
 

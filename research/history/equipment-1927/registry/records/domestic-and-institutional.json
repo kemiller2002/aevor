@@ -805,9 +805,9 @@
       "subcategory": "lighting",
       "description": "Electric service to a dwelling for lighting: a service entrance, meter, fuses or a fused safety switch, ceiling drops or wall brackets with pull-chain or wall switches, and incandescent lamps. In 1927 Chicago most working-class households in surveyed samples had it, but a large minority of older flats and many Black South Side homes still lit with gas, and service could be cut off for non-payment.",
       "introduction": {
-        "date": "1882",
-        "circa": true,
-        "note": "Commercial electric lighting dates from the 1880s; Chicago service was general by the 1920s. Not researched further here."
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former unsourced date (1882) was removed. Former note: Commercial electric lighting dates from the 1880s; Chicago service was general by the 1920s. Not researched further here."
       },
       "availability": {
         "classification": "common",
@@ -869,7 +869,7 @@
         "How common were convenience outlets (wall sockets) as against lamp-socket plugs in 1927 Chicago flats?",
         "Insurers cancelled cover on at least one bombed Black-owned home (1920); did Commonwealth Edison or gas companies treat Black districts differently in service or deposits?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0002",
@@ -881,9 +881,9 @@
       "subcategory": "lighting",
       "description": "Gas lighting fed by the same manufactured-gas supply used for cooking: wall brackets and ceiling fixtures with open-flame jets or incandescent mantles, lit with a match, adjusted by a key. Still used in older Chicago flats and rooming houses in the 1920s.",
       "introduction": {
-        "date": "1850",
-        "circa": true,
-        "note": "Chicago gas lighting predates the Civil War; mantle burners from the 1890s. Dates are general background, not researched here."
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former unsourced date (1850) was removed. Former note: Chicago gas lighting predates the Civil War; mantle burners from the 1890s. Dates are general background, not researched here."
       },
       "availability": {
         "classification": "obsolete-but-surviving",
@@ -927,7 +927,7 @@
       "unresolvedQuestions": [
         "Price of gas mantles in 1927 not found."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0003",
@@ -939,9 +939,9 @@
       "subcategory": "lighting",
       "description": "Glass or metal kerosene table and wall lamps with flat or round wicks and glass chimneys, used in Chicago where a dwelling had neither electricity nor gas, or where service had been cut off. Distinct from portable lanterns (survival-and-expedition workstream).",
       "introduction": {
-        "date": "1860",
-        "circa": true,
-        "note": "Kerosene lamps date from the 1860s; general background."
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former unsourced date (1860) was removed. Former note: Kerosene lamps date from the 1860s; general background."
       },
       "availability": {
         "classification": "obsolete-but-surviving",
@@ -979,7 +979,7 @@
       "unresolvedQuestions": [
         "Mail-order price of a mantle kerosene lamp in 1927 not legible in OCR."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0004",
@@ -991,9 +991,9 @@
       "subcategory": "lighting",
       "description": "Building wiring sold as a package for new houses: service entrance, fused safety switch, a switch for every room and the front porch, ceiling outlets with wall-switch control, three-way switches on two-storey stairs. Ward offered knob-and-tube or armored cable (BX) sets for each Wardway house; fixtures were bought separately.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Date of the catalogue read, not of the technology, which is older."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Date of the catalogue read, not of the technology, which is older); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1022,7 +1022,7 @@
       "unresolvedQuestions": [
         "Chicago's 1920s electrical code and whether it required armored cable or conduit in the city (unlike knob-and-tube in rural kit houses). Not researched."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0005",
@@ -1034,9 +1034,9 @@
       "subcategory": "heating",
       "description": "Cast-iron heating stoves (base burners, parlor stoves, plain box stoves) burning coal or wood, vented to a chimney by stovepipe. Most Chicago working-class families heated this way in the mid-1920s, often with one stove for the whole flat, sometimes two.",
       "introduction": {
-        "date": "1850",
-        "circa": true,
-        "note": "General background."
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former unsourced date (1850) was removed. Former note: General background."
       },
       "availability": {
         "classification": "common",
@@ -1085,7 +1085,7 @@
       "unresolvedQuestions": [
         "Mail-order prices of heating stoves in the 1926-27 Ward catalogue not extracted."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0006",
@@ -1097,9 +1097,9 @@
       "subcategory": "heating",
       "description": "A basement furnace or boiler feeding warm-air ducts or steam or hot-water radiators. Standard in new bungalows, better flats, apartment hotels and large buildings; a minority of working-class homes. Wardway sold warm-air pipe, steam, hot-water and pipeless plants for its kit houses; furnaces could carry a water-heating coil.",
       "introduction": {
-        "date": "1880",
-        "circa": true,
-        "note": "General background."
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former unsourced date (1880) was removed. Former note: General background."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1150,7 +1150,7 @@
       "unresolvedQuestions": [
         "Share of Chicago apartment buildings with central steam heat supplied by the landlord in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0007",
@@ -1162,9 +1162,9 @@
       "subcategory": "heating",
       "description": "A cheaper alternative to ducted central heat: a basement furnace with one large floor register (pipeless), or an enamelled or wood-grained cabinet heater standing in a room and circulating warm air, sold by Ward as an 'upstairs furnace' for three to five rooms that 'looks like a beautiful piece of furniture'.",
       "introduction": {
-        "date": "1926",
+        "date": null,
         "circa": false,
-        "note": "Date of the catalogue read, not the type's origin."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1926) was the evidence date (Date of the catalogue read, not the type's origin); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1195,7 +1195,7 @@
       "unresolvedQuestions": [
         "Cabinet heater prices not legible."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0008",
@@ -1255,7 +1255,7 @@
       "unresolvedQuestions": [
         "Coal yard names, delivery charges and the share of households buying by the bag rather than the ton."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0009",
@@ -1267,9 +1267,9 @@
       "subcategory": "cooking",
       "description": "Free-standing gas ranges with oven and three to five top burners, from plain japanned models to porcelain-enamelled cabinet ranges with oven heat regulators. In most electrically lit Chicago flats cooking was by gas.",
       "introduction": {
-        "date": "1900",
-        "circa": true,
-        "note": "Gas ranges were established well before 1927; general background."
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former unsourced date (1900) was removed. Former note: Gas ranges were established well before 1927; general background."
       },
       "availability": {
         "classification": "common",
@@ -1315,7 +1315,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0010",
@@ -1327,9 +1327,9 @@
       "subcategory": "cooking",
       "description": "Cast-iron cook stove burning coal or wood, also heating the kitchen and often a water reservoir; combination ranges had a coal side for winter and gas burners for summer.",
       "introduction": {
-        "date": "1850",
-        "circa": true,
-        "note": "General background."
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former unsourced date (1850) was removed. Former note: General background."
       },
       "availability": {
         "classification": "common",
@@ -1355,7 +1355,7 @@
       "unresolvedQuestions": [
         "Share of Chicago kitchens cooking on coal in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0011",
@@ -1401,7 +1401,7 @@
       "unresolvedQuestions": [
         "Rooming-house rules on cooking in rooms; fire ordinance treatment."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0012",
@@ -1413,9 +1413,9 @@
       "subcategory": "cooking",
       "description": "Wick or wickless burners under a frame with a removable oven box, burning kerosene from a glass reservoir; summer and rural cooking where gas was absent.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1436,7 +1436,7 @@
       "unresolvedQuestions": [
         "Were oil stoves used in Chicago flats where gas was shut off?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0013",
@@ -1448,9 +1448,9 @@
       "subcategory": "cooking",
       "description": "Peoples Gas Light and Coke Company supply of manufactured gas through a basement or kitchen meter, used for cooking, some lighting and water heaters.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Price dated 1927."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Price dated 1927); dated prices are on the price observations."
       },
       "availability": {
         "classification": "common",
@@ -1485,7 +1485,7 @@
       "unresolvedQuestions": [
         "Peoples Gas reports for 1927 and prepayment (coin) meter use in Chicago not reached."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0014",
@@ -1497,9 +1497,9 @@
       "subcategory": "refrigeration",
       "description": "Insulated wooden or steel cabinet with an ice compartment (25-150 lb of ice), drain pipe and pan, food shelves of tinned wire, linings of galvanized metal, white enamelled steel or porcelain; finishes golden oak, white enamel or gray lacquer. The ordinary refrigerator of 1927, dependent on ice delivery.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date; iceboxes are much older."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date; iceboxes are much older); dated prices are on the price observations."
       },
       "availability": {
         "classification": "common",
@@ -1557,7 +1557,7 @@
         "Household icebox ownership by class in Chicago; how many tenants used window boxes or cellar storage instead.",
         "Chicago retail ice prices and delivery practice (window cards, back-porch ice doors) in 1927 not found in read sources."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0015",
@@ -1569,9 +1569,9 @@
       "subcategory": "refrigeration",
       "description": "Block ice delivered by wagon or truck and carried in with ice tongs; households kept an ice pick and a drip pan. Ward sold a tongs-and-pick set and galvanized refrigerator pans.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "common",
@@ -1602,7 +1602,7 @@
       "unresolvedQuestions": [
         "Chicago ice companies, prices per 25 or 50 lb, and whether delivery was daily in summer."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0016",
@@ -1614,9 +1614,9 @@
       "subcategory": "refrigeration",
       "description": "Self-contained electric refrigerators (compressor below or on top, cabinet of steel or wood) and separate electric cooling units fitted into ordinary iceboxes. In 1927 they were advertised widely, priced from $180 f.o.b. factory for the smallest Frigidaire and about $210-225 for a Kelvinator steel cabinet, sold on installment terms, often by power companies.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Market date of the prices recorded; electric household refrigeration existed earlier in the decade."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Market date of the prices recorded; electric household refrigeration existed earlier in the decade); dated prices are on the price observations."
       },
       "availability": {
         "classification": "uncommon",
@@ -1718,7 +1718,7 @@
         "Chicago dealer prices and the number of electric refrigerators in Chicago homes in 1927.",
         "Which refrigerants the 1927 models used (sulphur dioxide, methyl chloride and others) and the city's attitude to them; not researched, and no safety advice is implied."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0017",
@@ -1730,9 +1730,9 @@
       "subcategory": "refrigeration",
       "description": "A coil and separate compressor installed in the ice chamber of an ordinary refrigerator. Ward 1927 sold a cork-insulated, porcelain-lined Windsor 'especially designed for electrical refrigeration unit', with hanger bolts and sleeve opening to fit makers' units, also usable with ice.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue and advertising date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue and advertising date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "uncommon",
@@ -1757,7 +1757,7 @@
       "unresolvedQuestions": [
         "Unit price alone."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0018",
@@ -1771,7 +1771,7 @@
       "introduction": {
         "date": "1927",
         "circa": true,
-        "note": "GE's June 1928 copy says it had been 'on the market just one year'; a Washington advertisement of 31 October 1927 shows it on retail sale. The 1927 arrival rests on these two Library of Congress transcriptions, which independent review EQT-041 could not reach (R2-11, R2-20); unverified by the review, not shown to be wrong."
+        "note": "GE's June 1928 copy says it had been 'on the market just one year'; a Washington advertisement of 31 October 1927 shows it on retail sale. The 1927 arrival rests on these two Library of Congress transcriptions, verified in EQT-087 (ALTO text)."
       },
       "availability": {
         "classification": "uncommon",
@@ -1804,10 +1804,9 @@
       ],
       "unresolvedQuestions": [
         "1927 retail price (a commonly repeated figure was not verified and is not recorded).",
-        "First Chicago sales date.",
-        "Re-check the 1927 arrival against the two Library of Congress advertisements, which the independent review could not reach (EQT-041 R2-20)."
+        "First Chicago sales date."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0019",
@@ -1819,9 +1818,9 @@
       "subcategory": "laundry",
       "description": "Tub washers driven by an electric motor, with a power wringer: gyrator (agitator), oscillator (rocking copper tub), dolly and cylinder types, on casters, usually in a basement or kitchen. Engine-drive versions for farms.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1854,7 +1853,7 @@
       "unresolvedQuestions": [
         "Ownership of electric washers among Chicago households in 1927; use of commercial laundries and laundresses instead."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0020",
@@ -1866,9 +1865,9 @@
       "subcategory": "laundry",
       "description": "The ordinary method: washboard and galvanized or stationary tubs, water heated on the stove, a hand-cranked wringer clamped to the tub; or a hand-power washing machine.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "common",
@@ -1889,7 +1888,7 @@
       "unresolvedQuestions": [
         "Use of commercial wet-wash laundries by Chicago working families."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0021",
@@ -1901,9 +1900,9 @@
       "subcategory": "laundry",
       "description": "Electric iron (plugged into a lamp socket or outlet) replacing stove-heated sadirons in wired homes; electric ironers (rotary mangles) for the well-off.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1929,7 +1928,7 @@
       "unresolvedQuestions": [
         "1927 price of a plain electric iron (OCR illegible)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0022",
@@ -1941,9 +1940,9 @@
       "subcategory": "cleaning",
       "description": "Upright motor-driven cleaner with a revolving or stationary brush and cloth dust bag, attachments for upholstery; 32-volt models for farm lighting plants.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1965,7 +1964,7 @@
       "unresolvedQuestions": [
         "Ownership among Chicago households."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0023",
@@ -1977,9 +1976,9 @@
       "subcategory": "cleaning",
       "description": "Push sweepers with revolving brushes, and hand-pumped non-electric 'vacuum' sweepers; brooms and dust mops.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "common",
@@ -1997,7 +1996,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0024",
@@ -2009,9 +2008,9 @@
       "subcategory": "sanitation",
       "description": "A separate bathroom with a tub (claw-foot or built-in), lavatory and water closet, hot water from a range boiler heated by stove coil, furnace coil or gas heater. In 1927 Chicago fewer than half of laborers' families had one; new houses and better flats did.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date of the outfit prices."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date of the outfit prices); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -2056,7 +2055,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0025",
@@ -2108,7 +2107,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0026",
@@ -2120,9 +2119,9 @@
       "subcategory": "sanitation",
       "description": "Washdown toilet combinations with vitreous china or composition tanks, lavatories, sinks, laundry tubs, range boilers, septic tanks and chemical toilets for unsewered sites, sold with do-it-yourself instructions.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -2140,7 +2139,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0027",
@@ -2190,7 +2189,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0028",
@@ -2202,9 +2201,9 @@
       "subcategory": "furniture",
       "description": "Free-standing kitchen cabinet with glass-door upper cupboards, flour bin and sifter, roll-front, porcelain-enamel work top and drawers; the working centre of a 1920s kitchen without fitted cupboards.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "common",
@@ -2233,7 +2232,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0029",
@@ -2282,7 +2281,7 @@
       "unresolvedQuestions": [
         "Radio ownership had risen fast by 1927; the 1924 figure understates it. The 1930 census radio count for Chicago is the nearest comparator and was not reached."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0030",
@@ -2321,7 +2320,7 @@
       "unresolvedQuestions": [
         "Prices for 9 x 12 ft felt-base rugs not reliably read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0031",
@@ -2333,9 +2332,9 @@
       "subcategory": "appliances",
       "description": "Plug-in conveniences for wired homes, often run from a lamp-socket adapter: toasters, percolators, table grills, waffle irons, fans, heating pads, curling irons.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -2356,7 +2355,7 @@
       "unresolvedQuestions": [
         "Prices; ownership among wired working-class households."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0032",
@@ -2368,9 +2367,9 @@
       "subcategory": "furniture",
       "description": "Pre-cut house kits (Wardway, Sears Honor Bilt) shipped from Chicago-area mills; heating, plumbing and wiring bought separately from the same firm. Shows how 'modern conveniences' were extras, not part of the base house price.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -2395,7 +2394,7 @@
       "unresolvedQuestions": [
         "How many kit houses were built within Chicago city limits (versus suburbs) in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0033",
@@ -2407,9 +2406,9 @@
       "subcategory": "fire-protection",
       "description": "Small brass or steel hand-pump extinguisher, Underwriters' Laboratories approved, throwing a stream about 40 feet and advertised for gasoline, kerosene and oil fires; recharged yearly.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -2433,7 +2432,7 @@
       "unresolvedQuestions": [
         "Extinguishing agent and price not legible; do not assume. Institutional extinguishers and building fire codes are not covered here."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0034",
@@ -2467,7 +2466,7 @@
         "Chicago building ordinance requirements for fire escapes, sprinklers and standpipes in 1927 (Municipal Code 1922 and amendments).",
         "Street fire-alarm boxes are recorded by occupational-equipment (EQ-OCC-0040)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0035",
@@ -2520,7 +2519,7 @@
       "unresolvedQuestions": [
         "Room rates in 1927; guest-room furniture; whether any public rooms had mechanical cooling."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0036",
@@ -2532,9 +2531,9 @@
       "subcategory": "hotel",
       "description": "Electric traction elevators in hotels and office buildings; 1927 systems with automatic floor levelling still carried operators.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Advertising date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Advertising date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "institutional",
@@ -2567,7 +2566,7 @@
       "unresolvedQuestions": [
         "Elevator operators' work and uniforms are an occupational topic."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "Elevators named in the Civil Rights Act from 1903. Dean v. Chicago & Northwestern Ry. (1913): $300 damages for refusal of a station elevator to a Black passenger. Office-building elevator and restroom exclusions are documented in 1920-21 and the 1930s (SRC-DOM-005, pp. 233-234, 321; SRC-CER-019, pp. 107-108, 552, later)."
     },
     {
@@ -2613,7 +2612,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0038",
@@ -2623,11 +2622,11 @@
       "canonicalName": "Cabaret and night-club table 'setup' (ice, ginger ale, glasses)",
       "category": "domestic-and-institutional",
       "subcategory": "club",
-      "description": "Chicago cabarets sold patrons ice, ginger ale and glasses while customers poured from their own hip flasks. In 1927 federal injunctions padlocked the Moulin Rouge and Friars Inn for this practice, and the Prohibition Administrator warned all night clubs, hotels and cafes.",
+      "description": "Chicago cabarets sold patrons ice, ginger ale and glasses while customers poured from their own hip flasks. In October 1927 the Supreme Court declined to review the padlock injunctions against the Moulin Rouge and Friars Inn for this practice, and the Prohibition Administrator warned all night clubs, hotels and cafes.",
       "introduction": {
-        "date": "1927-10",
+        "date": null,
         "circa": false,
-        "note": "Date of the court outcome and warning."
+        "note": "The practice predates October 1927, when the Supreme Court declined to review the padlock injunctions; no introduction date from a source read."
       },
       "availability": {
         "classification": "restricted",
@@ -2650,7 +2649,7 @@
       "unresolvedQuestions": [
         "Court records of the Moulin Rouge and Friars Inn injunctions; actual cover charges and setup prices."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0039",
@@ -2662,9 +2661,9 @@
       "subcategory": "office",
       "description": "Cheap fibre and manila expansion files and box letter files for homes and small offices; card catalogue and filing cabinets in institutions. Office machines and furniture are covered by communications and occupational-equipment.",
       "introduction": {
-        "date": "1927",
+        "date": null,
         "circa": false,
-        "note": "Catalogue date."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Catalogue date); dated prices are on the price observations."
       },
       "availability": {
         "classification": "common",
@@ -2687,7 +2686,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0040",
@@ -2714,7 +2713,7 @@
       "unresolvedQuestions": [
         "1927 National Cash Register prices and models; lunch-counter fittings (stools, steam tables, coffee urns) from restaurant trade journals."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0041",
@@ -2756,7 +2755,7 @@
       "unresolvedQuestions": [
         "Chicago hospitals' bed counts and ward layouts in 1927 (Cook County Hospital, Provident Hospital)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0042",
@@ -2796,7 +2795,7 @@
       "unresolvedQuestions": [
         "Stack type (iron multi-tier) and access rules at CPL, Newberry and Crerar in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0043",
@@ -2830,7 +2829,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0044",
@@ -2851,9 +2850,9 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Repository research (SRC-DOM-026, SRC-DOM-027)."
+        "basis": "Repository research notes only (SRC-DOM-026, SRC-DOM-027); no primary source on factory motor drive was read, so confidence is weakly-inferred (EQT-087 R5-B-08)."
       },
-      "confidence": "strongly-inferred",
+      "confidence": "weakly-inferred",
       "citations": [
         {
           "sourceId": "SRC-DOM-026",
@@ -2869,7 +2868,7 @@
       "unresolvedQuestions": [
         "Chicago-specific factory equipment (sprinklers, time clocks, lighting levels) from Illinois Department of Labor reports."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0045",
@@ -2881,9 +2880,9 @@
       "subcategory": "theater",
       "description": "Mechanical refrigeration and fan systems that let large theatres advertise cool auditoriums in summer. Balaban and Katz, whose Chicago chain led the movie-palace field, used cooling as a selling point from their Central Park Theater onward.",
       "introduction": {
-        "date": "1917",
-        "circa": true,
-        "note": "Commonly dated to the Central Park Theater (1917); the read source does not confirm the year."
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former unsourced date (1917) was removed. Former note: Commonly dated to the Central Park Theater (1917); the read source does not confirm the year."
       },
       "availability": {
         "classification": "institutional",
@@ -2907,7 +2906,7 @@
       "unresolvedQuestions": [
         "1927 Chicago theatre advertisements claiming cooled air; equipment (washed-air, ammonia or carbon dioxide plants) at specific houses."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0046",
@@ -2949,7 +2948,7 @@
       "unresolvedQuestions": [
         "1927 Goodrich and Graham and Morton schedules; freighter crew quarters."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0047",
@@ -2993,7 +2992,7 @@
       "unresolvedQuestions": [
         "Shape, metal and colour of the 1927 Chicago dog tag; how strictly the licence was enforced."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0048",
@@ -3069,7 +3068,7 @@
         "Weekly rents for furnished rooms in 1927 Chicago by district; Zorbaugh does not tabulate them in the pages read. Leads: Chicago Tribune classified pages; Trotter, The Housing of Non-Family Women in Chicago (1921).",
         "Was rooming-house access restricted for Black renters on the Near North Side, and what did South Side rooming houses offer? Not documented in the pages read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0049",
@@ -3135,7 +3134,7 @@
       "unresolvedQuestions": [
         "Which Chicago code section forbade gas plates in rooms, and was it enforced in 1927? Zorbaugh gives no citation."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0050",
@@ -3204,7 +3203,7 @@
       "unresolvedQuestions": [
         "1927 rates; Anderson's figures are from about 1921-22."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0051",
@@ -3256,13 +3255,13 @@
       "confidence": "directly-documented",
       "citations": [
         {
-          "sourceId": "SRC-DOM-023",
-          "locator": "S1 summary",
-          "supports": "100 of 467 families (21.4%) took boarders, 1924"
+          "sourceId": "SRC-DOM-004",
+          "locator": "p. 48 (Table XXI; leaf n70, OCR)",
+          "supports": "100 of 467 families (21.4%) had boarders or roomers, 1924"
         },
         {
           "sourceId": "SRC-DOM-004",
-          "locator": "pp. 116-117 (as cited in EQ-DOM-0027)",
+          "locator": "pp. 107-108 (Table LX, beds)",
           "supports": "Beds per person in the same sample"
         },
         {
@@ -3274,7 +3273,7 @@
       "unresolvedQuestions": [
         "What a lodger paid a family in 1927 Chicago."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0052",
@@ -3341,7 +3340,7 @@
         "How many Chicago households had a live-in servant in 1927, and how many servants were Black women from the South? Leads: 1930 census occupation tables; Women's Bureau studies of household employment.",
         "Chauffeurs' rooms over private garages (character profile CP-019) were not documented in any source read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed-with-findings"
     },
     {
       "id": "EQ-DOM-0053",
@@ -3406,7 +3405,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0054",
@@ -3478,7 +3477,7 @@
       "unresolvedQuestions": [
         "Prices of the iron sets and the laundry stove could not be read reliably from the OCR text."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0055",
@@ -3555,7 +3554,7 @@
       "unresolvedQuestions": [
         "How common were wall (baseboard) outlets in Chicago flats wired before and after 1920? Leads: Chicago electrical code of 1927; Electrical World."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0056",
@@ -3622,7 +3621,7 @@
       "unresolvedQuestions": [
         "Chicago retail bulb prices in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0057",
@@ -3688,7 +3687,7 @@
       "unresolvedQuestions": [
         "Prices of range boilers and gas water heaters in 1927 (OCR of p. 649 not legible in the text layer)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0058",
@@ -3746,7 +3745,7 @@
       "citations": [
         {
           "sourceId": "SRC-DOM-004",
-          "locator": "pp. 116-117 (comforts table, as cited in EQ-DOM-0029)",
+          "locator": "pp. 120-121 (Table LXXIV, comforts)",
           "supports": "20.2% of families had a piano, 1924"
         },
         {
@@ -3759,7 +3758,7 @@
         "The cash price of the 1927 Windsor player piano is not legible in the OCR text.",
         "Chicago was a major piano-making centre; factory output and retail prices in 1927 were not researched."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0059",
@@ -3828,7 +3827,7 @@
         },
         {
           "sourceId": "SRC-DOM-004",
-          "locator": "pp. 116-117",
+          "locator": "pp. 107-108 (Table LX, beds)",
           "supports": "Davenports and day beds counted as beds"
         }
       ],
@@ -3836,7 +3835,7 @@
         "Were wall beds (fold-away beds) used in Chicago apartment hotels and kitchenettes in 1927? No source read.",
         "Ward davenport-bed prices: the OCR price table could not be matched to pieces."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0060",
@@ -3899,7 +3898,7 @@
       "unresolvedQuestions": [
         "Office water coolers and bottled-water delivery in 1927 Chicago offices: no source found."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0061",
@@ -3931,7 +3930,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Documented in two Chicago neighbourhood studies (SRC-DOM-030, SRC-DOM-031)."
+        "basis": "Documented in two Chicago neighbourhood studies (SRC-DOM-030, SRC-DOM-031). The classification rests on district studies, not a census."
       },
       "materials": [
         "marble or wood counter",
@@ -3967,7 +3966,7 @@
         "An Automat company operated in Chicago from about 1917; its commissary was 'formerly used' by May 1927 (EQ-DOM-0066). Whether any automat still operated in 1927 is unresolved.",
         "Which Chicago restaurants refused or segregated Black customers in 1927 (practicalAccess not recorded for want of a source read)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0062",
@@ -3997,7 +3996,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "A national trade with its own monthly journal (SRC-DOM-033); fountains are not counted for Chicago in any source read."
+        "basis": "A national trade with its own monthly journal (SRC-DOM-033); fountains are not counted for Chicago in any source read. The classification rests on the size of the trade, not a census."
       },
       "materials": [
         "marble counter",
@@ -4030,7 +4029,7 @@
       "unresolvedQuestions": [
         "Number and cost of soda fountains in 1927 Chicago; leads: The Soda Fountain 1927 volume, Chicago Retail Druggists' Association."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0063",
@@ -4095,7 +4094,7 @@
       "unresolvedQuestions": [
         "Chicago code requirements for projection booths in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0064",
@@ -4162,7 +4161,7 @@
       "unresolvedQuestions": [
         "Which Chicago halls were rented by lodges in 1927, and at what rent; where Black lodges met in Bronzeville."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0065",
@@ -4232,7 +4231,7 @@
         "Room rates at Chicago commercial hotels in 1927.",
         "Which Chicago hotels refused Black guests in 1927; no source read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-DOM-0066",
@@ -4280,8 +4279,8 @@
         "Were any automats still operating in Chicago in 1927, and where? (lead: Chicago classified telephone directory 1926-28; Polk's city directory 'Restaurants'.)",
         "Coin values and typical prices in a Chicago automat."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
-      "reviewStatus": "unreviewed",
+      "gameDesignNotes": null,
+      "reviewStatus": "reviewed",
       "culturalConsiderations": "A New York image; do not transplant it to 1927 Chicago without a source (ANA-104)."
     },
     {
@@ -4323,8 +4322,8 @@
         "1927 Chicago menu prices at Thompson's or Raklios (Tribune advertisement OCR too poor; lead: microfilm or menu collections).",
         "Whether chain lunchrooms served Black customers in 1927 (practicalAccess not recorded)."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
-      "reviewStatus": "unreviewed",
+      "gameDesignNotes": null,
+      "reviewStatus": "reviewed",
       "representativeExamples": [
         {
           "name": "John R. Thompson Co.",
@@ -4386,8 +4385,8 @@
         "Burial insurance and fraternal or lodge death benefits as payment for funerals (lead: Gebhart, Funeral Costs, 1928).",
         "Share of Chicago wakes held at home versus in undertakers' parlours in 1927."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
-      "reviewStatus": "unreviewed",
+      "gameDesignNotes": null,
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -4412,11 +4411,11 @@
       ],
       "category": "domestic-and-institutional",
       "subcategory": "furniture",
-      "description": "Solid (sterling) silver table service, bought by the piece or in chests, and a mark of an established household (its role as a wedding gift is assumed here, not documented). A complete 'Treasure' service for twelve (258 flat pieces plus 36 pieces of hollow-ware) was advertised nationally at $2,450, about two years of unskilled wages. Smaller chests started at $375, and a six-piece tea set cost $675. In Chicago, C. D. Peacock gave its new Palmer House store a third-floor 'Silver Salon' in June 1927, and Mandel Brothers sold small sterling accessories. Silver plate, which was exempt even from the 1924 jewellery excise, was the middle-class substitute.",
+      "description": "Solid (sterling) silver table service, bought by the piece or in chests, and a mark of an established household (its role as a wedding gift is assumed here, not documented). A complete 'Treasure' service for twelve (258 flat pieces plus 36 pieces of hollow-ware) was advertised nationally at $2,450, about two years of unskilled wages. Smaller chests started at $375, and a six-piece tea set cost $675. In Chicago, C. D. Peacock gave its new Palmer House store a third-floor 'Silver Salon' in June 1927, and Mandel Brothers sold small sterling accessories. Silver plate was the middle-class substitute.",
       "introduction": {
-        "date": "1927-03-01",
+        "date": null,
         "circa": false,
-        "note": "Date of the price read; the class long predates 1927."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-03-01) was the evidence date (Date of the price read; the class long predates 1927); dated prices are on the price observations."
       },
       "availability": {
         "classification": "specialist",
@@ -4436,13 +4435,19 @@
           "sourceId": "SRC-CLO-035",
           "locator": "page n20",
           "supports": "Peacock's Silver Salon, Chicago"
+        },
+        {
+          "sourceId": "SRC-PER-022",
+          "locator": "image n1",
+          "supports": "Mandel Brothers small sterling accessories"
         }
       ],
       "unresolvedQuestions": [
         "A Chicago price for a sterling flatware service in 1927.",
         "Typical size of a Chicago bride's silver chest."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-DOM-0070",
@@ -4462,9 +4467,9 @@
       "subcategory": "furniture",
       "description": "Imported porcelain dinner services from Limoges (Haviland), England (Minton, Royal Worcester) and Germany (Rosenthal). In Chicago, a 97-piece Haviland set with gold incrustation cost $195 in August 1927. A 92-piece Haviland set was cut from $180 to $90 in September, and Minton cups ran $100 a dozen before a January clearance. Ordinary households bought domestic semi-porcelain: Mandel Brothers sold a 100-piece English semi-porcelain set for $24.50.",
       "introduction": {
-        "date": "1927-01-24",
+        "date": null,
         "circa": false,
-        "note": "Earliest 1927 Chicago price read."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-01-24) was the evidence date (Earliest 1927 Chicago price read); dated prices are on the price observations."
       },
       "availability": {
         "classification": "specialist",
@@ -4499,7 +4504,8 @@
       "unresolvedQuestions": [
         "Chicago prices for fine crystal (Steuben, Baccarat, Waterford-style cut glass) in 1927."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-DOM-0071",
@@ -4522,9 +4528,9 @@
       "subcategory": "furniture",
       "description": "Hand-knotted rugs from Persia, Turkey, China and Mongolia, and the floor of the well-off Chicago home. In March 1927 Mandel Brothers sold a 9 x 12 ft Sarouk at $650, a Chinese at $365 and a Mongolian at $175, with Anatolian mats at $6.25. Kirmans ran about $625. The Fair sold Chinese rugs on terms 'as low as $5.00 per month, no interest'. The 1922 tariff charged 55 per cent on hand-made Oriental rugs, and the 1921 excise on rugs over $6 a square yard had lapsed by 1924. The ordinary alternative was the felt-base printed rug (EQ-DOM-0030).",
       "introduction": {
-        "date": "1927-03-13",
+        "date": null,
         "circa": false,
-        "note": "Date of the Chicago prices read."
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-03-13) was the evidence date (Date of the Chicago prices read); dated prices are on the price observations."
       },
       "availability": {
         "classification": "specialist",
@@ -4564,7 +4570,8 @@
       "unresolvedQuestions": [
         "Whether 'Chinese' rugs at The Fair were hand-knotted or machine-made imitations."
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-DOM-0072",
@@ -4585,8 +4592,8 @@
         "maids' rooms"
       ],
       "introduction": {
-        "date": "1927",
-        "note": "Rents and equity prices as advertised in the Chicago Sunday Tribune, February-April 1927."
+        "date": null,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Rents and equity prices as advertised in the Chicago Sunday Tribune, February-April 1927); dated prices are on the price observations."
       },
       "availability": {
         "classification": "rare",
@@ -4611,7 +4618,7 @@
         "Whether co-operative equities were financed and on what terms.",
         "Gold Coast single-family mansion prices and running costs (no 1927 sale found)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "wealthy families",
         "professional and business households"
@@ -4622,7 +4629,7 @@
       ],
       "socialAssociations": "The address itself carried status; Zorbaugh (SRC-DOM-030) describes the Gold Coast beside the rooming-house district and the slum.",
       "infrastructureDependencies": "Resident servants for the maids' rooms; building staff (hotel service in some buildings).",
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "gameDesignNotes": null,
       "artworkBrief": "A tall lakefront apartment block of pale stone, a uniformed doorman under a canopy, a long drawing room with a fireplace and tall windows over the lake; buildings unnamed and not modelled on an identifiable real building."
     },
     {
@@ -4640,8 +4647,8 @@
         "oil burner"
       ],
       "introduction": {
-        "date": "1927",
-        "note": "Prices as advertised in March 1927."
+        "date": null,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (Prices as advertised in March 1927); dated prices are on the price observations."
       },
       "availability": {
         "classification": "rare",
@@ -4660,14 +4667,14 @@
       "unresolvedQuestions": [
         "Mortgage terms for houses in this class."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "typicalOwners": [
         "business and professional families"
       ],
       "acquisitionChannels": [
         "specialist-dealer"
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-DOM-0074",
@@ -4682,8 +4689,8 @@
         "oil burner"
       ],
       "introduction": {
-        "date": "1927",
-        "note": "As a feature of advertised houses, March 1927."
+        "date": null,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927) was the evidence date (As a feature of advertised houses, March 1927); dated prices are on the price observations."
       },
       "availability": {
         "classification": "uncommon",
@@ -4702,7 +4709,7 @@
       "unresolvedQuestions": [
         "Price of an installed oil burner and fuel oil cost in Chicago in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "owners of new and expensive houses"
       ],
@@ -4710,7 +4717,7 @@
         "specialist-dealer"
       ],
       "infrastructureDependencies": "Fuel oil delivery and storage; electric current for the burner motor and controls.",
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "gameDesignNotes": null
     },
     {
       "id": "EQ-DOM-0075",
@@ -4722,8 +4729,8 @@
       "subcategory": "theater",
       "description": "Tickets for the Chicago Civic Opera's season at the Auditorium, $1 to $6 in January 1927, with special performances at $1 to $3. Boxes, held by subscribers, are not priced in the advertisement read.",
       "introduction": {
-        "date": "1927-01",
-        "note": "Prices as advertised 2 January 1927."
+        "date": null,
+        "note": "In existence by 1927; no introduction date from a source read. EQT-088: the former date (1927-01) was the evidence date (Prices as advertised 2 January 1927); dated prices are on the price observations."
       },
       "availability": {
         "classification": "commercially-available",
@@ -4742,7 +4749,7 @@
       "unresolvedQuestions": [
         "Box subscription prices and who held the boxes in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "opera-goers of all classes in the upper galleries; society in the boxes"
       ],
@@ -4750,7 +4757,7 @@
         "subscription-or-service"
       ],
       "socialAssociations": "Box-holding was a society institution; a gallery seat at $1 was two hours of unskilled pay.",
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "gameDesignNotes": null,
       "artworkBrief": "A horseshoe of gilded boxes in a great theatre, evening dress in the boxes and plainer clothes in the gallery; the building unnamed."
     },
     {
@@ -4784,14 +4791,52 @@
         "Check the tuition digits against page images.",
         "Extras (books, uniforms, music, riding) beyond tuition."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "typicalOwners": [
         "wealthy and upper-middle-class families"
       ],
       "acquisitionChannels": [
         "institution"
       ],
-      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+      "gameDesignNotes": null
+    },
+    {
+      "id": "EQ-DOM-0077",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Household sewing machine (treadle, in cabinet)",
+      "category": "domestic-and-institutional",
+      "subcategory": "appliances",
+      "description": "A household sewing machine on a treadle stand. Ward's spring 1927 catalogue sold the Damascus vibrating-shuttle machine in a four-drawer cabinet at $32.95 cash, or $4 down and $4 a month at a higher easy-payment price, shipped from Belvidere, Illinois.",
+      "introduction": {
+        "date": null,
+        "circa": false,
+        "note": "In existence by 1927; no introduction date from a source read."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": null,
+        "basis": "National mail order (Ward 1927, SRC-PER-001, p. 347), which supports inferred, not documented, Chicago availability. Ownership rates were not read."
+      },
+      "acquisitionChannels": [
+        "mail-order"
+      ],
+      "gameDesignNotes": null,
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-001",
+          "locator": "p. 347",
+          "supports": "Damascus vibrating-shuttle machine, four-drawer cabinet, $32.95 cash; $4 down and $4 a month"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago retail sewing-machine prices and ownership rates in 1927."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -4923,14 +4968,14 @@
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
-      "date": "1927-04",
+      "date": "1927-06-03",
       "place": "New Jersey (Public Service stores)",
       "seller": "Public Service stores",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-DOM-010",
-      "locator": "Palisadian 1927-04-15 p. 10",
-      "notes": "Small sum down and seventeen months to pay."
+      "locator": "Palisadian 1927-06-03 p. 10",
+      "notes": "Small sum down and seventeen months to pay. The 15 April 1927 notice (p. 10) shows the same $210."
     },
     {
       "id": "PR-DOM-0009",
@@ -5117,7 +5162,7 @@
       "date": "1927",
       "place": "United States (seller's estimate)",
       "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-DOM-001",
       "locator": "plumbing section",
@@ -5241,7 +5286,7 @@
       "date": "1927",
       "place": "United States, mail order from Chicago",
       "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-DOM-003",
       "locator": "'Prices for Heating, Plumbing and Wiring' table",
@@ -5259,7 +5304,7 @@
       "date": "1927",
       "place": "United States, mail order from Chicago",
       "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-DOM-003",
       "locator": "price table",
@@ -5346,7 +5391,7 @@
       "date": "1927",
       "place": "United States (Montgomery Ward mail order)",
       "seller": "Montgomery Ward & Co.",
-      "observationType": "documented",
+      "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-DOM-001",
       "locator": "plumbing section",
@@ -5386,7 +5431,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-DOM-031",
       "locator": "p. 29",
-      "notes": "The better men's hotels charged 40-70 cents; 25-cent houses for poorer men; semi-charitable houses 20 cents or less."
+      "notes": "The better men's hotels charged 40-70 cents; 25-cent houses for poorer men; semi-charitable houses 20 cents or less. Fieldwork c. 1921-22; published 1923."
     },
     {
       "id": "PR-DOM-0035",
@@ -5960,6 +6005,7 @@
       "priceType": "retail",
       "date": "1927-02-06",
       "place": "Chicago (1400 Lake Shore Drive)",
+      "seller": "Elmer A. Claar & Co.",
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-DOM-048",
@@ -6447,12 +6493,12 @@
       "date": "1924",
       "population": "Families of regularly employed unskilled laborers (Houghteling sample of 467)",
       "classification": "common",
-      "basis": "100 of 467 families (21.4%) took boarders.",
+      "basis": "100 of 467 families (21.4%) had boarders or roomers (Table XXI).",
       "confidence": "directly-documented",
       "sourceIds": [
-        "SRC-DOM-023"
+        "SRC-DOM-004"
       ],
-      "notes": "Fieldwork 1924; published 1927; repository summary of the survey."
+      "notes": "Fieldwork 1924; published 1927. Houghteling p. 48 (Table XXI; leaf n70, OCR), checked in EQT-088."
     },
     {
       "id": "AV-DOM-0022",
@@ -6471,7 +6517,7 @@
       "id": "AV-DOM-0023",
       "equipmentId": "EQ-DOM-0071",
       "region": "Chicago",
-      "date": "1927-06-30",
+      "date": "1927",
       "population": "Upper-middle-class and wealthy households; room-size pieces on terms for the salaried.",
       "classification": "specialist",
       "basis": "Department-store rug floors sold Persian and Chinese rugs from $6 mats to $650 room-size Sarouks, some on monthly terms.",
