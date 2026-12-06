@@ -313,7 +313,7 @@ pp. 112-113, "Plumbing Systems Furnished with Modern Homes":
 - The plumbing pages also list a galvanized range boiler and cast-iron soil pipe, with bathroom trimmings not included.
 - pp. 114-115: Hercules hot-water and steam heating plants (boiler, radiators, pipe, valves and plans), quoted by special estimate.
 - There are no prices on these pages. The price sheets (pp. 138-139) were not read.
-- The pages support MIS-089. Proposed: SRC-DOM-029 to `pages-read`, with a new summary.
+- The pages are consistent with MIS-089 (plumbing and heating as specified outfits, heating by special estimate), but whether they were extras to the house price is on the unread price sheets. Proposed: SRC-DOM-029 to `pages-read`, with a new summary.
 
 ## UQ-180 Department-store charge accounts and delivery (P2): partly answered
 

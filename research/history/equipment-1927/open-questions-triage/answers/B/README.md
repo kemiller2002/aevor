@@ -72,16 +72,16 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Thompsons.** Already recorded (five in November 1927).
 - **Body armour.** No police purchase was found in vols 101-104. Vest sales by Chicago police-supply dealers are documented under UQ-052.
 - **Gas.** Commercial makers are under UQ-229.
-- **Restraints.** No handcuff or restraint purchase appears in the purchase reports searched (vols 101-104, djvu text: `handcuff`, `nippers`, `leg iron`, `shackle`).
+- **Restraints.** No handcuff or restraint purchase appears in the purchase reports searched (vols 101-104, djvu text searched for `handcuff`).
 - **Cook County jail.** Not reached.
 - **Best remaining route.** Police annual reports (UQ-186), and Cook County Board proceedings for the jail.
 
 ## UQ-020 Fencing in Chicago (P3) — narrowed
 
 - **Tribune, 3 July 1927** (`per_chicago-daily-tribune_1927-07-03_86_27`; **excerpt-read**): the Illinois Women's Athletic Club had an "instructor in foils".
-- The same search turned up an "Academy of Fencing" at 841 North Michigan Avenue (Tribune, 1927; **snippet**; date to be confirmed on re-reading).
+- The same 3 July 1927 item names an "Academy of Fencing, 841 North Michigan avenue" (**excerpt-read**).
 - **Lesson costs:** not found.
-- **Query run:** `fencing AND foils AND club AND collection:pub_chicago-daily-tribune AND year:1927` (results noisy).
+- **Queries run:** `fencing AND foils AND club AND collection:pub_chicago-daily-tribune AND year:1927` (5 hits); `fencing AND (lessons OR academy OR salle) AND chicago AND collection:pub_chicago-daily-tribune AND year:[1926 TO 1928]` (130 hits, noisy; no lesson price seen).
 - **Best remaining route.** Club yearbooks (Chicago Athletic Association, Illinois Athletic Club); Tribune classified "instruction" columns.
 
 ## UQ-021 Lodge regalia and fraternal swords (P3) — narrowed
@@ -90,9 +90,10 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Courier, September 1927.** A Prince Hall grand-lodge regalia maker, Mrs. Emma Wynn of Richmond, Virginia (**excerpt-read**).
 - **Courier, July 1927.** Reports a New York law (the "Grattan law") used to bar the Black Elks from using the Elks' name and regalia (**excerpt-read**). This is documented setting, not a Chicago rule.
 - **Not found:** a Chicago regalia supplier, Chicago prices, and the Knights of Columbus fourth-degree sword in Chicago.
-- **Queries run:**
-  - `regalia AND (lodge OR elks OR masonic) AND chicago` over Courier 1927 and the Tribune 1927
-  - `"fourth degree" AND "knights of columbus" AND sword` (Tribune 1925-28; no relevant hit)
+- **Queries run (all archive.org full text):**
+  - `regalia AND "prince hall" AND year:1927` (14 hits; source of the Courier items)
+  - `regalia AND chicago AND (lodge OR "knights of columbus") AND swords AND year:[1924 TO 1929]` (2,599 hits; too noisy, first 50 reviewed, no Chicago supplier)
+  - `"knights of columbus" AND sword AND chicago AND year:[1924 TO 1929]` (5,531 hits; first 50 reviewed, nothing on the fourth-degree sword in Chicago)
 - **Best remaining route.** Chicago city directory (classified "Regalia"); the Ward and Sears specialty catalogues; the Defender's lodge columns, read issue by issue.
 
 ## UQ-029 The "open galoshes" origin of "flapper" (P3) — answered
@@ -108,6 +109,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
   - *McGill Daily*, 22 February 1922, reprinting the *Daily Princetonian*: "UNBUCKLED GALOSHES ... If her galoshes are unloosed, so are her affections".
   - *Life*, 6 April 1922: "Sloppy Galoshes".
 - Period writers linked flapping galoshes and flappers as a joke. No period source derives the word from them.
+- **Query run:** `flapper AND galoshes AND year:[1919 TO 1923]` (591 hits), plus title searches for the 1911-13 works.
 - **Access:** snippet (search-result text). This is enough to date the uses but should be confirmed on page images before any citation is published.
 - **Proposed change.** Supports MIS-015 / EQ-CLO-0034 (see register-candidates.md).
 
@@ -120,7 +122,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Defender, November 1927.** A Walker beauty-course graduation (city not certain in the machine text).
 - This adds to the existing Poro and Walker findings: Walker sold through agents and drugstores, the agents had social clubs, and the firm advertised a shop chain.
 - **Caution.** The Defender's "Moorish Magic Hair Pencil" and "Moorish Strate-Black" advertisements (E. Lechler, New York) are a white-owned New York cosmetics line. They have nothing to do with the Moorish Science Temple (see register-candidates.md).
-- **Search:** `grep` of all 53 Defender texts for `Walker|Poro|beauty (shop|parlor|college)|hair`.
+- **Searches:** a regular-expression search of all 53 Defender texts for Walker, Poro and beauty-shop terms; `(poro OR overton OR kashmir OR walker) AND chicago AND "hair" AND year:1927` over the Pittsburgh Courier (1,924 hits, noisy).
 - **Still open:** a census of Chicago Black-owned beauty businesses in 1927.
 - **Best remaining route.** Chicago Black business directories (Negro Business League), and the Chicago local edition of the Defender.
 
@@ -128,6 +130,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 
 - **Tribune, 19 July 1926, p. 1** (`per_chicago-daily-tribune_1926-07-19_85_172` n0; **excerpt-read**). At Jackson Park beach (25,000 attended): "Several young women in one piece bathing suits without skirts were barred by policewomen and protested that they were wearing the latest models."
 - A 1926 Tribune mention says the parks had 150 life guards and that policewomen were present "to enforce moral standards" (**snippet**).
+- **Query run:** `"bathing suits" AND beach AND (rules OR censor) AND collection:pub_chicago-daily-tribune AND year:[1925 TO 1928]` (188 hits).
 - So on the South Park beaches in 1926 a skirt was required over a one-piece suit, and policewomen enforced it.
 - **Still open:** the 1927 rule text and the city (Lincoln Park and city beaches) rules.
 - **Best remaining route.** South Park Commissioners' and Lincoln Park Commissioners' rules (annual reports); Tribune, June 1927.
@@ -135,21 +138,23 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 ## UQ-036 Auto-Ordnance price lists and "Chicago typewriter" (P3) — still open
 
 - **Queries run:**
-  - `"chicago typewriter"` (all archive.org full text, 1925-35). Every hit is office-equipment trade literature, such as the Chicago Typewriter Dealers' Association.
-  - `"chicago typewriter" AND (gun OR gangster OR machine)`. Only dealer uses again.
+  - `"chicago typewriter" AND year:[1925 TO 1935]` (all archive.org full text; 123 hits). Every hit reviewed is office-equipment trade literature, such as the Chicago Typewriter Dealers' Association.
+  - A narrower follow-up adding gun and gangster terms. Only dealer uses again.
 - No slang use was found before 1935.
 - No Auto-Ordnance price list was reached.
 - **Best remaining route.** Auto-Ordnance records (the Kahn/Auto-Ordnance archive, West Hurley); slang dictionaries with dated citations (*Historical Dictionary of American Slang*), read rather than inferred.
 
 ## UQ-045 Police blackjacks (P2) — still open
 
-- **Query run:** `blackjack AND police AND collection:pub_chicago-daily-tribune AND year:1927`, 9 hits.
+- **Query run:** `policeman AND blackjack AND collection:pub_chicago-daily-tribune AND year:1927`, 9 hits.
 - None shows a Chicago policeman carrying or using a blackjack.
 - The one relevant 1927 hit is a civilian arrest. Tribune, 6 April 1927 (`per_chicago-daily-tribune_1927-04-06_86_82` n6; **excerpt-read**): Louis Weber was arrested at Foster and Winthrop avenues with "a blackjack in his pocket", together with a letter asking him to furnish election-day sluggers.
 - This does not change the owner decision that police are not issued a blackjack by default.
 - **Best remaining route.** The police rule book (UQ-186); Illinois Crime Survey (1929) chapters on police methods.
 
 ## UQ-052 Chicago reports of bullet-proof vests, 1920-29 (P2) — answered
+
+- **Queries run:** `"bullet proof vest"` (10 hits), `bulletproof AND vest` (26), `"bullet proof vests"` (7), each with `collection:pub_chicago-daily-tribune AND year:[1920 TO 1929]`.
 
 **Yes. The Tribune reported vest sales by Chicago dealers and vests in gangsters' hands, 1925-27. No police purchase was found.** All Tribune items below are **excerpt-read**.
 
@@ -167,9 +172,9 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 
 ## UQ-059 The Harding armour collection (P3) — still open
 
-- **Query run:** `harding AND (armor OR armour) AND collection AND collection:pub_chicago-daily-tribune AND year:[1925 TO 1930]`, 59 hits. All are political mentions of George F. Harding (city comptroller).
+- **Queries run:** `harding AND armor AND collection AND collection:pub_chicago-daily-tribune AND year:[1925 TO 1930]` (331 hits, noisy); `"harding collection" OR ("george f. harding" AND armor)` with the same restriction (59 hits). The hits reviewed are political mentions of George F. Harding (city comptroller).
 - No report of public display was found.
-- **Best remaining route.** The Art Institute of Chicago (which received the collection in 1982) and its published provenance notes; Harding castle visitor accounts in later histories.
+- **Best remaining route.** The Art Institute of Chicago, the collection's later holder, and its provenance notes; visitor accounts of the Harding house in later histories.
 
 ## UQ-062 Tourist camps: fees, rules and exclusion (P2) — narrowed
 
@@ -178,17 +183,19 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Defender 1927** (machine text; **excerpt-read**): Idlewild, Michigan, as a resort used by Black Chicago families. The De Priest family's plans (16 April); a Chicago Idlewild club (9 July).
   - These are Black-owned resort routes, not public camps. That the paper reports them is setting, not proof of exclusion at public camps.
 - **Queries run:**
-  - `"tourist camp" AND (fee OR "per night" OR charge) AND 1927`
-  - `"tourist camp" AND (colored OR negro)` (Courier 1927, Tribune 1927)
-  - Defender grep `tourist camp|camping`
+  - `"tourist camp" AND (barred OR refused OR colored) AND year:1927` (all archive.org full text; 441 hits, first 50 reviewed)
+  - `"tourist camp" AND fee AND (wisconsin OR michigan) AND collection:pub_chicago-daily-tribune AND year:1927` (4 hits)
+  - a regular-expression search of the 53 Defender issues for camping and Idlewild
 - **Best remaining route.** State highway department camp directories (Wisconsin 1927), AAA camp directories, and the Defender's 1927-28 travel letters.
 
 ## UQ-093 Cable and transatlantic telephone rates (P3) — still open
 
 - **Queries run:**
-  - `"transatlantic telephone" AND rate AND 1927`: 1 hit, irrelevant.
-  - `cablegram AND "cents a word" AND 1927`: 2 hits, neither a Chicago tariff.
-- The January 1927 London-New York service and its $75 three-minute rate are well known, but no source was read here, so it is not recorded.
+  - `"transatlantic telephone" AND rate` (Tribune 1927): 1 hit, irrelevant.
+  - `"transatlantic telephone" AND ("$75" OR "$25" OR "three minutes")` (Tribune 1927): 1 hit, irrelevant.
+  - `cablegram AND "per word" AND year:1927` (all archive.org full text): 339 hits, no Chicago tariff among those reviewed.
+  - `(cablegram OR cable) AND "cents a word" AND london` (Tribune 1926-28): 2 hits, no tariff.
+- No rate is recorded, because no source giving one was read.
 - **Best remaining route.** AT&T announcement, January 1927 (*Bell Telephone Quarterly*); Western Union and Commercial Cable tariff cards.
 
 ## UQ-100 Newspaper street prices (P2) — partly answered
@@ -196,6 +203,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Tribune weekday masthead, 14 June 1927** (`_1927-06-14_86_141` n0; **pages-read**): "PRICE TWO CENTS".
   - The ear box reads: "Average net paid circulation of THE CHICAGO TRIBUNE May, 1927 Daily 770,248 Sunday 1,142,761".
 - **Sunday masthead, 12 June 1927** (`_1927-06-12_86_24` n0; **pages-read**): "SEVEN CENTS [in Chicago ...]—TEN CENTS ELSEWHERE".
+- **Query run:** `"price two cents" AND collection:pub_chicago-daily-tribune AND year:1927` (116 hits); mastheads then read on page images.
 - Two cents is about 2.4 minutes at 49c an hour.
 - The small print giving the weekday price outside Chicago was not legible. A 1930 masthead OCR reads "PRICE TWO CENTS CHICAGO ELSEWHERE AND SUBURBS THREE CENTS" (`_1930-09-16_89_222`), which suggests the form but is not 1927 evidence.
 - **Still open:** the *Daily News*, *Herald and Examiner*, *Evening American*, *Journal* and *Post*, and the Defender's own price.
@@ -207,12 +215,12 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
   - Hochspeier's, 2410 North Avenue (Tribune, 3 April 1927, `_1927-04-03_86_14`; **excerpt-read**).
   - An "Excellent Ambulance Service" advertisement, 26 June 1927 (`_1927-06-26_86_26`; **excerpt-read**).
 - No fees were given.
-- **Query run:** `ambulance AND (service OR "private ambulance") AND (undertaker OR funeral) AND collection:pub_chicago-daily-tribune AND year:1927`, 4 hits.
+- **Queries run:** `"ambulance service" AND funeral`, `"ambulance service" AND "$"`, and `ambulance AND ("$5" OR "$10") AND ... "ambulance service"`, each over the Tribune 1927: 4 hits each, the same advertisements.
 - **Best remaining route.** Classified "Ambulance" headings in the 1927 Chicago classified directory; hospital annual reports.
 
 ## UQ-117 Chicago taxicab fares (P2) — partly answered (Yellow answered earlier; Checker narrowed)
 
-- **Query run:** `"checker" AND (taxicab OR taxi) AND ("first mile" OR "per mile" OR "cents a mile" OR rates) AND "checker cab"` (Tribune 1926-28), 135 hits.
+- **Queries run:** `checker AND taxicab AND "per mile"` (Tribune 1927; 11 hits); `"checker" AND (taxicab OR taxi) AND ("first mile" OR "per mile" OR "cents a mile" OR rates) AND "checker cab"` (Tribune 1926-28), 135 hits.
 - No 1927 Checker fare was found.
 - **Results:**
   - Tribune 3 September 1927 (`_1927-09-03_86_211`; **snippet**): a "taxicab war", in which one Checker driver was beaten and two Checker cabs damaged.
@@ -225,16 +233,16 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Tribune, 3 July 1927** (`_1927-07-03_86_27`; **excerpt-read**): a National Guard squadron's headquarters "will be at the municipal airport, 63d street and Cicero avenue, where two hang[ars]" were to be built.
 - **Tribune, 20 December 1927** (`_1927-12-20_86_303`; **snippet**): aldermen planned $300,000 of improvements.
 - A passenger station existed by August 1928 (Tribune; **snippet**).
-- **Not found:** any 1927 dedication. The question's premise of a 1927 dedication may be wrong; the formal dedication is generally given as 1927 in later histories, but no 1927 report of a ceremony was found.
-- **Query run:** `"municipal airport" AND dedicated AND collection:pub_chicago-daily-tribune AND year:1927`.
+- **Not found:** any report of a dedication ceremony in 1927.
+- **Queries run:** `"municipal airport" AND dedicated` (Tribune 1927; 6 hits); `"municipal airport" AND (passenger OR passengers) AND (line OR service)` (Tribune 1927-28; 87 hits).
 - **Best remaining route.** *Aviation* 1927; the Chicago Department of Public Works annual report, 1927.
 
 ## UQ-126 Horses in Chicago in 1927 (P3) — still open
 
 - **Queries run:**
-  - `horses AND chicago` with a 1927 restriction: 846 hits, too noisy.
+  - `horses AND chicago AND census` (Tribune 1925-30): 846 hits, too noisy.
   - The phrase query `horses AND chicago AND ("horses in chicago" OR "number of horses")` (Tribune 1925-30): 29 hits, none with a count.
-- **Best remaining route.** The 1930 census of agriculture does not cover city horses; the city's wheel-tax and vehicle-licence counts (Comptroller's report, 1927) and the Department of Health's stable inspections are the likeliest sources.
+- **Best remaining route.** The city's wheel-tax and vehicle-licence counts (Comptroller's report, 1927) and the Department of Health's stable inspections are the likeliest sources.
 
 ## UQ-141 Prohibition-era retail prices (P2) — partly answered
 
@@ -243,8 +251,9 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Tribune, 18 May 1927** (`_1927-05-18_86_118`; **excerpt-read**): the prescription limit of one pint in ten days.
 - **Hip flasks.** Tribune 23 July 1927 (`_1927-07-23_86_175`; **excerpt-read**): "the shops say hip flasks have become almost a drug on the market". This is a reported slump, without a price.
 - **Not found:**
-  - the price of prescription whiskey per pint (queries: `"prescription" AND whisky AND (pint OR "a pint") AND (drug OR druggist)`, Tribune 1926-28);
-  - near-beer prices (`"near beer" AND (cents OR bottle)`, Tribune 1927).
+  - the price of prescription whiskey per pint (query: `prescription AND whisky AND pint`, Tribune 1927; 59 hits);
+  - near-beer prices (`"near beer" AND price`, Tribune 1927; 14 hits).
+- `"hip flasks"` (Tribune 1927; 12 hits) gave the slump item above.
 - **Best remaining route.** Drugstore price lists in trade journals (*N.A.R.D. Journal*, 1927); the Illinois Crime Survey's liquor chapter.
 
 ## UQ-143 End of Bertillon measurement by Chicago police (P3) — narrowed
@@ -252,6 +261,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - Chicago police were still taking Bertillon measurements in 1925 (Tribune 1 March 1925, `_1925-03-01_84_9`; **excerpt-read**: prisoners had "their finger prints and Bertillon measurements recorded").
 - They were still taking them in 1928 (Tribune 14 September 1928, `_1928-09-14_87_221`, Benton Harbor case; **snippet**).
 - A "Bertillon expert" appears in December 1929 (**snippet**).
+- **Query run:** `bertillon AND collection:pub_chicago-daily-tribune AND year:[1925 TO 1929]` (14 hits).
 - So measurement continued through 1927. The end date is open.
 - **Best remaining route.** Identification Division reports in the police annual reports (UQ-186).
 
@@ -261,7 +271,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - Tribune ballistics and coroner hits for the 1920s are all 1929 (Goddard and the Scientific Crime Detection Laboratory).
 - No 1927 examiner was found.
 - **Queries run:**
-  - `ballistics AND (coroner OR police) AND collection:pub_chicago-daily-tribune AND year:[1926 TO 1928]`
+  - `ballistics AND coroner AND collection:pub_chicago-daily-tribune AND year:[1927 TO 1929]` (12 hits)
   - `criminologist AND (police OR coroner) AND chicago AND collection:pub_chicago-daily-tribune AND year:1928` (11 hits)
 - **Still open:** whether Springer examined bullets, and anyone before 1928.
 - **Best remaining route.** Tribune of January to March 1928 on Springer's appointment.
@@ -271,6 +281,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Tribune church calendar, 20 August and 19 November 1927** (`_1927-08-20_86_199`, `_1927-11-19_86_277`; **excerpt-read**). An "Aryan Spiritualist church" held services at the Morrison Hotel.
   - This is the church's own name, recorded neutrally. Nothing about it appears beyond the listing.
 - **Tribune, 16 October 1927** (`_1927-10-16_86_42`; **excerpt-read**, OCR garbled): the death of a Spiritualist leader, Dr. Alexander Caird, 84.
+- **Queries run:** `spiritualist AND church` (Tribune 1927; 10 hits); `spiritualist AND seance` (Tribune 1927; 1 hit).
 - **Still open:** trumpet or cabinet séances in public services.
 - Spiritualism is recorded as a belief and practice of its adherents. No claim of real phenomena is made.
 - **Best remaining route.** The Saturday Tribune church-notice column read in full for 1927; the National Spiritualist Association yearbook.
@@ -280,6 +291,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Tribune, 2 December 1925, p. 1** (`_1925-12-02_84_288` n0; **excerpt-read**). Gen. Lincoln C. Andrews' instructions to "limit the granting of permits to purchase sacramental wine to rabbis themselves. The bonafide rabbi may well be trusted to see that this privilege is not abused." The rabbi delivered wine to the worshipper, and the package carried a paster saying that "the purchaser of this package is transporting, with government approval, sacramental wine from his rabbi to his own home".
 - **Tribune, 28 September 1925** (`_1925-09-28_84_232`; **excerpt-read**). A Chicago sacramental-wine fraud prosecution by Assistant U.S. Attorney William F. Waugh, against "distributors" for alleged congregations.
   - The prosecution concerned fraud by those distributors. It is not a judgement on congregations.
+- **Query run:** `"sacramental wine" AND (rabbi OR permit) AND collection:pub_chicago-daily-tribune AND year:[1925 TO 1928]` (31 hits).
 - This adds the 1925-27 federal mechanism and Chicago enforcement. It is recorded respectfully, as the owner decision requires.
 - **Still open:** ritual-object retail (Maxwell Street and West Side Judaica sellers).
 - **Best remaining route.** The Yiddish press (*Daily Jewish Courier*), and the Chicago Foreign Language Press Survey translations.
@@ -287,6 +299,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 ## UQ-155 Moorish Science Temple material culture (P2) — narrowed
 
 - **Defender, 19 November 1927** (machine text, garbled; **excerpt-read**). A notice that "Noble Drew Ali, Prophet, founder ... of the Moorish [Divine and] National Movement" had returned after an extended visit in the South. It announced a membership drive and gave a Chicago telephone number, Douglas 5088.
+- **Queries run:** `"moorish science" AND year:[1926 TO 1930]` (all archive.org full text; 31 hits); a search of the 53 Defender issues for Moorish, Drew Ali and temple.
 - The Tribune first covers the movement in September 1929.
 - **Not found:** fez, nationality cards and products in 1927.
 - **Caution.** The "Moorish" hair advertisements in the Defender are unrelated (UQ-030).
@@ -294,14 +307,14 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 
 ## UQ-160 Houdini's Chicago séance accounts (P3) — still open
 
-- **Query run:** `houdini AND (seance OR medium OR spiritualist) AND collection:pub_chicago-daily-tribune AND year:[1922 TO 1926]`, 91 hits.
+- **Queries run:** `houdini AND seance` (Tribune 1920-26; 17 hits); `houdini AND (seance OR medium OR spiritualist)` (Tribune 1922-26; 91 hits).
 - The hits that are not about clothing or shoes are national stories: Houdini's 1926 Washington testimony, the Margery case, his death on 31 October 1926 (Tribune 1 November 1926).
 - None was confirmed as a Chicago séance exposure in the time available.
 - **Best remaining route.** Read the 1924-26 hits individually, and check Houdini's Chicago engagements (Palace and State-Lake theatres) against the dates in SRC-CER-001.
 
 ## UQ-161 Test sittings in Chicago (P3) — still open
 
-- **Query run:** `(medium OR mediums) AND ("psychic research" OR "test seance" OR "exposed") AND collection:pub_chicago-daily-tribune AND year:1927`, 105 hits.
+- **Queries run:** `medium AND seance AND (test OR expose)` (Tribune 1927; 15 hits); `(medium OR mediums) AND ("psychic research" OR "test seance" OR "exposed") AND collection:pub_chicago-daily-tribune AND year:1927`, 105 hits.
 - They are mostly the word "medium" in other senses.
 - Tribune 1 May 1927 (`_1927-05-01_86_18`; **snippet**) mentions mediums who would "psychometrize" around a box subjected to X-ray. This is a 1927 test in the news, place not confirmed.
 - **Best remaining route.** Read the 1 May 1927 item. Check the *Journal of the American Society for Psychical Research* for 1927 Chicago sittings.
@@ -315,7 +328,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
   - `"restriction agreement"`
   - `"restriction agreements"`
 
-  The OCR may still hide the campaign under other words.
+  The OCR may still hide the campaign under other words. `"real estate board" AND restriction AND colored` (Tribune 1927) gave 24 hits, none describing a campaign.
 - **Defender 1927:** covenant reports are Washington, D.C. and Denver only (5 March, 19 March, 23 April, 7 May, 17 September). This confirms the earlier race-and-access finding.
 - **Best remaining route.** The Chicago Real Estate Board's *Bulletin* (1927); Tribune real-estate section searched for "Real Estate Board" with "colored" and "property owners' association".
 
@@ -326,6 +339,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
   - The Principals' Club said 5,137 of 6,223 teachers canvassed signed petitions for it.
   - The Teachers' Federation (Margaret Haley) opposed it over reductions for teachers in their first four years.
   - Mayor Dever opposed its adoption.
+- **Query run:** `"salary schedule" AND teachers` (Tribune 1927; 6 hits).
 - No dollar figures were in the text read.
 - **Best remaining route.** Board of Education *Proceedings*, 1927 (salary schedule tables).
 
@@ -334,6 +348,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Homan Avenue store.** Sears was hiring retail-store staff at Homan Avenue and Arthington Street by January 1925 (Tribune classifieds, 8 and 25 January 1925, `_1925-01-08_84_7`, `_1925-01-25_84_4`; **excerpt-read**).
 - The "first Fur Sale of the Retail Store of Sears" was advertised on 26 July 1925 (`_1925-07-26_84_30`; **excerpt-read**).
 - **North Side store.** A Sears store at Lincoln and Lawrence avenues was "just completed and opened" (Tribune 8 December 1925, `_1925-12-08_84_293`; **excerpt-read**).
+- **Queries run:** `sears AND "retail store" AND homan` (Tribune 1925-26; 193 hits); `"montgomery ward" AND "retail store" AND year:[1926 TO 1927]` (all archive.org; 723 hits, first 50 reviewed).
 - **Ward:** not confirmed.
 - **Best remaining route.** Ward's 1926 annual report; Tribune of 1926 for "Montgomery Ward" with "retail store".
 
@@ -341,6 +356,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 
 - **Tribune, 31 December 1927** (`_1927-12-31_86_313`; **excerpt-read**). The Gary, Indiana, police chief banned gun sales without permits because "Several Chicago gangsters have attempted to buy guns in Gary, claiming they were unable to get them here."
   - This is evidence that the Chicago permit was felt as a restriction. It gives no counts.
+- **Query run:** `permits AND revolvers AND police AND issued` (Tribune 1926-28; 195 hits, first 50 reviewed).
 - **Best remaining route.** The Superintendent of Police's annual report (permit counts); the City Clerk's licence register.
 
 ## UQ-189 Policewomen's dress, equipment and powers (P3) — partly answered
@@ -354,6 +370,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Numbers.** The 1927 appropriation allowed not more than 30 policewomen (SRC-OCC-027).
 - **Still open:** uniform or plain clothes, and star.
 - **Queries run:**
+  - `policewomen AND uniform` (Tribune 1926-28; 23 hits)
   - `policewomen AND (star OR stars OR arrest OR revolver) AND collection:pub_chicago-daily-tribune AND year:1927`, 9 hits, including 15 June 1927 "WOMEN COPS" (`_1927-06-15_86_142`, not read).
 - **Best remaining route.** Read the 15 June 1927 item; the 28 August 1927 piece on the International Association of Policewomen (`_1927-08-28_86_35`).
 
@@ -376,19 +393,20 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
   - Fletcher Henderson's orchestra played the Congress Hotel in August-September 1927. That concerns performers, not guests.
 - **Civil-rights suit.** Defender 24 December 1927 (**excerpt-read**; OCR garbled): "Judge Flays Cafe Man On Jim Crowism". Judge Francis Borrelli fined Ross Martin, a white restaurant owner on Cottage Grove Avenue, $50 and costs under the civil-rights law.
   - This answers "were any civil-rights suits brought that year" for a restaurant. A Peoria restaurant suit is also reported (2 July 1927).
+- **Searches:** regular-expression searches of the 53 Defender issues for the hotel names and `civil rights`; `hotel AND "civil rights" AND negro` (Tribune 1927; 4 hits, not examined in detail).
 - **Still open:** room bookings by Black guests at Loop hotels; any 1927 hotel suit.
 - **Best remaining route.** The Defender page images for 14 May 1927 and 24 December 1927; the Chicago Whip 1927; Municipal Court records.
 
 ## UQ-217 Pneumatic tube mail in Chicago, 1927 (P3) — narrowed
 
-- **Query run:** `"pneumatic tube" AND collection:pub_chicago-daily-tribune AND year:[1926 TO 1928]`, 4 hits.
+- **Queries run:** `"pneumatic tube" AND mail` (Tribune 1927; 1 hit); `"pneumatic tube"` (Tribune 1926-28; 4 hits).
 - **Tribune 14 January 1927** (`_1927-01-14_86_12`; **excerpt-read**): an editorial on transit and tunnel planning asks whether to "retain the pneumatic tube mail service". This implies that the question of the service's future was live in January 1927.
 - No report of operation in 1927 was found.
 - **Best remaining route.** *Annual Report of the Postmaster General*, 1927 (the pneumatic-tube contract section).
 
 ## UQ-224 Gas plates and canned heat in rented rooms (P3) — still open
 
-- **Query run:** `("canned heat" OR "gas plate" OR "gas plates") AND (ordinance OR "fire prevention" OR forbidden)` (Tribune 1924-29), 64 hits.
+- **Queries run:** `"gas plates"` (Tribune 1925-28; 9 hits, camp and appliance advertisements); `("canned heat" OR "gas plate" OR "gas plates") AND (ordinance OR "fire prevention" OR forbidden)` (Tribune 1924-29), 64 hits.
 - They are rooming-house advertisements offering a "gas plate", which shows they were common in rented rooms, and items on canned-heat drinking. No code section was found.
 - **Best remaining route.** The 1922 Municipal Code (fire-prevention and lodging-house articles) read for "gas plate"; the Fire Prevention Bureau rules.
 
@@ -400,6 +418,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - Lake Erie Chemical Co. of Cleveland appears in 1928 trade-show reports (**snippet**).
 - **Non-police use in Chicago.** Tribune 27 September 1926 (`_1926-09-27_85_232`; **excerpt-read**): the county highway police chief used tear gas in a Blue Island inn raid.
 - A 1928 dealer (Weisbrod) claimed to sell tear-gas bombs in New York (UQ-052).
+- **Queries run:** `"tear gas"` (Tribune 1926-27; 31 hits); `("lake erie chemical" OR "federal laboratories") AND year:[1925 TO 1928]` (all archive.org; 131 hits).
 - **Not documented:** sale to private individuals in Chicago.
 - The Tribune "specialty salesmen to sell tear gas" advertisement first found is a misfiled 1933 issue and was discarded.
 - Recorded descriptively; no device detail.
@@ -408,6 +427,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 ## UQ-230 Chicago gun clubs and rifle clubs (P3) — narrowed
 
 - The Lincoln Park Gun Club was a lakefront landmark (Tribune 1 May 1927, `_1927-05-01_86_18`; **snippet**).
+- **Queries run:** `"gun club" AND trap` (Tribune 1927; 5 hits); `"rifle club"` (Tribune 1927; 1 hit).
 - **Not found:** dues and membership.
 - **Best remaining route.** National Rifle Association club lists in *The American Rifleman* (1927); Amateur Trapshooting Association registers.
 
@@ -416,29 +436,29 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 - **Retail presence.** Toy pistols were sold with July 4 fireworks in 1927. Tribune 6 July 1927 (`_1927-07-06_86_160`; **snippet**): "fire crackers, cannon crackers, toy pistols, and toy cannons".
 - Children were seen "firing cap pistols at one another" (Tribune 18 July 1926, `_1926-07-18_85_29`; **snippet**).
 - **Enforcement of s. 1229:** not found.
-- **Query run:** `"toy pistols" AND ordinance` (Tribune 1925-28). The hits were national fireworks-casualty items.
+- **Queries run:** `"cap pistols"` (Tribune 1926-28; 1 hit); `"toy pistols" AND ordinance` (Tribune 1925-28; 4 hits, including the 1927 item).
 - **Best remaining route.** Tribune of late June 1927 on Fourth of July fireworks enforcement.
 
 ## UQ-243 Police use of the daily pawn reports (P3) — still open
 
-- **Query run:** `pawnshop AND (detail OR squad OR "pawn tickets") AND police AND collection:pub_chicago-daily-tribune AND year:1927`, 6 hits. None is relevant.
+- **Queries run:** `"pawnshop detail"` (Tribune 1925-29; 1 hit, irrelevant); `pawnshop AND (detail OR squad OR "pawn tickets") AND police AND collection:pub_chicago-daily-tribune AND year:1927`, 6 hits. None is relevant.
 - **Best remaining route.** The police annual report (UQ-186); Illinois Crime Survey (1929), chapter on police.
 
 ## UQ-244 Armoured car and payroll delivery services (P2) — narrowed
 
 - **Tribune, 16 March 1927** (`_1927-03-16_86_64`; **excerpt-read**): income-tax receipts, once gathered, were "conveyed to an armored car outside the federal building and then to the" Federal Reserve bank. This is armoured-car use for federal cash in 1927.
-- **Query run:** `"armored car" AND collection:pub_chicago-daily-tribune AND year:1927` (other hits military).
+- **Queries run:** `"armored car"` (Tribune 1927; 6 hits, the others military); `(brinks OR "brink's" OR "payroll") AND "armored"` (Tribune 1926-28; 48 hits, no fleet or charge figures seen).
 - **Still open:** Brink's fleet size and charges.
 - **Best remaining route.** Brink's company history; Tribune payroll-robbery reports, 1927.
 
 ## UQ-267 Who paid for elementary textbooks, 1927 (P3) — still open
 
-- **Query run:** `textbooks AND (free OR "free text books") AND "board of education"` (Tribune 1927): 2 hits, irrelevant.
+- **Queries run:** `"free textbooks" AND schools` (Tribune 1926-28; 2 hits, irrelevant); `textbooks AND (parochial OR "board of education") AND (free OR purchase OR pupils)` (Tribune 1927; 31 hits, nothing settling who paid in those reviewed).
 - **Best remaining route.** Board of Education *Proceedings* 1927 (free textbook policy); Catholic school board reports.
 
 ## UQ-279 Civic Opera box subscriptions, 1927 (P3) — narrowed
 
-- **Query run:** `"civic opera" AND ("box holders" OR "boxholders") AND collection:pub_chicago-daily-tribune AND year:[1926 TO 1928]`, 46 hits.
+- **Queries run:** `"civic opera" AND boxes AND subscription` (Tribune 1927; 95 hits); `"civic opera" AND ("box holders" OR "boxholders") AND collection:pub_chicago-daily-tribune AND year:[1926 TO 1928]`, 46 hits.
 - The Tribune printed lists of boxholders in society coverage (for example 2 and 11 December 1926, `_1926-12-02_85_289`, `_1926-12-11_85_297`; **snippet**: "The boxholders included Mrs. Frederic W. Upham, Mrs. Cyrus Bent[ley]").
 - A 1926 Auditorium advertisement offered "Good Seats Always at $1, $1.50, $2" (30 November 1926, `_1926-11-30_85_287`; **snippet**; this is likely for a non-opera attraction at the Auditorium, not a box price).
 - **Not found:** box subscription price.
@@ -446,7 +466,7 @@ Labour-time equivalents use the NICB unskilled male rate ($24.13 a week, 49c an 
 
 ## UQ-282 Debutante and society-season costs, 1927 (P3) — still open
 
-- **Query run:** `debutante AND (cost OR expense) AND collection:pub_chicago-daily-tribune AND year:1927`: noisy; no costs found.
+- **Queries run:** `debutante AND (ball OR tea) AND cost` (Tribune 1926-28; 404 hits); `(debut OR debutante) AND (cost OR "thousands of dollars" OR expense) AND "coming out"` (Tribune 1927; 48 hits). No costs in the hits reviewed.
 - **Best remaining route.** Zorbaugh (SRC-DOM-030) Gold Coast chapters; the 1927 Chicago *Social Register* (library copy).
 
 ---
