@@ -91,6 +91,21 @@ Opened 2026-12-05 at the owner's request ("Expand out on equipment if possible")
 | EQT-069 | Professional fees: private investigators, lawyers and doctors (Chicago, about 1927) | 2 | EQT-068 | research agent | done | Dossier, sources, proposed registry changes and register candidates in `professional-fees/`; no registry edits | 1927 Chicago doctors' fee bill and bar schedule; agency charges to private clients; operatives' pay; bondsmen's fees; public defender start date | checked in EQT-070 | `professional-fees/` | |
 | EQT-070 | Check and integrate the professional-fees research | 1 | EQT-069 | integration agent | done | All 25 proposed prices traced to their sources; checked changes applied with real IDs; registers merged; summaries updated; validator 0 errors, one justified new W013; build clean | Five proposed sources not needed by any record left in the dossier; dossier-only "$25 a day" sources not rechecked | none (integration check, not an independent review) | registry records (SEC, MED, OCC), registers, `historical-economics.md` §2.11.6 and §2.13, summaries, `reviews/EQT-070-integration.md` | |
 
+## Research batch (EQB-008)
+
+Owner request, 2026-12-06: "Can you handle all of those? Also extend out to luxury items of the time too." Research agents write proposals in their own directories; one integration pass applies them.
+
+| ID | Task | Priority | Depends on | Owner | Status | Done when | Open gaps | Review | Outputs | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQT-080 | Fee and cost gaps: Chicago medical fee bill, later bar schedule, Legal Aid, detective-agency client charges, bail bond premiums, public defender start date | 1 | EQT-070 | research agent | in-progress | — | — | — | `professional-fees/eqb008/` | |
+| EQT-081 | Verify the OCR-only V.L.&A. prices against page images; answer or narrow the priority-1 questions | 1 | — | verification agent | in-progress | — | — | — | `verification-eqb008/` | |
+| EQT-082 | Profile gaps (CP-003, -011, -014, -018) and four new profiles: clergy, shopkeeper, clerk, child | 2 | — | research agent | in-progress | — | — | — | `character-profiles/eqb008/` | |
+| EQT-083 | Thin areas: firefighting, automats and cafeterias, taxicabs, switchboards, mourning and funerals, armoured cars | 2 | — | research agent | in-progress | — | — | — | `thin-areas-eqb008/` | |
+| EQT-084 | Luxury personal goods: jewellery, furs, couture, silver, china, perfume, luggage, smoking goods | 2 | — | research agent | in-progress | — | — | — | `luxury-goods/personal/` | |
+| EQT-085 | Luxury lifestyle: luxury cars, boats, first-class travel, luxury homes and fittings, hotels, clubs, servants | 2 | — | research agent | in-progress | — | — | — | `luxury-goods/lifestyle/` | |
+| EQT-086 | Integrate EQB-008 proposals with real IDs; merge registers; link profiles; rebuild | 1 | EQT-080–085 | integration agent | queued | — | — | — | registry, registers, `reviews/EQT-086-integration.md` | |
+| EQT-087 | Systematic record-level review, workstream by workstream; fixes | 2 | EQT-086 | independent reviewers | queued | — | — | — | `reviews/` | |
+
 ## Carried over from earlier plans
 
 | ID | Topic | Pri | Origin | Status |
