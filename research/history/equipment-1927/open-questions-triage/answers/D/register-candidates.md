@@ -1,5 +1,7 @@
 # Package D register candidates (EQT-094)
 
+Merged (EQT-097, 2026-12-06): MIS-NEW-1 became MIS-198; ANA-001, ANA-002, ANA-014 (date corrected), ANA-041, ANA-051, ANA-058, MIS-096 and MIS-132 are updated. The halazone note was not entered.
+
 Proposals for anachronism-register.md and misconceptions-register.md. The registers are not edited here. Provisional IDs refer to [proposed-registry-changes.md](proposed-registry-changes.md); evidence is in [README.md](README.md) and [sources.md](sources.md).
 
 ## Updates to existing anachronism entries

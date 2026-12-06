@@ -1,5 +1,7 @@
 # Register candidates (EQT-093, Package C)
 
+Merged (EQT-097, 2026-12-06): C-MIS-1 to C-MIS-4 became MIS-194 to MIS-197; C-ANA-1 became ANA-115; MIS-018, MIS-030, MIS-056 and ANA-021 carry the refinements.
+
 Status: 2026-12-06. Candidates for the coordinator to merge into [../../../misconceptions-register.md](../../../misconceptions-register.md) and [../../../anachronism-register.md](../../../anachronism-register.md). The registers were not edited. Source IDs in the form `SRC-XXX-NEW-n` are provisional (see [proposed-registry-changes.md](proposed-registry-changes.md)).
 
 The existing registers were checked first. Related entries already there are MIS-018, MIS-030, MIS-056 and ANA-021; the proposed refinements to them are listed at the end.

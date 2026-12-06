@@ -477,6 +477,213 @@
       "limitations": "OCR text only; digits not checked against the page image.",
       "locator": "page n13 (OCR)",
       "geography": "Chicago"
+    },
+    {
+      "id": "SRC-PER-030",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Sunday Tribune, 1927-12-11 (advertisements)",
+      "publicationDate": "1927-12-11",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-12-11_86_50",
+      "locator": "page n92",
+      "geography": "Chicago",
+      "summary": "Department-store gift advertisement (first floor, Wabash; probably Mandel Brothers, store name from OCR only): 'New Ronson lighters, $5. Assorted leather and nickel finish.'",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Price read from the page image; the store's name is from OCR of the same page and was not image-checked."
+    },
+    {
+      "id": "SRC-PER-031",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Sunday Tribune, 1927-07-17 (advertisements)",
+      "publicationDate": "1927-07-17",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-07-17_86_29",
+      "locator": "page n94",
+      "geography": "Chicago",
+      "summary": "American Express Travelers Cheques: denominations $10, $20, $50 and $100; 'they cost only 75c per $100'; sold at banks and American Express and American Railway Express offices.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-PER-032",
+      "authorOrInstitution": "U.S. Department of Agriculture, Bureau of Biological Survey",
+      "title": "Game Laws for the Season 1927-28 (Farmers' Bulletin 1550)",
+      "publicationDate": "1927-08",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_farmers-bulletin_1927-08_1550",
+      "summary": "Illinois: 'Nonresident citizen: Game, $10.50; fish, $1.25; resident citizen: Game, $1; fish, 50 cents. Hunting licenses not issued to aliens, nor to minors under 16 without written consent of parent or guardian. Issued by village, county, or city clerk.' Owners, children and tenants may hunt own land without licence; Sunday hunting allowed in Illinois; Illinois among states that increased licence fees in 1927.",
+      "reliability": "High; federal annual digest of state game laws.",
+      "limitations": "OCR text only; the Illinois page image was not checked (leaf n19 checked shows Indiana).",
+      "geography": "Illinois"
+    },
+    {
+      "id": "SRC-PER-033",
+      "authorOrInstitution": "Cellucotton Products Co., Chicago (advertisement in Mid-Week Pictorial)",
+      "title": "This new way removes cold cream safely: Kleenex Sanitary Cold Cream Remover (Mid-Week Pictorial, 25 December 1924)",
+      "publicationDate": "1924-12-25",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_midweek-pictorial_1924-12-25_20_18",
+      "summary": "Full-page advertisement: Kleenex, 'a soft, velvety tissue ... Use it once, then throw it away', 25 cents 'at all drug and department stores', made by Cellucotton Products Co., 166 W. Jackson Blvd., Chicago (factories Neenah, Wis.). Under 'Other uses of Kleenex': 'FOR COLDS: It is recommended in place of handkerchiefs for bad colds and other infectious diseases. Sanitary and economical. Easily disposed of.' Also for babies, polishing glassware and spectacles, and drying razors.",
+      "reliability": "Maker's own national advertisement; read from the page image.",
+      "limitations": "Marketed chiefly as a cold-cream remover; shows the handkerchief use was promoted, not how common it was.",
+      "locator": "p. 27 (archive leaf n26); read from the page image.",
+      "geography": "United States (Chicago maker)"
+    },
+    {
+      "id": "SRC-PER-034",
+      "authorOrInstitution": "Cellucotton Products Co. (advertisement in Theatre Magazine)",
+      "title": "Kleenex 'Kerchiefs advertisement (Theatre Magazine, September 1926)",
+      "publicationDate": "1926-09",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/theatre-magazine_1926-09_44_3",
+      "summary": "Coupon advertisement for a free seven-day supply: 'It is called Kleenex 'Kerchiefs— absorbent. Dainty and exquisite, you use, then discard them', still sold 'To Remove Cold Cream'.",
+      "reliability": "Maker's own advertisement.",
+      "limitations": "OCR text; the 'Kerchiefs name shows the handkerchief association in branding by 1926.",
+      "locator": "Archive leaf n58 (OCR).",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-PER-035",
+      "authorOrInstitution": "Printers' Ink Publishing Co.",
+      "title": "Printers' Ink, 15 April 1926 (vol. 135, no. 3)",
+      "publicationDate": "1926-04-15",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_marketing-communications-1888_1926-04-15_135_3",
+      "locator": "item on the Hookless Fastener Co. and its customers (OCR text, page-aware search)",
+      "geography": "United States (Meadville, Pa.; Gloversville, N.Y.)",
+      "summary": "Advertising trade weekly. Reports that the Hookless Fastener Co. of Meadville, Pa., supplied the fastener that was 'the chief feature and talking point' of the Locktite Co.'s (Gloversville) 'Locktite' tobacco pouch, and later of its cigarette case.",
+      "reliability": "Contemporary trade-press report on the fastener maker's customers; strong for the identity of the fastener.",
+      "limitations": "OCR text only; page image not checked. Says nothing about Chicago retail."
+    },
+    {
+      "id": "SRC-PER-036",
+      "authorOrInstitution": "Albert Payson Terhune (book); Locktite Co. (advertisement)",
+      "title": "Why I Think My Father and Mother Were Great (1926), advertisement pages: Locktite Tobacco Pouch",
+      "publicationDate": "1926",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/whyithinkmyfathe00albe",
+      "locator": "Locktite advertisement (OCR text)",
+      "geography": "United States",
+      "summary": "Advertisement: 'Locktite Tobacco Pouch with the Hookless Fasteners ... $1 and up ... close tight with a Z-Z-Zip!'.",
+      "reliability": "Maker's own advertising; strong for the fastener type and list price floor.",
+      "limitations": "OCR text only; page image not checked. National advertising, not Chicago-specific."
+    },
+    {
+      "id": "SRC-PER-037",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 15 December 1927 (vol. 86, no. 299), Finchley advertisement",
+      "publicationDate": "1927-12-15",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-12-15_86_299",
+      "locator": "p. 7 (archive.org image n6)",
+      "geography": "Chicago (Jackson Boulevard east of State Street)",
+      "summary": "Christmas advertisement of the Finchley Establishment, men's outfitters, Jackson Boulevard east of State: 'Walking sticks, $5 and more'; umbrellas $5 and more; cigarette lighters $5 to $125; 'Raccoon and bearly greatcoats' (no price).",
+      "reliability": "Chicago retailer's own advertisement, read from the page image.",
+      "limitations": "Prices are floors ('and more'); one high-end men's shop only."
+    },
+    {
+      "id": "SRC-PER-038",
+      "authorOrInstitution": "Perry Mason Company (publisher); Ingersoll Watch Co. (advertisement)",
+      "title": "Youth's Companion, 26 May 1927 (vol. 101, no. 21), Ingersoll advertisement",
+      "publicationDate": "1927-05-26",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_youths-companion_1927-05-26_101_21",
+      "locator": "Ingersoll advertisement (OCR text)",
+      "geography": "United States",
+      "summary": "Ingersoll list prices with and without the luminous 'Radiolite' dial: Yankee $1.50, Yankee Radiolite $2.25; Junior $3.25, Junior Radiolite $4.00; Wrist $3.50, Wrist Radiolite $4.00.",
+      "reliability": "Maker's own national advertising.",
+      "limitations": "OCR text only; page image not checked. National list prices; dial composition not stated in the advertisement."
+    },
+    {
+      "id": "SRC-PER-039",
+      "authorOrInstitution": "U.S. Bureau of Labor Statistics",
+      "title": "Monthly Labor Review, April 1926 (vol. 22, no. 4): luminous-dial painting and radioactive poisoning",
+      "publicationDate": "1926-04",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_monthly-labor-review_1926-04_22_4",
+      "locator": "article on luminous watch-dial painting (OCR text)",
+      "geography": "United States",
+      "summary": "Luminous dials were painted with a radioactive compound. Of the two principal U.S. makers, one used radium; the other, which 'manufactures a large proportion of the luminous composition used in this country, uses mesothorium, principally'.",
+      "reliability": "Federal labour statistics periodical; strong for the industry's materials in 1925-26.",
+      "limitations": "OCR text only. Does not say which watch brands used which composition."
+    },
+    {
+      "id": "SRC-PER-040",
+      "authorOrInstitution": "Hardware Age (David Williams Co.)",
+      "title": "Hardware Age, 25 February 1926 (vol. 117, no. 8)",
+      "publicationDate": "1926-02-25",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_hardware-age-home-improvement-market_1926-02-25_117_8",
+      "locator": "clock listings (OCR text)",
+      "geography": "United States (hardware trade)",
+      "summary": "Alarm clocks offered with and without 'radium dial', e.g. Tom Tom white dial $2.10 against $2.75 with radium dial.",
+      "reliability": "Trade journal; shows the luminous dial as a priced option.",
+      "limitations": "OCR text only; whether these are list or trade prices was not established."
+    },
+    {
+      "id": "SRC-PER-041",
+      "authorOrInstitution": "Tuskegee Institute, Department of Records and Research",
+      "title": "Tuskegee Institute News Clippings File: Banks, 1930",
+      "publicationDate": "1930",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_tuskegee-institute-news-clippings-file_banks_1930",
+      "geography": "Chicago",
+      "summary": "Clippings after the Binga State Bank closed (31 July 1930) report that the Douglass National Bank, a Federal Reserve member, kept its doors open and met a run with a $300,000 shipment of cash.",
+      "reliability": "Moderate; contemporary newspaper clippings, mostly Black press and wire services.",
+      "limitations": "OCR of microfilmed clippings; individual paper and date not always legible."
+    },
+    {
+      "id": "SRC-PER-042",
+      "authorOrInstitution": "Tuskegee Institute, Department of Records and Research",
+      "title": "Tuskegee Institute News Clippings File: Banks, 1932",
+      "publicationDate": "1932",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_tuskegee-institute-news-clippings-file_banks_1932",
+      "geography": "Chicago",
+      "summary": "ANP and other clippings: Anthony Overton retired as president of the Douglass National Bank in 1932 and Richard Hill Jr. succeeded him; the bank had borrowed from the RFC; it closed by order of its board on a Friday in 1932, once holding deposits over $1.5 million.",
+      "reliability": "Moderate; contemporary clippings.",
+      "limitations": "OCR; exact closing date not in the passages read (see SRC-PER-043)."
+    },
+    {
+      "id": "SRC-PER-043",
+      "authorOrInstitution": "Comptroller of the Currency",
+      "title": "Annual Report of the Comptroller of the Currency, 1932",
+      "publicationDate": "1932",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/annualreportofco1932offi",
+      "locator": "Table No. 43, national banks in charge of receivers during year ended 31 October 1932, p. 260, row 2025 (page image n267 checked)",
+      "geography": "Chicago",
+      "summary": "Lists 'Douglass National Bank of Chicago, Chicago, Ill.', capital stock at failure $250,000, receiver appointed May 21, 1932.",
+      "reliability": "High; official receivership record.",
+      "limitations": "Gives the receivership date, not the day the doors closed (clippings say a Friday shortly before; 20 May 1932 was a Friday, inferred)."
     }
   ],
   "equipment": [
@@ -1526,6 +1733,11 @@
           "sourceId": "SRC-PER-023",
           "locator": "page 16 (image n15); Page image checked for the prices cited.",
           "supports": "Lebolt strap watches, Chicago"
+        },
+        {
+          "sourceId": "SRC-PER-039",
+          "locator": "luminous-dial article",
+          "supports": "Luminous compound: radium at one major maker, mesothorium principally at the other."
         }
       ],
       "unresolvedQuestions": [
@@ -1533,7 +1745,7 @@
         "The luminous paint on 'luminous dial' watches was radium-based in this period (background knowledge, not read here); coordinate with medical-and-scientific before writing about it.",
         "Survivor of the merge of EQ-CLO-0038 (review EQT-040, section 4). CLO-0038 had given $6.98-$22.98 for the Ward page; the page image shows a top price of $26.56 (R1-07), as here."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "alternativeNames": [
         "wristwatch",
         "wrist watch"
@@ -1563,7 +1775,8 @@
       "maintenance": "Daily winding.",
       "documentedUse": "Personal timekeeping, readable in the dark (SRC-PER-001).",
       "misconceptions": [
-        "It is wrong to show every 1927 man with a wristwatch; the pocket watch still dominated in the catalogue."
+        "It is wrong to show every 1927 man with a wristwatch; the pocket watch still dominated in the catalogue.",
+        "Not every 1927 luminous dial was radium paint: the Monthly Labor Review (April 1926) reports that the maker of a large share of U.S. luminous composition used mesothorium principally (SRC-PER-039)."
       ],
       "anachronismWarnings": [
         "Steel sports watches with rotating bezels, date windows and self-winding movements are later looks."
@@ -1768,11 +1981,19 @@
           "sourceId": "SRC-PER-003",
           "locator": "p. 513",
           "supports": "Locktite fastener, drawstring and silk pouches, prices."
+        },
+        {
+          "sourceId": "SRC-PER-035",
+          "locator": "Hookless Fastener item",
+          "supports": "The Locktite pouch used the Hookless Fastener Co.'s slide fastener."
+        },
+        {
+          "sourceId": "SRC-PER-036",
+          "locator": "Locktite advertisement",
+          "supports": "'Locktite Tobacco Pouch with the Hookless Fasteners ... $1 and up'."
         }
       ],
-      "unresolvedQuestions": [
-        "Whether the Locktite fastener was a slide (hookless) fastener is suggested by the drawing and the brand reputation but not stated in the text read; confirm before describing it as a zipper."
-      ],
+      "unresolvedQuestions": [],
       "reviewStatus": "reviewed",
       "materials": [
         "rubberized cloth",
@@ -1864,7 +2085,7 @@
       "canonicalName": "Pocket cigarette lighter",
       "category": "personal-possessions",
       "subcategory": "smoking",
-      "description": "Small mechanical lighters using a flint wheel and benzine or naphtha. Chicago department stores sold imported Dunhill lighters at $10 to $17.50 in 1927; they were not found in Ward's spring 1927 catalogue, and by autumn 1928 Sears sold the Ronson (press the plunger, $4.69, including a junior 'Lady's Size'), the Clark Firefly ($3.98-$4.39), a Bakelite lighter at 98 cents and a 79-cent 'Standard Lighter' ('use benzine for best results'), with spare flints at 16 cents for six. A late-1926 Sears page lists a 'Pocket Lighter' (OCR only).",
+      "description": "Small mechanical lighters using a flint wheel and benzine or naphtha. Chicago department stores sold imported Dunhill lighters at $10 to $17.50 in 1927; they were not found in Ward's spring 1927 catalogue, and by autumn 1928 Sears sold the Ronson (press the plunger, $4.69, including a junior 'Lady's Size'), the Clark Firefly ($3.98-$4.39), a Bakelite lighter at 98 cents and a 79-cent 'Standard Lighter' ('use benzine for best results'), with spare flints at 16 cents for six. A late-1926 Sears page lists a 'Pocket Lighter' (OCR only). In December 1927 a Loop department store sold 'new Ronson lighters' at $5 in leather or nickel finish (SRC-PER-030).",
       "introduction": {
         "date": null,
         "note": "Pocket lighters existed before 1927; the dates of particular models were not verified."
@@ -1897,7 +2118,7 @@
       "unresolvedQuestions": [
         "Introduction date of the Ronson automatic lighter (often given as 1926 in popular histories; not read)."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "materials": [
         "nickel-plated brass",
         "leather or alligator covering",
@@ -2599,7 +2820,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Cheap handkerchiefs in many grades for men, women and children in a national catalogue (SRC-PER-001); disposable tissues were not yet marketed as handkerchiefs. Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
+        "basis": "Cheap handkerchiefs in many grades for men, women and children in a national catalogue (SRC-PER-001). Disposable tissues existed (Kleenex, from 1924, EQ-PER-0085) and were promoted for colds, but were sold as a cold-cream remover; the cloth handkerchief remained the everyday article. Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2610,9 +2831,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "When disposable facial tissues began to be sold as handkerchief substitutes; background knowledge puts it around 1930 (not read)."
+        "How widely disposable tissues were used as handkerchiefs by 1927 (promoted for colds from 1924: EQ-PER-0085)."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "periodTerminology": [
         "handkerchief",
         "hanky",
@@ -2639,7 +2860,7 @@
       "narrativeRelevance": "Initials or embroidery make a dropped handkerchief traceable to a person.",
       "gameDesignNotes": "Proposal: give information (initials, laundry marks).",
       "anachronismWarnings": [
-        "Boxed disposable tissues used as handkerchiefs are a later habit (verify date)."
+        "Boxed tissues as everyone's everyday handkerchief are later; in 1927 Kleenex existed (from 1924) as a women's cold-cream remover, also promoted for colds."
       ],
       "artworkBrief": "Large folded white cotton square with a narrow hemstitched border in a breast pocket; a small lace-edged embroidered square in a woman's hand."
     },
@@ -2657,11 +2878,11 @@
         "note": null
       },
       "availability": {
-        "classification": "unverified",
+        "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Not classified: no ownership survey, optician advertisement or optometry source was read, and the catalogue evidence is negative (no corrective spectacles found in the Ward and Sears catalogues searched; eyeglass chains and reels were sold, OCR of SRC-PER-002). Review EQT-040 (R1-24) judged 'common' an unsupported generalisation from the absence of evidence. Chicago availability through opticians and jewellers is inferred."
+        "basis": "1927 Tribune advertisements: Schulte's four Loop optical stores ($5-$30, free examination by registered optometrists), The Fair's optical department (double-sight spectacles $1.00) and Hillman's (toric glasses complete $4, free examination) (SRC-CLO-042, SRC-CLO-043). Mail-order catalogues sold none, so spectacles were bought over the counter."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -2679,15 +2900,24 @@
           "sourceId": "SRC-CLO-001",
           "locator": "leaf n328 (image)",
           "supports": "Motorists' and sun spectacles and hand magnifiers, but no prescription spectacles, on Ward's optical goods (carried over from merged EQ-CLO-0041)."
+        },
+        {
+          "sourceId": "SRC-CLO-042",
+          "locator": "page n2 (image)",
+          "supports": "Schulte optical stores: glasses $5 to $30, Colonial glasses $6-$12.50, free examination by registered optometrists (March 1927)."
+        },
+        {
+          "sourceId": "SRC-CLO-043",
+          "locator": "pages n47, n80 (image)",
+          "supports": "The Fair's double-sight spectacles $1.00; Hillman's toric glasses complete $4 with free examination (May 1927)."
         }
       ],
       "unresolvedQuestions": [
         "Illinois optometry licensing in 1927 and whether it limited mail-order sale of spectacles (lead).",
-        "Prices of an eye examination and spectacles from a Chicago optician, jeweller or department store optical counter.",
         "Frame styles: round wire and tortoise-shell (celluloid) frames and pince-nez are expected; confirm with dated sources.",
-        "Survivor of the merge of EQ-CLO-0041 (review EQT-040, R1-24). The two records conflicted (common/inferred/weakly-inferred here; unverified/unknown/unverified in clothing); reconciled to classification unverified until an optician or optometry source is read."
+        "Survivor of the merge of EQ-CLO-0041 (review EQT-040, R1-24). The two records conflicted (common/inferred/weakly-inferred here; unverified/unknown/unverified in clothing); reconciled; reclassified common/documented in EQB-009 from Chicago optical advertisements."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "periodTerminology": [
         "spectacles",
         "eyeglasses",
@@ -2837,25 +3067,35 @@
       "canonicalName": "Walking stick (cane)",
       "category": "personal-possessions",
       "subcategory": "umbrellas-and-canes",
-      "description": "Wooden walking sticks carried by older men, gentlemen and people needing support. No 1927 price or catalogue listing was read in this pass. Sword canes belong to edged-weapons and mobility aids to medical-and-scientific.",
+      "description": "Wooden walking sticks and canes, carried for support and as a dress accessory. Sears sold a polished hickory 'Extra Stout Cane', 'ideal for hiking or for the lame; also suitable for dress wear', at $1.19 in 1926-27; the Finchley men's shop in the Chicago Loop advertised walking sticks at '$5 and more' for Christmas 1927. Sword canes belong to edged-weapons and mobility aids to medical-and-scientific.",
       "introduction": {
         "date": null,
         "note": null
       },
       "availability": {
-        "classification": "unverified",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "geographicNotes": null,
-        "basis": "No 1927 source read."
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Chicago Loop men's outfitters (Finchley, Jackson Boulevard) and national mail order.",
+        "basis": "Chicago Daily Tribune advertisement of 15 December 1927 (SRC-PER-037) and Sears 1926-27 (SRC-PER-002), both read from page images. Shows supply, not how many carried one."
       },
-      "confidence": "unverified",
-      "citations": [],
-      "unresolvedQuestions": [
-        "Find walking sticks in the Ward or Sears 1926-1927 catalogue index (OCR hits for 'cane' in Ward 106 were mostly clothing and furniture) and Chicago department-store advertising.",
-        "Fashion use by young men in the 1920s versus support use by the elderly needs evidence."
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "p. 2 (image n5)",
+          "supports": "Hickory cane 18F27, $1.19; hiking, support and dress wear."
+        },
+        {
+          "sourceId": "SRC-PER-037",
+          "locator": "p. 7 (image n6)",
+          "supports": "Walking sticks, $5 and more, Chicago, December 1927."
+        }
       ],
-      "reviewStatus": "reviewed",
+      "unresolvedQuestions": [
+        "How widely young men carried canes as fashion in 1927 Chicago is not measured; a Tribune advertisement of 16 February 1927 (OCR only) reports canes and walking sticks popular in women's resort fashion."
+      ],
+      "reviewStatus": "unreviewed",
       "materials": [
         "malacca",
         "ash",
@@ -3841,7 +4081,7 @@
       "canonicalName": "Bank account and passbook at a Black-owned bank (Binga State Bank, Douglass National Bank)",
       "category": "personal-possessions",
       "subcategory": "money-and-wallets",
-      "description": "Deposits, loans and thrift services at Chicago's Black-owned banks in 1927, with the depositor's passbook as the object carried. The Binga State Bank began as Jesse Binga's private bank in 1908 and became a state bank in 1920; the Douglass National Bank was headed by Anthony Overton, who received the 1927 Spingarn Medal and a 1927 Harmon Award. In 1927 the Binga bank sponsored thrift lectures and appeared on visitors' itineraries. In 1927 both banks were open. Their later fate is a later event and the sources disagree on part of it: the state examiner closed the Binga State Bank on 31 July 1930, and Drake and Cayton say that within a month every bank in Black Metropolis was closed (SRC-CER-019, pp. 84, 465, later), which would include the Douglass bank; but the Negro Year Book 1931-32 (SRC-PER-018) still lists the 'Douglas National Bank of Chicago'.",
+      "description": "Deposits, loans and thrift services at Chicago's Black-owned banks in 1927, with the depositor's passbook as the object carried. The Binga State Bank began as Jesse Binga's private bank in 1908 and became a state bank in 1920; the Douglass National Bank was headed by Anthony Overton, who received the 1927 Spingarn Medal and a 1927 Harmon Award. In 1927 the Binga bank sponsored thrift lectures and appeared on visitors' itineraries. In 1927 both banks were open. Their later fate is a later event and the sources disagree on part of it: the state examiner closed the Binga State Bank on 31 July 1930, and Drake and Cayton say that within a month every bank in Black Metropolis was closed (SRC-CER-019, pp. 84, 465, later), which would include the Douglass bank; but the Negro Year Book 1931-32 (SRC-PER-018) still lists the 'Douglas National Bank of Chicago'. The Comptroller of the Currency settles the Douglass bank's date: a receiver was appointed on 21 May 1932 (SRC-PER-043), so Drake and Cayton's 'within a month' does not hold for it; it survived the 1930 run (SRC-PER-041).",
       "introduction": {
         "date": "1908",
         "circa": false,
@@ -3851,7 +4091,7 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "1927 Defender items (SRC-CLO-017, SRC-CER-016), the Negro Year Book (SRC-PER-018, pp. 138, 192) and Drake and Cayton (SRC-CER-019, pp. 82-84, 465-466, later) agree on the banks and their 1927 standing. Classified commercially-available (EQT-056 R3-08), not institutional: the banks took deposits from the public and the depositor held the passbook, whereas `institutional` is for things held by institutions. Most Chicagoans did not hold an account at these two banks."
+        "basis": "1927 Defender items (SRC-CLO-017, SRC-CER-016), the Negro Year Book (SRC-PER-018, pp. 138, 192) and Drake and Cayton (SRC-CER-019, pp. 82-84, 465-466, later) agree on the banks and their 1927 standing. Classified commercially-available (EQT-056 R3-08), not institutional: the banks took deposits from the public and the depositor held the passbook, whereas `institutional` is for things held by institutions. Most Chicagoans did not hold an account at these two banks. Later fate (EQT-096): the Douglass National Bank survived the 1930 run (SRC-PER-041) and went into receivership on 21 May 1932, with capital stock of $250,000 (SRC-PER-043, Table 43 p. 260, page image checked; confirmed in EQT-097)."
       },
       "typicalOwners": [
         "Black depositors on the South Side"
@@ -3882,13 +4122,22 @@
           "sourceId": "SRC-CER-019",
           "locator": "pp. 82-84, 465-466",
           "supports": "Binga State Bank history; Binga closed by the state examiner 31 July 1930 (p. 465); 'within a month every bank in Black Metropolis was closed' (p. 84) (later evidence)."
+        },
+        {
+          "sourceId": "SRC-PER-043",
+          "locator": "Table 43, p. 260, row 2025 (page image n267)",
+          "supports": "Douglass National Bank of Chicago: receiver appointed 21 May 1932; capital $250,000."
+        },
+        {
+          "sourceId": "SRC-PER-041",
+          "locator": "clippings, 1930",
+          "supports": "Douglass National Bank met the 1930 run and stayed open."
         }
       ],
       "unresolvedQuestions": [
-        "Deposit totals and passbook form of the two banks in 1927.",
-        "When did the Douglass National Bank close? SRC-CER-019 (p. 84) implies by August 1930; SRC-PER-018 (1931-32) still lists it."
+        "Deposit totals and passbook form of the two banks in 1927."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "id": "EQ-PER-0061",
@@ -3938,7 +4187,7 @@
       "canonicalName": "Travelers' cheques and letters of credit",
       "category": "personal-possessions",
       "subcategory": "money-and-wallets",
-      "description": "Ways of carrying money for a journey without carrying cash. Travelers' cheques were printed cheques bought in advance from a bank or express company, signed once at purchase and again when cashed; a 1927 bank advertisement sold them in $10, $20, $50 and $100 denominations, \"readily acceptable at any hotel, ticket office, bank or garage\", adding that \"they identify the traveler and protect the hotel manager\". American Express advertised its travel department with the line \"Always carry American Express Travelers Cheques\". For larger sums abroad, banks issued a letter of credit (\"travelers' credit\") authorising correspondent banks to pay the holder up to a stated amount; an ordinary trust company listed both among its services.",
+      "description": "Ways of carrying money for a journey without carrying cash. Travelers' cheques were printed cheques bought in advance from a bank or express company, signed once at purchase and again when cashed; a 1927 bank advertisement sold them in $10, $20, $50 and $100 denominations, \"readily acceptable at any hotel, ticket office, bank or garage\", adding that \"they identify the traveler and protect the hotel manager\". American Express advertised its travel department with the line \"Always carry American Express Travelers Cheques\". For larger sums abroad, banks issued a letter of credit (\"travelers' credit\") authorising correspondent banks to pay the holder up to a stated amount; an ordinary trust company listed both among its services. American Express advertised in Chicago in July 1927: sky-blue cheques of $10, $20, $50 and $100 costing 75 cents per $100, signed once on purchase and again before the acceptor, sold at banks and express offices.",
       "introduction": {
         "date": null,
         "note": null
@@ -3961,13 +4210,17 @@
           "sourceId": "SRC-PER-020",
           "locator": "11 December 1927, image 110; 14 January 1927, image 11",
           "supports": "American Express travelers cheques; travelers' credits and travelers' cheques as ordinary trust-company services."
+        },
+        {
+          "sourceId": "SRC-PER-031",
+          "locator": "page n94 (image)",
+          "supports": "American Express Travelers Cheques: 75c per $100; $10-$100 denominations (Chicago Tribune, 17 July 1927)."
         }
       ],
       "unresolvedQuestions": [
-        "The 1927 fee for travelers' cheques (a lead says 75 cents per $100; not verified).",
         "Which Chicago banks and offices sold them in 1927, and whether Black Chicago banks (EQ-PER-0060) did."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "alternativeNames": [
         "traveler's checks",
         "travellers' cheques",
@@ -5349,6 +5602,70 @@
       ],
       "reviewStatus": "reviewed",
       "gameDesignNotes": null
+    },
+    {
+      "id": "EQ-PER-0085",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Kleenex disposable cleansing tissues",
+      "alternativeNames": [
+        "Kleenex 'Kerchiefs",
+        "sanitary cold cream remover"
+      ],
+      "category": "personal-possessions",
+      "subcategory": "toiletries",
+      "description": "Soft creped cellulose-wadding tissues sold in a 25-cent package at drug and department stores by the Chicago firm Cellucotton Products Co. (the Kotex makers), advertised from 1924 to women as a throwaway cold-cream remover. The makers also recommended them 'in place of handkerchiefs for bad colds' (1924) and by 1926 called them Kleenex 'Kerchiefs.",
+      "introduction": {
+        "date": "1924",
+        "note": "Advertised nationally by December 1924 (SRC-PER-033); earlier 1924 dates not checked."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Maker's head office at 166 W. Jackson Blvd., Chicago.",
+        "basis": "Sold 'at all drug and department stores' in national advertising, 1924 and 1926 (SRC-PER-033, SRC-PER-034); no Chicago store advertisement read."
+      },
+      "manufacturers": [
+        {
+          "name": "Cellucotton Products Co.",
+          "note": "166 W. Jackson Blvd., Chicago; factories Neenah, Wis.",
+          "sourceIds": [
+            "SRC-PER-033"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "women using cold cream"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "department-store"
+      ],
+      "socialAssociations": "A modern, hygienic beauty product aimed at women; using it as a handkerchief was a promoted novelty, not yet ordinary.",
+      "anachronismWarnings": [
+        "A box of tissues as everyone's everyday handkerchief is later; in 1927 tissues are a woman's toilette product, occasionally used for colds."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no explicit mechanical representation.",
+      "artworkBrief": "A small flat paper carton of white tissues on a dressing table beside a cold-cream jar; no brand lettering.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-033",
+          "locator": "p. 27 (leaf n26)",
+          "supports": "Product, maker, Chicago address, 25-cent price, outlets, handkerchief use for colds."
+        },
+        {
+          "sourceId": "SRC-PER-034",
+          "locator": "leaf n58",
+          "supports": "'Kleenex 'Kerchiefs' name in 1926."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How widely tissues were used as handkerchiefs in 1927, and the package size at 25 cents."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ],
   "priceObservations": [
@@ -7504,6 +7821,249 @@
       "sourceId": "SRC-PER-029",
       "locator": "page n13",
       "notes": "De luxe desk-set lamp $75. OCR text only; digits not checked against the page image. Labour time: 20 hours or 0.4 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour), to 71 hours or 1.5 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0124",
+      "equipmentId": "EQ-PER-0038",
+      "itemAsListed": "Schulte 'Colonial Glasses' $6, $9.50, $12.50; twenty styles $5 to $30; eyes examined by registered optometrists without charge",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "pair of glasses",
+      "priceType": "retail",
+      "date": "1927-03-15",
+      "place": "Chicago",
+      "seller": "Schulte optical stores (four Loop stores)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-042",
+      "locator": "page n2",
+      "notes": "Digits read from the page image. Labour time: 10 hours of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 30.0
+    },
+    {
+      "id": "PR-PER-0125",
+      "equipmentId": "EQ-PER-0038",
+      "itemAsListed": "Double-sight spectacles (far and near vision), Zylo frames, three-day offer",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "retail",
+      "date": "1927-05-15",
+      "place": "Chicago",
+      "seller": "The Fair, Optical Department, seventh floor",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-043",
+      "locator": "page n47",
+      "notes": "Digits read from the page image. Labour time: 2 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0126",
+      "equipmentId": "EQ-PER-0038",
+      "itemAsListed": "'$10.00' toric eyeglasses, shell frame, complete, with free eye examination",
+      "amount": 4.0,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "retail",
+      "date": "1927-05-15",
+      "place": "Chicago",
+      "seller": "Hillman's, second floor",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-043",
+      "locator": "page n80",
+      "notes": "Digits read from the page image. Labour time: 8 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0127",
+      "equipmentId": "EQ-PER-0024",
+      "itemAsListed": "New Ronson lighters, assorted leather and nickel finish",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "lighter",
+      "priceType": "retail",
+      "date": "1927-12-11",
+      "place": "Chicago",
+      "seller": "Loop department store, first floor Wabash (probably Mandel Brothers; name from OCR)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-030",
+      "locator": "page n92",
+      "notes": "Digits read from the page image. Labour time: 10 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0128",
+      "equipmentId": "EQ-PER-0062",
+      "itemAsListed": "American Express Travelers Cheques, $10, $20, $50 and $100 denominations",
+      "amount": 0.75,
+      "currency": "USD",
+      "unit": "per $100 of cheques",
+      "priceType": "fee",
+      "date": "1927-07-17",
+      "place": "Chicago",
+      "seller": "American Express Company (sold through banks and express offices)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-031",
+      "locator": "page n94",
+      "notes": "National advertisement in a Chicago paper; no Chicago bank named. Labour time: about 1.5 hours of NICB pay per $100. Digits read from the page image. Labour time: 2 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-PER-0129",
+      "equipmentId": "EQ-PER-0085",
+      "itemAsListed": "Kleenex Sanitary Cold Cream Remover, at all drug and department stores",
+      "amount": 0.25,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "package",
+      "priceType": "retail",
+      "date": "1924-12-25",
+      "place": "United States (national advertisement; Chicago maker)",
+      "seller": "Cellucotton Products Co. (through drug and department stores)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-033",
+      "locator": "p. 27 (leaf n26)",
+      "notes": "Read from the page image. About half an hour's pay at the NICB unskilled rate."
+    },
+    {
+      "id": "PR-PER-0130",
+      "equipmentId": "EQ-PER-0041",
+      "itemAsListed": "Extra Stout Cane of seasoned hickory, 36 in. (18F27)",
+      "amount": 1.19,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1926",
+      "place": "United States, national mail order (Sears, Chicago)",
+      "seller": "Sears, Roebuck and Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-002",
+      "locator": "p. 2 (archive.org image n5)",
+      "notes": "Read from the page image (EQT-095): 'Highly polished. Ideal for hiking or for the lame; also suitable for dress wear.' Fall and Winter 1926-27. Postage extra. Labour time: about 2.4 hours at 49 cents."
+    },
+    {
+      "id": "PR-PER-0131",
+      "equipmentId": "EQ-PER-0041",
+      "itemAsListed": "Walking sticks, $5 and more",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-12-15",
+      "place": "Chicago, Jackson Boulevard east of State Street",
+      "seller": "The Finchley Establishment",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PER-037",
+      "locator": "p. 7 (image n6)",
+      "notes": "Read from the page image. A floor price at a high-end men's shop. Labour time: about 10 hours at 49 cents."
+    },
+    {
+      "id": "PR-PER-0132",
+      "equipmentId": "EQ-PER-0022",
+      "itemAsListed": "Locktite Tobacco Pouch with the Hookless Fasteners, $1 and up",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1926",
+      "place": "United States (national advertising)",
+      "seller": "Locktite Co., Gloversville, N.Y.",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-PER-036",
+      "locator": "Locktite advertisement",
+      "notes": "OCR text only; page image not checked. List price floor; Ward 1927 sold rubberized-cloth Locktite pouches at 63 cents (PR-PER-0028). Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-PER-0133",
+      "equipmentId": "EQ-PER-0016",
+      "itemAsListed": "Ingersoll Yankee $1.50; Yankee Radiolite (luminous dial) $2.25",
+      "amount": 1.5,
+      "amountHigh": 2.25,
+      "currency": "USD",
+      "unit": "watch",
+      "priceType": "retail",
+      "date": "1927-05-26",
+      "place": "United States (national advertising)",
+      "seller": "Ingersoll Watch Co.",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-PER-038",
+      "locator": "Ingersoll advertisement",
+      "notes": "OCR text only; page image not checked. The luminous dial added 75 cents (about 1.5 hours at 49 cents). Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-PER-0134",
+      "equipmentId": "EQ-PER-0018",
+      "itemAsListed": "Ingersoll Wrist $3.50; Wrist Radiolite (luminous dial) $4.00",
+      "amount": 3.5,
+      "amountHigh": 4.0,
+      "currency": "USD",
+      "unit": "watch",
+      "priceType": "retail",
+      "date": "1927-05-26",
+      "place": "United States (national advertising)",
+      "seller": "Ingersoll Watch Co.",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-PER-038",
+      "locator": "Ingersoll advertisement",
+      "notes": "OCR text only; page image not checked. Same advertisement: Junior $3.25, Junior Radiolite $4.00. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-PER-0135",
+      "equipmentId": "EQ-PER-0066",
+      "itemAsListed": "Tom Tom alarm clock, white dial $2.10; with radium dial $2.75",
+      "amount": 2.1,
+      "amountHigh": 2.75,
+      "currency": "USD",
+      "unit": "clock",
+      "priceType": "retail",
+      "date": "1926-02-25",
+      "place": "United States (hardware trade press)",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-PER-040",
+      "locator": "clock listings",
+      "notes": "OCR text only; page image not checked; whether list or trade price was not established, hence weakly-inferred."
+    },
+    {
+      "id": "PR-PER-0136",
+      "equipmentId": "EQ-PER-0010",
+      "itemAsListed": "Domestic postal money order fee, $0.01-$2.50 (5c) to $80.01-$100 (22c)",
+      "amount": 0.05,
+      "amountHigh": 0.22,
+      "currency": "USD",
+      "unit": "per order (by amount; maximum $100 per order)",
+      "priceType": "fee",
+      "date": "1928",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-063",
+      "locator": "p. 271 (page image n364 checked)",
+      "notes": "Scale: to $2.50 5c; to $5 7c; to $10 10c; to $20 12c; to $40 15c; to $60 18c; to $80 20c; to $100 22c. Rates from the act of 28 February 1925, effective 15 April 1925, so in force in 1927. A 10c fee on $10 is about 12 minutes at 49c an hour."
+    },
+    {
+      "id": "PR-PER-0137",
+      "equipmentId": "EQ-PER-0010",
+      "itemAsListed": "International money order fee, 10c per $10",
+      "amount": 0.1,
+      "amountHigh": 1.0,
+      "currency": "USD",
+      "unit": "per order ($10 to $100)",
+      "priceType": "fee",
+      "date": "1928",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-063",
+      "locator": "p. 271 (page image n364 checked)"
     }
   ],
   "availabilityObservations": [
@@ -7663,6 +8223,50 @@
         "SRC-PER-024",
         "SRC-CLO-024"
       ]
+    },
+    {
+      "id": "AV-PER-0012",
+      "equipmentId": "EQ-PER-0038",
+      "region": "Chicago Loop",
+      "date": "1927",
+      "population": "general public",
+      "classification": "common",
+      "basis": "Four Schulte optical stores, The Fair's optical department and Hillman's advertised spectacles with free examination by registered optometrists, $1 to $30 (SRC-CLO-042, SRC-CLO-043).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-042",
+        "SRC-CLO-043"
+      ],
+      "notes": "Resolves the negative mail-order evidence: corrective glasses were bought over the counter in Chicago."
+    },
+    {
+      "id": "AV-PER-0013",
+      "equipmentId": "EQ-PER-0024",
+      "region": "Chicago Loop",
+      "date": "1927-12",
+      "population": "department-store customers",
+      "classification": "commercially-available",
+      "basis": "Ronson lighters at $5 in a State/Wabash department store's Christmas advertisement (SRC-PER-030).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-030"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-PER-0014",
+      "equipmentId": "EQ-PER-0041",
+      "region": "Chicago (Loop men's outfitters)",
+      "date": "1927-12",
+      "classification": "commercially-available",
+      "practicalAccess": "open",
+      "basis": "Finchley advertisement in the Chicago Daily Tribune, 15 December 1927, offering walking sticks at $5 and more; Sears sold a hickory cane nationally at $1.19 in 1926-27.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-037",
+        "SRC-PER-002"
+      ],
+      "notes": "Shows supply, not how many men carried one. Fashion use by women is reported in a Tribune advertisement of 16 February 1927 (OCR only), not proposed as a source."
     }
   ],
   "relationships": [
@@ -8346,10 +8950,23 @@
         "SRC-PER-024"
       ],
       "note": "Imported perfume as the luxury tier of the cosmetics records."
+    },
+    {
+      "id": "REL-PER-0057",
+      "from": "EQ-PER-0085",
+      "to": "EQ-PER-0037",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-033"
+      ],
+      "note": "Recommended by the maker 'in place of handkerchiefs for bad colds' (1924)."
     }
   ],
   "characterProfiles": [],
   "batches": [
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ]
 }

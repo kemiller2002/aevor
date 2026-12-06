@@ -891,6 +891,112 @@
       "summary": "Archive.org metadata for a Library of Congress copy: \"The sixth and seventh books of Moses\", de Laurence, Scott & Co., Chicago, 1910.",
       "reliability": "Catalogue record of a scanned library copy; establishes the Chicago imprint and date.",
       "limitations": "Only the catalogue record was read (EQT-088); the text and any price were not read."
+    },
+    {
+      "id": "SRC-CER-057",
+      "authorOrInstitution": "Hartmann's International Directory (compiler; publisher not recorded in this pass)",
+      "title": "Hartmann's International Directory of Psychic Science and Spiritualism, 1930",
+      "publicationDate": "1930",
+      "sourceType": "primary-directory",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/bim_early-english-books-1641-1700_1930",
+      "locator": "archive.org leaves n28 and n140 (OCR text)",
+      "geography": "Chicago (entries)",
+      "summary": "Directory entries: 'de Laurence Co., The, 179 N. Michigan Ave., Chicago' (n140) and 'de Laurence, Dr. L. W., 179 N. Michigan Ave ... Author, publisher' (n28).",
+      "reliability": "Trade directory compiled from returns; good for address.",
+      "limitations": "1930, not 1927; OCR text only. The archive.org identifier is misleading (a mis-filed 'early English books' series)."
+    },
+    {
+      "id": "SRC-CER-058",
+      "authorOrInstitution": "R. R. Bowker Co.",
+      "title": "The Publishers Weekly, 13 January 1917 (vol. 91, no. 2)",
+      "publicationDate": "1917-01-13",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_publishers-weekly_1917-01-13_91_2",
+      "locator": "weekly record of new books (OCR text)",
+      "geography": "Chicago (publisher)",
+      "summary": "New-book record: 'The illustrated key to the tarot ... Chic., De Laurence, Scott & Co. '16 c. 176 p. il. (part col.) por. 8° $3.50'.",
+      "reliability": "Book-trade record of publication and list price.",
+      "limitations": "OCR text only; does not say whether cards were included in 1916."
+    },
+    {
+      "id": "SRC-CER-059",
+      "authorOrInstitution": "H. W. Wilson Co.",
+      "title": "Cumulative Book Index, 1938-1942",
+      "publicationDate": "1938",
+      "publicationDateNote": "Cumulation covering 1938-1942; the entry records a book still in print in that period.",
+      "sourceType": "secondary-reference",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/cumulative-book-index_1938-1942",
+      "locator": "entry 'Illustrated key to the tarot' (OCR text)",
+      "geography": "Chicago (publisher)",
+      "summary": "'Illustrated key to the tarot ... O 176p il with cards $3.50 '16 De Laurence'.",
+      "reliability": "Standard book-trade bibliography.",
+      "limitations": "OCR text only; post-1927. With the 1917 record it brackets 1927 at $3.50, but the 1927 price and whether cards were then included are inferred."
+    },
+    {
+      "id": "SRC-CER-060",
+      "authorOrInstitution": "Ancient and Mystical Order Rosae Crucis (AMORC)",
+      "title": "The Mystic Triangle, May 1927 (vol. 5, no. 4)",
+      "publicationDate": "1927-05",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/IAPSOP-mystic_triangle_v5_n4_1927_may",
+      "locator": "archive.org leaf n26 (OCR text)",
+      "geography": "United States (Tampa, Florida headquarters)",
+      "summary": "Members of the National Lodge at headquarters 'pay their monthly dues of $2.00'; local lodge dues vary; no other assessments.",
+      "reliability": "The order's own monthly; strong for its stated charges.",
+      "limitations": "OCR text only. Describes the order's terms, not what members received; no Chicago lodge details."
+    },
+    {
+      "id": "SRC-CER-061",
+      "authorOrInstitution": "Ancient and Mystical Order Rosae Crucis (AMORC)",
+      "title": "The Mystic Triangle, October 1928 (vol. 6, no. 9)",
+      "publicationDate": "1928-10",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/IAPSOP-mystic_triangle_v6_n9_1928_oct",
+      "locator": "OCR text search ('dues')",
+      "geography": "United States",
+      "summary": "'The monthly dues, amounting to $24.00 a year'.",
+      "reliability": "The order's own monthly.",
+      "limitations": "OCR text only; 1928."
+    },
+    {
+      "id": "SRC-CER-062",
+      "authorOrInstitution": "Toys and Novelties (trade monthly)",
+      "title": "Toys and Novelties, vol. 17, nos. 7-12 (July-December 1920)",
+      "publicationDate": "1920",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/toys-and-novelties-volume-17-issue-no.-7-12-july-december-1920",
+      "locator": "Northwestern Toy and Manufacturing Co. advertisements (OCR text)",
+      "geography": "St. Paul, Minnesota",
+      "summary": "Advertisements of the Northwestern Toy and Manufacturing Co., 545-547 Mississippi St., St. Paul, successors to Goldman-Lineham Mfg. Co., for 'Snitch Baby, the New and Improved Ouija', reduced to sell at a dollar.",
+      "reliability": "Trade advertising; strong for the firm's location and product in 1920.",
+      "limitations": "OCR text only; contradicts, but does not disprove, a tertiary claim that a Chicago firm made Kennard's Volo board from 1892."
+    },
+    {
+      "id": "SRC-CER-063",
+      "authorOrInstitution": "A. P. Felsman",
+      "title": "Novelties, Jokes, Tricks, Puzzles, Magic, From All Over the World and Every Where Else (catalogue), 1924",
+      "publicationDate": "1924",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/Novelties-Jokes-Tricks-Puzzles-Magic-From-All-Over-The-World-And-Every-Where-Else-1924-A.P.Felsman",
+      "locator": "item No. 600 (OCR text)",
+      "geography": "Chicago",
+      "summary": "Chicago novelty and magic dealer's catalogue. No. 600, 'Luminous paint, same as used by spiritualists', 50 cents.",
+      "reliability": "Dealer's own catalogue; Chicago-specific.",
+      "limitations": "OCR text only; 1924; composition of the paint not stated. Only the commercial listing is used here."
     }
   ],
   "equipment": [
@@ -3747,7 +3853,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Its 1927 price."
+        "Its 1927 price: $3.50 in 1916-17 (SRC-CER-058) and $3.50 'with cards' in 1938-42 (SRC-CER-059); 1927 not read, and when cards were first included is not established."
       ],
       "reviewStatus": "reviewed"
     },
@@ -3940,7 +4046,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "AMORC fees in 1927."
+        "Fees for AMORC's introductory lessons separate from dues (the order said dues 'do not pay for the teachings'); Chicago lodge dues."
       ],
       "reviewStatus": "reviewed"
     },
@@ -4823,6 +4929,91 @@
       "sourceId": "SRC-CER-048",
       "locator": "contents page",
       "notes": "Read from OCR text; page image not checked, digits may be wrong. Courses themselves were on a freewill-offering plan."
+    },
+    {
+      "id": "PR-CER-0041",
+      "equipmentId": "EQ-CER-0049",
+      "itemAsListed": "The illustrated key to the tarot, 176 p., il. (part col.), 8vo",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "copy",
+      "priceType": "retail",
+      "date": "1916",
+      "place": "Chicago (publisher's list price)",
+      "seller": "De Laurence, Scott & Co.",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-CER-058",
+      "locator": "weekly record, 13 January 1917",
+      "notes": "OCR text only. Labour time at 1927 rates: about 7 hours at 49 cents. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-CER-0042",
+      "equipmentId": "EQ-CER-0049",
+      "itemAsListed": "Illustrated key to the tarot, 176p il with cards",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "copy with cards",
+      "priceType": "retail",
+      "date": "1938",
+      "place": "Chicago (publisher's list price)",
+      "seller": "De Laurence",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-CER-059",
+      "locator": "CBI 1938-1942 entry",
+      "notes": "OCR text only. Same $3.50 as in 1916-17, now 'with cards'; a 1927 price of $3.50 is strongly inferred, not read. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-CER-0043",
+      "equipmentId": "EQ-CER-0052",
+      "itemAsListed": "AMORC National Lodge monthly dues",
+      "amount": 2.0,
+      "currency": "USD",
+      "unit": "month",
+      "priceType": "fee",
+      "date": "1927-05",
+      "place": "United States (members of the National Lodge at Tampa headquarters, by mail)",
+      "seller": "AMORC",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-CER-060",
+      "locator": "leaf n26",
+      "notes": "OCR text only. Local lodge dues varied. October 1928: 'monthly dues, amounting to $24.00 a year' (SRC-CER-061). Labour time: about 4 hours a month, 49 hours a year, at 49 cents. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-CER-0044",
+      "equipmentId": "EQ-CER-0047",
+      "itemAsListed": "Luminous paint, 'same as used by spiritualists' (No. 600)",
+      "amount": 0.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1924",
+      "place": "Chicago",
+      "seller": "A. P. Felsman",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-CER-063",
+      "locator": "No. 600",
+      "notes": "OCR text only; page image not checked. Commerce only: a novelty dealer's listing. Matches the 50-cent bottle in the November 1927 listing (PR-CER-0029). Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-CER-0045",
+      "equipmentId": "EQ-CER-0005",
+      "itemAsListed": "'Snitch Baby, the New and Improved Ouija', reduced to sell at a dollar",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "board",
+      "priceType": "retail",
+      "date": "1920",
+      "place": "St. Paul, Minnesota (maker's trade advertisement)",
+      "seller": "Northwestern Toy and Manufacturing Co.",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-CER-062",
+      "locator": "Northwestern Toy advertisement",
+      "notes": "OCR text only. The intended retail price as stated to the trade; not Chicago. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
     }
   ],
   "availabilityObservations": [
@@ -4982,6 +5173,20 @@
         "SRC-CER-043"
       ],
       "notes": null
+    },
+    {
+      "id": "AV-CER-0012",
+      "equipmentId": "EQ-CER-0035",
+      "region": "Chicago (179 North Michigan Avenue)",
+      "date": "1930",
+      "classification": "specialist",
+      "practicalAccess": "open",
+      "basis": "Hartmann's 1930 directory lists The de Laurence Co. and L. W. de Laurence, author and publisher, at 179 N. Michigan Ave.; the firm also appears as 'DeLaurence co.' in the 1924 Catalog of Copyright Entries.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CER-057"
+      ],
+      "notes": "1930 address; the same address in 1927 is strongly inferred, not read. Earlier address 1514 Masonic Temple (1909, SRC-CER-006)."
     }
   ],
   "relationships": [
@@ -5423,6 +5628,7 @@
   ],
   "characterProfiles": [],
   "batches": [
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ]
 }

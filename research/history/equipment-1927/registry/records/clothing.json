@@ -6,7 +6,8 @@
   "batches": [
     "EQB-002",
     "EQB-007",
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ],
   "sources": [
     {
@@ -410,10 +411,10 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-06",
       "url": "https://archive.org/details/per_chicago-daily-tribune_1927-03-06_86_10",
-      "summary": "Sunday fur advertisements: 'Buy your fur coat on our deferred payment plan; we will hold the coat in our fur storage' with a down payment (pony, muskrat, caracul, raccoon listed). The Fair's rug department in the same issue offers Chinese rugs on 'terms as low as $5.00 per month—no interest—no extra charges'.",
+      "summary": "Sunday fur advertisements: 'Buy your fur coat on our deferred payment plan; we will hold the coat in our fur storage' with a down payment (pony, muskrat, caracul, raccoon listed). The Fair's rug department in the same issue offers Chinese rugs on 'terms as low as $5.00 per month—no interest—no extra charges'. Also used by EQT-092 (EQB-009), merged here because the URL is the same: 2 December 1925: Gen. Lincoln C. Andrews' instructions to prohibition agents: 'The fundamental consideration of our present policy ... is to limit the granting of permits to purchase sacramental wine to rabbis themselves. The bonafide rabbi may well be trusted to see that this privilege is not abused'; the rabbi delivers wine to the communicant, and packages carry pasters stating that 'the purchaser of this package is transporting, with government approval, sacramental wine from his rabbi to his own home'. 6 March 1927: E. C. Yellowley, prohibition administrator of the Chicago district, on tightened permit alcohol; officials figured that the alcohol formerly withdrawn would make 1,200,000 pints of whisky and, 'With whisky selling at $6 a pint, the bootleg profession is losing $7,200,000'.",
       "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
-      "limitations": "OCR text only; digits not checked against the page image. The furrier's name and exact down payment are garbled.",
-      "locator": "pages n135 (furs), n56 and n76 (rugs) (OCR)",
+      "limitations": "OCR text only; digits not checked against the page image. The furrier's name and exact down payment are garbled. EQT-092 part: OCR text only. The $6 figure is an officials' estimate of the bootleg price, not an observed sale.",
+      "locator": "pages n135 (furs), n56 and n76 (rugs) (OCR); EQT-092: per_chicago-daily-tribune_1925-12-02_84_288 n0; per_chicago-daily-tribune_1927-03-06_86_10 n15",
       "geography": "Chicago"
     },
     {
@@ -455,9 +456,9 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-06",
       "url": "https://archive.org/details/per_chicago-daily-tribune_1927-04-20_86_94",
-      "summary": "C. D. Peacock: 'the famous Peacock Diamond Ring, admired and preferred for ninety years', $100 and up.",
+      "summary": "C. D. Peacock: 'the famous Peacock Diamond Ring, admired and preferred for ninety years', $100 and up. Page n35 (image, EQT-091): South Shore apartment, 6833 East End Ave., 6 rooms $135 a month, 'Heated garage: $15, if desired' (H. H. Decker & Co.).",
       "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
-      "limitations": "OCR text only; digits not checked against the page image.",
+      "limitations": "Page n12: OCR text only, digits not checked. Page n35: read from the page image.",
       "locator": "page n12 (OCR)",
       "geography": "Chicago"
     },
@@ -610,6 +611,171 @@
       "limitations": "A small Michigan town about 90 miles from Chicago; regional comparator, not Chicago. Only p. 4 was read as a page image (EQT-088).",
       "locator": "PDF p. 4 (page image)",
       "geography": "Buchanan, Berrien County, Michigan"
+    },
+    {
+      "id": "SRC-CLO-040",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-07-14 (advertisements)",
+      "publicationDate": "1927-07-14",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-07-14_86_167",
+      "locator": "page n17",
+      "geography": "Chicago",
+      "summary": "Barney's Army Store, 25 W. Van Buren: vacation bargains - 7 x 7 ft auto tent $7.45, khaki folding cots $2.95, field glasses $5.75, 16-in. high-top boots $4.95, two-burner gasoline camp stoves $3.45, grey wool blankets $3.95, camp stools 49c.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-CLO-041",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-11-03 (advertisements; 'Voice of the People' letters on police uniforms, with the 13 November 1927 reply)",
+      "publicationDate": "1927-11-03",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-11-03_86_263",
+      "locator": "page n5; EQT-092: per_chicago-daily-tribune_1927-11-03_86_263 image n9 (p. 10, 'Voice of the People'); per_chicago-daily-tribune_1927-11-13_86_46 image n9 (part 1 p. 10)",
+      "geography": "Chicago",
+      "summary": "Barney's Army Store, 25 W. Van Buren: hi-top boots $5.95 (\"$9\"), all-leather coats $7.95 (\"$20\"), women's plaid slickers $1.00. Also used by EQT-092 (EQB-009), merged here because the URL is the same: Two readers' letters on the cost of the Chicago police winter uniform. 26 October 1927 (printed 3 November): 'the city does not furnish these togs ... they cost every man $10.50. All the city gives the police is the star, shield and club', and each new chief 'is sure to make some change in the uniforms at the expense of the poor policemen'. 3 November 1927 (printed 13 November): the $10.50 'only covered the [cap?] and belt'; 'A new hat costs $2.50'; the writer's husband, moved from the traffic division to an outlying station, had to buy 'the regular overcoat, which cost $55'; with 'a new administration, a new c[...] and new uniforms', the cost of an entire new outfit came out of 'the $200 per month salary' of a policeman with a family.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation. EQT-092 part: Letters, not department rules. The right edge of the 13 November column is lost in the microfilm gutter, so one word after 'covered the' and one after 'a new' are unread. Neither letter mentions revolvers."
+    },
+    {
+      "id": "SRC-CLO-042",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-03-15 (advertisements)",
+      "publicationDate": "1927-03-15",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-03-15_86_63",
+      "locator": "pages n2, n12",
+      "geography": "Chicago",
+      "summary": "Schulte optical stores (136 N. State, 16 S. Michigan, 17 W. Madison, 118 S. Dearborn): 'Colonial Glasses' $6, $9.50, $12.50; twenty styles $5 to $30; examination by registered optometrists without charge. Same issue p. n12: Hardinge fuel oil burner installed with 1,000-gallon tank for $1,000 on terms; others from $761.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-CLO-043",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Sunday Tribune, 1927-05-15 (advertisements)",
+      "publicationDate": "1927-05-15",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-05-15_86_20",
+      "locator": "pages n47, n80",
+      "geography": "Chicago",
+      "summary": "Chicago Sunday Tribune: The Fair optical department (seventh floor), double-sight spectacles $1.00, and men's broadcloth and madras shirts $1.45 (p. n47); Hillman's toric eyeglasses complete for $4 with free eye examination (p. n80).",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-CLO-044",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-03-31 (advertisements)",
+      "publicationDate": "1927-03-31",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-03-31_86_77",
+      "locator": "page n1",
+      "geography": "Chicago",
+      "summary": "The Davis Company Bargain Basement: oak-leather half soles with rubber heels, sewed or nailed, $1.00, done while you wait.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-CLO-045",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-06-27 (advertisements)",
+      "publicationDate": "1927-06-27",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-06-27_86_152",
+      "locator": "page n14",
+      "geography": "Chicago",
+      "summary": "The Davis Store half-price sale of men's suits: regular $35 suits $17.50, $45 suits $22.50, $50 suits $25 (image); $60 and $65 grades at $30 and $32.50 (OCR).",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-CLO-046",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-01-03 (advertisements)",
+      "publicationDate": "1927-01-03",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-01-03_86_2",
+      "locator": "page n23",
+      "geography": "Chicago",
+      "summary": "Paullin's January clearance fur sale: blended Hudson's Bay sable coat $3,000 reduced to $1,875; natural mink coats $1,275 to $975 and $2,750 to $2,250; kolinsky, broadtail, Persian lamb and mole coats. Same page: Milgrim, 600 S. Michigan, dresses $35 formerly to $185.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-CLO-047",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-05-23 (advertisements)",
+      "publicationDate": "1927-05-23",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-05-23_86_122",
+      "locator": "page n6",
+      "geography": "Chicago",
+      "summary": "Thomas E. McElroy Co., 17 N. State (Stevens Building): fur storage with free cleaning and glazing, bonded messenger, worldwide insurance; no rate stated.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-CLO-048",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-07-28 ('Show Prize Coat Bought by Mrs. Insull')",
+      "publicationDate": "1927-07-28",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-07-28_86_179",
+      "locator": "page n20",
+      "geography": "Chicago",
+      "summary": "News item: the Russian sable coat shown at the annual fur show at the Chicago Theater was sold to Mrs. Samuel Insull; the $25,000 figure is from OCR of a line cut off in the image crop.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Headline and text read from the page image except the price line, which is cut at the left margin of the crop and taken from OCR ('The $25,000 Russian sable coat')."
+    },
+    {
+      "id": "SRC-CLO-049",
+      "authorOrInstitution": "Chicago Daily Tribune",
+      "title": "'100,000 Jam City's Beaches; Four Drowned' (19 July 1926, p. 1)",
+      "publicationDate": "1926-07-19",
+      "locator": "per_chicago-daily-tribune_1926-07-19_85_172, image n0 (OCR text)",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1926-07-19_85_172",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "summary": "On Sunday 18 July 1926 over 100,000 bathers used the public beaches; at Jackson Park beach (25,000 attended) 'Several young women in one piece bathing suits without skirts were barred by policewomen and protested that they were wearing the latest models.'",
+      "reliability": "Front-page news report.",
+      "limitations": "OCR text only; the page image was not checked. One beach, one day, 1926; the rule text itself (South Park Commissioners) was not read."
+    },
+    {
+      "id": "SRC-CLO-050",
+      "authorOrInstitution": "Business Week",
+      "title": "Talon slide-fastener campaign (Business Week, 18 July 1936)",
+      "publicationDate": "1936-07-18",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_business-week_1936-07-18",
+      "summary": "On the 'buttonless fly' campaign: 'In the making of trousers, tailors had to reverse their routine and start with the fly'; old-timers had prophesied the campaign would fail, but Talon 'turned the trick with years of missionary work among clothing manufacturers'; advertisements claimed 8,000,000 'Taloned trousers'.",
+      "reliability": "Contemporary business-press account.",
+      "limitations": "Gives the mid-1930s adoption, not a first date. OCR text, partly garbled columns.",
+      "locator": "p. 31 (archive leaf n33).",
+      "geography": "United States"
     }
   ],
   "equipment": [
@@ -1773,16 +1939,16 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
-        "Chicago Police Department 1927 uniform regulations, who paid for uniforms, and photograph evidence of cap and tunic patterns.",
+        "Chicago Police Department 1927 uniform regulations and photograph evidence of cap and tunic patterns (who paid is answered from two 1927 readers' letters: the officer).",
         "Uniforms of park police, railway police and private watchmen."
       ],
       "id": "EQ-CLO-0018",
       "recordKind": "category",
       "canonicalName": "Police uniforms (as clothing)",
       "subcategory": "uniforms",
-      "description": "Patrolmen wore dark wool tunics or coats, caps, heavy black shoes and, in winter, long overcoats; rain capes and coats as above. In this pass only the commercial rain coat and the catalogue's suggestion of black calfskin shoes for policemen were documented. Chicago ordinance sect. 3118 (Moss 1923, p. 156) fined non-members $10 to $100 for wearing the police uniform or star in public. Police equipment (badge, baton, revolver) belongs to occupational-equipment and firearms. Moss's general rules require members on duty to appear in 'complete uniform except those assigned to detective duty' and to 'wear the prescribed uniform in the prescribed manner'; the city's 1927-28 police appropriations have no uniform line.",
+      "description": "Patrolmen wore dark wool tunics or coats, caps, heavy black shoes and, in winter, long overcoats; rain capes and coats as above. In this pass only the commercial rain coat and the catalogue's suggestion of black calfskin shoes for policemen were documented. Chicago ordinance sect. 3118 (Moss 1923, p. 156) fined non-members $10 to $100 for wearing the police uniform or star in public. Police equipment (badge, baton, revolver) belongs to occupational-equipment and firearms. Moss's general rules require members on duty to appear in 'complete uniform except those assigned to detective duty' and to 'wear the prescribed uniform in the prescribed manner'; the city's 1927-28 police appropriations have no uniform line. Who paid: Chicago patrolmen bought their own uniforms in 1927 ($10.50 for the winter uniform or part of it; overcoat $55; hat $2.50); the city supplied star, shield and club (SRC-CLO-041, two readers' letters; stars confirmed city-bought, SRC-OCC-027 p. 5080).",
       "introduction": {
         "date": null,
         "note": "Established before 1927."
@@ -1790,9 +1956,9 @@
       "availability": {
         "classification": "institutional",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Uniform cloth was bought by officers or supplied under department rules; no 1927 Chicago rule read. Commercial items documented in EQ-CLO-0017 and EQ-CLO-0012."
+        "basis": "Uniform cloth and garments were bought by the officers in 1927 (SRC-CLO-041, two readers' letters read from page images); no 1927 Chicago rule read. Commercial items documented in EQ-CLO-0017 and EQ-CLO-0012."
       },
       "typicalOwners": [
         "Chicago Police Department officers"
@@ -1828,6 +1994,11 @@
           "sourceId": "SRC-OCC-027",
           "locator": "pp. 5426-5430",
           "supports": "No uniform line in the 1927 police appropriation."
+        },
+        {
+          "sourceId": "SRC-CLO-041",
+          "locator": "Tribune 3 November 1927 p. 10 (image n9); 13 November 1927 part 1 p. 10 (image n9)",
+          "supports": "Officers bought their uniforms ($10.50; overcoat $55; hat $2.50); the city gave star, shield and club."
         }
       ],
       "legalConsiderations": "Ordinance sect. 3118 (1922 code as printed in Moss, 1923): non-members wearing in public the police uniform, or the star or anything similar in appearance, fined $10 to $100 (SRC-SEC-008, p. 156)."
@@ -3242,7 +3413,6 @@
       "category": "clothing",
       "reviewStatus": "reviewed",
       "unresolvedQuestions": [
-        "Price of an eye examination and spectacles from a Chicago optician in 1927.",
         "Merged into EQ-PER-0038 after review EQT-040 (R1-24, section 4). Both records rest on the same negative catalogue evidence; the survivor is now classified unverified, as this record was, until an optician or optometry source is read."
       ],
       "id": "EQ-CLO-0041",
@@ -3663,9 +3833,9 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
-        "1927 Chicago prices for laundering a shirt or collar, pressing a suit and half-soling shoes."
+        "1927 Chicago prices for laundering a shirt or collar and pressing a suit (half-soling and wet wash now priced)."
       ],
       "id": "EQ-CLO-0048",
       "recordKind": "category",
@@ -3679,9 +3849,9 @@
       "availability": {
         "classification": "ubiquitous",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Survey evidence 1918-19 and catalogue copy 1927."
+        "basis": "Survey evidence 1918-19 and catalogue copy 1927. Chicago 1927: half soles with rubber heels $1 at the Davis Company basement (SRC-CLO-044); wet wash at 25 lbs. for $1.95 (SRC-DOM-049, page n114)."
       },
       "typicalOwners": [
         "all households"
@@ -3705,6 +3875,16 @@
           "sourceId": "SRC-CLO-001",
           "locator": "p.243, p.189 (n244, n190)",
           "supports": "Washability and run-stop copy."
+        },
+        {
+          "sourceId": "SRC-CLO-044",
+          "locator": "page n1 (image)",
+          "supports": "Half soles with rubber heels $1, while you wait (Chicago, March 1927)."
+        },
+        {
+          "sourceId": "SRC-DOM-049",
+          "locator": "page n114 (image)",
+          "supports": "Wet wash, 25 lbs. $1.95 (Chicago, April 1927)."
         }
       ]
     },
@@ -3785,7 +3965,7 @@
       "registryClass": "historical",
       "temporalClass": "comparative",
       "category": "clothing",
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
         "Date when zip flies first became common in American men's trousers."
       ],
@@ -3795,8 +3975,9 @@
       "subcategory": "menswear",
       "description": "Comparative record. Men's trousers and overalls in the 1927 Ward catalogue fasten with buttons. Slide fasteners appear only on bags and a women's overshoe (EQ-CLO-0035). Zip flies on men's trousers are an anachronism for 1927.",
       "introduction": {
-        "date": null,
-        "note": "Later than 1927; exact adoption date not researched in this pass."
+        "date": "1936",
+        "circa": true,
+        "note": "The zip fly was being established in American trousers through a years-long manufacturer campaign by 1936 (SRC-CLO-050); the first date is not fixed."
       },
       "availability": {
         "classification": "anachronistic",
@@ -3820,6 +4001,11 @@
           "sourceId": "SRC-CLO-002",
           "locator": "p.220 (n231)",
           "supports": "Slide fastener on overshoe only."
+        },
+        {
+          "sourceId": "SRC-CLO-050",
+          "locator": "p. 31",
+          "supports": "Zip-fly trousers adopted in the mid-1930s after a long campaign."
         }
       ]
     },
@@ -5514,7 +5700,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Prices of sable and chinchilla coats in Chicago in 1927.",
+        "Price of a fur chinchilla coat in Chicago in 1927 (none found in 1927 Tribune full text; sable priced at $1,875 clearance and a reported $25,000).",
         "Furriers' interest or carrying charges on deferred payment, if any beyond the advertised 'no interest' plans."
       ],
       "reviewStatus": "reviewed",
@@ -6097,8 +6283,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-001",
-      "locator": "leaf n208",
-      "notes": "OCR text only; page image not checked; digits may be wrong. Postage extra."
+      "locator": "leaf n208 (printed page about 207; number partly cut off in the scan)",
+      "notes": "Checked against the page image (EQT-095): Genuine Panama 539F740 $4.95. Postage extra."
     },
     {
       "id": "PR-CLO-0021",
@@ -6901,8 +7087,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-CLO-001",
-      "locator": "leaf n57",
-      "notes": "Price stated in running copy ('at $1.59'). OCR text only; page image not checked, so digits may be wrong. Postage extra."
+      "locator": "p. 54 (leaf n57)",
+      "notes": "Price stated in running copy ('at $1.59') and in the price box (36F91). Checked against the page image (EQT-095; p. 54 = leaf n57). Postage extra."
     },
     {
       "id": "PR-CLO-0070",
@@ -7789,6 +7975,265 @@
       "sourceId": "SRC-CLO-027",
       "locator": "page 5",
       "notes": "The custom-tailor price is a competitor's claim, not a tailor's own price list; a similar figure appears in a 2 March 1927 advertisement (SRC-CLO-032). Labour time: 306 hours or 6.2 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-CLO-0121",
+      "equipmentId": "EQ-CLO-0011",
+      "itemAsListed": "16-in. high-top boots",
+      "amount": 4.95,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "retail",
+      "date": "1927-07-14",
+      "place": "Chicago",
+      "seller": "Barney's Army Store, 25 W. Van Buren",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-040",
+      "locator": "page n17",
+      "notes": "Digits read from the page image. Labour time: 10 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-CLO-0122",
+      "equipmentId": "EQ-CLO-0011",
+      "itemAsListed": "Hi-top boots for men and women, moccasin toe, brown leather ('$9' value)",
+      "amount": 5.95,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "retail",
+      "date": "1927-11-03",
+      "place": "Chicago",
+      "seller": "Barney's Army Store, 25 W. Van Buren",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-041",
+      "locator": "page n5",
+      "notes": "Digits read from the page image. Labour time: 12 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-CLO-0123",
+      "equipmentId": "EQ-CLO-0048",
+      "itemAsListed": "Genuine oak leather half soles with durable rubber heels, sewed or nailed, while you wait",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "pair of shoes",
+      "priceType": "repair",
+      "date": "1927-03-31",
+      "place": "Chicago",
+      "seller": "The Davis Company, Bargain Basement",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-044",
+      "locator": "page n1",
+      "notes": "Digits read from the page image. Labour time: 2 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-CLO-0124",
+      "equipmentId": "EQ-CLO-0048",
+      "itemAsListed": "'Hydro' wet wash, 25 lbs. (special Wednesday-Friday: 20 lbs. $1.50)",
+      "amount": 1.95,
+      "currency": "USD",
+      "unit": "25-pound bundle",
+      "priceType": "maintenance",
+      "date": "1927-04-10",
+      "place": "Chicago",
+      "seller": "Alpha Wet Wash, 119-23 E. 69th St.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-049",
+      "locator": "page n114",
+      "notes": "Wet wash: laundry washed and returned damp, unironed. Existing source SRC-DOM-049 (same issue); this page was read from its image in EQT-091. Digits read from the page image. Labour time: 4 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-CLO-0125",
+      "equipmentId": "EQ-CLO-0001",
+      "itemAsListed": "Men's suits, half-price sale: regular $35 suits $17.50, regular $50 suits $25",
+      "amount": 17.5,
+      "currency": "USD",
+      "unit": "suit",
+      "priceType": "retail",
+      "date": "1927-06-27",
+      "place": "Chicago",
+      "seller": "The Davis Store (second floor)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-045",
+      "locator": "page n14",
+      "notes": "Sale prices; regular prices $35 to $50 (to $65 per OCR). Labour time of the regular $35 grade: 1.5 weeks of NICB pay. Digits read from the page image. Labour time: 36 hours of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 25.0
+    },
+    {
+      "id": "PR-CLO-0126",
+      "equipmentId": "EQ-CLO-0004",
+      "itemAsListed": "Men's broadcloth and madras shirts, 'very special'",
+      "amount": 1.45,
+      "currency": "USD",
+      "unit": "shirt",
+      "priceType": "retail",
+      "date": "1927-05-15",
+      "place": "Chicago",
+      "seller": "The Fair",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-043",
+      "locator": "page n47",
+      "notes": "Digits read from the page image. Labour time: 3 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-CLO-0127",
+      "equipmentId": "EQ-CLO-0078",
+      "itemAsListed": "Blended Hudson's Bay sable coat (former price $3,000)",
+      "amount": 1875.0,
+      "currency": "USD",
+      "unit": "coat",
+      "priceType": "retail",
+      "date": "1927-01-03",
+      "place": "Chicago",
+      "seller": "Paullin's (direct importers and manufacturers)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-046",
+      "locator": "page n23",
+      "notes": "January clearance price; OCR reads 1873.00, the image reads 1875.00. Former price $3,000 = 124 weeks of NICB pay. Digits read from the page image. Labour time: 77.7 weeks of NICB unskilled male pay ($24.13 a week; 60.3 weeks at the Illinois male factory average of $31.12)."
+    },
+    {
+      "id": "PR-CLO-0128",
+      "equipmentId": "EQ-CLO-0078",
+      "itemAsListed": "Natural mink coats (former prices $1,275 and $2,750)",
+      "amount": 975.0,
+      "currency": "USD",
+      "unit": "coat",
+      "priceType": "retail",
+      "date": "1927-01-03",
+      "place": "Chicago",
+      "seller": "Paullin's",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-046",
+      "locator": "page n23",
+      "notes": "January clearance prices. Digits read from the page image. Labour time: 40.4 weeks of NICB unskilled male pay ($24.13 a week; 31.3 weeks at the Illinois male factory average of $31.12).",
+      "amountHigh": 2250.0
+    },
+    {
+      "id": "PR-CLO-0129",
+      "equipmentId": "EQ-CLO-0078",
+      "itemAsListed": "Russian sable coat, prize coat of the annual fur show at the Chicago Theater, bought by Mrs. Samuel Insull",
+      "amount": 25000.0,
+      "currency": "USD",
+      "unit": "coat",
+      "priceType": "retail",
+      "date": "1927-07-28",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-CLO-048",
+      "locator": "page n20",
+      "notes": "News report of a sale. The $25,000 is from OCR; the line is cut off in the page-image crop. Labour time: 1036.1 weeks of NICB unskilled male pay ($24.13 a week; 803.3 weeks at the Illinois male factory average of $31.12)."
+    },
+    {
+      "id": "PR-CLO-0130",
+      "equipmentId": "EQ-CLO-0018",
+      "itemAsListed": "police winter uniform ('these togs')",
+      "amount": 10.5,
+      "currency": "USD",
+      "unit": "per outfit (part; see notes)",
+      "priceType": "retail",
+      "date": "1927-10",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-041",
+      "locator": "letter of 26 October, printed 3 November 1927, p. 10",
+      "notes": "Paid by the officer, per a policeman's family letter: 'they cost every man $10.50'. A second letter (13 November) says the $10.50 covered only part of the outfit ('the [cap?] and belt'). About 21 hours at the NICB unskilled rate (49c); a patrolman earned about $200 a month."
+    },
+    {
+      "id": "PR-CLO-0131",
+      "equipmentId": "EQ-CLO-0018",
+      "itemAsListed": "the regular overcoat",
+      "amount": 55.0,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-11",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-041",
+      "locator": "letter of 3 November, printed 13 November 1927, part 1 p. 10",
+      "notes": "Bought by a patrolman on transfer to an outlying station; worn four years (the letter's figure). About 112 hours at 49c, or 2.3 weeks of the NICB unskilled wage; about a quarter of a patrolman's month."
+    },
+    {
+      "id": "PR-CLO-0132",
+      "equipmentId": "EQ-CLO-0018",
+      "itemAsListed": "A new hat",
+      "amount": 2.5,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-11",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-041",
+      "locator": "letter printed 13 November 1927",
+      "notes": "Police uniform hat, paid by the officer (letter)."
+    },
+    {
+      "id": "PR-CLO-0133",
+      "equipmentId": "EQ-CLO-0023",
+      "itemAsListed": "'Headquarters for Housewear': apron and house dresses, 36F335 chambray reversible apron dress 94 cents to 36F73 embroidered broadcloth apron frock $1.88",
+      "amount": 0.94,
+      "amountHigh": 1.88,
+      "currency": "USD",
+      "unit": "dress",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-001",
+      "locator": "p. 54 (leaf n57)",
+      "notes": "Read from the page image (EQT-095). Same page: 36F245 gingham 'Neighborhood Frock' $1.48, 36F17 broadcloth $1.39, 36F235 print $1.64, 36F239 rayon gingham $1.69, 36F91 white Indian Head $1.59 (PR-CLO-0069). Postage extra. Labour time: about 2 to 4 hours at 49 cents."
+    },
+    {
+      "id": "PR-CLO-0134",
+      "equipmentId": "EQ-CLO-0048",
+      "itemAsListed": "Laundering, average weekly earnings, all employees (both sexes), Illinois",
+      "amount": 22.07,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1926-09",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-ECO-052",
+      "locator": "p. 31 (OCR only)",
+      "notes": "Pay of laundry workers; both sexes. Digits OCR only. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-CLO-0135",
+      "equipmentId": "EQ-CLO-0048",
+      "itemAsListed": "Laundry folder ('colored woman'), Chicago relief case, $10.00-$11.99 group",
+      "amount": 10.0,
+      "amountHigh": 11.99,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1924",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-ECO-053",
+      "locator": "Social Service Review 1927, pp. 390-404 (OCR)",
+      "notes": "Pay of one Black woman laundry folder in a family receiving United Charities relief, October 1923-October 1924. A single case, not a rate. 41-50% of the NICB unskilled male week. OCR only. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
     }
   ],
   "availabilityObservations": [
@@ -7953,6 +8398,21 @@
         "SRC-CLO-029",
         "SRC-CLO-030"
       ]
+    },
+    {
+      "id": "AV-CLO-0012",
+      "equipmentId": "EQ-CLO-0078",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "the very rich",
+      "classification": "rare",
+      "basis": "Paullin's sold a blended Hudson's Bay sable coat ($1,875 on clearance) in January; a $25,000 Russian sable coat from the Chicago Theater fur show was sold to Mrs. Samuel Insull in July (SRC-CLO-046, SRC-CLO-048). No fur chinchilla coat found in 1927 Tribune full text.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-046",
+        "SRC-CLO-048"
+      ],
+      "notes": "Sable ready-made in Chicago: yes. Chinchilla: not found."
     }
   ],
   "relationships": [

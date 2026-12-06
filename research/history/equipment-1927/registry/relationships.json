@@ -3795,6 +3795,19 @@
       "note": "The chain dairy lunchroom is one kind of the cheap lunchroom recorded as a category in EQ-DOM-0061 (overlap check, EQT-086)."
     },
     {
+      "workstream": "domestic-and-institutional",
+      "id": "REL-DOM-0063",
+      "from": "EQ-DOM-0078",
+      "to": "EQ-DOM-0045",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-057"
+      ],
+      "note": "The neighbourhood house as the cheap alternative to the downtown movie palace."
+    },
+    {
       "workstream": "edged-weapons",
       "id": "REL-EDG-0001",
       "from": "EQ-EDG-0024",
@@ -8134,6 +8147,19 @@
       "note": "Imported perfume as the luxury tier of the cosmetics records."
     },
     {
+      "workstream": "personal-possessions",
+      "id": "REL-PER-0057",
+      "from": "EQ-PER-0085",
+      "to": "EQ-PER-0037",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-033"
+      ],
+      "note": "Recommended by the maker 'in place of handkerchiefs for bad colds' (1924)."
+    },
+    {
       "workstream": "protective-equipment",
       "id": "REL-PRO-0001",
       "from": "EQ-PRO-0019",
@@ -8653,6 +8679,32 @@
       "basis": "inferred",
       "confidence": "strongly-inferred",
       "to": "EQ-OCC-0073"
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0040",
+      "from": "EQ-PRO-0001",
+      "to": "EQ-ARM-0028",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PRO-034"
+      ],
+      "note": "Same Chicago dealer (A. H. Dunlap, The Detective / Detective Publishing Company) was agent for both in 1927, and the two were found together in gangsters' arsenals (Tribune, April 1927). The same company sold the city its five Thompsons in November 1927 (SRC-SEC-036)."
+    },
+    {
+      "workstream": "protective-equipment",
+      "id": "REL-PRO-0041",
+      "from": "EQ-PRO-0040",
+      "to": "EQ-PRO-0042",
+      "type": "compatible-with",
+      "basis": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-PRO-004"
+      ],
+      "note": "Spalding listed an Oxygen Helmet and an Oxygen Mask at $35.00 each on the same aviators' page; that they were used together is inferred from the names, not stated."
     },
     {
       "workstream": "security-and-investigation",
@@ -10508,6 +10560,19 @@
       "confidence": "strongly-inferred",
       "sourceIds": [],
       "note": "Staterooms and parlors were the accommodation of the overnight lake steamers; EQT-087 R5-C-24."
+    },
+    {
+      "workstream": "transportation",
+      "id": "REL-TRN-0074",
+      "from": "EQ-TRN-0047",
+      "to": "EQ-DOM-0072",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-029"
+      ],
+      "note": "Better apartments offered a heated garage at extra monthly rent ($15 with a $135 South Shore apartment)."
     }
   ]
 }

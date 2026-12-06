@@ -592,10 +592,10 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-05",
       "url": "https://archive.org/details/talkingmachinewo23bill",
-      "summary": "Phonograph and radio trade monthly. Reports Victor's new Chicago offices on Lake Shore Drive opposite the Drake Hotel, one section 'used as the Chicago recording laboratory' for Middle Western artists; a Columbia recording expedition to Chicago recording Paul Ash, Ruth Etting and others; T. G. Rockwell of Columbia's Chicago office moving to the OKeh recording laboratories in New York; Brunswick Panatrope.",
+      "summary": "Phonograph and radio trade monthly. Reports Victor's new Chicago offices on Lake Shore Drive opposite the Drake Hotel, one section 'used as the Chicago recording laboratory' for Middle Western artists; a Columbia recording expedition to Chicago recording Paul Ash, Ruth Etting and others; T. G. Rockwell of Columbia's Chicago office moving to the OKeh recording laboratories in New York; Brunswick Panatrope. Also used by EQT-096 (EQB-009), merged here because the URL is the same: Department of Commerce estimate from listener mail put Illinois at 8.3% of US receiving sets and the north central states at 27%; a Northwest Radio Trade Association estimate gave 22% of homes with tube sets in the Twin Cities and Duluth on 1 January 1927.",
       "reliability": "Trade journal; good for company facilities and personnel, promotional for its advertisers.",
-      "limitations": "OCR of a bound half-year volume; issue dates of individual items not pinned from the OCR running heads.",
-      "locator": "half-year volume, OCR text (Victor item in the February 1927 pages by running head)",
+      "limitations": "OCR of a bound half-year volume; issue dates of individual items not pinned from the OCR running heads. EQT-096 part: No Chicago figure; estimates, not counts.",
+      "locator": "half-year volume, OCR text (Victor item in the February 1927 pages by running head); EQT-096: Department of Commerce and Northwest Radio Trade Association estimates (OCR)",
       "geography": "United States; Chicago items"
     },
     {
@@ -683,9 +683,9 @@
       "accessLevel": "pages-read",
       "accessed": "2026-12-06",
       "url": "https://archive.org/details/micro_IA40386007_0431",
-      "locator": "Plaintiff's Exhibit 8, printed pp. 68-69 (archive.org page images n1266-n1267); rest of record OCR only",
+      "locator": "Plaintiff's Exhibit 8, printed pp. 68-69 (archive.org page images n1266-n1267); rest of record OCR only; Sloan testimony printed pp. 131-133 (leaves n757-759, page images read; the hOCR index wrongly gives n787)",
       "geography": "Chicago",
-      "summary": "Illinois Bell's filed Chicago Exchange rate schedule. Sheet 3 (issued 27 December 1920, effective 1 January 1921): business individual message rate (1 MB) $4.00 a month including 80 outgoing messages, 81-200 at 4c, over 200 at 3.5c; residence individual (1 MR) $3.75 including 75; residence two-party (2 MR) $2.75 including 55, then 4c and 3.5c; message registers 50c a month. Coin-box service: business individual (1 CB) guarantee 20c a day including 4 messages, two-party (2 CB) 15c including 3, residence two-party (2 CR) 12.5c including 2.5, residence four-party (4 CR) 9c including 1.8; extra messages 5c. Sheet 7: residence individual coin box (1 CR) 20c a day including 4 (effective 1 December 1922). Sheet 2 regulations (revised, effective 1 December 1927): a local message is a call of up to 5 minutes; by city ordinance no more than five cents may be charged for a single message within the city; reinstatement $2.00. Front page lists changes since 1 October 1923: hand set rate 50c a month from 4 April 1927 (25c from 16 February 1928), deposits to establish credit (1 September 1927), time-of-day service (1 October 1927), three-slot coin-box equipment and rotation billing (1 December 1927).",
+      "summary": "Illinois Bell's filed Chicago Exchange rate schedule. Sheet 3 (issued 27 December 1920, effective 1 January 1921): business individual message rate (1 MB) $4.00 a month including 80 outgoing messages, 81-200 at 4c, over 200 at 3.5c; residence individual (1 MR) $3.75 including 75; residence two-party (2 MR) $2.75 including 55, then 4c and 3.5c; message registers 50c a month. Coin-box service: business individual (1 CB) guarantee 20c a day including 4 messages, two-party (2 CB) 15c including 3, residence two-party (2 CR) 12.5c including 2.5, residence four-party (4 CR) 9c including 1.8; extra messages 5c. Sheet 7: residence individual coin box (1 CR) 20c a day including 4 (effective 1 December 1922). Sheet 2 regulations (revised, effective 1 December 1927): a local message is a call of up to 5 minutes; by city ordinance no more than five cents may be charged for a single message within the city; reinstatement $2.00. Front page lists changes since 1 October 1923: hand set rate 50c a month from 4 April 1927 (25c from 16 February 1928), deposits to establish credit (1 September 1927), time-of-day service (1 October 1927), three-slot coin-box equipment and rotation billing (1 December 1927). 1923 operator training cost computed 'on a weekly salary of $15 per operator' (OCR misreads $19); Loop operators $1.00 a week extra; Commission's Exhibit 21: Chicago Division operators' wages $9,019,928 (1922) to $10,959,435 (1925) (OCR).",
       "reliability": "High: the company's own filed tariff, reproduced as an exhibit in federal litigation; underlining marks the rates increased over the earlier schedule.",
       "limitations": "Only printed pp. 68-69 were read from page images; other pages via OCR. The rates in force from 1 October 1923 were collected under an interlocutory injunction against the Commission's reduction order and subject to refund (282 U.S. 133), so a 1927 subscriber's effective cost could later be reduced by refund. The exhibit does not say whether coin boxes were prepay or postpay.",
       "conflicts": null
@@ -762,9 +762,9 @@
       "accessed": "2026-12-06",
       "sourceType": "primary-newspaper",
       "accessLevel": "excerpt-read",
-      "summary": "A reader's letter refers to the buzz (dial tone) of 'machine switching telephones in the loop', confirming dial service in the Loop in 1927.",
+      "summary": "A reader's letter refers to the buzz (dial tone) of 'machine switching telephones in the loop', confirming dial service in the Loop in 1927. Page n3 (read from the page image, EQT-091): Hertz Driv-ur-self advertisement listing Chicago stations (333 S. Franklin, 357 N. State, 1131 Devon, 4340 Broadway, 3742 Lawrence, 344 E. 63rd and others), the phone-book rental rule, insurance cover, and 'backed by the Yellow Truck & Coach Manufacturing Company—a subsidiary of the General Motors Corporation'; '300 cities, 10,000 cars'.",
       "reliability": "Reader's letter.",
-      "limitations": "OCR only; incidental mention."
+      "limitations": "Letter: OCR only, incidental mention. Hertz advertisement on page n3: read from the page image; rates not given on this page."
     },
     {
       "id": "SRC-COM-053",
@@ -780,6 +780,202 @@
       "limitations": "National, not Chicago; whether the Nine-fifteen also ran without batteries was not established from the text read; a facing page (n97, OCR only) lists a Number Seven-three at $375, not checked.",
       "locator": "page n98, printed p. 97 (page image checked)",
       "geography": "United States"
+    },
+    {
+      "id": "SRC-COM-054",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Sunday Tribune, 1927-11-27 (advertisements)",
+      "publicationDate": "1927-11-27",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-11-27_86_48",
+      "locator": "page n106",
+      "geography": "Chicago",
+      "summary": "Woodlawn Phonograph Co., 1314 E. 63d St.: Sparton all-electric A-C radio, light-socket operated, seven tubes, one dial, walnut cabinet with built-in cone speaker, complete $375; 'other models from $188 up'; convenient terms.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-COM-055",
+      "authorOrInstitution": "Chicago Tribune",
+      "title": "Chicago Daily Tribune masthead, 14 June 1927, and Chicago Sunday Tribune masthead, 12 June 1927",
+      "publicationDate": "1927-06-14",
+      "publicationDateNote": "Sunday masthead 1927-06-12.",
+      "locator": "per_chicago-daily-tribune_1927-06-14_86_141 image n0; per_chicago-daily-tribune_1927-06-12_86_24 image n0",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-06-14_86_141",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "pages-read",
+      "summary": "Weekday masthead: 'PRICE TWO CENTS' with a smaller line for prices elsewhere; ear box: average net paid circulation, May 1927, Daily 770,248, Sunday 1,142,761. Sunday masthead: 'SEVEN CENTS [in Chicago and suburbs]—TEN CENTS ELSEWHERE'; ear box '7 cents pays no more'.",
+      "reliability": "The paper's own printed price.",
+      "limitations": "Two issues checked on page images; the small print giving the outside-Chicago weekday price was not legible. Other Chicago dailies not checked."
+    },
+    {
+      "id": "SRC-COM-056",
+      "authorOrInstitution": "Telephony",
+      "title": "What the Commissions Are Doing: Illinois (Telephony, 14 May 1927)",
+      "publicationDate": "1927-05-14",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_telephony_1927-05-14_92_20",
+      "summary": "Illinois Commerce Commission calendar: 11 May 1927, 'Hearing at Chicago before Chairman Jackson in the matter of proposed rates for hand set service filed by the Illinois Bell Telephone Co.' for schedule sheets covering Salem, Delavan, Mt. Vernon, Antioch, Aurora, Chicago Heights, Wheaton and Zion, Lockport, Alton, Cairo, Edwardsville, Galena and Momence, Beardstown and Sterling.",
+      "reliability": "Trade weekly's digest of commission orders.",
+      "limitations": "Rates themselves not given; the Chicago city rate is in SRC-COM-047. OCR text.",
+      "locator": "Archive leaf n14 (OCR).",
+      "geography": "Illinois outside Chicago"
+    },
+    {
+      "id": "SRC-COM-057",
+      "authorOrInstitution": "Telephony",
+      "title": "Classifications of Hand Set Style Telephones to Harmonize with Furniture (Telephony, 19 November 1927)",
+      "publicationDate": "1927-11-19",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_telephony_1927-11-19_93_21",
+      "summary": "The Chesapeake & Potomac Telephone Co. told the District of Columbia commission it would offer coloured receivers 'only in the European hand set type for which the telephone company charges an extra tariff of 50 cents a month', because 'the European sets cost $8 more than the type in general use' and were not yet in quantity production.",
+      "reliability": "Trade weekly report of a Bell company's filing.",
+      "limitations": "Washington, D.C. comparator. OCR text.",
+      "locator": "Archive leaf n25 (OCR).",
+      "geography": "Washington, D.C. (comparator)"
+    },
+    {
+      "id": "SRC-COM-058",
+      "authorOrInstitution": "American Telephone and Telegraph Co. (Bell Telephone Quarterly)",
+      "title": "Telephotograph demonstrations (Bell Telephone Quarterly, July 1925)",
+      "publicationDate": "1925-07",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_bell-telephone-magazine_1925-07_4_3",
+      "summary": "Reports a Japanese text transmitted by telephotograph 'over the long distance telephone wires between New York and Chicago', and a demonstration at the AMA meeting (Atlantic City, 28 May 1925) in which Dr. James R. Greer in Chicago diagnosed heart tracings transmitted to him that morning by telephotograph.",
+      "reliability": "AT&T's own house journal.",
+      "limitations": "Demonstrations, not a tariff; OCR text.",
+      "locator": "p. 245 (archive leaf n68).",
+      "geography": "New York-Chicago"
+    },
+    {
+      "id": "SRC-COM-059",
+      "authorOrInstitution": "Investment bulletin printed as an advertisement in The Scientific Monthly",
+      "title": "Telephotographs (The Scientific Monthly, May 1928, advertising pages)",
+      "publicationDate": "1928-05",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_scientific-monthly_1928-05_26_5",
+      "summary": "A bulletin transmitted by AT&T telephotograph from New York to Boston states: 'Telephotographs are now being sent between Boston and San Francisco in an over-all time, including delivery, of eight hours, and for a charge of $50.00 per 5 x 7 picture. The rates are intermediate between the other six stations'; sending takes about seven minutes; the press, financial houses, advertisers and police were users.",
+      "reliability": "Contemporary commercial description by a user of the service.",
+      "limitations": "Gives only the longest-haul rate; the Chicago rate is between, not stated. OCR text.",
+      "locator": "Advertising pages (archive leaf n93).",
+      "geography": "United States (eight Bell telephotograph stations)"
+    },
+    {
+      "id": "SRC-COM-060",
+      "authorOrInstitution": "Variety, Inc.",
+      "title": "Variety, 9 March 1927 (vol. 86, no. 8)",
+      "publicationDate": "1927-03-09",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_variety_1927-03-09_86_8",
+      "locator": "'Capitol (Chicago)' review, dated Chicago, March 5 (OCR text)",
+      "geography": "Chicago",
+      "summary": "Capitol theatre (south side, Cooney brothers, about 3,000 seats) has had Vitaphone for about a month ('This Vitaphone is no gag'); the North Center on the north side has also installed it.",
+      "reliability": "Show-business trade weekly, local correspondent.",
+      "limitations": "OCR text only; page image not checked."
+    },
+    {
+      "id": "SRC-COM-061",
+      "authorOrInstitution": "Variety, Inc.",
+      "title": "Variety, 4 May 1927 (vol. 87, no. 3)",
+      "publicationDate": "1927-05-04",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_variety_1927-05-04_87_3",
+      "locator": "'Granada (Chicago)' review, dated Chicago, April 22; Chicago neighbourhood-house survey (leaf n5) (OCR text)",
+      "geography": "Chicago",
+      "summary": "Granada (north side) review: 'Premiere Vitaphone and a good stage show'. Same issue lists Chicago's eight neighbourhood houses of 2,500 seats or more: Tivoli, Uptown, Capitol, Senate, Harding, Granada, Sheridan and Piccadilly.",
+      "reliability": "Trade weekly.",
+      "limitations": "OCR text only. A Variety item of 6 April 1927 (Marks Bros. house adding Vitaphone at Easter) was seen in search snippets only."
+    },
+    {
+      "id": "SRC-COM-062",
+      "authorOrInstitution": "Hirsch & Kaye",
+      "title": "The Focus (dealer's photographic bulletin), San Francisco, 1925",
+      "publicationDate": "1925",
+      "sourceType": "primary-catalog",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/focus8321034sanf",
+      "locator": "flash-powder listing (OCR text)",
+      "geography": "San Francisco",
+      "summary": "Newco flash powder and coloured flash powders at 50 cents per ounce.",
+      "reliability": "Dealer's own price list.",
+      "limitations": "OCR text only; San Francisco, 1925; a comparator, not Chicago."
+    },
+    {
+      "id": "SRC-COM-063",
+      "authorOrInstitution": "New York World (Press Publishing Co.)",
+      "title": "The World Almanac and Book of Facts for 1928",
+      "publicationDate": "1928",
+      "sourceType": "secondary-reference",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/world-almanac-and-book-of-facts_1928",
+      "locator": "Passport regulations pp. 205-206 (OCR); postal rates p. 270 and money-order, C.O.D. fees p. 271 (page image n364 checked); radio statistics (OCR)",
+      "geography": "United States",
+      "summary": "Annual almanac compiled in late 1927. Gives the passport fee ($10 plus $1 for executing the application), validity (2 years, Act of 3 July 1926), application procedure and passport agencies (including Chicago); domestic postal rates; the domestic money-order fee scale (5c to 22c for $0.01-$100) and international rates; C.O.D. fees; and US radio set and station counts.",
+      "reliability": "High for official fee tables reprinted from government schedules; the almanac is a compilation, not the regulation itself.",
+      "limitations": "1928 edition reflects rules as compiled in late 1927; passport pages read as OCR only; national rules, not Chicago practice."
+    },
+    {
+      "id": "SRC-COM-064",
+      "authorOrInstitution": "American Radio Relay League (F. E. Handy, ed.)",
+      "title": "The Radio Amateur's Handbook, 1st edition",
+      "publicationDate": "1926",
+      "sourceType": "primary-manual",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/the-radio-amateurs-handbook-arrl-francis-edward-handy-ed-1-1926",
+      "locator": "Licensing section, about p. 16",
+      "geography": "United States",
+      "summary": "Station and operator licences free. Operator grades: Second Grade (by mail with affidavit of two licensed men, 10 wpm), First Grade (in person before the radio supervisor, 10 wpm), Extra First (20 wpm and technical knowledge). Code at 10 words a minute of five letters; knowledge of the laws and regulations (15c pamphlet) and elementary theory. Station classes: provisional, general, restricted, experimental.",
+      "reliability": "High; ARRL guidance current in 1926.",
+      "limitations": "1926, before the Radio Act of 1927 took effect; OCR."
+    },
+    {
+      "id": "SRC-COM-065",
+      "authorOrInstitution": "American Legion",
+      "title": "The American Legion Monthly, October 1927 (vol. 3 no. 4)",
+      "publicationDate": "1927-10",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_american-legion_1927-10_3_4",
+      "locator": "p. 74",
+      "geography": "United States",
+      "summary": "Adjusted compensation certificates had loan value two years after issue, from banks or the Veterans Bureau's 54 regional offices; the first certificates were dated 1 January 1925 and became loanable 1 January 1927; on default the Bureau paid the bank and deducted principal and interest from the face value; several hundred thousand veterans had defaulted by mid-1927; some altered certificate dates.",
+      "reliability": "Moderate to high; veterans' organisation magazine reporting Bureau practice.",
+      "limitations": "Does not describe the discharge certificate's appearance; OCR."
+    },
+    {
+      "id": "SRC-COM-066",
+      "authorOrInstitution": "Unknown compiler (business-English textbook)",
+      "title": "Actual Business Correspondence",
+      "publicationDate": "1928",
+      "sourceType": "primary-manual",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/actualbusinessco0000phde",
+      "locator": "Telegraph and cable sections, about pp. 102-103",
+      "geography": "United States",
+      "summary": "Telegraph classes and relative rates: full-rate telegram on 10 words; day letter on 50 words at 1.5 times the 10-word rate; night message somewhat cheaper; 50-word night letter at the 10-word telegram rate; repeat-back at half rate. Cables: deferred at half rate, cable letter at one third, week-end letter at one quarter; New York to Britain 25c a word.",
+      "reliability": "Moderate; a textbook restating company rules.",
+      "limitations": "No absolute domestic tariffs for Chicago; author attribution not confirmed from the title page."
     }
   ],
   "equipment": [
@@ -1037,11 +1233,19 @@
           "sourceId": "SRC-COM-047",
           "locator": "Plaintiff's Exhibit 8, front page, printed p. 64 (image n1262)",
           "supports": "Hand set charge 50c a month from 4 April 1927, 25c from 16 February 1928"
+        },
+        {
+          "sourceId": "SRC-COM-056",
+          "locator": "leaf n14",
+          "supports": "Illinois Bell filed hand set rates for suburban and downstate exchanges; hearing 11 May 1927."
+        },
+        {
+          "sourceId": "SRC-COM-057",
+          "locator": "leaf n25",
+          "supports": "Comparator: a Bell company charged 50 cents a month extra for the 'European hand set', which cost it $8 more than a desk stand (1927)."
         }
       ],
-      "unresolvedQuestions": [
-        "Was the handset desk set offered to Illinois Bell subscribers in 1927, and at what extra charge?"
-      ],
+      "unresolvedQuestions": [],
       "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "A handset telephone on every desk is a late-1930s look; in 1927 it is a rarity."
@@ -1926,7 +2130,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Prices of cheaper stand-alone all-electric receivers in 1927 (RCA, Atwater Kent, Crosley), and when such sets became common in Chicago."
+        "Prices of RCA, Atwater Kent and Crosley all-electric receivers in 1927 (a Chicago dealer sold Sparton light-socket sets from $188 to $375 in November 1927), and when such sets became common in Chicago."
       ],
       "reviewStatus": "reviewed",
       "anachronismWarnings": [
@@ -3682,10 +3886,15 @@
           "sourceId": "SRC-COM-001",
           "locator": "leaf n421",
           "supports": "Newspapers printed station information."
+        },
+        {
+          "sourceId": "SRC-COM-055",
+          "locator": "mastheads, image n0",
+          "supports": "Tribune 2c weekday, Sunday 7c in Chicago and 10c elsewhere (June 1927)."
         }
       ],
       "unresolvedQuestions": [
-        "What was the 1927 street price of each Chicago daily and Sunday paper?"
+        "Tribune answered (2c weekday, 7c Sunday in Chicago, 10c elsewhere; SRC-COM-055). Still open: the Daily News, Herald and Examiner, Evening American, Journal and Post."
       ],
       "reviewStatus": "reviewed",
       "acquisitionChannels": [
@@ -4730,8 +4939,8 @@
       "availability": {
         "classification": "uncommon",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "National periodicals (SRC-COM-012, SRC-TRN-039); Chicago theatres not checked."
+        "chicagoAvailability": "documented",
+        "basis": "National periodicals (SRC-COM-012, SRC-TRN-039); Variety names Chicago houses with Vitaphone in 1927: Capitol and North Center (March), Granada (April) (SRC-COM-060, SRC-COM-061)."
       },
       "infrastructureDependencies": "A theatre wired with synchronised projector, amplifiers and loudspeakers.",
       "misconceptions": [
@@ -4753,9 +4962,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Which Chicago theatres were wired for sound in 1927, and when The Jazz Singer opened in Chicago."
+        "Which Loop theatres were wired in 1927; sound-on-film (Movietone) houses in Chicago in 1927."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "id": "EQ-COM-0092",
@@ -4773,8 +4982,9 @@
       "availability": {
         "classification": "institutional",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "basis": "AT&T review of 1926 (SRC-COM-040)."
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Chicago was on the New York-Chicago telephotograph circuit by 1925; eight stations in 1928.",
+        "basis": "AT&T review of 1926 (SRC-COM-040); New York-Chicago transmissions and a Chicago physician's use in 1925 (SRC-COM-058); eight stations and the $50 Boston-San Francisco rate in 1928 (SRC-COM-059)."
       },
       "anachronismWarnings": [
         "Do not show a newsroom 'wirephoto' receiver as routine; the transmission of pictures by wire in 1927 was a telephone-company service between a few cities."
@@ -4790,9 +5000,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Whether Chicago was a station in 1927 and what newspapers paid (lead: the 1924 inaugural stations)."
+        "The charge for a picture from Chicago (to New York, for example) in 1927, and the station's street address."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "id": "EQ-COM-0093",
@@ -6091,7 +6301,7 @@
       "observationType": "inferred",
       "confidence": "weakly-inferred",
       "sourceId": "SRC-COM-016",
-      "notes": "Inferred from a search-result snippet about 1920 legislation; the page and statute were not read."
+      "notes": "Inferred from a search-result snippet about 1920 legislation; the page and statute were not read. EQT-097: the $10 fee (plus $1 for executing the application) is stated in the World Almanac for 1928, pp. 205-206 (SRC-COM-063, OCR text); the new observations from that source supersede this one, which is kept for its history."
     },
     {
       "id": "PR-COM-0054",
@@ -6671,6 +6881,212 @@
       "sourceId": "SRC-COM-053",
       "locator": "page n98",
       "notes": null
+    },
+    {
+      "id": "PR-COM-0088",
+      "equipmentId": "EQ-COM-0026",
+      "itemAsListed": "Sparton all-electric A-C radio, seven tubes, one dial, walnut cabinet, built-in cone speaker, complete; other models from $188 up",
+      "amount": 375.0,
+      "currency": "USD",
+      "unit": "set",
+      "priceType": "retail",
+      "date": "1927-11-27",
+      "place": "Chicago",
+      "seller": "Woodlawn Phonograph Co., 1314 E. 63d St.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-054",
+      "locator": "page n106",
+      "notes": "Cheapest model $188 (7.8 weeks of NICB pay). Convenient terms offered. Digits read from the page image. Labour time: 15.5 weeks of NICB unskilled male pay ($24.13 a week; 12.1 weeks at the Illinois male factory average of $31.12)."
+    },
+    {
+      "id": "PR-COM-0089",
+      "equipmentId": "EQ-COM-0068",
+      "itemAsListed": "Chicago Daily Tribune ('PRICE TWO CENTS')",
+      "amount": 0.02,
+      "currency": "USD",
+      "unit": "per copy (weekday)",
+      "priceType": "retail",
+      "date": "1927-06-14",
+      "place": "Chicago",
+      "seller": "Chicago Tribune",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-055",
+      "locator": "masthead, image n0",
+      "notes": "Street price in Chicago; a higher price applied elsewhere (small print not legible). About 2.4 minutes at 49c an hour."
+    },
+    {
+      "id": "PR-COM-0090",
+      "equipmentId": "EQ-COM-0068",
+      "itemAsListed": "Chicago Sunday Tribune ('SEVEN CENTS ... TEN CENTS ELSEWHERE')",
+      "amount": 0.07,
+      "amountHigh": 0.1,
+      "currency": "USD",
+      "unit": "per copy (Sunday)",
+      "priceType": "retail",
+      "date": "1927-06-12",
+      "place": "Chicago (10c elsewhere)",
+      "seller": "Chicago Tribune",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-055",
+      "locator": "masthead, image n0",
+      "notes": "Seven cents in Chicago (and, by the small print, suburbs), ten cents elsewhere."
+    },
+    {
+      "id": "PR-COM-0091",
+      "equipmentId": "EQ-COM-0088",
+      "itemAsListed": "Posting various volumes of Sanborn Atlases (Bureau of Maps and Plats, requisition M-17)",
+      "amount": 666,
+      "currency": "USD",
+      "unit": "per order (several volumes)",
+      "priceType": "maintenance",
+      "date": "1927-03-14",
+      "place": "Chicago",
+      "seller": "Sanborn Map Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "locator": "Council Journal 6 April 1927, p. 5866 (leaf n1343, page image read)",
+      "notes": "City payment for the correction (posting) service on its own atlases; number of volumes not stated. About 27.6 weeks of NICB unskilled pay; an institutional cost."
+    },
+    {
+      "id": "PR-COM-0092",
+      "equipmentId": "EQ-COM-0003",
+      "itemAsListed": "Illinois Bell Chicago telephone operator, weekly salary used in 1923 training-cost study",
+      "amount": 15,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1923-06-30",
+      "place": "Chicago",
+      "seller": "Illinois Bell Telephone Co. (employer)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-047",
+      "locator": "Sloan testimony, printed pp. 131-133 (leaves n757-759, page images read)",
+      "notes": "Pay of switchboard operators (Illinois Bell employees). The OCR reads $19; the page image reads $15. Loop operators $1.00 a week more. 62% of the NICB unskilled male $24.13; 1923 scale, not 1927."
+    },
+    {
+      "id": "PR-COM-0093",
+      "equipmentId": "EQ-COM-0092",
+      "itemAsListed": "Telephotograph, Boston to San Francisco, per 5 x 7 inch picture",
+      "amount": 50.0,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per picture",
+      "priceType": "fee",
+      "date": "1928-05",
+      "place": "Boston-San Francisco (Bell telephotograph service)",
+      "seller": "American Telephone and Telegraph Co.",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-COM-059",
+      "locator": "leaf n93",
+      "notes": "Highest rate in the system; Chicago charges fell between this and the shortest haul. $50 is about 102 hours (over two weeks) at the NICB unskilled rate. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-COM-0094",
+      "equipmentId": "EQ-COM-0056",
+      "itemAsListed": "Newco flash powder (and colours), per ounce",
+      "amount": 0.5,
+      "currency": "USD",
+      "unit": "ounce",
+      "priceType": "consumable",
+      "date": "1925",
+      "place": "San Francisco",
+      "seller": "Hirsch & Kaye",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-COM-062",
+      "locator": "flash-powder listing",
+      "notes": "OCR text only. West Coast comparator; no Chicago 1927 price found. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-COM-0095",
+      "equipmentId": "EQ-TRN-0049",
+      "itemAsListed": "Passport fee, each citizen passport",
+      "amount": 10.0,
+      "currency": "USD",
+      "unit": "per passport",
+      "priceType": "fee",
+      "date": "1928",
+      "place": "United States (Chicago passport agency named)",
+      "seller": "Department of State",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-COM-063",
+      "locator": "pp. 205-206 (OCR)",
+      "notes": "Plus $1 for executing the application (PR-COM-0096); payable in currency or postal money order, not cheque; free for relatives visiting war graves. Valid 2 years under the Act of 3 July 1926, so in force throughout 1927. $11 total = about 22.4 hours at 49c (NICB unskilled male), 0.46 of a $24.13 week, 0.35 of the Illinois male factory week ($31.12). Supersedes the inferred PR-COM-0053 and PR-TRN-0048. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-COM-0096",
+      "equipmentId": "EQ-TRN-0049",
+      "itemAsListed": "Fee for executing the passport application",
+      "amount": 1.0,
+      "currency": "USD",
+      "unit": "per application",
+      "priceType": "fee",
+      "date": "1928",
+      "place": "United States",
+      "seller": "Clerk of court or passport agent",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-COM-063",
+      "locator": "pp. 205-206 (OCR)",
+      "notes": "Aliens' return permit was $3 (separate document). Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-COM-0097",
+      "equipmentId": "EQ-COM-0078",
+      "itemAsListed": "Special delivery, up to 2 lb",
+      "amount": 0.1,
+      "currency": "USD",
+      "unit": "per piece (in addition to postage)",
+      "priceType": "fee",
+      "date": "1928",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-063",
+      "locator": "p. 270"
+    },
+    {
+      "id": "PR-COM-0098",
+      "equipmentId": "EQ-COM-0079",
+      "itemAsListed": "C.O.D. fee (collections up to $10, $50, $100)",
+      "amount": 0.12,
+      "amountHigh": 0.25,
+      "currency": "USD",
+      "unit": "per parcel",
+      "priceType": "fee",
+      "date": "1928",
+      "place": "United States",
+      "seller": "Post Office Department",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-COM-063",
+      "locator": "p. 271 (page image n364 checked)",
+      "notes": "12c, 15c and 25c, insuring to $10, $50 and $100."
+    },
+    {
+      "id": "PR-COM-0099",
+      "equipmentId": "EQ-COM-0031",
+      "itemAsListed": "Amateur station licence and operator licence",
+      "amount": 0.0,
+      "currency": "USD",
+      "unit": "per licence",
+      "priceType": "license",
+      "date": "1926",
+      "place": "United States",
+      "seller": "Department of Commerce, Radio Division",
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-COM-064",
+      "locator": "about p. 16 (OCR)",
+      "notes": "Both licences free. The laws and regulations pamphlet cost 15c from the Superintendent of Documents. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
     }
   ],
   "availabilityObservations": [
@@ -6864,6 +7280,35 @@
       ],
       "practicalAccess": "restricted-in-practice",
       "notes": "Socket operation existed at the top of the market in January 1927; it does not show that cheap all-electric sets were common (ANA-044 stands)."
+    },
+    {
+      "id": "AV-COM-0016",
+      "equipmentId": "EQ-COM-0026",
+      "region": "Chicago South Side (Woodlawn)",
+      "date": "1927-11",
+      "population": "households with house current",
+      "classification": "commercially-available",
+      "basis": "Woodlawn Phonograph Co. advertised Sparton light-socket sets from $188 to $375 on terms (SRC-COM-054).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-054"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-COM-0017",
+      "equipmentId": "EQ-COM-0091",
+      "region": "Chicago (neighbourhood picture houses)",
+      "date": "1927-05",
+      "classification": "uncommon",
+      "practicalAccess": "open",
+      "basis": "Variety reports Vitaphone at the Capitol (south side) from about February 1927 and at the North Center, and a Vitaphone premiere at the Granada (north side) in April 1927.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-060",
+        "SRC-COM-061"
+      ],
+      "notes": "A handful of named houses by spring 1927; The Jazz Singer reached Chicago in January 1928 (search snippets, not proposed as a source). Loop houses not established."
     }
   ],
   "relationships": [
@@ -7951,6 +8396,7 @@
   ],
   "characterProfiles": [],
   "batches": [
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ]
 }

@@ -269,8 +269,8 @@
       "subcategory": "revolvers",
       "description": "Colt's six-shot double-action revolver built for police sale; .38 calibre on the Police Positive frame lengthened for longer cartridges. Listed by Sears in 1923 in the restricted handgun section for officers.",
       "introduction": {
-        "date": "1923",
-        "note": "Earliest date in the sources read; manufacturer's introduction date not verified."
+        "date": "1908",
+        "note": "Announced as Colt's new model in the sporting and trade press, September-November 1908 (SRC-ARM-047)."
       },
       "availability": {
         "classification": "specialist",
@@ -313,12 +313,17 @@
           "sourceId": "SRC-ARM-007",
           "locator": "price list p. 48",
           "supports": "Pearl stocks offered for the Police Positive Special."
+        },
+        {
+          "sourceId": "SRC-ARM-047",
+          "locator": "leaf n102",
+          "supports": "Model announced 1908."
         }
       ],
       "unresolvedQuestions": [
         "Price in 1926-27 (not attributable in the Sears 1923 OCR)."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "workstream": "firearms",
@@ -1154,8 +1159,8 @@
       "subcategory": "sporting-rifles",
       "description": "Remington's takedown self-loading .22 rifle on Browning patents, offered in versions for .22 short (15-shot magazine) or .22 long rifle (10-shot). Montgomery Ward's 1927 copy called it new and 'the first rifle to successfully handle .22 short rimfire cartridges'.",
       "introduction": {
-        "date": null,
-        "note": "Described as new in the spring 1927 catalogue; introduction date not verified."
+        "date": "1922-07",
+        "note": "Announced by Remington as new in July 1922 (SRC-ARM-048); the spring 1927 catalogue still called it new."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1182,12 +1187,17 @@
           "sourceId": "SRC-ARM-004",
           "locator": "p. 460 (leaf n463)",
           "supports": "Description, magazine capacities, 'new'."
+        },
+        {
+          "sourceId": "SRC-ARM-048",
+          "locator": "leaf n54",
+          "supports": "Announcement July 1922."
         }
       ],
       "unresolvedQuestions": [
         "Price (not legible in OCR)."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "workstream": "firearms",
@@ -3222,6 +3232,11 @@
           "sourceId": "SRC-EDG-039",
           "locator": "joint resolution on the Division of Game and Fish, pp. 872-873",
           "supports": "More than 225,000 paying one dollar a year to hunt"
+        },
+        {
+          "sourceId": "SRC-PER-032",
+          "locator": "Illinois entry",
+          "supports": "Illinois hunting licences 1927-28: resident $1, non-resident $10.50; none to aliens."
         }
       ],
       "unresolvedQuestions": [
@@ -6720,7 +6735,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Its 1927 price."
+        "Its 1927 price: $3.50 in 1916-17 (SRC-CER-058) and $3.50 'with cards' in 1938-42 (SRC-CER-059); 1927 not read, and when cards were first included is not established."
       ],
       "reviewStatus": "reviewed"
     },
@@ -6916,7 +6931,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "AMORC fees in 1927."
+        "Fees for AMORC's introductory lessons separate from dues (the order said dues 'do not pay for the teachings'); Chicago lodge dues."
       ],
       "reviewStatus": "reviewed"
     },
@@ -8290,16 +8305,16 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
-        "Chicago Police Department 1927 uniform regulations, who paid for uniforms, and photograph evidence of cap and tunic patterns.",
+        "Chicago Police Department 1927 uniform regulations and photograph evidence of cap and tunic patterns (who paid is answered from two 1927 readers' letters: the officer).",
         "Uniforms of park police, railway police and private watchmen."
       ],
       "id": "EQ-CLO-0018",
       "recordKind": "category",
       "canonicalName": "Police uniforms (as clothing)",
       "subcategory": "uniforms",
-      "description": "Patrolmen wore dark wool tunics or coats, caps, heavy black shoes and, in winter, long overcoats; rain capes and coats as above. In this pass only the commercial rain coat and the catalogue's suggestion of black calfskin shoes for policemen were documented. Chicago ordinance sect. 3118 (Moss 1923, p. 156) fined non-members $10 to $100 for wearing the police uniform or star in public. Police equipment (badge, baton, revolver) belongs to occupational-equipment and firearms. Moss's general rules require members on duty to appear in 'complete uniform except those assigned to detective duty' and to 'wear the prescribed uniform in the prescribed manner'; the city's 1927-28 police appropriations have no uniform line.",
+      "description": "Patrolmen wore dark wool tunics or coats, caps, heavy black shoes and, in winter, long overcoats; rain capes and coats as above. In this pass only the commercial rain coat and the catalogue's suggestion of black calfskin shoes for policemen were documented. Chicago ordinance sect. 3118 (Moss 1923, p. 156) fined non-members $10 to $100 for wearing the police uniform or star in public. Police equipment (badge, baton, revolver) belongs to occupational-equipment and firearms. Moss's general rules require members on duty to appear in 'complete uniform except those assigned to detective duty' and to 'wear the prescribed uniform in the prescribed manner'; the city's 1927-28 police appropriations have no uniform line. Who paid: Chicago patrolmen bought their own uniforms in 1927 ($10.50 for the winter uniform or part of it; overcoat $55; hat $2.50); the city supplied star, shield and club (SRC-CLO-041, two readers' letters; stars confirmed city-bought, SRC-OCC-027 p. 5080).",
       "introduction": {
         "date": null,
         "note": "Established before 1927."
@@ -8307,9 +8322,9 @@
       "availability": {
         "classification": "institutional",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Uniform cloth was bought by officers or supplied under department rules; no 1927 Chicago rule read. Commercial items documented in EQ-CLO-0017 and EQ-CLO-0012."
+        "basis": "Uniform cloth and garments were bought by the officers in 1927 (SRC-CLO-041, two readers' letters read from page images); no 1927 Chicago rule read. Commercial items documented in EQ-CLO-0017 and EQ-CLO-0012."
       },
       "typicalOwners": [
         "Chicago Police Department officers"
@@ -8345,6 +8360,11 @@
           "sourceId": "SRC-OCC-027",
           "locator": "pp. 5426-5430",
           "supports": "No uniform line in the 1927 police appropriation."
+        },
+        {
+          "sourceId": "SRC-CLO-041",
+          "locator": "Tribune 3 November 1927 p. 10 (image n9); 13 November 1927 part 1 p. 10 (image n9)",
+          "supports": "Officers bought their uniforms ($10.50; overcoat $55; hat $2.50); the city gave star, shield and club."
         }
       ],
       "legalConsiderations": "Ordinance sect. 3118 (1922 code as printed in Moss, 1923): non-members wearing in public the police uniform, or the star or anything similar in appearance, fined $10 to $100 (SRC-SEC-008, p. 156)."
@@ -9782,7 +9802,6 @@
       "category": "clothing",
       "reviewStatus": "reviewed",
       "unresolvedQuestions": [
-        "Price of an eye examination and spectacles from a Chicago optician in 1927.",
         "Merged into EQ-PER-0038 after review EQT-040 (R1-24, section 4). Both records rest on the same negative catalogue evidence; the survivor is now classified unverified, as this record was, until an optician or optometry source is read."
       ],
       "id": "EQ-CLO-0041",
@@ -10210,9 +10229,9 @@
       "registryClass": "historical",
       "temporalClass": "primary",
       "category": "clothing",
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
-        "1927 Chicago prices for laundering a shirt or collar, pressing a suit and half-soling shoes."
+        "1927 Chicago prices for laundering a shirt or collar and pressing a suit (half-soling and wet wash now priced)."
       ],
       "id": "EQ-CLO-0048",
       "recordKind": "category",
@@ -10226,9 +10245,9 @@
       "availability": {
         "classification": "ubiquitous",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Survey evidence 1918-19 and catalogue copy 1927."
+        "basis": "Survey evidence 1918-19 and catalogue copy 1927. Chicago 1927: half soles with rubber heels $1 at the Davis Company basement (SRC-CLO-044); wet wash at 25 lbs. for $1.95 (SRC-DOM-049, page n114)."
       },
       "typicalOwners": [
         "all households"
@@ -10252,6 +10271,16 @@
           "sourceId": "SRC-CLO-001",
           "locator": "p.243, p.189 (n244, n190)",
           "supports": "Washability and run-stop copy."
+        },
+        {
+          "sourceId": "SRC-CLO-044",
+          "locator": "page n1 (image)",
+          "supports": "Half soles with rubber heels $1, while you wait (Chicago, March 1927)."
+        },
+        {
+          "sourceId": "SRC-DOM-049",
+          "locator": "page n114 (image)",
+          "supports": "Wet wash, 25 lbs. $1.95 (Chicago, April 1927)."
         }
       ]
     },
@@ -10334,7 +10363,7 @@
       "registryClass": "historical",
       "temporalClass": "comparative",
       "category": "clothing",
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "unresolvedQuestions": [
         "Date when zip flies first became common in American men's trousers."
       ],
@@ -10344,8 +10373,9 @@
       "subcategory": "menswear",
       "description": "Comparative record. Men's trousers and overalls in the 1927 Ward catalogue fasten with buttons. Slide fasteners appear only on bags and a women's overshoe (EQ-CLO-0035). Zip flies on men's trousers are an anachronism for 1927.",
       "introduction": {
-        "date": null,
-        "note": "Later than 1927; exact adoption date not researched in this pass."
+        "date": "1936",
+        "circa": true,
+        "note": "The zip fly was being established in American trousers through a years-long manufacturer campaign by 1936 (SRC-CLO-050); the first date is not fixed."
       },
       "availability": {
         "classification": "anachronistic",
@@ -10369,6 +10399,11 @@
           "sourceId": "SRC-CLO-002",
           "locator": "p.220 (n231)",
           "supports": "Slide fastener on overshoe only."
+        },
+        {
+          "sourceId": "SRC-CLO-050",
+          "locator": "p. 31",
+          "supports": "Zip-fly trousers adopted in the mid-1930s after a long campaign."
         }
       ]
     },
@@ -12091,7 +12126,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Prices of sable and chinchilla coats in Chicago in 1927.",
+        "Price of a fur chinchilla coat in Chicago in 1927 (none found in 1927 Tribune full text; sable priced at $1,875 clearance and a reported $25,000).",
         "Furriers' interest or carrying charges on deferred payment, if any beyond the advertised 'no interest' plans."
       ],
       "reviewStatus": "reviewed",
@@ -12596,11 +12631,19 @@
           "sourceId": "SRC-COM-047",
           "locator": "Plaintiff's Exhibit 8, front page, printed p. 64 (image n1262)",
           "supports": "Hand set charge 50c a month from 4 April 1927, 25c from 16 February 1928"
+        },
+        {
+          "sourceId": "SRC-COM-056",
+          "locator": "leaf n14",
+          "supports": "Illinois Bell filed hand set rates for suburban and downstate exchanges; hearing 11 May 1927."
+        },
+        {
+          "sourceId": "SRC-COM-057",
+          "locator": "leaf n25",
+          "supports": "Comparator: a Bell company charged 50 cents a month extra for the 'European hand set', which cost it $8 more than a desk stand (1927)."
         }
       ],
-      "unresolvedQuestions": [
-        "Was the handset desk set offered to Illinois Bell subscribers in 1927, and at what extra charge?"
-      ],
+      "unresolvedQuestions": [],
       "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "A handset telephone on every desk is a late-1930s look; in 1927 it is a rarity."
@@ -13506,7 +13549,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Prices of cheaper stand-alone all-electric receivers in 1927 (RCA, Atwater Kent, Crosley), and when such sets became common in Chicago."
+        "Prices of RCA, Atwater Kent and Crosley all-electric receivers in 1927 (a Chicago dealer sold Sparton light-socket sets from $188 to $375 in November 1927), and when such sets became common in Chicago."
       ],
       "reviewStatus": "reviewed",
       "anachronismWarnings": [
@@ -15304,10 +15347,15 @@
           "sourceId": "SRC-COM-001",
           "locator": "leaf n421",
           "supports": "Newspapers printed station information."
+        },
+        {
+          "sourceId": "SRC-COM-055",
+          "locator": "mastheads, image n0",
+          "supports": "Tribune 2c weekday, Sunday 7c in Chicago and 10c elsewhere (June 1927)."
         }
       ],
       "unresolvedQuestions": [
-        "What was the 1927 street price of each Chicago daily and Sunday paper?"
+        "Tribune answered (2c weekday, 7c Sunday in Chicago, 10c elsewhere; SRC-COM-055). Still open: the Daily News, Herald and Examiner, Evening American, Journal and Post."
       ],
       "reviewStatus": "reviewed",
       "acquisitionChannels": [
@@ -16375,8 +16423,8 @@
       "availability": {
         "classification": "uncommon",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "National periodicals (SRC-COM-012, SRC-TRN-039); Chicago theatres not checked."
+        "chicagoAvailability": "documented",
+        "basis": "National periodicals (SRC-COM-012, SRC-TRN-039); Variety names Chicago houses with Vitaphone in 1927: Capitol and North Center (March), Granada (April) (SRC-COM-060, SRC-COM-061)."
       },
       "infrastructureDependencies": "A theatre wired with synchronised projector, amplifiers and loudspeakers.",
       "misconceptions": [
@@ -16398,9 +16446,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Which Chicago theatres were wired for sound in 1927, and when The Jazz Singer opened in Chicago."
+        "Which Loop theatres were wired in 1927; sound-on-film (Movietone) houses in Chicago in 1927."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "workstream": "communications",
@@ -16419,8 +16467,9 @@
       "availability": {
         "classification": "institutional",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "basis": "AT&T review of 1926 (SRC-COM-040)."
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Chicago was on the New York-Chicago telephotograph circuit by 1925; eight stations in 1928.",
+        "basis": "AT&T review of 1926 (SRC-COM-040); New York-Chicago transmissions and a Chicago physician's use in 1925 (SRC-COM-058); eight stations and the $50 Boston-San Francisco rate in 1928 (SRC-COM-059)."
       },
       "anachronismWarnings": [
         "Do not show a newsroom 'wirephoto' receiver as routine; the transmission of pictures by wire in 1927 was a telephone-company service between a few cities."
@@ -16436,9 +16485,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Whether Chicago was a station in 1927 and what newspapers paid (lead: the 1924 inaugural stations)."
+        "The charge for a picture from Chicago (to New York, for example) in 1927, and the station's street address."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "workstream": "communications",
@@ -17830,14 +17879,14 @@
       "introduction": {
         "date": "1927",
         "circa": true,
-        "note": "GE's June 1928 copy says it had been 'on the market just one year'; a Washington advertisement of 31 October 1927 shows it on retail sale. The 1927 arrival rests on these two Library of Congress transcriptions, verified in EQT-087 (ALTO text)."
+        "note": "GE's June 1928 copy says it had been 'on the market just one year'; a Washington advertisement of 31 October 1927 shows it on retail sale. The 1927 arrival rests on these two Library of Congress transcriptions, verified in EQT-087 (ALTO text). Chicago: the Illinois distributor R. Cooper, Jr., Inc. showed it at a salon at 824 Tower Court; Tribune advertisement 3 August 1927 (image), first Tribune mention 14 July 1927 (OCR, confirmed in EQT-097)."
       },
       "availability": {
         "classification": "uncommon",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Retail advertising in 1927 (SRC-DOM-012) and the maker's 1928 statement (SRC-DOM-013). No Chicago advertisement or 1927 price was read."
+        "basis": "Retail advertising in 1927 (SRC-DOM-012) and the maker's 1928 statement (SRC-DOM-013). In Chicago the Illinois distributor showed it at 824 Tower Court from mid-July 1927 (SRC-DOM-056, advertisement of 3 August 1927 read from the page image). No 1927 price was read."
       },
       "periodTerminology": [
         "General Electric Refrigerator",
@@ -17859,13 +17908,18 @@
           "sourceId": "SRC-DOM-013",
           "locator": "1928-06-21 p. 11; 1928-05-10 p. 8",
           "supports": "On the market one year by June 1928; hermetically sealed steel casing on top with permanent oil supply"
+        },
+        {
+          "sourceId": "SRC-DOM-056",
+          "locator": "page n15 (image)",
+          "supports": "Illinois distributor R. Cooper, Jr., Inc., 824 Tower Court: 'the first completely self-contained refrigerator' (advertiser's claim), August 1927; no price."
         }
       ],
       "unresolvedQuestions": [
         "1927 retail price (a commonly repeated figure was not verified and is not recorded).",
-        "First Chicago sales date."
+        "First Chicago sales date: on view at the distributor's Tower Court salon from mid-July 1927 (SRC-DOM-056); first sale not documented."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "workstream": "domestic-and-institutional",
@@ -19154,7 +19208,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Weekly rents for furnished rooms in 1927 Chicago by district; Zorbaugh does not tabulate them in the pages read. Leads: Chicago Tribune classified pages; Trotter, The Housing of Non-Family Women in Chicago (1921).",
+        "Weekly furnished-room rents for the Near North Side rooming-house district and the Black Belt (West, North and Woodlawn sides priced from one April 1927 column, SRC-DOM-049 page n164).",
         "Was rooming-house access restricted for Black renters on the Near North Side, and what did South Side rooming houses offer? Not documented in the pages read."
       ],
       "reviewStatus": "reviewed-with-findings"
@@ -19431,7 +19485,8 @@
       ],
       "unresolvedQuestions": [
         "How many Chicago households had a live-in servant in 1927, and how many servants were Black women from the South? Leads: 1930 census occupation tables; Women's Bureau studies of household employment.",
-        "Chauffeurs' rooms over private garages (character profile CP-019) were not documented in any source read."
+        "Chauffeurs' rooms over private garages (character profile CP-019) were not documented in any source read.",
+        "Whether advertised 1927 wages ($8-$22 a week) included room and board as standard; the column rarely says."
       ],
       "reviewStatus": "reviewed-with-findings"
     },
@@ -20334,7 +20389,7 @@
       ],
       "unresolvedQuestions": [
         "Hotel linen, towel and laundry practice and cost in 1927 Chicago (character profile CP-020). Leads: Hotel Monthly (published in Chicago); Hotel World.",
-        "Room rates at Chicago commercial hotels in 1927.",
+        "Room rates at Loop commercial hotels in 1927 (Near North residential hotels priced: Hotel Eitel $2.50 a day, $16.50 a week; Argyle Hotel $6.50-$16 a week).",
         "Which Chicago hotels refused Black guests in 1927; no source read."
       ],
       "reviewStatus": "reviewed"
@@ -20427,7 +20482,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "1927 Chicago menu prices at Thompson's or Raklios (Tribune advertisement OCR too poor; lead: microfilm or menu collections).",
+        "1927 Chicago menu prices at Thompson's (Raklios priced from a November 1927 page image: 25c specials, 35c with waitress service, coffee 5c).",
         "Whether chain lunchrooms served Black customers in 1927 (practicalAccess not recorded)."
       ],
       "gameDesignNotes": null,
@@ -20822,7 +20877,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Price of an installed oil burner and fuel oil cost in Chicago in 1927."
+        "Fuel oil cost in Chicago in 1927 (installed burner priced: Hardinge $1,000 with tank, others from $761; SRC-CLO-042)."
       ],
       "reviewStatus": "reviewed",
       "typicalOwners": [
@@ -20953,6 +21008,58 @@
       ],
       "unresolvedQuestions": [
         "Chicago retail sewing-machine prices and ownership rates in 1927."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "EQ-DOM-0078",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Neighbourhood picture house and vaudeville theatre admission",
+      "periodTerminology": [
+        "picture show",
+        "photoplays",
+        "bargain matinee",
+        "mats."
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "theater",
+      "description": "A ticket to a neighbourhood theatre showing feature photoplays, often with vaudeville acts. A North Side house in April 1927 charged 35c on week nights, 25c at 'bargain matinees' and 10c for children, with two programme changes a week. The downtown movie palaces (EQ-DOM-0045) charged more.",
+      "introduction": {
+        "date": null,
+        "note": "Established long before 1927; one 1927 price schedule documented."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago Tribune theatre advertisement, 7 April 1927 (SRC-DOM-057); thirteen 1927 Tribune pages carry 'Children 10c' (full-text search)."
+      },
+      "typicalOwners": [
+        "families",
+        "children",
+        "working people"
+      ],
+      "acquisitionChannels": [
+        "retail-store"
+      ],
+      "socialAssociations": "Cheap evening entertainment for all classes; children's tickets at a dime put the show within a child's own pocket money.",
+      "narrativeRelevance": "A dark, crowded room with a twice-weekly programme: a place to meet, wait or be seen.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): below the threshold for a priced purchase; part of a character's standard of living.",
+      "artworkBrief": "A small neighbourhood theatre front with a lit marquee of plain lettering, a glass ticket booth, a price card reading week nights, matinee and children's prices; families in queue. No real theatre names, studio marks or film posters.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-057",
+          "locator": "page n31",
+          "supports": "35c week nights, 25c bargain matinees, children 10c; vaudeville and feature photoplays"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Children's street-car fare in 1927 Chicago (UQ-268).",
+        "Admission at Black South Side theatres and whether practical access differed."
       ],
       "reviewStatus": "unreviewed"
     },
@@ -25712,12 +25819,13 @@
         "note": "The 1918 advertisement cites a British Medical Journal note of May 1917."
       },
       "availability": {
-        "classification": "unverified",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "basis": "Existence by 1918 documented in Britain; no American or Chicago sale in the 1920s was found. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Made by Abbott Laboratories, Chicago; Squibb also sold tablets in Chicago (1923).",
+        "basis": "AMA laboratory market survey 1923 (SRC-EXP-025); Girl Scout recommendation 1926 (SRC-EXP-026); see AV-EXP-0015. The 1918 British advertisement (SRC-EXP-014) remains the earliest evidence."
       },
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-EXP-014",
@@ -25726,9 +25834,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Was Halazone sold by American druggists or outfitters in 1927?"
+        "Retail price of a tube of halazone tablets in 1927."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "unknown"
       ],
@@ -25786,9 +25894,9 @@
       "subcategory": "cooking-and-fire",
       "description": "Folding pressure stove burning motor gasoline from a small tank, with one to three burners. Ward's 1927 'Lakeside Safety' single was $3.98 (one-quart brass tank, about three hours) and a Prentiss-Wabers three-burner $9.35; VL&A sold Kampkook models at $7-14.30 and a Coleman camp stove at $12.50 (OCR). Ward's noted that such stoves were permitted where open fires were prohibited.",
       "introduction": {
-        "date": null,
-        "note": "Gasoline camp stoves were sold through the 1910s; Coleman's first model is reported as 1923 (unverified).",
-        "circa": true
+        "date": "1923",
+        "circa": true,
+        "note": "Gasoline camp stoves were sold through the 1910s. Coleman Instant-Lite camp stoves (Nos. 2E, 9E, 10) were advertised by Coleman's Los Angeles branch in a guide dated 1923 by its item record (SRC-EXP-027)."
       },
       "availability": {
         "classification": "commercially-available",
@@ -25822,7 +25930,7 @@
       "unresolvedQuestions": [
         "When did Coleman first sell a camp stove? (search-result lead: 1923)"
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "manufacturers": [
         {
           "name": "Prentiss-Wabers",
@@ -28005,7 +28113,7 @@
       "canonicalName": "Cold-blast kerosene lantern",
       "category": "survival-and-expedition",
       "subcategory": "lighting",
-      "description": "Tubular tin lantern with a glass globe burning kerosene on a flat wick, the ordinary farm, camp and railway-yard lantern of 1927. Ward's Spring 1927 catalogue offered a large cold-blast model burning about 35 hours on a filling; the price is garbled in the OCR. Cheaper and simpler than the pressure gasoline lantern (EQ-EXP-0039).",
+      "description": "Tubular tin lantern with a glass globe burning kerosene on a flat wick, the ordinary farm, camp and railway-yard lantern of 1927. Ward's Spring 1927 catalogue offered a large cold-blast model burning about 35 hours on a filling at $1.35 and a 48-hour, 2 1/2-pint model at $1.75, with junior, ruby and windproof driving lanterns from 85 cents to $1.65. Cheaper and simpler than the pressure gasoline lantern (EQ-EXP-0039).",
       "introduction": {
         "date": null,
         "circa": false,
@@ -28026,9 +28134,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Price (garbled, '$1.')."
+        "A Chicago retail price (hardware store) for 1927."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "alternativeNames": [
         "hurricane lantern",
         "barn lantern"
@@ -28753,7 +28861,7 @@
       "introduction": {
         "date": null,
         "circa": false,
-        "note": "Listed in a 1924 catalog; museum example dated 1926-1940. Introduction year not verified from a source read. EQT-088: In use by 1924 (SRC-MED-009); that is the evidence date, not the introduction date."
+        "note": "In use by May 1918: exhibited by George Tiemann & Co. at the AMA session (SRC-MED-059). The introduction year (secondary sources say 1916) is still not read."
       },
       "availability": {
         "classification": "specialist",
@@ -28773,13 +28881,18 @@
           "sourceId": "SRC-MED-020",
           "locator": null,
           "supports": "Cased Baumanometer, 1926-1940, materials"
+        },
+        {
+          "sourceId": "SRC-MED-059",
+          "locator": "leaf n90",
+          "supports": "Baumanometer exhibited at the AMA session, May 1918."
         }
       ],
       "unresolvedQuestions": [
         "Introduction year (secondary sources say 1916; not read).",
         "1927 price."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "manufacturers": [
         {
           "name": "W. A. Baum Co. Inc., New York",
@@ -28818,7 +28931,7 @@
       "introduction": {
         "date": null,
         "circa": false,
-        "note": "Taylor handbook date; product introduction year not verified. EQT-088: In use by 1917 (SRC-MED-008); that is the evidence date, not the introduction date."
+        "note": "In clinical use by July 1910 (SRC-MED-060); product introduction year still not read."
       },
       "availability": {
         "classification": "specialist",
@@ -28838,12 +28951,17 @@
           "sourceId": "SRC-MED-009",
           "locator": null,
           "supports": "Tycos pocket and office types listed 1924"
+        },
+        {
+          "sourceId": "SRC-MED-060",
+          "locator": "article text",
+          "supports": "Tycos instrument used in a clinical comparison, July 1910."
         }
       ],
       "unresolvedQuestions": [
         "Price and introduction year."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "manufacturers": [
         {
           "name": "Taylor Instrument Companies, Rochester, N.Y.",
@@ -29144,10 +29262,15 @@
           "sourceId": "SRC-MED-021",
           "locator": null,
           "supports": "V. Mueller instrument in a museum collection"
+        },
+        {
+          "sourceId": "SRC-MED-061",
+          "locator": "leaf n15",
+          "supports": "V. Mueller & Co. address and claim to supply Chicago hospitals and medical schools, 1925."
         }
       ],
       "unresolvedQuestions": [
-        "V. Mueller's 1927 address and size; Sharp & Smith's 1927 status; German import share after the war."
+        "V. Mueller's size in 1927 (address answered: Ogden Ave., Van Buren and Honore Sts., 1925-1928, AV-MED-0012); Sharp & Smith's 1927 status (exhibiting at the AMA session in 1918, SRC-MED-059); German import share after the war."
       ],
       "reviewStatus": "reviewed",
       "manufacturers": [
@@ -29225,6 +29348,11 @@
           "sourceId": "SRC-MED-009",
           "locator": null,
           "supports": "Syringes in nurses' cases 1924"
+        },
+        {
+          "sourceId": "SRC-MED-056",
+          "locator": "contents p. V and statement (OCR)",
+          "supports": "Illinois first regulated syringe sales by an act of 11 July 1955, called new in 1955."
         }
       ],
       "unresolvedQuestions": [
@@ -30635,7 +30763,7 @@
       "introduction": {
         "date": "1915",
         "circa": false,
-        "note": "Pyrex launch per secondary source; laboratory line date not verified from a source read."
+        "note": "Pyrex laboratory beakers and flasks were advertised as 'a new resistance glass' in Science, 31 December 1915 (SRC-MED-058); an earlier 1915 date is not excluded."
       },
       "availability": {
         "classification": "specialist",
@@ -30655,12 +30783,15 @@
           "sourceId": "SRC-MED-019",
           "locator": null,
           "supports": "Nonex, 1915 launch, patent 1915-1936"
+        },
+        {
+          "sourceId": "SRC-MED-058",
+          "locator": "p. iv (leaf n41)",
+          "supports": "Laboratory line advertised by December 1915."
         }
       ],
-      "unresolvedQuestions": [
-        "Exact year of Pyrex laboratory ware (1915 or 1916)."
-      ],
-      "reviewStatus": "reviewed",
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
       "manufacturers": [
         {
           "name": "Corning Glass Works, Corning, N.Y.",
@@ -32805,6 +32936,16 @@
           "sourceId": "SRC-MED-045",
           "locator": "leaf n12",
           "supports": "1927 admissions, pay mix and cost per patient-day."
+        },
+        {
+          "sourceId": "SRC-MED-062",
+          "locator": "leaf n21",
+          "supports": "1927: Provident Hospital, Chicago, one of only eight Black hospitals approved nationally for internships."
+        },
+        {
+          "sourceId": "SRC-MED-063",
+          "locator": "leaf n33",
+          "supports": "1927: Cook County Physicians' Association petitioned for a South Side public institution 'open to all physicians, nurses and patients, without regard to race'; 45 Black and about 962 white patients in the Municipal Tuberculosis Sanitarium."
         }
       ],
       "unresolvedQuestions": [
@@ -32876,7 +33017,7 @@
       "canonicalName": "Chicago patrolman's working kit",
       "category": "occupational-equipment",
       "subcategory": "police",
-      "description": "The ordinary equipment of a uniformed Chicago patrolman in the 1920s, recorded as a kit so that its parts can be linked. Documented parts: the star (badge) with its number, the hat number, the club, the prescribed uniform, the revolver, the patrol and signal box system for calling the station, report blanks and the officer's knowledge of rules and ordinances. Ownership: mixed. The star, hat number and club were handed out by the department at swearing-in (1919 report). The police signal boxes, wagons and station property belonged to the city. Uniform clothing appears to have been bought by the officer: the Ward mail-order house sold a 'Chicago style Policemen's Coat' in 1927 claiming that thousands of policemen wore it, which only makes sense if officers bought their own outer clothing; this is an inference, and who paid for the revolver is unresolved (firearms workstream). The city's 1927 and 1928 police appropriations contain lines for target-practice cartridges ($6,000), vehicles, motorcycles and horses but none for uniforms or revolvers. That is consistent with officer purchase, but it does not prove it. Moss's rules require 'complete uniform except those assigned to detective duty' and 'equipment always ready for use'. Recruits had about a month's training in 1927-28 (Vollmer, Crime Survey p. 363).",
+      "description": "The ordinary equipment of a uniformed Chicago patrolman in the 1920s, recorded as a kit so that its parts can be linked. Documented parts: the star (badge) with its number, the hat number, the club, the prescribed uniform, the revolver, the patrol and signal box system for calling the station, report blanks and the officer's knowledge of rules and ordinances. Ownership: mixed. The star, hat number and club were handed out by the department at swearing-in (1919 report). The police signal boxes, wagons and station property belonged to the city. Uniform clothing appears to have been bought by the officer: the Ward mail-order house sold a 'Chicago style Policemen's Coat' in 1927 claiming that thousands of policemen wore it, which only makes sense if officers bought their own outer clothing; this is an inference, and who paid for the revolver is unresolved (firearms workstream). The city's 1927 and 1928 police appropriations contain lines for target-practice cartridges ($6,000), vehicles, motorcycles and horses but none for uniforms or revolvers. That is consistent with officer purchase, but it does not prove it. Moss's rules require 'complete uniform except those assigned to detective duty' and 'equipment always ready for use'. Recruits had about a month's training in 1927-28 (Vollmer, Crime Survey p. 363). EQT-092: two 1927 readers' letters say officers bought the uniform ($10.50; overcoat $55; hat $2.50) and 'all the city gives the police is the star, shield and club' (SRC-CLO-041); the city bought patrolman stars at $1.75 and 2,500 rule books in December 1926, and its ammunition orders were for .38 special cartridges (SRC-OCC-027 p. 5080). Who paid for the revolver is still not documented.",
       "introduction": {
         "date": null,
         "note": "Uniformed police with stars predate 1927 by decades; the signal service dates from 1880."
@@ -32918,13 +33059,23 @@
           "sourceId": "SRC-SEC-001",
           "locator": "pp. 363-364",
           "supports": "About a month of recruit training."
+        },
+        {
+          "sourceId": "SRC-CLO-041",
+          "locator": "Tribune letters, 3 and 13 November 1927 (images)",
+          "supports": "Uniform officer-bought; star, shield and club city-issued."
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "locator": "p. 5080 (image)",
+          "supports": "City purchase of patrolman stars, .38 special cartridges and 2,500 rule books, December 1926."
         }
       ],
       "unresolvedQuestions": [
-        "Who paid for the patrolman's uniform and revolver in 1927: the officer, the city, or an allowance? A Dayton, Ohio, police history (seen only in search results) says Dayton officers still bought their own guns and uniforms in 1920; Chicago evidence is needed (department rules, city council proceedings, annual reports).",
+        "Who paid for the patrolman's revolver in 1927 (uniform: officer-bought, SRC-CLO-041)? A Dayton, Ohio, police history (seen only in search results) says Dayton officers still bought their own guns in 1920; Chicago evidence is needed.",
         "What did the 1927 Chicago Police Department rule book (not Moss's private compilation) list as required equipment?"
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "typicalOwners": [
         "uniformed patrolmen of the Chicago Police Department",
         "suburban and park police (different issue rules, unresearched)"
@@ -33732,10 +33883,15 @@
           "sourceId": "SRC-OCC-006",
           "locator": "Linemen",
           "supports": "Chicago linemen 112.5 cents an hour, $49.50 a week (May 15, 1927)."
+        },
+        {
+          "sourceId": "SRC-OCC-043",
+          "locator": "leaf n22",
+          "supports": "Comparator (Pittsburgh utility, 1924): linemen supplied their own climbers and safety belts; the company furnished rubber gloves, protective equipment and heavy tools."
         }
       ],
       "unresolvedQuestions": [
-        "Did Commonwealth Edison and Illinois Bell issue climbers and belts to linemen, or require them to bring their own?"
+        "Did Commonwealth Edison and Illinois Bell issue climbers and belts to linemen, or require them to bring their own? A 1924 Pittsburgh utility standard (SRC-OCC-043) made linemen supply their own climbers and belts while the company furnished rubber gloves and protective gear; no Chicago rule was found."
       ],
       "reviewStatus": "reviewed",
       "occupationalAssociations": [
@@ -35060,6 +35216,11 @@
           "sourceId": "SRC-OCC-006",
           "locator": "Barbers",
           "supports": "Chicago $30.00 guarantee and 60 per cent over $42.00."
+        },
+        {
+          "sourceId": "SRC-OCC-041",
+          "locator": "Illinois, Barbers",
+          "supports": "Barbers' act: $3 examination, $1 annual renewal, certificate posted at the chair."
         }
       ],
       "unresolvedQuestions": [
@@ -37824,6 +37985,11 @@
           "sourceId": "SRC-PER-023",
           "locator": "page 16 (image n15); Page image checked for the prices cited.",
           "supports": "Lebolt strap watches, Chicago"
+        },
+        {
+          "sourceId": "SRC-PER-039",
+          "locator": "luminous-dial article",
+          "supports": "Luminous compound: radium at one major maker, mesothorium principally at the other."
         }
       ],
       "unresolvedQuestions": [
@@ -37831,7 +37997,7 @@
         "The luminous paint on 'luminous dial' watches was radium-based in this period (background knowledge, not read here); coordinate with medical-and-scientific before writing about it.",
         "Survivor of the merge of EQ-CLO-0038 (review EQT-040, section 4). CLO-0038 had given $6.98-$22.98 for the Ward page; the page image shows a top price of $26.56 (R1-07), as here."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "alternativeNames": [
         "wristwatch",
         "wrist watch"
@@ -37861,7 +38027,8 @@
       "maintenance": "Daily winding.",
       "documentedUse": "Personal timekeeping, readable in the dark (SRC-PER-001).",
       "misconceptions": [
-        "It is wrong to show every 1927 man with a wristwatch; the pocket watch still dominated in the catalogue."
+        "It is wrong to show every 1927 man with a wristwatch; the pocket watch still dominated in the catalogue.",
+        "Not every 1927 luminous dial was radium paint: the Monthly Labor Review (April 1926) reports that the maker of a large share of U.S. luminous composition used mesothorium principally (SRC-PER-039)."
       ],
       "anachronismWarnings": [
         "Steel sports watches with rotating bezels, date windows and self-winding movements are later looks."
@@ -38070,11 +38237,19 @@
           "sourceId": "SRC-PER-003",
           "locator": "p. 513",
           "supports": "Locktite fastener, drawstring and silk pouches, prices."
+        },
+        {
+          "sourceId": "SRC-PER-035",
+          "locator": "Hookless Fastener item",
+          "supports": "The Locktite pouch used the Hookless Fastener Co.'s slide fastener."
+        },
+        {
+          "sourceId": "SRC-PER-036",
+          "locator": "Locktite advertisement",
+          "supports": "'Locktite Tobacco Pouch with the Hookless Fasteners ... $1 and up'."
         }
       ],
-      "unresolvedQuestions": [
-        "Whether the Locktite fastener was a slide (hookless) fastener is suggested by the drawing and the brand reputation but not stated in the text read; confirm before describing it as a zipper."
-      ],
+      "unresolvedQuestions": [],
       "reviewStatus": "reviewed",
       "materials": [
         "rubberized cloth",
@@ -38168,7 +38343,7 @@
       "canonicalName": "Pocket cigarette lighter",
       "category": "personal-possessions",
       "subcategory": "smoking",
-      "description": "Small mechanical lighters using a flint wheel and benzine or naphtha. Chicago department stores sold imported Dunhill lighters at $10 to $17.50 in 1927; they were not found in Ward's spring 1927 catalogue, and by autumn 1928 Sears sold the Ronson (press the plunger, $4.69, including a junior 'Lady's Size'), the Clark Firefly ($3.98-$4.39), a Bakelite lighter at 98 cents and a 79-cent 'Standard Lighter' ('use benzine for best results'), with spare flints at 16 cents for six. A late-1926 Sears page lists a 'Pocket Lighter' (OCR only).",
+      "description": "Small mechanical lighters using a flint wheel and benzine or naphtha. Chicago department stores sold imported Dunhill lighters at $10 to $17.50 in 1927; they were not found in Ward's spring 1927 catalogue, and by autumn 1928 Sears sold the Ronson (press the plunger, $4.69, including a junior 'Lady's Size'), the Clark Firefly ($3.98-$4.39), a Bakelite lighter at 98 cents and a 79-cent 'Standard Lighter' ('use benzine for best results'), with spare flints at 16 cents for six. A late-1926 Sears page lists a 'Pocket Lighter' (OCR only). In December 1927 a Loop department store sold 'new Ronson lighters' at $5 in leather or nickel finish (SRC-PER-030).",
       "introduction": {
         "date": null,
         "note": "Pocket lighters existed before 1927; the dates of particular models were not verified."
@@ -38201,7 +38376,7 @@
       "unresolvedQuestions": [
         "Introduction date of the Ronson automatic lighter (often given as 1926 in popular histories; not read)."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "materials": [
         "nickel-plated brass",
         "leather or alligator covering",
@@ -38916,7 +39091,7 @@
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
         "geographicNotes": null,
-        "basis": "Cheap handkerchiefs in many grades for men, women and children in a national catalogue (SRC-PER-001); disposable tissues were not yet marketed as handkerchiefs. Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
+        "basis": "Cheap handkerchiefs in many grades for men, women and children in a national catalogue (SRC-PER-001). Disposable tissues existed (Kleenex, from 1924, EQ-PER-0085) and were promoted for colds, but were sold as a cold-cream remover; the cloth handkerchief remained the everyday article. Classification lowered from ubiquitous to common: it rested only on catalogue pages, which show supply, not how widely the item was owned (EQT-040/EQT-041 consistency rule)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -38927,9 +39102,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "When disposable facial tissues began to be sold as handkerchief substitutes; background knowledge puts it around 1930 (not read)."
+        "How widely disposable tissues were used as handkerchiefs by 1927 (promoted for colds from 1924: EQ-PER-0085)."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "periodTerminology": [
         "handkerchief",
         "hanky",
@@ -38956,7 +39131,7 @@
       "narrativeRelevance": "Initials or embroidery make a dropped handkerchief traceable to a person.",
       "gameDesignNotes": "Proposal: give information (initials, laundry marks).",
       "anachronismWarnings": [
-        "Boxed disposable tissues used as handkerchiefs are a later habit (verify date)."
+        "Boxed tissues as everyone's everyday handkerchief are later; in 1927 Kleenex existed (from 1924) as a women's cold-cream remover, also promoted for colds."
       ],
       "artworkBrief": "Large folded white cotton square with a narrow hemstitched border in a breast pocket; a small lace-edged embroidered square in a woman's hand."
     },
@@ -38975,11 +39150,11 @@
         "note": null
       },
       "availability": {
-        "classification": "unverified",
+        "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Not classified: no ownership survey, optician advertisement or optometry source was read, and the catalogue evidence is negative (no corrective spectacles found in the Ward and Sears catalogues searched; eyeglass chains and reels were sold, OCR of SRC-PER-002). Review EQT-040 (R1-24) judged 'common' an unsupported generalisation from the absence of evidence. Chicago availability through opticians and jewellers is inferred."
+        "basis": "1927 Tribune advertisements: Schulte's four Loop optical stores ($5-$30, free examination by registered optometrists), The Fair's optical department (double-sight spectacles $1.00) and Hillman's (toric glasses complete $4, free examination) (SRC-CLO-042, SRC-CLO-043). Mail-order catalogues sold none, so spectacles were bought over the counter."
       },
       "confidence": "weakly-inferred",
       "citations": [
@@ -38997,15 +39172,24 @@
           "sourceId": "SRC-CLO-001",
           "locator": "leaf n328 (image)",
           "supports": "Motorists' and sun spectacles and hand magnifiers, but no prescription spectacles, on Ward's optical goods (carried over from merged EQ-CLO-0041)."
+        },
+        {
+          "sourceId": "SRC-CLO-042",
+          "locator": "page n2 (image)",
+          "supports": "Schulte optical stores: glasses $5 to $30, Colonial glasses $6-$12.50, free examination by registered optometrists (March 1927)."
+        },
+        {
+          "sourceId": "SRC-CLO-043",
+          "locator": "pages n47, n80 (image)",
+          "supports": "The Fair's double-sight spectacles $1.00; Hillman's toric glasses complete $4 with free examination (May 1927)."
         }
       ],
       "unresolvedQuestions": [
         "Illinois optometry licensing in 1927 and whether it limited mail-order sale of spectacles (lead).",
-        "Prices of an eye examination and spectacles from a Chicago optician, jeweller or department store optical counter.",
         "Frame styles: round wire and tortoise-shell (celluloid) frames and pince-nez are expected; confirm with dated sources.",
-        "Survivor of the merge of EQ-CLO-0041 (review EQT-040, R1-24). The two records conflicted (common/inferred/weakly-inferred here; unverified/unknown/unverified in clothing); reconciled to classification unverified until an optician or optometry source is read."
+        "Survivor of the merge of EQ-CLO-0041 (review EQT-040, R1-24). The two records conflicted (common/inferred/weakly-inferred here; unverified/unknown/unverified in clothing); reconciled; reclassified common/documented in EQB-009 from Chicago optical advertisements."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "periodTerminology": [
         "spectacles",
         "eyeglasses",
@@ -39158,25 +39342,35 @@
       "canonicalName": "Walking stick (cane)",
       "category": "personal-possessions",
       "subcategory": "umbrellas-and-canes",
-      "description": "Wooden walking sticks carried by older men, gentlemen and people needing support. No 1927 price or catalogue listing was read in this pass. Sword canes belong to edged-weapons and mobility aids to medical-and-scientific.",
+      "description": "Wooden walking sticks and canes, carried for support and as a dress accessory. Sears sold a polished hickory 'Extra Stout Cane', 'ideal for hiking or for the lame; also suitable for dress wear', at $1.19 in 1926-27; the Finchley men's shop in the Chicago Loop advertised walking sticks at '$5 and more' for Christmas 1927. Sword canes belong to edged-weapons and mobility aids to medical-and-scientific.",
       "introduction": {
         "date": null,
         "note": null
       },
       "availability": {
-        "classification": "unverified",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "geographicNotes": null,
-        "basis": "No 1927 source read."
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Chicago Loop men's outfitters (Finchley, Jackson Boulevard) and national mail order.",
+        "basis": "Chicago Daily Tribune advertisement of 15 December 1927 (SRC-PER-037) and Sears 1926-27 (SRC-PER-002), both read from page images. Shows supply, not how many carried one."
       },
-      "confidence": "unverified",
-      "citations": [],
-      "unresolvedQuestions": [
-        "Find walking sticks in the Ward or Sears 1926-1927 catalogue index (OCR hits for 'cane' in Ward 106 were mostly clothing and furniture) and Chicago department-store advertising.",
-        "Fashion use by young men in the 1920s versus support use by the elderly needs evidence."
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-002",
+          "locator": "p. 2 (image n5)",
+          "supports": "Hickory cane 18F27, $1.19; hiking, support and dress wear."
+        },
+        {
+          "sourceId": "SRC-PER-037",
+          "locator": "p. 7 (image n6)",
+          "supports": "Walking sticks, $5 and more, Chicago, December 1927."
+        }
       ],
-      "reviewStatus": "reviewed",
+      "unresolvedQuestions": [
+        "How widely young men carried canes as fashion in 1927 Chicago is not measured; a Tribune advertisement of 16 February 1927 (OCR only) reports canes and walking sticks popular in women's resort fashion."
+      ],
+      "reviewStatus": "unreviewed",
       "materials": [
         "malacca",
         "ash",
@@ -40181,7 +40375,7 @@
       "canonicalName": "Bank account and passbook at a Black-owned bank (Binga State Bank, Douglass National Bank)",
       "category": "personal-possessions",
       "subcategory": "money-and-wallets",
-      "description": "Deposits, loans and thrift services at Chicago's Black-owned banks in 1927, with the depositor's passbook as the object carried. The Binga State Bank began as Jesse Binga's private bank in 1908 and became a state bank in 1920; the Douglass National Bank was headed by Anthony Overton, who received the 1927 Spingarn Medal and a 1927 Harmon Award. In 1927 the Binga bank sponsored thrift lectures and appeared on visitors' itineraries. In 1927 both banks were open. Their later fate is a later event and the sources disagree on part of it: the state examiner closed the Binga State Bank on 31 July 1930, and Drake and Cayton say that within a month every bank in Black Metropolis was closed (SRC-CER-019, pp. 84, 465, later), which would include the Douglass bank; but the Negro Year Book 1931-32 (SRC-PER-018) still lists the 'Douglas National Bank of Chicago'.",
+      "description": "Deposits, loans and thrift services at Chicago's Black-owned banks in 1927, with the depositor's passbook as the object carried. The Binga State Bank began as Jesse Binga's private bank in 1908 and became a state bank in 1920; the Douglass National Bank was headed by Anthony Overton, who received the 1927 Spingarn Medal and a 1927 Harmon Award. In 1927 the Binga bank sponsored thrift lectures and appeared on visitors' itineraries. In 1927 both banks were open. Their later fate is a later event and the sources disagree on part of it: the state examiner closed the Binga State Bank on 31 July 1930, and Drake and Cayton say that within a month every bank in Black Metropolis was closed (SRC-CER-019, pp. 84, 465, later), which would include the Douglass bank; but the Negro Year Book 1931-32 (SRC-PER-018) still lists the 'Douglas National Bank of Chicago'. The Comptroller of the Currency settles the Douglass bank's date: a receiver was appointed on 21 May 1932 (SRC-PER-043), so Drake and Cayton's 'within a month' does not hold for it; it survived the 1930 run (SRC-PER-041).",
       "introduction": {
         "date": "1908",
         "circa": false,
@@ -40191,7 +40385,7 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "1927 Defender items (SRC-CLO-017, SRC-CER-016), the Negro Year Book (SRC-PER-018, pp. 138, 192) and Drake and Cayton (SRC-CER-019, pp. 82-84, 465-466, later) agree on the banks and their 1927 standing. Classified commercially-available (EQT-056 R3-08), not institutional: the banks took deposits from the public and the depositor held the passbook, whereas `institutional` is for things held by institutions. Most Chicagoans did not hold an account at these two banks."
+        "basis": "1927 Defender items (SRC-CLO-017, SRC-CER-016), the Negro Year Book (SRC-PER-018, pp. 138, 192) and Drake and Cayton (SRC-CER-019, pp. 82-84, 465-466, later) agree on the banks and their 1927 standing. Classified commercially-available (EQT-056 R3-08), not institutional: the banks took deposits from the public and the depositor held the passbook, whereas `institutional` is for things held by institutions. Most Chicagoans did not hold an account at these two banks. Later fate (EQT-096): the Douglass National Bank survived the 1930 run (SRC-PER-041) and went into receivership on 21 May 1932, with capital stock of $250,000 (SRC-PER-043, Table 43 p. 260, page image checked; confirmed in EQT-097)."
       },
       "typicalOwners": [
         "Black depositors on the South Side"
@@ -40222,13 +40416,22 @@
           "sourceId": "SRC-CER-019",
           "locator": "pp. 82-84, 465-466",
           "supports": "Binga State Bank history; Binga closed by the state examiner 31 July 1930 (p. 465); 'within a month every bank in Black Metropolis was closed' (p. 84) (later evidence)."
+        },
+        {
+          "sourceId": "SRC-PER-043",
+          "locator": "Table 43, p. 260, row 2025 (page image n267)",
+          "supports": "Douglass National Bank of Chicago: receiver appointed 21 May 1932; capital $250,000."
+        },
+        {
+          "sourceId": "SRC-PER-041",
+          "locator": "clippings, 1930",
+          "supports": "Douglass National Bank met the 1930 run and stayed open."
         }
       ],
       "unresolvedQuestions": [
-        "Deposit totals and passbook form of the two banks in 1927.",
-        "When did the Douglass National Bank close? SRC-CER-019 (p. 84) implies by August 1930; SRC-PER-018 (1931-32) still lists it."
+        "Deposit totals and passbook form of the two banks in 1927."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "workstream": "personal-possessions",
@@ -40280,7 +40483,7 @@
       "canonicalName": "Travelers' cheques and letters of credit",
       "category": "personal-possessions",
       "subcategory": "money-and-wallets",
-      "description": "Ways of carrying money for a journey without carrying cash. Travelers' cheques were printed cheques bought in advance from a bank or express company, signed once at purchase and again when cashed; a 1927 bank advertisement sold them in $10, $20, $50 and $100 denominations, \"readily acceptable at any hotel, ticket office, bank or garage\", adding that \"they identify the traveler and protect the hotel manager\". American Express advertised its travel department with the line \"Always carry American Express Travelers Cheques\". For larger sums abroad, banks issued a letter of credit (\"travelers' credit\") authorising correspondent banks to pay the holder up to a stated amount; an ordinary trust company listed both among its services.",
+      "description": "Ways of carrying money for a journey without carrying cash. Travelers' cheques were printed cheques bought in advance from a bank or express company, signed once at purchase and again when cashed; a 1927 bank advertisement sold them in $10, $20, $50 and $100 denominations, \"readily acceptable at any hotel, ticket office, bank or garage\", adding that \"they identify the traveler and protect the hotel manager\". American Express advertised its travel department with the line \"Always carry American Express Travelers Cheques\". For larger sums abroad, banks issued a letter of credit (\"travelers' credit\") authorising correspondent banks to pay the holder up to a stated amount; an ordinary trust company listed both among its services. American Express advertised in Chicago in July 1927: sky-blue cheques of $10, $20, $50 and $100 costing 75 cents per $100, signed once on purchase and again before the acceptor, sold at banks and express offices.",
       "introduction": {
         "date": null,
         "note": null
@@ -40303,13 +40506,17 @@
           "sourceId": "SRC-PER-020",
           "locator": "11 December 1927, image 110; 14 January 1927, image 11",
           "supports": "American Express travelers cheques; travelers' credits and travelers' cheques as ordinary trust-company services."
+        },
+        {
+          "sourceId": "SRC-PER-031",
+          "locator": "page n94 (image)",
+          "supports": "American Express Travelers Cheques: 75c per $100; $10-$100 denominations (Chicago Tribune, 17 July 1927)."
         }
       ],
       "unresolvedQuestions": [
-        "The 1927 fee for travelers' cheques (a lead says 75 cents per $100; not verified).",
         "Which Chicago banks and offices sold them in 1927, and whether Black Chicago banks (EQ-PER-0060) did."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "alternativeNames": [
         "traveler's checks",
         "travellers' cheques",
@@ -41715,6 +41922,71 @@
       "gameDesignNotes": null
     },
     {
+      "workstream": "personal-possessions",
+      "id": "EQ-PER-0085",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Kleenex disposable cleansing tissues",
+      "alternativeNames": [
+        "Kleenex 'Kerchiefs",
+        "sanitary cold cream remover"
+      ],
+      "category": "personal-possessions",
+      "subcategory": "toiletries",
+      "description": "Soft creped cellulose-wadding tissues sold in a 25-cent package at drug and department stores by the Chicago firm Cellucotton Products Co. (the Kotex makers), advertised from 1924 to women as a throwaway cold-cream remover. The makers also recommended them 'in place of handkerchiefs for bad colds' (1924) and by 1926 called them Kleenex 'Kerchiefs.",
+      "introduction": {
+        "date": "1924",
+        "note": "Advertised nationally by December 1924 (SRC-PER-033); earlier 1924 dates not checked."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Maker's head office at 166 W. Jackson Blvd., Chicago.",
+        "basis": "Sold 'at all drug and department stores' in national advertising, 1924 and 1926 (SRC-PER-033, SRC-PER-034); no Chicago store advertisement read."
+      },
+      "manufacturers": [
+        {
+          "name": "Cellucotton Products Co.",
+          "note": "166 W. Jackson Blvd., Chicago; factories Neenah, Wis.",
+          "sourceIds": [
+            "SRC-PER-033"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "women using cold cream"
+      ],
+      "acquisitionChannels": [
+        "retail-store",
+        "department-store"
+      ],
+      "socialAssociations": "A modern, hygienic beauty product aimed at women; using it as a handkerchief was a promoted novelty, not yet ordinary.",
+      "anachronismWarnings": [
+        "A box of tissues as everyone's everyday handkerchief is later; in 1927 tissues are a woman's toilette product, occasionally used for colds."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no explicit mechanical representation.",
+      "artworkBrief": "A small flat paper carton of white tissues on a dressing table beside a cold-cream jar; no brand lettering.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-PER-033",
+          "locator": "p. 27 (leaf n26)",
+          "supports": "Product, maker, Chicago address, 25-cent price, outlets, handkerchief use for colds."
+        },
+        {
+          "sourceId": "SRC-PER-034",
+          "locator": "leaf n58",
+          "supports": "'Kleenex 'Kerchiefs' name in 1926."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How widely tissues were used as handkerchiefs in 1927, and the package size at 25 cents."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
       "workstream": "protective-equipment",
       "id": "EQ-PRO-0001",
       "recordKind": "category",
@@ -41731,8 +42003,8 @@
       "availability": {
         "classification": "uncommon",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Silk vests existed and were offered from 1897 (SRC-PRO-001). A Chicago firm made plated vests for the police trade, but the surviving example is dated only to 'mid-1920s to 1930s' (SRC-PRO-022). That 1920s Chicago buyers could get one is an inference from the maker's location and police-supply business, not from a dated 1927 sale.",
+        "chicagoAvailability": "documented",
+        "basis": "Silk vests existed and were offered from 1897 (SRC-PRO-001). Chicago dealers sold vests in 1926-27: A. H. Dunlap of The Detective, 'agent for Thompson machine guns and bullet proof vests', had sold one on credit by 1926, and the Police Equipment company said it sold 'only to officers of the law and banks' when held in April 1927 on suspicion of selling vests to a Detroit gangster; vests were found in Chicago gangsters' arsenals in April 1927 (SRC-PRO-034). No police purchase and no price were found. These are reports of sale and possession only; they say nothing about how well any vest protected its wearer.",
         "geographicNotes": "Maker in Chicago (Detective Publishing Company). Newspaper leads place demonstrations in Washington, D.C. (1923) and sales claims to Chicago police (1929); neither was read."
       },
       "confidence": "weakly-inferred",
@@ -41766,15 +42038,20 @@
           "sourceId": "SRC-PRO-028",
           "locator": null,
           "supports": "Lead: 1920s newspaper hits for 'bullet proof vest'."
+        },
+        {
+          "sourceId": "SRC-PRO-034",
+          "locator": "1925-06-21 n7; 1926-06-03 n2; 1927-03-18 n7; 1927-04-06 n9; 1927-04-10 n5 (OCR)",
+          "supports": "Chicago vest dealers (Dunlap of The Detective; the Police Equipment company) and vests found in gangsters' arsenals, 1925-27."
         }
       ],
       "unresolvedQuestions": [
-        "Find and read a 1920s Chicago newspaper report of a vest demonstration or police purchase (Chicago Tribune and Daily News archives, ProQuest, or Chicago Public Library microfilm).",
+        "Answered by EQT-092 (SRC-PRO-034): the Tribune reported Chicago vest sales and seizures in 1925-27. Remaining: any police purchase before 1930, and a price.",
         "Did the Chicago Police Department buy any vests before 1930? No procurement record was found; the 1923 Moss manual mentions none.",
         "Retail price of a plated police vest in the 1920s: not found.",
         "Read the LOC National Photo Company record LC-DIG-hec-43388 (1923 test) and the Papers Past 1929 item."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "alternativeNames": [
         "bullet-proof vest",
         "armored vest",
@@ -47578,6 +47855,16 @@
           "sourceId": "SRC-SEC-009",
           "locator": "pp. 96-97, 107-108",
           "supports": "Permit numbers; prescription book administration."
+        },
+        {
+          "sourceId": "SRC-MED-054",
+          "locator": "p. 839",
+          "supports": "T.D. 3939 (16 October 1926): druggist line left blank on Form 1403."
+        },
+        {
+          "sourceId": "SRC-MED-055",
+          "locator": "Bureau of Prohibition order (OCR)",
+          "supports": "Duplicate stubs and serial use from the order of 26 October 1928, so not in 1927."
         }
       ],
       "unresolvedQuestions": [
@@ -48332,6 +48619,11 @@
           "sourceId": "SRC-ARM-014",
           "locator": "vols. 87-104, full-text search",
           "supports": "No amendment found to 1928."
+        },
+        {
+          "sourceId": "SRC-ARM-043",
+          "locator": "328 Ill. 494 (1927)",
+          "supports": "1925 act s. 4 upheld (20 April 1927); the court says the bill became law on 3 July 1925, the Governor having filed it without signature."
         }
       ],
       "unresolvedQuestions": [
@@ -48653,9 +48945,9 @@
       "availability": {
         "classification": "institutional",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "geographicNotes": "Documented for Washington, D.C. only.",
-        "basis": "A 1927 advertisement in Washington (SRC-SEC-037); no Chicago evidence read."
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Documented nationally (many banks) by May 1927; no Chicago bank named in the sources read.",
+        "basis": "Washington advertisement, March 1927 (SRC-SEC-037); national trade-journal survey, May 1927 (SRC-SEC-066; AV-SEC-0020). Chicago availability is inferred from national spread."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -48668,7 +48960,7 @@
       "unresolvedQuestions": [
         "Whether Chicago banks offered night depositories in 1927, and the form of the depositor's bag and key."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "occupationalAssociations": [
         "theatre manager",
         "hotel cashier",
@@ -49611,7 +49903,7 @@
       "canonicalName": "Drive-yourself rental car (Hertz Driv-Ur-Self)",
       "category": "transportation",
       "subcategory": "automobiles",
-      "description": "Self-drive car hire from stations in Chicago. In January 1927 the Hertz Driv-Ur-Self stations, controlled by Yellow Truck & Coach Mfg. Co. (a General Motors company), announced that after three years of renting 'on an honor basis' they would issue a free registered key to anyone listed in the telephone book or able to give one reference; showing the key at a station was enough to take a car. Hertz-badged cars were built in Chicago by the Yellow companies.",
+      "description": "Self-drive car hire from stations in Chicago. In January 1927 the Hertz Driv-Ur-Self stations, controlled by Yellow Truck & Coach Mfg. Co. (a General Motors company), announced that after three years of renting 'on an honor basis' they would issue a free registered key to anyone listed in the telephone book or able to give one reference; showing the key at a station was enough to take a car. Hertz-badged cars were built in Chicago by the Yellow companies. Rates in February 1927: 18 cents a mile for large six-cylinder cars and 16 cents for Chevrolets (minimum 2 miles an hour), 35 cents an hour extra on Saturday evenings, Sundays and holidays, weekly $36 or $32 for 7 days and 200 miles, gas and oil included, $10 deposit on short trips; in October '$3.95 pays for a trip of 20 miles, allowing 10 hours'. In June the company listed Loop, North Side and South Side stations and advertised itself as 'backed by the Yellow Truck & Coach Manufacturing Company—a subsidiary of the General Motors Corporation'.",
       "introduction": {
         "date": "1918",
         "circa": true,
@@ -49636,14 +49928,27 @@
         {
           "sourceId": "SRC-TRN-045",
           "supports": "Founding and ownership dates (lead only)"
+        },
+        {
+          "sourceId": "SRC-TRN-076",
+          "locator": "page n12",
+          "supports": "1927 Chicago rates"
+        },
+        {
+          "sourceId": "SRC-TRN-077",
+          "locator": "page n15",
+          "supports": "$3.95 example trip"
+        },
+        {
+          "sourceId": "SRC-COM-052",
+          "locator": "page n3",
+          "supports": "Chicago stations; GM backing; phone-book rule"
         }
       ],
       "unresolvedQuestions": [
-        "1927 Chicago rental rates (per mile or per hour) not found.",
-        "Station locations in Chicago in 1927.",
-        "Whether the GM acquisition is 1926 or 1927 (sources differ)."
+        "Exact date of General Motors' acquisition: GM control through Yellow Truck & Coach is documented by January 1927 (SRC-TRN-014) and June 1927 (SRC-COM-052), so it was not later than January 1927; the earlier date is not established from a source read."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "rental"
       ],
@@ -50556,7 +50861,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "1927 lines and fares from Chicago (leads: Goodrich Transit, Graham & Morton, Michigan City excursion boats).",
+        "Goodrich and Graham & Morton fares from Chicago in 1927 (excursion fares documented: Iroquois 75c round trip, $1.50 weekends; Theodore Roosevelt $1.25-$3.00; SRC-TRN-079).",
         "Which steamers ran from the Chicago River in 1927."
       ],
       "reviewStatus": "reviewed",
@@ -50723,19 +51028,37 @@
         {
           "sourceId": "SRC-TRN-024",
           "supports": "Boeing two-passenger cabin"
+        },
+        {
+          "sourceId": "SRC-TRN-081",
+          "locator": "leaf n28",
+          "supports": "In January 1928 NAT carried only mail and express between New York and Chicago, and passengers only between Chicago and Dallas."
+        },
+        {
+          "sourceId": "SRC-TRN-022",
+          "locator": "p. 731 (leaf n30)",
+          "supports": "NAT took over the New York-Chicago air mail from 1 July 1927."
+        },
+        {
+          "sourceId": "SRC-TRN-083",
+          "locator": "p. 15 (leaf n16)",
+          "supports": "Stewardesses first carried in 1930 (Boeing, Chicago-San Francisco), so none in 1927."
         }
       ],
       "unresolvedQuestions": [
         "Boeing San Francisco-Chicago passenger fare in 1927."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
       "misconceptions": [
         "That ordinary travellers flew in 1927. Passenger seats were few and mostly on mail planes."
       ],
-      "artworkBrief": "A small single-engine high-wing monoplane on a grass field, a cabin door with two wicker seats, mail sacks loaded forward, a pilot in leather coat and helmet."
+      "artworkBrief": "A small single-engine high-wing monoplane on a grass field, a cabin door with two wicker seats, mail sacks loaded forward, a pilot in leather coat and helmet.",
+      "anachronismWarnings": [
+        "No scheduled New York-Chicago air passenger service was found for 1927: the route carried mail and express only (SRC-TRN-081)."
+      ]
     },
     {
       "workstream": "transportation",
@@ -51306,6 +51629,15 @@
       "acquisitionChannels": [
         "retail-store",
         "subscription-or-service"
+      ],
+      "representativeExamples": [
+        {
+          "name": "Chicago Tribune Special Detailed Road Map of Chicagoland",
+          "note": "Pocket size, five colours; 25c at the Tribune Public Service Office, 35c by mail (May 1927)",
+          "sourceIds": [
+            "SRC-TRN-078"
+          ]
+        }
       ]
     },
     {
@@ -51382,7 +51714,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Chicago garage rents in 1927.",
+        "Chicago garage rents in 1927 beyond one apartment's heated garage at $15 a month (SRC-CLO-029, page n35); Loop parking charges.",
         "Chicago parking rules beyond the Loop half-hour limit."
       ],
       "reviewStatus": "reviewed",
@@ -52730,6 +53062,16 @@
           "sourceId": "SRC-TRN-009",
           "locator": "news",
           "supports": "Snow on the Lincoln Highway; tire chains sold at Ligonier."
+        },
+        {
+          "sourceId": "SRC-TRN-084",
+          "locator": "Lincoln Highway item",
+          "supports": "Route across Illinois from Fulton (Clinton, Iowa) to Chicago Heights (1924)."
+        },
+        {
+          "sourceId": "SRC-TRN-085",
+          "locator": "Ideal Section item",
+          "supports": "Lighted Ideal Section at Dyer, Indiana; lighting handed to the town of Dyer in September 1926."
         }
       ],
       "unresolvedQuestions": [
@@ -53113,6 +53455,70 @@
         "subscription-or-service"
       ],
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+    },
+    {
+      "workstream": "transportation",
+      "id": "EQ-TRN-0087",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Union passenger terminal fittings and baggage handling (Chicago Union Station, 1925)",
+      "category": "transportation",
+      "subcategory": "rail travel",
+      "description": "The equipment a traveller met in Chicago's new Union Station: a waiting room with a central information counter and four-face clock and long walnut benches; a quick-service lunchroom and a dining room; a women's waiting room with lavatories; a barber shop; ticket lobby; train gates with an illuminated train indicator at each track; and, out of sight, baggage and mail moved on separate platforms by electric burden trucks, tractors and trailers up and down ramps, with pneumatic tubes in the baggage room.",
+      "introduction": {
+        "date": "1925",
+        "note": "Station opened in 1925 (SRC-TRN-082)."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Chicago Union Station (Canal Street); other Chicago terminals differed.",
+        "basis": "Railway Age description of the opened station (SRC-TRN-082)."
+      },
+      "manufacturers": [
+        {
+          "name": "Elwell-Parker",
+          "note": "electric burden trucks and tractors",
+          "sourceIds": [
+            "SRC-TRN-082"
+          ]
+        },
+        {
+          "name": "Mercury",
+          "note": "electric tractors and castor trailers",
+          "sourceIds": [
+            "SRC-TRN-082"
+          ]
+        },
+        {
+          "name": "Hutchinson",
+          "note": "train indicators",
+          "sourceIds": [
+            "SRC-TRN-082"
+          ]
+        }
+      ],
+      "documentedUse": "Passenger waiting, dining and grooming; train announcement at the gates; mechanical baggage and mail handling (SRC-TRN-082).",
+      "narrativeRelevance": "A common arrival and departure scene: the information counter and clock as meeting place; the train indicator as the cue; baggage handled out of sight by electric trucks.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): setting only; no explicit mechanical representation.",
+      "anachronismWarnings": [
+        "No men's smoking room or men's waiting room in 1925: the planners left them out deliberately."
+      ],
+      "artworkBrief": "Vast travertine waiting room, walnut double benches, an octagonal marble information counter with a four-faced clock on a central pedestal; at the train gates, steel-and-glass vestibule doors with a lettered indicator board between entrance and exit (no real railway emblems).",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-082",
+          "locator": "archive leaves n1-n15",
+          "supports": "Facilities, fittings and baggage-handling equipment."
+        }
+      ],
+      "unresolvedQuestions": [
+        "Equipment of the other Chicago terminals (Dearborn, LaSalle Street, Grand Central, Central, North Western) in 1927."
+      ],
+      "reviewStatus": "unreviewed"
     }
   ]
 }

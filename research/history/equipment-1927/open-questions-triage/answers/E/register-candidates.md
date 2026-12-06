@@ -1,5 +1,7 @@
 # Package E: register candidates (EQT-095)
 
+Merged (EQT-097, 2026-12-06): MIS-NEW-1 became MIS-199; ANA-001, ANA-078, MIS-164 and MIS-089 carry EQT-097 updates.
+
 I checked misconceptions-register.md (last entry MIS-189) and anachronism-register.md (last entry ANA-114) on 2026-12-06. Neither has an entry on radium or luminous dials, and none of the candidates below duplicates an existing entry. IDs are provisional.
 
 ## New misconception

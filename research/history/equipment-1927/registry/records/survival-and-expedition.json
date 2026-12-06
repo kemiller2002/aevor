@@ -6,7 +6,8 @@
   "batches": [
     "EQB-003",
     "EQB-007",
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ],
   "sources": [
     {
@@ -366,6 +367,143 @@
       "summary": "The Chicago Council's summer camps. 'What to Take' (p. 15): three woolen blankets, summer uniform, extra shoes, stockings, sweater, poncho or raincoat, pocket knife, Scout handbook, and a Scout mess kit for hikes; optional compass, field glasses, rope, haversack or knapsack. Baggage in a suitcase or telescope with blankets rolled separately. Scouts travelled by Goodrich Transit boat from Chicago on Mondays at 8 a.m.; camp periods ran from June 27 to August 20; fees $15.00 for a two-week period including transportation, $7.50 for each additional week, $8.80 for one week only. The camp was inspected by the Chicago Board of Health and had Red Cross medical supervision (OCR).",
       "reliability": "Primary document of the Chicago Council; reliable for what boys were told to bring.",
       "limitations": "Promotional; describes intended arrangements, not what every boy owned. Only p. 15 was checked against the page image (EQT-067, review R4-05); other sections were read as OCR text."
+    },
+    {
+      "id": "SRC-EXP-025",
+      "authorOrInstitution": "Paul Nicholas Leech (Chemical Laboratory of the American Medical Association)",
+      "title": "Synthetic Drugs—IV. Examination of American-made Chloramine-T, Dichloramine-T, Halazone and Preparations (Journal of the American Pharmaceutical Association, July 1923)",
+      "publicationDate": "1923-07",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_journal-of-the-american-pharmacists-association-japha_1923-07_12_7",
+      "summary": "Since the war 'a number of American firms have been marketing the products'. Halazone tablets of two firms were listed in New and Nonofficial Remedies, Abbott and Squibb; the laboratory tested market samples labelled 'Halazone Tablets—Abbott (Chicago)', Abbott (New York), Squibb (Baltimore) and Squibb (Chicago). The 1919 New and Nonofficial Remedies lists Halazone-Abbott (Abbott Laboratories, Chicago), Halazone (Calco) and Halazone-Monsanto.",
+      "reliability": "AMA chemical laboratory's market survey, published in the pharmacists' journal.",
+      "limitations": "Shows American manufacture and sale in 1923, including stock bought in Chicago; does not give retail prices. OCR text.",
+      "locator": "pp. 593 ff. (archive leaves n27-n34).",
+      "geography": "United States, incl. Chicago"
+    },
+    {
+      "id": "SRC-EXP-026",
+      "authorOrInstitution": "The American Girl (Girl Scouts)",
+      "title": "Sterilizing Water for Hikes (The American Girl, September 1926)",
+      "publicationDate": "1926-09",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_american-girl_1926-09_9_9",
+      "summary": "'Halazone Tablets manufactured by the Abbott Laboratories, Chicago, are recommended by the Girl Scout National Headquarters' for sterilizing water on hikes.",
+      "reliability": "National youth-organization magazine.",
+      "limitations": "Shows the product's ordinary civilian use in 1926; quantities and the alternative chloride-of-lime recipe are deliberately not reproduced here. OCR text.",
+      "locator": "Archive leaf n53 (OCR).",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-EXP-027",
+      "authorOrInstitution": "Hazard Super Service Station",
+      "title": "The High Sierra: Your Vacation, Where to Spend It, and How to Get There",
+      "publicationDate": "1923",
+      "publicationDateNote": "Date from the archive.org item record; not checked against the imprint.",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/cammlsmh_001206",
+      "locator": "Coleman page, archive.org leaves n27-n28",
+      "geography": "Los Angeles",
+      "summary": "Motorists' guide with a page 'Coleman Lamps and Stoves, 352 So. Los Angeles St.': No. 2E Instant-Lite Camp Stove $11.90 (stand $1.90), No. 9E $8.90, No. 10 $5.95, and Instant-Lite lanterns.",
+      "reliability": "Primary dealer advertising; confirms Coleman camp stoves on sale by about 1923.",
+      "limitations": "Los Angeles, not Chicago; publication year depends on the item record."
+    },
+    {
+      "id": "SRC-EXP-028",
+      "authorOrInstitution": "Henry Field (Field Museum of Natural History)",
+      "title": "The Field Museum-Oxford University Joint Expedition to Kish, Mesopotamia, 1923-1929 (Anthropology Leaflet 28)",
+      "publicationDate": "1929",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/fieldmuseumoxfor28fiel",
+      "locator": "p. 5 (permit under the Antiquities Law, Gertrude Bell); p. 24 (division of finds by R. S. Cooke, Honorary Director of Antiquities, end of 1927-28 season)",
+      "geography": "Iraq; Chicago",
+      "summary": "Museum leaflet on the Kish excavations: permit under the Iraq Antiquities Law; at the close of the 1927-28 season the Honorary Director of Antiquities chose the Iraq Museum's share and the rest was packed for Chicago and Oxford. Mentions a Ford car, light railway trucks, about 150 workmen, celluloid as a tablet preservative, and anthropometric work.",
+      "reliability": "High for institutional facts; popular leaflet by a staff member.",
+      "limitations": "Summary account; no inventory of the division or list of instruments; OCR text."
+    },
+    {
+      "id": "SRC-EXP-029",
+      "authorOrInstitution": "Field Columbian Museum",
+      "title": "Annual Report of the Director to the Board of Trustees for the years 1906 and 1907 (Report Series vol. III)",
+      "publicationDate": "1908",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/annualreportdir00histgoog",
+      "locator": "Report of January 1907, p. 41 (purchase list: 'Specimens of bronze, iron, wood, and ivory — Benin, Africa'); Report of January 1908, Report Series vol. III p. 122 (purchase from 'a well-known London dealer in ethnological material', including Benin material)",
+      "geography": "Chicago; London",
+      "summary": "Accession reports showing the museum bought Benin bronze, iron, wood and ivory objects in 1906-07, with a large Pacific collection, from an unnamed London dealer.",
+      "reliability": "High; the museum's own annual reports.",
+      "limitations": "Dealer not named in the passages read; route from the 1897 British expedition not stated; OCR (Google scan)."
+    },
+    {
+      "id": "SRC-EXP-030",
+      "authorOrInstitution": "Clarence S. Fisher (Oriental Institute, University of Chicago)",
+      "title": "The Excavation of Armageddon (Oriental Institute Communications no. 4)",
+      "publicationDate": "1929",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/excavationofarma00fish",
+      "locator": "Sections on equipment, transport and the light railway",
+      "geography": "Palestine (Megiddo); Cairo",
+      "summary": "Field report of the Megiddo expedition from 1925: a light railway and recording supplies bought in Cairo; branch lines per gang laid in old trenches, sidings, a wooden chute in 4 m by 1 m sections, the line splitting in two at the dump; photographic plates; a drafting room; a preliminary survey; a second-hand Ford car, a Ford lorry and an International truck.",
+      "reliability": "High; the excavator's own report.",
+      "limitations": "No gauge, track length, supplier or survey instrument models stated."
+    },
+    {
+      "id": "SRC-EXP-031",
+      "authorOrInstitution": "Oriental Institute, University of Chicago",
+      "title": "Oriental Institute General Circular No. 2",
+      "publicationDate": "1928",
+      "sourceType": "secondary-institutional",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/oi_general_circular_1928",
+      "locator": "Sections on the Epigraphic Survey and Megiddo",
+      "geography": "Egypt; Palestine",
+      "summary": "Describes enlarged photographs used as the base of epigraphic copying, and at Megiddo steel dump cars, a chute of steel tubing and a Decauville dump car.",
+      "reliability": "High; institutional report.",
+      "limitations": "Brief; no prices or makers."
+    },
+    {
+      "id": "SRC-EXP-032",
+      "authorOrInstitution": "Chicago Council, Boy Scouts of America",
+      "title": "Chicago Scoutcraft, vol. 7 (1927): April/May, June, August and October issues",
+      "publicationDate": "1927",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/1927-vol-7-no-9-august-scoutcraft",
+      "archivalId": "1927-vol-7-no-5-6-20260624-0001; 1927-vol-7-no-7-june-scoutcraft; 1927-vol-7-no-9-august-scoutcraft; 1927-vol-7-no-10-october-scoutcraft",
+      "locator": "August 1927 camp fee notice (OCR); April-May Spring Camp notice; June canoe-trip note; October Camp McDonald note",
+      "geography": "Chicago; Owasippe, Michigan",
+      "summary": "Council magazine. Owasippe summer camp: $15.00 for a two-week period including transportation, five periods 27 June-3 September, deposit required, no payment at the dock; Spring Camp $8 ($1 registration + $7) for 100 Scouts; about $14,000 of camp improvements paid from sources other than camper fees; 97 spring campers on the White River canoe trip.",
+      "reliability": "High for the council's own fees and announcements.",
+      "limitations": "Fee figures OCR only (page image not located); one-week and extra-week fees illegible or unverified; no total attendance or statement on access by race or district."
+    },
+    {
+      "id": "SRC-EXP-033",
+      "authorOrInstitution": "Board of Supervising Inspectors, Steamboat Inspection Service",
+      "title": "General Rules and Regulations Prescribed by the Board of Supervising Inspectors (edition of 10 April 1928)",
+      "publicationDate": "1928-04-10",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/general-rules-and-regulations-prescribes-by-the-board-of_1928-04-10",
+      "locator": "Ocean and coastwise rules, Rule III, life-preserver provisions (about p. 85)",
+      "geography": "United States",
+      "summary": "Lists kapok life preservers among approved types and requires buoyancy tests on at least 5% at each annual inspection (adult preservers submerged 2 hours then supporting 20 lb; 28 lb with kapok collar; children's 10 and 14 lb); broken compressed-cork blocks condemned.",
+      "reliability": "High; federal regulation.",
+      "limitations": "1928 edition; historical regulation only, not safety guidance; OCR."
     }
   ],
   "equipment": [
@@ -1576,12 +1714,13 @@
         "note": "The 1918 advertisement cites a British Medical Journal note of May 1917."
       },
       "availability": {
-        "classification": "unverified",
+        "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "basis": "Existence by 1918 documented in Britain; no American or Chicago sale in the 1920s was found. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
+        "chicagoAvailability": "documented",
+        "geographicNotes": "Made by Abbott Laboratories, Chicago; Squibb also sold tablets in Chicago (1923).",
+        "basis": "AMA laboratory market survey 1923 (SRC-EXP-025); Girl Scout recommendation 1926 (SRC-EXP-026); see AV-EXP-0015. The 1918 British advertisement (SRC-EXP-014) remains the earliest evidence."
       },
-      "confidence": "strongly-inferred",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-EXP-014",
@@ -1590,9 +1729,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Was Halazone sold by American druggists or outfitters in 1927?"
+        "Retail price of a tube of halazone tablets in 1927."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "acquisitionChannels": [
         "unknown"
       ],
@@ -1648,9 +1787,9 @@
       "subcategory": "cooking-and-fire",
       "description": "Folding pressure stove burning motor gasoline from a small tank, with one to three burners. Ward's 1927 'Lakeside Safety' single was $3.98 (one-quart brass tank, about three hours) and a Prentiss-Wabers three-burner $9.35; VL&A sold Kampkook models at $7-14.30 and a Coleman camp stove at $12.50 (OCR). Ward's noted that such stoves were permitted where open fires were prohibited.",
       "introduction": {
-        "date": null,
-        "note": "Gasoline camp stoves were sold through the 1910s; Coleman's first model is reported as 1923 (unverified).",
-        "circa": true
+        "date": "1923",
+        "circa": true,
+        "note": "Gasoline camp stoves were sold through the 1910s. Coleman Instant-Lite camp stoves (Nos. 2E, 9E, 10) were advertised by Coleman's Los Angeles branch in a guide dated 1923 by its item record (SRC-EXP-027)."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1684,7 +1823,7 @@
       "unresolvedQuestions": [
         "When did Coleman first sell a camp stove? (search-result lead: 1923)"
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "manufacturers": [
         {
           "name": "Prentiss-Wabers",
@@ -3818,7 +3957,7 @@
       "canonicalName": "Cold-blast kerosene lantern",
       "category": "survival-and-expedition",
       "subcategory": "lighting",
-      "description": "Tubular tin lantern with a glass globe burning kerosene on a flat wick, the ordinary farm, camp and railway-yard lantern of 1927. Ward's Spring 1927 catalogue offered a large cold-blast model burning about 35 hours on a filling; the price is garbled in the OCR. Cheaper and simpler than the pressure gasoline lantern (EQ-EXP-0039).",
+      "description": "Tubular tin lantern with a glass globe burning kerosene on a flat wick, the ordinary farm, camp and railway-yard lantern of 1927. Ward's Spring 1927 catalogue offered a large cold-blast model burning about 35 hours on a filling at $1.35 and a 48-hour, 2 1/2-pint model at $1.75, with junior, ruby and windproof driving lanterns from 85 cents to $1.65. Cheaper and simpler than the pressure gasoline lantern (EQ-EXP-0039).",
       "introduction": {
         "date": null,
         "circa": false,
@@ -3839,9 +3978,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Price (garbled, '$1.')."
+        "A Chicago retail price (hardware store) for 1927."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "alternativeNames": [
         "hurricane lantern",
         "barn lantern"
@@ -5462,6 +5601,144 @@
       "sourceId": "SRC-EXP-001",
       "locator": "Catalogue 106, p. 327 (OCR text)",
       "notes": "Read in OCR only; about three weeks at the NICB unskilled wage ($24.13)."
+    },
+    {
+      "id": "PR-EXP-0081",
+      "equipmentId": "EQ-EXP-0004",
+      "itemAsListed": "7 x 7 ft auto tent, 10-oz. duck, with stakes and ropes",
+      "amount": 7.45,
+      "currency": "USD",
+      "unit": "tent",
+      "priceType": "retail",
+      "date": "1927-07-14",
+      "place": "Chicago",
+      "seller": "Barney's Army Store, 25 W. Van Buren",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-040",
+      "locator": "page n17",
+      "notes": "An 'army store' price; the advertisement does not say the stock is ex-government. Digits read from the page image. Labour time: 15 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-EXP-0082",
+      "equipmentId": "EQ-EXP-0012",
+      "itemAsListed": "Khaki folding cots",
+      "amount": 2.95,
+      "currency": "USD",
+      "unit": "cot",
+      "priceType": "retail",
+      "date": "1927-07-14",
+      "place": "Chicago",
+      "seller": "Barney's Army Store, 25 W. Van Buren",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-040",
+      "locator": "page n17",
+      "notes": "Digits read from the page image. Labour time: 6 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-EXP-0083",
+      "equipmentId": "EQ-EXP-0030",
+      "itemAsListed": "Gasoline camp stoves, 2 burners",
+      "amount": 3.45,
+      "currency": "USD",
+      "unit": "stove",
+      "priceType": "retail",
+      "date": "1927-07-14",
+      "place": "Chicago",
+      "seller": "Barney's Army Store, 25 W. Van Buren",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-040",
+      "locator": "page n17",
+      "notes": "Digits read from the page image. Labour time: 7 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-EXP-0084",
+      "equipmentId": "EQ-EXP-0019",
+      "itemAsListed": "Wool blankets, grey, full size",
+      "amount": 3.95,
+      "currency": "USD",
+      "unit": "blanket",
+      "priceType": "retail",
+      "date": "1927-07-14",
+      "place": "Chicago",
+      "seller": "Barney's Army Store, 25 W. Van Buren",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-040",
+      "locator": "page n17",
+      "notes": "Plain grey blankets, not point blankets; attached to the nearest blanket record. Digits read from the page image. Labour time: 8 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-EXP-0085",
+      "equipmentId": "EQ-EXP-0079",
+      "itemAsListed": "Cold Blast Lantern, Large Size, 35 hours (86F2256)",
+      "amount": 1.35,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Portland house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 360 (archive.org image n363)",
+      "notes": "Read from the page image (EQT-095); replaces the garbled OCR '$1.'. Postage extra. Labour time: about 2.8 hours at 49 cents."
+    },
+    {
+      "id": "PR-EXP-0086",
+      "equipmentId": "EQ-EXP-0079",
+      "itemAsListed": "Cold Blast Lantern, 48 hours, 2 1/2 pints (86F2254)",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Portland house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 360 (image n363)",
+      "notes": "Read from the page image. Same page: windproof driving lantern 86F2273 $1.65; junior short-globe 86F2278 85 cents; ruby 86F2272 $1.00; extra globes 10 cents."
+    },
+    {
+      "id": "PR-EXP-0087",
+      "equipmentId": "EQ-EXP-0039",
+      "itemAsListed": "Safety gasoline lantern; with pump",
+      "amount": 5.5,
+      "amountHigh": 6.79,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States, national mail order (Ward, Portland house edition)",
+      "seller": "Montgomery Ward & Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-022",
+      "locator": "p. 360 (image n363)",
+      "notes": "Read from the page image: $5.50, or $6.79 with pump."
+    },
+    {
+      "id": "PR-EXP-0088",
+      "equipmentId": "EQ-EXP-0030",
+      "itemAsListed": "Coleman No. 2E Instant-Lite Camp Stove (stand $1.90 extra); No. 9E $8.90; No. 10 $5.95",
+      "amount": 5.95,
+      "amountHigh": 11.9,
+      "currency": "USD",
+      "unit": "stove",
+      "priceType": "retail",
+      "date": "1923",
+      "place": "Los Angeles, 352 South Los Angeles Street",
+      "seller": "Coleman Lamp Co. (branch)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-EXP-027",
+      "locator": "leaves n27-n28",
+      "notes": "Read from the page images. Pre-1927 West Coast comparator; date from the item record."
     }
   ],
   "availabilityObservations": [
@@ -5654,6 +5931,21 @@
         "SRC-EXP-010"
       ],
       "notes": null
+    },
+    {
+      "id": "AV-EXP-0015",
+      "equipmentId": "EQ-EXP-0028",
+      "region": "United States, including Chicago",
+      "date": "1926",
+      "classification": "commercially-available",
+      "basis": "American-made halazone and halazone tablets were on the market from several firms by 1923, with Abbott Laboratories of Chicago a maker and stock bought in Chicago tested by the AMA laboratory (SRC-EXP-025); the Girl Scouts recommended Abbott's tablets for hikes in 1926 (SRC-EXP-026); a 1927 petroleum geologists' bulletin recommended them for field parties (search hit, AAPG Bulletin March 1927).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-EXP-025",
+        "SRC-EXP-026"
+      ],
+      "population": "Druggists' customers, campers, field parties",
+      "notes": "Answers UQ-064. Price not found."
     }
   ],
   "relationships": [

@@ -6,7 +6,8 @@
   "batches": [
     "EQB-003",
     "EQB-007",
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ],
   "sources": [
     {
@@ -812,6 +813,156 @@
       "limitations": "OCR text; expressly excludes Chicago. The speaker's name was not recorded.",
       "locator": "April 1927 issue, discussion on costs of diagnosis",
       "geography": "Illinois outside Chicago"
+    },
+    {
+      "id": "SRC-MED-054",
+      "authorOrInstitution": "Boston Medical and Surgical Journal",
+      "title": "Boston Medical and Surgical Journal 195:17 (21 October 1926): Treasury Decision 3939 on liquor prescriptions",
+      "publicationDate": "1926-10-21",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_new-england-journal-of-medicine_1926-10-21_195_17",
+      "summary": "T.D. 3939 of 16 October 1926 modified s. 1412 of Regulations 60 (approved 14 March 1924): physicians writing liquor prescriptions on Form 1403 must not name the druggist; that space is left blank.",
+      "reliability": "High for the regulation as reported to physicians.",
+      "limitations": "OCR text only; secondary report of the Treasury Decision.",
+      "locator": "p. 839",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-MED-055",
+      "authorOrInstitution": "New England Journal of Medicine",
+      "title": "New England Journal of Medicine 199:19 (8 November 1928): Bureau of Prohibition order on prescription books",
+      "publicationDate": "1928-11-08",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_new-england-journal-of-medicine_1928-11-08_199_19",
+      "summary": "Order of 26 October 1928 (Commissioner Doran) amending Regulations 2 ss. 1710 and 1712: prescription blanks printed in duplicate with stubs; duplicate stubs sent monthly to the Administrator; blanks used in serial order; books delivered only on written request in person or by registered mail.",
+      "reliability": "High for the regulation as reported.",
+      "limitations": "OCR text only; post-1927 change.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-MED-056",
+      "authorOrInstitution": "U.S. Senate, Committee on the Judiciary, Subcommittee on Improvements in the Federal Criminal Code",
+      "title": "Illicit Narcotics Traffic: Hearings, part 9 (Chicago, November 1955)",
+      "publicationDate": "1956",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_united-states-congress-hearings-prints-and-reports_november-21-and-2-1955",
+      "summary": "Chicago police statement lists as a new enforcement step 'the enactment of a new law by the Illinois State Legislature governing the sale, possession, or exchange of hypodermic syringes, needles', requiring sellers' records and prescriptions (Ill. Rev. Stat. pars. 192.33-192.37, passed 11 July 1955); appendix lists it as 'Hypodermic Syringes and Needles (New)'.",
+      "reliability": "High for the date of the Illinois syringe law.",
+      "limitations": "OCR text only; evidence of absence of a 1927 restriction is by inference from the 1955 'new' law.",
+      "locator": "contents p. V; statement about character offset 45500 of the OCR text",
+      "geography": "Illinois",
+      "publicationDateNote": "Hearings held 1955; volume printed 1956 (date approximate)."
+    },
+    {
+      "id": "SRC-MED-057",
+      "authorOrInstitution": "May Ayres Burgess (Committee on the Grading of Nursing Schools)",
+      "title": "Nurses, Patients, and Pocketbooks: Report of a Study of the Economics of Nursing",
+      "publicationDate": "1928",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/nursespstientssn0000unse",
+      "summary": "National questionnaire study (physicians, patients and nurses, 1926-27). Patients who had employed private-duty nurses reported R.N. charges from nothing to $20 a day; the R.N. one-quarter, one-half and three-quarters of the way up the scale charged $6, $6 and $7 a day; practical nurses $3, $5 and $6; 'only a few R.N.'s ... charge less than $6.00 or more than $7.00'; the median day, night and twenty-four-hour case each cost $6.00. 'The typical, or median, private duty nurse charges $6.00 a day; and since she earned $1,297 in 1926' she was employed about 216 days. Physicians reported R.N. charges of $1 to $15 a day. Illinois respondents' comments include an R.N. who 'demanded $10 per day' for a scarlet-fever case.",
+      "reliability": "Large systematic survey by the national grading committee; tables and medians stated in the text.",
+      "limitations": "National, not Chicago; the Illinois comments are anecdotes from unnamed places. OCR text of a book downloadable from archive.org (the EQT-070 note that the copy is lending-only no longer holds); page numbers approximate.",
+      "locator": "Chapter on patients' reports, pp. 191-193 (median charges); ch. on physicians, p. 136; salary section, Table 62 and following (1926 earnings, $1,297); Illinois comments in the physicians' remarks.",
+      "geography": "United States (national survey)"
+    },
+    {
+      "id": "SRC-MED-058",
+      "authorOrInstitution": "Science (advertisement)",
+      "title": "Pyrex Glass as made by the Corning Glass Works (advertisement, Science, 31 December 1915)",
+      "publicationDate": "1915-12-31",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_science_1915-12-31_42",
+      "summary": "Advertisement for 'PYREX GLASS as made by the Corning Glass Works.—A new resistance glass of extraordinarily low expansion coefficient', describing beakers and flasks for 'practical laboratory work'.",
+      "reliability": "Contemporary trade advertisement.",
+      "limitations": "Shows the laboratory line on sale by December 1915; an earlier 1915 date is not excluded. OCR text.",
+      "locator": "Advertising pages, p. iv (archive leaf n41).",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-MED-059",
+      "authorOrInstitution": "Journal of the American Medical Association",
+      "title": "Exhibitors' notes for the AMA annual session (JAMA, 11 May 1918)",
+      "publicationDate": "1918-05-11",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_jama_1918-05-11_70_19",
+      "summary": "George Tiemann & Co.'s exhibit at the 1918 session was to include the 'Paraffin theromer and Baumanometer'; Sharp & Smith (Chicago) exhibited instruments at spaces 112-113.",
+      "reliability": "Contemporary exhibit notice in the AMA journal.",
+      "limitations": "A terminus ante quem for the Baumanometer, not its introduction date. OCR text.",
+      "locator": "Archive leaf n90 (OCR).",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-MED-060",
+      "authorOrInstitution": "The Therapeutic Gazette",
+      "title": "Clinical paper comparing arm and leg blood pressures (Therapeutic Gazette, 15 July 1910)",
+      "publicationDate": "1910-07-15",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_therapeutic-gazette_1910-07-15_34_7",
+      "summary": "The author took systolic pressures with 'three instruments: the Tycos, Stanton's modification of the Riva-Rocci instrument, and the new and interesting instrument of Pachon', noting the Tycos's highest register.",
+      "reliability": "Contemporary clinical paper.",
+      "limitations": "Terminus ante quem only. OCR text of the full issue.",
+      "locator": "Article text (djvu OCR); page not resolved.",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-MED-061",
+      "authorOrInstitution": "V. Mueller & Co. (advertisement in Hospital Management)",
+      "title": "'In the Heart of Medical Chicago' (V. Mueller & Co. advertisement, Hospital Management, 15 December 1925)",
+      "publicationDate": "1925-12-15",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_hospital-management_1925-12-15_20_6",
+      "summary": "'For many years the great hospitals and medical schools of Chicago have relied upon our complete stocks of surgical instruments and supplies, hospital and office furniture, etc.' Address: Ogden Ave., Van Buren & Honore Sts., Chicago. The same address appears in Mueller's Hospital Topics advertisement of May 1928 (surgical lights). Mueller advertised on the American Surgical Trade Association page.",
+      "reliability": "Maker's own advertisement; address repeated 1925-1928.",
+      "limitations": "Advertising claim of scale, no staff or sales figures. OCR text.",
+      "locator": "Archive leaf n15 (OCR).",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-MED-062",
+      "authorOrInstitution": "Tuskegee Institute News Clippings File (Journal of Commerce, Chicago, and other papers)",
+      "title": "Hospitals, 1927: clippings on Negro hospitals and internships, including 'Co-operate to Raise $10,000 to Improve Negro Hospitals' (Journal of Commerce, Chicago, 23 August 1927)",
+      "publicationDate": "1927",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_tuskegee-institute-news-clippings-file_hospitals_1927",
+      "summary": "August 1927: the American Hospital Association and the (Black) National Hospital Association, meeting at the AHA offices, 18 East Division Street, Chicago, sought a $10,000 fund to inspect and raise the standards of Black hospitals; 'only eight colored hospitals in the country are approved as training places for internes. One of these is the Provident hospital of Chicago.' A related clipping states that Black medical schools graduate 150-200 a year while only forty or fifty internships are open to them.",
+      "reliability": "Contemporary press clippings compiled by Tuskegee Institute.",
+      "limitations": "Clippings, partly fragmentary OCR; the internship figures are national; nothing here on equipment credit.",
+      "locator": "Archive leaf n21 (OCR).",
+      "geography": "Chicago and national"
+    },
+    {
+      "id": "SRC-MED-063",
+      "authorOrInstitution": "Tuskegee Institute News Clippings File (Chicago Black press)",
+      "title": "Health, 1927: 'Ask Mayor Thompson to ...' (Cook County Physicians' Association petition on tuberculosis care, Chicago, 1927)",
+      "publicationDate": "1927",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_tuskegee-institute-news-clippings-file_health_1927",
+      "summary": "A delegation led by Dr. Carl G. Roberts of the Cook County Physicians' Association (Black physicians practising in Chicago) petitioned Mayor Thompson after a health-department survey: about 962 white and 45 Black patients were under treatment in the Municipal Tuberculosis Sanitarium. They asked for admissions in proportion to incidence and for 'a city or county maintained institution which shall be open to all physicians, nurses and patients, without regard to race, creed or color' on the South Side.",
+      "reliability": "Contemporary press report of a documented petition.",
+      "limitations": "The clipping's paper and exact date are not legible in the OCR; it documents exclusion in practice by implication (the request for an institution open to all physicians), not a written rule.",
+      "locator": "Archive leaf n33 (OCR).",
+      "geography": "Chicago"
     }
   ],
   "equipment": [
@@ -1260,7 +1411,7 @@
       "introduction": {
         "date": null,
         "circa": false,
-        "note": "Listed in a 1924 catalog; museum example dated 1926-1940. Introduction year not verified from a source read. EQT-088: In use by 1924 (SRC-MED-009); that is the evidence date, not the introduction date."
+        "note": "In use by May 1918: exhibited by George Tiemann & Co. at the AMA session (SRC-MED-059). The introduction year (secondary sources say 1916) is still not read."
       },
       "availability": {
         "classification": "specialist",
@@ -1280,13 +1431,18 @@
           "sourceId": "SRC-MED-020",
           "locator": null,
           "supports": "Cased Baumanometer, 1926-1940, materials"
+        },
+        {
+          "sourceId": "SRC-MED-059",
+          "locator": "leaf n90",
+          "supports": "Baumanometer exhibited at the AMA session, May 1918."
         }
       ],
       "unresolvedQuestions": [
         "Introduction year (secondary sources say 1916; not read).",
         "1927 price."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "manufacturers": [
         {
           "name": "W. A. Baum Co. Inc., New York",
@@ -1324,7 +1480,7 @@
       "introduction": {
         "date": null,
         "circa": false,
-        "note": "Taylor handbook date; product introduction year not verified. EQT-088: In use by 1917 (SRC-MED-008); that is the evidence date, not the introduction date."
+        "note": "In clinical use by July 1910 (SRC-MED-060); product introduction year still not read."
       },
       "availability": {
         "classification": "specialist",
@@ -1344,12 +1500,17 @@
           "sourceId": "SRC-MED-009",
           "locator": null,
           "supports": "Tycos pocket and office types listed 1924"
+        },
+        {
+          "sourceId": "SRC-MED-060",
+          "locator": "article text",
+          "supports": "Tycos instrument used in a clinical comparison, July 1910."
         }
       ],
       "unresolvedQuestions": [
         "Price and introduction year."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "manufacturers": [
         {
           "name": "Taylor Instrument Companies, Rochester, N.Y.",
@@ -1645,10 +1806,15 @@
           "sourceId": "SRC-MED-021",
           "locator": null,
           "supports": "V. Mueller instrument in a museum collection"
+        },
+        {
+          "sourceId": "SRC-MED-061",
+          "locator": "leaf n15",
+          "supports": "V. Mueller & Co. address and claim to supply Chicago hospitals and medical schools, 1925."
         }
       ],
       "unresolvedQuestions": [
-        "V. Mueller's 1927 address and size; Sharp & Smith's 1927 status; German import share after the war."
+        "V. Mueller's size in 1927 (address answered: Ogden Ave., Van Buren and Honore Sts., 1925-1928, AV-MED-0012); Sharp & Smith's 1927 status (exhibiting at the AMA session in 1918, SRC-MED-059); German import share after the war."
       ],
       "reviewStatus": "reviewed",
       "manufacturers": [
@@ -1725,6 +1891,11 @@
           "sourceId": "SRC-MED-009",
           "locator": null,
           "supports": "Syringes in nurses' cases 1924"
+        },
+        {
+          "sourceId": "SRC-MED-056",
+          "locator": "contents p. V and statement (OCR)",
+          "supports": "Illinois first regulated syringe sales by an act of 11 July 1955, called new in 1955."
         }
       ],
       "unresolvedQuestions": [
@@ -3111,7 +3282,7 @@
       "introduction": {
         "date": "1915",
         "circa": false,
-        "note": "Pyrex launch per secondary source; laboratory line date not verified from a source read."
+        "note": "Pyrex laboratory beakers and flasks were advertised as 'a new resistance glass' in Science, 31 December 1915 (SRC-MED-058); an earlier 1915 date is not excluded."
       },
       "availability": {
         "classification": "specialist",
@@ -3131,12 +3302,15 @@
           "sourceId": "SRC-MED-019",
           "locator": null,
           "supports": "Nonex, 1915 launch, patent 1915-1936"
+        },
+        {
+          "sourceId": "SRC-MED-058",
+          "locator": "p. iv (leaf n41)",
+          "supports": "Laboratory line advertised by December 1915."
         }
       ],
-      "unresolvedQuestions": [
-        "Exact year of Pyrex laboratory ware (1915 or 1916)."
-      ],
-      "reviewStatus": "reviewed",
+      "unresolvedQuestions": [],
+      "reviewStatus": "unreviewed",
       "manufacturers": [
         {
           "name": "Corning Glass Works, Corning, N.Y.",
@@ -5239,6 +5413,16 @@
           "sourceId": "SRC-MED-045",
           "locator": "leaf n12",
           "supports": "1927 admissions, pay mix and cost per patient-day."
+        },
+        {
+          "sourceId": "SRC-MED-062",
+          "locator": "leaf n21",
+          "supports": "1927: Provident Hospital, Chicago, one of only eight Black hospitals approved nationally for internships."
+        },
+        {
+          "sourceId": "SRC-MED-063",
+          "locator": "leaf n33",
+          "supports": "1927: Cook County Physicians' Association petitioned for a South Side public institution 'open to all physicians, nurses and patients, without regard to race'; 45 Black and about 962 white patients in the Municipal Tuberculosis Sanitarium."
         }
       ],
       "unresolvedQuestions": [
@@ -6553,6 +6737,60 @@
       "sourceId": "SRC-MED-053",
       "locator": "Illinois Medical Journal, April 1927",
       "notes": "Tubes wore out and were replaced; the radiologist gives this as a reason for high x-ray fees."
+    },
+    {
+      "id": "PR-MED-0072",
+      "equipmentId": "EQ-MED-0080",
+      "itemAsListed": "Private-duty registered nurse, median charge per day (day, night or 24-hour case)",
+      "amount": 6.0,
+      "amountHigh": 7.0,
+      "currency": "USD",
+      "unit": "per day",
+      "priceType": "fee",
+      "date": "1927",
+      "place": "United States (national survey)",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-MED-057",
+      "locator": "pp. 191-193",
+      "notes": "Quartiles $6 and $7; few R.N.s charged under $6 or over $7. Board for the nurse in the home was often extra (a comment cites $1.50-$2.00). National, not Chicago; compare the about-1930 Chicago hospital special-nurse rate of $7 a duty (PR-MED-0059). $6 is about 12 hours' pay at the NICB unskilled rate (49 cents). Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-MED-0073",
+      "equipmentId": "EQ-MED-0080",
+      "itemAsListed": "Practical (non-registered) nurse, median charge per day",
+      "amount": 5.0,
+      "amountHigh": 6.0,
+      "currency": "USD",
+      "unit": "per day",
+      "priceType": "fee",
+      "date": "1927",
+      "place": "United States (national survey)",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-MED-057",
+      "locator": "pp. 192-193",
+      "notes": "Quartiles $3 and $6; range $1-$12. 'The patient who employs a practical nurse saves about a dollar a day.' Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
+    },
+    {
+      "id": "PR-MED-0074",
+      "equipmentId": "EQ-OCC-0010",
+      "itemAsListed": "Median private-duty nurse's earnings for the year",
+      "amount": 1297.0,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per year",
+      "priceType": "wage",
+      "date": "1926",
+      "place": "United States (national survey)",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-MED-057",
+      "locator": "Salary section (Table 62 and text)",
+      "notes": "Pay of the nurse who wears the uniform in EQ-OCC-0010. At $6 a day this is about 216 days' work; 43 per cent of private-duty nurses did not know their 1926 earnings. About $25 a week averaged over the year. Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
     }
   ],
   "availabilityObservations": [
@@ -6699,6 +6937,35 @@
         "SRC-MED-001"
       ],
       "notes": "The Central Scientific evidence is from its 1922 catalogue; carried forward to 1927 for a long-established Chicago firm (EQT-067, review R4-24)."
+    },
+    {
+      "id": "AV-MED-0011",
+      "equipmentId": "EQ-MED-0014",
+      "region": "Illinois",
+      "date": "1927",
+      "population": "General public and medical users",
+      "classification": "specialist",
+      "practicalAccess": "open",
+      "basis": "Illinois first regulated the sale, possession or exchange of hypodermic syringes and needles by an act passed 11 July 1955, described in 1955 as a new law; no earlier Illinois restriction was found.",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-MED-056"
+      ],
+      "notes": "Legal position only: no state restriction on retail sale in 1927. Federal Harrison Act rules governed the narcotics, not the instruments. Shown as ordinary medical supplies, with no procurement or dosing detail (owner narcotics ruling)."
+    },
+    {
+      "id": "AV-MED-0012",
+      "equipmentId": "EQ-MED-0013",
+      "region": "Chicago",
+      "date": "1925-12",
+      "classification": "specialist",
+      "basis": "V. Mueller & Co. advertised from Ogden Ave., Van Buren and Honore Streets (in the West Side medical district) as long-standing supplier of surgical instruments, supplies and hospital and office furniture to 'the great hospitals and medical schools of Chicago' (1925), and still at that address in May 1928.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-MED-061"
+      ],
+      "population": "Chicago physicians and hospitals",
+      "notes": "Answers the address part of UQ-103; scale is an advertising claim only."
     }
   ],
   "relationships": [

@@ -1,5 +1,7 @@
 # Register candidates, package F (EQT-096)
 
+Merged (EQT-097, 2026-12-06): MIS-F-1 became MIS-200; MIS-F-2 was folded into MIS-088; ANA-F-1 became ANA-116 (low priority); ANA-092 is corrected (receiver 21 May 1932, `directly-documented`); MIS-046 is updated.
+
 This file lists new anachronisms and misconceptions only. Updates to existing entries (ANA-092, MIS-046, MIS-088) are noted at the end for the integrator. Nothing has been applied to the shared registers.
 
 ## Misconceptions

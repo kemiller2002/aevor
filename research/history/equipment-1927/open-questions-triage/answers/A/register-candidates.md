@@ -1,5 +1,7 @@
 # Package A register candidates (EQT-091)
 
+Merged (EQT-097, 2026-12-06): MIS-NEW-A to MIS-NEW-C became MIS-190 to MIS-192; ANA-052, ANA-053, MIS-020 and MIS-149 carry EQT-097 updates; ANA-098 unchanged. The OCR method note is recorded in [../../../reviews/EQT-097-integration.md](../../../reviews/EQT-097-integration.md).
+
 These are candidates only. The integrator files them and assigns IDs. The shared registers were searched first (anachronism-register.md, misconceptions-register.md) for spectacles, army surplus, car rental, wet wash, lunchroom prices and servant wages. No existing entry covers the new candidates below. Updates to existing entries are listed separately.
 
 ## Updates to existing entries

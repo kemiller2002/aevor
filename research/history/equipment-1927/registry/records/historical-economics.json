@@ -754,6 +754,66 @@
       "limitations": "Returns, not households or persons: husband and wife could file separately, most wage earners filed no return, and figures are net income as defined for tax. Table 11 gives counts by place, not income classes. The PDF's page numbers run four ahead of the printed pages.",
       "locator": "Tables 4, 9 and 11; printed pp. 33, 105-106, 199-201 (page images checked except Lake Forest and Highland Park counts, OCR)",
       "geography": "Illinois; Chicago and suburbs"
+    },
+    {
+      "id": "SRC-ECO-050",
+      "authorOrInstitution": "Appellate Court of Illinois",
+      "title": "Snow v. Anderson, 270 Ill. App. 453",
+      "publicationDate": "1933-04-11",
+      "sourceType": "primary-legislation",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-06",
+      "url": "https://static.case.law/ill-app/270/cases/0453-01.json",
+      "summary": "Small Loans Act (1917): licensed lenders of $300 or less may charge 'three and one-half per cent per month' on unpaid balances; the note sued on dates from 1926.",
+      "reliability": "High for the statute text and holding quoted; official reported opinion.",
+      "limitations": "Caselaw Access Project OCR text of the reported opinion; statute quoted or summarised by the court, not the session law itself.",
+      "locator": "270 Ill. App. 453",
+      "geography": "Illinois"
+    },
+    {
+      "id": "SRC-ECO-051",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Sunday Tribune, 20 November 1927 (vol. 86, no. 47), Wieboldt advertisement",
+      "publicationDate": "1927-11-20",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-11-20_86_47",
+      "locator": "Wieboldt's advertisement, archive.org leaf n87 (OCR text)",
+      "geography": "Chicago (Wieboldt's three stores)",
+      "summary": "Wieboldt's announces a Deposit Charge Account from the next day at its three stores (Cash and Carry Basements excepted): a deposit at purchase, further deposits weekly or within 'liberal time limits', with a Wieboldt Plan Book identifying the customer.",
+      "reliability": "Chicago store's own advertisement.",
+      "limitations": "OCR text only; page image not checked; terms beyond those quoted not read."
+    },
+    {
+      "id": "SRC-ECO-052",
+      "authorOrInstitution": "Rand School of Social Science, Labor Research Department",
+      "title": "American Labor Year Book 1927",
+      "publicationDate": "1927",
+      "sourceType": "secondary-reference",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/americanlaboryea0008labo",
+      "locator": "p. 35 (page image n48 checked): Illinois men's and women's average weekly earnings, September 1926; p. 31 (OCR): Illinois average weekly earnings by industry, September 1926",
+      "geography": "Illinois; New York",
+      "summary": "Summarises state labour department earnings series. 'In Illinois in September, 1926, men's weekly earnings in all industries averaged $31.20, while women's averaged $18.32.' Industry averages (both sexes): department stores $22.89, mail-order houses $22.86, laundering $22.07, all manufacturing $27.95, all industries $28.60.",
+      "reliability": "Moderate to high; secondary compilation from the Illinois Department of Labor Labor Bulletin.",
+      "limitations": "Labour-movement annual; September 1926, not 1927; state averages, not Chicago; no race breakdown; p. 31 digits OCR only."
+    },
+    {
+      "id": "SRC-ECO-053",
+      "authorOrInstitution": "Leila Houghteling",
+      "title": "Charity and Women's Wages",
+      "publicationDate": "1927-09",
+      "sourceType": "secondary-scholarly",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_social-service-review_1927-09_1_3",
+      "locator": "Social Service Review vol. 1 no. 3, pp. 390-404 (OCR)",
+      "geography": "Chicago",
+      "summary": "Study of 62 Chicago women working full time while their families received United Charities relief, October 1923 to October 1924. None reported under $10 a week; 49 under $18; 9 above. Most department-store and clerical women earned $14-16 a week. Domestic workers earned less but had meals; one day worker earned $4 a day. One Black woman, a laundry folder, was in the $10-11.99 group; few Black cases because Black women worked mostly at day work.",
+      "reliability": "High for the sample; contemporary University of Chicago social-work research.",
+      "limitations": "Relief families only, small sample, 1923-24; OCR read only, wage digits not checked against page images."
     }
   ],
   "equipment": [
@@ -913,10 +973,27 @@
     }
   ],
   "priceObservations": [],
-  "availabilityObservations": [],
+  "availabilityObservations": [
+    {
+      "id": "AV-ECO-0001",
+      "equipmentId": "EQ-ECO-0002",
+      "region": "Chicago (Wieboldt's department stores)",
+      "date": "1927-11-21",
+      "classification": "common",
+      "practicalAccess": "open",
+      "basis": "Wieboldt's Deposit Charge Account, opened 21 November 1927 at its three stores; Steinway sold pianos nationally on a small deposit with two years to pay (January 1927).",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-ECO-051",
+        "SRC-DOM-061"
+      ],
+      "notes": "The Wieboldt plan is a deposit-and-weekly-payment charge account, related to but not the same as an instalment contract; classification `common` rests on the scale of the stores, not on counts of accounts."
+    }
+  ],
   "relationships": [],
   "characterProfiles": [],
   "batches": [
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ]
 }

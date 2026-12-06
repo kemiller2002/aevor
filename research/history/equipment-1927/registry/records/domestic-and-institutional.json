@@ -6,7 +6,8 @@
   "batches": [
     "EQB-003",
     "EQB-007",
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ],
   "sources": [
     {
@@ -450,14 +451,14 @@
       "authorOrInstitution": "Sears, Roebuck and Co. (archive.org item record)",
       "title": "Sears Modern Homes 1927 (catalogue scans, Rachel Shoemaker collection)",
       "publicationDate": "1927",
-      "locator": null,
+      "locator": "pp. 112-113 (plumbing systems), 114-115 (heating plants), page images read (low resolution, watermarked); price sheets pp. 138-139 not read",
       "url": "https://archive.org/details/SearsModernHomes1927Pg00",
       "archivalId": "archive.org identifier SearsModernHomes1927Pg00",
       "geography": "United States",
       "accessed": "2026-12-04",
       "sourceType": "primary-catalog",
-      "accessLevel": "catalog-record-only",
-      "summary": "Item record lists page images including 'Plumbing' (pp. 112-113), 'Heating' (pp. 114-115), 'Cabinets' (p. 109) and interior views of 15 models; cover house the Glen Falls.",
+      "accessLevel": "pages-read",
+      "summary": "Sears house catalogue. Pp. 112-113 'Plumbing Systems Furnished with Modern Homes': Ambassador bathroom outfit (Specification No. 10: built-in tub, pedestal lavatory, Hiawatha one-piece deep-apron sink), De Luxe (No. 11), Fairview (No. 12: cast-iron roll-rim tub on legs, wall lavatory, Delaware roll-rim sink); galvanized range boiler and cast-iron soil pipe; bathroom trimmings not included. Pp. 114-115: Hercules hot-water and steam heating plants (boiler, radiators, pipe, valves, plans; special estimate). No prices on these pages.",
       "reliability": "Catalogue record only.",
       "limitations": "Page images not read; no text layer. A lead for plumbing, heating and interior views."
     },
@@ -757,10 +758,10 @@
       "accessLevel": "pages-read",
       "accessed": "2026-12-06",
       "url": "https://archive.org/details/per_chicago-daily-tribune_1927-04-10_86_15",
-      "summary": "Monthly rents for large North Side apartments: Willoughby & Co., 1411 North State St. (3 master bedrooms, 3 baths, fireplace) $350; 411 Briar Place $250; 325 Fullerton Parkway (4 master bedrooms, 4 baths, 3 maids' rooms) $485; 2350 Lincoln Park West (4 master bedrooms, 5 baths, 3 maids' rooms) $500; 2335 Commonwealth Ave. $140, $165 and $200 with electric refrigeration and cedar closet. Claar: a 6-room apartment at 1400 Lake Shore Drive at $300 a month with hotel service available. Another advertisement offers apartments with maids' rooms at $80-140.",
+      "summary": "Monthly rents for large North Side apartments: Willoughby & Co., 1411 North State St. (3 master bedrooms, 3 baths, fireplace) $350; 411 Briar Place $250; 325 Fullerton Parkway (4 master bedrooms, 4 baths, 3 maids' rooms) $485; 2350 Lincoln Park West (4 master bedrooms, 5 baths, 3 maids' rooms) $500; 2335 Commonwealth Ave. $140, $165 and $200 with electric refrigeration and cedar closet. Claar: a 6-room apartment at 1400 Lake Shore Drive at $300 a month with hotel service available. Another advertisement offers apartments with maids' rooms at $80-140. Page n164 (image, EQT-091): furnished-rooms column by district - West Side $3.50-$6.50 a week, North Side $5-$10 and the Argyle Hotel (1067 Argyle) $6.50-$16 a week, Woodlawn $5. Page n114 (image): Alpha Wet Wash, 119-23 E. 69th St., 25 lbs. $1.95 (20 lbs. $1.50 Wednesday-Friday).",
       "reliability": "Agents' display advertisements read from the page image.",
       "limitations": "Asking rents; lease terms not given.",
-      "locator": "page n169 (w5000 page image checked)",
+      "locator": "pages n114, n164, n169 (page images checked)",
       "geography": "Chicago, Near North Side and Lincoln Park"
     },
     {
@@ -792,6 +793,172 @@
       "limitations": "OCR text of a Digital Library of India scan; digits not checked against page images; edition copyrighted 1927, figures may be from the preceding school year.",
       "locator": "East North Central section, about printed pp. 489-491 and 505",
       "geography": "Chicago and North Shore"
+    },
+    {
+      "id": "SRC-DOM-052",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-09-27 (classified advertisements)",
+      "publicationDate": "1927-09-27",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-09-27_86_231",
+      "locator": "page n37",
+      "geography": "Chicago",
+      "summary": "Help Wanted - Female, household column: general housework $15 and $18 a week; maid, general housework, Winnetka $18-$20; second maid, Evanston, $22 a week; plain cooking $12 a week; assistant $8; mother's helper $8. Most advertisements specify 'white'.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-DOM-053",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-07-25 (classified advertisements)",
+      "publicationDate": "1927-07-25",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-07-25_86_176",
+      "locator": "page n25",
+      "geography": "Chicago",
+      "summary": "Situations Wanted: about fourteen private-chauffeur notices (several 'col.' [colored]) with no wage stated; women's day work - 'col. ldry., clean. windows, woodwork: $3.50', 'cleaning, 50c an hr.'; stenographers $25-$30 a week.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-DOM-054",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-11-22 (advertisements)",
+      "publicationDate": "1927-11-22",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-11-22_86_279",
+      "locator": "page n12",
+      "geography": "Chicago",
+      "summary": "Raklios: 25c chopped beefsteak special (35c with waitress service); 25c breakfast (35c with waitress service); coffee 5c a cup.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-DOM-055",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-09-29 (advertisements)",
+      "publicationDate": "1927-09-29",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-09-29_86_233",
+      "locator": "page n6",
+      "geography": "Chicago",
+      "summary": "Hotel Eitel, 900 Rush Street: outside rooms with bath $2.50 a day, $16.50 a week and up; permanent and transient.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-DOM-056",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-08-03 (advertisements)",
+      "publicationDate": "1927-08-03",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-08-03_86_184",
+      "locator": "page n15",
+      "geography": "Chicago",
+      "summary": "General Electric Refrigerator: 'the first completely self-contained refrigerator the world has ever known'; R. Cooper, Jr., Inc., Illinois distributors, 824 Tower Court (refrigeration salon). No price.",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the page image; the advertisement gives no price. The earlier Tribune mention (1927-07-14) is OCR only."
+    },
+    {
+      "id": "SRC-DOM-057",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-04-07 (advertisements)",
+      "publicationDate": "1927-04-07",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-04-07_86_83",
+      "locator": "page n31",
+      "geography": "Chicago",
+      "summary": "Theatre advertisement (Belmont; vaudeville and feature photoplays): 'New Price Schedule 35c week nights. Attend the bargain mats., 25c. Children 10c.'",
+      "reliability": "Advertisers' own copy (or the paper's news report) in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "Read from the archive.org page image (IIIF crop) of the cited page; one issue only, so prices are a single dated observation."
+    },
+    {
+      "id": "SRC-DOM-058",
+      "authorOrInstitution": "The Chicago Defender (national edition)",
+      "title": "'Palmer House Again Draws \"Color Line\": Physician Insulted by Elevator Boy' (26 February 1927, part 1, p. 3)",
+      "publicationDate": "1927-02-26",
+      "locator": "page 3 (page image read); machine text on the transcription site",
+      "url": "https://dangerouspress.org/papers/chicago-defender/1927-02-26",
+      "geography": "Chicago (Loop)",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "pages-read",
+      "summary": "During a medical association meeting held on the fourth floor of the Palmer House, Dr. A. G. Fairfax, a Black Chicago physician, entered an elevator with white colleagues; the operator blocked the door and said 'it was a strict rule of the hotel to deny the use of the elevators to any of our Race unless they were accompanied and vouched for by a white person'. The article calls the Loop 'the hotbed of segregation and discrimination' and says the state and city civil rights laws were 'utterly ignored' by these places.",
+      "reliability": "Contemporary report by Chicago's leading Black weekly, an advocacy paper; the hotel's rule is as reported by its employee to the paper's source.",
+      "limitations": "National edition. The hotel's side is not given. One incident; says nothing of room bookings."
+    },
+    {
+      "id": "SRC-DOM-059",
+      "authorOrInstitution": "The Chicago Defender",
+      "title": "Chicago Defender items on hotels and restaurants, 1927 (5 March: Drake Hotel banquet; 19 March and 4 June: Y.M.C.A. conferences at the Edgewater Beach Hotel; 14 May: conference at the Edgewater Beach Hotel; 24 December: civil rights fine against a Cottage Grove Avenue restaurant)",
+      "publicationDate": "1927",
+      "publicationDateNote": "Issues of 1927-03-05, 1927-03-19, 1927-05-14, 1927-06-04 and 1927-12-24.",
+      "locator": "machine-generated page text on the transcription site; page numbers not identified",
+      "url": "https://dangerouspress.org/papers/chicago-defender/1927-03-05",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "summary": "5 March: the American Citizenship Foundation's banquet at the Drake Hotel withdrew an invitation to Robert S. Abbott, the Defender's editor, on learning he was not white; an emissary told him 'it was the hotel that did not wish to entertain him'; the paper says the Drake had not drawn the line before and that Black guests had attended meetings there. 19 March: the Y.M.C.A. moved a national staff conference from the West Baden Springs Hotel, Indiana, to the Edgewater Beach Hotel, Chicago, because West Baden refused to accept Black secretaries, the council being committed to meet only where delegates were entertained 'regardless of race'; 4 June: the triennial conference met at the Edgewater Beach, 28-29 May. 14 May: a regional conference at the Edgewater Beach; the garbled text says Black members 'were invited to the session but were [not?] housed in the hotel'. 24 December: Judge Francis Borrelli fined Ross Martin, a white restaurant owner on Cottage Grove Avenue, $50 and costs for violating the civil rights law after two Black women were refused service and put out.",
+      "reliability": "Contemporary reports by an advocacy paper.",
+      "limitations": "Machine-generated text with visible garbling (names and one negation uncertain); page images not checked. The 14 May sentence cannot be read either way without the page image."
+    },
+    {
+      "id": "SRC-DOM-060",
+      "authorOrInstitution": "Nettie P. McGill, U.S. Children's Bureau",
+      "title": "Child Workers on City Streets (Children's Bureau Publication 188)",
+      "publicationDate": "1928",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/childworkersonci00mcgi",
+      "summary": "Street-trades law as of 1 May 1928 (state) and 1 January 1928 (ordinances): Illinois had no specific street-trades law; Chicago ordinance barred girls under 18 from selling or distributing newspapers, periodicals or other articles and from bootblacking and other street trades; no minimum age for boys, though a child under 10 selling on the street could be declared dependent under state law; night work barred for boys under 14 from 8 p.m. to 5 a.m.; ordinance provision requiring boys 14-16 to carry an employment certificate at night noted as out of date.",
+      "reliability": "High; federal survey with dated legal tables.",
+      "limitations": "Law as of 1928; one page read from the image.",
+      "locator": "p. 56 (leaf n67)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-DOM-061",
+      "authorOrInstitution": "Condé Nast Publications (magazine); Steinway & Sons (advertisement)",
+      "title": "Vanity Fair, January 1927 (vol. 27, no. 5), Steinway advertisement",
+      "publicationDate": "1927-01",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_vanity-fair_1927-01_27_5",
+      "locator": "Steinway advertisement, archive.org image n126",
+      "geography": "United States (national; Steinway Hall, New York)",
+      "summary": "'Prices: $875 and up, Plus transportation'. A Steinway dealer in every community sells 'with a small cash deposit, and the balance will be extended over a period of two years. Used pianos accepted in partial exchange.'",
+      "reliability": "Maker's own advertisement, read from the page image.",
+      "limitations": "National price floor; model not stated; Chicago dealer not named."
+    },
+    {
+      "id": "SRC-DOM-062",
+      "authorOrInstitution": "U.S. Bureau of the Census",
+      "title": "Fifteenth Census of the United States: 1930. Abstract",
+      "publicationDate": "1933",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/in.ernet.dli.2015.228727",
+      "locator": "Table 53, p. 449 (page image n451 checked): families with radio sets, cities of 100,000 or more",
+      "geography": "Chicago",
+      "summary": "Chicago, April 1930: 842,578 families, 532,729 with a radio set (63.2%). By head of family: native white 74.2%, foreign-born white 54.1%, Negro 42.6% (23,487 families).",
+      "reliability": "High; federal census enumeration.",
+      "limitations": "1930, a comparator for 1927; counts any radio set; no occupation-by-race tables for Chicago in the Abstract."
     }
   ],
   "equipment": [
@@ -1771,14 +1938,14 @@
       "introduction": {
         "date": "1927",
         "circa": true,
-        "note": "GE's June 1928 copy says it had been 'on the market just one year'; a Washington advertisement of 31 October 1927 shows it on retail sale. The 1927 arrival rests on these two Library of Congress transcriptions, verified in EQT-087 (ALTO text)."
+        "note": "GE's June 1928 copy says it had been 'on the market just one year'; a Washington advertisement of 31 October 1927 shows it on retail sale. The 1927 arrival rests on these two Library of Congress transcriptions, verified in EQT-087 (ALTO text). Chicago: the Illinois distributor R. Cooper, Jr., Inc. showed it at a salon at 824 Tower Court; Tribune advertisement 3 August 1927 (image), first Tribune mention 14 July 1927 (OCR, confirmed in EQT-097)."
       },
       "availability": {
         "classification": "uncommon",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
+        "chicagoAvailability": "documented",
         "geographicNotes": null,
-        "basis": "Retail advertising in 1927 (SRC-DOM-012) and the maker's 1928 statement (SRC-DOM-013). No Chicago advertisement or 1927 price was read."
+        "basis": "Retail advertising in 1927 (SRC-DOM-012) and the maker's 1928 statement (SRC-DOM-013). In Chicago the Illinois distributor showed it at 824 Tower Court from mid-July 1927 (SRC-DOM-056, advertisement of 3 August 1927 read from the page image). No 1927 price was read."
       },
       "periodTerminology": [
         "General Electric Refrigerator",
@@ -1800,13 +1967,18 @@
           "sourceId": "SRC-DOM-013",
           "locator": "1928-06-21 p. 11; 1928-05-10 p. 8",
           "supports": "On the market one year by June 1928; hermetically sealed steel casing on top with permanent oil supply"
+        },
+        {
+          "sourceId": "SRC-DOM-056",
+          "locator": "page n15 (image)",
+          "supports": "Illinois distributor R. Cooper, Jr., Inc., 824 Tower Court: 'the first completely self-contained refrigerator' (advertiser's claim), August 1927; no price."
         }
       ],
       "unresolvedQuestions": [
         "1927 retail price (a commonly repeated figure was not verified and is not recorded).",
-        "First Chicago sales date."
+        "First Chicago sales date: on view at the distributor's Tower Court salon from mid-July 1927 (SRC-DOM-056); first sale not documented."
       ],
-      "reviewStatus": "reviewed"
+      "reviewStatus": "unreviewed"
     },
     {
       "id": "EQ-DOM-0019",
@@ -3065,7 +3237,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Weekly rents for furnished rooms in 1927 Chicago by district; Zorbaugh does not tabulate them in the pages read. Leads: Chicago Tribune classified pages; Trotter, The Housing of Non-Family Women in Chicago (1921).",
+        "Weekly furnished-room rents for the Near North Side rooming-house district and the Black Belt (West, North and Woodlawn sides priced from one April 1927 column, SRC-DOM-049 page n164).",
         "Was rooming-house access restricted for Black renters on the Near North Side, and what did South Side rooming houses offer? Not documented in the pages read."
       ],
       "reviewStatus": "reviewed-with-findings"
@@ -3338,7 +3510,8 @@
       ],
       "unresolvedQuestions": [
         "How many Chicago households had a live-in servant in 1927, and how many servants were Black women from the South? Leads: 1930 census occupation tables; Women's Bureau studies of household employment.",
-        "Chauffeurs' rooms over private garages (character profile CP-019) were not documented in any source read."
+        "Chauffeurs' rooms over private garages (character profile CP-019) were not documented in any source read.",
+        "Whether advertised 1927 wages ($8-$22 a week) included room and board as standard; the column rarely says."
       ],
       "reviewStatus": "reviewed-with-findings"
     },
@@ -4228,7 +4401,7 @@
       ],
       "unresolvedQuestions": [
         "Hotel linen, towel and laundry practice and cost in 1927 Chicago (character profile CP-020). Leads: Hotel Monthly (published in Chicago); Hotel World.",
-        "Room rates at Chicago commercial hotels in 1927.",
+        "Room rates at Loop commercial hotels in 1927 (Near North residential hotels priced: Hotel Eitel $2.50 a day, $16.50 a week; Argyle Hotel $6.50-$16 a week).",
         "Which Chicago hotels refused Black guests in 1927; no source read."
       ],
       "reviewStatus": "reviewed"
@@ -4319,7 +4492,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "1927 Chicago menu prices at Thompson's or Raklios (Tribune advertisement OCR too poor; lead: microfilm or menu collections).",
+        "1927 Chicago menu prices at Thompson's (Raklios priced from a November 1927 page image: 25c specials, 35c with waitress service, coffee 5c).",
         "Whether chain lunchrooms served Black customers in 1927 (practicalAccess not recorded)."
       ],
       "gameDesignNotes": null,
@@ -4707,7 +4880,7 @@
         }
       ],
       "unresolvedQuestions": [
-        "Price of an installed oil burner and fuel oil cost in Chicago in 1927."
+        "Fuel oil cost in Chicago in 1927 (installed burner priced: Hardinge $1,000 with tank, others from $761; SRC-CLO-042)."
       ],
       "reviewStatus": "reviewed",
       "typicalOwners": [
@@ -4835,6 +5008,57 @@
       ],
       "unresolvedQuestions": [
         "Chicago retail sewing-machine prices and ownership rates in 1927."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "id": "EQ-DOM-0078",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Neighbourhood picture house and vaudeville theatre admission",
+      "periodTerminology": [
+        "picture show",
+        "photoplays",
+        "bargain matinee",
+        "mats."
+      ],
+      "category": "domestic-and-institutional",
+      "subcategory": "theater",
+      "description": "A ticket to a neighbourhood theatre showing feature photoplays, often with vaudeville acts. A North Side house in April 1927 charged 35c on week nights, 25c at 'bargain matinees' and 10c for children, with two programme changes a week. The downtown movie palaces (EQ-DOM-0045) charged more.",
+      "introduction": {
+        "date": null,
+        "note": "Established long before 1927; one 1927 price schedule documented."
+      },
+      "availability": {
+        "classification": "ubiquitous",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Chicago Tribune theatre advertisement, 7 April 1927 (SRC-DOM-057); thirteen 1927 Tribune pages carry 'Children 10c' (full-text search)."
+      },
+      "typicalOwners": [
+        "families",
+        "children",
+        "working people"
+      ],
+      "acquisitionChannels": [
+        "retail-store"
+      ],
+      "socialAssociations": "Cheap evening entertainment for all classes; children's tickets at a dime put the show within a child's own pocket money.",
+      "narrativeRelevance": "A dark, crowded room with a twice-weekly programme: a place to meet, wait or be seen.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): below the threshold for a priced purchase; part of a character's standard of living.",
+      "artworkBrief": "A small neighbourhood theatre front with a lit marquee of plain lettering, a glass ticket booth, a price card reading week nights, matinee and children's prices; families in queue. No real theatre names, studio marks or film posters.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-DOM-057",
+          "locator": "page n31",
+          "supports": "35c week nights, 25c bargain matinees, children 10c; vaudeville and feature photoplays"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Children's street-car fare in 1927 Chicago (UQ-268).",
+        "Admission at Black South Side theatres and whether practical access differed."
       ],
       "reviewStatus": "unreviewed"
     }
@@ -6197,6 +6421,267 @@
       "sourceId": "SRC-DOM-051",
       "locator": "about printed p. 505",
       "notes": "Day $340; Ferry Hall (girls) boarding $1,000, day $350. OCR only. Confidence weakly-inferred (EQT-086): the proposal's 'unverified' is not allowed for a documented price; the figure is OCR only (UQ for a page-image check)."
+    },
+    {
+      "id": "PR-DOM-0080",
+      "equipmentId": "EQ-DOM-0052",
+      "itemAsListed": "Girl, general housework (two advertisements: $15, $18)",
+      "amount": 15.0,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1927-09-27",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-052",
+      "locator": "page n37",
+      "notes": "Pay to a general houseworker offered by employers in the Tribune help-wanted column; board and room not stated but usual for live-in work. Most advertisements in the column specify 'white'. Digits read from the page image. Labour time: 31 hours of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 18.0
+    },
+    {
+      "id": "PR-DOM-0081",
+      "equipmentId": "EQ-DOM-0052",
+      "itemAsListed": "Maid, white, general housework, no washing, Winnetka",
+      "amount": 18.0,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1927-09-27",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-052",
+      "locator": "page n37",
+      "notes": "Pay to a suburban live-in maid offered by employer. Digits read from the page image. Labour time: 37 hours of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 20.0
+    },
+    {
+      "id": "PR-DOM-0082",
+      "equipmentId": "EQ-DOM-0052",
+      "itemAsListed": "Maid, second, white, experienced, Evanston family of six",
+      "amount": 22.0,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1927-09-27",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-052",
+      "locator": "page n37",
+      "notes": "Pay to a second maid in a larger household, offered by employer. Digits read from the page image. Labour time: 45 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-DOM-0083",
+      "equipmentId": "EQ-DOM-0052",
+      "itemAsListed": "Housework, white, plain cooking, two adults, small apartment",
+      "amount": 12.0,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1927-09-27",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-052",
+      "locator": "page n37",
+      "notes": "Pay offered by employer; mother's helper and assistant posts at $8 in the same column. Digits read from the page image. Labour time: 24 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-DOM-0084",
+      "equipmentId": "EQ-DOM-0052",
+      "itemAsListed": "Colored laundress, cleaning windows and woodwork (situation wanted)",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "per day",
+      "priceType": "wage",
+      "date": "1927-07-25",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-053",
+      "locator": "page n25",
+      "notes": "Day rate asked by the worker (situations-wanted notice); the same column has 'cleaning, 50c an hr.' Digits read from the page image. Labour time: 7 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-DOM-0085",
+      "equipmentId": "EQ-DOM-0048",
+      "itemAsListed": "Furnished rooms, West Side (clean room $3.50; single for young man $4.50; room in home $4 wk.; steam-heated suite $5-$6.50)",
+      "amount": 3.5,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "rental",
+      "date": "1927-04-10",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-049",
+      "locator": "page n164",
+      "notes": "Sunday furnished-rooms column, West Side section; period stated as weekly on one entry ('$4 wk.') and implied by the column for the rest. Existing source SRC-DOM-049; page read from its image in EQT-091. Labour time: 0.15-0.27 of a NICB week. Digits read from the page image. Labour time: 7 hours of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 6.5
+    },
+    {
+      "id": "PR-DOM-0086",
+      "equipmentId": "EQ-DOM-0048",
+      "itemAsListed": "Furnished rooms, North Side (Briar Place room $5-$10; large room near Belmont Hotel $10)",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "rental",
+      "date": "1927-04-10",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-049",
+      "locator": "page n164",
+      "notes": "Sunday furnished-rooms column, North Side section; weekly by context. Labour time: 0.2-0.4 of a NICB week. Digits read from the page image. Labour time: 10 hours of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 10.0
+    },
+    {
+      "id": "PR-DOM-0087",
+      "equipmentId": "EQ-DOM-0048",
+      "itemAsListed": "Furnished room, South Side (Woodlawn, 6133: 'well furn. rm. for business man, $5'; front room near 55th I.C. $5)",
+      "amount": 5.0,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "rental",
+      "date": "1927-04-10",
+      "place": "Chicago",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-049",
+      "locator": "page n164",
+      "notes": "Weekly by context. Labour time: 0.2 of a NICB week. Digits read from the page image. Labour time: 10 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-DOM-0088",
+      "equipmentId": "EQ-DOM-0065",
+      "itemAsListed": "Argyle Hotel, 1067 Argyle: single rooms $6.50-$10; double $9-$12; two rooms with kitchenette $14-$16",
+      "amount": 6.5,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "rental",
+      "date": "1927-04-10",
+      "place": "Chicago",
+      "seller": "Argyle Hotel",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-049",
+      "locator": "page n164",
+      "notes": "Residential hotel listed in the furnished-rooms column; weekly by context. Digits read from the page image. Labour time: 13 hours of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 16.0
+    },
+    {
+      "id": "PR-DOM-0089",
+      "equipmentId": "EQ-DOM-0065",
+      "itemAsListed": "Hotel Eitel, 900 Rush St.: outside rooms with bath $2.50 per day, $16.50 per week and up",
+      "amount": 16.5,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "rental",
+      "date": "1927-09-29",
+      "place": "Chicago",
+      "seller": "Hotel Eitel",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-055",
+      "locator": "page n6",
+      "notes": "Daily rate $2.50 (5 hours of NICB pay). Digits read from the page image. Labour time: 34 hours of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-DOM-0090",
+      "equipmentId": "EQ-DOM-0067",
+      "itemAsListed": "Raklios chopped beefsteak special (35c with waitress service)",
+      "amount": 0.25,
+      "currency": "USD",
+      "unit": "meal",
+      "priceType": "retail",
+      "date": "1927-11-22",
+      "place": "Chicago",
+      "seller": "Raklios",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-054",
+      "locator": "page n12",
+      "notes": "OCR misreads 25c as 23c. 25c breakfast also offered; coffee 5c a cup. Digits read from the page image. Labour time: 31 minutes of NICB unskilled male pay (49 cents an hour)."
+    },
+    {
+      "id": "PR-DOM-0091",
+      "equipmentId": "EQ-DOM-0074",
+      "itemAsListed": "Hardinge fuel oil burner, completely installed, automatic, thermostat, with 1,000-gallon tank",
+      "amount": 1000.0,
+      "currency": "USD",
+      "unit": "installation",
+      "priceType": "retail",
+      "date": "1927-03-15",
+      "place": "Chicago",
+      "seller": "Hardinge",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-CLO-042",
+      "locator": "page n12",
+      "notes": "Terms: $100 with order, $100 when installed, $72 a month for 12 months (total $1,064). 'Others as low as $761.' Digits read from the page image. Labour time: 41.4 weeks of NICB unskilled male pay ($24.13 a week; 32.1 weeks at the Illinois male factory average of $31.12)."
+    },
+    {
+      "id": "PR-DOM-0092",
+      "equipmentId": "EQ-DOM-0078",
+      "itemAsListed": "Neighbourhood vaudeville and picture house: 35c week nights; bargain matinees 25c; children 10c",
+      "amount": 0.1,
+      "currency": "USD",
+      "unit": "admission",
+      "priceType": "retail",
+      "date": "1927-04-07",
+      "place": "Chicago",
+      "seller": "Belmont theatre (advertisement)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-057",
+      "locator": "page n31",
+      "notes": "Children's admission 10c; adults 25c-35c. Labour time of the 35c ticket: 43 minutes of NICB pay. Digits read from the page image. Labour time: 12 minutes of NICB unskilled male pay (49 cents an hour).",
+      "amountHigh": 0.35
+    },
+    {
+      "id": "PR-DOM-0093",
+      "equipmentId": "EQ-DOM-0058",
+      "itemAsListed": "Steinway pianos, 'Prices: $875 and up, plus transportation'",
+      "amount": 875.0,
+      "currency": "USD",
+      "unit": "piano",
+      "priceType": "retail",
+      "date": "1927-01",
+      "place": "United States (Steinway dealers; Steinway Hall, New York)",
+      "seller": "Steinway & Sons",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-DOM-061",
+      "locator": "image n126",
+      "notes": "Read from the page image (EQT-095). Lowest Steinway (model not stated); small cash deposit and two years to pay. Labour time: about 1,790 hours (36 weeks) at 49 cents; 28 weeks at the Illinois male factory average."
+    },
+    {
+      "id": "PR-DOM-0094",
+      "equipmentId": "EQ-DOM-0040",
+      "itemAsListed": "Department stores, average weekly earnings, all employees (both sexes), Illinois",
+      "amount": 22.89,
+      "currency": "USD",
+      "unit": "per week",
+      "priceType": "wage",
+      "date": "1926-09",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-ECO-052",
+      "locator": "p. 31 (OCR only)",
+      "notes": "Pay of department-store employees who work the counters and registers; mixes men and women and all grades. Mail-order houses $22.86. Digits OCR only, hence not directly-documented. Equal to 0.95 of the NICB unskilled male week ($24.13). Confidence set to weakly-inferred in EQT-097: OCR text only, digits not checked on the page image."
     }
   ],
   "availabilityObservations": [
@@ -6232,15 +6717,15 @@
       "id": "AV-DOM-0003",
       "equipmentId": "EQ-DOM-0001",
       "region": "Chicago Lower North District",
-      "date": "1933",
+      "date": "1929",
       "population": "Dependent (relief) families, 113 households",
       "classification": "common",
       "basis": "86% had electricity; some cut off for non-payment.",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "sourceIds": [
         "SRC-DOM-006"
       ],
-      "notes": "Comparative: survey date not stated in passages read, probably early 1930s; dated 1933 as an approximation."
+      "notes": "Comparative. Abbott: '113 families were visited in the Lower North District in 1929' (about pp. 401-402; 86% figure about p. 414). Redated from the 1933 approximation (EQT-096, UQ-025)."
     },
     {
       "id": "AV-DOM-0004",
@@ -6386,15 +6871,15 @@
       "id": "AV-DOM-0014",
       "equipmentId": "EQ-DOM-0009",
       "region": "Chicago Lower North District",
-      "date": "1933",
+      "date": "1929",
       "population": "Dependent families, 113 households",
       "classification": "common",
       "basis": "Gas alone for cooking in 55 homes, coal and gas in 25, coal alone in 30.",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "sourceIds": [
         "SRC-DOM-006"
       ],
-      "notes": "Comparative; survey date approximate."
+      "notes": "Comparative; survey made in 1929 (Abbott, about pp. 401-402). Redated from 1933 (EQT-096, UQ-025)."
     },
     {
       "id": "AV-DOM-0015",
@@ -6541,6 +7026,79 @@
       ],
       "practicalAccess": "restricted-in-practice",
       "notes": "Advertised as a selling point of expensive houses and apartments, supporting ANA-053."
+    },
+    {
+      "id": "AV-DOM-0025",
+      "equipmentId": "EQ-DOM-0018",
+      "region": "Chicago",
+      "date": "1927-08",
+      "population": "wealthy households",
+      "classification": "uncommon",
+      "basis": "Illinois distributor R. Cooper, Jr., Inc. showed the refrigerator at a salon at 824 Tower Court (advertisement 3 August 1927; an OCR mention on 14 July 1927).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-056"
+      ],
+      "notes": "No price in the advertisement."
+    },
+    {
+      "id": "AV-DOM-0026",
+      "equipmentId": "EQ-DOM-0074",
+      "region": "Chicago",
+      "date": "1927-03",
+      "population": "house owners",
+      "classification": "commercially-available",
+      "basis": "Hardinge installed burners $761 to $1,000 on terms (SRC-CLO-042).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-042"
+      ],
+      "notes": null
+    },
+    {
+      "id": "AV-DOM-0027",
+      "equipmentId": "EQ-DOM-0035",
+      "region": "Chicago Loop",
+      "date": "1927-02",
+      "population": "Black guests and visitors",
+      "classification": "commercially-available",
+      "practicalAccess": "restricted-in-practice",
+      "basis": "In February 1927 a Palmer House elevator operator told a Black physician attending a medical meeting that hotel rule denied the elevators to Black people 'unless they were accompanied and vouched for by a white person' (Defender, 26 February 1927, p. 3, page image); in March the Drake Hotel declined to entertain the Defender's editor at a banquet (Defender, 5 March 1927). Black guests did attend some functions in Loop hotels in 1927 (for example a Y.W.C.A. club dinner in the Congress Hotel's Gold Room, Defender 26 November 1927), and Illinois civil rights law was enforced against at least one South Side restaurant (Defender, 24 December 1927).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-058",
+        "SRC-DOM-059"
+      ],
+      "notes": "Legal position: open (Illinois civil rights act). Practice: restricted, varying by hotel and occasion. Discrimination is documented setting, attributed to these sources, never a mechanic (owner decision OD-GDI-09). Room bookings by Black guests in Loop hotels are still not documented either way for 1927."
+    },
+    {
+      "id": "AV-DOM-0028",
+      "equipmentId": "EQ-DOM-0029",
+      "region": "Chicago",
+      "date": "1930-04",
+      "population": "All families (842,578)",
+      "classification": "common",
+      "basis": "532,729 families (63.2%) had a radio set: native white head 74.2%, foreign-born white head 54.1%, Negro head 42.6%.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-062"
+      ],
+      "notes": "1930 comparator for 1927; any radio set counted. 1927 ownership was lower: about 6-10 million sets nationally against some 22 million homes (SRC-COM-063, SRC-COM-041); about 7% of Houghteling's 1924 labourers' families (SRC-ECO-009)."
+    },
+    {
+      "id": "AV-DOM-0029",
+      "equipmentId": "EQ-DOM-0029",
+      "region": "Chicago",
+      "date": "1930-04",
+      "population": "Families with a Negro head (about 55,100 families, 23,487 with radio)",
+      "classification": "common",
+      "practicalAccess": "open",
+      "basis": "42.6% of families with a Negro head had a radio set, against 74.2% for native white heads.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-062"
+      ],
+      "notes": "1930 comparator. The gap reflects income, not a sales restriction (no evidence of one); practicalAccess 'open' is inferred."
     }
   ],
   "relationships": [
@@ -7298,6 +7856,18 @@
         "SRC-DOM-030"
       ],
       "note": "The chain dairy lunchroom is one kind of the cheap lunchroom recorded as a category in EQ-DOM-0061 (overlap check, EQT-086)."
+    },
+    {
+      "id": "REL-DOM-0063",
+      "from": "EQ-DOM-0078",
+      "to": "EQ-DOM-0045",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-DOM-057"
+      ],
+      "note": "The neighbourhood house as the cheap alternative to the downtown movie palace."
     }
   ],
   "characterProfiles": []

@@ -549,7 +549,7 @@
       "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/proceedingsofcit104chic",
-      "summary": "Order passed 25 May 1927 (pp. 286-288): twenty 7-passenger Cadillac touring cars at $3,974.50 each with two spotlights, a siren horn, 'one approved gun rack', a gong transferred from the old car, heater, linoleum floor and reinforced auxiliary seats, less trade-ins of 17 old Cadillacs (T-15 to T-57); two Peerless touring cars at $3,450 equipped the same way; limousines. Report of purchases, 25 July 1927 (about pp. 897-898): Morkrum-Kleinschmidt No. 12 page teletypes for the Department of Police. Finance Committee, 2 November 1927 (p. 1245), passed 46-0 (p. 1404): five Thompson submachine guns 'complete' at $175.00 each, five fifty-round drum magazines at $21.00, five gun carrying cases at $20.00 and five magazine cases at $6.00 from the Detective Publishing Company, 1029 South Wabash Avenue, on the superintendent's recommendation of 27 October 1927. Passed 30 November 1927 (p. 1471): 114 motorcycles with sidecars from the Excelsior company at '$489.25' each, amended 14 December 1927 (p. 1505) to '$449.25' from the 'Excelsior Motor Manufacturing and Supply Company'. Finance Committee, 14 December 1927 (pp. 1505-1506): six International Harvester SF-36 1 1/2-ton chassis at $2,100 and six patrol bodies at $2,262. Policewoman employed at $2,500 from 21 December 1927 (p. 1586). Ordinance of 3 January 1928 (pp. 1696-1697): amends code ss. 3065-3067 and 3084, creates the offices of commissioner of police, deputies and criminologist, and renames the Superintendent of Police the Commissioner. 1928 appropriation (about pp. 1934-1937): Captain 55, Lieutenant 140, Sergeant 599, patrolmen lump sum, 'Policewoman, not to exceed 31', Identification Division, operators 112 + 13.",
+      "summary": "Order passed 25 May 1927 (pp. 286-288): twenty 7-passenger Cadillac touring cars at $3,974.50 each with two spotlights, a siren horn, 'one approved gun rack', a gong transferred from the old car, heater, linoleum floor and reinforced auxiliary seats, less trade-ins of 17 old Cadillacs (T-15 to T-57); two Peerless touring cars at $3,450 equipped the same way; limousines. Report of purchases, 25 July 1927 (about pp. 897-898): Morkrum-Kleinschmidt No. 12 page teletypes for the Department of Police. Finance Committee, 2 November 1927 (p. 1245), passed 46-0 (p. 1404): five Thompson submachine guns 'complete' at $175.00 each, five fifty-round drum magazines at $21.00, five gun carrying cases at $20.00 and five magazine cases at $6.00 from the Detective Publishing Company, 1029 South Wabash Avenue, on the superintendent's recommendation of 27 October 1927. Passed 30 November 1927 (p. 1471): 114 motorcycles with sidecars from the Excelsior company at '$489.25' each, amended 14 December 1927 (p. 1505) to '$449.25' from the 'Excelsior Motor Manufacturing and Supply Company'. Finance Committee, 14 December 1927 (pp. 1505-1506): six International Harvester SF-36 1 1/2-ton chassis at $2,100 and six patrol bodies at $2,262. Policewoman employed at $2,500 from 21 December 1927 (p. 1586). Ordinance of 3 January 1928 (pp. 1696-1697): amends code ss. 3065-3067 and 3084, creates the offices of commissioner of police, deputies and criminologist, and renames the Superintendent of Police the Commissioner. 1928 appropriation (about pp. 1934-1937): Captain 55, Lieutenant 140, Sergeant 599, patrolmen lump sum, 'Policewoman, not to exceed 31', Identification Division, operators 112 + 13. Ordinance of 18 May 1927 (pp. 256-257): amending s. 521 para. B of the building code: halls of up to 900 seats on any floor of new fireproof buildings need two interior stairways and one stairway fire escape, combined width 18 inches per 100 persons.",
       "reliability": "High for what the city authorised and appropriated; official records.",
       "limitations": "Authorisations, not proof of delivery or use. OCR text; page images not checked; the two motorcycle prices conflict in the OCR. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 286-288, about 897-898, about 1089, about 1189-1190, 1245, 1404, 1471, 1505-1506, 1586, 1696-1697, about 1934-1937",
@@ -996,6 +996,21 @@
       "summary": "Truck advertisement stating 'Brinks Express has 61 Internationals in its armored fleet.'",
       "reliability": "Manufacturer's advertising claim.",
       "limitations": "OCR only; 1924."
+    },
+    {
+      "id": "SRC-SEC-066",
+      "authorOrInstitution": "The Bankers Magazine",
+      "title": "The Increasing Use of Night Depository Systems (The Bankers Magazine, May 1927)",
+      "publicationDate": "1927-05",
+      "sourceType": "primary-trade-journal",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_bankers-magazine_1927-05_114_5",
+      "summary": "Describes the night depository as a device 'put into operation by many banks' and 'a recognized feature of banking service', for theatres, restaurants, filling stations, garages and retail stores holding money after hours, against burglary and hold-ups; illustrated with a bronze street-front entrance.",
+      "reliability": "National bankers' trade journal.",
+      "limitations": "National; names no Chicago bank. Mechanical details deliberately not summarised. OCR text.",
+      "locator": "p. 784 (archive leaf n139).",
+      "geography": "United States"
     }
   ],
   "equipment": [
@@ -3486,6 +3501,16 @@
           "sourceId": "SRC-SEC-009",
           "locator": "pp. 96-97, 107-108",
           "supports": "Permit numbers; prescription book administration."
+        },
+        {
+          "sourceId": "SRC-MED-054",
+          "locator": "p. 839",
+          "supports": "T.D. 3939 (16 October 1926): druggist line left blank on Form 1403."
+        },
+        {
+          "sourceId": "SRC-MED-055",
+          "locator": "Bureau of Prohibition order (OCR)",
+          "supports": "Duplicate stubs and serial use from the order of 26 October 1928, so not in 1927."
         }
       ],
       "unresolvedQuestions": [
@@ -4227,6 +4252,11 @@
           "sourceId": "SRC-ARM-014",
           "locator": "vols. 87-104, full-text search",
           "supports": "No amendment found to 1928."
+        },
+        {
+          "sourceId": "SRC-ARM-043",
+          "locator": "328 Ill. 494 (1927)",
+          "supports": "1925 act s. 4 upheld (20 April 1927); the court says the bill became law on 3 July 1925, the Governor having filed it without signature."
         }
       ],
       "unresolvedQuestions": [
@@ -4541,9 +4571,9 @@
       "availability": {
         "classification": "institutional",
         "existedIn1927": "yes",
-        "chicagoAvailability": "unknown",
-        "geographicNotes": "Documented for Washington, D.C. only.",
-        "basis": "A 1927 advertisement in Washington (SRC-SEC-037); no Chicago evidence read."
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Documented nationally (many banks) by May 1927; no Chicago bank named in the sources read.",
+        "basis": "Washington advertisement, March 1927 (SRC-SEC-037); national trade-journal survey, May 1927 (SRC-SEC-066; AV-SEC-0020). Chicago availability is inferred from national spread."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -4556,7 +4586,7 @@
       "unresolvedQuestions": [
         "Whether Chicago banks offered night depositories in 1927, and the form of the depositor's bag and key."
       ],
-      "reviewStatus": "reviewed",
+      "reviewStatus": "unreviewed",
       "occupationalAssociations": [
         "theatre manager",
         "hotel cashier",
@@ -6174,6 +6204,40 @@
       "sourceId": "SRC-SEC-008",
       "locator": "p. 117 (ss. 1255-1256)",
       "notes": "Fee as printed in 1923 (1922 code); in force in 1927 strongly-inferred. OCR text."
+    },
+    {
+      "id": "PR-SEC-0067",
+      "equipmentId": "EQ-SEC-0035",
+      "itemAsListed": "Patrolman stars",
+      "amount": 1.75,
+      "currency": "USD",
+      "unit": "each (438 ordered)",
+      "priceType": "wholesale",
+      "date": "1926-12-14",
+      "place": "Chicago",
+      "seller": "C. H. Hanson Co.",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "locator": "Journal vol. 103, 29 December 1926, p. 5080 (image n559), Business Agent's letter 14 December 1926, requisition 42684",
+      "notes": "City purchase for the Department of Police, read on the page image; confirms that the city, not the officer, supplied stars. Sergeant stars, 6 at $1.50 each, on the same order (requisition 42685)."
+    },
+    {
+      "id": "PR-SEC-0068",
+      "equipmentId": "EQ-SEC-0051",
+      "itemAsListed": "whisky (bootleg), per pint",
+      "amount": 6.0,
+      "currency": "USD",
+      "unit": "per pint",
+      "priceType": "estimate",
+      "date": "1927-03-06",
+      "place": "Chicago district",
+      "seller": null,
+      "observationType": "inferred",
+      "confidence": "weakly-inferred",
+      "sourceId": "SRC-CLO-026",
+      "locator": "Tribune 6 March 1927, image n15",
+      "notes": "Prohibition officials' figure used to value diverted permit alcohol ('With whisky selling at $6 a pint'); not an observed sale. About 12 hours at 49c."
     }
   ],
   "availabilityObservations": [
@@ -6430,6 +6494,20 @@
         "SRC-SEC-063",
         "SRC-SEC-062"
       ]
+    },
+    {
+      "id": "AV-SEC-0020",
+      "equipmentId": "EQ-SEC-0062",
+      "region": "United States",
+      "date": "1927-05",
+      "classification": "institutional",
+      "basis": "A bankers' trade journal described night depositories as installed by many banks and a recognised banking service by May 1927; town banks in Wisconsin and Ohio announced installations in June 1927 (newspaper search hits).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-066"
+      ],
+      "population": "Business depositors",
+      "notes": "UQ-240 partly answered: national spread documented; no Chicago bank's depository found."
     }
   ],
   "relationships": [
@@ -7308,6 +7386,7 @@
   ],
   "characterProfiles": [],
   "batches": [
-    "EQB-008"
+    "EQB-008",
+    "EQB-009"
   ]
 }

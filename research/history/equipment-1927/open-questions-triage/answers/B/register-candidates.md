@@ -1,5 +1,7 @@
 # Register candidates (EQT-092, package B)
 
+Merged (EQT-097, 2026-12-06): the police-uniform candidate became MIS-193; MIS-015 carries an EQT-097 update; the body-armour wording in [../../../protective-equipment/README.md](../../../protective-equipment/README.md) is revised (sale and possession only, no claim about protection); the rule-book and policewomen questions are folded into UQ-186 and UQ-189. "Chicago typewriter" stays a caution, not an entry. The research cautions are recorded in [../../../reviews/EQT-097-integration.md](../../../reviews/EQT-097-integration.md).
+
 These are proposals for the anachronism and misconception registers and for unresolved-questions.md. They are not entered. The integrator assigns IDs.
 
 ## Misconceptions
