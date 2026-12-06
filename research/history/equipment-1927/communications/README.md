@@ -1,6 +1,6 @@
 # Communications, photography and information, 1927
 
-Workstream `communications` (prefix COM), 2026-12-04. Registry file: `registry/records/communications.json` (97 equipment records, 2 of them merged into survivors; 46 sources, 77 price observations, of which 7 are `wage` from EQT-068, 13 availability observations, 92 relationships; counts after EQB-007 and review EQT-067, 2026-12-05). Register candidates are in `register-candidates.md`, artwork briefs in `../visual-reference-briefs/communications.md`, and game-design proposals in `../game-design-implications/communications.md`.
+Workstream `communications` (prefix COM), 2026-12-04. Registry file: `registry/records/communications.json` (100 equipment records, 2 of them merged into survivors; 53 sources, 87 price observations, of which 7 are `wage`, 15 availability observations, 97 relationships; counts after EQB-008, integration EQT-086, 2026-12-06). Register candidates are in `register-candidates.md`, artwork briefs in `../visual-reference-briefs/communications.md`, and game-design proposals in `../game-design-implications/communications.md`.
 
 ## Scope
 

@@ -1,6 +1,6 @@
 # Occupational equipment, Chicago 1927
 
-Status: first research pass, 2026-12-04. Workstream `occupational-equipment`, prefix OCC. Registry file: [`../registry/records/occupational-equipment.json`](../registry/records/occupational-equipment.json) (72 equipment records, 11 of them merged into survivors; 37 sources, 77 price observations, of which 15 are `wage` from EQT-068, 9 availability observations, 84 relationships; counts after EQB-007 and review EQT-067, 2026-12-05). Unreviewed. Historical and descriptive only. Nothing here is Aevor canon or an approved mechanic.
+Status: first research pass, 2026-12-04. Workstream `occupational-equipment`, prefix OCC. Registry file: [`../registry/records/occupational-equipment.json`](../registry/records/occupational-equipment.json) (74 equipment records, 11 of them merged into survivors; 39 sources, 84 price observations, of which 20 are `wage`, 10 availability observations, 86 relationships; counts after EQB-008, integration EQT-086, 2026-12-06). Unreviewed. Historical and descriptive only. Nothing here is Aevor canon or an approved mechanic.
 
 ## 1. Scope
 
@@ -53,7 +53,7 @@ Some jobs mixed patterns. A Chicago patrolman was handed his star, club and hat 
 
 ### 3.2 Private investigators and the press (EQ-OCC-0007, 0008)
 
-These records hold links and questions. They are not well sourced. Private-detective licensing is largely answered by security-and-investigation (EQ-SEC-0036): Chicago's licence ordinance was voided in City of Chicago v. O'Brien (1915), cities gained licensing power in 1919, and state licensing began only in 1937. The open part is narrower: what, if anything, the 1922 Chicago Municipal Code required of private detectives in 1927. The other open question is what credential, if any, Chicago reporters and photographers carried. The only Chicago police press pass seen is a 1986 photo-ID card. That form is an anachronism risk for art. A private detective could not lawfully display anything resembling the police star.
+These records hold links and questions. They are not well sourced. Private-detective licensing is largely answered by security-and-investigation (EQ-SEC-0036): Chicago's licence ordinance was voided in City of Chicago v. O'Brien (1915), cities gained licensing power in 1919, and state licensing began only with the act approved 26 June 1933 (amended 1937). The open part is narrower: what, if anything, the 1922 Chicago Municipal Code required of private detectives in 1927. The other open question is what credential, if any, Chicago reporters and photographers carried. The only Chicago police press pass seen is a 1986 photo-ID card. That form is an anachronism risk for art. A private detective could not lawfully display anything resembling the police star.
 
 ### 3.3 Medicine (EQ-OCC-0009, 0010)
 

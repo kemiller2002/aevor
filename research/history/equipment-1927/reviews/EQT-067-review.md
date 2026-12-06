@@ -327,3 +327,8 @@ Several file names in the review differ from the repository. `armaments.json` is
 - **R4-14 (axe and hatchet):** kept as two records. EQ-EDG-0038 covers household, trade and camp hatchets and axes; EQ-EXP-0036 covers the camp axe as expedition kit. REL-EDG-0007 (`alternative-to`) already links them, so no merge.
 - **R4-23 (salary price type):** resolved by the owner's schema decision of 2026-12-05 (`priceType: "wage"`). EQT-068 retyped PR-COM-0071 and added 42 sourced wage observations across the registry.
 - **EQ-EDG-0058:** the 'Trapper' is no longer attributed to Wade & Butcher; the description and citation now say the page does not name its maker.
+
+### 6.3 Erratum after EQB-008 (EQT-081, applied in EQT-086, 2026-12-06)
+
+- **§2 row 7 (White Flyer trap):** the verdict "correct" was wrong. The page image shows the White Flyer practice trap at $7.50; $4.10 is the F.O.B.-factory price of a barrel of targets. PR-ARM-0043 now reads $7.50.
+- **R4-15 / §6.2 item 2:** EQT-081 checked 82 V.L.&A. prices against page images: 73 confirmed, 8 prices and 1 page corrected (PR-ARM-0043, -0048, -0068; PR-EXP-0044, -0046, -0053; PR-EDG-0069, -0070; PR-PRO-0038's page). See [EQT-086-integration.md](EQT-086-integration.md).

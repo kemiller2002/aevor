@@ -45,11 +45,11 @@ Clothing is background that the fiction reads socially. It can open or close doo
 
 Law shapes how characters acquire, carry and explain things. It works through access, risk and records, never as a dice modifier.
 
-- **Knives and pistols in Chicago.** The city line is the default: concealed carry of any knife, razor, dagger, dirk or bowie knife is an offence in itself, and buying a pistol, bowie knife or dirk needs a licensed dealer and a police permit. The 1925 Illinois act applies on top.
+- **Knives and pistols in Chicago.** The city line is the default (confirmed by the owner on 2026-12-06 after a 1928 city legal opinion on the ordinance's catch-all wording was found; GMs may treat an ordinary pocket or hunting knife as a grey area): concealed carry of any knife, razor, dagger, dirk or bowie knife is an offence in itself, and buying a pistol, bowie knife or dirk needs a licensed dealer and a police permit. The 1925 Illinois act applies on top.
 - **Non-citizens.** Sales of concealable firearms to non-citizens were banned. This is a setting fact that shapes how a character can acquire things.
 - **Blunt weapons.** Blackjacks, slung-shots and brass knuckles were contraband.
-- **Police.** Police characters are not issued a blackjack by default; one may be part of a character's personal kit. The 1927 Chicago police were motorised but had no radio dispatch. Thompsons were departmental weapons only from November 1927. Policewomen were few. Black officers served, and no numbers are invented for them.
-- **Fortune-telling.** Paid fortune-telling is lawful commerce in Chicago (no city provision has been found for 1918–28) and subject to fraud law. The state position is open.
+- **Police.** Police characters are not issued a blackjack by default; one may be part of a character's personal kit. The 1925 Illinois act banned carrying or possessing a blackjack outright and no exemption for officers has been found, so an officer's blackjack was unlawful but tolerated in practice: a risk if exposed (owner, 2026-12-06). The 1927 Chicago police were motorised but had no radio dispatch. Thompsons were departmental weapons only from November 1927. Policewomen were few. Black officers served, and no numbers are invented for them.
+- **Fortune-telling.** Paid fortune-telling was a state offence in 1927 under a 1917 Illinois act (fines up to $500, or $200 for advertising it); ministers and Spiritualist mediums were exempt, and Chicago's lawyer told police to charge under the state act. Readers still advertised and worked openly. In play it is illegal and a risk, not an everyday prosecution: how often the act was enforced is not documented (owner, 2026-12-06).
 - **Drivers.** No licence existed for private drivers. Drivers for hire and paid chauffeurs were licensed.
 
 ## 8. Content defaults (OD-GDI-09 and related)

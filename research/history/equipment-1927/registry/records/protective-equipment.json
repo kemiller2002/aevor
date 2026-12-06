@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "protective-equipment",
   "prefix": "PRO",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-PRO-001",
@@ -10,12 +10,12 @@
       "title": "Helmets and Body Armor in Modern Warfare",
       "publicationDate": "1920",
       "sourceType": "secondary-scholarly",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/helmetsbodyarmor00dean",
       "summary": "Survey by the curator of arms and armor at the Metropolitan Museum, who chaired the wartime US armor committee and held a major's commission in the Ordnance Department. Covers historic armor weights, pre-war 'bullet-proof' inventions and theatrical demonstrations (Zeglin silk, 1897), British commercially sold body shields with prices, US helmet production (Brodie pattern copy, manganese steel, makers, quantities), US experimental helmets and body armor (Brewster shield, Ordnance heavy breastplate), and silk 'soft armor' tests.",
       "reliability": "High for WWI technical and procurement facts: the author ran or witnessed many of the tests. Prices are given in round US dollars as asides.",
-      "limitations": "Read through the archive.org OCR text of specific pages, not page images. Written 1918-1920; says nothing about civilian or police use in the 1920s. Author was an advocate of armor, which may colour judgements of practicality.",
+      "limitations": "Read through the archive.org OCR text of specific pages, not page images. Written 1918-1920; says nothing about civilian or police use in the 1920s. Author was an advocate of armor, which may colour judgements of practicality. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 61-63 (Kelly, pre-war bullet-proof inventions, Zeglin 1897); pp. 102, 111-125 (British commercial body shields, prices, weights); pp. 195-198 (US helmet production and description); pp. 210-212, 242-244 (Armor Committee, Brewster body shield); pp. 289-293 (silk armor, Zeglin, Cheney tests)",
       "geography": "United States, Britain, France, Germany"
     },
@@ -161,12 +161,12 @@
       "title": "Illinois Workmen's Compensation Law ... and Statutes Regulating Employers, including Safety Acts",
       "publicationDate": "1916",
       "sourceType": "primary-legislation",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/illinoisworkmens00walgiala",
       "summary": "Compilation of the Illinois Workmen's Compensation Act of 1913 as amended to 1915 (elective act; presumed acceptance and abrogated defences in 'extra-hazardous' occupations), the Health, Safety and Comfort ('Safety') Act of 1915 (machine guarding, exhaust of injurious dust and fumes), and the Occupational Disease Act of 1911, which required employers in lead, brass, zinc and similar processes to furnish working clothing and 'adequate and approved respirators' without cost to the employee, with monthly medical examinations.",
       "reliability": "High for the statute texts as of 1916.",
-      "limitations": "Statutes as of 1916; amendments between 1916 and 1927 were not checked. Read the OCR text of the statute pages.",
+      "limitations": "Statutes as of 1916; amendments between 1916 and 1927 were not checked. Read the OCR text of the statute pages. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "Workmen's Compensation Act ss. 1-3 (pp. 8-10); Safety Act ss. 1, 12 (pp. 335-343); Occupational Disease Act ss. 1-8 (pp. 361-364)",
       "geography": "Illinois"
     },
@@ -472,6 +472,21 @@
       "reliability": "Illustrative comparison only.",
       "limitations": "The $40 figure is an illustration, not a measured average. No longer used as a price yardstick in this workstream: review EQT-040 (R1-03) made the reference rates in historical-economics.md section 4.1 the only yardstick. Kept for the record.",
       "geography": "Great Lakes region"
+    },
+    {
+      "id": "SRC-PRO-033",
+      "authorOrInstitution": "Daily Worker (Chicago)",
+      "title": "'Wives of Firemen Are Worst Sufferers Under 24-Hour-Day'",
+      "publicationDate": "1924-01-21",
+      "locator": "p. 4",
+      "url": "https://archive.org/details/per_daily-worker_1924-01-21_1_318",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "pages-read",
+      "summary": "Interview-based article on Chicago firemen: start at $1,640 a year, $2,000 after two and a half years; 24 hours on, 24 off. Firemen 'have to buy our uniforms, pay for bedding at the fire station, buy helmets and rubber coats and fire clothes'; uniform pants $9 or $10; 'the city gives us a hose and axes'; meals away from home about $25 a month, bedding about $4 a month.",
+      "reliability": "Communist Party daily with a labour-grievance purpose; the facts on who paid for gear are specific and plausible but uncorroborated.",
+      "limitations": "1924, three years before the target year; pay rates were raised by 1927 (SRC-ECO-007). Page image checked for the passages used."
     }
   ],
   "equipment": [
@@ -534,7 +549,7 @@
         "Retail price of a plated police vest in the 1920s: not found.",
         "Read the LOC National Photo Company record LC-DIG-hec-43388 (1923 test) and the Papers Past 1929 item."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "bullet-proof vest",
         "armored vest",
@@ -638,7 +653,7 @@
         "Was Zeglin still selling vests in 1927, and where?",
         "Resolve the $80 (Dean) versus $800 (Wikipedia, citing Culture.pl) price conflict; the $800 figure may be a misreading or a different product."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "Zeglen vest",
         "silk bullet-proof costume"
@@ -710,7 +725,7 @@
         "Find a dated catalog or advertisement of the Detective Publishing Company offering the vest, with price.",
         "Confirm whether the model was on sale by 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "wool suiting",
         "steel plates",
@@ -765,7 +780,7 @@
       "unresolvedQuestions": [
         "Were surplus or souvenir WWI breastplates sold in Chicago in the 1920s?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "manganese steel",
         "chrome-nickel steel",
@@ -828,7 +843,7 @@
       "unresolvedQuestions": [
         "None for Aevor purposes beyond whether souvenirs reached Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "steel plates",
         "layered tissue, linen, cotton and silk hardened with resin (Chemico)",
@@ -871,7 +886,7 @@
       "unresolvedQuestions": [
         "Find a period newspaper, court exhibit or police report describing a padded vest taken from a criminal before 1930."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "misconceptions": [
         "Treat the popular image of every 1920s gangster in a bullet-proof vest as unproven."
       ]
@@ -908,7 +923,7 @@
         "Was the M1917 sold as surplus to the public in the 1920s, at what price, and through which dealers?",
         "Did any Chicago police or fire units use surplus steel helmets in 1927? No evidence found."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "doughboy helmet",
         "tin hat",
@@ -1000,7 +1015,7 @@
       "unresolvedQuestions": [
         "Find a 1920s Chicago veterans' or museum display, or a dealer listing, of captured helmets."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "steel"
       ],
@@ -1048,7 +1063,7 @@
         "Were Hard Boiled hats used in Illinois coal mines or Chicago construction and steel by 1927?",
         "Read the NMAH object record and a 1920s Bullard catalog."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "Hard Boiled hat",
         "hard-boiled hat"
@@ -1094,7 +1109,7 @@
       "canonicalName": "Employer-mandated hard hats on construction sites",
       "category": "protective-equipment",
       "subcategory": "helmets",
-      "description": "Required wearing of hard hats by all workers on a job, first recorded by the source read at Boulder (Hoover) Dam in 1931 and the Golden Gate Bridge in 1933. Recorded to prevent anachronism: in 1927 Chicago, construction and steel workers wore cloth caps and felt hats. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
+      "description": "Required wearing of hard hats by all workers on a job, first recorded by the source read at Boulder (Hoover) Dam in 1931 and the Golden Gate Bridge in 1933. Recorded to prevent anachronism: before the mandates, construction workers generally wore cloth caps or felt hats (inference; no 1927 Chicago headwear source was read). Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
       "introduction": {
         "date": "1931",
         "note": "First employer requirement per SRC-PRO-023."
@@ -1116,7 +1131,7 @@
       "unresolvedQuestions": [
         "Check whether any Chicago employer required head protection before 1931 (for example steel mills or shipyards)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "No rows of hard-hatted workers in 1927 street or factory scenes."
       ]
@@ -1179,7 +1194,7 @@
         "What share of Chicago metalworkers had their own goggles in 1927?",
         "Did the Illinois Department of Labor require goggles for any process in 1927? None found in the 1915 Safety Act text."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "safety goggles",
         "eye protectors",
@@ -1251,7 +1266,7 @@
       "unresolvedQuestions": [
         "How widely were laminated lenses used in 1927 compared with heat-treated glass?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "glass",
         "celluloid"
@@ -1304,7 +1319,7 @@
       "unresolvedQuestions": [
         "Readable 1927 retail prices: the Wards OCR shows figures between 35 cents and $2.59 on the goggle page but they could not be matched to items."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "white metal or celluloid frame",
         "glass lenses (amber, green, smoked, clear)",
@@ -1354,7 +1369,7 @@
       "unresolvedQuestions": [
         "Which Chicago dealers besides Spalding supplied flying gear to Chicago airfields in 1927?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "glass or safety lenses",
         "leather",
@@ -1411,7 +1426,7 @@
       "unresolvedQuestions": [
         "Separate retail price of welding goggles in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "materials": [
         "dark filter glass",
         "metal or fibre eyecups",
@@ -1474,7 +1489,7 @@
       "unresolvedQuestions": [
         "Price of a welding helmet in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "materials": [
         "vulcanised fibre",
         "filter glass",
@@ -1505,7 +1520,7 @@
       "canonicalName": "Industrial dust respirators",
       "category": "protective-equipment",
       "subcategory": "respiratory",
-      "description": "Half-masks covering nose and mouth, with filters of sponge, paper, felt or cloth in a rubber or metal body, sold for dusty trades and farm work. The Bureau of Mines (1926) found that representative industrial respirators removed only 5-33 per cent of tobacco smoke and about 9-70 per cent of fine silica dust in laboratory tests, although the same summary reports that better filters existed: a flat felt filter of the Fogler type removed about 97 per cent and a gas-mask canister with cotton filters about 63 per cent; were hot, irritated the skin and resisted breathing, and that workers often preferred handkerchiefs, rags or nothing. Mail-order catalogs sold rubber respirators to the general public; Sears in 1928 addressed them to threshermen and workmen exposed to dust. Illinois law from 1911 required employers in lead, brass and zinc processes to furnish 'adequate and approved respirators' free of charge. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
+      "description": "Half-masks covering nose and mouth, with filters of sponge, paper, felt or cloth in a rubber or metal body, sold for dusty trades and farm work. The Bureau of Mines (1926) found that representative industrial respirators removed only 5-33 per cent of tobacco smoke and about 9-70 per cent of fine silica dust in laboratory tests, although the same summary reports that better filters existed: a flat felt filter of the Fogler type removed about 97 per cent and a gas-mask canister with cotton filters about 63 per cent. The same summary reports that respirators were hot, irritated the skin and resisted breathing, and that workers often preferred handkerchiefs, rags or nothing. Mail-order catalogs sold rubber respirators to the general public; Sears in 1928 addressed them to threshermen and workmen exposed to dust. Illinois law from 1911 required employers in lead, brass and zinc processes to furnish 'adequate and approved respirators' free of charge. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
       "introduction": {
         "date": null,
         "note": "Long established; 'used in various forms for generations' (SRC-PRO-006)."
@@ -1544,7 +1559,7 @@
         "Retail price of a mail-order respirator in 1927 (OCR unreadable).",
         "How was the 1911 Illinois respirator requirement enforced in Chicago by 1927?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "respirator",
         "dust respirator",
@@ -1617,7 +1632,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "cotton handkerchief",
         "flannel",
@@ -1674,7 +1689,7 @@
         "Retail surplus price of an Army gas mask in the 1920s.",
         "Date of the Chicago rag-shop fire."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "Army gas mask",
         "box respirator"
@@ -1737,7 +1752,7 @@
       "unresolvedQuestions": [
         "Did the Chicago Fire Department buy Universal or Fireman's masks by 1927?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "rubber face piece (Tissot type)",
         "sheet-metal canister",
@@ -1777,7 +1792,7 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "unknown",
-        "basis": "Issued to fire department rescue squads (SRC-PRO-021 for Washington). Chicago Fire Department holdings not found.",
+        "basis": "Issued to fire department rescue squads (SRC-PRO-021 for Washington). Chicago squads used oxygen apparatus (Paul type, replaced by McCaa type in 1926, four per squad: SRC-OCC-027, EQ-PRO-0062); Chicago holdings of canister masks not found.",
         "geographicNotes": "Washington, D.C. evidence only."
       },
       "confidence": "independently-corroborated",
@@ -1796,7 +1811,7 @@
       "unresolvedQuestions": [
         "Chicago Fire Department annual reports for 1926-1928: gas masks, rescue squads, smoke helmets."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "weight": "About 5.5 lb complete (SRC-PRO-008).",
       "typicalOwners": [
         "fire department rescue squads"
@@ -1849,7 +1864,7 @@
       "unresolvedQuestions": [
         "Number and make of apparatus at the Illinois stations in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "breathing apparatus",
         "rescue apparatus",
@@ -1913,7 +1928,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "leather or rubber body",
         "sponge",
@@ -1957,7 +1972,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "canvas or leather hood",
         "window",
@@ -2004,7 +2019,7 @@
       "unresolvedQuestions": [
         "Construction and filter material of the mask."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "welders",
         "brazers"
@@ -2048,7 +2063,7 @@
       "unresolvedQuestions": [
         "Readable prices for a standard horsehide work glove in 1927 (OCR garbled)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "chrome-tanned horsehide",
         "split cowhide",
@@ -2099,7 +2114,7 @@
       "unresolvedQuestions": [
         "Price (OCR unreadable)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "horsehide",
         "split cowhide",
@@ -2141,7 +2156,7 @@
       "unresolvedQuestions": [
         "Construction and price; use by Chicago steel and foundry workers."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "asbestos cloth",
         "leather (palms, unverified)"
@@ -2184,7 +2199,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "rubber"
       ],
@@ -2229,7 +2244,7 @@
         "Confirm the Act remained in force unchanged in 1927 and find factory inspection reports on its enforcement in Chicago.",
         "Read the Act in a 1927 compilation (Cahill's or Smith-Hurd Illinois Revised Statutes) to confirm the 1927 legal position; everything here is the law as printed in 1916 (review EQT-040, R1-13)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "employers in lead, paint, brass and smelting trades"
       ],
@@ -2266,7 +2281,7 @@
         "Find a 1920s welding supply catalog or the Welding Engineer advertisements listing leather aprons and sleeves, with prices.",
         "Did Chicago steel mills issue leather or asbestos aprons in 1927?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "chrome leather (unverified)"
       ]
@@ -2279,24 +2294,30 @@
       "canonicalName": "Firefighter's helmet, coat and boots",
       "category": "protective-equipment",
       "subcategory": "firefighting",
-      "description": "City firemen's personal protective clothing in the 1920s. The sources read for this pass describe fire department breathing protection but not helmets, coats or boots, so this category is recorded as unverified. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
+      "description": "City firemen's personal protective clothing in the 1920s. A 1924 Chicago account (a partisan labour paper) says firemen bought their own uniforms, helmets, rubber coats, fire clothes and boots, while the city supplied hose and axes; makers, types and prices of helmets and coats were not found. Historical protective claims are historical: nothing here says this equipment would protect anyone today.",
       "introduction": {
         "date": null,
         "note": "Not dated from sources read."
       },
       "availability": {
-        "classification": "unverified",
-        "existedIn1927": "unknown",
-        "chicagoAvailability": "unknown",
-        "basis": "No source read describes 1920s Chicago firefighter helmets, coats or boots."
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "A 1924 Chicago report says firemen bought their own uniforms, helmets, rubber coats and fire clothes; the city supplied hose and axes (SRC-PRO-033, Daily Worker, partisan). Types, makers and prices of helmets and coats remain unread."
       },
-      "confidence": "unverified",
-      "citations": [],
-      "unresolvedQuestions": [
-        "Read Chicago Fire Department annual reports for 1926-1928 and a 1920s fire equipment catalog for helmet, coat and boot types, materials and who paid for them.",
-        "Did Chicago firemen buy their own helmets and coats, or were they issued?"
+      "confidence": "strongly-inferred",
+      "citations": [
+        {
+          "sourceId": "SRC-PRO-033",
+          "locator": "p. 4",
+          "supports": "Firemen bought helmets, rubber coats and uniforms; pants $9-10"
+        }
       ],
-      "reviewStatus": "unreviewed",
+      "unresolvedQuestions": [
+        "Helmet and coat types, makers and prices in 1927 Chicago (lead: Fire Engineering 1926-27 advertisements; CFD annual reports).",
+        "Did the 1927 pay rise change who paid for gear?"
+      ],
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "fire-service"
       ]
@@ -2347,7 +2368,7 @@
         "Chicago Police Department annual reports and city council proceedings for 1925-1930: purchases of vests, armored cars, steel shields or gas equipment.",
         "Riot equipment used in 1919 and 1920s strikes."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "police"
       ]
@@ -2369,7 +2390,7 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Spalding catalog with a Chicago store at 211 South State Street (SRC-PRO-004); Wards index lists football helmets (SRC-PRO-003)."
+        "basis": "Spalding catalog with a Chicago store at 211 South State Street (SRC-PRO-004); Wards index lists football helmets (SRC-PRO-003). Spalding's catalogue names the firm's own Chicago store at 211 South State Street, so Chicago availability is documented (EQT-088 rule for R5-A-29: a catalogue that names the seller's Chicago store or branch counts as Chicago evidence, as for the K&E Chicago branch in R5-C-03); the prices are national list prices."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2392,7 +2413,7 @@
       "unresolvedQuestions": [
         "Mail-order price of a cheap football helmet in 1927 (Wards page not located in OCR)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "head harness",
         "head guard",
@@ -2435,8 +2456,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Spalding catalog with Chicago store (SRC-PRO-004)."
+        "chicagoAvailability": "documented",
+        "basis": "Spalding catalog with Chicago store (SRC-PRO-004). Spalding's catalogue names the firm's own Chicago store at 211 South State Street, so Chicago availability is documented (EQT-088 rule for R5-A-29: a catalogue that names the seller's Chicago store or branch counts as Chicago evidence, as for the K&E Chicago branch in R5-C-03); the prices are national list prices."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2447,7 +2468,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "rubber",
         "leather",
@@ -2474,8 +2495,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Spalding catalog (SRC-PRO-004)."
+        "chicagoAvailability": "documented",
+        "basis": "Spalding catalog (SRC-PRO-004). Spalding's catalogue names the firm's own Chicago store at 211 South State Street, so Chicago availability is documented (EQT-088 rule for R5-A-29: a catalogue that names the seller's Chicago store or branch counts as Chicago evidence, as for the K&E Chicago branch in R5-C-03); the prices are national list prices."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2486,7 +2507,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "fibre",
         "felt",
@@ -2529,7 +2550,7 @@
       "unresolvedQuestions": [
         "Check the page image to assign prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "welded steel wire",
         "leather",
@@ -2564,8 +2585,8 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Spalding catalog with Chicago store (SRC-PRO-004); Wards index lists boxing gloves (SRC-PRO-002)."
+        "chicagoAvailability": "documented",
+        "basis": "Spalding catalog with Chicago store (SRC-PRO-004); Wards index lists boxing gloves (SRC-PRO-002). Spalding's catalogue names the firm's own Chicago store at 211 South State Street, so Chicago availability is documented (EQT-088 rule for R5-A-29: a catalogue that names the seller's Chicago store or branch counts as Chicago evidence, as for the K&E Chicago branch in R5-C-03); the prices are national list prices."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2581,7 +2602,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "sheepskin or wine leather",
         "hair padding"
@@ -2626,7 +2647,7 @@
       "unresolvedQuestions": [
         "Confirm the date from a primary patent or Riddell catalog."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "No plastic helmets or face bars in 1927 football scenes."
       ]
@@ -2647,8 +2668,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Spalding catalog with Chicago store (SRC-PRO-004)."
+        "chicagoAvailability": "documented",
+        "basis": "Spalding catalog with Chicago store (SRC-PRO-004). Spalding's catalogue names the firm's own Chicago store at 211 South State Street, so Chicago availability is documented (EQT-088 rule for R5-A-29: a catalogue that names the seller's Chicago store or branch counts as Chicago evidence, as for the K&E Chicago branch in R5-C-03); the prices are national list prices."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2659,7 +2680,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "leather",
         "fur",
@@ -2696,8 +2717,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Spalding catalog (SRC-PRO-004)."
+        "chicagoAvailability": "documented",
+        "basis": "Spalding catalog (SRC-PRO-004). Spalding's catalogue names the firm's own Chicago store at 211 South State Street, so Chicago availability is documented (EQT-088 rule for R5-A-29: a catalogue that names the seller's Chicago store or branch counts as Chicago evidence, as for the K&E Chicago branch in R5-C-03); the prices are national list prices."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2710,7 +2731,7 @@
       "unresolvedQuestions": [
         "Who used hard leather helmets in 1927: racing drivers, motorcycle racers, polo players or pilots?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "molded sole leather"
       ],
@@ -2734,8 +2755,8 @@
       "availability": {
         "classification": "rare",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Single catalog listing (SRC-PRO-004); high price suggests few buyers."
+        "chicagoAvailability": "documented",
+        "basis": "Single catalog listing (SRC-PRO-004); high price suggests few buyers. Spalding's catalogue names the firm's own Chicago store at 211 South State Street, so Chicago availability is documented (EQT-088 rule for R5-A-29: a catalogue that names the seller's Chicago store or branch counts as Chicago evidence, as for the K&E Chicago branch in R5-C-03); the prices are national list prices."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -2748,7 +2769,7 @@
       "unresolvedQuestions": [
         "What were the 1927 'oxygen mask' and 'oxygen helmet' and who used them (high-altitude flyers)?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer"
       ]
@@ -2789,7 +2810,7 @@
       "unresolvedQuestions": [
         "Read the Art Institute's Harding collection history; was the collection visible to visitors in 1927?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "steel",
         "leather straps",
@@ -2835,7 +2856,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "government-issued"
       ],
@@ -2848,7 +2869,7 @@
       "temporalClass": "primary",
       "canonicalName": "Fencing mask (foil and sabre)",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "A wire-mesh mask covering the face, with padded bib and back strap. Von Lengerke & Antoine of Chicago sold imported French masks: a 'heavy fencing foil and sabre mask' of fine mesh that 'covers all parts', with padded spring and padded throat protection ($3.75), and a lighter foil mask with front and rear protection and double-padded front ($2.50). The foil, broadsword and glove are recorded in the edged-weapons workstream (EQ-EDG-0031, EQ-EDG-0059).",
       "introduction": {
         "date": "1880",
@@ -2886,7 +2907,7 @@
       "unresolvedQuestions": [
         "Chicago fencing clubs in 1927 not researched."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0046",
@@ -2895,8 +2916,8 @@
       "temporalClass": "primary",
       "canonicalName": "Fencing plastron (padded fencing jacket front)",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
-      "description": "A padded protector for the fencer's chest and sword arm: an olive-leather front with flexible quilted felt padding and a fabric-lined back, fastened by adjustable stock-leather straps and loops. Von Lengerke & Antoine of Chicago sold men's single ($4.50) and double ($5.50) plastrons and a ladies' double plastron ($6.00), so women fenced in Chicago clubs as well.",
+      "subcategory": "sporting-protection",
+      "description": "A padded protector for the fencer's chest and sword arm: an olive-leather front with flexible quilted felt padding and a fabric-lined back, fastened by adjustable stock-leather straps and loops. Von Lengerke & Antoine of Chicago sold men's single ($4.50) and double ($5.50) plastrons and a ladies' double plastron ($6.00), so the shop expected women customers.",
       "introduction": {
         "date": "1880",
         "note": "Approximate.",
@@ -2931,7 +2952,7 @@
       "unresolvedQuestions": [
         "None significant."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0047",
@@ -2940,8 +2961,8 @@
       "temporalClass": "primary",
       "canonicalName": "Boxing helmet (sparring head guard)",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
-      "description": "A leather sparring helmet: 7-ounce tan cowhide sewn with waxed cord, two wide straps over the crown, a front piece coming down over the eyebrows, perforated ear pieces lined with white asbestos felt, and an elastic chin strap with a nickel slip buckle ($5.00 at Von Lengerke & Antoine, Chicago). Spalding listed boxers' head guards in its 1927 catalogue. Worn in gymnasium sparring, not in professional bouts.",
+      "subcategory": "sporting-protection",
+      "description": "A leather sparring helmet: 7-ounce tan cowhide sewn with waxed cord, two wide straps over the crown, a front piece coming down over the eyebrows, perforated ear pieces lined with white asbestos felt, and an elastic chin strap with a nickel slip buckle ($5.00 at Von Lengerke & Antoine, Chicago). Spalding listed boxers' head guards in its 1927 catalogue. Made for sparring (inference from the catalogue descriptions).",
       "introduction": {
         "date": "1910",
         "note": "Approximate.",
@@ -2977,7 +2998,7 @@
       "citations": [
         {
           "sourceId": "SRC-EXP-003",
-          "locator": "about p. 69",
+          "locator": "p. 75 (leaf n38)",
           "supports": "Boxing helmet description and price"
         },
         {
@@ -2989,7 +3010,7 @@
       "unresolvedQuestions": [
         "Spalding's head-guard price was not read cleanly."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0048",
@@ -3002,7 +3023,7 @@
         "suspensory"
       ],
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "Groin protection for athletes: padded aluminum abdominal protectors on a 6-inch elastic belt 'for football players' ($3.50; narrow belt $3.00), an aluminum cup to wear under an ordinary jock strap ($2.25), elastic jockey-strap suspensories and three-button snap supporters ($1.25), and the 'Black Tom' wrestling supporter, 'the only safe supporter for wrestlers and boxers' ($1.50), all at Von Lengerke & Antoine of Chicago.",
       "introduction": {
         "date": "1900",
@@ -3043,7 +3064,7 @@
       "unresolvedQuestions": [
         "None significant."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0049",
@@ -3052,7 +3073,7 @@
       "temporalClass": "primary",
       "canonicalName": "Football padded pants (hip, kidney and thigh pads)",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "Canvas (army duck) football pants with built-in protection: a kidney and spine pad, felt hip pads, fibre thigh guards and felt knee pads. Von Lengerke & Antoine of Chicago described pants with a pad 'to protect end of spine', 'extra long white felt hip pads' and 'extra large white felt knee pads'; Spalding's 8-ounce duck pants with fibre hip pads, solid thigh guards and felt knee pads cost $15.00 a pair, or $10.50 without hip and kidney pads; Sears sold football pants with hip, kidney and thigh pads by mail.",
       "introduction": {
         "date": "1905",
@@ -3100,7 +3121,7 @@
       "unresolvedQuestions": [
         "Von Lengerke & Antoine prices for the pants are lost in the OCR."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0050",
@@ -3109,7 +3130,7 @@
       "temporalClass": "primary",
       "canonicalName": "Ice hockey goalkeeper's leg guards and gloves",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "Padded protection for the hockey goalkeeper: a goalkeeper's glove of chocolate horsehide with tufted palm, leather finger pads and hair stuffing; goalkeepers' leg guards of white leather with heavy roll knee pads, wing pads over calf and shin, ankle pads and a thigh pad (Spalding's patented design); and a felt body protector with padded leather 'stomach protection'. Spalding listed them on its July 1927 ice-hockey pages, with field-hockey goalkeepers' gloves and leg guards.",
       "introduction": {
         "date": "1910",
@@ -3119,8 +3140,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Spalding's July 1927 catalogue (SRC-PRO-004) lists a Chicago store at 211 South State Street, but its pages are national list prices; Chicago availability is inferred. Von Lengerke & Antoine of Chicago offered 'complete equipment for ice hockey. Write for prices.'"
+        "chicagoAvailability": "documented",
+        "basis": "Spalding's July 1927 catalogue (SRC-PRO-004) lists a Chicago store at 211 South State Street; its pages are national list prices. Von Lengerke & Antoine of Chicago offered 'complete equipment for ice hockey. Write for prices.' Spalding's catalogue names the firm's own Chicago store at 211 South State Street, so Chicago availability is documented (EQT-088 rule for R5-A-29: a catalogue that names the seller's Chicago store or branch counts as Chicago evidence, as for the K&E Chicago branch in R5-C-03); the prices are national list prices."
       },
       "materials": [
         "horsehide",
@@ -3151,7 +3172,7 @@
       "unresolvedQuestions": [
         "Prices for the leg guards are garbled in the OCR."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0051",
@@ -3160,7 +3181,7 @@
       "temporalClass": "primary",
       "canonicalName": "Soccer and field hockey shin guards",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "Light shin protection worn under or over stockings: Spalding's soccer shin guards, canvas-covered with reed padding and a leather tongue, worn inside the stockings ($1.35 a pair); field-hockey guards of black leather cloth with six canes, ankle pads and instep straps, sold by Von Lengerke & Antoine of Chicago with a genuine-leather pattern 'used by the star English players'.",
       "introduction": {
         "date": "1890",
@@ -3203,7 +3224,7 @@
       "unresolvedQuestions": [
         "The Von Lengerke & Antoine field-hockey price is ambiguous in the OCR and not recorded."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0052",
@@ -3212,7 +3233,7 @@
       "temporalClass": "primary",
       "canonicalName": "Athletic knee pads (basketball and roll pads)",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "Padded knee protectors for basketball and indoor games: Ward's 'Padded Roll Knee Pads', a hair-stuffed roll faced with black leather on top and bottom elastic bands, 'used by many of the leading basketball teams', at $1.09 a pair plus postage; Spalding also listed knee pads.",
       "introduction": {
         "date": "1900",
@@ -3255,7 +3276,7 @@
       "unresolvedQuestions": [
         "None significant."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0053",
@@ -3313,7 +3334,7 @@
       "unresolvedQuestions": [
         "Price not legible in the OCR."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0054",
@@ -3322,7 +3343,7 @@
       "temporalClass": "primary",
       "canonicalName": "Athletic eye protector for spectacle wearers",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "A guard for basketball and other players who wore glasses: a cage of black-enamelled light steel wire with hair-stuffed leather padding on a 0.75-inch elastic head strap, 'designed principally for players who wear glasses' and said not to interfere with vision ($3.50 at Von Lengerke & Antoine, Chicago).",
       "introduction": {
         "date": "1920",
@@ -3359,7 +3380,7 @@
       "unresolvedQuestions": [
         "Introduction date unknown."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0055",
@@ -3368,7 +3389,7 @@
       "temporalClass": "primary",
       "canonicalName": "Shooter's ear protector (Elliott celluloid ear plug)",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "A celluloid ear plug 'provided with canal and by-ways' and held in place by two soft rubber discs, one size, sold 'for trap and rifle shooters and all subjected to harsh and shrill noises' to protect the ear drum ($1.00 a pair postpaid at Von Lengerke & Antoine, Chicago).",
       "introduction": {
         "date": "1910",
@@ -3395,7 +3416,7 @@
         "mail-order"
       ],
       "misconceptions": [
-        "Hearing protection existed in 1927 but was rarely used; most shooters wore none."
+        "Hearing protectors were sold in 1927; how widely shooters used them is not documented."
       ],
       "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved): no representation.",
       "confidence": "directly-documented",
@@ -3409,7 +3430,7 @@
       "unresolvedQuestions": [
         "None significant."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0056",
@@ -3418,7 +3439,7 @@
       "temporalClass": "primary",
       "canonicalName": "Shooter's hand protector and finger guard",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "Leather sleeves laced onto a shotgun barrel 'to protect the hand from heated or very cold barrels' (Heikes' hand protector, 6-inch $1.25, 9-inch $1.50), a kid-chamois shooting glove, and soft rubber finger guards against bruising on the trigger guard (35 cents), sold by Von Lengerke & Antoine of Chicago to trapshooters.",
       "introduction": {
         "date": "1900",
@@ -3459,7 +3480,7 @@
       "unresolvedQuestions": [
         "None significant."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0057",
@@ -3468,7 +3489,7 @@
       "temporalClass": "primary",
       "canonicalName": "Athletic braces and supporters (ankle, wrist, thumb, knee)",
       "category": "protective-equipment",
-      "subcategory": "sports-protection",
+      "subcategory": "sporting-protection",
       "description": "Leather and elastic supports against sprains: thumb-and-wrist supporters of strap leather for right or left hand ($1.00 at Von Lengerke & Antoine, Chicago), Spalding's tan-leather ankle supporters with no seam at the ankle, sheepskin braces, rubber and elastic bandages and knee braces 'molded to fit knee', with liniments for 'charlie horse, bruises and bumps'.",
       "introduction": {
         "date": "1900",
@@ -3512,7 +3533,7 @@
       "unresolvedQuestions": [
         "Spalding prices garbled in the OCR."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0058",
@@ -3556,7 +3577,7 @@
       "unresolvedQuestions": [
         "Price not extracted."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0059",
@@ -3605,7 +3626,7 @@
       "unresolvedQuestions": [
         "No Chicago Fire Department equipment list was read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0060",
@@ -3654,7 +3675,7 @@
       "unresolvedQuestions": [
         "Canister prices were not found."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-PRO-0061",
@@ -3698,7 +3719,49 @@
       "unresolvedQuestions": [
         "Station founding dates were not read; 1910 is approximate."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "EQ-PRO-0062",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Squad company oxygen breathing apparatus (McCaa type)",
+      "category": "protective-equipment",
+      "subcategory": "firefighting",
+      "description": "Self-contained oxygen breathing apparatus carried by Chicago Fire Department squad companies. In 1926 the squads changed from the Paul type to the McCaa type, four McCaa sets to a squad. This was rescue-squad equipment, not every fireman's kit. Described historically only; nothing here says the equipment would protect anyone today.",
+      "introduction": {
+        "date": "1926",
+        "note": "Date the McCaa type replaced the Paul type in Chicago squads."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mayor's message, 3 November 1926 (SRC-OCC-027)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "supports": "Squad oxygen apparatus changed from Paul to McCaa, four per squad",
+          "locator": "Journal 3 Nov 1926, pp. 4550-4552"
+        }
+      ],
+      "unresolvedQuestions": [
+        "How often Chicago squads used the apparatus at fires in 1927 (lead: CFD annual report 1927)."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "reviewStatus": "reviewed",
+      "typicalOwners": [
+        "Chicago Fire Department squad companies"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "misconceptions": [
+        "That every Chicago fireman had a mask: four sets per squad company (ANA-062, MIS-105)."
+      ]
     }
   ],
   "priceObservations": [
@@ -4059,7 +4122,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0022",
@@ -4076,7 +4139,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0023",
@@ -4093,7 +4156,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0024",
@@ -4110,7 +4173,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0025",
@@ -4127,7 +4190,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0026",
@@ -4144,7 +4207,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0027",
@@ -4161,7 +4224,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0028",
@@ -4178,7 +4241,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0029",
@@ -4195,7 +4258,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-PRO-004",
       "locator": "p. 80",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread.",
+      "notes": "Page image checked (EQT-087). Nos. 11-18 range $8.00-$12.00.",
       "amountHigh": 12
     },
     {
@@ -4207,13 +4270,13 @@
       "unit": "each",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-PRO-002",
-      "locator": null,
-      "notes": "The $3.25 figure appears next to the professional league mask in scrambled OCR columns; assignment to this item is uncertain. Shipping extra. Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "locator": "p. 463 (leaf n466)",
+      "notes": "Shipping extra. Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0031",
@@ -4224,13 +4287,13 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
-      "confidence": "weakly-inferred",
+      "confidence": "directly-documented",
       "sourceId": "SRC-PRO-002",
-      "locator": null,
-      "notes": "Assignment of $5.85 to the leg guards is uncertain in scrambled OCR. Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "locator": "p. 463 (leaf n466)",
+      "notes": "Shipping extra. Page image checked (EQT-087)."
     },
     {
       "id": "PR-PRO-0032",
@@ -4241,13 +4304,13 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-PRO-002",
       "locator": "p. ~268",
-      "notes": "57 cents printed beside this grade's description; a lower grade shows 37 cents. Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "57 cents printed beside this grade's description; a lower grade shows 37 cents. Taken from archive.org OCR text; page image not checked; digits may be misread. Page not located in EQT-087 or EQT-088."
     },
     {
       "id": "PR-PRO-0033",
@@ -4258,13 +4321,13 @@
       "unit": "pair",
       "priceType": "mail-order",
       "date": "1927",
-      "place": "Chicago (national mail order)",
+      "place": "United States, national mail order (Ward, Baltimore house edition)",
       "seller": "Montgomery Ward & Co.",
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-PRO-002",
       "locator": "p. ~268",
-      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread."
+      "notes": "Taken from archive.org OCR text; page image not checked; digits may be misread. Page not located in EQT-087 or EQT-088."
     },
     {
       "id": "PR-PRO-0034",
@@ -4280,8 +4343,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0035",
@@ -4297,8 +4360,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0036",
@@ -4315,8 +4378,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Men's double $5.50."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices. Men's double $5.50."
     },
     {
       "id": "PR-PRO-0037",
@@ -4332,8 +4395,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 89",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 89 (leaf n45)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n45 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0038",
@@ -4349,8 +4412,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 69",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 75 (leaf n38)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n38 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0039",
@@ -4366,8 +4429,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 86",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 86 (leaf n44)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n44 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0040",
@@ -4383,8 +4446,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 86",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 86 (leaf n44)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n44 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0041",
@@ -4400,8 +4463,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 86",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 86 (leaf n44)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n44 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0042",
@@ -4485,8 +4548,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 78",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 78 (leaf n40)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n40 (EQT-081, 2026-12-06); 'net' prices. No 'net' printed against this price."
     },
     {
       "id": "PR-PRO-0047",
@@ -4502,8 +4565,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 29",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 29 (leaf n15)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n15 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0048",
@@ -4520,8 +4583,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 39",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Extra length (9 in.) $1.50."
+      "locator": "p. 39 (leaf n20)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n20 (EQT-081, 2026-12-06); 'net' prices. Extra length (9 in.) $1.50."
     },
     {
       "id": "PR-PRO-0049",
@@ -4537,8 +4600,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 27",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 27 (leaf n14)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n14 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0050",
@@ -4554,8 +4617,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 78 area",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 78 (leaf n40)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n40 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0051",
@@ -4588,8 +4651,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 112",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Catalogue: 'used extensively by all Highway Motor Police and by the world's best trapshooters'."
+      "locator": "p. 112 (leaf n57)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n57 (EQT-081, 2026-12-06); 'net' prices. Catalogue: 'used extensively by all Highway Motor Police and by the world's best trapshooters'."
     },
     {
       "id": "PR-PRO-0053",
@@ -4605,8 +4668,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 80",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 80 (leaf n41)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n41 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0054",
@@ -4622,8 +4685,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 80",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 80 (leaf n41)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n41 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-PRO-0055",
@@ -4639,8 +4702,25 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 80",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 80 (leaf n41)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n41 (EQT-081, 2026-12-06); 'net' prices."
+    },
+    {
+      "id": "PR-PRO-0056",
+      "equipmentId": "EQ-PRO-0032",
+      "itemAsListed": "Fireman's uniform pants (bought by the fireman)",
+      "amount": 9,
+      "currency": "USD",
+      "unit": "pair",
+      "priceType": "retail",
+      "date": "1924-01",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-PRO-033",
+      "amountHigh": 10,
+      "locator": "p. 4",
+      "notes": "18-20 hours of unskilled labour at 49c. Page image checked. Helmets and rubber coats also bought by the men; prices not given."
     }
   ],
   "availabilityObservations": [
@@ -5340,7 +5420,42 @@
       "sourceIds": [
         "SRC-PRO-010"
       ]
+    },
+    {
+      "id": "REL-PRO-0037",
+      "from": "EQ-PRO-0062",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-OCC-0073",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Four sets carried by each squad company."
+    },
+    {
+      "id": "REL-PRO-0038",
+      "from": "EQ-PRO-0062",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-PRO-0021",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Oxygen apparatus versus canister gas mask for fire service."
+    },
+    {
+      "id": "REL-PRO-0039",
+      "from": "EQ-PRO-0032",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-OCC-0073"
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

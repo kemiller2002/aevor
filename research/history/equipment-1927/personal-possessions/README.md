@@ -1,6 +1,6 @@
 # Personal possessions in Chicago, 1927
 
-Workstream `personal-possessions` (prefix PER). Registry file: [`../registry/records/personal-possessions.json`](../registry/records/personal-possessions.json). Companion files: [register candidates](register-candidates.md), [visual reference brief](../visual-reference-briefs/personal-possessions.md), [game design implications](../game-design-implications/personal-possessions.md).
+Workstream `personal-possessions` (prefix PER). Registry file: [`../registry/records/personal-possessions.json`](../registry/records/personal-possessions.json) (84 equipment records, 1 of them merged into a survivor; 29 sources, 122 price observations, 11 availability observations, 56 relationships; counts after EQB-008, integration EQT-086, 2026-12-06). Companion files: [register candidates](register-candidates.md), [visual reference brief](../visual-reference-briefs/personal-possessions.md), [game design implications](../game-design-implications/personal-possessions.md).
 
 This chapter covers the small things a Chicagoan carried or kept close in 1927: money and its containers, keys, bags, watches, smoking goods, toiletries, spectacles, umbrellas and sticks, pens and notebooks, cards, books and devotional objects, games and pocket instruments, keepsakes and mending supplies. Each statement links to a registry record (EQ-PER-NNNN) whose citations carry the evidence and its limits.
 

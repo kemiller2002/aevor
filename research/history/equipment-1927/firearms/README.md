@@ -1,6 +1,6 @@
 # Firearms, Chicago 1927
 
-Workstream `firearms`, prefix `ARM`, 2026-12-04. Registry: `registry/records/firearms.json`. It holds 36 sources, 62 equipment records (EQ-ARM-0001 to -0062; EQ-ARM-0060 is merged into EQ-EXP-0082), 70 price observations, 23 availability observations and 50 relationships (counts after EQB-007 and review EQT-067, 2026-12-05).
+Workstream `firearms`, prefix `ARM`, 2026-12-04. Registry: `registry/records/firearms.json`. It holds 37 sources, 62 equipment records (EQ-ARM-0001 to -0062; EQ-ARM-0060 is merged into EQ-EXP-0082), 70 price observations, 23 availability observations and 50 relationships (counts after EQB-008, integration EQT-086, 2026-12-06).
 
 Companion files:
 

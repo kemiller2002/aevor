@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "occult-and-ceremonial",
   "prefix": "CER",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-CER-001",
@@ -15,10 +15,10 @@
       "geography": "United States and Britain; includes Chicago",
       "accessed": "2026-12-04",
       "sourceType": "secondary-popular",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Period primary text (classed secondary-popular for want of a book type). Houdini's book-length case against fraudulent mediumship: history of the Davenport cabinet, slate writing, spirit photography, ectoplasm, the 1923 Scientific American prizes, and his own sittings, including a Chicago seance after a Palace Theatre performance.",
       "reliability": "Primary evidence of what a leading 1920s debunker saw, claimed and published. Strong for dates of the Scientific American offer and for what apparatus mediums used; partisan on the honesty of named mediums.",
-      "limitations": "Read in archive.org OCR text, not page images. Houdini was an interested party; his attributions of fraud to named individuals are his opinion unless he cites a court record. The book describes methods only in outline here; this program does not reproduce them."
+      "limitations": "Read in archive.org OCR text, not page images. Houdini was an interested party; his attributions of fraud to named individuals are his opinion unless he cites a court record. The book describes methods only in outline here; this program does not reproduce them. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-CER-002",
@@ -93,10 +93,10 @@
       "geography": "Chicago; mail order worldwide",
       "accessed": "2026-12-04",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Occult manual published and sold by de Laurence, Scott & Company, Masonic Temple, Chicago. Directs readers to 'Write Messrs. de Laurence, Scott & Co., 1514 Masonic Temple, Chicago' for imported concave glass for a black 'magic mirror' at $2.50 prepaid, with bismuth and brush for 50 cents more ($3.50 in all).",
       "reliability": "Primary evidence of the firm's address, its supply sideline and prices in 1909.",
-      "limitations": "Read in OCR text (title page and pp. 99-100). Supporting, not 1927, evidence; the firm's 1927 address and prices are not verified. The book's ritual instructions are not reproduced here."
+      "limitations": "Read in OCR text (title page and pp. 99-100). Supporting, not 1927, evidence; the firm's 1927 address and prices are not verified. The book's ritual instructions are not reproduced here. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-CER-007",
@@ -109,10 +109,10 @@
       "geography": "Chicago; mail order",
       "accessed": "2026-12-04",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Manual on crystal and mirror gazing. Footnotes advertise that de Laurence, Scott & Company will supply magic-mirror materials, 'Oriental Temple Incense' and a perfume called 'Vale of Kashmar', and refer readers to the firm's 'Great 400-Page Catalogue of Occult, Magical and Spiritual Books', calling it the largest publisher and seller of such books and 'Occult Accessories' in the world.",
       "reliability": "Primary evidence of the firm's own commercial claims and product range around 1916.",
-      "limitations": "OCR text, pp. 84-86 and title page. Self-description is advertising. The catalogue itself was not found on archive.org in this pass."
+      "limitations": "OCR text, pp. 84-86 and title page. Self-description is advertising. The catalogue itself was not found on archive.org in this pass. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-CER-008",
@@ -142,10 +142,10 @@
       "geography": "Chicago",
       "accessed": "2026-12-04",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Tarot handbook deposited for copyright 5 December 1916 under de Laurence's name. Its preface is the text of A. E. Waite's Pictorial Key to the Tarot (1910) and refers to 'the complete and rectified Tarot, which is available separately, in the form of colored cards' and to cards 'drawn and colored by Miss Pamela Colman Smith'.",
       "reliability": "Primary evidence that the Waite-Smith designs and Waite's commentary circulated from Chicago in 1916, in black and white, under another name.",
-      "limitations": "OCR text of the preface and pp. around the card descriptions. Does not show that the coloured cards themselves were sold in Chicago."
+      "limitations": "OCR text of the preface and pp. around the card descriptions. Does not show that the coloured cards themselves were sold in Chicago. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-CER-010",
@@ -299,10 +299,10 @@
       "geography": "Chicago South Side",
       "accessed": "2026-12-04",
       "sourceType": "secondary-scholarly",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Sociological study of Chicago's South Side based on 1930s fieldwork. Table 17 (p. 414), adapted from Robert Lee Sutherland's 1930 University of Chicago dissertation, counts Negro congregations in Chicago in 1928 (295 in all; 17, or 5.8 per cent, 'Spiritual and Spiritualist') and 1938 (475; about 47-51 in the spiritualist group). Pp. 412-415: about three-quarters of Bronzeville churches were small store-front or house churches. Pp. 475-478: policy players took 'gigs' from dreams, dream books and spiritual advisers; some burned incense for luck; a 'Doctor' sold 'jinx-removal candles' and oils at a basement altar with a candle rack and a bowl of oil and water. EQT-052 read further pages (later evidence for the 1920s): the 'Fat Years', Binga's 1928 interview and the 1930 closure of both Black banks (pp. 82-84); successful civil-rights prosecutions of theaters in the 1920s (pp. 102-103 note); late-1930s tavern, coffee-shop and hotel cases and hotel managers' 'general agreement' not to lodge Black guests (pp. 107-108); bombings ceased by 1925 and covenants thereafter (p. 179) with a 'three-fourths' covenant figure for 1930 (p. 184); Black women passing to work in a Loop store (p. 168); a 1938 club elevator refused to two Black physicians (p. 552); barbers and beauticians, beauty-culture 'systems', cosmetics makers, insurers 1919-27 and white insurers' higher premiums for Black policyholders, and Binga State Bank's history (pp. 460-467).",
       "reliability": "Standard scholarly source; the 1928 count is the closest systematic evidence to 1927 found.",
-      "limitations": "Fieldwork mainly 1938-39, a decade after the setting; table OCR partly garbled ('19x8' read as 1928, consistent with Sutherland's 1930 dissertation). Interview quotations reflect the authors' selection. The authors' terms ('cults', 'jack-leg') are period sociology and are not adopted here. The 'three-fourths' covenant figure is the authors'; its method is not stated on the page read and it should not be repeated as fact."
+      "limitations": "Fieldwork mainly 1938-39, a decade after the setting; table OCR partly garbled ('19x8' read as 1928, consistent with Sutherland's 1930 dissertation). Interview quotations reflect the authors' selection. The authors' terms ('cults', 'jack-leg') are period sociology and are not adopted here. The 'three-fourths' covenant figure is the authors'; its method is not stated on the page read and it should not be repeated as fact. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-CER-020",
@@ -474,10 +474,10 @@
       "geography": "New York publisher",
       "accessed": "2026-12-04",
       "sourceType": "primary-manual",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Popular handbook. Recommends 'a wide, shallow cup ... white if possible' with no pattern; chapter VII describes a cup 'marked with the planetary symbols, patented as the Nelros Cup of Fortune', with a matching saucer the author does not recommend.",
       "reliability": "Primary evidence of tea-leaf reading practice and of a commercially made symbol cup.",
-      "limitations": "OCR text; date from archive record (1922). US availability of the Nelros cup itself is not shown."
+      "limitations": "OCR text; date from archive record (1922). US availability of the Nelros cup itself is not shown. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-CER-031",
@@ -522,10 +522,10 @@
       "geography": "Chicago",
       "accessed": "2026-12-04",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Law Department reports that Section 1988 of the Municipal Code, punishing anyone who 'shall obtain money or property from another by fraudulent devices and practices in the name of, or by means of spirit mediumship, palmistry, card reading, astrology, seership, or like crafty science, or fortune telling of any kind' (fine $25 to $100), was held beyond the city's powers by the Illinois Supreme Court on 17 December 1912 in City of Chicago v. Ross; no prosecutions can be brought until the state grants the power.",
       "reliability": "Primary municipal record.",
-      "limitations": "OCR text; the court opinion itself was not read."
+      "limitations": "OCR text; the court opinion itself was not read. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-CER-034",
@@ -538,10 +538,10 @@
       "geography": "Chicago; Illinois",
       "accessed": "2026-12-04",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Council votes 55-0 to recommend to the Illinois General Assembly 'A Bill for an Act to enable cities, towns and villages' to prohibit fortune telling for gain, houses of fortune telling, and newspaper advertising of fortune tellers. The bill defines fortune telling broadly, including advice 'by means of occult or psychic powers ... spirits, mediumship ... astrology, palmistry ... cards, talismans, charms, potions, magnetism or magnetized articles'.",
       "reliability": "Primary municipal record of the city's intent.",
-      "limitations": "OCR text. Whether the General Assembly enacted the bill, and what Chicago's ordinance said in 1927, is not established."
+      "limitations": "OCR text. Whether the General Assembly enacted the bill, and what Chicago's ordinance said in 1927, is not established. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-CER-035",
@@ -875,6 +875,22 @@
       "summary": "A psychical-research quarterly. An article on spirit photography recalls J. Traill Taylor's 1893 test of David Duguid, made 'accompanied by two detectives, and using his own camera, plates, and all apparatus'.",
       "reliability": "Primary periodical of a pro-psychic research body.",
       "limitations": "British; sympathetic to the phenomena; second-hand account of an 1893 test. Read as OCR text."
+    },
+    {
+      "id": "SRC-CER-056",
+      "authorOrInstitution": "de Laurence, Scott & Co. (publisher), Chicago",
+      "title": "The Sixth and Seventh Books of Moses (de Laurence edition)",
+      "publicationDate": "1910",
+      "locator": "archive.org catalogue record",
+      "url": "https://archive.org/details/sixthseventhbook00dela",
+      "archivalId": "archive.org identifier sixthseventhbook00dela (Library of Congress scan)",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-manual",
+      "accessLevel": "catalog-record-only",
+      "summary": "Archive.org metadata for a Library of Congress copy: \"The sixth and seventh books of Moses\", de Laurence, Scott & Co., Chicago, 1910.",
+      "reliability": "Catalogue record of a scanned library copy; establishes the Chicago imprint and date.",
+      "limitations": "Only the catalogue record was read (EQT-088); the text and any price were not read."
     }
   ],
   "equipment": [
@@ -919,13 +935,18 @@
           "sourceId": "SRC-CER-012",
           "locator": "p. 41",
           "supports": "Talking boards and crystals sold in Chicago, 1927."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
         "No 1927 directory of Chicago Spiritualist churches (white, immigrant or Black) located; which churches used cabinets and trumpets in public services is unknown.",
         "Whether National Spiritualist Association churches in Chicago discouraged physical-phenomena seances in 1927 is unverified."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "seance",
         "circle",
@@ -947,7 +968,7 @@
         "handmade"
       ],
       "culturalConsiderations": "Spiritualism was a religion for its members, with churches, ordained ministers, hymns and healing. Many sitters were bereaved after the war and the 1918 influenza (repository research). Describe it as a faith, not as gullibility. Fraud by some mediums was real and some were prosecuted; it does not define every believer.",
-      "legalConsiderations": "Chicago's 1911 Code section 1988 punished obtaining money by 'spirit mediumship, palmistry, card reading, astrology' and the like, but the Illinois Supreme Court held it beyond the city's powers on 17 December 1912; the council asked the legislature for power to ban fortune telling for gain in 1913 (SRC-CER-033, SRC-CER-034). The state of the law in 1927 is unresolved. Federal mail-fraud law applied to mail-order sellers (SRC-CER-017).",
+      "legalConsiderations": "Chicago's 1911 Code section 1988 punished obtaining money by 'spirit mediumship, palmistry, card reading, astrology' and the like, but the Illinois Supreme Court held it beyond the city's powers on 17 December 1912; the council asked the legislature for power to ban fortune telling for gain in 1913 (SRC-CER-033, SRC-CER-034). Federal mail-fraud law applied to mail-order sellers (SRC-CER-017). In 1927: Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). For play, the owner ruled on 2026-12-06 (OD-GDI-07 and OD-EQ-15 changed) that paid fortune-telling is illegal and a risk; readers still worked openly, and how often the act was enforced is not documented (UQ-148). This record states the law; it makes no claim that any divination works.",
       "misconceptions": [
         "That all mediums were conscious frauds. Houdini himself distinguished sincere believers from those he accused; Spiritualism also had non-physical services (addresses, messages, healing)."
       ],
@@ -996,7 +1017,7 @@
       "unresolvedQuestions": [
         "Dimensions and materials of cabinets used in Chicago circles in 1927 not documented."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "wood (pine, maple)",
         "black or dark curtains",
@@ -1058,7 +1079,7 @@
       "unresolvedQuestions": [
         "Whether Chicago shops (as opposed to mail order) stocked trumpets in 1927 is unverified."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "aluminium",
         "brass",
@@ -1128,7 +1149,7 @@
       "unresolvedQuestions": [
         "No 1927 conjuring-dealer catalogue with spirit-slate prices located."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "slate",
         "wooden frames",
@@ -1193,7 +1214,7 @@
         "Which 1927 Chicago department stores sold talking boards, and at what price, is unverified.",
         "Share of Chicago households owning a board is unknown."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "Ouija",
         "spirit board",
@@ -1235,7 +1256,7 @@
       "socialAssociations": "A $1.15 board was about two and a third hours of unskilled factory pay. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week. Marketed as amusement; used seriously by some.",
       "culturalConsiderations": "Spiritualists and some bereaved families used boards sincerely; others played. The board's later association with demonic danger is mostly post-1970 (SRC-CER-005).",
       "misconceptions": [
-        "That the board was regarded in 1927 primarily as dangerous or demonic. That reputation grew after 1971 (The Exorcist)."
+        "That the board was regarded in 1927 primarily as dangerous or demonic. That reputation grew after 1970 (popular horror films and religious campaigns from the 1970s; SRC-CER-005)."
       ],
       "anachronismWarnings": [
         "No Parker Brothers or Hasbro branding (rights sold 1966).",
@@ -1287,7 +1308,7 @@
         "Whether 1927 Fuld planchettes followed the 1915 patent exactly is unverified.",
         "1927 retail price of a genuine Fuld board in Chicago unknown; the $1.15 'hardwood' board may be another maker's."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "William Fuld Manufacturing Company, Baltimore",
@@ -1344,7 +1365,7 @@
       "unresolvedQuestions": [
         "No 1927 source read describes a separately sold writing planchette."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "wood",
         "glass",
@@ -1401,7 +1422,7 @@
       "unresolvedQuestions": [
         "No Chicago spirit photographer active in 1927 identified in sources read."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "glass dry plates or film",
         "photographic paper",
@@ -1451,7 +1472,7 @@
       "unresolvedQuestions": [
         "Whether any Chicago body (universities, the American Society for Psychical Research's members, newspapers) ran test sittings in 1927 is unknown."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "wood",
         "electric bell and dry cells",
@@ -1488,7 +1509,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "1928 congregational count and 1930s fieldwork (SRC-CER-019); Defender church notices (SRC-CER-018).",
+        "basis": "1928 congregational count and 1930s fieldwork (SRC-CER-019); Defender church notices (SRC-CER-018). The 1928 count and 1930s fieldwork make the 1927 position strongly-inferred, not documented for 1927 itself.",
         "geographicNotes": "Concentrated in the South Side Black Belt; similar storefront congregations existed in immigrant neighbourhoods (not documented here)."
       },
       "confidence": "directly-documented",
@@ -1513,7 +1534,7 @@
         "Interiors of specific 1927 storefront Spiritualist churches are not documented; the candle-rack description is from the late 1930s.",
         "Sutherland's 1930 dissertation was not read directly."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "congregations",
         "pastors and spiritual advisers"
@@ -1563,13 +1584,18 @@
           "sourceId": "SRC-CER-008",
           "locator": "publishers' note; p. 371 footnote",
           "supports": "De Laurence supplied crystals at catalogue prices."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
         "Whether 'imported from Czecho-Slovakia' crystals were moulded glass or ground glass is not stated.",
         "Rock-crystal (quartz) ball prices in 1927 unknown."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "crystal",
         "crystal ball",
@@ -1595,7 +1621,7 @@
       ],
       "socialAssociations": "A 2-inch crystal ($2.00) was about four hours of unskilled factory pay; a 5-inch ($10.50) about 21 hours, more than two days' work. Labor time is derived from the program's reference wages (historical-economics.md §4.1; SRC-CER-041): NICB unskilled male factory pay of 49 cents an hour or $24.13 a week (national, third quarter 1927), and the Illinois male factory average of $31.12 a week (August-October 1927). On these, $1 was about two hours of unskilled pay, 4.1 per cent of an unskilled week or 3.2 per cent of the Illinois average week.",
       "culturalConsiderations": "Crystal gazing was practised by occult students and by commercial readers; it was also sold as a parlour novelty (a 'Crystal Ball' question game was advertised in the same pages).",
-      "legalConsiderations": "Commercial fortune telling was the target of Chicago's struck-down 1911 ordinance and the 1913 bill (SRC-CER-033, SRC-CER-034).",
+      "legalConsiderations": "Commercial fortune telling was the target of Chicago's struck-down 1911 ordinance and the 1913 bill (SRC-CER-033, SRC-CER-034). In 1927: Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). For play, the owner ruled on 2026-12-06 (OD-GDI-07 and OD-EQ-15 changed) that paid fortune-telling is illegal and a risk; readers still worked openly, and how often the act was enforced is not documented (UQ-148). This record states the law; it makes no claim that any divination works.",
       "misconceptions": [
         "That crystal balls were large, glowing desk globes. The 1927 Chicago offer ran from 2 to 5 inches; small balls were the norm."
       ],
@@ -1614,7 +1640,7 @@
       "canonicalName": "Black concave 'magic mirror' for scrying",
       "category": "occult-and-ceremonial",
       "subcategory": "divination",
-      "description": "A concave glass blackened on its back, used like a crystal for gazing. In 1909 de Laurence, Scott & Co., 1514 Masonic Temple, Chicago, sold imported full-concave glasses for the 'Hindu Black Magic Mirror' at $2.50 prepaid, with bismuth and a camel-hair brush for 50 cents more, and the reader was to coat the glass at home. The firm's later books continue to offer 'material for making a Magic Mirror'.",
+      "description": "A concave glass blackened on its back, used like a crystal for gazing. In 1909 de Laurence, Scott & Co., 1514 Masonic Temple, Chicago, sold imported full-concave glasses for the 'Hindu Black Magic Mirror' (the seller's trade name) at $2.50 prepaid, with bismuth and a camel-hair brush for 50 cents more, and the reader was to coat the glass at home. The firm's later books continue to offer 'material for making a Magic Mirror'.",
       "introduction": {
         "date": "1909",
         "note": "Dated by the 1909 offer (SRC-CER-006)."
@@ -1647,7 +1673,7 @@
       "unresolvedQuestions": [
         "1927 price and availability from de Laurence not verified."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "concave glass",
         "bismuth or black coating",
@@ -1698,13 +1724,18 @@
           "sourceId": "SRC-CER-031",
           "locator": "chapter on the Tarot",
           "supports": "Tarots scarce and relatively expensive."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
         "Was the Rider (Waite-Smith) deck stocked by any Chicago bookseller in 1927, and at what price?",
         "Did de Laurence, Scott & Co. sell a tarot deck in 1927?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "Tarot",
         "the Tarots",
@@ -1731,7 +1762,8 @@
       ],
       "narrativeRelevance": "Owning a full tarot deck marked a serious occult student, often with imported books.",
       "artworkBrief": "A small stack of cards with plain patterned backs and simple coloured figures in flat outline, slightly worn corners, kept in a silk wrap; invent original card images rather than reproducing a known deck.",
-      "gameDesignNotes": "Proposal only: knowledge needs (the symbolism) matter more than the object; it may give a character a social signal among occultists."
+      "gameDesignNotes": "Proposal only: knowledge needs (the symbolism) matter more than the object; it may give a character a social signal among occultists.",
+      "legalConsiderations": "Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). For play, the owner ruled on 2026-12-06 (OD-GDI-07 and OD-EQ-15 changed) that paid fortune-telling is illegal and a risk; readers still worked openly, and how often the act was enforced is not documented (UQ-148). This record states the law; it makes no claim that any divination works."
     },
     {
       "id": "EQ-CER-0014",
@@ -1763,12 +1795,17 @@
           "sourceId": "SRC-CER-033",
           "locator": "p. 2793",
           "supports": "'Card reading' listed in Chicago's fortune-telling ordinance."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
         "Price of a pack of playing cards in 1927 Chicago not recorded here (personal-possessions workstream)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "printed card stock"
       ],
@@ -1777,7 +1814,7 @@
         "department-store",
         "mail-order"
       ],
-      "legalConsiderations": "'Card reading' for money was named in Chicago's 1911 ordinance, struck down in 1912 (SRC-CER-033).",
+      "legalConsiderations": "'Card reading' for money was named in Chicago's 1911 ordinance, struck down in 1912 (SRC-CER-033). In 1927: Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). For play, the owner ruled on 2026-12-06 (OD-GDI-07 and OD-EQ-15 changed) that paid fortune-telling is illegal and a risk; readers still worked openly, and how often the act was enforced is not documented (UQ-148). This record states the law; it makes no claim that any divination works.",
       "narrativeRelevance": "The most ordinary divination tool: any kitchen table could become a reading.",
       "artworkBrief": "A worn pack of ordinary playing cards laid in a cross on an oilcloth table, a cup of coffee beside it.",
       "gameDesignNotes": "Proposal only: no explicit mechanical representation."
@@ -1808,12 +1845,17 @@
           "sourceId": "SRC-CER-030",
           "locator": "ch. II and ch. VII",
           "supports": "Cup requirements and the patented Nelros cup."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
         "Was the Nelros or any other printed fortune cup sold in Chicago in 1927?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "porcelain or earthenware",
         "loose tea"
@@ -1825,7 +1867,8 @@
       ],
       "narrativeRelevance": "A domestic object that becomes a divination tool only by use, useful for scenes in ordinary kitchens and tea rooms.",
       "artworkBrief": "A plain white wide-mouthed teacup turned upside down on its saucer to drain, then upright with dark leaves clinging to the inside; for the printed variant, a ring of small, original abstract symbols around the inner rim (not real astrological glyph sets copied from a product).",
-      "gameDesignNotes": "Proposal only: no explicit mechanical representation."
+      "gameDesignNotes": "Proposal only: no explicit mechanical representation.",
+      "legalConsiderations": "Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). For play, the owner ruled on 2026-12-06 (OD-GDI-07 and OD-EQ-15 changed) that paid fortune-telling is illegal and a risk; readers still worked openly, and how often the act was enforced is not documented (UQ-148). This record states the law; it makes no claim that any divination works."
     },
     {
       "id": "EQ-CER-0016",
@@ -1835,7 +1878,7 @@
       "canonicalName": "Dream book",
       "category": "occult-and-ceremonial",
       "subcategory": "divination",
-      "description": "A booklet listing dream subjects alphabetically with their meanings, and in policy-lottery versions the numbers ('gigs') to play. Patent-medicine firms gave dream books away through druggists (Dr. Pierce's 1920 edition). In 1930s Bronzeville, Drake and Cayton found dream books 'indispensable to the inveterate policy player' and named the five most popular in 1938-39; Valmor, founded in Chicago in 1926, later sold its own dream book.",
+      "description": "A booklet listing dream subjects alphabetically with their meanings, and in policy-lottery versions the numbers ('gigs') to play. Patent-medicine firms gave dream books away through druggists (Dr. Pierce's 1920 edition). In 1930s Bronzeville, Drake and Cayton found dream books 'indispensable to the inveterate policy player' and named the five most popular in 1938-39; Valmor, founded in Chicago in 1926, later sold its own dream book. Policy players' dream books with number sets are recorded separately as EQ-CER-0045; this record covers dream books generally.",
       "introduction": {
         "date": null,
         "note": "Long established; advertising dream books documented 1920; policy dream books documented 1930s."
@@ -1863,12 +1906,17 @@
           "sourceId": "SRC-CER-028",
           "locator": "policy lottery and spiritual commerce",
           "supports": "Dream books among South Side spiritual commerce (Schlabach)."
+        },
+        {
+          "sourceId": "SRC-CER-044",
+          "locator": "book list",
+          "supports": "1927 dream-book price"
         }
       ],
       "unresolvedQuestions": [
         "Which dream books Chicago policy players used in 1927, and their prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "cheap paper, card covers"
       ],
@@ -1922,7 +1970,7 @@
       "unresolvedQuestions": [
         "Who in Chicago produced horoscopes for local sale in 1927 is unknown."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "paper",
         "typescript or printed sheets"
@@ -1979,7 +2027,7 @@
         "Lodge rooms of Theosophical branches within Chicago in 1927 (addresses, furnishings) not identified.",
         "Rival Theosophical bodies (Point Loma, United Lodge) in Chicago not checked."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "Theosophical Society in America (institution)"
       ],
@@ -2035,7 +2083,7 @@
         "Whether AMORC had a Chicago lodge in 1927.",
         "Materials and colours of AMORC aprons (not stated in the excerpt read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "cloth (unspecified)"
       ],
@@ -2093,7 +2141,7 @@
         "1927 Chicago regalia suppliers and prices not found.",
         "Prince Hall and other Black fraternal bodies' regalia sources in Chicago not researched."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "cashmere",
         "wool merino",
@@ -2146,7 +2194,7 @@
       "unresolvedQuestions": [
         "Rules within orders about who might wear emblems are not documented here."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "10-karat and 14-karat gold",
         "enamel",
@@ -2197,7 +2245,7 @@
       "unresolvedQuestions": [
         "Parish-shop and church-goods-store rosary prices in Chicago 1927 not found."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "imitation cut-stone (glass) beads",
         "gold-plated or rolled-gold chain",
@@ -2249,7 +2297,7 @@
       "unresolvedQuestions": [
         "Whether parishes supplied sets directly in Chicago is unverified."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "celluloid",
         "leather",
@@ -2299,7 +2347,7 @@
       "unresolvedQuestions": [
         "Hebrew, Polish, Italian and other language prayer books sold in Chicago not documented here."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "India paper",
         "leather and imitation leather bindings",
@@ -2346,7 +2394,7 @@
       "unresolvedQuestions": [
         "Benziger's Chicago store address in 1927 not confirmed from the catalogue OCR."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "sterling silver",
         "gilt",
@@ -2399,7 +2447,7 @@
       "unresolvedQuestions": [
         "Ambiguous OCR note '$30 without oilstock' beside the $17 Missionary's Companion price; page image not checked."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "leather",
         "morocco",
@@ -2453,7 +2501,7 @@
       "unresolvedQuestions": [
         "Price of the picture itself and its form (lithograph, photograph) not legible in OCR."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "printed paper"
       ],
@@ -2490,7 +2538,7 @@
         "Which Chicago shops sold Judaica, Hebrew books and ritual objects in 1927, and where? (Leads: Chicago Jewish Historical Society, UIC Maxwell Street project, Yiddish press advertisements.)",
         "How Prohibition-era sacramental wine permits affected kiddush practice in Chicago (likely security-and-investigation overlap)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "culturalConsiderations": "Torah scrolls, tefillin and mezuzot are sacred and are written by trained scribes under strict rules. Never depict them as occult tools or trophies. Keep Jewish tradition separate from the unrelated 'Sixth and Seventh Books of Moses' grimoire (EQ-CER-0035).",
       "narrativeRelevance": "Part of the everyday religious landscape of 1927 Chicago; research needed before any use.",
       "artworkBrief": "Only with research and respect: a pair of brass Sabbath candlesticks on a white tablecloth with a braided loaf under a cloth, in a West Side flat.",
@@ -2521,7 +2569,7 @@
         "Orthodox parishes in Chicago in 1927 and the sources of their icons and church goods (imports, local painters).",
         "Whether department stores or ethnic shops sold icons."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "culturalConsiderations": "Icons are venerated, not merely decorative; do not show them as haunted pictures or occult artefacts (ART-ORIG-016).",
       "gameDesignNotes": "Proposal only: research gap; no use proposed."
     },
@@ -2556,7 +2604,7 @@
         "Moorish Science Temple dress (fez), nationality cards and products in 1927 Chicago: primary sources needed.",
         "Where Chicago Muslims obtained Qur'ans and prayer rugs in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "culturalConsiderations": "Living traditions; the Ahmadiyya and Moorish Science movements are distinct from each other and from Sunni immigrant communities. Do not conflate them or treat them as occult.",
       "gameDesignNotes": "Proposal only: research gap; no use proposed."
     },
@@ -2606,7 +2654,7 @@
       "unresolvedQuestions": [
         "How many of the 1927 Defender charm advertisers were Chicago firms."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "rabbit's foot",
         "gold-filled metal",
@@ -2657,7 +2705,7 @@
       "unresolvedQuestions": [
         "Seller's name and exact address garbled in OCR; page image not checked."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "magnetite (lodestone)",
         "iron filings ('magnetic sand')",
@@ -2721,7 +2769,7 @@
         "Valmor's product lines in 1927 (cosmetics only, or spiritual goods too?).",
         "Storefront candle shops on the South Side in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "incense (powder and cone)",
         "paraffin or tallow candles",
@@ -2777,7 +2825,7 @@
       "unresolvedQuestions": [
         "Church incense and censer prices (not found in the Benziger OCR)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "brass",
         "resins and scented powders"
@@ -2852,7 +2900,7 @@
         "De Laurence, Scott & Co.'s 1927 address and catalogue; no 1920s catalogue found on archive.org.",
         "Sales volumes and customer base."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "cheap paper",
         "cloth, imitation leather and leather bindings with gilt stamping"
@@ -2883,13 +2931,13 @@
       "description": "An English edition, published by de Laurence, Scott & Co. in 1910, of a German-derived compilation of seals, psalms and conjurations first printed in English in 1880. The title borrows the name of Moses; it is not a Jewish scripture.",
       "introduction": {
         "date": "1910",
-        "note": "Dated by the archive record and title page (archive.org sixthseventhbook00dela); 1880 English edition also on archive.org."
+        "note": "Dated by the archive.org catalogue record (SRC-CER-056); 1880 English edition also on archive.org."
       },
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago imprint, 1910 (archive record); firm still trading in the 1920s (SRC-CER-012 does not list it; SRC-CER-040 notes influence)."
+        "basis": "Chicago imprint, 1910 (SRC-CER-056); firm still trading in the 1920s (SRC-CER-012 does not list it; SRC-CER-040 notes influence)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -2902,12 +2950,17 @@
           "sourceId": "SRC-CER-008",
           "locator": "back advertisements",
           "supports": "De Laurence's book list and pricing practices."
+        },
+        {
+          "sourceId": "SRC-CER-056",
+          "locator": "archive.org catalogue record",
+          "supports": "Chicago imprint and 1910 date."
         }
       ],
       "unresolvedQuestions": [
         "1927 price; the 1910 edition's text was not read in this pass, only its archive catalogue listing (archive.org identifier sixthseventhbook00dela)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "paper",
         "cloth binding"
@@ -2961,7 +3014,7 @@
       "unresolvedQuestions": [
         "Circulation figures; Chicago newsstand availability."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "paper"
       ],
@@ -3009,7 +3062,7 @@
         "Prices of occult antiquarian titles in 1927 (Quaritch price column not in OCR).",
         "Newberry Library occult and religion holdings and access rules in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "paper",
         "vellum",
@@ -3073,7 +3126,7 @@
         "Chicago antiquities dealers' names, prices and sources in 1927.",
         "Egyptian export rules after 1922 and their effect on Chicago buyers."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "museums",
         "universities",
@@ -3121,7 +3174,7 @@
       "unresolvedQuestions": [
         "Exact date plastic planchettes were introduced (likely post-war) not verified."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "No Parker Brothers or Hasbro marks, glossy printed cardboard boxes or plastic planchettes in 1927 scenes; use a plain wooden board and wooden or metal planchette."
       ],
@@ -3181,7 +3234,7 @@
       "unresolvedQuestions": [
         "Price of the hymnal in 1927; which Chicago Spiritualist churches used it."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0042",
@@ -3203,7 +3256,7 @@
       ],
       "category": "occult-and-ceremonial",
       "subcategory": "divination",
-      "description": "Paid readers (astrologers, numerologists, palmists, card readers, 'character analysts') worked from rented office suites, studios and parlours, and found clients through small advertisements and mail. Chicago occult monthlies of 1927 carried their notices: an astrologer in a suite at 1904 North Clark Street, readings 'by appointment' through a post-office box, a school of character analysis on North State Street, and a course in astrology advertised with the promise that a student could 'open your own studio'. Chicago had tried and failed in 1912 to punish fortune-telling for money by ordinance, and the City Council then asked the legislature for power to forbid it and its newspaper advertising.",
+      "description": "Paid readers (astrologers, numerologists, palmists, card readers, 'character analysts') worked from rented office suites, studios and parlours, and found clients through small advertisements and mail. Chicago occult monthlies of 1927 carried their notices: an astrologer in a suite at 1904 North Clark Street, readings 'by appointment' through a post-office box, a school of character analysis on North State Street, and a course in astrology advertised with the promise that a student could 'open your own studio'. Chicago had tried and failed in 1912 to punish fortune-telling for money by ordinance, and the City Council then asked the legislature for power to forbid it and its newspaper advertising. The legislature acted in 1917: from 1 July 1917 taking money for fortune-telling was a state offence, and the 1922 city code has its own sections (see legal considerations).",
       "introduction": {
         "date": null,
         "note": "Not dated."
@@ -3232,7 +3285,7 @@
       "acquisitionChannels": [
         "subscription-or-service"
       ],
-      "legalConsiderations": "Chicago's ordinance punishing fortune-telling for money (Municipal Code s. 1988) was reported by the city's Law Department in 1912 to have been held beyond the city's powers; in 1913 the Council asked the General Assembly for power to prohibit fortune-telling and its advertising (SRC-CER-033, SRC-CER-034). The position in 1927 was not confirmed.",
+      "legalConsiderations": "Chicago's ordinance punishing fortune-telling for money (Municipal Code s. 1988) was reported by the city's Law Department in 1912 to have been held beyond the city's powers; in 1913 the Council asked the General Assembly for power to prohibit fortune-telling and its advertising (SRC-CER-033, SRC-CER-034). In 1927: Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). For play, the owner ruled on 2026-12-06 (OD-GDI-07 and OD-EQ-15 changed) that paid fortune-telling is illegal and a risk; readers still worked openly, and how often the act was enforced is not documented (UQ-148). This record states the law; it makes no claim that any divination works.",
       "culturalConsiderations": "Readers ranged from sincere practitioners to frauds; do not present any reading as accurate, and do not treat all readers as swindlers.",
       "narrativeRelevance": "A reader's appointment book and mailing list record who came for advice and what they feared.",
       "gameDesignNotes": "Proposal only, following the owner-approved direction in design/equipment-and-possessions.md: a location and contact; readings have no supernatural effect in play. The advertising is described in text only and is never reproduced in art (ART-ORIG-015, -018).",
@@ -3258,13 +3311,18 @@
           "sourceId": "SRC-CER-034",
           "locator": "meeting of 14 February 1913",
           "supports": "Council asks for power to prohibit fortune-telling and its advertising"
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [
-        "The legal position of paid fortune-telling in Chicago in 1927, and police practice.",
+        "How often Chicago police and courts enforced the 1917 act against paid readers in 1927 (UQ-148); the law itself is answered (legal considerations).",
         "Fees charged for in-person readings in 1927 Chicago."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0043",
@@ -3327,10 +3385,16 @@
           "sourceId": "SRC-CER-030",
           "locator": "title",
           "supports": "Tea-leaf fortune-telling handbook (1920s)"
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "opinions of 1925 and 1 May 1926 (vol. for 1925-26)",
+          "supports": "Illinois 1917 fortune-telling act and the doubtful validity of Chicago code ss. 2629-2631"
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed",
+      "legalConsiderations": "Illinois act in force 1 July 1917 (Criminal Code ch. 38 par. 273): taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship fined up to $500, and advertising it up to $200; the spiritual functions of ministers and religious representatives, and Spiritualist mediums, were exempt. The 1922 Chicago code had fortune-telling sections (ss. 2629-2631), but in 1925 a prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity 'extremely doubtful', advised booking under the state act and treated a licensed Spiritualist medium as exempt (SRC-SEC-060; UQ-148). For play, the owner ruled on 2026-12-06 (OD-GDI-07 and OD-EQ-15 changed) that paid fortune-telling is illegal and a risk; readers still worked openly, and how often the act was enforced is not documented (UQ-148). This record states the law; it makes no claim that any divination works."
     },
     {
       "id": "EQ-CER-0044",
@@ -3387,7 +3451,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0045",
@@ -3407,7 +3471,7 @@
       ],
       "category": "occult-and-ceremonial",
       "subcategory": "divination",
-      "description": "A dream book for players of the policy lottery: each dream subject is given a meaning and a set of numbers to play. A Kansas City 'American Policy Player's Guide and Dream Book' of 1892 gives entries such as 'GIG - To ride in a gig signifies wealth and knowledge. 3, 14, 31, 46'. In 1930s Bronzeville such books were 'indispensable to the inveterate policy player'. It belongs with the policy racket, which is recorded descriptively as gambling and organised crime, not as divination that works.",
+      "description": "A dream book for players of the policy lottery: each dream subject is given a meaning and a set of numbers to play. A Kansas City 'American Policy Player's Guide and Dream Book' of 1892 gives entries such as 'GIG - To ride in a gig signifies wealth and knowledge. 3, 14, 31, 46'. In 1930s Bronzeville such books were 'indispensable to the inveterate policy player'. It belongs with the policy racket, which is recorded descriptively as gambling and organised crime, not as divination that works. Dream books without number sets are recorded as EQ-CER-0016.",
       "introduction": {
         "date": "1892",
         "note": "Earliest example read; the form is older."
@@ -3450,7 +3514,7 @@
       "unresolvedQuestions": [
         "Which policy dream books sold in Chicago in 1927, and at what price."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0046",
@@ -3514,7 +3578,7 @@
       "unresolvedQuestions": [
         "Fraud orders against Chicago occult mail-order sellers in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0047",
@@ -3574,7 +3638,7 @@
       "unresolvedQuestions": [
         "What the luminous paint contained (zinc sulphide or radium compounds); not stated in the advertisement."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0048",
@@ -3591,7 +3655,7 @@
       ],
       "category": "occult-and-ceremonial",
       "subcategory": "divination",
-      "description": "The accessories sold with a gazing crystal: a glass stand and a dark mat to set beneath it. A Chicago dealer on North Clark Street advertised in December 1927 a pyramid-style glass stand at $1.50 and a 'glossy black leather rug to place underneath crystal' at 50 cents.",
+      "description": "The accessories sold with a gazing crystal: a glass stand and a dark mat to set beneath it. A Chicago dealer (at 35 N. Market St. in November 1927) advertised from North Clark Street in December 1927 a pyramid-style glass stand at $1.50 and a 'glossy black leather rug to place underneath crystal' at 50 cents.",
       "introduction": {
         "date": null,
         "note": "Not dated."
@@ -3628,7 +3692,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0049",
@@ -3685,7 +3749,7 @@
       "unresolvedQuestions": [
         "Its 1927 price."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0050",
@@ -3750,7 +3814,7 @@
       "unresolvedQuestions": [
         "Illinois Grand Commandery uniform rules and the cost of a uniform in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0051",
@@ -3815,7 +3879,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0052",
@@ -3878,7 +3942,7 @@
       "unresolvedQuestions": [
         "AMORC fees in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0053",
@@ -3946,7 +4010,7 @@
       "unresolvedQuestions": [
         "Chicago magic dealers in 1927 and their catalogues."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0054",
@@ -4012,7 +4076,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-CER-0055",
@@ -4035,7 +4099,7 @@
         "note": "Built for the August 1924 sittings."
       },
       "availability": {
-        "classification": "unverified",
+        "classification": "rare",
         "existedIn1927": "yes",
         "chicagoAvailability": "not-available",
         "geographicNotes": null,
@@ -4067,7 +4131,7 @@
       "unresolvedQuestions": [
         "Whether the box survives."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     }
   ],
   "priceObservations": [
@@ -4141,7 +4205,7 @@
     },
     {
       "id": "PR-CER-0005",
-      "equipmentId": "EQ-CER-0011",
+      "equipmentId": "EQ-CER-0048",
       "itemAsListed": "Glass stand, pyramid style",
       "amount": 1.5,
       "currency": "USD",
@@ -5124,7 +5188,7 @@
       "from": "EQ-CER-0037",
       "to": "EQ-CER-0035",
       "toText": null,
-      "type": "storage-or-transport",
+      "type": "commonly-carried-with",
       "basis": "documented",
       "confidence": "directly-documented",
       "sourceIds": [
@@ -5290,19 +5354,6 @@
       "note": "Published by the Chicago occult mail-order house."
     },
     {
-      "id": "REL-CER-0029",
-      "from": "EQ-CER-0050",
-      "to": "EQ-EDG-0027",
-      "toText": null,
-      "type": "commonly-carried-with",
-      "basis": "documented",
-      "confidence": "directly-documented",
-      "sourceIds": [
-        "SRC-EDG-023"
-      ],
-      "note": "The Templar uniform was worn with the fraternal sword. EQT-066: type changed from part-of, which ran the wrong way; REL-EDG-0015 now records the sword as part of this uniform."
-    },
-    {
       "id": "REL-CER-0030",
       "from": "EQ-CER-0050",
       "to": "EQ-CER-0021",
@@ -5370,5 +5421,8 @@
       "note": "A documented example of investigators' apparatus."
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

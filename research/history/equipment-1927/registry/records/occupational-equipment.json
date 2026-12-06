@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "occupational-equipment",
   "prefix": "OCC",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-OCC-001",
@@ -402,12 +402,12 @@
       "title": "Journal of the Proceedings of the City Council of the City of Chicago, vol. 103 (3 November 1926 - 6 April 1927): police purchases, Mayor Dever's annual message and the 1927 appropriation ordinance (Department of Police)",
       "publicationDate": "1927",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/proceedingsofcit103chic",
       "summary": "Mayor Dever's annual message, 3 November 1926 (pp. 4549-4550): 100 Fords added in 1926 and 207 in use; 6 Cadillacs added and 33 in use, 'fully equipped with shotguns, tear gas bombs and every known device used to apprehend criminals'. Department of Gas and Electricity (about p. 4559): 55 fire alarm and police telegraph boxes added in the year, 60 to 75 more proposed. Finance Committee: two Ford roadsters 'with standard police equipment', $911.28 less $700 trade-in of old police Fords numbered F-128 to F-260 (pp. 4619-4620); telephone line and teletype connections for Police District 27-A, $1,336.23 (about p. 4695); 15 December 1926 (pp. 4931-4932): five GMC Model K-17 police patrols 'with special police bodies' at $4,367.40 each less $200 for old White patrol chassis, five Diamond-T 1-ton chassis with 'locomotive bell' for rebodied patrols, and 7-passenger Cadillac touring cars 'for squad purposes' at $4,002.50 each with siren horn, gun rack, two spotlights, a gong, heater, side curtains and reinforced auxiliary seats; Morkrum-Kleinschmidt maintenance of 'teletype machines at police stations' at $17.00 a month per machine (26 January 1927, about p. 5326). Annual appropriation ordinance for 1927, passed 9 February 1927, Department of Police (pp. 5426-5430): ranks and pay; 'Policewoman, not to exceed 30'; matrons; Detective Division; Identification Division of five posts; Departmental Stables (19 hostlers); Police Signal Division (115 + 10 patrolmen as operators); Police Ambulance Division (chief surgeon, 18 police surgeons); lines for automobile tires and parts, motorcycle parts, cartridges for target practice ($6,000), forage and shoeing, machinery and vehicles; no lines for uniforms, revolvers, armour, shields or helmets; total $15,890,869.00. EQT-062 searched the OCR of the annual appropriation ordinance passed 19 January 1927 in this volume: 'Installation and maintenance of Sanborn Atlases' under the Fire Department and the Bureau of Maps and Plats, 'Maintenance of Sanborn atlases' under the Committee on Buildings and Zoning, and a 'Sanborn Map Expert' at $3,660.00 among map draftsmen at $2,040.00 to $2,940.00.",
       "reliability": "High for what the city authorised and appropriated; official records.",
-      "limitations": "Appropriations and purchase orders show intent and authority, not delivery or use. The patrolmen's line is a lump sum. Silent on uniforms and sidearms. OCR text; page images not checked (budget-line digits for several ranks were checked arithmetically by EQT-051). Same volume as SRC-ARM-014 and SRC-ECO-007 (W001 for the coordinator).",
+      "limitations": "Appropriations and purchase orders show intent and authority, not delivery or use. The patrolmen's line is a lump sum. Silent on uniforms and sidearms. OCR text; page images not checked (budget-line digits for several ranks were checked arithmetically by EQT-051). Same volume as SRC-ARM-014 and SRC-ECO-007 (W001 for the coordinator). EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 4549-4550, about 4559, 4619-4620, about 4695, 4931-4932 (repeated about 5029-5030), about 5326, 5426-5430; appropriation ordinance of 19 January 1927 (about pp. 5177-5254), Sanborn lines located by OCR search, page numbers not individually checked",
       "geography": "Chicago"
     },
@@ -448,12 +448,12 @@
       "title": "Women Police: A Study of the Development and Status of the Women Police Movement",
       "publicationDate": "1925",
       "sourceType": "secondary-scholarly",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/womenpolicebychl0000unse",
       "summary": "Chicago (pp. 129-134): women police ordinance passed 30 December 1912 and amended 27 January 1913; first 10 women appointed 19 March 1914, raised to 30 the next year under civil service; 'Chicago now has 30 women officers' (from Superintendent Collins), assigned to the Superintendent's office 2, Morals Court 2, State's Attorney's office 2, beaches and piers 6, Missing Persons and Detective Bureau 1, precinct stations 17; some commanders imposed matron duty; Lincoln Park commissioners separately employed 15 seasonal women police. P. 255: Chicago women police are assigned from the Superintendent's office with 'no uniform plan of work'.",
       "reliability": "Good: contemporary, drawn from department correspondence.",
-      "limitations": "Describes early 1925, not 1927. OCR text.",
+      "limitations": "Describes early 1925, not 1927. OCR text. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 129-134, 255",
       "geography": "Chicago"
     },
@@ -563,6 +563,36 @@
       "limitations": "Only the title page, imprint and preface opening were read (OCR). No price was found. Ownership by individual engineers is not shown.",
       "locator": "Title page, imprint and preface (OCR)",
       "geography": "United States"
+    },
+    {
+      "id": "SRC-OCC-038",
+      "authorOrInstitution": "U.S. Department of Agriculture, Bureau of Agricultural Economics",
+      "title": "Average Wages Paid to Hired Farm Labor, by States, July, 1925-1927 (Crops and Markets, vol. 4, no. 7, July 1927)",
+      "publicationDate": "1927-07",
+      "sourceType": "primary-government",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/cropsmarket47unit",
+      "locator": "p. 247 (leaf n16), page image read; Illinois row.",
+      "geography": "Illinois; other states and divisions for comparison",
+      "summary": "Illinois, July 1927: hired farm labour per month with board $44.00 (1926 $45.00, 1925 $43.00); per month without board $56.00; per day with board $2.30; per day without board $2.90. North Central division averages, July 1927: $42.97 a month with board, $56.65 without; $2.32 a day with board, $3.04 without.",
+      "reliability": "Federal statistical series from crop reporters' returns.",
+      "limitations": "July rates (harvest season, higher than winter); state averages of reporters' estimates, not payrolls; the value of board is not stated."
+    },
+    {
+      "id": "SRC-OCC-039",
+      "authorOrInstitution": "City of Chicago (Thompson administration)",
+      "title": "Chicago: Eight Years of Progress",
+      "publicationDate": "1923-01",
+      "publicationDateNote": "Undated pamphlet; text reports the year ending 1922 and the start of 1923.",
+      "url": "https://archive.org/details/chicagoeightyear00chic",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-government",
+      "accessLevel": "excerpt-read",
+      "summary": "Campaign pamphlet of the Thompson administration. Fire Department section: complete motorization finished at the beginning of 1923 with 126 engine companies; horse-drawn companies had needed two drivers plus an engineer; claimed saving of $582,312 a year and maintenance per company cut from $2,250 to $1,150; drill school and fire college. Says the police were 'practically all horse-drawn' in 1915.",
+      "reliability": "Official figures in a partisan election pamphlet; savings claims are advocacy.",
+      "limitations": "Read from archive.org OCR only; page images not checked. Says nothing on 1927 directly."
     }
   ],
   "equipment": [
@@ -622,7 +652,7 @@
         "Who paid for the patrolman's uniform and revolver in 1927: the officer, the city, or an allowance? A Dayton, Ohio, police history (seen only in search results) says Dayton officers still bought their own guns and uniforms in 1920; Chicago evidence is needed (department rules, city council proceedings, annual reports).",
         "What did the 1927 Chicago Police Department rule book (not Moss's private compilation) list as required equipment?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "uniformed patrolmen of the Chicago Police Department",
         "suburban and park police (different issue rules, unresearched)"
@@ -696,7 +726,7 @@
         "Total number of police boxes in 1927 (only the 1926 additions, 55 combined fire and police, are documented), and were duty-call intervals still hourly?",
         "Were private citizens or businesses still issued keys to police boxes in 1927?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "police patrolman",
         "patrol wagon crew",
@@ -750,7 +780,7 @@
         "What did a 1927 Chicago police star look like (shape, metal, lettering)? A museum or Chicago History Museum record is needed before art fixes a design.",
         "Merged into EQ-SEC-0035 after review EQT-040 (section 4): credentials are a security-and-investigation subcategory. The survivor now carries this record's 'restricted' classification (the ordinance), the 1919 swearing-in evidence (SRC-OCC-011) and an availability observation for institutional issue. Moss prints the 1922 code, corrected to 1923; sect. 3118 is on p. 156 (SRC-SEC-008)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "sworn members of the Chicago Police Department"
       ],
@@ -806,20 +836,25 @@
           "sourceId": "SRC-OCC-027",
           "locator": "pp. 5426-5430",
           "supports": "No club line in the 1927 police appropriation."
+        },
+        {
+          "sourceId": "SRC-ARM-037",
+          "locator": "s. 1 as quoted",
+          "supports": "1925 act s. 1 ban on blackjacks and bludgeons; no officer exemption found."
         }
       ],
       "unresolvedQuestions": [
         "Length, wood and any rules on use of the club in the 1927 Chicago department rules.",
         "Not in the 1927 or 1928 police appropriations; issue at swearing-in is documented only for 1919."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "police patrolman"
       ],
       "acquisitionChannels": [
         "government-issued"
       ],
-      "legalConsiderations": "Illinois law as printed in Moss's manual restricted carrying blackjacks, slingshots and sand-clubs by private persons; a patrolman's club was carried under his office. This record does not describe use.",
+      "legalConsiderations": "The 1925 Illinois act s. 1 made it unlawful to carry or possess any 'blackjack, slung-shot, sand-club, sand-bag, metal knuckles, bludgeon' (quoted in People v. Sheldon, SRC-ARM-037), and no officer exemption to s. 1 was found; the city code excepted officers from its own weapons sections (Moss ss. 1252, 1261, SRC-SEC-008). A patrolman's issued club was carried openly under his office; whether 'bludgeon' reached it was not tested in any source read. On a police character's blackjack the owner ruled on 2026-12-06 (OD-EQ-13 clarified): it may be personal kit, but unlawful but tolerated, a risk if exposed. This record does not describe use.",
       "artworkBrief": "A plain turned hardwood club with a grooved grip and a leather thong, hanging from the belt or tucked in a coat pocket."
     },
     {
@@ -853,7 +888,7 @@
         "Did Chicago patrolmen carry department-issued whistles in 1927, and was there a signal code (for example, calls for assistance)?",
         "Price of the whistle (OCR unreadable)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "police",
         "traffic officer",
@@ -883,9 +918,9 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Report formats and blanks described in Moss's 1923 manual (SRC-OCC-003)."
+        "basis": "Report formats and blanks described in Moss's 1923 manual (SRC-OCC-003). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-OCC-003",
@@ -896,7 +931,7 @@
       "unresolvedQuestions": [
         "Did the 1927 department issue a standard pocket memorandum book to patrolmen?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "police"
       ],
@@ -953,7 +988,7 @@
         "What credential did an operative carry in 1927? The city licence terms are documented in EQ-SEC-0036 (1920 ordinance, amended 1926; no city-issued card or badge); agency-issued cards and badges are not described in any source read.",
         "What did large agencies (Pinkerton, Burns and local firms) issue to operatives: identification cards, badges, report forms?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "private detective",
         "agency operative",
@@ -1006,7 +1041,7 @@
         "Did Chicago press photographers own their cameras in 1927, and what did the paper supply?",
         "How did the City News Bureau of Chicago equip its police reporters?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "newspaper reporter",
         "rewrite man",
@@ -1064,7 +1099,7 @@
         "Narcotic prescribing under the federal Harrison Act (1914): what registration and order forms did a Chicago physician hold in 1927?",
         "Barriers for women and for Black, Chinese American and immigrant physicians in Chicago hospitals and medical societies in 1927 (needs sourced research before RC-05 scenes rely on it). Partly addressed by race-and-access: Provident Hospital, Black-staffed with a nurse training school (1,421 patients in 1919, 173 white); a 1938 incident of Black physicians refused a club elevator on the way to a medical society meeting (later). Privileges at white hospitals and Chinese American physicians remain open."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "physician",
         "surgeon",
@@ -1117,7 +1152,7 @@
         "Illinois nurse registration in 1927: title (R.N.), examining board and what document a registered nurse held.",
         "Did Chicago hospitals other than the ITS supply uniforms to graduate staff nurses?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "pupil nurse",
         "graduate nurse",
@@ -1167,7 +1202,7 @@
       "unresolvedQuestions": [
         "Professional-grade American sets (Dietzgen, Keuffel & Esser) cost more than Ward's imported sets; 1927 list prices need a page-image reading of a Dietzgen or K&E catalogue."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "draftsmen and draftswomen",
         "engineering and architecture students",
@@ -1225,7 +1260,7 @@
       "unresolvedQuestions": [
         "Prices of the professional duplex and polyphase rules used by electrical engineers in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "engineer",
         "electrical engineer",
@@ -1268,7 +1303,7 @@
       "unresolvedQuestions": [
         "What did a 1927 Chicago architectural office supply to a junior draftsman, and what was she expected to bring?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "draftsman",
         "architect",
@@ -1315,7 +1350,7 @@
       "unresolvedQuestions": [
         "Ozalid papers are listed in the 1928 Dietzgen catalogue; check whether they were already offered in Chicago in 1927 before showing them."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "draftsman",
         "architect",
@@ -1363,7 +1398,7 @@
       "unresolvedQuestions": [
         "Did Chicago electrical contractors supply any tools to journeymen in 1927, and what did the IBEW working rules require?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "electrician",
         "inside wireman",
@@ -1415,7 +1450,7 @@
       "unresolvedQuestions": [
         "Did Commonwealth Edison and Illinois Bell issue climbers and belts to linemen, or require them to bring their own?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "lineman",
         "telephone lineman",
@@ -1446,9 +1481,9 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Moss's 1923 manual lists these duties of the Commissioner (SRC-OCC-003). Classified restricted because the city controlled who could do the work."
+        "basis": "Moss's 1923 manual lists these duties of the Commissioner (SRC-OCC-003). Classified restricted because the city controlled who could do the work. The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-OCC-003",
@@ -1459,7 +1494,7 @@
       "unresolvedQuestions": [
         "What did the certificate or card look like, what did it cost, and was it required of every journeyman or only of contractors?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "electrician",
         "electrical contractor",
@@ -1511,7 +1546,7 @@
         "Did Chicago union working rules (carpenters, machinists) specify which tools the journeyman furnished and which the employer furnished in 1927?",
         "Were tool losses in shop fires or thefts insured, or compensated by employers?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "journeyman machinists and toolmakers",
         "carpenters",
@@ -1576,7 +1611,7 @@
       "unresolvedQuestions": [
         "Typical cost of a journeyman machinist's full measuring kit in 1927, and Chicago machinists' wages (BLS scales for machinists in metal trades are not in Bulletin 457)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "machinist",
         "toolmaker",
@@ -1636,7 +1671,7 @@
       "unresolvedQuestions": [
         "Price of Set No. 901 (page 9 not read as image)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "machinist's apprentice",
         "trade-school student"
@@ -1682,7 +1717,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "machinist",
         "toolmaker",
@@ -1729,7 +1764,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "carpenter",
         "joiner",
@@ -1777,7 +1812,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "bricklayer",
         "plasterer",
@@ -1825,7 +1860,7 @@
       "unresolvedQuestions": [
         "Garage mechanics' wages in Chicago in 1927 (not in the union scale tables read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "auto mechanic",
         "garageman",
@@ -1872,7 +1907,7 @@
       "unresolvedQuestions": [
         "Which Chicago plants used card time recorders in 1927, and did any still use brass check boards?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "factory worker",
         "office clerk",
@@ -1920,7 +1955,7 @@
         "Did Hawthorne or other Chicago plants issue tools from a tool crib against a brass check, and did production workers own any tools?",
         "Badges or numbered checks for plant entry in 1927 Chicago factories."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "assembly worker",
         "inspector",
@@ -1962,7 +1997,7 @@
       "unresolvedQuestions": [
         "1927 prices of full-keyboard listing machines (Burroughs and others) used in Chicago offices and banks."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "bookkeeper",
         "office clerk",
@@ -2001,9 +2036,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Merged into EQ-SEC-0038 after review EQT-040 (section 4), which now carries this record's office-ownership note and the correct page (p. 335). PR-OCC-0026 stays valid here."
+        "Merged into EQ-SEC-0038 after review EQT-040 (section 4), which now carries this record's office-ownership note and the correct page (p. 335). PR-OCC-0026 moved to EQ-SEC-0038 in EQT-088 (R5-C-14)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "bookkeeper",
         "cashier",
@@ -2047,7 +2082,7 @@
         "Chicago's 1927 weights-and-measures inspection: who sealed scales and how often?",
         "Computing scales and cash registers in Chicago groceries: 1927 prices (no source read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "grocer",
         "butcher",
@@ -2107,7 +2142,7 @@
         "Did Chicago railroads in 1927 publish lists of approved watch grades, and were time-payment plans through watch inspectors common?",
         "Survivor of the merge of EQ-PER-0017 (review EQT-040, section 4; R1-05). Three price ranges had been quoted ($30.50-$52.75, $36.75-$52.75, $30.50-$44.50); reconciled from the page image of p. 312 as 21-23 jewel $36.75-$52.75 and 19-jewel five-position from $30.50. Chicago availability had been documented here and inferred in PER-0017; reconciled to inferred."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "conductor",
         "engineman",
@@ -2145,9 +2180,9 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Form of certificate printed in Chicago railroad rule books (SRC-OCC-004, SRC-OCC-005)."
+        "basis": "Form of certificate printed in Chicago railroad rule books (SRC-OCC-004, SRC-OCC-005). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-OCC-004",
@@ -2161,7 +2196,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "train-service employees",
         "watch inspectors"
@@ -2188,9 +2223,9 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Equipment lists and rules in the 1919 C&NW rule book (SRC-OCC-004)."
+        "basis": "Equipment lists and rules in the 1919 C&NW rule book (SRC-OCC-004). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-OCC-004",
@@ -2201,7 +2236,7 @@
       "unresolvedQuestions": [
         "What fuel did 1927 Chicago railroad hand lanterns burn, and when did electric hand lanterns appear in yard service?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "brakeman",
         "flagman",
@@ -2255,7 +2290,7 @@
       "unresolvedQuestions": [
         "Read the Smithsonian record and a 1920s ticket-punch maker's catalogue to confirm die assignment and ownership."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "conductor",
         "trainman",
@@ -2274,7 +2309,7 @@
       "canonicalName": "Railway and Pullman service uniform and badge",
       "category": "occupational-equipment",
       "subcategory": "railway",
-      "description": "Railroad rules required employees on duty to wear the prescribed badge and uniform and be neat; conductors stayed in full uniform until passengers had alighted and removed their caps in dining cars. Pullman porters, employed by the Chicago-based Pullman Company, paid for their own uniforms: a 1926 union survey put porters' average out-of-pocket costs for meals, lodging, uniforms and shoe-shine supplies at $33.82 a month against a $72.50 minimum monthly wage. Garments belong to the clothing workstream. Ownership: prescribed by the employer, paid for by the employee in the Pullman case; for train-service men on Chicago railroads, who paid is unresolved.",
+      "description": "Railroad rules required employees on duty to wear the prescribed badge and uniform and be neat; conductors stayed in full uniform until passengers had alighted and removed their caps in dining cars. Pullman porters, employed by the Chicago-based Pullman Company, paid for their own uniforms: according to a tertiary encyclopedia summary (SRC-OCC-016) of a 1926 union survey, which was not read, porters had' average out-of-pocket costs for meals, lodging, uniforms and shoe-shine supplies of $33.82 a month against a $72.50 minimum monthly wage. Garments belong to the clothing workstream. Ownership: prescribed by the employer, paid for by the employee in the Pullman case; for train-service men on Chicago railroads, who paid is unresolved.",
       "introduction": {
         "date": null,
         "note": "Uniform rules in force before 1927."
@@ -2282,7 +2317,7 @@
       "availability": {
         "classification": "institutional",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
+        "chicagoAvailability": "inferred",
         "basis": "Uniform rules (SRC-OCC-004, SRC-OCC-005); Pullman porter costs only from a tertiary encyclopedia summary (SRC-OCC-016) of a 1926 Brotherhood of Sleeping Car Porters report based on a Labor Bureau, Inc. survey, which was not read. In 1920 the Pullman Company's representative gave the Commission a porter's minimum of $60 a month ($70 in charge of a car); porters complained of dependence on tips and of the bar on promotion to conductor, a white-only post (SRC-DOM-005, pp. 390-391). In November-December 1927 the Brotherhood of Sleeping Car Porters' petition to the Interstate Commerce Commission on wages, hours and tipping was pending (SRC-TRN-050, SRC-OCC-031)."
       },
       "confidence": "weakly-inferred",
@@ -2324,7 +2359,7 @@
         "Read the 1926 Labor Bureau, Inc. survey for the Brotherhood of Sleeping Car Porters to confirm the $33.82 and $72.50 figures, which rest on Wikipedia (review EQT-040, R1-11).",
         "Read the Brotherhood's 1927 Interstate Commerce Commission petition on wages, hours and tipping."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "Pullman porter",
         "Pullman maid",
@@ -2356,9 +2391,9 @@
         "classification": "institutional",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Surviving Chicago railroad rule books (SRC-OCC-004, SRC-OCC-005)."
+        "basis": "Surviving Chicago railroad rule books (SRC-OCC-004, SRC-OCC-005). The cited evidence is dated before 1926, so the 1927 position is strongly-inferred from it (EQT-087 R5-C-03; EQT-056 R3-03 and EQT-067 R4-06 precedent)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-OCC-004",
@@ -2372,7 +2407,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "all operating employees"
       ],
@@ -2412,7 +2447,7 @@
         "Chicago and Great Lakes longshore work in 1927: how many men, which cargoes, which union (ILA locals), and whether hooks were owned or issued.",
         "Did Great Lakes package-freight handlers use hand trucks more than hooks?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "longshoreman",
         "freight handler",
@@ -2452,10 +2487,15 @@
           "sourceId": "SRC-OCC-001",
           "locator": "p. 595",
           "supports": "Hay forks, hay carriers, grinders with prices."
+        },
+        {
+          "sourceId": "SRC-OCC-038",
+          "locator": "p. 247",
+          "supports": "Wages of the hired farm labour who used the tools, Illinois, July 1927 (PR-OCC-0079 to PR-OCC-0082)."
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "farmers in the Chicago hinterland"
       ],
@@ -2510,7 +2550,7 @@
         "How far had electric cap lamps displaced carbide in Illinois mines by 1927?",
         "Overlaps EQ-EXP-0040 (review EQT-040, section 4): kept as the miner's-kit view with a part-of link. Classification differs (specialist/inferred here; commercially-available/documented there, on mail order only)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "coal miner",
         "metal miner",
@@ -2565,7 +2605,7 @@
       "unresolvedQuestions": [
         "How did Illinois mines issue, charge and check electric cap lamps in 1927 (lamp house, numbered checks)?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "coal miner"
       ],
@@ -2610,7 +2650,7 @@
       "unresolvedQuestions": [
         "Number of fire alarm boxes in Chicago in 1927 and their look."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "firefighter",
         "fire alarm operator",
@@ -2663,7 +2703,7 @@
         "Dues, work-permit and travelling-member rules for out-of-town musicians in 1927.",
         "The Commission (SRC-DOM-005, p. 418) wrote that Local 208 'much prefers its own union'; the union's own history (SRC-OCC-017) says Local 208 was formed for musicians excluded from Local 10. Which describes 1927 practice?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "pianist",
         "bandleader",
@@ -2712,7 +2752,7 @@
       "unresolvedQuestions": [
         "Illinois barber licensing in 1927 (licence card displayed at the chair?)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "barber"
       ],
@@ -2762,13 +2802,18 @@
           "sourceId": "SRC-OCC-025",
           "locator": "s. 36 passage",
           "supports": "Chauffeur licensing fees still in operation in 1928."
+        },
+        {
+          "sourceId": "SRC-SEC-060",
+          "locator": "vol. XV pp. 392-394",
+          "supports": "Chauffeurs' licences and badges a state matter (opinion of 13 October 1926)"
         }
       ],
       "unresolvedQuestions": [
         "Were ss. 27-29 amended between 1920 and 1927 (fee, badge, age)? Only the 1919 text was read.",
         "Did a Chicago paid driver for hire carry both the state chauffeur's licence and badge and the city 'Public Motor Operator's license' (EQ-TRN-0052)? Both requirements are documented; their combination in practice is not."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "chauffeur",
         "taxi driver",
@@ -2778,7 +2823,7 @@
       "acquisitionChannels": [
         "government-issued"
       ],
-      "legalConsiderations": "Motor Vehicle Act ss. 27-29 (1919 text): state licence and metal badge for paid drivers; employers barred from hiring unlicensed chauffeurs. City licence for drivers for hire (EQ-TRN-0052). Private drivers needed no state licence (EQ-TRN-0051). Amendments between 1920 and 1927 not checked."
+      "legalConsiderations": "Motor Vehicle Act ss. 27-29 (1919 text): state licence and metal badge for paid drivers; employers barred from hiring unlicensed chauffeurs. City licence for drivers for hire (EQ-TRN-0052). Private drivers needed no state licence (EQ-TRN-0051). Amendments between 1920 and 1927 not checked. The Corporation Counsel (13 October 1926) confirmed that chauffeurs' licences and badges were a state matter, beyond city regulation (SRC-SEC-060)."
     },
     {
       "id": "EQ-OCC-0044",
@@ -2821,7 +2866,7 @@
         "Did Chicago hotels such as the large Loop and lakefront houses supply uniforms and laundering to staff in 1927?",
         "Domestic servants' uniforms: employer-supplied or bought by the servant?"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "maid",
         "waiter",
@@ -2871,7 +2916,7 @@
       "unresolvedQuestions": [
         "Read the 1929 and 1930 Chicago Police annual reports directly."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "police"
       ],
@@ -2889,9 +2934,9 @@
       "subcategory": "retail",
       "description": "The city licences of the junk trade under the ordinance of 19 May 1926 (s. 3512): $200 a year for a retail or wholesale junk dealer, $15 for each junk wagon or boat and $15 for a junk peddler. Dealers could not also hold a pawnbroker's licence, take pledges, receive goods between 7 p.m. and 6 a.m. or buy from minors without written parental consent, and had to hold goods two days before resale and show suspected stolen goods to the police. The Illinois Supreme Court upheld the licensing provisions in City of Chicago v. Adelman (20 April 1927).",
       "introduction": {
-        "date": "1920",
+        "date": null,
         "circa": false,
-        "note": "Junk licensing under a 1920 ordinance (code ch. 70 art. 3, cited in Peisner, 1925, SRC-ECO-047); replaced by the ordinance of May 19, 1926."
+        "note": "Junk licensing under a 1920 ordinance (code ch. 70 art. 3, cited in Peisner, 1925, SRC-ECO-047); replaced by the ordinance of May 19, 1926. EQT-088: The 1920 date was the junk-licensing ordinance, a regulatory date; the ordinance of May 19, 1926 (s. 3512) replaced it."
       },
       "availability": {
         "classification": "restricted",
@@ -2929,7 +2974,7 @@
       "unresolvedQuestions": [
         "What did the licence plate or tag on a Chicago junk wagon look like in 1927?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-OCC-0047",
@@ -2977,7 +3022,7 @@
       "unresolvedQuestions": [
         "Peddler licence fees in 1927 and the badge's shape and metal."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-OCC-0048",
@@ -3031,7 +3076,7 @@
       "unresolvedQuestions": [
         "What did a 1927 Chicago beauty-culture course cost, and what did its diploma and kit include?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-OCC-0049",
@@ -3064,7 +3109,7 @@
         "Prices of professional makes at Chicago music houses in 1927, and instalment terms.",
         "How South Side musicians bought instruments: dealers, credit, second-hand."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "cornet",
         "trumpet cornet",
@@ -3140,7 +3185,7 @@
       "unresolvedQuestions": [
         "Which makes Chicago professionals used and what they cost new and second-hand in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "C melody saxophone",
         "E-flat alto",
@@ -3205,7 +3250,7 @@
         "How Chicago dance drummers moved their kits between engagements (taxi, band car, venue storage).",
         "Chicago drum makers' professional prices in 1927 (lead only: the city had drum manufacturers; not read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "traps",
         "trap drummer",
@@ -3268,7 +3313,7 @@
       "unresolvedQuestions": [
         "Fibre trunks for drum kits used by touring bands."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "laminated wood",
         "keratol (imitation leather)",
@@ -3324,7 +3369,7 @@
         "Orchestra stand lights in 1927 theatres and cabarets: form, power supply and who supplied them.",
         "Who owned the stands at a dance hall or hotel engagement."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "nickel-plated steel and brass tubing",
         "japanned steel"
@@ -3369,7 +3414,7 @@
       "unresolvedQuestions": [
         "Who owned, rented and tuned pianos in Chicago cabarets, dance halls and movie theatres in 1927; piano rental trade (a Washington paper of 2 March 1927 carried a 'Rent your piano' advertisement, SRC-SEC-038)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "occupationalAssociations": [
         "pianist",
         "bandleader"
@@ -3416,7 +3461,7 @@
       "unresolvedQuestions": [
         "Chicago publishers' and jobbers' orchestration prices; band 'books' of special arrangements and who paid the arranger."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "stock arrangement",
         "dance orchestration",
@@ -3475,7 +3520,7 @@
       "unresolvedQuestions": [
         "Recording equipment and procedure at Chicago sessions in 1927; session fees paid to musicians; Local 208 and Local 10 rules on recording work."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "musician",
         "recording engineer"
@@ -3528,7 +3573,7 @@
       "unresolvedQuestions": [
         "Chicago newsroom practice in 1927 (city editors' rules, supply of paper)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "periodTerminology": [
         "copy paper",
         "copy",
@@ -3580,7 +3625,7 @@
       "unresolvedQuestions": [
         "Key issue and accounting in 1927; whether switch keys were stamped or numbered on Chicago roads."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "Company property; misuse was a disciplinary matter (rules).",
       "occupationalAssociations": [
         "brakeman",
@@ -3626,7 +3671,7 @@
         "Whether Great Lakes seamen in 1927 also carried discharges or employer-issued books, and what union cards they held; Chicago office of the local inspectors.",
         "Whether the 1915 text read in the 1941 compilation differs from the text in force in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "Rating and manning were federal law; certificates were issued by the Steamboat Inspection Service's local boards.",
       "occupationalAssociations": [
         "sailor",
@@ -3670,7 +3715,7 @@
       "unresolvedQuestions": [
         "Whether any private or employer discharge book circulated among Great Lakes seamen before 1936 (lead to check: shipowners' associations; not read)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "sailor"
       ],
@@ -3709,7 +3754,7 @@
       "unresolvedQuestions": [
         "1927 price of the major handbooks and whether employers or engineers bought them."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "typicalOwners": [
         "electrical and mechanical engineers",
         "students"
@@ -3758,7 +3803,7 @@
       "unresolvedQuestions": [
         "Dues and membership grades of the Western Society of Engineers and AIEE in 1927; membership of women engineers (RC-01)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "engineer"
       ],
@@ -3798,7 +3843,7 @@
       "unresolvedQuestions": [
         "Whether lettering guides or templates (for example the later Leroy type) were sold in Chicago in 1927; prices from the Dietzgen price list."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "transparent celluloid",
         "thin sheet metal (erasing shield)",
@@ -3849,7 +3894,7 @@
       "unresolvedQuestions": [
         "Subscription price of a Chicago Sanborn volume and correction service in 1927; whether private architects' offices subscribed."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "map draftsman",
         "insurance underwriter",
@@ -3894,7 +3939,7 @@
       "unresolvedQuestions": [
         "Whether servants were expected to supply any of their own cleaning materials; soaps and scouring powders not priced here."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "domestic servant",
         "maid",
@@ -3938,7 +3983,7 @@
       "unresolvedQuestions": [
         "Whether 1927 Loop hotels laundered in house or sent linen out; linen counts and marking; chambermaids' wages in Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "chambermaid",
         "housekeeper",
@@ -3980,8 +4025,8 @@
       "unresolvedQuestions": [
         "Tool ownership and knife-sharpening practice in the Union Stock Yards packinghouses in 1927; meat cutters' union scale in Chicago."
       ],
-      "reviewStatus": "unreviewed",
-      "legalConsiderations": "Chicago's concealed-carry ban on knives (owner decision OD-GDI-07) bears on carrying trade knives off the job; working use was lawful.",
+      "reviewStatus": "reviewed",
+      "legalConsiderations": "Chicago's concealed-carry ban on knives (s. 1248, owner decision OD-GDI-07) bears on carrying trade knives off the job; working use was lawful. The owner kept s. 1248 as the default for Chicago scenes on 2026-12-06 (OD-GDI-07); the 1928 Corporation Counsel reading of the catch-all 'of like character' wording (ss. 1255-1260; SRC-SEC-060) is noted as a grey area for ordinary pocket and hunting knives (UQ-001).",
       "occupationalAssociations": [
         "butcher",
         "meat cutter",
@@ -4024,7 +4069,7 @@
       "unresolvedQuestions": [
         "Beauty-shop equipment in Chicago in 1927: permanent-wave machines, their price and their spread; Illinois licensing of beauty culturists."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "infrastructureDependencies": "Household electric service (105-120 volts).",
       "occupationalAssociations": [
         "hairdresser",
@@ -4067,7 +4112,7 @@
       "unresolvedQuestions": [
         "Which shorthand systems Chicago business schools taught in 1927 and what stenographers earned."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "stenographer",
         "secretary",
@@ -4110,7 +4155,7 @@
       "unresolvedQuestions": [
         "Licence fee and wagon plate for Chicago milk wagons in 1927; whether bottled milk was required; route drivers' equipment and collection books."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "legalConsiderations": "City licence after Health Department approval (1922 code as printed in Moss).",
       "occupationalAssociations": [
         "milkman",
@@ -4157,7 +4202,7 @@
       "unresolvedQuestions": [
         "Factory lunchrooms and canteens in Chicago plants in 1927 as an alternative to the pail."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "materials": [
         "black-enamelled tin",
         "retinned interior",
@@ -4210,7 +4255,7 @@
       "unresolvedQuestions": [
         "Source and cost of oxygen and acetylene cylinders in Chicago in 1927; city fire rules on storing them."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "infrastructureDependencies": "Oxygen and acetylene cylinders, bought or exchanged separately.",
       "occupationalAssociations": [
         "welder",
@@ -4232,6 +4277,143 @@
         }
       ],
       "artworkBrief": "Two tall steel cylinders chained to a wall, twin hoses to a brass torch, a mechanic in dark round goggles over a glowing seam; no logos."
+    },
+    {
+      "id": "EQ-OCC-0073",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Chicago Fire Department motor apparatus",
+      "category": "occupational-equipment",
+      "subcategory": "fire-service",
+      "description": "The city's fire apparatus in 1927: motor pumping engines, motor-drawn hook-and-ladder trucks (including nine quick-raising aerial trucks with 85-foot extension ladders bought in 1926 to replace manually raised straight-frame trucks), squad companies carrying turret pipes, acetylene lights and oxygen apparatus, a 65-foot water tower and a high-pressure wagon. Makers in service included Ahrens-Fox and Seagrave pumpers and Mack pumpers and tractors. The department reported itself 'entirely motorized' in November 1926; complete motorization had been claimed at the beginning of 1923 with 126 engine companies. The department still employed blacksmiths, wheelwrights, wagon makers and carriage painters in its shops in 1927.",
+      "introduction": {
+        "date": "1923",
+        "circa": true,
+        "note": "Date complete motorization was claimed; individual motor pumpers were earlier. The last horse-drawn run was not dated in the sources read."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mayor's annual message of 3 November 1926 and the 1927 appropriation ordinance and council journal (SRC-OCC-027, SRC-ECO-007); 1923 motorization claim (SRC-OCC-039)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "supports": "'Entirely motorized'; aerial trucks, water tower, squad equipment, two-platoon system",
+          "locator": "Journal 3 Nov 1926, pp. 4550-4552"
+        },
+        {
+          "sourceId": "SRC-OCC-027",
+          "supports": "Painting of Mack tractors, Ahrens-Fox, Seagrave and Mack pumpers",
+          "locator": "Journal 23 Feb 1927, about p. 5621"
+        },
+        {
+          "sourceId": "SRC-ECO-007",
+          "supports": "Fire Department salary list, shop trades and apparatus lines in the 1927 budget",
+          "locator": "Journal 19 Jan 1927, pp. 5196-5198"
+        },
+        {
+          "sourceId": "SRC-OCC-039",
+          "supports": "Motorization completed at the start of 1923; crew and cost changes"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Date of the last horse-drawn run of the Chicago Fire Department (lead: CFD annual reports 1920-1923; Tribune 1922-23).",
+        "Number of engine, truck and squad companies in 1927 (lead: CFD annual report 1927)."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "reviewStatus": "reviewed",
+      "manufacturers": [
+        {
+          "name": "Ahrens-Fox Fire Engine Co.",
+          "sourceIds": [
+            "SRC-OCC-027"
+          ]
+        },
+        {
+          "name": "Seagrave Corporation",
+          "sourceIds": [
+            "SRC-OCC-027"
+          ]
+        },
+        {
+          "name": "Mack Trucks",
+          "sourceIds": [
+            "SRC-OCC-027"
+          ]
+        }
+      ],
+      "typicalOwners": [
+        "City of Chicago Fire Department"
+      ],
+      "occupationalAssociations": [
+        "firemen",
+        "fire engineers (drivers)",
+        "truckmen",
+        "squad men"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "infrastructureDependencies": "Fire alarm telegraph (EQ-OCC-0040, EQ-COM-0015); hydrants and the high-pressure water system.",
+      "misconceptions": [
+        "That Chicago fire engines were still horse-drawn in 1927: the department reported itself entirely motorized by 1926."
+      ],
+      "artworkBrief": "Red motor pumpers and aerial ladder trucks with solid or pneumatic tyres, open driver's seats, brass fittings and hard-suction hose; firemen riding the tailboard and running boards. No department badges or emblems reproduced.",
+      "narrativeRelevance": "Fire scenes arrive by motor apparatus, siren and bell; the station house still has shop trades and a two-platoon roster."
+    },
+    {
+      "id": "EQ-OCC-0074",
+      "recordKind": "category",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fire hose, turret pipes and squad lights (Chicago Fire Department)",
+      "category": "occupational-equipment",
+      "subcategory": "fire-service",
+      "description": "Cotton-jacketed rubber-lined fire hose in 2.5-inch and, from the 1926 purchase, 3-inch sizes; turret (deck) pipes and acetylene lights issued to ten squad companies in 1926 in place of costly 'water lights'. Large buildings over 80 feet had wall hydrants through which the department could feed basement high-pressure pumps.",
+      "introduction": {
+        "date": null,
+        "note": "Date of the purchases described; hose and turret pipes are older. EQT-088: In use by 1926 (SRC-OCC-027); that is the evidence date, not the introduction date."
+      },
+      "availability": {
+        "classification": "institutional",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Mayor's message, November 1926 (SRC-OCC-027); fire hose line in the 1927 budget (SRC-ECO-007)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-OCC-027",
+          "supports": "3-inch hose at 96c a foot against $1.30 for 2.5-inch; turret pipes and acetylene lights; wall hydrants",
+          "locator": "Journal 3 Nov 1926, pp. 4550-4552"
+        },
+        {
+          "sourceId": "SRC-ECO-007",
+          "supports": "Fire hose as a budget line",
+          "locator": "Journal 19 Jan 1927"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Hose makers supplying Chicago in 1927 (lead: council contract awards in the Journal 1926-27)."
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "reviewStatus": "reviewed",
+      "typicalOwners": [
+        "City of Chicago Fire Department"
+      ],
+      "acquisitionChannels": [
+        "institution"
+      ],
+      "materials": [
+        "cotton jacket",
+        "rubber lining",
+        "brass couplings"
+      ],
+      "artworkBrief": "Flat canvas hose with brass couplings laid across wet pavement; a turret pipe on an apparatus deck; carbide lamps at night scenes."
     }
   ],
   "priceObservations": [
@@ -4671,7 +4853,7 @@
     },
     {
       "id": "PR-OCC-0026",
-      "equipmentId": "EQ-OCC-0028",
+      "equipmentId": "EQ-SEC-0038",
       "itemAsListed": "Todd's Protectograph Check Writer (57 F 7609, 57 F 7610)",
       "amount": 6.75,
       "currency": "USD",
@@ -4758,7 +4940,7 @@
     {
       "id": "PR-OCC-0031",
       "equipmentId": "EQ-OCC-0037",
-      "itemAsListed": "Hay Forks, two-tine and harpoon",
+      "itemAsListed": "Hay Forks, two-tine and harpoon, and three-tine",
       "amount": 2.2,
       "currency": "USD",
       "unit": "each",
@@ -5562,6 +5744,129 @@
       "sourceId": "SRC-ECO-001",
       "locator": "Table A, teamsters, Chicago, printed p. 153 (PDF p. 157); chauffeurs, milk, printed p. 142 (PDF p. 146)",
       "notes": "Union scale of milk-route wagon drivers: 83.3 cents an hour, $50.00 a week and commission, 60 hours (page image checked for historical-economics.md section 2.2). Route foremen $56.00; milk-truck chauffeurs $54.00 for 60 hours by day and $55.00 for 48 hours by night. Union scale (agreed minimum for union members, not average earnings or annual income). Printed page = FRASER PDF page minus 4."
+    },
+    {
+      "id": "PR-OCC-0079",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hired farm labor, Illinois, per month, with board (July 1927)",
+      "amount": 44.0,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per month",
+      "priceType": "wage",
+      "date": "1927-07",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-038",
+      "locator": "p. 247 (leaf n16)",
+      "notes": "Wage of the hired man who used the farmer's tools (CP-014), not a price of the tools. State average of crop reporters' estimates for July, the harvest season; board in addition. Derived: about $10.15 a week in cash (x 12 / 52), 42% of the NICB unskilled male $24.13. Page image read."
+    },
+    {
+      "id": "PR-OCC-0080",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hired farm labor, Illinois, per month, without board (July 1927)",
+      "amount": 56.0,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per month",
+      "priceType": "wage",
+      "date": "1927-07",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-038",
+      "locator": "p. 247 (leaf n16)",
+      "notes": "Wage of a hired man who boarded himself. The $12 gap from the with-board rate is the reporters' implicit value of board, not a stated price. Page image read."
+    },
+    {
+      "id": "PR-OCC-0081",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hired farm labor, Illinois, per day, with board (July 1927)",
+      "amount": 2.3,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per day",
+      "priceType": "wage",
+      "date": "1927-07",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-038",
+      "locator": "p. 247 (leaf n16)",
+      "notes": "Day rate for casual and harvest hands. Page image read."
+    },
+    {
+      "id": "PR-OCC-0082",
+      "equipmentId": "EQ-OCC-0037",
+      "itemAsListed": "Hired farm labor, Illinois, per day, without board (July 1927)",
+      "amount": 2.9,
+      "amountHigh": null,
+      "currency": "USD",
+      "unit": "per day",
+      "priceType": "wage",
+      "date": "1927-07",
+      "place": "Illinois",
+      "seller": null,
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-038",
+      "locator": "p. 247 (leaf n16)",
+      "notes": "Page image read."
+    },
+    {
+      "id": "PR-OCC-0083",
+      "equipmentId": "EQ-OCC-0074",
+      "itemAsListed": "3-inch fire hose (50,000 ft bought)",
+      "amount": 0.96,
+      "currency": "USD",
+      "unit": "foot",
+      "priceType": "wholesale",
+      "date": "1926",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "seller": "contract supplier to the city",
+      "locator": "Journal 3 Nov 1926, pp. 4550-4552",
+      "notes": "City purchase price. OCR only; digits not checked against page image."
+    },
+    {
+      "id": "PR-OCC-0084",
+      "equipmentId": "EQ-OCC-0074",
+      "itemAsListed": "2.5-inch fire hose under the earlier policy",
+      "amount": 1.3,
+      "currency": "USD",
+      "unit": "foot",
+      "priceType": "wholesale",
+      "date": "1926",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-OCC-027",
+      "locator": "Journal 3 Nov 1926, pp. 4550-4552",
+      "notes": "Comparison price quoted in the same message. OCR only."
+    },
+    {
+      "id": "PR-OCC-0085",
+      "equipmentId": "EQ-OCC-0073",
+      "itemAsListed": "Fireman, first class",
+      "amount": 2350,
+      "currency": "USD",
+      "unit": "year",
+      "priceType": "wage",
+      "date": "1927",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ECO-007",
+      "amountHigh": 2500,
+      "seller": "City of Chicago",
+      "locator": "Journal 19 Jan 1927, pp. 5196-5198",
+      "notes": "$2,350 to 1 July 1927, then $2,500 (about $45.19-$48.08 a week, against $24.13 for NICB unskilled labour). Figures as given in historical-economics.md s. 2.7."
     }
   ],
   "availabilityObservations": [
@@ -5689,6 +5994,19 @@
         "SRC-OCC-001"
       ],
       "notes": "Cylinders and gas were a separate, unpriced dependency."
+    },
+    {
+      "id": "AV-OCC-0010",
+      "equipmentId": "EQ-OCC-0073",
+      "region": "Chicago",
+      "date": "1926-11",
+      "classification": "institutional",
+      "basis": "'The department is now entirely motorized' (Mayor's annual message).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027",
+        "SRC-OCC-039"
+      ]
     }
   ],
   "relationships": [
@@ -5925,7 +6243,7 @@
       "type": "commonly-carried-with",
       "basis": "inferred",
       "confidence": "weakly-inferred",
-      "note": "Target set during EQT-040 fixes: Portable voltmeter and ammeter (EQ-MED-0051); reciprocal of REL-MED-0034."
+      "note": "Target set during EQT-040 fixes: Portable voltmeter and ammeter (EQ-MED-0051). The reciprocal REL-MED-0034 was deleted as a duplicate in EQT-088."
     },
     {
       "id": "REL-OCC-0022",
@@ -6308,18 +6626,6 @@
       "note": "The Illinois chauffeur's licence (this record) covered drivers paid to drive, and the Chicago licence for drivers of vehicles for hire (EQ-TRN-0052) covered drivers for hire (municipal-code-1922 §3.1). A Chicago cab or hire driver was paid, so would have fallen under both; no source read states that both were carried. Type changed from alternative-to after review EQT-056."
     },
     {
-      "id": "REL-OCC-0055",
-      "from": "EQ-OCC-0002",
-      "to": "EQ-COM-0074",
-      "type": "compatible-with",
-      "basis": "inferred",
-      "confidence": "strongly-inferred",
-      "sourceIds": [
-        "SRC-SEC-001"
-      ],
-      "note": "Reciprocal of the teletype link: box to station, teletype station to headquarters."
-    },
-    {
       "id": "REL-OCC-0056",
       "from": "EQ-OCC-0048",
       "to": "EQ-CLO-0053",
@@ -6674,7 +6980,31 @@
         "SRC-OCC-001"
       ],
       "note": "Ward's 1927 butchers' tools section sold forged boning and sticking knives and a three-piece butchering set (EQT-066)"
+    },
+    {
+      "id": "REL-OCC-0087",
+      "from": "EQ-OCC-0073",
+      "type": "infrastructure",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "to": "EQ-OCC-0040",
+      "note": "Apparatus was dispatched by the street-box fire alarm telegraph."
+    },
+    {
+      "id": "REL-OCC-0088",
+      "from": "EQ-OCC-0074",
+      "type": "storage-or-transport",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-OCC-0073",
+      "sourceIds": [
+        "SRC-OCC-027"
+      ],
+      "note": "Hose, turret pipes and lights were carried on engines and squad wagons."
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

@@ -325,7 +325,7 @@
       "region": "Chicago",
       "date": "1926",
       "classification": "commercially-available",
-      "basis": "A Chicago sporting-goods store listed leather and canvas gun cases from about $1.15 to $24.",
+      "basis": "A Chicago sporting-goods store listed leather and canvas gun cases from $1.75 to $24.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-EXP-003"
@@ -549,7 +549,7 @@
     {
       "workstream": "clothing",
       "id": "AV-CLO-0003",
-      "equipmentId": "EQ-CLO-0038",
+      "equipmentId": "EQ-PER-0018",
       "region": "United States (mail order)",
       "date": "1927",
       "population": "Men",
@@ -653,6 +653,39 @@
         "SRC-CLO-001"
       ],
       "notes": null
+    },
+    {
+      "workstream": "clothing",
+      "id": "AV-CLO-0010",
+      "equipmentId": "EQ-CLO-0078",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Wealthy and upper-middle-class women; Hudson seal and raccoon reached salaried households on weekly terms.",
+      "classification": "uncommon",
+      "basis": "Sold openly by Michigan Avenue furriers and State Street stores, cash or deferred payment; a mink coat cost one to two and a half years of unskilled wages.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-022",
+        "SRC-CLO-025",
+        "SRC-CLO-024"
+      ],
+      "notes": "Raccoon was advertised to college women as 'Sorority' models."
+    },
+    {
+      "workstream": "clothing",
+      "id": "AV-CLO-0011",
+      "equipmentId": "EQ-CLO-0079",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Wealthy buyers; engagement-ring buyers of all classes at the low end.",
+      "classification": "specialist",
+      "basis": "State Street jewellers stocked fine diamond and platinum pieces from about $100 to $25,000; credit jewellers sold diamonds on weekly payments.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-CLO-023",
+        "SRC-CLO-029",
+        "SRC-CLO-030"
+      ]
     },
     {
       "workstream": "communications",
@@ -829,6 +862,36 @@
       "sourceIds": [
         "SRC-COM-032"
       ]
+    },
+    {
+      "workstream": "communications",
+      "id": "AV-COM-0014",
+      "equipmentId": "EQ-COM-0003",
+      "region": "Chicago",
+      "date": "1923-06",
+      "classification": "uncommon",
+      "population": "telephone subscribers",
+      "basis": "Dial service began on the CENtral office (15,000 telephones) on 9 June 1923; the other 654,000 Chicago telephones stayed manual. The Loop had machine switching in 1927 (SRC-COM-052); the 1927 share is unknown.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-051",
+        "SRC-COM-052"
+      ]
+    },
+    {
+      "workstream": "communications",
+      "id": "AV-COM-0015",
+      "equipmentId": "EQ-COM-0026",
+      "region": "United States",
+      "date": "1927-01",
+      "classification": "rare",
+      "basis": "Victor advertised a socket-operated combination with an eight-tube Radiola at $1,000 list in the Saturday Evening Post (SRC-COM-053).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-COM-053"
+      ],
+      "practicalAccess": "restricted-in-practice",
+      "notes": "Socket operation existed at the top of the market in January 1927; it does not show that cheap all-electric sets were common (ANA-044 stands)."
     },
     {
       "workstream": "domestic-and-institutional",
@@ -1144,12 +1207,57 @@
       "date": "1924",
       "population": "Families of regularly employed unskilled laborers (Houghteling sample of 467)",
       "classification": "common",
-      "basis": "100 of 467 families (21.4%) took boarders.",
+      "basis": "100 of 467 families (21.4%) had boarders or roomers (Table XXI).",
       "confidence": "directly-documented",
       "sourceIds": [
-        "SRC-DOM-023"
+        "SRC-DOM-004"
       ],
-      "notes": "Fieldwork 1924; published 1927; repository summary of the survey."
+      "notes": "Fieldwork 1924; published 1927. Houghteling p. 48 (Table XXI; leaf n70, OCR), checked in EQT-088."
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0022",
+      "equipmentId": "EQ-DOM-0066",
+      "region": "Chicago",
+      "date": "1927-05",
+      "classification": "unverified",
+      "basis": "Automat company's commissary 'formerly used' and sold (May 1927); no operating automat found in 1927 sources.",
+      "confidence": "weakly-inferred",
+      "sourceIds": [
+        "SRC-DOM-035",
+        "SRC-DOM-036"
+      ]
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0023",
+      "equipmentId": "EQ-DOM-0071",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Upper-middle-class and wealthy households; room-size pieces on terms for the salaried.",
+      "classification": "specialist",
+      "basis": "Department-store rug floors sold Persian and Chinese rugs from $6 mats to $650 room-size Sarouks, some on monthly terms.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-042",
+        "SRC-CLO-026"
+      ]
+    },
+    {
+      "workstream": "domestic-and-institutional",
+      "id": "AV-DOM-0024",
+      "equipmentId": "EQ-DOM-0016",
+      "region": "Chicago and North Shore",
+      "date": "1927-03",
+      "classification": "uncommon",
+      "basis": "A Kelvinator named among the fittings of a $16,500 Hubbard Woods house (13 March 1927) and 'electric refrigeration' in Lincoln Park apartments at $140-200 a month (10 April 1927), both in Chicago Sunday Tribune advertisements read from page images.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-DOM-042",
+        "SRC-DOM-049"
+      ],
+      "practicalAccess": "restricted-in-practice",
+      "notes": "Advertised as a selling point of expensive houses and apartments, supporting ANA-053."
     },
     {
       "workstream": "edged-weapons",
@@ -1454,7 +1562,7 @@
       "workstream": "survival-and-expedition",
       "id": "AV-EXP-0003",
       "equipmentId": "EQ-EXP-0022",
-      "region": "Upper Great Lakes north woods (Minnesota, Wisconsin, Ontario)",
+      "region": "Chicago",
       "date": "1926",
       "classification": "common",
       "basis": "Named after Duluth; sold to timber cruisers and trappers per the catalogues and Kephart.",
@@ -1914,6 +2022,20 @@
       "notes": "Cylinders and gas were a separate, unpriced dependency."
     },
     {
+      "workstream": "occupational-equipment",
+      "id": "AV-OCC-0010",
+      "equipmentId": "EQ-OCC-0073",
+      "region": "Chicago",
+      "date": "1926-11",
+      "classification": "institutional",
+      "basis": "'The department is now entirely motorized' (Mayor's annual message).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-OCC-027",
+        "SRC-OCC-039"
+      ]
+    },
+    {
       "workstream": "personal-possessions",
       "id": "AV-PER-0001",
       "equipmentId": "EQ-PER-0018",
@@ -2006,7 +2128,7 @@
     {
       "workstream": "personal-possessions",
       "id": "AV-PER-0007",
-      "equipmentId": "EQ-PER-0017",
+      "equipmentId": "EQ-OCC-0030",
       "region": "United States (national mail order)",
       "date": "1927",
       "population": "Railroad employees",
@@ -2016,7 +2138,7 @@
       "sourceIds": [
         "SRC-PER-001"
       ],
-      "notes": null
+      "notes": "Moved from merged record EQ-PER-0017 to its survivor EQ-OCC-0030 (EQT-088, R5-B-06)."
     },
     {
       "workstream": "personal-possessions",
@@ -2065,6 +2187,21 @@
         "SRC-CLO-002"
       ],
       "notes": null
+    },
+    {
+      "workstream": "personal-possessions",
+      "id": "AV-PER-0011",
+      "equipmentId": "EQ-PER-0083",
+      "region": "Chicago",
+      "date": "1927",
+      "population": "Women across classes at the Coty level; the dearest Caron and Guerlain extracts for the wealthy.",
+      "classification": "commercially-available",
+      "basis": "Several State Street department stores advertised imported perfumes by brand.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-PER-024",
+        "SRC-CLO-024"
+      ]
     },
     {
       "workstream": "protective-equipment",
@@ -2533,12 +2670,13 @@
       "date": "1927",
       "population": "Private detectives",
       "classification": "restricted",
-      "basis": "No state licensing of private detectives until 1937; municipal licensing power since 1919.",
+      "basis": "No state licensing of private detectives until the act of 26 June 1933 (amended 1937); municipal licensing power since 1919.",
       "confidence": "independently-corroborated",
       "sourceIds": [
         "SRC-SEC-006",
         "SRC-SEC-004",
-        "SRC-SEC-005"
+        "SRC-SEC-005",
+        "SRC-SEC-054"
       ]
     },
     {
@@ -2585,6 +2723,21 @@
         "SRC-SEC-008"
       ],
       "notes": "1922 code as printed in Moss; the record-keeping fell on the pawnbroker, not the customer."
+    },
+    {
+      "workstream": "security-and-investigation",
+      "id": "AV-SEC-0019",
+      "equipmentId": "EQ-SEC-0071",
+      "region": "Chicago",
+      "date": "1927",
+      "classification": "specialist",
+      "population": "banks and large employers",
+      "basis": "Brinks Express Company of Chicago served banks and industrial firms (1927 trade report).",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-SEC-063",
+        "SRC-SEC-062"
+      ]
     },
     {
       "workstream": "transportation",
@@ -2768,7 +2921,7 @@
       "population": "Chicago Police Department",
       "classification": "institutional",
       "basis": "On 30 November 1927 the Council authorised 114 motorcycles with sidecars from the Excelsior company (Chicago) for the police; the OCR reads $489.25 each, amended on 14 December 1927 to $449.25 from the 'Excelsior Motor Manufacturing and Supply Company'.",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-SEC-036"
       ],
@@ -2850,6 +3003,21 @@
         "SRC-COM-006"
       ],
       "notes": "Supports the 1927 air mail boom; Chicago was the hub of the routes."
+    },
+    {
+      "workstream": "transportation",
+      "id": "AV-TRN-0019",
+      "equipmentId": "EQ-TRN-0005",
+      "region": "Chicago",
+      "date": "1927-11",
+      "classification": "rare",
+      "basis": "Used Lincolns from $450 to $4,500 were advertised by a Chicago dealer in the Sunday Tribune.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-073"
+      ],
+      "practicalAccess": "open",
+      "notes": "Secondhand luxury cars reached buyers well below the new-car class; running costs and a chauffeur did not fall with the price."
     }
   ]
 }

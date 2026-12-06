@@ -2,10 +2,11 @@
   "schemaVersion": 1,
   "workstream": "transportation",
   "prefix": "TRN",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "batches": [
     "EQB-003",
-    "EQB-007"
+    "EQB-007",
+    "EQB-008"
   ],
   "sources": [
     {
@@ -422,7 +423,7 @@
       "archivalId": "montgomery-ward-catalogue-106-1927",
       "geography": "National mail order (Baltimore house edition; Chicago head office)",
       "publicationDateNote": "Spring and Summer 1927 season.",
-      "locator": "EQB-007 page images read: leaves n454 (p. 451, boats and outboard), n499 (p. 486), n503 (p. 490), n506 (p. 493), n510 (p. 497) (automobile accessories); other figures from OCR text as noted on each observation."
+      "locator": "EQB-007 page images read: leaves n454 (p. 451, boats and outboard), n499 (p. 486), n503 (p. 490), n506 (p. 493), n510 (p. 497) (automobile accessories); other figures from OCR text as noted on each observation. EQT-087/EQT-088: n454 (p. 451) re-checked as a page image; prices located in OCR in EQT-088 at leaves n252-n253, n471 and n478 are OCR only."
     },
     {
       "id": "SRC-TRN-029",
@@ -930,6 +931,199 @@
       "limitations": "OCR text.",
       "locator": "news item",
       "geography": "United States"
+    },
+    {
+      "id": "SRC-TRN-063",
+      "authorOrInstitution": "Supreme Court of the United States (Caselaw Access Project text)",
+      "title": "Louisville & Nashville Railroad Co. v. United States, 282 U.S. 740 (1931)",
+      "publicationDate": "1931-02-25",
+      "sourceType": "primary-legislation",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://static.case.law/us/282/cases/0740-01.json",
+      "locator": "Opinion of Hughes, C.J., including the quotation of U.S.C. Title 49, s. 1(7) and s. 22(1); passages on passes and the Commission's pass regulations.",
+      "geography": "United States (interstate carriers)",
+      "summary": "Quotes the Interstate Commerce Act's pass clause as in force (49 U.S.C. s. 1(7)): no carrier might issue an interstate free pass except to its employees and their families, its officers, agents, surgeons, physicians and attorneys; to ministers of religion, travelling secretaries of railroad YMCAs, inmates of hospitals and charitable institutions and those engaged in charitable work; to indigent and homeless persons; inmates of soldiers' homes; caretakers of livestock, poultry, milk and fruit; employees on sleeping and express cars, telegraph and telephone linemen, Railway Mail Service and other inspectors, newsboys on trains, baggage agents, certain witnesses, persons injured in wrecks and those attending them; and carriers might interchange passes for each other's officers, agents and employees and their families. 'Employees' included furloughed, pensioned, superannuated and disabled employees; 'families' included widows during widowhood and minor children of those who died in service. Section 22 allowed railroads to give free carriage to their own officers and employees. The Court notes the Commission's 1917 conference rulings and pass regulations prescribing a form of pass for railway officials and employees, and its 1929 amendment of the regulations 'governing the form and recording of passes'. The pass 'is in lieu of the passenger's fare'.",
+      "reliability": "Supreme Court opinion quoting the statute as codified; authoritative for the law's text.",
+      "limitations": "Decided 1931 on 1923-25 returns about private cars; it quotes the codified statute (U.S. Code, 1926 edition era) rather than giving 1927 practice. It does not say how many employees held passes, what they looked like, or how Chicago railroads issued them. Read as CAP JSON text, relevant passages only."
+    },
+    {
+      "id": "SRC-TRN-064",
+      "authorOrInstitution": "Yellow Cab Co. (advertiser); Chicago Daily Tribune",
+      "title": "'Yellow Cab Readjusts its Rates' (advertisement)",
+      "publicationDate": "1927-10-28",
+      "locator": "p. 19",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-10-28_86_258",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "summary": "New Yellow Cab rates 'effective as rapid as meters can be changed': 25 cents for the first fifth of a mile, 10 cents for each additional two-fifths of a mile; 'the charge for the first mile will remain as it has been'; after the first mile the charge rises 6 to 7 per cent for an average load. Reasons given: street congestion, the new state gasoline tax of 2 cents a gallon, rising costs. The last change, on 21 September 1924, abolished extra fares for extra passengers so that 'five could ride for the price of one'. Telephone Calumet 6000.",
+      "reliability": "The company's own rate notice; page image checked.",
+      "limitations": "Yellow Cab only; Checker rates not found. The rates before 28 October 1927 are implied, not printed."
+    },
+    {
+      "id": "SRC-TRN-065",
+      "authorOrInstitution": "St. Louis Post-Dispatch",
+      "title": "Report on taxicab rates (St. Louis and New York)",
+      "publicationDate": "1927-08-30",
+      "url": "https://archive.org/details/per_st-louis-post-dispatch_1927-08-30_79_357",
+      "geography": "St. Louis; New York (comparators)",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "excerpt-read",
+      "summary": "St. Louis 50c for the first two-fifths of a mile plus 10c per further two-fifths; New York 15c for the first quarter mile plus 5c a quarter.",
+      "reliability": "Daily newspaper.",
+      "limitations": "Comparator cities only; OCR only."
+    },
+    {
+      "id": "SRC-TRN-066",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "Yellow Cab Co. v. Industrial Commission, 315 Ill. 235",
+      "publicationDate": "1924-12-16",
+      "url": "https://static.case.law/ill/315/cases/0235-01.json",
+      "geography": "Chicago",
+      "accessed": "2026-12-06",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "summary": "Holds a Chicago Yellow Cab driver to be an employee: drivers worked from cab stands, checked in at the company garage and were paid by pay envelope.",
+      "reliability": "Court opinion on evidence.",
+      "limitations": "Gives no wage or commission figure."
+    },
+    {
+      "id": "SRC-TRN-067",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-03-07 (advertisements)",
+      "publicationDate": "1927-03-07",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-03-07_86_56",
+      "summary": "Hartmann wardrobe trunks 'for European travel': specials $49.50 and $56.50, with a small carrying charge on deferred-payment purchases. A Hartmann wardrobe 'regularly $65' is advertised on 25 July 1927.",
+      "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "OCR text only; digits not checked against the page image. Seller's name partly garbled (West Madison Street store).",
+      "locator": "page n11 (OCR)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-TRN-068",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-02-24 (advertisements)",
+      "publicationDate": "1927-02-24",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-02-24_86_47",
+      "summary": "'Fitted cases priced only $25 each': a traycase in black grain cowhide with a removable fitted tray and 11 celluloid fittings in white pearl, blue pearl or amber.",
+      "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "OCR text only; digits not checked against the page image. Seller not identified.",
+      "locator": "page n12 (OCR)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-TRN-069",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Daily Tribune, 1927-12-26 (advertisements)",
+      "publicationDate": "1927-12-26",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-12-26_86_308",
+      "summary": "After-Christmas luggage sale: leather suitcases 28 and 30 inch $13.75-$41.50; 'a few imported fitted cases for women' $36.50 to $145.",
+      "reliability": "Retailers' own advertisements in Chicago's leading daily; prices are asking prices on the stated date.",
+      "limitations": "OCR text only; digits not checked against the page image. Seller not identified.",
+      "locator": "page n27 (OCR)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-TRN-070",
+      "authorOrInstitution": "Christian Science Publishing Society (column by Franklin Snow)",
+      "title": "Christian Science Monitor, 11 February 1927: 'Among the Railroads'",
+      "publicationDate": "1927-02-11",
+      "sourceType": "primary-newspaper",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_christian-science-monitor_1927-02-11_19_65",
+      "summary": "Railroad column: the Twentieth Century Limited, a 20-hour New York-Chicago train, seldom left New York in fewer than three sections, and 'despite the extra fare—$9.60—more passengers use the Century than all the other New York-Chicago Pullman trains of the Central combined.' The Pennsylvania's Broadway Limited also ran in 20 hours.",
+      "reliability": "Signed railroad column in a national daily.",
+      "limitations": "One column; the extra fare is given for New York-Chicago only, without saying whether it was each way or how it varied by accommodation.",
+      "locator": "page n11 (page image checked)",
+      "geography": "New York-Chicago"
+    },
+    {
+      "id": "SRC-TRN-071",
+      "authorOrInstitution": "Time Inc.",
+      "title": "Time, vol. 10 no. 1 (4 July 1927)",
+      "publicationDate": "1927-07-04",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_time_1927-07-04_10_1",
+      "summary": "Aeronautics item: Bellanca contracted to build five three-motor, 12-passenger planes, at $28,500 each, for a proposed New York-Chicago passenger service in 7½ hours; the fare was to be about $60 one way, '50% greater than railroad fare'.",
+      "reliability": "National newsweekly reporting a company announcement.",
+      "limitations": "OCR text; a proposal, not an operating service; the railroad fare it compares with is not stated.",
+      "locator": "page n21",
+      "geography": "New York-Chicago"
+    },
+    {
+      "id": "SRC-TRN-072",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Sunday Tribune, 27 March 1927 (steamship advertisements)",
+      "publicationDate": "1927-03-27",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-03-27_86_13",
+      "summary": "United States Lines advertisement in a Chicago paper: S.S. Leviathan first class from $290, second $147.50, third $92.50; S.S. George Washington first class from $231, second $136.25, third $87.50; S.S. Republic a cabin ship. Neighbouring travel advertisements on the same page.",
+      "reliability": "Line's own advertisement; minimum fares.",
+      "limitations": "'From' prices are the cheapest berth in each class, one way; suite prices not given.",
+      "locator": "page n60 (w5000 page image checked)",
+      "geography": "Chicago (advertised); New York-Europe"
+    },
+    {
+      "id": "SRC-TRN-073",
+      "authorOrInstitution": "Chicago Tribune Company",
+      "title": "Chicago Sunday Tribune, 6 November 1927 (used-car advertisements)",
+      "publicationDate": "1927-11-06",
+      "sourceType": "primary-advertisement",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1927-11-06_86_45",
+      "summary": "A used 'LINCOLNS' list: 7-passenger sedan with 4-wheel brakes $4,500; club roadster $3,500; sedans $3,250, $3,150, $2,500 and $1,500; Le Baron sedan $3,250; sport phaetons $3,000, $925 and $450. A 1927 Peerless 8 sedan at $1,800 nearby. The dealer is the Triangle Automobile Company, 2229 S. Michigan Ave., with a Woodlawn branch, \"Largest Authorized Lincoln Dealers\" (read from the page image in EQT-086).",
+      "reliability": "Dealer's display advertisement read from the page image.",
+      "limitations": "The seller's name was not legible in the crop read; model years of the Lincolns are not stated.",
+      "locator": "page n185 (w5000 page image checked)",
+      "geography": "Chicago"
+    },
+    {
+      "id": "SRC-TRN-074",
+      "authorOrInstitution": "Motor Boating (International Magazine Co.)",
+      "title": "Motor Boating, vol. 39 no. 2 (February 1927)",
+      "publicationDate": "1927-02",
+      "sourceType": "primary-periodical",
+      "accessLevel": "pages-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_motor-boating_1927-02_39_2",
+      "summary": "Chris Smith & Sons (Algonac, Michigan) Chris-Craft advertisements: 26-foot runabout, 40 m.p.h., Kermath 150 h.p., $4,000; 22-foot 'Cadet', 25 m.p.h., Kermath 70 h.p., $2,250. Other advertisements (OCR only) include a Chicago yacht broker, Henry C. Grebe & Co., Wrigley Building.",
+      "reliability": "Builders' advertisements in the leading motor-boat monthly.",
+      "limitations": "National periodical; prices f.o.b. the yard; Chicago dealer not named.",
+      "locator": "pages n219-n220 (page images checked); n143 (OCR)",
+      "geography": "United States"
+    },
+    {
+      "id": "SRC-TRN-075",
+      "authorOrInstitution": "Motor Boating (International Magazine Co.)",
+      "title": "Motor Boating, vol. 39 no. 1 (January 1927, Motor Boat Show number)",
+      "publicationDate": "1927-01",
+      "sourceType": "primary-periodical",
+      "accessLevel": "excerpt-read",
+      "accessed": "2026-12-06",
+      "url": "https://archive.org/details/sim_motor-boating_1927-01_39_1",
+      "summary": "Gar Wood advertisements, f.o.b. Detroit: Baby Gar Jr. 26-foot $3,500 (100 h.p.) or $4,000 (150 h.p.); Baby Gar 28 $6,000; Baby Gar 33-foot $9,800 (400 h.p.) and $11,800 (500 h.p.). A testimonial list names 'Mr. P. K. Wrigley, Sportsman, Chicago'.",
+      "reliability": "Builder's advertisements; prices repeated consistently across several advertisements in the issue.",
+      "limitations": "OCR text; digits not checked against page images.",
+      "locator": "Gar Wood advertisements; testimonial page n272",
+      "geography": "United States; Chicago (one named owner)"
     }
   ],
   "equipment": [
@@ -981,7 +1175,7 @@
         "Chicago delivered prices (freight and handling added to f.o.b. prices) for 1927 were not found.",
         "Share of Chicago households owning a car in 1927: no Chicago survey located. Lead: Illinois Secretary of State registration totals by county; 1927 Chicago Association of Commerce traffic survey."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Ford Motor Company",
@@ -1058,7 +1252,7 @@
         "Exact last day of Model T car production in 1927 (commonly given as 26 May, with some later assembly) not confirmed from a primary source here.",
         "Used Model T prices in Chicago in 1927: no dated advertisement located."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "productionPeriod": {
         "start": "1908",
         "end": "1927",
@@ -1121,7 +1315,7 @@
         "Whether a Model A was displayed in Chicago on 2 December 1927 and where: the 46 cities are not listed in the excerpt read.",
         "How many Model A cars were delivered to private buyers before 31 December 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Ford Motor Company",
@@ -1150,8 +1344,8 @@
       "subcategory": "automobiles",
       "description": "Cars priced roughly $850-$2,000 f.o.b. in 1927: Dodge, Oldsmobile, Nash, Studebaker's Erskine and Dictator, Buick, Hudson and others. Six cylinders, closed bodies and four-wheel brakes were common selling points. Bought by professionals, managers and prosperous tradesmen, often on time; reconditioned examples circulated as used cars (EQ-TRN-0007).",
       "introduction": {
-        "date": "1927",
-        "note": "Price class as advertised in 1927."
+        "date": null,
+        "note": "Price class as advertised in 1927. EQT-088: In use by 1927 (SRC-TRN-004); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "uncommon",
@@ -1177,7 +1371,7 @@
       "unresolvedQuestions": [
         "Chicago dealer addresses and actual transaction prices for 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand"
@@ -1194,27 +1388,38 @@
       "subcategory": "automobiles",
       "description": "Packard, Cadillac, LaSalle (introduced March 1927), Lincoln, Pierce-Arrow and others, $2,200-$5,500 and more f.o.b., with custom bodies from coachbuilders. Many were driven by employed chauffeurs (EQ-TRN-0010). Advertised with hundreds of colour and upholstery combinations and GMAC time terms even at this level.",
       "introduction": {
-        "date": "1927",
-        "note": "Price class as advertised in 1927."
+        "date": null,
+        "note": "Price class as advertised in 1927. EQT-088: In use by 1927 (SRC-TRN-004); that is the evidence date, not the introduction date."
       },
       "availability": {
         "classification": "rare",
         "existedIn1927": "yes",
-        "chicagoAvailability": "inferred",
-        "basis": "Prices of 55 to 140 weeks of a $40 contract wage (pass 11); ownership limited to the wealthy, firms and hire services."
+        "chicagoAvailability": "documented",
+        "basis": "New-car list prices of $2,585 (Packard Six) to $10,300 (Locomobile 48) in January 1927 (SRC-TRN-014), 107 to 427 weeks of unskilled pay ($24.13); ownership limited to the wealthy, firms and hire services. Used Lincolns were advertised in Chicago from $450 to $4,500 (SRC-TRN-073)."
       },
       "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-TRN-004",
           "supports": "1927 luxury price ranges, coachbuilders, GMAC terms"
+        },
+        {
+          "sourceId": "SRC-TRN-014",
+          "locator": "pages n41-n42",
+          "supports": "1927 list prices of Lincoln, Pierce-Arrow, Packard, Stutz, Locomobile, Cunningham and McFarlan; Rolls-Royce quoted no list price"
+        },
+        {
+          "sourceId": "SRC-TRN-073",
+          "locator": "page n185",
+          "supports": "Used Lincolns advertised in Chicago by the Triangle Automobile Company, $450-4,500"
         }
       ],
       "unresolvedQuestions": [
-        "Chicago luxury dealers and coachbuilders active in 1927.",
-        "Lincoln 1927 prices (pass 11 gap)."
+        "Chicago luxury dealers and coachbuilders active in 1927 (one Lincoln dealer found: Triangle Automobile Company, 2229 S. Michigan Ave., 1927).",
+        "Rolls-Royce (Springfield) and Duesenberg prices in 1927: Motor Age's table says Rolls-Royce did not quote list prices and does not list Duesenberg.",
+        "Delivered Chicago prices (freight, tax and extras) as against f.o.b. list prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand",
@@ -1264,7 +1469,7 @@
       "unresolvedQuestions": [
         "Typical Chicago finance-company rates and repossession practice in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "subscription-or-service"
@@ -1312,7 +1517,7 @@
         "Dated 1927 Chicago classified prices for specific used cars.",
         "Whether NADA or the Chicago-based National Used Car Market Report published a valuation guide in 1927 and its figures (the company is listed in Motor Age, January 1927)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand",
@@ -1360,7 +1565,7 @@
         "Station locations in Chicago in 1927.",
         "Whether the GM acquisition is 1926 or 1927 (sources differ)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "rental"
       ],
@@ -1377,7 +1582,7 @@
       "canonicalName": "Taxicab",
       "category": "transportation",
       "subcategory": "automobiles",
-      "description": "Purpose-built cabs from Chicago makers (Yellow Cab Mfg. / Yellow Truck & Coach, Checker) and conversions. The Yellow D-10 sedan cab of 1927 listed at $1,795 with forward-facing auxiliary seats, a heater, silk curtains and the operator's name, cab number and telephone number lacquered on at no extra cost. Taxis carried only about 1 per cent of downtown shoppers in a 1926-27 survey.",
+      "description": "Purpose-built cabs from Chicago makers (Yellow Cab Mfg. / Yellow Truck & Coach, Checker) and conversions. The Yellow D-10 sedan cab of 1927 listed at $1,795 with forward-facing auxiliary seats, a heater, silk curtains and the operator's name, cab number and telephone number lacquered on at no extra cost. Taxis carried only about 1 per cent of downtown shoppers in a 1926-27 survey. Yellow Cab charged 45 cents for the first mile; from 28 October 1927 the meter read 25 cents for the first fifth of a mile and 10 cents for each further two-fifths; five passengers rode for one fare from 1924; waiting cost 10 cents for each three minutes (ordinance of 1926).",
       "introduction": {
         "date": "1915",
         "circa": true,
@@ -1407,14 +1612,19 @@
           "sourceId": "SRC-DOM-005",
           "locator": "p. 392",
           "supports": "Taxicab company employed Black men in repair, none as drivers (1920)."
+        },
+        {
+          "sourceId": "SRC-TRN-064",
+          "locator": "page index 18",
+          "supports": "Yellow Cab rates before and after 28 October 1927; five passengers for one fare from 1924"
         }
       ],
       "unresolvedQuestions": [
-        "Chicago meter fares in 1927 (Yellow and Checker) were not found.",
+        "Checker Cab fares in 1927 (Yellow fares found: PR-TRN-0089 to PR-TRN-0091).",
         "Number of licensed cabs in Chicago in 1927.",
         "Did Chicago cab companies or drivers refuse Black or other minority passengers in 1927? Lead: Defender city edition; Illinois Commerce Commission complaints."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -1457,7 +1667,7 @@
         "Whether Illinois required a state chauffeur's licence in 1927 and its fee: not found. FHWA lists no Illinois chauffeur law before 1939, but the table's footnotes cover only some states.",
         "Chicago chauffeur wages in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "occupationalAssociations": [
         "chauffeur",
         "livery driver",
@@ -1513,7 +1723,7 @@
         "1927 Indian and Excelsior-Henderson list prices.",
         "Chicago police motorcycle fleet size before the November 1927 order for 114 machines with sidecars."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Harley-Davidson Motor Company",
@@ -1577,7 +1787,7 @@
       "unresolvedQuestions": [
         "Sidecar price in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand"
@@ -1614,7 +1824,7 @@
         "1927 price and output.",
         "Use by Chicago police or other agencies in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "productionPeriod": {
         "start": "1917",
         "end": "1931",
@@ -1674,7 +1884,7 @@
       "unresolvedQuestions": [
         "Schwinn's 1927 retail prices and output."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "manufacturers": [
         {
           "name": "Arnold, Schwinn & Co., Chicago",
@@ -1731,7 +1941,7 @@
       "unresolvedQuestions": [
         "Exact 1927 price of the Hawthorne Motobike: OCR digits garbled."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order"
       ],
@@ -1779,7 +1989,7 @@
       "unresolvedQuestions": [
         "Body builders' prices for panel and stake bodies in Chicago."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer",
         "secondhand"
@@ -1826,7 +2036,7 @@
         "Number of horses and horse-drawn vehicles licensed in Chicago in 1927.",
         "Which Chicago dairies still used horse routes in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "employer-issued",
         "secondhand"
@@ -1883,7 +2093,7 @@
       "unresolvedQuestions": [
         "Official Guide fares from Chicago to other cities for 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -1930,7 +2140,7 @@
       "unresolvedQuestions": [
         "Pullman Company tariff of berth rates from Chicago for 1927 (lead: Newberry Library Pullman Company records)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -1967,7 +2177,7 @@
       "unresolvedQuestions": [
         "Which Chicago routes used the single-room cars in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2003,7 +2213,7 @@
       "unresolvedQuestions": [
         "Typical dining-car meal prices on Chicago trains in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2027,9 +2237,9 @@
         "classification": "ubiquitous",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Ride counts (pass 08), car count and modal survey (ERJ 1927)."
+        "basis": "Ride counts (pass 08), car count and modal survey (ERJ 1927). The repository research pass is a secondary project summary, not independent evidence (EQT-087 R5-C-04)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-TRN-001",
@@ -2047,7 +2257,7 @@
       "unresolvedQuestions": [
         "Route map for 1927; owl service hours."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2074,9 +2284,9 @@
         "classification": "ubiquitous",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Fare summary (pass 08) and modal survey."
+        "basis": "Fare summary (pass 08) and modal survey. The repository research pass is a secondary project summary, not independent evidence (EQT-087 R5-C-04)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-TRN-001",
@@ -2090,7 +2300,7 @@
       "unresolvedQuestions": [
         "Number of cars and stations in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2130,7 +2340,7 @@
       "unresolvedQuestions": [
         "1927 South Shore and North Shore timetables and through fares."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ]
@@ -2179,7 +2389,7 @@
       "unresolvedQuestions": [
         "Motor coach fare in 1927 (believed higher than the street-car fare; not confirmed)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2216,7 +2426,7 @@
         "1927 commutation ticket prices.",
         "Status of Illinois Central suburban electrification in 1927 (background knowledge suggests 1926; not verified here)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ]
@@ -2252,7 +2462,7 @@
         "1927 lines and fares from Chicago (leads: Goodrich Transit, Graham & Morton, Michigan City excursion boats).",
         "Which steamers ran from the Chicago River in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2287,7 +2497,7 @@
       "unresolvedQuestions": [
         "Specific 1927 lifesaving equipment on Chicago excursion boats."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "institution"
       ],
@@ -2316,8 +2526,8 @@
       "availability": {
         "classification": "uncommon",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Shipping-line advertisements in Literary Digest, 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Shipping-line advertisements in Literary Digest, 1927. No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
       "confidence": "independently-corroborated",
       "citations": [
@@ -2331,10 +2541,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "First-class transatlantic fares in 1927.",
         "Chicago steamship ticket agencies."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2379,7 +2588,7 @@
       "unresolvedQuestions": [
         "Exact effective date of the 10-cent rate (believed 1 February 1927; not confirmed)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ]
@@ -2418,7 +2627,7 @@
       "unresolvedQuestions": [
         "Boeing San Francisco-Chicago passenger fare in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2462,7 +2671,7 @@
         "Formal dedication date of the Chicago Municipal Airport (commonly given as December 1927; not confirmed from a read source).",
         "Price of a joyride at Chicago fields in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ]
@@ -2485,9 +2694,9 @@
         "classification": "commercially-available",
         "existedIn1927": "yes",
         "chicagoAvailability": "inferred",
-        "basis": "Mail-order and department-store prices, 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01)."
+        "basis": "Mail-order and department-store prices, 1927. Chicago availability is inferred: the Ward catalogues read are Baltimore house editions, which are national mail-order evidence (availability-methodology.md; EQT-041 R2-01). The repository research pass is a secondary project summary, not independent evidence (EQT-087 R5-C-04)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "directly-documented",
       "citations": [
         {
           "sourceId": "SRC-TRN-028",
@@ -2499,9 +2708,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "Hartmann's 1927 Chicago retail prices."
+        "Hartmann's 1927 Chicago prices from a page image (the $49.50, $56.50 and $65 figures are OCR only)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store",
@@ -2546,7 +2755,7 @@
       "unresolvedQuestions": [
         "Railway charges for trunks over the free allowance."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store",
@@ -2595,7 +2804,7 @@
       "unresolvedQuestions": [
         "Chicago department-store suitcase prices in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store",
@@ -2640,7 +2849,7 @@
       "unresolvedQuestions": [
         "Size range."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store",
@@ -2664,10 +2873,10 @@
       "availability": {
         "classification": "commercially-available",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Department-store advertisement, December 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Department-store advertisement, December 1927. Rests on a repository research pass alone (EQT-087 R5-C-04). No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-TRN-005",
@@ -2677,7 +2886,7 @@
       "unresolvedQuestions": [
         "Cheap fiber hatbox prices in 1927 mail order."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "department-store",
         "mail-order"
@@ -2722,7 +2931,7 @@
         "The 1927 consolidated baggage tariff and excess-weight rates from Chicago.",
         "Red cap tipping practice and pay in Chicago terminals, 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "subscription-or-service"
       ],
@@ -2759,7 +2968,7 @@
       "unresolvedQuestions": [
         "Expected tire mileage in city use."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "retail-store",
@@ -2797,7 +3006,7 @@
       "unresolvedQuestions": [
         "Chicago winter street conditions and snow removal in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed-with-findings",
       "acquisitionChannels": [
         "mail-order",
         "retail-store"
@@ -2833,7 +3042,7 @@
       "unresolvedQuestions": [
         "Exact prices: OCR digits garbled."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "retail-store"
@@ -2869,7 +3078,7 @@
       "unresolvedQuestions": [
         "Prices: OCR garbled."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "retail-store",
@@ -2906,7 +3115,7 @@
       "unresolvedQuestions": [
         "Which tools came with a new car in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "retail-store"
@@ -2942,7 +3151,7 @@
       "unresolvedQuestions": [
         "Prices."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "mail-order",
         "department-store"
@@ -2966,9 +3175,9 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Pass 10 map register."
+        "basis": "Pass 10 map register. Rests on a repository research pass alone (EQT-087 R5-C-04)."
       },
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-TRN-003",
@@ -2978,7 +3187,7 @@
       "unresolvedQuestions": [
         "Whether road maps were free from filling stations in Chicago in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "retail-store",
         "subscription-or-service"
@@ -3002,9 +3211,9 @@
         "classification": "ubiquitous",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Commercial and Financial Chronicle reports (pass 10) and catalogue listings."
+        "basis": "Commercial and Financial Chronicle reports (pass 10) and catalogue listings. The Chicago gasoline price comes from a repository research pass; only the cans are in a primary read (EQT-087 R5-C-04)."
       },
-      "confidence": "independently-corroborated",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-TRN-003",
@@ -3018,7 +3227,7 @@
       "unresolvedQuestions": [
         "Illinois gasoline tax in 1927 (Illinois enacted one in 1927 per background knowledge; not verified)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "retail-store",
         "mail-order"
@@ -3041,8 +3250,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Motor Age news and legal columns, 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Motor Age news and legal columns, 1927. No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -3059,7 +3268,7 @@
         "Chicago garage rents in 1927.",
         "Chicago parking rules beyond the Loop half-hour limit."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "rental"
       ],
@@ -3082,8 +3291,8 @@
       "availability": {
         "classification": "specialist",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Trade advertisement, June 1927."
+        "chicagoAvailability": "inferred",
+        "basis": "Trade advertisement, June 1927. No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
       "confidence": "directly-documented",
       "citations": [
@@ -3095,7 +3304,7 @@
       "unresolvedQuestions": [
         "Chicago garage labour rates (flat-rate schedules) in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "specialist-dealer"
       ],
@@ -3134,7 +3343,7 @@
         "Where Chicagoans applied in 1927.",
         "Was a passport needed for travel to Canada in 1927? (Raised by the merged EQ-COM-0070; not verified.)"
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "government-issued"
       ],
@@ -3157,8 +3366,8 @@
       "availability": {
         "classification": "common",
         "existedIn1927": "yes",
-        "chicagoAvailability": "documented",
-        "basis": "Trade news on wheel taxes and AAA tax averages; registration history from search summaries."
+        "chicagoAvailability": "inferred",
+        "basis": "Trade news on wheel taxes and AAA tax averages; registration history from search summaries. No Chicago source was read, so Chicago availability is inferred (EQT-087 R5-C-05)."
       },
       "confidence": "strongly-inferred",
       "citations": [
@@ -3179,7 +3388,7 @@
         "Illinois 1927 registration fee schedule (by horsepower or weight).",
         "Whether Chicago levied a city vehicle tax in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "government-issued"
       ]
@@ -3213,7 +3422,7 @@
       "unresolvedQuestions": [
         "What Illinois required of paid chauffeurs in 1927."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "anachronismWarnings": [
         "A 1927 Illinois motorist showing a state driver's licence is an anachronism. Chicago for-hire drivers held city licences instead (EQ-TRN-0052)."
       ],
@@ -3261,12 +3470,17 @@
           "sourceId": "SRC-SEC-008",
           "locator": "s. 3939",
           "supports": "Drivers of public vehicles barred from having a firearm or blackjack."
+        },
+        {
+          "sourceId": "SRC-COM-017",
+          "locator": null,
+          "supports": "1899 operator certificates (secondary; as EQ-COM-0072)"
         }
       ],
       "unresolvedQuestions": [
         "Printed 1922 text of chapter LXXXV; whether a badge was issued with the city licence (fee $3 in 1926 is documented)."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "acquisitionChannels": [
         "government-issued"
       ],
@@ -3294,7 +3508,7 @@
         "classification": "common",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "City tag offences and garage registers in the ordinance as printed in Moss (SRC-SEC-008); state act s. 26 permitting a home-city plate and wheel tax (SRC-TRN-048); a secondary local-history site for 1920-1931 tags (SRC-COM-017). Appearance and fee are not documented."
+        "basis": "City tag offences and garage registers in the ordinance as printed in Moss (SRC-SEC-008); state act s. 26 permitting a home-city plate and wheel tax (SRC-TRN-048); a secondary local-history site for 1920-1931 tags (SRC-COM-017). Appearance and fee are not documented. Chicago is documented by the city ordinance as printed in Moss (1923); the 1927 position is strongly-inferred from it."
       },
       "typicalOwners": [
         "Chicago motor vehicle owners"
@@ -3304,7 +3518,7 @@
       ],
       "legalConsiderations": "Motor Vehicle Act s. 26 (wheel tax; home-city plate). City offences of altering or removing tags (ss. 2432-2433, 2741).",
       "artworkBrief": "A small stamped metal tag fixed above or beside the state number plate, with a number and year. Do not copy any real plate design.",
-      "confidence": "weakly-inferred",
+      "confidence": "strongly-inferred",
       "citations": [
         {
           "sourceId": "SRC-SEC-008",
@@ -3325,7 +3539,7 @@
       "unresolvedQuestions": [
         "What did the 1927 Chicago city tag look like, and what was the wheel-tax fee?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0054",
@@ -3382,7 +3596,7 @@
       "unresolvedQuestions": [
         "How many squad cars did the department run at the end of 1927, and how were they assigned to districts and the Detective Bureau?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0055",
@@ -3440,7 +3654,7 @@
       "unresolvedQuestions": [
         "How many motor patrols served Chicago's districts in 1927, and were any horse-drawn patrols left?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0056",
@@ -3486,7 +3700,7 @@
         "Fares and routes of Chicago intercity motor-stage lines in 1927.",
         "Did the Illinois Commerce Commission act on the November 1927 complaint?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0057",
@@ -3523,7 +3737,7 @@
       "unresolvedQuestions": [
         "Number of filling stations in Chicago in 1927 and brands present (lead: Illinois Secretary of State report, Motor Age)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0058",
@@ -3561,7 +3775,7 @@
       "unresolvedQuestions": [
         "Chicago station prices per quart were not read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0059",
@@ -3604,7 +3818,7 @@
       "unresolvedQuestions": [
         "Prices in Chicago; whether Prohibition-era controls on denatured alcohol affected supply (see the security workstream's denatured-alcohol record EQ-SEC-0054)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0060",
@@ -3647,7 +3861,7 @@
       "unresolvedQuestions": [
         "Theft of radiator ornaments and motometers in Chicago (lead: locking caps on the same page)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0061",
@@ -3679,7 +3893,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0062",
@@ -3711,7 +3925,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0063",
@@ -3751,7 +3965,7 @@
       "unresolvedQuestions": [
         "Which Chicago-sold cars had wipers as standard."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0064",
@@ -3791,7 +4005,7 @@
       "unresolvedQuestions": [
         "Whether private use of sirens was restricted in Chicago (lead: Moss' manual traffic sections)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0065",
@@ -3830,7 +4044,7 @@
       "unresolvedQuestions": [
         "Rules on glaring lights in Chicago."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0066",
@@ -3863,7 +4077,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0067",
@@ -3895,7 +4109,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0068",
@@ -3930,7 +4144,7 @@
       "unresolvedQuestions": [
         "Prices: OCR digits were unreliable and the page image at that leaf showed a different page, so no price is recorded."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0069",
@@ -3962,7 +4176,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0070",
@@ -3999,7 +4213,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0071",
@@ -4036,7 +4250,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0072",
@@ -4075,7 +4289,7 @@
       "unresolvedQuestions": [
         "Boat liveries and outboard rentals on Chicago-area lakes and rivers."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0073",
@@ -4119,7 +4333,7 @@
       "unresolvedQuestions": [
         "Canoes themselves were not found on the pages read."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "alternativeNames": [
         "canoe paddle",
         "rowing oars"
@@ -4172,7 +4386,7 @@
       "unresolvedQuestions": [
         "Automobile rates: the OCR is garbled ('over 140 inches 10.00'); a clean 1927 Goodrich tariff was not found."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0075",
@@ -4210,9 +4424,9 @@
         }
       ],
       "unresolvedQuestions": [
-        "The 1927 Chicago taxicab rate schedule was not found."
+        "Did the city set maximum distance rates in 1927, or only regulate meters and waiting time?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0076",
@@ -4255,7 +4469,7 @@
       "unresolvedQuestions": [
         "The appearance of a 1927 CSL transfer and its time limits were not read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0077",
@@ -4294,7 +4508,7 @@
       "unresolvedQuestions": [
         "Actual Chicago monthly ticket prices (lead: Official Guide, railway tariffs)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0078",
@@ -4333,7 +4547,7 @@
       "unresolvedQuestions": [
         "Name of the express company in 1927 (American Railway Express) was not confirmed from a read source."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0079",
@@ -4372,7 +4586,7 @@
       "unresolvedQuestions": [
         "The route near Chicago (Chicago Heights, Joliet, Aurora) was not confirmed from a read source in this batch."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0080",
@@ -4409,7 +4623,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-TRN-0081",
@@ -4449,7 +4663,300 @@
       "unresolvedQuestions": [
         "Chicago dealers and hangar rents in 1927."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "EQ-TRN-0082",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Railroad free pass (employee, family and other statutory passes)",
+      "alternativeNames": [
+        "annual pass",
+        "trip pass",
+        "employee pass",
+        "clergy pass"
+      ],
+      "category": "transportation",
+      "subcategory": "travel-documents",
+      "description": "A pass issued by a railroad in lieu of the passenger's fare. Federal law (Interstate Commerce Act, s. 1(7), as codified) forbade interstate free passes except to defined classes: the carrier's own employees and their families (including furloughed, pensioned, superannuated and disabled employees, and widows and minor children of those who died in service), officers, agents, surgeons, physicians and attorneys; ministers of religion; travelling secretaries of railroad YMCAs; inmates of hospitals and soldiers' homes; indigent persons; caretakers of livestock and produce; certain inspectors and mail clerks; newsboys on trains; and a few others. Carriers could interchange passes for each other's employees and their families. The Interstate Commerce Commission prescribed a form of pass for officials and employees in 1917 and regulated the form and recording of passes.",
+      "introduction": {
+        "date": "1906",
+        "note": "Pass restrictions of the Hepburn amendment to the Interstate Commerce Act (date from background knowledge, not read); the codified text in force about 1926-31 was read."
+      },
+      "availability": {
+        "classification": "restricted",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "geographicNotes": "Chicago was the hub of many carriers; the statute applied to interstate carriage everywhere. State law for intrastate passes was not read.",
+        "basis": "Statute quoted in a Supreme Court opinion (SRC-TRN-063). Issue practice for Chicago railroad employees is inferred, not documented."
+      },
+      "typicalOwners": [
+        "Railroad employees and their families (CP-011)",
+        "Railroad officers",
+        "Ministers of religion, where a carrier chose to issue (CP-025)"
+      ],
+      "occupationalAssociations": [
+        "railway",
+        "clergy"
+      ],
+      "acquisitionChannels": [
+        "employer-issued"
+      ],
+      "legalConsiderations": "Lawful only for the classes the statute named; a pass to anyone else was an unlawful discrimination by the carrier. The Commission regulated the form and recording of passes (1917 rulings; 1929 amendment).",
+      "socialAssociations": "Free travel was a recognised perquisite of railroad employment and extended to the employee's family.",
+      "narrativeRelevance": "A pass is both a credential and a record: it names the holder and the carrier, and its misuse could be traced.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved). A credential on the sheet for railway characters: access to travel without fare, tied to employment.",
+      "artworkBrief": "A small printed card or pocket booklet with a ruled space for the holder's name, the issuing officer's signature and a validity period; no real railroad name or emblem.",
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-063",
+          "locator": "Opinion, quoting 49 U.S.C. s. 1(7) and s. 22(1)",
+          "supports": "Classes permitted to receive free passes; interchange of passes; Commission's 1917 pass form regulations; pass in lieu of fare."
+        }
+      ],
+      "unresolvedQuestions": [
+        "How Chicago railroads issued passes to shop, yard and train employees in 1927 (annual against trip passes, eligibility after a period of service, family passes) and what the 1917 ICC form looked like.",
+        "Whether Chicago carriers issued passes or half-fare clergy certificates to ministers of religion in 1927, and on what conditions.",
+        "Illinois law on intrastate passes."
+      ],
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "EQ-TRN-0083",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Fitted dressing case (fitted toilet case)",
+      "alternativeNames": [
+        "dressing case",
+        "traycase",
+        "fitted bag"
+      ],
+      "periodTerminology": [
+        "fitted case",
+        "toilet case"
+      ],
+      "category": "transportation",
+      "subcategory": "luggage",
+      "description": "A hand case with a fitted lining of brushes, combs, mirror, bottles and boxes, in celluloid at the low end and in silver, gold or tortoiseshell at the top. In Chicago in 1927 a cowhide traycase with 11 celluloid fittings cost $25, and imported fitted cases for women ran $36.50 to $145. A man's eleven-piece sterling dresser set in a buffalo-hide case was advertised nationally at $167. The 1921 federal excise had taxed fitted toilet cases over $25; it was not in force in 1927.",
+      "introduction": {
+        "date": null,
+        "circa": false,
+        "note": "Date of the Chicago price read. EQT-088: In use by 1927-02-24 (SRC-TRN-068); that is the evidence date, not the introduction date."
+      },
+      "availability": {
+        "classification": "specialist",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "geographicNotes": null,
+        "basis": "Chicago luggage advertisements."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-068",
+          "locator": "page n12",
+          "supports": "Traycase $25"
+        },
+        {
+          "sourceId": "SRC-TRN-069",
+          "locator": "page n27",
+          "supports": "Imported fitted cases $36.50-$145"
+        },
+        {
+          "sourceId": "SRC-PER-026",
+          "locator": "page n32",
+          "supports": "Sterling dresser set in buffalo-hide case $167"
+        },
+        {
+          "sourceId": "SRC-EDG-005",
+          "locator": "Revenue Act of 1921, s. 904",
+          "supports": "Former excise on fitted toilet cases over $25"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago prices for gold- or silver-fitted cases at Spaulding & Co. or Peacock."
+      ],
+      "reviewStatus": "reviewed",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
+    },
+    {
+      "id": "EQ-TRN-0084",
+      "recordKind": "type",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Mahogany speed runabout (standardised motor boat)",
+      "category": "transportation",
+      "subcategory": "watercraft",
+      "description": "Factory-built mahogany runabouts of 22 to 33 feet with inboard marine engines of 70 to 500 horsepower and speeds of 25 to 55 m.p.h., sold at advertised list prices: Chris-Craft 22-foot Cadet $2,250 and 26-foot $4,000; Gar Wood Baby Gar models $3,500 to $11,800 f.o.b. Detroit. Earlier custom racing and commuting boats were built to order at far higher prices.",
+      "alternativeNames": [
+        "runabout",
+        "speed boat",
+        "Baby Gar",
+        "Chris-Craft"
+      ],
+      "periodTerminology": [
+        "runabout",
+        "standardized runabout",
+        "speed boat"
+      ],
+      "introduction": {
+        "date": null,
+        "note": "Prices as advertised in Motor Boating, January and February 1927. EQT-088: In use by 1927 (SRC-TRN-074); that is the evidence date, not the introduction date."
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "inferred",
+        "basis": "National advertising with list prices; a Gar Wood testimonial names a Chicago owner (P. K. Wrigley, OCR only) and a Chicago yacht broker advertised in the same magazine. No Chicago dealer or Chicago price was read.",
+        "geographicNotes": "Built at Algonac and Detroit, Michigan, on the Great Lakes; Lake Michigan harbours and yacht clubs would be the Chicago setting."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-074",
+          "locator": "n219-n220",
+          "supports": "Chris-Craft 26-foot $4,000 and 22-foot $2,250, speeds and engines"
+        },
+        {
+          "sourceId": "SRC-TRN-075",
+          "locator": "Gar Wood advertisements",
+          "supports": "Gar Wood Baby Gar prices and a Chicago owner (OCR)"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Chicago dealers for Chris-Craft and Gar Wood boats in 1927.",
+        "Mooring, harbour and winter storage charges at Chicago Yacht Club and Columbia Yacht Club; club dues."
+      ],
+      "reviewStatus": "reviewed",
+      "manufacturers": [
+        {
+          "name": "Chris Smith & Sons Boat Co.",
+          "note": "Algonac, Michigan",
+          "sourceIds": [
+            "SRC-TRN-074"
+          ]
+        },
+        {
+          "name": "Gar Wood",
+          "note": "Detroit",
+          "sourceIds": [
+            "SRC-TRN-075"
+          ]
+        }
+      ],
+      "materials": [
+        "mahogany planking",
+        "bronze fittings"
+      ],
+      "typicalOwners": [
+        "wealthy sportsmen",
+        "North Shore and lake-front households"
+      ],
+      "acquisitionChannels": [
+        "specialist-dealer",
+        "secondhand"
+      ],
+      "socialAssociations": "Summer leisure of the rich; a boat at this price was two to nearly ten years of an unskilled man's wages.",
+      "infrastructureDependencies": "A boathouse, mooring or club berth, and marine gasoline.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "artworkBrief": "A long, low varnished-mahogany runabout with a split windshield, open cockpits fore and aft of the engine hatch, chrome cleats and a flagstaff at the stern; no builder's name, script or emblem on the hull."
+    },
+    {
+      "id": "EQ-TRN-0085",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Extra-fare limited train (Twentieth Century Limited)",
+      "category": "transportation",
+      "subcategory": "rail",
+      "description": "All-Pullman express trains that charged an extra fare on top of rail and Pullman fares for speed and service. The New York Central's Twentieth Century Limited ran New York-Chicago in 20 hours, with an extra fare of $9.60, and seldom left New York in fewer than three sections; it carried more passengers than all the Central's other New York-Chicago Pullman trains combined.",
+      "alternativeNames": [
+        "the Century"
+      ],
+      "periodTerminology": [
+        "extra-fare train",
+        "limited"
+      ],
+      "introduction": {
+        "date": null,
+        "note": "Fare and running time as reported in February 1927; the train itself dated from 1902 (background, not read). EQT-088: In use by 1927-02 (SRC-TRN-070); that is the evidence date, not the introduction date."
+      },
+      "availability": {
+        "classification": "commercially-available",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "New York-Chicago service reported in 1927 (SRC-TRN-070)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-070",
+          "locator": "n11",
+          "supports": "Running time, sections and $9.60 extra fare"
+        }
+      ],
+      "unresolvedQuestions": [
+        "The total New York-Chicago fare (rail, Pullman and extra fare) for a lower berth, compartment and drawing room in 1927.",
+        "Chicago station (LaSalle Street) departure time in 1927."
+      ],
+      "reviewStatus": "reviewed",
+      "typicalOwners": [
+        "business travellers",
+        "wealthy travellers"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "socialAssociations": "Speed and status between the two largest cities; the extra fare alone was about 20 hours of unskilled pay.",
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)",
+      "artworkBrief": "A long train of dark Pullman cars behind a steam locomotive at a covered city terminal, porters with luggage carts; no railway name boards, drumhead signs or company emblems."
+    },
+    {
+      "id": "EQ-TRN-0086",
+      "recordKind": "item",
+      "registryClass": "historical",
+      "temporalClass": "primary",
+      "canonicalName": "Transatlantic liner passage (first class)",
+      "category": "transportation",
+      "subcategory": "watercraft",
+      "description": "First-class one-way passage between New York and Europe, advertised to Chicago readers: United States Lines' Leviathan from $290 and George Washington from $231 (March 1927), against second class at $147.50 and $136.25 and third at $92.50 and $87.50 on the same ships.",
+      "periodTerminology": [
+        "first class",
+        "saloon"
+      ],
+      "introduction": {
+        "date": null,
+        "note": "Fares as advertised in the Chicago Sunday Tribune, 27 March 1927. EQT-088: In use by 1927-03 (SRC-TRN-072); that is the evidence date, not the introduction date."
+      },
+      "availability": {
+        "classification": "rare",
+        "existedIn1927": "yes",
+        "chicagoAvailability": "documented",
+        "basis": "Steamship advertisements in the Chicago Sunday Tribune (SRC-TRN-072)."
+      },
+      "confidence": "directly-documented",
+      "citations": [
+        {
+          "sourceId": "SRC-TRN-072",
+          "locator": "n60",
+          "supports": "Minimum first, second and third-class fares on two United States Lines ships"
+        }
+      ],
+      "unresolvedQuestions": [
+        "Suite and de luxe cabin prices.",
+        "Rail and Pullman cost from Chicago to the port, and tips at sea."
+      ],
+      "reviewStatus": "reviewed",
+      "typicalOwners": [
+        "wealthy travellers"
+      ],
+      "acquisitionChannels": [
+        "subscription-or-service"
+      ],
+      "gameDesignNotes": "Proposal only (follows the owner-approved direction in design/equipment-and-possessions.md; not approved)"
     }
   ],
   "priceObservations": [
@@ -4561,9 +5068,9 @@
       "place": "United States",
       "seller": "Ford Motor Company",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "From repository pass 09 (museum source); f.o.b. factory."
+      "notes": "From repository pass 09 (museum source); f.o.b. factory. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0008",
@@ -4577,9 +5084,9 @@
       "place": "United States",
       "seller": "f.o.b. Flint",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "Nation's Business advertisement via pass 09."
+      "notes": "Nation's Business advertisement via pass 09. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0009",
@@ -4593,9 +5100,9 @@
       "place": "United States",
       "seller": "f.o.b. Flint",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "Nation's Business advertisement via pass 09."
+      "notes": "Nation's Business advertisement via pass 09. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0010",
@@ -4609,9 +5116,9 @@
       "place": "United States",
       "seller": "f.o.b. Flint",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-002",
-      "notes": "Chassis only; one-ton chassis $495."
+      "notes": "Chassis only; one-ton chassis $495. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0011",
@@ -4625,10 +5132,10 @@
       "place": "United States",
       "seller": "General Motors advertisement",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-004",
       "amountHigh": 1995,
-      "notes": "National advertised range via pass 11."
+      "notes": "National advertised range via pass 11. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0012",
@@ -4642,10 +5149,10 @@
       "place": "United States",
       "seller": "Nash Motors",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-004",
       "amountHigh": 1990,
-      "notes": "Announced 29 June 1927, via pass 11."
+      "notes": "Announced 29 June 1927, via pass 11. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0013",
@@ -4659,10 +5166,10 @@
       "place": "United States",
       "seller": "General Motors advertisement",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-004",
       "amountHigh": 5500,
-      "notes": "Via pass 11."
+      "notes": "Via pass 11. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0014",
@@ -4824,6 +5331,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n471 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Freight extra."
     },
     {
@@ -4840,6 +5348,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n471 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -4856,6 +5365,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n471 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -4872,6 +5382,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n478 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -4888,6 +5399,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n478 (OCR)",
       "amountHigh": 11.85,
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Prices Ward's says it paid at dealers; a competitor's claim."
     },
@@ -4905,6 +5417,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n478 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Named brands $18.50-$19.25 in the same comparison."
     },
     {
@@ -4921,7 +5434,8 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
-      "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Table alignment uncertain."
+      "locator": null,
+      "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Table alignment uncertain. Page not located in the OCR in EQT-088."
     },
     {
       "id": "PR-TRN-0030",
@@ -4937,6 +5451,7 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n252 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -4953,6 +5468,7 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n252 (OCR)",
       "amountHigh": 45.0,
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Range assembled from several garbled listings."
     },
@@ -4970,6 +5486,7 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n253 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong. Price-to-item alignment uncertain."
     },
     {
@@ -4986,6 +5503,7 @@
       "observationType": "documented",
       "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-028",
+      "locator": "leaf n253 (OCR)",
       "notes": "Taken from archive.org OCR text; page image not checked. OCR digits may be wrong."
     },
     {
@@ -5000,9 +5518,9 @@
       "place": "New York",
       "seller": "Macy's",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-005",
-      "notes": "Via pass 12."
+      "notes": "Via pass 12. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0035",
@@ -5016,9 +5534,9 @@
       "place": "New York",
       "seller": "Macy's",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-005",
-      "notes": "Via pass 12."
+      "notes": "Via pass 12. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0036",
@@ -5032,9 +5550,9 @@
       "place": "Chicago",
       "seller": "Standard Oil of Indiana and competitors",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-003",
-      "notes": "Via pass 10; tank-wagon price 14 cents."
+      "notes": "Via pass 10; tank-wagon price 14 cents. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0037",
@@ -5064,9 +5582,9 @@
       "place": "Chicago",
       "seller": "Chicago Surface Lines",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-001",
-      "notes": "Via pass 08 (census 1927 fare summary)."
+      "notes": "Via pass 08 (census 1927 fare summary). Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0039",
@@ -5080,9 +5598,9 @@
       "place": "Chicago",
       "seller": "Chicago Rapid Transit",
       "observationType": "documented",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceId": "SRC-TRN-001",
-      "notes": "Via pass 08."
+      "notes": "Via pass 08. Confidence lowered: taken from a repository research pass, not the primary it quotes (EQT-087 R5-C-04)."
     },
     {
       "id": "PR-TRN-0040",
@@ -5659,7 +6177,7 @@
     {
       "id": "PR-TRN-0074",
       "equipmentId": "EQ-TRN-0073",
-      "itemAsListed": "Cantsink steel rowboat, 12 feet",
+      "itemAsListed": "Cantsink steel rowboat, 12 to 16 feet",
       "amount": 23.95,
       "amountHigh": 35.8,
       "currency": "USD",
@@ -5915,6 +6433,374 @@
       "sourceId": "SRC-DOM-005",
       "locator": "p. 369",
       "notes": "Pay of dining-car waiters, cooks and stewards after the increase most roads allowed on 20 July 1920, as given by the Railway Men's International Industrial Benevolent Association; with tips and three meals the average waiter was estimated at $105 a month. On 1 January 1921 most roads cut overtime, with pay of $60 to $65 a month. Page from the OCR's running heads."
+    },
+    {
+      "id": "PR-TRN-0089",
+      "equipmentId": "EQ-TRN-0009",
+      "itemAsListed": "Yellow Cab: first fifth of a mile",
+      "amount": 0.25,
+      "currency": "USD",
+      "unit": "first one-fifth mile",
+      "priceType": "fee",
+      "date": "1927-10-28",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-064",
+      "seller": "Yellow Cab Co.",
+      "locator": "p. 19",
+      "notes": "New rate from 28 October 1927 as meters were changed. Page image checked. About 31 minutes of unskilled labour."
+    },
+    {
+      "id": "PR-TRN-0090",
+      "equipmentId": "EQ-TRN-0009",
+      "itemAsListed": "Yellow Cab: each additional two-fifths of a mile",
+      "amount": 0.1,
+      "currency": "USD",
+      "unit": "two-fifths mile",
+      "priceType": "fee",
+      "date": "1927-10-28",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-064",
+      "seller": "Yellow Cab Co.",
+      "locator": "p. 19",
+      "notes": "Page image checked. Five passengers rode for one fare from 21 September 1924."
+    },
+    {
+      "id": "PR-TRN-0091",
+      "equipmentId": "EQ-TRN-0009",
+      "itemAsListed": "Yellow Cab: first mile (before and after the October 1927 change)",
+      "amount": 0.45,
+      "currency": "USD",
+      "unit": "first mile",
+      "priceType": "fee",
+      "date": "1927",
+      "place": "Chicago",
+      "observationType": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-TRN-064",
+      "seller": "Yellow Cab Co.",
+      "locator": "p. 19",
+      "notes": "Calculated: 25c plus two 10c steps reaches one mile, and the advertisement says the first-mile charge 'will remain as it has been'. About 55 minutes of unskilled labour."
+    },
+    {
+      "id": "PR-TRN-0092",
+      "equipmentId": "EQ-TRN-0009",
+      "itemAsListed": "Taxicab waiting time, each three minutes or fraction",
+      "amount": 0.1,
+      "currency": "USD",
+      "unit": "three minutes",
+      "priceType": "fee",
+      "date": "1926-03-31",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-SEC-032",
+      "locator": "Journal 31 Mar 1926, p. 3003",
+      "notes": "Municipal Code 1922 s. 3963 as amended (previously four minutes). OCR only."
+    },
+    {
+      "id": "PR-TRN-0093",
+      "equipmentId": "EQ-TRN-0033",
+      "itemAsListed": "Hartmann wardrobe trunk specials",
+      "amount": 49.5,
+      "amountHigh": 56.5,
+      "currency": "USD",
+      "unit": "trunk",
+      "priceType": "retail",
+      "date": "1927-03-07",
+      "place": "Chicago",
+      "seller": "Hartmann dealer, West Madison Street",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-067",
+      "locator": "page n11",
+      "notes": "Two specials, $49.50 and $56.50; a small carrying charge on deferred payment. OCR text only; digits not checked against the page image. Labour time: 101 hours or 2.1 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour), to 115 hours or 2.3 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-TRN-0094",
+      "equipmentId": "EQ-TRN-0083",
+      "itemAsListed": "Traycase with 11 celluloid fittings",
+      "amount": 25,
+      "currency": "USD",
+      "unit": "case",
+      "priceType": "retail",
+      "date": "1927-02-24",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-068",
+      "locator": "page n12",
+      "notes": "OCR text only; digits not checked against the page image. Labour time: 51 hours or 1.0 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-TRN-0095",
+      "equipmentId": "EQ-TRN-0083",
+      "itemAsListed": "Imported fitted cases for women",
+      "amount": 36.5,
+      "amountHigh": 145,
+      "currency": "USD",
+      "unit": "case",
+      "priceType": "retail",
+      "date": "1927-12-26",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-069",
+      "locator": "page n27",
+      "notes": "Sale prices. OCR text only; digits not checked against the page image. Labour time: 74 hours or 1.5 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour), to 296 hours or 6.0 weeks of NICB unskilled male pay ($24.13 a week, 49 cents an hour)."
+    },
+    {
+      "id": "PR-TRN-0096",
+      "equipmentId": "EQ-TRN-0005",
+      "itemAsListed": "Lincoln '8': 2-p sport roadster, 7-p sport touring, 4-p sport phaeton $4,700; 4-p coupe $4,800; 4-p sedan $5,000; 5-p sedan $5,100; 7-p sedan $5,300; 7-p limousine $5,500",
+      "amount": 4700,
+      "amountHigh": 5500,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01-27",
+      "place": "United States (list prices, Chicago Show week)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-014",
+      "locator": "'Prices and Weights of Current Passenger Car Models', pages n41-n42",
+      "notes": "Factory list prices. Motor Age of 6 January 1927 (SRC-TRN-015) notes Bendix four-wheel brakes as $200 extra. 194 to 228 weeks of unskilled pay ($24.13)."
+    },
+    {
+      "id": "PR-TRN-0097",
+      "equipmentId": "EQ-TRN-0005",
+      "itemAsListed": "Pierce-Arrow '36' (runabout to French landau)",
+      "amount": 5875,
+      "amountHigh": 8000,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01-27",
+      "place": "United States (list prices)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-014",
+      "locator": "pages n41-n42",
+      "notes": "French limousine $7,500; French landau $8,000. 244 to 332 weeks of unskilled pay."
+    },
+    {
+      "id": "PR-TRN-0098",
+      "equipmentId": "EQ-TRN-0005",
+      "itemAsListed": "Pierce-Arrow '80' (runabout to enclosed-drive limousine)",
+      "amount": 2895,
+      "amountHigh": 4045,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01-27",
+      "place": "United States (list prices)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-014",
+      "locator": "pages n41-n42",
+      "notes": "Limousine coach $3,450."
+    },
+    {
+      "id": "PR-TRN-0099",
+      "equipmentId": "EQ-TRN-0005",
+      "itemAsListed": "Packard '8' (runabout to sedan limousine)",
+      "amount": 3850,
+      "amountHigh": 5100,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01-27",
+      "place": "United States (list prices)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-014",
+      "locator": "pages n41-n42",
+      "notes": "143-in. sedan $5,000; sedan limousine $5,100. Packard '6' $2,585-2,885 in the same table."
+    },
+    {
+      "id": "PR-TRN-0100",
+      "equipmentId": "EQ-TRN-0005",
+      "itemAsListed": "Stutz AA (131-in. and 145-in. chassis, De Luxe and Custom)",
+      "amount": 3150,
+      "amountHigh": 3995,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01-27",
+      "place": "United States (list prices)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-014",
+      "locator": "pages n41-n42",
+      "notes": "Weymann flexible fabric bodies (SRC-TRN-015)."
+    },
+    {
+      "id": "PR-TRN-0101",
+      "equipmentId": "EQ-TRN-0005",
+      "itemAsListed": "Locomobile '48'",
+      "amount": 7460,
+      "amountHigh": 10300,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01-27",
+      "place": "United States (list prices)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-014",
+      "locator": "pages n41-n42",
+      "notes": "Highest list price in the table read; Cunningham $6,150-8,100 and McFarlan TV $5,600-9,000 also listed. Rolls-Royce: 'Manufacturers do not quote list prices.' Duesenberg not listed. $10,300 was about 8.2 years of unskilled pay."
+    },
+    {
+      "id": "PR-TRN-0102",
+      "equipmentId": "EQ-TRN-0005",
+      "itemAsListed": "Used Lincoln 7-passenger sedan, 4-wheel brakes",
+      "amount": 4500,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "secondhand",
+      "date": "1927-11-06",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-073",
+      "locator": "page n185",
+      "notes": "Dealer's used-car list; model year not stated.",
+      "seller": "Triangle Automobile Company, 2229 S. Michigan Ave. (\"Largest Authorized Lincoln Dealers\")"
+    },
+    {
+      "id": "PR-TRN-0103",
+      "equipmentId": "EQ-TRN-0005",
+      "itemAsListed": "Used Lincolns: club roadster, sedans, Le Baron sedan, sport phaetons",
+      "amount": 450,
+      "amountHigh": 3500,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "secondhand",
+      "date": "1927-11-06",
+      "place": "Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-073",
+      "locator": "page n185",
+      "notes": "Sedans $1,500-3,250; sport phaetons $450, $925 and $3,000. The $450 phaeton (about 19 weeks of unskilled pay) shows an old luxury car within reach of a modest buyer, though not its running costs.",
+      "seller": "Triangle Automobile Company, 2229 S. Michigan Ave. (\"Largest Authorized Lincoln Dealers\")"
+    },
+    {
+      "id": "PR-TRN-0104",
+      "equipmentId": "EQ-TRN-0084",
+      "itemAsListed": "Chris-Craft 26-foot runabout, 40 m.p.h., Kermath 150 h.p.",
+      "amount": 4000,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-02",
+      "place": "Algonac, Michigan (national advertisement)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-074",
+      "locator": "page n219",
+      "notes": "166 weeks of unskilled pay."
+    },
+    {
+      "id": "PR-TRN-0105",
+      "equipmentId": "EQ-TRN-0084",
+      "itemAsListed": "Chris-Craft 'Cadet' 22-foot runabout, 25 m.p.h., Kermath 70 h.p.",
+      "amount": 2250,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-02",
+      "place": "Algonac, Michigan (national advertisement)",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-074",
+      "locator": "page n220",
+      "notes": "93 weeks of unskilled pay."
+    },
+    {
+      "id": "PR-TRN-0106",
+      "equipmentId": "EQ-TRN-0084",
+      "itemAsListed": "Gar Wood Baby Gar Jr. 26-foot to Baby Gar 33-foot (500 h.p., 55 m.p.h.)",
+      "amount": 3500,
+      "amountHigh": 11800,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "retail",
+      "date": "1927-01",
+      "place": "Detroit (f.o.b.; national advertisement)",
+      "observationType": "documented",
+      "confidence": "strongly-inferred",
+      "sourceId": "SRC-TRN-075",
+      "locator": "Gar Wood advertisements",
+      "notes": "OCR only; the figures recur consistently across several advertisements but the digits were not checked against page images. Baby Gar 28 $6,000; Baby Gar 33 $9,800 (400 h.p.). Confidence strongly-inferred (EQT-086): OCR only, but the same figures recur in several advertisements; 'unverified' is not allowed for a documented price."
+    },
+    {
+      "id": "PR-TRN-0107",
+      "equipmentId": "EQ-TRN-0085",
+      "itemAsListed": "Twentieth Century Limited extra fare, New York-Chicago",
+      "amount": 9.6,
+      "currency": "USD",
+      "unit": "per journey",
+      "priceType": "fee",
+      "date": "1927-02-11",
+      "place": "New York-Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-070",
+      "locator": "page n11",
+      "notes": "Charged on top of rail and Pullman fares. About 20 hours of unskilled pay."
+    },
+    {
+      "id": "PR-TRN-0108",
+      "equipmentId": "EQ-TRN-0086",
+      "itemAsListed": "S.S. Leviathan, first class, from",
+      "amount": 290,
+      "currency": "USD",
+      "unit": "one way",
+      "priceType": "retail",
+      "date": "1927-03-27",
+      "place": "Chicago (advertised); New York-Europe",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-072",
+      "locator": "page n60",
+      "notes": "Second class $147.50, third $92.50 on the same ship. 12 weeks of unskilled pay for the cheapest first-class berth."
+    },
+    {
+      "id": "PR-TRN-0109",
+      "equipmentId": "EQ-TRN-0086",
+      "itemAsListed": "S.S. George Washington, first class, from",
+      "amount": 231,
+      "currency": "USD",
+      "unit": "one way",
+      "priceType": "retail",
+      "date": "1927-03-27",
+      "place": "Chicago (advertised); New York-Europe",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-072",
+      "locator": "page n60",
+      "notes": "Second class $136.25, third $87.50."
+    },
+    {
+      "id": "PR-TRN-0110",
+      "equipmentId": "EQ-TRN-0031",
+      "itemAsListed": "Proposed New York-Chicago air passenger fare (Bellanca three-motor planes)",
+      "amount": 60,
+      "currency": "USD",
+      "unit": "one way",
+      "priceType": "estimate",
+      "date": "1927-07-04",
+      "place": "New York-Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-TRN-071",
+      "locator": "page n21",
+      "notes": "A proposed fare for a service not yet operating, '50% greater than railroad fare'; the planes cost $28,500 each. OCR text."
     }
   ],
   "availabilityObservations": [
@@ -6087,7 +6973,7 @@
       "population": "Chicago Police Department",
       "classification": "institutional",
       "basis": "On 30 November 1927 the Council authorised 114 motorcycles with sidecars from the Excelsior company (Chicago) for the police; the OCR reads $489.25 each, amended on 14 December 1927 to $449.25 from the 'Excelsior Motor Manufacturing and Supply Company'.",
-      "confidence": "directly-documented",
+      "confidence": "strongly-inferred",
       "sourceIds": [
         "SRC-SEC-036"
       ],
@@ -6164,6 +7050,20 @@
         "SRC-COM-006"
       ],
       "notes": "Supports the 1927 air mail boom; Chicago was the hub of the routes."
+    },
+    {
+      "id": "AV-TRN-0019",
+      "equipmentId": "EQ-TRN-0005",
+      "region": "Chicago",
+      "date": "1927-11",
+      "classification": "rare",
+      "basis": "Used Lincolns from $450 to $4,500 were advertised by a Chicago dealer in the Sunday Tribune.",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-073"
+      ],
+      "practicalAccess": "open",
+      "notes": "Secondhand luxury cars reached buyers well below the new-car class; running costs and a chauffeur did not fall with the price."
     }
   ],
   "relationships": [
@@ -6899,6 +7799,109 @@
       "confidence": "strongly-inferred",
       "sourceIds": [],
       "note": "Intercity buses competed with day coaches."
+    },
+    {
+      "id": "REL-TRN-0065",
+      "from": "EQ-TRN-0082",
+      "to": "EQ-TRN-0018",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-063"
+      ],
+      "note": "'The pass which the statute allows is in lieu of the passenger's fare.'"
+    },
+    {
+      "id": "REL-TRN-0066",
+      "from": "EQ-TRN-0009",
+      "type": "commonly-carried-with",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "to": "EQ-PER-0082",
+      "sourceIds": [
+        "SRC-TRN-066"
+      ],
+      "note": "Yellow Cab drivers were paid by pay envelope (driver, not passenger)."
+    },
+    {
+      "id": "REL-TRN-0067",
+      "from": "EQ-TRN-0083",
+      "to": "EQ-TRN-0033",
+      "type": "commonly-carried-with",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [
+        "SRC-TRN-069"
+      ],
+      "note": "Fitted case carried in hand alongside the checked wardrobe trunk."
+    },
+    {
+      "id": "REL-TRN-0068",
+      "from": "EQ-TRN-0085",
+      "to": "EQ-TRN-0019",
+      "type": "requires",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-070"
+      ],
+      "note": "The Century was a Pullman train; passengers held Pullman accommodation as well as the extra fare."
+    },
+    {
+      "id": "REL-TRN-0069",
+      "from": "EQ-TRN-0031",
+      "to": "EQ-TRN-0085",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-071"
+      ],
+      "note": "The proposed New York-Chicago air service was priced against the railroad fare."
+    },
+    {
+      "id": "REL-TRN-0070",
+      "from": "EQ-TRN-0086",
+      "to": "EQ-TRN-0029",
+      "type": "alternative-to",
+      "basis": "documented",
+      "confidence": "directly-documented",
+      "sourceIds": [
+        "SRC-TRN-072"
+      ],
+      "note": "Class choices on the same crossing."
+    },
+    {
+      "id": "REL-TRN-0071",
+      "from": "EQ-TRN-0084",
+      "to": "EQ-TRN-0072",
+      "type": "alternative-to",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "The outboard on a rowboat was the cheap way onto the water."
+    },
+    {
+      "id": "REL-TRN-0072",
+      "from": "EQ-TRN-0084",
+      "toText": "Boathouse, harbour mooring or yacht-club berth and winter storage",
+      "type": "storage-or-transport",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Charges not found."
+    },
+    {
+      "id": "REL-TRN-0073",
+      "from": "EQ-DOM-0046",
+      "to": "EQ-TRN-0027",
+      "toText": null,
+      "type": "part-of",
+      "basis": "inferred",
+      "confidence": "strongly-inferred",
+      "sourceIds": [],
+      "note": "Staterooms and parlors were the accommodation of the overnight lake steamers; EQT-087 R5-C-24."
     }
   ],
   "characterProfiles": []

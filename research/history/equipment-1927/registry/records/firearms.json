@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "workstream": "firearms",
   "prefix": "ARM",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "sources": [
     {
       "id": "SRC-ARM-001",
@@ -165,10 +165,10 @@
       "geography": "Chicago",
       "accessed": "2026-12-04",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Text of 'An ordinance regulating the sale of firearms and other dangerous weapons' passed May 11, 1914 (65 yeas, no nays). Section 1: no person may sell or give away within the city any pistol, revolver, derringer, bowie knife, dirk or other weapon which can be concealed on the person without a license, nor sell to anyone without a permit from the General Superintendent of Police to purchase. Section 2: dealer license from the Mayor, $25 a year. Section 3: daily written report to the General Superintendent of Police of every sale (date, purchaser's name, address and age, number, kind, description and price of weapon, permit number, stated purpose). Section 4: revocation. Section 5: unlawful to purchase such a weapon without a permit; application gives name, address, age, height, weight, complexion, nationality and other identification, with a recommendation from two taxpayers residing in the city. Section 6: permits refused to all persons convicted of any crime and to all minors; otherwise granted for a fee of $1. Section 7: no public display of revolvers, daggers, stilettos, knuckles or billies or signs suggesting their sale. Section 8: fines $50 to $200 per offense. A companion ordinance (Section 1753 1/2) banned showing such weapons in show windows visible from the street. The May 25, 1914 proceedings include a Corporation Counsel opinion that the city could license and regulate the sale of firearms under its charter power to 'regulate and prevent the use of fireworks and firearms'.",
       "reliability": "Official council journal; primary text of the ordinance as passed.",
-      "limitations": "1914, thirteen years before 1927. Whether these sections remained in force, amended or recodified, in the Chicago Municipal Code of 1922 and in 1927 was not verified. OCR read from the archive.org scan; page images not checked. The May 25 opinion was read only in part."
+      "limitations": "1914, thirteen years before 1927. Whether these sections remained in force, amended or recodified, in the Chicago Municipal Code of 1922 and in 1927 was not verified. OCR read from the archive.org scan; page images not checked. The May 25 opinion was read only in part. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-ARM-012",
@@ -195,10 +195,10 @@
       "geography": "Chicago",
       "accessed": "2026-12-04",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Chapter XXIV, sections 882-883: no discharge of firearms in the city except at licensed shooting galleries, gun clubs or rifle clubs; no sale or loan of any gun, pistol or other firearm, or toy firearm using an explosive, to a minor. Chapter XXX, sections 956-959: a fire marshal's license is required to keep or sell loaded shot shells or cartridges (fee $25, or $10 for a shells-and-cartridges-only license up to 25,000 rounds); a person may keep on his own premises for his own use up to one pound of gunpowder or 500 loaded shells or cartridges. Chapter LXXII, Article I (sections 2454-2459): carrying concealed 'any pistol, revolver, derringer, bowie knife, dirk, knife, razor or dagger, slung-shot, metallic knuckles, or other dangerous or deadly weapons of a like character' is unlawful (s. 2454); police may arrest without warrant; weapons confiscated; officers excepted; fine $25-200. Article II: s. 2460 bans possessing or selling slung-shots or metallic knuckles; s. 2461 bans selling or lending to minors any gun, pistol, revolver, fowling-piece or other firearm, explosive toy firearm, bowie knife, dirk or dagger; s. 2462 requires retail dealers in those weapons to keep a register (date, purchaser's name and age, price and purpose) open to police inspection.",
       "reliability": "Official municipal code; primary text.",
-      "limitations": "1905; later recodified in the Chicago Code of 1911 and the Municipal Code of 1922, which were not read. Continuity into 1927 is inferred, not verified. OCR read from scan. Chapter LXXII confirmed from the OCR sequence of chapter headings (EQT-041 R2-07); page image not viewed."
+      "limitations": "1905; later recodified in the Chicago Code of 1911 and the Municipal Code of 1922, which were not read. Continuity into 1927 is inferred, not verified. OCR read from scan. Chapter LXXII confirmed from the OCR sequence of chapter headings (EQT-041 R2-07); page image not viewed. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-ARM-014",
@@ -210,10 +210,10 @@
       "geography": "Chicago",
       "accessed": "2026-12-04",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "summary": "Two orders directing the Committee on Judiciary to report legislation. The first, on periodicals advertising firearms, recites that legislation 'would help to stop the indiscriminate sale of firearms by mail order houses in Illinois and outside of the state, many of such firearms now finding their way into the hands of youths and other irresponsible people'. The second recites that silencers for guns, revolvers and pistols 'are now being manufactured and placed on sale' and, according to police reports, have recently been used in other cities, and asks for ordinances or state legislation to prevent their sale or use. The 1926-27 annual index records the first as passed. EQT-050 extended the use of this series: the archive.org OCR of vols. 87-104 (1919-1928) was searched by section number and keyword for amendments to the 1922 code's weapons (ss. 1248-1264), discharge and minors (ss. 1226-1235), police impersonation (s. 3118) and pawnbroker (ss. 2904-2922) sections; no amending ordinance was found. Hits that were read are recorded as separate sources by volume (SRC-ARM-031 to SRC-ARM-034, SRC-SEC-030 to SRC-SEC-033).",
       "reliability": "Official council journal.",
-      "limitations": "These are orders to study legislation, not enacted law; the claims about mail-order sales and silencer use are the alderman's recitals. Outcome not traced. OCR text from scan. The negative findings rest on OCR full-text search, whose quality varies; a July-November 1926 gap between vols. 102 and 103 was not resolved. Absence of an amendment is not proof that a section was enforced."
+      "limitations": "These are orders to study legislation, not enacted law; the claims about mail-order sales and silencer use are the alderman's recitals. Outcome not traced. OCR text from scan. The negative findings rest on OCR full-text search, whose quality varies; a July-November 1926 gap between vols. 102 and 103 was not resolved. Absence of an amendment is not proof that a section was enforced. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5)."
     },
     {
       "id": "SRC-ARM-015",
@@ -471,12 +471,12 @@
       "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1922-23 (vol. 94): ordinance of March 21, 1923 amending sections 1265 and 1269 and adding Article XVIII, Retail Hardware Stores",
       "publicationDate": "1923-03-21",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/proceedingsofcit94chic",
       "summary": "Strikes 'shot-gun, rifle, fowling-piece' from ss. 1265 and 1269 of the 1922 code, so the toy-firearms licence and permit cover only air rifles, air guns and toy weapons. Adds Article XVIII, Retail Hardware Stores (ss. 2617A-2617I): licence fees from $10 to $200 by number of employees, at least $25 for a store selling rifles, shotguns and up to 25,000 loaded shells; the hardware licence does not authorise sale of 'deadly weapons, as defined in Section 1255', air rifles and toy weapons, or gunpowder and explosives as defined in s. 1426.",
       "reliability": "Official Council record of a passed ordinance.",
-      "limitations": "OCR text; page images not checked. Moss (corrected June 1923) still prints the old s. 1265; the amended text is taken from this ordinance.",
+      "limitations": "OCR text; page images not checked. Moss (corrected June 1923) still prints the old s. 1265; the amended text is taken from this ordinance. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 2104-2106",
       "geography": "Chicago"
     },
@@ -486,12 +486,12 @@
       "title": "Journal of the Proceedings of the City Council of the City of Chicago, 1924-25 (vol. 99): ordinance of January 2, 1925 amending sections 1425, 1426, 1428, 1430 and 1440 (black powder)",
       "publicationDate": "1925-01-02",
       "sourceType": "primary-government",
-      "accessLevel": "pages-read",
+      "accessLevel": "excerpt-read",
       "accessed": "2026-12-04",
       "url": "https://archive.org/details/proceedingsofcit99chic",
       "summary": "Replaces 'gunpowder' with 'black powder' and lowers the licensing threshold from ten pounds to one pound; a business needing no more than one pound of black powder takes out a $25 annual licence and gives a $5,000 penal bond; a similar $25 licence covers flashlight powder. Deferred from December 23, 1924 (p. 4336).",
       "reliability": "Official Council record of a passed ordinance.",
-      "limitations": "Read at statutory level only; OCR text; page images not checked. The 1905 household exemption (500 rounds and one pound of powder) was not found in the 1922-1925 texts searched.",
+      "limitations": "Read at statutory level only; OCR text; page images not checked. The 1905 household exemption (500 rounds and one pound of powder) was not found in the 1922-1925 texts searched. EQT-087: OCR text only; accessLevel set to excerpt-read (methodology §5).",
       "locator": "pp. 4410-4411 (deferred from p. 4336)",
       "geography": "Chicago"
     },
@@ -556,6 +556,22 @@
       "summary": "Catalogue entry, read on the page image: an 'antique British signal pistol', gun-metal barrel and frame, walnut stock, belt attachment for a naval officer, 2.5-inch barrel, 'rare specimen', $10.85.",
       "reliability": "Primary dealer catalogue; read on the image.",
       "limitations": "Edition date is the uploader's. One collector's item."
+    },
+    {
+      "id": "SRC-ARM-037",
+      "authorOrInstitution": "Supreme Court of Illinois",
+      "title": "People v. Sheldon, 322 Ill. 70 (1926)",
+      "publicationDate": "1926-06-16",
+      "sourceType": "primary-government",
+      "accessLevel": "full-text-read",
+      "accessed": "2026-12-06",
+      "url": "https://static.case.law/ill/322/cases/0070-01.json",
+      "locator": "322 Ill. 70",
+      "geography": "Illinois (Chicago prosecution)",
+      "summary": "Quotes sections 1 and 4 of the 1925 deadly weapons act (Senate Bill 348; the informations call it 'in effect July 1, 1925'). Section 1 bans carrying or possessing a blackjack, slung-shot, sand-bag, metal knuckles or bludgeon outright, and a dagger, dirk, billy, dangerous knife, razor or stiletto only with intent to use it unlawfully against another. Section 4 bans carrying a concealed pistol, revolver or other firearm on or about the person, exempting peace officers on duty and named railroad and express employees on duty; it contains no permit procedure. Convictions for a loaded revolver on a car seat, charged under s. 1, were reversed because s. 1 does not reach firearms.",
+      "reliability": "High: published state supreme court opinion, Caselaw Access Project text.",
+      "limitations": "The quoted exemptions are as the court printed them; the full session law was not read. The effective date 'July 1, 1925' comes from the charging informations as quoted, not from the court.",
+      "conflicts": "EQ-SEC-0037 gives the act's date in force as July 3, 1925; Sheldon's informations say July 1, 1925. Not resolved."
     }
   ],
   "equipment": [
@@ -690,7 +706,7 @@
         "How did Chicago 'gun toting' permits signed by justices of the peace (Illinois Crime Survey) relate to the 1925 act, which per Borgeson lists exempt officers and employments rather than a permit system?",
         "How many handguns were registered or sold in Chicago in 1926-27? Police department annual reports were not reached."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0002",
@@ -810,7 +826,7 @@
         "Retail price of a Colt or Smith & Wesson police revolver in Chicago in 1927 (the Stoeger catalog pages for American revolvers were not in the OCR).",
         "The city's 1927-28 police budgets have no revolver line, only 'cartridges for target practice' ($6,000 a year)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0003",
@@ -871,7 +887,7 @@
       "unresolvedQuestions": [
         "Price in 1926-27 (not attributable in the Sears 1923 OCR)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0004",
@@ -923,7 +939,7 @@
       "unresolvedQuestions": [
         "Retail price and police adoption in Chicago, not read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0005",
@@ -1010,7 +1026,7 @@
         "Chicago retail prices for these revolvers in 1927.",
         "Share of such revolvers among weapons seized by Chicago police (Crime Survey does not break down)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0006",
@@ -1055,7 +1071,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0007",
@@ -1101,7 +1117,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0008",
@@ -1160,7 +1176,7 @@
       "unresolvedQuestions": [
         "Were surplus Model 1917 revolvers sold to civilians before 1927?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0009",
@@ -1251,7 +1267,7 @@
       "unresolvedQuestions": [
         "Relative frequency of automatics versus revolvers among Chicago weapons seizures, 1926-27."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0010",
@@ -1318,7 +1334,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0011",
@@ -1402,7 +1418,7 @@
       "unresolvedQuestions": [
         "Did Chicago police or detectives carry .45 automatics in any number in 1927?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0012",
@@ -1459,7 +1475,7 @@
       "unresolvedQuestions": [
         "How many war-souvenir Lugers were in private hands in Chicago?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0013",
@@ -1506,7 +1522,7 @@
       "unresolvedQuestions": [
         "Price of the pistol itself in 1925-27."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0014",
@@ -1546,7 +1562,7 @@
       "unresolvedQuestions": [
         "Chicago pistol clubs and ranges in 1927 (licensed shooting galleries and clubs were exempt from the city's discharge ban, SRC-ARM-013)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0015",
@@ -1637,7 +1653,7 @@
       "unresolvedQuestions": [
         "Was the 1905 Chicago ban on selling guns to minors carried forward unchanged to 1927?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0016",
@@ -1647,10 +1663,10 @@
       "canonicalName": "Winchester slide-action .22 repeating rifle (Models 1890 and 1906)",
       "category": "firearms",
       "subcategory": "sporting-rifles",
-      "description": "Winchester's pump-action .22 repeaters with tubular magazines, listed in the Montgomery Ward spring 1927 catalog at $20.65 (OCR reading), the Model 1890 for one length of .22 cartridge and the Model 1906 handling short, long and long rifle. Popular gallery and small-game rifles.",
+      "description": "Winchester's pump-action .22 repeaters with tubular magazines, listed in the Montgomery Ward spring 1927 catalog with the Model 1890 at $20.65 and the Model 1906 at $17.98 (page image checked, EQT-087), the Model 1890 for one length of .22 cartridge and the Model 1906 handling short, long and long rifle. Popular gallery and small-game rifles.",
       "introduction": {
-        "date": "1927",
-        "note": "Date of the source read; model names indicate earlier introduction (1890, 1906), not verified."
+        "date": null,
+        "note": "Model years 1890 and 1906 per catalogue model names; not verified."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1676,14 +1692,12 @@
       "citations": [
         {
           "sourceId": "SRC-ARM-004",
-          "locator": null,
+          "locator": "p. 460 (leaf n463)",
           "supports": "Listings and price."
         }
       ],
-      "unresolvedQuestions": [
-        "Check the page image for the $20.65 price."
-      ],
-      "reviewStatus": "unreviewed"
+      "unresolvedQuestions": [],
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0017",
@@ -1695,8 +1709,8 @@
       "subcategory": "sporting-rifles",
       "description": "Remington's takedown self-loading .22 rifle on Browning patents, offered in versions for .22 short (15-shot magazine) or .22 long rifle (10-shot). Montgomery Ward's 1927 copy called it new and 'the first rifle to successfully handle .22 short rimfire cartridges'.",
       "introduction": {
-        "date": "1927",
-        "note": "Described as new in the spring 1927 catalog; actual introduction date not verified."
+        "date": null,
+        "note": "Described as new in the spring 1927 catalogue; introduction date not verified."
       },
       "availability": {
         "classification": "commercially-available",
@@ -1721,14 +1735,14 @@
       "citations": [
         {
           "sourceId": "SRC-ARM-004",
-          "locator": null,
+          "locator": "p. 460 (leaf n463)",
           "supports": "Description, magazine capacities, 'new'."
         }
       ],
       "unresolvedQuestions": [
         "Price (not legible in OCR)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0018",
@@ -1830,7 +1844,7 @@
       "unresolvedQuestions": [
         "Chicago retail prices in 1927 (Sears 1928 OCR suggests about $30 for a lever-action, not attributable with confidence)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0019",
@@ -1910,7 +1924,7 @@
         "Terms and prices of War Department / Director of Civilian Marksmanship sales of rifles to civilian club members in the 1920s.",
         "Were surplus rifles sold by general retailers in Chicago in 1927?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0020",
@@ -1980,7 +1994,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0021",
@@ -2039,7 +2053,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0022",
@@ -2100,7 +2114,7 @@
       "unresolvedQuestions": [
         "Exact 1927 mail-order price of a single-barrel shotgun (OCR attribution uncertain)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0023",
@@ -2171,7 +2185,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0024",
@@ -2265,7 +2279,7 @@
       "unresolvedQuestions": [
         "Page-image check of Sears 1928 prices."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0025",
@@ -2342,7 +2356,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0026",
@@ -2362,11 +2376,11 @@
         "riot gun (factory short-barrelled police shotgun; not documented in sources read)"
       ],
       "availability": {
-        "classification": "common",
+        "classification": "uncommon",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
         "geographicNotes": "Gang use concentrated in Chicago and Cicero; lawful guard use in rural Illinois banks.",
-        "basis": "Classified by documented prevalence in Chicago gang violence and rural bank defence (SRC-ARM-008). Not specifically restricted by Illinois or federal law in 1927 beyond the concealed-carry ban on firearms; federally taxed from 1934 (SRC-ARM-018)."
+        "basis": "Classified by documented prevalence in Chicago gang violence and rural bank defence (SRC-ARM-008). Not specifically restricted by Illinois or federal law in 1927 beyond the concealed-carry ban on firearms; federally taxed from 1934 (SRC-ARM-018). Gang prevalence is recorded in AV-ARM-0006; no evidence of general ownership (EQT-087 R5-A-11)."
       },
       "typicalOwners": [
         "gang members",
@@ -2403,7 +2417,7 @@
       "unresolvedQuestions": [
         "Did any Chicago ordinance or Illinois statute specifically address shortened shotguns before 1934?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0027",
@@ -2459,7 +2473,7 @@
       "unresolvedQuestions": [
         "Models and numbers of shotguns and rifles held by the Chicago Police Department in 1927 (the Council orders read do not itemise them)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0028",
@@ -2569,7 +2583,7 @@
         "How many Thompsons did the Chicago Police Department hold before the November 1927 order for five, and were any held by detectives or squads earlier?",
         "When did the nickname 'Chicago typewriter' first appear in print?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0029",
@@ -2624,7 +2638,7 @@
         "Were Browning Automatic Rifles or other military automatic weapons used in Chicago crimes by 1927? Not documented in sources read.",
         "Holdings of the Illinois National Guard in Chicago armories."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0030",
@@ -2677,7 +2691,7 @@
       "unresolvedQuestions": [
         "Maker of the 'Model 95' listed by Stoeger (not named in the OCR line)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0031",
@@ -2729,7 +2743,7 @@
       "unresolvedQuestions": [
         "Chicago antique and curio dealers selling arms in 1927; Bannerman-type military goods catalogs (not reached)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0032",
@@ -2782,7 +2796,7 @@
       "unresolvedQuestions": [
         "Was it still in production and sold new in 1927?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0033",
@@ -2831,7 +2845,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0034",
@@ -2885,7 +2899,7 @@
       "unresolvedQuestions": [
         "Were the 1915 and 1917 air-rifle ordinances still in force in 1927?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0035",
@@ -2966,7 +2980,7 @@
         "Price per box of .38 Special and .32 automatic cartridges in Chicago, 1927.",
         "Was the 500-round household limit still in the 1922 Municipal Code?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0036",
@@ -3017,7 +3031,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0037",
@@ -3053,7 +3067,7 @@
       "unresolvedQuestions": [
         "Box price (OCR not legible enough)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0038",
@@ -3105,7 +3119,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0039",
@@ -3146,7 +3160,7 @@
       "unresolvedQuestions": [
         "Were shoulder holsters for concealed carry sold openly in Chicago in 1927?"
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0040",
@@ -3185,7 +3199,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0041",
@@ -3234,7 +3248,7 @@
         }
       ],
       "unresolvedQuestions": [],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0042",
@@ -3269,7 +3283,7 @@
       "unresolvedQuestions": [
         "Exact introduction dates of the Model 1928 and of the M1/M1A1."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0043",
@@ -3282,7 +3296,7 @@
       "description": "A high-grade 12-gauge single-barrel shotgun built for clay-target (trap) shooting: long full-choke barrel (30-34 inches) with a raised ventilated or matted rib, ejector, recoil pad and a straight or Monte Carlo stock fitted to the shooter. Von Lengerke & Antoine of Chicago sold Ithaca, Parker and L. C. Smith single-barrel trap guns from $95 to $250 and more, and a cheaper Iver Johnson 'Champion' single gun with matted rib for trap work. It was a club shooter's gun, not a farm or defence gun.",
       "introduction": {
         "date": "1915",
-        "note": "Approximate; the 1926 catalogue describes the Parker and redesigned Ithaca models as new.",
+        "note": "Approximate, not from a source read; the 1926 catalogue describes the Parker and redesigned Ithaca models as new.",
         "circa": true
       },
       "availability": {
@@ -3326,7 +3340,7 @@
         "Introduction date of the single-barrel trap gun type is approximate (the catalogue calls the Ithaca and Parker models 'new'); not researched further.",
         "No Chicago gun club membership lists or trap-club rules for 1927 were read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0044",
@@ -3379,7 +3393,7 @@
       "unresolvedQuestions": [
         "Introduction date (Remington Model 12, about 1909) is background knowledge, not checked against a source; treat as approximate."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0045",
@@ -3435,7 +3449,7 @@
         "Whether the 1922 code kept the $25 licence fee and frontage-consent rule (Moss quotes only the discharge and minors sections) is unverified.",
         "No list or count of licensed Chicago galleries or clubs for 1927 was found; council journals for 1926-27 were not searched for gallery licences."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0046",
@@ -3495,7 +3509,7 @@
         "No Chicago gun-club dues, membership lists or 1927 club names were found; newspaper full-text search failed from this environment.",
         "NRA affiliation rules and fees for 1927 were not read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0047",
@@ -3542,7 +3556,7 @@
       "unresolvedQuestions": [
         "Large moving-target gallery outfits for amusement parks were not found in a catalogue read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0048",
@@ -3590,7 +3604,7 @@
       "unresolvedQuestions": [
         "Individual N.R.A. target prices are garbled in the OCR."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0049",
@@ -3635,7 +3649,7 @@
       "unresolvedQuestions": [
         "The factory price line is garbled in the OCR."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0050",
@@ -3681,7 +3695,7 @@
       "unresolvedQuestions": [
         "Several trap prices are garbled or ambiguous in the OCR (the $10.50 and $7.50 figures cannot be assigned with confidence)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0051",
@@ -3737,7 +3751,7 @@
         "Hunting licences of Indiana, Wisconsin and Michigan, where Chicago hunters also went, were not researched.",
         "1927-28 fees: the security workstream's EQB-007 register candidates report that USDA Farmers' Bulletin 1550 (Game Laws for the Season 1927-28) gives the Illinois resident citizen's hunting licence as $1 and the nonresident citizen's as $10.50, not issued to aliens or to minors under 16 without a parent's or guardian's consent, and that Illinois raised its fees that year. The bulletin is not a registry source, so these figures are not cited here; register it and check the fees against the 1919 code (EQT-066, UQ register)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0052",
@@ -3747,7 +3761,7 @@
       "canonicalName": "Gun cleaning rods and brushes",
       "category": "firearms",
       "subcategory": "accessories-and-cases",
-      "description": "Rods, wipers and brushes sold separately as a commodity for keeping barrels clean: a seamless brass shotgun rod with an oil can and screwdriver in the handle ($1.75-$2.00), three-jointed birchwood shotgun rods with swab, scratch brush and wiper, four-jointed brass rifle rods packed in canvas bags for the coat pocket (45 cents), cheap twisted coppered-wire rifle rods with a bristle end (20 cents), and flexible cord cleaners for .22 rifles. Some rifles came packed 'with a cleaning rod'.",
+      "description": "Rods, wipers and brushes sold separately as a commodity for keeping barrels clean: a seamless brass shotgun rod with an oil can and screwdriver in the handle ($1.75-$2.00), three-jointed birchwood shotgun rods with swab, scratch brush and wiper, four-jointed brass rifle rods packed in canvas bags for the coat pocket (45 cents), cheap twisted coppered-wire rifle rods with a bristle end (10 cents), and flexible cord cleaners for .22 rifles. Some rifles came packed 'with a cleaning rod'.",
       "introduction": {
         "date": "1890",
         "note": "Approximate.",
@@ -3793,7 +3807,7 @@
       "unresolvedQuestions": [
         "Mail-order (Sears, Ward) cleaning-rod prices were not extracted in this pass."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0053",
@@ -3840,7 +3854,7 @@
       "unresolvedQuestions": [
         "Introduction date (1903) is background knowledge, not checked against a source."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0054",
@@ -3892,7 +3906,7 @@
       "unresolvedQuestions": [
         "Prices for the canvas belts are lost in the OCR."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0055",
@@ -3948,7 +3962,7 @@
       "unresolvedQuestions": [
         "Shell-vest price not legible in the OCR."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0056",
@@ -3995,7 +4009,7 @@
       "unresolvedQuestions": [
         "None significant."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0057",
@@ -4049,7 +4063,7 @@
       "unresolvedQuestions": [
         "Box-label designs were not examined (no page images)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0058",
@@ -4099,7 +4113,7 @@
         "Prices for individual pistol blanks are lost in the OCR.",
         "Track starters' pistols and theatrical blank-firing pistols were not found in a 1926-27 catalogue read (see register-candidates.md)."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0059",
@@ -4146,7 +4160,7 @@
       "unresolvedQuestions": [
         "Use at Chicago yacht clubs in 1927 was not documented in a source read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0060",
@@ -4207,7 +4221,7 @@
         "Marine signal pistols and cartridges sold for Great Lakes vessels in 1927 were not found in a source read.",
         "The Bannerman edition date is the uploader's."
       ],
-      "reviewStatus": "unreviewed",
+      "reviewStatus": "reviewed",
       "mergedInto": "EQ-EXP-0082"
     },
     {
@@ -4264,7 +4278,7 @@
         "Who made and sold tear-gas grenades, shells and pen-type devices in 1926-27, and what devices the Chicago police held, is unresolved (UQ-229, UQ-005). Leads: Lake Erie Chemical Company and Federal Laboratories (background knowledge, not read).",
         "No Illinois or Chicago law on civilian tear-gas devices before 1928 was found."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     },
     {
       "id": "EQ-ARM-0062",
@@ -4284,7 +4298,7 @@
         "classification": "restricted",
         "existedIn1927": "yes",
         "chicagoAvailability": "documented",
-        "basis": "Chicago code: 1905 s. 883 (SRC-ARM-013); 1922 s. 1229 as quoted in Moss 1923 (SRC-PRO-020). Classified by legal position."
+        "basis": "Chicago code: 1905 s. 883 (SRC-ARM-013); 1922 s. 1229 as quoted in Moss 1923 (SRC-PRO-020). Classified by legal position. Chicago availability is documented by the ban, which shows the object existed and was regulated, not that it was on sale in 1927."
       },
       "typicalOwners": [
         "children"
@@ -4312,7 +4326,7 @@
         "Retail toy cap-pistol prices for 1926-27 were not found in the catalogue OCR searched; Ward and Sears toy pages may list them under other names.",
         "Enforcement around the Fourth of July is not documented in a source read."
       ],
-      "reviewStatus": "unreviewed"
+      "reviewStatus": "reviewed"
     }
   ],
   "priceObservations": [
@@ -4548,7 +4562,7 @@
     {
       "id": "PR-ARM-0014",
       "equipmentId": "EQ-ARM-0016",
-      "itemAsListed": "Winchester slide-action .22 repeating rifle (Models 1890 and 1906)",
+      "itemAsListed": "Winchester Model 1890 .22 slide-action, octagon barrel (560 F 321-323)",
       "amount": 20.65,
       "currency": "USD",
       "unit": "each",
@@ -4559,8 +4573,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-004",
-      "locator": "Catalogue 106",
-      "notes": "Price read from OCR next to the Winchester listings; attribution to both models uncertain. OCR reading of a scanned catalog; digits not checked against the page image."
+      "locator": "p. 460 (leaf n463)",
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-ARM-0015",
@@ -4576,8 +4590,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-004",
-      "locator": "Catalogue 106",
-      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+      "locator": "p. 461 (leaf n464)",
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-ARM-0016",
@@ -4593,8 +4607,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-004",
-      "locator": "Catalogue 106",
-      "notes": "Shipped by freight or express only. OCR reading of a scanned catalog; digits not checked against the page image."
+      "locator": "p. 461 (leaf n464)",
+      "notes": "Shipped by freight or express only. Page image checked (EQT-087)."
     },
     {
       "id": "PR-ARM-0017",
@@ -4610,8 +4624,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-004",
-      "locator": "Catalogue 106",
-      "notes": "OCR reading of a scanned catalog; digits not checked against the page image."
+      "locator": "p. 461 (leaf n464)",
+      "notes": "Page image checked (EQT-087)."
     },
     {
       "id": "PR-ARM-0018",
@@ -4706,7 +4720,7 @@
       "amount": 1.0,
       "currency": "USD",
       "unit": "per permit",
-      "priceType": "fee",
+      "priceType": "license",
       "date": "1914",
       "place": "Chicago",
       "seller": "General Superintendent of Police, Chicago",
@@ -4714,7 +4728,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-011",
       "locator": "pp. 186-187",
-      "notes": "Ordinance of May 11, 1914. Whether the fee was unchanged in 1927 is not verified. Page OCR read alongside page images."
+      "notes": "Ordinance of May 11, 1914. Whether the fee was unchanged in 1927 is not verified. Page OCR read alongside page images. Superseded by the $2 fee of the 1922 code (see EQ-SEC-0055)."
     },
     {
       "id": "PR-ARM-0024",
@@ -4731,7 +4745,7 @@
       "confidence": "directly-documented",
       "sourceId": "SRC-ARM-011",
       "locator": "pp. 186-187",
-      "notes": "Ordinance of May 11, 1914. 1927 continuity not verified."
+      "notes": "Ordinance of May 11, 1914. 1927 continuity not verified. Superseded by $100 under the 1922 code (EQ-SEC-0056)."
     },
     {
       "id": "PR-ARM-0025",
@@ -4851,8 +4865,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 2",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 2 (leaf n2)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n2 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0032",
@@ -4868,8 +4882,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 2",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Higher grades $178 (OCR) to $250 and above."
+      "locator": "p. 2 (leaf n2)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n2 (EQT-081, 2026-12-06); 'net' prices. Higher grades $178 (OCR) to $250 and above. Higher grades: Eagle $178, Crown $250, Monogram $368 (legible on n2)."
     },
     {
       "id": "PR-ARM-0033",
@@ -4885,8 +4899,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 2",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 2 (leaf n2)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n2 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0034",
@@ -4902,8 +4916,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 12",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. OCR reads the price as \"B2285\"."
+      "locator": "p. 12 (leaf n7)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n7 (EQT-081, 2026-12-06); 'net' prices. OCR reads the price as \"B2285\". Printed 'Factory Price....$22.85' (G216B), not 'net'; resolves OCR 'B2285'."
     },
     {
       "id": "PR-ARM-0035",
@@ -4919,8 +4933,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 12",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 12 (leaf n7)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n7 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0036",
@@ -4953,8 +4967,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0038",
@@ -4970,8 +4984,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0039",
@@ -4988,8 +5002,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Eight-object version $3.50."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices. Eight-object version $3.50."
     },
     {
       "id": "PR-ARM-0040",
@@ -5005,8 +5019,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 18",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 18 (leaf n10)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n10 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0041",
@@ -5023,8 +5037,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 42",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Upper figure is the price F. O. B. freight depot."
+      "locator": "p. 42 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices. Upper figure is the price F. O. B. freight depot. $4.60 F.O.B. store; $5.10 F.O.B. freight depot in Chicago; $4.10 F.O.B. factory (G1295B); the catalogue says fixed prices cannot be quoted."
     },
     {
       "id": "PR-ARM-0042",
@@ -5040,14 +5054,14 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 42",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 42 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0043",
       "equipmentId": "EQ-ARM-0050",
       "itemAsListed": "White Flyer practice trap",
-      "amount": 4.1,
+      "amount": 7.5,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
@@ -5057,8 +5071,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 42",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Price assignment from OCR layout; uncertain."
+      "locator": "p. 42 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices. Price assignment from OCR layout; uncertain. Checked against page image n22 (EQT-081): $7.50 net. $4.10 was the F.O.B.-factory barrel price of targets (G1295B). Supersedes EQT-067 review R4 row 7."
     },
     {
       "id": "PR-ARM-0044",
@@ -5109,8 +5123,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 36",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 36 (leaf n19)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n19 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0047",
@@ -5126,14 +5140,14 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 36",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 36 (leaf n19)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n19 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0048",
       "equipmentId": "EQ-ARM-0052",
       "itemAsListed": "Twisted coppered-wire rifle cleaning rod with bristle end",
-      "amount": 0.2,
+      "amount": 0.1,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
@@ -5143,8 +5157,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 36",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 36 (leaf n19)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n19 (EQT-081, 2026-12-06); 'net' prices. Checked against page image n19 (EQT-081): $0.10; the earlier $0.20 was G1046's price."
     },
     {
       "id": "PR-ARM-0049",
@@ -5160,8 +5174,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 39",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 39 (leaf n20)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n20 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0050",
@@ -5177,8 +5191,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 39",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 39 (leaf n20)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n20 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0051",
@@ -5194,8 +5208,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 45",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 45 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0052",
@@ -5211,8 +5225,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 45",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 45 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0053",
@@ -5228,8 +5242,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 45",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 45 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0054",
@@ -5245,8 +5259,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 43",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 43 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0055",
@@ -5262,8 +5276,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 43",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 43 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0056",
@@ -5279,8 +5293,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 43",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 43 (leaf n22)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n22 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0057",
@@ -5297,8 +5311,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0058",
@@ -5314,8 +5328,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0059",
@@ -5331,8 +5345,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0060",
@@ -5348,8 +5362,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0061",
@@ -5375,7 +5389,7 @@
       "itemAsListed": "Blank cartridges for saluting, 10 gauge, per box",
       "amount": 0.95,
       "currency": "USD",
-      "unit": "per box",
+      "unit": "per box of 25",
       "priceType": "retail",
       "date": "1926",
       "place": "Chicago (Von Lengerke & Antoine, 33 South Wabash Avenue)",
@@ -5383,8 +5397,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices. Box quantity lost in OCR; 12 gauge $1.05."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices. Box quantity lost in OCR; 12 gauge $1.05. 12 gauge $1.05 (G945A)."
     },
     {
       "id": "PR-ARM-0063",
@@ -5400,8 +5414,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 31",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 31 (leaf n16)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n16 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0064",
@@ -5451,8 +5465,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 46",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 46 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0067",
@@ -5468,14 +5482,14 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "about p. 46",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 46 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0068",
       "equipmentId": "EQ-ARM-0038",
       "itemAsListed": "Gun case, heavy coarse canvas, leather reinforced, pocket for cleaning rod",
-      "amount": 1.15,
+      "amount": 1.75,
       "currency": "USD",
       "unit": "each",
       "priceType": "retail",
@@ -5485,8 +5499,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 47",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 47 (leaf n24)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n24 (EQT-081, 2026-12-06); 'net' prices. G1435 canvas \"Victoria\" gun case, $1.75 net (page image n24, EQT-081); the earlier $1.15 was an OCR misreading."
     },
     {
       "id": "PR-ARM-0069",
@@ -5502,8 +5516,8 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 44",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 44 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices."
     },
     {
       "id": "PR-ARM-0070",
@@ -5520,8 +5534,42 @@
       "observationType": "documented",
       "confidence": "directly-documented",
       "sourceId": "SRC-EXP-003",
-      "locator": "p. 44",
-      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; OCR text, page numbers from running heads (approximate); digits not checked against page images; 'net' prices."
+      "locator": "p. 44 (leaf n23)",
+      "notes": "Von Lengerke & Antoine, 33 South Wabash Avenue, Chicago, fall and winter catalogue 1926; page and digits checked against page image n23 (EQT-081, 2026-12-06); 'net' prices. G1314A $3.50 for .32/.380 Colt and other automatics; G1314B $3.00 for .25 Colt."
+    },
+    {
+      "id": "PR-ARM-0071",
+      "equipmentId": "EQ-ARM-0016",
+      "itemAsListed": "Winchester Model 1906 .22 Caliber Repeater (560 F 319)",
+      "amount": 17.98,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-004",
+      "locator": "p. 460 (leaf n463)",
+      "notes": "Page image checked (EQT-087)."
+    },
+    {
+      "id": "PR-ARM-0072",
+      "equipmentId": "EQ-ARM-0017",
+      "itemAsListed": "Remington Auto-Loading No. 24 .22 rifle",
+      "amount": 23.54,
+      "currency": "USD",
+      "unit": "each",
+      "priceType": "mail-order",
+      "date": "1927",
+      "place": "United States (Montgomery Ward mail order)",
+      "seller": "Montgomery Ward & Co., Chicago",
+      "observationType": "documented",
+      "confidence": "directly-documented",
+      "sourceId": "SRC-ARM-004",
+      "locator": "p. 460 (leaf n463)",
+      "notes": "Page image checked (EQT-087)."
     }
   ],
   "availabilityObservations": [
@@ -5825,7 +5873,7 @@
       "region": "Chicago",
       "date": "1926",
       "classification": "commercially-available",
-      "basis": "A Chicago sporting-goods store listed leather and canvas gun cases from about $1.15 to $24.",
+      "basis": "A Chicago sporting-goods store listed leather and canvas gun cases from $1.75 to $24.",
       "confidence": "directly-documented",
       "sourceIds": [
         "SRC-EXP-003"
@@ -6300,11 +6348,11 @@
     },
     {
       "id": "REL-ARM-0037",
-      "from": "EQ-ARM-0052",
+      "from": "EQ-ARM-0023",
       "type": "maintenance-resource",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": "EQ-ARM-0023",
+      "to": "EQ-ARM-0052",
       "sourceIds": [
         "SRC-EXP-003"
       ],
@@ -6312,11 +6360,11 @@
     },
     {
       "id": "REL-ARM-0038",
-      "from": "EQ-ARM-0052",
+      "from": "EQ-ARM-0015",
       "type": "maintenance-resource",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": "EQ-ARM-0015",
+      "to": "EQ-ARM-0052",
       "sourceIds": [
         "SRC-EXP-003"
       ],
@@ -6324,11 +6372,11 @@
     },
     {
       "id": "REL-ARM-0039",
-      "from": "EQ-ARM-0053",
+      "from": "EQ-ARM-0001",
       "type": "maintenance-resource",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": "EQ-ARM-0001",
+      "to": "EQ-ARM-0053",
       "sourceIds": [
         "SRC-EXP-003"
       ],
@@ -6347,22 +6395,22 @@
     },
     {
       "id": "REL-ARM-0041",
-      "from": "EQ-ARM-0054",
+      "from": "EQ-ARM-0036",
       "type": "storage-or-transport",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": "EQ-ARM-0036",
+      "to": "EQ-ARM-0054",
       "sourceIds": [
         "SRC-EXP-003"
       ]
     },
     {
       "id": "REL-ARM-0042",
-      "from": "EQ-ARM-0055",
+      "from": "EQ-ARM-0036",
       "type": "storage-or-transport",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": "EQ-ARM-0036",
+      "to": "EQ-ARM-0055",
       "sourceIds": [
         "SRC-EXP-003"
       ]
@@ -6380,11 +6428,11 @@
     },
     {
       "id": "REL-ARM-0044",
-      "from": "EQ-ARM-0056",
+      "from": "EQ-ARM-0057",
       "type": "storage-or-transport",
       "basis": "documented",
       "confidence": "directly-documented",
-      "to": "EQ-ARM-0057",
+      "to": "EQ-ARM-0056",
       "sourceIds": [
         "SRC-EXP-003"
       ]
@@ -6472,5 +6520,8 @@
       "note": "The mayor's message of 3 November 1926 says Chicago police squad cars were 'equipped with shotguns, tear gas bombs'. Squad-car equipment only; not evidence of issue to individual patrolmen. Added after the EQB-007 summary refresh."
     }
   ],
-  "characterProfiles": []
+  "characterProfiles": [],
+  "batches": [
+    "EQB-008"
+  ]
 }

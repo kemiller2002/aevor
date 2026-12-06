@@ -60,6 +60,19 @@ Update EQT-070 (2026-12-05): merged the register candidates of the professional-
 
 Folded into existing entries: the store detective's police powers (MIS-055); the hospital admission exclusions in the access note (MIS-139).
 
+Update EQT-086 (2026-12-06): merged the register candidates of batch EQB-008 (EQT-080 to EQT-085), checked against the sources in [reviews/EQT-086-integration.md](reviews/EQT-086-integration.md). New entries MIS-177 to MIS-189. MIS-009, MIS-024, MIS-055, MIS-069, MIS-070, MIS-080, MIS-083, MIS-105, MIS-125, MIS-148, MIS-173 and MIS-174 carry "Update (EQT-086)" lines.
+
+| Entry | Raised by |
+|---|---|
+| MIS-177 | professional-fees second pass (EQT-080): the bondsman's legal rate |
+| MIS-178 | verification (EQT-081): fortune-telling law |
+| MIS-179 to MIS-182 | character-profiles (EQT-082) misconceptions 1-4 |
+| MIS-183, MIS-184 | thin-areas (EQT-083) |
+| MIS-185, MIS-186 | luxury-goods/personal (EQT-084) MIS-NEW-1 and MIS-NEW-3 |
+| MIS-187 to MIS-189 | luxury-goods/lifestyle (EQT-085) MIS-NEW-1 to MIS-NEW-3 |
+
+Folded into existing entries: luxury-goods/personal MIS-NEW-2 ("Hudson seal was seal fur") into MIS-009, which already covers fur trade names; the composition is now documented from 1927 Chicago advertisements.
+
 Each entry gives the popular misconception, what the evidence shows, the supporting record and source IDs, a confidence value (scale in [research-methodology.md](research-methodology.md) section 4) and the implication for Aevor. Where sources disagree, both sides are kept. Where a popular claim was not tested, the entry says so rather than correcting it. Implications are proposals for writers and designers; nothing here approves mechanics or canon.
 
 Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files in [registry/records/](registry/records/). Related registers: [anachronism-register.md](anachronism-register.md) and [unresolved-questions.md](unresolved-questions.md).
@@ -67,17 +80,17 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ## Contents
 
 1. [Dress and appearance](#1-dress-and-appearance): MIS-001 to MIS-015; MIS-147, MIS-148
-2. [Money, prices and possessions](#2-money-prices-and-possessions): MIS-016 to MIS-028; MIS-149, MIS-150
+2. [Money, prices and possessions](#2-money-prices-and-possessions): MIS-016 to MIS-028; MIS-149, MIS-150; MIS-185, MIS-186
 3. [Weapons and law](#3-weapons-and-law): MIS-029 to MIS-046; MIS-121 to MIS-125; MIS-151 to MIS-153
 4. [Protective equipment and safety](#4-protective-equipment-and-safety): MIS-047 to MIS-054; MIS-154, MIS-155
-5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063; MIS-126, MIS-127; MIS-156, MIS-157; MIS-173, MIS-174
-6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068; MIS-128 to MIS-136; MIS-158 to MIS-160
+5. [Policing, investigation and Prohibition](#5-policing-investigation-and-prohibition): MIS-055 to MIS-063; MIS-126, MIS-127; MIS-156, MIS-157; MIS-173, MIS-174; MIS-177
+6. [Work and occupations](#6-work-and-occupations): MIS-064 to MIS-068; MIS-128 to MIS-136; MIS-158 to MIS-160; MIS-179 to MIS-183
 7. [Communications and photography](#7-communications-and-photography): MIS-069 to MIS-078; MIS-161 to MIS-164
-8. [Transport and travel](#8-transport-and-travel): MIS-079 to MIS-084; MIS-165, MIS-166
-9. [Home and housing](#9-home-and-housing): MIS-085 to MIS-089; MIS-167
+8. [Transport and travel](#8-transport-and-travel): MIS-079 to MIS-084; MIS-165, MIS-166; MIS-184, MIS-187, MIS-188
+9. [Home and housing](#9-home-and-housing): MIS-085 to MIS-089; MIS-167; MIS-189
 10. [Medicine and science](#10-medicine-and-science): MIS-090 to MIS-097; MIS-168; MIS-175, MIS-176
 11. [Outdoors and expedition](#11-outdoors-and-expedition): MIS-098 to MIS-105; MIS-137; MIS-169, MIS-170
-12. [Occult and religion](#12-occult-and-religion): MIS-106 to MIS-116; MIS-171, MIS-172
+12. [Occult and religion](#12-occult-and-religion): MIS-106 to MIS-116; MIS-171, MIS-172; MIS-178
 13. [Social](#13-social): MIS-117 to MIS-120; MIS-138 to MIS-146
 
 | ID | Misconception | Theme |
@@ -258,6 +271,19 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 | MIS-174 | A poor defendant in 1927 Chicago had a public defender | Policing |
 | MIS-175 | Hospital care was either full-price or charity | Medicine |
 | MIS-176 | Doctors set their fees by the patient's income | Medicine |
+| MIS-177 | A 1927 Chicago bondsman was a licensed professional charging a legal rate | Policing |
+| MIS-178 | Fortune telling was simply legal, or simply banned, in 1920s Chicago | Occult |
+| MIS-179 | Drug stores were mostly chain stores by the late 1920s | Work |
+| MIS-180 | The parish priest owned his house and its furniture | Work |
+| MIS-181 | A hired man's cash wage was his whole pay | Work |
+| MIS-182 | Ten-year-olds worked in Chicago stores and offices | Work |
+| MIS-183 | The city equipped its firemen | Work |
+| MIS-184 | Taxi fares were charged per passenger | Transport |
+| MIS-185 | Cultured pearls were a later invention, or easy to tell from natural ones | Money |
+| MIS-186 | Luxury goods were bought only for cash by the rich | Money |
+| MIS-187 | Every luxury car had a list price | Transport |
+| MIS-188 | A luxury car meant a rich owner | Transport |
+| MIS-189 | The rich all owned houses | Home |
 
 ---
 
@@ -334,6 +360,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-CLO-0030; SRC-CLO-002, SRC-CLO-006, SRC-CLO-008.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** a fur coat can be an aspiration rather than proof of wealth.
+- **Update (EQT-086):** "Hudson seal" was muskrat, plucked and dyed to look like seal, sold in 1927 Chicago as a fur in its own right at $235 to $425. The advertisements themselves say so: Miller & Co. lists "Hudson Seal (dyed Muskrat)" and The Fair "*Hudson Seal—Dyed Muskrat" (page images checked in EQT-086), so the composition is `directly-documented`. Other period names that described one fur as another: "Jap mink" (Japanese marten or weasel), "Mendoza beaver", "Sealine", "Silverette coney" (rabbit), "Marcoon" (marmot). A fur's name is not its animal. Records EQ-CLO-0078, EQ-CLO-0030; sources SRC-CLO-022, SRC-CLO-024. Folded in from luxury-goods/personal (EQT-084) MIS-NEW-2.
 
 ### MIS-010 A good suit proves a good income
 
@@ -398,6 +425,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-CLO-0073; SRC-CLO-003, SRC-CLO-001.
 - **Confidence:** `directly-documented` (catalogue).
 - **Implication for Aevor:** a pearl rope says little about wealth; a jeweller can tell.
+- **Update (EQT-086):** a jeweller could tell imitation pearls, but cultured pearls were by 1927 a third kind that even jewellers misjudged (MIS-185; SRC-CLO-033).
 
 ## 2. Money, prices and possessions
 
@@ -472,6 +500,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** SRC-ECO-015, SRC-ECO-012.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** credit has a visible cost and a creditor.
+- **Update (EQT-086):** some 1927 Chicago department-store terms carried no visible surcharge: The Fair's $345 Hudson seal coat at 25 per cent down and 25 weekly payments of $10.35 adds up to the cash price, and its Chinese rugs were offered at "$5.00 per month—no interest—no extra charges". The cost of credit may then have sat in the "sale" price. A Hartmann trunk's deferred payment states "a small carrying charge" (OCR). Sources SRC-CLO-024 (page image), SRC-CLO-026, SRC-TRN-067 (luxury-goods/personal, EQT-084).
 
 ### MIS-025 A union scale is what a worker earned in a year
 
@@ -522,6 +551,24 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-EDG-0051; SRC-EDG-011, SRC-CLO-003.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** a letter opener is an office object, not a concealed weapon.
+
+### MIS-185 Cultured pearls were a later invention, or easy to tell from natural ones
+
+- **Misconception:** cultured pearls came after the 1920s, or any jeweller could tell them from natural pearls.
+- **Evidence:** K. Mikimoto advertised cultured pearls to American jewellers throughout 1927 and opened a New York office early that year. A Dallas suit reported in January 1927 concerned a jeweller who "by honest mistake" sold cultured pearls as Oriental at $1,500 and $1,800 a necklace; testimony said "only an expert" could tell them apart. European laboratories were being set up for testing.
+- **Records and sources:** EQ-CLO-0080, EQ-CLO-0073; SRC-CLO-033 (Jewelers' Circular, 19 January 1927).
+- **Confidence:** `independently-corroborated`.
+- **Implication for Aevor:** in 1927 a pearl necklace could be natural, cultured or imitation, and even a jeweller could confuse the first two (see MIS-148).
+- **Raised by:** luxury-goods/personal (EQT-084) MIS-NEW-1.
+
+### MIS-186 Luxury goods were bought only for cash by the rich
+
+- **Misconception:** furs, diamonds and Oriental rugs were cash purchases by the wealthy.
+- **Evidence:** The Fair sold a $345 Hudson seal coat at $86.25 down and $10.35 a week ("25% Down—Balance in 25 Weekly Payments", page image checked); furriers advertised deferred payment with the coat held in storage; Loftis Bros. sold diamonds at a few dollars a week; The Fair sold Chinese rugs at "terms as low as $5.00 per month".
+- **Records and sources:** EQ-CLO-0078, EQ-CLO-0079, EQ-DOM-0071, EQ-ECO-0002; SRC-CLO-024, SRC-CLO-026, SRC-CLO-030.
+- **Confidence:** `directly-documented`.
+- **Implication for Aevor:** a fur coat on a clerk's wife may be a weekly debt (see MIS-024 on what "no interest" terms cost).
+- **Raised by:** luxury-goods/personal (EQT-084) MIS-NEW-3.
 
 ## 3. Weapons and law
 
@@ -713,6 +760,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** CP-018; EQ-EDG-0018, EQ-EDG-0019; SRC-EDG-019.
 - **Confidence:** `weakly-inferred` (the profile's confidence; no source read for the discharge rule).
 - **Implication for Aevor:** a veteran's rifle at home needs an explanation (a sporting rifle, surplus bought later, MIS-046); his discharge certificate is the likelier keepsake (UQ-209).
+- **Update (EQT-086):** the likelier keepsake, the World War discharge certificate, now has a record (EQ-COM-0098): veterans kept the original and mailed it in as proof of service for claims (SRC-COM-049, SRC-COM-050; character-profiles, EQT-082).
 
 ### MIS-151 City people could not shoot anywhere lawfully
 
@@ -825,12 +873,13 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 ### MIS-055 Private detectives were state-licensed, with police powers and police-style badges
 
 - **Misconception:** private detectives were state-licensed professionals with police powers who carried police-style badges.
-- **Evidence:** Illinois had no state licence until 1937 (ANA-034); Chicago licensed detectives and agencies under its ordinance of 10 March 1920 (amended 1926), and that ordinance as read gives no weapons privilege. Private detectives had no police powers. A Chicago ordinance (s. 3118, 1923 text, no amendment found to 1928) penalised falsely pretending to be a policeman, wearing in public the uniform adopted as the police uniform, and wearing or using the police badge or star "or any similar in appearance" ($10-100); so it protected the uniform as well as the star. The city never issued detectives a photo card (ANA-087).
+- **Evidence:** Illinois had no state licence until the act of 1933, amended 1937 (ANA-034); Chicago licensed detectives and agencies under its ordinance of 10 March 1920 (amended 1926), and that ordinance as read gives no weapons privilege. Private detectives had no police powers. A Chicago ordinance (s. 3118, 1923 text, no amendment found to 1928) penalised falsely pretending to be a policeman, wearing in public the uniform adopted as the police uniform, and wearing or using the police badge or star "or any similar in appearance" ($10-100); so it protected the uniform as well as the star. The city never issued detectives a photo card (ANA-087).
 - **Records and sources:** EQ-SEC-0035, EQ-SEC-0036, EQ-OCC-0003, EQ-OCC-0007; SRC-SEC-005, SRC-SEC-006, SRC-SEC-008 (p. 156), SRC-OCC-003 (the same police manual as SRC-SEC-008), SRC-SEC-030.
 - **Confidence:** `independently-corroborated`; s. 3118 in 1927 `strongly-inferred`.
 - **Implication for Aevor:** investigators carry agency cards, act as private citizens, and gain no right to carry a gun from their licence; a police-pattern uniform worn in public is a disguise that breaks city law.
 - **Raised by:** original entry (EQT-032); city licence, uniform and weapons points from municipal-code-1922 MC-6 and MC-7, EQT-032b.
 - **Update (EQT-070):** "no police powers" holds for the detective licence, not for every agency man. An agency's store detective could also be appointed a special patrolman by the superintendent of police at the agency's request under Code s. 1921; the Appellate Court said such a man "technically" had a policeman's powers and duties, but was not a regular police officer and was paid by the agency (*Komorowski v. Boston Store*, 263 Ill. App. 88, 1931, on a 1920 arrest; SRC-SEC-039, EQ-SEC-0036). Raised by professional-fees (EQT-069) misconception candidate 3.
+- **Update (EQT-086):** state licence date corrected from 1937 to the act of 26 June 1933, amended 1937 (SRC-SEC-054; professional-fees second pass, EQT-080).
 
 ### MIS-056 The police ran the police call boxes
 
@@ -935,6 +984,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-SEC-0069, EQ-SEC-0036; SRC-SEC-039, SRC-SEC-040, SRC-SEC-041, SRC-SEC-042, SRC-SEC-043.
 - **Confidence:** agency rates `independently-corroborated` (comparators plus one Chicago contract); the later origin of the $25 figure `unverified`.
 - **Implication for Aevor:** around 1927 a hired agency man cost roughly 16-20 hours of unskilled pay a day before expenses, and agencies preferred to send two; a lone licensed eye at $25 a day belongs to later fiction.
+- **Update (EQT-086):** no date in this entry needed the 1933 correction (see MIS-055, ANA-034). Illinois comparator: a county paid an agency $10 per investigator-day plus expenses in 1930-32, and from 1929 counties could hire detectives only on a time basis (SRC-SEC-052; EQ-SEC-0069).
 
 ### MIS-174 A poor defendant in 1927 Chicago had a public defender
 
@@ -943,6 +993,16 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-SEC-0070; SRC-SEC-001 (pp. 407-409).
 - **Confidence:** `directly-documented` for the Municipal Court in 1927-28.
 - **Implication for Aevor:** a poor defendant finds a "regular" in the court corridor, paid what the defendant has, with ties to bailiffs and bondsmen that the Survey suspected but could not prove.
+- **Update (EQT-086):** the Cook County Public Defender's office began operating on 1 October 1930 under a county board appropriation, held unauthorised in 1933; the General Assembly provided for it by the Act of 6 July 1933. In 1927 felony defendants had court-assigned counsel, paid by the county in capital cases (by 1933 up to $15 a day for five days' preparation and $25 a trial day, $250 in all; the enactment year is UQ-262). Sources SRC-SEC-048 to SRC-SEC-050; ANA-111.
+
+### MIS-177 A 1927 Chicago bondsman was a licensed professional charging a legal rate
+
+- **Misconception:** a 1927 bondsman held a state licence and charged a fixed legal rate, often given as 10 per cent.
+- **Evidence:** Illinois first licensed bondsmen and capped charges by the act of 29 June 1931, and the cap was 10 per cent only on the first $100 and 5 per cent after that. Before 1931 charges were unregulated: $75 on $1,500 (5 per cent) in a Chicago case of 1915 and $225 in 1916; about 13 per cent on a small New York bond about 1920; surety companies' manual rate 2 per cent.
+- **Records and sources:** EQ-SEC-0063; SRC-SEC-054, SRC-SEC-055, SRC-SEC-056, SRC-SEC-057.
+- **Confidence:** `independently-corroborated` for the 1931 act and the earlier Chicago figures; 1927 Chicago charges themselves `unverified` (UQ-241).
+- **Implication for Aevor:** a 1927 bail charge is whatever the bondsman could get; small bonds carried the highest percentage charges, so the cost fell hardest on poor defendants (ANA-110).
+- **Raised by:** professional-fees, second pass (EQT-080) misconception candidate.
 
 ## 6. Work and occupations
 
@@ -1083,6 +1143,51 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** `strongly-inferred` for 1927 Chicago.
 - **Implication for Aevor:** a reporter (CP-007) has folded sheets in a pocket and several soft pencils.
 
+### MIS-179 Drug stores were mostly chain stores by the late 1920s
+
+- **Misconception:** by the late 1920s most drug stores belonged to chains.
+- **Evidence:** "Contrary to general belief, more than 50,000 of the 58,258 drug stores are single-store independents" (Census of Distribution, 1929, national); chains had 18.5 per cent of drug-store sales. Only one-third to one-half of a drug store's sales were drugs.
+- **Records and sources:** CP-026; SRC-CHP-013.
+- **Confidence:** `directly-documented` (national, 1929); Chicago figures `unverified` (UQ-265).
+- **Implication for Aevor:** the 1927 neighbourhood drug store was usually an independent with a soda fountain, tobacco and sundries.
+- **Raised by:** character-profiles (EQT-082) misconception 1.
+
+### MIS-180 The parish priest owned his house and its furniture
+
+- **Misconception:** a Catholic pastor owned the rectory or at least its furnishings.
+- **Evidence:** Church practice as stated in 1928: the pastor lives in a house "belonging to and furnished by the parish"; furniture is bought from parish funds, and household articles given by parishioners are presumed parish property.
+- **Records and sources:** CP-025; SRC-CLO-020 (Homiletic and Pastoral Review, September 1928, pp. 1327-1328).
+- **Confidence:** `directly-documented` (a 1928 statement of church practice; Chicago parishes not separately documented).
+- **Implication for Aevor:** a priest's household goods belong to the parish; described as history of a living tradition, with respect.
+- **Raised by:** character-profiles (EQT-082) misconception 2.
+
+### MIS-181 A hired man's cash wage was his whole pay
+
+- **Misconception:** a farm hand's monthly cash wage was the whole of his pay.
+- **Evidence:** Illinois, July 1927: $44.00 a month with board, $56.00 without; $2.30 and $2.90 a day. Board was part of the pay; the $12 a month gap is the reporters' implied value of board.
+- **Records and sources:** EQ-OCC-0037, PR-OCC-0079 to PR-OCC-0082, CP-014; SRC-OCC-038 (Crops and Markets, p. 247, page image).
+- **Confidence:** `directly-documented`.
+- **Implication for Aevor:** compare a hired man's pay with town wages only after adding his keep.
+- **Raised by:** character-profiles (EQT-082) misconception 3.
+
+### MIS-182 Ten-year-olds worked in Chicago stores and offices
+
+- **Misconception:** children of ten or so worked in Chicago stores, offices and factories in the 1920s.
+- **Evidence:** Illinois law from 1903 barred children under fourteen from gainful work in stores, offices, factories, hotels and laundries, and as messengers or drivers for them; from fourteen to sixteen a school-issued employment certificate was needed. The street trades were the exception (outside the law as of 1911; the 1927 position was not found, UQ-266).
+- **Records and sources:** CP-028; SRC-CHP-014.
+- **Confidence:** `strongly-inferred` for 1927 (the law is documented; enforcement in 1927 is not).
+- **Implication for Aevor:** a ten-year-old in 1927 Chicago is at school; newspaper selling is the likely exception.
+- **Raised by:** character-profiles (EQT-082) misconception 4.
+
+### MIS-183 The city equipped its firemen
+
+- **Misconception:** the city supplied Chicago firemen's helmets, coats and uniforms.
+- **Evidence:** In 1924 Chicago firemen said they bought their own helmets, rubber coats, uniforms and station bedding: "the city gives us a hose and axes" (Daily Worker, 21 January 1924, partisan; page image checked).
+- **Records and sources:** EQ-PRO-0032, EQ-OCC-0074; SRC-PRO-033.
+- **Confidence:** `strongly-inferred` for 1927 (one partisan 1924 source).
+- **Implication for Aevor:** a fireman's helmet and coat were his own purchase.
+- **Raised by:** thin-areas (EQT-083) misconception candidate 1.
+
 ## 7. Communications and photography
 
 ### MIS-069 Everyone had a telephone
@@ -1092,6 +1197,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-COM-0003; SRC-COM-006.
 - **Confidence:** `directly-documented` (state figure); household share `strongly-inferred`.
 - **Implication for Aevor:** reaching someone by telephone is not assured.
+- **Update (EQT-086):** cost evidence from Illinois Bell's 1927 Chicago schedule (SRC-COM-047, page images): the cheapest private residence line was $2.75 a month (two-party, 55 calls), an individual line $3.75 (75 calls), about a day's unskilled pay a month; four-party coin-box lines on a 9-cent daily guarantee were the budget option (PR-COM-0078 to PR-COM-0084; verification, EQT-081).
 
 ### MIS-070 A telephone call was private
 
@@ -1100,6 +1206,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-COM-0003, EQ-COM-0009; SRC-COM-009, SRC-COM-001.
 - **Confidence:** `strongly-inferred`.
 - **Implication for Aevor:** operators and neighbours are possible listeners (ANA-040).
+- **Update (EQT-086):** two-party and four-party residence lines were standard tariff classes in Chicago in 1927 (SRC-COM-047; EQ-COM-0009).
 
 ### MIS-071 Radios were small table sets you plugged in
 
@@ -1216,6 +1323,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Confidence:** state position `directly-documented`; no city licence for private drivers `weakly-inferred`, as the registry holds it (EQ-COM-0072: absence in the sources searched; aligned after review EQT-056).
 - **Implication for Aevor:** licence checks on private motorists are wrong for Illinois in 1927; a paid chauffeur or cab driver is the one who carries a licence.
 - **Raised by:** original entry (EQT-032); municipal-code-1922 AN-1, EQT-032b.
+- **Update (EQT-086):** the Corporation Counsel's opinion of 13 October 1926 (SRC-SEC-060, vol. XV pp. 392-394) explains the absence of a city licence for private drivers: Motor Vehicle Act s. 26 left the city power only over trucks, commercial vehicles and vehicles for hire (EQ-COM-0072, now `strongly-inferred`).
 
 ### MIS-081 More lifeboats always means a safer ship
 
@@ -1240,6 +1348,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-TRN-0017; SRC-TRN-007, SRC-TRN-031.
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** delivery wagons are normal street traffic.
+- **Update (EQT-086):** horses had vanished from the **fire department**, which claimed full motorization by 1923 and was "entirely motorized" in 1926 (SRC-OCC-039, SRC-OCC-027; ANA-112), and the police were becoming motorized. Delivery horses remained, so neither extreme holds (thin-areas, EQT-083).
 
 ### MIS-084 Cars were bought with cash
 
@@ -1264,6 +1373,33 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-TRN-0062, EQ-TRN-0063, EQ-TRN-0068; SRC-TRN-028.
 - **Confidence:** `independently-corroborated` for the accessory trade; what came standard varied by make.
 - **Implication for Aevor:** a cheap car may lack bumpers, wipers or heater.
+
+### MIS-184 Taxi fares were charged per passenger
+
+- **Misconception:** each passenger in a Chicago taxi paid a fare.
+- **Evidence:** From 1924 Yellow Cab abolished extra-passenger fares, so "five could ride for the price of one"; the first mile was 45 cents, and from 28 October 1927 the meter read 25 cents for the first fifth of a mile and 10 cents for each further two-fifths.
+- **Records and sources:** EQ-TRN-0009, PR-TRN-0089 to PR-TRN-0091; SRC-TRN-064 (Tribune, 28 October 1927, page image).
+- **Confidence:** `directly-documented`.
+- **Implication for Aevor:** a shared cab cost one fare.
+- **Raised by:** thin-areas (EQT-083) misconception candidate 2.
+
+### MIS-187 Every luxury car had a list price
+
+- **Misconception:** a 1927 Rolls-Royce could be priced like any other car from a list.
+- **Evidence:** Motor Age's table of current models (27 January 1927) prints, for Rolls-Royce, "Manufacturers do not quote list prices"; Duesenberg is not listed at all.
+- **Records and sources:** EQ-TRN-0005; SRC-TRN-014 (pages n41-n42).
+- **Confidence:** `directly-documented` (the absence of a list price).
+- **Implication for Aevor:** at the top of the market price was negotiated and bodies were custom; do not invent a figure for a 1927 Springfield Rolls-Royce.
+- **Raised by:** luxury-goods/lifestyle (EQT-085) MIS-NEW-1.
+
+### MIS-188 A luxury car meant a rich owner
+
+- **Misconception:** in 1927 Chicago a Lincoln or similar car marked its owner as wealthy.
+- **Evidence:** The Triangle Automobile Company, "Largest Authorized Lincoln Dealers", advertised used Lincolns from $450 (a sport phaeton) to $4,500 (Chicago Sunday Tribune, 6 November 1927, page image): 19 to 187 weeks of unskilled pay, against $4,700-5,500 new.
+- **Records and sources:** EQ-TRN-0005, PR-TRN-0102, PR-TRN-0103; SRC-TRN-073.
+- **Confidence:** `directly-documented` for the prices; who bought such cars is not documented.
+- **Implication for Aevor:** an old luxury car is plausible for a person of modest means; fuel, repairs, garage and any driver were the real barrier (EQ-TRN-0010).
+- **Raised by:** luxury-goods/lifestyle (EQT-085) MIS-NEW-2.
 
 ## 9. Home and housing
 
@@ -1314,6 +1450,15 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-DOM-0050; SRC-DOM-031.
 - **Confidence:** `directly-documented`.
 - **Implication for Aevor:** a cheap men's hotel gives no privacy and little security.
+
+### MIS-189 The rich all owned houses
+
+- **Misconception:** wealthy Chicagoans lived in their own mansions.
+- **Evidence:** In 1927 the luxury market also advertised flats: large Near North and Lincoln Park apartments with three or four master bedrooms and maids' rooms rented for $250-500 a month, and 1400 Lake Shore Drive sold co-operative equities of $3,300 (4 rooms) to $18,700 (7-8 rooms) with monthly assessments of $56.38 to $319.46 (page images).
+- **Records and sources:** EQ-DOM-0072; SRC-DOM-049, SRC-DOM-048.
+- **Confidence:** `directly-documented` that such flats were marketed; the share of rich households that rented is not documented.
+- **Implication for Aevor:** a wealthy household can be a tenant or co-operative owner, with monthly obligations of 10 to 21 weeks of a labourer's wage.
+- **Raised by:** luxury-goods/lifestyle (EQT-085) MIS-NEW-3.
 
 ## 10. Medicine and science
 
@@ -1471,6 +1616,7 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-PRO-0021; SRC-PRO-007, SRC-PRO-021.
 - **Confidence:** `independently-corroborated`.
 - **Implication for Aevor:** see ANA-062.
+- **Update (EQT-086):** Chicago squad companies carried four McCaa oxygen sets each from 1926 (SRC-OCC-027; EQ-PRO-0062); ordinary companies did not (thin-areas, EQT-083).
 
 ### MIS-137 Explorers and archaeologists owned their gear
 
@@ -1602,6 +1748,15 @@ Record IDs (`EQ-…`) and source IDs (`SRC-…`) refer to the workstream files i
 - **Records and sources:** EQ-CER-0053; SRC-CER-052.
 - **Confidence:** `directly-documented` for the dealer's catalogue; `weakly-inferred` as a statement about the trade as a whole.
 - **Implication for Aevor:** dealers sold the effects as tricks to be practised; what a performer told an audience is a separate question.
+
+### MIS-178 Fortune telling was simply legal, or simply banned, in 1920s Chicago
+
+- **Misconception:** paid fortune telling in 1927 Chicago was either plainly lawful commerce or plainly prohibited.
+- **Evidence:** An Illinois act in force from 1 July 1917 (Criminal Code ch. 38 par. 273) fined taking money for fortune telling, card reading, palmistry, clairvoyancy, astrology, seership or spirit mediumship up to $500, and advertising it up to $200, while exempting the spiritual functions of ministers and religious representatives and Spiritualist mediums. The 1922 Chicago code had its own sections (ss. 2629-2631), but a 1925 prosecution under s. 2630 was discharged, and on 1 May 1926 the Corporation Counsel called their validity "extremely doubtful", advised booking under the state act and treated a licensed Spiritualist medium as exempt.
+- **Records and sources:** EQ-CER-0001, EQ-CER-0011, EQ-CER-0013, EQ-CER-0014, EQ-CER-0015, EQ-CER-0042, EQ-CER-0043; SRC-SEC-060 (Corporation Counsel opinions, OCR).
+- **Confidence:** `strongly-inferred` (the act and opinions are read in OCR; how often the act was enforced is open, UQ-148).
+- **Implication for Aevor:** paid readers worked under a state offence with a religious exemption that Spiritualist churches could use; the city's own rules were of doubtful force. This records the law only and makes no claim that divination works. The owner changed OD-GDI-07 and OD-EQ-15 to match on 2026-12-06: in play paid fortune-telling is illegal and a risk, and enforcement frequency is undocumented (UQ-148; [owner-decisions.md](owner-decisions.md), "Rulings on new legal evidence").
+- **Raised by:** verification (EQT-081) misconception candidate.
 
 ## 13. Social
 

@@ -54,7 +54,7 @@ Three-cell focusing flashlights cost $1.88 complete at Ward's, with cells at 17-
 
 ### 3.7 Navigation and optics (0042 to 0045)
 
-Waterproof pocket compasses were $1.25-1.50. A sun watch appears in an OCR-uncertain listing. Zeiss prism binoculars cost $66-90 and cheap pocket scopes $1-2. Sextants and surveying instruments belong to medical-and-scientific; maps belong to transportation.
+Waterproof pocket compasses were $1.00-2.00 at VL&A (Marble's, six styles; page image, corrected in EQT-086). A sun watch appears in an OCR-uncertain listing. Zeiss prism binoculars cost $66-90 and cheap pocket scopes $1-2. Sextants and surveying instruments belong to medical-and-scientific; maps belong to transportation.
 
 ### 3.8 Rope and climbing (0046 to 0049)
 
@@ -62,7 +62,7 @@ Documented only from the British *Mountain Craft* (1920): manila or hemp rope, i
 
 ### 3.9 Winter travel (0050 to 0052)
 
-Snowshoes cost $6.25-7.95 at Ward's and up to $12 at VL&A. Skis cost from 75 cents (pine) to $5.85 (hickory). Toboggans cost $12-17.50. Arctic expeditions used hand sledges and ski-toboggans.
+Snowshoes cost $6.25-7.95 at Ward's and up to $12 at VL&A. Skis cost from 75 cents (pine) to $5.85 (hickory). Toboggans cost $11-17.50 (page image, corrected in EQT-086). Arctic expeditions used hand sledges and ski-toboggans.
 
 ### 3.10 Fishing and hunting (0053)
 
