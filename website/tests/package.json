@@ -1,0 +1,14 @@
+{
+  "name": "aevor-website-browser-tests",
+  "private": true,
+  "type": "module",
+  "description": "Browser acceptance and screenshot evidence for the Aevor website preview.",
+  "scripts": {
+    "test": "node browser-acceptance.mjs",
+    "screenshots": "node screenshots.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "playwright": "1.63.0"
+  }
+}

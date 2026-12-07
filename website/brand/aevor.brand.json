@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0",
+  "id": "aevor",
+  "identity": {
+    "name": "Aevor",
+    "shortName": "Aevor"
+  },
+  "presentation": {
+    "fontFamily": {
+      "display": [
+        "Cormorant Garamond",
+        "Georgia",
+        "serif"
+      ],
+      "sans": [
+        "Source Sans 3",
+        "Segoe UI",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ],
+      "mono": [
+        "ui-monospace",
+        "Courier New",
+        "monospace"
+      ]
+    },
+    "radius": {
+      "small": "2px",
+      "medium": "4px",
+      "pill": "999px"
+    }
+  },
+  "themes": {
+    "light": {
+      "color": {
+        "text": {
+          "primary": "#171C22",
+          "heading": "#171C22",
+          "secondary": "#3D474B",
+          "on-secondary-surface": "#171C22",
+          "inverse": "#F1E8D6"
+        },
+        "surface": {
+          "primary": "#F1E8D6",
+          "secondary": "#E5DAC5",
+          "inverse": "#171C22",
+          "inverse-secondary": "#303942"
+        },
+        "accent": {
+          "primary": "#63491C",
+          "secondary": "#23494D"
+        },
+        "status": {
+          "success": "#265739",
+          "warning": "#704800",
+          "danger": "#783B40",
+          "info": "#23494D"
+        },
+        "border": {
+          "subtle": "#C4B79E",
+          "functional": "#3D474B"
+        },
+        "focus": {
+          "ring": "#171C22",
+          "gap": "#F1E8D6"
+        },
+        "control": {
+          "track": "#4D575B",
+          "thumb": "#F1E8D6",
+          "active": "#63491C"
+        }
+      }
+    },
+    "dark": {
+      "color": {
+        "text": {
+          "primary": "#F1E8D6",
+          "heading": "#F1E8D6",
+          "secondary": "#A6ADB2",
+          "on-secondary-surface": "#F1E8D6",
+          "inverse": "#171C22"
+        },
+        "surface": {
+          "primary": "#171C22",
+          "secondary": "#252D34",
+          "inverse": "#F1E8D6",
+          "inverse-secondary": "#E5DAC5"
+        },
+        "accent": {
+          "primary": "#B89A60",
+          "secondary": "#9CC7C5"
+        },
+        "status": {
+          "success": "#9FD0AA",
+          "warning": "#E4BC74",
+          "danger": "#F2AAA8",
+          "info": "#9CC7C5"
+        },
+        "border": {
+          "subtle": "#46515A",
+          "functional": "#A6ADB2"
+        },
+        "focus": {
+          "ring": "#F1E8D6",
+          "gap": "#171C22"
+        },
+        "control": {
+          "track": "#79848B",
+          "thumb": "#171C22",
+          "active": "#B89A60"
+        }
+      }
+    }
+  }
+}

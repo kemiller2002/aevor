@@ -1,0 +1,57 @@
+# Website checkpoint history
+
+Visual and verification history for the Aevor website preview. Each entry separates implementation, verification, creative approval and public release. Screenshots are actual Chromium renders captured by `website/tests/screenshots.mjs`; the full matrix (every route × 7 widths × 2 themes × 3 browsers) is in each CI run's `aevor-website-evidence-<browser>` artifact.
+
+Records kept alongside: [capability register](capability-register.json), [owner decision queue](owner-decision-queue.md), [known defects](known-defects.md). Route inventory: `dist/build-info.json` (generated).
+
+---
+
+## 0.1 — PR #11 baseline, verified and corrected (2026-12-07)
+
+**Baseline found.** PR #11 (`chatgpt/website-foundation-01`, 2 commits on main `15040f7`) built unchanged once a .NET 10 SDK was present: both pinned Forma 1.3.1 hashes match the published release, BrandCompiler passed its contrast gates, and the three pages rendered. Its workflow had never run (the repository had no Actions runs at all). Browser checks on the unchanged build: 60/61 in Chromium; the only failure was the missing 404.
+
+| PR #11 as built, Midnight, 1440 px | PR #11 as built, Archive, 390 px |
+|---|---|
+| ![PR #11 homepage, dark, 1440 px](checkpoints/0.1-pr11-baseline/home--dark--1440.png) | ![PR #11 homepage, light, 390 px](checkpoints/0.1-pr11-baseline/home--light--390.png) |
+
+Visible defects in the baseline: system fonts (Georgia/Arial), an empty right half in the hero, a doubled rule above the index (Forma defect, [forma#222](https://github.com/kemiller2002/forma/issues/222)), and an inverse footer that renders as a bright parchment band in Midnight.
+
+**Corrections (implemented, commits `4ef715f`, `836d9b8`).**
+- One Forma shell for all pages (`website/generate.fsx`), branded `404.html`, `noindex` on non-release builds, generated route inventory.
+- `verify.fsx` artwork gate: every image or media file in the output must hash to a `publication_approved` manifest entry (negative-tested with a logo candidate SVG: build fails).
+- Browser acceptance in Chromium, Firefox and WebKit in CI; actions pinned to commit SHAs; SDK pinned in `website/global.json`. No Pages deployment anywhere.
+
+**Verification (actual runs).**
+
+| Check | Result |
+|---|---|
+| Local build (`bash website/build.sh`, .NET SDK 10.0.404) | pass |
+| CI run [47920195282](https://github.com/kemiller2002/aevor/actions/runs/47920195282) at `836d9b8` | build pass |
+| Browser acceptance, CI: Chromium 153.0.8010.12 / Firefox 155.0 / WebKit 26.6 | 61/61, 61/61, 61/61 |
+| Checks per browser | axe-core 4.10.3 WCAG 2.0–2.2 A/AA tags in both themes (0 violations), theme surface colours, console and request errors, horizontal overflow at 320/375/390/768/1024/1440/1920 px, skip link first and visible, focus indicator, skip link moves focus, no-script content and navigation, no running animations under reduced motion, branded 404 |
+
+Not verified: real mobile Safari, screen readers, 200%/400% zoom and text-spacing overrides, performance budgets.
+
+---
+
+## 0.2 — First Aevor identity (2026-12-07)
+
+**Implemented (commit `d21fa16`).** Candidate brand typography (Cormorant Garamond display, Source Sans 3 reading and controls, self-hosted, SIL OFL 1.1) through Forma's brand manifest; a recomposed homepage using only Forma components (hero with aside statement, split, steps, callout, surface-toned section, statement, CTA); page-tone footer with navigation. Every gameplay statement is limited to approved design documents (`design/mechanics/resolve-and-d20.md`, `design/mechanics/cards/two-deck-architecture.md`, `design/declarative-roleplaying.md`, `design/campaign-first-play.md`, `design/victory-and-diversity-of-challenge.md`) and the page says the numbers and cards are prototypes.
+
+| Midnight, 1440 px | Archive, 390 px | Midnight, 320 px |
+|---|---|---|
+| ![0.2 homepage, dark, 1440 px](checkpoints/0.2-identity/home--dark--1440.png) | ![0.2 homepage, light, 390 px](checkpoints/0.2-identity/home--light--390.png) | ![0.2 homepage, dark, 320 px](checkpoints/0.2-identity/home--dark--320.png) |
+
+Interior pages pick up the identity but keep PR #11's thin copy: [World, Midnight](checkpoints/0.2-identity/world--dark--1440.png), [Game, Archive](checkpoints/0.2-identity/play--light--1440.png).
+
+**Visual change.** Above the fold the page now says what Aevor is, where it starts and what you do, and the empty right half carries a statement that sets up the Spatial Dissonance idea without artwork. Below it, a worked four-step sequence explains play in place of the PR #11 directory index. Section rhythm alternates page and surface tones, and the doubled rule is gone because the composition no longer pairs the two Forma components.
+
+**Verification.** Local Chromium acceptance 61/61; CI results for this commit are reported on PR #12.
+
+**Self-review against the governing documents (not creative approval).**
+- WEB-HOME-001/004/007/011/012: met as written. WEB-HOME-005 (character concepts) and WEB-HOME-006 (real card examples) not yet: no approved card faces or character art.
+- WEB-HOME-008: the primary action goes to the gameplay explanation, not to a playable introduction, because none exists (no dead CTA).
+- Brand rubric: typographic restraint, no occult clichés, no card grid. Still generic: plain text wordmark, no ornament, no imagery. These need approved assets (WEB-LOG, WEB-LAUNCH-009).
+- WEB-ID-019 (three homepage composition studies) not yet delivered; the current homepage is closest to the mystery-led direction.
+
+**Not done: creative approval, publication, public release.** Fonts, copy, wordmark and composition are candidates for owner review.
