@@ -1,0 +1,134 @@
+// Browser acceptance checks for every generated route.
+// Usage: node browser-acceptance.mjs ; env BROWSER=chromium|firefox|webkit.
+// Writes results/acceptance-<browser>.json and exits non-zero on any failure.
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { createRequire } from "node:module";
+import { fileURLToPath } from "node:url";
+import * as playwright from "playwright";
+import { basePath, discoverRoutes, pageUrl, startServer, themes, widths } from "./site.mjs";
+
+const require = createRequire(import.meta.url);
+const axeSource = await readFile(require.resolve("axe-core/axe.min.js"), "utf8");
+const browserName = process.env.BROWSER ?? "chromium";
+const resultsDir = fileURLToPath(new URL("./results/", import.meta.url));
+
+// Canonical theme surfaces from the approved palette (visual-identity-requirements.md).
+const expectedSurface = { dark: "rgb(23, 28, 34)", light: "rgb(241, 232, 214)" };
+const axeTags = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
+
+const result = (check, route, context, ok, detail = "") => ({ check, route, context, ok, detail });
+
+const withPage = async (browser, options, fn) => {
+  const context = await browser.newContext(options);
+  const page = await context.newPage();
+  const consoleErrors = [];
+  page.on("console", (message) => message.type() === "error" && consoleErrors.push(message.text()));
+  page.on("pageerror", (error) => consoleErrors.push(String(error)));
+  page.on("requestfailed", (request) => consoleErrors.push(`request failed: ${request.url()}`));
+  try {
+    return await fn(page, consoleErrors);
+  } finally {
+    await context.close();
+  }
+};
+
+const checkTheme = (browser, origin, route) => async (theme) =>
+  withPage(browser, { colorScheme: theme, viewport: { width: 1280, height: 900 } }, async (page, consoleErrors) => {
+    const response = await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
+    await page.addScriptTag({ content: axeSource });
+    const axe = await page.evaluate(async (tags) => {
+      const run = await window.axe.run(document, { runOnly: { type: "tag", values: tags } });
+      return run.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.length} node(s) e.g. ${v.nodes[0]?.target}`);
+    }, axeTags);
+    const surface = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+    return [
+      result("http-200", route, theme, response?.status() === 200, String(response?.status())),
+      result("axe-wcag22aa", route, theme, axe.length === 0, axe.join("; ")),
+      result("theme-surface", route, theme, surface === expectedSurface[theme], surface),
+      result("console-clean", route, theme, consoleErrors.length === 0, consoleErrors.join("; ")),
+    ];
+  });
+
+const checkWidth = (browser, origin, route) => async (width) =>
+  withPage(browser, { viewport: { width, height: 800 } }, async (page) => {
+    await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    return [result("no-horizontal-overflow", route, `${width}px`, overflow <= 0, `overflow ${overflow}px`)];
+  });
+
+const checkKeyboard = (browser, origin, route) =>
+  withPage(browser, { viewport: { width: 1280, height: 900 } }, async (page) => {
+    await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
+    await page.keyboard.press("Tab");
+    const first = await page.evaluate(() => {
+      const el = document.activeElement;
+      const style = getComputedStyle(el);
+      const rect = el.getBoundingClientRect();
+      return {
+        className: el.className,
+        href: el.getAttribute("href"),
+        visible: rect.width > 0 && rect.height > 0 && rect.top >= 0,
+        outlined: style.outlineStyle !== "none" && parseFloat(style.outlineWidth) > 0,
+        shadowed: style.boxShadow !== "none",
+      };
+    });
+    await page.keyboard.press("Enter");
+    const mainFocused = await page.evaluate(() => document.activeElement?.id === "main-content");
+    return [
+      result("skip-link-first", route, "keyboard", first.href === "#main-content" && first.visible, JSON.stringify(first)),
+      result("focus-indicator", route, "keyboard", first.outlined || first.shadowed, JSON.stringify(first)),
+      result("skip-link-moves-focus", route, "keyboard", mainFocused),
+    ];
+  });
+
+const checkNoScript = (browser, origin, route) =>
+  withPage(browser, { javaScriptEnabled: false, viewport: { width: 390, height: 800 } }, async (page) => {
+    await page.goto(pageUrl(origin, route), { waitUntil: "load" });
+    const state = await page.evaluate(() => ({
+      h1: document.querySelector("h1")?.textContent?.trim() ?? "",
+      navLinks: document.querySelectorAll("nav a[href]").length,
+      mainText: document.querySelector("main")?.innerText.trim().length ?? 0,
+    }));
+    return [result("no-script-content", route, "javascript disabled", state.h1 !== "" && state.navLinks >= 3 && state.mainText > 200, JSON.stringify(state))];
+  });
+
+const checkReducedMotion = (browser, origin, route) =>
+  withPage(browser, { reducedMotion: "reduce", viewport: { width: 1280, height: 900 } }, async (page) => {
+    await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
+    const running = await page.evaluate(() => document.getAnimations().filter((a) => a.playState === "running").length);
+    return [result("reduced-motion-static", route, "prefers-reduced-motion", running === 0, `${running} running animation(s)`)];
+  });
+
+const checkNotFound = (browser, origin) =>
+  withPage(browser, { viewport: { width: 1280, height: 900 } }, async (page) => {
+    const response = await page.goto(`${origin}${basePath}no-such-page/`, { waitUntil: "load" });
+    const navLinks = await page.evaluate(() => document.querySelectorAll("nav a[href]").length);
+    return [result("branded-404", "no-such-page/", "missing route", response?.status() === 404 && navLinks >= 3, `status ${response?.status()}, nav ${navLinks}`)];
+  });
+
+const sequence = (thunks) => thunks.reduce(async (accP, thunk) => [...(await accP), ...(await thunk())], Promise.resolve([]));
+
+const checksFor = (browser, origin) => (route) => [
+  ...themes.map((theme) => () => checkTheme(browser, origin, route)(theme)),
+  ...widths.map((width) => () => checkWidth(browser, origin, route)(width)),
+  () => checkKeyboard(browser, origin, route),
+  () => checkNoScript(browser, origin, route),
+  () => checkReducedMotion(browser, origin, route),
+];
+
+const main = async () => {
+  const server = await startServer();
+  const browser = await playwright[browserName].launch();
+  const routes = await discoverRoutes();
+  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin)), () => checkNotFound(browser, server.origin)]);
+  await browser.close();
+  await server.close();
+  const failures = results.filter((r) => !r.ok);
+  await mkdir(resultsDir, { recursive: true });
+  await writeFile(`${resultsDir}acceptance-${browserName}.json`, JSON.stringify({ browser: browserName, version: browser.version(), routes, results }, null, 2));
+  failures.forEach((f) => console.log(`FAIL ${f.check} [${f.route || "home"} | ${f.context}] ${f.detail}`));
+  console.log(`${browserName}: ${results.length - failures.length}/${results.length} checks passed across ${routes.length} routes.`);
+  process.exitCode = failures.length === 0 ? 0 : 1;
+};
+
+await main();
