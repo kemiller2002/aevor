@@ -2093,7 +2093,8 @@
           "quality": 3,
           "blocking": [
             "AEV-ART-INC-0168-D01"
-          ]
+          ],
+          "designStudy": true
         },
         {
           "asset": "AEV-ART-INC-0169",
@@ -2113,7 +2114,8 @@
           "recommendedRemediation": "R2",
           "intakeBatch": "2026-12-07",
           "quality": 4,
-          "blocking": []
+          "blocking": [],
+          "designStudy": true
         },
         {
           "asset": "AEV-ART-INC-0150",
@@ -3377,7 +3379,8 @@
           "quality": 2,
           "blocking": [
             "AEV-ART-INC-0189-D01"
-          ]
+          ],
+          "designStudy": true
         },
         {
           "asset": "AEV-ART-INC-0243",
@@ -3389,7 +3392,8 @@
           "quality": 2,
           "blocking": [
             "AEV-ART-INC-0243-D01"
-          ]
+          ],
+          "designStudy": true
         },
         {
           "asset": "AEV-ART-INC-0250",
@@ -3402,7 +3406,8 @@
           "blocking": [
             "AEV-ART-INC-0250-D01",
             "AEV-ART-INC-0250-D04"
-          ]
+          ],
+          "designStudy": true
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -3443,7 +3448,8 @@
           "blocking": [
             "AEV-ART-INC-0258-D01",
             "AEV-ART-INC-0258-D04"
-          ]
+          ],
+          "designStudy": true
         }
       ]
     },
@@ -3701,7 +3707,8 @@
           "blocking": [
             "AEV-ART-INC-0204-D01",
             "AEV-ART-INC-0204-D02"
-          ]
+          ],
+          "designStudy": true
         }
       ]
     },
@@ -3803,7 +3810,8 @@
           "recommendedRemediation": "R1",
           "intakeBatch": "2026-12-07",
           "quality": 4,
-          "blocking": []
+          "blocking": [],
+          "designStudy": true
         },
         {
           "asset": "AEV-ART-INC-0230",
@@ -3815,7 +3823,8 @@
           "quality": 3,
           "blocking": [
             "AEV-ART-INC-0230-D01"
-          ]
+          ],
+          "designStudy": true
         },
         {
           "asset": "AEV-ART-INC-0254",
@@ -3825,7 +3834,8 @@
           "recommendedRemediation": "R5",
           "intakeBatch": "2026-12-07",
           "quality": 3,
-          "blocking": []
+          "blocking": [],
+          "designStudy": true
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -4096,7 +4106,8 @@
           "quality": 3,
           "blocking": [
             "AEV-ART-INC-0191-D01"
-          ]
+          ],
+          "designStudy": true
         },
         {
           "asset": "AEV-ART-INC-0257",
@@ -4108,7 +4119,8 @@
           "quality": 3,
           "blocking": [
             "AEV-ART-INC-0257-D01"
-          ]
+          ],
+          "designStudy": true
         }
       ],
       "queueBatch": "baseline-2026-12-02",

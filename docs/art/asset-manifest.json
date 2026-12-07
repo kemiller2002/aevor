@@ -7817,7 +7817,8 @@
         "recommendedRemediation": "R3",
         "assignmentCheck": "ambiguous"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; blocking defects must be corrected first"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0169",
@@ -8706,7 +8707,8 @@
         "recommendedRemediation": "R3",
         "assignmentCheck": "ambiguous"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; blocking defects must be corrected first"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0190",
@@ -8786,7 +8788,8 @@
         "recommendedRemediation": "R3",
         "assignmentCheck": "ambiguous"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; blocking defects must be corrected first"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0192",
@@ -8827,7 +8830,8 @@
         "recommendedRemediation": "R2",
         "assignmentCheck": "strong_probable"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0193",
@@ -9351,7 +9355,8 @@
         "recommendedRemediation": "R3",
         "assignmentCheck": "ambiguous"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; blocking defects must be corrected first"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0205",
@@ -10476,7 +10481,8 @@
         "recommendedRemediation": "R1",
         "assignmentCheck": "useful_alternate"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0230",
@@ -10515,7 +10521,8 @@
         "recommendedRemediation": "R3",
         "assignmentCheck": "ambiguous"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; blocking defects must be corrected first"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0231",
@@ -11041,7 +11048,8 @@
         "recommendedRemediation": "R3",
         "assignmentCheck": "ambiguous"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; blocking defects must be corrected first"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0244",
@@ -11323,7 +11331,8 @@
         "recommendedRemediation": "R3",
         "assignmentCheck": "failed_attempt"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; blocking defects must be corrected first"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0251",
@@ -11486,7 +11495,8 @@
         "recommendedRemediation": "R5",
         "assignmentCheck": "useful_alternate"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0255",
@@ -11605,7 +11615,8 @@
         "recommendedRemediation": "R3",
         "assignmentCheck": "failed_attempt"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; blocking defects must be corrected first"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0258",
@@ -11646,7 +11657,8 @@
         "recommendedRemediation": "R3",
         "assignmentCheck": "failed_attempt"
       },
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; blocking defects must be corrected first"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "designStudy": true
     },
     {
       "id": "AEV-ART-INC-0259",

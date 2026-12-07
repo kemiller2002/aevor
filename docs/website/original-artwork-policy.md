@@ -55,3 +55,10 @@ These record the owner's adoption of the equipment program's recommendations ("D
   - ART-ORIG-010 still applies: get a rights review before commercial release.
   - *Clarifications (owner, 2026-12-05).* Knives and other cutlery count as products under this rule. Devotional pictures and objects displayed in the home of a character of that faith may appear, shown generically and respectfully, like the personal devotional objects in ART-ORIG-017. Altars, sacred settings and ritual objects still need the owner's sign-off.
 
+## Amendment: owner decision of 2026-12-07
+
+- ART-ORIG-019 **Real buildings and skylines (OR-20, owner, 2026-12-07).** Asked about the Willis Tower, Empire State Building and Big Ben in batch 2026-12-07, the owner decided: "as long as they don't have the logo we should be good." This narrows ART-ORIG-015 for landmarks.
+  - Artwork may show real buildings, landmarks and skylines, recognisably. The Tribune Tower and the Wrigley Building may appear in a 1927 Chicago scene.
+  - Artwork still contains no logos, wordmarks, mastheads, trademarked signage or advertisements. A building's own name sign counts as signage: the Chicago Theatre's vertical "CHICAGO" sign and marquee lettering, newspaper names on a building and theatre names such as "Orpheum" stay out. Businesses, newspapers, hotels, venues and real people otherwise remain under ART-ORIG-015.
+  - Historical accuracy still applies. A building must have stood in 1927 and in the city the scene is set in, unless the owner confirms a deliberate temporal effect for that image (OR-15). The Willis Tower (1973) and the Empire State Building (1931) on a 1927 Chicago skyline, or Big Ben outside a Chicago window, are historical defects, not rights findings.
+  - ART-ORIG-010 still applies: get a rights review before commercial release, since some building owners assert rights in a building's image.

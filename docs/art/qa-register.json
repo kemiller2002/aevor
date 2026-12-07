@@ -6387,7 +6387,7 @@
         {
           "id": "AEV-ART-ENV-0018-V001-D01",
           "category": "historical",
-          "severity": "Critical",
+          "severity": "Major",
           "remediation": "R1",
           "bbox": [
             0.56,
@@ -6398,7 +6398,12 @@
           "location": "upper right",
           "description": "The horizon skyline shows the Willis (Sears) Tower (1973, black bundled-tube profile with twin antennas) and other late-20th-century towers.",
           "correction": "Replace the skyline with a 1927-plausible Chicago silhouette (lower masonry towers, e.g. Wrigley Building, Tribune Tower, Straus Building under construction), or haze it out entirely.",
-          "keepUnchanged": "Couple, hangar, signs, aircraft, mechanics, lighting"
+          "keepUnchanged": "Couple, hangar, signs, aircraft, mechanics, lighting",
+          "originalSeverity": "Critical",
+          "originalRemediation": "R1",
+          "originalCategory": "historical",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Willis Tower was built in 1973; it cannot stand on a 1927 skyline."
         },
         {
           "id": "AEV-ART-ENV-0018-V001-D02",
@@ -13415,7 +13420,7 @@
         {
           "id": "AEV-ART-INC-0025-D01",
           "category": "historical",
-          "severity": "Critical",
+          "severity": "Major",
           "remediation": "R1",
           "bbox": [
             0.83,
@@ -13426,7 +13431,12 @@
           "location": "upper right",
           "description": "The window shows the Willis (Sears) Tower silhouette with twin antennas, completed 1973. It is unmistakable.",
           "correction": "Replace the skyline with 1927 Chicago (e.g. Tribune Tower, Wrigley Building, or generic masonry towers and smokestacks).",
-          "keepUnchanged": "apparatus, lens image, notebook"
+          "keepUnchanged": "apparatus, lens image, notebook",
+          "originalSeverity": "Critical",
+          "originalRemediation": "R1",
+          "originalCategory": "historical",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Willis Tower was built in 1973; it cannot stand on a 1927 skyline."
         },
         {
           "id": "AEV-ART-INC-0025-D02",
@@ -42923,9 +42933,9 @@
         },
         {
           "id": "AEV-ART-INC-0130-D04",
-          "category": "rights_trademark",
-          "severity": "Moderate",
-          "remediation": "R2",
+          "category": "historical",
+          "severity": "Minor",
+          "remediation": "R1",
           "bbox": [
             0,
             0,
@@ -42935,7 +42945,12 @@
           "location": "",
           "description": "Window shows cluster of gothic spired skyscrapers (Tribune-like), suspected landmark and density issue.",
           "correction": "Replace with low period roofline or blind.",
-          "keepUnchanged": ""
+          "keepUnchanged": "",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R2",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. A Tribune-like tower is period-correct (1925); only the density of spires is doubtful."
         },
         {
           "id": "AEV-ART-INC-0130-D05",
@@ -45782,7 +45797,7 @@
         {
           "id": "AEV-ART-INC-0139-D01",
           "category": "historical",
-          "severity": "Critical",
+          "severity": "Major",
           "remediation": "R1",
           "bbox": [
             0.0,
@@ -45793,7 +45808,12 @@
           "location": "",
           "description": "The window skyline shows the Willis (Sears) Tower (stacked tube form, twin antennas; completed 1973) and a second twin-antenna tower suggestive of the John Hancock Center (1969). in-world-names.md: 'Willis/Sears Tower: Remove'.",
           "correction": "Replace the skyline with a low 1927 Chicago skyline of masonry blocks (optionally the fictional Clarion Tower).",
-          "keepUnchanged": "Window frames, L train, figure"
+          "keepUnchanged": "Window frames, L train, figure",
+          "originalSeverity": "Critical",
+          "originalRemediation": "R1",
+          "originalCategory": "historical",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Willis Tower was built in 1973; it cannot stand on a 1927 skyline."
         },
         {
           "id": "AEV-ART-INC-0139-D02",
@@ -50755,9 +50775,9 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0155-D01",
-          "category": "rights_trademark",
-          "severity": "Critical",
-          "remediation": "R2",
+          "category": "historical",
+          "severity": "Major",
+          "remediation": "R1",
           "bbox": [
             0.37,
             0.0,
@@ -50767,7 +50787,12 @@
           "location": "",
           "description": "Twin-antenna stacked black skyscraper resembles the Willis (Sears) Tower (1973): anachronism and real landmark.",
           "correction": "Replace with low 1927 masonry buildings (no setback skyscrapers, no Willis-style tower).",
-          "keepUnchanged": "Inverted city, figures"
+          "keepUnchanged": "Inverted city, figures",
+          "originalSeverity": "Critical",
+          "originalRemediation": "R2",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Willis Tower was built in 1973; it cannot stand on a 1927 skyline."
         },
         {
           "id": "AEV-ART-INC-0155-D02",
@@ -50991,9 +51016,9 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0156-D01",
-          "category": "rights_trademark",
-          "severity": "Major",
-          "remediation": "R1",
+          "category": "historical",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.25,
             0.0,
@@ -51003,7 +51028,12 @@
           "location": "",
           "description": "Gothic buttressed tower resembles the Tribune Tower.",
           "correction": "Repaint as a non-specific low masonry building or fictional Clarion Tower of original design.",
-          "keepUnchanged": "Everything else"
+          "keepUnchanged": "Everything else",
+          "originalSeverity": "Major",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Tribune Tower was completed in 1925 and is correct for 1927 Chicago."
         },
         {
           "id": "AEV-ART-INC-0156-D02",
@@ -51221,9 +51251,9 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0156-DUP01-D01",
-          "category": "rights_trademark",
-          "severity": "Major",
-          "remediation": "R1",
+          "category": "historical",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.25,
             0.0,
@@ -51233,7 +51263,12 @@
           "location": "",
           "description": "Gothic buttressed tower resembles the Tribune Tower.",
           "correction": "Repaint as a non-specific low masonry building or fictional Clarion Tower of original design.",
-          "keepUnchanged": "Everything else"
+          "keepUnchanged": "Everything else",
+          "originalSeverity": "Major",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Tribune Tower was completed in 1925 and is correct for 1927 Chicago."
         },
         {
           "id": "AEV-ART-INC-0156-DUP01-D02",
@@ -52025,9 +52060,9 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0158-D01",
-          "category": "rights_trademark",
-          "severity": "Critical",
-          "remediation": "R2",
+          "category": "historical",
+          "severity": "Major",
+          "remediation": "R1",
           "bbox": [
             0.15,
             0.2,
@@ -52037,7 +52072,12 @@
           "location": "",
           "description": "Willis-Tower-like twin-antenna skyscraper on the skyline.",
           "correction": "Replace with low 1927 masonry skyline.",
-          "keepUnchanged": "Forest, figures"
+          "keepUnchanged": "Forest, figures",
+          "originalSeverity": "Critical",
+          "originalRemediation": "R2",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Willis Tower was built in 1973; it cannot stand on a 1927 skyline."
         },
         {
           "id": "AEV-ART-INC-0158-D02",
@@ -54043,9 +54083,9 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0166-D01",
-          "category": "rights_trademark",
-          "severity": "Major",
-          "remediation": "R1",
+          "category": "historical",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.62,
             0.0,
@@ -54055,7 +54095,12 @@
           "location": "",
           "description": "Background Gothic tower with spired crown resembles the Tribune Tower silhouette (ART-ORIG-015; corrections forbid spire clusters).",
           "correction": "Paint out or replace with a low masonry block or the fictional Clarion Tower (stepped limestone, bronze lantern crown, no flying buttresses).",
-          "keepUnchanged": "Folding buildings and crowd."
+          "keepUnchanged": "Folding buildings and crowd.",
+          "originalSeverity": "Major",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Tribune Tower was completed in 1925 and is correct for 1927 Chicago."
         },
         {
           "id": "AEV-ART-INC-0166-D02",
@@ -54639,12 +54684,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0169",
@@ -56622,9 +56673,9 @@
         },
         {
           "id": "AEV-ART-INC-0176-D02",
-          "category": "rights_trademark",
-          "severity": "Moderate",
-          "remediation": "R1",
+          "category": "historical",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.5,
             0.18,
@@ -56634,7 +56685,12 @@
           "location": "",
           "description": "Distant Gothic spired tower resembles Tribune Tower; corrections forbid spire clusters/real landmarks.",
           "correction": "Replace with a low masonry block or the fictional Clarion Tower.",
-          "keepUnchanged": ""
+          "keepUnchanged": "",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Tribune Tower was completed in 1925 and is correct for 1927 Chicago."
         },
         {
           "id": "AEV-ART-INC-0176-D03",
@@ -59749,12 +59805,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0190",
@@ -60216,12 +60278,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0192",
@@ -60508,12 +60576,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0193",
@@ -62889,7 +62963,7 @@
         {
           "id": "AEV-ART-INC-0201-D01",
           "category": "historical",
-          "severity": "Critical",
+          "severity": "Major",
           "remediation": "R1",
           "bbox": [
             0.58,
@@ -62900,7 +62974,12 @@
           "location": "",
           "description": "Top photo skyline contains a dark tower with twin antennas closely resembling the Willis (Sears) Tower (1973); other photo shows spired skyscraper clusters. Rights finding under ART-ORIG-015 and a verified anachronism for 1927.",
           "correction": "Replace photos with low 1927 masonry Chicago skyline or Clarion Tower per in-world-names.",
-          "keepUnchanged": ""
+          "keepUnchanged": "",
+          "originalSeverity": "Critical",
+          "originalRemediation": "R1",
+          "originalCategory": "historical",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Willis Tower was built in 1973; it cannot stand on a 1927 skyline."
         },
         {
           "id": "AEV-ART-INC-0201-D02",
@@ -63642,12 +63721,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0205",
@@ -63867,8 +63952,8 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0206-D01",
-          "category": "rights_trademark",
-          "severity": "Critical",
+          "category": "historical",
+          "severity": "Major",
           "remediation": "R1",
           "bbox": [
             0.11,
@@ -63879,7 +63964,12 @@
           "location": "",
           "description": "Tallest skyline tower is an unmistakable Willis (Sears) Tower silhouette: black stepped bundled tube with twin antennas. Real landmark (ART-ORIG-015) and built 1973.",
           "correction": "Replace with low 1927 masonry skyline or the fictional Clarion Tower (stepped limestone, bronze lantern crown); no twin-antenna tower.",
-          "keepUnchanged": "beach, lake, fantasy forest"
+          "keepUnchanged": "beach, lake, fantasy forest",
+          "originalSeverity": "Critical",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Willis Tower was built in 1973; it cannot stand on a 1927 skyline."
         },
         {
           "id": "AEV-ART-INC-0206-D02",
@@ -65997,8 +66087,8 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0214-D01",
-          "category": "rights_trademark",
-          "severity": "Major",
+          "category": "historical",
+          "severity": "Minor",
           "remediation": "R1",
           "bbox": [
             0.83,
@@ -66009,7 +66099,12 @@
           "location": "",
           "description": "Window shows a tall white gothic-crowned tower resembling the Woolworth Building (New York) / a Tribune-style gothic crown; a real-landmark look and against the low-skyline rule.",
           "correction": "Low 1927 masonry skyline or the fictional Clarion Tower.",
-          "keepUnchanged": "window, light"
+          "keepUnchanged": "window, light",
+          "originalSeverity": "Major",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. A Tribune-style crown is period-correct for Chicago; a Woolworth Building (New York, 1913) would be the wrong city."
         },
         {
           "id": "AEV-ART-INC-0214-D02",
@@ -66236,8 +66331,8 @@
         },
         {
           "id": "AEV-ART-INC-0215-D02",
-          "category": "rights_trademark",
-          "severity": "Major",
+          "category": "historical",
+          "severity": "Moderate",
           "remediation": "R1",
           "bbox": [
             0.58,
@@ -66248,7 +66343,12 @@
           "location": "",
           "description": "Central white gothic-crowned tower (Tribune/Woolworth-like) and a slab setback skyscraper with mast (1930s RCA/Empire-like) dominate the vista.",
           "correction": "Low 1927 skyline; optional Clarion Tower.",
-          "keepUnchanged": "street"
+          "keepUnchanged": "street",
+          "originalSeverity": "Major",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Tribune-like crown is period-correct (1925); the slab tower with a mast is 1930s."
         },
         {
           "id": "AEV-ART-INC-0215-D03",
@@ -67458,8 +67558,8 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0220-D01",
-          "category": "rights_trademark",
-          "severity": "Critical",
+          "category": "historical",
+          "severity": "Major",
           "remediation": "R1",
           "bbox": [
             0.88,
@@ -67470,7 +67570,12 @@
           "location": "",
           "description": "Window view shows a Gothic clock tower closely resembling the Elizabeth Tower (Big Ben), Westminster - a real identifiable landmark (ART-ORIG-015) and the wrong city for 1927 Chicago.",
           "correction": "Replace the window view with a low 1927 Chicago masonry roofline (or The Clarion Tower per in-world-names.md); no clock tower.",
-          "keepUnchanged": "Rain-streaked window frame and mullions."
+          "keepUnchanged": "Rain-streaked window frame and mullions.",
+          "originalSeverity": "Critical",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Elizabeth Tower (Big Ben) is in London; the scene is Chicago."
         },
         {
           "id": "AEV-ART-INC-0220-D02",
@@ -68680,8 +68785,8 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0224-D01",
-          "category": "rights_trademark",
-          "severity": "Critical",
+          "category": "historical",
+          "severity": "Major",
           "remediation": "R1",
           "bbox": [
             0.8,
@@ -68692,7 +68797,12 @@
           "location": "",
           "description": "Window shows a stepped, lit tower with a mast closely resembling the Empire State Building (opened 1931; New York) - verified anachronism and landmark, listed for removal in in-world-names.md.",
           "correction": "Replace the window view with a low 1927 masonry skyline or night sky with a full moon (the brief asks for a full moon).",
-          "keepUnchanged": "Arched window frame, chandeliers."
+          "keepUnchanged": "Arched window frame, chandeliers.",
+          "originalSeverity": "Critical",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Empire State Building opened in 1931 and stands in New York."
         },
         {
           "id": "AEV-ART-INC-0224-D02",
@@ -70328,12 +70438,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0230",
@@ -70471,12 +70587,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0231",
@@ -70579,7 +70701,7 @@
         },
         {
           "id": "AEV-ART-INC-0231-D03",
-          "category": "rights_trademark",
+          "category": "historical",
           "severity": "Moderate",
           "remediation": "R6",
           "bbox": [
@@ -70591,7 +70713,12 @@
           "location": "",
           "description": "Twin-pinnacle gothic tower resembles the Tribune Tower crown; the dense setback skyline is post-1927.",
           "correction": "Replace with The Clarion Tower or a low period skyline.",
-          "keepUnchanged": "Bascule bridge."
+          "keepUnchanged": "Bascule bridge.",
+          "originalSeverity": "Moderate",
+          "originalRemediation": "R6",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Tribune-like crown is period-correct (1925); the dense setback skyline is post-1927."
         },
         {
           "id": "AEV-ART-INC-0231-D04",
@@ -71687,9 +71814,9 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0236-D01",
-          "category": "rights_trademark",
-          "severity": "Major",
-          "remediation": "R2",
+          "category": "historical",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.72,
             0,
@@ -71699,7 +71826,12 @@
           "location": "",
           "description": "Upper-right skyscraper has a Gothic crown of pinnacles and flying-buttress-like ribs closely resembling the Tribune Tower, an identifiable Chicago landmark.",
           "correction": "Repaint the tower as the fictional Clarion Tower (stepped limestone tower with bronze lantern crown, no flying buttresses) or replace with low 1927 masonry skyline.",
-          "keepUnchanged": "cast, lighting"
+          "keepUnchanged": "cast, lighting",
+          "originalSeverity": "Major",
+          "originalRemediation": "R2",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Tribune Tower was completed in 1925 and is correct for 1927 Chicago."
         },
         {
           "id": "AEV-ART-INC-0236-D02",
@@ -73320,9 +73452,9 @@
       "defects": [
         {
           "id": "AEV-ART-INC-0242-D01",
-          "category": "rights_trademark",
-          "severity": "Major",
-          "remediation": "R1",
+          "category": "historical",
+          "severity": "Observation",
+          "remediation": "R0",
           "bbox": [
             0.08,
             0.08,
@@ -73332,7 +73464,12 @@
           "location": "",
           "description": "Window shows a Gothic-crowned tower resembling the Tribune Tower.",
           "correction": "Repaint skyline as low 1927 masonry or the fictional Clarion Tower.",
-          "keepUnchanged": "window framing"
+          "keepUnchanged": "window framing",
+          "originalSeverity": "Major",
+          "originalRemediation": "R1",
+          "originalCategory": "rights_trademark",
+          "ownerRule": "OR-20",
+          "ownerRuleNote": "Owner rule OR-20 / ART-ORIG-019 (2026-12-07): real buildings may appear without logos, so this is no longer a rights finding. The Tribune Tower was completed in 1925 and is correct for 1927 Chicago."
         },
         {
           "id": "AEV-ART-INC-0242-D02",
@@ -73657,12 +73794,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0244",
@@ -75508,12 +75651,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0251",
@@ -76420,12 +76569,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0255",
@@ -76979,12 +77134,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0258",
@@ -77151,12 +77312,18 @@
       "derivativeOf": null,
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved."
+        "Intake batch 2026-12-07: lineage not stated by the owner. Not approved.",
+        "Owner decision OR-19 (2026-12-07): kept as a design study, not for production use. It stays in the repository."
       ],
       "remediationBrief": null,
       "audit": [],
       "continuity": [],
-      "publicationEligibility": "not eligible: lineage unknown, awaiting owner review; Critical/Major defects open"
+      "publicationEligibility": "not eligible: design study (OR-19)",
+      "ownerDecision": {
+        "rule": "OR-19",
+        "decision": "design_study",
+        "date": "2026-12-07"
+      }
     },
     {
       "assetId": "AEV-ART-INC-0259",
