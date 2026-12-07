@@ -8,14 +8,19 @@
   "presentation": {
     "fontFamily": {
       "display": [
+        "Cormorant Garamond",
         "Georgia",
         "serif"
       ],
       "sans": [
+        "Source Sans 3",
+        "Segoe UI",
+        "Helvetica Neue",
         "Arial",
         "sans-serif"
       ],
       "mono": [
+        "ui-monospace",
         "Courier New",
         "monospace"
       ]

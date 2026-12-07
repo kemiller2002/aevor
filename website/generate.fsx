@@ -80,8 +80,17 @@ let header root current =
 {links}
 </ul></nav></div></header>"""
 
-let footer =
-    """<footer class="forma-site-footer" data-forma-tone="inverse"><div class="forma-site-footer__inner"><p class="forma-site-footer__note"><span>Aevor • Development preview</span><span>Not a published ruleset</span></p></div></footer>"""
+// Footer follows Forma's canonical site-footer anatomy. It uses the page tone:
+// the inverse tone produced a bright parchment band under the Midnight theme.
+let footer root =
+    let links =
+        navigation
+        |> List.filter (fun item -> item.Path <> "")
+        |> List.map (fun item -> $"<li><a href=\"{root}{item.Path}\">{encode item.Label}</a></li>")
+        |> String.concat ""
+    $"""<footer class="forma-site-footer"><div class="forma-site-footer__inner"><div class="forma-site-footer__main"><div><p class="forma-eyebrow">Aevor</p><p>An original tabletop roleplaying game of investigation, danger and discovery, in development.</p></div></div>
+<nav class="forma-site-footer__nav" aria-label="Footer"><ul>{links}</ul></nav>
+<p class="forma-site-footer__note"><span>Development preview</span><span>Rules and setting are not yet published</span></p></div></footer>"""
 
 let robots route =
     if isRelease && route.Indexable then "" else "\n<meta name=\"robots\" content=\"noindex\">"
@@ -97,6 +106,9 @@ let render route (content: string) =
 <meta name="description" content="{encode route.Description}">
 <meta name="color-scheme" content="dark light">{robots route}
 <title>{encode route.Title}</title>
+<link rel="preload" href="{root}assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{root}assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{root}assets/fonts/fonts.css">
 <link rel="stylesheet" href="{root}assets/forma/forma-marketing.css">
 <link rel="stylesheet" href="{root}assets/brand/aevor.css">
 </head>
@@ -106,7 +118,7 @@ let render route (content: string) =
 <main class="forma-site__main" id="main-content" tabindex="-1">
 {body}
 </main>
-{footer}
+{footer root}
 </body>
 </html>
 """
