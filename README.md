@@ -7,6 +7,10 @@ An original tabletop RPG system and expandable fictional universe. Working first
 - Players customize their character decks; universal and class-specific cards exist.
 - Develop the story and universe alongside the rules.
 
+## Rules development
+
+- [Aevor Rules Completeness Register](design/rules-completeness-register.md) — living audit of the 16 core systems, cross-system interactions, theoretical playtests, confirmed gaps and acceptance criteria. It tracks work without approving new rules.
+
 ## Brainstorming (not approved rules)
 Dice resolve uncertainty; abilities establish reliable competence; cards change opportunities, tactics and narrative circumstances; resources represent influence, knowledge, favors, power and obligations. Core abilities must not depend on drawing cards.
 
