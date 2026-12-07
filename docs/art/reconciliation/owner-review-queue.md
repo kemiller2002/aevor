@@ -26,5 +26,11 @@ This queue lists only decisions that need the owner's judgement. Each open entry
 
 ## Open
 
-No owner decisions are open. The remaining gates are reviews, not choices: independent design review of the vector candidates, a trademark image search for the logo, clearance searches for the in-world names, and running the regeneration briefs. They are queued as tasks; start with `work-queue.md`.
+Raised on 2026-12-07 by the review of intake batch 2026-12-07 (`batch-2026-12-07-review.md`). Review and queue matching are done; none of these blocks unrelated work.
 
+| Question | Why it matters | Options |
+|---|---|---|
+| OR-16 Lineage of batch 2026-12-07 | The commit says only "more possible images". Without lineage no image in the batch can be approved (ART-ORIG-002). | (a) each came from a text-only prompt in a new conversation, no reference images: approvable after correction; (b) some did not, or unknown: they stay design studies (ART-ORIG-013) and production versions are regenerated. |
+| OR-17 Jack's apparent age in batch 2026-12-07 | Jack reads 30 to 40 in most scenes, not 24. Under OR-15 the owner confirms each use of temporal displacement. | Confirm displacement for named scenes, or correct those scenes to 24. |
+| OR-18 Unidentified faces | AEV-ART-INC-0219 (a strong portrait of a Black woman in a travelling coat) and an unnamed Black woman recurring in INC-0168 and INC-0172 match no recurring character. | The Protector (RC-10), a new character, or a background figure. Classification adds no lore until the owner decides. |
+| OR-19 Off-brand subjects | Generic fantasy cities, two brass robots and ordinary animals do not fit the brand direction. | Keep as design studies, or reject as off-brand (they stay in the repository either way). |
