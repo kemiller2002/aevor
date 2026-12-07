@@ -36,3 +36,22 @@ These amendments record the owner's answers to the artwork reconciliation owner 
   Use the fictional replacements in `docs/art/in-world-names.md` and original architecture in the period style. Generic city geography is allowed. Needed lettering is added by non-generative hand lettering. Invented names get a clearance search before prominent commercial use (ART-ORIG-010). This rule covers artwork; marketing copy that reaches the public should follow it too.
 
 - ART-ORIG-016 **Objects from real cultures (OR-09, 2026-12-03).** The owner asked for the recommended approach. Artwork does not show sacred, ceremonial or funerary objects of real cultures as trophies, curios, décor or sources of occult threat. This covers, for example, masks, figurines, idols, tomb statuary, carved calendar stones, and photographs implying removal from Indigenous sites. Aevor's artifacts are invented: use the objects listed under "Invented artifacts" in `docs/art/in-world-names.md`, or new ones in the same spirit. Their forms come from Aevor's own geometry (impossible joins, nested rings, mirrored seams), not from any real culture's iconography. A real culture may appear only where a story needs it, researched and shown respectfully, with the owner's sign-off on that use. The affected candidates are AEV-ART-ENV-0011-V001, AEV-ART-INC-0002, AEV-ART-INC-0048, AEV-ART-INC-0062, AEV-ART-INC-0070, AEV-ART-INC-0071, AEV-ART-INC-0093, AEV-ART-INC-0094, AEV-ART-INC-0115 and AEV-ART-INC-0116. They stay preserved as design studies, and they carry this rule as a brief dependency.
+
+## Amendment: owner decisions of 2026-12-05
+
+These record the owner's adoption of the equipment program's recommendations ("Do what you recommend on them"; `research/history/equipment-1927/owner-decisions.md`). Where they conflict with earlier text, they govern.
+
+- ART-ORIG-017 **Period material culture in art (OD-GDI-08, OD-GDI-09, OD-EQ-05 to -07, -11, -14, -18).**
+  - *Names.* ART-ORIG-015 stays in force for artwork, cards and marketing. Firearms and vehicles: superseded by ART-ORIG-018 (real models may be drawn and named, without logos or advertisements). Historical prose in rulebooks and adventures may name real products, companies, institutions and people where accurate; that is outside this policy.
+  - *Fraternal orders.* Real orders' regalia, emblems and ritual scenes do not appear in art. Plot-bearing lodges are invented.
+  - *Devotional objects.* A personal devotional object worn or carried by a character of that faith (a rosary, a cross pendant, a medal) may appear, shown generically and respectfully, as a personal possession. Ritual and sacred objects of living traditions, and their settings, are not props, and ART-ORIG-016 stands. A scene set in a real place of worship needs the owner's sign-off.
+  - *Dress.* Period gender norms in dress are shown accurately. Characters who break them are shown without caricature.
+  - *Excluded imagery.* Skin-whitening products and racist caricatures from period advertising never appear in art, props, cards or marketing.
+- ART-ORIG-018 **Real products in art (owner, 2026-12-05).** The owner decided: "We can use names and drawings of things like firearms and cars. No actual logo or advertisements though." This narrows ART-ORIG-015 and replaces the generic-silhouette and invented-gunmaker requirements of ART-ORIG-017.
+  - Artwork may depict real manufactured products and models accurately, and name them. This covers firearms, knives, vehicles and similar equipment such as cameras, radios and appliances; for example a Thompson submachine gun or a Ford Model T. Plain lettering of a maker's or model's name is allowed.
+  - Artwork still contains no logos, badges, marque emblems, stylised wordmarks or advertisements: no posters, billboards, packaging artwork, shop signage, or catalogue and advertising illustrations reproduced as art.
+  - Businesses, newspapers, hotels, venues, landmarks and real people remain under ART-ORIG-015.
+  - The invented gunmaker names in `docs/art/in-world-names.md` remain available for fictional makers.
+  - ART-ORIG-010 still applies: get a rights review before commercial release.
+  - *Clarifications (owner, 2026-12-05).* Knives and other cutlery count as products under this rule. Devotional pictures and objects displayed in the home of a character of that faith may appear, shown generically and respectfully, like the personal devotional objects in ART-ORIG-017. Altars, sacred settings and ritual objects still need the owner's sign-off.
+

@@ -16,7 +16,8 @@
       "orientation": "portrait",
       "dimensions": null,
       "dependencies": [
-        "AEV-ART-FU-0001"
+        "AEV-ART-FU-0001",
+        "AEV-ART-FU-0014"
       ],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
@@ -25,9 +26,10 @@
       "records": [
         "AEV-ART-CHR-0001-V001",
         "AEV-ART-CHR-0001-V002",
-        "AEV-ART-CHR-0001-V003"
+        "AEV-ART-CHR-0001-V003",
+        "AEV-ART-INC-0145"
       ],
-      "next": "V004 moved to CHR-0002 by owner decision OR-07 (2026-12-03). A true facial portrait is still needed: run brief R-01 in docs/art/regeneration-briefs-2026-12-03.md. The existing worker claim is unverified; confirm or release it before generating.",
+      "next": "Owner regenerated this from brief R-01 on 2026-12-04: AEV-ART-INC-0145. Recommended attempt: AEV-ART-INC-0145 (fix its listed defects, then request owner approval). Only attempt. The cloche and composition work, and her copper curls are allowed variation (owner, 2026-12-04). Remove the steampunk coil and shorten the skirt. Details: reconciliation/batch-2026-12-04-review.md.",
       "claim": {
         "worker": "chat-art-2026-12-02-1039",
         "record": "AEV-ART-CHR-0001-V004"
@@ -36,7 +38,15 @@
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
-      "sequence": 7
+      "sequence": 9,
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0145"
+        ],
+        "recommended": "AEV-ART-INC-0145",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CHR-0002",
@@ -159,7 +169,7 @@
       "id": "AEV-ART-CHR-0006",
       "title": "Jack Mercer: facial portrait",
       "priority": 1,
-      "status": "candidate",
+      "status": "awaiting_review",
       "brief": "Independently depict Jack Mercer: facial portrait using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -170,20 +180,33 @@
         1024,
         1536
       ],
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0015"
+      ],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": "81d0692714daa116034c2dff49610c0654f732ec30ae26008f5c7ac5d7fc3fdf",
       "records": [
-        "AEV-ART-CHR-0006-V001"
+        "AEV-ART-CHR-0006-V001",
+        "AEV-ART-INC-0127",
+        "AEV-ART-INC-0147"
       ],
-      "next": "Review the existing private candidate and resolve provenance before reuse. Do not regenerate solely because this was previously planned. Run text-only brief R-02 in docs/art/regeneration-briefs-2026-12-03.md.",
+      "next": "Owner regenerated this from brief R-02 on 2026-12-04: AEV-ART-INC-0127, AEV-ART-INC-0147. Recommended attempt: AEV-ART-INC-0147 (fix its listed defects, then request owner approval). Reads as 24, unarmed, no text. Replace the 1930s-style camera and the spiral notepad. INC-0127 fails: a generated text panel says he is 27. Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
-      "sequence": 8
+      "sequence": 11,
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0127",
+          "AEV-ART-INC-0147"
+        ],
+        "recommended": "AEV-ART-INC-0147",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CHR-0007",
@@ -294,7 +317,7 @@
       "id": "AEV-ART-CHR-0011",
       "title": "Isaiah Brooks: facial portrait",
       "priority": 1,
-      "status": "planned",
+      "status": "awaiting_review",
       "brief": "Independently depict Isaiah Brooks: facial portrait using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -302,7 +325,9 @@
       ],
       "orientation": "portrait",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0016"
+      ],
       "research": "Verify 1927 material culture",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
@@ -311,8 +336,21 @@
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
-      "sequence": 9,
-      "next": "Run text-only brief R-03 in docs/art/regeneration-briefs-2026-12-03.md."
+      "sequence": 13,
+      "next": "Owner regenerated this from brief R-03 on 2026-12-04: AEV-ART-INC-0131, AEV-ART-INC-0148. Recommended attempt: AEV-ART-INC-0131 (fix its listed defects, then request owner approval). Cleanest image in the batch; meets every acceptance check. Minor: his spectacles and hat are close to Lillian's and Jack's marks. INC-0148 is a strong alternate, but it is a parchment collage with pseudo-signage. Details: reconciliation/batch-2026-12-04-review.md.",
+      "records": [
+        "AEV-ART-INC-0131",
+        "AEV-ART-INC-0148"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0131",
+          "AEV-ART-INC-0148"
+        ],
+        "recommended": "AEV-ART-INC-0131",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CHR-0012",
@@ -1680,7 +1718,7 @@
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
-      "sequence": 19
+      "sequence": 31
     },
     {
       "id": "AEV-ART-ACT-0010",
@@ -2328,12 +2366,25 @@
           "recommendedRemediation": "R1"
         }
       ],
-      "next": "Scene shortlist priority 1 of 4 (2026-12-03, OR-08b): run text-only brief R-09 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0100 and AEV-ART-INC-0021 (not an input).",
+      "next": "Owner regenerated this from brief R-09 on 2026-12-04: AEV-ART-INC-0130, AEV-ART-INC-0146. Recommended attempt: AEV-ART-INC-0130 (study only; rerun the brief). Both attempts make the crystal glow and throw a beam, which the brief forbids, and neither shows the slate board. INC-0130 is the better study. As the top-priority scene, rerun R-09 with the glow excluded. Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
-      "sequence": 15
+      "sequence": 24,
+      "records": [
+        "AEV-ART-INC-0130",
+        "AEV-ART-INC-0146"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0130",
+          "AEV-ART-INC-0146"
+        ],
+        "recommended": "AEV-ART-INC-0130",
+        "verdict": "rerun"
+      }
     },
     {
       "id": "AEV-ART-MAG-0016",
@@ -2432,7 +2483,7 @@
       "id": "AEV-ART-COS-0001",
       "title": "Spatial impossibility interior",
       "priority": 2,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Independently depict Spatial impossibility interior using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -2441,7 +2492,8 @@
       "orientation": "landscape",
       "dimensions": null,
       "dependencies": [
-        "AEV-ART-FU-0007"
+        "AEV-ART-FU-0007",
+        "AEV-ART-FU-0021"
       ],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
@@ -2463,12 +2515,23 @@
           "recommendedRemediation": "R1"
         }
       ],
-      "next": "Scene shortlist priority 2 of 4 (2026-12-03, OR-08b): run text-only brief R-10 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0041 (not an input).",
+      "next": "Owner regenerated this from brief R-10 on 2026-12-04: AEV-ART-INC-0144. Recommended attempt: AEV-ART-INC-0144 (fix its listed defects, then request owner approval). Strong hero image. Fix the folding rule's reflection. Jack reading about 30 can stay as a temporal effect (owner, 2026-12-04). Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
-      "sequence": 16
+      "sequence": 26,
+      "records": [
+        "AEV-ART-INC-0144"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0144"
+        ],
+        "recommended": "AEV-ART-INC-0144",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-COS-0002",
@@ -3104,7 +3167,7 @@
       "id": "AEV-ART-CARD-0001",
       "title": "They Have Noticed",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Independently depict They Have Noticed using original text-only Aevor brief; expand before generation.",
       "usage": [
         "cards",
@@ -3114,7 +3177,8 @@
       "dimensions": null,
       "dependencies": [
         "AEV-ART-CHR-0011",
-        "AEV-ART-FU-0008"
+        "AEV-ART-FU-0008",
+        "AEV-ART-FU-0023"
       ],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
@@ -3136,12 +3200,25 @@
           "recommendedRemediation": "R1"
         }
       ],
-      "next": "Scene shortlist priority 3 of 4 (2026-12-03, OR-08b): run text-only brief R-12 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0068 (not an input).",
+      "next": "Owner regenerated this from brief R-12 on 2026-12-04: AEV-ART-INC-0137, AEV-ART-INC-0143. Recommended attempt: AEV-ART-INC-0143 (fix its listed defects, then request owner approval). Five fingers on the hand, six on the shadow, no skeleton. Lillian should hold the hand, as briefed. INC-0137 adds a mirrored, oversized shadow and alarmed faces. Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
-      "sequence": 17
+      "sequence": 28,
+      "records": [
+        "AEV-ART-INC-0137",
+        "AEV-ART-INC-0143"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0137",
+          "AEV-ART-INC-0143"
+        ],
+        "recommended": "AEV-ART-INC-0143",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CARD-0002",
@@ -3169,7 +3246,7 @@
       "id": "AEV-ART-CARD-0003",
       "title": "The Missing Piece",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Independently depict The Missing Piece using original text-only Aevor brief; expand before generation.",
       "usage": [
         "cards",
@@ -3180,7 +3257,8 @@
       "dependencies": [
         "AEV-ART-FU-0007",
         "AEV-ART-FU-0009",
-        "AEV-ART-FU-0010"
+        "AEV-ART-FU-0010",
+        "AEV-ART-FU-0022"
       ],
       "research": "Verify applicable lore and rules; historical details where relevant",
       "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
@@ -3195,12 +3273,23 @@
           "recommendedRemediation": "R2"
         }
       ],
-      "next": "Scene shortlist priority 4 of 4 (2026-12-03, OR-08b): run text-only brief R-11 in docs/art/regeneration-briefs-2026-12-03.md. Design study: AEV-ART-INC-0054 (not an input).",
+      "next": "Owner regenerated this from brief R-11 on 2026-12-04: AEV-ART-INC-0132. Recommended attempt: AEV-ART-INC-0132 (fix its listed defects, then request owner approval). Right three characters, correct hands, no glow. Replace the zodiac-like engravings on the disc and make the street read as Chicago. Details: reconciliation/batch-2026-12-04-review.md.",
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
-      "sequence": 18
+      "sequence": 30,
+      "records": [
+        "AEV-ART-INC-0132"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0132"
+        ],
+        "recommended": "AEV-ART-INC-0132",
+        "verdict": "fix"
+      }
     },
     {
       "id": "AEV-ART-CARD-0004",
@@ -3793,7 +3882,7 @@
       "title": "Expedition equipment",
       "priority": 2,
       "status": "planned",
-      "brief": "Independently depict Expedition equipment using original text-only Aevor brief; expand before generation.",
+      "brief": "Independently depict Expedition equipment using original text-only Aevor brief; expand before generation. Expanded scope (owner, 2026-12-05): include the expedition outfit laid out (research/history/equipment-1927/visual-reference-briefs/survival-and-expedition.md).",
       "usage": [
         "website",
         "publishing"
@@ -3824,7 +3913,7 @@
       "title": "Medical equipment",
       "priority": 2,
       "status": "planned",
-      "brief": "Independently depict Medical equipment using original text-only Aevor brief; expand before generation.",
+      "brief": "Independently depict Medical equipment using original text-only Aevor brief; expand before generation. Expanded scope (owner, 2026-12-05): include a physician's bag shown open (research/history/equipment-1927/visual-reference-briefs/medical-and-scientific.md).",
       "usage": [
         "website",
         "publishing"
@@ -4260,7 +4349,7 @@
       "id": "AEV-ART-BRAND-0007",
       "title": "Character ensemble",
       "priority": 2,
-      "status": "planned",
+      "status": "brief_ready",
       "brief": "Independently depict Character ensemble using original text-only Aevor brief; expand before generation.",
       "usage": [
         "website",
@@ -4315,8 +4404,27 @@
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).",
-      "sequence": 14,
-      "next": "Run text-only brief R-08 in docs/art/regeneration-briefs-2026-12-03.md."
+      "sequence": 23,
+      "next": "Owner regenerated this from brief R-08 on 2026-12-04: AEV-ART-INC-0123, AEV-ART-INC-0133, AEV-ART-INC-0138, AEV-ART-INC-0140, AEV-ART-INC-0142. No attempt is usable; rerun the brief. None of the five attempts meets the brief: no upward rain, no living moments, and drift on every face. INC-0133 could become a cast roster banner once its Chicago Theatre-style sign is replaced. Rerun R-08 after the character sheets are approved. Details: reconciliation/batch-2026-12-04-review.md.",
+      "records": [
+        "AEV-ART-INC-0123",
+        "AEV-ART-INC-0133",
+        "AEV-ART-INC-0138",
+        "AEV-ART-INC-0140",
+        "AEV-ART-INC-0142"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0123",
+          "AEV-ART-INC-0133",
+          "AEV-ART-INC-0138",
+          "AEV-ART-INC-0140",
+          "AEV-ART-INC-0142"
+        ],
+        "recommended": null,
+        "verdict": "rerun"
+      }
     },
     {
       "id": "AEV-ART-BRAND-0008",
@@ -4549,7 +4657,7 @@
         "AEV-ART-INC-0089-VR04"
       ],
       "queueBatch": "followup-2026-12-03",
-      "sequence": 2
+      "sequence": 3
     },
     {
       "id": "AEV-ART-FU-0003",
@@ -4576,7 +4684,7 @@
         "AEV-ART-INC-0089-VR04"
       ],
       "queueBatch": "followup-2026-12-03",
-      "sequence": 3
+      "sequence": 4
     },
     {
       "id": "AEV-ART-FU-0004",
@@ -4599,7 +4707,7 @@
         "AEV-ART-INC-0120-VR01"
       ],
       "queueBatch": "followup-2026-12-03",
-      "sequence": 4
+      "sequence": 5
     },
     {
       "id": "AEV-ART-FU-0005",
@@ -4618,7 +4726,7 @@
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 5
+      "sequence": 6
     },
     {
       "id": "AEV-ART-FU-0006",
@@ -4643,13 +4751,13 @@
         "AEV-ART-INC-0068-RT01"
       ],
       "queueBatch": "followup-2026-12-03",
-      "sequence": 6
+      "sequence": 7
     },
     {
       "id": "AEV-ART-FU-0007",
       "title": "Isabel Reyes: character reference sheet",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Run text-only brief R-04 (RC-04) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
       "usage": [
         "website",
@@ -4658,19 +4766,33 @@
       ],
       "orientation": "landscape",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0017"
+      ],
       "research": "n/a",
       "acceptance": "Matches the recurring-character-bible.md entry, including signature mark, age and accent colour; five fingers per hand; no text; Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 10
+      "sequence": 15,
+      "records": [
+        "AEV-ART-INC-0141"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0141"
+        ],
+        "recommended": "AEV-ART-INC-0141",
+        "verdict": "fix"
+      },
+      "next": "Owner regenerated this from brief R-04 on 2026-12-04: AEV-ART-INC-0141. Recommended attempt: AEV-ART-INC-0141 (fix its listed defects, then request owner approval). Replace the post-1927 skyline and the 1930s camera in the vignette. INC-0139 is a good extra portrait of her, but its window shows a Willis-style tower and must be fixed before any use. Details: reconciliation/batch-2026-12-04-review.md."
     },
     {
       "id": "AEV-ART-FU-0008",
       "title": "Dr. Lillian Chen: character reference sheet",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Run text-only brief R-05 (RC-05) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
       "usage": [
         "website",
@@ -4679,19 +4801,35 @@
       ],
       "orientation": "landscape",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0018"
+      ],
       "research": "n/a",
       "acceptance": "Matches the recurring-character-bible.md entry, including signature mark, age and accent colour; five fingers per hand; no text; Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 11
+      "sequence": 17,
+      "records": [
+        "AEV-ART-INC-0124",
+        "AEV-ART-INC-0149"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0124",
+          "AEV-ART-INC-0149"
+        ],
+        "recommended": "AEV-ART-INC-0124",
+        "verdict": "fix"
+      },
+      "next": "Owner regenerated this from brief R-05 on 2026-12-04: AEV-ART-INC-0124, AEV-ART-INC-0149. Recommended attempt: AEV-ART-INC-0124 (fix its listed defects, then request owner approval). No text and no emblem; the curly updo is allowed variation. The vignette should be the fire-escape herb garden. INC-0149 has a large generated text panel (it says she is 32) and red-cross emblems on her bags. Details: reconciliation/batch-2026-12-04-review.md."
     },
     {
       "id": "AEV-ART-FU-0009",
       "title": "Professor Edmund Hale: character reference sheet",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Run text-only brief R-06 (RC-06) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
       "usage": [
         "website",
@@ -4700,19 +4838,33 @@
       ],
       "orientation": "landscape",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0019"
+      ],
       "research": "n/a",
       "acceptance": "Matches the recurring-character-bible.md entry, including signature mark, age and accent colour; five fingers per hand; no text; Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 12
+      "sequence": 19,
+      "records": [
+        "AEV-ART-INC-0136"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0136"
+        ],
+        "recommended": "AEV-ART-INC-0136",
+        "verdict": "fix"
+      },
+      "next": "Owner regenerated this from brief R-06 on 2026-12-04: AEV-ART-INC-0136. Recommended attempt: AEV-ART-INC-0136 (fix its listed defects, then request owner approval). Only attempt and a good likeness; his round glasses are allowed variation. Use a plain warm-grey background with three views. Details: reconciliation/batch-2026-12-04-review.md."
     },
     {
       "id": "AEV-ART-FU-0010",
       "title": "Rory Fenwick: character reference sheet",
       "priority": 1,
-      "status": "brief_ready",
+      "status": "awaiting_review",
       "brief": "Run text-only brief R-07 (RC-11) in docs/art/regeneration-briefs-2026-12-03.md: head-and-shoulders portrait, three-quarter full-length view and one living-moment vignette on a plain warm-grey background.",
       "usage": [
         "website",
@@ -4721,13 +4873,31 @@
       ],
       "orientation": "landscape",
       "dimensions": null,
-      "dependencies": [],
+      "dependencies": [
+        "AEV-ART-FU-0020"
+      ],
       "research": "n/a",
       "acceptance": "Matches the recurring-character-bible.md entry, including signature mark, age and accent colour; five fingers per hand; no text; Originality policy, historical/lore accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 13
+      "sequence": 21,
+      "records": [
+        "AEV-ART-INC-0125",
+        "AEV-ART-INC-0128",
+        "AEV-ART-INC-0129"
+      ],
+      "newAttempts": {
+        "batch": "2026-12-04",
+        "records": [
+          "AEV-ART-INC-0125",
+          "AEV-ART-INC-0128",
+          "AEV-ART-INC-0129"
+        ],
+        "recommended": "AEV-ART-INC-0128",
+        "verdict": "fix"
+      },
+      "next": "Owner regenerated this from brief R-07 on 2026-12-04: AEV-ART-INC-0125, AEV-ART-INC-0128, AEV-ART-INC-0129. Recommended attempt: AEV-ART-INC-0128 (fix its listed defects, then request owner approval). Best vignette: he exposes a seance wire, exactly as briefed. Remove the turbaned-mystic poster (stereotype) and separate the three views. INC-0125 and INC-0129 are near-identical alternates; their crystal-ball vignettes miss the brief. Details: reconciliation/batch-2026-12-04-review.md."
     },
     {
       "id": "AEV-ART-FU-0011",
@@ -4749,7 +4919,7 @@
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-03",
-      "sequence": 20
+      "sequence": 32
     },
     {
       "id": "AEV-ART-FU-0012",
@@ -4769,6 +4939,433 @@
       "sha256": null,
       "next": "Blocked: wait for the owner. Do not upscale anything for print until this is decided.",
       "queueBatch": "followup-2026-12-03"
+    },
+    {
+      "id": "AEV-ART-FU-0013",
+      "title": "Confirm each brief ran in its own conversation",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Owner check: the first run of the briefs reused faces very closely across images. If several briefs ran in one conversation, earlier images acted as visual inputs (ART-ORIG-004). Record, per image AEV-ART-INC-0123 to 0149, whether it came from a new conversation.",
+      "usage": [
+        "internal"
+      ],
+      "orientation": "n/a",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Answer recorded in the manifest lineage of each image; images from a shared conversation are marked as such",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 2
+    },
+    {
+      "id": "AEV-ART-FU-0014",
+      "title": "Correct AEV-ART-INC-0145 for Eleanor Voss: facial portrait (R-01)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0145 under ART-ORIG-012; never edit the original. First run `aevor-artwork despeckle` (ART-ORIG-012 (a)) to remove the gold speckle. Then fix: D02 (Moderate): Replace with a period receiver or crystal set / galvanometer; D03 (Minor): Shorten skirt to just below the knee; low-heeled lace-ups; D04 (Minor): Accept or regenerate vignette. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0145, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-CHR-0001",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0145"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 8
+    },
+    {
+      "id": "AEV-ART-FU-0015",
+      "title": "Correct AEV-ART-INC-0147 for Jack Mercer: facial portrait (R-02)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0147 under ART-ORIG-012; never edit the original. First run `aevor-artwork despeckle` (ART-ORIG-012 (a)) to remove the gold speckle. Then fix: D01 (Moderate): Replace with a 1920s folding camera or press camera, or drop; D02 (Minor): Blank or reduce to indistinct marks; D03 (Minor): Replace with a stitched/ruled pocket notebook. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0147, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-CHR-0006",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0147"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 10
+    },
+    {
+      "id": "AEV-ART-FU-0016",
+      "title": "Correct AEV-ART-INC-0131 for Isaiah Brooks: facial portrait (R-03)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0131 under ART-ORIG-012; never edit the original. Then fix: nothing beyond the speckle. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0131, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-CHR-0011",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0131"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 12
+    },
+    {
+      "id": "AEV-ART-FU-0017",
+      "title": "Correct AEV-ART-INC-0141 for Isabel Reyes: character reference sheet (R-04)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0141 under ART-ORIG-012; never edit the original. First run `aevor-artwork despeckle` (ART-ORIG-012 (a)) to remove the gold speckle. Then fix: D01 (Major): Repaint the background as a low period Chicago skyline of original buildings, or plain warm grey; no identifiable towers; D02 (Moderate): Replace with a period folding plate/roll-film camera with bellows and leather body, or remove (not a brief prop); D04 (Minor): Accept as alternate living moment or regenerate the vignette only. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "website",
+        "publishing",
+        "continuity"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0141, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-FU-0007",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0141"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 14
+    },
+    {
+      "id": "AEV-ART-FU-0018",
+      "title": "Correct AEV-ART-INC-0124 for Dr. Lillian Chen: character reference sheet (R-05)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0124 under ART-ORIG-012; never edit the original. First run `aevor-artwork despeckle` (ART-ORIG-012 (a)) to remove the gold speckle. Then fix: D02 (Moderate): Cream blouse, dark teal skirt, period shoes; teal accent; D03 (Moderate): Replace vignette with fire-escape herbs in shirtsleeves and racket against railing; D04 (Minor): Replace with generic low brick roofline. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "website",
+        "publishing",
+        "continuity"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0124, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-FU-0008",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0124"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 16
+    },
+    {
+      "id": "AEV-ART-FU-0019",
+      "title": "Correct AEV-ART-INC-0136 for Professor Edmund Hale: character reference sheet (R-06)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0136 under ART-ORIG-012; never edit the original. First run `aevor-artwork despeckle` (ART-ORIG-012 (a)) to remove the gold speckle. Then fix: D01 (Moderate): Rebuild the background as flat warm grey; remove the extra profile head; keep the vignette as a contained inset; D03 (Minor): Optional: put veil hat on his head, veil pushed back; D04 (Minor): Make them worn, smaller 1920s prismatic field glasses with leather-covered barrels. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "website",
+        "publishing",
+        "continuity"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0136, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-FU-0009",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0136"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 18
+    },
+    {
+      "id": "AEV-ART-FU-0020",
+      "title": "Correct AEV-ART-INC-0128 for Rory Fenwick: character reference sheet (R-07)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0128 under ART-ORIG-012; never edit the original. First run `aevor-artwork despeckle` (ART-ORIG-012 (a)) to remove the gold speckle. Then fix: D01 (Major): Replace with an original non-ethnic stage poster (abstract hand, eye-less curtain motif) or plain drape; D02 (Major): Separate views onto a plain warm-grey ground with clear panel breaks; D04 (Moderate): Add coin across knuckles in portrait or full-length view; D05 (Minor): Keep only if read as exposed fakery. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "website",
+        "publishing",
+        "continuity"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0128, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-FU-0010",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0128"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 20
+    },
+    {
+      "id": "AEV-ART-FU-0021",
+      "title": "Correct AEV-ART-INC-0144 for Spatial impossibility interior (R-10)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0144 under ART-ORIG-012; never edit the original. First run `aevor-artwork despeckle` (ART-ORIG-012 (a)) to remove the gold speckle. Then fix: D01 (Moderate): Correct the rule reflection to a mirrored horizontal rule (keep city reflection); D03 (Minor): Recolour waistcoat/add olive jacket. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0144, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-COS-0001",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0144"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 25
+    },
+    {
+      "id": "AEV-ART-FU-0022",
+      "title": "Correct AEV-ART-INC-0132 for The Missing Piece (R-11)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0132 under ART-ORIG-012; never edit the original. First run `aevor-artwork despeckle` (ART-ORIG-012 (a)) to remove the gold speckle. Then fix: D01 (Moderate): Re-engrave the disc with plain nested rings, an offset groove and a mirrored seam (cf. 'ring tablets'/'seam-cast bronze'); no glyphs, eyes or zodiac figures; D03 (Moderate): Repaint street as a Chicago period street (brick and limestone commercial blocks, L structure or lamp standards) keeping the upward curl; D06 (Minor): Soften to non-letter sketch marks. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0132, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-CARD-0003",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0132"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 29
+    },
+    {
+      "id": "AEV-ART-FU-0023",
+      "title": "Correct AEV-ART-INC-0143 for They Have Noticed (R-12)",
+      "priority": 1,
+      "status": "planned",
+      "brief": "Make a corrected variant of AEV-ART-INC-0143 under ART-ORIG-012; never edit the original. Then fix: D02 (Moderate): Optionally inpaint Lillian's hand supporting Isaiah's wrist; or accept as alternate; D03 (Minor): Owner call: keep as part of anomaly or shift shadow lower-right; D04 (Minor): Blank it. Use masked text-only edits (ART-ORIG-012 (b)) or manual retouching (a). Allowed variation in hair, facial hair, jewellery and eyewear is not to be changed (OR-14).",
+      "usage": [
+        "cards",
+        "website"
+      ],
+      "orientation": "portrait",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0143, method and mask recorded; independent re-review at 100% shows each listed defect fixed and nothing new broken; then request owner approval for AEV-ART-CARD-0001",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0143"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 27
+    },
+    {
+      "id": "AEV-ART-FU-0024",
+      "title": "Correct the skyline in AEV-ART-INC-0139 (alternate Isabel Reyes portrait)",
+      "priority": 2,
+      "status": "planned",
+      "brief": "Replace the Willis-style and Hancock-style towers in the window with a low 1927 masonry skyline (ART-ORIG-015), by a masked text-only edit (ART-ORIG-012 (b)); despeckle first. Keep everything else.",
+      "usage": [
+        "website",
+        "publishing"
+      ],
+      "orientation": "landscape",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "New variant registered with derivativeOf AEV-ART-INC-0139; re-review confirms a period skyline; then owner review as an alternate portrait",
+      "file": null,
+      "sha256": null,
+      "records": [
+        "AEV-ART-INC-0139"
+      ],
+      "queueBatch": "followup-2026-12-04",
+      "sequence": 22
+    },
+    {
+      "id": "AEV-ART-FU-0025",
+      "title": "Decide whether temporal displacement has game rules",
+      "priority": 3,
+      "status": "planned",
+      "brief": "Owner decision: the bible records temporal displacement as art direction (OR-15). If it should also affect play or canon, record that in design/magic; otherwise no action.",
+      "usage": [
+        "internal"
+      ],
+      "orientation": "n/a",
+      "dimensions": null,
+      "dependencies": [],
+      "research": "n/a",
+      "acceptance": "Owner answer recorded",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-04"
+    },
+    {
+      "id": "AEV-ART-FU-0026",
+      "title": "Reference sheet: generic vehicle types",
+      "brief": "Internal reference only, text-only and unlettered. Unbadged type sheet: old and new low-priced cars, medium and luxury cars, taxicab, light truck, horse wagon, streetcar, L car, motorcycle with sidecar, bicycle. Real models may be drawn but without badges or emblems (ART-ORIG-018). Expand the brief from research/history/equipment-1927/visual-reference-briefs/transportation.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0027",
+      "title": "Reference sheet: street furniture and public communication",
+      "brief": "Internal reference only, text-only and unlettered. Police signal box, fire alarm box, pay station, newsstand, alarm gong, gas pump with visible-measure cylinder; unlettered. Expand the brief from research/history/equipment-1927/visual-reference-briefs/occupational-equipment.md, communications.md, security-and-investigation.md, transportation.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0028",
+      "title": "Reference sheet: dress silhouettes",
+      "brief": "Internal reference only, text-only and unlettered. Men's business, work, winter and rain dress; women's day frock, house dress, cloche, rainwear and furs; children. Silhouettes only, no faces of real people. Expand the brief from research/history/equipment-1927/visual-reference-briefs/clothing.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0029",
+      "title": "Reference sheet: households by class",
+      "brief": "Internal reference only, text-only and unlettered. A working-class kitchen and front room against a bungalow and a wealthy interior. Expand the brief from research/history/equipment-1927/visual-reference-briefs/domestic-and-institutional.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0030",
+      "title": "Reference sheet: paper trail and credentials",
+      "brief": "Internal reference only, text-only and unlettered. Generic police star, private agency wallet and shield, telegram in window envelope, carbons, baggage check, prescription stub book, warehouse certificate, licence card. Lettering hand-added with invented names only. Expand the brief from research/history/equipment-1927/visual-reference-briefs/security-and-investigation.md, communications.md, transportation.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0031",
+      "title": "Reference sheet: seance and debunking props",
+      "brief": "Internal reference only, text-only and unlettered. Cabinet, trumpet, slates, a generic talking board, crystal, investigator's control kit; for RC-11 scenes. No real trademarks or order emblems. Expand the brief from research/history/equipment-1927/visual-reference-briefs/occult-and-ceremonial.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "id": "AEV-ART-FU-0032",
+      "title": "Reference sheet: protective gear as actually worn",
+      "brief": "Internal reference only, text-only and unlettered. Goggles on foreheads, respirators round necks, a rescue squad in masks beside unmasked bystanders. Expand the brief from research/history/equipment-1927/visual-reference-briefs/protective-equipment.md before generation. Accepted by the owner on 2026-12-05 (visual-reference-briefs/README.md §6.2).",
+      "orientation": "landscape",
+      "next": "Expand the text-only brief from the cited research brief file; then generate as an internal reference.",
+      "priority": 3,
+      "status": "planned",
+      "usage": [
+        "internal"
+      ],
+      "dimensions": null,
+      "dependencies": [],
+      "research": "Verify 1927 material culture against the equipment registry (research/history/equipment-1927/registry/)",
+      "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
+      "file": null,
+      "sha256": null,
+      "queueBatch": "followup-2026-12-05"
     }
   ],
   "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md",
@@ -4780,7 +5377,9 @@
     "rule": "Work tasks in ascending `sequence` order, skipping any whose dependencies are not yet approved or whose status is blocked. After the sequenced tasks, take the remaining tasks by `priority`.",
     "batches": {
       "baseline-2026-12-02": "The original queue. Every one of these tasks was reconciled on 2026-12-03 (`reconciliation: done`): existing images were matched, holds were lifted and briefs were written. Reconciled does not mean produced or approved. See `reconciliationOutcome` and `status` for what is still needed.",
-      "followup-2026-12-03": "New tasks added on 2026-12-03 for work the reconciliation found: reviews, searches, the character sheets that had no slot, exports and the deferred print decision."
+      "followup-2026-12-03": "New tasks added on 2026-12-03 for work the reconciliation found: reviews, searches, the character sheets that had no slot, exports and the deferred print decision.",
+      "followup-2026-12-04": "New tasks added on 2026-12-04 from the review of intake batch 2026-12-04: one correction task per recommended attempt (each placed just before the slot it serves), a provenance check, the INC-0139 skyline fix and an owner question on temporal displacement.",
+      "followup-2026-12-05": "Internal reference sheets AEV-ART-FU-0026 to -0032, accepted by the owner on 2026-12-05 from the equipment research's brief index (research/history/equipment-1927/visual-reference-briefs/README.md §6.2). Internal use only; not approved artwork."
     },
     "neverDone": "No task is approved yet. Approval comes only from the owner and is recorded in approval-register.json; never infer it."
   }

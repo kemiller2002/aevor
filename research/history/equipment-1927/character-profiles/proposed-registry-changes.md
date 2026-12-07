@@ -1,0 +1,13 @@
+# Proposed registry changes from character profiles (EQT-054)
+
+Proposed changes to other workstreams' records, found while building CP-021 to CP-024. The character-profiles workstream did not edit those records. An integration agent should review and apply them.
+
+| Record | Field | Current value | Proposed value | Source and locator | Reason |
+|---|---|---|---|---|---|
+| EQ-OCC-0041 | citations (add) | SRC-OCC-017 only | Add SRC-DOM-005, locator "pp. 418-419", supports "About 1920 the Negro musicians' local, chartered 1902, had about 325 members, held the Municipal Pier dance-hall contract and had the same wage scale as the Chicago Federation of Musicians." | SRC-DOM-005, pp. 418-419 | The record's basis says no contemporary document was read; this is a near-contemporary one. |
+| EQ-OCC-0041 | citations (add) | as above | Add SRC-CHP-009, locator "p. 23", supports "In September 1928 Earl Biggs, president of Local 208, settled a walkout of Black musicians in four Class A picture houses." | SRC-CHP-009, p. 23 | Documents Local 208's contract work and its president in 1928. |
+| EQ-OCC-0041 | unresolvedQuestions (add) | two questions | Add: "The Commission (SRC-DOM-005, p. 418) wrote that Local 208 'much prefers its own union'; the union's own history (SRC-OCC-017) says Local 208 was formed for musicians excluded from Local 10. Which describes 1927 practice?" | SRC-DOM-005, p. 418; SRC-OCC-017 | Preserves the two accounts side by side. |
+| EQ-OCC-0044 | citations (add); availability.basis | Pullman evidence only; classification `unverified` | Add SRC-CHP-004, locator "p. 42", supports "Resident household employees in Chicago had room and board and frequently their uniforms and laundry provided (1930)." Consider updating the basis to say household practice is documented for 1930. | SRC-CHP-004, p. 42 | Answers in part the record's question "Domestic servants' uniforms: employer-supplied or bought by the servant?" |
+| new record (occupational-equipment or personal-possessions) | — | — | Brass and reed band instruments, drums and traps, and their cases. | None read; a catalogue source is needed | Largest gap for CP-021 and for RC-03 context. See register-candidates.md. |
+
+Not a registry change, for the occupational-equipment owner: the table in `occupational-equipment/README.md` (section on recurring characters) lists RC-03 with "Union membership through the segregated Local 208". The recurring character bible does not state a union membership for Isaiah Brooks, so that line may assign more than the bible does. The owner should decide whether to reword it as context.

@@ -5823,6 +5823,1148 @@
       },
       "publicationEligibility": "not eligible",
       "ownerDecision": "OR-08a (2026-12-03): owner chose logo direction D."
+    },
+    {
+      "id": "AEV-ART-INC-0123",
+      "filename": "0519464E-8864-4795-A560-2D402DC8849E.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0123.webp",
+      "sha256": "39e2d9571e708cbd6b59938f49f0b735aa3c9ebcab1b302b76d59eb3883ccb89",
+      "gitBlob": "9bd0dd5f735bb994eeb3129361470622f59645b0",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "88358bf61d8037cf",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-08 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-08",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-08",
+      "provisionalAssignment": {
+        "task": "AEV-ART-BRAND-0007",
+        "variantId": "AEV-ART-BRAND-0007-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0007",
+          "AEV-ART-BRAND-0006"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R3",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0124",
+      "filename": "156846D4-E8F0-45E2-A62F-D2062F28A1EC.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0124.webp",
+      "sha256": "09a02ad6aa84a82efad18b1744414a6a01afabd9eb7dabf524c2913f76082ad9",
+      "gitBlob": "42c0675862445ecad944705591ed1d210cc87efc",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "cb0b0d68fe1787e0",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-05 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-05",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-05",
+      "provisionalAssignment": {
+        "task": "AEV-ART-FU-0008",
+        "variantId": "AEV-ART-FU-0008-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-FU-0008"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0125",
+      "filename": "2342335B-90D0-4C6E-9212-3250B89A9990.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0125.webp",
+      "sha256": "1a16c98e2c907ea43b0e990cff0a8e894b7f636c614cf4e31f35fe70cb16a16d",
+      "gitBlob": "af4a0663a5167e84eea737fc190f33ccfafd3c88",
+      "width": 1224,
+      "height": 1285,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "dfb2ec6511a6c41c",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-07 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-07",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-07",
+      "provisionalAssignment": {
+        "task": "AEV-ART-FU-0010",
+        "variantId": "AEV-ART-FU-0010-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-FU-0010"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0126",
+      "filename": "270C93D0-8EC7-4B40-9E0E-0948384137EF.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0126.webp",
+      "sha256": "5085666410cf391274953f222071e8e4a3fbed4e86c0b5b678c93691d56bd498",
+      "gitBlob": "d1a632283e2ea4608a692c99b1da73e6f026d3a2",
+      "width": 1199,
+      "height": 1312,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "96a98fd2e8ea260d",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief (brief not identified) in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration (brief not identified)",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": null,
+      "provisionalAssignment": {
+        "task": null,
+        "variantId": null,
+        "confidence": "Medium",
+        "relationship": "unassigned",
+        "candidateTasks": [
+          "AEV-ART-EQ-0011",
+          "AEV-ART-ACT-0005",
+          "AEV-ART-BRAND-0007"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R3",
+        "assignmentCheck": "unassigned"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0127",
+      "filename": "2B45DF96-6451-439E-9999-1CA8DA215AB8.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0127.webp",
+      "sha256": "8999a6af583cd1ed277917a07ffedda3a11a46ea3187959714bb59cb824fdd95",
+      "gitBlob": "fff21038fbbf1ec239f04cca9c7b016d833f1438",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "c3ec0e0d67cfc3a0",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-02 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-02",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-02",
+      "provisionalAssignment": {
+        "task": "AEV-ART-CHR-0006",
+        "variantId": "AEV-ART-CHR-0006-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-CHR-0006"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R3",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0128",
+      "filename": "4AB97EAD-F25B-4CAD-98BA-71767199AD3E.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0128.webp",
+      "sha256": "9a9f3baea0306d5761d69374a9308c278c20ff7a5978a4ab0b9c7ecc795936c6",
+      "gitBlob": "a96a67f1a3f8c3250ffdeb480fe54974fdf1202b",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "f8804d7f16a36ba8",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-07 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-07",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-07",
+      "provisionalAssignment": {
+        "task": "AEV-ART-FU-0010",
+        "variantId": "AEV-ART-FU-0010-RG02",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-FU-0010"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0129",
+      "filename": "54224319-7CB4-4B9C-A8EF-FB935165C684.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0129.webp",
+      "sha256": "c4c032d29bcc5e1231a075a19681971876d516af790b7534660f1295c8352930",
+      "gitBlob": "3b3bd04e978ac775f8547090866d281a87132d56",
+      "width": 1213,
+      "height": 1297,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "c78861b34cc5da3e",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-07 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-07",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-07",
+      "provisionalAssignment": {
+        "task": "AEV-ART-FU-0010",
+        "variantId": "AEV-ART-FU-0010-RG03",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-FU-0010"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0130",
+      "filename": "5569A8EA-82CB-462E-9789-A56A4AD2DBCA.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0130.webp",
+      "sha256": "46c85961018b5c2230dfd4d02958bf0b38dfeec1348b16a9410b559c126db2fa",
+      "gitBlob": "3f3cab269d9a78c57e45de8972d85273418f3f0e",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "baac596d9b646642",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-09 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-09",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-09",
+      "provisionalAssignment": {
+        "task": "AEV-ART-MAG-0015",
+        "variantId": "AEV-ART-MAG-0015-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-MAG-0015"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0131",
+      "filename": "61D1B2FE-F015-48FD-AF03-617618F3C4F3.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0131.webp",
+      "sha256": "ed0029e6f184d9ffb57d554c182c881113d89828c85b8cf47bb00bf4db2d15e1",
+      "gitBlob": "aa17c5d8e3e77c0a699fe4494e21afa022763c59",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "cbf78c21cb2e9560",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-03 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-03",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-03",
+      "provisionalAssignment": {
+        "task": "AEV-ART-CHR-0011",
+        "variantId": "AEV-ART-CHR-0011-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-CHR-0011"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review"
+    },
+    {
+      "id": "AEV-ART-INC-0131-LC01",
+      "filename": "61D1B2FE-F015-48FD-AF03-617618F3C4F3 (1).webp",
+      "repositoryPath": "artwork/derivatives/lossy/AEV-ART-INC-0131--jpeg-copy.jpg",
+      "sha256": "cfbdae9bbc177c20380b49bee8852fbf729dd5a2008da341d56e3e173ced09b7",
+      "gitBlob": "bf1dddb8d3ecc830a4e803b51541db468eef0200",
+      "width": 1536,
+      "height": 1024,
+      "format": "jpeg",
+      "compression": "jpeg-estimated-quality-94",
+      "perceptualHash": "cbf78c21cb2e9560",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-03 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "JPEG re-encode of the parent (uploaded with a .webp extension; renamed to .jpg, bytes unchanged), uploaded by the owner alongside it",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-03",
+      "provisionalAssignment": {
+        "task": null,
+        "variantId": null,
+        "confidence": "Unassigned",
+        "relationship": "derivative",
+        "candidateTasks": []
+      },
+      "derivativeOf": "AEV-ART-INC-0131",
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible: lossy copy; use the lossless original AEV-ART-INC-0131"
+    },
+    {
+      "id": "AEV-ART-INC-0132",
+      "filename": "6CC77150-BDE1-4F9B-B01F-98C3DC10D4E5.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0132.webp",
+      "sha256": "3e1bdd6d923368aef0b433bbabde4f587e00d6e9d49cea9d973176f43b736f11",
+      "gitBlob": "2593db4afcc3c85e9ee28be9e8d27db24d82cb52",
+      "width": 1024,
+      "height": 1536,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "9cb1bcca133e1a4b",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-11 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-11",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-11",
+      "provisionalAssignment": {
+        "task": "AEV-ART-CARD-0003",
+        "variantId": "AEV-ART-CARD-0003-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-CARD-0003",
+          "AEV-ART-EQ-0011"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review"
+    },
+    {
+      "id": "AEV-ART-INC-0133",
+      "filename": "7090CE1E-6997-47E8-AD0C-113606EE11E0.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0133.webp",
+      "sha256": "6a9a2e1e7f5de7025dd4c395e42df3e1b009afdcdee18132790135b2ce8bb80c",
+      "gitBlob": "cc82b0426bd55dee578e92929db0211bab1fd4d1",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "ebc4c36d510ecd92",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-08 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-08",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-08",
+      "provisionalAssignment": {
+        "task": "AEV-ART-BRAND-0007",
+        "variantId": "AEV-ART-BRAND-0007-RG02",
+        "confidence": "Medium",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0007",
+          "AEV-ART-BRAND-0006",
+          "AEV-ART-ENV-0002"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0134",
+      "filename": "8429B245-E25A-431A-9DA4-B85D4D066AAC.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0134.webp",
+      "sha256": "0c71c2edec37296c61d45588d1265d2053e6ac5354b9319c699516947453677e",
+      "gitBlob": "034393f55f1b3fe241c58a93d79df519a8a974b6",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "bd908a9ebab51a29",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief (brief not identified) in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration (brief not identified)",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": null,
+      "provisionalAssignment": {
+        "task": null,
+        "variantId": null,
+        "confidence": "Low",
+        "relationship": "unassigned",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0004",
+          "AEV-ART-ENV-0004",
+          "AEV-ART-EQ-0004",
+          "AEV-ART-ENV-0018"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "unassigned"
+      },
+      "publicationEligibility": "not eligible until owner review"
+    },
+    {
+      "id": "AEV-ART-INC-0135",
+      "filename": "8B9466FE-490C-49DA-994D-BC3D05232CF9.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0135.webp",
+      "sha256": "5d5e4370551e84511a8a84693ab4f99d6abfe0ec6fcfe0f7eb1545a6f48869c4",
+      "gitBlob": "8d8fec211d6476647712c780fa49796a7f2c7ee6",
+      "width": 1024,
+      "height": 1536,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "b64b957b43b40693",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief (brief not identified) in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration (brief not identified)",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": null,
+      "provisionalAssignment": {
+        "task": null,
+        "variantId": null,
+        "confidence": "Low",
+        "relationship": "unassigned",
+        "candidateTasks": [
+          "AEV-ART-CHR-0005",
+          "AEV-ART-BRAND-0005",
+          "AEV-ART-ACT-0005"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "unassigned"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0136",
+      "filename": "8E72A4C3-71CB-4184-81D9-BDDAF2A7BF6F.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0136.webp",
+      "sha256": "6031b6e2b0709ec2b52448992ee0c085a6ba30ab731985fd01533b3f27c4758c",
+      "gitBlob": "3a3a197cf985071a741af3052067fb03c08e0e87",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "b0f04e1bb569291f",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-06 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-06",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-06",
+      "provisionalAssignment": {
+        "task": "AEV-ART-FU-0009",
+        "variantId": "AEV-ART-FU-0009-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-FU-0009"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review"
+    },
+    {
+      "id": "AEV-ART-INC-0137",
+      "filename": "938CC6A6-483C-4572-B3D1-EE5F1F313C98.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0137.webp",
+      "sha256": "dd0c963e8250bf422e72c0d5f48a4d2c67d8bfeadb58182282a25ab7d1b5d015",
+      "gitBlob": "25d16d948d9f350fc298d74e035f11d2eef58e62",
+      "width": 1024,
+      "height": 1536,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "dd9f3b302e62c01d",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-12 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-12",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-12",
+      "provisionalAssignment": {
+        "task": "AEV-ART-CARD-0001",
+        "variantId": "AEV-ART-CARD-0001-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-CARD-0001"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review"
+    },
+    {
+      "id": "AEV-ART-INC-0138",
+      "filename": "A03141FA-0865-45FF-8C3E-19578CCB38E6.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0138.webp",
+      "sha256": "9956fc2d02a1ff7a1d39a01763b3e019ceda0cc8a29078855fe157d24d0abb98",
+      "gitBlob": "2820893adc65895b07121dd97b9ba8e410b11012",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "9774d963c8304f36",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-08 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-08",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-08",
+      "provisionalAssignment": {
+        "task": "AEV-ART-BRAND-0007",
+        "variantId": "AEV-ART-BRAND-0007-RG03",
+        "confidence": "Medium",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0007",
+          "AEV-ART-BRAND-0006"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R3",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0139",
+      "filename": "A94DBE80-49E8-48E5-A5D8-2B10F2E41ADE.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0139.webp",
+      "sha256": "0ae1d672db113fc28db0887d584756ef78273f6cc92739ca1547a3ddbd120c28",
+      "gitBlob": "4f30d2c35274f7e05bc466d247f97a2eefea13db",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "b4769f7840b23f09",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief (brief not identified) in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration (brief not identified)",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": null,
+      "provisionalAssignment": {
+        "task": null,
+        "variantId": null,
+        "confidence": "Low",
+        "relationship": "unassigned",
+        "candidateTasks": [
+          "AEV-ART-FU-0007",
+          "AEV-ART-BRAND-0006",
+          "AEV-ART-EQ-0002"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "unassigned"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0140",
+      "filename": "B48BD4B6-2F40-4E88-95C6-CF4B34BD2A04.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0140.webp",
+      "sha256": "c10211b0b57829041f581a0a812ca10785c2511a73350c6fc0110fcc1c91ff7a",
+      "gitBlob": "ee0133ea9ff789b6c2365b6157b93a3a4d2fbc82",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "dcb9d0dc9db18464",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-08 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-08",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-08",
+      "provisionalAssignment": {
+        "task": "AEV-ART-BRAND-0007",
+        "variantId": "AEV-ART-BRAND-0007-RG04",
+        "confidence": "Low",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0007",
+          "AEV-ART-BRAND-0006"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R3",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0141",
+      "filename": "B8A16F79-F4C9-4917-9748-915E427452BF.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0141.webp",
+      "sha256": "95f6349969080855f77c2257566d5fb076ea9601da747ccc409d23928129e8f8",
+      "gitBlob": "2b0ae67b99f3db2d9a7ddf659b55e1cdfe78fd87",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "a70a9d5ede35a064",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-04 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-04",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-04",
+      "provisionalAssignment": {
+        "task": "AEV-ART-FU-0007",
+        "variantId": "AEV-ART-FU-0007-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-FU-0007"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0142",
+      "filename": "BDC7DD8D-708D-4376-BBDA-C2D96829DF8C.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0142.webp",
+      "sha256": "35c676285b312a6631610d48fce864d166554102ddd31fbde5d76e4d15eb5d14",
+      "gitBlob": "4256430496ee2bf94b8b7c8bfcb26e4141b5ab57",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "c1398a72033ff4e9",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-08 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-08",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-08",
+      "provisionalAssignment": {
+        "task": "AEV-ART-BRAND-0007",
+        "variantId": "AEV-ART-BRAND-0007-RG05",
+        "confidence": "Medium",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-BRAND-0007"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R3",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0143",
+      "filename": "C19DE412-63BB-4DB9-BE11-18F961562B1D.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0143.webp",
+      "sha256": "a9853b8317dc403a9d8a1e4af8c28b8f86bed66133ae7ad74d6016f70307780d",
+      "gitBlob": "e7ebbb1d3600bd465cc5d81166eda558c2cb6613",
+      "width": 1024,
+      "height": 1536,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "b39e77694901487e",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-12 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-12",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-12",
+      "provisionalAssignment": {
+        "task": "AEV-ART-CARD-0001",
+        "variantId": "AEV-ART-CARD-0001-RG02",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-CARD-0001"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review"
+    },
+    {
+      "id": "AEV-ART-INC-0144",
+      "filename": "D131D29B-8C98-4259-BBFE-CA2ACFF4DC78.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0144.webp",
+      "sha256": "aee5170055056f6b3459281220079ae3d252e5709c652493e629e380f686ebea",
+      "gitBlob": "bd80d352ebc75fdfc9e69e7beb7c184309b1062b",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "bb11ec84f8f56c14",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-10 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-10",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-10",
+      "provisionalAssignment": {
+        "task": "AEV-ART-COS-0001",
+        "variantId": "AEV-ART-COS-0001-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-COS-0001"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review"
+    },
+    {
+      "id": "AEV-ART-INC-0145",
+      "filename": "D9E05E5A-7239-4AF4-80AD-0FB4740323CD.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0145.webp",
+      "sha256": "cc191a751f2d5b7c16c95b17e5a4f1d8d2e9208390d4f3cd196635da1e445cea",
+      "gitBlob": "84dca04c69040d1f77b516ea555d206d38cae26d",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "c70fd82bef5822c2",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-01 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-01",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-01",
+      "provisionalAssignment": {
+        "task": "AEV-ART-CHR-0001",
+        "variantId": "AEV-ART-CHR-0001-RG01",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-CHR-0001"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0146",
+      "filename": "E6F7FEED-36BA-40F3-B329-E312490E2D48.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0146.webp",
+      "sha256": "cb1b35f020c37894aef8eceb3579754c2a8c75247676392f7bd4cd552ab03ce5",
+      "gitBlob": "29038103a90cb709de7341cd7cf2dc12d866901d",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "b7be5924cc64c44b",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-09 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-09",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-09",
+      "provisionalAssignment": {
+        "task": "AEV-ART-MAG-0015",
+        "variantId": "AEV-ART-MAG-0015-RG02",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-MAG-0015"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R2",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
+    },
+    {
+      "id": "AEV-ART-INC-0147",
+      "filename": "E92FCE11-7B95-4B27-8E9A-72DD69DC5D04.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0147.webp",
+      "sha256": "78386073045fd915c08227cdd065786a42a1494e472599a397a3a9a8ffd4efc7",
+      "gitBlob": "ebf0da19a063cf6ef25057132b60f8c7a3a89b3d",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "cb4e9c1c9efb4412",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-02 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-02",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-02",
+      "provisionalAssignment": {
+        "task": "AEV-ART-CHR-0006",
+        "variantId": "AEV-ART-CHR-0006-RG02",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-CHR-0006"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review"
+    },
+    {
+      "id": "AEV-ART-INC-0148",
+      "filename": "F80F09D6-241F-4BCC-94C0-D3E6843F3ACD.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0148.webp",
+      "sha256": "e0c0ae255ef19c90ddefbec0fe627e698fd9adb30ef0806bfb936943706f1ae0",
+      "gitBlob": "261ab43f6dfc60f78052b752118be4332223172c",
+      "width": 1312,
+      "height": 1199,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "ef9be1d9c0367208",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-03 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-03",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-03",
+      "provisionalAssignment": {
+        "task": "AEV-ART-CHR-0011",
+        "variantId": "AEV-ART-CHR-0011-RG02",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-CHR-0011"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review"
+    },
+    {
+      "id": "AEV-ART-INC-0148-LC01",
+      "filename": "F80F09D6-241F-4BCC-94C0-D3E6843F3ACD (1).webp",
+      "repositoryPath": "artwork/derivatives/lossy/AEV-ART-INC-0148--jpeg-copy.jpg",
+      "sha256": "e87211dc2be1a2db5209dbc5d33c6fc724f837cd06435bae7f47345b6230f060",
+      "gitBlob": "777289ebf84cdb90711e95e84d7fcdaf56b89202",
+      "width": 1312,
+      "height": 1199,
+      "format": "jpeg",
+      "compression": "jpeg-estimated-quality-94",
+      "perceptualHash": "ef9be1d9c0367208",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "candidate",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-03 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "JPEG re-encode of the parent (uploaded with a .webp extension; renamed to .jpg, bytes unchanged), uploaded by the owner alongside it",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-03",
+      "provisionalAssignment": {
+        "task": null,
+        "variantId": null,
+        "confidence": "Unassigned",
+        "relationship": "derivative",
+        "candidateTasks": []
+      },
+      "derivativeOf": "AEV-ART-INC-0148",
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible: lossy copy; use the lossless original AEV-ART-INC-0148"
+    },
+    {
+      "id": "AEV-ART-INC-0149",
+      "filename": "FA57AAC8-6FDA-44B8-ABC4-BA0C30A27852.webp",
+      "repositoryPath": "artwork/originals/AEV-ART-INC-0149.webp",
+      "sha256": "0cb44e6a13176cff40c6e2c07a8ccdb134ac88fdfd20b9a37bec820b20040cbe",
+      "gitBlob": "8debabd6bacadb1776197ea223be0576bc9b0fd9",
+      "width": 1536,
+      "height": 1024,
+      "format": "webp",
+      "compression": "webp-lossless",
+      "perceptualHash": "d2c0023f6d11fd6e",
+      "storage": "GitHub repository (public), committed by owner commit c41e30a on 2026-12-04",
+      "binaryTransferred": true,
+      "repositoryBytesVerified": true,
+      "status": "awaiting_review",
+      "lineage": "Owner statement 2026-12-04: generated from text-only brief R-05 in docs/art/regeneration-briefs-2026-12-03.md, in a fresh context with no reference images (ART-ORIG-002, OR-11). Generation tool and identifier were not recorded. Lineage is owner-attested, not independently verified.",
+      "generationId": null,
+      "generationDate": null,
+      "creationMethod": "Text-only regeneration from brief R-05",
+      "intakeBatch": "2026-12-04",
+      "regenerationBrief": "R-05",
+      "provisionalAssignment": {
+        "task": "AEV-ART-FU-0008",
+        "variantId": "AEV-ART-FU-0008-RG02",
+        "confidence": "High",
+        "relationship": "brief_attempt",
+        "candidateTasks": [
+          "AEV-ART-FU-0008"
+        ]
+      },
+      "derivativeOf": null,
+      "libraryTitle": null,
+      "qaRegister": "qa-register.json",
+      "qaSummary": {
+        "recommendedRemediation": "R1",
+        "assignmentCheck": "brief_attempt"
+      },
+      "publicationEligibility": "not eligible until owner review; blocking defects must be corrected first"
     }
   ],
   "note": "Existing and recovered production versions; see each entry for private storage, verification, and approval status. Verified bytes do not establish input lineage or approval. Intake records AEV-ART-INC-#### (2026-12-03) are owner-committed repository files of unknown lineage, registered with provisional assignments from visual review; see docs/art/reconciliation/artwork-reconciliation-report.md.",

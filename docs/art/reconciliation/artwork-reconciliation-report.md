@@ -16,17 +16,17 @@ Scope: every image file in the repository at commit `94af033` ("add artwork"). T
 
 | Measure | Value |
 |---|---|
-| Image files in repository | 164 |
+| Image files in repository | 193 |
 | Artwork files committed in `94af033` (now in `artwork/originals/` and `artwork/derivatives/lossy/`) | 147 |
 | Prototype card SVGs (`assets/cards/`, exempt from the artwork registry) | 7 |
-| Formats from content | jpeg 4, png 5, svg 13, webp 142 |
-| Compression | jpeg-estimated-quality-94 4, png-lossless-truecolor-8bit 1, png-lossless-truecoloralpha-8bit 4, vector 13, webp-lossless 142 |
+| Formats from content | jpeg 6, png 5, svg 13, webp 169 |
+| Compression | jpeg-estimated-quality-94 6, png-lossless-truecolor-8bit 1, png-lossless-truecoloralpha-8bit 4, vector 13, webp-lossless 169 |
 | Extension mismatches | 0 (JPEG data in `.webp` files) |
 | Decode failures / integrity warnings | 0 / 0 |
 | Embedded colour profiles | 0 (all raster files untagged; assume sRGB) |
 | Transparency | none |
-| Files with EXIF | 5 (the 4 JPEG copies and the PNG, all written by iOS) |
-| Dimensions | 1024x1536 8, 1060x1484 2, 1086x1448 4, 1199x1312 6, 1216x1293 1, 1254x1254 2, 1536x1024 44, 1670x941 19, 1670x942 10, 1671x941 22, 1672x941 33 |
+| Files with EXIF | 7 (the 4 JPEG copies and the PNG, all written by iOS) |
+| Dimensions | 1024x1536 12, 1060x1484 2, 1086x1448 4, 1199x1312 7, 1213x1297 1, 1216x1293 1, 1224x1285 1, 1254x1254 2, 1312x1199 2, 1536x1024 64, 1670x941 19, 1670x942 10, 1671x941 22, 1672x941 33 |
 
 Every raster is between 1.0 and 1.7 megapixels. At 300 dpi the long edge prints at most about 5.6 inches, so **no file is a print master** (see the [publication readiness report](publication-readiness-report.md)).
 
@@ -85,7 +85,7 @@ All distinct generation variants are preserved, and none was discarded.
   The owner lifted the holds for ENV-0005, ENV-0006 and ENV-0016 (OR-06); those slots are now candidates. ENV-0014 still has no candidate.
 - **Manifest records without repository bytes (12):** AEV-ART-CHR-0001-V001, AEV-ART-CHR-0001-V002, AEV-ART-CHR-0001-V003, AEV-ART-ENV-0001-V001, AEV-ART-ENV-0004-V001, AEV-ART-ENV-0015-V001, AEV-ART-ENV-0009-V001, AEV-ART-ENV-0009-V002, AEV-ART-ENV-0009-V003, AEV-ART-ACT-0003-V002, AEV-ART-ACT-0006-V002, AEV-ART-ACT-0007-V001. Their originals remain in the owner's private library or archives. The only one found in the repository is the probable ENV-0004-V001 re-save.
 - **Previously unassigned library images:** 25 of the 27 saved images listed in the 2026-12-02 reconciliation are present and are now registered with their library titles. Two are absent: "Vintage-Inspired Woman in Teal Skirt" and "1920s Chicago Investigation Desk".
-- **Missing artwork:** 66 of 150 queue tasks have no candidate in the registry or repository. 10 of those (AEV-ART-COS-0008, AEV-ART-COS-0009, AEV-ART-COS-0010, AEV-ART-COS-0011, AEV-ART-COS-0012, AEV-ART-ECO-0002, AEV-ART-ECO-0003, AEV-ART-ECO-0007, AEV-ART-ECO-0008, AEV-ART-ECO-0011) have private-archive recovery references in `recovery-crosswalk-2026-12-02.md` that are not in this repository. The rest are mostly card art (21 of 24 card slots), protector and secondary character portraits, and brand hero and social items.
+- **Missing artwork:** 65 of 150 queue tasks have no candidate in the registry or repository. 10 of those (AEV-ART-COS-0008, AEV-ART-COS-0009, AEV-ART-COS-0010, AEV-ART-COS-0011, AEV-ART-COS-0012, AEV-ART-ECO-0002, AEV-ART-ECO-0003, AEV-ART-ECO-0007, AEV-ART-ECO-0008, AEV-ART-ECO-0011) have private-archive recovery references in `recovery-crosswalk-2026-12-02.md` that are not in this repository. The rest are mostly card art (21 of 24 card slots), protector and secondary character portraits, and brand hero and social items.
 
 ## Quality assurance findings (highlights)
 

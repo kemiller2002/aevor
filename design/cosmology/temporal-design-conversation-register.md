@@ -1,0 +1,35 @@
+# Temporal design conversation register
+
+Recorded 2026-12-04. This is a retrospective conversation digest and cross-reference, not a replacement for governing owner decisions or a verbatim transcript. Recovered conversation evidence is incomplete; dates identify recovered discussions. Proposals remain proposals.
+
+## Verified existing canon on main
+
+- [Foundations](foundations.md): magic is science, changing cosmic conditions matter. Its old question about evolving laws is superseded by [immutable laws](immutable-laws.md), which establishes static fundamental laws and multilayered reality.
+- [Conditional time](conditional-time.md): time can progress faster, slower, backwards or according to events across realities, under immutable mathematical laws. Reverse orientation alone does not establish historical rewriting.
+- [No universal clock](no-universal-clock.md): no privileged timeline, universal present or universal clock; present and chronology are contextual.
+- [Conditional causality](conditional-causality.md): owner selected model D; alteration depends on mathematical and topological conditions. Dependency increases causal weight; repeated changes harden the event.
+- [Historical persistence](historical-persistence.md): once written, history is permanently there and retrievable with appropriate means. Owner example: create an object, alter history around it, access old history and retrieve a copy. This does not establish independently evolving alternate universes or free duplication.
+- [Cost and resistance](cost-and-resistance.md): all reality manipulation has a price; repetition increases resistance, including retrieval.
+- [Distributed resistance](distributed-resistance.md): owner selected model E; substituting a heavily used property can reduce cost without resetting other properties.
+- [Component saturation](component-saturation.md): deliberate repeated use can deny others a mechanism; squid ink is illustrative, its original use unspecified. Resistance may be individual, shared, local or potentially universal.
+- [Resistance recovery and entity denial](resistance-recovery-and-entity-denial.md) and [conditional recovery](conditional-resistance-recovery.md): reality can heal without erasing historical records; recovery depends on conditions rather than a universal clock. Ancient access mechanisms may be disabled or saturated; viable alternatives can permit return.
+- [Cumulative historical identity](cumulative-historical-identity.md): identity is accumulated history to the contextual present, not only structure or memory; retrieved versions can share prior history and then diverge. Exact continuity remains open.
+
+## Recovered conversation chronology
+
+### 2026-11-28: foundations, time, causality and immutability
+Owner established immutable laws versus changing conditions, conditional time, conditional causality, dependency-based event weight, increasing difficulty each time an event is changed, permanent historical persistence and retrieval, universal cost and distributed resistance. Direct owner examples recovered at 16:14, 16:17 and 16:23 UTC include dependent events, object creation/alteration/retrieval, and repeated operations with substitutable components. Existing canon above preserves these decisions. Commit anchors: 72802a996839515a01aa70633e60a42bc0e34afb (immutable laws), 31516d5915b05f0f7108e19b743135f1ba7ea9b7 (causality), a1236e84b8d2671103a6a0266de15dca73a84af3 (historical persistence), 00784d331343c0078be58c419d81e72023fbe6a7 (cost), 3ffa02a34aecb835357cb27dbe45c9533b8f71a3 (distributed resistance).
+
+### 2026-11-29–30: ecology, identity and historical remnants
+Recovered discussions distinguished ghosts (genuine consciousness) from echoes (events repeating without awareness); proposed the Last Witness, Empty Ledger, historical remnants and recurring beings. These specific concepts are provisional unless separately approved in governing documents. Discussion of restoration distinguishes biological death, manifestation destruction, severance, structural destruction, dispersal, agency loss and inaccessible consciousness; recovery of a prior state does not guarantee restoration of consciousness or identical continuity. Cumulative identity is separately accepted and recorded (bd6df9e04efdd50d0bc88379241ebcae8df53cd6). Ecology commit anchor e8f61860b8f796dd781c5132bfdf3cb5ce033295; its exact content was not checked for this register.
+
+### 2026-12-04: planar shift and temporal evidence
+Owner campaign premise: planes are shifting; Great Old Ones are not causing it but are affected. No comparable shift has occurred during their existence; no one has comprehensive knowledge of what will happen; effects extend throughout reality. Owner challenged assuming fear: ancient entities may recognize limits to their knowledge, see opportunities, adapt, and act rationally. Owner proposed that interactions with planes where time flows backwards may let them know effects in other places and undertake needed preparations without fear. Preserve this as an owner-originated campaign direction, not as a universal guarantee of future access.
+
+Assistant exploratory extensions: cross-plane evidence may include artifacts, observations, records or creatures from conditions later in another plane's chronology, subject to causal connectivity; preparations may precede locally observed changes; future evidence can be partial, contested, inaccessible or interpreted incorrectly; changing topology may disrupt evidence channels. Distinguish experienced, observed, reconstructed, predicted, communicated and assumed knowledge. The Collector example (stockpiling materials that may later become unavailable) is provisional. The suggested nineteenth-century onset, seven dimensions of change, faction dispositions and campaign stages are not approved cosmological laws. No fixed future, universal foresight, inevitable outcomes or universally high causal weight for the shift is established.
+
+## Reconciliation and open issues
+Immutable laws, mutable active conditions, and permanent historical records are distinct. Conditional causality is already accepted; do not reopen it as a choice among universal fixed/branching models. Whether a particular future observation is accessible, remains applicable after intervention, or represents an invariant event is an unresolved mechanism-level question. No universal global ordering is implied. Preserve local player agency and consequences. Investigate causal loops, information provenance, temporal mappings, entropy, memory and identity continuity, costs, access restrictions, exact resistance functions, failed attempts and recovery of causal weight versus operational resistance. Do not introduce plot exceptions or assume that a reverse-time plane automatically permits information transfer.
+
+## Coverage limitation
+This register records recovered relevant discussions and verified main-branch cosmology files, not every original transcript. It leaves existing canon intact. Further conversation recovery or repository reconciliation may identify additional material.
