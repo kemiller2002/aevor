@@ -1,6 +1,6 @@
 # Aevor website (development preview)
 
-Static, indexable HTML styled by Forma, with no JavaScript on public pages. This is an internal development preview, not a public launch. Do not enable GitHub Pages deployment or publish the artifact until the owner approves (WEB-LAUNCH-022; see `docs/website/development/owner-decision-queue.md`).
+Static, indexable HTML styled by Forma, with no JavaScript on public pages. It is deployed to GitHub Pages (custom domain `aevor.kevinmmiller.us`) from `main` through GitHub Actions, as authorised by the owner on 2026-12-07 (OD-WEB-002). The deployed site is still a development preview: pages carry `noindex` and say so. Building with `AEVOR_RELEASE=true` for an indexable public launch needs separate owner approval (WEB-LAUNCH-022).
 
 ## Build
 
@@ -26,7 +26,7 @@ node browser-acceptance.mjs                 # BROWSER=chromium|firefox|webkit
 node screenshots.mjs <label>                # every route × 7 widths × both themes
 ```
 
-CI (`.github/workflows/website-preview.yml`) runs the build, then acceptance and screenshots in Chromium, Firefox and WebKit, and uploads `aevor-website-preview` plus `aevor-website-evidence-<browser>` artifacts.
+CI (`.github/workflows/website-preview.yml`) runs the build, then acceptance and screenshots in Chromium, Firefox and WebKit, and uploads `aevor-website-preview` plus `aevor-website-evidence-<browser>` artifacts. On `main` (push or manual dispatch), a `deploy` job publishes the tested `aevor-website-preview` artifact to GitHub Pages, only after every browser job passes. Pull requests never deploy. The repository's Pages source must be set to GitHub Actions.
 
 ## Records
 
