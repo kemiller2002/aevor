@@ -18,13 +18,14 @@ type Route =
       Description: string
       Section: string option  // primary navigation item that is current
       NavLabel: string option // present only for an implemented primary destination
+      FooterLabel: string option // present only for an implemented footer destination
       Indexable: bool }
 
 type NavItem = { Label: string; Path: string }
 
 let formaVersion = "1.3.1"
 
-let page path title description section navLabel =
+let page path title description section navLabel footerLabel =
     { Path = path
       Source = Path.Combine(path, "content.html")
       Output = Path.Combine(path, "index.html")
@@ -32,15 +33,18 @@ let page path title description section navLabel =
       Description = description
       Section = section
       NavLabel = navLabel
+      FooterLabel = footerLabel
       Indexable = true }
 
 let routes =
     [ page "" "Aevor | The world is stranger than you know"
-          "A tabletop roleplaying game of adventure, mystery and extraordinary realities." (Some "") (Some "Home")
+          "A tabletop roleplaying game of adventure, mystery and extraordinary realities." (Some "") (Some "Home") (Some "Home")
       page "world/" "Discover the world | Aevor"
-          "Explore the initial setting of Aevor and its extraordinary possibilities." (Some "world/") (Some "The World")
+          "Explore the initial setting of Aevor and its extraordinary possibilities." (Some "world/") (Some "The World") (Some "The World")
       page "play/" "Explore the game | Aevor"
-          "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game")
+          "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game") (Some "The Game")
+      page "about/" "About Aevor | Aevor"
+          "Discover the purpose, setting and development of the Aevor tabletop roleplaying game." None None (Some "About Aevor")
       { Path = "404/"
         Source = "404.html"
         Output = "404.html"
@@ -48,6 +52,7 @@ let routes =
         Description = "The page you asked for is not part of the Aevor website."
         Section = None
         NavLabel = None
+        FooterLabel = None
         Indexable = false } ]
 
 // Only real, generated routes can appear in the shared navigation.
@@ -55,6 +60,13 @@ let routes =
 let navigation : NavItem list =
     routes |> List.choose (fun route ->
         route.NavLabel |> Option.map (fun label -> { Label = label; Path = route.Path }))
+
+let footerNavigation : NavItem list =
+    routes |> List.choose (fun route ->
+        route.FooterLabel |> Option.map (fun label -> { Label = label; Path = route.Path }))
+
+let footerPaths = footerNavigation |> List.map (fun item -> item.Path) |> Set.ofList
+if footerPaths.Count <> footerNavigation.Length then failwith "Duplicate footer navigation destination."
 
 let navPaths = navigation |> List.map (fun item -> item.Path) |> Set.ofList
 if navPaths.Count <> navigation.Length then failwith "Duplicate primary navigation destination."
@@ -94,17 +106,28 @@ let header root route =
 {links}
 </ul></nav></div></header>"""
 
-// Footer follows Forma's canonical site-footer anatomy. It uses the page tone:
-// the inverse tone produced a bright parchment band under the Midnight theme.
-let footer root =
+// Forma's surface tone provides separation while respecting the active theme.
+// Do not use inverse: it produced a bright parchment band in Midnight.
+let footer root (route: Route) =
     let links =
-        navigation
-        |> List.filter (fun item -> item.Path <> "")
-        |> List.map (fun item -> $"<li><a href=\"{root}{item.Path}\">{encode item.Label}</a></li>")
-        |> String.concat ""
-    $"""<footer class="forma-site-footer"><div class="forma-site-footer__inner"><div class="forma-site-footer__main"><div><p class="forma-eyebrow">Aevor</p><p>An original tabletop roleplaying game of investigation, danger and discovery, in development.</p></div></div>
-<nav class="forma-site-footer__nav" aria-label="Footer"><ul>{links}</ul></nav>
-<p class="forma-site-footer__note"><span>Development preview</span><span>Rules and setting are not yet published</span></p></div></footer>"""
+        footerNavigation
+        |> List.map (fun item ->
+            let current = if route.Path = item.Path then " aria-current=\"page\"" else ""
+            $"<li><a href=\"{root}{item.Path}\"{current}>{encode item.Label}</a></li>")
+        |> String.concat "\n"
+    let status =
+        if isRelease then ""
+        else """<p class="forma-site-footer__note"><span>Development preview</span><span>Rules and setting are not yet published</span></p>"""
+    $"""<footer class="forma-site-footer" data-forma-tone="surface">
+<div class="forma-site-footer__inner">
+<div class="forma-site-footer__main">
+<div class="forma-prose"><p class="forma-eyebrow">Aevor</p><p>An original tabletop roleplaying game of investigation, danger and discovery.</p><p>Explore the familiar. Discover the extraordinary.</p></div>
+<nav class="forma-site-footer__nav" aria-labelledby="footer-nav-title"><p class="forma-eyebrow" id="footer-nav-title">Explore Aevor</p><ul>
+{links}
+</ul></nav>
+</div>
+{status}
+</div></footer>"""
 
 let robots route =
     if isRelease && route.Indexable then "" else "\n<meta name=\"robots\" content=\"noindex\">"
@@ -132,7 +155,7 @@ let render route (content: string) =
 <main class="forma-site__main" id="main-content" tabindex="-1">
 {body}
 </main>
-{footer root}
+{footer root route}
 </body>
 </html>
 """
@@ -149,10 +172,11 @@ let routeInventory (written: Route list) =
        siteBase = siteBase
        release = isRelease
        navigation = navigation |> List.map (fun item -> {| label = item.Label; path = item.Path |})
+       footerNavigation = footerNavigation |> List.map (fun item -> {| label = item.Label; path = item.Path |})
        routes =
         written
         |> List.map (fun r ->
-            {| path = r.Path; output = r.Output.Replace('\\', '/'); title = r.Title; section = r.Section; navigationLabel = r.NavLabel; indexable = r.Indexable && isRelease |}) |}
+            {| path = r.Path; output = r.Output.Replace('\\', '/'); title = r.Title; section = r.Section; navigationLabel = r.NavLabel; footerLabel = r.FooterLabel; indexable = r.Indexable && isRelease |}) |}
 
 match fsi.CommandLineArgs |> Array.toList with
 | [ _; pagesDir; distDir ] ->
