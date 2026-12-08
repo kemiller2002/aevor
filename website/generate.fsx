@@ -17,40 +17,51 @@ type Route =
       Title: string
       Description: string
       Section: string option  // primary navigation item that is current
+      NavLabel: string option // present only for an implemented primary destination
       Indexable: bool }
 
 type NavItem = { Label: string; Path: string }
 
 let formaVersion = "1.3.1"
 
-let navigation =
-    [ { Label = "Home"; Path = "" }
-      { Label = "The World"; Path = "world/" }
-      { Label = "The Game"; Path = "play/" } ]
-
-let page path title description section =
+let page path title description section navLabel =
     { Path = path
       Source = Path.Combine(path, "content.html")
       Output = Path.Combine(path, "index.html")
       Title = title
       Description = description
       Section = section
+      NavLabel = navLabel
       Indexable = true }
 
 let routes =
     [ page "" "Aevor | The world is stranger than you know"
-          "A tabletop roleplaying game of adventure, mystery and extraordinary realities." (Some "")
+          "A tabletop roleplaying game of adventure, mystery and extraordinary realities." (Some "") (Some "Home")
       page "world/" "Discover the world | Aevor"
-          "Explore the initial setting of Aevor and its extraordinary possibilities." (Some "world/")
+          "Explore the initial setting of Aevor and its extraordinary possibilities." (Some "world/") (Some "The World")
       page "play/" "Explore the game | Aevor"
-          "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/")
+          "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game")
       { Path = "404/"
         Source = "404.html"
         Output = "404.html"
         Title = "Page not found | Aevor"
         Description = "The page you asked for is not part of the Aevor website."
         Section = None
+        NavLabel = None
         Indexable = false } ]
+
+// Only real, generated routes can appear in the shared navigation.
+// Future destinations remain in the layout requirements, not in the header.
+let navigation : NavItem list =
+    routes |> List.choose (fun route ->
+        route.NavLabel |> Option.map (fun label -> { Label = label; Path = route.Path }))
+
+let navPaths = navigation |> List.map (fun item -> item.Path) |> Set.ofList
+if navPaths.Count <> navigation.Length then failwith "Duplicate primary navigation destination."
+for route in routes do
+    match route.Section with
+    | Some section when not (navPaths.Contains section) -> failwithf "Unknown primary section: %s" section
+    | _ -> ()
 
 let siteBase =
     Environment.GetEnvironmentVariable "AEVOR_SITE_BASE"
@@ -69,13 +80,16 @@ let rootFor route =
     if route.Output = "404.html" then siteBase
     else String.replicate (route.Path.Split('/', StringSplitOptions.RemoveEmptyEntries).Length) "../" |> function "" -> "./" | p -> p
 
-let navLink root current item =
-    let currentAttr = if current = Some item.Path then " aria-current=\"page\"" else ""
+let navLink root (route: Route) (item: NavItem) =
+    let currentAttr =
+        if route.Path = item.Path then " aria-current=\"page\""
+        elif route.Section = Some item.Path then " aria-current=\"true\""
+        else ""
     $"<li><a class=\"forma-site-nav__link\" href=\"{root}{item.Path}\"{currentAttr}>{encode item.Label}</a></li>"
 
-let header root current =
-    let links = navigation |> List.map (navLink root current) |> String.concat "\n"
-    $"""<header class="forma-site-header"><div class="forma-site-header__inner"><div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}"><span class="forma-site-header__name">Aevor</span></a></div>
+let header root route =
+    let links = navigation |> List.map (navLink root route) |> String.concat "\n"
+    $"""<header class="forma-site-header"><div class="forma-site-header__inner"><div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name">Aevor</span></a><p class="forma-site-header__tagline">A tabletop roleplaying game</p></div>
 <nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
 {links}
 </ul></nav></div></header>"""
@@ -114,7 +128,7 @@ let render route (content: string) =
 </head>
 <body class="forma-site" data-forma-layout="marketing">
 <a class="forma-skip-link" href="#main-content">Skip to main content</a>
-{header root route.Section}
+{header root route}
 <main class="forma-site__main" id="main-content" tabindex="-1">
 {body}
 </main>
@@ -134,10 +148,11 @@ let routeInventory (written: Route list) =
        forma = formaVersion
        siteBase = siteBase
        release = isRelease
+       navigation = navigation |> List.map (fun item -> {| label = item.Label; path = item.Path |})
        routes =
         written
         |> List.map (fun r ->
-            {| path = r.Path; output = r.Output.Replace('\\', '/'); title = r.Title; indexable = r.Indexable && isRelease |}) |}
+            {| path = r.Path; output = r.Output.Replace('\\', '/'); title = r.Title; section = r.Section; navigationLabel = r.NavLabel; indexable = r.Indexable && isRelease |}) |}
 
 match fsi.CommandLineArgs |> Array.toList with
 | [ _; pagesDir; distDir ] ->

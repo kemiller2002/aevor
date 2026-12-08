@@ -10,7 +10,14 @@
   "capabilities": [
     {
       "id": "CAP-WEB-001",
-      "requirements": ["WEB-DS-001", "WEB-DS-002", "WEB-DS-003", "WEB-LAY-004", "WEB-NAVC-001", "WEB-NAVC-004"],
+      "requirements": [
+        "WEB-DS-001",
+        "WEB-DS-002",
+        "WEB-DS-003",
+        "WEB-LAY-004",
+        "WEB-NAVC-001",
+        "WEB-NAVC-004"
+      ],
       "description": "Brand-neutral marketing presentation: site shell, header, navigation, hero, sections, index, prose, buttons, footer, tokens.",
       "owner": "Forma",
       "implementation": "forma-marketing.css",
@@ -22,11 +29,21 @@
       "upstream": [],
       "acceptance": "Every route renders only Forma classes for shared anatomy; no copied Forma CSS; browser acceptance passes.",
       "verification": "verify.fsx and browser-acceptance.mjs (Chromium local 61/61; CI matrix)",
-      "risks": ["PolyForm Noncommercial licence; commercial grant not yet issued (OD-WEB-001)."]
+      "risks": [
+        "PolyForm Noncommercial licence; commercial grant not yet issued (OD-WEB-001)."
+      ]
     },
     {
       "id": "CAP-WEB-002",
-      "requirements": ["WEB-COL-001", "WEB-COL-002", "WEB-COL-003", "WEB-COL-004", "WEB-COL-010", "WEB-THM-001", "WEB-THM-002"],
+      "requirements": [
+        "WEB-COL-001",
+        "WEB-COL-002",
+        "WEB-COL-003",
+        "WEB-COL-004",
+        "WEB-COL-010",
+        "WEB-THM-001",
+        "WEB-THM-002"
+      ],
       "description": "Brand theming: compile an Aevor brand manifest into light and dark theme CSS with contrast gates.",
       "owner": "Forma",
       "implementation": "tools/BrandCompiler (F#) and schemas/brand-manifest.schema.json in the release package",
@@ -38,14 +55,22 @@
         "Only light and dark themes; no theme labels such as Midnight and Archive (presentation naming stays Aevor copy).",
         "No web-font loading in the manifest; sites load their own fonts (Forma GAP-MKT-02)."
       ],
-      "upstream": ["Forma requirements/MARKETING-PRESENTATION.md GAP-MKT-02"],
+      "upstream": [
+        "Forma requirements/MARKETING-PRESENTATION.md GAP-MKT-02"
+      ],
       "acceptance": "Brand compiles with zero contrast failures; system preference selects Midnight (dark) or Archive (light).",
       "verification": "build log 'brand compilation passed'; theme-surface browser check in both schemes",
       "risks": []
     },
     {
       "id": "CAP-WEB-003",
-      "requirements": ["WEB-THM-003", "WEB-THM-004", "WEB-THM-005", "WEB-THM-007", "WEB-THM-010"],
+      "requirements": [
+        "WEB-THM-003",
+        "WEB-THM-004",
+        "WEB-THM-005",
+        "WEB-THM-007",
+        "WEB-THM-010"
+      ],
       "description": "Explicit Midnight/Archive/System theme choice, persisted, applied before first paint, accessible control.",
       "owner": "Undecided between Forma (attribute contract, control anatomy) and Limen (persistence)",
       "implementation": "None released. Forma forbids localStorage in its runtime and defers to Limen; Limen's ES-module kernel cannot run before first paint.",
@@ -53,16 +78,26 @@
       "consumer": "Not implemented; the site follows prefers-color-scheme only.",
       "evidence": "Forma docs/BRANDING.md 'Themes'; tests/zero-runtime.test.mjs; Limen docs/15-recipes.md",
       "status": "missing-upstream",
-      "missing": ["Sanctioned pre-paint theme bootstrap, persistence and accessible control."],
-      "upstream": ["https://github.com/kemiller2002/forma/issues/223"],
+      "missing": [
+        "Sanctioned pre-paint theme bootstrap, persistence and accessible control."
+      ],
+      "upstream": [
+        "https://github.com/kemiller2002/forma/issues/223"
+      ],
       "temporaryException": "None authorised. Owner decision OD-WEB-003 asks whether to allow a small local bootstrap until upstream ships.",
       "acceptance": "Choice persists across navigation and reload, no flash on cold load, storage failure harmless, keyboard and screen-reader operable, no-script falls back to system preference.",
       "verification": "Pending",
-      "risks": ["WEB-THM-003/004/005 remain failing until resolved."]
+      "risks": [
+        "WEB-THM-003/004/005 remain failing until resolved."
+      ]
     },
     {
       "id": "CAP-WEB-004",
-      "requirements": ["WEB-SPC-003", "WEB-LAY-004", "WEB-BRAND-007"],
+      "requirements": [
+        "WEB-SPC-003",
+        "WEB-LAY-004",
+        "WEB-BRAND-007"
+      ],
       "description": "Section heading followed by an entry index without a doubled rule.",
       "owner": "Forma",
       "implementation": "Defect in forma-marketing.css 1.3.1: both components draw a strong rule.",
@@ -70,15 +105,23 @@
       "consumer": "Aevor composition avoids placing forma-index directly after forma-section-heading; no override of Forma anatomy.",
       "evidence": "Screenshot docs/website/development/checkpoints/0.1-pr11-baseline/home--dark--1440.png (PR #11 baseline) shows two rules",
       "status": "available-limited",
-      "missing": ["Single rule when the two components are adjacent."],
-      "upstream": ["https://github.com/kemiller2002/forma/issues/222"],
+      "missing": [
+        "Single rule when the two components are adjacent."
+      ],
+      "upstream": [
+        "https://github.com/kemiller2002/forma/issues/222"
+      ],
       "acceptance": "Released Forma draws one rule; Aevor may then use the pairing.",
       "verification": "Pending upstream fix and release (Forma contribution requires its Praxis work protocol).",
       "risks": []
     },
     {
       "id": "CAP-WEB-005",
-      "requirements": ["WEB-HOME-003", "WEB-ART-005", "SD-004"],
+      "requirements": [
+        "WEB-HOME-003",
+        "WEB-ART-005",
+        "SD-004"
+      ],
       "description": "Media hero (image or living scene behind or beside HTML copy, with scrim and responsive framing) and editorial figure with caption.",
       "owner": "Forma",
       "implementation": "Absent from 1.3.1: forma-hero has no media slot or scrim; no forma-figure.",
@@ -86,15 +129,23 @@
       "consumer": "Not needed yet: no publication-approved artwork exists.",
       "evidence": "Forma requirements/MARKETING-PRESENTATION.md GAP-MKT-03 (media hero) and GAP-MKT-06 (figure), both open",
       "status": "missing-upstream",
-      "missing": ["Media hero composition", "Figure with caption, attribution and alternative"],
-      "upstream": ["Forma GAP-MKT-03", "Forma GAP-MKT-06"],
+      "missing": [
+        "Media hero composition",
+        "Figure with caption, attribution and alternative"
+      ],
+      "upstream": [
+        "Forma GAP-MKT-03",
+        "Forma GAP-MKT-06"
+      ],
       "acceptance": "Released components support a still hero with accessible copy contrast and a captioned figure.",
       "verification": "Pending; becomes blocking when a hero asset is publication-approved.",
       "risks": []
     },
     {
       "id": "CAP-WEB-006",
-      "requirements": ["WEB-NAVC-005"],
+      "requirements": [
+        "WEB-NAVC-005"
+      ],
       "description": "Breadcrumbs for deep editorial and gameplay pages.",
       "owner": "Forma",
       "implementation": "forma-breadcrumbs exists only in forma-all.css, not in the marketing bundle.",
@@ -102,7 +153,9 @@
       "consumer": "Not yet needed (no deep routes).",
       "evidence": "patterns/breadcrumbs.html in the 1.3.1 package",
       "status": "available-limited",
-      "missing": ["Breadcrumbs in forma-marketing.css, or guidance to load forma-all.css"],
+      "missing": [
+        "Breadcrumbs in forma-marketing.css, or guidance to load forma-all.css"
+      ],
       "upstream": [],
       "acceptance": "Breadcrumbs usable on marketing pages without loading the 430 KB full bundle.",
       "verification": "Investigate when /play/<topic>/ routes are added (milestone 0.5).",
@@ -110,23 +163,46 @@
     },
     {
       "id": "CAP-WEB-007",
-      "requirements": ["WEB-LAY-005", "WEB-NAVC-003"],
+      "requirements": [
+        "WEB-LAY-005",
+        "WEB-NAVC-003",
+        "WEB-LAY-HDR-001",
+        "WEB-LAY-HDR-002",
+        "WEB-LAY-HDR-003",
+        "WEB-LAY-HDR-004",
+        "WEB-LAY-HDR-005",
+        "WEB-LAY-HDR-008",
+        "WEB-LAY-HDR-009"
+      ],
       "description": "Responsive primary navigation.",
       "owner": "Forma",
       "implementation": "forma-site-nav wraps without JavaScript; no compact menu (GAP-MKT-10 proposes a <details> variant above about seven links).",
       "releasedVersion": "1.3.1",
-      "consumer": "Three links; wraps correctly at 320 px (no-horizontal-overflow check).",
+      "consumer": "Existing three destinations derived from generated route inventory; L01 candidate adds canonical tagline, explicit accessible home label and direct navigation tests. No local CSS or runtime.",
       "evidence": "browser-acceptance no-horizontal-overflow at 320-1920 px",
       "status": "available-consumed",
-      "missing": ["Compact menu when navigation grows (GAP-MKT-10)"],
-      "upstream": ["Forma GAP-MKT-10"],
+      "missing": [
+        "Compact menu when navigation grows (GAP-MKT-10)",
+        "Candidate explicit editorial two-tier header variant; v1.3.1 only provides wrapping flex header, not a confirmed rendered defect."
+      ],
+      "upstream": [
+        "Forma GAP-MKT-10",
+        "https://github.com/kemiller2002/forma/issues/224"
+      ],
       "acceptance": "Navigation usable at 320 px with all planned items.",
-      "verification": "Passing with current items",
-      "risks": ["Planned six-item navigation (player-acquisition-and-homepage.md) may need GAP-MKT-10."]
+      "verification": "Prior baseline passing with current items. L01 build and expanded browser tests pending CI.",
+      "risks": [
+        "Planned six-item navigation (player-acquisition-and-homepage.md) may need GAP-MKT-10."
+      ]
     },
     {
       "id": "CAP-WEB-008",
-      "requirements": ["WEB-QA-001", "WEB-QA-002", "WEB-QA-003", "WEB-QA-009"],
+      "requirements": [
+        "WEB-QA-001",
+        "WEB-QA-002",
+        "WEB-QA-003",
+        "WEB-QA-009"
+      ],
       "description": "Static page generation, link integrity and preview artifact.",
       "owner": "Aevor (composition of Forma's markup contract); no Echelon static-site generator found",
       "implementation": "website/generate.fsx, website/verify.fsx, .github/workflows/website-preview.yml",
@@ -138,11 +214,16 @@
       "upstream": [],
       "acceptance": "All routes generated from one shell; verifier passes; artifact uploaded; no Pages deployment.",
       "verification": "Local build and CI",
-      "risks": ["If more Echelon sites need an F# Forma shell renderer, propose it to Forma rather than growing generate.fsx."]
+      "risks": [
+        "If more Echelon sites need an F# Forma shell renderer, propose it to Forma rather than growing generate.fsx."
+      ]
     },
     {
       "id": "CAP-WEB-009",
-      "requirements": ["ART-ORIG-009", "WEB-ART-003"],
+      "requirements": [
+        "ART-ORIG-009",
+        "WEB-ART-003"
+      ],
       "description": "Build gate rejecting unapproved artwork in rendered output.",
       "owner": "Aevor (src/Aevor.Artwork owns the manifest; website/verify.fsx enforces it on output)",
       "implementation": "verify.fsx hashes every image and media file in dist against publication_approved manifest entries",
@@ -158,7 +239,12 @@
     },
     {
       "id": "CAP-WEB-010",
-      "requirements": ["WEB-QA-005", "WEB-QA-007", "WEB-QA-008", "WEB-LAY-002"],
+      "requirements": [
+        "WEB-QA-005",
+        "WEB-QA-007",
+        "WEB-QA-008",
+        "WEB-LAY-002"
+      ],
       "description": "Browser acceptance, accessibility scanning and visual evidence.",
       "owner": "Candidates: Percepta (semantic UI contracts, Playwright adapter) and Visual Engineering (UI-conformance evidence schema)",
       "implementation": "Interim: website/tests (Playwright 1.63.0, axe-core 4.10.3)",
@@ -170,11 +256,18 @@
       "upstream": [],
       "acceptance": "Evaluate whether Visual Engineering's ui-conformance evidence schema and Percepta contracts should replace or wrap the interim harness.",
       "verification": "Not yet investigated in depth",
-      "risks": ["Avoid growing a parallel conformance framework in Aevor."]
+      "risks": [
+        "Avoid growing a parallel conformance framework in Aevor."
+      ]
     },
     {
       "id": "CAP-WEB-011",
-      "requirements": ["WEB-TRY-001", "WEB-TRY-005", "WEB-TRY-007", "WEB-TRY-008"],
+      "requirements": [
+        "WEB-TRY-001",
+        "WEB-TRY-005",
+        "WEB-TRY-007",
+        "WEB-TRY-008"
+      ],
       "description": "Interactive encounter: browser boundary, F# WASM engine, versioned rules.",
       "owner": "Limen (browser kernel), Aevor Virtual (Aevor.Contracts, Aevor.Rules, rules packages), Ordo (state-model convention)",
       "implementation": "Limen 0.9.1; aevor-virtual packages/aevor-starter.r1-r5.json (default r2)",
@@ -186,11 +279,17 @@
       "upstream": [],
       "acceptance": "Encounter consumes the same rules package and contracts as Aevor Virtual; no second rules engine.",
       "verification": "Milestone 0.6",
-      "risks": ["aevor-virtual has no licence file and no tagged release to pin."]
+      "risks": [
+        "aevor-virtual has no licence file and no tagged release to pin."
+      ]
     },
     {
       "id": "CAP-WEB-012",
-      "requirements": ["SD-004", "WEB-MOT-001", "WEB-MOT-002"],
+      "requirements": [
+        "SD-004",
+        "WEB-MOT-001",
+        "WEB-MOT-002"
+      ],
       "description": "Living hero rendering surface (canvas or WebGL) behind a governed browser boundary.",
       "owner": "Limen (rendering surfaces, docs/52-rendering-surfaces.md, examples/10-canvas-surface)",
       "implementation": "Limen 0.9.1 governed canvas, WebGL and WebGPU adapters; opaque-adapter proof issue limen#45 open",
@@ -199,14 +298,19 @@
       "evidence": "Survey only",
       "status": "not-investigated",
       "missing": [],
-      "upstream": ["https://github.com/kemiller2002/limen/issues/45"],
+      "upstream": [
+        "https://github.com/kemiller2002/limen/issues/45"
+      ],
       "acceptance": "Two-building projection prototype runs through Limen without Aevor rendering semantics in Limen.",
       "verification": "Milestone 0.3",
       "risks": []
     },
     {
       "id": "CAP-WEB-013",
-      "requirements": ["WEB-EXP-007", "WEB-EXP-021"],
+      "requirements": [
+        "WEB-EXP-007",
+        "WEB-EXP-021"
+      ],
       "description": "Printable starter package: rulebook, character sheets, cards, handouts.",
       "owner": "Folio",
       "implementation": "Folio 0.4.3 (git tag; registry lists 0.4.1): ef-print-columns, ef-print-sidebar, ef-print-table, ef-print-header/footer",
@@ -214,15 +318,27 @@
       "consumer": "None yet (milestone 0.7)",
       "evidence": "Survey: precise card sizes, bleed, crop marks, safe areas, duplex card backs, card-sheet layouts, page references and deterministic PDF are absent or outside core",
       "status": "available-limited",
-      "missing": ["Card dimensions and card sheets", "Bleed and crop marks", "Safe areas", "Duplex card backs", "Page references", "Deterministic PDF"],
+      "missing": [
+        "Card dimensions and card sheets",
+        "Bleed and crop marks",
+        "Safe areas",
+        "Duplex card backs",
+        "Page references",
+        "Deterministic PDF"
+      ],
       "upstream": [],
       "acceptance": "Folio produces cards and sheets at verified physical dimensions; upstream issues opened when 0.7 starts.",
       "verification": "Milestone 0.7",
-      "risks": ["Largest upstream gap in the programme."]
+      "risks": [
+        "Largest upstream gap in the programme."
+      ]
     },
     {
       "id": "CAP-WEB-014",
-      "requirements": ["WEB-LAUNCH-013", "WEB-BRAND-001"],
+      "requirements": [
+        "WEB-LAUNCH-013",
+        "WEB-BRAND-001"
+      ],
       "description": "Editorial, communication and visual review standards.",
       "owner": "Communication Engineering (MIT, v1.0.0), Visual Engineering (MIT, v1.0.1); Writing Engineering and Marketing Engineering have no released tooling",
       "implementation": "communication-engineering agent-context checklists; visual-engineering APPLICATION-POLISH and UI-LAYOUT-INTERACTION standards",
@@ -230,7 +346,10 @@
       "consumer": "Applied as review rubrics in docs/website/development/checkpoints.md (not installed as tooling)",
       "evidence": "Checkpoint reviews",
       "status": "available-not-consumed",
-      "missing": ["Writing Engineering: no repository found", "Marketing Engineering: research charter only"],
+      "missing": [
+        "Writing Engineering: no repository found",
+        "Marketing Engineering: research charter only"
+      ],
       "upstream": [],
       "acceptance": "Install pinned rubrics/CLIs and record review evidence per checkpoint.",
       "verification": "Pending",
