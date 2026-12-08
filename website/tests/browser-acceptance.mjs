@@ -92,6 +92,51 @@ const checkNoScript = (browser, origin, route) =>
     return [result("no-script-content", route, "javascript disabled", state.h1 !== "" && state.navLinks >= 3 && state.mainText > 200, JSON.stringify(state))];
   });
 
+// L01: exercise the actual header without JS, at both ends of the layout
+// range and in both themes. All advertised destinations must be generated.
+const checkNavigation = (browser, origin, routes, route, width, theme) =>
+  withPage(browser, { javaScriptEnabled: false, colorScheme: theme, viewport: { width, height: 900 } }, async (page) => {
+    const context = `${width}px / ${theme} / no script`;
+    const initial = pageUrl(origin, route);
+    await page.goto(initial, { waitUntil: "load" });
+    const brand = page.getByRole("link", { name: "Aevor home", exact: true });
+    const nav = page.getByRole("navigation", { name: "Primary", exact: true });
+    const links = nav.getByRole("link");
+    const state = await nav.evaluate((element) => [...element.querySelectorAll("a[href]")].map((a) => {
+      const rect = a.getBoundingClientRect();
+      const style = getComputedStyle(a);
+      return { href: a.href, current: a.getAttribute("aria-current"), label: a.textContent.trim(),
+        width: rect.width, height: rect.height, left: rect.left, right: rect.right,
+        visible: style.visibility === "visible" && style.display !== "none" && rect.top >= 0 && rect.bottom <= innerHeight,
+        underlined: parseFloat(style.borderBottomWidth) > 0 && style.borderBottomColor !== "rgba(0, 0, 0, 0)" };
+    }));
+    const info = JSON.parse(await readFile(new URL("../dist/build-info.json", import.meta.url), "utf8"));
+    const expected = info.navigation.map((item) => pageUrl(origin, item.path));
+    const current = state.filter((item) => item.current === "page" || item.current === "true");
+    const expectedSection = info.routes.find((item) => item.path === route)?.section;
+    const checks = [
+      result("header-brand-home", route, context, await brand.count() === 1 && await brand.isVisible()),
+      result("header-real-destinations", route, context, state.length === expected.length && new Set(state.map((s) => s.href)).size === state.length && state.every((s, i) => s.href === expected[i] && routes.includes(info.navigation[i].path) && s.label === info.navigation[i].label), JSON.stringify(state)),
+      result("header-current-page", route, context, current.length === 1 && current[0].href === pageUrl(origin, expectedSection) && current[0].current === (expectedSection === route ? "page" : "true") && current[0].underlined, JSON.stringify(current)),
+      result("header-visible-touch-targets", route, context, state.every((s) => s.visible && s.width >= 44 && s.height >= 44 && s.left >= 0 && s.right <= width), JSON.stringify(state)),
+    ];
+    for (let i = 0; i < state.length; i++) {
+      await links.nth(i).click();
+      const reached = page.url() === state[i].href;
+      // Return directly so same-route clicks and browser history differences
+      // do not prevent the remaining destinations from being checked.
+      await page.goto(initial, { waitUntil: "load" });
+      checks.push(result("header-link-navigation", route, context, reached, state[i].href));
+    }
+    await brand.click();
+    checks.push(result("header-home-navigation", route, context, page.url() === pageUrl(origin, "")));
+    if (route !== "") {
+      await page.goBack({ waitUntil: "load" });
+      checks.push(result("header-browser-back", route, context, page.url() === initial));
+    }
+    return checks;
+  });
+
 const checkReducedMotion = (browser, origin, route) =>
   withPage(browser, { reducedMotion: "reduce", viewport: { width: 1280, height: 900 } }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
@@ -108,19 +153,20 @@ const checkNotFound = (browser, origin) =>
 
 const sequence = (thunks) => thunks.reduce(async (accP, thunk) => [...(await accP), ...(await thunk())], Promise.resolve([]));
 
-const checksFor = (browser, origin) => (route) => [
+const checksFor = (browser, origin, routes) => (route) => [
   ...themes.map((theme) => () => checkTheme(browser, origin, route)(theme)),
   ...widths.map((width) => () => checkWidth(browser, origin, route)(width)),
   () => checkKeyboard(browser, origin, route),
   () => checkNoScript(browser, origin, route),
   () => checkReducedMotion(browser, origin, route),
+  ...[320, 1440].flatMap((width) => themes.map((theme) => () => checkNavigation(browser, origin, routes, route, width, theme))),
 ];
 
 const main = async () => {
   const server = await startServer();
   const browser = await playwright[browserName].launch();
   const routes = await discoverRoutes();
-  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin)), () => checkNotFound(browser, server.origin)]);
+  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, routes)), () => checkNotFound(browser, server.origin)]);
   await browser.close();
   await server.close();
   const failures = results.filter((r) => !r.ok);
