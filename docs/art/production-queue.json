@@ -4638,7 +4638,7 @@
       "id": "AEV-ART-FU-0002",
       "title": "Independent design review of the logo direction D vector candidates",
       "priority": 1,
-      "status": "planned",
+      "status": "claimed",
       "brief": "Review AEV-ART-INC-0089-VR01 to VR04 against visual-identity-requirements.md (WEB-ID-006/007, WEB-VIS-017): weave legibility, balance, and legibility at 16, 32 and 64 px. Change the written geometry in src/Aevor.Artwork/Logo.fs if needed and regenerate with `aevor-artwork logo`; never edit the SVGs by hand.",
       "usage": [
         "internal"
@@ -4657,7 +4657,11 @@
         "AEV-ART-INC-0089-VR04"
       ],
       "queueBatch": "followup-2026-12-03",
-      "sequence": 3
+      "sequence": 3,
+      "claim": {
+        "worker": "art-review-2026-12-09",
+        "record": "reconciliation/logo-review-2026-12-09.md"
+      }
     },
     {
       "id": "AEV-ART-FU-0003",
