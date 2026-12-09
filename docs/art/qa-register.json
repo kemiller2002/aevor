@@ -2001,7 +2001,7 @@
         {
           "text": "(open book - pseudo-script and circular diagram)",
           "location_bbox": [
-            0.0,
+            0,
             0.65,
             0.3,
             0.95
@@ -2769,7 +2769,7 @@
             0.14,
             0.82,
             0.42,
-            1.0
+            1
           ],
           "assessment": "intentional illegibility, acceptable"
         }
@@ -3053,7 +3053,7 @@
           "text": "CHICAG (final O cut off by frame/occlusion)",
           "location_bbox": [
             0.64,
-            0.0,
+            0,
             0.69,
             0.23
           ],
@@ -4028,7 +4028,7 @@
         {
           "text": "FINE BOOKS / MAPS / MODERN / CURIOSITIES",
           "location_bbox": [
-            0.0,
+            0,
             0.25,
             0.2,
             0.52
@@ -4059,8 +4059,8 @@
           "text": "(distant red signs and license plate - garbled pseudo-letters)",
           "location_bbox": [
             0.62,
-            0.0,
-            1.0,
+            0,
+            1,
             0.45
           ],
           "assessment": "gibberish; minor defect"
@@ -4299,7 +4299,7 @@
         {
           "text": "(boat name board and hull lettering, gibberish)",
           "location_bbox": [
-            0.0,
+            0,
             0.79,
             0.3,
             0.86
@@ -5097,7 +5097,7 @@
         {
           "text": "(shelf-label plaques: illegible pseudo-text)",
           "location_bbox": [
-            0.0,
+            0,
             0.25,
             0.4,
             0.4
@@ -5345,7 +5345,7 @@
           "text": "(map captions: pseudo-text)",
           "location_bbox": [
             0.78,
-            0.0,
+            0,
             1,
             0.33
           ],
@@ -5573,7 +5573,7 @@
           "text": "CHICAGO UNION STATION",
           "location_bbox": [
             0.07,
-            0.0,
+            0,
             0.17,
             0.35
           ],
@@ -5584,7 +5584,7 @@
           "location_bbox": [
             0.8,
             0.22,
-            1.0,
+            1,
             0.45
           ],
           "assessment": "Legible and correctly spelled. The Detroit service is questionable (see historical notes)"
@@ -6840,7 +6840,7 @@
             0.35,
             0.78,
             0.9,
-            1.0
+            1
           ],
           "assessment": "Asemic pseudo-writing; intentionally illegible-ish but reads as AI gibberish on close view"
         }
@@ -7135,7 +7135,7 @@
             0.13,
             0.78,
             0.6,
-            1.0
+            1
           ],
           "assessment": "Intentionally illegible at viewing size; acceptable"
         }
@@ -7430,7 +7430,7 @@
             0.15,
             0.65,
             0.85,
-            1.0
+            1
           ],
           "assessment": "Illegible pseudo-script; acceptable as background texture"
         }
@@ -7706,7 +7706,7 @@
             0.38,
             0.87,
             0.7,
-            1.0
+            1
           ],
           "assessment": "Intentional illegibility, acceptable"
         }
@@ -9276,7 +9276,7 @@
         {
           "text": "Filing cabinet label holders (blank)",
           "location_bbox": [
-            0.0,
+            0,
             0.17,
             0.1,
             0.38
@@ -9288,7 +9288,7 @@
           "location_bbox": [
             0.4,
             0.6,
-            1.0,
+            1,
             0.95
           ],
           "assessment": "Intentionally illegible"
@@ -10669,7 +10669,7 @@
         {
           "text": "(book spine embossing - sigil roundels, no words)",
           "location_bbox": [
-            0.0,
+            0,
             0.6,
             0.3,
             0.95
@@ -11459,10 +11459,10 @@
         {
           "text": "Notebook and chart writing",
           "location_bbox": [
-            0.0,
-            0.0,
-            1.0,
-            1.0
+            0,
+            0,
+            1,
+            1
           ],
           "assessment": "Intentional illegible pseudo-script"
         }
@@ -13121,7 +13121,7 @@
             0.25,
             0.72,
             0.82,
-            1.0
+            1
           ],
           "assessment": "Intentionally illegible at size; acceptable, though pseudo-script visible in zoom"
         }
@@ -13355,7 +13355,7 @@
         {
           "text": "(notebook handwriting, illegible)",
           "location_bbox": [
-            0.0,
+            0,
             0.75,
             0.45,
             0.98
@@ -13365,7 +13365,7 @@
         {
           "text": "(chalkboard, diagrams only)",
           "location_bbox": [
-            0.0,
+            0,
             0.05,
             0.18,
             0.5
@@ -13638,7 +13638,7 @@
           "text": "CHICAGO",
           "location_bbox": [
             0.78,
-            0.0,
+            0,
             0.98,
             0.1
           ],
@@ -14393,7 +14393,7 @@
             0.15,
             0.75,
             0.95,
-            1.0
+            1
           ],
           "assessment": "n/a"
         }
@@ -15125,8 +15125,8 @@
           "location_bbox": [
             0.18,
             0.6,
-            1.0,
-            1.0
+            1,
+            1
           ],
           "assessment": "Gibberish pseudo-text"
         }
@@ -15869,7 +15869,7 @@
           "text": "CHICAGO (vertical sign, cropped to 'HICAGO' by frame)",
           "location_bbox": [
             0.89,
-            0.0,
+            0,
             0.97,
             0.23
           ],
@@ -15880,7 +15880,7 @@
           "location_bbox": [
             0.89,
             0.23,
-            1.0,
+            1,
             0.27
           ],
           "assessment": "Correct"
@@ -15898,7 +15898,7 @@
         {
           "text": "pseudo-handwriting on map in window",
           "location_bbox": [
-            0.0,
+            0,
             0.6,
             0.16,
             0.73
@@ -17013,7 +17013,7 @@
           "text": "vertical sign, letters malformed (reads approx. 'CHRAGO')",
           "location_bbox": [
             0.52,
-            0.0,
+            0,
             0.56,
             0.22
           ],
@@ -17032,7 +17032,7 @@
         {
           "text": "lower newspapers e.g. 'THRAGE HEREECOD'",
           "location_bbox": [
-            0.0,
+            0,
             0.45,
             0.08,
             0.8
@@ -17043,7 +17043,7 @@
           "text": "partial sign 'ICT' top-left",
           "location_bbox": [
             0.08,
-            0.0,
+            0,
             0.15,
             0.05
           ],
@@ -17328,10 +17328,10 @@
         {
           "text": "(chalkboard and notebook - pseudo-script scribbles)",
           "location_bbox": [
-            0.0,
+            0,
             0.74,
             0.62,
-            1.0
+            1
           ],
           "assessment": "intentional illegibility"
         },
@@ -17607,7 +17607,7 @@
           "text": "Emblem on revolving door canopy (unreadable motif, no letters)",
           "location_bbox": [
             0.76,
-            0.0,
+            0,
             0.82,
             0.04
           ],
@@ -17876,7 +17876,7 @@
           "text": "Emblem on revolving door canopy (unreadable motif, no letters)",
           "location_bbox": [
             0.76,
-            0.0,
+            0,
             0.82,
             0.04
           ],
@@ -19636,7 +19636,7 @@
         {
           "text": "(pocket watch maker text — tiny, illegible)",
           "location_bbox": [
-            0.0,
+            0,
             0.62,
             0.12,
             0.75
@@ -20586,7 +20586,7 @@
             0.45,
             0.82,
             0.95,
-            1.0
+            1
           ],
           "assessment": "Illegible gibberish visible on zoom; acceptable at size"
         }
@@ -23756,7 +23756,7 @@
           "location_bbox": [
             0.74,
             0.4,
-            1.0,
+            1,
             0.85
           ],
           "assessment": "Intentional illegibility"
@@ -24876,7 +24876,7 @@
           "text": "banner emblems (no letters)",
           "location_bbox": [
             0.2,
-            0.0,
+            0,
             0.33,
             0.24
           ],
@@ -25405,7 +25405,7 @@
         {
           "text": "(bottle label, illegible)",
           "location_bbox": [
-            0.0,
+            0,
             0.7,
             0.03,
             0.8
@@ -25672,7 +25672,7 @@
         {
           "text": "(bottle label, illegible)",
           "location_bbox": [
-            0.0,
+            0,
             0.7,
             0.03,
             0.8
@@ -25940,7 +25940,7 @@
           "location_bbox": [
             0.55,
             0.68,
-            1.0,
+            1,
             0.95
           ],
           "assessment": "Gibberish pseudo-script"
@@ -26199,7 +26199,7 @@
           "text": "Map labels (illegible)",
           "location_bbox": [
             0.1,
-            0.0,
+            0,
             0.4,
             0.5
           ],
@@ -26418,8 +26418,8 @@
           "location_bbox": [
             0.8,
             0.5,
-            1.0,
-            1.0
+            1,
+            1
           ],
           "assessment": "pseudo-occult gibberish glyphs"
         }
@@ -26997,7 +26997,7 @@
             0.35,
             0.8,
             0.7,
-            1.0
+            1
           ],
           "assessment": "Illegible texture; acceptable"
         }
@@ -27249,18 +27249,18 @@
         {
           "text": "(notebook - pseudo-script with polyhedron sketches)",
           "location_bbox": [
-            0.0,
+            0,
             0.78,
             0.6,
-            1.0
+            1
           ],
           "assessment": "intentional illegibility"
         },
         {
           "text": "(gauge dial - malformed numerals)",
           "location_bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.35,
             0.5
           ],
@@ -27781,8 +27781,8 @@
         {
           "text": "THE LAKEFRONT ROOM CHICAGO",
           "location_bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.4,
             0.15
           ],
@@ -28042,7 +28042,7 @@
             0.2,
             0.82,
             0.75,
-            1.0
+            1
           ],
           "assessment": "Pseudo-handwriting; acceptable as background at reading distance but gibberish when zoomed"
         },
@@ -28326,7 +28326,7 @@
             0.18,
             0.78,
             0.7,
-            1.0
+            1
           ],
           "assessment": "Intentionally illegible pseudo-handwriting; acceptable"
         },
@@ -28582,7 +28582,7 @@
           "text": "CHICAGO",
           "location_bbox": [
             0.25,
-            0.0,
+            0,
             0.5,
             0.1
           ],
@@ -28601,7 +28601,7 @@
         {
           "text": "Chicago Tribune / PROHIBITION RAIDS CONTINUE / RUM RUNNERS HELD ON LAKE",
           "location_bbox": [
-            0.0,
+            0,
             0.6,
             0.25,
             0.95
@@ -28611,7 +28611,7 @@
         {
           "text": "Vertical blade sign (gibberish)",
           "location_bbox": [
-            0.0,
+            0,
             0.25,
             0.15,
             0.6
@@ -28623,7 +28623,7 @@
           "location_bbox": [
             0.72,
             0.45,
-            1.0,
+            1,
             0.72
           ],
           "assessment": "Legible"
@@ -28904,7 +28904,7 @@
           "text": "CHICAGO",
           "location_bbox": [
             0.79,
-            0.0,
+            0,
             0.96,
             0.12
           ],
@@ -29395,7 +29395,7 @@
           "text": "CHCAGO",
           "location_bbox": [
             0.79,
-            0.0,
+            0,
             0.86,
             0.33
           ],
@@ -29434,7 +29434,7 @@
         {
           "text": "The Occult in Modern Science",
           "location_bbox": [
-            0.0,
+            0,
             0.1,
             0.1,
             0.21
@@ -29454,7 +29454,7 @@
         {
           "text": "(small posters, book spines, stacked newspapers, storefront signs)",
           "location_bbox": [
-            0.0,
+            0,
             0.2,
             0.3,
             0.9
@@ -29748,7 +29748,7 @@
           "location_bbox": [
             0.73,
             0.4,
-            1.0,
+            1,
             0.62
           ],
           "assessment": "Gibberish"
@@ -29756,7 +29756,7 @@
         {
           "text": "notebook handwriting",
           "location_bbox": [
-            0.0,
+            0,
             0.7,
             0.25,
             0.9
@@ -30481,7 +30481,7 @@
         {
           "text": "ELECTRICAL ENGINEERING 1927",
           "location_bbox": [
-            0.0,
+            0,
             0.42,
             0.14,
             0.55
@@ -30524,7 +30524,7 @@
             0,
             0.58,
             0.18,
-            1.0
+            1
           ],
           "assessment": "Gibberish symbols; acceptable as background"
         }
@@ -30796,7 +30796,7 @@
           "text": "station clock roman numerals",
           "location_bbox": [
             0.14,
-            0.0,
+            0,
             0.32,
             0.06
           ],
@@ -30807,8 +30807,8 @@
           "location_bbox": [
             0.9,
             0.97,
-            1.0,
-            1.0
+            1,
+            1
           ],
           "assessment": "Possible faint artifact; check"
         }
@@ -31067,8 +31067,8 @@
           "text": "Floating papers (pseudo-text)",
           "location_bbox": [
             0.6,
-            0.0,
-            1.0,
+            0,
+            1,
             0.55
           ],
           "assessment": "Intentional illegibility"
@@ -31610,7 +31610,8 @@
       "derivativeOf": "AEV-ART-INC-0089",
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved."
+        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved.",
+        "2026-12-09 independent source-geometry review (not raster or physical print proof): 5-unit crossing gap scales to 0.156/0.313/0.625 px at 16/32/64; 1-unit flutes and 2-unit grooves are subpixel at all three sizes. Reserve tower version for larger sizes; verify rendered proof. Square centered geometry, no text or figures. No approval; raster proof and rights review outstanding."
       ],
       "remediationBrief": null,
       "audit": [],
@@ -31736,7 +31737,8 @@
       "derivativeOf": "AEV-ART-INC-0089",
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved."
+        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved.",
+        "2026-12-09 independent source-geometry review (not raster or physical print proof): 5-unit crossing gap scales to 0.156/0.313/0.625 px at 16/32/64; 1-unit flutes and 2-unit grooves are subpixel at all three sizes. Reserve tower version for larger sizes; verify rendered proof. Square centered geometry, no text or figures. No approval; raster proof and rights review outstanding."
       ],
       "remediationBrief": null,
       "audit": [],
@@ -31862,7 +31864,8 @@
       "derivativeOf": "AEV-ART-INC-0089",
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved."
+        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved.",
+        "2026-12-09 independent source-geometry review (not raster or physical print proof): 5-unit crossing gap scales to 0.156/0.313/0.625 px at 16/32/64; 1-unit flutes and 2-unit grooves are subpixel at all three sizes. Reserve tower version for larger sizes; verify rendered proof. Square centered geometry, no text or figures. No approval; raster proof and rights review outstanding."
       ],
       "remediationBrief": null,
       "audit": [],
@@ -31988,7 +31991,8 @@
       "derivativeOf": "AEV-ART-INC-0089",
       "probableDerivativeOf": null,
       "reviewNotes": [
-        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved."
+        "Created 2026-12-03 under ART-ORIG-012 at owner direction (OR-02). Not approved.",
+        "2026-12-09 independent source-geometry review (not raster or physical print proof): 8-unit crossing gap scales to 0.25/0.5/1 px at 16/32/64; 62.72-unit legs scale to 1.96/3.92/7.84 px horizontally. Stronger silhouette, weave remains fragile at 16 px. Square centered geometry, no text or figures. No approval; raster proof and rights review outstanding."
       ],
       "remediationBrief": null,
       "audit": [],
@@ -32593,7 +32597,7 @@
         {
           "text": "Surveying Instruments / Geodesy / Field Methods",
           "location_bbox": [
-            0.0,
+            0,
             0.24,
             0.16,
             0.5
@@ -32871,7 +32875,7 @@
             0.25,
             0.7,
             0.62,
-            1.0
+            1
           ],
           "assessment": "intentional illegibility"
         }
@@ -33532,7 +33536,7 @@
             0.4,
             0.8,
             0.75,
-            1.0
+            1
           ],
           "assessment": "Pseudo-map; acceptable"
         }
@@ -37701,7 +37705,7 @@
           "text": "CHICAGO",
           "location_bbox": [
             0.19,
-            0.0,
+            0,
             0.23,
             0.25
           ],
@@ -37710,7 +37714,7 @@
         {
           "text": "(illuminated sign, partial: resembles 'RG BY' / 'RGY')",
           "location_bbox": [
-            0.0,
+            0,
             0.1,
             0.07,
             0.2
@@ -38057,7 +38061,7 @@
             0.1,
             0.85,
             0.75,
-            1.0
+            1
           ],
           "assessment": "Pseudo-text; acceptable as background"
         }
@@ -38794,8 +38798,8 @@
           "location_bbox": [
             0.5,
             0.75,
-            1.0,
-            1.0
+            1,
+            1
           ],
           "assessment": "illegible pseudo-handwriting; acceptable as intentional"
         },
@@ -39292,7 +39296,7 @@
           "location_bbox": [
             0.96,
             0.36,
-            1.0,
+            1,
             0.48
           ],
           "assessment": "Illegible; acceptable"
@@ -39301,7 +39305,7 @@
           "text": "book spines (illegible)",
           "location_bbox": [
             0.38,
-            0.0,
+            0,
             0.48,
             0.15
           ],
@@ -39565,7 +39569,7 @@
           "location_bbox": [
             0.93,
             0.6,
-            1.0,
+            1,
             0.75
           ],
           "assessment": "Plausible notation glyphs"
@@ -40141,8 +40145,8 @@
           "location_bbox": [
             0.93,
             0.96,
-            1.0,
-            1.0
+            1,
+            1
           ],
           "assessment": "Possible signature or watermark remnant; check the original"
         },
@@ -40432,7 +40436,7 @@
         {
           "text": "Blueprint annotations (pseudo-text)",
           "location_bbox": [
-            0.0,
+            0,
             0.05,
             0.1,
             0.45
@@ -43493,8 +43497,8 @@
           "location_bbox": [
             0.45,
             0.88,
-            1.0,
-            1.0
+            1,
+            1
           ],
           "assessment": "Pseudo-text, illegible; minor"
         }
@@ -43644,8 +43648,8 @@
           "remediation": "R2",
           "bbox": [
             0.37,
-            0.0,
-            1.0,
+            0,
+            1,
             0.45
           ],
           "location": "",
@@ -43659,7 +43663,7 @@
           "severity": "Observation",
           "remediation": "R0",
           "bbox": [
-            0.0,
+            0,
             0.32,
             0.45,
             0.6
@@ -43696,8 +43700,8 @@
           "bbox": [
             0.45,
             0.88,
-            1.0,
-            1.0
+            1,
+            1
           ],
           "location": "",
           "description": "Papers carry scribbled pseudo-handwriting.",
@@ -43852,7 +43856,7 @@
           "text": "\"A\" / \"O\" (bulb-lit letters on red vertical sign; further letters cut off above frame; marquee below unlettered)",
           "location_bbox": [
             0.2,
-            0.0,
+            0,
             0.29,
             0.22
           ],
@@ -44013,7 +44017,7 @@
           "remediation": "R1",
           "bbox": [
             0.19,
-            0.0,
+            0,
             0.3,
             0.24
           ],
@@ -44320,8 +44324,8 @@
           "remediation": "R2",
           "bbox": [
             0.55,
-            0.0,
-            1.0,
+            0,
+            1,
             0.35
           ],
           "location": "",
@@ -44335,8 +44339,8 @@
           "severity": "Moderate",
           "remediation": "R2",
           "bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.35,
             0.55
           ],
@@ -44606,8 +44610,8 @@
           "bbox": [
             0.4,
             0.7,
-            1.0,
-            1.0
+            1,
+            1
           ],
           "location": "",
           "description": "Gratuitous magical glow and golden sparkle on wet ground.",
@@ -44893,7 +44897,7 @@
           "bbox": [
             0.83,
             0.42,
-            1.0,
+            1,
             0.62
           ],
           "location": "",
@@ -45032,7 +45036,7 @@
           "text": "(illegible) bottle labels",
           "location_bbox": [
             0.17,
-            0.0,
+            0,
             0.4,
             0.1
           ],
@@ -45042,8 +45046,8 @@
           "text": "(illegible) caption lines under anatomical figures",
           "location_bbox": [
             0.86,
-            0.0,
-            1.0,
+            0,
+            1,
             0.18
           ],
           "assessment": "Pseudo-text lines; minor"
@@ -45152,9 +45156,9 @@
           "severity": "Moderate",
           "remediation": "R2",
           "bbox": [
-            0.0,
+            0,
             0.13,
-            1.0,
+            1,
             0.5
           ],
           "location": "",
@@ -45220,8 +45224,8 @@
           "remediation": "R1",
           "bbox": [
             0.06,
-            0.0,
-            1.0,
+            0,
+            1,
             0.76
           ],
           "location": "",
@@ -45721,7 +45725,7 @@
           "location_bbox": [
             0.4,
             0.55,
-            1.0,
+            1,
             0.95
           ],
           "assessment": "Pseudo-text; minor"
@@ -45731,7 +45735,7 @@
           "location_bbox": [
             0.86,
             0.33,
-            1.0,
+            1,
             0.4
           ],
           "assessment": "Faint pseudo-text; minor"
@@ -45785,8 +45789,8 @@
           "severity": "Critical",
           "remediation": "R1",
           "bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.22,
             0.4
           ],
@@ -45802,7 +45806,7 @@
           "remediation": "R2",
           "bbox": [
             0.25,
-            0.0,
+            0,
             0.55,
             0.35
           ],
@@ -45819,7 +45823,7 @@
           "bbox": [
             0.4,
             0.55,
-            1.0,
+            1,
             0.95
           ],
           "location": "",
@@ -46003,8 +46007,8 @@
         {
           "text": "(pseudo-glyphs) letter-like carved/gilded forms in arch frieze and panels of facade",
           "location_bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.15,
             0.25
           ],
@@ -46140,7 +46144,7 @@
           "bbox": [
             0.5,
             0.22,
-            1.0,
+            1,
             0.8
           ],
           "location": "",
@@ -46170,8 +46174,8 @@
           "severity": "Moderate",
           "remediation": "R1",
           "bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.15,
             0.25
           ],
@@ -46188,7 +46192,7 @@
           "bbox": [
             0.76,
             0.32,
-            1.0,
+            1,
             0.5
           ],
           "location": "",
@@ -46346,7 +46350,7 @@
           "location_bbox": [
             0.72,
             0.7,
-            1.0,
+            1,
             0.95
           ],
           "assessment": "intentional-looking illegibility; acceptable but no lettering is cleaner"
@@ -46436,8 +46440,8 @@
           "remediation": "R1",
           "bbox": [
             0.86,
-            0.0,
-            1.0,
+            0,
+            1,
             0.3
           ],
           "location": "",
@@ -46487,8 +46491,8 @@
           "remediation": "R2",
           "bbox": [
             0.63,
-            0.0,
-            1.0,
+            0,
+            1,
             0.68
           ],
           "location": "",
@@ -46786,10 +46790,10 @@
           "severity": "Critical",
           "remediation": "R3",
           "bbox": [
-            0.0,
-            0.0,
-            1.0,
-            1.0
+            0,
+            0,
+            1,
+            1
           ],
           "location": "",
           "description": "Wrong cast: Rory missing, unbriefed flapper added, Isaiah and Hale off-model; posed line-up instead of a living moment; no upward-rain anomaly.",
@@ -46818,7 +46822,7 @@
           "severity": "Major",
           "remediation": "R3",
           "bbox": [
-            0.0,
+            0,
             0.02,
             0.27,
             0.55
@@ -46834,10 +46838,10 @@
           "severity": "Moderate",
           "remediation": "R3",
           "bbox": [
-            0.0,
-            0.0,
-            1.0,
-            1.0
+            0,
+            0,
+            1,
+            1
           ],
           "location": "",
           "description": "Glamour-poster line-up; everyone gazes at camera, heroic posing; flapper is fashion-glamour.",
@@ -46977,8 +46981,8 @@
         {
           "text": "(blurred title band on anatomical chart, illegible pseudo-letters)",
           "location_bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.17,
             0.04
           ],
@@ -47086,8 +47090,8 @@
           "severity": "Moderate",
           "remediation": "R2",
           "bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.6,
             0.9
           ],
@@ -47104,7 +47108,7 @@
           "bbox": [
             0.5,
             0.15,
-            1.0,
+            1,
             0.6
           ],
           "location": "",
@@ -47118,8 +47122,8 @@
           "severity": "Minor",
           "remediation": "R1",
           "bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.17,
             0.04
           ],
@@ -47134,10 +47138,10 @@
           "severity": "Observation",
           "remediation": "R0",
           "bbox": [
-            0.0,
-            0.0,
-            1.0,
-            1.0
+            0,
+            0,
+            1,
+            1
           ],
           "location": "",
           "description": "Brief's frosted window with low skyline omitted; not required for acceptance.",
@@ -47247,7 +47251,7 @@
         {
           "text": "(scribbles on paper on floor, no words)",
           "location_bbox": [
-            0.0,
+            0,
             0.72,
             0.12,
             0.78
@@ -47345,7 +47349,7 @@
             0.24,
             0.72,
             0.42,
-            1.0
+            1
           ],
           "location": "",
           "description": "Reflection of the horizontal folding rule turns into a vertical strip running down into the reflection; it does not mirror the rule.",
@@ -47359,7 +47363,7 @@
           "remediation": "R0",
           "bbox": [
             0.36,
-            0.0,
+            0,
             0.52,
             0.12
           ],
@@ -47393,10 +47397,10 @@
           "severity": "Minor",
           "remediation": "R5",
           "bbox": [
-            0.0,
-            0.0,
-            1.0,
-            1.0
+            0,
+            0,
+            1,
+            1
           ],
           "location": "",
           "description": "Light gold speckle noise on figures.",
@@ -47581,10 +47585,10 @@
           "severity": "Observation",
           "remediation": "R0",
           "bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.6,
-            1.0
+            1
           ],
           "location": "",
           "description": "Hair colour is bright copper/auburn and tightly curled across all views; bible: dark chestnut chin-length wavy bob with warm auburn highlights only.",
@@ -47602,7 +47606,7 @@
           "bbox": [
             0.82,
             0.57,
-            1.0,
+            1,
             0.97
           ],
           "location": "",
@@ -47633,8 +47637,8 @@
           "remediation": "R2",
           "bbox": [
             0.6,
-            0.0,
-            1.0,
+            0,
+            1,
             0.55
           ],
           "location": "",
@@ -47770,7 +47774,7 @@
             0.36,
             0.9,
             0.7,
-            1.0
+            1
           ],
           "assessment": "acceptable illegibility"
         },
@@ -47888,10 +47892,10 @@
           "severity": "Major",
           "remediation": "R5",
           "bbox": [
-            0.0,
-            0.0,
-            1.0,
-            1.0
+            0,
+            0,
+            1,
+            1
           ],
           "location": "",
           "description": "Strong crackle/speckle artifacts over faces (Eleanor's cheek shows craquelure lines), coats and table.",
@@ -47905,7 +47909,7 @@
           "remediation": "R2",
           "bbox": [
             0.33,
-            0.0,
+            0,
             0.6,
             0.5
           ],
@@ -47920,7 +47924,7 @@
           "severity": "Observation",
           "remediation": "R0",
           "bbox": [
-            0.0,
+            0,
             0.1,
             0.32,
             0.95
@@ -48054,7 +48058,7 @@
           "location_bbox": [
             0.8,
             0.73,
-            1.0,
+            1,
             0.9
           ],
           "assessment": "pseudo-text; minor"
@@ -48144,7 +48148,7 @@
           "bbox": [
             0.86,
             0.56,
-            1.0,
+            1,
             0.7
           ],
           "location": "",
@@ -48410,10 +48414,10 @@
           "severity": "Moderate",
           "remediation": "R2",
           "bbox": [
-            0.0,
-            0.0,
-            1.0,
-            1.0
+            0,
+            0,
+            1,
+            1
           ],
           "location": "",
           "description": "Collage layout on mottled parchment rather than standard sheet on warm grey; near-square format differs from the other sheets.",
@@ -48659,10 +48663,10 @@
           "severity": "Moderate",
           "remediation": "R2",
           "bbox": [
-            0.0,
-            0.0,
-            1.0,
-            1.0
+            0,
+            0,
+            1,
+            1
           ],
           "location": "",
           "description": "Collage layout on mottled parchment rather than standard sheet on warm grey; near-square format differs from the other sheets.",
@@ -48967,8 +48971,8 @@
           "remediation": "R1",
           "bbox": [
             0.68,
-            0.0,
-            1.0,
+            0,
+            1,
             0.55
           ],
           "location": "",
@@ -48999,7 +49003,7 @@
           "remediation": "R1",
           "bbox": [
             0.82,
-            0.0,
+            0,
             0.88,
             0.05
           ],
@@ -49014,10 +49018,10 @@
           "severity": "Moderate",
           "remediation": "R2",
           "bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.68,
-            1.0
+            1
           ],
           "location": "",
           "description": "Dark backgrounds instead of warm grey; microscope vignette instead of fire-escape herbs.",
@@ -49030,10 +49034,10 @@
           "severity": "Observation",
           "remediation": "R0",
           "bbox": [
-            0.0,
-            0.0,
+            0,
+            0,
             0.68,
-            1.0
+            1
           ],
           "location": "",
           "description": "Loose curly updo instead of neat low bun; no teal accent.",
