@@ -16,6 +16,8 @@ hash="$(awk '/^asset forma-marketing.css sha256:/{sub("sha256:","",$3); print $3
 printf '%s  %s\n' "$hash" dist/assets/forma/forma-marketing.css | sha256sum -c -
 dotnet run --project .build/package/tools/BrandCompiler/BrandCompiler.fsproj -- brand dist/assets/brand
 test -s dist/assets/brand/aevor.css
+cp brand/identity.css dist/assets/brand/identity.css
+
 mkdir -p dist/assets/fonts
 cp fonts/*.woff2 fonts/fonts.css fonts/OFL-*.txt dist/assets/fonts/
 dotnet fsi generate.fsx pages dist
