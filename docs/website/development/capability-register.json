@@ -77,19 +77,20 @@
       "releasedVersion": null,
       "consumer": "Not implemented; the site follows prefers-color-scheme only.",
       "evidence": "Forma docs/BRANDING.md 'Themes'; tests/zero-runtime.test.mjs; Limen docs/15-recipes.md",
-      "status": "missing-upstream",
+      "status": "in-progress-upstream",
       "missing": [
         "Sanctioned pre-paint theme bootstrap, persistence and accessible control."
       ],
       "upstream": [
         "https://github.com/kemiller2002/forma/issues/223"
       ],
-      "temporaryException": "None authorised. Owner decision OD-WEB-003 asks whether to allow a small local bootstrap until upstream ships.",
+      "temporaryException": "None. OD-WEB-003 decided 2026-12-10: resolve upstream; no Aevor-specific selector.",
       "acceptance": "Choice persists across navigation and reload, no flash on cold load, storage failure harmless, keyboard and screen-reader operable, no-script falls back to system preference.",
       "verification": "Pending",
       "risks": [
         "WEB-THM-003/004/005 remain failing until resolved."
-      ]
+      ],
+      "ownerDecision": "OD-WEB-003 (2026-12-10): implement and resolve forma#223 with Limen where necessary, verify, release and integrate into Aevor."
     },
     {
       "id": "CAP-WEB-004",

@@ -77,7 +77,7 @@ Why this is reversible:
 - Composition rules live in Aevor CSS, not in Forma.
 - Switching to B or C means replacing that layer, not regenerating content.
 
-This is a **decision made without owner guidance**. It is recorded as **OD-WEB-008** in the owner decision queue, and the alternatives remain available in `website/prototypes/`.
+This was a **decision made without owner guidance**, recorded as **OD-WEB-008**. **Owner approved with refinement on 2026-12-10:** A is the primary identity; B's atlas concepts serve discovery, navigation, historical material and reference collections; C's occult presentation serves magic, cosmology, supernatural subjects and mysteries. The approval covers the overall direction, not every design decision or the final logo. See WEB-LAY-THM-007..010. The prototypes remain in `website/prototypes/` as the reference for B and C expressions.
 
 ## 4. Not done in V01
 

@@ -78,7 +78,7 @@ Forma's layout and type contracts are now enforced with 22 more browser checks p
 
 ## V01–V03 visual redesign: deployed 2026-12-10
 
-**Status:** Implemented, Verified and Deployed; owner approval of the direction is pending (OD-WEB-008).
+**Status:** Implemented, Verified and Deployed; owner approval of the direction is pending (OD-WEB-008; since approved with refinement on 2026-12-10).
 
 - **Merge:** PR #18 merged as `4e1d13c`. PR #19's commits came in with it, so GitHub closed #19 as merged.
 - **Pre-merge CI:** run 48611710373 passed the build, Chromium, Firefox and WebKit jobs.
@@ -95,7 +95,7 @@ Forma's layout and type contracts are now enforced with 22 more browser checks p
 
 ## V04/V05: deployed 2026-12-10
 
-**Status:** Implemented, Verified, Deployed. Owner approval of the direction is still pending (OD-WEB-008).
+**Status:** Implemented, Verified, Deployed. Owner approval of the direction was pending at the time (OD-WEB-008; approved with refinement on 2026-12-10).
 
 - **Merge:** PR #20 was merged as `b9e3222`.
 - **CI before merge:** run 48618392433 passed in Chromium, Firefox and WebKit.
