@@ -65,6 +65,10 @@ let pageFailures relative =
       if html.Contains "<script" then $"{relative}: static pages must not require script"
       if html.Contains "{{" then $"{relative}: unresolved template token"
       if not isRelease && not (html.Contains "name=\"robots\" content=\"noindex\"") then $"{relative}: preview build must be noindex"
+      for m in Regex.Matches(html, "href=\\\"#([^\\\"#]+)\\\"") do
+          let target = m.Groups[1].Value
+          if not (Regex.IsMatch(html, "id=\\\"" + Regex.Escape(target) + "\\\"")) then
+              yield $"{relative}: missing fragment target #{target}"
       yield! linkFailures relative html ]
 
 let duplicateFailures label pattern =

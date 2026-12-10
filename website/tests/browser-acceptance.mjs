@@ -169,6 +169,35 @@ const checkFooter = (browser, origin, route, width, theme) =>
     return checks;
   });
 
+// Visual remediation: assert that actual interior pages now use the editorial
+// layout and real contextual destinations, not just an empty shell.
+const checkEditorial = (browser, origin, route, width, theme) =>
+  withPage(browser, { javaScriptEnabled: false, colorScheme: theme, viewport: { width, height: 900 } }, async (page) => {
+    await page.goto(pageUrl(origin, route), { waitUntil: "load" });
+    const context = `${width}px / ${theme}`;
+    const root = page.locator(".forma-doc");
+    const nav = root.locator(".forma-doc__nav");
+    const content = root.locator(".forma-doc__content");
+    const aside = root.locator(".forma-doc__aside");
+    const [n, c, a] = await Promise.all([nav.boundingBox(), content.boundingBox(), aside.boundingBox()]);
+    const local = await nav.locator("a").evaluateAll((links) => links.map((link) => ({ href: link.href, current: link.getAttribute("aria-current") })));
+    const current = local.filter((link) => link.current === "page");
+    const isWorld = route.startsWith("world/");
+    const checks = [
+      result("editorial-regions", route, context, await root.count() === 1 && !!n && !!c && !!a),
+      result("editorial-responsive-composition", route, context, !!n && !!c && !!a && (width >= 1440 ? n.x + n.width <= c.x + 1 && c.x + c.width <= a.x + 1 : n.y + n.height <= c.y + 1 && c.y + c.height <= a.y + 1), JSON.stringify({ n, c, a })),
+      result("editorial-real-local-nav", route, context, local.length >= 3 && (isWorld ? current.length === 1 && current[0].href === page.url() : local.every((link) => link.href.startsWith(page.url() + "#")))),
+    ];
+    for (const item of local) {
+      // Follow a real destination without requiring a runtime.
+      const index = local.indexOf(item);
+      await nav.locator("a").nth(index).click();
+      checks.push(result("editorial-link", route, context, page.url() === item.href, item.href));
+      await page.goto(pageUrl(origin, route), { waitUntil: "load" });
+    }
+    return checks;
+  });
+
 const checkReducedMotion = (browser, origin, route) =>
   withPage(browser, { reducedMotion: "reduce", viewport: { width: 1280, height: 900 } }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
@@ -191,6 +220,7 @@ const checksFor = (browser, origin, routes) => (route) => [
   () => checkKeyboard(browser, origin, route),
   () => checkNoScript(browser, origin, route),
   () => checkReducedMotion(browser, origin, route),
+  ...((route.startsWith("world/") || route === "play/") ? [320, 1440].flatMap((width) => themes.map((theme) => () => checkEditorial(browser, origin, route, width, theme))) : []),
   ...[320, 1440].flatMap((width) => themes.map((theme) => () => checkNavigation(browser, origin, routes, route, width, theme))),
   ...[320, 1440].flatMap((width) => themes.map((theme) => () => checkFooter(browser, origin, route, width, theme))),
   ...layoutChecks(browser, origin, route),

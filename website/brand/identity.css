@@ -1,0 +1,12 @@
+/* Aevor's provisional text identity, not a generic header or a final logo.
+   Only this brand-owned text treatment is local. Forma owns the shell,
+   layout, focus, targets, links, responsive behavior and theme roles. */
+.aevor-wordmark {
+  font-family: var(--forma-type-family-display);
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: var(--forma-color-accent-primary);
+}
