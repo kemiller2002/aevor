@@ -125,3 +125,15 @@ The before/after captures are in `checkpoints/v02/`. The full set is 84 captures
 - At 320 px the masthead occupies about 290 px before content begins.
 - The homepage hero is preserved as instructed, so it keeps its left-weighted composition.
 - Theme selection (V07, forma#223) is not implemented, so no theme control is shown.
+
+## 6. V04/V05 increment: atlas contents and article openings
+
+**Status:** Implemented. Verified in Chromium locally: 941/941 checks pass.
+
+**World landing.** It now has an "In this atlas" contents list. Each entry has a roman numeral, the destination's title set in the display face, and a one-line description. All three entries link to real routes.
+
+**Openings.** The World landing and both field notes (Chicago, 1927 and Hidden knowledge) open with direction C's single brass rule beside the label, title and lead.
+
+**Type checks caught two problems before commit.** I had set the lead paragraph in italic display, and the contents label as a heading. The L04 role checks (`type-roles`, `type-body-leading`) rejected both, because the lead is a body-text role. I reverted both rather than weakening the checks.
+
+**Captures:** `checkpoints/v04/`.

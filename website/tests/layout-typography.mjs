@@ -241,7 +241,10 @@ const checkFontFailure = (browser, origin, route) => async () =>
     await page.evaluate(() => document.fonts.ready);
     const state = {
       ...(await page.evaluate(inspectContainment)),
-      webFont: await page.evaluate(() => document.fonts.check('32px "Cormorant Garamond"')),
+      // FontFaceSet.check() returns true once a face has *failed* (the spec
+      // only reports faces still unloaded or loading), and WebKit settles some
+      // failures before the check runs. Ask each face whether it loaded.
+      webFont: await page.evaluate(() => [...document.fonts].some((face) => face.family.replace(/["']/g, "") === "Cormorant Garamond" && face.status === "loaded")),
       h1: await page.evaluate(() => document.querySelector("h1")?.getBoundingClientRect().height ?? 0),
     };
     return [result("type-font-fallback", route, "320px / web fonts blocked", contained(state) && !state.webFont && state.h1 > 0, JSON.stringify(state))];

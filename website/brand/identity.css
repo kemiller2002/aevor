@@ -167,3 +167,29 @@
   .forma-site-header[data-forma-variant="editorial"] .forma-site-header__inner,
   .forma-site-footer { border-block-start-color: CanvasText; }
 }
+
+/* Openings (V05): borrowed from direction C, a single brass axis beside the
+   label, title and lead of a section landing or article. */
+.aevor-opening {
+  padding-inline-start: clamp(1rem, 3vw, 2rem);
+  border-inline-start: 1px solid var(--aevor-rule);
+}
+.aevor-opening h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); line-height: 1.02; margin-block-end: 0.75rem; }
+
+/* Contents (V04): an ordered index with roman numerals, not a card grid. */
+.aevor-contents { max-inline-size: var(--forma-layout-measure); margin-block: clamp(2rem, 4vw, 3rem); }
+.aevor-contents ol { list-style: none; margin: 0.5rem 0 0; padding: 0; max-inline-size: none; border-block-start: 1px solid var(--aevor-rule); }
+.aevor-contents li { margin: 0; max-inline-size: none; border-block-end: 1px solid var(--aevor-hair); }
+.aevor-contents a {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: 0.15rem 1rem;
+  padding-block: 1rem;
+  text-decoration: none;
+  color: var(--forma-color-text-primary);
+}
+.aevor-contents__no { grid-row: span 2; font-family: var(--forma-type-family-display); font-size: 1.4rem; line-height: 1.2; color: var(--forma-color-accent-primary); }
+.aevor-contents__title { font-family: var(--forma-type-family-display); font-size: clamp(1.35rem, 2.2vw, 1.7rem); line-height: 1.2; color: var(--forma-color-text-heading); }
+.aevor-contents__desc { color: var(--forma-color-text-secondary); }
+.aevor-contents a:hover .aevor-contents__title,
+.aevor-contents a:focus-visible .aevor-contents__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
