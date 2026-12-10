@@ -142,11 +142,13 @@ const checkSourceOrder = (browser, origin, route, width) => async () =>
   });
 
 // Shell and content share one container edge at wide widths (RSP-001/005).
+// In Forma's documentation layout the first column is the local navigation,
+// so that column, not the title in the middle column, carries the edge.
 const checkAlignment = (browser, origin, route, width) => async () =>
   withPage(browser, { viewport: { width, height: 900 }, reducedMotion: "reduce" }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
     const edges = await page.evaluate(() => Object.fromEntries(
-      [["brand", ".forma-site-header__brand"], ["title", "main h1"], ["footer", ".forma-site-footer__main > :first-child"], ["footerNote", ".forma-site-footer__note"]]
+      [["brand", ".forma-site-header__brand"], ["content", document.querySelector("main .forma-doc") ? "main .forma-doc__nav" : "main h1"], ["footer", ".forma-site-footer__main > :first-child"], ["footerNote", ".forma-site-footer__note"]]
         .map(([name, selector]) => [name, Math.round(document.querySelector(selector)?.getBoundingClientRect().left ?? -1)])));
     const values = Object.values(edges);
     const gutterOk = values.every((v) => v >= 16);

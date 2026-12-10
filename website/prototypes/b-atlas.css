@@ -1,0 +1,76 @@
+/* Direction B: explorers' atlas. Plates, subject indexes, field notes and
+   routes; fine cartographic lines frame space reserved for illustration. */
+.aevor-b {
+  --b-line: color-mix(in srgb, var(--forma-color-accent-secondary) 70%, var(--forma-color-text-primary));
+  --b-hair: color-mix(in srgb, var(--forma-color-text-primary) 16%, transparent);
+  --b-grid: color-mix(in srgb, var(--forma-color-text-primary) 6%, transparent);
+}
+.aevor-wordmark { font-family: var(--forma-type-family-display); font-weight: 600; text-transform: uppercase; letter-spacing: 0.2em; line-height: 1; color: var(--forma-color-text-heading); }
+.aevor-b-label { margin: 0; font-family: var(--forma-type-family-body); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-accent-primary); }
+
+/* Masthead: identity band, then an index bar */
+.aevor-b .aevor-masthead { position: static; background: transparent; border-block-end: 0; }
+.aevor-b .aevor-masthead .forma-site-header__inner { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: 1.75rem 0; }
+.aevor-b-identity { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1.5rem; padding-block-end: 1rem; }
+.aevor-b .forma-site-header__brand { text-decoration: none; }
+.aevor-b .aevor-masthead .aevor-wordmark { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+.aevor-b-identity__line { margin: 0; max-inline-size: none; font-family: var(--forma-type-family-display); font-style: italic; font-size: 1.15rem; color: var(--forma-color-text-secondary); }
+.aevor-b-identity__sub { font-style: normal; }
+.aevor-b-nav { border-block: 1px solid var(--b-line); }
+.aevor-b-nav .forma-site-nav__list { justify-content: flex-start; gap: 0 0.25rem; }
+.aevor-b-nav .forma-site-nav__link { letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.85rem; }
+
+/* Three-region atlas layout */
+.aevor-b main { padding-block: clamp(2rem, 4vw, 3rem); }
+.aevor-b-layout { display: grid; gap: 2.5rem; }
+@media (width >= 64rem) { .aevor-b-layout { grid-template-columns: 12rem minmax(0, 1fr) 15rem; gap: 3rem; } }
+.aevor-b-index ul { list-style: none; margin: 0.25rem 0 1rem; padding: 0; }
+.aevor-b-index a { display: block; padding-block: 0.55rem; font-family: var(--forma-type-family-display); font-size: 1.2rem; text-decoration: none; color: var(--forma-color-text-heading); border-block-end: 1px solid var(--b-hair); }
+.aevor-b-index a:hover { text-decoration: underline; }
+.aevor-b-index__group { margin: 1rem 0 0; font-size: 0.8rem; font-style: italic; color: var(--forma-color-text-secondary); }
+
+/* The plate: a framed field with a fine graticule */
+.aevor-b-plate {
+  position: relative; padding: clamp(1.5rem, 5vw, 3.5rem);
+  border: 1px solid var(--b-line); outline: 1px solid var(--b-hair); outline-offset: 6px;
+  background-image:
+    repeating-linear-gradient(0deg, var(--b-grid) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(90deg, var(--b-grid) 0 1px, transparent 1px 48px);
+  min-block-size: clamp(18rem, 40vw, 26rem); display: grid; align-content: end; gap: 0.75rem;
+}
+.aevor-b-plate__ref { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0; max-inline-size: none; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-text-secondary); }
+.aevor-b-plate__ref span:first-child { color: var(--forma-color-accent-primary); font-weight: 600; }
+.aevor-b-plate h1 { max-inline-size: 12ch; font-size: clamp(2.6rem, 6vw, 5rem); font-weight: 500; }
+.aevor-b-plate__deck { margin: 0; font-family: var(--forma-type-family-display); font-style: italic; font-size: clamp(1.25rem, 2vw, 1.55rem); color: var(--forma-color-text-primary); }
+.aevor-b-plate__body { margin: 0; color: var(--forma-color-text-primary); max-inline-size: 56ch; }
+
+.aevor-b-entries { display: grid; gap: 2rem; margin-block: 2.5rem; }
+@media (width >= 48rem) { .aevor-b-entries { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.aevor-b-entry { padding-block-start: 1rem; border-block-start: 2px solid var(--b-line); }
+.aevor-b-entry h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); margin-block: 0.4rem 0.6rem; font-weight: 500; }
+
+/* Routes: an itinerary joined by a dotted leader */
+.aevor-b-routes ol { list-style: none; margin: 0.75rem 0 0; padding: 0; counter-reset: route; }
+.aevor-b-routes li { margin: 0; counter-increment: route; }
+.aevor-b-routes a { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); column-gap: 0.75rem; padding-block: 0.75rem; text-decoration: none; color: var(--forma-color-text-primary); position: relative; }
+.aevor-b-routes a::before { content: counter(route); grid-row: span 2; display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border: 1px solid var(--b-line); border-radius: 50%; font-size: 0.85rem; color: var(--forma-color-accent-primary); background: var(--forma-color-surface-primary); position: relative; z-index: 1; }
+.aevor-b-routes li:not(:last-child) a::after { content: ""; position: absolute; inset-inline-start: 1rem; inset-block: 2.75rem -0.75rem; border-inline-start: 1px dotted var(--b-line); }
+.aevor-b-routes span { font-family: var(--forma-type-family-display); font-size: 1.35rem; color: var(--forma-color-text-heading); }
+.aevor-b-routes a:hover span { text-decoration: underline; }
+.aevor-b-routes small { font-size: 0.95rem; color: var(--forma-color-text-secondary); }
+
+/* Field notes margin */
+.aevor-b-notes { align-self: start; padding-inline-start: 1.25rem; border-inline-start: 1px solid var(--b-hair); }
+.aevor-b-note { font-family: var(--forma-type-family-display); font-size: 1.15rem; line-height: 1.4; color: var(--forma-color-text-primary); margin-block: 0.9rem 0; }
+.aevor-b-note__no { color: var(--forma-color-accent-primary); }
+
+/* Footer */
+.aevor-b-footer { background: transparent; border-block-start: 1px solid var(--b-line); }
+.aevor-b-footer__grid { display: grid; gap: 1.5rem; }
+@media (width >= 48rem) { .aevor-b-footer__grid { grid-template-columns: 2fr 1fr 1fr; } }
+.aevor-b-footer ul { list-style: none; padding: 0; margin: 0.5rem 0 0; }
+.aevor-b-footer li + li { margin: 0; }
+.aevor-b-footer nav a { display: inline-block; padding-block: 0.35rem; }
+.aevor-wordmark--small { font-size: 1.5rem; margin: 0 0 0.5rem; }
+.aevor-b-footer__status { font-size: 0.85rem; color: var(--forma-color-text-secondary); }
+.aevor-b-label, .aevor-b-routes ol, .aevor-b-routes li { max-inline-size: none; }

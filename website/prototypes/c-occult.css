@@ -1,0 +1,64 @@
+/* Direction C: sophisticated occult publication. Asymmetry, strong contrast,
+   precise geometry (one brass hairline axis), restrained ornament. */
+.aevor-c {
+  --c-brass: var(--forma-color-accent-secondary);
+  --c-line: color-mix(in srgb, var(--forma-color-accent-secondary) 75%, transparent);
+  --c-hair: color-mix(in srgb, var(--forma-color-text-primary) 14%, transparent);
+  --c-axis: clamp(1rem, 30vw, 22rem);
+}
+.aevor-wordmark { font-family: var(--forma-type-family-display); font-weight: 500; text-transform: uppercase; letter-spacing: 0.42em; line-height: 1; color: var(--forma-color-text-heading); }
+.aevor-c-kicker { margin: 0; font-family: var(--forma-type-family-body); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--forma-color-accent-primary); }
+
+/* Masthead: volume line, then a split band with wordmark left, nav right */
+.aevor-c .aevor-masthead { position: static; background: transparent; border-block-end: 1px solid var(--c-line); }
+.aevor-c .aevor-masthead .forma-site-header__inner { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem 2rem; padding-block: 1rem 1.25rem; align-items: end; }
+@media (width >= 60rem) { .aevor-c .aevor-masthead .forma-site-header__inner { grid-template-columns: auto minmax(0, 1fr); } }
+.aevor-c-volume { grid-column: 1 / -1; display: flex; justify-content: space-between; margin: 0; max-inline-size: none; padding-block-end: 0.75rem; border-block-end: 1px solid var(--c-hair); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--forma-color-text-secondary); }
+.aevor-c-brand { text-decoration: none; }
+.aevor-c .aevor-masthead .aevor-wordmark { font-size: clamp(2.4rem, 6vw, 4.25rem); margin-inline-end: -0.42em; }
+.aevor-c-nav .forma-site-nav__list { justify-content: flex-start; }
+@media (width >= 60rem) { .aevor-c-nav .forma-site-nav__list { justify-content: flex-end; } }
+.aevor-c-nav .forma-site-nav__link { font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase; }
+
+/* Opening: a hanging numeral on the left of a vertical brass axis */
+.aevor-c main { padding-block: 0 clamp(3rem, 6vw, 5rem); }
+.aevor-c-opening { display: grid; gap: 1rem; padding-block: clamp(2.5rem, 7vw, 6rem); border-block-end: 1px solid var(--c-hair); }
+@media (width >= 48rem) { .aevor-c-opening { grid-template-columns: var(--c-axis) minmax(0, 1fr); gap: 0; } .aevor-c-opening__text { padding-inline-start: clamp(1.5rem, 4vw, 3.5rem); border-inline-start: 1px solid var(--c-line); } }
+.aevor-c-numeral { margin: 0; font-family: var(--forma-type-family-display); font-size: clamp(4rem, 14vw, 11rem); line-height: 0.8; font-weight: 400; color: var(--c-brass); opacity: 0.85; }
+.aevor-c-opening h1 { font-size: clamp(2.75rem, 7.5vw, 6.5rem); font-weight: 400; line-height: 0.98; margin-block: 0.75rem 1.25rem; max-inline-size: 11ch; }
+.aevor-c-opening h1 em { font-style: italic; color: var(--forma-color-accent-primary); }
+.aevor-c-deck { margin: 0; max-inline-size: 46ch; font-family: var(--forma-type-family-display); font-size: clamp(1.2rem, 1.8vw, 1.45rem); line-height: 1.45; color: var(--forma-color-text-primary); }
+
+/* Spread: heading hangs in the left column, text right of the axis */
+.aevor-c-spread { display: grid; gap: 1rem; padding-block: clamp(2.5rem, 5vw, 4rem); }
+@media (width >= 48rem) { .aevor-c-spread { grid-template-columns: var(--c-axis) minmax(0, 1fr); gap: 0; } .aevor-c-spread__body { padding-inline-start: clamp(1.5rem, 4vw, 3.5rem); border-inline-start: 1px solid var(--c-line); } .aevor-c-spread__head { padding-inline-end: 2rem; } }
+.aevor-c-spread h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 400; font-style: italic; margin-block: 0.5rem 0; }
+.aevor-c-spread__body p { max-inline-size: 62ch; }
+@media (width >= 72rem) { .aevor-c-spread__body { columns: 2; column-gap: 3rem; } .aevor-c-spread__body p { margin-block: 0 1rem; break-inside: avoid; } }
+
+/* Epigraph: full-bleed contrast band */
+.aevor-c-epigraph { margin: 0; padding: clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 3rem); border: 0; background: color-mix(in srgb, var(--forma-color-text-heading) 92%, var(--c-brass)); color: var(--forma-color-surface-primary); }
+.aevor-c-epigraph p { margin: 0 auto; max-inline-size: 30ch; text-align: center; font-family: var(--forma-type-family-display); font-style: italic; font-size: clamp(1.5rem, 3.2vw, 2.4rem); line-height: 1.25; color: inherit; }
+
+/* Contents: roman numerals in the left column */
+.aevor-c-index { padding-block-start: clamp(2.5rem, 5vw, 4rem); }
+.aevor-c-index ol { list-style: none; margin: 1rem 0 0; padding: 0; border-block-start: 1px solid var(--c-line); }
+.aevor-c-index li { margin: 0; border-block-end: 1px solid var(--c-hair); }
+.aevor-c-index a { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 0.25rem 1rem; padding-block: 1.1rem; text-decoration: none; color: var(--forma-color-text-primary); }
+@media (width >= 48rem) { .aevor-c-index a { grid-template-columns: var(--c-axis) minmax(0, 1fr) minmax(0, 1.2fr); gap: 0 clamp(1.5rem, 4vw, 3.5rem); align-items: baseline; } }
+.aevor-c-index__no { font-family: var(--forma-type-family-display); font-size: 1.25rem; color: var(--c-brass); }
+.aevor-c-index__title { font-family: var(--forma-type-family-display); font-size: clamp(1.4rem, 2.4vw, 1.9rem); color: var(--forma-color-text-heading); }
+.aevor-c-index__desc { grid-column: 2; color: var(--forma-color-text-secondary); }
+@media (width >= 48rem) { .aevor-c-index__desc { grid-column: auto; } }
+.aevor-c-index a:hover .aevor-c-index__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+
+/* Footer */
+.aevor-c-footer { background: transparent; border-block-start: 1px solid var(--c-line); }
+.aevor-c-footer .forma-site-footer__inner { display: grid; gap: 1rem; justify-items: start; }
+.aevor-c-footer ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; list-style: none; padding: 0; margin: 0; }
+.aevor-c-footer li + li { margin: 0; }
+.aevor-c-footer a { display: inline-block; padding-block: 0.35rem; }
+.aevor-wordmark--small { font-size: 1.4rem; margin: 0; }
+.aevor-c-footer__note { margin: 0; font-size: 0.85rem; color: var(--forma-color-text-secondary); }
+/* Forma constrains list measure; the contents index spans the full width. */
+.aevor-c-index ol, .aevor-c-index li, .aevor-c-index h2 { max-inline-size: none; }
