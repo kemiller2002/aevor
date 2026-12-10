@@ -144,15 +144,27 @@ const checkSourceOrder = (browser, origin, route, width) => async () =>
 // Shell and content share one container edge at wide widths (RSP-001/005).
 // In Forma's documentation layout the first column is the local navigation,
 // so that column, not the title in the middle column, carries the edge.
+// In the editorial masthead the wordmark is deliberately centred, so the
+// ruled navigation band carries the shell edge and the wordmark is checked
+// for centring instead.
 const checkAlignment = (browser, origin, route, width) => async () =>
   withPage(browser, { viewport: { width, height: 900 }, reducedMotion: "reduce" }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
-    const edges = await page.evaluate(() => Object.fromEntries(
-      [["brand", ".forma-site-header__brand"], ["content", document.querySelector("main .forma-doc") ? "main .forma-doc__nav" : "main h1"], ["footer", ".forma-site-footer__main > :first-child"], ["footerNote", ".forma-site-footer__note"]]
-        .map(([name, selector]) => [name, Math.round(document.querySelector(selector)?.getBoundingClientRect().left ?? -1)])));
+    const editorial = await page.evaluate(() => !!document.querySelector('.forma-site-header[data-forma-variant="editorial"]'));
+    const edges = await page.evaluate((editorial) => Object.fromEntries(
+      [["brand", editorial ? ".forma-site-header .forma-site-nav" : ".forma-site-header__brand"], ["content", document.querySelector("main .forma-doc") ? "main .forma-doc__nav" : "main h1"], ["footer", ".forma-site-footer__main > :first-child"], ["footerNote", ".forma-site-footer__note"]]
+        .map(([name, selector]) => [name, Math.round(document.querySelector(selector)?.getBoundingClientRect().left ?? -1)])), editorial);
     const values = Object.values(edges);
     const gutterOk = values.every((v) => v >= 16);
-    return [result("layout-shared-edge", route, `${width}px`, values.every((v) => Math.abs(v - values[0]) <= 1) && gutterOk, JSON.stringify(edges))];
+    const centring = editorial ? await page.evaluate(() => {
+      const mark = document.querySelector(".forma-site-header__brand .aevor-wordmark, .forma-site-header__brand").getBoundingClientRect();
+      const band = document.querySelector(".forma-site-header .forma-site-nav").getBoundingClientRect();
+      return { offset: Math.round((mark.left + mark.right) / 2 - (band.left + band.right) / 2) };
+    }) : null;
+    return [
+      result("layout-shared-edge", route, `${width}px`, values.every((v) => Math.abs(v - values[0]) <= 1) && gutterOk, JSON.stringify(edges)),
+      ...(centring ? [result("layout-masthead-centred", route, `${width}px`, Math.abs(centring.offset) <= 2, JSON.stringify(centring))] : []),
+    ];
   });
 
 export const layoutChecks = (browser, origin, route) => [

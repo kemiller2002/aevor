@@ -50,7 +50,7 @@ let routes =
       page "play/" "Explore the game | Aevor"
           "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game") (Some "The Game") None
       page "about/" "About Aevor | Aevor"
-          "Discover the purpose, setting and development of the Aevor tabletop roleplaying game." None None (Some "About Aevor") None
+          "Discover the purpose, setting and development of the Aevor tabletop roleplaying game." (Some "about/") (Some "About") (Some "About Aevor") None
       { Path = "404/"
         Source = "404.html"
         Output = "404.html"
@@ -122,9 +122,15 @@ let localNavigation root (route: Route) =
 {links}
 </ul></nav>"""
 
+// Editorial masthead (V02): an identity band with a dateline, the text
+// wordmark and the motto, then the primary navigation in its own ruled band.
+// Forma's editorial masthead variant (forma#224) owns the anatomy; the Aevor
+// identity layer (brand/identity.css) owns the lettering and rules.
 let header root route =
     let links = navigation |> List.map (navLink root route) |> String.concat "\n"
-    $"""<header class="forma-site-header"><div class="forma-site-header__inner"><div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="forma-site-header__tagline">A tabletop roleplaying game</p></div>
+    $"""<header class="forma-site-header" data-forma-variant="editorial"><div class="forma-site-header__inner">
+<p class="aevor-dateline"><span>A tabletop roleplaying game</span><span>The opening setting: Chicago, 1927</span></p>
+<div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="forma-site-header__tagline">Explore the familiar. Discover the extraordinary.</p></div>
 <nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
 {links}
 </ul></nav></div></header>"""
@@ -144,7 +150,7 @@ let footer root (route: Route) =
     $"""<footer class="forma-site-footer" data-forma-tone="surface">
 <div class="forma-site-footer__inner">
 <div class="forma-site-footer__main">
-<div class="forma-prose"><p class="forma-eyebrow">Aevor</p><p>An original tabletop roleplaying game of investigation, danger and discovery.</p><p>Explore the familiar. Discover the extraordinary.</p></div>
+<div class="forma-prose aevor-colophon"><p class="aevor-wordmark">Aevor</p><p>An original tabletop roleplaying game of investigation, danger and discovery.</p></div>
 <nav class="forma-site-footer__nav" aria-labelledby="footer-nav-title"><p class="forma-eyebrow" id="footer-nav-title">Explore Aevor</p><ul>
 {links}
 </ul></nav>

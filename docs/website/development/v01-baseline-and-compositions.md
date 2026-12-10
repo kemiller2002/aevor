@@ -83,3 +83,45 @@ This is a **decision made without owner guidance**. It is recorded as **OD-WEB-0
 
 - **Firefox and WebKit captures of the prototypes.** These have not been run locally; only Chromium is installed here.
 - **Forced-colors and screen-reader review of the prototypes.** Not executed. These will be run on the implemented pages instead.
+
+## 5. V02/V03 increment: editorial masthead, colophon and identity layer
+
+Status: **Implemented** and **Verified** in Chromium locally (941/941 acceptance checks). Three-browser CI and deployment are recorded in `checkpoints.md` when complete.
+
+### What changed
+
+**`generate.fsx`**
+- The header is emitted with `data-forma-variant="editorial"`. It has three parts:
+  - a dateline: "A tabletop roleplaying game" and "The opening setting: Chicago, 1927";
+  - the centred text wordmark with the motto beneath it;
+  - the primary navigation in its own ruled band.
+- About is now a primary destination. It is a real route, so the planned IA exposes it.
+- The footer leads with a colophon wordmark.
+
+**`brand/identity.css`** (the Aevor identity layer, replaceable as a whole)
+- Masthead: double brass rule; the masthead is static rather than sticky, and scroll padding is reset accordingly.
+- Labels: Source Sans 3 tracked capitals replace the platform monospace (interim for OD-WEB-007).
+- Sections: hairline section rules; statements set as italic display with a single hairline axis.
+- Controls: square typeset buttons.
+- Documentation layout: the subject index is set in the display face, and ruled panels replace boxed surfaces.
+- Forced-colors rule colours are handled.
+
+**PR #19 content** (World atlas, Chicago, Hidden knowledge and the Game learning guide) is merged into this branch.
+
+### Test changes (no coverage reduced)
+
+- **`layout-shared-edge`:** with the editorial masthead, the shell edge is measured on the ruled navigation band instead of the brand link.
+- **`layout-masthead-centred` (new):** checks that the wordmark is centred on that band, within 2 px.
+- **Two style fixes found by the existing checks:**
+  - `type-display-size-floor` caught Cormorant used below 20 px for the motto and the subject index. Both were raised to 20 px.
+  - `footer-preview-status` caught uppercase text-transform changing the footer note's rendered text. The transform was removed.
+
+### Captures
+
+The before/after captures are in `checkpoints/v02/`. The full set is 84 captures (6 routes × 7 widths × 2 themes), regenerated with `node tests/screenshots.mjs v02`.
+
+### Known shortcomings
+
+- At 320 px the masthead occupies about 290 px before content begins.
+- The homepage hero is preserved as instructed, so it keeps its left-weighted composition.
+- Theme selection (V07, forma#223) is not implemented, so no theme control is shown.
