@@ -177,21 +177,20 @@
       ],
       "description": "Responsive primary navigation.",
       "owner": "Forma",
-      "implementation": "forma-site-nav wraps without JavaScript; no compact menu (GAP-MKT-10 proposes a <details> variant above about seven links).",
-      "releasedVersion": "1.3.1",
-      "consumer": "Existing three destinations derived from generated route inventory; L01 candidate adds canonical tagline, explicit accessible home label and direct navigation tests. No local CSS or runtime.",
+      "implementation": "forma-site-nav wraps without JavaScript; Forma 1.4.0 editorial masthead (data-forma-variant=\"editorial\", data-forma-align=\"center\") composes an identity band above a navigation band, non-sticky. No compact menu (GAP-MKT-10).",
+      "releasedVersion": "1.4.0",
+      "consumer": "Generated route inventory (four primary destinations) in the Forma 1.4.0 editorial masthead, centred. Aevor identity.css adds identity only (dateline, double rule, wordmark, motto, ruled nav band).",
       "evidence": "browser-acceptance no-horizontal-overflow at 320-1920 px",
       "status": "available-consumed",
       "missing": [
-        "Compact menu when navigation grows (GAP-MKT-10)",
-        "Candidate explicit editorial two-tier header variant; v1.3.1 only provides wrapping flex header, not a confirmed rendered defect."
+        "Compact menu when navigation grows (GAP-MKT-10)"
       ],
       "upstream": [
         "Forma GAP-MKT-10",
         "https://github.com/kemiller2002/forma/issues/224"
       ],
       "acceptance": "Navigation usable at 320 px with all planned items.",
-      "verification": "Prior baseline passing with current items. L01 build and expanded browser tests pending CI.",
+      "verification": "Local Chromium acceptance 941/941 on Forma 1.4.0, including layout-masthead-centred; three-browser CI recorded in checkpoints.md.",
       "risks": [
         "Planned six-item navigation (player-acquisition-and-homepage.md) may need GAP-MKT-10."
       ]

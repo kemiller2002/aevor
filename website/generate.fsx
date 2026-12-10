@@ -38,7 +38,7 @@ type Route =
 
 type NavItem = { Label: string; Path: string }
 
-let formaVersion = "1.3.1"
+let formaVersion = "1.4.0"
 
 let page path title description section navLabel footerLabel localLabel =
     { Path = path
@@ -149,8 +149,9 @@ let localNavigation root (route: Route) =
 // identity layer (brand/identity.css) owns the lettering and rules.
 let header root route =
     let links = navigation |> List.map (navLink root route) |> String.concat "\n"
-    $"""<header class="forma-site-header" data-forma-variant="editorial"><div class="forma-site-header__inner">
+    $"""<header class="forma-site-header" data-forma-variant="editorial" data-forma-align="center">
 <p class="aevor-dateline"><span>A tabletop roleplaying game</span><span>The opening setting: Chicago, 1927</span></p>
+<div class="forma-site-header__inner">
 <div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="forma-site-header__tagline">Explore the familiar. Discover the extraordinary.</p></div>
 <nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
 {links}

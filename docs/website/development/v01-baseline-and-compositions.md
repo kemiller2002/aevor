@@ -146,3 +146,33 @@ Status: **Implemented** and **Verified** in Chromium locally (941/941). Three-br
 - Occult treatment (`brand/identity.css`): a petrol axis instead of brass; a hanging roman numeral left of the axis from 48rem (decorative, `aria-hidden`); italic display headings; the statement becomes an epigraph band, inverted ink in Archive and a petrol-tinted night ground in Midnight (an inverted parchment block glared on the dark page in the first capture); forced-colors borders.
 - Atlas pages keep the V04 contents index; further atlas treatments come with V09 (library and reference).
 - Evidence: `checkpoints/v05b/`.
+
+## 8. V06 increment: Game learning layout
+
+Status: **Implemented** and **Verified** in Chromium locally (941/941). CI and deployment are recorded in `checkpoints.md`.
+
+- The opening uses the shared `aevor-opening` axis.
+- The illustrative scene becomes a scene plate: double brass rules, a tinted ground, an italic display heading, and the four choices from the existing copy set as a dashed list (decorative dashes are hidden from assistive technology). No new rules or lore were added.
+- The three steps become an ordered list of lessons. The numerals 01–03 come from a CSS counter in the display face (hidden from assistive technology; the list itself conveys order), so the headings no longer carry "01." text. The heading ids are unchanged, so the learning-guide links still work.
+- First run: the choices were set in the display face, which broke the body-role contract (`type-roles`). They now use the body face in italic.
+- Evidence: `checkpoints/v06/`.
+
+## 9. Forma 1.4.0: the released editorial masthead
+
+Status: **Implemented** and **Verified** in Chromium locally (941/941). CI and deployment are recorded in `checkpoints.md`.
+
+Forma #224 was completed upstream on PR #227 (merge `a332bca`) and released as **v1.4.0**.
+
+Release hashes, checked against the downloaded files:
+- tgz sha256: `a629571421e8feb6a59ebede6025b80f1cb70b6811d9ed24df07b4620b9207b2`
+- `forma-marketing.css` sha256: `411505ecbb465521fb92598691079e592632d08d37b7eea79a346f1919e1174d`
+
+Aevor changes:
+- **Pins.** `build.sh`, `forma.lock` and `formaVersion` are at 1.4.0.
+- **Header attributes.** The header carries `data-forma-variant="editorial" data-forma-align="center"`.
+- **Rules now taken from Forma.** The interim Aevor rules are removed for the band grid, centring, non-sticky positioning and `html` scroll padding.
+- **Rules Aevor keeps.** These are identity only: the transparent ground, the dateline, the double brass rule, the display wordmark and motto, the ruled navigation band and the label typography.
+- **Dateline placement.** The dateline now sits in the header above `.forma-site-header__inner`, not inside Forma's grid, so the band areas stay intact.
+- **Not adopted yet.** The name custom properties (`--forma-site-header-name-*`) are not used yet, because the wordmark is styled by `.aevor-wordmark`, which the footer shares.
+
+Evidence: `checkpoints/forma-1.4.0/`.

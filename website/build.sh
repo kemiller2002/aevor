@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-version=1.3.1
+version=1.4.0
 archive="echelon-foundry-design-system-$version.tgz"
 url="https://github.com/kemiller2002/forma/releases/download/v$version"
 grep -qx "forma $version" forma.lock
 mkdir -p .build
 curl -fsSL --retry 3 "$url/$archive" -o ".build/$archive"
-printf '%s  %s\n' '18ca14fbb08d9fe09c233adbf2e712ecf05ea11a6a06418cd6ea37fb4ea27c04' ".build/$archive" | sha256sum -c -
+printf '%s  %s\n' 'a629571421e8feb6a59ebede6025b80f1cb70b6811d9ed24df07b4620b9207b2' ".build/$archive" | sha256sum -c -
 rm -rf .build/package dist
 tar -xzf ".build/$archive" -C .build
 mkdir -p dist/assets/forma dist/assets/brand

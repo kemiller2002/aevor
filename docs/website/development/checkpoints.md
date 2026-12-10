@@ -105,3 +105,13 @@ Forma's layout and type contracts are now enforced with 22 more browser checks p
   - `/world/`
   - `/world/chicago/`
   - `/world/hidden-knowledge/`
+
+## V05b: subject expressions and owner decisions (2026-12-10)
+
+**Status:** Implemented, Verified, Deployed. The overall direction is owner approved (OD-WEB-008, with refinement); this increment's individual treatment awaits visual review.
+
+- PR #21 merged as `cd49f74`, after three-browser CI run 48640786194 passed (Chromium, Firefox, WebKit).
+- Deploy run 48642265241 succeeded.
+- Live check: `/`, `/world/`, `/world/chicago/`, `/world/hidden-knowledge/`, `/play/` and `/about/` all return 200 with `noindex`.
+  - The World atlas and Chicago carry `data-aevor-expression="atlas"`.
+  - Hidden knowledge carries `data-aevor-expression="occult"` and the hanging numeral.
