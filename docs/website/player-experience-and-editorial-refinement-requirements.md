@@ -194,3 +194,11 @@ Record per requirement: ID, status, linked earlier requirement IDs, priority, de
 Proposed decisions to verify with owner as needed: compact masthead proportions and mobile reduction target, exact public dossier/adventure/card selection, playable encounter branch content and snapshot, final art selection, timing of return to hero. Reversible design refinements may proceed within existing approval boundaries; canon, rules, final branding, art publication, licensing and launch require their established separate approvals.
 
 No implementation, merge, deployment, creative approval or new rule approval is implied by recording these requirements.
+
+## 15. Mandatory implementation companions
+
+The new player experience requirements are accompanied by two implementation contracts:
+- [Forma-first layout, CSS and icon implementation contract](forma-layout-css-and-icon-contract.md): public layout ownership, responsive composition, concrete starting geometry, page-family mapping, CSS boundaries, icon demand register and release/asset-gate requirements.
+- [Player-facing copy and page-by-page implementation specification](player-facing-copy-and-page-specification.md): actual draft copy for shared shell, home modules, central six character dossiers, card examples, proposed starter introduction, encounter interface states, Library and Start Playing.
+
+Read both before implementing PX01–PX11. Treat proposed values and candidate component names as reviewable targets, not claims of existing released APIs. Do not implement generic layout in F# or JavaScript, invent content or expose incomplete routes. Extend Forma and its first-party icon registry when a demonstrated reusable gap exists, preserving the brand boundary. Existing requirements, owner decisions and release gates remain in force.
