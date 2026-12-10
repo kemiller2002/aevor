@@ -61,3 +61,17 @@ Interior pages pick up the identity but keep PR #11's thin copy: [World, Midnigh
 ## L01/L02 — Shared shell progression (2026-12-08)
 
 L01 merged in PR #15. [Pre-merge CI](https://github.com/kemiller2002/aevor/actions/runs/47970235395) passed build and Chromium/Firefox/WebKit; deploy skipped for PR. Main run was in progress when L02 began. See [L01 record](l01-header-navigation.md). L02 candidate: [footer implementation and evidence requirements](l02-footer-navigation.md). Visual review and new CI results pending.
+
+---
+
+## L03 / L04: layout system and typography (2026-12-10)
+
+Forma's layout and type contracts are now enforced with 22 more browser checks per route, and the candidate fonts are evaluated in a development-only specimen. There is no new CSS and no change to page content. Details, requirement matrix and findings: [l03-l04-layout-typography.md](l03-l04-layout-typography.md).
+
+| Specimen, Midnight, 390 px | Specimen, Archive, 1440 px |
+|---|---|
+| ![Typography specimen, dark, 390 px](checkpoints/l03-l04/specimen--dark--390.png) | ![Typography specimen, light, 1440 px](checkpoints/l03-l04/specimen--light--1440.png) |
+
+**Verification.** CI run 48579616848: 543/543 checks in each of Chromium 153, Firefox 155 and WebKit 26.6.
+
+**Not done: creative or typography approval.** The fonts and metadata face await OD-WEB-004 and OD-WEB-007.

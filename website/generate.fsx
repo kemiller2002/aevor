@@ -19,13 +19,14 @@ type Route =
       Section: string option  // primary navigation item that is current
       NavLabel: string option // present only for an implemented primary destination
       FooterLabel: string option // present only for an implemented footer destination
+      LocalLabel: string option // visible only in the corresponding editorial section
       Indexable: bool }
 
 type NavItem = { Label: string; Path: string }
 
 let formaVersion = "1.3.1"
 
-let page path title description section navLabel footerLabel =
+let page path title description section navLabel footerLabel localLabel =
     { Path = path
       Source = Path.Combine(path, "content.html")
       Output = Path.Combine(path, "index.html")
@@ -34,17 +35,22 @@ let page path title description section navLabel footerLabel =
       Section = section
       NavLabel = navLabel
       FooterLabel = footerLabel
+      LocalLabel = localLabel
       Indexable = true }
 
 let routes =
     [ page "" "Aevor | The world is stranger than you know"
-          "A tabletop roleplaying game of adventure, mystery and extraordinary realities." (Some "") (Some "Home") (Some "Home")
+          "A tabletop roleplaying game of adventure, mystery and extraordinary realities." (Some "") (Some "Home") (Some "Home") None
       page "world/" "Discover the world | Aevor"
-          "Explore the initial setting of Aevor and its extraordinary possibilities." (Some "world/") (Some "The World") (Some "The World")
+          "Explore the initial setting of Aevor and its extraordinary possibilities." (Some "world/") (Some "The World") (Some "The World") (Some "World atlas")
+      page "world/chicago/" "Chicago, 1927 | Aevor"
+          "The opening setting of Aevor: a familiar city and the people who investigate its mysteries." (Some "world/") None None (Some "Chicago, 1927")
+      page "world/hidden-knowledge/" "Hidden knowledge | Aevor"
+          "Discover why understanding and practicing the extraordinary are different in Aevor." (Some "world/") None None (Some "Hidden knowledge")
       page "play/" "Explore the game | Aevor"
-          "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game") (Some "The Game")
+          "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game") (Some "The Game") None
       page "about/" "About Aevor | Aevor"
-          "Discover the purpose, setting and development of the Aevor tabletop roleplaying game." None None (Some "About Aevor")
+          "Discover the purpose, setting and development of the Aevor tabletop roleplaying game." (Some "about/") (Some "About") (Some "About Aevor") None
       { Path = "404/"
         Source = "404.html"
         Output = "404.html"
@@ -53,6 +59,7 @@ let routes =
         Section = None
         NavLabel = None
         FooterLabel = None
+        LocalLabel = None
         Indexable = false } ]
 
 // Only real, generated routes can appear in the shared navigation.
@@ -99,9 +106,31 @@ let navLink root (route: Route) (item: NavItem) =
         else ""
     $"<li><a class=\"forma-site-nav__link\" href=\"{root}{item.Path}\"{currentAttr}>{encode item.Label}</a></li>"
 
+// Each published editorial section owns its own table of contents, generated
+// from implemented routes. This is not another independent navigation model.
+let localNavigation root (route: Route) =
+    let links =
+        routes
+        |> List.filter (fun item -> item.Section = route.Section)
+        |> List.choose (fun item ->
+            item.LocalLabel |> Option.map (fun label ->
+                let current = if item.Path = route.Path then " aria-current=\"page\"" else ""
+                $"<li><a href=\"{root}{item.Path}\"{current}>{encode label}</a></li>"))
+        |> String.concat "\n"
+    if String.IsNullOrWhiteSpace links then ""
+    else $"""<nav class="forma-doc__nav" aria-label="World atlas"><p class="forma-eyebrow forma-doc__heading">World atlas</p><ul>
+{links}
+</ul></nav>"""
+
+// Editorial masthead (V02): an identity band with a dateline, the text
+// wordmark and the motto, then the primary navigation in its own ruled band.
+// Forma's editorial masthead variant (forma#224) owns the anatomy; the Aevor
+// identity layer (brand/identity.css) owns the lettering and rules.
 let header root route =
     let links = navigation |> List.map (navLink root route) |> String.concat "\n"
-    $"""<header class="forma-site-header"><div class="forma-site-header__inner"><div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name">Aevor</span></a><p class="forma-site-header__tagline">A tabletop roleplaying game</p></div>
+    $"""<header class="forma-site-header" data-forma-variant="editorial"><div class="forma-site-header__inner">
+<p class="aevor-dateline"><span>A tabletop roleplaying game</span><span>The opening setting: Chicago, 1927</span></p>
+<div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="forma-site-header__tagline">Explore the familiar. Discover the extraordinary.</p></div>
 <nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
 {links}
 </ul></nav></div></header>"""
@@ -121,7 +150,7 @@ let footer root (route: Route) =
     $"""<footer class="forma-site-footer" data-forma-tone="surface">
 <div class="forma-site-footer__inner">
 <div class="forma-site-footer__main">
-<div class="forma-prose"><p class="forma-eyebrow">Aevor</p><p>An original tabletop roleplaying game of investigation, danger and discovery.</p><p>Explore the familiar. Discover the extraordinary.</p></div>
+<div class="forma-prose aevor-colophon"><p class="aevor-wordmark">Aevor</p><p>An original tabletop roleplaying game of investigation, danger and discovery.</p></div>
 <nav class="forma-site-footer__nav" aria-labelledby="footer-nav-title"><p class="forma-eyebrow" id="footer-nav-title">Explore Aevor</p><ul>
 {links}
 </ul></nav>
@@ -134,7 +163,8 @@ let robots route =
 
 let render route (content: string) =
     let root = rootFor route
-    let body = content.Replace("{{root}}", root).Trim()
+    let body = content.Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
+    let layout = if route.Section = Some "world/" || route.Section = Some "play/" then "documentation" else "marketing"
     $"""<!doctype html>
 <html lang="en" data-forma-brand="aevor">
 <head>
@@ -148,8 +178,9 @@ let render route (content: string) =
 <link rel="stylesheet" href="{root}assets/fonts/fonts.css">
 <link rel="stylesheet" href="{root}assets/forma/forma-marketing.css">
 <link rel="stylesheet" href="{root}assets/brand/aevor.css">
+<link rel="stylesheet" href="{root}assets/brand/identity.css">
 </head>
-<body class="forma-site" data-forma-layout="marketing">
+<body class="forma-site" data-forma-layout="{layout}">
 <a class="forma-skip-link" href="#main-content">Skip to main content</a>
 {header root route}
 <main class="forma-site__main" id="main-content" tabindex="-1">
@@ -176,7 +207,7 @@ let routeInventory (written: Route list) =
        routes =
         written
         |> List.map (fun r ->
-            {| path = r.Path; output = r.Output.Replace('\\', '/'); title = r.Title; section = r.Section; navigationLabel = r.NavLabel; footerLabel = r.FooterLabel; indexable = r.Indexable && isRelease |}) |}
+            {| path = r.Path; output = r.Output.Replace('\\', '/'); title = r.Title; section = r.Section; navigationLabel = r.NavLabel; footerLabel = r.FooterLabel; localLabel = r.LocalLabel; indexable = r.Indexable && isRelease |}) |}
 
 match fsi.CommandLineArgs |> Array.toList with
 | [ _; pagesDir; distDir ] ->

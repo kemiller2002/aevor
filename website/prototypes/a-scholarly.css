@@ -1,0 +1,72 @@
+/* Direction A: scholarly editorial. A journal of record: a centred masthead,
+   small-caps navigation, hairline column rules and a lettered contents list. */
+.aevor-a {
+  --a-rule: color-mix(in srgb, var(--forma-color-accent-primary) 55%, transparent);
+  --a-hair: color-mix(in srgb, var(--forma-color-text-primary) 18%, transparent);
+}
+
+/* Masthead */
+.aevor-a .aevor-masthead { position: static; border-block-end: 0; background: transparent; }
+.aevor-a .aevor-masthead .forma-site-header__inner {
+  display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 0; padding-block: 1.25rem 0;
+  border-block-start: 3px double var(--a-rule);
+}
+.aevor-a .aevor-masthead__identity { display: grid; justify-items: center; gap: 0.35rem; text-align: center; inline-size: 100%; padding-block: 0.75rem 1.1rem; }
+.aevor-a .aevor-masthead__dateline {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1.5rem; inline-size: 100%; max-inline-size: none; margin: 0;
+  font-family: var(--forma-type-family-body); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-text-secondary);
+}
+.aevor-wordmark {
+  font-family: var(--forma-type-family-display); font-weight: 500; text-transform: uppercase;
+  letter-spacing: 0.32em; margin-inline-end: -0.32em; line-height: 1; color: var(--forma-color-text-heading);
+}
+.aevor-a .aevor-masthead .aevor-wordmark { font-size: clamp(2.75rem, 9vw, 6.5rem); }
+.aevor-a .forma-site-header__brand { text-decoration: none; }
+.aevor-a .aevor-masthead__motto { margin: 0; max-inline-size: none; font-family: var(--forma-type-family-display); font-style: italic; font-size: 1.15rem; color: var(--forma-color-text-secondary); }
+.aevor-a .aevor-masthead__nav { inline-size: 100%; border-block: 1px solid var(--a-hair); }
+.aevor-a .aevor-masthead__nav .forma-site-nav__list { justify-content: center; gap: 0 clamp(0.5rem, 3vw, 2.5rem); }
+.aevor-a .aevor-masthead__nav .forma-site-nav__link { font-variant-caps: all-small-caps; letter-spacing: 0.12em; font-size: 1.05rem; font-weight: 600; }
+
+/* Section title */
+.aevor-a main { padding-block-start: clamp(2.5rem, 6vw, 4.5rem); }
+.aevor-a-section-title { text-align: center; display: grid; justify-items: center; gap: 0.5rem; padding-block-end: clamp(2rem, 5vw, 3.5rem); border-block-end: 1px solid var(--a-hair); }
+.aevor-a-section-title h1 { max-inline-size: none; font-size: clamp(2.6rem, 6vw, 4.75rem); font-weight: 500; }
+.aevor-kicker, .aevor-label {
+  margin: 0; font-family: var(--forma-type-family-body); font-size: 0.78rem; font-weight: 600;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--forma-color-accent-primary);
+}
+.aevor-deck { margin: 0; max-inline-size: 34ch; font-family: var(--forma-type-family-display); font-style: italic; font-size: clamp(1.25rem, 2.2vw, 1.6rem); color: var(--forma-color-text-primary); }
+
+/* Front page: feature plus contents */
+.aevor-a-front { display: grid; gap: clamp(2rem, 4vw, 3.5rem); padding-block: clamp(2rem, 5vw, 3.5rem); border-block-end: 1px solid var(--a-hair); }
+@media (width >= 60rem) { .aevor-a-front { grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr); } .aevor-a-contents { border-inline-start: 1px solid var(--a-hair); padding-inline-start: clamp(1.5rem, 3vw, 2.5rem); } }
+.aevor-a-feature h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); max-inline-size: 20ch; margin-block: 0.5rem 1.25rem; font-weight: 500; }
+.aevor-a-columns { column-gap: 2.5rem; column-rule: 1px solid var(--a-hair); }
+@media (width >= 48rem) { .aevor-a-columns { columns: 2; } }
+.aevor-a-columns p { color: var(--forma-color-text-primary); max-inline-size: none; break-inside: avoid-column; }
+.aevor-dropcap::first-letter { float: left; font-family: var(--forma-type-family-display); font-size: 4.1em; line-height: 0.8; padding: 0.08em 0.1em 0 0; color: var(--forma-color-accent-primary); }
+.aevor-a-continue { margin-block-start: 1rem; font-weight: 600; }
+.aevor-a-contents ol { list-style: none; margin: 1rem 0 0; padding: 0; }
+.aevor-a-contents li + li { margin: 0; border-block-start: 1px solid var(--a-hair); }
+.aevor-a-contents a { display: grid; grid-template-columns: 2.5rem 1fr; gap: 0.15rem 0.75rem; padding-block: 1rem; text-decoration: none; color: var(--forma-color-text-primary); }
+.aevor-a-contents a:hover .aevor-a-contents__title { text-decoration: underline; }
+.aevor-a-contents__no { grid-row: span 2; font-family: var(--forma-type-family-display); font-size: 1.6rem; color: var(--forma-color-accent-primary); line-height: 1; }
+.aevor-a-contents__title { font-family: var(--forma-type-family-display); font-size: 1.45rem; color: var(--forma-color-text-heading); line-height: 1.15; }
+.aevor-a-contents__desc { font-size: 0.95rem; color: var(--forma-color-text-secondary); }
+
+/* Departments: three columns divided by hairlines, not cards */
+.aevor-a-departments { display: grid; gap: 2rem; padding-block: clamp(2rem, 5vw, 3.5rem); }
+@media (width >= 60rem) { .aevor-a-departments { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; } .aevor-a-departments > * { padding-inline: 2rem; } .aevor-a-departments > * + * { border-inline-start: 1px solid var(--a-hair); } .aevor-a-departments > :first-child { padding-inline-start: 0; } }
+.aevor-a-departments h2 { font-size: clamp(1.5rem, 2.2vw, 1.9rem); margin-block: 0.5rem 0.75rem; font-weight: 500; }
+.aevor-a-note blockquote { margin: 0.75rem 0; padding: 0; border: 0; font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-style: italic; line-height: 1.2; }
+.aevor-a-note__meta { font-size: 0.95rem; }
+
+/* Colophon footer */
+.aevor-a .aevor-colophon { background: transparent; border-block-start: 3px double var(--a-rule); }
+.aevor-a .aevor-colophon .forma-site-footer__inner { display: grid; justify-items: center; text-align: center; gap: 0.75rem; }
+.aevor-wordmark--small { font-size: 1.6rem; margin: 0; }
+.aevor-colophon__line { margin: 0; font-family: var(--forma-type-family-display); font-style: italic; font-size: 1.15rem; }
+.aevor-colophon__nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.5rem; list-style: none; padding: 0; margin: 0; }
+.aevor-colophon__nav li + li { margin: 0; }
+.aevor-colophon__nav a { display: inline-block; padding-block: 0.6rem; }
+.aevor-colophon__status { margin: 0; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--forma-color-text-secondary); }

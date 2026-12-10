@@ -79,6 +79,12 @@ jobs:
         env:
           BROWSER: ${{ matrix.browser }}
         run: node screenshots.mjs ci
+      - name: Typography specimen, development only (${{ matrix.browser }})
+        if: always()
+        working-directory: website/tests
+        env:
+          BROWSER: ${{ matrix.browser }}
+        run: node specimen.mjs
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:

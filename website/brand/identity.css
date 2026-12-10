@@ -1,0 +1,169 @@
+/* Aevor identity layer: direction A, scholarly editorial (V01, OD-WEB-008).
+
+   Forma owns the shell anatomy, focus, targets, theme roles and layout
+   regions. This brand-owned layer sets only Aevor's lettering, rules and
+   editorial rhythm. It is unlayered so it wins over Forma's @layer rules.
+   It is replaceable as a whole: prototypes B and C are alternative layers.
+
+   Interim choices pending owner decisions:
+   - Labels use Source Sans 3 tracked capitals rather than the platform
+     monospace (OD-WEB-007; forma#225 proposes a label family token).
+   - The wordmark is provisional text lettering, not a logo (OD-WEB-006). */
+
+:root {
+  --aevor-rule: color-mix(in srgb, var(--forma-color-accent-primary) 70%, transparent);
+  --aevor-hair: color-mix(in srgb, var(--forma-color-text-primary) 16%, transparent);
+  --aevor-label-family: var(--forma-type-family-body);
+}
+
+/* Wordmark -------------------------------------------------------------- */
+.aevor-wordmark {
+  display: block;
+  font-family: var(--forma-type-family-display);
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--forma-color-text-heading);
+  /* Tracking adds trailing space after the last letter; pull it back so the
+     word is optically centred. */
+  margin-inline-end: -0.32em;
+}
+
+/* Masthead (editorial variant) ------------------------------------------ */
+/* The masthead is tall, so it scrolls away instead of staying sticky. Forma
+   1.3.1 predates the editorial variant (forma#224); these rules cover it until
+   the released variant is consumed. */
+.forma-site-header[data-forma-variant="editorial"] {
+  position: static;
+  background: transparent;
+  border-block-end: 0;
+}
+:where(html):has(.forma-site-header[data-forma-variant="editorial"]) { scroll-padding-block-start: 1rem; }
+
+.forma-site-header[data-forma-variant="editorial"] .forma-site-header__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: 0;
+  padding-block: 1rem 0;
+  border-block-start: 3px double var(--aevor-rule);
+}
+
+.aevor-dateline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 2rem;
+  inline-size: 100%;
+  max-inline-size: none;
+  margin: 0 0 1rem;
+  font-family: var(--aevor-label-family);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--forma-color-text-secondary);
+}
+@media (width < 40rem) { .aevor-dateline { justify-content: center; text-align: center; } }
+
+.forma-site-header[data-forma-variant="editorial"] .forma-site-header__identity {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  padding-block-end: 1.25rem;
+  text-align: center;
+}
+.forma-site-header[data-forma-variant="editorial"] .forma-site-header__brand { text-decoration: none; color: inherit; }
+.forma-site-header[data-forma-variant="editorial"] .aevor-wordmark { font-size: clamp(2.75rem, 9vw, 6.5rem); }
+.forma-site-header[data-forma-variant="editorial"] .forma-site-header__tagline {
+  display: block;
+  max-inline-size: none;
+  font-family: var(--forma-type-family-display);
+  font-style: italic;
+  font-size: clamp(1.25rem, 1.6vw, 1.4rem);
+  color: var(--forma-color-text-secondary);
+}
+
+.forma-site-header[data-forma-variant="editorial"] .forma-site-nav {
+  inline-size: 100%;
+  border-block: 1px solid var(--aevor-hair);
+}
+.forma-site-header[data-forma-variant="editorial"] .forma-site-nav__list { justify-content: center; gap: 0 clamp(0.25rem, 2vw, 2rem); }
+.forma-site-header[data-forma-variant="editorial"] .forma-site-nav__link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Labels ---------------------------------------------------------------- */
+.forma-eyebrow,
+.forma-callout__label {
+  font-family: var(--aevor-label-family);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--forma-color-accent-primary);
+}
+
+/* Editorial rhythm ------------------------------------------------------ */
+.forma-site__main h1,
+.forma-site__main h2 { font-weight: 500; }
+
+/* Sections are separated by hairline rules, not by boxes. */
+.forma-site__main > .forma-section + .forma-section { border-block-start: 1px solid var(--aevor-hair); }
+
+.forma-statement {
+  border-block-start: 0;
+  border-inline-start: 1px solid var(--aevor-rule);
+  padding-block: 0;
+  padding-inline-start: clamp(1rem, 2vw, 1.5rem);
+  font-style: italic;
+}
+
+/* A label sits directly over the heading it introduces. */
+.forma-eyebrow + :is(h1, h2, h3) { margin-block-start: 0.35rem; }
+
+/* Step numbers are set as lining label figures, not monospace. */
+.forma-steps > li::before {
+  font-family: var(--aevor-label-family);
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--forma-color-accent-primary);
+}
+
+/* Buttons read as typeset links, not app controls. */
+.forma-button {
+  border-radius: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Documentation layout (World atlas, the game guide) -------------------- */
+/* The local navigation is an index of subjects set in the display face. */
+.forma-doc__nav :where(a) {
+  font-family: var(--forma-type-family-display);
+  font-size: 1.25rem;
+}
+.forma-doc__aside .forma-statement { font-size: 1.35rem; margin-block: 0 1.5rem; }
+.forma-doc__content .forma-section h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
+.forma-doc__content > header h1 { font-size: clamp(2.5rem, 5vw, 4.25rem); }
+
+/* Surface-toned sections inside an article are ruled panels, not cards. */
+.forma-doc__content .forma-section[data-forma-tone="surface"] {
+  border-block: 1px solid var(--aevor-rule);
+  border-radius: 0;
+}
+
+/* Footer colophon -------------------------------------------------------- */
+.forma-site-footer { border-block-start: 3px double var(--aevor-rule); }
+.aevor-colophon .aevor-wordmark { font-size: 1.6rem; margin-block-end: 0.75rem; }
+.forma-site-footer__note {
+  font-family: var(--aevor-label-family);
+  letter-spacing: 0.04em;
+}
+
+@media (forced-colors: active) {
+  .forma-site-header[data-forma-variant="editorial"] .forma-site-header__inner,
+  .forma-site-footer { border-block-start-color: CanvasText; }
+}
