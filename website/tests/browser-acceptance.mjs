@@ -117,7 +117,7 @@ const checkNavigation = (browser, origin, routes, route, width, theme) =>
     const checks = [
       result("header-brand-home", route, context, await brand.count() === 1 && await brand.isVisible()),
       result("header-real-destinations", route, context, state.length === expected.length && new Set(state.map((s) => s.href)).size === state.length && state.every((s, i) => s.href === expected[i] && routes.includes(info.navigation[i].path) && s.label === info.navigation[i].label), JSON.stringify(state)),
-      result("header-current-page", route, context, current.length === 1 && current[0].href === pageUrl(origin, expectedSection) && current[0].current === (expectedSection === route ? "page" : "true") && current[0].underlined, JSON.stringify(current)),
+      result("header-current-page", route, context, expectedSection == null ? current.length === 0 : current.length === 1 && current[0].href === pageUrl(origin, expectedSection) && current[0].current === (expectedSection === route ? "page" : "true") && current[0].underlined, JSON.stringify(current)),
       result("header-visible-touch-targets", route, context, state.every((s) => s.visible && s.width >= 44 && s.height >= 44 && s.left >= 0 && s.right <= width), JSON.stringify(state)),
     ];
     for (let i = 0; i < state.length; i++) {
@@ -133,6 +133,52 @@ const checkNavigation = (browser, origin, routes, route, width, theme) =>
     if (route !== "") {
       await page.goBack({ waitUntil: "load" });
       checks.push(result("header-browser-back", route, context, page.url() === initial));
+    }
+    return checks;
+  });
+
+// L02: inspect actual footer composition and exercise all destinations,
+// including the secondary-only route and the branded error page.
+const checkFooter = (browser, origin, route, width, theme) =>
+  withPage(browser, { javaScriptEnabled: false, colorScheme: theme, viewport: { width, height: 900 } }, async (page) => {
+    const context = `${width}px / ${theme} / no script`;
+    const initial = pageUrl(origin, route);
+    const response = await page.goto(initial, { waitUntil: "load" });
+    const footer = page.getByRole("contentinfo");
+    const nav = footer.getByRole("navigation", { name: "Explore Aevor", exact: true });
+    const links = nav.getByRole("link");
+    const info = JSON.parse(await readFile(new URL("../dist/build-info.json", import.meta.url), "utf8"));
+    const expected = info.footerNavigation.map((item) => ({ href: pageUrl(origin, item.path), label: item.label }));
+    const state = await footer.evaluate((element) => {
+      const style = getComputedStyle(element);
+      const rect = element.getBoundingClientRect();
+      return { tone: element.getAttribute("data-forma-tone"), background: style.backgroundColor,
+        width: rect.width, text: element.innerText, links: [...element.querySelectorAll("nav a[href]")].map((a) => {
+          const box = a.getBoundingClientRect();
+          return { href: a.href, label: a.textContent.trim(), current: a.getAttribute("aria-current"),
+            width: box.width, height: box.height, left: box.left, right: box.right };
+        }) };
+    });
+    const current = state.links.filter((item) => item.current === "page");
+    const currentExpected = expected.some((item) => item.href === initial);
+    const checks = [
+      result("footer-landmark", route, context, await footer.count() === 1 && await nav.count() === 1 && await nav.isVisible()),
+      result("footer-real-destinations", route, context, state.links.length === expected.length && new Set(state.links.map((s) => s.href)).size === expected.length && state.links.every((s, i) => s.href === expected[i].href && s.label === expected[i].label), JSON.stringify(state.links)),
+      result("footer-current-page", route, context, currentExpected ? current.length === 1 && current[0].href === initial : current.length === 0),
+      result("footer-adaptive-surface", route, context, state.tone === "surface" && state.background !== expectedSurface[theme === "dark" ? "light" : "dark"], state.background),
+      result("footer-reflow-targets", route, context, state.width <= width && state.links.every((s) => s.width >= 24 && s.height >= 24 && s.left >= 0 && s.right <= width), JSON.stringify(state.links)),
+      result("footer-preview-status", route, context, info.release ? !state.text.includes("Development preview") : state.text.includes("Development preview") && state.text.includes("Rules and setting are not yet published")),
+      result("footer-source-page", route, context, response?.status() === (route === "no-such-page/" ? 404 : 200)),
+    ];
+    for (let i = 0; i < state.links.length; i++) {
+      await links.nth(i).focus();
+      const focused = await links.nth(i).evaluate((a) => document.activeElement === a);
+      // Activate from the keyboard. The site uses smooth scrolling, so a
+      // pointer click issued while focus() is still scrolling the footer
+      // into view never sees a stable element in Chromium or WebKit.
+      await Promise.all([page.waitForURL(expected[i].href, { waitUntil: "load" }), links.nth(i).press("Enter")]);
+      checks.push(result("footer-link-navigation", route, context, focused && page.url() === expected[i].href, expected[i].href));
+      await page.goto(initial, { waitUntil: "load" });
     }
     return checks;
   });
@@ -160,13 +206,14 @@ const checksFor = (browser, origin, routes) => (route) => [
   () => checkNoScript(browser, origin, route),
   () => checkReducedMotion(browser, origin, route),
   ...[320, 1440].flatMap((width) => themes.map((theme) => () => checkNavigation(browser, origin, routes, route, width, theme))),
+  ...[320, 1440].flatMap((width) => themes.map((theme) => () => checkFooter(browser, origin, route, width, theme))),
 ];
 
 const main = async () => {
   const server = await startServer();
   const browser = await playwright[browserName].launch();
   const routes = await discoverRoutes();
-  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, routes)), () => checkNotFound(browser, server.origin)]);
+  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, routes)), () => checkNotFound(browser, server.origin), ...themes.map((theme) => () => checkFooter(browser, server.origin, "no-such-page/", 320, theme))]);
   await browser.close();
   await server.close();
   const failures = results.filter((r) => !r.ok);

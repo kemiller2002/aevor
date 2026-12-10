@@ -55,3 +55,9 @@ Interior pages pick up the identity but keep PR #11's thin copy: [World, Midnigh
 - WEB-ID-019 (three homepage composition studies) not yet delivered; the current homepage is closest to the mystery-led direction.
 
 **Not done: creative approval, publication, public release.** Fonts, copy, wordmark and composition are candidates for owner review.
+
+---
+
+## L01/L02 — Shared shell progression (2026-12-08)
+
+L01 merged in PR #15. [Pre-merge CI](https://github.com/kemiller2002/aevor/actions/runs/47970235395) passed build and Chromium/Firefox/WebKit; deploy skipped for PR. Main run was in progress when L02 began. See [L01 record](l01-header-navigation.md). L02 candidate: [footer implementation and evidence requirements](l02-footer-navigation.md). Visual review and new CI results pending.

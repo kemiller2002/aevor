@@ -49,9 +49,17 @@ let linkFailures relative (html: string) =
 
 let pageFailures relative =
     let html = File.ReadAllText(Path.Combine(root, relative))
-    let expectedCurrent = if relative = "404.html" then 0 else 1
+    let route = buildInfo.GetProperty("routes").EnumerateArray() |> Seq.find (fun r -> r.GetProperty("output").GetString() = relative)
+    let hasSection = route.GetProperty("section").ValueKind = JsonValueKind.String
+    let hasFooter = route.GetProperty("footerLabel").ValueKind = JsonValueKind.String
+    let primaryNav = firstGroup "(?s)<nav class=\"forma-site-nav\"[^>]*>(.*?)</nav>" html
+    let footerNav = firstGroup "(?s)<nav class=\"forma-site-footer__nav\"[^>]*>(.*?)</nav>" html
+    let expectedCurrent = if hasSection then 1 else 0
+    let expectedFooter = if hasFooter then 1 else 0
     [ if count "<h1[ >]" html <> 1 then $"{relative}: expected one h1"
-      if count "aria-current=\"page\"" html <> expectedCurrent then $"{relative}: expected {expectedCurrent} current navigation link(s)"
+      if String.IsNullOrWhiteSpace primaryNav || String.IsNullOrWhiteSpace footerNav then $"{relative}: missing primary or footer navigation"
+      if count "aria-current=\"(page|true)\"" primaryNav <> expectedCurrent then $"{relative}: expected {expectedCurrent} current primary navigation link(s)"
+      if count "aria-current=\"page\"" footerNav <> expectedFooter then $"{relative}: expected {expectedFooter} current footer navigation link(s)"
       if not (html.Contains "href=\"#main-content\"" && html.Contains "id=\"main-content\"") then $"{relative}: missing skip link target"
       if not (html.Contains "<html lang=\"en\"") then $"{relative}: missing document language"
       if html.Contains "<script" then $"{relative}: static pages must not require script"
