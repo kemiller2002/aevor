@@ -86,8 +86,8 @@ This is not creative approval.
 
 | Requirement | Evidence | Status |
 |---|---|---|
-| RSP-001 shared widths, measure, gutter, rhythm through Forma | Forma layout tokens only; `layout-shared-edge` at 1440/1920px; `type-reading-measure` | Implemented; verified locally in Chromium, CI pending |
-| RSP-002 widths 320–1920, zoom/reflow, text spacing, long headings, missing optional content | existing width matrix plus `layout-page-zoom`, `layout-text-200`, `layout-text-spacing`, `layout-long-content`, `layout-missing-optional` | Implemented; verified locally in Chromium, CI pending |
+| RSP-001 shared widths, measure, gutter, rhythm through Forma | Forma layout tokens only; `layout-shared-edge` at 1440/1920px; `type-reading-measure` | Verified in CI (three browsers) |
+| RSP-002 widths 320–1920, zoom/reflow, text spacing, long headings, missing optional content | existing width matrix plus `layout-page-zoom`, `layout-text-200`, `layout-text-spacing`, `layout-long-content`, `layout-missing-optional` | Verified in CI (three browsers) |
 | RSP-003 reflow keeps source order; tables scroll in a labelled region | `layout-source-order` at 320/1440px; specimen table in a labelled `forma-bounded-overflow` region | Implemented for current routes; local navigation not yet present (L06/L07) |
 | RSP-004 shared foundations, composition varies by purpose | foundations shared; interior pages still repeat hero plus prose | Partial; L05 |
 | RSP-005 negative space, focal points, alignment | shared-edge check; review above notes the empty right half | Partial; L05 |
@@ -95,7 +95,7 @@ This is not creative approval.
 | TYP-001 semantic hierarchy (brand … control labels) | role table above; `type-heading-order`, `type-roles` | Implemented. Caption is not available: Forma has no marketing figure (GAP-MKT-06) |
 | TYP-002 evaluate candidates for long-form, tables, numerals, small screens; licences and fallbacks | font evaluation above; specimen; `type-font-fallback`; licences unchanged | Implemented; owner approval pending (OD-WEB-004, OD-WEB-007) |
 | TYP-003 deliberate type, no all-caps body, readable without texture or colour | `type-no-caps-body`, `type-body-size`, `type-body-leading`, `type-display-size-floor`; uppercase only on the 12px eyebrow metadata role | Implemented |
-| QA-002 build, static checks, three-browser matrix, axe, screenshots | unchanged pipeline plus the new checks; local Chromium 543/543 | CI pending |
+| QA-002 build, static checks, three-browser matrix, axe, screenshots | unchanged pipeline plus the new checks; CI run 48579616848: 543/543 in Chromium 153, Firefox 155 and WebKit 26.6 | Verified |
 | QA-003 zoom, text spacing, reduced motion, font failure | as above; reduced motion already checked | Implemented. Manual screen-reader and real mobile Safari tests remain outstanding (GAP-WEB-005) |
 | QA-006 no fake controls, no unapproved assets, no invented rules | specimen is development only and outside `dist`; numerals labelled as a type sample; artwork gate unchanged | Verified locally |
 
@@ -103,9 +103,10 @@ This is not creative approval.
 
 - `website/build.sh` passed: 5 routes generated and verified.
 - Local Chromium 153 acceptance: **543/543 checks** across 4 routes. Before the checks were corrected, 535 ran and 8 failed: statements had been classified as body text, and text-200 had measured the fluid lead. Both were check errors, not site defects. They are recorded under findings below.
-- Firefox and WebKit run in CI only, because this container has only Chromium installed.
+- CI run [48579616848](https://github.com/kemiller2002/aevor/actions/runs/48579616848) on PR #18: **543/543 in each of Chromium 153.0.8010.12, Firefox 155.0 and WebKit 26.6**. The specimen captures and `roles.json` are in each `aevor-website-evidence-*` artifact.
+- The first CI run failed `layout-text-200`: 1 route in Chromium and all 8 route/width combinations in WebKit, reading body copy at 1.0×. The cause was a stale computed style read straight after the test injected its style; the settled page was correct (reproduced locally in 7 of 40 Chromium loads). The check now waits for the style to take effect, up to 5 s, and still fails if it never does (60/60 local runs). The text-spacing check also now confirms the override is applied before it can pass.
 
 Findings recorded as gaps rather than failures:
 - Under text-only 200% at 1280px, body copy doubles (2.0×), the fluid lead grows 1.62× and the page title 1.27×. At 320px the lead reaches 2.0× and the title 1.69×. Full-page zoom scales everything and passes at both 640 and 320px (GAP-WEB-008).
 
-Next: CI evidence in Firefox and WebKit, then L05 (section landing composition) using these foundations.
+Next: L05 (section landing composition) using these foundations.

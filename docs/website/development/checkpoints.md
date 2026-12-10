@@ -72,6 +72,6 @@ Forma's layout and type contracts are now enforced with 22 more browser checks p
 |---|---|
 | ![Typography specimen, dark, 390 px](checkpoints/l03-l04/specimen--dark--390.png) | ![Typography specimen, light, 1440 px](checkpoints/l03-l04/specimen--light--1440.png) |
 
-**Verification.** Local Chromium 543/543. Firefox and WebKit results are on the PR.
+**Verification.** CI run 48579616848: 543/543 checks in each of Chromium 153, Firefox 155 and WebKit 26.6.
 
 **Not done: creative or typography approval.** The fonts and metadata face await OD-WEB-004 and OD-WEB-007.
