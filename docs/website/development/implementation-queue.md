@@ -17,8 +17,8 @@ Last updated 2026-12-10, after the owner decided OD-WEB-008 and OD-WEB-003.
 | V02/V03 | Editorial masthead, colophon, identity layer | A | Deployed (4e1d13c) |
 | V04/V05 | World atlas contents, article openings | B (atlas), A (articles) | Deployed (b9e3222) |
 | Forma masthead | Forma #224/#227 editorial masthead release; Aevor consumes it and drops interim rules | A | Upstream in progress |
-| V05b | Expression model: subject-family hooks so B and C treatments apply by subject; C treatment for Hidden knowledge | B, C | Next |
-| V06 | Game learning layout refinement | A | Queued |
+| V05b | Expression model: subject-family hooks so B and C treatments apply by subject; C treatment for Hidden knowledge | B, C | Merged (cd49f74), deploying |
+| V06 | Game learning layout refinement | A | Implemented, verified locally |
 | V07 | Themes: forma#223 contract (light/dark/system, persistence, first paint, accessible control), Limen coordination, release, Aevor integration with Midnight/Archive/System labels | — | Upstream implementation starting |
 | V08 | Character and adventure page families | A, B | Queued |
 | V09 | Library / reference collections | B | Queued |

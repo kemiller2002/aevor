@@ -146,3 +146,13 @@ Status: **Implemented** and **Verified** in Chromium locally (941/941). Three-br
 - Occult treatment (`brand/identity.css`): a petrol axis instead of brass; a hanging roman numeral left of the axis from 48rem (decorative, `aria-hidden`); italic display headings; the statement becomes an epigraph band, inverted ink in Archive and a petrol-tinted night ground in Midnight (an inverted parchment block glared on the dark page in the first capture); forced-colors borders.
 - Atlas pages keep the V04 contents index; further atlas treatments come with V09 (library and reference).
 - Evidence: `checkpoints/v05b/`.
+
+## 8. V06 increment: Game learning layout
+
+Status: **Implemented** and **Verified** in Chromium locally (941/941). CI and deployment are recorded in `checkpoints.md`.
+
+- The opening uses the shared `aevor-opening` axis.
+- The illustrative scene becomes a scene plate: double brass rules, a tinted ground, an italic display heading, and the four choices from the existing copy set as a dashed list (decorative dashes are hidden from assistive technology). No new rules or lore were added.
+- The three steps become an ordered list of lessons. The numerals 01–03 come from a CSS counter in the display face (hidden from assistive technology; the list itself conveys order), so the headings no longer carry "01." text. The heading ids are unchanged, so the learning-guide links still work.
+- First run: the choices were set in the display face, which broke the body-role contract (`type-roles`). They now use the body face in italic.
+- Evidence: `checkpoints/v06/`.
