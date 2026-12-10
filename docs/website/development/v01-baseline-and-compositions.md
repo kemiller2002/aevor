@@ -77,7 +77,7 @@ Why this is reversible:
 - Composition rules live in Aevor CSS, not in Forma.
 - Switching to B or C means replacing that layer, not regenerating content.
 
-This is a **decision made without owner guidance**. It is recorded as **OD-WEB-008** in the owner decision queue, and the alternatives remain available in `website/prototypes/`.
+This was a **decision made without owner guidance**, recorded as **OD-WEB-008**. **Owner approved with refinement on 2026-12-10:** A is the primary identity; B's atlas concepts serve discovery, navigation, historical material and reference collections; C's occult presentation serves magic, cosmology, supernatural subjects and mysteries. The approval covers the overall direction, not every design decision or the final logo. See WEB-LAY-THM-007..010. The prototypes remain in `website/prototypes/` as the reference for B and C expressions.
 
 ## 4. Not done in V01
 
@@ -137,3 +137,12 @@ The before/after captures are in `checkpoints/v02/`. The full set is 84 captures
 **Type checks caught two problems before commit.** I had set the lead paragraph in italic display, and the contents label as a heading. The L04 role checks (`type-roles`, `type-body-leading`) rejected both, because the lead is a body-text role. I reverted both rather than weakening the checks.
 
 **Captures:** `checkpoints/v04/`.
+
+## 7. V05b increment: subject expressions (OD-WEB-008)
+
+Status: **Implemented** and **Verified** in Chromium locally (941/941). Three-browser CI and deployment are recorded in `checkpoints.md`.
+
+- `generate.fsx` gains an `Expression` type (`Editorial | Atlas | Occult`) on each route. The body carries `data-aevor-expression` for Atlas and Occult; editorial pages carry none. World atlas and Chicago are Atlas; Hidden knowledge is Occult.
+- Occult treatment (`brand/identity.css`): a petrol axis instead of brass; a hanging roman numeral left of the axis from 48rem (decorative, `aria-hidden`); italic display headings; the statement becomes an epigraph band, inverted ink in Archive and a petrol-tinted night ground in Midnight (an inverted parchment block glared on the dark page in the first capture); forced-colors borders.
+- Atlas pages keep the V04 contents index; further atlas treatments come with V09 (library and reference).
+- Evidence: `checkpoints/v05b/`.

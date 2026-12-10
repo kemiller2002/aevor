@@ -111,9 +111,17 @@ Each family shall have a documented purpose, canonical Forma composition, source
 - WEB-LAY-THM-001 Midnight and Archive are complete expressions of the same Aevor brand. Midnight is atmospheric and immersive; Archive is scholarly and editorial. Both support every route, page family, state and interaction.
 - WEB-LAY-THM-002 Preserve the base palette: Midnight Ink #171C22; Aged Brass #B89A60; Ivory Parchment #F1E8D6; Deep Petrol #23494D; Oxblood #783B40; Antique Silver #A6ADB2. Use contrast-validated semantic derivatives rather than requiring every combination of base colors.
 - WEB-LAY-THM-003 Use the current Forma brand manifest and compiler. Typography, color and visual identity are Aevor-owned; reusable presentation belongs upstream.
-- WEB-LAY-THM-004 Default to OS preference on first visit. Provide explicit Midnight, Archive and System selection with persistence once the supported upstream contract exists. Track OD-WEB-003 and forma#223; do not quietly bypass them with a second state mechanism.
+- WEB-LAY-THM-004 Default to OS preference on first visit. Provide explicit Midnight, Archive and System selection with persistence through the upstream contract. **OD-WEB-003 (decided 2026-12-10):** no temporary Aevor-specific selector; implement and resolve forma#223 (with Limen where needed), release it and integrate it. Do not display a theme control until it works, and do not add a second state mechanism.
+- WEB-LAY-THM-004a The upstream contract shall provide: an explicit choice of light, dark and system; persistence across navigation and reload; correct first paint with no flash of the wrong theme on a cold load; harmless behaviour when storage is unavailable; a native, keyboard- and screen-reader-operable control with an accessible name and announced state; no-script fallback to the system preference with no inert control shown; and brand-owned labels (Aevor names them Midnight and Archive).
 - WEB-LAY-THM-005 Test all layout families in both themes, including focus, contrast, forced colors, imagery, print where appropriate, and static or failure states. Maintain readable content if images or web fonts fail.
 - WEB-LAY-THM-006 Avoid generic occult motifs, unnecessary icon decoration and artificial aging. Final wordmark, emblem, fonts and imagery remain subject to creative, provenance and publication approvals.
+
+### Visual direction (OD-WEB-008, approved with refinement 2026-12-10)
+
+- WEB-LAY-THM-007 Direction A, Scholarly editorial, is the primary identity: the masthead, shell, reading typography, rules and default page compositions.
+- WEB-LAY-THM-008 Direction B, explorers' atlas, is the expression for discovery, navigation, historical material and reference collections: subject indexes, atlas contents, local navigation, place and period pages, catalogues and the library.
+- WEB-LAY-THM-009 Direction C, sophisticated occult, is the expression for magic, cosmology, supernatural subjects and mysteries: those pages may use C's axis, darker grounds, measured asymmetry and restrained ornament, within WEB-LAY-THM-006.
+- WEB-LAY-THM-010 The three are complementary expressions of one brand. They share the wordmark, palette, type families, rules and component vocabulary, are expressed by subject (not by route accident), and are documented and tested together. Preserve atmosphere, visual variety and deliberate composition; avoid an excessively academic site and any resemblance to a generic Echelon site. The approval covers the overall creative direction only, not every design decision or the final logo.
 
 ## 8. Echelon integration and ownership
 
@@ -159,7 +167,8 @@ Implement in this order, with visible previews and independent work proceeding w
 
 - Exact top-level labels, routes and placement of Journal, GM and Player Resources; taxonomy is a proposed baseline.
 - Header composition (single row, two-level editorial band or other tested Forma layout), mobile navigation pattern and precise spacing.
-- Explicit theme utility depends on upstream resolution or an approved temporary exception.
+- Explicit theme utility: resolved by OD-WEB-003 (upstream implementation through forma#223; no temporary exception).
+- Visual direction: resolved by OD-WEB-008 (A primary, B for discovery and reference, C for the occult). Individual design decisions and the final logo remain open.
 - Search infrastructure and its information scope.
 - Final typography and wordmark/emblem; publication approvals remain separate.
 - Detailed composition, breakpoints and sample content for each page family; use the documented constraints and evidence to refine them.

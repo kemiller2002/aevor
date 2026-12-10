@@ -11,7 +11,7 @@
 | GAP-WEB-007 | Medium | Readable tables and lining game values | Tables unstyled; Cormorant display figures are old-style | Forma marketing layer has no table treatment or numeric role | Upstream [forma#226](https://github.com/kemiller2002/forma/issues/226) (application numerals: forma#190). Set game values in Source Sans 3 meanwhile |
 | GAP-WEB-008 | Low | Text-only 200% resize scales all text | Body doubles; fluid lead 1.62× and page title 1.27× at 1280px | Forma fluid sizes are partly viewport-based | Full-page zoom passes at 640 and 320px; recorded as a finding, not a failure. Revisit if text-only zoom is required |
 | GAP-WEB-009 | Low | Display face only at legible sizes | Forma quotations render Cormorant at 18px below 48rem | Quotation role uses the lead size in the display family | Not on any page yet; `type-display-size-floor` will fail if one is added. Address with L06 articles |
-| GAP-WEB-001 | High | Explicit theme choice with persistence (WEB-THM-003..005) | System preference only | No upstream contract | OD-WEB-003, forma#223 |
+| GAP-WEB-001 | High | Explicit theme choice with persistence (WEB-THM-003..005) | System preference only | No upstream contract | OD-WEB-003 decided 2026-12-10: implement forma#223 upstream, release, integrate. In progress |
 | GAP-WEB-002 | High | Wordmark, emblem, hero still (WEB-LOG, WEB-HOME-003) | Text name only, no imagery | No publication-approved assets | OD-WEB-006 |
 | GAP-WEB-003 | Medium | World and Game pages at homepage quality | PR #11 placeholder-level copy | Not yet rewritten | Milestones 0.4/0.5 |
 | GAP-WEB-004 | Medium | Three homepage composition studies (WEB-ID-019) | One composition | Not yet produced | Next increment |

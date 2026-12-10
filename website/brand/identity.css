@@ -193,3 +193,80 @@
 .aevor-contents__desc { color: var(--forma-color-text-secondary); }
 .aevor-contents a:hover .aevor-contents__title,
 .aevor-contents a:focus-visible .aevor-contents__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+
+/* Expressions (OD-WEB-008): one brand, three registers chosen by subject.
+   The body carries data-aevor-expression; editorial pages carry none. */
+.aevor-opening__numeral { display: none; }
+
+/* Occult (direction C): magic, cosmology, the supernatural and mysteries.
+   A petrol axis replaces brass, a hanging numeral sits left of it, headings
+   turn to italic display, and the statement becomes an inverted epigraph. */
+[data-aevor-expression="occult"] {
+  --aevor-axis: var(--forma-color-accent-secondary);
+  /* An ink band: inverted in Archive; in Midnight a petrol-tinted night ground,
+     because an inverted parchment block glares on a dark page. */
+  --aevor-epigraph-ground: var(--forma-color-text-heading);
+  --aevor-epigraph-ink: var(--forma-color-surface-primary);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-forma-theme]) [data-aevor-expression="occult"] {
+    --aevor-epigraph-ground: color-mix(in srgb, var(--aevor-axis) 12%, var(--forma-color-surface-primary));
+    --aevor-epigraph-ink: var(--forma-color-text-heading);
+  }
+}
+[data-forma-theme="dark"] [data-aevor-expression="occult"] {
+  --aevor-epigraph-ground: color-mix(in srgb, var(--aevor-axis) 12%, var(--forma-color-surface-primary));
+  --aevor-epigraph-ink: var(--forma-color-text-heading);
+}
+[data-aevor-expression="occult"] .aevor-opening { border-inline-start-color: var(--aevor-axis); }
+[data-aevor-expression="occult"] .aevor-opening h1 { font-style: italic; font-weight: 400; }
+@media (width >= 48rem) {
+  [data-aevor-expression="occult"] .aevor-opening {
+    display: grid;
+    grid-template-columns: 5.5rem 1px minmax(0, 1fr);
+    column-gap: clamp(1.25rem, 3vw, 2.25rem);
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+  [data-aevor-expression="occult"] .aevor-opening::after {
+    content: "";
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    background: var(--aevor-axis);
+  }
+  [data-aevor-expression="occult"] .aevor-opening > :not(.aevor-opening__numeral) { grid-column: 3; }
+  [data-aevor-expression="occult"] .aevor-opening__numeral {
+    display: block;
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    margin: 0;
+    max-inline-size: none;
+    justify-self: end;
+    font-family: var(--forma-type-family-display);
+    font-size: clamp(3.5rem, 6vw, 5rem);
+    line-height: 0.85;
+    color: var(--aevor-axis);
+  }
+}
+[data-aevor-expression="occult"] .forma-doc__content h2 { font-style: italic; font-weight: 400; }
+[data-aevor-expression="occult"] .forma-doc__content .forma-statement {
+  margin-block: clamp(2rem, 4vw, 3rem);
+  padding: clamp(1.75rem, 4vw, 3rem) clamp(1.25rem, 4vw, 2.5rem);
+  border: 0;
+  border-block: 1px solid var(--aevor-axis);
+  background: var(--aevor-epigraph-ground);
+  color: var(--aevor-epigraph-ink);
+  text-align: center;
+}
+[data-aevor-expression="occult"] .forma-doc__content .forma-statement p {
+  margin-inline: auto;
+  max-inline-size: 26ch;
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  line-height: 1.3;
+  color: inherit;
+}
+[data-aevor-expression="occult"] .forma-doc__nav [aria-current="page"] { border-inline-start-color: var(--aevor-axis); }
+@media (forced-colors: active) {
+  [data-aevor-expression="occult"] .aevor-opening::after { background: CanvasText; }
+  [data-aevor-expression="occult"] .forma-doc__content .forma-statement { border: 1px solid CanvasText; }
+}
