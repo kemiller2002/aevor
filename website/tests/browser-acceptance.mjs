@@ -6,6 +6,8 @@ import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import * as playwright from "playwright";
 import { basePath, discoverRoutes, pageUrl, startServer, themes, widths } from "./site.mjs";
+import { result, withPage } from "./harness.mjs";
+import { layoutChecks, typographyChecks } from "./layout-typography.mjs";
 
 const require = createRequire(import.meta.url);
 const axeSource = await readFile(require.resolve("axe-core/axe.min.js"), "utf8");
@@ -15,22 +17,6 @@ const resultsDir = fileURLToPath(new URL("./results/", import.meta.url));
 // Canonical theme surfaces from the approved palette (visual-identity-requirements.md).
 const expectedSurface = { dark: "rgb(23, 28, 34)", light: "rgb(241, 232, 214)" };
 const axeTags = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
-
-const result = (check, route, context, ok, detail = "") => ({ check, route, context, ok, detail });
-
-const withPage = async (browser, options, fn) => {
-  const context = await browser.newContext(options);
-  const page = await context.newPage();
-  const consoleErrors = [];
-  page.on("console", (message) => message.type() === "error" && consoleErrors.push(message.text()));
-  page.on("pageerror", (error) => consoleErrors.push(String(error)));
-  page.on("requestfailed", (request) => consoleErrors.push(`request failed: ${request.url()}`));
-  try {
-    return await fn(page, consoleErrors);
-  } finally {
-    await context.close();
-  }
-};
 
 const checkTheme = (browser, origin, route) => async (theme) =>
   withPage(browser, { colorScheme: theme, viewport: { width: 1280, height: 900 } }, async (page, consoleErrors) => {
@@ -207,6 +193,8 @@ const checksFor = (browser, origin, routes) => (route) => [
   () => checkReducedMotion(browser, origin, route),
   ...[320, 1440].flatMap((width) => themes.map((theme) => () => checkNavigation(browser, origin, routes, route, width, theme))),
   ...[320, 1440].flatMap((width) => themes.map((theme) => () => checkFooter(browser, origin, route, width, theme))),
+  ...layoutChecks(browser, origin, route),
+  ...typographyChecks(browser, origin, route),
 ];
 
 const main = async () => {

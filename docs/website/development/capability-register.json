@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "description": "Echelon capability register for the Aevor website. One entry per material capability. Status values: available-consumed, available-not-consumed, available-limited, missing-upstream, aevor-specific, not-applicable, not-investigated. Evidence must be actual consumption, not a package reference.",
-  "verifiedOn": "2026-12-07",
+  "verifiedOn": "2026-12-10",
   "sources": {
     "forma": "kemiller2002/forma v1.3.1 (main 598702c = tag); release assets hashed in website/forma.lock and website/build.sh",
     "limen": "kemiller2002/limen v0.9.1 (npm @echelon-foundry/limen, NuGet EchelonFoundry.Limen.* release assets)",
@@ -331,6 +331,38 @@
       "verification": "Milestone 0.7",
       "risks": [
         "Largest upstream gap in the programme."
+      ]
+    },
+    {
+      "id": "CAP-WEB-017",
+      "requirements": [
+        "WEB-LAY-RSP-001",
+        "WEB-LAY-RSP-002",
+        "WEB-LAY-RSP-003",
+        "WEB-LAY-TYP-001",
+        "WEB-LAY-TYP-002",
+        "WEB-LAY-TYP-003"
+      ],
+      "description": "Responsive layout system and editorial type roles: container widths, reading measure, gutters, section rhythm, composition primitives, type role tokens.",
+      "owner": "Forma",
+      "implementation": "forma-marketing.css layout tokens (--forma-layout-*), forma-split/rail/responsive-grid/bounded-overflow, type role tokens (--forma-type-*)",
+      "releasedVersion": "1.3.1",
+      "consumer": "All routes through the Forma shell; enforced by website/tests/layout-typography.mjs; reviewed with the development-only typography specimen",
+      "evidence": "Local Chromium 153: 543/543 acceptance checks including 22 L03/L04 checks per route (docs/website/development/l03-l04-layout-typography.md)",
+      "status": "available-limited",
+      "missing": [
+        "Brandable metadata/label family separate from code (forma#225)",
+        "Marketing table treatment and lining-figure role (forma#226)",
+        "Marketing figure and caption (GAP-MKT-06)"
+      ],
+      "upstream": [
+        "https://github.com/kemiller2002/forma/issues/225",
+        "https://github.com/kemiller2002/forma/issues/226"
+      ],
+      "acceptance": "L03/L04 checks pass in Chromium, Firefox and WebKit; owner reviews the specimen (OD-WEB-004, OD-WEB-007).",
+      "verification": "CI pending",
+      "risks": [
+        "Fluid display sizes grow less than 200% under text-only resize (GAP-WEB-008)."
       ]
     },
     {
