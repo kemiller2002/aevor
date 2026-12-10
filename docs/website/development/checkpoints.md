@@ -92,3 +92,16 @@ Forma's layout and type contracts are now enforced with 22 more browser checks p
   - `/about/`
 - **Live capture:** `checkpoints/v02/live-world--dark--1440.png`.
 - **Before/after:** `checkpoints/v01/baseline-*.png` against `checkpoints/v02/*.png`.
+
+## V04/V05: deployed 2026-12-10
+
+**Status:** Implemented, Verified, Deployed. Owner approval of the direction is still pending (OD-WEB-008).
+
+- **Merge:** PR #20 was merged as `b9e3222`.
+- **CI before merge:** run 48618392433 passed in Chromium, Firefox and WebKit.
+  - It includes the fix for the blocked-web-font check, which now reads each font's load status instead of relying on `FontFaceSet.check()`.
+- **Deploy:** run 48619942119 on `main` succeeded.
+- **Live check:** these three pages return HTTP 200 and include the atlas contents and the ruled openings:
+  - `/world/`
+  - `/world/chicago/`
+  - `/world/hidden-knowledge/`
