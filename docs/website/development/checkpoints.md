@@ -141,5 +141,10 @@ The owner wrote "I approve everything" after reviewing the deployed preview.
 Also recorded as approved: OD-WEB-004 (typography).
 
 **Not covered by this approval:**
-- Items that need a specific choice or a separate record are being confirmed with the owner: OD-WEB-001, OD-WEB-005, OD-WEB-006 and OD-WEB-007, and an indexable public launch.
+- The owner was asked to confirm the items that need a specific choice. Answers:
+  - OD-WEB-007: Source Sans 3 capitals.
+  - OD-WEB-005: Praxis upstream only.
+  - OD-WEB-006: artwork not yet; a shortlist is prepared.
+  - OD-WEB-001: draft the commercial grant (done; unsigned).
+  - Public launch: the site stays `noindex`.
 - The final logo stays excluded under OD-WEB-008.
