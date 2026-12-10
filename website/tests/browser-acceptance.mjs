@@ -173,7 +173,10 @@ const checkFooter = (browser, origin, route, width, theme) =>
     for (let i = 0; i < state.links.length; i++) {
       await links.nth(i).focus();
       const focused = await links.nth(i).evaluate((a) => document.activeElement === a);
-      await links.nth(i).click();
+      // Activate from the keyboard. The site uses smooth scrolling, so a
+      // pointer click issued while focus() is still scrolling the footer
+      // into view never sees a stable element in Chromium or WebKit.
+      await Promise.all([page.waitForURL(expected[i].href, { waitUntil: "load" }), links.nth(i).press("Enter")]);
       checks.push(result("footer-link-navigation", route, context, focused && page.url() === expected[i].href, expected[i].href));
       await page.goto(initial, { waitUntil: "load" });
     }
