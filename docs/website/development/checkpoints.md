@@ -75,3 +75,20 @@ Forma's layout and type contracts are now enforced with 22 more browser checks p
 **Verification.** CI run 48579616848: 543/543 checks in each of Chromium 153, Firefox 155 and WebKit 26.6.
 
 **Not done: creative or typography approval.** The fonts and metadata face await OD-WEB-004 and OD-WEB-007.
+
+## V01–V03 visual redesign: deployed 2026-12-10
+
+**Status:** Implemented, Verified and Deployed; owner approval of the direction is pending (OD-WEB-008).
+
+- **Merge:** PR #18 merged as `4e1d13c`. PR #19's commits came in with it, so GitHub closed #19 as merged.
+- **Pre-merge CI:** run 48611710373 passed the build, Chromium, Firefox and WebKit jobs.
+- **Deploy:** run 48613417373 on `main` passed build, all three browser jobs and deploy.
+- **Live check:** the following routes all return HTTP 200, carry the editorial masthead and are `noindex`:
+  - `/`
+  - `/world/`
+  - `/world/chicago/`
+  - `/world/hidden-knowledge/`
+  - `/play/`
+  - `/about/`
+- **Live capture:** `checkpoints/v02/live-world--dark--1440.png`.
+- **Before/after:** `checkpoints/v01/baseline-*.png` against `checkpoints/v02/*.png`.
