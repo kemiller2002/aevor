@@ -10,6 +10,19 @@ open System
 open System.IO
 open System.Text.Json
 
+// OD-WEB-008: one brand, three expressions chosen by subject.
+// Editorial (A) is the default; Atlas (B) serves discovery, places, history and
+// reference; Occult (C) serves magic, cosmology, the supernatural and mysteries.
+type Expression =
+    | Editorial
+    | Atlas
+    | Occult
+
+let expressionName = function
+    | Editorial -> None
+    | Atlas -> Some "atlas"
+    | Occult -> Some "occult"
+
 type Route =
     { Path: string            // "" for home, otherwise "segment/"
       Source: string          // fragment file relative to pagesDir
@@ -20,6 +33,7 @@ type Route =
       NavLabel: string option // present only for an implemented primary destination
       FooterLabel: string option // present only for an implemented footer destination
       LocalLabel: string option // visible only in the corresponding editorial section
+      Expression: Expression
       Indexable: bool }
 
 type NavItem = { Label: string; Path: string }
@@ -36,17 +50,23 @@ let page path title description section navLabel footerLabel localLabel =
       NavLabel = navLabel
       FooterLabel = footerLabel
       LocalLabel = localLabel
+      Expression = Editorial
       Indexable = true }
+
+let expressed expression route = { route with Expression = expression }
 
 let routes =
     [ page "" "Aevor | The world is stranger than you know"
           "A tabletop roleplaying game of adventure, mystery and extraordinary realities." (Some "") (Some "Home") (Some "Home") None
       page "world/" "Discover the world | Aevor"
           "Explore the initial setting of Aevor and its extraordinary possibilities." (Some "world/") (Some "The World") (Some "The World") (Some "World atlas")
+      |> expressed Atlas
       page "world/chicago/" "Chicago, 1927 | Aevor"
           "The opening setting of Aevor: a familiar city and the people who investigate its mysteries." (Some "world/") None None (Some "Chicago, 1927")
+      |> expressed Atlas
       page "world/hidden-knowledge/" "Hidden knowledge | Aevor"
           "Discover why understanding and practicing the extraordinary are different in Aevor." (Some "world/") None None (Some "Hidden knowledge")
+      |> expressed Occult
       page "play/" "Explore the game | Aevor"
           "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game") (Some "The Game") None
       page "about/" "About Aevor | Aevor"
@@ -60,6 +80,7 @@ let routes =
         NavLabel = None
         FooterLabel = None
         LocalLabel = None
+        Expression = Editorial
         Indexable = false } ]
 
 // Only real, generated routes can appear in the shared navigation.
@@ -164,6 +185,10 @@ let robots route =
 let render route (content: string) =
     let root = rootFor route
     let body = content.Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
+    let expression =
+        expressionName route.Expression
+        |> Option.map (sprintf " data-aevor-expression=\"%s\"")
+        |> Option.defaultValue ""
     let layout = if route.Section = Some "world/" || route.Section = Some "play/" then "documentation" else "marketing"
     $"""<!doctype html>
 <html lang="en" data-forma-brand="aevor">
@@ -180,7 +205,7 @@ let render route (content: string) =
 <link rel="stylesheet" href="{root}assets/brand/aevor.css">
 <link rel="stylesheet" href="{root}assets/brand/identity.css">
 </head>
-<body class="forma-site" data-forma-layout="{layout}">
+<body class="forma-site" data-forma-layout="{layout}"{expression}>
 <a class="forma-skip-link" href="#main-content">Skip to main content</a>
 {header root route}
 <main class="forma-site__main" id="main-content" tabindex="-1">
