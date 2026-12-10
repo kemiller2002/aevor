@@ -30,7 +30,7 @@ Editorial painterly realism, Chicago 1927. The palette is midnight ink, deep pet
 
 ## Names, signs and landmarks (ART-ORIG-015)
 
-None of these briefs may show real business names, logos, vehicle badges or identifiable landmark buildings. Where a scene needs a newspaper, hotel, theatre or skyline, use the fictional equivalents in `in-world-names.md`: *The Lakefront Clarion*, *The Ashgrove*, *The Aurelian*, the Clarion Tower and the others. Describe them in words; for example, "a stepped limestone newspaper tower with a bronze lantern crown". Any lettering is added afterwards by hand.
+None of these briefs may show real business names, logos, vehicle badges or name signage. Real buildings may appear (ART-ORIG-019, 2026-12-07), provided they stood in Chicago in 1927 and carry no logo or name sign. Where a scene needs a newspaper, hotel, theatre or skyline, use the fictional equivalents in `in-world-names.md`: *The Lakefront Clarion*, *The Ashgrove*, *The Aurelian*, the Clarion Tower and the others. Describe them in words; for example, "a stepped limestone newspaper tower with a bronze lantern crown". Any lettering is added afterwards by hand.
 
 ## Corrections after the first run (2026-12-04)
 
@@ -118,7 +118,7 @@ Acceptance: the hotel is fictional and of original design, with no lettering. Ey
 Acceptance: there is no magic-glow cliché. Hands are correct. The image is legible at card size.
 
 ### R-12 — The wrong shadow (queue AEV-ART-CARD-0001 "They Have Noticed"; study AEV-ART-INC-0068)
-> Editorial painterly realism, a 1927 physician's examination room, frosted window with a low brick Chicago skyline of the period, original buildings only, no recognizable landmarks or skyscrapers, anatomical charts without legible text. Dr. Lillian Chen holds up a patient's hand to the lamp; on the wall, the hand's shadow has six fingers while the hand has five. Isaiah Brooks, the patient, round wire spectacles, sleeve rolled, watches the shadow with professional calm and a raised eyebrow. Palette midnight ink, deep petrol, ivory, aged brass. No skeleton or skull, no readable text, natural anatomy, five fingers on every real hand.
+> Editorial painterly realism, a 1927 physician's examination room, frosted window with a low brick Chicago skyline of the period, only buildings that stood in 1927, no post-1927 skyscrapers, anatomical charts without legible text. Dr. Lillian Chen holds up a patient's hand to the lamp; on the wall, the hand's shadow has six fingers while the hand has five. Isaiah Brooks, the patient, round wire spectacles, sleeve rolled, watches the shadow with professional calm and a raised eyebrow. Palette midnight ink, deep petrol, ivory, aged brass. No skeleton or skull, no readable text, natural anatomy, five fingers on every real hand.
 
 Acceptance: the skyline has no Empire State Building or other post-1927 tower. There is no skeleton. Every real hand has five fingers, and only the shadow is wrong.
 

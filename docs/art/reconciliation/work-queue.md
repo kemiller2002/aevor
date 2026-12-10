@@ -59,3 +59,7 @@ After these, take the remaining old tasks by `priority`. Scene and character bri
 - 33 tasks: Existing images are registered in records; they still need review and approval.
 - 50 tasks: Intake studies were found (intakeCandidates). They are design studies only; the production version is regenerated from a text-only brief (ART-ORIG-013).
 - 67 tasks: No existing artwork was found; produce it from a text-only brief.
+
+## Intake batch 2026-12-07
+
+111 new images (AEV-ART-INC-0150 to 0260) were reviewed on 2026-12-07; see `batch-2026-12-07-review.md`. Each is listed on its best-matching task as an `intakeCandidates` entry with `intakeBatch: "2026-12-07"`. Their lineage is unknown, so none can be approved until the owner answers OR-16; do not start corrections of these images before then. Task order above is unchanged.

@@ -484,7 +484,19 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0238",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R6",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-CHR-0017",
@@ -748,6 +760,32 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0215",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0215-D01",
+            "AEV-ART-INC-0215-D02"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0233",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0233-D01",
+            "AEV-ART-INC-0233-D02"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -807,6 +845,44 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0156",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0156-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0185",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0185-D01",
+            "AEV-ART-INC-0185-D02"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0218",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0218-D01",
+            "AEV-ART-INC-0218-D02"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -914,6 +990,18 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0172",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0172-D01"
+          ]
         }
       ],
       "records": [
@@ -1060,7 +1148,22 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval."
+      "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0220",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0220-D01",
+            "AEV-ART-INC-0220-D02"
+          ]
+        }
+      ]
     },
     {
       "id": "AEV-ART-ENV-0010",
@@ -1221,6 +1324,31 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0221",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0221-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0163",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0163-D01",
+            "AEV-ART-INC-0163-D02"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -1533,6 +1661,18 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0226",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0226-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -1718,7 +1858,21 @@
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
       "reconciliationOutcome": "Existing images are registered in records; they still need review and approval.",
-      "sequence": 31
+      "sequence": 31,
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0166",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0166-D01"
+          ]
+        }
+      ]
     },
     {
       "id": "AEV-ART-ACT-0010",
@@ -1794,6 +1948,28 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0157",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0157-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0210",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -1825,6 +2001,42 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0170",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0259",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0259-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0196",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0196-D01",
+            "AEV-ART-INC-0196-D02",
+            "AEV-ART-INC-0196-D03"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -1870,6 +2082,53 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0168",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0168-D01"
+          ],
+          "designStudy": true
+        },
+        {
+          "asset": "AEV-ART-INC-0169",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0192",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [],
+          "designStudy": true
+        },
+        {
+          "asset": "AEV-ART-INC-0150",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0150-D01",
+            "AEV-ART-INC-0150-D02"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -1901,6 +2160,19 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0203",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0203-D01",
+            "AEV-ART-INC-0203-D02"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -1932,6 +2204,16 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0179",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R4",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2008,6 +2290,18 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0151",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0151-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2035,7 +2329,19 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0251",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0004",
@@ -2079,7 +2385,29 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0175",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0190",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-MAG-0006",
@@ -2136,6 +2464,18 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0211",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0211-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2189,6 +2529,18 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0160",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0160-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2317,6 +2669,32 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0246",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0246-D01",
+            "AEV-ART-INC-0246-D02"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0249",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0249-D01",
+            "AEV-ART-INC-0249-D02"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2410,6 +2788,18 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0178",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0178-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2441,6 +2831,44 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0228",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0228-D01",
+            "AEV-ART-INC-0228-D02"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0227",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0227-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0201",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0201-D01",
+            "AEV-ART-INC-0201-D02"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2472,6 +2900,18 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0159",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0159-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2513,6 +2953,51 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0199",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R4",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0199-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0224",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0224-D01",
+            "AEV-ART-INC-0224-D02"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0186",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0193",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
         }
       ],
       "next": "Owner regenerated this from brief R-10 on 2026-12-04: AEV-ART-INC-0144. Recommended attempt: AEV-ART-INC-0144 (fix its listed defects, then request owner approval). Strong hero image. Fix the folding rule's reflection. Jack reading about 30 can stay as a temporal effect (owner, 2026-12-04). Details: reconciliation/batch-2026-12-04-review.md.",
@@ -2557,6 +3042,18 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0176",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0176-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2602,6 +3099,28 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0242",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0242-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0260",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2633,6 +3152,71 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0155",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0155-D01",
+            "AEV-ART-INC-0155-D02",
+            "AEV-ART-INC-0155-D03",
+            "AEV-ART-INC-0155-D04"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0202",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0158",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0158-D01",
+            "AEV-ART-INC-0158-D02",
+            "AEV-ART-INC-0158-D04"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0206",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0206-D01",
+            "AEV-ART-INC-0206-D02",
+            "AEV-ART-INC-0206-D03"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0234",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0234-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2660,7 +3244,66 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0207",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0161",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0161-D01",
+            "AEV-ART-INC-0161-D02"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0184",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0184-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0197",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0225",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0225-D01"
+          ]
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0006",
@@ -2715,6 +3358,56 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0198",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0189",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0189-D01"
+          ],
+          "designStudy": true
+        },
+        {
+          "asset": "AEV-ART-INC-0243",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0243-D01"
+          ],
+          "designStudy": true
+        },
+        {
+          "asset": "AEV-ART-INC-0250",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "failed_attempt",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0250-D01",
+            "AEV-ART-INC-0250-D04"
+          ],
+          "designStudy": true
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2742,7 +3435,23 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0258",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "failed_attempt",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0258-D01",
+            "AEV-ART-INC-0258-D04"
+          ],
+          "designStudy": true
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0009",
@@ -2764,7 +3473,29 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0256",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0188",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0010",
@@ -2786,7 +3517,19 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0244",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0011",
@@ -2808,7 +3551,31 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0255",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0171",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0171-D01"
+          ]
+        }
+      ]
     },
     {
       "id": "AEV-ART-COS-0012",
@@ -2830,7 +3597,31 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0252",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0213",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0213-D01"
+          ]
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0001",
@@ -2856,6 +3647,16 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0217",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2883,7 +3684,33 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0183",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0204",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0204-D01",
+            "AEV-ART-INC-0204-D02"
+          ],
+          "designStudy": true
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0003",
@@ -2931,6 +3758,18 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0232",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0232-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -2962,6 +3801,41 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0229",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [],
+          "designStudy": true
+        },
+        {
+          "asset": "AEV-ART-INC-0230",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0230-D01"
+          ],
+          "designStudy": true
+        },
+        {
+          "asset": "AEV-ART-INC-0254",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [],
+          "designStudy": true
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -3020,7 +3894,19 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0209",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0008",
@@ -3042,7 +3928,23 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0241",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0241-D01",
+            "AEV-ART-INC-0241-D02",
+            "AEV-ART-INC-0241-D03"
+          ]
+        }
+      ]
     },
     {
       "id": "AEV-ART-ECO-0009",
@@ -3068,6 +3970,31 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0212",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        },
+        {
+          "asset": "AEV-ART-INC-0200",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0200-D01",
+            "AEV-ART-INC-0200-D02",
+            "AEV-ART-INC-0200-D03",
+            "AEV-ART-INC-0200-D04"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -3099,6 +4026,18 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0153",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0153-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -3156,6 +4095,32 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0191",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0191-D01"
+          ],
+          "designStudy": true
+        },
+        {
+          "asset": "AEV-ART-INC-0257",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "failed_attempt",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0257-D01"
+          ],
+          "designStudy": true
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -3808,6 +4773,18 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R1"
+        },
+        {
+          "asset": "AEV-ART-INC-0173",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0173-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -4077,6 +5054,19 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R3"
+        },
+        {
+          "asset": "AEV-ART-INC-0237",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0237-D01",
+            "AEV-ART-INC-0237-D02"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -4129,6 +5119,30 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0214",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0214-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0174",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "failed_attempt",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0174-D01"
+          ]
         }
       ],
       "records": [
@@ -4163,6 +5177,18 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0164",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0164-D01"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -4194,6 +5220,19 @@
           "confidence": "High",
           "relationship": "strong_probable",
           "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0194",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R4",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0194-D01",
+            "AEV-ART-INC-0194-D02"
+          ]
         }
       ],
       "next": "Owner chose logo direction D for the primary mark (2026-12-03, OR-08a; AEV-ART-BRAND-0003). This slot is not pursued unless the owner asks for an alternate mark; its concepts stay preserved.",
@@ -4265,6 +5304,18 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R5"
+        },
+        {
+          "asset": "AEV-ART-INC-0247",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R4",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0247-D01"
+          ]
         }
       ],
       "records": [
@@ -4321,7 +5372,35 @@
       "queueBatch": "baseline-2026-12-02",
       "reconciliation": "done",
       "reconciledOn": "2026-12-03",
-      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief."
+      "reconciliationOutcome": "No existing artwork was found; produce it from a text-only brief.",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0236",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0236-D01",
+            "AEV-ART-INC-0236-D02"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0216",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 2,
+          "blocking": [
+            "AEV-ART-INC-0216-D01",
+            "AEV-ART-INC-0216-D02"
+          ]
+        }
+      ]
     },
     {
       "id": "AEV-ART-BRAND-0006",
@@ -4398,6 +5477,81 @@
           "confidence": "Medium",
           "relationship": "ambiguous",
           "recommendedRemediation": "R2"
+        },
+        {
+          "asset": "AEV-ART-INC-0245",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": [
+            "AEV-ART-INC-0245-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0152",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0152-D01",
+            "AEV-ART-INC-0152-D02",
+            "AEV-ART-INC-0152-D03"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0165",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R3",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0165-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0177",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0177-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0195",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "ambiguous",
+          "recommendedRemediation": "R5",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0195-D01"
+          ]
+        },
+        {
+          "asset": "AEV-ART-INC-0222",
+          "variant": null,
+          "confidence": "Medium",
+          "relationship": "useful_alternate",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": [
+            "AEV-ART-INC-0222-D01",
+            "AEV-ART-INC-0222-D03"
+          ]
         }
       ],
       "queueBatch": "baseline-2026-12-02",
@@ -5252,7 +6406,19 @@
       "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "queueBatch": "followup-2026-12-05"
+      "queueBatch": "followup-2026-12-05",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0180",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R6",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-FU-0027",
@@ -5271,7 +6437,19 @@
       "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "queueBatch": "followup-2026-12-05"
+      "queueBatch": "followup-2026-12-05",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0208",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 3,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-FU-0028",
@@ -5290,7 +6468,19 @@
       "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "queueBatch": "followup-2026-12-05"
+      "queueBatch": "followup-2026-12-05",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0239",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R2",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-FU-0029",
@@ -5309,7 +6499,19 @@
       "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "queueBatch": "followup-2026-12-05"
+      "queueBatch": "followup-2026-12-05",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0182",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R6",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-FU-0030",
@@ -5328,7 +6530,19 @@
       "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "queueBatch": "followup-2026-12-05"
+      "queueBatch": "followup-2026-12-05",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0162",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-FU-0031",
@@ -5347,7 +6561,19 @@
       "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "queueBatch": "followup-2026-12-05"
+      "queueBatch": "followup-2026-12-05",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0248",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R1",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        }
+      ]
     },
     {
       "id": "AEV-ART-FU-0032",
@@ -5366,7 +6592,19 @@
       "acceptance": "Originality policy (ART-ORIG-015 to -018: no logos, badges, emblems, advertising or real lettering), historical accuracy, visual quality, provenance, owner approval",
       "file": null,
       "sha256": null,
-      "queueBatch": "followup-2026-12-05"
+      "queueBatch": "followup-2026-12-05",
+      "intakeCandidates": [
+        {
+          "asset": "AEV-ART-INC-0240",
+          "variant": null,
+          "confidence": "High",
+          "relationship": "strong_probable",
+          "recommendedRemediation": "R6",
+          "intakeBatch": "2026-12-07",
+          "quality": 4,
+          "blocking": []
+        }
+      ]
     }
   ],
   "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md",

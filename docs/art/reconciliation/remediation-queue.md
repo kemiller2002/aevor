@@ -714,45 +714,7 @@ Entries requiring work: 143.
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - OR-04 (open items): owner decision on named-character face references; recurring figures follow docs/art/character-profiles/
 
-### 21. AEV-ART-INC-0025 — Brass-and-iron optical apparatus with prisms whose large lens shows an impossible landscape instead of the roo
-
-- **Priority:** P1 (critical defect) (category 8, Gameplay-critical illustration)
-- **Variant:** AEV-ART-EQ-0007-PV01
-- **Source file:** `artwork/originals/AEV-ART-INC-0025.webp` (original filename `42B6F118-0A83-43B0-A74D-F3F53DE535B0.webp`)
-- **Source SHA-256:** `b8330a0c5059a0e0e1216e56e8dfb991298510b25e001d370378049c03e75f7f`
-- **Original / current assignment:** none recorded / AEV-ART-EQ-0007 (confidence Medium)
-- **Intended usage:** card_art, interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-INC-0025-D01 | Critical | R1 | upper right [0.83, 0.00, 0.90, 0.30] | The window shows the Willis (Sears) Tower silhouette with twin antennas, completed 1973. It is unmistakable. | Replace the skyline with 1927 Chicago (e.g. Tribune Tower, Wrigley Building, or generic masonry towers and smokestacks). |
-| AEV-ART-INC-0025-D03 | Moderate | R2 | whole image [0.05, 0.08, 0.85, 0.85] | Dense knurled brass knobs and dials lean toward steampunk excess. | Simplify to a credible 1920s optical-bench aesthetic (blackened steel, fewer brass knobs). |
-| AEV-ART-INC-0025-D02 | Minor | R1 | lower centre [0.55, 0.71, 0.65, 0.77] | Gibberish maker's plate. | Make it blank or use a plausible fictional maker name. |
-| AEV-ART-INC-0025-D04 | Observation | R0 | middle centre [0.45, 0.25, 0.65, 0.65] | The lens landscape (spires, arches, waterfall) matches the otherworld in IMG-014/024, a useful continuity link. | None. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:**
-  - apparatus, lens image, notebook
-  - lens effect
-- **Historical requirements:**
-  - Willis (Sears) Tower in window: Its distinctive stepped black tubes with twin rooftop antennas were completed in 1973. It couldn't appear in 1927.
-  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:**
-  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
-  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
-  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-INC-0025-D01 resolved: Replace the skyline with 1927 Chicago (e.g. Tribune Tower, Wrigley Building, or generic masonry towers and smokestacks).
-  - AEV-ART-INC-0025-D03 resolved: Simplify to a credible 1920s optical-bench aesthetic (blackened steel, fewer brass knobs).
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
-  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
-
-### 22. AEV-ART-INC-0002 — Woman examining an engraved gold amulet on a chain, surrounded by four men in a grand library
+### 21. AEV-ART-INC-0002 — Woman examining an engraved gold amulet on a chain, surrounded by four men in a grand library
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0011-PV01
@@ -789,7 +751,7 @@ Entries requiring work: 143.
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - ART-ORIG-016 (OR-09 decided): replace sacred or ceremonial objects of real cultures with invented Aevor artifacts from docs/art/in-world-names.md; no real-culture iconography as trophies, curios or occult props
 
-### 23. AEV-ART-INC-0003 — Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city
+### 22. AEV-ART-INC-0003 — Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0002-PV01
@@ -837,7 +799,7 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-MAG-0002 (Copper Window operation). Editorial painterly realism, historically grounded 1927 setting. Subject: Copper-and-brass ring apparatus displaying a glowing portal view of a fairy-tale castle city. Setting: Private laboratory/study with bookshelves, window overlooking a gothic-tower skyline. Action: A researcher tunes a large ring-shaped device that opens a luminous window onto another world while two colleagues watch.. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Excessive steampunk brass/copper machinery (pistons, rivets, coils) and a glowing violet vortex - both explicitly on the brand avoid list; Portal content is a Disney-like fairy-tale castle with waterfall - generic fantasy; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 24. AEV-ART-INC-0005 — Young woman in an oxblood cloche reaching toward a large copper-framed oval portal/lens that shows a fantasy c
+### 23. AEV-ART-INC-0005 — Young woman in an oxblood cloche reaching toward a large copper-framed oval portal/lens that shows a fantasy c
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0002-PV02
@@ -881,7 +843,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:** ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
 
-### 25. AEV-ART-INC-0013 — A large copper ring apparatus on twin cast pedestals whose circular aperture shows a distant fantastical lands
+### 24. AEV-ART-INC-0013 — A large copper ring apparatus on twin cast pedestals whose circular aperture shows a distant fantastical lands
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-MAG-0001-PV01
@@ -922,7 +884,7 @@ Entries requiring work: 143.
   - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
-### 26. AEV-ART-INC-0019 — Leather-and-brass cased instrument with twin copper coils, gauge and large compass-rose dial
+### 25. AEV-ART-INC-0019 — Leather-and-brass cased instrument with twin copper coils, gauge and large compass-rose dial
 
 - **Priority:** P2 (major defect) (category 8, Gameplay-critical illustration)
 - **Variant:** AEV-ART-EQ-0008-PV01
@@ -963,6 +925,44 @@ Entries requiring work: 143.
 - **Dependencies:**
   - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
   - Historical research items listed as R6 must be resolved first
+
+### 26. AEV-ART-INC-0025 — Brass-and-iron optical apparatus with prisms whose large lens shows an impossible landscape instead of the roo
+
+- **Priority:** P1 (critical defect) (category 8, Gameplay-critical illustration)
+- **Variant:** AEV-ART-EQ-0007-PV01
+- **Source file:** `artwork/originals/AEV-ART-INC-0025.webp` (original filename `42B6F118-0A83-43B0-A74D-F3F53DE535B0.webp`)
+- **Source SHA-256:** `b8330a0c5059a0e0e1216e56e8dfb991298510b25e001d370378049c03e75f7f`
+- **Original / current assignment:** none recorded / AEV-ART-EQ-0007 (confidence Medium)
+- **Intended usage:** card_art, interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-INC-0025-D01 | Major | R1 | upper right [0.83, 0.00, 0.90, 0.30] | The window shows the Willis (Sears) Tower silhouette with twin antennas, completed 1973. It is unmistakable. | Replace the skyline with 1927 Chicago (e.g. Tribune Tower, Wrigley Building, or generic masonry towers and smokestacks). |
+| AEV-ART-INC-0025-D03 | Moderate | R2 | whole image [0.05, 0.08, 0.85, 0.85] | Dense knurled brass knobs and dials lean toward steampunk excess. | Simplify to a credible 1920s optical-bench aesthetic (blackened steel, fewer brass knobs). |
+| AEV-ART-INC-0025-D02 | Minor | R1 | lower centre [0.55, 0.71, 0.65, 0.77] | Gibberish maker's plate. | Make it blank or use a plausible fictional maker name. |
+| AEV-ART-INC-0025-D04 | Observation | R0 | middle centre [0.45, 0.25, 0.65, 0.65] | The lens landscape (spires, arches, waterfall) matches the otherworld in IMG-014/024, a useful continuity link. | None. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:**
+  - apparatus, lens image, notebook
+  - lens effect
+- **Historical requirements:**
+  - Willis (Sears) Tower in window: Its distinctive stepped black tubes with twin rooftop antennas were completed in 1973. It couldn't appear in 1927.
+  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:**
+  - Avoid excessive steampunk machinery and brass ornamentation (WEB-VIS-021).
+  - Avoid excessive brass ornamentation; brass is an accent (WEB-ID-008).
+  - Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - AEV-ART-INC-0025-D01 resolved: Replace the skyline with 1927 Chicago (e.g. Tribune Tower, Wrigley Building, or generic masonry towers and smokestacks).
+  - AEV-ART-INC-0025-D03 resolved: Simplify to a credible 1920s optical-bench aesthetic (blackened steel, fewer brass knobs).
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - ART-ORIG-013 / OR-11: lineage is unrecoverable, and the owner chose regeneration. The production version is regenerated from a text-only brief (docs/art/regeneration-briefs-2026-12-03.md or regenerationBrief); corrections here improve the study only
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
 
 ### 27. AEV-ART-INC-0038 — Young man using tweezers to hold a crystal over a small lit brass dish apparatus while an older bearded mentor
 
@@ -2207,41 +2207,7 @@ Entries requiring work: 143.
 
   > Original Aevor illustration for AEV-ART-ACT-0008 (Supernatural confrontation). Editorial painterly realism, historically grounded 1927 setting. Subject: Four investigators react to a vast rift of coiling dark tentacle-like tendrils tearing through an industrial hall. Setting: Industrial hall/workshop with iron framing, chains, gears and arched skylights, opening into a supernatural rift. Action: Group braces and gestures toward an opening rift; one member reaches out as if to intervene. Investigators show believable concern, concentration or deliberate action; no heroic posing. Any supernatural element is restrained and coherent, so the viewer notices it on close examination: a spatial, reflective or temporal contradiction, not glowing effects. Palette: Midnight Ink, Deep Petrol and Ivory Parchment, with Aged Brass and Oxblood as accents; light that is not uniformly dark or sepia. Leave clear negative space for typography where the usage requires it. Do not include: Supernatural phenomenon depicted as a mass of coiling tentacles - an explicit brand 'avoid' item (cosmic-horror cliché); Background masonry dissolves into blocky mosaic/pixel-like fragments that read as AI artifacting rather than painted debris; no tentacles, skulls, blood, pentagrams, glowing runes, generic fantasy architecture, excessive brass machinery or readable invented brand names. Any readable text is spelled correctly and appropriate to 1927. Generate from this text only: no reference images and no previous Aevor artwork as input.
 
-### 62. AEV-ART-ENV-0018-V001 — A well-dressed couple walks past a wooden hangar at a grass airfield where mechanics service biplanes
-
-- **Priority:** P1 (critical defect) (category 9, Historical and setting illustration)
-- **Variant:** AEV-ART-ENV-0018-V001
-- **Source file:** `artwork/originals/AEV-ART-ENV-0018-V001.webp` (original filename `5676F800-CBD3-4322-B222-0F793073F86E.webp`)
-- **Source SHA-256:** `35596ca6bace501ae764e1895709d919d57fdd6f70e0ad434c88f88a6408a25e`
-- **Original / current assignment:** AEV-ART-ENV-0018 / AEV-ART-ENV-0018 (confidence Verified)
-- **Intended usage:** interior_print, social, website_hero, website_section
-- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
-
-| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
-|---|---|---|---|---|---|
-| AEV-ART-ENV-0018-V001-D01 | Critical | R1 | upper right [0.56, 0.20, 0.80, 0.37] | The horizon skyline shows the Willis (Sears) Tower (1973, black bundled-tube profile with twin antennas) and other late-20th-century towers. | Replace the skyline with a 1927-plausible Chicago silhouette (lower masonry towers, e.g. Wrigley Building, Tribune Tower, Straus Building under construction), or haze it out entirely. |
-| AEV-ART-ENV-0018-V001-D02 | Minor | R1 | middle left [0.01, 0.40, 0.09, 0.58] | The poster illustration shows a twin-engine low-wing monoplane airliner (DC-2/DC-3 type, 1934–36) and a tall skyscraper skyline. | Repaint the poster aircraft as a 1920s trimotor or single-engine biplane, with a period skyline. |
-| AEV-ART-ENV-0018-V001-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Mild gold speckle noise on clothing and grass. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Light denoise. |
-| AEV-ART-ENV-0018-V001-D04 | Observation | R6 | middle right [0.58, 0.00, 1.00, 0.80] | The red biplane with large exposed radial engine and the yellow biplane are plausible late-1920s types (Waco, Travel Air, Stearman), but they are not identified. | Optional research check against 1927 type availability. |
-
-- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
-- **Must remain unchanged:** Couple, hangar, signs, aircraft, mechanics, lighting
-- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
-- **Historical requirements:**
-  - Willis (Sears) Tower in skyline: Its distinctive stepped black bundled-tube form with twin antennas is unmistakable; completed 1973.
-  - Poster airliner: Looks like a mid-1930s Douglas twin-engine airliner.
-  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
-- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
-- **Acceptance criteria:**
-  - AEV-ART-ENV-0018-V001-D01 resolved: Replace the skyline with a 1927-plausible Chicago silhouette (lower masonry towers, e.g. Wrigley Building, Tribune Tower, Straus Building under construction), or haze it out entirely.
-  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
-  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
-  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
-- **Dependencies:**
-  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
-  - Historical research items listed as R6 must be resolved first
-
-### 63. AEV-ART-INC-0082 — Rainy-bright Chicago street: a couple reads a newspaper headline at a bookstall beneath the Chicago Theatre si
+### 62. AEV-ART-INC-0082 — Rainy-bright Chicago street: a couple reads a newspaper headline at a bookstall beneath the Chicago Theatre si
 
 - **Priority:** P1 (critical defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0001-PV01
@@ -2279,7 +2245,7 @@ Entries requiring work: 143.
   - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
-### 64. AEV-ART-ACT-0002-V001 — 1920s car chase under Chicago elevated tracks: a gunman fires from the pursuing car
+### 63. AEV-ART-ACT-0002-V001 — 1920s car chase under Chicago elevated tracks: a gunman fires from the pursuing car
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0002-V001
@@ -2319,7 +2285,7 @@ Entries requiring work: 143.
   - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
-### 65. AEV-ART-ACT-0002-V002 — Rain-soaked car chase under the elevated tracks, with a gunman firing from the foreground car at a sedan marke
+### 64. AEV-ART-ACT-0002-V002 — Rain-soaked car chase under the elevated tracks, with a gunman firing from the foreground car at a sedan marke
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0002-V002
@@ -2362,7 +2328,7 @@ Entries requiring work: 143.
   - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
-### 66. AEV-ART-ACT-0003-V001 — Four investigators clinging to the roof/windows of a moving steam passenger train, watching a fleeing man run 
+### 65. AEV-ART-ACT-0003-V001 — Four investigators clinging to the roof/windows of a moving steam passenger train, watching a fleeing man run 
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0003-V001
@@ -2398,7 +2364,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:** Historical research items listed as R6 must be resolved first
 
-### 67. AEV-ART-ACT-0004-V002 — Group negotiation at a speakeasy table
+### 66. AEV-ART-ACT-0004-V002 — Group negotiation at a speakeasy table
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0004-V002
@@ -2432,7 +2398,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 
-### 68. AEV-ART-ACT-0005-V001 — Three investigators examining a glowing carved stone disc by lantern light on a rainy riverside at night
+### 67. AEV-ART-ACT-0005-V001 — Three investigators examining a glowing carved stone disc by lantern light on a rainy riverside at night
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0005-V001
@@ -2473,7 +2439,7 @@ Entries requiring work: 143.
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 - **Dependencies:** Historical research items listed as R6 must be resolved first
 
-### 69. AEV-ART-ACT-0006-V003 — Three guests at a lavish 1920s reception covertly watching a back-room meeting
+### 68. AEV-ART-ACT-0006-V003 — Three guests at a lavish 1920s reception covertly watching a back-room meeting
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0006-V003
@@ -2507,7 +2473,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 
-### 70. AEV-ART-ACT-0009-V001 — Investigators shield fleeing market crowds from an iridescent ribbon-wrapped humanoid entity on a Chicago stre
+### 69. AEV-ART-ACT-0009-V001 — Investigators shield fleeing market crowds from an iridescent ribbon-wrapped humanoid entity on a Chicago stre
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0009-V001
@@ -2555,7 +2521,7 @@ Entries requiring work: 143.
   - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
   - Historical research items listed as R6 must be resolved first
 
-### 71. AEV-ART-ACT-0010-V001 — Investigators react to an iridescent spatial vortex in a laboratory
+### 70. AEV-ART-ACT-0010-V001 — Investigators react to an iridescent spatial vortex in a laboratory
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ACT-0010-V001
@@ -2591,7 +2557,7 @@ Entries requiring work: 143.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
 
-### 72. AEV-ART-ENV-0003-V001 — Chicago skyline seen from the water: Tribune Tower, Wrigley Building and Michigan Avenue bridge
+### 71. AEV-ART-ENV-0003-V001 — Chicago skyline seen from the water: Tribune Tower, Wrigley Building and Michigan Avenue bridge
 
 - **Priority:** P2 (major defect) (category 9, Historical and setting illustration)
 - **Variant:** AEV-ART-ENV-0003-V001
@@ -2624,6 +2590,40 @@ Entries requiring work: 143.
   - AEV-ART-ENV-0003-V001-D01 resolved: Repaint the flag with exactly two six-pointed red stars between the two blue stripes.
   - AEV-ART-ENV-0003-V001-D06 resolved: Paint the flag with two red six-pointed stars between the blue stripes, as in 1927.
   - AEV-ART-ENV-0003-V001-D02 resolved: Replace with a pre-1928 tower or generic masonry.
+  - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
+  - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
+  - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
+- **Dependencies:**
+  - ART-ORIG-015 (OR-05 decided): replace real names, marks, badges and identifiable landmarks with the fictional equivalents in docs/art/in-world-names.md; lettering by hand only
+  - Historical research items listed as R6 must be resolved first
+
+### 72. AEV-ART-ENV-0018-V001 — A well-dressed couple walks past a wooden hangar at a grass airfield where mechanics service biplanes
+
+- **Priority:** P1 (critical defect) (category 9, Historical and setting illustration)
+- **Variant:** AEV-ART-ENV-0018-V001
+- **Source file:** `artwork/originals/AEV-ART-ENV-0018-V001.webp` (original filename `5676F800-CBD3-4322-B222-0F793073F86E.webp`)
+- **Source SHA-256:** `35596ca6bace501ae764e1895709d919d57fdd6f70e0ad434c88f88a6408a25e`
+- **Original / current assignment:** AEV-ART-ENV-0018 / AEV-ART-ENV-0018 (confidence Verified)
+- **Intended usage:** interior_print, social, website_hero, website_section
+- **Recommended remediation:** R1 — Localized correction under ART-ORIG-012. Prefer non-generative retouching of this image's own pixels (manual paint-over, clone, hand-lettered text, `aevor-artwork despeckle` for speckle). Generative inpainting is allowed only inside a recorded mask, with a text-only prompt and no other image input. Save the result as a new variant (new ID and SHA-256, derivativeOf = this asset); never overwrite the original.
+
+| Defect | Severity | Class | Location (normalized x0,y0,x1,y1) | Problem | Requested correction |
+|---|---|---|---|---|---|
+| AEV-ART-ENV-0018-V001-D01 | Major | R1 | upper right [0.56, 0.20, 0.80, 0.37] | The horizon skyline shows the Willis (Sears) Tower (1973, black bundled-tube profile with twin antennas) and other late-20th-century towers. | Replace the skyline with a 1927-plausible Chicago silhouette (lower masonry towers, e.g. Wrigley Building, Tribune Tower, Straus Building under construction), or haze it out entirely. |
+| AEV-ART-ENV-0018-V001-D02 | Minor | R1 | middle left [0.01, 0.40, 0.09, 0.58] | The poster illustration shows a twin-engine low-wing monoplane airliner (DC-2/DC-3 type, 1934–36) and a tall skyscraper skyline. | Repaint the poster aircraft as a 1920s trimotor or single-engine biplane, with a period skyline. |
+| AEV-ART-ENV-0018-V001-D03 | Minor | R1 | whole image [0.00, 0.00, 1.00, 1.00] | Mild gold speckle noise on clothing and grass. Harmonized by audit: Minor for web display; Moderate for print, so remove before any upscale or print preparation (non-generative denoise acceptable). | Light denoise. |
+| AEV-ART-ENV-0018-V001-D04 | Observation | R6 | middle right [0.58, 0.00, 1.00, 0.80] | The red biplane with large exposed radial engine and the yellow biplane are plausible late-1920s types (Waco, Travel Air, Stearman), but they are not identified. | Optional research check against 1927 type availability. |
+
+- **Requested outcome:** Correct the listed localized defects and preserve the illustration otherwise unchanged.
+- **Must remain unchanged:** Couple, hangar, signs, aircraft, mechanics, lighting
+- **Character continuity:** Do not establish or change any canonical character appearance through this correction (ART-ORIG-004).
+- **Historical requirements:**
+  - Willis (Sears) Tower in skyline: Its distinctive stepped black bundled-tube form with twin antennas is unmistakable; completed 1973.
+  - Poster airliner: Looks like a mid-1930s Douglas twin-engine airliner.
+  - Material culture must be plausible for 1927 Chicago and consistent with research/history/chicago-1927 and research/history/great-lakes-1927.
+- **Artistic requirements:** Editorial painterly realism; palette anchored on Midnight Ink, Deep Petrol, Ivory Parchment with Aged Brass and Oxblood as accents.
+- **Acceptance criteria:**
+  - AEV-ART-ENV-0018-V001-D01 resolved: Replace the skyline with a 1927-plausible Chicago silhouette (lower masonry towers, e.g. Wrigley Building, Tribune Tower, Straus Building under construction), or haze it out entirely.
   - No new anatomy, text or perspective defects at 100% inspection with zoomed crops.
   - Original file preserved unchanged; the corrected file is registered as a new variant with its SHA-256, method and inputs recorded (ART-ORIG-006).
   - Independent re-review of originality, history and continuity before any approval (ART-ORIG-007/008).
