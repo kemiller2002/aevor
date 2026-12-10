@@ -126,3 +126,20 @@ Forma's layout and type contracts are now enforced with 22 more browser checks p
 - **Game page.** `/play/` carries `aevor-lessons`.
 - **Forma stylesheet.** The live `assets/forma/forma-marketing.css` sha256 is `411505ec…174d`, which matches the Forma v1.4.0 release.
 - **Evidence.** Live screenshot: `checkpoints/v06/live-play--dark--1440.png`.
+
+## Owner visual review (2026-12-10)
+
+The owner wrote "I approve everything" after reviewing the deployed preview.
+
+**Recorded as Visually reviewed and Owner approved** (deployed at `a4fe54e`):
+- V02/V03 editorial masthead, colophon and identity layer, now on the Forma 1.4.0 editorial variant;
+- V04 World atlas contents;
+- V05 article openings;
+- V05b subject expressions, including the occult treatment of Hidden knowledge;
+- V06 Game learning layout.
+
+Also recorded as approved: OD-WEB-004 (typography).
+
+**Not covered by this approval:**
+- Items that need a specific choice or a separate record are being confirmed with the owner: OD-WEB-001, OD-WEB-005, OD-WEB-006 and OD-WEB-007, and an indexable public launch.
+- The final logo stays excluded under OD-WEB-008.

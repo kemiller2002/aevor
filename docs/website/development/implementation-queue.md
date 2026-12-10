@@ -14,6 +14,7 @@ Last updated 2026-12-10, after the owner decided OD-WEB-008 and OD-WEB-003.
 | Stage | Scope | Expression | Status |
 |---|---|---|---|
 | V01 | Baseline, comparison, compositions | — | Deployed; direction owner approved (OD-WEB-008) |
+| — | Owner visual review of V02–V06 as deployed | — | Owner approved 2026-12-10 |
 | V02/V03 | Editorial masthead, colophon, identity layer | A | Deployed (4e1d13c) |
 | V04/V05 | World atlas contents, article openings | B (atlas), A (articles) | Deployed (b9e3222) |
 | Forma masthead | Forma #224/#227 editorial masthead release; Aevor consumes it and drops interim rules | A | Forma v1.4.0 released; Aevor deployed on it (a4fe54e) |
