@@ -45,13 +45,22 @@ const stressed = (browser, origin, route, width, prepare) =>
   withPage(browser, { viewport: { width, height: 900 }, colorScheme: "dark", reducedMotion: "reduce" }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
     const extra = await prepare(page);
-    await page.evaluate(() => document.fonts.ready);
+    // Let injected styles and content reach layout before inspecting.
+    await page.evaluate(() => document.fonts.ready.then(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)))));
     return { ...(await page.evaluate(inspectContainment)), ...extra };
   });
 
+// The override must be in effect before containment counts as a pass.
 const checkTextSpacing = (browser, origin, route, width) => async () => {
-  const state = await stressed(browser, origin, route, width, async (page) => (await page.addStyleTag({ content: textSpacingCss }), {}));
-  return [result("layout-text-spacing", route, `${width}px / WCAG 1.4.12 overrides`, contained(state), JSON.stringify(state))];
+  const state = await stressed(browser, origin, route, width, async (page) => {
+    await page.addStyleTag({ content: textSpacingCss });
+    const applied = await page.waitForFunction(() => {
+      const s = getComputedStyle(document.querySelector("main p:not([class])"));
+      return Math.abs(parseFloat(s.letterSpacing) / parseFloat(s.fontSize) - 0.12) < 0.01;
+    }, null, { timeout: 5000 }).then(() => true, () => false);
+    return { applied };
+  });
+  return [result("layout-text-spacing", route, `${width}px / WCAG 1.4.12 overrides`, state.applied && contained(state), JSON.stringify(state))];
 };
 
 // Body copy must reach 200%. Forma's lead and display sizes are fluid
@@ -65,6 +74,12 @@ const checkTextSize = (browser, origin, route, width) => async () => {
   const state = await stressed(browser, origin, route, width, async (page) => {
     const before = await sizes(page);
     await page.addStyleTag({ content: textSizeCss });
+    await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+    // Chromium and WebKit can report the pre-injection size for a moment after the
+    // style is added (Chromium about 1 load in 5 in testing, WebKit most
+    // loads in CI; the settled page is correct). Wait up to 5s for body copy to settle at 200%; a page that
+    // never gets there still fails on the ratio below.
+    await page.waitForFunction((size) => parseFloat(getComputedStyle(document.querySelector("main p:not([class])")).fontSize) >= size * 1.95, before.body, { timeout: 5000 }).catch(() => null);
     const after = await sizes(page);
     const ratio = (key) => (before[key] ? Number((after[key] / before[key]).toFixed(2)) : null);
     return { body: ratio("body"), lead: ratio("lead"), title: ratio("title") };
