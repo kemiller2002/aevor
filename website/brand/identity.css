@@ -31,33 +31,32 @@
 }
 
 /* Masthead (editorial variant) ------------------------------------------ */
-/* The masthead is tall, so it scrolls away instead of staying sticky. Forma
-   1.3.1 predates the editorial variant (forma#224); these rules cover it until
-   the released variant is consumed. */
+/* Layout, centring, the non-sticky behaviour and anchor offsets come from
+   Forma 1.4.0's editorial variant (data-forma-variant="editorial",
+   data-forma-align="center"). Aevor adds only its identity: a ground that
+   lets the page show through, the dateline strip above the bands, a double
+   brass rule, the display wordmark and motto, and a ruled navigation band. */
 .forma-site-header[data-forma-variant="editorial"] {
-  position: static;
   background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
   border-block-end: 0;
 }
-:where(html):has(.forma-site-header[data-forma-variant="editorial"]) { scroll-padding-block-start: 1rem; }
+.forma-site-header[data-forma-variant="editorial"] .forma-site-header__inner { padding-block: 0; }
 
-.forma-site-header[data-forma-variant="editorial"] .forma-site-header__inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  justify-items: center;
-  gap: 0;
-  padding-block: 1rem 0;
-  border-block-start: 3px double var(--aevor-rule);
-}
-
+/* The dateline sits above the grid, not in it, so Forma's band areas stay
+   intact. It takes the inner container's measure and gutter. */
 .aevor-dateline {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.25rem 2rem;
-  inline-size: 100%;
+  inline-size: min(100%, var(--forma-layout-width-max));
   max-inline-size: none;
-  margin: 0 0 1rem;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 1rem var(--forma-layout-gutter);
+  border-block-start: 3px double var(--aevor-rule);
   font-family: var(--aevor-label-family);
   font-size: 0.75rem;
   letter-spacing: 0.14em;
@@ -67,11 +66,8 @@
 @media (width < 40rem) { .aevor-dateline { justify-content: center; text-align: center; } }
 
 .forma-site-header[data-forma-variant="editorial"] .forma-site-header__identity {
-  display: grid;
-  justify-items: center;
   gap: 0.75rem;
   padding-block-end: 1.25rem;
-  text-align: center;
 }
 .forma-site-header[data-forma-variant="editorial"] .forma-site-header__brand { text-decoration: none; color: inherit; }
 .forma-site-header[data-forma-variant="editorial"] .aevor-wordmark { font-size: clamp(2.75rem, 9vw, 6.5rem); }
@@ -88,7 +84,8 @@
   inline-size: 100%;
   border-block: 1px solid var(--aevor-hair);
 }
-.forma-site-header[data-forma-variant="editorial"] .forma-site-nav__list { justify-content: center; gap: 0 clamp(0.25rem, 2vw, 2rem); }
+.forma-site-header[data-forma-variant="editorial"] .forma-site-nav { padding-block: 0; }
+.forma-site-header[data-forma-variant="editorial"] .forma-site-nav__list { gap: 0 clamp(0.25rem, 2vw, 2rem); }
 .forma-site-header[data-forma-variant="editorial"] .forma-site-nav__link {
   font-size: 0.8rem;
   font-weight: 600;
@@ -164,7 +161,7 @@
 }
 
 @media (forced-colors: active) {
-  .forma-site-header[data-forma-variant="editorial"] .forma-site-header__inner,
+  .aevor-dateline,
   .forma-site-footer { border-block-start-color: CanvasText; }
 }
 
