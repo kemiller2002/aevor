@@ -14,11 +14,12 @@ Last updated 2026-12-10, after the owner decided OD-WEB-008 and OD-WEB-003.
 | Stage | Scope | Expression | Status |
 |---|---|---|---|
 | V01 | Baseline, comparison, compositions | — | Deployed; direction owner approved (OD-WEB-008) |
+| — | Owner visual review of V02–V06 as deployed | — | Owner approved 2026-12-10 |
 | V02/V03 | Editorial masthead, colophon, identity layer | A | Deployed (4e1d13c) |
 | V04/V05 | World atlas contents, article openings | B (atlas), A (articles) | Deployed (b9e3222) |
-| Forma masthead | Forma #224/#227 editorial masthead release; Aevor consumes it and drops interim rules | A | Released (Forma v1.4.0); Aevor upgraded, verified locally |
-| V05b | Expression model: subject-family hooks so B and C treatments apply by subject; C treatment for Hidden knowledge | B, C | Merged (cd49f74), deploying |
-| V06 | Game learning layout refinement | A | Implemented, verified locally |
+| Forma masthead | Forma #224/#227 editorial masthead release; Aevor consumes it and drops interim rules | A | Forma v1.4.0 released; Aevor deployed on it (a4fe54e) |
+| V05b | Expression model: subject-family hooks so B and C treatments apply by subject; C treatment for Hidden knowledge | B, C | Deployed (cd49f74) |
+| V06 | Game learning layout refinement | A | Deployed (a4fe54e) |
 | V07 | Themes: forma#223 contract (light/dark/system, persistence, first paint, accessible control), Limen coordination, release, Aevor integration with Midnight/Archive/System labels | — | Upstream implementation starting |
 | V08 | Character and adventure page families | A, B | Queued |
 | V09 | Library / reference collections | B | Queued |
