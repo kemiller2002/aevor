@@ -108,3 +108,7 @@ Proposed evidence pack (reconcile existing paths): docs/website/development/chec
 This contract identifies a reusable design-system requirement for Forma and Visual Engineering: product-specific composition and public presentation flexibility, independently testable from semantic and accessibility invariants. It does not authorize changing unrelated Echelon product designs. Consider a separate upstream proposal only after the Aevor implementation demonstrates an actual reusable gap or default-style constraint. No generic mandatory cinematic template. Different products should feel distinct while sharing reliable engineering.
 
 No code, rendered specimen, asset approval, upstream change, comparative screenshots or deployment is claimed by recording this supplement.
+
+## 8. Independent mobile acceptance gate G9
+
+Apply [mobile-cinematic-experience-requirements.md](mobile-cinematic-experience-requirements.md) in full. G9 is an independent blocking gate for mobile composition, touch/navigation, crop and legibility, actual viewport evidence, measured performance and disclosed physical-device/manual coverage. G4 responsive reflow alone is insufficient. Desktop and mobile must both be reviewed before the existing homepage is replaced.

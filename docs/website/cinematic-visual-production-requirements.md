@@ -200,3 +200,7 @@ Trace requirements to the existing capability and development registers; record 
 ## 12. Mandatory visual conformance supplement
 
 Read [visual-conformance-and-product-differentiation-contract.md](visual-conformance-and-product-differentiation-contract.md) before VP02. It makes the reference's composition relationships, differentiation from other Echelon sites, CSS control and binary visual acceptance gates explicit. A generic site with art or new colors is not an acceptable substitute. Rendered visual evidence and actual owner review remain separate from technical verification.
+
+## 13. Mandatory mobile-first companion
+
+Read [mobile-cinematic-experience-requirements.md](mobile-cinematic-experience-requirements.md) before VP02. The first working prototype must include intentional desktop and mobile compositions in the same increment; neither is a fallback for the other. Mobile is a separate blocking visual gate. Use responsive Forma/CSS and approved responsive artwork; do not shrink desktop or defer phone design.
