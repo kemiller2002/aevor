@@ -148,3 +148,14 @@ Also recorded as approved: OD-WEB-004 (typography).
   - OD-WEB-001: draft the commercial grant (done; unsigned).
   - Public launch: the site stays `noindex`.
 - The final logo stays excluded under OD-WEB-008.
+
+## V07: theme choice on Forma 1.5.0 (2026-12-11)
+
+**Status:** Implemented, Verified and Deployed. Visual review of the control by the owner is pending.
+
+- **Merge.** PR #25 was merged as `c7b19f4`. Before the merge, three-browser CI run 48687052614 passed in Chromium, Firefox and WebKit.
+- **Deploy.** Run 48688188193 succeeded.
+- **Live pages.** All six routes return 200 with `noindex`. Each loads `forma-theme-bootstrap.js` and ships the control `hidden`.
+- **Bootstrap file.** The live `forma-theme-bootstrap.js` sha256 is `8b1d93ca…10ee8ee`, which matches the Forma v1.5.0 release.
+- **Live behaviour.** In a light-OS browser, choosing Midnight on `/world/` and then opening `/play/` gives `data-forma-theme="dark"`, a body surface of `rgb(23, 28, 34)` and `aevor-theme` = `dark` in storage.
+- **Evidence.** Live screenshot: `checkpoints/v07/live-play--chose-midnight--1440.png`.
