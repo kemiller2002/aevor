@@ -418,7 +418,7 @@
   padding-block: calc(var(--forma-layout-section-space) / 2);
 }
 @container forma-main (inline-size >= 56rem) {
-  .aevor-dossier { grid-template-columns: minmax(0, 1fr) minmax(14rem, 19rem); grid-template-rows: auto 1fr; }
+  .aevor-dossier { grid-template-columns: minmax(0, var(--forma-layout-measure)) minmax(14rem, 19rem); grid-template-rows: auto 1fr; column-gap: clamp(3rem, 5vw, 5rem); }
   .aevor-dossier__body { grid-row: span 2; }
 }
 .aevor-dossier__rail,
