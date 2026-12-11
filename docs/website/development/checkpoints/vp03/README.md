@@ -29,6 +29,8 @@ Date: 2026-12-11. Merged in PR #30 as `17bd5c1` (merge commit, includes the PR #
 
 Defects found and fixed during VP03:
 
+- Gateway titles over light scene areas (see Differences, item 1).
+
 - Class collisions with the identity layer (`aevor-scene`, `aevor-opening`) moved character headings off the shared edge. Renamed to `aevor-drawn` and `aevor-discovery`.
 - On WebKit, Playwright treats everything inside a closed `<details>` as hidden even when CSS shows it, so the wide header's links could not be clicked. The navigation check now clicks at the link centre after a hit test; a hidden link still fails (negative-tested).
 - The runner's unused Microsoft apt source returned 403 and stopped browser dependency installs; the browser jobs remove it.
@@ -40,7 +42,7 @@ Captured from the deployed site, Chromium 1536×1024 and 390×844: `home-desktop
 
 ## Differences from VP-REF-001 (open)
 
-1. **Gateway title legibility (defect, next fix):** on desktop the Characters and Adventures titles run over the light paper of the drawn scenes; part of each word loses contrast. Needs a scrim or a scene layout that keeps the title region dark.
+1. **Gateway title legibility: fixed after deploy.** On desktop the Characters and Adventures titles ran over the light paper of the drawn scenes. Measured worst-case title contrast against the painted background (text hidden, every second pixel under each title box, 1024–1920 wide, both appearances) was 1.14–1.80:1, and The Game reached 2.89:1 at 1280. A feathered ink shade now sits behind each gateway's text block, independent of the scene or future art; the worst case is now 10.47:1. The `live/` captures predate this fix.
 2. No real artwork; the CSS scenes are stylised placeholders, not the final look.
 3. No emblem or final wordmark (OD-WEB-006).
 4. CTA copy differs from the reference (D8).

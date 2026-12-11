@@ -250,6 +250,7 @@
   border: 1px solid var(--aevor-gateway-frame);
   color: var(--aevor-plate-text);
   text-decoration: none;
+  overflow: clip;
 }
 /* Restrained corner geometry: an inner hairline frame with clipped corners. */
 .aevor-gateway__link::before {
@@ -271,6 +272,19 @@
 /* The destination name leads; the evocative line and one short sentence
    support it. A small brass arrow marks the whole plate as a way in. */
 .aevor-gateway__text { position: relative; z-index: 2; display: grid; gap: 0.3rem; max-inline-size: 30ch; }
+/* A soft ink pad behind the words themselves, so their contrast holds over
+   any scene or approved art, wherever its light areas fall: solid under the
+   text block, feathered at its edges into the plate. */
+.aevor-gateway__text::before {
+  content: "";
+  position: absolute;
+  inset: -1.75rem -2rem;
+  z-index: -1;
+  background: color-mix(in srgb, var(--aevor-plate-ink) 92%, transparent);
+  border-radius: 3rem;
+  filter: blur(0.9rem);
+  pointer-events: none;
+}
 .aevor-gateway__title {
   font-family: var(--forma-type-family-display);
   font-size: clamp(2rem, 1.5rem + 1.1vw, 2.5rem);
@@ -390,6 +404,7 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
 @media (forced-colors: active) {
   .aevor-scene-hero__media::after,
   .aevor-gateway__media::after { background: none; }
+  .aevor-gateway__text::before { display: none; }
   .aevor-gateway__link { border-color: CanvasText; }
   .aevor-divider { background: CanvasText; }
 }
