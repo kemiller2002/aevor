@@ -53,7 +53,7 @@ These measurements are proposed prototype starting points, not immutable design 
 | Region | Wide starting composition | Narrow recomposition |
 |---|---|---|
 | Masthead | 4.5–5.5rem nominal natural height; identity left, real primary destinations and utility to right; one fine rule | Compact wordmark, functional wrapping/disclosure navigation using released contract; no duplicate hidden markup |
-| Hero | ~80–96rem outer composition cap or established Forma shell max; 2–3rem fluid safe gutters; ~30–36rem min visual height when content fits; copy ~36–44% and art ~56–64%; integrated scene behind/alongside copy | Copy first in reading order, separately composed image region below/behind with scrim as appropriate; natural content height; keep primary action visible; not a blind desktop crop |
+| Hero | ~80–96rem outer composition cap or established Forma shell max; 2–3rem fluid safe gutters; nominal 410–500 CSS px natural height at 1536x1024 default settings per VC; copy ~32–42% usable composition width and art integrated across remaining field; integrated scene behind/alongside copy | Copy first in reading order, separately composed image region below/behind with scrim as appropriate; natural content height; keep primary action visible; not a blind desktop crop |
 | Hero copy | Eye line, display heading (~3–4.5rem fluid candidate), lead 2–3 sentences at ~1.1rem, two actions; readable measure ~30–42ch for heading and ~45–60ch for body | Display ~2–2.75rem candidate; body remains readable; wrap links naturally, do not shrink targets |
 | Divider | Hairline plus optional small original geometry; does not interrupt reading order | Hairline or simplified ornament; decorative and noninteractive |
 | Gateways | Up to three eligible content entries; comparable visual weight, distinct focal compositions; image ratios approximately 16:10; title, description and link in real HTML | Single column or two only where content fits; readable text over controlled scrim or separate ground |
@@ -64,7 +64,7 @@ These measurements are proposed prototype starting points, not immutable design 
 - WEB-VP-HOME-002 Render hero in a semantic section with independent copy, visual region, optional decorative layers, scrim and action group. Ensure text is a real heading and ordinary selectable text. Art behind text is decorative unless separately described.
 - WEB-VP-HOME-003 Allow CSS configuration of content measure, overall region width, alignment, image aspect/focal position, opacity, scrim strength, decorative rule, spacing and approved type roles through documented APIs. No content-specific coordinates baked into F#.
 - WEB-VP-HOME-004 The key visual hierarchy is identity → headline → player promise → primary action → gateway entries. Secondary ornament cannot compete with the primary action or imply unavailable interaction.
-- WEB-VP-HOME-005 Keep the full masthead available where appropriate, but prioritize a compact identity/navigation treatment for this composition and interior pages. Verify 320/390px, long labels, keyboard and no-script use.
+- WEB-VP-HOME-005 Use the compact identity/navigation treatment by default for the cinematic homepage and interior pages at all widths; the full editorial masthead is an optional distinct page-family treatment, not a substitute. Verify 320/390px, long labels, keyboard and no-script use.
 - WEB-VP-HOME-006 Use a real static hero without animation first. The minimum prototype may use abstract CSS surfaces/neutral labeled development-only art regions; production must not show empty placeholders or unapproved asset imagery.
 - WEB-VP-HOME-007 Build distinct image-led gateway entries, not generic dashboard cards. Each represents a real next destination, has coherent image crop, title, concise description and a single accessible link; avoid nested links. Omit unavailable entries and recompose the remaining layout.
 - WEB-VP-HOME-008 Maintain an editorial continuation below the initial scene, including world discovery and human stakes; avoid a very long concatenated landing page. Link to substantive child pages.
@@ -75,7 +75,7 @@ These measurements are proposed prototype starting points, not immutable design 
 
 ## 5. Copy for the prototype and conditional destinations
 
-Use the already approved copy as the default to avoid unnecessarily changing the proposition. Compare the alternative from the study as an editorial experiment; do not adopt image-generated lettering. All copy is editable, selectable HTML, American English, no em dashes.
+Use the current deployed copy as the prototype default to avoid unnecessarily changing the proposition; final wording is reviewed separately. Compare the alternative from the study as an editorial experiment; do not adopt image-generated lettering. All copy is editable, selectable HTML, American English, no em dashes.
 
 Default eyebrow: A tabletop roleplaying game
 Default headline: The world is stranger than you know.
@@ -173,7 +173,7 @@ These are written brief candidates, not new queue entries or publication approva
 | Increment | Concrete output | Acceptance / dependency |
 |---|---|---|
 | VP01 | This specification, design study reference record, capability/asset demand and review plan | Owner reviews visual target and proposed sequencing; preserve exact concept bytes via art workflow |
-| VP02 | Real compact masthead and static HTML/CSS homepage composition specimen | Actual desktop/mobile renders; same content with controlled CSS variations; no unapproved assets in deployment |
+| VP02 | Real compact masthead and static HTML/CSS homepage composition specimen plus one distinct interior page | Paired actual desktop/mobile renders, both themes, three-gateway development fixture, controlled CSS variation; no unapproved assets or fixtures in deployment |
 | VP03 | Necessary reusable Forma enhancements and optional original UI icon additions | Existing APIs used first; generic gaps verified/released/consumed; independent default regression checks |
 | VP04 | Written asset briefs reconciled and first original art collection produced/reviewed | Static art, historical/canon/provenance QA and individual owner publication decisions |
 | VP05 | Approved artwork integrated into reviewed static homepage and both themes | Actual rendered visual review, accessibility, asset and performance gates; conditional functional links |
@@ -204,3 +204,7 @@ Read [visual-conformance-and-product-differentiation-contract.md](visual-conform
 ## 13. Mandatory mobile-first companion
 
 Read [mobile-cinematic-experience-requirements.md](mobile-cinematic-experience-requirements.md) before VP02. The first working prototype must include intentional desktop and mobile compositions in the same increment; neither is a fallback for the other. Mobile is a separate blocking visual gate. Use responsive Forma/CSS and approved responsive artwork; do not shrink desktop or defer phone design.
+
+## 14. Red-team reconciliation and execution precedence
+
+Apply [red-team-review-and-vp02-execution-baseline.md](red-team-review-and-vp02-execution-baseline.md) before implementation. It reconciles conflicting older requirements, fixes the first static composition scope and distinguishes geometry review, artwork-integrated visual acceptance, noindex homepage replacement and commercial release. This is the controlling proposed VP02 execution baseline for conflicting presentation/sequence details, subject to established owner decisions and mandatory rights/accessibility/rules/publication gates. Do not add broad requirements instead of rendering the paired specimen.

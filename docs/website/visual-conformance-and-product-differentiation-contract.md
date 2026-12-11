@@ -71,12 +71,12 @@ These are approximations of a design study, not absolute pixel commands or a ful
 - WEB-VC-QA-001 Capture the current Aevor baseline and at least two representative accessible Echelon public sites at matched desktop/mobile widths and themes where available. Record URL/revision/date and screenshot evidence; if a site cannot be reached, record blocker and use an explicitly identified existing repository capture or neutral Forma consumer fixture. Do not invent comparisons.
 - WEB-VC-QA-002 Prepare a side-by-side review with reference concept, previous Aevor, candidate Aevor and comparison sites. Compare at 1536x1024, 1440x900, 390x844 and relevant additional widths. Include actual full-page and initial viewport renders, not mockups alone.
 - WEB-VC-QA-003 Compare visual hierarchy and skeleton independently of brand: use a grayscale review and a development-only view with wordmark/art temporarily neutralized while retaining geometry. If candidate still mirrors an existing Echelon site in header, hero, section sequence, card treatment and rhythm, revise the layout. This is a diagnostic, not a requirement to make familiar native controls unrecognizable.
-- WEB-VC-QA-004 Require visible differences in at least four of the following six design dimensions relative to the compared generic product compositions, judged from evidence: masthead proportions/placement; hero geometry and media relationship; editorial typography hierarchy; gateway/feature anatomy; section rhythm/asymmetry; ornament and visual narrative. A color/font-only change fails. Threshold is proposed, not empirical user testing or numerical proof of uniqueness.
+- WEB-VC-QA-004 Require structural differences in hero geometry/media relationship, gateway/feature anatomy AND section rhythm/asymmetry compared with the generic product compositions, judged from actual evidence. Assess masthead proportions, typography and ornament too; the former four-of-six count is diagnostic only and cannot compensate for a failed structural invariant. A color/font-only change fails. This is a proposed review standard, not empirical proof of uniqueness.
 - WEB-VC-QA-005 Review actual output against the following binary gates. Any failure blocks visual completion; do not average away a critical defect.
 
 | Gate | Evidence required |
 |---|---|
-| G1 target fidelity | reference/candidate annotation; recognizable compact masthead, integrated cinematic field, image-led gateways and editorial continuation when corresponding content and art eligible |
+| G1 target fidelity | reference/candidate annotation; recognizable compact masthead, integrated cinematic field, image-led gateways and editorial continuation; fixture may prove geometry only, not full visual conformance; unresolved actual content/art leaves final gate pending |
 | G2 differentiation | comparison sheet and specific observable differences from current Echelon product layouts |
 | G3 functional honesty | real links/actions, no unapproved art, no fake controls, no placeholder content in deployed artifact |
 | G4 responsiveness | actual captures at 320/375/390/768/1024/1440/1536/1920, both themes; mobile content-first path and natural reflow |
@@ -112,3 +112,7 @@ No code, rendered specimen, asset approval, upstream change, comparative screens
 ## 8. Independent mobile acceptance gate G9
 
 Apply [mobile-cinematic-experience-requirements.md](mobile-cinematic-experience-requirements.md) in full. G9 is an independent blocking gate for mobile composition, touch/navigation, crop and legibility, actual viewport evidence, measured performance and disclosed physical-device/manual coverage. G4 responsive reflow alone is insufficient. Desktop and mobile must both be reviewed before the existing homepage is replaced.
+
+## 9. Red-team reconciliation
+
+Use [red-team-review-and-vp02-execution-baseline.md](red-team-review-and-vp02-execution-baseline.md) for stage-specific acceptance, hard rejection counterexamples, reference and comparative evidence, and actual default composition. A geometry-only specimen is not accepted as the final visual redesign. Mandatory structural differences cannot be replaced by a score or superficial ornament. Actual owner review of desktop and mobile is required before replacing the existing homepage.

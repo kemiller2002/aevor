@@ -20,7 +20,7 @@ These are starting values at a 390 x 844 CSS-pixel portrait viewport, default fo
 | Opening copy | 16–24px horizontal safe gutter; copy precedes or shares the visual field | flexible width; avoid artwork under dense text unless contrast verified |
 | Headline | approximately 2.25–2.75rem at 390px, with natural line breaks | clamp through public type roles; enlarge/reflow at user settings; no line-clamping |
 | Primary action | target reachable in first viewport at 390x844, natural height >=44px preferred | full or near-full width on narrow phones; secondary action visibly distinct and wraps below if needed |
-| Hero imagery | distinct mobile focal crop; candidate 4:5 or 3:4 portrait source, or shorter 4:3 scene region after copy | optional overlay/scrim, no fixed blank placeholder; exact ratio chosen by visual review |
+| Hero imagery | default copy-first composition with distinct mobile focal region beneath or behind copy; candidate 4:5 or 3:4 portrait source, or shorter 4:3 scene region when more effective | optional overlay/scrim, no fixed blank placeholder; exact ratio chosen by visual review |
 | Transition | compact fine rule or small approved ornament | decoration may simplify or disappear; no obstruction |
 | Gateways | single-column image-led editorial links at phone widths; image/text composition integrated | use 3:2 or 16:10 as starting ratio; no horizontal mandatory carousel; two columns only when legibility and targets fit |
 | World/editorial continuation | one reading column, concise heading and lead | related image or marginal note appears next to relevant content in logical reading order |
@@ -95,3 +95,7 @@ These are starting values at a 390 x 844 CSS-pixel portrait viewport, default fo
 ## 7. Immediate implementation directive
 
 VP02 must produce paired desktop and mobile static composition specimens in the same implementation increment. Start with 1536x1024 and 390x844, then validate the full matrix. Prove compact masthead, actual text and actions, responsive image region, image-led gateways and world continuation in HTML/CSS, using released Forma APIs or explicitly scoped upstream candidates. Use neutral development-only media where artwork is not yet eligible. Do not ship those placeholders. Add actual screenshots and record CSS controls, crop strategy, measurements, tests and outstanding manual coverage. Continue eligible content and approved artwork independently; no animation work before static review. No new layout implementation, testing, icon release, art approval or deployment is asserted by this specification.
+
+## 8. Red-team reconciliation
+
+Apply [red-team-review-and-vp02-execution-baseline.md](red-team-review-and-vp02-execution-baseline.md): review an actual 390x844 portrait composition alongside desktop, not merely responsive geometry; current mobile concept remains a direction until owner sees the rendered candidate. Distinguish geometry-only fixture acceptance from approved-art visual acceptance. Include actual cold first-view transfer of all requested site resources and three repeat measured lab runs under documented conditions; report median and worst, with reviewed exceptions. Emulation is not physical-device validation. Do not call an outstanding manual test passed.
