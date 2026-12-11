@@ -1,0 +1,304 @@
+{
+  "composition": "cinematic",
+  "conditions": {
+    "latency": 150,
+    "downloadThroughput": 209715.2,
+    "uploadThroughput": 96000,
+    "cpu": 4
+  },
+  "browser": "chromium",
+  "device": "emulated 390x844 DPR3",
+  "runs": 3,
+  "results": [
+    {
+      "route": "",
+      "theme": "dark",
+      "run": 1,
+      "transferBytes": 284950,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 9777,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1628,
+      "lcpElement": "p.aevor-scene-hero__body",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "run": 2,
+      "transferBytes": 284950,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 9777,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1640,
+      "lcpElement": "p.aevor-scene-hero__body",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "run": 3,
+      "transferBytes": 284950,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 9777,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1624,
+      "lcpElement": "p.aevor-scene-hero__body",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "run": 1,
+      "transferBytes": 284950,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 9777,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1624,
+      "lcpElement": "p.aevor-scene-hero__body",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "run": 2,
+      "transferBytes": 284950,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 9777,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1656,
+      "lcpElement": "p.aevor-scene-hero__body",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "run": 3,
+      "transferBytes": 284950,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 9777,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1640,
+      "lcpElement": "p.aevor-scene-hero__body",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "run": 1,
+      "transferBytes": 282405,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7232,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1620,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "run": 2,
+      "transferBytes": 282405,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7232,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1608,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "run": 3,
+      "transferBytes": 282405,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7232,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1596,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "run": 1,
+      "transferBytes": 282405,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7232,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1608,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "run": 2,
+      "transferBytes": 282405,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7232,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1588,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "run": 3,
+      "transferBytes": 282405,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7232,
+        "Script": 2714,
+        "Stylesheet": 166177,
+        "Font": 106282
+      },
+      "requests": 10,
+      "lcpMs": 1588,
+      "lcpElement": "p.",
+      "cls": 0
+    }
+  ],
+  "groups": [
+    {
+      "route": "",
+      "theme": "dark",
+      "transferBytes": {
+        "median": 284950,
+        "worst": 284950
+      },
+      "imageBytes": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpMs": {
+        "median": 1628,
+        "worst": 1640
+      },
+      "cls": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpElement": "p.aevor-scene-hero__body"
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "transferBytes": {
+        "median": 284950,
+        "worst": 284950
+      },
+      "imageBytes": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpMs": {
+        "median": 1640,
+        "worst": 1656
+      },
+      "cls": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpElement": "p.aevor-scene-hero__body"
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "transferBytes": {
+        "median": 282405,
+        "worst": 282405
+      },
+      "imageBytes": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpMs": {
+        "median": 1608,
+        "worst": 1620
+      },
+      "cls": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpElement": "p."
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "transferBytes": {
+        "median": 282405,
+        "worst": 282405
+      },
+      "imageBytes": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpMs": {
+        "median": 1588,
+        "worst": 1608
+      },
+      "cls": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpElement": "p."
+    }
+  ]
+}

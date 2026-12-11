@@ -1,0 +1,304 @@
+{
+  "composition": "editorial",
+  "conditions": {
+    "latency": 150,
+    "downloadThroughput": 209715.2,
+    "uploadThroughput": 96000,
+    "cpu": 4
+  },
+  "browser": "chromium",
+  "device": "emulated 390x844 DPR3",
+  "runs": 3,
+  "results": [
+    {
+      "route": "",
+      "theme": "dark",
+      "run": 1,
+      "transferBytes": 267323,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 8997,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1528,
+      "lcpElement": "h1.forma-hero__title",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "run": 2,
+      "transferBytes": 267323,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 8997,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1512,
+      "lcpElement": "h1.forma-hero__title",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "run": 3,
+      "transferBytes": 267323,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 8997,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1544,
+      "lcpElement": "h1.forma-hero__title",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "run": 1,
+      "transferBytes": 267323,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 8997,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1512,
+      "lcpElement": "h1.forma-hero__title",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "run": 2,
+      "transferBytes": 267323,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 8997,
+        "Stylesheet": 149330,
+        "Script": 2714,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1516,
+      "lcpElement": "h1.forma-hero__title",
+      "cls": 0
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "run": 3,
+      "transferBytes": 267323,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 8997,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1528,
+      "lcpElement": "h1.forma-hero__title",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "run": 1,
+      "transferBytes": 265685,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7359,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1488,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "run": 2,
+      "transferBytes": 265685,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7359,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1492,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "run": 3,
+      "transferBytes": 265685,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7359,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1500,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "run": 1,
+      "transferBytes": 265685,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7359,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1536,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "run": 2,
+      "transferBytes": 265685,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7359,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1516,
+      "lcpElement": "p.",
+      "cls": 0
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "run": 3,
+      "transferBytes": 265685,
+      "imageBytes": 0,
+      "byType": {
+        "Document": 7359,
+        "Script": 2714,
+        "Stylesheet": 149330,
+        "Font": 106282
+      },
+      "requests": 9,
+      "lcpMs": 1540,
+      "lcpElement": "p.",
+      "cls": 0
+    }
+  ],
+  "groups": [
+    {
+      "route": "",
+      "theme": "dark",
+      "transferBytes": {
+        "median": 267323,
+        "worst": 267323
+      },
+      "imageBytes": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpMs": {
+        "median": 1528,
+        "worst": 1544
+      },
+      "cls": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpElement": "h1.forma-hero__title"
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "transferBytes": {
+        "median": 267323,
+        "worst": 267323
+      },
+      "imageBytes": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpMs": {
+        "median": 1516,
+        "worst": 1528
+      },
+      "cls": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpElement": "h1.forma-hero__title"
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "transferBytes": {
+        "median": 265685,
+        "worst": 265685
+      },
+      "imageBytes": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpMs": {
+        "median": 1492,
+        "worst": 1500
+      },
+      "cls": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpElement": "p."
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "transferBytes": {
+        "median": 265685,
+        "worst": 265685
+      },
+      "imageBytes": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpMs": {
+        "median": 1536,
+        "worst": 1540
+      },
+      "cls": {
+        "median": 0,
+        "worst": 0
+      },
+      "lcpElement": "p."
+    }
+  ]
+}

@@ -40,5 +40,17 @@ The PX01–PX11 sequence in `player-experience-and-editorial-refinement-requirem
 |---|---|
 | PX01 Compact masthead and mobile local navigation | Deployed (9f64cc5) |
 | PX08 Theme selection | Deployed (V07, `c7b19f4`) |
-| PX02 Characters and first dossiers | Implemented: roster and all six central dossiers, image-free (owner, 2026-12-11: everything in the repository may be shown in the preview) |
+| PX02 Characters and first dossiers | Deployed `c2afc29` (2026-12-11, noindex; CI Chromium, Firefox, WebKit passed): roster and all six central dossiers, image-free (owner, 2026-12-11: everything in the repository may be shown in the preview). Not owner reviewed. |
 | PX03–PX07, PX09–PX11 | Not started. They need card, scenario, rules or art material |
+
+## VP02 cinematic composition (2026-12-11)
+
+Governed by `red-team-review-and-vp02-execution-baseline.md` and the cinematic mission. Evidence: `checkpoints/vp02/`.
+
+| Stage | Status |
+|---|---|
+| S0 Reference and baseline | Done: VP-REF-001 archived byte-exact (`976d612`); live, Limen, Forma and Echelon Foundry baselines captured; Forma capability assessment written |
+| S1 Geometry prototype with neutral development media | Implemented and technically verified in Chromium as a development specimen (`build-specimen.sh`, never deployed). Open: deviation D1 (mobile masthead), owner review OD-WEB-010 |
+| S2 Art-integrated candidate | Blocked: no publication-approved art (0 of 198), OD-WEB-006 |
+| S3 Noindex replacement | Blocked on owner visual review (OD-WEB-010) and S2 |
+| S4 Commercial release | Not authorized |

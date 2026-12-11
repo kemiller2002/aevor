@@ -347,6 +347,8 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
   letter-spacing: 0.06em;
 }
 .aevor-gateway[data-aevor-fixture="no-destination"] .aevor-gateway__link { border-style: dashed; }
+/* The gameplay text sits on the end side, so its fixture label goes to the start. */
+.aevor-gateway[data-aevor-subject="gameplay"] .aevor-fixture { inset-inline: 0.75rem auto; }
 
 @media (forced-colors: active) {
   .aevor-scene-hero__media::after,
