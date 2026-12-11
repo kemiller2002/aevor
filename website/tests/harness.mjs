@@ -39,7 +39,7 @@ export const openNavDisclosure = async (page, { keyboard = false } = {}) => {
   const read = () => page.evaluate(() => {
     const details = document.querySelector(".forma-site-nav__disclosure");
     const links = [...details.querySelectorAll("a[href]")];
-    return { open: details.open, linksVisible: links.filter((a) => a.getBoundingClientRect().height > 0).length, links: links.length };
+    return { open: details.open, linksVisible: links.filter((a) => a.checkVisibility()).length, links: links.length };
   });
   const before = await read();
   if (!before.open) {

@@ -103,8 +103,8 @@ let markup unfilled (root: string) = function
         match unfilled with
         | Labelled -> $"""<span class="aevor-fixture" data-aevor-fixture="{slot.Id}">{slot.FixtureLabel}</span>"""
         | Scene ->
-            let layers = sceneLayers |> List.map (fun l -> $"""<span class="aevor-scene__{l}"></span>""") |> String.concat ""
-            $"""<span class="aevor-scene" data-aevor-scene="{slot.Id}">{layers}</span>"""
+            let layers = sceneLayers |> List.map (fun l -> $"""<span class="aevor-drawn__{l}"></span>""") |> String.concat ""
+            $"""<span class="aevor-drawn" data-aevor-scene="{slot.Id}">{layers}</span>"""
 
 let token (slot: SlotSpec) = "{{slot:" + slot.Id + "}}"
 

@@ -38,10 +38,10 @@ let cases =
         (markup Labelled "./" (resolve repo manifest (slot (Some "APPROVED") false))).Contains "loading=\"lazy\""
       "preview scene has no label, text or image",
         (let m = markup Scene "./" (resolve repo manifest (slot None true))
-         m.StartsWith "<span class=\"aevor-scene\" data-aevor-scene=\"VP-A01\">" && not (m.Contains "Fixture") && not (m.Contains "<img") && not (m.Contains "fixture"))
+         m.StartsWith "<span class=\"aevor-drawn\" data-aevor-scene=\"VP-A01\">" && not (m.Contains "Fixture") && not (m.Contains "<img") && not (m.Contains "fixture"))
       "approved art wins over a preview scene",
         (let m = markup Scene "./" (resolve repo manifest (slot (Some "APPROVED") true))
-         m.Contains "<img" && not (m.Contains "aevor-scene"))
+         m.Contains "<img" && not (m.Contains "aevor-drawn"))
       "tokens are replaced",
         (fill Labelled "./" [ resolve repo manifest (slot None true) ] "a{{slot:VP-A01}}b") = "a<span class=\"aevor-fixture\" data-aevor-fixture=\"VP-A01\">Fixture label</span>b" ]
 
