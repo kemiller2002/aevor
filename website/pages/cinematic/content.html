@@ -1,6 +1,6 @@
 <section class="aevor-scene-hero" aria-labelledby="hero-title">
 <div class="aevor-scene-hero__media" aria-hidden="true">
-<span class="aevor-fixture" data-aevor-fixture="VP-A01">Development fixture · VP-A01 panoramic city · art pending</span>
+{{slot:VP-A01}}
 </div>
 <div class="aevor-scene-hero__copy">
 <p class="forma-eyebrow">A tabletop roleplaying game</p>
@@ -18,19 +18,19 @@
 <ul class="aevor-gateways__list" role="list">
 <li class="aevor-gateway" data-aevor-subject="characters">
 <a class="aevor-gateway__link" href="{{root}}characters/">
-<span class="aevor-gateway__media" aria-hidden="true"><span class="aevor-fixture" data-aevor-fixture="VP-A03">Fixture · VP-A03 · art pending</span></span>
+<span class="aevor-gateway__media" aria-hidden="true">{{slot:VP-A03}}</span>
 <span class="aevor-gateway__text"><span class="aevor-gateway__label">Characters</span><span class="aevor-gateway__title">Different lives. Shared discoveries.</span><span class="aevor-gateway__desc">Meet the investigators, scholars and other capable people whose knowledge can change what the group discovers.</span></span>
 </a>
 </li>
-<li class="aevor-gateway" data-aevor-subject="adventures" data-aevor-fixture="no-destination">
-<div class="aevor-gateway__link">
-<span class="aevor-gateway__media" aria-hidden="true"><span class="aevor-fixture" data-aevor-fixture="VP-A04">Fixture · VP-A04 · art pending</span></span>
-<span class="aevor-gateway__text"><span class="aevor-gateway__label">Adventures · fixture, no page yet</span><span class="aevor-gateway__title">Every discovery opens another door.</span><span class="aevor-gateway__desc">Find mysteries, expeditions and opportunities to act in a world that extends beyond the familiar.</span></span>
-</div>
+<li class="aevor-gateway" data-aevor-subject="adventures">
+<a class="aevor-gateway__link" href="{{root}}adventures/">
+<span class="aevor-gateway__media" aria-hidden="true">{{slot:VP-A04}}</span>
+<span class="aevor-gateway__text"><span class="aevor-gateway__label">Adventures · in preparation</span><span class="aevor-gateway__title">Every discovery opens another door.</span><span class="aevor-gateway__desc">Find mysteries, expeditions and opportunities to act in a world that extends beyond the familiar.</span></span>
+</a>
 </li>
 <li class="aevor-gateway" data-aevor-subject="gameplay">
 <a class="aevor-gateway__link" href="{{root}}play/">
-<span class="aevor-gateway__media" aria-hidden="true"><span class="aevor-fixture" data-aevor-fixture="VP-A05">Fixture · VP-A05 · art pending</span></span>
+<span class="aevor-gateway__media" aria-hidden="true">{{slot:VP-A05}}</span>
 <span class="aevor-gateway__text"><span class="aevor-gateway__label">The game</span><span class="aevor-gateway__title">What will you do next?</span><span class="aevor-gateway__desc">Discover how character competence, meaningful choices and uncertain outcomes shape the experience of playing Aevor.</span></span>
 </a>
 </li>
@@ -46,7 +46,7 @@
 <p>Explore Chicago, its people and places, and the hidden knowledge that threads through familiar realities. This is where Aevor begins, not where it ends.</p>
 <p><a class="aevor-continuation__link" href="{{root}}world/">Discover the world</a></p>
 </div>
-<div class="aevor-continuation__plate" aria-hidden="true"><span class="aevor-fixture" data-aevor-fixture="VP-A06">Development fixture · VP-A06 world plate · art pending</span></div>
+<div class="aevor-continuation__plate" aria-hidden="true">{{slot:VP-A06}}</div>
 </section>
 
 <section class="forma-section aevor-home-moment" aria-labelledby="moment-title">

@@ -7,10 +7,12 @@
 // Env:   AEVOR_SITE_BASE  absolute base path the site is served from (default "/").
 //        AEVOR_RELEASE    "true" only for an owner-approved public release.
 #load "characters.fsx"
+#load "artslots.fsx"
 open System
 open System.IO
 open System.Text.Json
 open Characters
+open Artslots
 
 // OD-WEB-008: one brand, three expressions chosen by subject.
 // Editorial (A) is the default; Atlas (B) serves discovery, places, history and
@@ -78,6 +80,25 @@ let themeControl =
         |> String.concat ""
     $"""<div class="forma-site-header__utility forma-theme-choice aevor-theme-choice" data-forma-theme-choice hidden><label class="forma-theme-choice__label" for="site-theme">Theme</label><select class="forma-theme-choice__input" id="site-theme">{options}</select></div>"""
 
+let isRelease = Environment.GetEnvironmentVariable "AEVOR_RELEASE" = "true"
+
+// VP02 (red-team baseline §3): the cinematic composition is a development
+// specimen until the owner reviews it. It is selected for a whole build, never
+// per viewport, and only `build-specimen.sh` selects it; the deployed build is
+// always Editorial. The specimen uses the same routes, content and semantics.
+[<RequireQualifiedAccess>]
+type Composition =
+    | Editorial
+    | Cinematic
+
+let composition =
+    match Environment.GetEnvironmentVariable "AEVOR_COMPOSITION" with
+    | "cinematic" -> Composition.Cinematic
+    | null | "" | "editorial" -> Composition.Editorial
+    | other -> failwithf "Unknown AEVOR_COMPOSITION: %s" other
+
+if composition = Composition.Cinematic && isRelease then failwith "The cinematic specimen cannot be a release build."
+
 let page path title description section navLabel footerLabel localLabel =
     { Path = path
       Source = Fragment(Path.Combine(path, "content.html"))
@@ -119,6 +140,15 @@ let routes =
             "Meet the six central recurring adventurers of Aevor and discover how different kinds of knowledge can change a story." (Some "characters/") (Some "Characters") (Some "Characters") None
           with Source = Markup rosterPage } ]
     @ dossierRoutes
+    // Placeholder destination for the cinematic Adventures gateway (OD-WEB-010,
+    // 2026-12-11). Specimen only, outside navigation and never indexed, until
+    // real adventures exist.
+    @ (match composition with
+       | Composition.Cinematic ->
+           [ { page "adventures/" "Adventures | Aevor"
+                   "Adventures for Aevor are in preparation. This placeholder will list them when they are published." None None None None
+                 with Indexable = false } ]
+       | Composition.Editorial -> [])
     @ [ page "about/" "About Aevor | Aevor"
           "Discover the purpose, setting and development of the Aevor tabletop roleplaying game." (Some "about/") (Some "About") (Some "About Aevor") None
         { Path = "404/"
@@ -160,25 +190,6 @@ let siteBase =
     |> Option.filter (String.IsNullOrWhiteSpace >> not)
     |> Option.defaultValue "/"
     |> fun b -> (if b.StartsWith "/" then b else "/" + b) |> fun b -> if b.EndsWith "/" then b else b + "/"
-
-let isRelease = Environment.GetEnvironmentVariable "AEVOR_RELEASE" = "true"
-
-// VP02 (red-team baseline §3): the cinematic composition is a development
-// specimen until the owner reviews it. It is selected for a whole build, never
-// per viewport, and only `build-specimen.sh` selects it; the deployed build is
-// always Editorial. The specimen uses the same routes, content and semantics.
-[<RequireQualifiedAccess>]
-type Composition =
-    | Editorial
-    | Cinematic
-
-let composition =
-    match Environment.GetEnvironmentVariable "AEVOR_COMPOSITION" with
-    | "cinematic" -> Composition.Cinematic
-    | null | "" | "editorial" -> Composition.Editorial
-    | other -> failwithf "Unknown AEVOR_COMPOSITION: %s" other
-
-if composition = Composition.Cinematic && isRelease then failwith "The cinematic specimen cannot be a release build."
 
 let encode (text: string) = Net.WebUtility.HtmlEncode text
 
@@ -277,9 +288,13 @@ let chooseHeader root route =
     | Composition.Cinematic -> cinematicHeader root route
     | Composition.Editorial -> editorialHeader root route
 
+// VP02 art slots: approved art or labelled fixtures (artslots.fsx).
+let slotResolutions =
+    readSlots "art-slots.json" |> List.map (resolve ".." (readManifest "../docs/art/asset-manifest.json"))
+
 let render route (content: string) =
     let root = rootFor route
-    let body = content.Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
+    let body = (fill root slotResolutions content).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
     let expression =
         expressionName route.Expression
         |> Option.map (sprintf " data-aevor-expression=\"%s\"")
@@ -345,6 +360,8 @@ let routeInventory (written: Route list) =
 match fsi.CommandLineArgs |> Array.toList with
 | [ _; pagesDir; distDir ] ->
     let written = routes |> List.map (writeRoute pagesDir distDir)
+    publish ".." distDir slotResolutions
+    slotResolutions |> List.iter (describe >> printfn "Art slot %s")
     let options = JsonSerializerOptions(WriteIndented = true)
     File.WriteAllText(Path.Combine(distDir, "build-info.json"), JsonSerializer.Serialize(routeInventory written, options))
     printfn "Generated %d routes (site base %s, release %b)." written.Length siteBase isRelease

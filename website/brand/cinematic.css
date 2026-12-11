@@ -320,6 +320,17 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
   .aevor-continuation__plate { align-self: stretch; min-block-size: 11rem; border: 0; }
 }
 
+/* Approved art (artslots.fsx): fills its slot, cropped around the slot's
+   focal point. Reserved width/height in the markup prevent layout shift. */
+.aevor-slot-image {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: var(--aevor-scene-focus);
+}
+
 /* Development fixtures ----------------------------------------------------
    Neutral, labelled stand-ins for pending art (VP-A01..A06). They imply no
    subject matter: a toned field, a fine hatch and a visible label. */
@@ -346,7 +357,6 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
   font-size: 0.75rem;
   letter-spacing: 0.06em;
 }
-.aevor-gateway[data-aevor-fixture="no-destination"] .aevor-gateway__link { border-style: dashed; }
 /* The gameplay text sits on the end side, so its fixture label goes to the start. */
 .aevor-gateway[data-aevor-subject="gameplay"] .aevor-fixture { inset-inline: 0.75rem auto; }
 
