@@ -7,6 +7,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 # The generator also needs the verified Forma package that build.sh unpacks.
 { test -f dist/assets/brand/aevor.css && test -f .build/package/dist/theme-bootstrap.json; } || ./build.sh
+dotnet fsi artslots.test.fsx
 rm -rf dist-vp02
 mkdir -p dist-vp02
 cp -R dist/assets dist-vp02/
