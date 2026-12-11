@@ -2,10 +2,11 @@
 # Builds the development-only VP02 cinematic specimen into dist-vp02/.
 # It is never deployed: the workflow publishes website/dist only, the
 # generator refuses a cinematic release build, and verify.fsx rejects
-# specimen markup in any non-specimen build. Requires ./build.sh first.
+# specimen markup in any non-specimen build. Runs ./build.sh first when needed.
 set -euo pipefail
 cd "$(dirname "$0")"
-test -f dist/assets/brand/aevor.css || ./build.sh
+# The generator also needs the verified Forma package that build.sh unpacks.
+{ test -f dist/assets/brand/aevor.css && test -f .build/package/dist/theme-bootstrap.json; } || ./build.sh
 rm -rf dist-vp02
 mkdir -p dist-vp02
 cp -R dist/assets dist-vp02/
