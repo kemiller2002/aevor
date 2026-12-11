@@ -417,11 +417,11 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
 @media (width < 30rem) { .aevor-preview-notice span { display: none; } }
 
 /* Interior openings (Adventures): an expressive title, a lead, a rule. */
-.aevor-opening { padding-block: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 3vw, 2rem); padding-inline: 0; border-inline-start: 0; border-block-end: 1px solid var(--aevor-rule); }
-.aevor-opening > * + * { margin-block-start: 0.75rem; }
-.aevor-opening .forma-eyebrow { color: var(--forma-color-accent-primary); letter-spacing: 0.22em; }
-.aevor-opening .forma-eyebrow a { color: inherit; }
-.aevor-opening__title {
+.aevor-discovery { padding-block: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 3vw, 2rem); padding-inline: 0; border-inline-start: 0; border-block-end: 1px solid var(--aevor-rule); }
+.aevor-discovery > * + * { margin-block-start: 0.75rem; }
+.aevor-discovery .forma-eyebrow { color: var(--forma-color-accent-primary); letter-spacing: 0.22em; }
+.aevor-discovery .forma-eyebrow a { color: inherit; }
+.aevor-discovery__title {
   font-family: var(--forma-type-family-display);
   font-size: var(--aevor-title-size);
   font-style: italic;
@@ -430,7 +430,7 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
   text-wrap: balance;
   max-inline-size: 22ch;
 }
-.aevor-opening .forma-lead { max-inline-size: 40ch; font-size: clamp(1.1rem, 1rem + 0.35vw, 1.3rem); }
+.aevor-discovery .forma-lead { max-inline-size: 40ch; font-size: clamp(1.1rem, 1rem + 0.35vw, 1.3rem); }
 
 .aevor-approaches { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; border-block-start: 1px solid var(--aevor-rule); }
 .aevor-approaches li { padding-block: 0.85rem; border-block-end: 1px solid var(--aevor-rule); max-inline-size: none; }
@@ -459,7 +459,6 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
 .aevor-feature-adventure__title a:hover, .aevor-feature-adventure__title a:focus-visible { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
 .aevor-feature-adventure:has(a:focus-visible) { outline: 3px solid var(--forma-color-focus-ring, var(--forma-color-accent-primary)); outline-offset: 3px; }
 .aevor-feature-adventure__title a:focus-visible { outline: none; }
-.aevor-feature-adventure__more { font-family: var(--aevor-label-family); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--aevor-plate-label) !important; }
 @container forma-main (inline-size < 40rem) {
   .aevor-feature-adventure { min-block-size: 0; padding-block-start: 12rem; }
   .aevor-feature-adventure__media::after { background: linear-gradient(180deg, transparent 20%, color-mix(in srgb, var(--aevor-plate-ink) 94%, transparent) 55%); }
