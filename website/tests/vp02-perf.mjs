@@ -64,7 +64,7 @@ const main = async () => {
     const stat = (k) => ({ median: median(rs.map((r) => r[k])), worst: worst(rs.map((r) => r[k])) });
     return { route, theme, transferBytes: stat("transferBytes"), imageBytes: stat("imageBytes"), lcpMs: stat("lcpMs"), cls: stat("cls"), lcpElement: rs[0].lcpElement };
   }));
-  const label = process.env.AEVOR_DIST ?? "dist";
+  const label = (process.env.AEVOR_DIST ?? "dist").replaceAll("/", "-");
   await writeFile(`${outDir}${label}.json`, JSON.stringify({ composition, conditions, browser: "chromium", device: "emulated 390x844 DPR3", runs, results, groups }, null, 2));
   groups.forEach((g) => console.log(`${routeName(g.route)} ${g.theme}: transfer ${(g.transferBytes.median / 1024).toFixed(0)}KiB (worst ${(g.transferBytes.worst / 1024).toFixed(0)}) images ${(g.imageBytes.worst / 1024).toFixed(0)}KiB LCP ${g.lcpMs.median}ms (worst ${g.lcpMs.worst}) CLS ${g.cls.median} (worst ${g.cls.worst}) lcp=${g.lcpElement}`));
 };

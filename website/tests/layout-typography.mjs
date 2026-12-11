@@ -116,16 +116,8 @@ const checkMissingOptional = (browser, origin, route) => async () => {
 // Reading and focus order follow visual order: each focusable element starts
 // below the previous one, or beside it on the same row (RSP-003).
 const inspectOrder = () => {
-  // Content of a closed details whose summary is shown is out of the tab order
-  // (Forma 1.6.0 nav disclosure below 48rem), although Chromium keeps its
-  // layout boxes. Where the summary is hidden, Forma shows the content.
-  const collapsed = (el) => {
-    const details = el.closest("details:not([open])");
-    const summary = details?.querySelector(":scope > summary");
-    return Boolean(summary && !summary.contains(el) && summary.getClientRects().length > 0);
-  };
-  const focusable = [...document.querySelectorAll("a[href], button, summary, [tabindex]:not([tabindex='-1'])")]
-    .filter((el) => el.getClientRects().length > 0 && !el.closest(".forma-skip-link") && !collapsed(el))
+  const focusable = [...document.querySelectorAll("a[href], button, [tabindex]:not([tabindex='-1'])")]
+    .filter((el) => el.getClientRects().length > 0 && (el.checkVisibility?.() ?? true) && !el.closest(".forma-skip-link"))
     .map((el) => ({ label: (el.textContent || el.getAttribute("aria-label") || "").trim().slice(0, 40), rect: el.getBoundingClientRect() }));
   const backwards = focusable
     .slice(1)
@@ -198,7 +190,9 @@ export const layoutChecks = (browser, origin, route) => [
 // readability limits drawn from the candidate-font evaluation (L04).
 const inspectTypography = async ([metadata, displayRoles]) => {
   await document.fonts.ready;
-  const visible = (el) => el.getClientRects().length > 0;
+  // checkVisibility: content of a closed <details> (the Forma nav disclosure)
+  // keeps layout boxes but is not rendered.
+  const visible = (el) => el.getClientRects().length > 0 && (el.checkVisibility?.() ?? true);
   const family = (el) => getComputedStyle(el).fontFamily.split(",")[0].trim().replace(/["']/g, "");
   const size = (el) => parseFloat(getComputedStyle(el).fontSize);
   const label = (el) => `${el.tagName.toLowerCase()} "${el.textContent.trim().slice(0, 30)}"`;

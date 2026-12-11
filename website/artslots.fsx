@@ -27,6 +27,19 @@ type Resolution =
     | Art of SlotSpec * ApprovedAsset
     | Fixture of SlotSpec * reason: string
 
+// What an unfilled slot renders. The development specimen shows a labelled
+// fixture; the visitable preview shows an original CSS-drawn scene
+// (brand/scenes.css): a fixed set of empty decorative layers, no image file,
+// no text and no label, so no placeholder or empty box reaches a visitor.
+// Approved art always wins over both.
+type Unfilled =
+    | Labelled
+    | Scene
+
+// Decorative layers every scene receives; scenes.css draws each subject from
+// them by slot id. Fixed and content-free, so markup never varies by subject.
+let sceneLayers = [ "sky"; "far"; "near"; "detail"; "ground"; "light" ]
+
 let private int (e: JsonElement) (name: string) =
     match e.TryGetProperty name with
     | true, v when v.ValueKind = JsonValueKind.Number -> Some(v.GetInt32())
@@ -82,19 +95,23 @@ let publishedName (a: ApprovedAsset) = Path.GetFileName a.SourcePath
 
 // Markup for a slot. Slot containers are decorative (aria-hidden), so images
 // carry empty alternative text; informative art needs a visible text equivalent.
-let markup (root: string) = function
+let markup unfilled (root: string) = function
     | Art(slot, a) ->
         let loading = if slot.Eager then "eager\" fetchpriority=\"high" else "lazy"
         $"""<img class="aevor-slot-image" data-aevor-slot="{slot.Id}" data-aevor-asset="{a.AssetId}" src="{root}assets/art/{publishedName a}" width="{a.Width}" height="{a.Height}" alt="" loading="{loading}" decoding="async">"""
     | Fixture(slot, _) ->
-        $"""<span class="aevor-fixture" data-aevor-fixture="{slot.Id}">{slot.FixtureLabel}</span>"""
+        match unfilled with
+        | Labelled -> $"""<span class="aevor-fixture" data-aevor-fixture="{slot.Id}">{slot.FixtureLabel}</span>"""
+        | Scene ->
+            let layers = sceneLayers |> List.map (fun l -> $"""<span class="aevor-drawn__{l}"></span>""") |> String.concat ""
+            $"""<span class="aevor-drawn" data-aevor-scene="{slot.Id}">{layers}</span>"""
 
 let token (slot: SlotSpec) = "{{slot:" + slot.Id + "}}"
 
-let fill root resolutions (content: string) =
+let fill unfilled root resolutions (content: string) =
     resolutions |> List.fold (fun (acc: string) r ->
         let slot = match r with Art(s, _) | Fixture(s, _) -> s
-        acc.Replace(token slot, markup root r)) content
+        acc.Replace(token slot, markup unfilled root r)) content
 
 // Effect: copy approved bytes into the build.
 let publish (repoRoot: string) (distDir: string) resolutions =

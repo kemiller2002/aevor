@@ -11,10 +11,13 @@ import { fileURLToPath } from "node:url";
 const buildDir = process.env.AEVOR_DIST ?? "dist";
 export const distRoot = fileURLToPath(new URL(`../${buildDir}/`, import.meta.url));
 // The site base recorded by the generator (see website/generate.fsx).
-const buildInfo = JSON.parse(await readFile(new URL(`../${buildDir}/build-info.json`, import.meta.url), "utf8"));
+export const buildInfo = JSON.parse(await readFile(new URL(`../${buildDir}/build-info.json`, import.meta.url), "utf8"));
 export const basePath = buildInfo.siteBase;
-// "editorial" (deployed) or "cinematic" (VP02 development specimen).
+// "editorial" (deployed), "cinematic" (VP02 development specimen) or
+// "preview" (the visitable cinematic preview, nested at preview/cinematic/ in
+// the deployed build). The preview shares the cinematic composition's checks.
 export const composition = buildInfo.composition ?? "editorial";
+export const isCinematicComposition = composition === "cinematic" || composition === "preview";
 
 export const widths = [320, 375, 390, 768, 1024, 1440, 1920];
 export const themes = ["dark", "light"];
@@ -46,13 +49,17 @@ const listFiles = async (dir) =>
       Promise.resolve([]),
     );
 
-// Every directory index page is a route: "", "world/", "play/", ...
-export const discoverRoutes = async () =>
-  (await listFiles(distRoot))
-    .filter((file) => file.endsWith(`${sep}index.html`))
-    .map((file) => relative(distRoot, file).split(sep).slice(0, -1).join("/"))
-    .map((route) => (route === "" ? "" : `${route}/`))
-    .sort();
+// Every generated directory index page of this build is a route: "",
+// "world/", "play/", ... Taken from the generator's inventory, so a nested
+// build (the preview under preview/cinematic/) is not tested as part of its
+// parent; every listed page must exist.
+export const discoverRoutes = async () => {
+  const files = new Set((await listFiles(distRoot)).map((file) => relative(distRoot, file).split(sep).join("/")));
+  const routes = buildInfo.routes.map((r) => r.output).filter((o) => o.endsWith("index.html"));
+  const missing = routes.filter((o) => !files.has(o));
+  if (missing.length) throw new Error(`build-info lists missing pages: ${missing.join(", ")}`);
+  return routes.map((o) => o.slice(0, -"index.html".length)).sort();
+};
 
 export const routeName = (route) => (route === "" ? "home" : route.replace(/\/$/, "").replaceAll("/", "-"));
 
