@@ -16,3 +16,15 @@ export const withPage = async (browser, options, fn) => {
     await context.close();
   }
 };
+
+// Click a link and wait until the expected URL has loaded before the caller
+// reads the URL or navigates again. Reading page.url() straight after a click
+// races the navigation, and navigating during a page swap can throw "Not
+// attached to an active page". A destination that never loads returns false.
+export const clickAndArrive = async (page, locator, expected) => {
+  const [arrived] = await Promise.all([
+    page.waitForURL(expected, { waitUntil: "load", timeout: 10000 }).then(() => true, () => false),
+    locator.click(),
+  ]);
+  return arrived && page.url() === expected;
+};

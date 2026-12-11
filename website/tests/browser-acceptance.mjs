@@ -6,7 +6,7 @@ import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import * as playwright from "playwright";
 import { basePath, composition, discoverRoutes, pageUrl, startServer, themes, widths } from "./site.mjs";
-import { result, withPage } from "./harness.mjs";
+import { clickAndArrive, result, withPage } from "./harness.mjs";
 import { layoutChecks, typographyChecks } from "./layout-typography.mjs";
 import { themeChoiceChecks } from "./theme-choice.mjs";
 import { characterChecks } from "./characters.mjs";
@@ -109,15 +109,13 @@ const checkNavigation = (browser, origin, routes, route, width, theme) =>
       result("header-visible-touch-targets", route, context, state.every((s) => s.visible && s.width >= 44 && s.height >= 44 && s.left >= 0 && s.right <= width), JSON.stringify(state)),
     ];
     for (let i = 0; i < state.length; i++) {
-      await links.nth(i).click();
-      const reached = page.url() === state[i].href;
+      const reached = await clickAndArrive(page, links.nth(i), state[i].href);
       // Return directly so same-route clicks and browser history differences
       // do not prevent the remaining destinations from being checked.
       await page.goto(initial, { waitUntil: "load" });
       checks.push(result("header-link-navigation", route, context, reached, state[i].href));
     }
-    await brand.click();
-    checks.push(result("header-home-navigation", route, context, page.url() === pageUrl(origin, "")));
+    checks.push(result("header-home-navigation", route, context, await clickAndArrive(page, brand, pageUrl(origin, ""))));
     if (route !== "") {
       await page.goBack({ waitUntil: "load" });
       checks.push(result("header-browser-back", route, context, page.url() === initial));
@@ -193,8 +191,7 @@ const checkEditorial = (browser, origin, route, width, theme) =>
     for (const item of local) {
       // Follow a real destination without requiring a runtime.
       const index = local.indexOf(item);
-      await nav.locator("a").nth(index).click();
-      checks.push(result("editorial-link", route, context, page.url() === item.href, item.href));
+      checks.push(result("editorial-link", route, context, await clickAndArrive(page, nav.locator("a").nth(index), item.href), item.href));
       await page.goto(pageUrl(origin, route), { waitUntil: "load" });
     }
     return checks;
@@ -206,7 +203,13 @@ const checkEditorial = (browser, origin, route, width, theme) =>
 // 2026-12-11 with tests/measure-top.mjs), and the title and lead are in the
 // first viewport. Home keeps the full masthead.
 const compactFootprintLimit = Math.floor(493 * 0.75);
-const cinematicMastheadLimit = 72;
+// Cinematic mobile masthead: target 56-72px. Until the Forma nav disclosure
+// (GAP-MKT-10) lands, the owner accepted the two-row masthead (OD-WEB-010,
+// 2026-12-11; deviation D1), measured at 113px in Chromium, Firefox and
+// WebKit. The interim bound allows 3px of font rendering variance and must
+// return to the target once the disclosure is integrated.
+const cinematicMastheadTarget = 72;
+const cinematicMastheadLimit = 116;
 const checkMastheadDensity = (browser, origin, route) =>
   withPage(browser, { viewport: { width: 390, height: 844 } }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
@@ -234,7 +237,7 @@ const checkMastheadDensity = (browser, origin, route) =>
       : interior
         ? state.density === "compact" && state.top <= compactFootprintLimit && state.h1Top < 844 && (state.leadBottom === null || state.leadBottom <= 844)
         : state.density === "full";
-    return [result("masthead-density", route, "390x844", ok, JSON.stringify({ ...state, composition, limit }))];
+    return [result("masthead-density", route, "390x844", ok, JSON.stringify({ ...state, composition, limit, ...(cinematic ? { target: cinematicMastheadTarget, interim: "OD-WEB-010 D1" } : {}) }))];
   });
 
 const checkReducedMotion = (browser, origin, route) =>
