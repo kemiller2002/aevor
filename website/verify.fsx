@@ -1,7 +1,8 @@
 // Structural and governance checks on the generated site in dist/.
 // Usage: dotnet fsi verify.fsx   (run from website/)
-// Fails the build on: broken or non-relative links, missing landmarks, scripts
-// in static pages, unresolved template tokens, duplicate titles/descriptions,
+// Fails the build on: broken or non-relative links, missing landmarks, any
+// script other than the pinned Forma theme bootstrap, a theme control not
+// shipped hidden, unresolved template tokens, duplicate titles/descriptions,
 // missing noindex in a non-release build, and any image or media file that is
 // not a publication-approved Aevor asset (ART-ORIG-009).
 open System
@@ -11,6 +12,14 @@ open System.Text.Json
 open System.Text.RegularExpressions
 
 let root = Path.GetFullPath "dist"
+// The only script a page may load, pinned by the integrity value published in
+// the digest-pinned Forma package (forma#223).
+let themeBootstrapIntegrity =
+    Path.Combine(".build", "package", "dist", "theme-bootstrap.json")
+    |> File.ReadAllText
+    |> JsonDocument.Parse
+    |> fun doc -> doc.RootElement.GetProperty("integrity").GetString()
+
 let manifestPath = Path.GetFullPath "../docs/art/asset-manifest.json"
 let sep = string Path.DirectorySeparatorChar
 
@@ -56,15 +65,23 @@ let pageFailures relative =
     let footerNav = firstGroup "(?s)<nav class=\"forma-site-footer__nav\"[^>]*>(.*?)</nav>" html
     let expectedCurrent = if hasSection then 1 else 0
     let expectedFooter = if hasFooter then 1 else 0
-    [ if count "<h1[ >]" html <> 1 then $"{relative}: expected one h1"
-      if String.IsNullOrWhiteSpace primaryNav || String.IsNullOrWhiteSpace footerNav then $"{relative}: missing primary or footer navigation"
-      if count "aria-current=\"(page|true)\"" primaryNav <> expectedCurrent then $"{relative}: expected {expectedCurrent} current primary navigation link(s)"
-      if count "aria-current=\"page\"" footerNav <> expectedFooter then $"{relative}: expected {expectedFooter} current footer navigation link(s)"
-      if not (html.Contains "href=\"#main-content\"" && html.Contains "id=\"main-content\"") then $"{relative}: missing skip link target"
-      if not (html.Contains "<html lang=\"en\"") then $"{relative}: missing document language"
-      if html.Contains "<script" then $"{relative}: static pages must not require script"
-      if html.Contains "{{" then $"{relative}: unresolved template token"
-      if not isRelease && not (html.Contains "name=\"robots\" content=\"noindex\"") then $"{relative}: preview build must be noindex"
+    [ if count "<h1[ >]" html <> 1 then yield $"{relative}: expected one h1"
+      if String.IsNullOrWhiteSpace primaryNav || String.IsNullOrWhiteSpace footerNav then yield $"{relative}: missing primary or footer navigation"
+      if count "aria-current=\"(page|true)\"" primaryNav <> expectedCurrent then yield $"{relative}: expected {expectedCurrent} current primary navigation link(s)"
+      if count "aria-current=\"page\"" footerNav <> expectedFooter then yield $"{relative}: expected {expectedFooter} current footer navigation link(s)"
+      if not (html.Contains "href=\"#main-content\"" && html.Contains "id=\"main-content\"") then yield $"{relative}: missing skip link target"
+      if not (html.Contains "<html lang=\"en\"") then yield $"{relative}: missing document language"
+      // Only Forma's pinned theme bootstrap may load (OD-WEB-003); content and
+      // navigation never depend on it, and every other script still fails.
+      let scripts = Regex.Matches(html, "<script[^>]*>") |> Seq.map (fun m -> m.Value) |> List.ofSeq
+      let isBootstrap (tag: string) =
+          Regex.IsMatch(tag, "^<script src=\"[^\"]*assets/forma/forma-theme-bootstrap\\.js\" integrity=\"" + Regex.Escape themeBootstrapIntegrity + "\">$")
+      if scripts.Length > 1 || (scripts |> List.exists (isBootstrap >> not)) then yield $"{relative}: only the pinned Forma theme bootstrap may load as script"
+      if Regex.Matches(html, "</script>").Count <> scripts.Length then yield $"{relative}: unexpected inline script"
+      if Regex.IsMatch(html, "<script[^>]*>[^<]") then yield $"{relative}: inline script content is not allowed"
+      if html.Contains "data-forma-theme-choice" && not (html.Contains "data-forma-theme-choice hidden") then yield $"{relative}: theme control must ship hidden"
+      if html.Contains "{{" then yield $"{relative}: unresolved template token"
+      if not isRelease && not (html.Contains "name=\"robots\" content=\"noindex\"") then yield $"{relative}: preview build must be noindex"
       for m in Regex.Matches(html, "href=\\\"#([^\\\"#]+)\\\"") do
           let target = m.Groups[1].Value
           if not (Regex.IsMatch(html, "id=\\\"" + Regex.Escape(target) + "\\\"")) then
@@ -107,7 +124,7 @@ let referenceFailures =
 
 let failures =
     [ yield! pages |> List.collect pageFailures
-      if not (List.contains "404.html" pages) then "missing branded 404.html"
+      if not (List.contains "404.html" pages) then yield "missing branded 404.html"
       yield! duplicateFailures "title" "<title>([^<]*)</title>"
       yield! duplicateFailures "description" "name=\"description\" content=\"([^\"]*)\""
       yield! artworkFailures

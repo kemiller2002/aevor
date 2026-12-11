@@ -176,3 +176,41 @@ Aevor changes:
 - **Not adopted yet.** The name custom properties (`--forma-site-header-name-*`) are not used yet, because the wordmark is styled by `.aevor-wordmark`, which the footer shares.
 
 Evidence: `checkpoints/forma-1.4.0/`.
+
+## 10. V07: theme choice (Forma 1.5.0, forma#223)
+
+Status: **Implemented** and **Verified** in Chromium locally (980/980). CI and deployment are recorded in `checkpoints.md`.
+
+**Upstream.** Forma #223 was implemented in Forma PR #228, released as **v1.5.0**, and the issue is closed. The contract has two parts:
+- the `.forma-theme-choice` control, a hidden native select;
+- an opt-in classic bootstrap script, `forma-theme-bootstrap.js`. It is published as a release asset beside the package, so Forma's package stays zero-runtime.
+
+The bootstrap applies `data-forma-theme` to `<html>` before `<body>` exists. It stores `light` or `dark` (System removes the key), tolerates storage that throws, re-syncs on `storage` and `pageshow`, and unhides the control only when it runs. Limen is not involved, because Limen loads after parsing and cannot act before first paint.
+
+Release hashes:
+- tgz: `ce1cf51a…ea73a4`
+- `forma-marketing.css`: `16b894e4…0d1446` (matches the release's `forma-marketing.sha256`)
+- `forma-theme-bootstrap.js`: `8b1d93ca…10ee8ee`
+
+**Aevor integration**
+- **Pins.** `build.sh`, `forma.lock` and `formaVersion` are at 1.5.0. `build.sh` downloads the bootstrap and requires its sha256 to match both `forma.lock` and the `dist/theme-bootstrap.json` manifest inside the digest-pinned package.
+- **Loading.** Each page loads the bootstrap first in `<head>`, after the charset and viewport metas. Its `integrity` value is read from the package manifest by `generate.fsx`, not hand-copied. The storage key is `aevor-theme`.
+- **Control.** The control sits in the masthead's utility region as `<label>Theme</label>` and a select:
+  - System is the operating-system preference;
+  - Archive is Forma `light`;
+  - Midnight is Forma `dark`.
+  These are Aevor's brand labels (WEB-LAY-THM-001). The utility element itself carries `data-forma-theme-choice hidden`, so without script it takes no space. That is an Aevor composition choice; Forma's pattern nests the control inside the utility region.
+- **Identity styling.** The label uses the label face in tracked capitals; the select is square with a transparent ground. It sits inline beside the wordmark from 40rem and is centred when the masthead stacks.
+- **Build gate.** `verify.fsx` allows exactly one script per page: the bootstrap tag with the integrity value from the package manifest. Inline script content, any other script, or a theme control not shipped `hidden` fails the build.
+- **Gate bug fixed.** Writing the gate exposed DEF-WEB-006: the page-level checks had not been running at all. That is fixed, and negative tests confirm the gates now fail.
+- **Browser checks** (`tests/theme-choice.mjs`):
+  - the control is shown with the brand labels;
+  - choosing the opposite of the OS theme applies the brand surface and stores the choice;
+  - the choice is on `<html>` when `<body>` is inserted, after navigation and after reload;
+  - System resets both the attribute and the storage;
+  - storage that throws is harmless;
+  - the select is reachable by keyboard with a visible focus indicator;
+  - with no script the control is hidden and the OS theme applies (every route, both themes);
+  - no horizontal overflow at 320px with the control shown.
+  The existing JavaScript-enabled checks (axe WCAG 2.2 AA, theme surface and overflow at every width) now include the visible control.
+- **Evidence:** `checkpoints/v07/`.

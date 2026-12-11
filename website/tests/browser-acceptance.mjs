@@ -8,6 +8,7 @@ import * as playwright from "playwright";
 import { basePath, discoverRoutes, pageUrl, startServer, themes, widths } from "./site.mjs";
 import { result, withPage } from "./harness.mjs";
 import { layoutChecks, typographyChecks } from "./layout-typography.mjs";
+import { themeChoiceChecks } from "./theme-choice.mjs";
 
 const require = createRequire(import.meta.url);
 const axeSource = await readFile(require.resolve("axe-core/axe.min.js"), "utf8");
@@ -231,7 +232,7 @@ const main = async () => {
   const server = await startServer();
   const browser = await playwright[browserName].launch();
   const routes = await discoverRoutes();
-  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, routes)), () => checkNotFound(browser, server.origin), ...themes.map((theme) => () => checkFooter(browser, server.origin, "no-such-page/", 320, theme))]);
+  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, routes)), () => checkNotFound(browser, server.origin), ...themeChoiceChecks(browser, server.origin, routes), ...themes.map((theme) => () => checkFooter(browser, server.origin, "no-such-page/", 320, theme))]);
   await browser.close();
   await server.close();
   const failures = results.filter((r) => !r.ok);
