@@ -5367,6 +5367,69 @@
       "file": null,
       "sha256": null,
       "queueBatch": "followup-2026-12-05"
+    },
+    {
+      "priority": 2,
+      "status": "planned",
+      "usage": [
+        "website"
+      ],
+      "dependencies": [],
+      "file": null,
+      "sha256": null,
+      "queueBatch": "vp02-2026-12-11",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-11",
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval. VP-REF-001 is not an input.",
+      "id": "AEV-ART-BRAND-0015",
+      "title": "Gameplay gateway: a decision at the table (VP-A05)",
+      "orientation": "landscape",
+      "dimensions": "~1800x1125 with focal subject on the start side and a copy-safe end side",
+      "brief": "Original text-only brief: players around a table at the moment of a choice, original tabletop materials only. Dice or cards appear only if their geometry and the rules they represent are accurate; no invented card faces or mechanics. No branding. Expand before generation.",
+      "reconciliationOutcome": "VP02 reconciliation: no existing queue task or manifest asset depicts play at the table; CARD tasks are card faces, not gameplay. New entry."
+    },
+    {
+      "priority": 2,
+      "status": "planned",
+      "usage": [
+        "website"
+      ],
+      "dependencies": [],
+      "file": null,
+      "sha256": null,
+      "queueBatch": "vp02-2026-12-11",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-11",
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval. VP-REF-001 is not an input.",
+      "id": "AEV-ART-BRAND-0016",
+      "title": "World editorial plate: map or field note (VP-A06)",
+      "orientation": "landscape",
+      "dimensions": "~1600x1000",
+      "brief": "Original text-only brief: a period field note, street plan or instrument reading that conveys a real world subject, clearly distinguishing fictional geography from historical fact. Any informative text needs an accessible text equivalent. Expand before generation.",
+      "reconciliationOutcome": "VP02 reconciliation: MAG-0017 (research notebook) is a magic-practice subject and EQ entries are single objects; none is a world map or field plate. New entry; may share research with MAG-0017."
+    },
+    {
+      "priority": 2,
+      "status": "planned",
+      "usage": [
+        "website"
+      ],
+      "dependencies": [],
+      "file": null,
+      "sha256": null,
+      "queueBatch": "vp02-2026-12-11",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-11",
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval. VP-REF-001 is not an input.",
+      "id": "AEV-ART-BRAND-0017",
+      "title": "Ornament vocabulary: rules, corners, divider (VP-A07)",
+      "orientation": "format-specific",
+      "dimensions": "editable vector specification at several sizes",
+      "brief": "Original vector specification: fine brass rules, modest geometric corners, a restrained central divider and optional low-contrast paper grain. No emblem, no symbolic or canonical magical meaning. The development specimen's CSS hairline and lozenge are placeholders for this.",
+      "reconciliationOutcome": "VP02 reconciliation: BRAND-0001..0003 are logo studies, not ornament. New entry; final logo and emblem remain separate approvals."
     }
   ],
   "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md",
