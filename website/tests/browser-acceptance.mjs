@@ -82,11 +82,54 @@ const checkNoScript = (browser, origin, route) =>
 
 // L01: exercise the actual header without JS, at both ends of the layout
 // range and in both themes. All advertised destinations must be generated.
+// Forma 1.6.0 nav disclosure (cinematic): below a 48rem header width the
+// links sit behind a native details toggle. The checks below open it the way
+// a visitor would, with no script, and verify its closed and open states.
+const toggleOf = (page) => page.locator(".forma-site-header .forma-site-nav__toggle");
+const revealNavigation = async (page) => {
+  const toggle = toggleOf(page);
+  if (await toggle.count() === 1 && await toggle.isVisible()) {
+    if (await page.locator(".forma-site-nav__disclosure[open]").count() === 0) await toggle.click();
+  }
+};
+const disclosureState = (page) => page.evaluate(() => {
+  const toggle = document.querySelector(".forma-site-header .forma-site-nav__toggle");
+  const rect = toggle?.getBoundingClientRect();
+  // Rendered means painted where it can be hit, as in Forma's own disclosure
+  // tests: Chromium keeps layout boxes for content a closed details hides.
+  const shown = [...document.querySelectorAll(".forma-site-header .forma-site-nav__link")].map((a) => {
+    const r = a.getBoundingClientRect();
+    if (r.width === 0 || r.height === 0 || getComputedStyle(a).visibility !== "visible") return false;
+    const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+    return a === hit || a.contains(hit);
+  });
+  return { present: Boolean(toggle), toggleShown: Boolean(rect && rect.width > 0 && rect.height > 0),
+    toggleSize: rect ? [Math.round(rect.width), Math.round(rect.height)] : null,
+    open: document.querySelector(".forma-site-nav__disclosure")?.open ?? null,
+    linksShown: shown.filter(Boolean).length, links: shown.length };
+});
+const checkDisclosure = (page, route, context, width) => async () => {
+  const closed = await disclosureState(page);
+  if (!closed.present) return [result("header-disclosure", route, context, composition !== "cinematic", "no disclosure")];
+  if (width >= 768) return [result("header-disclosure", route, context, !closed.toggleShown && closed.linksShown === closed.links, JSON.stringify(closed))];
+  await toggleOf(page).click();
+  const opened = await disclosureState(page);
+  await toggleOf(page).click();
+  const reclosed = await disclosureState(page);
+  const ok = closed.toggleShown && closed.open === false && closed.linksShown === 0
+    && closed.toggleSize[0] >= 44 && closed.toggleSize[1] >= 44
+    && opened.open === true && opened.linksShown === opened.links
+    && reclosed.open === false && reclosed.linksShown === 0;
+  return [result("header-disclosure", route, context, ok, JSON.stringify({ closed, opened, reclosed }))];
+};
+
 const checkNavigation = (browser, origin, routes, route, width, theme) =>
   withPage(browser, { javaScriptEnabled: false, colorScheme: theme, viewport: { width, height: 900 } }, async (page) => {
     const context = `${width}px / ${theme} / no script`;
     const initial = pageUrl(origin, route);
     await page.goto(initial, { waitUntil: "load" });
+    const disclosure = await checkDisclosure(page, route, context, width)();
+    await revealNavigation(page);
     const brand = page.getByRole("link", { name: "Aevor home", exact: true });
     const nav = page.getByRole("navigation", { name: "Primary", exact: true });
     const links = nav.getByRole("link");
@@ -103,12 +146,14 @@ const checkNavigation = (browser, origin, routes, route, width, theme) =>
     const current = state.filter((item) => item.current === "page" || item.current === "true");
     const expectedSection = info.routes.find((item) => item.path === route)?.section;
     const checks = [
+      ...disclosure,
       result("header-brand-home", route, context, await brand.count() === 1 && await brand.isVisible()),
       result("header-real-destinations", route, context, state.length === expected.length && new Set(state.map((s) => s.href)).size === state.length && state.every((s, i) => s.href === expected[i] && routes.includes(info.navigation[i].path) && s.label === info.navigation[i].label), JSON.stringify(state)),
       result("header-current-page", route, context, expectedSection == null ? current.length === 0 : current.length === 1 && current[0].href === pageUrl(origin, expectedSection) && current[0].current === (expectedSection === route ? "page" : "true") && current[0].underlined, JSON.stringify(current)),
       result("header-visible-touch-targets", route, context, state.every((s) => s.visible && s.width >= 44 && s.height >= 44 && s.left >= 0 && s.right <= width), JSON.stringify(state)),
     ];
     for (let i = 0; i < state.length; i++) {
+      await revealNavigation(page);
       const reached = await clickAndArrive(page, links.nth(i), state[i].href);
       // Return directly so same-route clicks and browser history differences
       // do not prevent the remaining destinations from being checked.
@@ -203,13 +248,10 @@ const checkEditorial = (browser, origin, route, width, theme) =>
 // 2026-12-11 with tests/measure-top.mjs), and the title and lead are in the
 // first viewport. Home keeps the full masthead.
 const compactFootprintLimit = Math.floor(493 * 0.75);
-// Cinematic mobile masthead: target 56-72px. Until the Forma nav disclosure
-// (GAP-MKT-10) lands, the owner accepted the two-row masthead (OD-WEB-010,
-// 2026-12-11; deviation D1), measured at 113px in Chromium, Firefox and
-// WebKit. The interim bound allows 3px of font rendering variance and must
-// return to the target once the disclosure is integrated.
-const cinematicMastheadTarget = 72;
-const cinematicMastheadLimit = 116;
+// Cinematic mobile masthead: 56-72px at 390x844. The Forma 1.6.0 nav
+// disclosure (GAP-MKT-10) collapses the navigation into one row, which closes
+// the interim allowance the owner accepted under OD-WEB-010 (deviation D1).
+const cinematicMastheadLimit = 72;
 const checkMastheadDensity = (browser, origin, route) =>
   withPage(browser, { viewport: { width: 390, height: 844 } }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
@@ -237,7 +279,7 @@ const checkMastheadDensity = (browser, origin, route) =>
       : interior
         ? state.density === "compact" && state.top <= compactFootprintLimit && state.h1Top < 844 && (state.leadBottom === null || state.leadBottom <= 844)
         : state.density === "full";
-    return [result("masthead-density", route, "390x844", ok, JSON.stringify({ ...state, composition, limit, ...(cinematic ? { target: cinematicMastheadTarget, interim: "OD-WEB-010 D1" } : {}) }))];
+    return [result("masthead-density", route, "390x844", ok, JSON.stringify({ ...state, composition, limit }))];
   });
 
 const checkReducedMotion = (browser, origin, route) =>

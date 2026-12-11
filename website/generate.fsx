@@ -59,7 +59,7 @@ type Route =
 
 type NavItem = { Label: string; Path: string }
 
-let formaVersion = "1.5.0"
+let formaVersion = "1.6.0"
 
 // The theme bootstrap's subresource integrity comes from the manifest inside
 // the digest-pinned Forma package (forma#223), never from a hand-copied value.
@@ -228,15 +228,22 @@ let localNavigation root (route: Route) =
 // identity layer (brand/identity.css) owns the lettering and rules.
 // Cinematic (VP02): Forma's default compact header, identity left with the
 // setting as a quiet label, navigation and the theme utility on the right.
+// Below a 48rem header width the primary navigation collapses behind Forma's
+// native disclosure (Forma 1.6.0, forma#229, GAP-MKT-10; OD-WEB-010 b): the
+// masthead is one row (identity, theme utility, Menu toggle) and the browser
+// owns the open state. From 48rem the list is always shown, as before.
+let disclosureNav links =
+    $"""<nav class="forma-site-nav" aria-label="Primary"><details class="forma-site-nav__disclosure"><summary class="forma-site-nav__toggle">Menu</summary><ul class="forma-site-nav__list">
+{links}
+</ul></details></nav>"""
+
 let cinematicHeader root route =
     let links = navigation |> List.map (navLink root route) |> String.concat "\n"
-    $"""<header class="forma-site-header" data-aevor-masthead="compact">
+    $"""<header class="forma-site-header" data-aevor-masthead="compact" data-forma-nav="disclosure">
 <div class="forma-site-header__inner">
 <div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="aevor-setting">Chicago, 1927</p></div>
-<nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
-{links}
-</ul></nav>
 {themeControl}
+{disclosureNav links}
 </div></header>"""
 
 let editorialHeader root route =

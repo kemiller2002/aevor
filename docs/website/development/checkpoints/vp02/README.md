@@ -36,7 +36,7 @@ Captured 2026-12-11 14:09 UTC, Chromium 158, at 1536×1024 and 390×844 in both 
 
 | Region | VP-REF-001 / requirement | 1536×1024 | 1440×900 | 390×844 |
 |---|---|---|---|---|
-| Masthead | 74; 64–88 desktop, 56–72 mobile | 69 | 69 | **113 (D1)** |
+| Masthead | 74; 64–88 desktop, 56–72 mobile | 69 | 69 | **69** (was 113; D1 resolved by Forma 1.6.0) |
 | Hero | 441 high; 410–500 band | 69–540 (471) | 69–503 (434) | copy first, then a 4:3 media band |
 | Heading | 2–3 lines; 2.25–2.75rem on mobile | 2 lines | 2 lines | 2 lines |
 | Primary action in first view | yes | bottom 497 | bottom 463 | bottom 516 |
