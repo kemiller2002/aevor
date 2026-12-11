@@ -40,4 +40,5 @@ The PX01–PX11 sequence in `player-experience-and-editorial-refinement-requirem
 |---|---|
 | PX01 Compact masthead and mobile local navigation | Deployed (9f64cc5) |
 | PX08 Theme selection | Deployed (V07, `c7b19f4`) |
-| PX02–PX07, PX09–PX11 | Not started. They need approved character, card, scenario, rules or art material |
+| PX02 Characters and first dossiers | Implemented: roster and all six central dossiers, image-free (owner, 2026-12-11: everything in the repository may be shown in the preview) |
+| PX03–PX07, PX09–PX11 | Not started. They need card, scenario, rules or art material |
