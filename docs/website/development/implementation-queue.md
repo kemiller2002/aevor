@@ -50,7 +50,7 @@ Governed by `red-team-review-and-vp02-execution-baseline.md` and the cinematic m
 | Stage | Status |
 |---|---|
 | S0 Reference and baseline | Done: VP-REF-001 archived byte-exact (`976d612`); live, Limen, Forma and Echelon Foundry baselines captured; Forma capability assessment written |
-| S1 Geometry prototype with neutral development media | Done; owner reviewed and approved the direction (OD-WEB-010). D1 accepted for now. |
+| S1 Geometry prototype with neutral development media | Done; owner reviewed and approved the direction (OD-WEB-010). D1 resolved by the Forma 1.6.0 nav disclosure (69px). |
 | S2 Art-integrated candidate | In progress: art slot contract implemented (`art-slots.json`, `artslots.fsx`, checked by `artslots.test.fsx`); Adventures placeholder added. Art itself is blocked: 0 of 198 assets publication approved (OD-WEB-006), and no asset has been assigned to a slot. |
 | S3 Noindex replacement | Blocked on S2 art and owner review of the art-integrated candidate |
 | S4 Commercial release | Not authorized |
