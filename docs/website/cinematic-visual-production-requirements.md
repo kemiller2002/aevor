@@ -208,3 +208,7 @@ Read [mobile-cinematic-experience-requirements.md](mobile-cinematic-experience-r
 ## 14. Red-team reconciliation and execution precedence
 
 Apply [red-team-review-and-vp02-execution-baseline.md](red-team-review-and-vp02-execution-baseline.md) before implementation. It reconciles conflicting older requirements, fixes the first static composition scope and distinguishes geometry review, artwork-integrated visual acceptance, noindex homepage replacement and commercial release. This is the controlling proposed VP02 execution baseline for conflicting presentation/sequence details, subject to established owner decisions and mandatory rights/accessibility/rules/publication gates. Do not add broad requirements instead of rendering the paired specimen.
+
+## 15. Design-study archival record
+
+See [visual-design-study-archive.md](visual-design-study-archive.md) for the verified original file inventory, exact hashes and import instructions. Original binary transfer remains pending; do not claim repository archival until verified.
