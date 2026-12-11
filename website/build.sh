@@ -31,3 +31,14 @@ cp fonts/*.woff2 fonts/fonts.css fonts/OFL-*.txt dist/assets/fonts/
 dotnet fsi generate.fsx pages dist
 touch dist/.nojekyll
 dotnet fsi verify.fsx
+
+# Visitable cinematic design preview (noindex), deployed at preview/cinematic/
+# beside the unchanged editorial site. Same content and stylesheet as the
+# specimen; unfilled art slots render original CSS scenes, never fixtures, and
+# only publication-approved art can appear (artslots.fsx, verify.fsx).
+preview=dist/preview/cinematic
+mkdir -p "$preview"
+cp -R dist/assets "$preview/"
+cp brand/cinematic.css brand/scenes.css "$preview/assets/brand/"
+AEVOR_COMPOSITION=preview dotnet fsi generate.fsx pages "$preview"
+dotnet fsi verify.fsx "$preview"

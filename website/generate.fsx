@@ -86,18 +86,33 @@ let isRelease = Environment.GetEnvironmentVariable "AEVOR_RELEASE" = "true"
 // specimen until the owner reviews it. It is selected for a whole build, never
 // per viewport, and only `build-specimen.sh` selects it; the deployed build is
 // always Editorial. The specimen uses the same routes, content and semantics.
+// Preview (2026-12-11): the same cinematic content and stylesheet, built as a
+// visitable noindex preview under /preview/cinematic/ beside the deployed
+// editorial site. It differs from the specimen only in what an unfilled art
+// slot renders: an original CSS-drawn scene (scenes.css) instead of a labelled
+// fixture, so no development label or empty image box reaches a visitor. It
+// carries a visible preview notice and never becomes a release build.
 [<RequireQualifiedAccess>]
 type Composition =
     | Editorial
     | Cinematic
+    | Preview
 
 let composition =
     match Environment.GetEnvironmentVariable "AEVOR_COMPOSITION" with
     | "cinematic" -> Composition.Cinematic
+    | "preview" -> Composition.Preview
     | null | "" | "editorial" -> Composition.Editorial
     | other -> failwithf "Unknown AEVOR_COMPOSITION: %s" other
 
-if composition = Composition.Cinematic && isRelease then failwith "The cinematic specimen cannot be a release build."
+let compositionName = function
+    | Composition.Editorial -> "editorial"
+    | Composition.Cinematic -> "cinematic"
+    | Composition.Preview -> "preview"
+
+let isCinematic = composition <> Composition.Editorial
+
+if isCinematic && isRelease then failwith "The cinematic specimen and preview cannot be release builds."
 
 let page path title description section navLabel footerLabel localLabel =
     { Path = path
@@ -140,15 +155,18 @@ let routes =
             "Meet the six central recurring adventurers of Aevor and discover how different kinds of knowledge can change a story." (Some "characters/") (Some "Characters") (Some "Characters") None
           with Source = Markup rosterPage } ]
     @ dossierRoutes
-    // Placeholder destination for the cinematic Adventures gateway (OD-WEB-010,
-    // 2026-12-11). Specimen only, outside navigation and never indexed, until
-    // real adventures exist.
-    @ (match composition with
-       | Composition.Cinematic ->
+    // Adventures (WEB-COPY §7): the landing and the player-safe introduction
+    // to the proposed starter replace the OD-WEB-010 placeholder. Cinematic
+    // builds only (the deployed editorial home has no Adventures gateway yet);
+    // never indexed while the scenario is in development.
+    @ (if isCinematic then
            [ { page "adventures/" "Adventures | Aevor"
-                   "Adventures for Aevor are in preparation. This placeholder will list them when they are published." None None None None
+                   "Discover the kinds of investigations and adventures Aevor is designed to explore." (Some "adventures/") (Some "Adventures") (Some "Adventures") None
+                 with Indexable = false }
+             { page "adventures/the-warehouse-that-remembered/" "The Warehouse That Remembered | Aevor"
+                   "A player-facing introduction to Aevor's proposed introductory investigation." (Some "adventures/") None None None
                  with Indexable = false } ]
-       | Composition.Editorial -> [])
+       else [])
     @ [ page "about/" "About Aevor | Aevor"
           "Discover the purpose, setting and development of the Aevor tabletop roleplaying game." (Some "about/") (Some "About") (Some "About Aevor") None
         { Path = "404/"
@@ -230,13 +248,18 @@ let localNavigation root (route: Route) =
 // setting as a quiet label, navigation and the theme utility on the right.
 let cinematicHeader root route =
     let links = navigation |> List.map (navLink root route) |> String.concat "\n"
-    $"""<header class="forma-site-header" data-aevor-masthead="compact">
+    // Forma 1.6.0 opt-in collapsible navigation (forma#229): below a 48rem
+    // header the destinations sit in a native disclosure, so the masthead is
+    // one row (identity, theme utility, Menu); from 48rem the list is always
+    // shown. Native details/summary: no script, expanded state from the
+    // browser, links out of the tab order while collapsed.
+    $"""<header class="forma-site-header" data-aevor-masthead="compact" data-forma-nav="disclosure">
 <div class="forma-site-header__inner">
 <div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="aevor-setting">Chicago, 1927</p></div>
-<nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
-{links}
-</ul></nav>
 {themeControl}
+<nav class="forma-site-nav" aria-label="Primary"><details class="forma-site-nav__disclosure"><summary class="forma-site-nav__toggle">Menu</summary><ul class="forma-site-nav__list">
+{links}
+</ul></details></nav>
 </div></header>"""
 
 let editorialHeader root route =
@@ -284,17 +307,30 @@ let isDocumentation route =
     | _ -> false
 
 let chooseHeader root route =
-    match composition with
-    | Composition.Cinematic -> cinematicHeader root route
-    | Composition.Editorial -> editorialHeader root route
+    if isCinematic then cinematicHeader root route else editorialHeader root route
 
-// VP02 art slots: approved art or labelled fixtures (artslots.fsx).
+// The preview says what it is before anything else, and offers the way back
+// to the deployed site (two levels up: the preview lives at preview/cinematic/).
+let previewNotice root =
+    match composition with
+    | Composition.Preview ->
+        $"""<aside class="aevor-preview-notice" aria-label="About this preview"><p><strong>Design preview.</strong> <span>A proposed new look for Aevor, in development and subject to change.</span> <a href="{root}../../">Return to the current site</a></p></aside>
+"""
+    | _ -> ""
+
+// VP02 art slots: approved art, else a labelled fixture (specimen) or an
+// original CSS-drawn scene (preview) (artslots.fsx).
+let unfilled =
+    match composition with
+    | Composition.Preview -> Scene
+    | _ -> Labelled
+
 let slotResolutions =
     readSlots "art-slots.json" |> List.map (resolve ".." (readManifest "../docs/art/asset-manifest.json"))
 
 let render route (content: string) =
     let root = rootFor route
-    let body = (fill root slotResolutions content).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
+    let body = (fill unfilled root slotResolutions content).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
     let expression =
         expressionName route.Expression
         |> Option.map (sprintf " data-aevor-expression=\"%s\"")
@@ -303,6 +339,9 @@ let render route (content: string) =
     let cinematicStyles, compositionAttr =
         match composition with
         | Composition.Cinematic -> "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""", " data-aevor-composition=\"cinematic\""
+        | Composition.Preview ->
+            "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""",
+            " data-aevor-composition=\"cinematic\" data-aevor-preview"
         | Composition.Editorial -> "", ""
     $"""<!doctype html>
 <html lang="en" data-forma-brand="aevor" data-forma-theme-key="aevor-theme">
@@ -322,7 +361,7 @@ let render route (content: string) =
 </head>
 <body class="forma-site" data-forma-layout="{layout}"{expression}{compositionAttr}>
 <a class="forma-skip-link" href="#main-content">Skip to main content</a>
-{chooseHeader root route}
+{previewNotice root}{chooseHeader root route}
 <main class="forma-site__main" id="main-content" tabindex="-1">
 {body}
 </main>
@@ -338,7 +377,7 @@ let writeRoute pagesDir distDir route =
     | Fragment file ->
         let specimen = Path.Combine(pagesDir, "cinematic", file)
         match composition with
-        | Composition.Cinematic when File.Exists specimen -> File.ReadAllText specimen
+        | Composition.Cinematic | Composition.Preview when File.Exists specimen -> File.ReadAllText specimen
         | _ -> File.ReadAllText(Path.Combine(pagesDir, file))
     | Markup markup -> markup
     |> render route |> fun html -> File.WriteAllText(target, html)
@@ -349,7 +388,7 @@ let routeInventory (written: Route list) =
        forma = formaVersion
        siteBase = siteBase
        release = isRelease
-       composition = (match composition with Composition.Cinematic -> "cinematic" | Composition.Editorial -> "editorial")
+       composition = compositionName composition
        navigation = navigation |> List.map (fun item -> {| label = item.Label; path = item.Path |})
        footerNavigation = footerNavigation |> List.map (fun item -> {| label = item.Label; path = item.Path |})
        routes =
@@ -357,9 +396,16 @@ let routeInventory (written: Route list) =
         |> List.map (fun r ->
             {| path = r.Path; output = r.Output.Replace('\\', '/'); title = r.Title; section = r.Section; navigationLabel = r.NavLabel; footerLabel = r.FooterLabel; localLabel = r.LocalLabel; indexable = r.Indexable && isRelease |}) |}
 
+// The host serves the deployed site's 404 for every missing path, including
+// under the preview, so the preview build has no 404 of its own.
+let buildRoutes =
+    match composition with
+    | Composition.Preview -> routes |> List.filter (fun r -> r.Output <> "404.html")
+    | _ -> routes
+
 match fsi.CommandLineArgs |> Array.toList with
 | [ _; pagesDir; distDir ] ->
-    let written = routes |> List.map (writeRoute pagesDir distDir)
+    let written = buildRoutes |> List.map (writeRoute pagesDir distDir)
     publish ".." distDir slotResolutions
     slotResolutions |> List.iter (describe >> printfn "Art slot %s")
     let options = JsonSerializerOptions(WriteIndented = true)

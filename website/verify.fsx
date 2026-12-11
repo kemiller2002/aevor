@@ -30,6 +30,19 @@ let buildInfo = JsonDocument.Parse(File.ReadAllText(Path.Combine(root, "build-in
 let siteBase = buildInfo.GetProperty("siteBase").GetString()
 let isRelease = buildInfo.GetProperty("release").GetBoolean()
 
+// editorial (deployed), cinematic (development specimen, never deployed) or
+// preview (visitable noindex preview nested at preview/cinematic/ inside the
+// deployed editorial build).
+let composition =
+    match buildInfo.TryGetProperty "composition" with
+    | true, value -> value.GetString()
+    | _ -> "editorial"
+
+let isPreview = composition = "preview"
+// The preview's only way out is its notice's link back to the deployed site,
+// which lives two levels up; nothing else may leave the preview directory.
+let deployRoot = if isPreview then Path.GetFullPath(Path.Combine(root, "..", "..")) else root
+
 let pages =
     buildInfo.GetProperty("routes").EnumerateArray()
     |> Seq.map (fun r -> r.GetProperty("output").GetString())
@@ -54,7 +67,8 @@ let linkFailures relative (html: string) =
         | Some path ->
             let target = Path.GetFullPath path
             let actual = if Directory.Exists target then Path.Combine(target, "index.html") else target
-            if not (target.StartsWith(root + sep) || target = root) then Some $"{relative}: link escapes output {link}"
+            let isExit = isPreview && target.TrimEnd(Path.DirectorySeparatorChar) = deployRoot
+            if not (target.StartsWith(root + sep) || target = root || isExit) then Some $"{relative}: link escapes output {link}"
             elif not (File.Exists actual) then Some $"{relative}: missing target {link}"
             else None)
     |> List.ofSeq
@@ -127,14 +141,22 @@ let referenceFailures =
     |> List.map (fun p -> $"{p}: mentions a prohibited reference image ID (ART-ORIG-003)")
 
 // VP02: development fixtures and the specimen stylesheet exist only in the
-// cinematic specimen build, which is never deployed (WEB-VP-ART-007).
-let composition =
-    match buildInfo.TryGetProperty "composition" with
-    | true, value -> value.GetString()
-    | _ -> "editorial"
+// cinematic specimen build, which is never deployed (WEB-VP-ART-007). The
+// preview may use the cinematic stylesheet but never a fixture or placeholder,
+// must say it is a preview on every page, and is never a release build.
+let previewFailures =
+    if not isPreview then []
+    else
+        [ if isRelease then yield "the preview cannot be a release build"
+          for p in pages do
+              let html = File.ReadAllText(Path.Combine(root, p))
+              if html.Contains "data-aevor-fixture" || html.Contains "data-aevor-placeholder" then
+                  yield $"{p}: development fixture or placeholder in the visitable preview"
+              if not (html.Contains "class=\"aevor-preview-notice\"") then yield $"{p}: missing the design preview notice"
+              if not (html.Contains "data-aevor-preview") then yield $"{p}: missing the preview marker" ]
 
 let fixtureFailures =
-    if composition = "cinematic" then []
+    if composition = "cinematic" || isPreview then []
     else
         pages
         |> List.filter (fun p ->
@@ -144,12 +166,13 @@ let fixtureFailures =
 
 let failures =
     [ yield! pages |> List.collect pageFailures
-      if not (List.contains "404.html" pages) then yield "missing branded 404.html"
+      if not isPreview && not (List.contains "404.html" pages) then yield "missing branded 404.html"
       yield! duplicateFailures "title" "<title>([^<]*)</title>"
       yield! duplicateFailures "description" "name=\"description\" content=\"([^\"]*)\""
       yield! artworkFailures
       yield! referenceFailures
-      yield! fixtureFailures ]
+      yield! fixtureFailures
+      yield! previewFailures ]
 
 match failures with
 | [] ->

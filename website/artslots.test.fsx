@@ -30,14 +30,20 @@ let cases =
       "no bytes is a fixture", isFixture (resolve repo manifest (slot (Some "NOBYTES") true))
       "approved within budget is art", not (isFixture (resolve repo manifest (slot (Some "APPROVED") true)))
       "fixture markup keeps the label",
-        (markup "./" (resolve repo manifest (slot None true))).Contains "data-aevor-fixture=\"VP-A01\">Fixture label<"
+        (markup Labelled "./" (resolve repo manifest (slot None true))).Contains "data-aevor-fixture=\"VP-A01\">Fixture label<"
       "art markup reserves space and is decorative",
-        (let m = markup "./" (resolve repo manifest (slot (Some "APPROVED") true))
+        (let m = markup Labelled "./" (resolve repo manifest (slot (Some "APPROVED") true))
          m.Contains "width=\"1536\"" && m.Contains "height=\"1024\"" && m.Contains "alt=\"\"" && m.Contains "fetchpriority=\"high\"")
       "lazy slots are lazy",
-        (markup "./" (resolve repo manifest (slot (Some "APPROVED") false))).Contains "loading=\"lazy\""
+        (markup Labelled "./" (resolve repo manifest (slot (Some "APPROVED") false))).Contains "loading=\"lazy\""
+      "preview scene has no label, text or image",
+        (let m = markup Scene "./" (resolve repo manifest (slot None true))
+         m.StartsWith "<span class=\"aevor-scene\" data-aevor-scene=\"VP-A01\">" && not (m.Contains "Fixture") && not (m.Contains "<img") && not (m.Contains "fixture"))
+      "approved art wins over a preview scene",
+        (let m = markup Scene "./" (resolve repo manifest (slot (Some "APPROVED") true))
+         m.Contains "<img" && not (m.Contains "aevor-scene"))
       "tokens are replaced",
-        (fill "./" [ resolve repo manifest (slot None true) ] "a{{slot:VP-A01}}b") = "a<span class=\"aevor-fixture\" data-aevor-fixture=\"VP-A01\">Fixture label</span>b" ]
+        (fill Labelled "./" [ resolve repo manifest (slot None true) ] "a{{slot:VP-A01}}b") = "a<span class=\"aevor-fixture\" data-aevor-fixture=\"VP-A01\">Fixture label</span>b" ]
 
 let failures = cases |> List.filter (snd >> not)
 cases |> List.iter (fun (name, ok) -> printfn "%s %s" (if ok then "PASS" else "FAIL") name)
