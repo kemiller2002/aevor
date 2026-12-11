@@ -271,6 +271,26 @@
 /* The destination name leads; the evocative line and one short sentence
    support it. A small brass arrow marks the whole plate as a way in. */
 .aevor-gateway__text { position: relative; z-index: 2; display: grid; gap: 0.3rem; max-inline-size: 30ch; }
+/* A soft ink pad behind the words themselves, so their contrast holds over
+   any scene or approved art, wherever its light areas fall: solid under the
+   text block, feathered at its edges into the plate. */
+.aevor-gateway__text::before {
+  content: "";
+  position: absolute;
+  /* Nothing clips it and the mask feathers it inside its own box. The long
+     top fade uses the open art area above the text; the sides reach a little
+     into the card padding. */
+  inset: -2.75rem -1.5rem -0.75rem;
+  z-index: -1;
+  background: color-mix(in srgb, var(--aevor-plate-ink) 92%, transparent);
+  --aevor-feather: linear-gradient(to right, transparent, rgb(0 0 0 / 0.55) 0.75rem, #000 1.5rem, #000 calc(100% - 1.5rem), rgb(0 0 0 / 0.55) calc(100% - 0.75rem), transparent),
+    linear-gradient(to bottom, transparent, rgb(0 0 0 / 0.3) 1rem, rgb(0 0 0 / 0.75) 2rem, #000 2.75rem, #000 calc(100% - 0.75rem), transparent);
+  -webkit-mask-image: var(--aevor-feather);
+  mask-image: var(--aevor-feather);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+  pointer-events: none;
+}
 .aevor-gateway__title {
   font-family: var(--forma-type-family-display);
   font-size: clamp(2rem, 1.5rem + 1.1vw, 2.5rem);
@@ -390,6 +410,7 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
 @media (forced-colors: active) {
   .aevor-scene-hero__media::after,
   .aevor-gateway__media::after { background: none; }
+  .aevor-gateway__text::before { display: none; }
   .aevor-gateway__link { border-color: CanvasText; }
   .aevor-divider { background: CanvasText; }
 }
