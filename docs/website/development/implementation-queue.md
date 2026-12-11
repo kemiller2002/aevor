@@ -20,7 +20,7 @@ Last updated 2026-12-10, after the owner decided OD-WEB-008 and OD-WEB-003.
 | Forma masthead | Forma #224/#227 editorial masthead release; Aevor consumes it and drops interim rules | A | Forma v1.4.0 released; Aevor deployed on it (a4fe54e) |
 | V05b | Expression model: subject-family hooks so B and C treatments apply by subject; C treatment for Hidden knowledge | B, C | Deployed (cd49f74) |
 | V06 | Game learning layout refinement | A | Deployed (a4fe54e) |
-| V07 | Themes: forma#223 contract (light/dark/system, persistence, first paint, accessible control), Limen coordination, release, Aevor integration with Midnight/Archive/System labels | — | Forma 1.5.0 released; Aevor integrated, verified locally |
+| V07 | Themes: forma#223 contract (light/dark/system, persistence, first paint, accessible control), Limen coordination, release, Aevor integration with Midnight/Archive/System labels | — | Deployed (c7b19f4) |
 | V08 | Character and adventure page families | A, B | Queued |
 | V09 | Library / reference collections | B | Queued |
 | V10 | Interactive experience shell (no dummy playable content) | A, C | Queued |
@@ -31,3 +31,13 @@ Last updated 2026-12-10, after the owner decided OD-WEB-008 and OD-WEB-003.
 - The final logo, wordmark and emblem (OD-WEB-006).
 - Individual design decisions within each stage; these are presented for visual review at each checkpoint.
 - Final typography (OD-WEB-004) and the metadata face (OD-WEB-007).
+
+## Player experience queue (PR #24, merged 2026-12-11)
+
+The PX01–PX11 sequence in `player-experience-and-editorial-refinement-requirements.md` §13 now drives the remaining work. Status is tracked in `px-requirements-register.md`.
+
+| Increment | Status |
+|---|---|
+| PX01 Compact masthead and mobile local navigation | Implemented, verified locally |
+| PX08 Theme selection | Deployed (V07, `c7b19f4`) |
+| PX02–PX07, PX09–PX11 | Not started. They need approved character, card, scenario, rules or art material |
