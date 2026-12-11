@@ -42,7 +42,7 @@ Captured from the deployed site, Chromium 1536×1024 and 390×844: `home-desktop
 
 ## Differences from VP-REF-001 (open)
 
-1. **Gateway title legibility: fixed after deploy.** On desktop the Characters and Adventures titles ran over the light paper of the drawn scenes. Measured worst-case title contrast against the painted background (text hidden, every second pixel under each title box, 1024–1920 wide, both appearances) was 1.14–1.80:1, and The Game reached 2.89:1 at 1280. A feathered ink shade now sits behind each gateway's text block, independent of the scene or future art; the worst case is now 10.47:1. The `live/` captures predate this fix.
+1. **Gateway title legibility: fixed after deploy.** On desktop the Characters and Adventures titles ran over the light paper of the drawn scenes. Measured worst-case title contrast against the painted background (text hidden, every second pixel under each title box, 1024–1920 wide, both appearances) was 1.14–1.80:1, and The Game reached 2.89:1 at 1280. A feathered ink shade now sits behind each gateway's text block, independent of the scene or future art; the worst case is now 11.76:1. The shade is feathered by a mask, not clipped, so enlarged text is never cut off. The `live/` captures predate this fix.
 2. No real artwork; the CSS scenes are stylised placeholders, not the final look.
 3. No emblem or final wordmark (OD-WEB-006).
 4. CTA copy differs from the reference (D8).
