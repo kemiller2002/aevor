@@ -1,0 +1,302 @@
+[
+  {
+    "route": "home",
+    "width": 390,
+    "height": 844,
+    "header": 280,
+    "localNav": null,
+    "h1Top": 372,
+    "leadBottom": 642,
+    "viewport": 844
+  },
+  {
+    "route": "about/",
+    "width": 390,
+    "height": 844,
+    "header": 213,
+    "localNav": null,
+    "h1Top": 305,
+    "leadBottom": 538,
+    "viewport": 844
+  },
+  {
+    "route": "play/",
+    "width": 390,
+    "height": 844,
+    "header": 213,
+    "localNav": 354,
+    "h1Top": 401,
+    "leadBottom": 576,
+    "viewport": 844
+  },
+  {
+    "route": "world/",
+    "width": 390,
+    "height": 844,
+    "header": 213,
+    "localNav": 354,
+    "h1Top": 417,
+    "leadBottom": 524,
+    "viewport": 844
+  },
+  {
+    "route": "world/chicago/",
+    "width": 390,
+    "height": 844,
+    "header": 213,
+    "localNav": 354,
+    "h1Top": 401,
+    "leadBottom": 508,
+    "viewport": 844
+  },
+  {
+    "route": "world/hidden-knowledge/",
+    "width": 390,
+    "height": 844,
+    "header": 213,
+    "localNav": 354,
+    "h1Top": 401,
+    "leadBottom": 576,
+    "viewport": 844
+  },
+  {
+    "route": "home",
+    "width": 375,
+    "height": 667,
+    "header": 280,
+    "localNav": null,
+    "h1Top": 372,
+    "leadBottom": 639,
+    "viewport": 667
+  },
+  {
+    "route": "about/",
+    "width": 375,
+    "height": 667,
+    "header": 213,
+    "localNav": null,
+    "h1Top": 305,
+    "leadBottom": 536,
+    "viewport": 667
+  },
+  {
+    "route": "play/",
+    "width": 375,
+    "height": 667,
+    "header": 213,
+    "localNav": 354,
+    "h1Top": 401,
+    "leadBottom": 576,
+    "viewport": 667
+  },
+  {
+    "route": "world/",
+    "width": 375,
+    "height": 667,
+    "header": 213,
+    "localNav": 354,
+    "h1Top": 417,
+    "leadBottom": 524,
+    "viewport": 667
+  },
+  {
+    "route": "world/chicago/",
+    "width": 375,
+    "height": 667,
+    "header": 213,
+    "localNav": 354,
+    "h1Top": 401,
+    "leadBottom": 508,
+    "viewport": 667
+  },
+  {
+    "route": "world/hidden-knowledge/",
+    "width": 375,
+    "height": 667,
+    "header": 213,
+    "localNav": 354,
+    "h1Top": 401,
+    "leadBottom": 576,
+    "viewport": 667
+  },
+  {
+    "route": "home",
+    "width": 320,
+    "height": 640,
+    "header": 349,
+    "localNav": null,
+    "h1Top": 456,
+    "leadBottom": 711,
+    "viewport": 640
+  },
+  {
+    "route": "about/",
+    "width": 320,
+    "height": 640,
+    "header": 257,
+    "localNav": null,
+    "h1Top": 349,
+    "leadBottom": 599,
+    "viewport": 640
+  },
+  {
+    "route": "play/",
+    "width": 320,
+    "height": 640,
+    "header": 257,
+    "localNav": 398,
+    "h1Top": 445,
+    "leadBottom": 620,
+    "viewport": 640
+  },
+  {
+    "route": "world/",
+    "width": 320,
+    "height": 640,
+    "header": 257,
+    "localNav": 398,
+    "h1Top": 461,
+    "leadBottom": 608,
+    "viewport": 640
+  },
+  {
+    "route": "world/chicago/",
+    "width": 320,
+    "height": 640,
+    "header": 257,
+    "localNav": 398,
+    "h1Top": 445,
+    "leadBottom": 579,
+    "viewport": 640
+  },
+  {
+    "route": "world/hidden-knowledge/",
+    "width": 320,
+    "height": 640,
+    "header": 257,
+    "localNav": 398,
+    "h1Top": 445,
+    "leadBottom": 620,
+    "viewport": 640
+  },
+  {
+    "route": "home",
+    "width": 768,
+    "height": 1024,
+    "header": 237,
+    "localNav": null,
+    "h1Top": 343,
+    "leadBottom": 675,
+    "viewport": 1024
+  },
+  {
+    "route": "about/",
+    "width": 768,
+    "height": 1024,
+    "header": 150,
+    "localNav": null,
+    "h1Top": 256,
+    "leadBottom": 527,
+    "viewport": 1024
+  },
+  {
+    "route": "play/",
+    "width": 768,
+    "height": 1024,
+    "header": 150,
+    "localNav": 258,
+    "h1Top": 309,
+    "leadBottom": 464,
+    "viewport": 1024
+  },
+  {
+    "route": "world/",
+    "width": 768,
+    "height": 1024,
+    "header": 150,
+    "localNav": 258,
+    "h1Top": 309,
+    "leadBottom": 393,
+    "viewport": 1024
+  },
+  {
+    "route": "world/chicago/",
+    "width": 768,
+    "height": 1024,
+    "header": 150,
+    "localNav": 258,
+    "h1Top": 309,
+    "leadBottom": 423,
+    "viewport": 1024
+  },
+  {
+    "route": "world/hidden-knowledge/",
+    "width": 768,
+    "height": 1024,
+    "header": 150,
+    "localNav": 258,
+    "h1Top": 315,
+    "leadBottom": 470,
+    "viewport": 1024
+  },
+  {
+    "route": "home",
+    "width": 1440,
+    "height": 900,
+    "header": 275,
+    "localNav": null,
+    "h1Top": 421,
+    "leadBottom": 910,
+    "viewport": 900
+  },
+  {
+    "route": "about/",
+    "width": 1440,
+    "height": 900,
+    "header": 154,
+    "localNav": null,
+    "h1Top": 300,
+    "leadBottom": 682,
+    "viewport": 900
+  },
+  {
+    "route": "play/",
+    "width": 1440,
+    "height": 900,
+    "header": 154,
+    "localNav": 413,
+    "h1Top": 241,
+    "leadBottom": 464,
+    "viewport": 900
+  },
+  {
+    "route": "world/",
+    "width": 1440,
+    "height": 900,
+    "header": 154,
+    "localNav": 369,
+    "h1Top": 241,
+    "leadBottom": 358,
+    "viewport": 900
+  },
+  {
+    "route": "world/chicago/",
+    "width": 1440,
+    "height": 900,
+    "header": 154,
+    "localNav": 369,
+    "h1Top": 241,
+    "leadBottom": 394,
+    "viewport": 900
+  },
+  {
+    "route": "world/hidden-knowledge/",
+    "width": 1440,
+    "height": 900,
+    "header": 154,
+    "localNav": 369,
+    "h1Top": 247,
+    "leadBottom": 505,
+    "viewport": 900
+  }
+]

@@ -31,3 +31,13 @@ Last updated 2026-12-10, after the owner decided OD-WEB-008 and OD-WEB-003.
 - The final logo, wordmark and emblem (OD-WEB-006).
 - Individual design decisions within each stage; these are presented for visual review at each checkpoint.
 - Final typography (OD-WEB-004) and the metadata face (OD-WEB-007).
+
+## Player experience queue (PR #24, merged 2026-12-11)
+
+The PX01–PX11 sequence in `player-experience-and-editorial-refinement-requirements.md` §13 now drives the remaining work. Status is tracked in `px-requirements-register.md`.
+
+| Increment | Status |
+|---|---|
+| PX01 Compact masthead and mobile local navigation | Implemented, verified locally |
+| PX08 Theme selection | Deployed (V07, `c7b19f4`) |
+| PX02–PX07, PX09–PX11 | Not started. They need approved character, card, scenario, rules or art material |

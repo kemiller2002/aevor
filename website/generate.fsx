@@ -23,6 +23,16 @@ let expressionName = function
     | Atlas -> Some "atlas"
     | Occult -> Some "occult"
 
+// PX01 (WEB-PX-LAY-002, WEB-FC-018): the full masthead belongs to the home
+// page; interior pages use the compact expression of the same identity.
+type MastheadDensity =
+    | Full
+    | Compact
+
+let densityName = function
+    | Full -> "full"
+    | Compact -> "compact"
+
 type Route =
     { Path: string            // "" for home, otherwise "segment/"
       Source: string          // fragment file relative to pagesDir
@@ -34,6 +44,7 @@ type Route =
       FooterLabel: string option // present only for an implemented footer destination
       LocalLabel: string option // visible only in the corresponding editorial section
       Expression: Expression
+      Masthead: MastheadDensity
       Indexable: bool }
 
 type NavItem = { Label: string; Path: string }
@@ -70,6 +81,7 @@ let page path title description section navLabel footerLabel localLabel =
       FooterLabel = footerLabel
       LocalLabel = localLabel
       Expression = Editorial
+      Masthead = if path = "" then Full else Compact
       Indexable = true }
 
 let expressed expression route = { route with Expression = expression }
@@ -100,6 +112,7 @@ let routes =
         FooterLabel = None
         LocalLabel = None
         Expression = Editorial
+        Masthead = Compact
         Indexable = false } ]
 
 // Only real, generated routes can appear in the shared navigation.
@@ -168,7 +181,7 @@ let localNavigation root (route: Route) =
 // identity layer (brand/identity.css) owns the lettering and rules.
 let header root route =
     let links = navigation |> List.map (navLink root route) |> String.concat "\n"
-    $"""<header class="forma-site-header" data-forma-variant="editorial" data-forma-align="center">
+    $"""<header class="forma-site-header" data-forma-variant="editorial" data-forma-align="center" data-aevor-masthead="{densityName route.Masthead}">
 <p class="aevor-dateline"><span>A tabletop roleplaying game</span><span>The opening setting: Chicago, 1927</span></p>
 <div class="forma-site-header__inner">
 <div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="forma-site-header__tagline">Explore the familiar. Discover the extraordinary.</p></div>

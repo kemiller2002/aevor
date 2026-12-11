@@ -329,3 +329,31 @@
 @container forma-site-header (inline-size < 40rem) {
   .aevor-theme-choice { justify-content: center; padding-block-end: 0.75rem; }
 }
+
+/* Masthead density (PX01, WEB-PX-LAY-002/003, WEB-FC-018) ---------------
+   Home keeps the full masthead. Interior pages use a compact expression of
+   the same identity: the same centred tracked wordmark at a smaller size,
+   the motto withheld (the dateline and the colophon keep the product
+   context), and tighter bands. It is not sticky. */
+.forma-site-header[data-aevor-masthead="compact"] .aevor-wordmark { font-size: clamp(1.65rem, 4vw, 3rem); }
+.forma-site-header[data-aevor-masthead="compact"] .forma-site-header__tagline { display: none; }
+.forma-site-header[data-aevor-masthead="compact"] .forma-site-header__identity { padding-block-end: 0.5rem; }
+.forma-site-header[data-aevor-masthead="compact"] .aevor-dateline { padding-block: 0.6rem; }
+
+/* Narrow mastheads: one dateline line, navigation on one row where it fits,
+   and the theme control tucked under the identity. */
+@container forma-site-header (inline-size < 40rem) {
+  .aevor-dateline { padding-block: 0.6rem; gap: 0 1rem; }
+  .forma-site-header[data-aevor-masthead="compact"] .aevor-dateline span + span { display: none; }
+  .forma-site-header[data-forma-variant="editorial"] .forma-site-nav__list { gap: 0; }
+  .forma-site-header[data-forma-variant="editorial"] .forma-site-nav__link { padding-inline: 0.55rem; letter-spacing: 0.08em; }
+  .aevor-theme-choice { padding-block-end: 0.25rem; }
+}
+
+/* Narrow local navigation (WEB-PX-LAY-005): Forma already lays it out as a
+   wrapping row above the subject; Aevor sets it in the reading face at body
+   size so it stays short, with the label as a small heading. */
+@media (width < 48rem) {
+  .forma-doc__nav :where(a) { font-family: var(--forma-type-family-body); font-size: 1rem; padding-inline: 0.6rem; }
+  .forma-doc__nav .forma-doc__heading { margin-block-end: 0.25rem; }
+}

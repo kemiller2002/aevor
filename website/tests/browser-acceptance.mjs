@@ -199,6 +199,34 @@ const checkEditorial = (browser, origin, route, width, theme) =>
     return checks;
   });
 
+// PX01 (WEB-PX-LAY-002/003): interior pages use the compact masthead; at
+// 390x844 the masthead plus local navigation stays at least 25% shorter than
+// the pre-PX01 baseline (493px on world/hidden-knowledge/, measured
+// 2026-12-11 with tests/measure-top.mjs), and the title and lead are in the
+// first viewport. Home keeps the full masthead.
+const compactFootprintLimit = Math.floor(493 * 0.75);
+const checkMastheadDensity = (browser, origin, route) =>
+  withPage(browser, { viewport: { width: 390, height: 844 } }, async (page) => {
+    await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
+    const state = await page.evaluate(() => {
+      const box = (selector) => document.querySelector(selector)?.getBoundingClientRect() ?? null;
+      const header = box(".forma-site-header");
+      const local = box("main .forma-doc__nav");
+      const lead = box("main h1 ~ .forma-lead");
+      return {
+        density: document.querySelector(".forma-site-header")?.getAttribute("data-aevor-masthead"),
+        top: Math.round(Math.max(header?.bottom ?? 0, local?.bottom ?? 0) + scrollY),
+        h1Top: Math.round((box("main h1")?.top ?? 0) + scrollY),
+        leadBottom: lead ? Math.round(lead.bottom + scrollY) : null,
+      };
+    });
+    const interior = route !== "";
+    const ok = interior
+      ? state.density === "compact" && state.top <= compactFootprintLimit && state.h1Top < 844 && (state.leadBottom === null || state.leadBottom <= 844)
+      : state.density === "full";
+    return [result("masthead-density", route, "390x844", ok, JSON.stringify({ ...state, limit: interior ? compactFootprintLimit : null }))];
+  });
+
 const checkReducedMotion = (browser, origin, route) =>
   withPage(browser, { reducedMotion: "reduce", viewport: { width: 1280, height: 900 } }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
@@ -221,6 +249,7 @@ const checksFor = (browser, origin, routes) => (route) => [
   () => checkKeyboard(browser, origin, route),
   () => checkNoScript(browser, origin, route),
   () => checkReducedMotion(browser, origin, route),
+  () => checkMastheadDensity(browser, origin, route),
   ...((route.startsWith("world/") || route === "play/") ? [320, 1440].flatMap((width) => themes.map((theme) => () => checkEditorial(browser, origin, route, width, theme))) : []),
   ...[320, 1440].flatMap((width) => themes.map((theme) => () => checkNavigation(browser, origin, routes, route, width, theme))),
   ...[320, 1440].flatMap((width) => themes.map((theme) => () => checkFooter(browser, origin, route, width, theme))),
