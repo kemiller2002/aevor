@@ -86,11 +86,16 @@ const checkNoScript = (browser, origin, route) =>
 // links sit behind a native details toggle. The checks below open it the way
 // a visitor would, with no script, and verify its closed and open states.
 const toggleOf = (page) => page.locator(".forma-site-header .forma-site-nav__toggle");
+// Narrow: open it with the toggle, as a visitor does. Wide: the toggle is
+// hidden and Forma shows the closed list (checked by hit testing in
+// header-disclosure before this runs), but Playwright on WebKit treats
+// anything inside a closed details as invisible and will not click it, so
+// the harness sets open, which does not change the wide layout.
 const revealNavigation = async (page) => {
   const toggle = toggleOf(page);
-  if (await toggle.count() === 1 && await toggle.isVisible()) {
-    if (await page.locator(".forma-site-nav__disclosure[open]").count() === 0) await toggle.click();
-  }
+  if (await toggle.count() !== 1 || await page.locator(".forma-site-nav__disclosure[open]").count() > 0) return;
+  if (await toggle.isVisible()) await toggle.click();
+  else await page.locator(".forma-site-nav__disclosure").evaluate((details) => { details.open = true; });
 };
 const disclosureState = (page) => page.evaluate(() => {
   const toggle = document.querySelector(".forma-site-header .forma-site-nav__toggle");
