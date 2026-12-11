@@ -38,7 +38,26 @@ type Route =
 
 type NavItem = { Label: string; Path: string }
 
-let formaVersion = "1.4.0"
+let formaVersion = "1.5.0"
+
+// The theme bootstrap's subresource integrity comes from the manifest inside
+// the digest-pinned Forma package (forma#223), never from a hand-copied value.
+let themeBootstrapIntegrity =
+    Path.Combine(".build", "package", "dist", "theme-bootstrap.json")
+    |> File.ReadAllText
+    |> JsonDocument.Parse
+    |> fun doc -> doc.RootElement.GetProperty("integrity").GetString()
+
+// Brand-owned labels for Forma's light / dark / system values (WEB-LAY-THM-001).
+let themeChoices = [ "system", "System"; "light", "Archive"; "dark", "Midnight" ]
+
+// Hidden until the bootstrap enables it, so no inert control shows without script.
+let themeControl =
+    let options =
+        themeChoices
+        |> List.map (fun (value, label) -> $"""<option value="{value}">{label}</option>""")
+        |> String.concat ""
+    $"""<div class="forma-site-header__utility forma-theme-choice aevor-theme-choice" data-forma-theme-choice hidden><label class="forma-theme-choice__label" for="site-theme">Theme</label><select class="forma-theme-choice__input" id="site-theme">{options}</select></div>"""
 
 let page path title description section navLabel footerLabel localLabel =
     { Path = path
@@ -153,6 +172,7 @@ let header root route =
 <p class="aevor-dateline"><span>A tabletop roleplaying game</span><span>The opening setting: Chicago, 1927</span></p>
 <div class="forma-site-header__inner">
 <div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="forma-site-header__tagline">Explore the familiar. Discover the extraordinary.</p></div>
+{themeControl}
 <nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
 {links}
 </ul></nav></div></header>"""
@@ -192,10 +212,11 @@ let render route (content: string) =
         |> Option.defaultValue ""
     let layout = if route.Section = Some "world/" || route.Section = Some "play/" then "documentation" else "marketing"
     $"""<!doctype html>
-<html lang="en" data-forma-brand="aevor">
+<html lang="en" data-forma-brand="aevor" data-forma-theme-key="aevor-theme">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="{root}assets/forma/forma-theme-bootstrap.js" integrity="{themeBootstrapIntegrity}"></script>
 <meta name="description" content="{encode route.Description}">
 <meta name="color-scheme" content="dark light">{robots route}
 <title>{encode route.Title}</title>

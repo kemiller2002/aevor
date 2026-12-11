@@ -72,23 +72,21 @@
         "WEB-THM-010"
       ],
       "description": "Explicit Midnight/Archive/System theme choice, persisted, applied before first paint, accessible control.",
-      "owner": "Undecided between Forma (attribute contract, control anatomy) and Limen (persistence)",
-      "implementation": "None released. Forma forbids localStorage in its runtime and defers to Limen; Limen's ES-module kernel cannot run before first paint.",
-      "releasedVersion": null,
-      "consumer": "Not implemented; the site follows prefers-color-scheme only.",
-      "evidence": "Forma docs/BRANDING.md 'Themes'; tests/zero-runtime.test.mjs; Limen docs/15-recipes.md",
-      "status": "in-progress-upstream",
-      "missing": [
-        "Sanctioned pre-paint theme bootstrap, persistence and accessible control."
-      ],
+      "owner": "Forma (control anatomy and opt-in pre-paint bootstrap, DF-FORMA-2026-0004); Limen reads the same storage key if ever needed",
+      "implementation": "Forma 1.5.0 (forma#223, PR #228): .forma-theme-choice control and forma-theme-bootstrap.js release asset with sha384 integrity manifest in the package.",
+      "releasedVersion": "1.5.0",
+      "consumer": "Aevor loads the pinned bootstrap first in <head> with SRI from the package manifest; storage key aevor-theme; a hidden native select in the header utility region labelled Theme with System / Archive (light) / Midnight (dark).",
+      "evidence": "website/tests/theme-choice.mjs; verify.fsx script gate; checkpoints/v07/",
+      "status": "available-consumed",
+      "missing": [],
       "upstream": [
         "https://github.com/kemiller2002/forma/issues/223"
       ],
-      "temporaryException": "None. OD-WEB-003 decided 2026-12-10: resolve upstream; no Aevor-specific selector.",
+      "temporaryException": "None (OD-WEB-003: resolved upstream).",
       "acceptance": "Choice persists across navigation and reload, no flash on cold load, storage failure harmless, keyboard and screen-reader operable, no-script falls back to system preference.",
-      "verification": "Pending",
+      "verification": "Local Chromium acceptance 980/980 including theme-choice checks; three-browser CI recorded in checkpoints.md.",
       "risks": [
-        "WEB-THM-003/004/005 remain failing until resolved."
+        "Pages now load one script (the Forma bootstrap); content and navigation never depend on it."
       ],
       "ownerDecision": "OD-WEB-003 (2026-12-10): implement and resolve forma#223 with Limen where necessary, verify, release and integrate into Aevor."
     },

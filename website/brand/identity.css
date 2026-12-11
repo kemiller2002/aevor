@@ -306,3 +306,26 @@
 .aevor-lessons h2 { margin-block: 0 0.5rem; }
 .aevor-lessons p { margin-block-end: 0; }
 @media (forced-colors: active) { .aevor-scene { border: 1px solid CanvasText; } }
+
+/* Theme choice (V07, OD-WEB-003): Forma's control and bootstrap (1.5.0) in
+   the masthead's utility region. Aevor sets it as a quiet label-and-select
+   pair in the label face, square like the other controls, inline at every
+   width and centred when the masthead stacks. */
+.aevor-theme-choice { flex-wrap: nowrap; gap: 0.6rem; }
+.aevor-theme-choice .forma-theme-choice__label {
+  font-family: var(--aevor-label-family);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--forma-color-text-secondary);
+}
+.aevor-theme-choice .forma-theme-choice__input {
+  inline-size: auto;
+  border-radius: 0;
+  background: transparent;
+  font-size: 0.875rem;
+}
+@container forma-site-header (inline-size < 40rem) {
+  .aevor-theme-choice { justify-content: center; padding-block-end: 0.75rem; }
+}

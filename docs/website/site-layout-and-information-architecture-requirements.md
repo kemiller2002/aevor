@@ -167,7 +167,7 @@ Implement in this order, with visible previews and independent work proceeding w
 
 - Exact top-level labels, routes and placement of Journal, GM and Player Resources; taxonomy is a proposed baseline.
 - Header composition (single row, two-level editorial band or other tested Forma layout), mobile navigation pattern and precise spacing.
-- Explicit theme utility: resolved by OD-WEB-003 (upstream implementation through forma#223; no temporary exception).
+- Explicit theme utility: resolved by OD-WEB-003 and implemented in V07 on Forma 1.5.0 (forma#223).
 - Visual direction: resolved by OD-WEB-008 (A primary, B for discovery and reference, C for the occult). Individual design decisions and the final logo remain open.
 - Search infrastructure and its information scope.
 - Final typography and wordmark/emblem; publication approvals remain separate.

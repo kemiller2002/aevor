@@ -1,4 +1,5 @@
-forma 1.4.0
+forma 1.5.0
 repository kemiller2002/forma
 destination assets/forma
-asset forma-marketing.css sha256:411505ecbb465521fb92598691079e592632d08d37b7eea79a346f1919e1174d
+asset forma-marketing.css sha256:16b894e4686efefb78b2f65b8ec9754d6c913c2c83c453b4f98d437eae1d0446
+asset forma-theme-bootstrap.js sha256:8b1d93cae2111f27b99f190eed7367d455b197c847a3d13033385526f10ee8ee
