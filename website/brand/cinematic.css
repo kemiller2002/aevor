@@ -447,6 +447,8 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
   padding: clamp(1.25rem, 3vw, 2.5rem);
   border: 1px solid var(--aevor-gateway-frame);
   color: var(--aevor-plate-text);
+  /* Text contrast must not depend on the art or the scrim having painted. */
+  background-color: var(--aevor-plate-ink);
 }
 .aevor-feature-adventure__media { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
 .aevor-feature-adventure__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 30%, color-mix(in srgb, var(--aevor-plate-ink) 92%, transparent) 62%); }

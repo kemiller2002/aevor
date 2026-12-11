@@ -45,8 +45,11 @@ export const pointerClickAndArrive = async (page, locator, expected) => {
     return { x, y, hits: a.checkVisibility() && r.width > 0 && r.height > 0 && !!hit && (hit === a || a.contains(hit)) };
   });
   if (!target.hits) return false;
+  // Wait for the load this click starts, not merely for a matching URL: a
+  // link to the current page already matches before the click, and returning
+  // then would race its reload.
   const [arrived] = await Promise.all([
-    page.waitForURL(expected, { waitUntil: "load", timeout: 10000 }).then(() => true, () => false),
+    page.waitForEvent("load", { timeout: 10000 }).then(() => true, () => false),
     page.mouse.click(target.x, target.y),
   ]);
   return arrived && page.url() === expected;
