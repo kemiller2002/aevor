@@ -6,9 +6,15 @@ import { readFile, readdir, stat } from "node:fs/promises";
 import { extname, join, normalize, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
-export const distRoot = fileURLToPath(new URL("../dist/", import.meta.url));
+// AEVOR_DIST selects another build directory under website/, such as the
+// development-only cinematic specimen (dist-vp02). Default: dist.
+const buildDir = process.env.AEVOR_DIST ?? "dist";
+export const distRoot = fileURLToPath(new URL(`../${buildDir}/`, import.meta.url));
 // The site base recorded by the generator (see website/generate.fsx).
-export const basePath = JSON.parse(await readFile(new URL("../dist/build-info.json", import.meta.url), "utf8")).siteBase;
+const buildInfo = JSON.parse(await readFile(new URL(`../${buildDir}/build-info.json`, import.meta.url), "utf8"));
+export const basePath = buildInfo.siteBase;
+// "editorial" (deployed) or "cinematic" (VP02 development specimen).
+export const composition = buildInfo.composition ?? "editorial";
 
 export const widths = [320, 375, 390, 768, 1024, 1440, 1920];
 export const themes = ["dark", "light"];

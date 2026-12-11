@@ -1,5 +1,5 @@
 // Structural and governance checks on the generated site in dist/.
-// Usage: dotnet fsi verify.fsx   (run from website/)
+// Usage: dotnet fsi verify.fsx [buildDir]   (run from website/; default dist)
 // Fails the build on: broken or non-relative links, missing landmarks, any
 // script other than the pinned Forma theme bootstrap, a theme control not
 // shipped hidden, unresolved template tokens, duplicate titles/descriptions,
@@ -11,7 +11,10 @@ open System.Security.Cryptography
 open System.Text.Json
 open System.Text.RegularExpressions
 
-let root = Path.GetFullPath "dist"
+let root =
+    match fsi.CommandLineArgs with
+    | [| _; dir |] -> Path.GetFullPath dir
+    | _ -> Path.GetFullPath "dist"
 // The only script a page may load, pinned by the integrity value published in
 // the digest-pinned Forma package (forma#223).
 let themeBootstrapIntegrity =
@@ -81,6 +84,7 @@ let pageFailures relative =
       if Regex.IsMatch(html, "<script[^>]*>[^<]") then yield $"{relative}: inline script content is not allowed"
       if html.Contains "data-forma-theme-choice" && not (html.Contains "data-forma-theme-choice hidden") then yield $"{relative}: theme control must ship hidden"
       if html.Contains "{{" then yield $"{relative}: unresolved template token"
+      if html.Contains "\\n" then yield $"{relative}: literal escape sequence in output"
       if not isRelease && not (html.Contains "name=\"robots\" content=\"noindex\"") then yield $"{relative}: preview build must be noindex"
       for m in Regex.Matches(html, "href=\\\"#([^\\\"#]+)\\\"") do
           let target = m.Groups[1].Value
@@ -122,13 +126,30 @@ let referenceFailures =
     |> List.filter (fun p -> Regex.IsMatch(File.ReadAllText(Path.Combine(root, p)), "REF-0\\d\\d"))
     |> List.map (fun p -> $"{p}: mentions a prohibited reference image ID (ART-ORIG-003)")
 
+// VP02: development fixtures and the specimen stylesheet exist only in the
+// cinematic specimen build, which is never deployed (WEB-VP-ART-007).
+let composition =
+    match buildInfo.TryGetProperty "composition" with
+    | true, value -> value.GetString()
+    | _ -> "editorial"
+
+let fixtureFailures =
+    if composition = "cinematic" then []
+    else
+        pages
+        |> List.filter (fun p ->
+            let html = File.ReadAllText(Path.Combine(root, p))
+            html.Contains "data-aevor-fixture" || html.Contains "cinematic.css")
+        |> List.map (fun p -> $"{p}: development specimen markup in a deployable build")
+
 let failures =
     [ yield! pages |> List.collect pageFailures
       if not (List.contains "404.html" pages) then yield "missing branded 404.html"
       yield! duplicateFailures "title" "<title>([^<]*)</title>"
       yield! duplicateFailures "description" "name=\"description\" content=\"([^\"]*)\""
       yield! artworkFailures
-      yield! referenceFailures ]
+      yield! referenceFailures
+      yield! fixtureFailures ]
 
 match failures with
 | [] ->

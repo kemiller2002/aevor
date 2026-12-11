@@ -5,7 +5,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import * as playwright from "playwright";
-import { basePath, discoverRoutes, pageUrl, startServer, themes, widths } from "./site.mjs";
+import { basePath, composition, discoverRoutes, pageUrl, startServer, themes, widths } from "./site.mjs";
 import { result, withPage } from "./harness.mjs";
 import { layoutChecks, typographyChecks } from "./layout-typography.mjs";
 import { themeChoiceChecks } from "./theme-choice.mjs";
@@ -206,6 +206,7 @@ const checkEditorial = (browser, origin, route, width, theme) =>
 // 2026-12-11 with tests/measure-top.mjs), and the title and lead are in the
 // first viewport. Home keeps the full masthead.
 const compactFootprintLimit = Math.floor(493 * 0.75);
+const cinematicMastheadLimit = 72;
 const checkMastheadDensity = (browser, origin, route) =>
   withPage(browser, { viewport: { width: 390, height: 844 } }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
@@ -217,15 +218,23 @@ const checkMastheadDensity = (browser, origin, route) =>
       return {
         density: document.querySelector(".forma-site-header")?.getAttribute("data-aevor-masthead"),
         top: Math.round(Math.max(header?.bottom ?? 0, local?.bottom ?? 0) + scrollY),
+        headerBottom: Math.round((header?.bottom ?? 0) + scrollY),
         h1Top: Math.round((box("main h1")?.top ?? 0) + scrollY),
         leadBottom: lead ? Math.round(lead.bottom + scrollY) : null,
       };
     });
     const interior = route !== "";
-    const ok = interior
-      ? state.density === "compact" && state.top <= compactFootprintLimit && state.h1Top < 844 && (state.leadBottom === null || state.leadBottom <= 844)
-      : state.density === "full";
-    return [result("masthead-density", route, "390x844", ok, JSON.stringify({ ...state, limit: interior ? compactFootprintLimit : null }))];
+    // Cinematic composition (VP02): one compact masthead on every route,
+    // 56-72px at 390x844 (mobile cinematic requirements), measured on the
+    // header alone; title and lead still in the first viewport.
+    const cinematic = composition === "cinematic";
+    const limit = cinematic ? cinematicMastheadLimit : interior ? compactFootprintLimit : null;
+    const ok = cinematic
+      ? state.headerBottom <= limit && state.h1Top < 844 && (state.leadBottom === null || state.leadBottom <= 844)
+      : interior
+        ? state.density === "compact" && state.top <= compactFootprintLimit && state.h1Top < 844 && (state.leadBottom === null || state.leadBottom <= 844)
+        : state.density === "full";
+    return [result("masthead-density", route, "390x844", ok, JSON.stringify({ ...state, composition, limit }))];
   });
 
 const checkReducedMotion = (browser, origin, route) =>
@@ -267,7 +276,7 @@ const main = async () => {
   await server.close();
   const failures = results.filter((r) => !r.ok);
   await mkdir(resultsDir, { recursive: true });
-  await writeFile(`${resultsDir}acceptance-${browserName}.json`, JSON.stringify({ browser: browserName, version: browser.version(), routes, results }, null, 2));
+  await writeFile(`${resultsDir}acceptance-${browserName}${process.env.AEVOR_DIST ? `-${process.env.AEVOR_DIST}` : ""}.json`, JSON.stringify({ browser: browserName, version: browser.version(), routes, results }, null, 2));
   failures.forEach((f) => console.log(`FAIL ${f.check} [${f.route || "home"} | ${f.context}] ${f.detail}`));
   console.log(`${browserName}: ${results.length - failures.length}/${results.length} checks passed across ${routes.length} routes.`);
   process.exitCode = failures.length === 0 ? 0 : 1;

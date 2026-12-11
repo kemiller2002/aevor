@@ -161,9 +161,18 @@ const checkAlignment = (browser, origin, route, width) => async () =>
       const band = document.querySelector(".forma-site-header .forma-site-nav").getBoundingClientRect();
       return { offset: Math.round((mark.left + mark.right) / 2 - (band.left + band.right) / 2) };
     }) : null;
+    // Default (compact) masthead: the identity is the inline-start item and
+    // nothing in the header begins before it (VP02 compact masthead).
+    const start = editorial ? null : await page.evaluate(() => {
+      const left = (el) => Math.round(el.getBoundingClientRect().left);
+      const brand = document.querySelector(".forma-site-header__brand");
+      const others = [...document.querySelectorAll(".forma-site-header .forma-site-nav, .forma-site-header [data-forma-theme-choice]")].filter((el) => el.getBoundingClientRect().width > 0);
+      return { brand: left(brand), earliestOther: Math.min(...others.map(left)) };
+    });
     return [
       result("layout-shared-edge", route, `${width}px`, values.every((v) => Math.abs(v - values[0]) <= 1) && gutterOk, JSON.stringify(edges)),
       ...(centring ? [result("layout-masthead-centred", route, `${width}px`, Math.abs(centring.offset) <= 2, JSON.stringify(centring))] : []),
+      ...(start ? [result("layout-masthead-start", route, `${width}px`, start.brand <= start.earliestOther + 1, JSON.stringify(start))] : []),
     ];
   });
 

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Builds the development-only VP02 cinematic specimen into dist-vp02/.
+# It is never deployed: the workflow publishes website/dist only, the
+# generator refuses a cinematic release build, and verify.fsx rejects
+# specimen markup in any non-specimen build. Requires ./build.sh first.
+set -euo pipefail
+cd "$(dirname "$0")"
+test -f dist/assets/brand/aevor.css || ./build.sh
+rm -rf dist-vp02
+mkdir -p dist-vp02
+cp -R dist/assets dist-vp02/
+cp brand/cinematic.css dist-vp02/assets/brand/cinematic.css
+AEVOR_COMPOSITION=cinematic dotnet fsi generate.fsx pages dist-vp02
+dotnet fsi verify.fsx dist-vp02

@@ -163,6 +163,23 @@ let siteBase =
 
 let isRelease = Environment.GetEnvironmentVariable "AEVOR_RELEASE" = "true"
 
+// VP02 (red-team baseline §3): the cinematic composition is a development
+// specimen until the owner reviews it. It is selected for a whole build, never
+// per viewport, and only `build-specimen.sh` selects it; the deployed build is
+// always Editorial. The specimen uses the same routes, content and semantics.
+[<RequireQualifiedAccess>]
+type Composition =
+    | Editorial
+    | Cinematic
+
+let composition =
+    match Environment.GetEnvironmentVariable "AEVOR_COMPOSITION" with
+    | "cinematic" -> Composition.Cinematic
+    | null | "" | "editorial" -> Composition.Editorial
+    | other -> failwithf "Unknown AEVOR_COMPOSITION: %s" other
+
+if composition = Composition.Cinematic && isRelease then failwith "The cinematic specimen cannot be a release build."
+
 let encode (text: string) = Net.WebUtility.HtmlEncode text
 
 // The 404 page is served by the host for arbitrary missing paths, so it cannot
@@ -198,7 +215,20 @@ let localNavigation root (route: Route) =
 // wordmark and the motto, then the primary navigation in its own ruled band.
 // Forma's editorial masthead variant (forma#224) owns the anatomy; the Aevor
 // identity layer (brand/identity.css) owns the lettering and rules.
-let header root route =
+// Cinematic (VP02): Forma's default compact header, identity left with the
+// setting as a quiet label, navigation and the theme utility on the right.
+let cinematicHeader root route =
+    let links = navigation |> List.map (navLink root route) |> String.concat "\n"
+    $"""<header class="forma-site-header" data-aevor-masthead="compact">
+<div class="forma-site-header__inner">
+<div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="aevor-setting">Chicago, 1927</p></div>
+<nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
+{links}
+</ul></nav>
+{themeControl}
+</div></header>"""
+
+let editorialHeader root route =
     let links = navigation |> List.map (navLink root route) |> String.concat "\n"
     $"""<header class="forma-site-header" data-forma-variant="editorial" data-forma-align="center" data-aevor-masthead="{densityName route.Masthead}">
 <p class="aevor-dateline"><span>A tabletop roleplaying game</span><span>The opening setting: Chicago, 1927</span></p>
@@ -242,6 +272,11 @@ let isDocumentation route =
     | Some "world/" | Some "play/" -> true
     | _ -> false
 
+let chooseHeader root route =
+    match composition with
+    | Composition.Cinematic -> cinematicHeader root route
+    | Composition.Editorial -> editorialHeader root route
+
 let render route (content: string) =
     let root = rootFor route
     let body = content.Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
@@ -250,6 +285,10 @@ let render route (content: string) =
         |> Option.map (sprintf " data-aevor-expression=\"%s\"")
         |> Option.defaultValue ""
     let layout = if isDocumentation route then "documentation" else "marketing"
+    let cinematicStyles, compositionAttr =
+        match composition with
+        | Composition.Cinematic -> "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""", " data-aevor-composition=\"cinematic\""
+        | Composition.Editorial -> "", ""
     $"""<!doctype html>
 <html lang="en" data-forma-brand="aevor" data-forma-theme-key="aevor-theme">
 <head>
@@ -264,11 +303,11 @@ let render route (content: string) =
 <link rel="stylesheet" href="{root}assets/fonts/fonts.css">
 <link rel="stylesheet" href="{root}assets/forma/forma-marketing.css">
 <link rel="stylesheet" href="{root}assets/brand/aevor.css">
-<link rel="stylesheet" href="{root}assets/brand/identity.css">
+<link rel="stylesheet" href="{root}assets/brand/identity.css">{cinematicStyles}
 </head>
-<body class="forma-site" data-forma-layout="{layout}"{expression}>
+<body class="forma-site" data-forma-layout="{layout}"{expression}{compositionAttr}>
 <a class="forma-skip-link" href="#main-content">Skip to main content</a>
-{header root route}
+{chooseHeader root route}
 <main class="forma-site__main" id="main-content" tabindex="-1">
 {body}
 </main>
@@ -281,7 +320,11 @@ let writeRoute pagesDir distDir route =
     let target = Path.Combine(distDir, route.Output)
     Directory.CreateDirectory(Path.GetDirectoryName target) |> ignore
     match route.Source with
-    | Fragment file -> File.ReadAllText(Path.Combine(pagesDir, file))
+    | Fragment file ->
+        let specimen = Path.Combine(pagesDir, "cinematic", file)
+        match composition with
+        | Composition.Cinematic when File.Exists specimen -> File.ReadAllText specimen
+        | _ -> File.ReadAllText(Path.Combine(pagesDir, file))
     | Markup markup -> markup
     |> render route |> fun html -> File.WriteAllText(target, html)
     route
@@ -291,6 +334,7 @@ let routeInventory (written: Route list) =
        forma = formaVersion
        siteBase = siteBase
        release = isRelease
+       composition = (match composition with Composition.Cinematic -> "cinematic" | Composition.Editorial -> "editorial")
        navigation = navigation |> List.map (fun item -> {| label = item.Label; path = item.Path |})
        footerNavigation = footerNavigation |> List.map (fun item -> {| label = item.Label; path = item.Path |})
        routes =
