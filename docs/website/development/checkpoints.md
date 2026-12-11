@@ -159,3 +159,13 @@ Also recorded as approved: OD-WEB-004 (typography).
 - **Bootstrap file.** The live `forma-theme-bootstrap.js` sha256 is `8b1d93ca…10ee8ee`, which matches the Forma v1.5.0 release.
 - **Live behaviour.** In a light-OS browser, choosing Midnight on `/world/` and then opening `/play/` gives `data-forma-theme="dark"`, a body surface of `rgb(23, 28, 34)` and `aevor-theme` = `dark` in storage.
 - **Evidence.** Live screenshot: `checkpoints/v07/live-play--chose-midnight--1440.png`.
+
+## PX01: compact masthead (2026-12-11)
+
+**Status:** Implemented, Verified and Deployed. The owner has not yet reviewed the compact proportions.
+
+- **Merge.** PR #26 was merged as `9f64cc5`. Before the merge, three-browser CI run 48778878588 passed in Chromium, Firefox and WebKit.
+- **Deploy.** Run 48780410380 succeeded.
+- **Live pages.** All six routes return 200 with `noindex`. Home carries `data-aevor-masthead="full"` and the five interior routes carry `compact`.
+- **Live measurement.** At 390x844 on `/world/hidden-knowledge/`, the local navigation ends at 354px and the h1 starts at 401px. Both match the local measurement.
+- **Evidence.** Live screenshot: `checkpoints/px01/live-hk--dark--390.png`.

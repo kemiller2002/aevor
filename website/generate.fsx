@@ -6,9 +6,11 @@
 // Usage: dotnet fsi generate.fsx <pagesDir> <distDir>
 // Env:   AEVOR_SITE_BASE  absolute base path the site is served from (default "/").
 //        AEVOR_RELEASE    "true" only for an owner-approved public release.
+#load "characters.fsx"
 open System
 open System.IO
 open System.Text.Json
+open Characters
 
 // OD-WEB-008: one brand, three expressions chosen by subject.
 // Editorial (A) is the default; Atlas (B) serves discovery, places, history and
@@ -33,9 +35,15 @@ let densityName = function
     | Full -> "full"
     | Compact -> "compact"
 
+// A page body is either a hand-written fragment in pagesDir or markup
+// rendered from single-sourced data (the character roster, PX02).
+type Source =
+    | Fragment of string      // fragment file relative to pagesDir
+    | Markup of string
+
 type Route =
     { Path: string            // "" for home, otherwise "segment/"
-      Source: string          // fragment file relative to pagesDir
+      Source: Source
       Output: string          // output file relative to distDir
       Title: string
       Description: string
@@ -72,7 +80,7 @@ let themeControl =
 
 let page path title description section navLabel footerLabel localLabel =
     { Path = path
-      Source = Path.Combine(path, "content.html")
+      Source = Fragment(Path.Combine(path, "content.html"))
       Output = Path.Combine(path, "index.html")
       Title = title
       Description = description
@@ -85,6 +93,13 @@ let page path title description section navLabel footerLabel localLabel =
       Indexable = true }
 
 let expressed expression route = { route with Expression = expression }
+
+// Character dossiers are generated from the roster (characters.fsx).
+let dossierRoutes =
+    roster
+    |> List.map (fun c ->
+        { page (characterPath c) $"{c.Name} | Aevor" c.Description (Some "characters/") None None None
+            with Source = Markup(dossierPage c) })
 
 let routes =
     [ page "" "Aevor | The world is stranger than you know"
@@ -100,20 +115,24 @@ let routes =
       |> expressed Occult
       page "play/" "Explore the game | Aevor"
           "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game") (Some "The Game") None
-      page "about/" "About Aevor | Aevor"
+      { page "characters/" "Meet the characters | Aevor"
+            "Meet the six central recurring adventurers of Aevor and discover how different kinds of knowledge can change a story." (Some "characters/") (Some "Characters") (Some "Characters") None
+          with Source = Markup rosterPage } ]
+    @ dossierRoutes
+    @ [ page "about/" "About Aevor | Aevor"
           "Discover the purpose, setting and development of the Aevor tabletop roleplaying game." (Some "about/") (Some "About") (Some "About Aevor") None
-      { Path = "404/"
-        Source = "404.html"
-        Output = "404.html"
-        Title = "Page not found | Aevor"
-        Description = "The page you asked for is not part of the Aevor website."
-        Section = None
-        NavLabel = None
-        FooterLabel = None
-        LocalLabel = None
-        Expression = Editorial
-        Masthead = Compact
-        Indexable = false } ]
+        { Path = "404/"
+          Source = Fragment "404.html"
+          Output = "404.html"
+          Title = "Page not found | Aevor"
+          Description = "The page you asked for is not part of the Aevor website."
+          Section = None
+          NavLabel = None
+          FooterLabel = None
+          LocalLabel = None
+          Expression = Editorial
+          Masthead = Compact
+          Indexable = false } ]
 
 // Only real, generated routes can appear in the shared navigation.
 // Future destinations remain in the layout requirements, not in the header.
@@ -216,6 +235,13 @@ let footer root (route: Route) =
 let robots route =
     if isRelease && route.Indexable then "" else "\n<meta name=\"robots\" content=\"noindex\">"
 
+// Articles and dossiers use the documentation layout; section landings that
+// are themselves an index (home, about, the roster) use the marketing layout.
+let isDocumentation route =
+    match route.Section with
+    | Some "world/" | Some "play/" -> true
+    | _ -> false
+
 let render route (content: string) =
     let root = rootFor route
     let body = content.Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
@@ -223,7 +249,7 @@ let render route (content: string) =
         expressionName route.Expression
         |> Option.map (sprintf " data-aevor-expression=\"%s\"")
         |> Option.defaultValue ""
-    let layout = if route.Section = Some "world/" || route.Section = Some "play/" then "documentation" else "marketing"
+    let layout = if isDocumentation route then "documentation" else "marketing"
     $"""<!doctype html>
 <html lang="en" data-forma-brand="aevor" data-forma-theme-key="aevor-theme">
 <head>
@@ -254,7 +280,10 @@ let render route (content: string) =
 let writeRoute pagesDir distDir route =
     let target = Path.Combine(distDir, route.Output)
     Directory.CreateDirectory(Path.GetDirectoryName target) |> ignore
-    File.ReadAllText(Path.Combine(pagesDir, route.Source)) |> render route |> fun html -> File.WriteAllText(target, html)
+    match route.Source with
+    | Fragment file -> File.ReadAllText(Path.Combine(pagesDir, file))
+    | Markup markup -> markup
+    |> render route |> fun html -> File.WriteAllText(target, html)
     route
 
 let routeInventory (written: Route list) =

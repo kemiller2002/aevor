@@ -346,7 +346,7 @@
   .aevor-dateline { padding-block: 0.6rem; gap: 0 1rem; }
   .forma-site-header[data-aevor-masthead="compact"] .aevor-dateline span + span { display: none; }
   .forma-site-header[data-forma-variant="editorial"] .forma-site-nav__list { gap: 0; }
-  .forma-site-header[data-forma-variant="editorial"] .forma-site-nav__link { padding-inline: 0.55rem; letter-spacing: 0.08em; }
+  .forma-site-header[data-forma-variant="editorial"] .forma-site-nav__link { padding-inline: 0.35rem; letter-spacing: 0.06em; }
   .aevor-theme-choice { padding-block-end: 0.25rem; }
 }
 
@@ -357,3 +357,84 @@
   .forma-doc__nav :where(a) { font-family: var(--forma-type-family-body); font-size: 1rem; padding-inline: 0.6rem; }
   .forma-doc__nav .forma-doc__heading { margin-block-end: 0.25rem; }
 }
+
+/* Characters (PX02, WEB-PX-CHR-001..005) ---------------------------------
+   The roster is a curated list of people, not a card grid: a name set in
+   the display face, the calling as a label and a one-line hook, divided by
+   hairlines. Dossiers are image-free until a portrait is approved, so a
+   context rail gives the recognisable identity in words. */
+.aevor-roster { max-inline-size: var(--forma-layout-measure); margin-block: clamp(2rem, 4vw, 3rem); }
+.aevor-roster ol { list-style: none; margin: 0.5rem 0 0; padding: 0; max-inline-size: none; border-block-start: 1px solid var(--aevor-rule); }
+.aevor-roster li { margin: 0; max-inline-size: none; border-block-end: 1px solid var(--aevor-hair); }
+.aevor-roster a {
+  display: grid;
+  gap: 0.15rem 2rem;
+  padding-block: 1.1rem;
+  color: inherit;
+  text-decoration: none;
+}
+.aevor-roster__name { font-family: var(--forma-type-family-display); font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.15; color: var(--forma-color-text-heading); }
+.aevor-roster__role {
+  font-family: var(--aevor-label-family);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--forma-color-text-secondary);
+}
+.aevor-roster__hook { color: var(--forma-color-text-secondary); max-inline-size: var(--forma-layout-measure); }
+.aevor-roster a:hover .aevor-roster__name,
+.aevor-roster a:focus-visible .aevor-roster__name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+@media (width >= 48rem) {
+  .aevor-roster a { grid-template-columns: minmax(11rem, 14rem) minmax(0, 1fr); align-items: baseline; }
+  .aevor-roster__name { grid-row: span 2; }
+}
+.aevor-roster__note { margin-block-start: clamp(1.5rem, 3vw, 2rem); }
+
+/* Wide roster: the opening and the list face each other like a contents
+   page; the note follows the list, so reading order is unchanged. */
+@container forma-main (inline-size >= 64rem) {
+  .aevor-characters {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: calc(var(--forma-layout-section-space) / 1.5);
+    align-items: start;
+  }
+  .aevor-characters > .aevor-opening { grid-row: span 2; }
+  .aevor-characters > .aevor-roster { margin-block-start: 0; }
+  .aevor-characters > .aevor-roster__note { grid-column: 2; }
+}
+
+/* The roster and dossier openings hang their brass axis in the gutter on
+   wide screens, so the title itself shares the shell's edge. */
+@container forma-main (inline-size >= 48rem) {
+  .aevor-opening--hanging { margin-inline-start: calc(-1 * clamp(1rem, 3vw, 2rem) - 1px); }
+}
+
+.aevor-dossier {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--forma-layout-block-space) calc(var(--forma-layout-section-space) / 2);
+  align-items: start;
+  padding-block: calc(var(--forma-layout-section-space) / 2);
+}
+@container forma-main (inline-size >= 56rem) {
+  .aevor-dossier { grid-template-columns: minmax(0, var(--forma-layout-measure)) minmax(14rem, 19rem); grid-template-rows: auto 1fr; column-gap: clamp(3rem, 5vw, 5rem); }
+  .aevor-dossier__body { grid-row: span 2; }
+}
+.aevor-dossier__rail,
+.aevor-dossier__others { min-inline-size: 0; padding-block-start: 0.75rem; border-block-start: 1px solid var(--aevor-rule); }
+.aevor-dossier__rail dl { margin: 0.5rem 0 0; }
+.aevor-dossier__rail dt {
+  margin-block-start: 1rem;
+  font-family: var(--aevor-label-family);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--forma-color-text-secondary);
+}
+.aevor-dossier__rail dt:first-child { margin-block-start: 0; }
+.aevor-dossier__rail dd { margin: 0.2rem 0 0; }
+.aevor-dossier__others ul { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.aevor-dossier__others li { margin: 0; }
+.aevor-dossier__others a { display: block; padding-block: 0.35rem; font-family: var(--forma-type-family-display); font-size: 1.3rem; }
+.aevor-dossier__others a[aria-current] { color: var(--forma-color-text-heading); text-decoration: none; font-style: italic; }
