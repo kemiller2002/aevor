@@ -6,7 +6,7 @@ import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import * as playwright from "playwright";
 import { basePath, buildInfo, composition, isCinematicComposition, discoverRoutes, pageUrl, startServer, themes, widths } from "./site.mjs";
-import { clickAndArrive, openNavDisclosure, result, withPage } from "./harness.mjs";
+import { clickAndArrive, openNavDisclosure, pointerClickAndArrive, result, withPage } from "./harness.mjs";
 import { layoutChecks, typographyChecks } from "./layout-typography.mjs";
 import { themeChoiceChecks } from "./theme-choice.mjs";
 import { characterChecks } from "./characters.mjs";
@@ -92,7 +92,7 @@ const checkNavigation = (browser, origin, routes, route, width, theme) =>
     const disclosure = await openNavDisclosure(page, { keyboard: width < 400 });
     const brand = page.getByRole("link", { name: "Aevor home", exact: true });
     const nav = page.getByRole("navigation", { name: "Primary", exact: true });
-    const links = nav.getByRole("link");
+    const links = nav.locator("a[href]");
     const state = await nav.evaluate((element) => [...element.querySelectorAll("a[href]")].map((a) => {
       const rect = a.getBoundingClientRect();
       const style = getComputedStyle(a);
@@ -114,7 +114,7 @@ const checkNavigation = (browser, origin, routes, route, width, theme) =>
     ];
     for (let i = 0; i < state.length; i++) {
       await openNavDisclosure(page);
-      const reached = await clickAndArrive(page, links.nth(i), state[i].href);
+      const reached = await pointerClickAndArrive(page, links.nth(i), state[i].href);
       // Return directly so same-route clicks and browser history differences
       // do not prevent the remaining destinations from being checked.
       await page.goto(initial, { waitUntil: "load" });

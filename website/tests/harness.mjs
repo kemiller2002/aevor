@@ -29,6 +29,29 @@ export const clickAndArrive = async (page, locator, expected) => {
   return arrived && page.url() === expected;
 };
 
+// Click a link the way a pointer does: at its centre, after confirming the
+// link (not something covering it) is what sits there. Used for links inside
+// the Forma nav disclosure: on WebKit, Playwright's role and actionability
+// checks treat everything inside a closed <details> as hidden, even when the
+// stylesheet shows it (wide headers), so locator.click() never fires there.
+// A hidden or covered link still fails the hit test and returns false.
+export const pointerClickAndArrive = async (page, locator, expected) => {
+  const target = await locator.evaluate((a) => {
+    a.scrollIntoView({ block: "center", inline: "center" });
+    const r = a.getBoundingClientRect();
+    const x = r.left + r.width / 2;
+    const y = r.top + r.height / 2;
+    const hit = document.elementFromPoint(x, y);
+    return { x, y, hits: a.checkVisibility() && r.width > 0 && r.height > 0 && !!hit && (hit === a || a.contains(hit)) };
+  });
+  if (!target.hits) return false;
+  const [arrived] = await Promise.all([
+    page.waitForURL(expected, { waitUntil: "load", timeout: 10000 }).then(() => true, () => false),
+    page.mouse.click(target.x, target.y),
+  ]);
+  return arrived && page.url() === expected;
+};
+
 // Forma 1.6.0 nav disclosure: below a 48rem header the primary links sit in a
 // native <details>. Open it the way a visitor does (activate the visible
 // toggle) before reading or using the links. Returns the state before and
