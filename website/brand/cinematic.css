@@ -250,7 +250,6 @@
   border: 1px solid var(--aevor-gateway-frame);
   color: var(--aevor-plate-text);
   text-decoration: none;
-  overflow: clip;
 }
 /* Restrained corner geometry: an inner hairline frame with clipped corners. */
 .aevor-gateway__link::before {
@@ -278,11 +277,18 @@
 .aevor-gateway__text::before {
   content: "";
   position: absolute;
-  inset: -1.75rem -2rem;
+  /* Nothing clips it and the mask feathers it inside its own box. The long
+     top fade uses the open art area above the text; the sides reach a little
+     into the card padding. */
+  inset: -2.75rem -1.5rem -0.75rem;
   z-index: -1;
   background: color-mix(in srgb, var(--aevor-plate-ink) 92%, transparent);
-  border-radius: 3rem;
-  filter: blur(0.9rem);
+  --aevor-feather: linear-gradient(to right, transparent, rgb(0 0 0 / 0.55) 0.75rem, #000 1.5rem, #000 calc(100% - 1.5rem), rgb(0 0 0 / 0.55) calc(100% - 0.75rem), transparent),
+    linear-gradient(to bottom, transparent, rgb(0 0 0 / 0.3) 1rem, rgb(0 0 0 / 0.75) 2rem, #000 2.75rem, #000 calc(100% - 0.75rem), transparent);
+  -webkit-mask-image: var(--aevor-feather);
+  mask-image: var(--aevor-feather);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
   pointer-events: none;
 }
 .aevor-gateway__title {
