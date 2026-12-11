@@ -59,7 +59,7 @@ type Route =
 
 type NavItem = { Label: string; Path: string }
 
-let formaVersion = "1.5.0"
+let formaVersion = "1.6.0"
 
 // The theme bootstrap's subresource integrity comes from the manifest inside
 // the digest-pinned Forma package (forma#223), never from a hand-copied value.

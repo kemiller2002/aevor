@@ -67,6 +67,10 @@ jobs:
         working-directory: website/tests
         run: |
           npm ci --no-audit --no-fund
+          # The runner's Microsoft package source is not needed (.NET comes from
+          # setup-dotnet) and its signing failures stop apt from installing browser
+          # dependencies.
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*
           npx playwright install --with-deps ${{ matrix.browser }}
       - name: Browser acceptance (${{ matrix.browser }})
         working-directory: website/tests
@@ -137,6 +141,10 @@ jobs:
         working-directory: website/tests
         run: |
           npm ci --no-audit --no-fund
+          # The runner's Microsoft package source is not needed (.NET comes from
+          # setup-dotnet) and its signing failures stop apt from installing browser
+          # dependencies.
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.*
           npx playwright install --with-deps ${{ matrix.browser }}
       - name: Specimen acceptance (${{ matrix.browser }})
         working-directory: website/tests
