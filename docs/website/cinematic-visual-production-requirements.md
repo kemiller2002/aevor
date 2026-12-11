@@ -192,7 +192,7 @@ VP02 and VP03 can iterate together; VP04 and existing player-experience work can
 - Choose actual masthead proportions, copy variant, media focal treatments and which real gateway paths to expose through evidence, not guesses.
 - Reconcile current art queue; no new asset ID assigned here, no artwork generated or approved by this document.
 - Confirm actual released Forma capabilities before extending; no claim that listed candidate gaps remain missing.
-- Archive exact original design study bytes under existing workflow. This commit contains its verified local hash and description, not the image binary.
+- Archive exact original design study bytes under existing workflow. Done: bytes archived and verified in commit 976d612 (see visual-design-study-archive.md).
 - Retain existing licensing, research ethics, rules/canon, publication and commercial launch governance.
 
 Trace requirements to the existing capability and development registers; record status distinctly as proposed, implemented, verified, deployed, visually reviewed and owner approved. This is a requirements-only change; no code, art, release, or deployment is implied.
@@ -211,4 +211,4 @@ Apply [red-team-review-and-vp02-execution-baseline.md](red-team-review-and-vp02-
 
 ## 15. Design-study archival record
 
-See [visual-design-study-archive.md](visual-design-study-archive.md) for the verified original file inventory, exact hashes and import instructions. Original binary transfer remains pending; do not claim repository archival until verified.
+See [visual-design-study-archive.md](visual-design-study-archive.md) for the verified original file inventory, exact hashes and import instructions. Original bytes are now archived at artwork/originals/VP-REF-001.png (commit 976d612, blob c3241596, hash verified); still a nonpublication design study.
