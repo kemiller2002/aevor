@@ -40,5 +40,17 @@ The PX01–PX11 sequence in `player-experience-and-editorial-refinement-requirem
 |---|---|
 | PX01 Compact masthead and mobile local navigation | Deployed (9f64cc5) |
 | PX08 Theme selection | Deployed (V07, `c7b19f4`) |
-| PX02 Characters and first dossiers | Implemented: roster and all six central dossiers, image-free (owner, 2026-12-11: everything in the repository may be shown in the preview) |
+| PX02 Characters and first dossiers | Deployed `c2afc29` (2026-12-11, noindex; CI Chromium, Firefox, WebKit passed): roster and all six central dossiers, image-free (owner, 2026-12-11: everything in the repository may be shown in the preview). Not owner reviewed. |
 | PX03–PX07, PX09–PX11 | Not started. They need card, scenario, rules or art material |
+
+## VP02 cinematic composition (2026-12-11)
+
+Governed by `red-team-review-and-vp02-execution-baseline.md` and the cinematic mission. Evidence: `checkpoints/vp02/`.
+
+| Stage | Status |
+|---|---|
+| S0 Reference and baseline | Done: VP-REF-001 archived byte-exact (`976d612`); live, Limen, Forma and Echelon Foundry baselines captured; Forma capability assessment written |
+| S1 Geometry prototype with neutral development media | Done; owner reviewed and approved the direction (OD-WEB-010). D1 accepted for now. |
+| S2 Art-integrated candidate | In progress: art slot contract implemented (`art-slots.json`, `artslots.fsx`, checked by `artslots.test.fsx`); Adventures placeholder added. Art itself is blocked: 0 of 198 assets publication approved (OD-WEB-006), and no asset has been assigned to a slot. |
+| S3 Noindex replacement | Blocked on S2 art and owner review of the art-integrated candidate |
+| S4 Commercial release | Not authorized |

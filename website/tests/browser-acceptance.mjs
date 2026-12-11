@@ -5,8 +5,8 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import * as playwright from "playwright";
-import { basePath, discoverRoutes, pageUrl, startServer, themes, widths } from "./site.mjs";
-import { result, withPage } from "./harness.mjs";
+import { basePath, buildInfo, composition, isCinematicComposition, discoverRoutes, pageUrl, startServer, themes, widths } from "./site.mjs";
+import { clickAndArrive, openNavDisclosure, pointerClickAndArrive, result, withPage } from "./harness.mjs";
 import { layoutChecks, typographyChecks } from "./layout-typography.mjs";
 import { themeChoiceChecks } from "./theme-choice.mjs";
 import { characterChecks } from "./characters.mjs";
@@ -87,9 +87,12 @@ const checkNavigation = (browser, origin, routes, route, width, theme) =>
     const context = `${width}px / ${theme} / no script`;
     const initial = pageUrl(origin, route);
     await page.goto(initial, { waitUntil: "load" });
+    // Collapsed disclosure (phone widths): links hidden until the toggle is
+    // activated, then every destination is shown. Without script.
+    const disclosure = await openNavDisclosure(page, { keyboard: width < 400 });
     const brand = page.getByRole("link", { name: "Aevor home", exact: true });
     const nav = page.getByRole("navigation", { name: "Primary", exact: true });
-    const links = nav.getByRole("link");
+    const links = nav.locator("a[href]");
     const state = await nav.evaluate((element) => [...element.querySelectorAll("a[href]")].map((a) => {
       const rect = a.getBoundingClientRect();
       const style = getComputedStyle(a);
@@ -98,7 +101,7 @@ const checkNavigation = (browser, origin, routes, route, width, theme) =>
         visible: style.visibility === "visible" && style.display !== "none" && rect.top >= 0 && rect.bottom <= innerHeight,
         underlined: parseFloat(style.borderBottomWidth) > 0 && style.borderBottomColor !== "rgba(0, 0, 0, 0)" };
     }));
-    const info = JSON.parse(await readFile(new URL("../dist/build-info.json", import.meta.url), "utf8"));
+    const info = buildInfo;
     const expected = info.navigation.map((item) => pageUrl(origin, item.path));
     const current = state.filter((item) => item.current === "page" || item.current === "true");
     const expectedSection = info.routes.find((item) => item.path === route)?.section;
@@ -107,17 +110,17 @@ const checkNavigation = (browser, origin, routes, route, width, theme) =>
       result("header-real-destinations", route, context, state.length === expected.length && new Set(state.map((s) => s.href)).size === state.length && state.every((s, i) => s.href === expected[i] && routes.includes(info.navigation[i].path) && s.label === info.navigation[i].label), JSON.stringify(state)),
       result("header-current-page", route, context, expectedSection == null ? current.length === 0 : current.length === 1 && current[0].href === pageUrl(origin, expectedSection) && current[0].current === (expectedSection === route ? "page" : "true") && current[0].underlined, JSON.stringify(current)),
       result("header-visible-touch-targets", route, context, state.every((s) => s.visible && s.width >= 44 && s.height >= 44 && s.left >= 0 && s.right <= width), JSON.stringify(state)),
+      ...(disclosure ? [result("header-disclosure-opens", route, context, !disclosure.before.open && disclosure.before.linksVisible === 0 && disclosure.after.open && disclosure.after.linksVisible === disclosure.after.links, JSON.stringify(disclosure))] : []),
     ];
     for (let i = 0; i < state.length; i++) {
-      await links.nth(i).click();
-      const reached = page.url() === state[i].href;
+      await openNavDisclosure(page);
+      const reached = await pointerClickAndArrive(page, links.nth(i), state[i].href);
       // Return directly so same-route clicks and browser history differences
       // do not prevent the remaining destinations from being checked.
       await page.goto(initial, { waitUntil: "load" });
       checks.push(result("header-link-navigation", route, context, reached, state[i].href));
     }
-    await brand.click();
-    checks.push(result("header-home-navigation", route, context, page.url() === pageUrl(origin, "")));
+    checks.push(result("header-home-navigation", route, context, await clickAndArrive(page, brand, pageUrl(origin, ""))));
     if (route !== "") {
       await page.goBack({ waitUntil: "load" });
       checks.push(result("header-browser-back", route, context, page.url() === initial));
@@ -135,7 +138,7 @@ const checkFooter = (browser, origin, route, width, theme) =>
     const footer = page.getByRole("contentinfo");
     const nav = footer.getByRole("navigation", { name: "Explore Aevor", exact: true });
     const links = nav.getByRole("link");
-    const info = JSON.parse(await readFile(new URL("../dist/build-info.json", import.meta.url), "utf8"));
+    const info = buildInfo;
     const expected = info.footerNavigation.map((item) => ({ href: pageUrl(origin, item.path), label: item.label }));
     const state = await footer.evaluate((element) => {
       const style = getComputedStyle(element);
@@ -193,8 +196,7 @@ const checkEditorial = (browser, origin, route, width, theme) =>
     for (const item of local) {
       // Follow a real destination without requiring a runtime.
       const index = local.indexOf(item);
-      await nav.locator("a").nth(index).click();
-      checks.push(result("editorial-link", route, context, page.url() === item.href, item.href));
+      checks.push(result("editorial-link", route, context, await clickAndArrive(page, nav.locator("a").nth(index), item.href), item.href));
       await page.goto(pageUrl(origin, route), { waitUntil: "load" });
     }
     return checks;
@@ -206,6 +208,12 @@ const checkEditorial = (browser, origin, route, width, theme) =>
 // 2026-12-11 with tests/measure-top.mjs), and the title and lead are in the
 // first viewport. Home keeps the full masthead.
 const compactFootprintLimit = Math.floor(493 * 0.75);
+// Cinematic mobile masthead: 56-72px (WEB-MOB, deviation D1 resolved by the
+// Forma 1.6.0 nav disclosure). The preview's notice sits above the header, so
+// the masthead's own height is checked against 72px and everything above the
+// content against a quarter of the viewport (WEB-MOB-007).
+const cinematicMastheadLimit = 72;
+const firstQuarter = Math.floor(844 / 4);
 const checkMastheadDensity = (browser, origin, route) =>
   withPage(browser, { viewport: { width: 390, height: 844 } }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
@@ -217,15 +225,24 @@ const checkMastheadDensity = (browser, origin, route) =>
       return {
         density: document.querySelector(".forma-site-header")?.getAttribute("data-aevor-masthead"),
         top: Math.round(Math.max(header?.bottom ?? 0, local?.bottom ?? 0) + scrollY),
+        headerBottom: Math.round((header?.bottom ?? 0) + scrollY),
+        headerHeight: Math.round(header?.height ?? 0),
         h1Top: Math.round((box("main h1")?.top ?? 0) + scrollY),
         leadBottom: lead ? Math.round(lead.bottom + scrollY) : null,
       };
     });
     const interior = route !== "";
-    const ok = interior
-      ? state.density === "compact" && state.top <= compactFootprintLimit && state.h1Top < 844 && (state.leadBottom === null || state.leadBottom <= 844)
-      : state.density === "full";
-    return [result("masthead-density", route, "390x844", ok, JSON.stringify({ ...state, limit: interior ? compactFootprintLimit : null }))];
+    // Cinematic composition (VP02): one compact masthead on every route,
+    // 56-72px at 390x844 (mobile cinematic requirements), measured on the
+    // header alone; title and lead still in the first viewport.
+    const cinematic = isCinematicComposition;
+    const limit = cinematic ? cinematicMastheadLimit : interior ? compactFootprintLimit : null;
+    const ok = cinematic
+      ? state.headerHeight <= limit && state.headerBottom <= firstQuarter && state.h1Top < 844 && (state.leadBottom === null || state.leadBottom <= 844)
+      : interior
+        ? state.density === "compact" && state.top <= compactFootprintLimit && state.h1Top < 844 && (state.leadBottom === null || state.leadBottom <= 844)
+        : state.density === "full";
+    return [result("masthead-density", route, "390x844", ok, JSON.stringify({ ...state, composition, limit, ...(cinematic ? { firstQuarter } : {}) }))];
   });
 
 const checkReducedMotion = (browser, origin, route) =>
@@ -262,12 +279,19 @@ const main = async () => {
   const server = await startServer();
   const browser = await playwright[browserName].launch();
   const routes = await discoverRoutes();
-  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, routes)), () => checkNotFound(browser, server.origin), ...themeChoiceChecks(browser, server.origin, routes), ...characterChecks(browser, server.origin, routes), ...themes.map((theme) => () => checkFooter(browser, server.origin, "no-such-page/", 320, theme))]);
+  // The nested preview has no 404 of its own: the host serves the deployed
+  // site's branded 404 for every missing path, and that page is checked in
+  // the editorial run.
+  const hasOwnNotFound = composition !== "preview";
+  const notFoundChecks = hasOwnNotFound
+    ? [() => checkNotFound(browser, server.origin), ...themes.map((theme) => () => checkFooter(browser, server.origin, "no-such-page/", 320, theme))]
+    : [];
+  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, routes)), ...notFoundChecks, ...themeChoiceChecks(browser, server.origin, routes), ...characterChecks(browser, server.origin, routes)]);
   await browser.close();
   await server.close();
   const failures = results.filter((r) => !r.ok);
   await mkdir(resultsDir, { recursive: true });
-  await writeFile(`${resultsDir}acceptance-${browserName}.json`, JSON.stringify({ browser: browserName, version: browser.version(), routes, results }, null, 2));
+  await writeFile(`${resultsDir}acceptance-${browserName}${process.env.AEVOR_DIST ? `-${process.env.AEVOR_DIST.replaceAll("/", "-")}` : ""}.json`, JSON.stringify({ browser: browserName, version: browser.version(), routes, results }, null, 2));
   failures.forEach((f) => console.log(`FAIL ${f.check} [${f.route || "home"} | ${f.context}] ${f.detail}`));
   console.log(`${browserName}: ${results.length - failures.length}/${results.length} checks passed across ${routes.length} routes.`);
   process.exitCode = failures.length === 0 ? 0 : 1;

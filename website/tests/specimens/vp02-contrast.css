@@ -1,0 +1,60 @@
+/* VP02 flexibility proof: development-only contrast composition.
+
+   Never built or deployed. tests/vp02-flex.mjs serves brand/cinematic.css
+   with this file appended (Playwright routing), so the HTML is byte-identical
+   to the cinematic specimen and only CSS changes. It is deliberately a
+   different arrangement of the same semantic content:
+   - the scene is a framed plate on the start side, copy on the end side;
+   - gateways become a stacked ledger: plate beside text, one per row;
+   - the continuation is a single centred column with the plate on top.
+   It is not a design candidate. */
+
+[data-aevor-composition="cinematic"] {
+  --aevor-scene-copy: 100%;
+  --aevor-gateway-height: 11rem;
+}
+
+@container forma-main (inline-size >= 48rem) {
+  .aevor-scene-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    inline-size: var(--aevor-inset);
+    margin-inline: auto;
+    gap: clamp(2rem, 4vw, 4rem);
+    min-block-size: 0;
+    padding-block: 2rem;
+  }
+  .aevor-scene-hero__media {
+    position: relative;
+    inset: auto;
+    grid-column: 1;
+    grid-row: 1;
+    z-index: 0;
+    aspect-ratio: 4 / 5;
+    border: 1px solid var(--aevor-gateway-frame);
+  }
+  .aevor-scene-hero__media::after { background: none !important; }
+  .aevor-scene-hero__copy { grid-column: 2; grid-row: 1; inline-size: auto; margin: 0; }
+  .aevor-scene-hero__title { font-style: normal; }
+
+  .aevor-gateways__list { grid-template-columns: minmax(0, 1fr); }
+  .aevor-gateway__link {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+    background: var(--forma-color-surface-secondary, transparent);
+    color: var(--forma-color-text-primary);
+  }
+  .aevor-gateway__link::before { display: none; }
+  .aevor-gateway__media { position: relative; inset: auto; grid-column: 1; align-self: stretch; z-index: 0; }
+  .aevor-gateway__media::after { background: none; }
+  .aevor-gateway__text,
+  .aevor-gateway[data-aevor-subject] .aevor-gateway__text { grid-column: 2; justify-self: start; text-align: start; max-inline-size: 52ch; padding-inline-start: 1.5rem; }
+  .aevor-gateway__title { color: var(--forma-color-text-heading); }
+  .aevor-gateway__desc { color: var(--forma-color-text-secondary); }
+  .aevor-gateway__label { color: var(--forma-color-accent-primary); }
+}
+
+.aevor-continuation,
+.aevor-continuation[class] { grid-template-columns: minmax(0, 1fr) !important; text-align: center; justify-items: center; max-inline-size: 42rem; margin-inline: auto; }
+.aevor-continuation__plate { order: -1; inline-size: 100%; }
+.aevor-continuation__body { border: 0 !important; padding: 0 !important; }
+.aevor-continuation__body p { margin-inline: auto; }

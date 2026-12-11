@@ -117,7 +117,7 @@ const checkMissingOptional = (browser, origin, route) => async () => {
 // below the previous one, or beside it on the same row (RSP-003).
 const inspectOrder = () => {
   const focusable = [...document.querySelectorAll("a[href], button, [tabindex]:not([tabindex='-1'])")]
-    .filter((el) => el.getClientRects().length > 0 && !el.closest(".forma-skip-link"))
+    .filter((el) => el.getClientRects().length > 0 && (el.checkVisibility?.() ?? true) && !el.closest(".forma-skip-link"))
     .map((el) => ({ label: (el.textContent || el.getAttribute("aria-label") || "").trim().slice(0, 40), rect: el.getBoundingClientRect() }));
   const backwards = focusable
     .slice(1)
@@ -161,9 +161,18 @@ const checkAlignment = (browser, origin, route, width) => async () =>
       const band = document.querySelector(".forma-site-header .forma-site-nav").getBoundingClientRect();
       return { offset: Math.round((mark.left + mark.right) / 2 - (band.left + band.right) / 2) };
     }) : null;
+    // Default (compact) masthead: the identity is the inline-start item and
+    // nothing in the header begins before it (VP02 compact masthead).
+    const start = editorial ? null : await page.evaluate(() => {
+      const left = (el) => Math.round(el.getBoundingClientRect().left);
+      const brand = document.querySelector(".forma-site-header__brand");
+      const others = [...document.querySelectorAll(".forma-site-header .forma-site-nav, .forma-site-header [data-forma-theme-choice]")].filter((el) => el.getBoundingClientRect().width > 0);
+      return { brand: left(brand), earliestOther: Math.min(...others.map(left)) };
+    });
     return [
       result("layout-shared-edge", route, `${width}px`, values.every((v) => Math.abs(v - values[0]) <= 1) && gutterOk, JSON.stringify(edges)),
       ...(centring ? [result("layout-masthead-centred", route, `${width}px`, Math.abs(centring.offset) <= 2, JSON.stringify(centring))] : []),
+      ...(start ? [result("layout-masthead-start", route, `${width}px`, start.brand <= start.earliestOther + 1, JSON.stringify(start))] : []),
     ];
   });
 
@@ -181,7 +190,9 @@ export const layoutChecks = (browser, origin, route) => [
 // readability limits drawn from the candidate-font evaluation (L04).
 const inspectTypography = async ([metadata, displayRoles]) => {
   await document.fonts.ready;
-  const visible = (el) => el.getClientRects().length > 0;
+  // checkVisibility: content of a closed <details> (the Forma nav disclosure)
+  // keeps layout boxes but is not rendered.
+  const visible = (el) => el.getClientRects().length > 0 && (el.checkVisibility?.() ?? true);
   const family = (el) => getComputedStyle(el).fontFamily.split(",")[0].trim().replace(/["']/g, "");
   const size = (el) => parseFloat(getComputedStyle(el).fontSize);
   const label = (el) => `${el.tagName.toLowerCase()} "${el.textContent.trim().slice(0, 30)}"`;

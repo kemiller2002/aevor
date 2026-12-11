@@ -1,0 +1,768 @@
+{
+  "browser": "chromium",
+  "label": "s1-final",
+  "results": [
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 1536,
+      "height": 1024,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1536,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 540,
+          "left": 0,
+          "width": 1536,
+          "height": 471
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 540,
+          "left": 109,
+          "width": 1317,
+          "height": 471
+        },
+        "h1": {
+          "top": 140,
+          "bottom": 257,
+          "left": 109,
+          "width": 553,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 445,
+          "bottom": 497,
+          "left": 109,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 581,
+          "bottom": 834,
+          "left": 77,
+          "width": 1382,
+          "height": 253
+        },
+        "gatewayItems": [
+          {
+            "top": 581,
+            "left": 77,
+            "width": 443,
+            "height": 253
+          },
+          {
+            "top": 581,
+            "left": 546,
+            "width": 443,
+            "height": 253
+          },
+          {
+            "top": 581,
+            "left": 1016,
+            "width": 443,
+            "height": 253
+          }
+        ],
+        "gatewayWidthShare": 90,
+        "continuation": {
+          "top": 874,
+          "bottom": 1050,
+          "left": 109,
+          "width": 1317,
+          "height": 176
+        },
+        "documentHeight": 2537
+      }
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1440,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 503,
+          "left": 0,
+          "width": 1440,
+          "height": 434
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 503,
+          "left": 58,
+          "width": 1325,
+          "height": 434
+        },
+        "h1": {
+          "top": 137,
+          "bottom": 254,
+          "left": 58,
+          "width": 556,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 411,
+          "bottom": 463,
+          "left": 58,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 544,
+          "bottom": 797,
+          "left": 58,
+          "width": 1325,
+          "height": 252
+        },
+        "gatewayItems": [
+          {
+            "top": 544,
+            "left": 58,
+            "width": 425,
+            "height": 252
+          },
+          {
+            "top": 544,
+            "left": 508,
+            "width": 425,
+            "height": 252
+          },
+          {
+            "top": 544,
+            "left": 958,
+            "width": 425,
+            "height": 252
+          }
+        ],
+        "gatewayWidthShare": 92,
+        "continuation": {
+          "top": 837,
+          "bottom": 1013,
+          "left": 58,
+          "width": 1325,
+          "height": 176
+        },
+        "documentHeight": 2472
+      }
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 113,
+          "left": 0,
+          "width": 390,
+          "height": 113
+        },
+        "hero": {
+          "top": 113,
+          "bottom": 880,
+          "left": 0,
+          "width": 390,
+          "height": 767
+        },
+        "heroCopy": {
+          "top": 113,
+          "bottom": 588,
+          "left": 16,
+          "width": 358,
+          "height": 475
+        },
+        "h1": {
+          "top": 161,
+          "bottom": 237,
+          "left": 16,
+          "width": 358,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 464,
+          "bottom": 516,
+          "left": 16,
+          "width": 358,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 908,
+          "bottom": 1660,
+          "left": 16,
+          "width": 358,
+          "height": 752
+        },
+        "gatewayItems": [
+          {
+            "top": 908,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          },
+          {
+            "top": 1164,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          },
+          {
+            "top": 1420,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          }
+        ],
+        "gatewayWidthShare": 91.8,
+        "continuation": {
+          "top": 1688,
+          "bottom": 2104,
+          "left": 16,
+          "width": 358,
+          "height": 416
+        },
+        "documentHeight": 3949
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 1536,
+      "height": 1024,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1536,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 540,
+          "left": 0,
+          "width": 1536,
+          "height": 471
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 540,
+          "left": 109,
+          "width": 1317,
+          "height": 471
+        },
+        "h1": {
+          "top": 140,
+          "bottom": 257,
+          "left": 109,
+          "width": 553,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 445,
+          "bottom": 497,
+          "left": 109,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 581,
+          "bottom": 834,
+          "left": 77,
+          "width": 1382,
+          "height": 253
+        },
+        "gatewayItems": [
+          {
+            "top": 581,
+            "left": 77,
+            "width": 443,
+            "height": 253
+          },
+          {
+            "top": 581,
+            "left": 546,
+            "width": 443,
+            "height": 253
+          },
+          {
+            "top": 581,
+            "left": 1016,
+            "width": 443,
+            "height": 253
+          }
+        ],
+        "gatewayWidthShare": 90,
+        "continuation": {
+          "top": 874,
+          "bottom": 1050,
+          "left": 109,
+          "width": 1317,
+          "height": 176
+        },
+        "documentHeight": 2537
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1440,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 503,
+          "left": 0,
+          "width": 1440,
+          "height": 434
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 503,
+          "left": 58,
+          "width": 1325,
+          "height": 434
+        },
+        "h1": {
+          "top": 137,
+          "bottom": 254,
+          "left": 58,
+          "width": 556,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 411,
+          "bottom": 463,
+          "left": 58,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 544,
+          "bottom": 797,
+          "left": 58,
+          "width": 1325,
+          "height": 252
+        },
+        "gatewayItems": [
+          {
+            "top": 544,
+            "left": 58,
+            "width": 425,
+            "height": 252
+          },
+          {
+            "top": 544,
+            "left": 508,
+            "width": 425,
+            "height": 252
+          },
+          {
+            "top": 544,
+            "left": 958,
+            "width": 425,
+            "height": 252
+          }
+        ],
+        "gatewayWidthShare": 92,
+        "continuation": {
+          "top": 837,
+          "bottom": 1013,
+          "left": 58,
+          "width": 1325,
+          "height": 176
+        },
+        "documentHeight": 2472
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 113,
+          "left": 0,
+          "width": 390,
+          "height": 113
+        },
+        "hero": {
+          "top": 113,
+          "bottom": 880,
+          "left": 0,
+          "width": 390,
+          "height": 767
+        },
+        "heroCopy": {
+          "top": 113,
+          "bottom": 588,
+          "left": 16,
+          "width": 358,
+          "height": 475
+        },
+        "h1": {
+          "top": 161,
+          "bottom": 237,
+          "left": 16,
+          "width": 358,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 464,
+          "bottom": 516,
+          "left": 16,
+          "width": 358,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 908,
+          "bottom": 1660,
+          "left": 16,
+          "width": 358,
+          "height": 752
+        },
+        "gatewayItems": [
+          {
+            "top": 908,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          },
+          {
+            "top": 1164,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          },
+          {
+            "top": 1420,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          }
+        ],
+        "gatewayWidthShare": 91.8,
+        "continuation": {
+          "top": 1688,
+          "bottom": 2104,
+          "left": 16,
+          "width": 358,
+          "height": 416
+        },
+        "documentHeight": 3949
+      }
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "width": 1536,
+      "height": 1024,
+      "htmlSha256": "f93eed35c3d1b50c775e7a46b3d4f3e0f16342cab28d4dde2f559eb226e69e6c",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1536,
+          "height": 69
+        },
+        "hero": null,
+        "heroCopy": null,
+        "h1": {
+          "top": 159,
+          "bottom": 228,
+          "left": 445,
+          "width": 540,
+          "height": 69
+        },
+        "h1Lines": 1,
+        "primaryAction": null,
+        "primaryActionInFirstView": null,
+        "gateways": null,
+        "gatewayItems": [],
+        "gatewayWidthShare": null,
+        "continuation": null,
+        "documentHeight": 2405
+      }
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "htmlSha256": "f93eed35c3d1b50c775e7a46b3d4f3e0f16342cab28d4dde2f559eb226e69e6c",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1440,
+          "height": 69
+        },
+        "hero": null,
+        "heroCopy": null,
+        "h1": {
+          "top": 156,
+          "bottom": 225,
+          "left": 390,
+          "width": 540,
+          "height": 69
+        },
+        "h1Lines": 1,
+        "primaryAction": null,
+        "primaryActionInFirstView": null,
+        "gateways": null,
+        "gatewayItems": [],
+        "gatewayWidthShare": null,
+        "continuation": null,
+        "documentHeight": 2362
+      }
+    },
+    {
+      "route": "world/",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "htmlSha256": "f93eed35c3d1b50c775e7a46b3d4f3e0f16342cab28d4dde2f559eb226e69e6c",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 113,
+          "left": 0,
+          "width": 390,
+          "height": 113
+        },
+        "hero": null,
+        "heroCopy": null,
+        "h1": {
+          "top": 317,
+          "bottom": 358,
+          "left": 33,
+          "width": 341,
+          "height": 41
+        },
+        "h1Lines": 1,
+        "primaryAction": null,
+        "primaryActionInFirstView": null,
+        "gateways": null,
+        "gatewayItems": [],
+        "gatewayWidthShare": null,
+        "continuation": null,
+        "documentHeight": 2700
+      }
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "width": 1536,
+      "height": 1024,
+      "htmlSha256": "f93eed35c3d1b50c775e7a46b3d4f3e0f16342cab28d4dde2f559eb226e69e6c",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1536,
+          "height": 69
+        },
+        "hero": null,
+        "heroCopy": null,
+        "h1": {
+          "top": 159,
+          "bottom": 228,
+          "left": 445,
+          "width": 540,
+          "height": 69
+        },
+        "h1Lines": 1,
+        "primaryAction": null,
+        "primaryActionInFirstView": null,
+        "gateways": null,
+        "gatewayItems": [],
+        "gatewayWidthShare": null,
+        "continuation": null,
+        "documentHeight": 2405
+      }
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "htmlSha256": "f93eed35c3d1b50c775e7a46b3d4f3e0f16342cab28d4dde2f559eb226e69e6c",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1440,
+          "height": 69
+        },
+        "hero": null,
+        "heroCopy": null,
+        "h1": {
+          "top": 156,
+          "bottom": 225,
+          "left": 390,
+          "width": 540,
+          "height": 69
+        },
+        "h1Lines": 1,
+        "primaryAction": null,
+        "primaryActionInFirstView": null,
+        "gateways": null,
+        "gatewayItems": [],
+        "gatewayWidthShare": null,
+        "continuation": null,
+        "documentHeight": 2362
+      }
+    },
+    {
+      "route": "world/",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "htmlSha256": "f93eed35c3d1b50c775e7a46b3d4f3e0f16342cab28d4dde2f559eb226e69e6c",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 113,
+          "left": 0,
+          "width": 390,
+          "height": 113
+        },
+        "hero": null,
+        "heroCopy": null,
+        "h1": {
+          "top": 317,
+          "bottom": 358,
+          "left": 33,
+          "width": 341,
+          "height": 41
+        },
+        "h1Lines": 1,
+        "primaryAction": null,
+        "primaryActionInFirstView": null,
+        "gateways": null,
+        "gatewayItems": [],
+        "gatewayWidthShare": null,
+        "continuation": null,
+        "documentHeight": 2700
+      }
+    }
+  ]
+}

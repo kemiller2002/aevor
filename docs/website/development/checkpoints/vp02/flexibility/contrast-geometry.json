@@ -1,0 +1,358 @@
+{
+  "browser": "chromium",
+  "label": "flex-contrast",
+  "results": [
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 1536,
+      "height": 1024,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": "specimens/vp02-contrast.css",
+      "geometry": {
+        "viewport": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1536,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 918,
+          "left": 109,
+          "width": 1317,
+          "height": 849
+        },
+        "heroCopy": {
+          "top": 273,
+          "bottom": 713,
+          "left": 799,
+          "width": 628,
+          "height": 440
+        },
+        "h1": {
+          "top": 344,
+          "bottom": 462,
+          "left": 799,
+          "width": 628,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 618,
+          "bottom": 670,
+          "left": 799,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 959,
+          "bottom": 1614,
+          "left": 77,
+          "width": 1382,
+          "height": 655
+        },
+        "gatewayItems": [
+          {
+            "top": 959,
+            "left": 77,
+            "width": 1382,
+            "height": 204
+          },
+          {
+            "top": 1189,
+            "left": 77,
+            "width": 1382,
+            "height": 204
+          },
+          {
+            "top": 1420,
+            "left": 77,
+            "width": 1382,
+            "height": 194
+          }
+        ],
+        "gatewayWidthShare": 90,
+        "continuation": {
+          "top": 1654,
+          "bottom": 2112,
+          "left": 432,
+          "width": 672,
+          "height": 458
+        },
+        "documentHeight": 3598
+      }
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": "specimens/vp02-contrast.css",
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 113,
+          "left": 0,
+          "width": 390,
+          "height": 113
+        },
+        "hero": {
+          "top": 113,
+          "bottom": 880,
+          "left": 0,
+          "width": 390,
+          "height": 767
+        },
+        "heroCopy": {
+          "top": 113,
+          "bottom": 588,
+          "left": 16,
+          "width": 358,
+          "height": 475
+        },
+        "h1": {
+          "top": 161,
+          "bottom": 237,
+          "left": 16,
+          "width": 358,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 464,
+          "bottom": 516,
+          "left": 16,
+          "width": 358,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 908,
+          "bottom": 1518,
+          "left": 16,
+          "width": 358,
+          "height": 609
+        },
+        "gatewayItems": [
+          {
+            "top": 908,
+            "left": 16,
+            "width": 358,
+            "height": 194
+          },
+          {
+            "top": 1118,
+            "left": 16,
+            "width": 358,
+            "height": 194
+          },
+          {
+            "top": 1328,
+            "left": 16,
+            "width": 358,
+            "height": 190
+          }
+        ],
+        "gatewayWidthShare": 91.8,
+        "continuation": {
+          "top": 1546,
+          "bottom": 1962,
+          "left": 16,
+          "width": 358,
+          "height": 416
+        },
+        "documentHeight": 3807
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 1536,
+      "height": 1024,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": "specimens/vp02-contrast.css",
+      "geometry": {
+        "viewport": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1536,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 918,
+          "left": 109,
+          "width": 1317,
+          "height": 849
+        },
+        "heroCopy": {
+          "top": 273,
+          "bottom": 713,
+          "left": 799,
+          "width": 628,
+          "height": 440
+        },
+        "h1": {
+          "top": 344,
+          "bottom": 462,
+          "left": 799,
+          "width": 628,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 618,
+          "bottom": 670,
+          "left": 799,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 959,
+          "bottom": 1614,
+          "left": 77,
+          "width": 1382,
+          "height": 655
+        },
+        "gatewayItems": [
+          {
+            "top": 959,
+            "left": 77,
+            "width": 1382,
+            "height": 204
+          },
+          {
+            "top": 1189,
+            "left": 77,
+            "width": 1382,
+            "height": 204
+          },
+          {
+            "top": 1420,
+            "left": 77,
+            "width": 1382,
+            "height": 194
+          }
+        ],
+        "gatewayWidthShare": 90,
+        "continuation": {
+          "top": 1654,
+          "bottom": 2112,
+          "left": 432,
+          "width": 672,
+          "height": 458
+        },
+        "documentHeight": 3598
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "htmlSha256": "8e5f1d2f798f5f248ea43a662094e78b9db5e9e9a05086e34b5c6b646b3a4b31",
+      "overlay": "specimens/vp02-contrast.css",
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 113,
+          "left": 0,
+          "width": 390,
+          "height": 113
+        },
+        "hero": {
+          "top": 113,
+          "bottom": 880,
+          "left": 0,
+          "width": 390,
+          "height": 767
+        },
+        "heroCopy": {
+          "top": 113,
+          "bottom": 588,
+          "left": 16,
+          "width": 358,
+          "height": 475
+        },
+        "h1": {
+          "top": 161,
+          "bottom": 237,
+          "left": 16,
+          "width": 358,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 464,
+          "bottom": 516,
+          "left": 16,
+          "width": 358,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "gateways": {
+          "top": 908,
+          "bottom": 1518,
+          "left": 16,
+          "width": 358,
+          "height": 609
+        },
+        "gatewayItems": [
+          {
+            "top": 908,
+            "left": 16,
+            "width": 358,
+            "height": 194
+          },
+          {
+            "top": 1118,
+            "left": 16,
+            "width": 358,
+            "height": 194
+          },
+          {
+            "top": 1328,
+            "left": 16,
+            "width": 358,
+            "height": 190
+          }
+        ],
+        "gatewayWidthShare": 91.8,
+        "continuation": {
+          "top": 1546,
+          "bottom": 1962,
+          "left": 16,
+          "width": 358,
+          "height": 416
+        },
+        "documentHeight": 3807
+      }
+    }
+  ]
+}

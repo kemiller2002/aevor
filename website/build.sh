@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-version=1.5.0
+version=1.6.0
 archive="echelon-foundry-design-system-$version.tgz"
 url="https://github.com/kemiller2002/forma/releases/download/v$version"
 grep -qx "forma $version" forma.lock
 mkdir -p .build
 curl -fsSL --retry 3 "$url/$archive" -o ".build/$archive"
-printf '%s  %s\n' 'ce1cf51a389e6b327303ccd7d9d942627167e0595e511a73af4b5dabb3ea73a4' ".build/$archive" | sha256sum -c -
+printf '%s  %s\n' '8f8954dea1d9a567095b74b76bf932fcc5306308d7d890d618e2925cc5499de1' ".build/$archive" | sha256sum -c -
 rm -rf .build/package dist
 tar -xzf ".build/$archive" -C .build
 mkdir -p dist/assets/forma dist/assets/brand
@@ -31,3 +31,14 @@ cp fonts/*.woff2 fonts/fonts.css fonts/OFL-*.txt dist/assets/fonts/
 dotnet fsi generate.fsx pages dist
 touch dist/.nojekyll
 dotnet fsi verify.fsx
+
+# Visitable cinematic design preview (noindex), deployed at preview/cinematic/
+# beside the unchanged editorial site. Same content and stylesheet as the
+# specimen; unfilled art slots render original CSS scenes, never fixtures, and
+# only publication-approved art can appear (artslots.fsx, verify.fsx).
+preview=dist/preview/cinematic
+mkdir -p "$preview"
+cp -R dist/assets "$preview/"
+cp brand/cinematic.css brand/scenes.css "$preview/assets/brand/"
+AEVOR_COMPOSITION=preview dotnet fsi generate.fsx pages "$preview"
+dotnet fsi verify.fsx "$preview"

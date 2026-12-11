@@ -1,0 +1,523 @@
+/* Aevor VP02 cinematic composition: development specimen, never deployed.
+
+   Built only by build-specimen.sh (AEVOR_COMPOSITION=cinematic). The same
+   generator, routes, Forma 1.5.0 shell and identity layer render the page;
+   this layer adds the composition from VP-REF-001's relationships: compact
+   left-aligned masthead, an integrated scene with a left copy-safe field,
+   a ruled transition, image-led gateways and an asymmetric continuation.
+
+   Everything is scoped to [data-aevor-composition="cinematic"] and driven by
+   the custom properties below (the public configuration documented in the
+   VP02 CSS matrix). Media are labelled neutral development fixtures until
+   original art is publication-approved; no image file is loaded. */
+
+[data-aevor-composition="cinematic"] {
+  /* Masthead */
+  --aevor-mast-pad: 0.5rem;
+  --aevor-mast-wordmark: 1.65rem;
+  /* Scene hero */
+  --aevor-scene-min: 26rem;                 /* nominal 410–500px at 1536 */
+  --aevor-scene-pad-block: clamp(1.75rem, 2.8vw, 2.75rem);
+  --aevor-scene-copy: clamp(20rem, 42%, 38rem); /* 32–42% copy-safe field */
+  --aevor-scene-focus: 68% 45%;             /* focal point of the scene */
+  --aevor-scrim: var(--forma-color-surface-primary);
+  --aevor-scrim-strength: 92%;
+  /* Archive: the scene is a plate beside the reading field with a short
+     edge; Midnight: it dissolves into the ink across the copy field. */
+  --aevor-scene-inset-start: calc(var(--aevor-scene-copy) + (100% - var(--aevor-inset)) / 2 + 2rem);
+  --aevor-scene-edge: 0rem;
+  --aevor-scene-floor: 0%;
+  /* Image plates (gateways) keep their own ink scrim and ivory text in both
+     appearances, so the art keeps its natural colour (no inversion). */
+  --aevor-plate-ink: #10181e;
+  --aevor-plate-text: #f1e8d6;
+  --aevor-plate-muted: #cdbfa5;
+  --aevor-plate-label: #d9b46a;
+  --aevor-title-size: clamp(2.35rem, 1.4rem + 2.6vw, 3.6rem);
+  /* Gateways */
+  --aevor-gateway-height: clamp(15rem, 12rem + 4vw, 16.25rem);
+  --aevor-gateway-gap: clamp(1rem, 0.5rem + 1.2vw, 1.75rem);
+  --aevor-gateway-span: max(var(--aevor-inset), 90%);
+  --aevor-gateway-frame: color-mix(in srgb, var(--forma-color-accent-primary) 55%, transparent);
+  /* Inset content width shared by the regions below the scene */
+  --aevor-inset: min(100% - 2 * var(--forma-layout-gutter), var(--forma-layout-width-max) - 2 * var(--forma-layout-gutter));
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-forma-theme]) [data-aevor-composition="cinematic"] { --aevor-scene-inset-start: 0%; --aevor-scene-edge: 0rem; --aevor-scene-floor: 22%;
+    --aevor-scene-edge-rule: transparent; }
+}
+:root[data-forma-theme="dark"] [data-aevor-composition="cinematic"] { --aevor-scene-inset-start: 0%; --aevor-scene-edge: 0rem; --aevor-scene-floor: 22%;
+    --aevor-scene-edge-rule: transparent; }
+
+/* Compact masthead (Forma default header) -------------------------------- */
+[data-aevor-composition="cinematic"] .forma-site-header {
+  background: var(--forma-color-surface-primary);
+  border-block-end: 1px solid var(--aevor-hair);
+}
+[data-aevor-composition="cinematic"] .forma-site-header__inner {
+  padding-block: var(--aevor-mast-pad);
+  column-gap: clamp(1rem, 3vw, 3rem);
+}
+[data-aevor-composition="cinematic"] .forma-site-header__brand { text-decoration: none; }
+[data-aevor-composition="cinematic"] .forma-site-header .aevor-wordmark {
+  font-size: var(--aevor-mast-wordmark);
+  letter-spacing: 0.34em;
+  margin-inline-end: -0.34em;
+}
+[data-aevor-composition="cinematic"] .aevor-setting {
+  margin: 0;
+  padding-inline-start: 1rem;
+  border-inline-start: 1px solid var(--aevor-rule);
+  font-family: var(--aevor-label-family);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--forma-color-accent-primary);
+}
+[data-aevor-composition="cinematic"] .forma-site-nav { margin-inline-start: auto; }
+[data-aevor-composition="cinematic"] .forma-site-nav__list { gap: 0 clamp(0.25rem, 1.2vw, 1.25rem); }
+[data-aevor-composition="cinematic"] .forma-site-nav__link {
+  font-family: var(--forma-type-family-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+[data-aevor-composition="cinematic"] .aevor-theme-choice { padding-block-end: 0; }
+
+/* Narrow masthead: identity and the theme utility share the first row; the
+   destinations wrap as one row of real links beneath (no disclosure until a
+   released Forma contract exists, GAP-MKT-10). */
+@container forma-site-header (inline-size < 56rem) {
+  [data-aevor-composition="cinematic"] .forma-site-header__inner { row-gap: 0; }
+  [data-aevor-composition="cinematic"] .forma-site-header__identity { order: 0; }
+  [data-aevor-composition="cinematic"] .aevor-theme-choice { order: 1; margin-inline-start: auto; }
+  [data-aevor-composition="cinematic"] .forma-site-nav { order: 2; inline-size: 100%; margin-inline: 0; }
+  [data-aevor-composition="cinematic"] .forma-site-nav__list { justify-content: flex-start; gap: 0; margin-inline-start: -0.35rem; }
+  [data-aevor-composition="cinematic"] .forma-site-nav__link {
+    padding-inline: 0.35rem;
+    font-family: var(--aevor-label-family);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+}
+@container forma-site-header (inline-size < 30rem) {
+  [data-aevor-composition="cinematic"] .aevor-setting { display: none; }
+  [data-aevor-composition="cinematic"] .aevor-theme-choice .forma-theme-choice__label { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+/* The homepage is a composition: the scene runs to the viewport edges and
+   the regions below it share one inset. Other pages keep Forma's main. */
+[data-aevor-composition="cinematic"] .forma-site__main:has(> .aevor-scene-hero) {
+  inline-size: 100%;
+  padding-inline: 0;
+}
+[data-aevor-composition="cinematic"] .forma-site__main:has(> .aevor-scene-hero) > :not(.aevor-scene-hero) {
+  inline-size: var(--aevor-inset);
+  margin-inline: auto;
+}
+/* The gateway row is the widest inset region (about 90% of the viewport). */
+[data-aevor-composition="cinematic"] .forma-site__main:has(> .aevor-scene-hero) > .aevor-gateways {
+  inline-size: min(100% - 2 * var(--forma-layout-gutter), var(--aevor-gateway-span));
+}
+
+/* Scene hero -------------------------------------------------------------- */
+.aevor-scene-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-block-size: var(--aevor-scene-min);
+  overflow: hidden;
+}
+.aevor-scene-hero__media {
+  position: absolute;
+  inset: 0 0 0 var(--aevor-scene-inset-start);
+  border-inline-start: 1px solid var(--aevor-scene-edge-rule, var(--aevor-rule));
+  z-index: -1;
+  pointer-events: none;
+}
+/* The scene dissolves into the page on its copy side, in both appearances:
+   ink in Midnight, parchment in Archive (no inversion of the scene). */
+.aevor-scene-hero__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, var(--aevor-scrim) 0, transparent var(--aevor-scene-edge)),
+    linear-gradient(0deg, var(--aevor-scrim) 0, transparent var(--aevor-scene-floor));
+}
+/* Midnight: the long dissolve across the copy field (ink into ink stays
+   clean; the same blend over parchment would turn grey, hence the plate). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-forma-theme]) .aevor-scene-hero__media::after {
+    background:
+      linear-gradient(90deg, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) 0, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) calc(var(--aevor-scene-copy) * 0.55), color-mix(in srgb, var(--aevor-scrim) 40%, transparent) calc(var(--aevor-scene-copy) + 6%), transparent 70%),
+      linear-gradient(0deg, var(--aevor-scrim) 0, transparent var(--aevor-scene-floor));
+  }
+}
+:root[data-forma-theme="dark"] .aevor-scene-hero__media::after {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) 0, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) calc(var(--aevor-scene-copy) * 0.55), color-mix(in srgb, var(--aevor-scrim) 40%, transparent) calc(var(--aevor-scene-copy) + 6%), transparent 70%),
+    linear-gradient(0deg, var(--aevor-scrim) 0, transparent var(--aevor-scene-floor));
+}
+.aevor-scene-hero__copy {
+  align-self: center;
+  inline-size: var(--aevor-inset);
+  margin-inline: auto;
+  padding-block: var(--aevor-scene-pad-block);
+}
+.aevor-scene-hero__copy > * { max-inline-size: var(--aevor-scene-copy); }
+.aevor-scene-hero__copy > * + * { margin-block-start: 0.85rem; }
+.aevor-scene-hero__body { color: var(--forma-color-text-secondary); }
+.aevor-scene-hero__copy .forma-eyebrow { color: var(--forma-color-accent-primary); letter-spacing: 0.22em; }
+.aevor-scene-hero__title {
+  margin-block: 0.5rem 0;
+  font-family: var(--forma-type-family-display);
+  font-size: var(--aevor-title-size);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -0.005em;
+  color: var(--forma-color-text-heading);
+}
+.aevor-scene-hero__copy .forma-lead { font-size: clamp(1.1rem, 1rem + 0.35vw, 1.3rem); text-wrap: balance; }
+.aevor-scene-hero__title { text-wrap: balance; }
+.aevor-scene-hero__copy .forma-actions { margin-block-start: 1.5rem; }
+
+/* Narrow: copy first, then the scene as its own band beneath it. The media
+   layer is decorative and holds no focusable content, so moving it does not
+   change reading or focus order. */
+@container forma-main (inline-size < 48rem) {
+  .aevor-scene-hero { grid-template-rows: auto auto; min-block-size: 0; }
+  .aevor-scene-hero__media { position: relative; inset: auto; grid-row: 2; aspect-ratio: 4 / 3; z-index: 0; border-inline-start: 0; }
+  .aevor-scene-hero__media::after { background: linear-gradient(180deg, var(--aevor-scrim) 0, transparent 30%) !important; }
+  .aevor-scene-hero__copy { grid-row: 1; padding-block: 1.25rem 0.5rem; }
+  .aevor-scene-hero__copy > * { max-inline-size: none; }
+  .aevor-scene-hero__copy .forma-actions .forma-button { flex: 1 1 100%; justify-content: center; }
+}
+
+/* Transition: a hairline with a small brass lozenge. Original geometry with
+   no symbolic meaning; secondary to content (VP-A07 pending). */
+.aevor-divider {
+  position: relative;
+  block-size: 1px;
+  margin-block: clamp(0.85rem, 1.4vw, 1.25rem);
+  background: linear-gradient(90deg, transparent, var(--aevor-rule) 12%, var(--aevor-rule) 88%, transparent);
+}
+.aevor-divider__mark {
+  position: absolute;
+  inset-inline-start: 50%;
+  inset-block-start: 50%;
+  inline-size: 0.7rem;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  rotate: 45deg;
+  border: 1px solid var(--forma-color-accent-primary);
+  background: var(--forma-color-surface-primary);
+}
+
+/* Gateways ---------------------------------------------------------------- */
+.aevor-gateways__heading {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.aevor-gateways__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: var(--aevor-gateway-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-inline-size: none;
+}
+.aevor-gateway { margin: 0; max-inline-size: none; }
+.aevor-gateway__link {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-content: end;
+  min-block-size: var(--aevor-gateway-height);
+  block-size: 100%;
+  padding: clamp(1.1rem, 2vw, 1.75rem);
+  border: 1px solid var(--aevor-gateway-frame);
+  color: var(--aevor-plate-text);
+  text-decoration: none;
+}
+/* Restrained corner geometry: an inner hairline frame with clipped corners. */
+.aevor-gateway__link::before {
+  content: "";
+  position: absolute;
+  inset: 0.4rem;
+  z-index: 1;
+  border: 1px solid color-mix(in srgb, var(--forma-color-accent-primary) 28%, transparent);
+  clip-path: polygon(0.75rem 0, calc(100% - 0.75rem) 0, 100% 0.75rem, 100% calc(100% - 0.75rem), calc(100% - 0.75rem) 100%, 0.75rem 100%, 0 calc(100% - 0.75rem), 0 0.75rem);
+  pointer-events: none;
+}
+.aevor-gateway__media { position: absolute; inset: 0; z-index: -1; }
+.aevor-gateway__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, color-mix(in srgb, var(--aevor-plate-ink) 94%, transparent) 0, color-mix(in srgb, var(--aevor-plate-ink) 72%, transparent) 45%, transparent 80%);
+}
+/* The destination name leads; the evocative line and one short sentence
+   support it. A small brass arrow marks the whole plate as a way in. */
+.aevor-gateway__text { position: relative; z-index: 2; display: grid; gap: 0.3rem; max-inline-size: 30ch; }
+.aevor-gateway__title {
+  font-family: var(--forma-type-family-display);
+  font-size: clamp(2rem, 1.5rem + 1.1vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.005em;
+  color: var(--aevor-plate-text);
+}
+.aevor-gateway__title::after {
+  content: "";
+  display: inline-block;
+  inline-size: 0.32em;
+  aspect-ratio: 1;
+  margin-inline-start: 0.4em;
+  border-block-start: 1.5px solid var(--aevor-plate-label);
+  border-inline-end: 1.5px solid var(--aevor-plate-label);
+  rotate: 45deg;
+  translate: 0 -0.12em;
+}
+.aevor-gateway__label {
+  font-family: var(--forma-type-family-display);
+  font-size: 1.25rem;
+  font-style: italic;
+  line-height: 1.2;
+  color: var(--aevor-plate-label);
+}
+.aevor-gateway__desc { font-size: 0.95rem; line-height: 1.45; color: var(--aevor-plate-muted); }
+a.aevor-gateway__link:hover .aevor-gateway__title,
+a.aevor-gateway__link:focus-visible .aevor-gateway__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus-ring, var(--forma-color-accent-primary)); outline-offset: 3px; }
+
+/* One family, varied anatomy: each subject places its text where its own
+   focal subject is not. */
+.aevor-gateway[data-aevor-subject="characters"] .aevor-gateway__text { justify-self: end; text-align: start; }
+.aevor-gateway[data-aevor-subject="adventures"] .aevor-gateway__link { align-content: end; }
+.aevor-gateway[data-aevor-subject="gameplay"] .aevor-gateway__text { justify-self: end; text-align: end; }
+.aevor-gateway[data-aevor-subject="gameplay"] .aevor-gateway__title::after { display: none; }
+.aevor-gateway[data-aevor-subject="gameplay"] .aevor-gateway__title::before {
+  content: "";
+  display: inline-block;
+  inline-size: 0.32em;
+  aspect-ratio: 1;
+  margin-inline-end: 0.4em;
+  border-block-end: 1.5px solid var(--aevor-plate-label);
+  border-inline-start: 1.5px solid var(--aevor-plate-label);
+  rotate: 45deg;
+  translate: 0 -0.12em;
+}
+
+/* World continuation ------------------------------------------------------ */
+.aevor-continuation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem clamp(1.5rem, 4vw, 4rem);
+  align-items: center;
+  margin-block: clamp(1.75rem, 3vw, 2.5rem) clamp(2.5rem, 5vw, 4rem);
+}
+.aevor-continuation__opening .forma-eyebrow { color: var(--forma-color-accent-primary); letter-spacing: 0.22em; }
+.aevor-continuation__title {
+  margin: 0.35rem 0 0;
+  font-family: var(--forma-type-family-display);
+  font-size: clamp(2rem, 1.4rem + 1.8vw, 3rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.08;
+}
+.aevor-continuation__body > * + * { margin-block-start: 0.75rem; }
+.aevor-continuation__body p { max-inline-size: 46ch; }
+.aevor-continuation__link { font-family: var(--forma-type-family-display); font-size: 1.3rem; }
+.aevor-continuation__plate { position: relative; min-block-size: 9rem; border-block: 1px solid var(--aevor-hair); }
+@container forma-main (inline-size >= 56rem) {
+  .aevor-continuation { grid-template-columns: minmax(0, 4fr) minmax(0, 4fr) minmax(0, 3fr); }
+  .aevor-continuation__body { padding-inline-start: clamp(1.5rem, 3vw, 3rem); border-inline-start: 1px solid var(--aevor-rule); }
+  .aevor-continuation__plate { align-self: stretch; min-block-size: 11rem; border: 0; }
+}
+
+/* Approved art (artslots.fsx): fills its slot, cropped around the slot's
+   focal point. Reserved width/height in the markup prevent layout shift. */
+.aevor-slot-image {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: var(--aevor-scene-focus);
+}
+
+/* Development fixtures ----------------------------------------------------
+   Neutral, labelled stand-ins for pending art (VP-A01..A06). They imply no
+   subject matter: a toned field, a fine hatch and a visible label. */
+.aevor-scene-hero__media,
+.aevor-gateway__media,
+.aevor-continuation__plate {
+  background:
+    repeating-linear-gradient(135deg, color-mix(in srgb, var(--forma-color-text-primary) 7%, transparent) 0 1px, transparent 1px 14px),
+    radial-gradient(ellipse 45% 60% at var(--aevor-scene-focus), color-mix(in srgb, #c9973f 30%, transparent), transparent 70%),
+    linear-gradient(180deg, #1d3a44 0%, #14222b 55%, #0f171d 100%);
+}
+.aevor-gateway[data-aevor-subject="characters"] .aevor-gateway__media { background-position: 0 0, 0 0, 0 0; --aevor-scene-focus: 25% 40%; }
+.aevor-gateway[data-aevor-subject="gameplay"] .aevor-gateway__media { --aevor-scene-focus: 80% 35%; }
+.aevor-fixture {
+  position: absolute;
+  inset-block-start: 0.75rem;
+  inset-inline-end: 0.75rem;
+  z-index: 3;
+  padding: 0.2rem 0.5rem;
+  border: 1px dashed currentColor;
+  background: #0f171d;
+  color: #e9dfc8;
+  font-family: var(--aevor-label-family);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+}
+/* The gameplay text sits on the end side, so its fixture label goes to the start. */
+.aevor-gateway[data-aevor-subject="gameplay"] .aevor-fixture { inset-inline: 0.75rem auto; }
+
+@media (forced-colors: active) {
+  .aevor-scene-hero__media::after,
+  .aevor-gateway__media::after { background: none; }
+  .aevor-gateway__link { border-color: CanvasText; }
+  .aevor-divider { background: CanvasText; }
+}
+
+/* Design preview ----------------------------------------------------------
+   A slim notice above the masthead on every preview page: what this is and
+   the way back to the deployed site. Not sticky; reads first, then scrolls. */
+.aevor-preview-notice {
+  background: color-mix(in srgb, var(--forma-color-accent-primary) 16%, var(--forma-color-surface-primary));
+  border-block-end: 1px solid color-mix(in srgb, var(--forma-color-accent-primary) 40%, transparent);
+  color: var(--forma-color-text-primary);
+  font-family: var(--aevor-label-family);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+.aevor-preview-notice p {
+  inline-size: var(--aevor-inset);
+  max-inline-size: none;
+  margin: 0 auto;
+  padding-block: 0.4rem;
+}
+.aevor-preview-notice strong { letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.75rem; color: var(--forma-color-accent-primary); }
+.aevor-preview-notice a { color: inherit; text-underline-offset: 0.2em; white-space: nowrap; }
+@container forma-site-header (inline-size < 30rem) { .aevor-preview-notice span { display: none; } }
+@media (width < 30rem) { .aevor-preview-notice span { display: none; } }
+
+/* Interior openings (Adventures): an expressive title, a lead, a rule. */
+.aevor-discovery { padding-block: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 3vw, 2rem); padding-inline: 0; border-inline-start: 0; border-block-end: 1px solid var(--aevor-rule); }
+.aevor-discovery > * + * { margin-block-start: 0.75rem; }
+.aevor-discovery .forma-eyebrow { color: var(--forma-color-accent-primary); letter-spacing: 0.22em; }
+.aevor-discovery .forma-eyebrow a { color: inherit; }
+.aevor-discovery__title {
+  font-family: var(--forma-type-family-display);
+  font-size: var(--aevor-title-size);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.04;
+  text-wrap: balance;
+  max-inline-size: 22ch;
+}
+.aevor-discovery .forma-lead { max-inline-size: 40ch; font-size: clamp(1.1rem, 1rem + 0.35vw, 1.3rem); }
+
+.aevor-approaches { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; border-block-start: 1px solid var(--aevor-rule); }
+.aevor-approaches li { padding-block: 0.85rem; border-block-end: 1px solid var(--aevor-rule); max-inline-size: none; }
+.aevor-approaches strong { font-family: var(--forma-type-family-display); font-size: 1.3rem; font-weight: 500; margin-inline-end: 0.35rem; color: var(--forma-color-text-heading); }
+
+/* The featured adventure: an image-led plate with its text beside it. */
+.aevor-feature-adventure {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-content: end;
+  min-block-size: clamp(18rem, 30vw, 24rem);
+  margin-block: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border: 1px solid var(--aevor-gateway-frame);
+  color: var(--aevor-plate-text);
+  /* Text contrast must not depend on the art or the scrim having painted. */
+  background-color: var(--aevor-plate-ink);
+}
+.aevor-feature-adventure__media { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.aevor-feature-adventure__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 30%, color-mix(in srgb, var(--aevor-plate-ink) 92%, transparent) 62%); }
+.aevor-feature-adventure__text { justify-self: end; max-inline-size: 30rem; display: grid; gap: 0.6rem; }
+.aevor-feature-adventure__text .forma-eyebrow { color: var(--aevor-plate-label); letter-spacing: 0.18em; }
+.aevor-feature-adventure__text p { color: var(--aevor-plate-muted); }
+.aevor-feature-adventure__title { font-family: var(--forma-type-family-display); font-size: clamp(1.9rem, 1.4rem + 1.4vw, 2.6rem); font-weight: 500; line-height: 1.05; }
+.aevor-feature-adventure__title a { color: var(--aevor-plate-text); text-decoration: none; }
+.aevor-feature-adventure__title a::after { content: ""; position: absolute; inset: 0; }
+.aevor-feature-adventure__title a:hover, .aevor-feature-adventure__title a:focus-visible { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+.aevor-feature-adventure:has(a:focus-visible) { outline: 3px solid var(--forma-color-focus-ring, var(--forma-color-accent-primary)); outline-offset: 3px; }
+.aevor-feature-adventure__title a:focus-visible { outline: none; }
+@container forma-main (inline-size < 40rem) {
+  .aevor-feature-adventure { min-block-size: 0; padding-block-start: 12rem; }
+  .aevor-feature-adventure__media::after { background: linear-gradient(180deg, transparent 20%, color-mix(in srgb, var(--aevor-plate-ink) 94%, transparent) 55%); }
+  .aevor-feature-adventure__text { justify-self: stretch; }
+}
+
+/* Archive: the scene dissolves into the paper instead of sitting in a box.
+   A mask, so approved art receives the same edge. Midnight keeps its scrim. */
+.aevor-scene-hero__media {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 24%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 24%);
+  border-inline-start: 0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-forma-theme]) .aevor-scene-hero__media { -webkit-mask-image: none; mask-image: none; }
+}
+:root[data-forma-theme="dark"] .aevor-scene-hero__media { -webkit-mask-image: none; mask-image: none; }
+[data-aevor-composition="cinematic"] { --aevor-scene-inset-start: calc(var(--aevor-scene-copy) + (100% - var(--aevor-inset)) / 2 - 4rem); }
+
+/* Narrow (preview): the scene opens the page behind the start of the copy
+   instead of following two screens of text. The decorative layer is placed
+   visually first; DOM, reading and focus order are unchanged. The heading
+   begins over the scene's dark water (Midnight) or its paper fade (Archive),
+   both measured for contrast. */
+@container forma-main (inline-size < 48rem) {
+  [data-aevor-preview] .aevor-scene-hero { grid-template-rows: auto; }
+  [data-aevor-preview] .aevor-scene-hero__media {
+    position: absolute;
+    inset: 0 0 auto 0;
+    grid-row: auto;
+    aspect-ratio: auto;
+    block-size: clamp(15rem, 72vw, 23rem);
+    z-index: -1;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  [data-aevor-preview] .aevor-scene-hero__media::after { background: linear-gradient(0deg, var(--aevor-scrim) 0, color-mix(in srgb, var(--aevor-scrim) 70%, transparent) 22%, transparent 55%) !important; }
+  [data-aevor-preview] .aevor-scene-hero__copy { grid-row: auto; padding-block-start: clamp(11rem, 55vw, 17rem); }
+}
+
+/* The wordmark never breaks; on the narrowest headers it tightens before the
+   identity column would wrap it (Forma lets the identity column yield first). */
+[data-aevor-composition="cinematic"] .forma-site-header .aevor-wordmark { white-space: nowrap; }
+@container forma-site-header (inline-size < 24rem) {
+  [data-aevor-composition="cinematic"] .forma-site-header .aevor-wordmark { font-size: 1.3rem; letter-spacing: 0.24em; margin-inline-end: -0.24em; }
+}
+
+/* Home editorial continuation: one rhythm, less dead space between modules. */
+[data-aevor-composition="cinematic"] .forma-site__main:has(> .aevor-scene-hero) > .forma-section { padding-block: clamp(2rem, 4vw, 3.25rem); }
+[data-aevor-composition="cinematic"] .aevor-home-moment .forma-callout { margin-block-start: 1.5rem; }
+[data-aevor-composition="cinematic"] .aevor-home-moment h2,
+[data-aevor-composition="cinematic"] .aevor-home-campaign h2 { font-style: italic; font-weight: 500; }
+
+/* Wide headers: destinations, then the theme utility at the end. The DOM
+   keeps Forma's disclosure order (identity, utility, nav) for the one-row
+   phone masthead; this only reorders the wide row. */
+@container forma-site-header (inline-size >= 56rem) {
+  [data-aevor-composition="cinematic"] .forma-site-nav { order: 1; }
+  [data-aevor-composition="cinematic"] .aevor-theme-choice { order: 2; }
+}

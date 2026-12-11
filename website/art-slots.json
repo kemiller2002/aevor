@@ -1,0 +1,10 @@
+{
+  "note": "VP02 art slots. 'asset' names a docs/art/asset-manifest.json id chosen by the owner; it renders only when that asset is publication_approved, its bytes are in the repository and it fits the slot budget. Otherwise the labelled development fixture renders. Candidates are production-queue tasks for reference, not assignments.",
+  "slots": [
+    { "id": "VP-A01", "fixtureLabel": "Development fixture · VP-A01 panoramic city · art pending", "asset": null, "budgetKiB": 500, "priority": "high", "candidates": ["AEV-ART-ENV-0004", "AEV-ART-ENV-0003", "AEV-ART-ENV-0017"] },
+    { "id": "VP-A03", "fixtureLabel": "Fixture · VP-A03 · art pending", "asset": null, "budgetKiB": 250, "priority": "lazy", "candidates": ["AEV-ART-BRAND-0007", "AEV-ART-BRAND-0006"] },
+    { "id": "VP-A04", "fixtureLabel": "Fixture · VP-A04 · art pending", "asset": null, "budgetKiB": 250, "priority": "lazy", "candidates": ["AEV-ART-BRAND-0005", "AEV-ART-BRAND-0004", "AEV-ART-ACT-0005"] },
+    { "id": "VP-A05", "fixtureLabel": "Fixture · VP-A05 · art pending", "asset": null, "budgetKiB": 250, "priority": "lazy", "candidates": ["AEV-ART-BRAND-0015"] },
+    { "id": "VP-A06", "fixtureLabel": "Development fixture · VP-A06 world plate · art pending", "asset": null, "budgetKiB": 250, "priority": "lazy", "candidates": ["AEV-ART-BRAND-0016", "AEV-ART-MAG-0017"] }
+  ]
+}
