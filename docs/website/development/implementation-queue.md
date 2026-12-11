@@ -38,6 +38,6 @@ The PX01–PX11 sequence in `player-experience-and-editorial-refinement-requirem
 
 | Increment | Status |
 |---|---|
-| PX01 Compact masthead and mobile local navigation | Implemented, verified locally |
+| PX01 Compact masthead and mobile local navigation | Deployed (9f64cc5) |
 | PX08 Theme selection | Deployed (V07, `c7b19f4`) |
 | PX02–PX07, PX09–PX11 | Not started. They need approved character, card, scenario, rules or art material |
