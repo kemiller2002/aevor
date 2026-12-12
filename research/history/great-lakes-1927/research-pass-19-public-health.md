@@ -1,0 +1,33 @@
+# Pass 19: Public health, disease surveillance and interstate milk inspection
+2026-12-12. Read pass 18 on main. Repository searches for diphtheria, Bundesen, chicago-1927 and great-lakes-1927 returned no results; since even known directory names returned nothing, absence of duplication is not established. Selected public health as the next documented gap. Sources inspected as indexed page text, not original scans.
+
+## Primary evidence: Chicago diphtheria
+Herman N. Bundesen, Chicago commissioner of health, Public Health Reports, October 7 1927, printed pp2447–2449:
+https://stacks.cdc.gov/view/cdc/68374/cdc_68374_DS1.pdf#page=17
+https://stacks.cdc.gov/view/cdc/68374/cdc_68374_DS1.pdf#page=18
+https://stacks.cdc.gov/view/cdc/68374/cdc_68374_DS1.pdf#page=19
+First seven months of 1927: reported cases roughly 50% above corresponding 1926 period, deaths nearly twice as numerous. Municipal Contagious Disease Hospital recorded 259 admissions and 30 deaths in Jan–July 1926 versus 467 admissions and 71 deaths in Jan–July 1927 (11.6% and 15.2% respectively). Hospital admissions are a selected population, not citywide case fatality. Citywide table: 1926 morbidity 83.4 and mortality 7.4 per 100,000; 1927 first seven months annualized 126.6 and 12.8; case fatality 8.8% and 10.1%. Not full-year 1927 observations. Bundesen reported severe clinical presentations and no evidence implicating food or milk in the increase. This is a contemporary assessment, not proof that every transmission chain was known. School immunization had operated since 1918; younger pupils were targeted with parental consent. The reported 211,500 injections are cumulative doses, not unique children or fully immunized persons. Historical medical practices are not modern treatment guidance.
+
+## Interstate inspection baseline
+Public Health Reports, June 4 1926, printed p1118, https://stacks.cdc.gov/view/cdc/68295/cdc_68295_DS1.pdf#page=28 ; abstract by Isador W. Mendelsohn of Chicago Municipal Tuberculosis Sanitarium Bulletin vol6 no1 Jan 1926 pp1–5. Contemporary abstract, underlying bulletin not inspected. Reports approximately 300,000 cows, 25,000 farms, 100,000 farm residents across northern Illinois, southern Wisconsin, northwestern Indiana and southwestern Michigan; daily consumption approximately 1.25m quarts; 511 city dealers and about 4,000 delivery vehicles (horse and motor combined). Chicago inspectors traveled by car, monitored sanitation, collected samples for laboratory analysis and sought cooperation from local physicians and health officials. Licensing and exclusion from the city market were enforcement mechanisms. These are early 1926 reported figures, not a 1927 census. No county-level allocations established.
+
+## Transport reconciliation and map
+Browne, Public Roads vol6 no5 p107 table1 and fig1, https://www.carsandracingstuff.com/library/p/publicroads006-05.pdf#page=19 . Indexed table gives exact reported daily cans: 1910 steam 29,400, electric 600, wagon 1,245, total 31,245; 1924 steam 29,904, truck 14,090, total 43,994. Eight gallons per can yields 351,952 gallons (1,407,808 quarts) in 1924, refining pass 18 rounded total. Do not treat the 1926 abstract's 1.25m quarts as a demonstrated decline: coverage, observation dates and receipts versus consumption differ. Browne reports electric milk shipments ended in 1924; 1926 abstract mentions electric carriers, an unresolved discrepancy possibly due to reporting lag or scope. Do not infer passenger interurban closure. Fig1 indexed description includes Kane, DeKalb, Will, Kenosha, Racine, Waukesha, Lake, Porter, La Porte, St Joseph and Berrien counties among others; map labels alone do not prove actual shipment origin or routes. Original map image not inspected.
+Public Health Reports April 3 1931 p804 https://stacks.cdc.gov/view/cdc/68709/cdc_68709_DS1.pdf#page=40 reports over 75% of Chicago milk arrived in bulk tanks by April 1928. This is a container-mode statistic, not truck share; cannot backdate to 1927. 
+
+## Reusable faction and relationship register
+- CHI-HEALTH-01 (extend existing): Bundesen identified as commissioner Oct 7 1927; city inspectors, laboratory and licensing functions documented by 1926 abstract. Exact tenure and inspector roster unresolved.
+- CHI-HEALTH-02 Municipal Contagious Disease Hospital: admissions and outcomes documented above; reporting relationship to health department; address and staff roster unresolved.
+- CHI-HEALTH-03 Chicago Municipal Tuberculosis Sanitarium: publisher of Jan 1926 bulletin; institutional publication relationship to federal Public Health Reports abstract; do not conflate with contagious disease hospital.
+- REG-HEALTH-01 Local physicians and health officials: interstate cooperation described in 1926; no named rural officials or individual agreements verified.
+- FED-HEALTH-01 US Public Health Service: federal dissemination of municipal evidence through Public Health Reports. Annual report FY1927 catalog https://www.govinfo.gov/app/details/SERIALSET-08907_00_00-002-0003-0000 ; underlying report not inspected.
+- Locality profiles: Chicago regulatory and consumer center; northern Illinois, southern Wisconsin, NW Indiana and SW Michigan documented supply regions in 1926 abstract. South Bend remains a research target, not a verified named supplier.
+
+## Timeline
+1918 school immunization program begins; 1924 transport survey and reported end of electric milk carriage; Jan 1926 sanitarium bulletin; June 4 federal abstract; Jan–July 1927 diphtheria increase; Oct 7 commissioner report; Apr 1928 bulk tank benchmark (future context only).
+
+## Fictional overlay
+Human agency: fictional school nurse, physician, laboratory clerk or rural inspector can recognize a discrepancy, coordinate care or establish reliable records. Do not invent supernatural causes for actual disease or implicate real individuals. Proposed experience concepts (not mechanics): The Careful Record; Across Jurisdictions; A Trusted Local Physician. Ordinary professional competence is independent of cards.
+
+## Next priorities
+UIC holdings guide https://researchguides.uic.edu/LHS_special_collections/publichealth lists Chicago Department of Health annual reports 1904–1930, call W2 AI3.2 C5 D4r; catalog only. 1931 report catalog https://books.google.com/books?id=6IjKUvjavigC ; underlying milk tables not inspected. Retrieve 1927 annual report, original 1926 bulletin, local Indiana/Wisconsin health reports, named inspectors and hospitals, county milk data and original map. Verify electric carrier discrepancy and bulk tank adoption during 1927. No new prices or approved mechanics. Full corpus audit remains outstanding.
