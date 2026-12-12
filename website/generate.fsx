@@ -352,7 +352,7 @@ let render route (content: string) =
             " data-aevor-composition=\"cinematic\" data-aevor-preview"
         | Composition.Site ->
             "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""",
-            " data-aevor-composition=\"cinematic\""
+            " data-aevor-composition=\"cinematic\" data-aevor-site"
         | Composition.Editorial -> "", ""
     $"""<!doctype html>
 <html lang="en" data-forma-brand="aevor" data-forma-theme-key="aevor-theme">

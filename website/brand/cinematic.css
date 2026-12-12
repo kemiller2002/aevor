@@ -507,8 +507,8 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
    begins over the scene's dark water (Midnight) or its paper fade (Archive),
    both measured for contrast. */
 @container forma-main (inline-size < 48rem) {
-  [data-aevor-preview] .aevor-scene-hero { grid-template-rows: auto; }
-  [data-aevor-preview] .aevor-scene-hero__media {
+  :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero { grid-template-rows: auto; }
+  :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero__media {
     position: absolute;
     inset: 0 0 auto 0;
     grid-row: auto;
@@ -518,8 +518,8 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
     -webkit-mask-image: none;
     mask-image: none;
   }
-  [data-aevor-preview] .aevor-scene-hero__media::after { background: linear-gradient(0deg, var(--aevor-scrim) 0, color-mix(in srgb, var(--aevor-scrim) 70%, transparent) 22%, transparent 55%) !important; }
-  [data-aevor-preview] .aevor-scene-hero__copy { grid-row: auto; padding-block-start: clamp(11rem, 55vw, 17rem); }
+  :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero__media::after { background: linear-gradient(0deg, var(--aevor-scrim) 0, color-mix(in srgb, var(--aevor-scrim) 70%, transparent) 22%, transparent 55%) !important; }
+  :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero__copy { grid-row: auto; padding-block-start: clamp(11rem, 55vw, 17rem); }
 }
 
 /* The wordmark never breaks; on the narrowest headers it tightens before the
