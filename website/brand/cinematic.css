@@ -21,7 +21,11 @@
   --aevor-scene-copy: clamp(20rem, 42%, 38rem); /* 32–42% copy-safe field */
   --aevor-scene-focus: 68% 45%;             /* focal point of the scene */
   --aevor-scrim: var(--forma-color-surface-primary);
-  --aevor-scrim-strength: 92%;
+  /* Midnight holds the shade under the whole copy column (it ends at the
+     inset edge plus the copy width), so text keeps AA contrast over the
+     brightest part of real art behind it (WEB-FP-006, measured). */
+  --aevor-scrim-strength: 96%;
+  --aevor-copy-end: calc((100% - var(--aevor-inset)) / 2 + var(--aevor-scene-copy) + 1.5rem);
   /* Archive: the scene is a plate beside the reading field with a short
      edge; Midnight: it dissolves into the ink across the copy field. */
   --aevor-scene-inset-start: calc(var(--aevor-scene-copy) + (100% - var(--aevor-inset)) / 2 + 2rem);
@@ -155,13 +159,13 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-forma-theme]) .aevor-scene-hero__media::after {
     background:
-      linear-gradient(90deg, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) 0, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) calc(var(--aevor-scene-copy) * 0.55), color-mix(in srgb, var(--aevor-scrim) 40%, transparent) calc(var(--aevor-scene-copy) + 6%), transparent 70%),
+      linear-gradient(90deg, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) 0, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) var(--aevor-copy-end), color-mix(in srgb, var(--aevor-scrim) 40%, transparent) calc(var(--aevor-copy-end) + 8%), transparent calc(var(--aevor-copy-end) + 20%)),
       linear-gradient(0deg, var(--aevor-scrim) 0, transparent var(--aevor-scene-floor));
   }
 }
 :root[data-forma-theme="dark"] .aevor-scene-hero__media::after {
   background:
-    linear-gradient(90deg, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) 0, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) calc(var(--aevor-scene-copy) * 0.55), color-mix(in srgb, var(--aevor-scrim) 40%, transparent) calc(var(--aevor-scene-copy) + 6%), transparent 70%),
+    linear-gradient(90deg, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) 0, color-mix(in srgb, var(--aevor-scrim) var(--aevor-scrim-strength), transparent) var(--aevor-copy-end), color-mix(in srgb, var(--aevor-scrim) 40%, transparent) calc(var(--aevor-copy-end) + 8%), transparent calc(var(--aevor-copy-end) + 20%)),
     linear-gradient(0deg, var(--aevor-scrim) 0, transparent var(--aevor-scene-floor));
 }
 .aevor-scene-hero__copy {

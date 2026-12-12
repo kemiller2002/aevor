@@ -55,3 +55,7 @@ These record the owner's adoption of the equipment program's recommendations ("D
   - ART-ORIG-010 still applies: get a rights review before commercial release.
   - *Clarifications (owner, 2026-12-05).* Knives and other cutlery count as products under this rule. Devotional pictures and objects displayed in the home of a character of that faith may appear, shown generically and respectfully, like the personal devotional objects in ART-ORIG-017. Altars, sacred settings and ritual objects still need the owner's sign-off.
 
+
+## Amendment: owner decision of 2026-12-12
+
+- ART-ORIG-019 **Owner provenance attestation (OD-WEB-013).** The owner stated on 2026-12-12: "all the images in the repo were created by ai I ran." This is the owner attestation that ART-ORIG-013 names as the alternative to regeneration, and it covers every image with bytes in the repository (186 manifest entries, each marked `provenanceAttestation`). It lifts the unknown-lineage block of ART-ORIG-004/005/013 for those images. It does not approve any of them for publication. Each still needs its own owner approval by exact hash (ART-ORIG-009), and the other rules still apply to it: ART-ORIG-003 (REF-001–051), ART-ORIG-015 (real names, marks and landmarks) and ART-ORIG-016 (objects from real cultures). It does not cover rights review before commercial release (ART-ORIG-010).
