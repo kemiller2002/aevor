@@ -4,7 +4,7 @@
 
 ## What can the owner visit and see now?
 
-Until this branch is merged and the deploy workflow succeeds, https://aevor.kevinmmiller.us/ still shows the `before/` state. Once deployed, the same address shows the `after/` state. The site stays noindex, and no image file is published.
+Until this branch is merged and the deploy workflow succeeds, https://aevor.kevinmmiller.us/ still shows the `before/` state. Once deployed, the same address shows the `art/` state: the refined layout with the first five approved images. The site stays noindex.
 
 ## Fresh captures of the live homepage (WEB-FP-014, first task)
 
@@ -53,12 +53,41 @@ Things deliberately left as they were:
 - **Picture selection:** a scratch page with two synthetic files (not artwork, not committed) confirmed that Chromium and WebKit each download only the narrow file at 390px and only the wide file at 1536px.
 - **Not done:** physical devices and screen readers. All results above come from browser emulation.
 
+## Increment 2: first approved artwork (2026-12-12)
+
+The owner attested that every image in the repository was generated with AI the owner ran (ART-ORIG-019). A private review build, never deployed, showed five candidates in place, and the owner then approved those exact files for publication. They are recorded in `docs/art/approval-register.json`.
+
+| Slot | Original (SHA-256 prefix) | Published web file | Size |
+|---|---|---|---|
+| VP-A01 hero, wide | INC-0049 (`328b8bfb3ef2`) | INC-0049-WB01, cropped to remove generated shop-sign lettering (ART-ORIG-015) | 183 KiB of 500 |
+| VP-A01 hero, phone | same | INC-0049-WB02, skyline and bridge crop | 89 KiB of 250 |
+| VP-A03 Characters | INC-0140 (`c10211b0b578`) | INC-0140-WB01 | 116 KiB of 250 |
+| VP-A04 Adventures | INC-0109 (`59ac6e31b180`) | INC-0109-WB01 | 115 KiB of 250 |
+| VP-A05 The Game | INC-0123 (`39e2d9571e70`) | INC-0123-WB01 | 119 KiB of 250 |
+| VP-A06 World | INC-0018 (`d34bd679f024`) | INC-0018-WB01 | 120 KiB of 250 |
+
+The web files are mechanical derivatives: crop, resize and WebP encoding, with no generative edit. The manifest records each one with its parent and hash, and the build's gate checks those hashes.
+
+Candidates I set aside, on policy grounds:
+- INC-0048: listed under ART-ORIG-016 (an object from a real culture, used as a curio).
+- INC-0133: shows part of the Chicago Theatre sign (ART-ORIG-015).
+
+Measured with the art in place (local build; captures in `art/`):
+
+- **Text contrast over the actual pixels:** I hid each text element, captured what lies behind it, and compared the text colour with every pixel.
+  - The worst case for all hero and gateway text, in both themes at 1536, 1280 and 390 wide, is 5.49:1 (Archive eyebrow).
+  - Gateway descriptions are at least 9.49:1, and titles at least 13.2:1.
+  - The first measurement failed in Midnight on desktop: eyebrow 1.20:1, body 1.49:1, title 2.95:1. The fix holds the Midnight shade at 96% under the whole copy column.
+- **Image downloads (Chromium and WebKit):**
+  - At 390×844 the hero downloads only the phone file (90 KiB). At 1536×1024 it downloads only the wide file (183 KiB).
+  - The four gateway and World images are lazy. Both browsers' look-ahead still fetched them on this short page: about 470 KiB more in total.
+- **Browser acceptance:** 2618/2618 in both Chromium and WebKit.
+- **Geometry:** unchanged from increment 1.
+
 ## Still blocked
 
-- **Artwork (WEB-FP-002–004, 006 on real art):**
-  - 0 of 198 assets are publication approved, and every in-repository candidate has unverified lineage, which `docs/art/production-workflow.md` says blocks approval.
-  - The hero candidate with recorded clean lineage, ENV-0004-V001, exists only in the private archive (`binaryTransferred: false`).
-  - OD-WEB-012's conditions are unmet.
-  - BRAND-0007, 0015, 0016 and 0017 have no candidates yet.
-- **Final art gate (§5 step 5):** open until approved hero and feature art is in place.
+- **Artwork beyond the homepage:** inner pages and the logo still have no approved art.
+- **The VP03 briefs:** BRAND-0007, 0015, 0016 and 0017 were not used.
+- **OD-WEB-012:** its conditions are moot for VP-A04, which now uses INC-0109.
+- **Final art gate (§5 step 5):** needs the owner's review of the deployed page with art.
 - **Licence, final logo and commercial launch:** not authorized.

@@ -41,6 +41,105 @@
       "scope": "Facial appearance, hair, physical characteristics, personality and painterly style approved; clothing refinement outstanding",
       "continuityApproved": false,
       "publicationApproved": false
+    },
+    {
+      "asset": "AEV-ART-INC-0049",
+      "record": "AEV-ART-INC-0049",
+      "type": "publication",
+      "decision": "Approved for publication on the website homepage (VP-A01 hero)",
+      "ownerApproved": true,
+      "date": "2026-12-12",
+      "sha256": "328b8bfb3ef20c7bf83ea800c8a57e4f8874ffa1fbc25af913cdf304cee19ca8",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0049-WB01",
+          "sha256": "ee32a6ae1523d48dbdae910812c79c76150d937ebc036b85cb6df68e22a3fcdb"
+        },
+        {
+          "id": "AEV-ART-INC-0049-WB02",
+          "sha256": "f86226ef499a2552669b0caaadd345b389fefa1090a64ea14d2bca961823565a"
+        }
+      ],
+      "scope": "The original and the listed web derivatives, on the noindex website. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "docs/website/development/checkpoints/vp04/art/",
+      "continuityApproved": false,
+      "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0140",
+      "record": "AEV-ART-INC-0140",
+      "type": "publication",
+      "decision": "Approved for publication on the website homepage (VP-A03 Characters)",
+      "ownerApproved": true,
+      "date": "2026-12-12",
+      "sha256": "c10211b0b57829041f581a0a812ca10785c2511a73350c6fc0110fcc1c91ff7a",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0140-WB01",
+          "sha256": "abe374389eecaabfa1c41c7fba8268e7da133f3ff723867a063cbde4a9143a3c"
+        }
+      ],
+      "scope": "The original and the listed web derivatives, on the noindex website. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "docs/website/development/checkpoints/vp04/art/",
+      "continuityApproved": false,
+      "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0109",
+      "record": "AEV-ART-INC-0109",
+      "type": "publication",
+      "decision": "Approved for publication on the website homepage (VP-A04 Adventures)",
+      "ownerApproved": true,
+      "date": "2026-12-12",
+      "sha256": "59ac6e31b180a37f91b6be51edaf59dbd2e0941d8042451e9d51c3b01cdd879b",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0109-WB01",
+          "sha256": "00124b340191926c434c5dac87a40095ed8394e5ef08df1bbe7f0a0aa19b8886"
+        }
+      ],
+      "scope": "The original and the listed web derivatives, on the noindex website. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "docs/website/development/checkpoints/vp04/art/",
+      "continuityApproved": false,
+      "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0123",
+      "record": "AEV-ART-INC-0123",
+      "type": "publication",
+      "decision": "Approved for publication on the website homepage (VP-A05 The Game)",
+      "ownerApproved": true,
+      "date": "2026-12-12",
+      "sha256": "39e2d9571e708cbd6b59938f49f0b735aa3c9ebcab1b302b76d59eb3883ccb89",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0123-WB01",
+          "sha256": "25b1869541d39a971a58c3d6079e0e996c550fb46197a42565300f8c6234e4ba"
+        }
+      ],
+      "scope": "The original and the listed web derivatives, on the noindex website. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "docs/website/development/checkpoints/vp04/art/",
+      "continuityApproved": false,
+      "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0018",
+      "record": "AEV-ART-INC-0018",
+      "type": "publication",
+      "decision": "Approved for publication on the website homepage (VP-A06 World)",
+      "ownerApproved": true,
+      "date": "2026-12-12",
+      "sha256": "d34bd679f024a875388e3af94a832bcf0da846f616b2e280577a54d159f68ca9",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0018-WB01",
+          "sha256": "1789f23dc36b8ad8722b2897a87dad1f5df2268251a11ce3c162f83f0a14279e"
+        }
+      ],
+      "scope": "The original and the listed web derivatives, on the noindex website. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "docs/website/development/checkpoints/vp04/art/",
+      "continuityApproved": false,
+      "publicationApproved": true
     }
   ]
 }
