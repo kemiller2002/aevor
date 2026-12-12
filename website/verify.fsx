@@ -166,7 +166,9 @@ let siteFailures =
               if html.Contains "data-aevor-fixture" || html.Contains "data-aevor-placeholder" then
                   yield $"{p}: development fixture or placeholder in the deployed site"
               if html.Contains "aevor-preview-notice" || html.Contains "data-aevor-preview" then
-                  yield $"{p}: design preview notice in the deployed site" ]
+                  yield $"{p}: design preview notice in the deployed site"
+              // cinematic.css keys the narrow scene hero to this marker.
+              if not (html.Contains "data-aevor-site") then yield $"{p}: missing the site composition marker" ]
 
 let fixtureFailures =
     if composition = "cinematic" || isPreview || composition = "site" then []
