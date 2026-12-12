@@ -187,6 +187,14 @@
 .aevor-scene-hero__copy .forma-lead { font-size: clamp(1.1rem, 1rem + 0.35vw, 1.3rem); text-wrap: balance; }
 .aevor-scene-hero__title { text-wrap: balance; }
 .aevor-scene-hero__copy .forma-actions { margin-block-start: 1.5rem; }
+/* WEB-FP-008: one deliberate main action. The primary takes the brass accent
+   (Forma action tone, Aevor tokens; 6.39:1 Midnight, 6.9:1 Archive), the
+   secondary stays a restrained outline. */
+.aevor-scene-hero__copy .forma-actions {
+  --forma-tone-action-background: var(--forma-color-accent-primary);
+  --forma-tone-action-text: var(--forma-color-surface-primary);
+  --forma-tone-action-hover: color-mix(in srgb, var(--forma-color-accent-primary) 82%, var(--forma-color-text-primary));
+}
 
 /* Narrow: copy first, then the scene as its own band beneath it. The media
    layer is decorative and holds no focusable content, so moving it does not
@@ -317,7 +325,8 @@
   line-height: 1.2;
   color: var(--aevor-plate-label);
 }
-.aevor-gateway__desc { font-size: 0.95rem; line-height: 1.45; color: var(--aevor-plate-muted); }
+.aevor-gateway__desc { font-size: 1rem; line-height: 1.45; color: var(--aevor-plate-muted); }
+.aevor-gateway__title + .aevor-gateway__desc { margin-block-start: 0.35rem; }
 a.aevor-gateway__link:hover .aevor-gateway__title,
 a.aevor-gateway__link:focus-visible .aevor-gateway__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus-ring, var(--forma-color-accent-primary)); outline-offset: 3px; }
@@ -326,19 +335,9 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
    focal subject is not. */
 .aevor-gateway[data-aevor-subject="characters"] .aevor-gateway__text { justify-self: end; text-align: start; }
 .aevor-gateway[data-aevor-subject="adventures"] .aevor-gateway__link { align-content: end; }
-.aevor-gateway[data-aevor-subject="gameplay"] .aevor-gateway__text { justify-self: end; text-align: end; }
-.aevor-gateway[data-aevor-subject="gameplay"] .aevor-gateway__title::after { display: none; }
-.aevor-gateway[data-aevor-subject="gameplay"] .aevor-gateway__title::before {
-  content: "";
-  display: inline-block;
-  inline-size: 0.32em;
-  aspect-ratio: 1;
-  margin-inline-end: 0.4em;
-  border-block-end: 1.5px solid var(--aevor-plate-label);
-  border-inline-start: 1.5px solid var(--aevor-plate-label);
-  rotate: 45deg;
-  translate: 0 -0.12em;
-}
+/* WEB-FP-009: body copy is start-aligned on every plate, wherever the text
+   block sits, and every plate carries the same forward arrow. */
+.aevor-gateway[data-aevor-subject="gameplay"] .aevor-gateway__text { justify-self: end; text-align: start; }
 
 /* World continuation ------------------------------------------------------ */
 .aevor-continuation {
@@ -369,6 +368,7 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
 
 /* Approved art (artslots.fsx): fills its slot, cropped around the slot's
    focal point. Reserved width/height in the markup prevent layout shift. */
+.aevor-slot-picture { display: contents; }
 .aevor-slot-image {
   position: absolute;
   inset: 0;
@@ -513,13 +513,23 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
     inset: 0 0 auto 0;
     grid-row: auto;
     aspect-ratio: auto;
-    block-size: clamp(15rem, 72vw, 23rem);
+    block-size: clamp(10rem, 50vw, 23rem);
     z-index: -1;
     -webkit-mask-image: none;
     mask-image: none;
   }
-  :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero__media::after { background: linear-gradient(0deg, var(--aevor-scrim) 0, color-mix(in srgb, var(--aevor-scrim) 70%, transparent) 22%, transparent 55%) !important; }
-  :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero__copy { grid-row: auto; padding-block-start: clamp(11rem, 55vw, 17rem); }
+  :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero__media::after { background: linear-gradient(0deg, var(--aevor-scrim) 0, var(--aevor-scrim) 20%, color-mix(in srgb, var(--aevor-scrim) 75%, transparent) 36%, transparent 64%) !important; }
+  :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero__copy { grid-row: auto; padding-block-start: clamp(7.5rem, 38vw, 17rem); }
+  .aevor-scene-hero__copy .forma-eyebrow { text-wrap: balance; }
+}
+
+/* Short phones (320x568 and similar): the scene band yields first, so the
+   headline, lead and main action still meet in the first screen. */
+@media (max-height: 40rem) {
+  @container forma-main (inline-size < 48rem) {
+    :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero__media { block-size: 8rem; }
+    :is([data-aevor-preview], [data-aevor-site]) .aevor-scene-hero__copy { padding-block-start: 5.75rem; }
+  }
 }
 
 /* The wordmark never breaks; on the narrowest headers it tightens before the

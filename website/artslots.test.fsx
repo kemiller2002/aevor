@@ -18,7 +18,8 @@ let manifest =
           "NOBYTES", (Some "publication_approved", None, Some 10, Some 10) ]
 
 let slot asset eager =
-    { Id = "VP-A01"; FixtureLabel = "Fixture label"; Asset = asset; BudgetKiB = 500; Eager = eager }
+    { Id = "VP-A01"; FixtureLabel = "Fixture label"; Asset = asset; BudgetKiB = 500; Eager = eager; NarrowAsset = None; NarrowBudgetKiB = 300 }
+let withNarrow narrow s = { s with NarrowAsset = Some narrow }
 
 let isFixture = function Fixture _ -> true | Art _ -> false
 let cases =
@@ -42,6 +43,17 @@ let cases =
       "approved art wins over a preview scene",
         (let m = markup Scene "./" (resolve repo manifest (slot (Some "APPROVED") true))
          m.Contains "<img" && not (m.Contains "aevor-drawn"))
+      "unapproved narrow crop keeps the whole slot unfilled",
+        isFixture (resolve repo manifest (slot (Some "APPROVED") true |> withNarrow "CANDIDATE"))
+      "over-budget narrow crop keeps the whole slot unfilled",
+        isFixture (resolve repo manifest (slot (Some "APPROVED") true |> withNarrow "HUGE"))
+      "narrow crop without wide art stays unfilled",
+        isFixture (resolve repo manifest (slot None true |> withNarrow "APPROVED"))
+      "approved narrow crop renders one picture with a phone source",
+        (let m = markup Scene "./" (resolve repo manifest (slot (Some "APPROVED") true |> withNarrow "APPROVED"))
+         m.StartsWith "<picture" && m.Contains $"<source media=\"{narrowMedia}\"" && m.Contains "<img" && m.EndsWith "</picture>")
+      "no narrow crop renders a plain image",
+        (markup Scene "./" (resolve repo manifest (slot (Some "APPROVED") true))).StartsWith "<img"
       "tokens are replaced",
         (fill Labelled "./" [ resolve repo manifest (slot None true) ] "a{{slot:VP-A01}}b") = "a<span class=\"aevor-fixture\" data-aevor-fixture=\"VP-A01\">Fixture label</span>b" ]
 
