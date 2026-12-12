@@ -10,6 +10,10 @@ Date: 2026-12-11. Merged in PR #30 as `17bd5c1` (merge commit, includes the PR #
 - Every page is `noindex`. Noindex is not access control: the preview contains only repository content cleared under OD-WEB-009 and no unapproved artwork.
 - **The homepage at https://aevor.kevinmmiller.us/ is unchanged** (editorial composition). Replacing it needs the owner's visual review (OD-WEB-011).
 
+## Update 2026-12-12: the preview is the site
+
+After reviewing the preview, the owner chose to make it the homepage (OD-WEB-011). The cinematic composition is now the deployed site at https://aevor.kevinmmiller.us/ (still `noindex`, no preview notice, branded 404). The `/preview/cinematic/` addresses forward to the same pages on the site. The rest of this record describes the preview as it was on 2026-12-11.
+
 ## Status
 
 | Item | Status |

@@ -92,16 +92,22 @@ let isRelease = Environment.GetEnvironmentVariable "AEVOR_RELEASE" = "true"
 // slot renders: an original CSS-drawn scene (scenes.css) instead of a labelled
 // fixture, so no development label or empty image box reaches a visitor. It
 // carries a visible preview notice and never becomes a release build.
+// Site (OD-WEB-011, 2026-12-12): the owner approved the cinematic composition
+// as the deployed site. It renders like the preview (CSS scenes for unfilled
+// slots, only publication-approved art) without the preview notice, and with
+// the branded 404. Editorial remains buildable but is no longer deployed.
 [<RequireQualifiedAccess>]
 type Composition =
     | Editorial
     | Cinematic
     | Preview
+    | Site
 
 let composition =
     match Environment.GetEnvironmentVariable "AEVOR_COMPOSITION" with
     | "cinematic" -> Composition.Cinematic
     | "preview" -> Composition.Preview
+    | "site" -> Composition.Site
     | null | "" | "editorial" -> Composition.Editorial
     | other -> failwithf "Unknown AEVOR_COMPOSITION: %s" other
 
@@ -109,10 +115,12 @@ let compositionName = function
     | Composition.Editorial -> "editorial"
     | Composition.Cinematic -> "cinematic"
     | Composition.Preview -> "preview"
+    | Composition.Site -> "site"
 
 let isCinematic = composition <> Composition.Editorial
 
-if isCinematic && isRelease then failwith "The cinematic specimen and preview cannot be release builds."
+if (composition = Composition.Cinematic || composition = Composition.Preview) && isRelease then
+    failwith "The cinematic specimen and preview cannot be release builds."
 
 let page path title description section navLabel footerLabel localLabel =
     { Path = path
@@ -322,7 +330,7 @@ let previewNotice root =
 // original CSS-drawn scene (preview) (artslots.fsx).
 let unfilled =
     match composition with
-    | Composition.Preview -> Scene
+    | Composition.Preview | Composition.Site -> Scene
     | _ -> Labelled
 
 let slotResolutions =
@@ -342,6 +350,9 @@ let render route (content: string) =
         | Composition.Preview ->
             "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""",
             " data-aevor-composition=\"cinematic\" data-aevor-preview"
+        | Composition.Site ->
+            "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""",
+            " data-aevor-composition=\"cinematic\""
         | Composition.Editorial -> "", ""
     $"""<!doctype html>
 <html lang="en" data-forma-brand="aevor" data-forma-theme-key="aevor-theme">
@@ -377,7 +388,7 @@ let writeRoute pagesDir distDir route =
     | Fragment file ->
         let specimen = Path.Combine(pagesDir, "cinematic", file)
         match composition with
-        | Composition.Cinematic | Composition.Preview when File.Exists specimen -> File.ReadAllText specimen
+        | Composition.Cinematic | Composition.Preview | Composition.Site when File.Exists specimen -> File.ReadAllText specimen
         | _ -> File.ReadAllText(Path.Combine(pagesDir, file))
     | Markup markup -> markup
     |> render route |> fun html -> File.WriteAllText(target, html)

@@ -30,9 +30,9 @@ let buildInfo = JsonDocument.Parse(File.ReadAllText(Path.Combine(root, "build-in
 let siteBase = buildInfo.GetProperty("siteBase").GetString()
 let isRelease = buildInfo.GetProperty("release").GetBoolean()
 
-// editorial (deployed), cinematic (development specimen, never deployed) or
-// preview (visitable noindex preview nested at preview/cinematic/ inside the
-// deployed editorial build).
+// site (deployed cinematic composition, OD-WEB-011), editorial (previous
+// deployed composition), cinematic (development specimen, never deployed) or
+// preview (visitable noindex preview nested at preview/cinematic/).
 let composition =
     match buildInfo.TryGetProperty "composition" with
     | true, value -> value.GetString()
@@ -155,8 +155,21 @@ let previewFailures =
               if not (html.Contains "class=\"aevor-preview-notice\"") then yield $"{p}: missing the design preview notice"
               if not (html.Contains "data-aevor-preview") then yield $"{p}: missing the preview marker" ]
 
+// The deployed cinematic site (OD-WEB-011) uses the cinematic stylesheet, but
+// like the preview it may never show a fixture or placeholder, and it is the
+// current site, so it never carries the "proposed new look" preview notice.
+let siteFailures =
+    if composition <> "site" then []
+    else
+        [ for p in pages do
+              let html = File.ReadAllText(Path.Combine(root, p))
+              if html.Contains "data-aevor-fixture" || html.Contains "data-aevor-placeholder" then
+                  yield $"{p}: development fixture or placeholder in the deployed site"
+              if html.Contains "aevor-preview-notice" || html.Contains "data-aevor-preview" then
+                  yield $"{p}: design preview notice in the deployed site" ]
+
 let fixtureFailures =
-    if composition = "cinematic" || isPreview then []
+    if composition = "cinematic" || isPreview || composition = "site" then []
     else
         pages
         |> List.filter (fun p ->
@@ -172,7 +185,8 @@ let failures =
       yield! artworkFailures
       yield! referenceFailures
       yield! fixtureFailures
-      yield! previewFailures ]
+      yield! previewFailures
+      yield! siteFailures ]
 
 match failures with
 | [] ->

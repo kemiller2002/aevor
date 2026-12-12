@@ -13,11 +13,12 @@ export const distRoot = fileURLToPath(new URL(`../${buildDir}/`, import.meta.url
 // The site base recorded by the generator (see website/generate.fsx).
 export const buildInfo = JSON.parse(await readFile(new URL(`../${buildDir}/build-info.json`, import.meta.url), "utf8"));
 export const basePath = buildInfo.siteBase;
-// "editorial" (deployed), "cinematic" (VP02 development specimen) or
-// "preview" (the visitable cinematic preview, nested at preview/cinematic/ in
-// the deployed build). The preview shares the cinematic composition's checks.
+// "site" (the deployed cinematic composition, OD-WEB-011), "editorial" (the
+// previous deployed design), "cinematic" (VP02 development specimen) or
+// "preview" (the former nested preview). All but editorial share the cinematic
+// composition's checks.
 export const composition = buildInfo.composition ?? "editorial";
-export const isCinematicComposition = composition === "cinematic" || composition === "preview";
+export const isCinematicComposition = ["cinematic", "preview", "site"].includes(composition);
 
 export const widths = [320, 375, 390, 768, 1024, 1440, 1920];
 export const themes = ["dark", "light"];

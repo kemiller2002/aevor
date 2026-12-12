@@ -18,17 +18,16 @@ bash website/build.sh          # downloads Forma 1.6.0, verifies hashes, compile
 
 To view: serve `website/dist` with any static server, for example `python3 -m http.server -d website/dist`.
 
-## Cinematic design preview (`/preview/cinematic/`)
+## Cinematic composition (deployed site)
 
-`build.sh` also builds the proposed cinematic composition (VP02/VP03) into `dist/preview/cinematic/`, deployed beside the unchanged editorial site at <https://aevor.kevinmmiller.us/preview/cinematic/>. Same generator and routes, `AEVOR_COMPOSITION=preview`:
+The owner made the cinematic composition (VP02/VP03) the deployed site on 2026-12-12 (OD-WEB-011). `build.sh` builds it into `dist/` with `AEVOR_COMPOSITION=site` (the default):
 
 - content from `pages/cinematic/` where present (the home page), otherwise the shared fragments, plus the Adventures pages;
 - `brand/cinematic.css` (composition) and `brand/scenes.css` (original CSS-drawn scenes);
 - unfilled art slots render a CSS scene, never a labelled fixture; an asset assigned in `art-slots.json` renders only when it is `publication_approved` (`artslots.fsx`);
-- every page is `noindex`, opens with a "Design preview" notice and a link back to the current site, and has no 404 of its own;
-- `verify.fsx dist/preview/cinematic` fails on any fixture or placeholder, a missing notice, or a release build.
+- `verify.fsx` fails on any fixture, placeholder or design preview notice.
 
-Noindex is not access control: only publication-eligible content and art may enter the preview. The development specimen (`build-specimen.sh`, `dist-vp02/`, labelled fixtures) is unchanged and never deployed. Replacing the home page with the preview composition needs the owner's visual approval.
+The former preview addresses under `/preview/cinematic/` forward to the same pages on the site. `AEVOR_COMPOSITION=editorial ./build.sh` rebuilds the previous editorial design locally; it is not deployed. Noindex is not access control: only publication-eligible content and art may be built. The development specimen (`build-specimen.sh`, `dist-vp02/`, labelled fixtures) is unchanged and never deployed.
 
 ## Browser tests and screenshots
 
