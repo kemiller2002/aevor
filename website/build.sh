@@ -28,17 +28,37 @@ cp brand/identity.css dist/assets/brand/identity.css
 
 mkdir -p dist/assets/fonts
 cp fonts/*.woff2 fonts/fonts.css fonts/OFL-*.txt dist/assets/fonts/
-dotnet fsi generate.fsx pages dist
+# OD-WEB-011 (2026-12-12): the cinematic composition is the deployed site.
+# Unfilled art slots render original CSS scenes; only publication-approved art
+# can appear (artslots.fsx, verify.fsx). AEVOR_COMPOSITION=editorial rebuilds
+# the previous design locally.
+cp brand/cinematic.css brand/scenes.css dist/assets/brand/
+AEVOR_COMPOSITION="${AEVOR_COMPOSITION:-site}" dotnet fsi generate.fsx pages dist
 touch dist/.nojekyll
 dotnet fsi verify.fsx
 
-# Visitable cinematic design preview (noindex), deployed at preview/cinematic/
-# beside the unchanged editorial site. Same content and stylesheet as the
-# specimen; unfilled art slots render original CSS scenes, never fixtures, and
-# only publication-approved art can appear (artslots.fsx, verify.fsx).
-preview=dist/preview/cinematic
-mkdir -p "$preview"
-cp -R dist/assets "$preview/"
-cp brand/cinematic.css brand/scenes.css "$preview/assets/brand/"
-AEVOR_COMPOSITION=preview dotnet fsi generate.fsx pages "$preview"
-dotnet fsi verify.fsx "$preview"
+# The design preview became the site. Every page it had forwards to the same
+# page on the site, so links shared during the preview keep working.
+redirect() { # $1: route path ("" for home), e.g. "world/chicago/"
+  local dir="dist/preview/cinematic/$1" up="../../" part
+  for part in ${1//\// }; do up="../$up"; done
+  mkdir -p "$dir"
+  cat > "$dir/index.html" <<HTML
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=$up$1">
+<link rel="canonical" href="$up$1">
+<title>Aevor</title>
+</head>
+<body>
+<main><p>The design preview is now the Aevor website. <a href="$up$1">Continue to this page on the site</a>.</p></main>
+</body>
+</html>
+HTML
+}
+grep -o '"path": "[^"]*"' dist/build-info.json | cut -d'"' -f4 | sort -u | grep -v '^404/$' \
+  | while read -r route; do redirect "$route"; done

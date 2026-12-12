@@ -77,23 +77,15 @@ jobs:
         env:
           BROWSER: ${{ matrix.browser }}
         run: node browser-acceptance.mjs
-      # The cinematic design preview is part of the deployed artifact
-      # (dist/preview/cinematic/), so its acceptance gates deployment too.
-      - name: Design preview acceptance (${{ matrix.browser }})
+      # The deployed site is the cinematic composition (OD-WEB-011); record its
+      # layout across the viewport matrix.
+      - name: Site captures (${{ matrix.browser }})
         if: always()
         working-directory: website/tests
         env:
           BROWSER: ${{ matrix.browser }}
-          AEVOR_DIST: dist/preview/cinematic
-        run: node browser-acceptance.mjs
-      - name: Design preview captures (${{ matrix.browser }})
-        if: always()
-        working-directory: website/tests
-        env:
-          BROWSER: ${{ matrix.browser }}
-          AEVOR_DIST: dist/preview/cinematic
           VIEWPORTS: 1536x1024,1440x900,1024x768,768x1024,430x932,390x844,375x667,320x568,844x390
-        run: node vp02-capture.mjs preview home adventures/ characters/ world/
+        run: node vp02-capture.mjs site home adventures/ characters/ world/
       - name: Screenshots (${{ matrix.browser }})
         if: always()
         working-directory: website/tests
