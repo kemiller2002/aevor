@@ -54,3 +54,7 @@ Governed by `red-team-review-and-vp02-execution-baseline.md` and the cinematic m
 | S2 Art-integrated candidate | In progress: art slot contract implemented (`art-slots.json`, `artslots.fsx`, checked by `artslots.test.fsx`); Adventures placeholder added. Art itself is blocked: 0 of 198 assets publication approved (OD-WEB-006), and no asset has been assigned to a slot. |
 | S3 Noindex replacement | Blocked on S2 art and owner review of the art-integrated candidate |
 | S4 Commercial release | Not authorized |
+
+## Front page refinement (2026-12-12)
+
+OD-WEB-011 makes the cinematic composition the homepage (site build default, noindex). Latest verified deploy run 48972234408 succeeded at 12:23 UTC. Prior VP03 screenshot evidence predates the root switch and contrast fix. See [front-page-art-direction-and-refinement-requirements.md](../front-page-art-direction-and-refinement-requirements.md) for 15 targeted WEB-FP requirements and execution order. Retain the successful geometry and Forma 1.6.0 nav; critical path is original hero and feature art, responsive image delivery, integrated scene/copy, gateway hierarchy and mobile editorial polish. First task: fresh root captures. Zero of 198 manifest assets publication-approved at review; all five slot assignments null. Individual approvals and commercial release remain separate. Do not restart VP02 or expand scope to motion.
