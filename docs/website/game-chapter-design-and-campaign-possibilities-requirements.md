@@ -92,3 +92,7 @@ GCD04: Campaign possibility pitches and genuine resource links; GM companion.
 GCD05: Actual editorial/visual acceptance and experienced-reader evaluation.
 
 Independent page design and source-grounded conceptual explanations may proceed immediately. A coherent reviewed rules snapshot is still required for numeric playable builds and actual cards. No broad new design system, equipment simulation, reputation engine or campaign software is authorized. These 42 supplemental requirements record proposed design and implementation work only.
+
+## 9. Extended campaign and publishing companion
+
+Apply [campaign-continuity-exploration-and-publishing-requirements.md](campaign-continuity-exploration-and-publishing-requirements.md) for mortality/succession, exploration, group objectives, preparation, publishing, Library, historical integration and complete worked cases. Use existing shared example registry and compatible source/version contracts. CCP01–08 extend, not replace, ED/TU/GCD.
