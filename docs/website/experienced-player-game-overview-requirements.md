@@ -1,5 +1,8 @@
 # Aevor: experienced-player game overview requirements
 
+> **Current delivery scope (2026-12-13):** Follow [the descriptive website baseline](experienced-gamer-descriptive-website-baseline.md) for immediate sequencing and acceptance. This document remains a reference, but full playable materials and broader publishing work are not prerequisites to the descriptive site.
+
+
 2026-12-13. Owner direction: describe the game for people who have played RPGs before; do not teach them how to roll dice or take actions. Proposed content and information architecture baseline; no finalized rules or website implementation implied. Complements WEB-PX, WEB-COPY, WEB-ADV and WEB-FP. For /play/ primary content, this direction supersedes the earlier novice-first learning-guide presentation, not the requirement for a separate worked example or optional beginner help.
 
 ## 1. Audience and product proposition
