@@ -74,3 +74,7 @@ Apply [experienced-player-system-depth-and-materials-requirements.md](../experie
 ## Experienced-player journeys and tabletop usability (2026-12-13)
 
 Apply [experienced-player-journeys-and-tabletop-usability-contract.md](../experienced-player-journeys-and-tabletop-usability-contract.md) (44 WEB-TU requirements; TU01–06) alongside ED01–08. Prioritize actual overview, field dictionary and blank Letter/A4 layouts, canonical card anatomy and consistent examples. Preserve approved section-boundary-only Agency trading; reconcile old novice-first primary guide and provisional character concepts. Require compatibility manifest, physical usability evidence, experienced-player and GM cold-start review; do not invent mechanics or block independent eligible design work.
+
+## Game chapter designs and contextual campaign play (2026-12-13)
+
+Apply [game-chapter-design-and-campaign-possibilities-requirements.md](../game-chapter-design-and-campaign-possibilities-requirements.md) (42 WEB-GCD requirements; GCD01–05) alongside ED/TU. Design distinct chapter compositions, equipment/access exhibits, social and evidence cases, cooperation and specialization examples, and campaign possibility pitches. Reconcile routes and approved historical sources, use the shared example registry, keep reputation networks exploratory and exact attribute contribution unresolved. Start GCD01 alongside ED01/TU01–03; no new gameplay mechanics or release authorization.

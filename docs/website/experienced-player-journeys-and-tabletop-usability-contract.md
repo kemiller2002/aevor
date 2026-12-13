@@ -82,3 +82,7 @@ Sources additionally reviewed: design/competency-catalog-and-development-depth.m
 | TU06 | GM and experienced-player review, integrated starter compatibility manifest | Actual review results, defect fixes, eligible print/download outputs |
 
 TU01–03 supplement ED01–02 and may proceed concurrently with mechanics reconciliation. TU04–06 apply across ED03–08. Prefer the smallest working web/print increment and avoid introducing redundant frameworks. All 44 requirements are supplemental implementation/validation details. No new game rules, visual specimens, tests, artwork approvals or deployment are claimed.
+
+## 9. Chapter design and contextual play companion
+
+Apply [game-chapter-design-and-campaign-possibilities-requirements.md](game-chapter-design-and-campaign-possibilities-requirements.md) for distinct individual chapter compositions, equipment/access, social and investigative choices, cooperation, specialization, campaign variety and actual editorial acceptance. Reuse the existing example registry and rules compatibility requirements.
