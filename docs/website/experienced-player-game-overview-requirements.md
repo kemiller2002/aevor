@@ -69,3 +69,7 @@ EG03: Extend progression, magic and campaign explanations from approved sources.
 EG04: Connect actual playable encounter and starter materials when compatible, independently tested and eligible. Do not block EG01 on full release.
 
 The goal is to let a veteran roleplayer decide whether Aevor offers a game they want to run or play, not to teach them the universal basics of tabletop roleplaying.
+
+## Required expansion companion
+
+Apply [experienced-player-system-depth-and-materials-requirements.md](experienced-player-system-depth-and-materials-requirements.md) for concrete life-history, Resolve, cards, magic, encounter, campaign, GM and integrated materials examples and acceptance. Use ED01–08 to coordinate implementation with this specification and existing domain requirements; preserve source/version and approval boundaries.

@@ -101,3 +101,7 @@ CS04: optional advancement, campaign and magic continuation; validate coexistenc
 CS05: optional digital editing and integration with Aevor Virtual after domain schema and mechanics stabilize. No duplicate rules implementation.
 
 Open decisions: exact attributes and action rating scale; skill list and density; specialization effects; injury and recovery specifics; card eligibility and limits; starting Resolve/awards/prices; final logo; page design approval and chosen test snapshot. These do not block blank geometry or field-model design. They do block claiming final usable pregenerated character builds. This document proposes design requirements only; no PDF, actual visual specimen, printed sheet or rules change has been produced.
+
+## Required expansion companion
+
+Apply [experienced-player-system-depth-and-materials-requirements.md](experienced-player-system-depth-and-materials-requirements.md) for concrete life-history, Resolve, cards, magic, encounter, campaign, GM and integrated materials examples and acceptance. Use ED01–08 to coordinate implementation with this specification and existing domain requirements; preserve source/version and approval boundaries.
