@@ -70,3 +70,7 @@ Owner direction: address people who have played RPGs before; do not teach basic 
 ## Experienced-player system depth and material family (2026-12-13)
 
 Apply [experienced-player-system-depth-and-materials-requirements.md](../experienced-player-system-depth-and-materials-requirements.md) (38 WEB-DEPTH requirements; ED01–08). Start ED01 with experienced overview, contrasting life-history examples and blank sheet variants; ED02 delivers compatible filled example and actual World/Agency faces/backs using existing canonical card pipeline. Continue Resolve/advancement, magic, worked encounters, campaign history and GM materials; integrate only one compatible snapshot in playable starter. Do not block blank layout and explanatory work on final rules, or publish unreviewed numerical builds. Existing WEB-ADV, WEB-CARD-GEN, WEB-COMBAT, WEB-GM, WEB-START and publication gates remain.
+
+## Experienced-player journeys and tabletop usability (2026-12-13)
+
+Apply [experienced-player-journeys-and-tabletop-usability-contract.md](../experienced-player-journeys-and-tabletop-usability-contract.md) (44 WEB-TU requirements; TU01–06) alongside ED01–08. Prioritize actual overview, field dictionary and blank Letter/A4 layouts, canonical card anatomy and consistent examples. Preserve approved section-boundary-only Agency trading; reconcile old novice-first primary guide and provisional character concepts. Require compatibility manifest, physical usability evidence, experienced-player and GM cold-start review; do not invent mechanics or block independent eligible design work.

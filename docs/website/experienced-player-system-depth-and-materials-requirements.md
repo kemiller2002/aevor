@@ -88,3 +88,7 @@ Use an explicit evidence/status label on examples: approved foundation, research
 ED01 and card visual work may proceed without final numerical mechanics; selection of a compatible test snapshot is the first dependency for populated playable specimens. Prioritize actual web and print outputs, not additional broad requirements. Work on independent editorial content and approved artwork while mechanics are resolved. No requirement here authorizes commercial release, final mechanical decisions, new artwork approval or the introduction of a new framework.
 
 Recorded 38 traceable supplemental requirements. No website, printable artifact, rule implementation or human testing produced by this document.
+
+## 11. Detailed usability and coherence companion
+
+Apply [experienced-player-journeys-and-tabletop-usability-contract.md](experienced-player-journeys-and-tabletop-usability-contract.md) for editorial journeys, field dictionary, physical sheet/card proofs, section-boundary trading, coherent decision examples, compatibility and acceptance evidence. TU01–06 supplement ED01–08; existing domain-specific requirements remain governing. No new mechanics or release authorization.
