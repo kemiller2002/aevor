@@ -4,6 +4,8 @@
 // opening ~839 at 1536x1024; visual-conformance contract §2).
 // Usage: AEVOR_DIST=dist-vp02 node vp02-capture.mjs <label> [route ...]
 // Env: BROWSER, VIEWPORTS (e.g. "1536x1024,390x844"), SCALE.
+// ORIGIN=https://host: capture a deployed site instead of the local build
+// (WEB-FP-014); its build-info.json is recorded with the results.
 // OVERLAY=<css file>: flexibility proof. The served cinematic.css gets this
 // development-only file appended through Playwright routing; the HTML is not
 // touched, and each result records the SHA-256 of the HTML actually served.
@@ -45,6 +47,8 @@ const measure = () => {
     h1Lines: lines,
     primaryAction: primary,
     primaryActionInFirstView: primary ? primary.bottom <= innerHeight : null,
+    secondaryAction: box("main .forma-actions .forma-button + .forma-button"),
+    firstGatewayTopInFirstView: (() => { const g = document.querySelector(".aevor-gateway"); return g ? g.getBoundingClientRect().top + scrollY < innerHeight : null; })(),
     gateways: box(".aevor-gateways__list"),
     gatewayItems: [...document.querySelectorAll(".aevor-gateway")].map((el) => { const r = el.getBoundingClientRect(); return { top: Math.round(r.top + scrollY), left: Math.round(r.left), width: Math.round(r.width), height: Math.round(r.height) }; }),
     gatewayWidthShare: (() => { const g = document.querySelector(".aevor-gateways__list"); return g ? Math.round((g.getBoundingClientRect().width / innerWidth) * 1000) / 10 : null; })(),
@@ -73,15 +77,16 @@ const capture = (browser, origin) => async ({ route, theme, width, height }) => 
 
 const main = async () => {
   await mkdir(outDir, { recursive: true });
-  const server = await startServer();
+  const server = process.env.ORIGIN ? { origin: process.env.ORIGIN, close: async () => {} } : await startServer();
+  const buildInfo = process.env.ORIGIN ? await (await fetch(`${process.env.ORIGIN}/build-info.json`)).json() : null;
   const browser = await playwright[browserName].launch();
   const jobs = routes.flatMap((route) => themes.flatMap((theme) => viewports.map((v) => ({ route, theme, ...v }))));
   const results = await jobs.reduce(async (accP, job) => [...(await accP), await capture(browser, server.origin)(job)], Promise.resolve([]));
   await browser.close();
   await server.close();
-  await writeFile(`${outDir}geometry.json`, JSON.stringify({ browser: browserName, label, results }, null, 2));
+  await writeFile(`${outDir}geometry.json`, JSON.stringify({ browser: browserName, label, origin: process.env.ORIGIN ?? "local", capturedAt: new Date().toISOString(), buildInfo, results }, null, 2));
   results.forEach(({ route, theme, width, height, geometry: g }) =>
-    console.log(`${route || "home"} ${theme} ${width}x${height}: mast ${g.masthead?.height} hero ${g.hero ? `${g.hero.top}-${g.hero.bottom} (${g.hero.height})` : "-"} h1 ${g.h1?.top} (${g.h1Lines} lines) cta ${g.primaryAction?.bottom ?? "-"}${g.primaryActionInFirstView === false ? " BELOW" : ""} gw ${g.gateways ? `${g.gateways.top}-${g.gateways.bottom} ${g.gatewayWidthShare}%` : "-"} world ${g.continuation?.top ?? "-"} overflow ${g.overflow}`));
+    console.log(`${route || "home"} ${theme} ${width}x${height}: mast ${g.masthead?.height} hero ${g.hero ? `${g.hero.top}-${g.hero.bottom} (${g.hero.height})` : "-"} h1 ${g.h1?.top} (${g.h1Lines} lines) cta ${g.primaryAction?.bottom ?? "-"}${g.primaryActionInFirstView === false ? " BELOW" : ""} cta2 ${g.secondaryAction?.bottom ?? "-"} gw1InView ${g.firstGatewayTopInFirstView} gw ${g.gateways ? `${g.gateways.top}-${g.gateways.bottom} ${g.gatewayWidthShare}%` : "-"} world ${g.continuation?.top ?? "-"} overflow ${g.overflow}`));
 };
 
 await main();

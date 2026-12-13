@@ -1,0 +1,1189 @@
+{
+  "browser": "chromium",
+  "label": "vp04-live",
+  "origin": "https://aevor.kevinmmiller.us",
+  "capturedAt": "2026-12-12T17:05:22.250Z",
+  "buildInfo": {
+    "composition": "site",
+    "footerNavigation": [
+      {
+        "label": "Home",
+        "path": ""
+      },
+      {
+        "label": "The World",
+        "path": "world/"
+      },
+      {
+        "label": "The Game",
+        "path": "play/"
+      },
+      {
+        "label": "Characters",
+        "path": "characters/"
+      },
+      {
+        "label": "Adventures",
+        "path": "adventures/"
+      },
+      {
+        "label": "About Aevor",
+        "path": "about/"
+      }
+    ],
+    "forma": "1.6.0",
+    "generatedBy": "website/generate.fsx",
+    "navigation": [
+      {
+        "label": "Home",
+        "path": ""
+      },
+      {
+        "label": "The World",
+        "path": "world/"
+      },
+      {
+        "label": "The Game",
+        "path": "play/"
+      },
+      {
+        "label": "Characters",
+        "path": "characters/"
+      },
+      {
+        "label": "Adventures",
+        "path": "adventures/"
+      },
+      {
+        "label": "About",
+        "path": "about/"
+      }
+    ],
+    "release": false,
+    "routes": [
+      {
+        "footerLabel": "Home",
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": "Home",
+        "output": "index.html",
+        "path": "",
+        "section": "",
+        "title": "Aevor | The world is stranger than you know"
+      },
+      {
+        "footerLabel": "The World",
+        "indexable": false,
+        "localLabel": "World atlas",
+        "navigationLabel": "The World",
+        "output": "world/index.html",
+        "path": "world/",
+        "section": "world/",
+        "title": "Discover the world | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": "Chicago, 1927",
+        "navigationLabel": null,
+        "output": "world/chicago/index.html",
+        "path": "world/chicago/",
+        "section": "world/",
+        "title": "Chicago, 1927 | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": "Hidden knowledge",
+        "navigationLabel": null,
+        "output": "world/hidden-knowledge/index.html",
+        "path": "world/hidden-knowledge/",
+        "section": "world/",
+        "title": "Hidden knowledge | Aevor"
+      },
+      {
+        "footerLabel": "The Game",
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": "The Game",
+        "output": "play/index.html",
+        "path": "play/",
+        "section": "play/",
+        "title": "Explore the game | Aevor"
+      },
+      {
+        "footerLabel": "Characters",
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": "Characters",
+        "output": "characters/index.html",
+        "path": "characters/",
+        "section": "characters/",
+        "title": "Meet the characters | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": null,
+        "output": "characters/eleanor-voss/index.html",
+        "path": "characters/eleanor-voss/",
+        "section": "characters/",
+        "title": "Eleanor Voss | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": null,
+        "output": "characters/jack-mercer/index.html",
+        "path": "characters/jack-mercer/",
+        "section": "characters/",
+        "title": "Jack Mercer | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": null,
+        "output": "characters/isaiah-brooks/index.html",
+        "path": "characters/isaiah-brooks/",
+        "section": "characters/",
+        "title": "Isaiah Brooks | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": null,
+        "output": "characters/isabel-reyes/index.html",
+        "path": "characters/isabel-reyes/",
+        "section": "characters/",
+        "title": "Isabel Reyes | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": null,
+        "output": "characters/lillian-chen/index.html",
+        "path": "characters/lillian-chen/",
+        "section": "characters/",
+        "title": "Dr. Lillian Chen | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": null,
+        "output": "characters/edmund-hale/index.html",
+        "path": "characters/edmund-hale/",
+        "section": "characters/",
+        "title": "Professor Edmund Hale | Aevor"
+      },
+      {
+        "footerLabel": "Adventures",
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": "Adventures",
+        "output": "adventures/index.html",
+        "path": "adventures/",
+        "section": "adventures/",
+        "title": "Adventures | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": null,
+        "output": "adventures/the-warehouse-that-remembered/index.html",
+        "path": "adventures/the-warehouse-that-remembered/",
+        "section": "adventures/",
+        "title": "The Warehouse That Remembered | Aevor"
+      },
+      {
+        "footerLabel": "About Aevor",
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": "About",
+        "output": "about/index.html",
+        "path": "about/",
+        "section": "about/",
+        "title": "About Aevor | Aevor"
+      },
+      {
+        "footerLabel": null,
+        "indexable": false,
+        "localLabel": null,
+        "navigationLabel": null,
+        "output": "404.html",
+        "path": "404/",
+        "section": null,
+        "title": "Page not found | Aevor"
+      }
+    ],
+    "siteBase": "/"
+  },
+  "results": [
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 1536,
+      "height": 1024,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1536,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 516,
+          "left": 0,
+          "width": 1536,
+          "height": 447
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 516,
+          "left": 109,
+          "width": 1317,
+          "height": 447
+        },
+        "h1": {
+          "top": 140,
+          "bottom": 257,
+          "left": 109,
+          "width": 553,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 421,
+          "bottom": 473,
+          "left": 109,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "secondaryAction": {
+          "top": 421,
+          "bottom": 473,
+          "left": 352,
+          "width": 201,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": true,
+        "gateways": {
+          "top": 557,
+          "bottom": 810,
+          "left": 77,
+          "width": 1382,
+          "height": 253
+        },
+        "gatewayItems": [
+          {
+            "top": 557,
+            "left": 77,
+            "width": 443,
+            "height": 253
+          },
+          {
+            "top": 557,
+            "left": 546,
+            "width": 443,
+            "height": 253
+          },
+          {
+            "top": 557,
+            "left": 1016,
+            "width": 443,
+            "height": 253
+          }
+        ],
+        "gatewayWidthShare": 90,
+        "continuation": {
+          "top": 850,
+          "bottom": 1026,
+          "left": 109,
+          "width": 1317,
+          "height": 176
+        },
+        "documentHeight": 2267
+      }
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1440,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 485,
+          "left": 0,
+          "width": 1440,
+          "height": 416
+        },
+        "heroCopy": {
+          "top": 72,
+          "bottom": 482,
+          "left": 58,
+          "width": 1325,
+          "height": 410
+        },
+        "h1": {
+          "top": 140,
+          "bottom": 257,
+          "left": 58,
+          "width": 556,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 390,
+          "bottom": 442,
+          "left": 58,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "secondaryAction": {
+          "top": 390,
+          "bottom": 442,
+          "left": 300,
+          "width": 201,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": true,
+        "gateways": {
+          "top": 526,
+          "bottom": 776,
+          "left": 58,
+          "width": 1325,
+          "height": 250
+        },
+        "gatewayItems": [
+          {
+            "top": 526,
+            "left": 58,
+            "width": 425,
+            "height": 250
+          },
+          {
+            "top": 526,
+            "left": 508,
+            "width": 425,
+            "height": 250
+          },
+          {
+            "top": 526,
+            "left": 958,
+            "width": 425,
+            "height": 250
+          }
+        ],
+        "gatewayWidthShare": 92,
+        "continuation": {
+          "top": 816,
+          "bottom": 992,
+          "left": 58,
+          "width": 1325,
+          "height": 176
+        },
+        "documentHeight": 2217
+      }
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 390,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 690,
+          "left": 0,
+          "width": 390,
+          "height": 621
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 690,
+          "left": 16,
+          "width": 358,
+          "height": 621
+        },
+        "h1": {
+          "top": 311,
+          "bottom": 388,
+          "left": 16,
+          "width": 358,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 566,
+          "bottom": 618,
+          "left": 16,
+          "width": 358,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "secondaryAction": {
+          "top": 630,
+          "bottom": 682,
+          "left": 16,
+          "width": 358,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": true,
+        "gateways": {
+          "top": 718,
+          "bottom": 1470,
+          "left": 16,
+          "width": 358,
+          "height": 752
+        },
+        "gatewayItems": [
+          {
+            "top": 718,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          },
+          {
+            "top": 974,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          },
+          {
+            "top": 1230,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          }
+        ],
+        "gatewayWidthShare": 91.8,
+        "continuation": {
+          "top": 1498,
+          "bottom": 1914,
+          "left": 16,
+          "width": 358,
+          "height": 416
+        },
+        "documentHeight": 3759
+      }
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 320,
+      "height": 568,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 320,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 676,
+          "left": 0,
+          "width": 320,
+          "height": 607
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 676,
+          "left": 16,
+          "width": 288,
+          "height": 607
+        },
+        "h1": {
+          "top": 273,
+          "bottom": 349,
+          "left": 16,
+          "width": 288,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 552,
+          "bottom": 604,
+          "left": 16,
+          "width": 288,
+          "height": 52
+        },
+        "primaryActionInFirstView": false,
+        "secondaryAction": {
+          "top": 616,
+          "bottom": 668,
+          "left": 16,
+          "width": 288,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": false,
+        "gateways": {
+          "top": 704,
+          "bottom": 1456,
+          "left": 16,
+          "width": 288,
+          "height": 752
+        },
+        "gatewayItems": [
+          {
+            "top": 704,
+            "left": 16,
+            "width": 288,
+            "height": 240
+          },
+          {
+            "top": 960,
+            "left": 16,
+            "width": 288,
+            "height": 240
+          },
+          {
+            "top": 1216,
+            "left": 16,
+            "width": 288,
+            "height": 240
+          }
+        ],
+        "gatewayWidthShare": 90,
+        "continuation": {
+          "top": 1484,
+          "bottom": 1900,
+          "left": 16,
+          "width": 288,
+          "height": 416
+        },
+        "documentHeight": 3919
+      }
+    },
+    {
+      "route": "",
+      "theme": "dark",
+      "width": 430,
+      "height": 932,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 430,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 712,
+          "left": 0,
+          "width": 430,
+          "height": 643
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 712,
+          "left": 17,
+          "width": 396,
+          "height": 643
+        },
+        "h1": {
+          "top": 333,
+          "bottom": 410,
+          "left": 17,
+          "width": 396,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 588,
+          "bottom": 640,
+          "left": 17,
+          "width": 396,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "secondaryAction": {
+          "top": 652,
+          "bottom": 704,
+          "left": 17,
+          "width": 396,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": true,
+        "gateways": {
+          "top": 740,
+          "bottom": 1492,
+          "left": 17,
+          "width": 396,
+          "height": 752
+        },
+        "gatewayItems": [
+          {
+            "top": 740,
+            "left": 17,
+            "width": 396,
+            "height": 240
+          },
+          {
+            "top": 996,
+            "left": 17,
+            "width": 396,
+            "height": 240
+          },
+          {
+            "top": 1252,
+            "left": 17,
+            "width": 396,
+            "height": 240
+          }
+        ],
+        "gatewayWidthShare": 92,
+        "continuation": {
+          "top": 1520,
+          "bottom": 1912,
+          "left": 17,
+          "width": 396,
+          "height": 392
+        },
+        "documentHeight": 3683
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 1536,
+      "height": 1024,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1536,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 516,
+          "left": 0,
+          "width": 1536,
+          "height": 447
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 516,
+          "left": 109,
+          "width": 1317,
+          "height": 447
+        },
+        "h1": {
+          "top": 140,
+          "bottom": 257,
+          "left": 109,
+          "width": 553,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 421,
+          "bottom": 473,
+          "left": 109,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "secondaryAction": {
+          "top": 421,
+          "bottom": 473,
+          "left": 352,
+          "width": 201,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": true,
+        "gateways": {
+          "top": 557,
+          "bottom": 810,
+          "left": 77,
+          "width": 1382,
+          "height": 253
+        },
+        "gatewayItems": [
+          {
+            "top": 557,
+            "left": 77,
+            "width": 443,
+            "height": 253
+          },
+          {
+            "top": 557,
+            "left": 546,
+            "width": 443,
+            "height": 253
+          },
+          {
+            "top": 557,
+            "left": 1016,
+            "width": 443,
+            "height": 253
+          }
+        ],
+        "gatewayWidthShare": 90,
+        "continuation": {
+          "top": 850,
+          "bottom": 1026,
+          "left": 109,
+          "width": 1317,
+          "height": 176
+        },
+        "documentHeight": 2267
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 1440,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 485,
+          "left": 0,
+          "width": 1440,
+          "height": 416
+        },
+        "heroCopy": {
+          "top": 72,
+          "bottom": 482,
+          "left": 58,
+          "width": 1325,
+          "height": 410
+        },
+        "h1": {
+          "top": 140,
+          "bottom": 257,
+          "left": 58,
+          "width": 556,
+          "height": 117
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 390,
+          "bottom": 442,
+          "left": 58,
+          "width": 230,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "secondaryAction": {
+          "top": 390,
+          "bottom": 442,
+          "left": 300,
+          "width": 201,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": true,
+        "gateways": {
+          "top": 526,
+          "bottom": 776,
+          "left": 58,
+          "width": 1325,
+          "height": 250
+        },
+        "gatewayItems": [
+          {
+            "top": 526,
+            "left": 58,
+            "width": 425,
+            "height": 250
+          },
+          {
+            "top": 526,
+            "left": 508,
+            "width": 425,
+            "height": 250
+          },
+          {
+            "top": 526,
+            "left": 958,
+            "width": 425,
+            "height": 250
+          }
+        ],
+        "gatewayWidthShare": 92,
+        "continuation": {
+          "top": 816,
+          "bottom": 992,
+          "left": 58,
+          "width": 1325,
+          "height": 176
+        },
+        "documentHeight": 2217
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 390,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 690,
+          "left": 0,
+          "width": 390,
+          "height": 621
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 690,
+          "left": 16,
+          "width": 358,
+          "height": 621
+        },
+        "h1": {
+          "top": 311,
+          "bottom": 388,
+          "left": 16,
+          "width": 358,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 566,
+          "bottom": 618,
+          "left": 16,
+          "width": 358,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "secondaryAction": {
+          "top": 630,
+          "bottom": 682,
+          "left": 16,
+          "width": 358,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": true,
+        "gateways": {
+          "top": 718,
+          "bottom": 1470,
+          "left": 16,
+          "width": 358,
+          "height": 752
+        },
+        "gatewayItems": [
+          {
+            "top": 718,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          },
+          {
+            "top": 974,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          },
+          {
+            "top": 1230,
+            "left": 16,
+            "width": 358,
+            "height": 240
+          }
+        ],
+        "gatewayWidthShare": 91.8,
+        "continuation": {
+          "top": 1498,
+          "bottom": 1914,
+          "left": 16,
+          "width": 358,
+          "height": 416
+        },
+        "documentHeight": 3759
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 320,
+      "height": 568,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 320,
+          "height": 568
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 320,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 676,
+          "left": 0,
+          "width": 320,
+          "height": 607
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 676,
+          "left": 16,
+          "width": 288,
+          "height": 607
+        },
+        "h1": {
+          "top": 273,
+          "bottom": 349,
+          "left": 16,
+          "width": 288,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 552,
+          "bottom": 604,
+          "left": 16,
+          "width": 288,
+          "height": 52
+        },
+        "primaryActionInFirstView": false,
+        "secondaryAction": {
+          "top": 616,
+          "bottom": 668,
+          "left": 16,
+          "width": 288,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": false,
+        "gateways": {
+          "top": 704,
+          "bottom": 1456,
+          "left": 16,
+          "width": 288,
+          "height": 752
+        },
+        "gatewayItems": [
+          {
+            "top": 704,
+            "left": 16,
+            "width": 288,
+            "height": 240
+          },
+          {
+            "top": 960,
+            "left": 16,
+            "width": 288,
+            "height": 240
+          },
+          {
+            "top": 1216,
+            "left": 16,
+            "width": 288,
+            "height": 240
+          }
+        ],
+        "gatewayWidthShare": 90,
+        "continuation": {
+          "top": 1484,
+          "bottom": 1900,
+          "left": 16,
+          "width": 288,
+          "height": 416
+        },
+        "documentHeight": 3919
+      }
+    },
+    {
+      "route": "",
+      "theme": "light",
+      "width": 430,
+      "height": 932,
+      "htmlSha256": "0ebc80502711fb12b10cb0daca447c2a07cf3c5cd55a57523102ca109b63c238",
+      "overlay": null,
+      "geometry": {
+        "viewport": {
+          "width": 430,
+          "height": 932
+        },
+        "overflow": 0,
+        "masthead": {
+          "top": 0,
+          "bottom": 69,
+          "left": 0,
+          "width": 430,
+          "height": 69
+        },
+        "hero": {
+          "top": 69,
+          "bottom": 712,
+          "left": 0,
+          "width": 430,
+          "height": 643
+        },
+        "heroCopy": {
+          "top": 69,
+          "bottom": 712,
+          "left": 17,
+          "width": 396,
+          "height": 643
+        },
+        "h1": {
+          "top": 333,
+          "bottom": 410,
+          "left": 17,
+          "width": 396,
+          "height": 77
+        },
+        "h1Lines": 2,
+        "primaryAction": {
+          "top": 588,
+          "bottom": 640,
+          "left": 17,
+          "width": 396,
+          "height": 52
+        },
+        "primaryActionInFirstView": true,
+        "secondaryAction": {
+          "top": 652,
+          "bottom": 704,
+          "left": 17,
+          "width": 396,
+          "height": 52
+        },
+        "firstGatewayTopInFirstView": true,
+        "gateways": {
+          "top": 740,
+          "bottom": 1492,
+          "left": 17,
+          "width": 396,
+          "height": 752
+        },
+        "gatewayItems": [
+          {
+            "top": 740,
+            "left": 17,
+            "width": 396,
+            "height": 240
+          },
+          {
+            "top": 996,
+            "left": 17,
+            "width": 396,
+            "height": 240
+          },
+          {
+            "top": 1252,
+            "left": 17,
+            "width": 396,
+            "height": 240
+          }
+        ],
+        "gatewayWidthShare": 92,
+        "continuation": {
+          "top": 1520,
+          "bottom": 1912,
+          "left": 17,
+          "width": 396,
+          "height": 392
+        },
+        "documentHeight": 3683
+      }
+    }
+  ]
+}

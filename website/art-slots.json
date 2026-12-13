@@ -1,10 +1,63 @@
 {
-  "note": "VP02 art slots. 'asset' names a docs/art/asset-manifest.json id chosen by the owner; it renders only when that asset is publication_approved, its bytes are in the repository and it fits the slot budget. Otherwise the labelled development fixture renders. Candidates are production-queue tasks for reference, not assignments.",
+  "note": "VP02 art slots. 'asset' names a docs/art/asset-manifest.json id chosen by the owner; it renders only when that asset is publication_approved, its bytes are in the repository and it fits the slot budget. Otherwise the labelled development fixture renders. Candidates are production-queue tasks for reference, not assignments. Optional 'narrowAsset' (with 'narrowBudgetKiB', default the slot budget) names a separately approved phone crop; both must pass the gate or the slot stays unfilled (WEB-FP-005).",
   "slots": [
-    { "id": "VP-A01", "fixtureLabel": "Development fixture · VP-A01 panoramic city · art pending", "asset": null, "budgetKiB": 500, "priority": "high", "candidates": ["AEV-ART-ENV-0004", "AEV-ART-ENV-0003", "AEV-ART-ENV-0017"] },
-    { "id": "VP-A03", "fixtureLabel": "Fixture · VP-A03 · art pending", "asset": null, "budgetKiB": 250, "priority": "lazy", "candidates": ["AEV-ART-BRAND-0007", "AEV-ART-BRAND-0006"] },
-    { "id": "VP-A04", "fixtureLabel": "Fixture · VP-A04 · art pending", "asset": null, "budgetKiB": 250, "priority": "lazy", "candidates": ["AEV-ART-BRAND-0005", "AEV-ART-BRAND-0004", "AEV-ART-ACT-0005"] },
-    { "id": "VP-A05", "fixtureLabel": "Fixture · VP-A05 · art pending", "asset": null, "budgetKiB": 250, "priority": "lazy", "candidates": ["AEV-ART-BRAND-0015"] },
-    { "id": "VP-A06", "fixtureLabel": "Development fixture · VP-A06 world plate · art pending", "asset": null, "budgetKiB": 250, "priority": "lazy", "candidates": ["AEV-ART-BRAND-0016", "AEV-ART-MAG-0017"] }
+    {
+      "id": "VP-A01",
+      "fixtureLabel": "Development fixture · VP-A01 panoramic city · art pending",
+      "asset": "AEV-ART-INC-0049-WB01",
+      "budgetKiB": 500,
+      "priority": "high",
+      "candidates": [
+        "AEV-ART-ENV-0004",
+        "AEV-ART-ENV-0003",
+        "AEV-ART-ENV-0017"
+      ],
+      "narrowAsset": "AEV-ART-INC-0049-WB02",
+      "narrowBudgetKiB": 250
+    },
+    {
+      "id": "VP-A03",
+      "fixtureLabel": "Fixture · VP-A03 · art pending",
+      "asset": "AEV-ART-INC-0140-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy",
+      "candidates": [
+        "AEV-ART-BRAND-0007",
+        "AEV-ART-BRAND-0006"
+      ]
+    },
+    {
+      "id": "VP-A04",
+      "fixtureLabel": "Fixture · VP-A04 · art pending",
+      "asset": "AEV-ART-INC-0109-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy",
+      "candidates": [
+        "AEV-ART-BRAND-0005",
+        "AEV-ART-BRAND-0004",
+        "AEV-ART-ACT-0005"
+      ]
+    },
+    {
+      "id": "VP-A05",
+      "fixtureLabel": "Fixture · VP-A05 · art pending",
+      "asset": "AEV-ART-INC-0123-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy",
+      "candidates": [
+        "AEV-ART-BRAND-0015"
+      ]
+    },
+    {
+      "id": "VP-A06",
+      "fixtureLabel": "Development fixture · VP-A06 world plate · art pending",
+      "asset": "AEV-ART-INC-0018-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy",
+      "candidates": [
+        "AEV-ART-BRAND-0016",
+        "AEV-ART-MAG-0017"
+      ]
+    }
   ]
 }
