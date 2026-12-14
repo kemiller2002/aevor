@@ -169,6 +169,10 @@ const checkFooter = (browser, origin, route, width, theme) =>
       // into view never sees a stable element in Chromium or WebKit.
       await Promise.all([page.waitForURL(expected[i].href, { waitUntil: "load" }), links.nth(i).press("Enter")]);
       checks.push(result("footer-link-navigation", route, context, focused && page.url() === expected[i].href, expected[i].href));
+      // Let the destination finish its lazy image requests before leaving it.
+      // WebKit reports "internal error" for a navigation that starts while
+      // the previous page is still fetching an image near the top.
+      await page.waitForLoadState("networkidle");
       await page.goto(initial, { waitUntil: "load" });
     }
     return checks;
