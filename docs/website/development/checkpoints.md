@@ -169,3 +169,21 @@ Also recorded as approved: OD-WEB-004 (typography).
 - **Live pages.** All six routes return 200 with `noindex`. Home carries `data-aevor-masthead="full"` and the five interior routes carry `compact`.
 - **Live measurement.** At 390x844 on `/world/hidden-knowledge/`, the local navigation ends at 354px and the h1 starts at 401px. Both match the local measurement.
 - **Evidence.** Live screenshot: `checkpoints/px01/live-hk--dark--390.png`.
+
+## DS1 to DS5: descriptive website for experienced players (2026-12-14)
+
+**Status:** Implemented, Verified and Deployed. The owner has not yet reviewed the new pages. No independent player review has taken place.
+
+- **Merge.** PR #36 (documentation baseline) was merged as `d86162a`. PR #37 was merged as `9a9c4bf` from head `faca2b2`. Before the merge, three-browser CI passed in Chromium, Firefox and WebKit on both the site and specimen builds.
+- **Deploy.** Run 49192127520 succeeded.
+- **Live pages.** Thirteen routes were checked and return 200 with `noindex`: home, `play/`, `play/resolve-and-cards/`, `play/character-sheet/`, `play/running-aevor/`, `characters/`, `characters/eleanor-voss/`, `world/`, `world/chicago/`, `world/hidden-knowledge/`, `adventures/`, `adventures/campaigns/` and `about/`. `assets/brand/editorial.css` returns 200.
+- **Live measurement.** Five routes were loaded at 390px and 1440px in the Midnight theme with no horizontal overflow.
+- **Corrections made during CI.** Firefox overflowed at 200% root text on the Resolve timeline and on the Characters roster. Both were fixed before the merge (`066d34a`, `faca2b2`).
+- **Evidence.** Local captures: `checkpoints/desc01/` and `checkpoints/desc02/`. Live captures: `checkpoints/desc03/`.
+- **Unchanged.** The cinematic homepage, its approved artwork and the `noindex` controls.
+
+**Open for the owner:**
+- Deck colours on the card specimens follow the existing prototype definitions and are provisional.
+- The character record is a blank S1 layout specimen. No Folio print output was produced; the page has a print stylesheet instead.
+- Interior pages carry no artwork. Needs are queued as AEV-ART-FU-0033 to 0035.
+- All numbers remain undecided and none are published beyond what the prototype card definitions already state.
