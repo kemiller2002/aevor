@@ -8,11 +8,15 @@
 //        AEVOR_RELEASE    "true" only for an owner-approved public release.
 #load "characters.fsx"
 #load "artslots.fsx"
+#load "cards.fsx"
+#load "sheet.fsx"
 open System
 open System.IO
 open System.Text.Json
 open Characters
 open Artslots
+open Cards
+open Sheet
 
 // OD-WEB-008: one brand, three expressions chosen by subject.
 // Editorial (A) is the default; Atlas (B) serves discovery, places, history and
@@ -149,16 +153,22 @@ let routes =
     [ page "" "Aevor | The world is stranger than you know"
           "A tabletop roleplaying game of adventure, mystery and extraordinary realities." (Some "") (Some "Home") (Some "Home") None
       page "world/" "Discover the world | Aevor"
-          "Explore the initial setting of Aevor and its extraordinary possibilities." (Some "world/") (Some "The World") (Some "The World") (Some "World atlas")
+          "A historically grounded 1927, treated as an age of discovery, and the places and realities that lie beyond it." (Some "world/") (Some "The World") (Some "The World") (Some "World atlas")
       |> expressed Atlas
       page "world/chicago/" "Chicago, 1927 | Aevor"
-          "The opening setting of Aevor: a familiar city and the people who investigate its mysteries." (Some "world/") None None (Some "Chicago, 1927")
+          "The opening setting of Aevor: the documented city of laboratories, tunnels, wireless and institutions, and what it gives a character." (Some "world/") None None (Some "Chicago, 1927")
       |> expressed Atlas
-      page "world/hidden-knowledge/" "Hidden knowledge | Aevor"
-          "Discover why understanding and practicing the extraordinary are different in Aevor." (Some "world/") None None (Some "Hidden knowledge")
+      page "world/hidden-knowledge/" "Magic and discovery | Aevor"
+          "Magic in Aevor is part of reality: knowledge, practice, components and place, with no pool of power to spend." (Some "world/") None (Some "Magic and Discovery") (Some "Magic and discovery")
       |> expressed Occult
-      page "play/" "Explore the game | Aevor"
-          "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game") (Some "The Game") None
+      page "play/" "The game | Aevor"
+          "How Aevor plays: character competence, meaningful uncertainty, Resolve, two decks of cards, conditions and campaigns that remember." (Some "play/") (Some "The Game") (Some "The Game") None
+      page "play/resolve-and-cards/" "Resolve and the two decks | Aevor"
+          "How Resolve weighs the present against a character's future, and what the World and Agency decks add, with two prototype cards." (Some "play/") None None None
+      page "play/running-aevor/" "Running Aevor | Aevor"
+          "The game master's side of Aevor: situation-first preparation, adjudicating competence, a deck that surprises everyone and compact records." (Some "play/") None (Some "Running Aevor") None
+      page "play/character-sheet/" "The character record | Aevor"
+          "A one-page character sheet design specimen for Aevor: what the game asks you to track, and what it leaves out." (Some "play/") None None None
       { page "characters/" "Meet the characters | Aevor"
             "Meet the six central recurring adventurers of Aevor and discover how different kinds of knowledge can change a story." (Some "characters/") (Some "Characters") (Some "Characters") None
           with Source = Markup rosterPage } ]
@@ -169,14 +179,17 @@ let routes =
     // never indexed while the scenario is in development.
     @ (if isCinematic then
            [ { page "adventures/" "Adventures | Aevor"
-                   "Discover the kinds of investigations and adventures Aevor is designed to explore." (Some "adventures/") (Some "Adventures") (Some "Adventures") None
+                   "Eight spoiler-safe premises showing the range of Aevor adventures, from historical mysteries to expeditions and first contact." (Some "adventures/") (Some "Adventures") (Some "Adventures") None
+                 with Indexable = false }
+             { page "adventures/campaigns/" "Campaigns | Aevor"
+                   "How an Aevor campaign remembers: discoveries, debts, relationships and victories that stay true, without escalating numbers." (Some "adventures/") None None None
                  with Indexable = false }
              { page "adventures/the-warehouse-that-remembered/" "The Warehouse That Remembered | Aevor"
                    "A player-facing introduction to Aevor's proposed introductory investigation." (Some "adventures/") None None None
                  with Indexable = false } ]
        else [])
     @ [ page "about/" "About Aevor | Aevor"
-          "Discover the purpose, setting and development of the Aevor tabletop roleplaying game." (Some "about/") (Some "About") (Some "About Aevor") None
+          "What Aevor is, what is established, what is still being tested and what is not yet available." (Some "about/") (Some "About") (Some "About Aevor") None
         { Path = "404/"
           Source = Fragment "404.html"
           Output = "404.html"
@@ -333,12 +346,15 @@ let unfilled =
     | Composition.Preview | Composition.Site -> Scene
     | _ -> Labelled
 
+// Card specimens come from the canonical prototype definitions (cards.fsx).
+let cardDefinitions = readCards "../assets/cards/definitions/prototypes.json"
+
 let slotResolutions =
     readSlots "art-slots.json" |> List.map (resolve ".." (readManifest "../docs/art/asset-manifest.json"))
 
 let render route (content: string) =
     let root = rootFor route
-    let body = (fill unfilled root slotResolutions content).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
+    let body = (content |> fillCards cardDefinitions |> fillSheet |> fill unfilled root slotResolutions).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
     let expression =
         expressionName route.Expression
         |> Option.map (sprintf " data-aevor-expression=\"%s\"")
@@ -346,12 +362,12 @@ let render route (content: string) =
     let layout = if isDocumentation route then "documentation" else "marketing"
     let cinematicStyles, compositionAttr =
         match composition with
-        | Composition.Cinematic -> "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""", " data-aevor-composition=\"cinematic\""
+        | Composition.Cinematic -> "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/editorial.css">""", " data-aevor-composition=\"cinematic\""
         | Composition.Preview ->
             "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""",
             " data-aevor-composition=\"cinematic\" data-aevor-preview"
         | Composition.Site ->
-            "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""",
+            "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/editorial.css">""",
             " data-aevor-composition=\"cinematic\" data-aevor-site"
         | Composition.Editorial -> "", ""
     $"""<!doctype html>

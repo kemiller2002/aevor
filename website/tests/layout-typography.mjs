@@ -33,7 +33,7 @@ const inspectContainment = () => {
     .map(describe);
   const clipped = elements
     .filter((el) => { const s = getComputedStyle(el); return /hidden|clip/.test(`${s.overflowX} ${s.overflowY}`); })
-    .filter((el) => el.clientWidth > 1 && el.innerText.trim() !== "")
+    .filter((el) => el.clientWidth > 1 && (el.innerText ?? el.textContent ?? "").trim() !== "")
     .filter((el) => el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1)
     .map(describe);
   return { overflow: document.documentElement.scrollWidth - window.innerWidth, outside: [...new Set(outside)], clipped: [...new Set(clipped)] };

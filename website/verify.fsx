@@ -62,6 +62,10 @@ let linkFailures relative (html: string) =
             if isNotFoundPage && link.StartsWith siteBase then Some(Path.Combine(root, link.Substring siteBase.Length))
             elif link.Contains "://" || link.StartsWith "/" || link.StartsWith "mailto:" then None
             else Some(Path.Combine(Path.GetDirectoryName file, link))
+        // A link may name a fragment on another page ("../play/#resolve"):
+        // the page must exist and must carry that id.
+        let fragment = match link.IndexOf '#' with | -1 -> None | i -> Some(link.Substring(i + 1))
+        let local = local |> Option.map (fun (path: string) -> match path.IndexOf '#' with | -1 -> path | i -> path.Substring(0, i))
         match local with
         | None -> Some $"{relative}: non-relative link {link}"
         | Some path ->
@@ -70,7 +74,10 @@ let linkFailures relative (html: string) =
             let isExit = isPreview && target.TrimEnd(Path.DirectorySeparatorChar) = deployRoot
             if not (target.StartsWith(root + sep) || target = root || isExit) then Some $"{relative}: link escapes output {link}"
             elif not (File.Exists actual) then Some $"{relative}: missing target {link}"
-            else None)
+            else
+                match fragment with
+                | Some id when not (File.ReadAllText(actual).Contains $"id=\"{id}\"") -> Some $"{relative}: missing fragment target {link}"
+                | _ -> None)
     |> List.ofSeq
 
 let pageFailures relative =

@@ -23,12 +23,15 @@ type Character =
       Person: string
       Notices: string
       Moment: string
+      Draws: string           // why this person goes looking (PersonHeading's counterpart)
+      Company: string         // how they tend to work with others; no invented shared history
+      Horizon: string         // illustrative directions of development, never a fixed path
       Look: string            // the bible's signature mark, in plain words
       Note: string            // the specification's margin note
       Pronoun: string         // "she" / "he", for the "What … notices" heading
       Next: Link list }
 
-let hiddenKnowledge = { Label = "Read Hidden knowledge"; Path = "world/hidden-knowledge/" }
+let hiddenKnowledge = { Label = "Read Magic and discovery"; Path = "world/hidden-knowledge/" }
 let howItPlays = { Label = "See how the game plays"; Path = "play/" }
 let chicago = { Label = "Explore Chicago, 1927"; Path = "world/chicago/" }
 let theWorld = { Label = "Explore the world"; Path = "world/" }
@@ -44,6 +47,9 @@ let roster : Character list =
         Person = "Eleanor is an electrical engineer who finds satisfaction in understanding how things work. She keeps a cloth-bound log of unusual radio signals, talks to distant strangers late at night and repairs neighbors’ wireless sets for coffee. Her humor is dry, her questions precise and her patience with vague answers limited."
         Notices = "Electrical measurements, unusual transmissions and experimental circuits are familiar territory to her. When something refuses to behave as expected, she can compare observations, test a hypothesis and warn her companions about a risk that others might miss."
         Moment = "Imagine a radio receiver producing a signal no one can identify. You might declare, “I want to find out whether the signal is coming from the receiver itself or somewhere else.” You do not have to describe every electrical test. Eleanor’s competence informs a reasonable method, and the game resolves what remains uncertain."
+        Draws = "An unexplained reading offends her professionally and delights her privately. Eleanor is a licensed amateur radio operator as well as an engineer, and the habit of logging what she hears has left her with a book full of entries she cannot account for. She is not looking for the uncanny. She is looking for the fault, and she will keep looking after it has stopped being an ordinary one."
+        Company = "She is a generous teacher and will explain a circuit to anyone who asks twice. She trusts measurements over testimony, which makes her a natural counterweight to an investigator and an occasional trial to a historian. Her portable instruments are her own; the laboratory bench belongs to her employer, and borrowing it has a price."
+        Horizon = "A campaign might take her deeper into her own field, toward instruments nobody has built yet. It might equally take her sideways: into the mathematics behind a phenomenon, into a correspondence with experimenters abroad, or into the practical business of keeping a small expedition's equipment alive far from a supply house."
         Look = "A burgundy cloche over a chestnut bob."
         Note = "She taps rhythms in Morse when she is thinking."
         Pronoun = "she"
@@ -58,6 +64,9 @@ let roster : Character list =
         Person = "At twenty-four, Jack is a former newspaper researcher working as a private investigator. He collects matchbooks from the places he visits and remembers the stories attached to them. He trains at a boxing gym for footwork, does the newspaper crossword in ink and is forever writing something down, even halfway through a conversation."
         Notices = "Witnesses, conflicting accounts, records and small details can matter as much as an obvious clue. Jack’s approach is to ask questions, listen and compare what people say with what the evidence permits."
         Moment = "Two witnesses give different accounts of the same event. You could ask Jack to find the point at which their stories diverge. His investigative experience helps determine how he proceeds; you decide whose account to pursue and what risks to take."
+        Draws = "Newspaper research taught Jack where records are kept and how often they disagree with what people remember. As an investigator he takes small cases seriously, and he has noticed that the small ones are where the odd details turn up: the delivery nobody ordered, the tenant nobody has met."
+        Company = "His sources are doormen, cooks and newsboys, the people a building forgets it has. He boxes for the footwork, not the fights, and would sooner talk his way out of a room. He does the crossword in ink largely to annoy the professor, and he writes down what everyone says, including his friends."
+        Horizon = "Over time he could become the person who knows how a city actually works: who signs for what, which office keeps which ledger, who can be asked a favor. Or the cases could draw him out of the city altogether, and his real education would be learning to ask questions in places where he does not know the rules."
         Look = "A brown fedora worn tipped back, and a notebook in hand."
         Note = "The notebook is rarely out of reach."
         Pronoun = "he"
@@ -72,6 +81,9 @@ let roster : Character list =
         Person = "Isaiah is a pianist and bandleader whose life extends well beyond the stage. He cooks Sunday dinners for friends in the band, collects phonograph records and plays chess by mail. He has a warm, wry sense of humor and is difficult to rush."
         Notices = "He pays attention to timing, tension, rhythm and relationships. A conversation may reveal an opening long before a confrontation becomes necessary. His knowledge of people can help the group find an introduction, recognize a change of mood or approach a problem from another direction."
         Moment = "A reluctant contact seems more willing to talk to one person than another. You might ask Isaiah to establish what the contact is worried about before deciding whether to seek their help. No mind reading is implied; he works with what can reasonably be observed."
+        Draws = "A bandleader hears a great deal. Isaiah knows who in the room is celebrating and who is hiding, and he is the person others ask for an introduction. When he goes looking for trouble it is usually because someone he cares about has found it first."
+        Company = "He is the one the others rely on to open a door without forcing it. He is slow to anger and impossible to rush, and he will let a silence run until the other person fills it. When the group is divided he tends to be the last to speak, and by then he has usually decided."
+        Horizon = "His path through a campaign need not be a quieter version of anyone else's. It could run through people: a widening circle of those who owe him a hearing. It could run through sound itself, toward phenomena that a trained ear catches first. It could make him the group's ambassador somewhere no one has an introduction."
         Look = "Round wire spectacles and an immaculate three-piece suit."
         Note = "When he has reached a decision, he often polishes his spectacles while the others catch up."
         Pronoun = "he"
@@ -86,6 +98,9 @@ let roster : Character list =
         Person = "Isabel fills sketchbooks with doorways, stairs and rooflines. She prefers cycling across the city to waiting for a streetcar, enjoys dancing the Charleston and is quick to challenge an engineer’s assumptions. She often forgets the pencil behind her ear."
         Notices = "Plans, dimensions and physical relationships give her a way of understanding a place. She can study an unfamiliar building, compare its layout with what people expect and recognize when a measurement deserves a second look."
         Moment = "A corridor appears longer on a sketch than it does when walked. You might ask Isabel to determine whether the discrepancy comes from an inaccurate plan or something about the space itself. Her expertise informs the method; you decide whether to investigate further."
+        Draws = "Isabel reads buildings the way other people read faces. Her sketchbooks are full of doorways, stairs and rooflines that no client asked for. A room that does not add up is, to her, an unanswered letter."
+        Company = "She argues with engineers for sport and expects to be argued with in return. Her drawing instruments and survey notebook are her own, and so are her opinions. In a group she is usually the first to ask for a plan of the place and the first to notice that the plan is wrong."
+        Horizon = "She might become a surveyor of places that resist surveying, developing methods for mapping what will not hold still. She might move toward construction, toward the history of a particular builder, or toward the authority that comes from being the only person who has drawn a place accurately."
         Look = "Gold drop earrings, and rolled drawings under one arm."
         Note = "She owns her drawing instruments and survey notebook."
         Pronoun = "she"
@@ -100,6 +115,9 @@ let roster : Character list =
         Person = "Lillian is a physician who is fiercely protective of her patients. She grows herbs in a fire-escape garden, plays tennis with unusual determination and reads detective novels to check their medicine. She collects fountain pens and does not lend them."
         Notices = "Clinical observation, physiology and medical research help her distinguish immediate concerns from unresolved questions. She can examine an unusual symptom, assess what someone needs and recognize when more evidence is necessary. No unverified supernatural ability is implied."
         Moment = "A companion becomes pale after an unfamiliar event. You might ask Lillian to assess their condition and determine what immediate assistance they need. The character knows the appropriate technique; you decide whether the group remains, seeks help or changes its plans."
+        Draws = "Lillian wants to know what is wrong with the patient in front of her, and she does not accept “unexplained” as a diagnosis. She reads the research, keeps her own notes and will follow a cluster of odd symptoms well past the point where a more comfortable physician would refer it elsewhere."
+        Company = "She is fiercely protective of the people in her care, and that includes her companions whether they like it or not. She will stop an investigation to treat someone. She will also tell the group, plainly, when a plan is going to get somebody hurt."
+        Horizon = "A long campaign could make her a clinician of the unfamiliar: someone who has seen enough strange injuries to recognize a pattern. It could lead her into laboratory research, into public health, or into the difficult position of being the one physician a number of unusual people trust."
         Look = "Slim, round gold-rimmed spectacles and a physician’s bag."
         Note = "Her concern for the person comes before the mystery."
         Pronoun = "she"
@@ -114,6 +132,9 @@ let roster : Character list =
         Person = "Edmund is a retired professor of comparative history. He keeps bees, watches birds through battered field glasses, makes terrible puns on purpose and still answers letters from former students. He is gentle, curious and stubborn, but willing to change his mind when the evidence does."
         Notices = "Historical accounts can preserve similarities, disagreements and forgotten questions. Edmund can compare records, identify the limits of an explanation and help the group distinguish an old assertion from reliable evidence."
         Moment = "A newly discovered account resembles something described in a much older text. You might ask Edmund to determine whether the similarity is meaningful. His scholarship helps him examine the evidence; you decide how much trust to place in the resulting hypothesis."
+        Draws = "Retirement gave Edmund time, and he is spending it on the questions a career teaches a scholar to set aside. Comparing how different peoples recorded the same things has left him with a list of accounts that agree when they should not. He would like to know why."
+        Company = "He is the group's memory and, when they allow it, their mentor. He answers every letter, remembers every student and changes his mind openly when the evidence does. He also knows precisely which archive to write to."
+        Horizon = "He is unlikely to learn to pick a lock. A campaign could instead widen what he can reach: collections that open to him, colleagues abroad who take his letters seriously, languages he finally has reason to finish learning. What he gains is range, and the group gains it with him."
         Look = "A full white beard; a flat cap outdoors, half-moon reading glasses indoors."
         Note = "He lifts his reading glasses to his forehead when he wants to look closely at something important."
         Pronoun = "he"
@@ -137,6 +158,62 @@ let private actions (links: Link list) =
     |> String.concat ""
     |> sprintf "<div class=\"forma-actions\">%s</div>"
 
+// What follows the roster: how two people in one profession differ, and how
+// a character changes over a campaign. Both are illustrations, labelled so.
+let private rosterEssays =
+    $"""<div class="aevor-chapter aevor-chapter--after">
+<section class="aevor-chapter__section" aria-labelledby="lives-title">
+<h2 id="lives-title">One profession, two people</h2>
+<div class="forma-prose">
+<p>An occupation in Aevor describes a person. It does not issue a standard kit of abilities. A character is the sum of where they have been, and two people with the same title can share a vocabulary and very little else.</p>
+</div>
+<div class="aevor-pair">
+<div class="aevor-pair__life">
+<p class="forma-eyebrow">A physician</p>
+<h3>Twelve years on a county receiving ward</h3>
+<dl>
+<div><dt>Knows</dt><dd>Trauma, poisoning, what a body looks like after a night shift at the yards.</dd></div>
+<div><dt>Does without thinking</dt><dd>Works fast with poor light, few supplies and someone shouting.</dd></div>
+<div><dt>Can call on</dt><dd>Ambulance crews, a coroner's clerk, half the police surgeons in the county.</dd></div>
+<div><dt>Carries</dt><dd>A bag repacked so often she could find anything in it blind.</dd></div>
+</dl>
+</div>
+<div class="aevor-pair__life">
+<p class="forma-eyebrow">A physician</p>
+<h3>A decade at a research bench</h3>
+<dl>
+<div><dt>Knows</dt><dd>Physiology, the current literature, how to design a trial that proves something.</dd></div>
+<div><dt>Does without thinking</dt><dd>Notices the result that does not fit and writes it down before explaining it away.</dd></div>
+<div><dt>Can call on</dt><dd>A university library, a laboratory after hours, correspondents on two continents.</dd></div>
+<div><dt>Carries</dt><dd>A notebook, and the standing to request a specimen and be sent one.</dd></div>
+</dl>
+</div>
+</div>
+<div class="forma-prose">
+<p>Put either of them beside an unfamiliar injury and the GM will tell them different things. Both are competent. Only one of them has seen something like it at three in the morning, and only the other knows which journal to write to.</p>
+<p class="aevor-dossier__caveat">An illustration of the design intent. Character creation is still being developed, and these are not playable characters.</p>
+</div>
+</section>
+<section class="aevor-chapter__section" aria-labelledby="chronicle-title">
+<h2 id="chronicle-title">A career, as it might be written</h2>
+<div class="forma-prose">
+<p>Characters in Aevor do not climb a ladder. They accumulate a history, and the history is what makes them capable. Here is how one might read after a long campaign.</p>
+</div>
+<div class="aevor-chronicle" role="list">
+<div role="listitem"><span class="aevor-chronicle__when">The first section</span><span class="aevor-chronicle__what">An engineer is asked to explain why a substation meter runs backward for eleven minutes every night.</span><span class="aevor-chronicle__gain">A question, and a page of readings.</span></div>
+<div role="listitem"><span class="aevor-chronicle__when">Some sessions on</span><span class="aevor-chronicle__what">She rules out the meter, the wiring and the weather. The cause is real and she can now predict it.</span><span class="aevor-chronicle__gain">Knowledge: a phenomenon she can describe, though not explain.</span></div>
+<div role="listitem"><span class="aevor-chronicle__when">Later</span><span class="aevor-chronicle__what">A university physicist takes her figures seriously. A utility foreman decides she can be trusted with the keys.</span><span class="aevor-chronicle__gain">A connection. Access.</span></div>
+<div role="listitem"><span class="aevor-chronicle__when">Later still</span><span class="aevor-chronicle__what">She builds an instrument to measure the thing directly, and learns to use it through a season of failures.</span><span class="aevor-chronicle__gain">A signature possession. Practiced competence, paid for with Resolve.</span></div>
+<div role="listitem"><span class="aevor-chronicle__when">A year into the campaign</span><span class="aevor-chronicle__what">When an expedition needs someone who can take those measurements a long way from Chicago, there is one obvious person to ask.</span><span class="aevor-chronicle__gain">A place on the boat.</span></div>
+</div>
+<div class="forma-prose">
+<p>Nothing on that list is a bigger number for its own sake. She is not harder to hurt than she was. She knows more, can do more, is owed more and is welcome in more places, and each of those came from something that happened at the table.</p>
+<p class="aevor-dossier__caveat">An illustrative history. It is not an event in Aevor's story and not a required path.</p>
+<div class="forma-actions">{linkTo { Label = "See the character record"; Path = "play/character-sheet/" } true}{linkTo { Label = "How development works"; Path = "play/#development" } false}</div>
+</div>
+</section>
+</div>"""
+
 // The roster: an opening, then a curated list of the people (not uniform
 // cards), each a real link labelled with name, role and hook.
 let rosterPage =
@@ -150,7 +227,7 @@ let rosterPage =
 <p class="forma-eyebrow">The characters</p>
 <h1 id="characters-title">Six different ways to see the world.</h1>
 <p class="forma-lead">Not every discovery begins with a sword drawn or a spell spoken. Sometimes it begins with a question no one else thought to ask.</p>
-<p>Aevor is about capable people confronted with extraordinary circumstances. Their professions, interests, relationships and decisions shape what they notice and what they can do. These are six recurring faces of the world, each with a different way of approaching the unknown.</p>
+<p>Aevor is about capable people confronted with extraordinary circumstances. Their professions, interests, relationships and decisions shape what they notice and what they can do. These are six recurring faces of the world. None of them is a class. Each is a person, and each would tell you something different about the same room.</p>
 </header>
 <nav class="aevor-roster" aria-labelledby="roster-title">
 <p class="forma-eyebrow" id="roster-title">The recurring characters</p>
@@ -162,7 +239,8 @@ let rosterPage =
 <p>These are recurring Aevor characters. Playable character sheets will be provided only when their rules and builds are ready.</p>
 {actions [ howItPlays; theWorld ]}
 </div>
-</section>"""
+</section>
+{rosterEssays}"""
 
 // The other characters, as related reading after the dossier's context.
 let private others (current: Character) =
@@ -172,6 +250,8 @@ let private others (current: Character) =
     let entries =
         roster |> List.map (fun c -> item (characterPath c) c.Name (c.Slug = current.Slug))
     item "characters/" "All characters" false :: entries |> String.concat "\n"
+
+let private objectOf (c: Character) = if c.Pronoun = "she" then "her" else "him"
 
 // A dossier: an opening, three editorial sections, then a context rail and
 // the other characters. Two regions, in reading order at every width: on
@@ -190,11 +270,18 @@ let dossierPage (c: Character) =
 <p>{enc c.Person}</p>
 <h2 id="notices">What {c.Pronoun} notices</h2>
 <p>{enc c.Notices}</p>
+<h2 id="draws">What draws {objectOf c} in</h2>
+<p>{enc c.Draws}</p>
+<h2 id="company">In company</h2>
+<p>{enc c.Company}</p>
 <section class="aevor-scene" aria-labelledby="moment">
 <p class="forma-eyebrow">An example of play, not an event in the story</p>
 <h2 id="moment">A moment at the table</h2>
 <p>{enc c.Moment}</p>
 </section>
+<h2 id="horizon">Where a campaign could take {objectOf c}</h2>
+<p>{enc c.Horizon}</p>
+<p class="aevor-dossier__caveat">These are possibilities, not a planned path. How a character develops is decided at the table.</p>
 {actions c.Next}
 </article>
 <aside class="aevor-dossier__rail" aria-labelledby="glance-title">

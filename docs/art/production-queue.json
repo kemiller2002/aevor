@@ -5430,6 +5430,69 @@
       "dimensions": "editable vector specification at several sizes",
       "brief": "Original vector specification: fine brass rules, modest geometric corners, a restrained central divider and optional low-contrast paper grain. No emblem, no symbolic or canonical magical meaning. The development specimen's CSS hairline and lozenge are placeholders for this.",
       "reconciliationOutcome": "VP02 reconciliation: BRAND-0001..0003 are logo studies, not ornament. New entry; final logo and emblem remain separate approvals."
+    },
+    {
+      "priority": 2,
+      "status": "planned",
+      "usage": [
+        "website"
+      ],
+      "dependencies": [],
+      "file": null,
+      "sha256": null,
+      "queueBatch": "descriptive-site-2026-12-14",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-14",
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval. No named recurring character unless continuity approved.",
+      "id": "AEV-ART-FU-0033",
+      "title": "Interior plate: The Game overview (/play/)",
+      "orientation": "landscape",
+      "dimensions": "wide plate, about 3:2, with a quiet side for text",
+      "brief": "A table mid-decision: hands, a single twenty-sided die, a few cards face down and a written record, lit by one lamp. No readable card text, no invented mechanics, no identifiable recurring character. Sits beside the opening of the system overview.",
+      "reconciliationOutcome": "New need recorded by the descriptive website work (WEB-DESC-007). The page is published without it; the slot is added only after publication approval."
+    },
+    {
+      "priority": 2,
+      "status": "planned",
+      "usage": [
+        "website"
+      ],
+      "dependencies": [],
+      "file": null,
+      "sha256": null,
+      "queueBatch": "descriptive-site-2026-12-14",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-14",
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval. No named recurring character unless continuity approved.",
+      "id": "AEV-ART-FU-0034",
+      "title": "Interior plate: Magic and discovery (/world/hidden-knowledge/)",
+      "orientation": "landscape",
+      "dimensions": "wide plate, about 3:2",
+      "brief": "A 1927 laboratory bench with an apparatus that is plainly being studied, not worshipped: instruments, a notebook, a marked position on the floor. No spellbook, robes, glowing runes or invented script. Should read as investigation.",
+      "reconciliationOutcome": "New need recorded by the descriptive website work (WEB-DESC-007). The page is published without it; the slot is added only after publication approval."
+    },
+    {
+      "priority": 2,
+      "status": "planned",
+      "usage": [
+        "website"
+      ],
+      "dependencies": [],
+      "file": null,
+      "sha256": null,
+      "queueBatch": "descriptive-site-2026-12-14",
+      "reconciliation": "done",
+      "reconciledOn": "2026-12-14",
+      "research": "Verify applicable lore and rules; historical details where relevant",
+      "acceptance": "Originality policy, historical/lore accuracy, visual quality, provenance, owner approval. No named recurring character unless continuity approved.",
+      "id": "AEV-ART-FU-0035",
+      "title": "Adventure premise vignettes (/adventures/)",
+      "orientation": "landscape",
+      "dimensions": "eight small vignettes, about 4:3, shared treatment",
+      "brief": "A set of small monochrome or duotone vignettes, one per kind of adventure on the page (archive, laboratory, dinner, field camp, tunnel, meeting, factory, hotel parlor). Spoiler-free, no named characters, consistent line and palette so they read as a series.",
+      "reconciliationOutcome": "New need recorded by the descriptive website work (WEB-DESC-007). The page is published without it; the slot is added only after publication approval."
     }
   ],
   "reconciliationCheckpoint": "review-reconciliation-2026-12-02.md",

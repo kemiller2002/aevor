@@ -5,6 +5,29 @@
 **Controlling immediate scope:** [experienced-gamer-descriptive-website-baseline.md](../experienced-gamer-descriptive-website-baseline.md), WEB-DESC-001–012, DS1–DS3. Deliver the actual descriptive Game overview and related character, adventure, world/magic and GM descriptions; show a character-sheet design and eligible card/system examples. Preserve the approved cinematic homepage, noindex, source/version and artwork gates. The earlier ED/TU/GCD/CCP sequences are reference/backlog for now, not dependencies to finish before the descriptive website. Full playable rules, final decks, starter package, digital tools, campaign software, rulebook publishing and comprehensive library are separate deferred workstreams. Do not teach ordinary RPG basics or create additional requirements merely to delay implementation.
 
 
+### Descriptive website delivery (DS1–DS3), 2026-12-14
+
+| Increment | Routes | Status |
+|---|---|---|
+| 1 The Game | `/play/` rewritten as a system overview (WEB-DESC-001/003) | Implemented, verified locally; PR #37 |
+| 2 Characters | `/characters/` essays (one profession two people; a career chronicle); six dossiers gain motivation, company and development | Implemented, verified locally; PR #37 |
+| 2 Character record | `/play/character-sheet/`: design specimen S1 from `website/sheet.fsx` (WEB-DESC-005) | Implemented; blank specimen only |
+| 3 Systems | `/play/resolve-and-cards/`: Resolve fork, section span, decks, two prototype cards from `assets/cards/definitions/prototypes.json` via `website/cards.fsx` (WEB-DESC-006) | Implemented |
+| 4 World and Magic | `/world/`, `/world/chicago/`, `/world/hidden-knowledge/` (now titled Magic and discovery; path kept) | Implemented |
+| 5 Adventures, campaigns, GM | `/adventures/` (eight premises), `/adventures/campaigns/`, `/play/running-aevor/`, `/about/` | Implemented |
+| 6 Coherence and polish | Whole-site review | Next |
+
+Source and status of substantive claims (WEB-DESC-009): `design/declarative-roleplaying.md`, `design/meaningful-uncertainty-and-dramatic-resolution.md`, `design/mechanics/resolve-and-d20.md`, `design/mechanics/cards/two-deck-architecture.md`, `design/mechanics/cards/section-boundary-trading.md`, `design/injury-recovery-simplicity.md`, `design/development-opportunities.md`, `design/victory-and-diversity-of-challenge.md`, `design/campaign-first-play.md`, `design/magic/magic-player-chapter-0.1.md`, `design/historical-worldbuilding-methodology.md`, `docs/art/recurring-character-bible.md` and the Chicago research dossiers. Numbers are omitted throughout. The frozen 2d6 draft is mentioned once as not described.
+
+Known limits and decisions left open:
+- The sheet is blank. A filled example needs a compatible rules snapshot (CS02). Folio print output is not started; the page prints through its own print stylesheet.
+- Card specimens show The Missing Piece (World) and A Moment of Clarity (Agency) with their prototype text, including the provisional "+3". Deck colours follow the generator (World oxblood, Agency petrol); WEB-DEPTH-011 names the reverse as a candidate. Owner to confirm.
+- "The Missing Piece" is also the name of a different Agency card in `integrated-01.md`; the site shows only the World card.
+- Adventure premises marked illustrative were written for the page and are not canon. Two entries use the player handouts of the experimental magic playtests.
+- Character dossier additions use only the character bible. No ages, ancestry, employers or shared history were added.
+- No interior artwork. Needs recorded as AEV-ART-FU-0033..0035 in `docs/art/production-queue.json`; portraits remain CHR entries awaiting publication approval.
+- Evidence so far is automated and visual. No independent experienced-player review has been run (WEB-DESC-011).
+
 Ordered work for the visual redesign brief. Status terms: Proposed, Implemented, Verified, Deployed, Visually reviewed, Owner approved. Owner decisions are in `owner-decision-queue.md`; deploy evidence is in `checkpoints.md`.
 
 Last updated 2026-12-10, after the owner decided OD-WEB-008 and OD-WEB-003.

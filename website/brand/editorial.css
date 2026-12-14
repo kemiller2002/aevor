@@ -1,0 +1,392 @@
+/* Aevor interior editorial compositions (WEB-DESC-007).
+
+   The homepage is cinematic; these are the interior registers that carry the
+   same identity: system chapters, specimen cards, the character record,
+   chronicles and notebooks. Forma owns the shell, type roles and theme
+   tokens. This layer only composes Aevor's own material from those tokens.
+   Unlayered, like identity.css, so it wins over Forma's @layer rules. */
+
+:root {
+  --aevor-paper: #f6f0e2;
+  --aevor-paper-ink: #171c22;
+  --aevor-paper-rule: #8d7a55;
+  --aevor-paper-faint: #cbbfa6;
+  --aevor-deck-world: #783b40;
+  --aevor-deck-agency: #23494d;
+  --aevor-deck-brass: #b89a60;
+  --aevor-deck-face: #f1e8d6;
+}
+
+/* Chapters --------------------------------------------------------------
+   A chapter is a sequence of ruled movements. Prose keeps the reading
+   measure; figures may take the whole column. */
+.aevor-chapter { padding-block: calc(var(--forma-layout-section-space) / 2); }
+.forma-doc__content > .aevor-opening { margin-block-end: 1.75rem; }
+.aevor-chapter__opening { max-inline-size: 46rem; }
+.aevor-chapter__opening .forma-eyebrow a { color: inherit; }
+.aevor-chapter__opening h1 { text-wrap: balance; }
+.aevor-chapter__section { margin-block-start: clamp(2.5rem, 6vw, 4.5rem); }
+.aevor-chapter__section > .forma-prose + * { margin-block-start: clamp(1.5rem, 3vw, 2.25rem); }
+.aevor-chapter__section > * + .forma-prose { margin-block-start: clamp(1.5rem, 3vw, 2.25rem); }
+.aevor-chapter h2 { font-weight: 500; }
+.aevor-chapter__section > h2 { margin-block: 0 1rem; padding-block-start: 0.9rem; border-block-start: 1px solid var(--aevor-rule); font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.3rem); line-height: 1.12; text-wrap: balance; }
+/* Wide: the heading stands in the margin, the movement beside it. */
+@container forma-main (inline-size >= 68rem) {
+  .aevor-chapter__section { display: grid; grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr); column-gap: clamp(2.5rem, 5vw, 4.5rem); align-items: start; }
+  .aevor-chapter__section > h2 { grid-column: 1; grid-row: 1 / span 9; margin: 0; }
+  .aevor-chapter__section > :not(h2) { grid-column: 2; }
+  .aevor-chapter__section > :not(h2):nth-child(2) { margin-block-start: 0; padding-block-start: 0.9rem; border-block-start: 1px solid var(--aevor-hair); }
+}
+.aevor-chapter__scene { max-inline-size: 46rem; }
+.aevor-chapter .forma-callout { max-inline-size: var(--forma-layout-measure); margin-block-start: 1.5rem; }
+
+/* A typeset onward link: display face, brass rule, no button. */
+.aevor-more {
+  font-family: var(--forma-type-family-display);
+  font-size: 1.3rem;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+.aevor-more::after { content: " \2192" / ""; }
+
+/* The Game overview -----------------------------------------------------
+   System profile: a ruled specification table, not a row of feature cards. */
+.aevor-profile {
+  display: grid;
+  margin-block: clamp(2rem, 4vw, 3rem);
+  border-block-start: 3px double var(--aevor-rule);
+  border-block-end: 1px solid var(--aevor-rule);
+}
+.aevor-profile > div {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 8.5rem) minmax(0, 1fr);
+  column-gap: 1.25rem;
+  padding-block: 0.8rem;
+  border-block-end: 1px solid var(--aevor-hair);
+}
+.aevor-profile > div:last-child { border-block-end: 0; }
+.aevor-profile dt {
+  font-family: var(--aevor-label-family);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--forma-color-accent-primary);
+  padding-block-start: 0.3rem;
+}
+.aevor-profile dd { margin: 0; color: var(--forma-color-text-primary); }
+@media (width < 30rem) {
+  .aevor-profile > div { grid-template-columns: minmax(0, 1fr); }
+}
+
+.aevor-principle { margin-block-start: clamp(3rem, 7vw, 5rem); padding-block-start: 1.25rem; border-block-start: 1px solid var(--aevor-rule); }
+.aevor-principle > h2 { margin-block: 0.35rem 1.25rem; font-size: clamp(1.9rem, 1.3rem + 2vw, 2.6rem); line-height: 1.1; text-wrap: balance; }
+.aevor-game .aevor-contents { margin-block-start: clamp(3rem, 7vw, 5rem); }
+
+/* Professional examples, hung from a brass rule. */
+.aevor-cases { list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 0; border-inline-start: 1px solid var(--aevor-rule); }
+.aevor-cases li { margin: 0; padding: 0.6rem 0 0.6rem clamp(1rem, 3vw, 1.5rem); }
+.aevor-cases strong { font-family: var(--forma-type-family-display); font-size: 1.3rem; font-weight: 500; color: var(--forma-color-text-heading); }
+
+/* Six kinds of moment: a ruled ladder, the case in the display face. */
+.aevor-ladder { list-style: none; margin: 1.75rem 0; padding: 0; max-inline-size: none; border-block-start: 1px solid var(--aevor-rule); }
+.aevor-ladder li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.1rem 1.5rem;
+  margin: 0;
+  padding-block: 0.75rem;
+  border-block-end: 1px solid var(--aevor-hair);
+  max-inline-size: none;
+}
+.aevor-ladder__case { font-family: var(--forma-type-family-display); font-size: 1.45rem; font-style: italic; line-height: 1.2; color: var(--forma-color-text-heading); }
+.aevor-ladder__rule { color: var(--forma-color-text-primary); }
+@container forma-main (inline-size >= 40rem) {
+  .aevor-ladder li { grid-template-columns: 10rem minmax(0, 1fr); align-items: baseline; }
+}
+
+/* Established and unsettled, side by side and plainly labelled. */
+.aevor-status { display: grid; gap: 1.25rem 2rem; margin-block: 1.75rem; padding: 1.25rem clamp(1rem, 3vw, 1.5rem); background: var(--forma-color-surface-secondary); border-inline-start: 2px solid var(--aevor-rule); }
+.aevor-status p { margin: 0; }
+.aevor-status .forma-eyebrow { margin-block-end: 0.35rem; }
+@container forma-main (inline-size >= 52rem) { .aevor-status { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+
+/* A moment at the table, set as a margin example. */
+.aevor-table { margin-block: 1.5rem; padding: 1rem clamp(1rem, 3vw, 1.5rem); border-block: 1px solid var(--aevor-rule); }
+.aevor-table p { margin: 0; }
+.aevor-table blockquote { margin: 0.4rem 0 0; padding: 0; border: 0; }
+.aevor-table blockquote p { font-family: var(--forma-type-family-display); font-size: 1.3rem; line-height: 1.4; font-style: italic; color: var(--forma-color-text-heading); }
+
+/* The Resolve fork -------------------------------------------------------
+   One source, two branches. Drawn with rules so it reflows and reads as
+   text: on a phone the branches stack under the source. */
+.aevor-fork { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; margin-inline: 0; max-inline-size: 60rem; }
+.aevor-fork__source {
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  padding: 1.25rem 1rem;
+  border: 1px solid var(--aevor-rule);
+  outline: 1px solid var(--aevor-rule);
+  outline-offset: 3px;
+  text-align: center;
+  background: var(--forma-color-surface-secondary);
+  position: relative;
+  margin: 4px;
+}
+.aevor-fork__source > * { min-inline-size: 0; max-inline-size: 100%; overflow-wrap: anywhere; }
+.aevor-fork__label { font-family: var(--forma-type-family-display); font-size: min(2.75rem, 10cqi); line-height: 1; letter-spacing: 0.16em; text-transform: uppercase; margin-inline-end: -0.16em; color: var(--forma-color-text-heading); }
+.aevor-fork__note { color: var(--forma-color-text-secondary); }
+.aevor-fork__branch { position: relative; padding: 2.25rem clamp(1rem, 3vw, 1.75rem) 1.25rem; border-inline-start: 1px solid var(--aevor-rule); margin-inline-start: clamp(1rem, 6vw, 2.5rem); }
+.aevor-fork__branch::before { content: ""; position: absolute; inset-block-start: 3.1rem; inset-inline-start: 0; inline-size: 0.9rem; border-block-start: 1px solid var(--aevor-rule); }
+.aevor-fork__branch p { margin: 0; max-inline-size: 34ch; }
+.aevor-fork__branch > * + * { margin-block-start: 0.5rem; }
+.aevor-fork__branch .aevor-fork__when { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: none; color: var(--forma-color-accent-primary); }
+.aevor-fork__branch .aevor-fork__verb { font-family: var(--forma-type-family-display); font-size: clamp(1.8rem, 1.4rem + 1.4vw, 2.3rem); line-height: 1.1; font-style: italic; color: var(--forma-color-text-heading); margin-block-start: 0.15rem; }
+.aevor-fork__branch .aevor-fork__cost { color: var(--forma-color-text-secondary); }
+.aevor-fork[aria-labelledby] figcaption { margin-block-start: 1.25rem; padding-block-start: 0.75rem; border-block-start: 1px solid var(--aevor-hair); color: var(--forma-color-text-secondary); max-inline-size: var(--forma-layout-measure); }
+@container forma-main (inline-size >= 46rem) {
+  .aevor-fork { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .aevor-fork__source { grid-column: 1 / -1; justify-self: center; inline-size: min(100%, 26rem); }
+  .aevor-fork__branch { margin-inline-start: 0; margin-block-start: 2rem; padding-block-start: 1.75rem; border-inline-start: 0; border-block-start: 1px solid var(--aevor-rule); }
+  .aevor-fork__branch::before { inset-block-start: -2rem; inset-inline-start: auto; inline-size: 0; block-size: 2rem; border-block-start: 0; border-inline-start: 1px solid var(--aevor-rule); }
+  .aevor-fork__branch[data-aevor-branch="now"] { margin-inline-end: 1.5rem; }
+  .aevor-fork__branch[data-aevor-branch="now"]::before { inset-inline-end: 0; }
+  .aevor-fork__branch[data-aevor-branch="later"] { margin-inline-start: 1.5rem; }
+  .aevor-fork__branch[data-aevor-branch="later"]::before { inset-inline-start: 0; }
+  .aevor-fork figcaption { grid-column: 1 / -1; }
+}
+
+/* A section of the campaign as a ruled span of beats. */
+.aevor-span { list-style: none; margin: 0; padding: 0; max-inline-size: 60rem; display: grid; grid-template-columns: minmax(0, 1fr); border-inline-start: 1px solid var(--aevor-rule); }
+.aevor-span li { position: relative; min-inline-size: 0; overflow-wrap: anywhere; margin: 0; padding: 0.6rem 0 0.6rem 1.5rem; max-inline-size: none; display: grid; gap: 0.1rem; }
+.aevor-span li::before { content: ""; position: absolute; inset-inline-start: -0.3rem; inset-block-start: 1.15rem; inline-size: 0.55rem; block-size: 0.55rem; border: 1px solid var(--forma-color-accent-primary); background: var(--forma-color-surface-primary); transform: rotate(45deg); }
+.aevor-span__what { font-family: var(--forma-type-family-display); font-size: 1.35rem; line-height: 1.2; color: var(--forma-color-text-heading); }
+.aevor-span__note { color: var(--forma-color-text-secondary); }
+.aevor-span__boundary { background: var(--forma-color-surface-secondary); }
+.aevor-span__boundary::before { background: var(--forma-color-accent-primary); }
+.aevor-span__boundary .aevor-span__what { font-style: italic; }
+@container forma-main (inline-size >= 56rem) {
+  .aevor-span { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); border-inline-start: 0; border-block-start: 1px solid var(--aevor-rule); }
+  .aevor-span li { padding: 1.25rem 1rem 1rem 0; align-content: start; }
+  .aevor-span li::before { inset-inline-start: 0; inset-block-start: -0.3rem; }
+  .aevor-span__boundary { padding-inline: 1rem; }
+  .aevor-span__boundary::before { inset-inline-start: 1rem; }
+  .aevor-span li + li:not(.aevor-span__boundary) { padding-inline-start: 1rem; }
+  .aevor-span li + li:not(.aevor-span__boundary)::before { inset-inline-start: 1rem; }
+}
+
+/* Two decks, facing each other. Colour marks the deck; the text says it. */
+.aevor-decks { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem clamp(1.5rem, 4vw, 3rem); max-inline-size: 60rem; }
+.aevor-decks__deck { padding-block-start: 1rem; border-block-start: 4px solid var(--aevor-deck-world); }
+.aevor-decks__deck[data-aevor-deck="agency"] { border-block-start-color: var(--aevor-deck-agency); }
+.aevor-decks__deck h3 { margin: 0; font-family: var(--forma-type-family-display); font-size: 2rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
+.aevor-decks__deck .aevor-decks__owner { margin: 0.15rem 0 0.75rem; color: var(--forma-color-text-secondary); }
+.aevor-decks__deck ul { list-style: none; margin: 0; padding: 0; }
+.aevor-decks__deck li { margin: 0; padding-block: 0.5rem; border-block-start: 1px solid var(--aevor-hair); }
+@container forma-main (inline-size >= 40rem) { .aevor-decks { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+
+/* Card specimens ---------------------------------------------------------
+   Real text over the canonical line drawing. Fixed card colours in both
+   themes: a card is an object, like the sheet is paper. */
+.aevor-specimens { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem clamp(1.5rem, 4vw, 3rem); max-inline-size: 60rem; }
+.aevor-specimen { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-content: start; justify-items: center; }
+@container forma-main (inline-size >= 52rem) { .aevor-specimens { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.aevor-card {
+  inline-size: min(100%, 21rem);
+  aspect-ratio: 63 / 88;
+  display: grid;
+  grid-template-rows: auto minmax(0, 0.8fr) minmax(0, 1fr) auto;
+  gap: 0.45rem;
+  padding: 0.9rem 0.95rem 0.6rem;
+  border-radius: 0.6rem;
+  background: var(--aevor-deck-world);
+  box-shadow: inset 0 0 0 0.35rem var(--aevor-deck-world), inset 0 0 0 calc(0.35rem + 2px) var(--aevor-deck-brass), 0 1px 0 rgb(0 0 0 / 0.25), 0 0.75rem 1.75rem -0.75rem rgb(0 0 0 / 0.55);
+  color: var(--aevor-deck-face);
+  text-align: start;
+}
+.aevor-card[data-aevor-deck="agency"] { background: var(--aevor-deck-agency); box-shadow: inset 0 0 0 0.35rem var(--aevor-deck-agency), inset 0 0 0 calc(0.35rem + 2px) var(--aevor-deck-brass), 0 1px 0 rgb(0 0 0 / 0.25), 0 0.75rem 1.75rem -0.75rem rgb(0 0 0 / 0.55); }
+.aevor-card__deck { text-align: center; font-family: var(--forma-type-family-display); font-size: 1.25rem; line-height: 1.2; letter-spacing: 0.3em; text-transform: uppercase; margin-inline-end: -0.3em; }
+.aevor-card__art { background: #171c22; display: grid; place-items: center; padding: 0.5rem; min-block-size: 0; }
+.aevor-card__art svg { block-size: 100%; max-inline-size: 100%; fill: none; stroke: var(--aevor-deck-brass); stroke-width: 1.5; stroke-linejoin: round; }
+.aevor-card__face { background: var(--aevor-deck-face); color: #171c22; padding: 0.6rem 0.75rem 0.7rem; min-block-size: 0; display: grid; align-content: start; gap: 0.4rem; }
+.aevor-card .aevor-card__title { margin: 0; padding-block-end: 0.35rem; border-block-end: 1px solid var(--aevor-deck-brass); text-align: center; font-family: var(--forma-type-family-display); font-size: 1.4rem; font-weight: 700; line-height: 1.15; color: #171c22; }
+.aevor-card__lines { margin: 0; display: grid; gap: 0.3rem; font-size: 0.9rem; line-height: 1.3; }
+.aevor-card__lines > div { display: block; }
+.aevor-card__lines dt { display: inline; font-weight: 700; }
+.aevor-card__lines dt::after { content: ": "; }
+.aevor-card__lines dd { display: inline; margin: 0; }
+.aevor-card__mark { text-align: center; font-family: var(--aevor-label-family); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.92; }
+.aevor-specimen__notes { margin: 0; inline-size: 100%; max-inline-size: 26rem; border-block-start: 1px solid var(--aevor-rule); }
+.aevor-specimen__notes > div { padding-block: 0.7rem; border-block-end: 1px solid var(--aevor-hair); }
+.aevor-specimen__notes dt { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-accent-primary); }
+.aevor-specimen__notes dd { margin: 0.2rem 0 0; }
+
+/* The character record ---------------------------------------------------
+   Paper in both themes. Wide screens and print: one page in two columns.
+   Narrow screens: one column in the order a player consults it. */
+.aevor-sheet-frame { margin-block-start: clamp(2rem, 5vw, 3.5rem); container: aevor-sheet / inline-size; }
+.aevor-sheet {
+  box-sizing: border-box;
+  max-inline-size: 58rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 3.5cqi, 2.5rem);
+  background: var(--aevor-paper);
+  color: var(--aevor-paper-ink);
+  border: 1px solid var(--aevor-paper-rule);
+  box-shadow: 0 1.25rem 2.5rem -1.5rem rgb(0 0 0 / 0.6);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  font-family: var(--forma-type-family-body);
+}
+.aevor-sheet__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1.5rem; padding-block-end: 0.6rem; border-block-end: 3px double var(--aevor-paper-rule); }
+.aevor-sheet__wordmark { font-family: var(--forma-type-family-display); font-size: min(1.9rem, 9cqi); line-height: 1; letter-spacing: 0.32em; text-transform: uppercase; }
+.aevor-sheet .aevor-sheet__name { margin: 0; font-family: var(--forma-type-family-display); font-size: 1.35rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--aevor-paper-ink); }
+.aevor-sheet__identity { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.85rem 1.5rem; }
+.aevor-sheet__field { display: grid; grid-template-columns: minmax(0, auto) minmax(1.5rem, 1fr); align-items: end; column-gap: 0.6rem; min-block-size: 1.9rem; }
+.aevor-sheet__heads span, .aevor-sheet__label, .aevor-sheet__title, .aevor-sheet__name, .aevor-sheet__status { min-inline-size: 0; overflow-wrap: anywhere; }
+.aevor-sheet__label { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; color: #3d474b; }
+.aevor-sheet__line { border-block-end: 1px solid var(--aevor-paper-ink); block-size: 1.5rem; }
+.aevor-sheet .aevor-sheet__title { margin: 0; font-family: var(--forma-type-family-display); font-size: 1.3rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--aevor-paper-ink); }
+.aevor-sheet__purpose { margin-block: 0.2rem 0.5rem; font-size: 0.875rem; line-height: 1.4; font-style: italic; color: #4a4334; max-inline-size: 46ch; }
+.aevor-sheet__resolve { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; align-items: start; padding: 0.85rem; border: 2px solid var(--aevor-paper-ink); outline: 1px solid var(--aevor-paper-rule); outline-offset: 3px; margin: 4px; }
+.aevor-sheet__resolve .aevor-sheet__title { font-size: 1.6rem; }
+.aevor-sheet__box { grid-column: 2; grid-row: 1 / span 2; inline-size: 5.5rem; block-size: 4.5rem; border: 1px solid var(--aevor-paper-ink); background: #fffdf7; }
+.aevor-sheet__resolve .aevor-sheet__purpose { grid-column: 1; margin-block-end: 0; }
+.aevor-sheet__main, .aevor-sheet__record { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem 2rem; }
+.aevor-sheet__record { padding-block-start: 1rem; border-block-start: 1px solid var(--aevor-paper-rule); }
+.aevor-sheet__region { min-inline-size: 0; }
+.aevor-sheet__heads, .aevor-sheet__row { display: grid; column-gap: 0.75rem; }
+.aevor-sheet__heads[data-columns="3"], .aevor-sheet__row[data-columns="3"] { grid-template-columns: minmax(0, 5fr) minmax(0, 2fr) minmax(0, 4fr); }
+.aevor-sheet__heads[data-columns="2"], .aevor-sheet__row[data-columns="2"] { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+.aevor-sheet__row[data-columns="1"] { grid-template-columns: minmax(0, 1fr); }
+.aevor-sheet__heads { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #3d474b; padding-block-end: 0.15rem; border-block-end: 1px solid var(--aevor-paper-ink); }
+.aevor-sheet__row span { block-size: 1.75rem; border-block-end: 1px solid var(--aevor-paper-faint); }
+.aevor-sheet__region > .aevor-sheet__field { margin-block-start: 0.5rem; }
+.aevor-sheet__foot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.5rem 1.5rem; padding-block-start: 0.75rem; border-block-start: 3px double var(--aevor-paper-rule); }
+.aevor-sheet__status { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: #4a4334; }
+@container aevor-sheet (inline-size >= 44rem) {
+  .aevor-sheet { grid-template-columns: minmax(0, 1fr) minmax(15rem, 19rem); align-items: start; }
+  .aevor-sheet__head, .aevor-sheet__main, .aevor-sheet__record, .aevor-sheet__foot { grid-column: 1 / -1; }
+  .aevor-sheet__identity { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .aevor-sheet__identity > :last-child { grid-column: 1 / -1; }
+  .aevor-sheet__main { grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); }
+  .aevor-sheet__main [data-aevor-region="capabilities"] { grid-row: 1 / span 3; }
+  .aevor-sheet__record { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .aevor-sheet__foot { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .aevor-sheet__status { grid-column: 1 / -1; }
+}
+
+/* What the sheet leaves out: struck from the record. */
+.aevor-absent { list-style: none; margin: 0; padding: 0; max-inline-size: var(--forma-layout-measure); border-block-start: 1px solid var(--aevor-rule); }
+.aevor-absent li { margin: 0; padding-block: 0.7rem; border-block-end: 1px solid var(--aevor-hair); }
+.aevor-absent strong { font-family: var(--forma-type-family-display); font-size: 1.3rem; font-weight: 500; color: var(--forma-color-text-heading); }
+
+@media (forced-colors: active) {
+  .aevor-card, .aevor-sheet, .aevor-fork__source { border: 1px solid CanvasText; forced-color-adjust: auto; }
+}
+
+/* Printing the sheet page gives the blank record alone, without margin
+   notes, on one page. */
+@media print {
+  body:has(.aevor-sheet) :is(.forma-site-header, .forma-site-footer, .forma-skip-link, .aevor-chapter > :not(.aevor-sheet-frame)) { display: none !important; }
+  body:has(.aevor-sheet) .aevor-chapter { padding: 0; }
+  body:has(.aevor-sheet) .aevor-sheet-frame { margin: 0; }
+  .aevor-sheet { max-inline-size: none; border: 0; box-shadow: none; padding: 0; background: #fff; gap: 4mm; grid-template-columns: minmax(0, 1fr) 62mm; align-items: start; }
+  .aevor-sheet__head, .aevor-sheet__main, .aevor-sheet__record, .aevor-sheet__foot { grid-column: 1 / -1; }
+  .aevor-sheet__identity { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .aevor-sheet__identity > :last-child { grid-column: 1 / -1; }
+  .aevor-sheet__main { grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); }
+  .aevor-sheet__main [data-aevor-region="capabilities"] { grid-row: 1 / span 3; }
+  .aevor-sheet__record, .aevor-sheet__foot { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .aevor-sheet__status { grid-column: 1 / -1; }
+  .aevor-sheet__purpose { display: none; }
+  .aevor-sheet__box { background: #fff; }
+  .aevor-sheet__row span { block-size: 7mm; border-block-end-color: #777; }
+  .aevor-sheet__line { block-size: 7mm; }
+  @page { size: auto; margin: 12mm; }
+}
+
+/* Characters: essays after the roster ------------------------------------ */
+.aevor-chapter--after { padding-block-start: 0; border-block-start: 1px solid var(--aevor-hair); }
+.aevor-dossier__caveat { color: var(--forma-color-text-secondary); font-style: italic; }
+.aevor-dossier__body > h2 { margin-block-start: clamp(2rem, 4vw, 2.75rem); }
+
+/* Two lives in one profession, facing each other like two file cards. */
+.aevor-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(1.5rem, 4vw, 3rem); max-inline-size: 60rem; }
+.aevor-pair__life { min-inline-size: 0; overflow-wrap: anywhere; padding: 1.25rem clamp(1rem, 3vw, 1.5rem) 0.5rem; background: var(--forma-color-surface-secondary); border-block-start: 3px double var(--aevor-rule); }
+.aevor-pair__life h3 { margin: 0.3rem 0 1rem; font-family: var(--forma-type-family-display); font-size: 1.6rem; font-weight: 500; font-style: italic; line-height: 1.15; }
+.aevor-pair__life dl { margin: 0; }
+.aevor-pair__life dl > div { padding-block: 0.7rem; border-block-start: 1px solid var(--aevor-hair); }
+.aevor-pair__life dt { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-text-secondary); }
+.aevor-pair__life dd { margin: 0.2rem 0 0; }
+@container forma-main (inline-size >= 44rem) { .aevor-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+
+/* A chronicle: when, what happened, what it left behind. */
+.aevor-chronicle { list-style: none; margin: 0; padding: 0; max-inline-size: 60rem; border-block-start: 1px solid var(--aevor-rule); counter-reset: aevor-entry; }
+.aevor-chronicle > div { overflow-wrap: anywhere; counter-increment: aevor-entry; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.3rem 2rem; margin: 0; padding-block: 1.1rem; border-block-end: 1px solid var(--aevor-hair); max-inline-size: none; }
+.aevor-chronicle__when { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-accent-primary); }
+.aevor-chronicle__what { font-family: var(--forma-type-family-display); font-size: 1.4rem; line-height: 1.3; color: var(--forma-color-text-heading); }
+.aevor-chronicle__gain { color: var(--forma-color-text-secondary); font-style: italic; }
+@container forma-main (inline-size >= 56rem) {
+  .aevor-chronicle > div { grid-template-columns: minmax(0, 10rem) minmax(0, 1fr) minmax(0, 15rem); align-items: baseline; }
+}
+
+/* World and magic --------------------------------------------------------- */
+/* Documented history and Aevor's fiction, kept in two labelled columns. */
+.aevor-ledger { display: grid; gap: 1.25rem 2rem; margin-block: 2rem; padding-block: 1.25rem; border-block: 3px double var(--aevor-rule); }
+.aevor-ledger p { margin: 0; }
+.aevor-ledger .forma-eyebrow { margin-block-end: 0.35rem; }
+@container forma-main (inline-size >= 52rem) { .aevor-ledger { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+
+/* The four requirements: a ruled quartet, the term in the display face. */
+.aevor-quartet { display: grid; grid-template-columns: minmax(0, 1fr); margin-block: 1.75rem; border-block-start: 1px solid var(--aevor-axis, var(--aevor-rule)); border-inline-start: 1px solid var(--aevor-axis, var(--aevor-rule)); }
+.aevor-quartet > div { padding: 1rem clamp(0.9rem, 2.5vw, 1.25rem) 1.1rem; border-block-end: 1px solid var(--aevor-axis, var(--aevor-rule)); border-inline-end: 1px solid var(--aevor-axis, var(--aevor-rule)); }
+.aevor-quartet dt { font-family: var(--forma-type-family-display); font-size: 1.6rem; font-style: italic; line-height: 1.15; color: var(--forma-color-text-heading); }
+.aevor-quartet dd { margin: 0.35rem 0 0; }
+@container forma-main (inline-size >= 40rem) { .aevor-quartet { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+
+/* A notebook page: entries hung from their labels. */
+.aevor-notebook dl { margin: 1rem 0; }
+.aevor-notebook dl > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.1rem 1.25rem; padding-block: 0.6rem; border-block-start: 1px dashed var(--aevor-hair); }
+.aevor-notebook dt { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-text-secondary); padding-block-start: 0.25rem; }
+.aevor-notebook dd { margin: 0; font-family: var(--forma-type-family-display); font-size: 1.3rem; line-height: 1.35; font-style: italic; color: var(--forma-color-text-heading); }
+@container forma-main (inline-size >= 40rem) { .aevor-notebook dl > div { grid-template-columns: 9rem minmax(0, 1fr); } }
+
+/* Adventures ---------------------------------------------------------------
+   Premises set like entries in a prospectus: a large numeral, the scene in
+   the display face, then aim, choices and aftermath. Not product tiles. */
+.aevor-pitches { list-style: none; margin: 0; padding: 0; max-inline-size: 60rem; counter-reset: aevor-pitch; }
+.aevor-pitch { counter-increment: aevor-pitch; position: relative; margin: 0; padding-block: clamp(1.75rem, 4vw, 2.5rem); border-block-start: 1px solid var(--aevor-rule); max-inline-size: none; }
+.aevor-pitch::before { content: counter(aevor-pitch, upper-roman) / ""; display: block; font-family: var(--forma-type-family-display); font-size: 2.5rem; line-height: 1; color: var(--forma-color-accent-primary); margin-block-end: 0.5rem; }
+.aevor-pitch h3 { margin: 0.25rem 0 0.75rem; font-family: var(--forma-type-family-display); font-size: clamp(1.9rem, 1.4rem + 1.6vw, 2.5rem); font-weight: 500; font-style: italic; line-height: 1.1; }
+.aevor-pitch p { margin: 0; }
+.aevor-pitch .aevor-pitch__scene { font-size: 1.15rem; line-height: 1.55; color: var(--forma-color-text-heading); max-inline-size: 52ch; }
+.aevor-pitch dl { margin: 1.25rem 0 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.9rem 2rem; }
+.aevor-pitch dt { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-text-secondary); }
+.aevor-pitch dd { margin: 0.2rem 0 0; }
+@container forma-main (inline-size >= 52rem) {
+  .aevor-pitch { padding-inline-start: 7rem; padding-inline-end: 1rem; }
+  .aevor-pitch::before { position: absolute; inset-inline-start: 0; inset-block-start: clamp(1.75rem, 4vw, 2.5rem); font-size: 2.75rem; }
+  .aevor-pitch dl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .aevor-pitch:nth-child(even) { background: linear-gradient(90deg, transparent, var(--forma-color-surface-secondary) 30%, var(--forma-color-surface-secondary)); }
+}
+.aevor-chapter--after + .forma-callout { margin-block: 0 var(--forma-layout-section-space); }
+
+/* What a campaign keeps: a two-column register. */
+.aevor-keeps { margin: 0; max-inline-size: 60rem; display: grid; grid-template-columns: minmax(0, 1fr); border-block-start: 1px solid var(--aevor-rule); }
+.aevor-keeps > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.1rem 1.5rem; padding-block: 0.85rem; border-block-end: 1px solid var(--aevor-hair); }
+.aevor-keeps dt { font-family: var(--forma-type-family-display); font-size: 1.45rem; line-height: 1.2; color: var(--forma-color-text-heading); }
+.aevor-keeps dd { margin: 0; }
+@container forma-main (inline-size >= 44rem) { .aevor-keeps > div { grid-template-columns: 11rem minmax(0, 1fr); align-items: baseline; } }
+
+/* A GM's case file: one index card of facts and motives. */
+.aevor-casefile { max-inline-size: 44rem; padding: clamp(1.25rem, 3vw, 2rem); background: var(--forma-color-surface-secondary); border: 1px solid var(--aevor-hair); border-block-start: 3px double var(--aevor-rule); }
+.aevor-casefile h3 { margin: 0.3rem 0 1rem; font-family: var(--forma-type-family-display); font-size: 1.9rem; font-weight: 500; font-style: italic; line-height: 1.15; }
+.aevor-casefile dl { margin: 0; }
+.aevor-casefile dl > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.1rem 1.25rem; padding-block: 0.65rem; border-block-start: 1px dashed var(--aevor-hair); }
+.aevor-casefile dt { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-accent-primary); padding-block-start: 0.25rem; }
+.aevor-casefile dd { margin: 0; }
+.aevor-casefile .aevor-casefile__note { margin: 1rem 0 0; color: var(--forma-color-text-secondary); font-style: italic; }
+@container forma-main (inline-size >= 40rem) { .aevor-casefile dl > div { grid-template-columns: 10rem minmax(0, 1fr); } }

@@ -12,5 +12,6 @@ rm -rf dist-vp02
 mkdir -p dist-vp02
 cp -R dist/assets dist-vp02/
 cp brand/cinematic.css dist-vp02/assets/brand/cinematic.css
+cp brand/editorial.css dist-vp02/assets/brand/editorial.css
 AEVOR_COMPOSITION=cinematic dotnet fsi generate.fsx pages dist-vp02
 dotnet fsi verify.fsx dist-vp02

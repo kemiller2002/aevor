@@ -278,7 +278,10 @@ const checksFor = (browser, origin, routes) => (route) => [
 const main = async () => {
   const server = await startServer();
   const browser = await playwright[browserName].launch();
-  const routes = await discoverRoutes();
+  const allRoutes = await discoverRoutes();
+  // ROUTES=play/,world/ limits a local run to some routes ("home" is the root). CI runs them all.
+  const only = process.env.ROUTES?.split(",").map((r) => (r === "home" ? "" : r));
+  const routes = only ? allRoutes.filter((r) => only.includes(r)) : allRoutes;
   // The nested preview has no 404 of its own: the host serves the deployed
   // site's branded 404 for every missing path, and that page is checked in
   // the editorial run.
@@ -286,7 +289,7 @@ const main = async () => {
   const notFoundChecks = hasOwnNotFound
     ? [() => checkNotFound(browser, server.origin), ...themes.map((theme) => () => checkFooter(browser, server.origin, "no-such-page/", 320, theme))]
     : [];
-  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, routes)), ...notFoundChecks, ...themeChoiceChecks(browser, server.origin, routes), ...characterChecks(browser, server.origin, routes)]);
+  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, allRoutes)), ...notFoundChecks, ...themeChoiceChecks(browser, server.origin, routes), ...characterChecks(browser, server.origin, allRoutes)]);
   await browser.close();
   await server.close();
   const failures = results.filter((r) => !r.ok);
