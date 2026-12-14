@@ -402,3 +402,23 @@
   .aevor-plate--portrait { float: inline-end; inline-size: 15rem; margin: 0.25rem 0 1.25rem 2rem; }
 }
 .aevor-plate--inset { max-inline-size: 30rem; }
+
+/* WEB-PLAY-017: The Game must show both actual card faces in its reading
+   column. Let the available column width, not the outer viewport, decide
+   whether the pair fits. Grow the face with the text at narrow widths. */
+.aevor-game .aevor-overview-card-pair {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1.75rem 1.5rem;
+  margin-block: 1rem 1.5rem;
+}
+.aevor-game .aevor-overview-card-pair .aevor-specimen { min-inline-size: 0; }
+.aevor-game .aevor-overview-card-pair .aevor-card {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  aspect-ratio: auto;
+  grid-template-rows: auto auto 1fr auto;
+}
+.aevor-game .aevor-overview-card-pair .aevor-card__art { block-size: 7rem; }
+.aevor-game .aevor-overview-card-pair .aevor-card__art svg { inline-size: 100%; }
+.aevor-game .aevor-overview-card-pair .aevor-card__face { overflow-wrap: anywhere; }
+.aevor-game .aevor-overview-card-caption { margin: 0; max-inline-size: 21rem; }
