@@ -182,7 +182,7 @@ let routes =
                    "Eight spoiler-safe premises showing the range of Aevor adventures, from historical mysteries to expeditions and first contact." (Some "adventures/") (Some "Adventures") (Some "Adventures") None
                  with Indexable = false }
              { page "adventures/campaigns/" "Campaigns | Aevor"
-                   "How an Aevor campaign remembers: discoveries, debts, relationships and victories that stay true, without escalating numbers." (Some "adventures/") None None None
+                   "How an Aevor campaign remembers: discoveries, debts, relationships and victories that keep mattering, without escalating numbers." (Some "adventures/") None None None
                  with Indexable = false }
              { page "adventures/the-warehouse-that-remembered/" "The Warehouse That Remembered | Aevor"
                    "A player-facing introduction to Aevor's proposed introductory investigation." (Some "adventures/") None None None

@@ -50,6 +50,21 @@ let parseLines (effects: string) =
         | _, [] -> [ { Label = "Effect"; Text = sentence } ]) []
     |> List.rev
 
+// The inverse of parseLines: the labelled lines written back as one string.
+let reassemble (lines: CardLine list) =
+    lines |> List.map (fun line -> $"{line.Label}: {line.Text}.") |> String.concat " "
+
+let private normalize (text: string) =
+    Text.RegularExpressions.Regex.Replace(text.Trim(), @"\s+", " ")
+
+// Fidelity gate (E12): splitting a definition into labelled lines must lose
+// and add nothing. A definition whose punctuation or labels the parser would
+// change fails the build instead of being shown in altered words.
+let faithfulLines (effects: string) : Result<CardLine list, string> =
+    let lines = parseLines effects
+    if normalize (reassemble lines) = normalize effects then Ok lines
+    else Error $"card text would change when rendered: \"{effects}\" became \"{reassemble lines}\""
+
 let readCards (path: string) : Card list =
     use doc = JsonDocument.Parse(File.ReadAllText path)
     doc.RootElement.EnumerateArray()
@@ -58,7 +73,10 @@ let readCards (path: string) : Card list =
         { Id = text "id"
           Title = text "title"
           Deck = text "deck" |> parseDeck
-          Lines = text "effects" |> parseLines
+          Lines =
+            match text "effects" |> faithfulLines with
+            | Ok lines -> lines
+            | Error e -> failwithf "%s: %s" (text "id") e
           Art = text "art"
           Status = text "status"
           RulesVersion = text "rulesVersion" })
