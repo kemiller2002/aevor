@@ -44,6 +44,38 @@ const checkWidth = (browser, origin, route) => async (width) =>
     return [result("no-horizontal-overflow", route, `${width}px`, overflow <= 0, `overflow ${overflow}px`)];
   });
 
+// WEB-PLAY-017: the overview must itself show a readable card from each
+// deck, even without JavaScript. A link to another page is not sufficient.
+const checkOverviewCards = (browser, origin, width, theme) =>
+  withPage(browser, { javaScriptEnabled: false, colorScheme: theme, viewport: { width, height: 900 } }, async (page) => {
+    const route = "play/";
+    await page.goto(pageUrl(origin, route), { waitUntil: "load" });
+    const state = await page.evaluate(() => {
+      const section = document.querySelector('section[aria-labelledby="decks"]');
+      const cards = [...(section?.querySelectorAll(".aevor-overview-card-pair .aevor-card") ?? [])];
+      return cards.map(card => {
+        const r = card.getBoundingClientRect();
+        const face = card.querySelector(".aevor-card__face");
+        const f = face.getBoundingClientRect();
+        const lines = card.querySelector(".aevor-card__lines");
+        const l = lines.getBoundingClientRect();
+        const mark = card.querySelector(".aevor-card__mark");
+        return { deck: card.dataset.aevorDeck, title: card.querySelector(".aevor-card__title").textContent.trim(),
+          status: mark.textContent, text: lines.textContent.replace(/\s+/g, " "),
+          visible: r.width > 0 && r.height > 0 && r.left >= -1 && r.right <= innerWidth + 1,
+          fit: l.bottom <= f.bottom + 1 && face.scrollWidth <= face.clientWidth + 1 && f.bottom <= mark.getBoundingClientRect().top + 1 };
+      });
+    });
+    const world = state.find(c => c.deck === "world");
+    const agency = state.find(c => c.deck === "agency");
+    const context = `${width}px / ${theme} / no script`;
+    return [result("overview-cards-both-decks", route, context,
+      state.length === 2 && world?.title === "The Missing Piece" && agency?.title === "A Moment of Clarity" &&
+      world.text.includes("+3 investigating existing uncertainty") && agency.text.includes("Recognize a relevant overlooked connection"), JSON.stringify(state)),
+      result("overview-cards-readable-prototype", route, context,
+        state.length === 2 && state.every(c => c.visible && c.fit && /prototype/i.test(c.status)), JSON.stringify(state))];
+  });
+
 const checkKeyboard = (browser, origin, route) =>
   withPage(browser, { viewport: { width: 1280, height: 900 } }, async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
@@ -270,6 +302,7 @@ const checksFor = (browser, origin, routes) => (route) => [
   ...widths.map((width) => () => checkWidth(browser, origin, route)(width)),
   () => checkKeyboard(browser, origin, route),
   () => checkNoScript(browser, origin, route),
+  ...(route === "play/" ? [320, 390, 1440].flatMap(width => themes.map(theme => () => checkOverviewCards(browser, origin, width, theme))) : []),
   () => checkReducedMotion(browser, origin, route),
   () => checkMastheadDensity(browser, origin, route),
   ...((route.startsWith("world/") || route === "play/") ? [320, 1440].flatMap((width) => themes.map((theme) => () => checkEditorial(browser, origin, route, width, theme))) : []),
