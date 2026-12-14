@@ -1,7 +1,7 @@
 // Characters (PX02, WEB-PX-CHR-001..008, WEB-COPY-006/008). Run without
 // script: the roster and dossiers are static pages. The checks cover real
 // routes and cross-links, the recurring-character disclosure (no playable
-// build implied), image-free dossiers until a portrait is approved, and the
+// build implied), at most one approved decorative portrait per dossier, and the
 // reading order of the two regions at narrow and wide widths.
 import { pageUrl } from "./site.mjs";
 import { result, withPage } from "./harness.mjs";
@@ -29,7 +29,7 @@ const dossierState = (page) =>
       h1: [...main.querySelectorAll("h1")].map((h) => h.textContent.trim()),
       eyebrow: main.querySelector(".aevor-opening .forma-eyebrow")?.textContent.trim(),
       sections: [...main.querySelectorAll("h2[id]")].map((h) => h.id),
-      images: main.querySelectorAll("img, picture, svg image, figure").length,
+      images: [...main.querySelectorAll("img, picture, svg image, figure")].map((el) => ({ approved: el.matches("img.aevor-slot-image[data-aevor-asset]"), decorative: el.closest("[aria-hidden='true']") !== null && el.getAttribute("alt") === "" })),
       terms: [...main.querySelectorAll(".aevor-dossier__rail dt")].map((dt) => dt.textContent.trim()),
       disclosure: [...main.querySelectorAll(".aevor-dossier__rail dd")].at(-1)?.textContent.trim() ?? "",
       current: [...main.querySelectorAll('.aevor-dossier__others a[aria-current="page"]')].map((a) => a.href),
@@ -74,7 +74,7 @@ const checkDossier = (browser, origin, routes, route, width) =>
       : s.body.bottom <= s.rail.y && s.rail.bottom <= s.list.y);
     return [
       result("dossier-structure", route, context, s.h1.length === 1 && ["person", "notices", "moment"].every((id) => s.sections.includes(id)), JSON.stringify({ h1: s.h1, sections: s.sections })),
-      result("dossier-image-free", route, context, s.images === 0, `${s.images} image element(s); no portrait is publication-approved`),
+      result("dossier-portrait-approved", route, context, s.images.length <= 1 && s.images.every((i) => i.approved && i.decorative), `${JSON.stringify(s.images)}; a dossier may carry one approved, decorative slot image and nothing else`),
       result("dossier-recurring-disclosure", route, context, s.terms.length === 4 && /recurring character/i.test(s.disclosure) && /playable sheet will follow/i.test(s.disclosure), JSON.stringify({ terms: s.terms, disclosure: s.disclosure })),
       result("dossier-current-character", route, context, s.current.length === 1 && s.current[0] === page.url(), JSON.stringify(s.current)),
       result("dossier-real-links", route, context, s.others.length >= 7 && s.actions.length >= 1 && [...s.others, ...s.actions].every((href) => known.has(href)), JSON.stringify([...s.others, ...s.actions].filter((href) => !known.has(href)))),

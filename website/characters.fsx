@@ -229,6 +229,7 @@ let rosterPage =
 <p class="forma-lead">Not every discovery begins with a sword drawn or a spell spoken. Sometimes it begins with a question no one else thought to ask.</p>
 <p>Aevor is about capable people confronted with extraordinary circumstances. Their professions, interests, relationships and decisions shape what they notice and what they can do. These are six recurring faces of the world. None of them is a class. Each is a person, and each would tell you something different about the same room.</p>
 </header>
+<div class="aevor-plate aevor-plate--wide" aria-hidden="true">{{{{slot:IN-ROSTER}}}}</div>
 <nav class="aevor-roster" aria-labelledby="roster-title">
 <p class="forma-eyebrow" id="roster-title">The recurring characters</p>
 <ol>
@@ -256,8 +257,9 @@ let private objectOf (c: Character) = if c.Pronoun = "she" then "her" else "him"
 // A dossier: an opening, three editorial sections, then a context rail and
 // the other characters. Two regions, in reading order at every width: on
 // narrow screens the rail and the list follow the dossier, so the name and
-// lead open the page (WEB-PX-LAY-003/005). No portrait slot is reserved
-// (WEB-PX-CHR-005); the rail gives the recognisable identity in words.
+// lead open the page (WEB-PX-LAY-003/005). A decorative portrait slot follows
+// the opening (owner approval 2026-12-14); the rail still gives the
+// recognisable identity in words, so the portrait carries no information alone.
 let dossierPage (c: Character) =
     $"""<div class="aevor-dossier">
 <article class="aevor-dossier__body forma-prose">
@@ -266,6 +268,7 @@ let dossierPage (c: Character) =
 <h1>{enc c.Name}</h1>
 <p class="forma-lead">{enc c.Lead}</p>
 </header>
+<div class="aevor-plate aevor-plate--portrait" aria-hidden="true">{{{{slot:CH-{c.Slug}}}}}</div>
 <h2 id="person">{enc c.PersonHeading}</h2>
 <p>{enc c.Person}</p>
 <h2 id="notices">What {c.Pronoun} notices</h2>

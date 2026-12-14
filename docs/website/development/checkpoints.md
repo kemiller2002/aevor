@@ -169,3 +169,61 @@ Also recorded as approved: OD-WEB-004 (typography).
 - **Live pages.** All six routes return 200 with `noindex`. Home carries `data-aevor-masthead="full"` and the five interior routes carry `compact`.
 - **Live measurement.** At 390x844 on `/world/hidden-knowledge/`, the local navigation ends at 354px and the h1 starts at 401px. Both match the local measurement.
 - **Evidence.** Live screenshot: `checkpoints/px01/live-hk--dark--390.png`.
+
+## DS1 to DS5: descriptive website for experienced players (2026-12-14)
+
+**Status:** Implemented, Verified and Deployed. The owner has not yet reviewed the new pages. No independent player review has taken place.
+
+- **Merge.** PR #36 (documentation baseline) was merged as `d86162a`. PR #37 was merged as `9a9c4bf` from head `faca2b2`. Before the merge, three-browser CI passed in Chromium, Firefox and WebKit on both the site and specimen builds.
+- **Deploy.** Run 49192127520 succeeded.
+- **Live pages.** Thirteen routes were checked and return 200 with `noindex`: home, `play/`, `play/resolve-and-cards/`, `play/character-sheet/`, `play/running-aevor/`, `characters/`, `characters/eleanor-voss/`, `world/`, `world/chicago/`, `world/hidden-knowledge/`, `adventures/`, `adventures/campaigns/` and `about/`. `assets/brand/editorial.css` returns 200.
+- **Live measurement.** Five routes were loaded at 390px and 1440px in the Midnight theme with no horizontal overflow.
+- **Corrections made during CI.** Firefox overflowed at 200% root text on the Resolve timeline and on the Characters roster. Both were fixed before the merge (`066d34a`, `faca2b2`).
+- **Evidence.** Local captures: `checkpoints/desc01/` and `checkpoints/desc02/`. Live captures: `checkpoints/desc03/`.
+- **Unchanged.** The cinematic homepage, its approved artwork and the `noindex` controls.
+
+**Open for the owner:**
+- Deck colours on the card specimens follow the existing prototype definitions and are provisional.
+- The character record is a blank S1 layout specimen. No Folio print output was produced; the page has a print stylesheet instead.
+- Interior pages carry no artwork. Needs are queued as AEV-ART-FU-0033 to 0035.
+- All numbers remain undecided and none are published beyond what the prototype card definitions already state.
+
+## Artwork approval: 27 assets (2026-12-14)
+
+**Status:** Owner approved and recorded. Nothing new is placed on a page or deployed by this entry.
+
+The owner wrote "I approve the artwork" and, when asked which artwork, chose the 27 assets that were `awaiting_review`. Each now has its own entry in `docs/art/approval-register.json` and is `publication_approved` in `docs/art/asset-manifest.json` (38 approved assets in total).
+
+- **In the repository (21):** AEV-ART-INC-0124, 0125, 0127 to 0133, 0136 to 0138 and 0141 to 0149.
+- **In the private owner archive only (6):** AEV-ART-ENV-0001-V001, ENV-0004-V001, ENV-0015-V001 and ENV-0009-V001 to V003. These cannot be published until their bytes are transferred and verified.
+
+**Not covered by this approval:**
+- Page placement, crops, web derivatives and alt text. Each placement still needs a slot and its own review.
+- Licence, rights review or commercial release (ART-ORIG-010).
+- The open QA recommendations. The QA register still recommends localized correction (R1) for 7 of the 21, substantial revision (R2) for 11, and complete regeneration (R3) for INC-0127, INC-0138 and INC-0142. The owner's approval stands over those recommendations; they are listed so the choice is visible.
+
+## ART01: interior artwork placements (2026-12-14)
+
+**Status:** Implemented and Verified locally. Deployment is recorded below once it happens. The owner has not yet reviewed the crops.
+
+The owner wrote "Do placements for interior pages" after approving the parent assets the same day. Eleven web derivatives were made by crop and resize only (`scripts/web-derivatives.py`, no generative edit) and placed through the existing art-slot gate.
+
+| Slot | Page | Derivative | Parent brief |
+|---|---|---|---|
+| IN-GAME | The Game | AEV-ART-INC-0132-WB01 | Examining an instrument |
+| IN-GM | Running Aevor | AEV-ART-INC-0137-WB01 | A shadow that does not match |
+| IN-ROSTER | Characters | AEV-ART-INC-0133-WB01 | Character ensemble |
+| IN-WORLD | World | AEV-ART-INC-0144-WB01 | Spatial impossibility interior |
+| IN-MAGIC | Magic and discovery | AEV-ART-INC-0146-WB01 | Controlled experiment observation |
+| CH-eleanor-voss | Eleanor Voss | AEV-ART-INC-0145-WB01 | Portrait crop of her reference sheet |
+| CH-jack-mercer | Jack Mercer | AEV-ART-INC-0147-WB01 | Portrait crop of his reference sheet |
+| CH-isaiah-brooks | Isaiah Brooks | AEV-ART-INC-0131-WB01 | Portrait crop of his reference sheet |
+| CH-isabel-reyes | Isabel Reyes | AEV-ART-INC-0141-WB01 | Portrait crop of her reference sheet |
+| CH-lillian-chen | Dr. Lillian Chen | AEV-ART-INC-0124-WB01 | Portrait crop of her reference sheet |
+| CH-edmund-hale | Professor Edmund Hale | AEV-ART-INC-0136-WB01 | Portrait crop of his reference sheet |
+
+- **Decorative.** Every plate is `aria-hidden` with empty alternative text, and no text depends on a picture.
+- **Test change.** The dossier check used to require zero images. It now allows at most one approved, decorative slot image.
+- **Not placed.** INC-0127, INC-0138 and INC-0142 (QA recommends regeneration); INC-0149 (it has a printed age and "Magical Researcher", which conflict with the character bible); the performer sheets INC-0125, 0128 and 0129 (not one of the six roster characters); and the six archive-only ENV assets.
+- **Open QA.** Seven of the placed parents carry an R2 recommendation and four carry R1. The crops avoid sheet labels and neighbouring panels but do not correct anything.
+- **Evidence.** `checkpoints/art01/`.
