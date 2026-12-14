@@ -263,3 +263,18 @@ The owner wrote "Add art to the remaining pages". Six more web derivatives were 
 The owner wrote "I approve the crops" after the ART01 and ART02 placements were live. All 17 web derivatives placed on interior pages are recorded as crop-approved in `docs/art/approval-register.json`.
 
 **Not covered by this approval:** the open QA recommendations on the parent assets, and any licence, rights review or commercial release (ART-ORIG-010).
+
+## DQ01 to DQ03: editorial corrections and decision examples (2026-12-14)
+
+**Status:** Implemented, Verified and Deployed. The owner has not yet reviewed the new copy. No cold-reading review by a player or GM has taken place.
+
+Source: the requirements in PR #39 (`docs/website/descriptive-site-editorial-quality-and-discovery-requirements.md`), read from its branch. PR #39 and PR #42 were still open when this was deployed.
+
+- **Merge.** PR #41 was merged as `5954ad6` after three-browser CI passed on `85f5210`.
+- **Deploy.** Run 49293460679 succeeded.
+- **Live check, text present.** `play/` carries "Aevor at a glance", "The pump house, in four decisions" and the table relating the five parts of the system. `characters/` carries the five further concepts, the dossiers carry a reason to play each person, `play/character-sheet/` carries the harbor pilot entries and `adventures/campaigns/` carries the before and after record.
+- **Live check, text gone.** "Death is possible and uncommon", "refuse to leave to chance" and "for everyone, everywhere it is used" no longer appear.
+- **Unchanged.** The homepage, artwork, routes and `noindex`.
+- **Record.** Each changed claim and each new example is listed with its basis in `claim-source-record.md`.
+
+**Still open from the same requirements:** the cold-reading review (WEB-DQ-040), the first-viewport and both-theme audit of every route with new captures (WEB-DQ-033, 035, 037), and card backs or further specimens (WEB-DQ-022).
