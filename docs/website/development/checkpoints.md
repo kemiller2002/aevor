@@ -227,3 +227,24 @@ The owner wrote "Do placements for interior pages" after approving the parent as
 - **Not placed.** INC-0127, INC-0138 and INC-0142 (QA recommends regeneration); INC-0149 (it has a printed age and "Magical Researcher", which conflict with the character bible); the performer sheets INC-0125, 0128 and 0129 (not one of the six roster characters); and the six archive-only ENV assets.
 - **Open QA.** Seven of the placed parents carry an R2 recommendation and four carry R1. The crops avoid sheet labels and neighbouring panels but do not correct anything.
 - **Evidence.** `checkpoints/art01/`.
+
+## ART02: artwork on the remaining pages (2026-12-14)
+
+**Status:** Implemented and Verified locally. The owner has not yet reviewed the crops.
+
+The owner wrote "Add art to the remaining pages". Six more web derivatives were made the same way as ART01 (crop and resize only) from already approved parents.
+
+| Slot | Page | Derivative | What it shows |
+|---|---|---|---|
+| IN-CHICAGO | Chicago, 1927 | AEV-ART-INC-0141-WB02 | Sketching a facade with the skyline behind |
+| IN-RESOLVE | Resolve and the two decks | AEV-ART-INC-0147-WB02 | A hand of cards at a cafe table |
+| IN-SHEET | The character record | AEV-ART-INC-0147-WB03 | A satchel, notebook, watch, camera and bundled papers |
+| IN-CAMPAIGNS | Long campaigns | AEV-ART-INC-0136-WB02 | Watching the city from a rooftop apiary |
+| IN-ABOUT | About Aevor | AEV-ART-INC-0145-WB02 | Taking notes at an instrument bench |
+| IN-WAREHOUSE | The Warehouse That Remembered | AEV-ART-INC-0143-WB01 | A hand whose shadow does not match |
+
+- **Coverage.** Every page of the site now carries at least one approved image.
+- **Size.** Five of the six are panels cut from reference sheets, about 600px wide, so they are shown as inset plates no wider than 30rem.
+- **Repetition.** IN-WAREHOUSE and IN-GM show two versions of the same subject. Each recurring character now appears in more than one picture.
+- **Still not placed.** INC-0127, INC-0138, INC-0142, INC-0149, the performer sheets and the archive-only ENV assets, for the reasons given under ART01.
+- **Evidence.** `checkpoints/art01/local-remaining--dark--1440.jpg` and `--390.jpg`.

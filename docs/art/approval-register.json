@@ -689,6 +689,114 @@
       "evidence": "Owner instruction 2026-12-14: \"Do placements for interior pages\", following the approval of the parent asset the same day.",
       "continuityApproved": false,
       "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0141",
+      "record": "AEV-ART-INC-0141-WB02",
+      "type": "publication",
+      "decision": "Placed on Chicago, 1927 (slot IN-CHICAGO)",
+      "ownerApproved": true,
+      "date": "2026-12-14",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0141-WB02",
+          "sha256": "551181a3a438543c4bf0ac76ea320101b4a9515d3449c6e4702aa8d56cfdebaa"
+        }
+      ],
+      "scope": "This web derivative in this slot, on the noindex website. The crop was chosen by the agent under the owner's instruction and has not yet been reviewed by the owner. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "Owner instruction 2026-12-14: \"Add art to the remaining pages\", following the approval of the parent asset the same day.",
+      "continuityApproved": false,
+      "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0147",
+      "record": "AEV-ART-INC-0147-WB02",
+      "type": "publication",
+      "decision": "Placed on Resolve and the two decks (slot IN-RESOLVE)",
+      "ownerApproved": true,
+      "date": "2026-12-14",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0147-WB02",
+          "sha256": "082b3fa57f8609c0b2867db65cb298869a6ab1b4fbef20bb0cd5dc7763858345"
+        }
+      ],
+      "scope": "This web derivative in this slot, on the noindex website. The crop was chosen by the agent under the owner's instruction and has not yet been reviewed by the owner. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "Owner instruction 2026-12-14: \"Add art to the remaining pages\", following the approval of the parent asset the same day.",
+      "continuityApproved": false,
+      "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0147",
+      "record": "AEV-ART-INC-0147-WB03",
+      "type": "publication",
+      "decision": "Placed on The character record (slot IN-SHEET)",
+      "ownerApproved": true,
+      "date": "2026-12-14",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0147-WB03",
+          "sha256": "3001a6f171d30e101790ab2d71492b1b03602f0d496628afc3e419485b212123"
+        }
+      ],
+      "scope": "This web derivative in this slot, on the noindex website. The crop was chosen by the agent under the owner's instruction and has not yet been reviewed by the owner. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "Owner instruction 2026-12-14: \"Add art to the remaining pages\", following the approval of the parent asset the same day.",
+      "continuityApproved": false,
+      "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0136",
+      "record": "AEV-ART-INC-0136-WB02",
+      "type": "publication",
+      "decision": "Placed on Long campaigns (slot IN-CAMPAIGNS)",
+      "ownerApproved": true,
+      "date": "2026-12-14",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0136-WB02",
+          "sha256": "b99f259f4f02c69886f69131fdc34d2fac55507617985490e5ed955738517028"
+        }
+      ],
+      "scope": "This web derivative in this slot, on the noindex website. The crop was chosen by the agent under the owner's instruction and has not yet been reviewed by the owner. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "Owner instruction 2026-12-14: \"Add art to the remaining pages\", following the approval of the parent asset the same day.",
+      "continuityApproved": false,
+      "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0145",
+      "record": "AEV-ART-INC-0145-WB02",
+      "type": "publication",
+      "decision": "Placed on About Aevor (slot IN-ABOUT)",
+      "ownerApproved": true,
+      "date": "2026-12-14",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0145-WB02",
+          "sha256": "d68298f5c5a1aa4882858e26642bd5ea8d3b047bb5ba04a120178d624100ba9c"
+        }
+      ],
+      "scope": "This web derivative in this slot, on the noindex website. The crop was chosen by the agent under the owner's instruction and has not yet been reviewed by the owner. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "Owner instruction 2026-12-14: \"Add art to the remaining pages\", following the approval of the parent asset the same day.",
+      "continuityApproved": false,
+      "publicationApproved": true
+    },
+    {
+      "asset": "AEV-ART-INC-0143",
+      "record": "AEV-ART-INC-0143-WB01",
+      "type": "publication",
+      "decision": "Placed on The Warehouse That Remembered (slot IN-WAREHOUSE)",
+      "ownerApproved": true,
+      "date": "2026-12-14",
+      "derivatives": [
+        {
+          "id": "AEV-ART-INC-0143-WB01",
+          "sha256": "f1dd69b8319683fd218e4051aa204f43835f5f4198eeb881d43db6b7de997419"
+        }
+      ],
+      "scope": "This web derivative in this slot, on the noindex website. The crop was chosen by the agent under the owner's instruction and has not yet been reviewed by the owner. Not a licence, rights review or commercial-release approval (ART-ORIG-010).",
+      "evidence": "Owner instruction 2026-12-14: \"Add art to the remaining pages\", following the approval of the parent asset the same day.",
+      "continuityApproved": false,
+      "publicationApproved": true
     }
   ]
 }
