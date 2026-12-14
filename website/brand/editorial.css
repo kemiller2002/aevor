@@ -109,7 +109,7 @@
 .aevor-status { display: grid; gap: 1.25rem 2rem; margin-block: 1.75rem; padding: 1.25rem clamp(1rem, 3vw, 1.5rem); background: var(--forma-color-surface-secondary); border-inline-start: 2px solid var(--aevor-rule); }
 .aevor-status p { margin: 0; }
 .aevor-status .forma-eyebrow { margin-block-end: 0.35rem; }
-@container forma-main (inline-size >= 52rem) { .aevor-status { grid-template-columns: 1fr 1fr; } }
+@container forma-main (inline-size >= 52rem) { .aevor-status { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 
 /* A moment at the table, set as a margin example. */
 .aevor-table { margin-block: 1.5rem; padding: 1rem clamp(1rem, 3vw, 1.5rem); border-block: 1px solid var(--aevor-rule); }
@@ -146,7 +146,7 @@
 .aevor-fork__branch .aevor-fork__cost { color: var(--forma-color-text-secondary); }
 .aevor-fork[aria-labelledby] figcaption { margin-block-start: 1.25rem; padding-block-start: 0.75rem; border-block-start: 1px solid var(--aevor-hair); color: var(--forma-color-text-secondary); max-inline-size: var(--forma-layout-measure); }
 @container forma-main (inline-size >= 46rem) {
-  .aevor-fork { grid-template-columns: 1fr 1fr; }
+  .aevor-fork { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .aevor-fork__source { grid-column: 1 / -1; justify-self: center; inline-size: min(100%, 26rem); }
   .aevor-fork__branch { margin-inline-start: 0; margin-block-start: 2rem; padding-block-start: 1.75rem; border-inline-start: 0; border-block-start: 1px solid var(--aevor-rule); }
   .aevor-fork__branch::before { inset-block-start: -2rem; inset-inline-start: auto; inline-size: 0; block-size: 2rem; border-block-start: 0; border-inline-start: 1px solid var(--aevor-rule); }
@@ -184,14 +184,14 @@
 .aevor-decks__deck .aevor-decks__owner { margin: 0.15rem 0 0.75rem; color: var(--forma-color-text-secondary); }
 .aevor-decks__deck ul { list-style: none; margin: 0; padding: 0; }
 .aevor-decks__deck li { margin: 0; padding-block: 0.5rem; border-block-start: 1px solid var(--aevor-hair); }
-@container forma-main (inline-size >= 40rem) { .aevor-decks { grid-template-columns: 1fr 1fr; } }
+@container forma-main (inline-size >= 40rem) { .aevor-decks { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 
 /* Card specimens ---------------------------------------------------------
    Real text over the canonical line drawing. Fixed card colours in both
    themes: a card is an object, like the sheet is paper. */
 .aevor-specimens { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem clamp(1.5rem, 4vw, 3rem); max-inline-size: 60rem; }
 .aevor-specimen { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-content: start; justify-items: center; }
-@container forma-main (inline-size >= 52rem) { .aevor-specimens { grid-template-columns: 1fr 1fr; } }
+@container forma-main (inline-size >= 52rem) { .aevor-specimens { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 .aevor-card {
   inline-size: min(100%, 21rem);
   aspect-ratio: 63 / 88;
@@ -269,7 +269,7 @@
 @container aevor-sheet (inline-size >= 44rem) {
   .aevor-sheet { grid-template-columns: minmax(0, 1fr) minmax(15rem, 19rem); align-items: start; }
   .aevor-sheet__head, .aevor-sheet__main, .aevor-sheet__record, .aevor-sheet__foot { grid-column: 1 / -1; }
-  .aevor-sheet__identity { grid-template-columns: 1fr 1fr; }
+  .aevor-sheet__identity { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .aevor-sheet__identity > :last-child { grid-column: 1 / -1; }
   .aevor-sheet__main { grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); }
   .aevor-sheet__main [data-aevor-region="capabilities"] { grid-row: 1 / span 3; }
@@ -295,7 +295,7 @@
   body:has(.aevor-sheet) .aevor-sheet-frame { margin: 0; }
   .aevor-sheet { max-inline-size: none; border: 0; box-shadow: none; padding: 0; background: #fff; gap: 4mm; grid-template-columns: minmax(0, 1fr) 62mm; align-items: start; }
   .aevor-sheet__head, .aevor-sheet__main, .aevor-sheet__record, .aevor-sheet__foot { grid-column: 1 / -1; }
-  .aevor-sheet__identity { grid-template-columns: 1fr 1fr; }
+  .aevor-sheet__identity { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .aevor-sheet__identity > :last-child { grid-column: 1 / -1; }
   .aevor-sheet__main { grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); }
   .aevor-sheet__main [data-aevor-region="capabilities"] { grid-row: 1 / span 3; }
@@ -315,22 +315,22 @@
 
 /* Two lives in one profession, facing each other like two file cards. */
 .aevor-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(1.5rem, 4vw, 3rem); max-inline-size: 60rem; }
-.aevor-pair__life { padding: 1.25rem clamp(1rem, 3vw, 1.5rem) 0.5rem; background: var(--forma-color-surface-secondary); border-block-start: 3px double var(--aevor-rule); }
+.aevor-pair__life { min-inline-size: 0; overflow-wrap: anywhere; padding: 1.25rem clamp(1rem, 3vw, 1.5rem) 0.5rem; background: var(--forma-color-surface-secondary); border-block-start: 3px double var(--aevor-rule); }
 .aevor-pair__life h3 { margin: 0.3rem 0 1rem; font-family: var(--forma-type-family-display); font-size: 1.6rem; font-weight: 500; font-style: italic; line-height: 1.15; }
 .aevor-pair__life dl { margin: 0; }
 .aevor-pair__life dl > div { padding-block: 0.7rem; border-block-start: 1px solid var(--aevor-hair); }
 .aevor-pair__life dt { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-text-secondary); }
 .aevor-pair__life dd { margin: 0.2rem 0 0; }
-@container forma-main (inline-size >= 44rem) { .aevor-pair { grid-template-columns: 1fr 1fr; } }
+@container forma-main (inline-size >= 44rem) { .aevor-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 
 /* A chronicle: when, what happened, what it left behind. */
 .aevor-chronicle { list-style: none; margin: 0; padding: 0; max-inline-size: 60rem; border-block-start: 1px solid var(--aevor-rule); counter-reset: aevor-entry; }
-.aevor-chronicle > div { counter-increment: aevor-entry; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.3rem 2rem; margin: 0; padding-block: 1.1rem; border-block-end: 1px solid var(--aevor-hair); max-inline-size: none; }
+.aevor-chronicle > div { overflow-wrap: anywhere; counter-increment: aevor-entry; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.3rem 2rem; margin: 0; padding-block: 1.1rem; border-block-end: 1px solid var(--aevor-hair); max-inline-size: none; }
 .aevor-chronicle__when { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-accent-primary); }
 .aevor-chronicle__what { font-family: var(--forma-type-family-display); font-size: 1.4rem; line-height: 1.3; color: var(--forma-color-text-heading); }
 .aevor-chronicle__gain { color: var(--forma-color-text-secondary); font-style: italic; }
 @container forma-main (inline-size >= 56rem) {
-  .aevor-chronicle > div { grid-template-columns: 10rem minmax(0, 1fr) minmax(0, 15rem); align-items: baseline; }
+  .aevor-chronicle > div { grid-template-columns: minmax(0, 10rem) minmax(0, 1fr) minmax(0, 15rem); align-items: baseline; }
 }
 
 /* World and magic --------------------------------------------------------- */
@@ -338,14 +338,14 @@
 .aevor-ledger { display: grid; gap: 1.25rem 2rem; margin-block: 2rem; padding-block: 1.25rem; border-block: 3px double var(--aevor-rule); }
 .aevor-ledger p { margin: 0; }
 .aevor-ledger .forma-eyebrow { margin-block-end: 0.35rem; }
-@container forma-main (inline-size >= 52rem) { .aevor-ledger { grid-template-columns: 1fr 1fr; } }
+@container forma-main (inline-size >= 52rem) { .aevor-ledger { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 
 /* The four requirements: a ruled quartet, the term in the display face. */
 .aevor-quartet { display: grid; grid-template-columns: minmax(0, 1fr); margin-block: 1.75rem; border-block-start: 1px solid var(--aevor-axis, var(--aevor-rule)); border-inline-start: 1px solid var(--aevor-axis, var(--aevor-rule)); }
 .aevor-quartet > div { padding: 1rem clamp(0.9rem, 2.5vw, 1.25rem) 1.1rem; border-block-end: 1px solid var(--aevor-axis, var(--aevor-rule)); border-inline-end: 1px solid var(--aevor-axis, var(--aevor-rule)); }
 .aevor-quartet dt { font-family: var(--forma-type-family-display); font-size: 1.6rem; font-style: italic; line-height: 1.15; color: var(--forma-color-text-heading); }
 .aevor-quartet dd { margin: 0.35rem 0 0; }
-@container forma-main (inline-size >= 40rem) { .aevor-quartet { grid-template-columns: 1fr 1fr; } }
+@container forma-main (inline-size >= 40rem) { .aevor-quartet { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 
 /* A notebook page: entries hung from their labels. */
 .aevor-notebook dl { margin: 1rem 0; }
