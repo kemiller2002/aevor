@@ -365,7 +365,7 @@
 .aevor-pitch .aevor-pitch__scene { font-size: 1.15rem; line-height: 1.55; color: var(--forma-color-text-heading); max-inline-size: 52ch; }
 .aevor-pitch dl { margin: 1.25rem 0 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.9rem 2rem; }
 .aevor-pitch dt { font-family: var(--aevor-label-family); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forma-color-text-secondary); }
-.aevor-pitch dd { margin: 0.2rem 0 0; }
+.aevor-pitch dd { margin: 0.2rem 0 0; max-inline-size: 68ch; }
 @container forma-main (inline-size >= 52rem) {
   .aevor-pitch { padding-inline-start: 7rem; padding-inline-end: 1rem; }
   .aevor-pitch::before { position: absolute; inset-inline-start: 0; inset-block-start: clamp(1.75rem, 4vw, 2.5rem); font-size: 2.75rem; }
@@ -378,7 +378,7 @@
 .aevor-keeps { margin: 0; max-inline-size: 60rem; display: grid; grid-template-columns: minmax(0, 1fr); border-block-start: 1px solid var(--aevor-rule); }
 .aevor-keeps > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.1rem 1.5rem; padding-block: 0.85rem; border-block-end: 1px solid var(--aevor-hair); }
 .aevor-keeps dt { font-family: var(--forma-type-family-display); font-size: 1.45rem; line-height: 1.2; color: var(--forma-color-text-heading); }
-.aevor-keeps dd { margin: 0; }
+.aevor-keeps dd { margin: 0; max-inline-size: 68ch; }
 @container forma-main (inline-size >= 44rem) { .aevor-keeps > div { grid-template-columns: 11rem minmax(0, 1fr); align-items: baseline; } }
 
 /* A GM's case file: one index card of facts and motives. */
