@@ -390,3 +390,14 @@
 .aevor-casefile dd { margin: 0; }
 .aevor-casefile .aevor-casefile__note { margin: 1rem 0 0; color: var(--forma-color-text-secondary); font-style: italic; }
 @container forma-main (inline-size >= 40rem) { .aevor-casefile dl > div { grid-template-columns: 10rem minmax(0, 1fr); } }
+
+/* Interior art plates (artslots.fsx). Decorative: the container is
+   aria-hidden and the text never depends on the picture. The image keeps its
+   own proportions; width and height in the markup reserve the space. */
+.aevor-plate { margin: 1.5rem 0 2rem; max-inline-size: 60rem; border: 1px solid var(--aevor-hair); background: var(--forma-color-surface-secondary); }
+.aevor-plate .aevor-slot-image { position: static; display: block; inline-size: 100%; block-size: auto; object-fit: cover; }
+.aevor-plate--wide { max-inline-size: none; margin-block: 1.5rem 2.5rem; }
+.aevor-plate--portrait { max-inline-size: 16rem; margin-block: 1.25rem 1.5rem; }
+@container forma-main (inline-size >= 52rem) {
+  .aevor-plate--portrait { float: inline-end; inline-size: 15rem; margin: 0.25rem 0 1.25rem 2rem; }
+}

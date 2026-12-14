@@ -201,3 +201,29 @@ The owner wrote "I approve the artwork" and, when asked which artwork, chose the
 - Page placement, crops, web derivatives and alt text. Each placement still needs a slot and its own review.
 - Licence, rights review or commercial release (ART-ORIG-010).
 - The open QA recommendations. The QA register still recommends localized correction (R1) for 7 of the 21, substantial revision (R2) for 11, and complete regeneration (R3) for INC-0127, INC-0138 and INC-0142. The owner's approval stands over those recommendations; they are listed so the choice is visible.
+
+## ART01: interior artwork placements (2026-12-14)
+
+**Status:** Implemented and Verified locally. Deployment is recorded below once it happens. The owner has not yet reviewed the crops.
+
+The owner wrote "Do placements for interior pages" after approving the parent assets the same day. Eleven web derivatives were made by crop and resize only (`scripts/web-derivatives.py`, no generative edit) and placed through the existing art-slot gate.
+
+| Slot | Page | Derivative | Parent brief |
+|---|---|---|---|
+| IN-GAME | The Game | AEV-ART-INC-0132-WB01 | Examining an instrument |
+| IN-GM | Running Aevor | AEV-ART-INC-0137-WB01 | A shadow that does not match |
+| IN-ROSTER | Characters | AEV-ART-INC-0133-WB01 | Character ensemble |
+| IN-WORLD | World | AEV-ART-INC-0144-WB01 | Spatial impossibility interior |
+| IN-MAGIC | Magic and discovery | AEV-ART-INC-0146-WB01 | Controlled experiment observation |
+| CH-eleanor-voss | Eleanor Voss | AEV-ART-INC-0145-WB01 | Portrait crop of her reference sheet |
+| CH-jack-mercer | Jack Mercer | AEV-ART-INC-0147-WB01 | Portrait crop of his reference sheet |
+| CH-isaiah-brooks | Isaiah Brooks | AEV-ART-INC-0131-WB01 | Portrait crop of his reference sheet |
+| CH-isabel-reyes | Isabel Reyes | AEV-ART-INC-0141-WB01 | Portrait crop of her reference sheet |
+| CH-lillian-chen | Dr. Lillian Chen | AEV-ART-INC-0124-WB01 | Portrait crop of her reference sheet |
+| CH-edmund-hale | Professor Edmund Hale | AEV-ART-INC-0136-WB01 | Portrait crop of his reference sheet |
+
+- **Decorative.** Every plate is `aria-hidden` with empty alternative text, and no text depends on a picture.
+- **Test change.** The dossier check used to require zero images. It now allows at most one approved, decorative slot image.
+- **Not placed.** INC-0127, INC-0138 and INC-0142 (QA recommends regeneration); INC-0149 (it has a printed age and "Magical Researcher", which conflict with the character bible); the performer sheets INC-0125, 0128 and 0129 (not one of the six roster characters); and the six archive-only ENV assets.
+- **Open QA.** Seven of the placed parents carry an R2 recommendation and four carry R1. The crops avoid sheet labels and neighbouring panels but do not correct anything.
+- **Evidence.** `checkpoints/art01/`.

@@ -58,6 +58,83 @@
         "AEV-ART-BRAND-0016",
         "AEV-ART-MAG-0017"
       ]
+    },
+    {
+      "id": "CH-eleanor-voss",
+      "fixtureLabel": "Fixture · CH-eleanor-voss · art pending",
+      "asset": "AEV-ART-INC-0145-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "CH-jack-mercer",
+      "fixtureLabel": "Fixture · CH-jack-mercer · art pending",
+      "asset": "AEV-ART-INC-0147-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "CH-isaiah-brooks",
+      "fixtureLabel": "Fixture · CH-isaiah-brooks · art pending",
+      "asset": "AEV-ART-INC-0131-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "CH-isabel-reyes",
+      "fixtureLabel": "Fixture · CH-isabel-reyes · art pending",
+      "asset": "AEV-ART-INC-0141-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "CH-lillian-chen",
+      "fixtureLabel": "Fixture · CH-lillian-chen · art pending",
+      "asset": "AEV-ART-INC-0124-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "CH-edmund-hale",
+      "fixtureLabel": "Fixture · CH-edmund-hale · art pending",
+      "asset": "AEV-ART-INC-0136-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-ROSTER",
+      "fixtureLabel": "Fixture · IN-ROSTER · art pending",
+      "asset": "AEV-ART-INC-0133-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-MAGIC",
+      "fixtureLabel": "Fixture · IN-MAGIC · art pending",
+      "asset": "AEV-ART-INC-0146-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-WORLD",
+      "fixtureLabel": "Fixture · IN-WORLD · art pending",
+      "asset": "AEV-ART-INC-0144-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-GAME",
+      "fixtureLabel": "Fixture · IN-GAME · art pending",
+      "asset": "AEV-ART-INC-0132-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-GM",
+      "fixtureLabel": "Fixture · IN-GM · art pending",
+      "asset": "AEV-ART-INC-0137-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
     }
   ]
 }
