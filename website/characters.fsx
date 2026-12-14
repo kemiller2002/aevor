@@ -315,7 +315,7 @@ let dossierPage (c: Character) =
 <dt>Calling</dt><dd>{enc c.Role}</dd>
 <dt>Usual look</dt><dd>{enc c.Look}</dd>
 <dt>Margin note</dt><dd>{enc c.Note}</dd>
-<dt>At the table</dt><dd>A recurring character. No playable sheet yet; one will follow when the rules are ready.</dd>
+<dt>At the table</dt><dd>A recurring character. A playable sheet will follow when the rules are ready.</dd>
 </dl>
 </aside>
 <nav class="aevor-dossier__others" aria-labelledby="others-title">
