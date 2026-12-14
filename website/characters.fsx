@@ -84,7 +84,7 @@ let roster : Character list =
         PersonHeading = "The person behind the spectacles"
         Person = "Isaiah is a pianist and bandleader whose life extends well beyond the stage. He cooks Sunday dinners for friends in the band, collects phonograph records and plays chess by mail. He has a warm, wry sense of humor and is difficult to rush."
         Notices = "He pays attention to timing, tension, rhythm and relationships. A conversation may reveal an opening long before a confrontation becomes necessary. His knowledge of people can help the group find an introduction, recognize a change of mood or approach a problem from another direction."
-        Moment = "A reluctant contact seems more willing to talk to one person than another. You might ask Isaiah to establish what the contact is worried about before deciding whether to seek their help. No mind reading is implied; he works with what can reasonably be observed."
+        Moment = "A reluctant contact seems more willing to talk to one person than another. You might ask Isaiah to establish what the contact is worried about before deciding whether to seek their help. He works from what anyone could observe, and he observes more than most."
         Draws = "A bandleader hears a great deal. Isaiah knows who in the room is celebrating and who is hiding, and he is the person others ask for an introduction."
         Company = "He is the one the others rely on to open a door without forcing it. He is slow to anger and impossible to rush. When he starts polishing his spectacles he has usually decided already, and is waiting for the others to catch up."
         Horizon = "His path through a campaign need not be a quieter version of anyone else's. It could run through people: a widening circle of those who owe him a hearing. It could run through sound itself, toward phenomena that a trained ear catches first. It could make him the group's ambassador somewhere no one has an introduction."
@@ -119,7 +119,7 @@ let roster : Character list =
         Lead = "Before deciding what has happened, find out who needs help."
         PersonHeading = "The person behind the physician’s bag"
         Person = "Lillian is a physician who is fiercely protective of her patients. She grows herbs in a fire-escape garden, plays tennis with unusual determination and reads detective novels to check their medicine. She collects fountain pens and does not lend them."
-        Notices = "Clinical observation, physiology and medical research help her distinguish immediate concerns from unresolved questions. She can examine an unusual symptom, assess what someone needs and recognize when more evidence is necessary. No unverified supernatural ability is implied."
+        Notices = "Clinical observation, physiology and medical research help her distinguish immediate concerns from unresolved questions. She can examine an unusual symptom, assess what someone needs and recognize when more evidence is necessary."
         Moment = "A companion becomes pale after an unfamiliar event. You might ask Lillian to assess their condition and determine what immediate assistance they need. The character knows the appropriate technique; you decide whether the group remains, seeks help or changes its plans."
         Draws = "Lillian wants to know what is wrong with the patient in front of her, and she does not accept “unexplained” as a diagnosis. She reads the research, keeps her own notes and will follow a cluster of odd symptoms well past the point where a more comfortable physician would refer it elsewhere."
         Company = "She is fiercely protective of the people in her care, and that includes her companions whether they like it or not. She will stop an investigation to treat someone. She will also tell the group, plainly, when a plan is going to get somebody hurt."
@@ -258,7 +258,7 @@ let rosterPage =
 </ol>
 </nav>
 <div class="forma-prose aevor-roster__note">
-<p>These are recurring Aevor characters. Playable character sheets will be provided only when their rules and builds are ready.</p>
+<p>These are recurring Aevor characters. Playable character sheets will be provided only when the rules are ready.</p>
 {actions [ howItPlays; theWorld ]}
 </div>
 </section>
@@ -315,7 +315,7 @@ let dossierPage (c: Character) =
 <dt>Calling</dt><dd>{enc c.Role}</dd>
 <dt>Usual look</dt><dd>{enc c.Look}</dd>
 <dt>Margin note</dt><dd>{enc c.Note}</dd>
-<dt>At the table</dt><dd>A recurring character. A playable sheet will follow when the rules and builds are ready.</dd>
+<dt>At the table</dt><dd>A recurring character. A playable sheet will follow when the rules are ready.</dd>
 </dl>
 </aside>
 <nav class="aevor-dossier__others" aria-labelledby="others-title">

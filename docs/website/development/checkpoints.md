@@ -278,3 +278,25 @@ Source: the requirements in PR #39 (`docs/website/descriptive-site-editorial-qua
 - **Record.** Each changed claim and each new example is listed with its basis in `claim-source-record.md`.
 
 **Still open from the same requirements:** the cold-reading review (WEB-DQ-040), the first-viewport and both-theme audit of every route with new captures (WEB-DQ-033, 035, 037), and card backs or further specimens (WEB-DQ-022).
+
+## DQ04: every-route audit and cold-reading corrections (2026-12-14)
+
+**Status:** Implemented and Verified locally and in CI. The merge and deployment revisions are in the pull request that carries this entry. The owner has not reviewed the new wording.
+
+- **Audit.** `website/tests/audit.mjs` loads all 19 routes at 390, 844 (landscape phone) and 1440 pixels in both themes: 114 cases. It checks horizontal overflow, that the page title and some body text sit in the first viewport, that long text stays under 80 characters per line and at 15 pixels or more, that no image is broken or enlarged past its file size, and that heading levels do not skip.
+- **Audit result.** 108 of 114 clean on the first run. Fixed: body text ran to 96 and 98 characters per line on About (desktop) and Adventures (landscape phone). After the fix 112 of 114 are clean.
+- **Audit finding left open.** On Adventures at 1440 pixels the starter-adventure image (`AEV-ART-INC-0109-WB01`, 960 pixels wide, slot VP-A04) is shown about 1320 pixels wide. A larger derivative would be a new asset and needs the owner's approval, so none was made.
+- **Evidence.** `checkpoints/dq04/first-viewports-light-1440.jpg`, `-light-390.jpg` and `-dark-844.jpg` show the first viewport of every route.
+- **Cold reading (WEB-DQ-040).** One independent reading of the 18 interior pages from an experienced player's and an experienced GM's point of view, done by a reviewing agent and not by a person. It found no em dashes and no purchase or download claims. It is not a substitute for the independent player review, which is still open.
+- **Corrections made from it.** A comparison with "most games" removed; "shared resource" explained as shared between two uses with each player keeping their own tally; "No arithmetic at the table" replaced, since a roll adds a rating to the die; "no mandatory class ladder" made consistent with "no classes"; a broken sentence in the first paragraph of The Game repaired; "section" explained where The Game first uses it; two review-style disclaimers removed from character prose; four phrases that pointed at other games' tools softened; two untested claims restated as intent; "ledger" contradiction removed; "die" and "dice" made consistent; six British spellings and one date format changed to American usage.
+
+**Raised by the reading and not changed, because each needs the owner or an unsettled rule:**
+
+- Whether the six recurring characters will be ready-made playable characters. The roster says they are "examples, not a list to choose from" while each dossier says "Choose Eleanor if".
+- The headline "Depth without the bookkeeping." The reading called it stronger than the page supports.
+- The World card specimen cannot be understood without knowing who draws, when, and what a rewarded action earns. None of that is settled, and no procedure was invented.
+- Questions the pages do not answer: how Resolve is regained, how Agency cards are obtained and whether they are used up, who sets difficulty, how a fight is sequenced, whether other characters spend Resolve, group size and session length, how Prohibition, organized crime and segregation figure in 1927 Chicago, and how a visitor can follow development.
+- Repetition inside each dossier (the same detail in two or three fields) and the repeated example labels. Changing these means rewriting character prose against the character bible.
+- The frequent "this, not that" headings.
+- Only Jack Mercer has a stated age.
+- The starter-adventure page is short and generic.
