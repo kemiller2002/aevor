@@ -401,3 +401,4 @@
 @container forma-main (inline-size >= 52rem) {
   .aevor-plate--portrait { float: inline-end; inline-size: 15rem; margin: 0.25rem 0 1.25rem 2rem; }
 }
+.aevor-plate--inset { max-inline-size: 30rem; }

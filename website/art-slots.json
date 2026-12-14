@@ -135,6 +135,48 @@
       "asset": "AEV-ART-INC-0137-WB01",
       "budgetKiB": 250,
       "priority": "lazy"
+    },
+    {
+      "id": "IN-CHICAGO",
+      "fixtureLabel": "Fixture · IN-CHICAGO · art pending",
+      "asset": "AEV-ART-INC-0141-WB02",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-RESOLVE",
+      "fixtureLabel": "Fixture · IN-RESOLVE · art pending",
+      "asset": "AEV-ART-INC-0147-WB02",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-SHEET",
+      "fixtureLabel": "Fixture · IN-SHEET · art pending",
+      "asset": "AEV-ART-INC-0147-WB03",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-CAMPAIGNS",
+      "fixtureLabel": "Fixture · IN-CAMPAIGNS · art pending",
+      "asset": "AEV-ART-INC-0136-WB02",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-ABOUT",
+      "fixtureLabel": "Fixture · IN-ABOUT · art pending",
+      "asset": "AEV-ART-INC-0145-WB02",
+      "budgetKiB": 250,
+      "priority": "lazy"
+    },
+    {
+      "id": "IN-WAREHOUSE",
+      "fixtureLabel": "Fixture · IN-WAREHOUSE · art pending",
+      "asset": "AEV-ART-INC-0143-WB01",
+      "budgetKiB": 250,
+      "priority": "lazy"
     }
   ]
 }
