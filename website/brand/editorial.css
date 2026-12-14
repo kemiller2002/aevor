@@ -159,7 +159,7 @@
 
 /* A section of the campaign as a ruled span of beats. */
 .aevor-span { list-style: none; margin: 0; padding: 0; max-inline-size: 60rem; display: grid; grid-template-columns: minmax(0, 1fr); border-inline-start: 1px solid var(--aevor-rule); }
-.aevor-span li { position: relative; margin: 0; padding: 0.6rem 0 0.6rem 1.5rem; max-inline-size: none; display: grid; gap: 0.1rem; }
+.aevor-span li { position: relative; min-inline-size: 0; overflow-wrap: anywhere; margin: 0; padding: 0.6rem 0 0.6rem 1.5rem; max-inline-size: none; display: grid; gap: 0.1rem; }
 .aevor-span li::before { content: ""; position: absolute; inset-inline-start: -0.3rem; inset-block-start: 1.15rem; inline-size: 0.55rem; block-size: 0.55rem; border: 1px solid var(--forma-color-accent-primary); background: var(--forma-color-surface-primary); transform: rotate(45deg); }
 .aevor-span__what { font-family: var(--forma-type-family-display); font-size: 1.35rem; line-height: 1.2; color: var(--forma-color-text-heading); }
 .aevor-span__note { color: var(--forma-color-text-secondary); }
@@ -167,7 +167,7 @@
 .aevor-span__boundary::before { background: var(--forma-color-accent-primary); }
 .aevor-span__boundary .aevor-span__what { font-style: italic; }
 @container forma-main (inline-size >= 56rem) {
-  .aevor-span { grid-template-columns: 1fr 1fr 1fr 1.6fr 1.2fr; border-inline-start: 0; border-block-start: 1px solid var(--aevor-rule); }
+  .aevor-span { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); border-inline-start: 0; border-block-start: 1px solid var(--aevor-rule); }
   .aevor-span li { padding: 1.25rem 1rem 1rem 0; align-content: start; }
   .aevor-span li::before { inset-inline-start: 0; inset-block-start: -0.3rem; }
   .aevor-span__boundary { padding-inline: 1rem; }
