@@ -402,3 +402,4 @@
   .aevor-plate--portrait { float: inline-end; inline-size: 15rem; margin: 0.25rem 0 1.25rem 2rem; }
 }
 .aevor-plate--inset { max-inline-size: 30rem; }
+.aevor-dossier__why { font-family: var(--forma-type-family-body); font-weight: 600; color: var(--forma-color-text-heading); }

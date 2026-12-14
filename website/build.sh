@@ -35,6 +35,7 @@ cp fonts/*.woff2 fonts/fonts.css fonts/OFL-*.txt dist/assets/fonts/
 cp brand/cinematic.css brand/scenes.css brand/editorial.css dist/assets/brand/
 AEVOR_COMPOSITION="${AEVOR_COMPOSITION:-site}" dotnet fsi generate.fsx pages dist
 touch dist/.nojekyll
+dotnet fsi cards.test.fsx
 dotnet fsi verify.fsx
 
 # The design preview became the site. Every page it had forwards to the same

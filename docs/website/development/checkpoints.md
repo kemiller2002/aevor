@@ -204,7 +204,11 @@ The owner wrote "I approve the artwork" and, when asked which artwork, chose the
 
 ## ART01: interior artwork placements (2026-12-14)
 
-**Status:** Implemented and Verified locally. Deployment is recorded below once it happens. The owner has not yet reviewed the crops.
+**Status:** Implemented, Verified, Deployed and Owner approved (crops approved 2026-12-14).
+
+- **Merge.** PR #38 was merged as `52e91bb` after three-browser CI passed on `7baae8b`.
+- **Deploy.** Run 49200407210 succeeded.
+- **Live pages.** The five pages and six dossiers each serve their approved derivative with a 200.
 
 The owner wrote "Do placements for interior pages" after approving the parent assets the same day. Eleven web derivatives were made by crop and resize only (`scripts/web-derivatives.py`, no generative edit) and placed through the existing art-slot gate.
 
@@ -230,7 +234,12 @@ The owner wrote "Do placements for interior pages" after approving the parent as
 
 ## ART02: artwork on the remaining pages (2026-12-14)
 
-**Status:** Implemented and Verified locally. The owner has not yet reviewed the crops.
+**Status:** Implemented, Verified, Deployed and Owner approved (crops approved 2026-12-14).
+
+- **Merge.** PR #40 was merged as `c2f8915` after three-browser CI passed on `4657bc7`.
+- **Deploy.** Run 49208799984 succeeded.
+- **Live pages.** All six pages serve their approved derivative with a 200 and keep `noindex`.
+- **Test correction.** WebKit raised an internal error twice in the footer link test when the test left a page that was still fetching its image. The test now waits for the destination to settle; the check is unchanged.
 
 The owner wrote "Add art to the remaining pages". Six more web derivatives were made the same way as ART01 (crop and resize only) from already approved parents.
 
@@ -248,3 +257,9 @@ The owner wrote "Add art to the remaining pages". Six more web derivatives were 
 - **Repetition.** IN-WAREHOUSE and IN-GM show two versions of the same subject. Each recurring character now appears in more than one picture.
 - **Still not placed.** INC-0127, INC-0138, INC-0142, INC-0149, the performer sheets and the archive-only ENV assets, for the reasons given under ART01.
 - **Evidence.** `checkpoints/art01/local-remaining--dark--1440.jpg` and `--390.jpg`.
+
+## Crop approval (2026-12-14)
+
+The owner wrote "I approve the crops" after the ART01 and ART02 placements were live. All 17 web derivatives placed on interior pages are recorded as crop-approved in `docs/art/approval-register.json`.
+
+**Not covered by this approval:** the open QA recommendations on the parent assets, and any licence, rights review or commercial release (ART-ORIG-010).
