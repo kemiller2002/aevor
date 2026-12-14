@@ -289,7 +289,7 @@ const main = async () => {
   const notFoundChecks = hasOwnNotFound
     ? [() => checkNotFound(browser, server.origin), ...themes.map((theme) => () => checkFooter(browser, server.origin, "no-such-page/", 320, theme))]
     : [];
-  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, allRoutes)), ...notFoundChecks, ...themeChoiceChecks(browser, server.origin, routes), ...characterChecks(browser, server.origin, routes)]);
+  const results = await sequence([...routes.flatMap(checksFor(browser, server.origin, allRoutes)), ...notFoundChecks, ...themeChoiceChecks(browser, server.origin, routes), ...characterChecks(browser, server.origin, allRoutes)]);
   await browser.close();
   await server.close();
   const failures = results.filter((r) => !r.ok);
