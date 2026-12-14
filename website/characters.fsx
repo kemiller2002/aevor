@@ -23,6 +23,7 @@ type Character =
       Person: string
       Notices: string
       Moment: string
+      Why: string
       Draws: string           // why this person goes looking (PersonHeading's counterpart)
       Company: string         // how they tend to work with others; no invented shared history
       Horizon: string         // illustrative directions of development, never a fixed path
@@ -38,6 +39,7 @@ let theWorld = { Label = "Explore the world"; Path = "world/" }
 
 let roster : Character list =
     [ { Slug = "eleanor-voss"
+        Why = "Choose Eleanor if you like taking a problem apart: measuring, testing and being the one who can say what a machine is actually doing."
         Name = "Eleanor Voss"
         Role = "Electrical engineer"
         Hook = "She wants to know why an instrument is giving a reading that should be impossible."
@@ -55,6 +57,7 @@ let roster : Character list =
         Pronoun = "she"
         Next = [ hiddenKnowledge; howItPlays ] }
       { Slug = "jack-mercer"
+        Why = "Choose Jack if you like talking to everyone in the building and catching the detail that does not fit."
         Name = "Jack Mercer"
         Role = "Private investigator"
         Hook = "He listens to the people others overlook and follows the details that do not fit."
@@ -72,6 +75,7 @@ let roster : Character list =
         Pronoun = "he"
         Next = [ chicago; howItPlays ] }
       { Slug = "isaiah-brooks"
+        Why = "Choose Isaiah if you want to read a room, make the introduction nobody else could and change a situation without raising your voice."
         Name = "Isaiah Brooks"
         Role = "Pianist and bandleader"
         Hook = "He hears patterns in music and conversation, and knows how much can depend on the right introduction."
@@ -89,6 +93,7 @@ let roster : Character list =
         Pronoun = "he"
         Next = [ theWorld; howItPlays ] }
       { Slug = "isabel-reyes"
+        Why = "Choose Isabel if you like plans, maps and places, and want to be the one who notices that the room is the wrong size."
         Name = "Isabel Reyes"
         Role = "Architectural draftswoman"
         Hook = "She studies the spaces people take for granted and notices when the measurements stop making sense."
@@ -106,6 +111,7 @@ let roster : Character list =
         Pronoun = "she"
         Next = [ chicago; hiddenKnowledge ] }
       { Slug = "lillian-chen"
+        Why = "Choose Lillian if you want to keep people alive, reason from evidence and say the uncomfortable thing plainly."
         Name = "Dr. Lillian Chen"
         Role = "Physician and researcher"
         Hook = "She looks for evidence, protects her patients and refuses to mistake an unexplained symptom for an explanation."
@@ -123,6 +129,7 @@ let roster : Character list =
         Pronoun = "she"
         Next = [ hiddenKnowledge; howItPlays ] }
       { Slug = "edmund-hale"
+        Why = "Choose Edmund if you enjoy knowing where an idea came from and connecting two things nobody thought to compare."
         Name = "Professor Edmund Hale"
         Role = "Retired professor of comparative history"
         Hook = "He brings a lifetime of scholarship and the willingness to change his mind when the evidence changes."
@@ -192,6 +199,20 @@ let private rosterEssays =
 <div class="forma-prose">
 <p>Put either of them beside an unfamiliar injury and the GM will tell them different things. Both are competent. Only one of them has seen something like it at three in the morning, and only the other knows which journal to write to.</p>
 <p class="aevor-dossier__caveat">An illustration of the design intent. Character creation is still being developed, and these are not playable characters.</p>
+</div>
+</section>
+<section class="aevor-chapter__section" aria-labelledby="others-could-title">
+<h2 id="others-could-title">Who else could you play?</h2>
+<div class="forma-prose">
+<p>The six above are examples, not a list to choose from. Aevor has no classes and no required party roles. A few other people who would belong in a campaign:</p>
+<ul class="aevor-cases">
+<li><strong>A night telephone operator</strong> who has started keeping a list of the calls that connect to numbers the exchange does not have.</li>
+<li><strong>A ship's surgeon</strong> between contracts, superbly trained, short of money and curious about a posting nobody else wanted.</li>
+<li><strong>A surveyor for a railway</strong> that has not been built yet, who likes being the first person to draw a place.</li>
+<li><strong>A hotel proprietor</strong> who knows every alderman by first name and has never once needed to raise her voice.</li>
+<li><strong>A self-taught student of languages</strong> working nights in a bindery, who reads what comes through.</li>
+</ul>
+<p class="aevor-dossier__caveat">Invented for this page. They are not Aevor characters, classes or balanced builds.</p>
 </div>
 </section>
 <section class="aevor-chapter__section" aria-labelledby="chronicle-title">
@@ -269,6 +290,7 @@ let dossierPage (c: Character) =
 <p class="forma-lead">{enc c.Lead}</p>
 </header>
 <div class="aevor-plate aevor-plate--portrait" aria-hidden="true">{{{{slot:CH-{c.Slug}}}}}</div>
+<p class="aevor-dossier__why">{enc c.Why}</p>
 <h2 id="person">{enc c.PersonHeading}</h2>
 <p>{enc c.Person}</p>
 <h2 id="notices">What {c.Pronoun} notices</h2>

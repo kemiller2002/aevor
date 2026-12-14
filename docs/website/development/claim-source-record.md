@@ -34,3 +34,21 @@ No dossier claim contradicted a source. These had no source and were removed or 
 - **Eleanor Voss:** the price of borrowing her employer's bench; the implied friction with the investigator and the historian; "asks twice".
 
 Kept as inference from supported facts, not as canon: the short characterisations of how each person works with others. The Horizon paragraphs remain marked on the page as possibilities.
+
+## DQ02 and DQ03 additions, 2026-12-14
+
+Every example below is invented for the page and labelled there as an illustration. None is canon, a playable character or a rule.
+
+| Requirement | Page | What was added | Status on the page |
+|---|---|---|---|
+| WEB-DQ-026 | The Game | "Aevor at a glance": premise, setting, characters, systems, campaign emphasis and what is available today. Linkable at `play/#glance`. | Direction, with availability stated |
+| WEB-DQ-012 | The Game, competence | One locked office seen by a draftswoman and a bandleader: different information, different ways in. | Illustration |
+| WEB-DQ-009, 013, 014 | The Game | "The pump house, in four decisions": no roll, preparation, a failed uncertain roll, then a choice among Resolve, an Agency card and a slower plan. The failure costs something and earns nothing. No numbers. | "An illustration, not an event in the story" |
+| WEB-DQ-023 | The Game | How competence, the die, the two decks and Resolve relate, as a text table. States that they are not sequential steps. | Direction |
+| WEB-DQ-027 | The Game, Adventures | Running Aevor and Long campaigns are linked from "Go further". | Navigation |
+| WEB-DQ-010 | Characters | Five further character concepts. | "Invented for this page. Not Aevor characters, classes or balanced builds." |
+| WEB-DQ-011 | Six dossiers | One sentence on why a player might choose each person, written only from facts in the character bible. | Recurring character |
+| WEB-DQ-018, 020 | The character record | Status line before the specimen. Five filled-in entries for an invented harbor pilot, with no ratings. | "Illustrative entries, not a playable character" |
+| WEB-DQ-016 | Long campaigns | One invented surveyor a year apart. Three lines changed through play; one was bought with Resolve at a section boundary. | Illustration |
+
+Not attempted in this increment: the cold-reading review by an experienced player and GM (WEB-DQ-040), a full first-viewport and both-theme audit of every route (WEB-DQ-033, 035, 037), and card backs or further specimens (WEB-DQ-022).
