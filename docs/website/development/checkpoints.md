@@ -187,3 +187,17 @@ Also recorded as approved: OD-WEB-004 (typography).
 - The character record is a blank S1 layout specimen. No Folio print output was produced; the page has a print stylesheet instead.
 - Interior pages carry no artwork. Needs are queued as AEV-ART-FU-0033 to 0035.
 - All numbers remain undecided and none are published beyond what the prototype card definitions already state.
+
+## Artwork approval: 27 assets (2026-12-14)
+
+**Status:** Owner approved and recorded. Nothing new is placed on a page or deployed by this entry.
+
+The owner wrote "I approve the artwork" and, when asked which artwork, chose the 27 assets that were `awaiting_review`. Each now has its own entry in `docs/art/approval-register.json` and is `publication_approved` in `docs/art/asset-manifest.json` (38 approved assets in total).
+
+- **In the repository (21):** AEV-ART-INC-0124, 0125, 0127 to 0133, 0136 to 0138 and 0141 to 0149.
+- **In the private owner archive only (6):** AEV-ART-ENV-0001-V001, ENV-0004-V001, ENV-0015-V001 and ENV-0009-V001 to V003. These cannot be published until their bytes are transferred and verified.
+
+**Not covered by this approval:**
+- Page placement, crops, web derivatives and alt text. Each placement still needs a slot and its own review.
+- Licence, rights review or commercial release (ART-ORIG-010).
+- The open QA recommendations. The QA register still recommends localized correction (R1) for 7 of the 21, substantial revision (R2) for 11, and complete regeneration (R3) for INC-0127, INC-0138 and INC-0142. The owner's approval stands over those recommendations; they are listed so the choice is visible.
