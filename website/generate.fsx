@@ -8,11 +8,15 @@
 //        AEVOR_RELEASE    "true" only for an owner-approved public release.
 #load "characters.fsx"
 #load "artslots.fsx"
+#load "cards.fsx"
+#load "sheet.fsx"
 open System
 open System.IO
 open System.Text.Json
 open Characters
 open Artslots
+open Cards
+open Sheet
 
 // OD-WEB-008: one brand, three expressions chosen by subject.
 // Editorial (A) is the default; Atlas (B) serves discovery, places, history and
@@ -157,8 +161,12 @@ let routes =
       page "world/hidden-knowledge/" "Hidden knowledge | Aevor"
           "Discover why understanding and practicing the extraordinary are different in Aevor." (Some "world/") None None (Some "Hidden knowledge")
       |> expressed Occult
-      page "play/" "Explore the game | Aevor"
-          "Learn about the player experience in Aevor, an original tabletop RPG in development." (Some "play/") (Some "The Game") (Some "The Game") None
+      page "play/" "The game | Aevor"
+          "How Aevor plays: character competence, meaningful uncertainty, Resolve, two decks of cards, conditions and campaigns that remember." (Some "play/") (Some "The Game") (Some "The Game") None
+      page "play/resolve-and-cards/" "Resolve and the two decks | Aevor"
+          "How Resolve weighs the present against a character's future, and what the World and Agency decks add, with two prototype cards." (Some "play/") None None None
+      page "play/character-sheet/" "The character record | Aevor"
+          "A one-page character sheet design specimen for Aevor: what the game asks you to track, and what it leaves out." (Some "play/") None None None
       { page "characters/" "Meet the characters | Aevor"
             "Meet the six central recurring adventurers of Aevor and discover how different kinds of knowledge can change a story." (Some "characters/") (Some "Characters") (Some "Characters") None
           with Source = Markup rosterPage } ]
@@ -333,12 +341,15 @@ let unfilled =
     | Composition.Preview | Composition.Site -> Scene
     | _ -> Labelled
 
+// Card specimens come from the canonical prototype definitions (cards.fsx).
+let cardDefinitions = readCards "../assets/cards/definitions/prototypes.json"
+
 let slotResolutions =
     readSlots "art-slots.json" |> List.map (resolve ".." (readManifest "../docs/art/asset-manifest.json"))
 
 let render route (content: string) =
     let root = rootFor route
-    let body = (fill unfilled root slotResolutions content).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
+    let body = (content |> fillCards cardDefinitions |> fillSheet |> fill unfilled root slotResolutions).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
     let expression =
         expressionName route.Expression
         |> Option.map (sprintf " data-aevor-expression=\"%s\"")
@@ -351,7 +362,7 @@ let render route (content: string) =
             "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""",
             " data-aevor-composition=\"cinematic\" data-aevor-preview"
         | Composition.Site ->
-            "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""",
+            "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/cinematic.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/scenes.css">""" + "\n" + $"""<link rel="stylesheet" href="{root}assets/brand/editorial.css">""",
             " data-aevor-composition=\"cinematic\" data-aevor-site"
         | Composition.Editorial -> "", ""
     $"""<!doctype html>

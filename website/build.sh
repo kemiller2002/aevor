@@ -32,7 +32,7 @@ cp fonts/*.woff2 fonts/fonts.css fonts/OFL-*.txt dist/assets/fonts/
 # Unfilled art slots render original CSS scenes; only publication-approved art
 # can appear (artslots.fsx, verify.fsx). AEVOR_COMPOSITION=editorial rebuilds
 # the previous design locally.
-cp brand/cinematic.css brand/scenes.css dist/assets/brand/
+cp brand/cinematic.css brand/scenes.css brand/editorial.css dist/assets/brand/
 AEVOR_COMPOSITION="${AEVOR_COMPOSITION:-site}" dotnet fsi generate.fsx pages dist
 touch dist/.nojekyll
 dotnet fsi verify.fsx
