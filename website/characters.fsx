@@ -27,6 +27,7 @@ type Character =
       Draws: string           // why this person goes looking (PersonHeading's counterpart)
       Company: string         // how they tend to work with others; no invented shared history
       Horizon: string         // illustrative directions of development, never a fixed path
+      Opening: string         // one concrete possibility elsewhere on the site, as trusted HTML (WEB-IMAG-014)
       Look: string            // the bible's signature mark, in plain words
       Note: string            // the specification's margin note
       Pronoun: string         // "she" / "he", for the "What … notices" heading
@@ -52,6 +53,7 @@ let roster : Character list =
         Draws = "An unexplained reading offends her professionally and delights her privately. Eleanor is a licensed amateur radio operator as well as an engineer, and the habit of logging what she hears has left her with a book full of entries she cannot account for. She is not looking for the uncanny. She is looking for the fault, and she will keep looking after it has stopped being an ordinary one."
         Company = "She is a generous teacher and will explain a circuit to anyone who asks. She trusts measurements over testimony. Her portable instruments are her own; the laboratory bench belongs to her employer."
         Horizon = "A campaign might take her deeper into her own field, toward instruments nobody has built yet. It might equally take her sideways: into the mathematics behind a phenomenon, into a correspondence with experimenters abroad, or into the practical business of keeping a small expedition's equipment alive far from a supply house."
+        Opening = "The air over the city is filling with stations, and <a href=\"{{root}}world/chicago/#voices\">a neighborhood that wants one of its own</a> will need someone who can build it."
         Look = "A burgundy cloche over a chestnut bob."
         Note = "She taps rhythms in Morse when she is thinking."
         Pronoun = "she"
@@ -70,6 +72,7 @@ let roster : Character list =
         Draws = "Newspaper research taught Jack where records are kept and how often they disagree with what people remember. He is the kind of investigator who takes a small matter seriously, because the detail that does not fit is as likely to be in a small case as a large one."
         Company = "His sources are doormen, cooks and newsboys, the people a building forgets it has. He boxes for the footwork, not the fights, and would sooner talk his way out of a room. He does the crossword in ink to annoy the scholar, and he writes down what everyone says, including his friends."
         Horizon = "Over time he could become the person who knows how a city actually works: who signs for what, which office keeps which ledger, who can be asked a favor. Or the cases could draw him out of the city altogether, and his real education would be learning to ask questions in places where he does not know the rules."
+        Opening = "A man who does not come home from work is where a great many of Jack's weeks begin, and <a href=\"{{root}}adventures/the-warehouse-that-remembered/\">one such absence</a> is waiting for whoever takes it up."
         Look = "A brown fedora worn tipped back, and a notebook in hand."
         Note = "The notebook is rarely out of reach."
         Pronoun = "he"
@@ -88,6 +91,7 @@ let roster : Character list =
         Draws = "A bandleader hears a great deal. Isaiah knows who in the room is celebrating and who is hiding, and he is the person others ask for an introduction."
         Company = "He is the one the others rely on to open a door without forcing it. He is slow to anger and impossible to rush. When he starts polishing his spectacles he has usually decided already, and is waiting for the others to catch up."
         Horizon = "His path through a campaign need not be a quieter version of anyone else's. It could run through people: a widening circle of those who owe him a hearing. It could run through sound itself, toward phenomena that a trained ear catches first. It could make him the group's ambassador somewhere no one has an introduction."
+        Opening = "Somewhere on the north side <a href=\"{{root}}play/running-aevor/#ballroom\">a ballroom is reopening without an orchestra</a>, and two leaders have each been promised the stand."
         Look = "Round wire spectacles and an immaculate three-piece suit."
         Note = "When he has reached a decision, he often polishes his spectacles while the others catch up."
         Pronoun = "he"
@@ -106,6 +110,7 @@ let roster : Character list =
         Draws = "Isabel reads buildings the way other people read faces. Her sketchbooks are full of doorways, stairs and rooflines. A room that does not add up is, to her, an unanswered letter."
         Company = "She argues with engineers for sport and expects to be argued with in return. Her drawing instruments and survey notebook are her own, and so are her opinions. In a group she is usually the first to ask for a plan of the place and the first to notice that the plan is wrong."
         Horizon = "She might become a surveyor of places that resist surveying, developing methods for mapping what will not hold still. She might move toward construction, toward the history of a particular builder, or toward the authority that comes from being the only person who has drawn a place accurately."
+        Opening = "Under the downtown streets <a href=\"{{root}}world/chicago/#works\">two sets of tunnel plans disagree</a>, and someone will be paid to find out which is right."
         Look = "Gold drop earrings, and rolled drawings under one arm."
         Note = "She owns her drawing instruments and survey notebook."
         Pronoun = "she"
@@ -124,6 +129,7 @@ let roster : Character list =
         Draws = "Lillian wants to know what is wrong with the patient in front of her, and she does not accept “unexplained” as a diagnosis. She reads the research, keeps her own notes and will follow a cluster of odd symptoms well past the point where a more comfortable physician would refer it elsewhere."
         Company = "She is fiercely protective of the people in her care, and that includes her companions whether they like it or not. She will stop an investigation to treat someone. She will also tell the group, plainly, when a plan is going to get somebody hurt."
         Horizon = "A long campaign could make her a clinician of the unfamiliar: someone who has seen enough strange injuries to recognize a pattern. It could lead her into laboratory research, into public health, or into the difficult position of being the one physician a number of unusual people trust."
+        Opening = "Medicine in 1927 can do a great deal and cannot yet do everything. <a href=\"{{root}}world/chicago/#medicine\">What a physician has to work with</a> decides how far a rescue can go."
         Look = "Slim, round gold-rimmed spectacles and a physician’s bag."
         Note = "Her concern for the person comes before the mystery."
         Pronoun = "she"
@@ -142,6 +148,7 @@ let roster : Character list =
         Draws = "Edmund is retired, and he has kept the habit of comparing how different peoples recorded the same things. Accounts that agree when they should not are exactly what he notices, and he would like to know why."
         Company = "He is the group's memory and, when they allow it, their mentor. He still answers letters from former students, and he changes his mind openly when the evidence does."
         Horizon = "He is unlikely to learn to pick a lock. A campaign could instead widen what he can reach: collections that open to him, colleagues abroad who take his letters seriously, languages he has reason to learn. What he gains is range, and the group gains it with him."
+        Opening = "A collector has died with an itinerary half planned, and <a href=\"{{root}}world/chicago/#institutions\">the bequest needs sorting</a> by someone who can read what he was looking for."
         Look = "A full white beard; a flat cap outdoors, half-moon reading glasses indoors."
         Note = "He lifts his reading glasses to his forehead when he wants to look closely at something important."
         Pronoun = "he"
@@ -308,6 +315,7 @@ let dossierPage (c: Character) =
 </section>
 <h2 id="horizon">Where a campaign could take {objectOf c}</h2>
 <p>{enc c.Horizon}</p>
+<p class="aevor-dossier__opening">{c.Opening}</p>
 <p class="aevor-dossier__caveat">These are possibilities, not a planned path. How a character develops is decided at the table.</p>
 {actions c.Next}
 </article>
