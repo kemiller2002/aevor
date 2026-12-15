@@ -39,7 +39,7 @@ let theWorld = { Label = "Explore the world"; Path = "world/" }
 
 let roster : Character list =
     [ { Slug = "eleanor-voss"
-        Why = "Choose Eleanor if you like taking a problem apart: measuring, testing and being the one who can say what a machine is actually doing."
+        Why = "Play someone like Eleanor if you like taking a problem apart: measuring, testing and being the one who can say what a machine is actually doing."
         Name = "Eleanor Voss"
         Role = "Electrical engineer"
         Hook = "She wants to know why an instrument is giving a reading that should be impossible."
@@ -57,7 +57,7 @@ let roster : Character list =
         Pronoun = "she"
         Next = [ hiddenKnowledge; howItPlays ] }
       { Slug = "jack-mercer"
-        Why = "Choose Jack if you like talking to everyone in the building and catching the detail that does not fit."
+        Why = "Play someone like Jack if you like talking to everyone in the building and catching the detail that does not fit."
         Name = "Jack Mercer"
         Role = "Private investigator"
         Hook = "He listens to the people others overlook and follows the details that do not fit."
@@ -75,7 +75,7 @@ let roster : Character list =
         Pronoun = "he"
         Next = [ chicago; howItPlays ] }
       { Slug = "isaiah-brooks"
-        Why = "Choose Isaiah if you want to read a room, make the introduction nobody else could and change a situation without raising your voice."
+        Why = "Play someone like Isaiah if you want to read a room, make the introduction nobody else could and change a situation without raising your voice."
         Name = "Isaiah Brooks"
         Role = "Pianist and bandleader"
         Hook = "He hears patterns in music and conversation, and knows how much can depend on the right introduction."
@@ -93,7 +93,7 @@ let roster : Character list =
         Pronoun = "he"
         Next = [ theWorld; howItPlays ] }
       { Slug = "isabel-reyes"
-        Why = "Choose Isabel if you like plans, maps and places, and want to be the one who notices that the room is the wrong size."
+        Why = "Play someone like Isabel if you like plans, maps and places, and want to be the one who notices that the room is the wrong size."
         Name = "Isabel Reyes"
         Role = "Architectural draftswoman"
         Hook = "She studies the spaces people take for granted and notices when the measurements stop making sense."
@@ -111,7 +111,7 @@ let roster : Character list =
         Pronoun = "she"
         Next = [ chicago; hiddenKnowledge ] }
       { Slug = "lillian-chen"
-        Why = "Choose Lillian if you want to keep people alive, reason from evidence and say the uncomfortable thing plainly."
+        Why = "Play someone like Lillian if you want to keep people alive, reason from evidence and say the uncomfortable thing plainly."
         Name = "Dr. Lillian Chen"
         Role = "Physician and researcher"
         Hook = "She looks for evidence, protects her patients and refuses to mistake an unexplained symptom for an explanation."
@@ -129,7 +129,7 @@ let roster : Character list =
         Pronoun = "she"
         Next = [ hiddenKnowledge; howItPlays ] }
       { Slug = "edmund-hale"
-        Why = "Choose Edmund if you enjoy knowing where an idea came from and connecting two things nobody thought to compare."
+        Why = "Play someone like Edmund if you enjoy knowing where an idea came from and connecting two things nobody thought to compare."
         Name = "Professor Edmund Hale"
         Role = "Retired professor of comparative history"
         Hook = "He brings a lifetime of scholarship and the willingness to change his mind when the evidence changes."
@@ -201,20 +201,6 @@ let private rosterEssays =
 <p class="aevor-dossier__caveat">An illustration of the design intent.</p>
 </div>
 </section>
-<section class="aevor-chapter__section" aria-labelledby="others-could-title">
-<h2 id="others-could-title">Who else could you play?</h2>
-<div class="forma-prose">
-<p>The six above are examples, not a list to choose from. Aevor has no classes and no required party roles. A few other people who would belong in a campaign:</p>
-<ul class="aevor-cases">
-<li><strong>A night telephone operator</strong> who has started keeping a list of the calls that connect to numbers the exchange does not have.</li>
-<li><strong>A ship's surgeon</strong> between contracts, superbly trained, short of money and curious about a posting nobody else wanted.</li>
-<li><strong>A surveyor for a railway</strong> that has not been built yet, who likes being the first person to draw a place.</li>
-<li><strong>A hotel proprietor</strong> who knows every alderman by first name and has never once needed to raise her voice.</li>
-<li><strong>A self-taught student of languages</strong> working nights in a bindery, who reads what comes through.</li>
-</ul>
-<p class="aevor-dossier__caveat">Invented for this page. They are not Aevor characters or classes.</p>
-</div>
-</section>
 <section class="aevor-chapter__section" aria-labelledby="chronicle-title">
 <h2 id="chronicle-title">A career, as it might be written</h2>
 <div class="forma-prose">
@@ -248,7 +234,7 @@ let rosterPage =
 <p class="forma-eyebrow">The characters</p>
 <h1 id="characters-title">Six different ways to see the world.</h1>
 <p class="forma-lead">Not every discovery begins with a sword drawn or a spell spoken. Sometimes it begins with a question no one else thought to ask.</p>
-<p>Aevor is about capable people confronted with extraordinary circumstances. Their professions, interests, relationships and decisions shape what they notice and what they can do. These are six recurring faces of the world. None of them is a class. Each is a person, and each would tell you something different about the same room.</p>
+<p>Aevor is about capable people confronted with extraordinary circumstances. Their professions, interests, relationships and decisions shape what they notice and what they can do. These are six recurring faces of the world. None of them is a template. Each is a person, and each would tell you something different about the same room.</p>
 </header>
 <div class="aevor-plate aevor-plate--wide" aria-hidden="true">{{{{slot:IN-ROSTER}}}}</div>
 <nav class="aevor-roster" aria-labelledby="roster-title">
@@ -258,10 +244,26 @@ let rosterPage =
 </ol>
 </nav>
 <div class="forma-prose aevor-roster__note">
-<p>These are recurring Aevor characters.</p>
+<p>These are recurring Aevor characters. Read them for ideas, then bring your own.</p>
 {actions [ howItPlays; theWorld ]}
 </div>
 </section>
+<div class="aevor-chapter aevor-chapter--after">
+<section class="aevor-chapter__section aevor-sparks" aria-labelledby="others-could-title">
+<h2 id="others-could-title">Who would you bring?</h2>
+<div class="forma-prose">
+<p>The six above are examples to borrow from, not a list to pick from. A character can begin as one line: a person, something they care about and something they want. No specialization gates what a character may learn, and there are no required party roles.</p>
+<ul class="aevor-cases">
+<li><strong>A streetcar conductor</strong> who sings in his parish choir and has promised his sister's children that the family's story will be written down while their grandmother can still tell it. Some of it happened in a country he has never seen.</li>
+<li><strong>A hotel proprietor</strong> who knows every alderman by first name and has never needed to raise her voice. She wants a second house on the lakefront open by summer, and has not decided whose money she is willing to take.</li>
+<li><strong>A surveyor for a railway</strong> that has not been built yet, who likes being the first person to draw a place. <a href="{rootToken}adventures/">There are places nobody has drawn</a>.</li>
+<li><strong>A night telephone operator</strong> who keeps a list of the calls that connect to numbers the exchange does not have. <a href="{rootToken}world/chicago/">The city runs on wires like hers</a>.</li>
+<li><strong>A self-taught student of languages</strong> working nights in a bindery, who reads what comes through and has begun writing to one of the authors.</li>
+</ul>
+<p class="aevor-dossier__caveat">Invented for this page. They are not Aevor characters.</p>
+</div>
+</section>
+</div>
 {rosterEssays}"""
 
 // The other characters, as related reading after the dossier's context.
