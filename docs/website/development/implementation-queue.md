@@ -1,5 +1,9 @@
 # Website implementation queue
 
+## Fixed website appearance (OD-WEB-014, 2026-12-15)
+
+The owner chose Midnight only. All earlier website requirements mentioning System/Archive selection, a theme switcher or two public appearances are superseded for Aevor. Retain original light palette data and historical captures for reference; do not expose an Archive option, follow OS preferences or read legacy theme storage. Use static dark HTML and native no-script navigation; preserve light paper/card artifacts and print treatments where meaningful. Test both browser OS preferences as inputs that must produce the same dark site, with/without script, including legacy saved selections, navigation/reload, and mobile. This decision applies to all immediate refinement branches including the imagination requirements; reconcile on merge. No change to Forma's general theme capability or release status.
+
 ## Current owner priority: descriptive website for experienced gamers (2026-12-13)
 
 **Controlling immediate scope:** [experienced-gamer-descriptive-website-baseline.md](../experienced-gamer-descriptive-website-baseline.md), WEB-DESC-001–012, DS1–DS3. Deliver the actual descriptive Game overview and related character, adventure, world/magic and GM descriptions; show a character-sheet design and eligible card/system examples. Preserve the approved cinematic homepage, noindex, source/version and artwork gates. The earlier ED/TU/GCD/CCP sequences are reference/backlog for now, not dependencies to finish before the descriptive website. Full playable rules, final decks, starter package, digital tools, campaign software, rulebook publishing and comprehensive library are separate deferred workstreams. Do not teach ordinary RPG basics or create additional requirements merely to delay implementation.

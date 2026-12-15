@@ -166,7 +166,7 @@ const checkAlignment = (browser, origin, route, width) => async () =>
     const start = editorial ? null : await page.evaluate(() => {
       const left = (el) => Math.round(el.getBoundingClientRect().left);
       const brand = document.querySelector(".forma-site-header__brand");
-      const others = [...document.querySelectorAll(".forma-site-header .forma-site-nav, .forma-site-header [data-forma-theme-choice]")].filter((el) => el.getBoundingClientRect().width > 0);
+      const others = [...document.querySelectorAll(".forma-site-header .forma-site-nav")].filter((el) => el.getBoundingClientRect().width > 0);
       return { brand: left(brand), earliestOther: Math.min(...others.map(left)) };
     });
     return [

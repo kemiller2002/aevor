@@ -65,24 +65,7 @@ type NavItem = { Label: string; Path: string }
 
 let formaVersion = "1.6.0"
 
-// The theme bootstrap's subresource integrity comes from the manifest inside
-// the digest-pinned Forma package (forma#223), never from a hand-copied value.
-let themeBootstrapIntegrity =
-    Path.Combine(".build", "package", "dist", "theme-bootstrap.json")
-    |> File.ReadAllText
-    |> JsonDocument.Parse
-    |> fun doc -> doc.RootElement.GetProperty("integrity").GetString()
-
-// Brand-owned labels for Forma's light / dark / system values (WEB-LAY-THM-001).
-let themeChoices = [ "system", "System"; "light", "Archive"; "dark", "Midnight" ]
-
-// Hidden until the bootstrap enables it, so no inert control shows without script.
-let themeControl =
-    let options =
-        themeChoices
-        |> List.map (fun (value, label) -> $"""<option value="{value}">{label}</option>""")
-        |> String.concat ""
-    $"""<div class="forma-site-header__utility forma-theme-choice aevor-theme-choice" data-forma-theme-choice hidden><label class="forma-theme-choice__label" for="site-theme">Theme</label><select class="forma-theme-choice__input" id="site-theme">{options}</select></div>"""
+// OD-WEB-014: Aevor always renders in Midnight. No selector or preference bootstrap.
 
 let isRelease = Environment.GetEnvironmentVariable "AEVOR_RELEASE" = "true"
 
@@ -266,18 +249,17 @@ let localNavigation root (route: Route) =
 // Forma's editorial masthead variant (forma#224) owns the anatomy; the Aevor
 // identity layer (brand/identity.css) owns the lettering and rules.
 // Cinematic (VP02): Forma's default compact header, identity left with the
-// setting as a quiet label, navigation and the theme utility on the right.
+// setting as a quiet label, navigation on the right.
 let cinematicHeader root route =
     let links = navigation |> List.map (navLink root route) |> String.concat "\n"
     // Forma 1.6.0 opt-in collapsible navigation (forma#229): below a 48rem
     // header the destinations sit in a native disclosure, so the masthead is
-    // one row (identity, theme utility, Menu); from 48rem the list is always
+    // one row (identity, Menu); from 48rem the list is always
     // shown. Native details/summary: no script, expanded state from the
     // browser, links out of the tab order while collapsed.
     $"""<header class="forma-site-header" data-aevor-masthead="compact" data-forma-nav="disclosure">
 <div class="forma-site-header__inner">
 <div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="aevor-setting">Chicago, 1927</p></div>
-{themeControl}
 <nav class="forma-site-nav" aria-label="Primary"><details class="forma-site-nav__disclosure"><summary class="forma-site-nav__toggle">Menu</summary><ul class="forma-site-nav__list">
 {links}
 </ul></details></nav>
@@ -289,7 +271,6 @@ let editorialHeader root route =
 <p class="aevor-dateline"><span>A tabletop roleplaying game</span><span>The opening setting: Chicago, 1927</span></p>
 <div class="forma-site-header__inner">
 <div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="forma-site-header__tagline">Explore the familiar. Discover the extraordinary.</p></div>
-{themeControl}
 <nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
 {links}
 </ul></nav></div></header>"""
@@ -370,13 +351,12 @@ let render route (content: string) =
             " data-aevor-composition=\"cinematic\" data-aevor-site"
         | Composition.Editorial -> "", ""
     $"""<!doctype html>
-<html lang="en" data-forma-brand="aevor" data-forma-theme-key="aevor-theme">
+<html lang="en" data-forma-brand="aevor" data-forma-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="{root}assets/forma/forma-theme-bootstrap.js" integrity="{themeBootstrapIntegrity}"></script>
 <meta name="description" content="{encode route.Description}">
-<meta name="color-scheme" content="dark light">{robots route}
+<meta name="color-scheme" content="dark">{robots route}
 <title>{encode route.Title}</title>
 <link rel="preload" href="{root}assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{root}assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
