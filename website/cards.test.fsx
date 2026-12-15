@@ -23,9 +23,9 @@ let cases =
         not (ok (faithfulLines "Do something remarkable."))
       "an unknown card id fails the build",
         fails (fun () -> fillCards definitions "{{card:no-such-card}}")
-      "a specimen shows the deck, status and rules version",
+      "a specimen shows its deck and carries no status wording",
         (let m = rendered "the-missing-piece"
-         m.Contains "data-aevor-deck=\"world\"" && m.Contains "prototype" && m.Contains "2026-11-30")
+         m.Contains "data-aevor-deck=\"world\"" && not (m.Contains "prototype"))
       "a specimen shows the canonical effect text",
         (rendered "a-moment-of-clarity").Contains "Recognize a relevant overlooked connection."
       "a World specimen keeps all four canonical lines",

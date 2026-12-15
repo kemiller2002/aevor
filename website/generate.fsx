@@ -164,11 +164,11 @@ let routes =
       page "play/" "The game | Aevor"
           "How Aevor plays: character competence, meaningful uncertainty, Resolve, two decks of cards, conditions and campaigns that remember." (Some "play/") (Some "The Game") (Some "The Game") None
       page "play/resolve-and-cards/" "Resolve and the two decks | Aevor"
-          "How Resolve weighs the present against a character's future, and what the World and Agency decks add, with two prototype cards." (Some "play/") None None None
+          "How Resolve weighs the present against a character's future, and what the World and Agency decks add, with two cards." (Some "play/") None None None
       page "play/running-aevor/" "Running Aevor | Aevor"
           "The game master's side of Aevor: situation-first preparation, adjudicating competence, a deck that surprises everyone and compact records." (Some "play/") None (Some "Running Aevor") None
       page "play/character-sheet/" "The character record | Aevor"
-          "A one-page character sheet design specimen for Aevor: what the game asks you to track, and what it leaves out." (Some "play/") None None None
+          "The one-page Aevor character sheet: what the game asks you to track, and what it leaves out." (Some "play/") None None None
       { page "characters/" "Meet the characters | Aevor"
             "Meet the six central recurring adventurers of Aevor and discover how different kinds of knowledge can change a story." (Some "characters/") (Some "Characters") (Some "Characters") None
           with Source = Markup rosterPage } ]
@@ -185,11 +185,11 @@ let routes =
                    "How an Aevor campaign remembers: discoveries, debts, relationships and victories that keep mattering, without escalating numbers." (Some "adventures/") None None None
                  with Indexable = false }
              { page "adventures/the-warehouse-that-remembered/" "The Warehouse That Remembered | Aevor"
-                   "A player-facing introduction to Aevor's proposed introductory investigation." (Some "adventures/") None None None
+                   "A player-facing introduction to Aevor's introductory investigation." (Some "adventures/") None None None
                  with Indexable = false } ]
        else [])
     @ [ page "about/" "About Aevor | Aevor"
-          "What Aevor is, what is established, what is still being tested and what is not yet available." (Some "about/") (Some "About") (Some "About Aevor") None
+          "What Aevor is: an original tabletop roleplaying game of human ingenuity, adventure and discovery." (Some "about/") (Some "About") (Some "About Aevor") None
         { Path = "404/"
           Source = Fragment "404.html"
           Output = "404.html"
@@ -304,8 +304,7 @@ let footer root (route: Route) =
             $"<li><a href=\"{root}{item.Path}\"{current}>{encode item.Label}</a></li>")
         |> String.concat "\n"
     let status =
-        if isRelease then ""
-        else """<p class="forma-site-footer__note"><span>Development preview</span><span>Rules and setting are not yet published</span></p>"""
+        ""
     $"""<footer class="forma-site-footer" data-forma-tone="surface">
 <div class="forma-site-footer__inner">
 <div class="forma-site-footer__main">
