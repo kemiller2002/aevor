@@ -88,15 +88,11 @@
   letter-spacing: 0.01em;
   text-transform: none;
 }
-[data-aevor-composition="cinematic"] .aevor-theme-choice { padding-block-end: 0; }
 
-/* Narrow masthead: identity and the theme utility share the first row; the
-   destinations wrap as one row of real links beneath (no disclosure until a
-   released Forma contract exists, GAP-MKT-10). */
+/* Narrow masthead: identity and navigation use the released Forma disclosure. */
 @container forma-site-header (inline-size < 56rem) {
   [data-aevor-composition="cinematic"] .forma-site-header__inner { row-gap: 0; }
   [data-aevor-composition="cinematic"] .forma-site-header__identity { order: 0; }
-  [data-aevor-composition="cinematic"] .aevor-theme-choice { order: 1; margin-inline-start: auto; }
   [data-aevor-composition="cinematic"] .forma-site-nav { order: 2; inline-size: 100%; margin-inline: 0; }
   [data-aevor-composition="cinematic"] .forma-site-nav__list { justify-content: flex-start; gap: 0; margin-inline-start: -0.35rem; }
   [data-aevor-composition="cinematic"] .forma-site-nav__link {
@@ -110,7 +106,6 @@
 }
 @container forma-site-header (inline-size < 30rem) {
   [data-aevor-composition="cinematic"] .aevor-setting { display: none; }
-  [data-aevor-composition="cinematic"] .aevor-theme-choice .forma-theme-choice__label { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
 /* The homepage is a composition: the scene runs to the viewport edges and
@@ -549,10 +544,7 @@ a.aevor-gateway__link:focus-visible { outline: 3px solid var(--forma-color-focus
 [data-aevor-composition="cinematic"] .aevor-home-moment h2,
 [data-aevor-composition="cinematic"] .aevor-home-campaign h2 { font-style: italic; font-weight: 500; }
 
-/* Wide headers: destinations, then the theme utility at the end. The DOM
-   keeps Forma's disclosure order (identity, utility, nav) for the one-row
-   phone masthead; this only reorders the wide row. */
+/* Wide headers: identity followed by navigation. */
 @container forma-site-header (inline-size >= 56rem) {
   [data-aevor-composition="cinematic"] .forma-site-nav { order: 1; }
-  [data-aevor-composition="cinematic"] .aevor-theme-choice { order: 2; }
 }

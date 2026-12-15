@@ -1,5 +1,9 @@
 # Descriptive website for experienced gamers — controlling delivery baseline
 
+## Fixed website appearance (OD-WEB-014, 2026-12-15)
+
+The owner chose Midnight only. All earlier website requirements mentioning System/Archive selection, a theme switcher or two public appearances are superseded for Aevor. Retain original light palette data and historical captures for reference; do not expose an Archive option, follow OS preferences or read legacy theme storage. Use static dark HTML and native no-script navigation; preserve light paper/card artifacts and print treatments where meaningful. Test both browser OS preferences as inputs that must produce the same dark site, with/without script, including legacy saved selections, navigation/reload, and mobile. This decision applies to all immediate refinement branches including the imagination requirements; reconcile on merge. No change to Forma's general theme capability or release status.
+
 2026-12-13. Owner clarification: "We need to focus on creating a descriptive website for gamers." This narrows the immediate scope of the experienced-player requirements programme. The website is an engaging description of Aevor for people who already play tabletop RPGs, not an online rulebook, game engine, beginner course or complete tabletop publishing programme. This baseline controls sequencing and acceptance for the next website increment. It supersedes any implied dependency on completing the broader WEB-EXP-GAME, WEB-CS, WEB-DEPTH, WEB-TU, WEB-GCD and WEB-CCP programmes before delivering the descriptive site. Preserve their content as reference and deferred work, not mandatory launch scope. Existing approved mechanics, canon, original-art restrictions, noindex and owner approval boundaries are unchanged.
 
 ## Purpose and audience

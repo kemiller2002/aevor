@@ -14,14 +14,7 @@ mkdir -p dist/assets/forma dist/assets/brand
 curl -fsSL --retry 3 "$url/forma-marketing.css" -o dist/assets/forma/forma-marketing.css
 hash="$(awk '/^asset forma-marketing.css sha256:/{sub("sha256:","",$3); print $3}' forma.lock)"
 printf '%s  %s\n' "$hash" dist/assets/forma/forma-marketing.css | sha256sum -c -
-# Theme choice (forma#223, OD-WEB-003): the opt-in bootstrap is a release asset
-# beside the package. Verify it against forma.lock and against the integrity
-# manifest inside the digest-pinned package, so both sources must agree.
-curl -fsSL --retry 3 "$url/forma-theme-bootstrap.js" -o dist/assets/forma/forma-theme-bootstrap.js
-bootstrap="$(awk '/^asset forma-theme-bootstrap.js sha256:/{sub("sha256:","",$3); print $3}' forma.lock)"
-packaged="$(grep -o '"sha256": *"[0-9a-f]*"' .build/package/dist/theme-bootstrap.json | grep -o '[0-9a-f]\{64\}')"
-test "$bootstrap" = "$packaged"
-printf '%s  %s\n' "$bootstrap" dist/assets/forma/forma-theme-bootstrap.js | sha256sum -c -
+# OD-WEB-014: fixed Midnight; no theme bootstrap is shipped.
 dotnet run --project .build/package/tools/BrandCompiler/BrandCompiler.fsproj -- brand dist/assets/brand
 test -s dist/assets/brand/aevor.css
 cp brand/identity.css dist/assets/brand/identity.css
@@ -51,6 +44,8 @@ redirect() { # $1: route path ("" for home), e.g. "world/chicago/"
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<style>html { color-scheme: dark; background: #171c22; color: #f1e8d6; } a { color: #b89a60; }</style>
 <meta http-equiv="refresh" content="0; url=$up$1">
 <link rel="canonical" href="$up$1">
 <title>Aevor</title>
