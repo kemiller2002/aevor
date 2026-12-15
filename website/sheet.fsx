@@ -136,7 +136,7 @@ let sheetSpecimen =
 </div>
 <footer class="aevor-sheet__foot">
 {footer}
-<div class="aevor-sheet__status">{enc sheetVersion} · {sheetDate} · not a playable sheet</div>
+
 </footer>
 </article>"""
 

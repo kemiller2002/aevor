@@ -198,7 +198,7 @@ let private rosterEssays =
 </div>
 <div class="forma-prose">
 <p>Put either of them beside an unfamiliar injury and the GM will tell them different things. Both are competent. Only one of them has seen something like it at three in the morning, and only the other knows which journal to write to.</p>
-<p class="aevor-dossier__caveat">An illustration of the design intent. Character creation is still being developed, and these are not playable characters.</p>
+<p class="aevor-dossier__caveat">An illustration of the design intent.</p>
 </div>
 </section>
 <section class="aevor-chapter__section" aria-labelledby="others-could-title">
@@ -212,7 +212,7 @@ let private rosterEssays =
 <li><strong>A hotel proprietor</strong> who knows every alderman by first name and has never once needed to raise her voice.</li>
 <li><strong>A self-taught student of languages</strong> working nights in a bindery, who reads what comes through.</li>
 </ul>
-<p class="aevor-dossier__caveat">Invented for this page. They are not Aevor characters, classes or balanced builds.</p>
+<p class="aevor-dossier__caveat">Invented for this page. They are not Aevor characters or classes.</p>
 </div>
 </section>
 <section class="aevor-chapter__section" aria-labelledby="chronicle-title">
@@ -258,7 +258,7 @@ let rosterPage =
 </ol>
 </nav>
 <div class="forma-prose aevor-roster__note">
-<p>These are recurring Aevor characters. Playable character sheets will be provided only when the rules are ready.</p>
+<p>These are recurring Aevor characters.</p>
 {actions [ howItPlays; theWorld ]}
 </div>
 </section>
@@ -315,7 +315,7 @@ let dossierPage (c: Character) =
 <dt>Calling</dt><dd>{enc c.Role}</dd>
 <dt>Usual look</dt><dd>{enc c.Look}</dd>
 <dt>Margin note</dt><dd>{enc c.Note}</dd>
-<dt>At the table</dt><dd>A recurring character. A playable sheet will follow when the rules are ready.</dd>
+<dt>At the table</dt><dd>A recurring character.</dd>
 </dl>
 </aside>
 <nav class="aevor-dossier__others" aria-labelledby="others-title">

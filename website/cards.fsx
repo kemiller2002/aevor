@@ -98,7 +98,7 @@ let specimen (card: Card) =
 {lines}
 </dl>
 </div>
-<div class="aevor-card__mark">Aevor · {enc card.Status} · {enc card.RulesVersion}</div>
+<div class="aevor-card__mark">Aevor</div>
 </article>"""
 
 // Replaces {{card:<id>}} tokens. An unknown id fails the build rather than

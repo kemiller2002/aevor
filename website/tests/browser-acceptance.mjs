@@ -158,7 +158,7 @@ const checkFooter = (browser, origin, route, width, theme) =>
       result("footer-current-page", route, context, currentExpected ? current.length === 1 && current[0].href === initial : current.length === 0),
       result("footer-adaptive-surface", route, context, state.tone === "surface" && state.background !== expectedSurface[theme === "dark" ? "light" : "dark"], state.background),
       result("footer-reflow-targets", route, context, state.width <= width && state.links.every((s) => s.width >= 24 && s.height >= 24 && s.left >= 0 && s.right <= width), JSON.stringify(state.links)),
-      result("footer-preview-status", route, context, info.release ? !state.text.includes("Development preview") : state.text.includes("Development preview") && state.text.includes("Rules and setting are not yet published")),
+      result("footer-no-status-note", route, context, !state.text.includes("Development preview") && !state.text.includes("not yet published")),
       result("footer-source-page", route, context, response?.status() === (route === "no-such-page/" ? 404 : 200)),
     ];
     for (let i = 0; i < state.links.length; i++) {

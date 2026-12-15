@@ -75,7 +75,7 @@ const checkDossier = (browser, origin, routes, route, width) =>
     return [
       result("dossier-structure", route, context, s.h1.length === 1 && ["person", "notices", "moment"].every((id) => s.sections.includes(id)), JSON.stringify({ h1: s.h1, sections: s.sections })),
       result("dossier-portrait-approved", route, context, s.images.length <= 1 && s.images.every((i) => i.approved && i.decorative), `${JSON.stringify(s.images)}; a dossier may carry one approved, decorative slot image and nothing else`),
-      result("dossier-recurring-disclosure", route, context, s.terms.length === 4 && /recurring character/i.test(s.disclosure) && /playable sheet will follow/i.test(s.disclosure), JSON.stringify({ terms: s.terms, disclosure: s.disclosure })),
+      result("dossier-recurring-disclosure", route, context, s.terms.length === 4 && /recurring character/i.test(s.disclosure) && !/playable/i.test(s.disclosure), JSON.stringify({ terms: s.terms, disclosure: s.disclosure })),
       result("dossier-current-character", route, context, s.current.length === 1 && s.current[0] === page.url(), JSON.stringify(s.current)),
       result("dossier-real-links", route, context, s.others.length >= 7 && s.actions.length >= 1 && [...s.others, ...s.actions].every((href) => known.has(href)), JSON.stringify([...s.others, ...s.actions].filter((href) => !known.has(href)))),
       result("dossier-reading-order", route, context, s.regions.join(",") === "aevor-dossier__body,aevor-dossier__rail,aevor-dossier__others" && !!readingOrder, JSON.stringify({ regions: s.regions, body: s.body, rail: s.rail, list: s.list })),

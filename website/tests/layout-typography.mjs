@@ -152,7 +152,7 @@ const checkAlignment = (browser, origin, route, width) => async () =>
     await page.goto(pageUrl(origin, route), { waitUntil: "networkidle" });
     const editorial = await page.evaluate(() => !!document.querySelector('.forma-site-header[data-forma-variant="editorial"]'));
     const edges = await page.evaluate((editorial) => Object.fromEntries(
-      [["brand", editorial ? ".forma-site-header .forma-site-nav" : ".forma-site-header__brand"], ["content", document.querySelector("main .forma-doc") ? "main .forma-doc__nav" : "main h1"], ["footer", ".forma-site-footer__main > :first-child"], ["footerNote", ".forma-site-footer__note"]]
+      [["brand", editorial ? ".forma-site-header .forma-site-nav" : ".forma-site-header__brand"], ["content", document.querySelector("main .forma-doc") ? "main .forma-doc__nav" : "main h1"], ["footer", ".forma-site-footer__main > :first-child"]]
         .map(([name, selector]) => [name, Math.round(document.querySelector(selector)?.getBoundingClientRect().left ?? -1)])), editorial);
     const values = Object.values(edges);
     const gutterOk = values.every((v) => v >= 16);
