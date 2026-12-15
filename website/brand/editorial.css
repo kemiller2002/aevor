@@ -429,3 +429,9 @@
 .aevor-notebook h3 { margin: 1.5rem 0 0; font-family: var(--forma-type-family-display); font-size: 1.5rem; font-weight: 500; }
 .aevor-casefile + .aevor-casefile { margin-block-start: 1.5rem; }
 .aevor-casefile + .forma-prose { margin-block-start: 1.5rem; }
+
+/* WEB-IMAG-015: written lines on the character record. The row grows with
+   its text; the hand is the display face, in the sheet's own ink. */
+.aevor-sheet__row--written span { block-size: auto; min-block-size: 1.75rem; padding-block: 0.2rem; font-family: var(--forma-type-family-display); font-size: 1.25rem; line-height: 1.25; font-style: italic; color: var(--aevor-paper-ink); overflow-wrap: anywhere; }
+.aevor-sheet__line--written { block-size: auto; min-block-size: 1.5rem; font-family: var(--forma-type-family-display); font-size: 1.25rem; line-height: 1.25; font-style: italic; color: var(--aevor-paper-ink); overflow-wrap: anywhere; }
+@media print { body:has(.aevor-sheet) .aevor-sheet-frame--filled { display: none !important; } }

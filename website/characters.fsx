@@ -241,7 +241,7 @@ let rosterPage =
 <p class="forma-eyebrow">The characters</p>
 <h1 id="characters-title">Six different ways to see the world.</h1>
 <p class="forma-lead">Not every discovery begins with a sword drawn or a spell spoken. Sometimes it begins with a question no one else thought to ask.</p>
-<p>Aevor is about capable people confronted with extraordinary circumstances. Their professions, interests, relationships and decisions shape what they notice and what they can do. These are six recurring faces of the world. None of them is a template. Each is a person, and each would tell you something different about the same room.</p>
+<p>Here are six people who live in Aevor's Chicago. Borrow from them, then <a href="#others-could-title">bring someone of your own</a>: what a character does for a living, who they know and what they want decide what they notice and what they can attempt. None of the six is a template, and each would tell you something different about the same room.</p>
 </header>
 <div class="aevor-plate aevor-plate--wide" aria-hidden="true">{{{{slot:IN-ROSTER}}}}</div>
 <nav class="aevor-roster" aria-labelledby="roster-title">
