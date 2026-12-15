@@ -375,3 +375,35 @@ Source: `docs/website/player-imagination-and-adventure-inspiration-requirements.
 **Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 542 of 542 on `play/` and `world/`.
 
 **Still open:** the acceptance matrix review of every route (042), an independent editorial review, and reader feedback (041).
+
+## IM05: acceptance matrix and independent editorial review (2026-12-15)
+
+**Status:** Implemented and Verified locally. IM04 (PR #50 as `e2f7066`, PR #52 as `946f47e`) is merged; PR #50 was verified live. Human response is unvalidated: no reader outside the project has been asked, and none is claimed.
+
+**Method.** A reviewer that did not write the pages read the built output of all 19 routes against the page-level matrix in the WEB-IMAG requirements, checked every in-content link and anchor, and searched text, metadata and alternative text. Status, version and availability labels were excluded by the owner's later instruction to remove that wording. This is a synthetic review. It can find defects and cannot establish how readers respond.
+
+| Matrix row | Result | Exhibit relied on |
+|---|---|---|
+| `/` | Pass | "Bring someone with something to want", four pursuits; hero and three entrances kept |
+| `/characters/` | Pass | "Who would you bring?" directly after the roster |
+| Eleanor, Isaiah, Edmund | Pass | Three futures each; links to the station, the ballroom and the bequest |
+| Jack, Isabel | Pass, minor | Jack's draw is a method more than a want; Isabel's link text now matches its destination |
+| Lillian | Partial, corrected | Her link led to facts with no possibility; a clinic possibility now stands under Medicine |
+| `/world/` | Pass | Four ways out of the city, one of them an exchange of apprentices |
+| `/world/chicago/` | Pass | Four possibilities beside the facts, one with nothing uncanny in it |
+| `/world/hidden-knowledge/` | Pass | The lamp maker, two open questions, the notebook |
+| `/adventures/` and the Warehouse | Partial | Eight pitches; five turn on an unexplained effect and none is a venture. A link to the ballroom premise was added; recasting a pitch is an owner decision |
+| `/adventures/campaigns/` | Pass | "One beginning, three campaigns" and group ambitions |
+| `/play/` | Pass | Pump house scene early; both card faces inline |
+| `/play/resolve-and-cards/` | Pass | The Resolve fork; card text matches `/play/` |
+| `/play/character-sheet/` | Pass | Blank and written record in one structure, ratings unset |
+| `/play/running-aevor/` | Pass | Cold store and ballroom situations |
+| `/about/` | Pass | Four next destinations, no purchase or play claims |
+
+**Corrected in this increment.** A sentence on Adventures promising that entries state whether a scenario exists (none does) was replaced. The Game page no longer says the pump house used all five parts. Running Aevor no longer mentions experience totals, which the sheet says do not exist. The About list of characters is no longer professions only. Remaining development wording was removed from the 404 page, the Magic page, the Chicago ledger and the chronicle caption. The home "Win someone over" link now lands on the scene.
+
+**Open, for the owner.** The same three motifs recur across pages (an unexplained signal, plans that disagree with the ground, an effect that works in one place only). Five of eight adventure pitches are strange phenomena, and "The Room That Never Burned" mentions no fire. The chronicle on Characters follows a second engineer. Jack and Isaiah lack a concrete want in "What draws". Some dossiers repeat a phrase between sections. `AEV-ART-INC-0109-WB01` is still shown above its native size on Adventures at 1440.
+
+**Evidence.** Local captures of 13 routes at 390 and 1440 in both themes (52 images, not committed). Viewport audit: 112 of 114 cases clean; the two findings are the Adventures image above.
+
+**Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 1046 of 1046 on five routes.
