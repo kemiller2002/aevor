@@ -360,3 +360,18 @@ Source: `docs/website/player-imagination-and-adventure-inspiration-requirements.
 **Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 822 of 822 on four routes, after the written lines were raised to the display-type size floor.
 
 **Still open:** the Game page restructure (033, 035, 036), the acceptance matrix review (042), an independent editorial review and reader feedback (041).
+
+## IM04, second part: The Game led by a decision (2026-12-15)
+
+**Status:** Implemented and Verified locally. The first part of IM04 (PR #50) was merged as `e2f7066` after three-browser CI passed. IM01 to IM03 were verified live after deploy run 49605665055. Human response is unvalidated.
+
+| Requirement | Route | What changed |
+|---|---|---|
+| WEB-IMAG-033, 035 | `play/` | "The pump house, in four decisions" and the table relating the five parts now follow "Aevor at a glance" directly, ahead of the eight principles. Anchors `#scene` and `#together` are unchanged. The opening line now says what players do: go after what they want. |
+| WEB-IMAG-036 | `play/#development`, `#knowledge`, `#campaign` | Each gains one concrete aspiration: an engineer who wants a laboratory of her own, a group making an unreliable effect dependable (linked to the open questions on the Magic page), and a link to what a group might build. The other five propositions already carried a decision. |
+| WEB-IMAG-033, 036 | `play/#glance` | Three repeated statements of what the game lacks were removed from the summary; each is still said once in its own section. |
+| Owner wording | `play/#uncertainty` | Heading changed to "Cast the die when nobody knows." (in PR #50). |
+
+**Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 542 of 542 on `play/` and `world/`.
+
+**Still open:** the acceptance matrix review of every route (042), an independent editorial review, and reader feedback (041).
