@@ -76,3 +76,7 @@ At review, main is 5dea999c7b7ab799f6aba0133c1c358d324b99c4; PR #36 remains open
 ## Owner refinement: inspire the visitor's own game (2026-12-15)
 
 Apply [player-imagination-and-adventure-inspiration-requirements.md](player-imagination-and-adventure-inspiration-requirements.md) as the next descriptive-site priority. IM01–05 focus on original character and adventure ideas, open possibilities and actual play ambitions, not additional rules development. The controlling descriptive scope and approval boundaries remain.
+
+### Interpretation and acceptance (2026-12-15 red-team revision)
+
+The imagination specification's section 11 page-level matrix, anti-loophole interpretations, evidence levels and corrected IM01–05 are controlling for the immediate refinement. Both actual card faces are P0, not optional or deferred. A filled qualitative sheet is not a final playable sheet. No generic prompts, image-only placeholders, new route count, rulebook, feature catalog or human feedback gate; do not claim human response without eligible evidence. Preserve prior design, accessibility and approval constraints. Review current main and resolve conflicting branches without losing existing corrections.
