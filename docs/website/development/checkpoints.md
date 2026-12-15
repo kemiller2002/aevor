@@ -328,3 +328,20 @@ Source: `docs/website/player-imagination-and-adventure-inspiration-requirements.
 **Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 1210 of 1210 on six changed routes and 866 of 866 on the world routes and home.
 
 **Not done yet from these requirements:** inline links in each dossier (014), the filled-in sheet in the real sheet structure (015), the Warehouse rewrite (027), GM springboards (028, 031), campaign directions and group ambitions (029, 030), the Game page restructure (033, 035, 036), the remaining journeys (038), the 390 by 844 first-viewport review (040), the acceptance matrix review (042) and reader feedback (041). PR #42 is superseded by the card pair here and can be closed by the owner.
+
+## IM03: springboards, campaign directions and journeys (2026-12-15)
+
+**Status:** Implemented and Verified locally. IM01 and IM02 (PR #47) were merged as `5b5c08f` after three-browser CI passed; PR #45 was deployed by run 49591273105. Human response is unvalidated.
+
+| Requirement | Route | What changed |
+|---|---|---|
+| WEB-IMAG-027 | `adventures/the-warehouse-that-remembered/` | The introduction now names the circumstance (a warehouse worker has not come home; someone has asked for help), the people with a stake, and two approaches: through the people or through the place. Only facts already cleared as player-facing were used (`docs/website/player-facing-copy-and-page-specification.md`). No solution, no scene detail from the playtest script. |
+| WEB-IMAG-028, 031 | `play/running-aevor/` | A second compact situation, "The ballroom without a band", with four independent motives and nothing uncanny. The cold store stays. Both link onward to the premises on Adventures. |
+| WEB-IMAG-029 | `adventures/campaigns/#directions-title` | Three campaigns that could follow the surveyor's discovery: a business, a return expedition, a reconciliation. Each changes what the group does, with a constraint. |
+| WEB-IMAG-030 | `adventures/campaigns/#ambitions-title` | Three group ambitions: an enterprise, an inquiry, a community, each noting how an earlier gain enables it. |
+| WEB-IMAG-014 | Six dossiers | Each dossier ends its horizon with one inline link to a concrete possibility elsewhere: Eleanor to the radio note, Jack to the Warehouse, Isaiah to the ballroom, Isabel to the tunnels, Lillian to medicine, Edmund to the bequest. |
+| WEB-IMAG-038 | Journeys | Character first: Eleanor, Chicago radio note, first open question on Magic, and back from the radio note to Eleanor. GM first: the ballroom, Isaiah, and back from his dossier. World first: the libraries note to Adventures. |
+
+**Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 1370 of 1370 on seven routes after one reading-order failure on Running Aevor was fixed by giving each onward link its own line.
+
+**Still open:** the filled-in sheet in the real sheet structure (015), the Game page restructure (033, 035, 036), the 390 by 844 first-viewport review (040), the acceptance matrix review (042) and reader feedback (041).
