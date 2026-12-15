@@ -1644,3 +1644,1310 @@ Run `node design/magic/magical-technological-diffusion-experiment-0.1.cjs`. The 
 
 ## Interpretation and next
 Do not presume open or secret knowledge is always superior. Diffusion may improve practical options and reduce repeated research without instantly granting competence. Greater adoption can increase shared resistance; a common dependency can make nominal product diversity ineffective. An independent alternative is only available if genuinely discovered and operable, while ordinary techniques remain legitimate competitors. Interpret the candidate designs, dissemination regimes and operating results as adventure generators: a stalled factory, a cooperative training agreement, independent rediscovery, an overused property, a rival's ordinary workaround, or a historically obscure procedure becoming economically important. No automatic global magic secrecy; if conditions permit wide diffusion then the setting must account for it rather than invent arbitrary barriers. The experiment cannot prove what knowledge economy would arise in actual Aevor or establish prices. Next test adaptation with explicit alternative mechanisms, diagnosis and budgets under shared-use agreements, then actual human gameplay and starting-access fairness. Do not substitute synthetic model counts for playtest results. 
+
+## Follow-up: sharing knowledge vs coordinating use
+The first sweep's high-demand case did not alter fulfilled services relative to baseline (capacity and selection dominated); higher demand is not shown to raise saturation in this fixture. Also, Halden can spend much of its budget repeating research on an infeasible C candidate; absence of hypothesis abandonment is a limitation of the scripted policy, not a claim about actual researchers. The first study's paid failures partly arise from the deliberately permissive policy that operates with known property resistance between 1 and 1.35. To isolate governance from dissemination, compare original policy, localInterlock (decline when known resistance >1), and coordinated (same interlock plus shared forecast of next resistance after each proposed operating action; decline if any actually affected node would exceed 1). A coordinated operator has exact access to current aggregate research/training deposits, external input, transfer coupling and all prior allocated use. This assumes perfect, costless, trustworthy coordination and a known forecast law. No constraint on research/training or external activity itself; saturation can still happen. The quota only affects actual installed operations; independent ordinary F never blocked by magical property forecast. No arbitrary cap on personal spell use or universal saturation threshold established. Rerun six environments with three dissemination regimes, three operating policies and 100 matched seeds (5,400 trajectories, 194,400 per-interval invariant evaluations) and three cross-checks, all passed. An initial execution failed an incorrectly asserted directional expectation that coordination would outperform local interlock in some cells but not others. This was not an invariant and was removed, not replaced with a forced result; actual comparisons are reported. The initial failed run is not included in reported counts. Same underlying seeds are reused; these are not independent empirical trials. Counts of 'prevented' are opportunities declined by an interlock, not guaranteed counterfactual successful output. Local interlock eliminates funded residual failures by construction, not real-world prediction; unobserved resistance or uncertainty could change outcome. Coordinated forecast may conserve shared properties but suppress immediate output or redirect investment and market share. No governance costs, cheating, outside enforcement, customer willingness or public regulatory adoption modeled. Compare full results below rather than assume coordination always wins.
+```json
+{
+  "reports": [
+    {
+      "config": "baseline",
+      "regimes": {
+        "private": {
+          "original": {
+            "totalService": 223.56,
+            "failed": 132.9,
+            "blocked": 0.36,
+            "prevented": 0,
+            "knowledge": 19.6,
+            "trained": 19.22,
+            "peakR": 1.497,
+            "endedUnavailable": 12.2,
+            "peakInstalled": 15.18,
+            "byDesign": [
+              28.64,
+              45.98,
+              35,
+              49.4,
+              49.84,
+              14.7
+            ],
+            "endingCash": 229.8,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 328.7,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 53.43,
+            "knowledge": 18.18,
+            "trained": 18.02,
+            "peakR": 1.313,
+            "endedUnavailable": 13.49,
+            "peakInstalled": 15.82,
+            "byDesign": [
+              40.43,
+              58.04,
+              34.69,
+              111.6,
+              67.69,
+              16.25
+            ],
+            "endingCash": 555.75,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 268.96,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 127.71,
+            "knowledge": 18.18,
+            "trained": 18.02,
+            "peakR": 1,
+            "endedUnavailable": 0,
+            "peakInstalled": 16.28,
+            "byDesign": [
+              38.61,
+              38.8,
+              31.45,
+              86.28,
+              59.09,
+              14.73
+            ],
+            "endingCash": 455.47,
+            "saturated": 0
+          }
+        },
+        "club": {
+          "original": {
+            "totalService": 237.02,
+            "failed": 188.99,
+            "blocked": 0.28,
+            "prevented": 0,
+            "knowledge": 20.54,
+            "trained": 20.23,
+            "peakR": 1.52,
+            "endedUnavailable": 14.66,
+            "peakInstalled": 16.15,
+            "byDesign": [
+              31.53,
+              44.89,
+              41.59,
+              34.88,
+              57.64,
+              26.49
+            ],
+            "endingCash": 232.16,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 367.27,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 60.97,
+            "knowledge": 20.46,
+            "trained": 19.7,
+            "peakR": 1.302,
+            "endedUnavailable": 15.05,
+            "peakInstalled": 16.52,
+            "byDesign": [
+              41.87,
+              54.52,
+              42.74,
+              114.01,
+              88.96,
+              25.17
+            ],
+            "endingCash": 673.99,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 301.36,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 152.89,
+            "knowledge": 20.44,
+            "trained": 19.69,
+            "peakR": 1,
+            "endedUnavailable": 0,
+            "peakInstalled": 17.12,
+            "byDesign": [
+              44.2,
+              34.47,
+              38.04,
+              88.34,
+              74.29,
+              22.02
+            ],
+            "endingCash": 563.05,
+            "saturated": 0
+          }
+        },
+        "open": {
+          "original": {
+            "totalService": 225.01,
+            "failed": 223.9,
+            "blocked": 5.04,
+            "prevented": 0,
+            "knowledge": 22.2,
+            "trained": 21.96,
+            "peakR": 1.515,
+            "endedUnavailable": 14.82,
+            "peakInstalled": 16.68,
+            "byDesign": [
+              21.73,
+              41.24,
+              41.7,
+              40.23,
+              49.89,
+              30.22
+            ],
+            "endingCash": 187.02,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 380.93,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 71.28,
+            "knowledge": 22.2,
+            "trained": 20.88,
+            "peakR": 1.298,
+            "endedUnavailable": 15.29,
+            "peakInstalled": 16.9,
+            "byDesign": [
+              40.61,
+              59.18,
+              44.02,
+              113.41,
+              93.16,
+              30.55
+            ],
+            "endingCash": 717.55,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 310.64,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 170.72,
+            "knowledge": 22.2,
+            "trained": 20.88,
+            "peakR": 0.999,
+            "endedUnavailable": 0,
+            "peakInstalled": 17.44,
+            "byDesign": [
+              36.07,
+              44.02,
+              39.19,
+              88.6,
+              75.13,
+              27.63
+            ],
+            "endingCash": 592.84,
+            "saturated": 0
+          }
+        }
+      }
+    },
+    {
+      "config": "slow recovery",
+      "regimes": {
+        "private": {
+          "original": {
+            "totalService": 47.36,
+            "failed": 60.93,
+            "blocked": 67.85,
+            "prevented": 0,
+            "knowledge": 16.48,
+            "trained": 10.78,
+            "peakR": 1.575,
+            "endedUnavailable": 7.59,
+            "peakInstalled": 9.95,
+            "byDesign": [
+              1.11,
+              9.74,
+              7.15,
+              11.47,
+              13.6,
+              4.29
+            ],
+            "endingCash": 24.56,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 121.36,
+            "failed": 0,
+            "blocked": 1.1,
+            "prevented": 234.2,
+            "knowledge": 18.97,
+            "trained": 18.52,
+            "peakR": 1.31,
+            "endedUnavailable": 13.33,
+            "peakInstalled": 14.85,
+            "byDesign": [
+              8.2,
+              18.68,
+              13.91,
+              34.25,
+              27.74,
+              18.58
+            ],
+            "endingCash": 184.47,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 102.62,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 263.48,
+            "knowledge": 19.28,
+            "trained": 19.07,
+            "peakR": 1.025,
+            "endedUnavailable": 0.03,
+            "peakInstalled": 15.29,
+            "byDesign": [
+              12.62,
+              8.99,
+              11.91,
+              27.26,
+              22.96,
+              18.88
+            ],
+            "endingCash": 161.88,
+            "saturated": 64
+          }
+        },
+        "club": {
+          "original": {
+            "totalService": 64.78,
+            "failed": 66.96,
+            "blocked": 92.6,
+            "prevented": 0,
+            "knowledge": 20.94,
+            "trained": 12.99,
+            "peakR": 1.583,
+            "endedUnavailable": 8.83,
+            "peakInstalled": 12.13,
+            "byDesign": [
+              1.75,
+              9.11,
+              7.36,
+              11.72,
+              12.74,
+              22.1
+            ],
+            "endingCash": 41.75,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 142.89,
+            "failed": 0,
+            "blocked": 1.09,
+            "prevented": 279.27,
+            "knowledge": 20.32,
+            "trained": 19.48,
+            "peakR": 1.312,
+            "endedUnavailable": 14.36,
+            "peakInstalled": 16.18,
+            "byDesign": [
+              9.09,
+              19.03,
+              16.3,
+              35.59,
+              30.96,
+              31.92
+            ],
+            "endingCash": 249.78,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 122.56,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 306.69,
+            "knowledge": 21.56,
+            "trained": 21.38,
+            "peakR": 1.029,
+            "endedUnavailable": 0,
+            "peakInstalled": 16.42,
+            "byDesign": [
+              14.85,
+              7.96,
+              13.99,
+              28.33,
+              25.11,
+              32.32
+            ],
+            "endingCash": 237.48,
+            "saturated": 78
+          }
+        },
+        "open": {
+          "original": {
+            "totalService": 80.9,
+            "failed": 95.08,
+            "blocked": 129.71,
+            "prevented": 0,
+            "knowledge": 22.2,
+            "trained": 16.67,
+            "peakR": 1.594,
+            "endedUnavailable": 11.15,
+            "peakInstalled": 13.34,
+            "byDesign": [
+              1.38,
+              9.16,
+              8.02,
+              10.98,
+              11.58,
+              39.78
+            ],
+            "endingCash": 82.88,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 154.26,
+            "failed": 0,
+            "blocked": 1.61,
+            "prevented": 295.06,
+            "knowledge": 22.08,
+            "trained": 20.46,
+            "peakR": 1.318,
+            "endedUnavailable": 14.63,
+            "peakInstalled": 16.55,
+            "byDesign": [
+              9.45,
+              19.46,
+              16.95,
+              36.31,
+              31.8,
+              40.29
+            ],
+            "endingCash": 291.85,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 133.16,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 325.36,
+            "knowledge": 22.2,
+            "trained": 21.77,
+            "peakR": 1.018,
+            "endedUnavailable": 0,
+            "peakInstalled": 16.67,
+            "byDesign": [
+              15.03,
+              9.52,
+              14.82,
+              29.29,
+              25.48,
+              39.02
+            ],
+            "endingCash": 273.12,
+            "saturated": 56
+          }
+        }
+      }
+    },
+    {
+      "config": "no resistance deposition",
+      "regimes": {
+        "private": {
+          "original": {
+            "totalService": 432.97,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 0,
+            "knowledge": 18.01,
+            "trained": 17.87,
+            "peakR": 0,
+            "endedUnavailable": 0,
+            "peakInstalled": 18.42,
+            "byDesign": [
+              79.2,
+              84.06,
+              34.34,
+              158.28,
+              77.03,
+              0.06
+            ],
+            "endingCash": 749.39,
+            "saturated": 0
+          },
+          "localInterlock": {
+            "totalService": 432.97,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 0,
+            "knowledge": 18.01,
+            "trained": 17.87,
+            "peakR": 0,
+            "endedUnavailable": 0,
+            "peakInstalled": 18.42,
+            "byDesign": [
+              79.2,
+              84.06,
+              34.34,
+              158.28,
+              77.03,
+              0.06
+            ],
+            "endingCash": 749.39,
+            "saturated": 0
+          },
+          "coordinated": {
+            "totalService": 432.97,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 0,
+            "knowledge": 18.01,
+            "trained": 17.87,
+            "peakR": 0,
+            "endedUnavailable": 0,
+            "peakInstalled": 18.42,
+            "byDesign": [
+              79.2,
+              84.06,
+              34.34,
+              158.28,
+              77.03,
+              0.06
+            ],
+            "endingCash": 749.39,
+            "saturated": 0
+          }
+        },
+        "club": {
+          "original": {
+            "totalService": 499.12,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 0,
+            "knowledge": 20.4,
+            "trained": 19.94,
+            "peakR": 0,
+            "endedUnavailable": 0,
+            "peakInstalled": 19.86,
+            "byDesign": [
+              82.87,
+              78.46,
+              46.32,
+              162.55,
+              122.28,
+              6.64
+            ],
+            "endingCash": 925.5,
+            "saturated": 0
+          },
+          "localInterlock": {
+            "totalService": 499.12,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 0,
+            "knowledge": 20.4,
+            "trained": 19.94,
+            "peakR": 0,
+            "endedUnavailable": 0,
+            "peakInstalled": 19.86,
+            "byDesign": [
+              82.87,
+              78.46,
+              46.32,
+              162.55,
+              122.28,
+              6.64
+            ],
+            "endingCash": 925.5,
+            "saturated": 0
+          },
+          "coordinated": {
+            "totalService": 499.12,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 0,
+            "knowledge": 20.4,
+            "trained": 19.94,
+            "peakR": 0,
+            "endedUnavailable": 0,
+            "peakInstalled": 19.86,
+            "byDesign": [
+              82.87,
+              78.46,
+              46.32,
+              162.55,
+              122.28,
+              6.64
+            ],
+            "endingCash": 925.5,
+            "saturated": 0
+          }
+        },
+        "open": {
+          "original": {
+            "totalService": 499.46,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 0,
+            "knowledge": 22.2,
+            "trained": 21.31,
+            "peakR": 0,
+            "endedUnavailable": 0,
+            "peakInstalled": 19.81,
+            "byDesign": [
+              76.86,
+              88.96,
+              49.78,
+              159.19,
+              119.3,
+              5.37
+            ],
+            "endingCash": 943.66,
+            "saturated": 0
+          },
+          "localInterlock": {
+            "totalService": 499.46,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 0,
+            "knowledge": 22.2,
+            "trained": 21.31,
+            "peakR": 0,
+            "endedUnavailable": 0,
+            "peakInstalled": 19.81,
+            "byDesign": [
+              76.86,
+              88.96,
+              49.78,
+              159.19,
+              119.3,
+              5.37
+            ],
+            "endingCash": 943.66,
+            "saturated": 0
+          },
+          "coordinated": {
+            "totalService": 499.46,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 0,
+            "knowledge": 22.2,
+            "trained": 21.31,
+            "peakR": 0,
+            "endedUnavailable": 0,
+            "peakInstalled": 19.81,
+            "byDesign": [
+              76.86,
+              88.96,
+              49.78,
+              159.19,
+              119.3,
+              5.37
+            ],
+            "endingCash": 943.66,
+            "saturated": 0
+          }
+        }
+      }
+    },
+    {
+      "config": "external industrial use",
+      "regimes": {
+        "private": {
+          "original": {
+            "totalService": 180.82,
+            "failed": 123.38,
+            "blocked": 0.25,
+            "prevented": 0,
+            "knowledge": 19.68,
+            "trained": 19.14,
+            "peakR": 1.56,
+            "endedUnavailable": 11.48,
+            "peakInstalled": 14.34,
+            "byDesign": [
+              4.84,
+              15.18,
+              35.63,
+              57.43,
+              56.04,
+              11.7
+            ],
+            "endingCash": 202.84,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 286.56,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 83.67,
+            "knowledge": 18.4,
+            "trained": 18.23,
+            "peakR": 1.371,
+            "endedUnavailable": 13.3,
+            "peakInstalled": 15.49,
+            "byDesign": [
+              18.95,
+              32.8,
+              36.3,
+              111.44,
+              69.39,
+              17.68
+            ],
+            "endingCash": 497.09,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 208.08,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 174.51,
+            "knowledge": 18.9,
+            "trained": 18.72,
+            "peakR": 1.021,
+            "endedUnavailable": 0,
+            "peakInstalled": 16.24,
+            "byDesign": [
+              11.2,
+              3.32,
+              31.47,
+              86.27,
+              60.75,
+              15.07
+            ],
+            "endingCash": 377.71,
+            "saturated": 66
+          }
+        },
+        "club": {
+          "original": {
+            "totalService": 175.14,
+            "failed": 220.48,
+            "blocked": 1.15,
+            "prevented": 0,
+            "knowledge": 20.9,
+            "trained": 19.97,
+            "peakR": 1.581,
+            "endedUnavailable": 12.83,
+            "peakInstalled": 15.61,
+            "byDesign": [
+              3.81,
+              10.32,
+              35.8,
+              37.22,
+              57.33,
+              30.66
+            ],
+            "endingCash": 111.58,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 335.1,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 86.82,
+            "knowledge": 20.44,
+            "trained": 19.68,
+            "peakR": 1.347,
+            "endedUnavailable": 14.69,
+            "peakInstalled": 16.56,
+            "byDesign": [
+              18.92,
+              32.56,
+              47.58,
+              114.16,
+              89.53,
+              32.35
+            ],
+            "endingCash": 624.32,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 244.58,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 198.36,
+            "knowledge": 20.44,
+            "trained": 20.11,
+            "peakR": 1.031,
+            "endedUnavailable": 0,
+            "peakInstalled": 17.05,
+            "byDesign": [
+              13.53,
+              2.91,
+              41.21,
+              88.07,
+              74.38,
+              24.48
+            ],
+            "endingCash": 486.06,
+            "saturated": 75
+          }
+        },
+        "open": {
+          "original": {
+            "totalService": 174.91,
+            "failed": 254.98,
+            "blocked": 4.61,
+            "prevented": 0,
+            "knowledge": 22.2,
+            "trained": 21.07,
+            "peakR": 1.624,
+            "endedUnavailable": 14.7,
+            "peakInstalled": 16.46,
+            "byDesign": [
+              2.74,
+              9.23,
+              35.23,
+              42.63,
+              50.49,
+              34.59
+            ],
+            "endingCash": 99.9,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 346.22,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 100.99,
+            "knowledge": 22.2,
+            "trained": 20.86,
+            "peakR": 1.361,
+            "endedUnavailable": 15.12,
+            "peakInstalled": 16.76,
+            "byDesign": [
+              24.02,
+              30.27,
+              50.98,
+              113.72,
+              93.18,
+              34.05
+            ],
+            "endingCash": 672.67,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 253.59,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 223.83,
+            "knowledge": 22.2,
+            "trained": 20.88,
+            "peakR": 1.042,
+            "endedUnavailable": 0,
+            "peakInstalled": 17.38,
+            "byDesign": [
+              14.67,
+              3.06,
+              42.15,
+              88.68,
+              75.17,
+              29.86
+            ],
+            "endingCash": 516.76,
+            "saturated": 93
+          }
+        }
+      }
+    },
+    {
+      "config": "alternatives share property",
+      "regimes": {
+        "private": {
+          "original": {
+            "totalService": 180.96,
+            "failed": 149.32,
+            "blocked": 0.47,
+            "prevented": 0,
+            "knowledge": 19.36,
+            "trained": 18.98,
+            "peakR": 1.502,
+            "endedUnavailable": 12.05,
+            "peakInstalled": 14.78,
+            "byDesign": [
+              19.79,
+              27.91,
+              13.82,
+              53.3,
+              53.12,
+              13.02
+            ],
+            "endingCash": 139.36,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 308.42,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 69.33,
+            "knowledge": 18.2,
+            "trained": 18.04,
+            "peakR": 1.327,
+            "endedUnavailable": 13.53,
+            "peakInstalled": 15.77,
+            "byDesign": [
+              37.37,
+              46.94,
+              25.03,
+              111.58,
+              67.76,
+              19.74
+            ],
+            "endingCash": 523.61,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 242.29,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 151.54,
+            "knowledge": 18.18,
+            "trained": 18.03,
+            "peakR": 0.999,
+            "endedUnavailable": 0,
+            "peakInstalled": 16.2,
+            "byDesign": [
+              36.37,
+              25.49,
+              19.29,
+              86.33,
+              59.07,
+              15.74
+            ],
+            "endingCash": 414.99,
+            "saturated": 0
+          }
+        },
+        "club": {
+          "original": {
+            "totalService": 182.46,
+            "failed": 217.25,
+            "blocked": 0.25,
+            "prevented": 0,
+            "knowledge": 20.26,
+            "trained": 19.57,
+            "peakR": 1.511,
+            "endedUnavailable": 13.58,
+            "peakInstalled": 16.05,
+            "byDesign": [
+              17.01,
+              27.68,
+              10.24,
+              36.66,
+              60.3,
+              30.57
+            ],
+            "endingCash": 83.4,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 346.93,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 77.96,
+            "knowledge": 20.46,
+            "trained": 19.7,
+            "peakR": 1.311,
+            "endedUnavailable": 14.84,
+            "peakInstalled": 16.56,
+            "byDesign": [
+              34.99,
+              47.95,
+              29.06,
+              113.88,
+              89.1,
+              31.95
+            ],
+            "endingCash": 633.35,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 272.53,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 178.92,
+            "knowledge": 20.44,
+            "trained": 19.69,
+            "peakR": 0.999,
+            "endedUnavailable": 0,
+            "peakInstalled": 17.09,
+            "byDesign": [
+              37.79,
+              24.99,
+              22.24,
+              88.35,
+              74.4,
+              24.76
+            ],
+            "endingCash": 512.47,
+            "saturated": 0
+          }
+        },
+        "open": {
+          "original": {
+            "totalService": 178.7,
+            "failed": 255.78,
+            "blocked": 4.81,
+            "prevented": 0,
+            "knowledge": 22.2,
+            "trained": 21.96,
+            "peakR": 1.523,
+            "endedUnavailable": 14.41,
+            "peakInstalled": 16.52,
+            "byDesign": [
+              11.98,
+              28.18,
+              10.62,
+              40.18,
+              50.45,
+              37.29
+            ],
+            "endingCash": 61.37,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 359.36,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 88.99,
+            "knowledge": 22.2,
+            "trained": 20.88,
+            "peakR": 1.31,
+            "endedUnavailable": 14.97,
+            "peakInstalled": 16.77,
+            "byDesign": [
+              33.47,
+              50.86,
+              30.18,
+              113.67,
+              93.3,
+              37.88
+            ],
+            "endingCash": 676.23,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 283.74,
+            "failed": 0,
+            "blocked": 0,
+            "prevented": 197.75,
+            "knowledge": 22.2,
+            "trained": 20.88,
+            "peakR": 0.999,
+            "endedUnavailable": 0,
+            "peakInstalled": 17.48,
+            "byDesign": [
+              30.63,
+              33.03,
+              23.99,
+              88.61,
+              75.2,
+              32.28
+            ],
+            "endingCash": 545.43,
+            "saturated": 0
+          }
+        }
+      }
+    },
+    {
+      "config": "combined stress",
+      "regimes": {
+        "private": {
+          "original": {
+            "totalService": 30.35,
+            "failed": 40.18,
+            "blocked": 59.1,
+            "prevented": 0,
+            "knowledge": 16.47,
+            "trained": 7.69,
+            "peakR": 2.02,
+            "endedUnavailable": 6.36,
+            "peakInstalled": 7.44,
+            "byDesign": [
+              0,
+              1.72,
+              0.64,
+              10.84,
+              10.56,
+              6.59
+            ],
+            "endingCash": 24.11,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 71.38,
+            "failed": 0,
+            "blocked": 25.38,
+            "prevented": 122.56,
+            "knowledge": 17.34,
+            "trained": 10.08,
+            "peakR": 2.02,
+            "endedUnavailable": 8.72,
+            "peakInstalled": 10.56,
+            "byDesign": [
+              0,
+              1.72,
+              0.69,
+              31.32,
+              20.78,
+              16.87
+            ],
+            "endingCash": 94.64,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 57.57,
+            "failed": 0,
+            "blocked": 23.77,
+            "prevented": 136.7,
+            "knowledge": 17.32,
+            "trained": 10.25,
+            "peakR": 2.016,
+            "endedUnavailable": 1.36,
+            "peakInstalled": 10.49,
+            "byDesign": [
+              0,
+              0.57,
+              0.14,
+              24.91,
+              17.1,
+              14.85
+            ],
+            "endingCash": 71.77,
+            "saturated": 100
+          }
+        },
+        "club": {
+          "original": {
+            "totalService": 54.8,
+            "failed": 58,
+            "blocked": 107.81,
+            "prevented": 0,
+            "knowledge": 21.8,
+            "trained": 10.02,
+            "peakR": 1.949,
+            "endedUnavailable": 8.39,
+            "peakInstalled": 10.7,
+            "byDesign": [
+              0,
+              1.6,
+              0.88,
+              10.44,
+              10.97,
+              30.91
+            ],
+            "endingCash": 58.74,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 110.48,
+            "failed": 0,
+            "blocked": 30.81,
+            "prevented": 181.41,
+            "knowledge": 20.5,
+            "trained": 12.51,
+            "peakR": 1.944,
+            "endedUnavailable": 11.21,
+            "peakInstalled": 14.49,
+            "byDesign": [
+              0,
+              1.6,
+              0.89,
+              33.1,
+              27.78,
+              47.11
+            ],
+            "endingCash": 168.11,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 95.49,
+            "failed": 0,
+            "blocked": 29.27,
+            "prevented": 199.82,
+            "knowledge": 21.08,
+            "trained": 12.95,
+            "peakR": 1.947,
+            "endedUnavailable": 1.47,
+            "peakInstalled": 14.67,
+            "byDesign": [
+              0,
+              0.57,
+              0.23,
+              26.48,
+              22.48,
+              45.73
+            ],
+            "endingCash": 149.94,
+            "saturated": 100
+          }
+        },
+        "open": {
+          "original": {
+            "totalService": 90.1,
+            "failed": 65.47,
+            "blocked": 142.15,
+            "prevented": 0,
+            "knowledge": 22.2,
+            "trained": 12.44,
+            "peakR": 1.904,
+            "endedUnavailable": 9.09,
+            "peakInstalled": 12.62,
+            "byDesign": [
+              0,
+              1.41,
+              0.74,
+              10.43,
+              10.57,
+              66.95
+            ],
+            "endingCash": 121.84,
+            "saturated": 100
+          },
+          "localInterlock": {
+            "totalService": 141.97,
+            "failed": 0,
+            "blocked": 27.41,
+            "prevented": 202.42,
+            "knowledge": 22.2,
+            "trained": 14.4,
+            "peakR": 1.883,
+            "endedUnavailable": 11.23,
+            "peakInstalled": 15.43,
+            "byDesign": [
+              0,
+              1.41,
+              0.74,
+              34.05,
+              29.31,
+              76.46
+            ],
+            "endingCash": 239.55,
+            "saturated": 100
+          },
+          "coordinated": {
+            "totalService": 129.97,
+            "failed": 0,
+            "blocked": 24.34,
+            "prevented": 223.97,
+            "knowledge": 22.2,
+            "trained": 15.15,
+            "peakR": 1.868,
+            "endedUnavailable": 1.34,
+            "peakInstalled": 15.48,
+            "byDesign": [
+              0,
+              0.48,
+              0.2,
+              27.83,
+              23.76,
+              77.7
+            ],
+            "endingCash": 227.53,
+            "saturated": 100
+          }
+        }
+      }
+    }
+  ],
+  "checks": [
+    "Both interlocks prevent all modeled paid failures",
+    "No-deposition controls match across operating regimes",
+    "Original never uses prevention branch"
+  ],
+  "comparisons": [
+    {
+      "config": "baseline",
+      "regime": "private",
+      "difference": -59.74000000000001
+    },
+    {
+      "config": "baseline",
+      "regime": "club",
+      "difference": -65.90999999999997
+    },
+    {
+      "config": "baseline",
+      "regime": "open",
+      "difference": -70.29000000000002
+    },
+    {
+      "config": "slow recovery",
+      "regime": "private",
+      "difference": -18.739999999999995
+    },
+    {
+      "config": "slow recovery",
+      "regime": "club",
+      "difference": -20.329999999999984
+    },
+    {
+      "config": "slow recovery",
+      "regime": "open",
+      "difference": -21.099999999999994
+    },
+    {
+      "config": "no resistance deposition",
+      "regime": "private",
+      "difference": 0
+    },
+    {
+      "config": "no resistance deposition",
+      "regime": "club",
+      "difference": 0
+    },
+    {
+      "config": "no resistance deposition",
+      "regime": "open",
+      "difference": 0
+    },
+    {
+      "config": "external industrial use",
+      "regime": "private",
+      "difference": -78.47999999999999
+    },
+    {
+      "config": "external industrial use",
+      "regime": "club",
+      "difference": -90.52000000000001
+    },
+    {
+      "config": "external industrial use",
+      "regime": "open",
+      "difference": -92.63000000000002
+    },
+    {
+      "config": "alternatives share property",
+      "regime": "private",
+      "difference": -66.13000000000002
+    },
+    {
+      "config": "alternatives share property",
+      "regime": "club",
+      "difference": -74.40000000000003
+    },
+    {
+      "config": "alternatives share property",
+      "regime": "open",
+      "difference": -75.62
+    },
+    {
+      "config": "combined stress",
+      "regime": "private",
+      "difference": -13.809999999999995
+    },
+    {
+      "config": "combined stress",
+      "regime": "club",
+      "difference": -14.990000000000009
+    },
+    {
+      "config": "combined stress",
+      "regime": "open",
+      "difference": -12
+    }
+  ]
+}
+```
+Reproduce: `node design/magic/magical-technological-stewardship-experiment-0.1.cjs`.
