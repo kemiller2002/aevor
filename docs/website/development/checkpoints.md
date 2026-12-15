@@ -345,3 +345,18 @@ Source: `docs/website/player-imagination-and-adventure-inspiration-requirements.
 **Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 1370 of 1370 on seven routes after one reading-order failure on Running Aevor was fixed by giving each onward link its own line.
 
 **Still open:** the filled-in sheet in the real sheet structure (015), the Game page restructure (033, 035, 036), the 390 by 844 first-viewport review (040), the acceptance matrix review (042) and reader feedback (041).
+
+## IM04, first part: the filled-in record and the phone first screen (2026-12-15)
+
+**Status:** Implemented and Verified locally. IM03 (PR #49) was merged as `b823baf` after three-browser CI passed. Human response is unvalidated.
+
+| Requirement | Route | What changed |
+|---|---|---|
+| WEB-IMAG-015 | `play/character-sheet/` | The harbor pilot's lines are now written into the real record, rendered by the same `sheet.fsx` structure as the blank one (`renderSheet`), replacing the separate prose box. Capability and scope, a condition, knowledge, a possession, access and an obligation sit in their labeled fields. Rating and Resolve are left unwritten. The text below names the decisions each line enables and her own objective. The blank sheet stays, and printing still produces the blank sheet alone. |
+| WEB-IMAG-040 | Home, Characters, World, Magic, Adventures, Game at 390 by 844 | Read from captures in both themes. Home, World, Magic and Adventures already put a concrete opportunity in the first screen and an example within two. Characters did not: its opening paragraph now invites the visitor to bring someone of their own and links to the sparks. The Game's first screen states the proposition without an opportunity, and its first exhibit ("Aevor at a glance") begins in the second screen; left for the Game restructure. |
+
+**Evidence.** `checkpoints/im04/local-first-two-viewports-390x844-dark.jpg` (local build, dark theme; the light theme was read and not kept).
+
+**Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 822 of 822 on four routes, after the written lines were raised to the display-type size floor.
+
+**Still open:** the Game page restructure (033, 035, 036), the acceptance matrix review (042), an independent editorial review and reader feedback (041).

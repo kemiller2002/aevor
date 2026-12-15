@@ -83,17 +83,59 @@ let sheet : Sheet =
 
 let private enc (text: string) = Net.WebUtility.HtmlEncode text
 
+// A sheet with some lines written in (WEB-IMAG-015). The same regions and
+// fields as the blank record; only the handwriting differs. Ratings and
+// Resolve are never filled here.
+type Entries =
+    { Prefix: string                        // keeps ids unique beside the blank sheet
+      Heading: string
+      Fields: Map<string, string>           // field label -> what is written
+      Rows: Map<string, string list list> } // region id -> written rows, cell by cell
+
+let blank : Entries =
+    { Prefix = "sheet"; Heading = "Character record"; Fields = Map.empty; Rows = Map.empty }
+
+let harborPilot : Entries =
+    { Prefix = "pilot"
+      Heading = "A harbor pilot"
+      Fields =
+        Map [ "Occupation or role", "Harbor pilot"
+              "Background or current objective", "Buy back her father's launch before the yard sells it"
+              "Means", "Paid by the tide, and short this month" ]
+      Rows =
+        Map [ "capabilities", [ [ "Small-boat handling"; ""; "Rivers and harbors, not open sea" ]
+                                [ "Reading weather"; ""; "This lake, this season" ] ]
+              "conditions", [ [ "Left wrist, sprained: no rope work with that hand"; "Bound and rested a week" ] ]
+              "knowledge", [ [ "Every wreck in the outer harbor, from her father's soundings" ] ]
+              "possessions", [ [ "Her father's sounding line, marked in his hand" ] ]
+              "access", [ [ "Harbor master's office: may read the day book, may not remove it" ] ]
+              "connections", [ [ "Owes a tug captain one night's work, no questions asked" ] ] ] }
+
 // Empty writing lines are drawn, not announced: a screen reader hears the
-// region's heading and purpose, not a dozen blank cells.
+// region's heading and purpose, not a dozen blank cells. Written lines are
+// real text and are announced.
 let private blankRows (columns: int) (rows: int) =
     let cells = String.replicate columns "<span></span>"
-    List.replicate rows $"""<div class="aevor-sheet__row" data-columns="{columns}">{cells}</div>"""
+    List.replicate (max 0 rows) $"""<div class="aevor-sheet__row" data-columns="{columns}">{cells}</div>"""
     |> String.concat ""
 
-let private field (label: string) =
-    $"""<div class="aevor-sheet__field"><span class="aevor-sheet__label">{enc label}</span><span class="aevor-sheet__line" aria-hidden="true"></span></div>"""
+let private writtenRows (columns: int) (rows: string list list) =
+    rows
+    |> List.map (fun cells ->
+        cells
+        |> List.map (fun cell -> $"<span>{enc cell}</span>")
+        |> String.concat ""
+        |> fun spans -> $"""<div class="aevor-sheet__row aevor-sheet__row--written" data-columns="{columns}">{spans}</div>""")
+    |> String.concat ""
 
-let private region (r: Region) =
+let private field (entries: Entries) (label: string) =
+    match Map.tryFind label entries.Fields with
+    | Some written ->
+        $"""<div class="aevor-sheet__field"><span class="aevor-sheet__label">{enc label}</span><span class="aevor-sheet__line aevor-sheet__line--written">{enc written}</span></div>"""
+    | None ->
+        $"""<div class="aevor-sheet__field"><span class="aevor-sheet__label">{enc label}</span><span class="aevor-sheet__line" aria-hidden="true"></span></div>"""
+
+let private region (entries: Entries) (r: Region) =
     let heads =
         match r.Columns with
         | [] -> ""
@@ -103,28 +145,33 @@ let private region (r: Region) =
             |> String.concat ""
             |> fun cells -> $"""<div class="aevor-sheet__heads" data-columns="{columns.Length}">{cells}</div>"""
     let columns = max 1 r.Columns.Length
-    let fields = r.Fields |> List.map field |> String.concat ""
-    $"""<section class="aevor-sheet__region" data-aevor-region="{r.Id}" aria-labelledby="sheet-{r.Id}">
-<h3 class="aevor-sheet__title" id="sheet-{r.Id}">{enc r.Title}</h3>
+    let written = Map.tryFind r.Id entries.Rows |> Option.defaultValue []
+    let writtenBlock =
+        match written with
+        | [] -> ""
+        | rows -> $"""<div class="aevor-sheet__rows">{writtenRows columns rows}</div>"""
+    let fields = r.Fields |> List.map (field entries) |> String.concat ""
+    $"""<section class="aevor-sheet__region" data-aevor-region="{r.Id}" aria-labelledby="{entries.Prefix}-{r.Id}">
+<h3 class="aevor-sheet__title" id="{entries.Prefix}-{r.Id}">{enc r.Title}</h3>
 <div class="aevor-sheet__purpose">{enc r.Purpose}</div>
-{heads}<div class="aevor-sheet__rows" aria-hidden="true">{blankRows columns r.Rows}</div>{fields}
+{heads}{writtenBlock}<div class="aevor-sheet__rows" aria-hidden="true">{blankRows columns (r.Rows - written.Length)}</div>{fields}
 </section>"""
 
-let sheetSpecimen =
-    let identity = sheet.Identity |> List.map field |> String.concat "\n"
-    let main = sheet.Main |> List.map region |> String.concat "\n"
-    let record = sheet.Record |> List.map region |> String.concat "\n"
-    let footer = sheet.Footer |> List.map field |> String.concat ""
-    $"""<article class="aevor-sheet" aria-labelledby="sheet-title">
+let renderSheet (entries: Entries) =
+    let identity = sheet.Identity |> List.map (field entries) |> String.concat "\n"
+    let main = sheet.Main |> List.map (region entries) |> String.concat "\n"
+    let record = sheet.Record |> List.map (region entries) |> String.concat "\n"
+    let footer = sheet.Footer |> List.map (field entries) |> String.concat ""
+    $"""<article class="aevor-sheet" aria-labelledby="{entries.Prefix}-title">
 <header class="aevor-sheet__head">
 <div class="aevor-sheet__wordmark" aria-hidden="true">Aevor</div>
-<h2 class="aevor-sheet__name" id="sheet-title">Character record</h2>
+<h2 class="aevor-sheet__name" id="{entries.Prefix}-title">{enc entries.Heading}</h2>
 </header>
 <div class="aevor-sheet__identity">
 {identity}
 </div>
-<section class="aevor-sheet__resolve" data-aevor-region="resolve" aria-labelledby="sheet-resolve">
-<h3 class="aevor-sheet__title" id="sheet-resolve">{enc sheet.Resolve.Title}</h3>
+<section class="aevor-sheet__resolve" data-aevor-region="resolve" aria-labelledby="{entries.Prefix}-resolve">
+<h3 class="aevor-sheet__title" id="{entries.Prefix}-resolve">{enc sheet.Resolve.Title}</h3>
 <div class="aevor-sheet__box" aria-hidden="true"></div>
 <div class="aevor-sheet__purpose">{enc sheet.Resolve.Purpose}</div>
 </section>
@@ -136,8 +183,10 @@ let sheetSpecimen =
 </div>
 <footer class="aevor-sheet__foot">
 {footer}
-
 </footer>
 </article>"""
 
-let fillSheet (content: string) = content.Replace("{{sheet}}", sheetSpecimen)
+let sheetSpecimen = renderSheet blank
+
+let fillSheet (content: string) =
+    content.Replace("{{sheet}}", sheetSpecimen).Replace("{{sheet:harbor-pilot}}", renderSheet harborPilot)
