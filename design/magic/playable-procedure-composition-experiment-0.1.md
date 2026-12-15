@@ -1353,3 +1353,182 @@ A cold storage instrument can preserve a collection while its gradient and recei
 
 ## Next
 Use the catalogue and these compositions in actual playtests; evaluate player-proposed inventions with precommitted hidden mechanisms and no extra spell-building subsystem. Compare independent-source redundancy, shared dependencies, source depletion and finite budgets where relevant. Prioritize human playability and starting-access fairness before expanding the catalogue. No canon or final numerical mechanics adopted.
+
+## Follow-up: guard overshoot and bounded operation
+The first guarded controller checked the sink before transfer and inhibited only at >=7. That did not enforce an end-of-interval limit of 8: a permitted transfer of up to 3 could overshoot. The ample-supply baseline also spent 20/60 intervals below the desired compartment band even with hysteresis. Tested two revised controller designs using the original recurrence, same 128 environments, plus four named cases. StrictSink retains the original hysteresis command but inhibits when current sink + maximum possible transfer (3) exceeds 8. Bounded additionally inhibits when current compartment - maximum transfer falls below 4. Both require independent reliable current readings for their safety switches and a known maximum transfer; ordinary command sensor may remain delayed. Inhibitions are conservative even when actual transfer would have been smaller. No variable output actuator, extra gradient cost or interlock failure modeled. Re-ran original guarded control alongside both new policies. 384 grid trajectories and 12 named trajectories, 23760 interval invariant evaluations and 5 additional assertions passed. These are sampled end-of-interval bounds under stipulated exact state and fixed maximum transfer; not proof of real physical safety, transient limits or indefinitely reliable cooling. Preventing overcooling and receiver overheating is different from ensuring the protected compartment stays cool enough: the interlock can deliberately sacrifice service. It cannot replace adequate supply, sink capacity or a working magical property. Unknown conversion remains unknown. Original results above remain unchanged; this is a controller refinement, not a changed cosmological law.
+
+```json
+{
+  "stats": {
+    "guarded": {
+      "mean": {
+        "good": 21.25,
+        "hot": 27.94,
+        "coldOver": 10.81,
+        "sinkHot": 4.08,
+        "inputSpent": 48.34,
+        "serviceSwitches": 20.43
+      },
+      "fullBand": 0,
+      "sinkOvershootCases": 44,
+      "coldOvershootCases": 108
+    },
+    "strictSink": {
+      "mean": {
+        "good": 21.06,
+        "hot": 28.16,
+        "coldOver": 10.78,
+        "sinkHot": 0,
+        "inputSpent": 48.2,
+        "serviceSwitches": 21.3
+      },
+      "fullBand": 0,
+      "sinkOvershootCases": 0,
+      "coldOvershootCases": 108
+    },
+    "bounded": {
+      "mean": {
+        "good": 32.01,
+        "hot": 27.99,
+        "coldOver": 0,
+        "sinkHot": 0,
+        "inputSpent": 47.36,
+        "serviceSwitches": 31.8
+      },
+      "fullBand": 52,
+      "sinkOvershootCases": 0,
+      "coldOvershootCases": 0
+    }
+  },
+  "named": [
+    {
+      "name": "ample",
+      "policies": {
+        "guarded": {
+          "good": 40,
+          "hot": 0,
+          "coldOver": 20,
+          "sinkHot": 0,
+          "inputSpent": 40
+        },
+        "strictSink": {
+          "good": 40,
+          "hot": 0,
+          "coldOver": 20,
+          "sinkHot": 0,
+          "inputSpent": 40
+        },
+        "bounded": {
+          "good": 60,
+          "hot": 0,
+          "coldOver": 0,
+          "sinkHot": 0,
+          "inputSpent": 40
+        }
+      }
+    },
+    {
+      "name": "delayed",
+      "policies": {
+        "guarded": {
+          "good": 32,
+          "hot": 0,
+          "coldOver": 28,
+          "sinkHot": 0,
+          "inputSpent": 50
+        },
+        "strictSink": {
+          "good": 32,
+          "hot": 0,
+          "coldOver": 28,
+          "sinkHot": 0,
+          "inputSpent": 50
+        },
+        "bounded": {
+          "good": 60,
+          "hot": 0,
+          "coldOver": 0,
+          "sinkHot": 0,
+          "inputSpent": 40
+        }
+      }
+    },
+    {
+      "name": "poor sink",
+      "policies": {
+        "guarded": {
+          "good": 7,
+          "hot": 52,
+          "coldOver": 1,
+          "sinkHot": 19,
+          "inputSpent": 44
+        },
+        "strictSink": {
+          "good": 6,
+          "hot": 53,
+          "coldOver": 1,
+          "sinkHot": 0,
+          "inputSpent": 44
+        },
+        "bounded": {
+          "good": 7,
+          "hot": 53,
+          "coldOver": 0,
+          "sinkHot": 0,
+          "inputSpent": 44
+        }
+      }
+    },
+    {
+      "name": "shared resistance",
+      "policies": {
+        "guarded": {
+          "good": 9,
+          "hot": 49,
+          "coldOver": 2,
+          "sinkHot": 0,
+          "inputSpent": 24
+        },
+        "strictSink": {
+          "good": 9,
+          "hot": 49,
+          "coldOver": 2,
+          "sinkHot": 0,
+          "inputSpent": 24
+        },
+        "bounded": {
+          "good": 11,
+          "hot": 49,
+          "coldOver": 0,
+          "sinkHot": 0,
+          "inputSpent": 24
+        }
+      }
+    }
+  ],
+  "assertions": [
+    [
+      "Strict sink guard prevents sink overshoot throughout the grid",
+      true
+    ],
+    [
+      "Bounded control prevents excessive cooling throughout the grid",
+      true
+    ],
+    [
+      "Bounded control also prevents sink overshoot",
+      true
+    ],
+    [
+      "Bounded control still cannot always maintain desired compartment conditions",
+      true
+    ],
+    [
+      "Ample bounded control stays in band",
+      true
+    ]
+  ]
+}
+```
+
+Reproduce: `node design/magic/playable-procedure-composition-interlock-experiment-0.1.cjs` (all grid results and representative full traces emitted).
