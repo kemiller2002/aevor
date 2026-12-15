@@ -110,7 +110,7 @@ let roster : Character list =
         Draws = "Isabel reads buildings the way other people read faces. Her sketchbooks are full of doorways, stairs and rooflines. A room that does not add up is, to her, an unanswered letter."
         Company = "She argues with engineers for sport and expects to be argued with in return. Her drawing instruments and survey notebook are her own, and so are her opinions. In a group she is usually the first to ask for a plan of the place and the first to notice that the plan is wrong."
         Horizon = "She might become a surveyor of places that resist surveying, developing methods for mapping what will not hold still. She might move toward construction, toward the history of a particular builder, or toward the authority that comes from being the only person who has drawn a place accurately."
-        Opening = "Under the downtown streets <a href=\"{{root}}world/chicago/#works\">two sets of tunnel plans disagree</a>, and someone will be paid to find out which is right."
+        Opening = "Under the downtown streets <a href=\"{{root}}world/chicago/#works\">an old connecting bore may or may not be where the plans put it</a>, and someone will be paid to find out."
         Look = "Gold drop earrings, and rolled drawings under one arm."
         Note = "She owns her drawing instruments and survey notebook."
         Pronoun = "she"
@@ -205,7 +205,7 @@ let private rosterEssays =
 </div>
 <div class="forma-prose">
 <p>Put either of them beside an unfamiliar injury and the GM will tell them different things. Both are competent. Only one of them has seen something like it at three in the morning, and only the other knows which journal to write to.</p>
-<p class="aevor-dossier__caveat">An illustration of the design intent.</p>
+<p class="aevor-dossier__caveat">An illustration.</p>
 </div>
 </section>
 <section class="aevor-chapter__section" aria-labelledby="chronicle-title">
