@@ -403,3 +403,27 @@
 }
 .aevor-plate--inset { max-inline-size: 30rem; }
 .aevor-dossier__why { font-family: var(--forma-type-family-body); font-weight: 600; color: var(--forma-color-text-heading); }
+
+/* WEB-PLAY-017, WEB-IMAG-034: The Game shows both card faces in its reading
+   column. The column width, not the viewport, decides whether the pair fits. */
+.aevor-game .aevor-overview-card-pair {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1.75rem 1.5rem;
+  margin-block: 1rem 1.5rem;
+}
+.aevor-game .aevor-overview-card-pair .aevor-specimen { min-inline-size: 0; }
+.aevor-game .aevor-overview-card-pair .aevor-card {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  aspect-ratio: auto;
+  grid-template-rows: auto auto 1fr auto;
+}
+.aevor-game .aevor-overview-card-pair .aevor-card__art { block-size: 7rem; }
+.aevor-game .aevor-overview-card-pair .aevor-card__art svg { inline-size: 100%; }
+.aevor-game .aevor-overview-card-pair .aevor-card__face { overflow-wrap: anywhere; }
+.aevor-game .aevor-overview-card-caption { margin: 0; max-inline-size: 21rem; }
+
+/* WEB-IMAG-016: a fictional possibility set beside a factual field note. */
+.aevor-possibility { margin-block: 0.75rem 1.5rem; padding: 0.75rem 0 0.75rem clamp(1rem, 3vw, 1.5rem); border-inline-start: 2px solid var(--forma-color-accent-primary); }
+.aevor-possibility > .forma-eyebrow { display: block; margin-block-end: 0.25rem; }
+.aevor-notebook h3 { margin: 1.5rem 0 0; font-family: var(--forma-type-family-display); font-size: 1.5rem; font-weight: 500; }

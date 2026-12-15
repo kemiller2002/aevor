@@ -300,3 +300,31 @@ Source: the requirements in PR #39 (`docs/website/descriptive-site-editorial-qua
 - The frequent "this, not that" headings.
 - Only Jack Mercer has a stated age.
 - The starter-adventure page is short and generic.
+
+## Status wording removed (2026-12-15)
+
+The owner wrote: "Remove all text that talks about prototype or not playable. This is the beginning of the marketing site and not needs to explain what is usable and not at the moment." PR #45 removed the status callouts, the About development table, the footer preview note, the card status mark and the per-page caveats, and was merged as `fd60ea0` after three-browser CI passed. Labels that mark an example as an illustration were kept. `noindex` is unchanged.
+
+This instruction is later than, and takes precedence over, earlier requirement text that asks for visible prototype, version or "not playable" wording (for example WEB-IMAG-015, 034 and the About row of the WEB-IMAG matrix).
+
+## IM01 and IM02: invitations to imagine (2026-12-15)
+
+**Status:** Implemented and Verified locally. Merge and deployment revisions are in the pull request that carries this entry. Human response is unvalidated: no reader has been asked what they would play or run.
+
+Source: `docs/website/player-imagination-and-adventure-inspiration-requirements.md`, read from the branch of PR #46, which was still open.
+
+| Requirement | Route | What changed |
+|---|---|---|
+| WEB-IMAG-034 | `play/#decks` | Both card faces (The Missing Piece, A Moment of Clarity) are rendered inline with a caption each, from the canonical definitions. Adapted from PR #42, without status wording. Checked at 320, 390 and 1440 pixels, both themes, without JavaScript. |
+| WEB-IMAG-037 | `play/`, `play/character-sheet/`, `characters/` | "No classes" replaced with the non-gating specialization direction from `design/character-development-and-mechanical-simplicity.md`. No implementation decided. |
+| WEB-IMAG-037 | `world/` | "Their own natural laws" replaced: the same fundamental laws hold, under different conditions (`design/cosmology/immutable-laws.md`). |
+| WEB-IMAG-007 to 009 | `/` | Hero artwork and layout unchanged. The four-step tutorial is replaced by four pursuits (build, travel, find out, reconcile), each linked to a substantive page. Gateway and world copy now invite the visitor's own character and campaign. |
+| WEB-IMAG-010, 011, 013 | `characters/` | The original-character invitation and five sparks now follow the roster directly, before the essays. One spark is an ordinary non-specialist with a family motive; two have no uncanny element. "Choose Eleanor if" became "Play someone like Eleanor if". |
+| WEB-IMAG-016, 018 | `world/chicago/` | A fictional possibility beside three field notes (tunnels, radio, libraries). The first needs nothing uncanny. The ledger says these are fiction. |
+| WEB-IMAG-017 | `world/#beyond-title` | Four ways out of the city: an apprentice exchange, an expedition, a passage, a negotiation. Labeled as illustrations with no route promised. |
+| WEB-IMAG-021 to 025 | `world/hidden-knowledge/` | Opens with what four different people want from the extraordinary. Adds "Two open questions" (conditions of an observed effect; a new use for a known one) as observed, supposed and next, and "Whose knowledge is it?" on sharing and selling. All effects are labeled hypothetical. Nothing was taken from the provisional procedure catalogue. |
+| WEB-IMAG-038 | Home to Chicago to Magic | The radio technician on the homepage links to Chicago; the radio note links to the first open question on the Magic page. |
+
+**Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 1210 of 1210 on six changed routes and 866 of 866 on the world routes and home.
+
+**Not done yet from these requirements:** inline links in each dossier (014), the filled-in sheet in the real sheet structure (015), the Warehouse rewrite (027), GM springboards (028, 031), campaign directions and group ambitions (029, 030), the Game page restructure (033, 035, 036), the remaining journeys (038), the 390 by 844 first-viewport review (040), the acceptance matrix review (042) and reader feedback (041). PR #42 is superseded by the card pair here and can be closed by the owner.
