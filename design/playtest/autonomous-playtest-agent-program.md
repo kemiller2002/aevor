@@ -30,6 +30,10 @@ At kickoff, load [the 16 individual subagent briefs](coordination/subagent-brief
 
 The lead must load [the nonlinear development experiment assignment](coordination/nonlinear-development-experiment-assignment.md) at kickoff. SA-08 owns execution, with SA-03/05 supporting developmental and creature design, SA-12/13 independently verifying mathematics and state invariants, SA-14 challenging strategies, and SA-10 applying findings to campaign encounters. Execute bounded long-horizon histories in parallel as P1 where capacity permits, starting with graph validation and expanding to actual encounter simulations when the common candidate runner is ready. This must deliver executed results and counterexamples, not merely another specification. Protect G0/G1 critical work; report blockers or deferred execution explicitly. No agent launch, final mechanics or human validation is implied by this assignment.
 
+## Antagonist decision and encounter runner handoff
+
+Load [antagonist intelligence](requirements/antagonist-intelligence.md) and the research adversary-generator README and behavior pilot. SA-05 owns actor intent interface with SA-08/06; SA-02 owns common resolver and Resolve timing; SA-04 finite cards; SA-10 selects an actual scenario and authors options; SA-13 validates hidden/public projections, legality, state deltas, deterministic replay and source versions; SA-14 challenges actor decisions. At kickoff prioritize one complete encounter slice against the locked common candidate: ordinary action, legal resource intervention, consequence, noncombat or retreat alternative, next actor decision based only on observable feedback. Use actual catalog fixtures, not generic diagnostic scores as game mechanics. Then test eligible adversary Resolve cancellation A/B/C separately, with positive/negative controls, and integrate actual finite World/Agency state. Include a reproducible trace and exact command for each executed run. Broader behavior and long-horizon learning P1, ordinary coherent encounter G1. Do not treat generation or policy probes as gameplay simulations.
+
 ## Subagent assignments
 
 | Agent | Scope | Mandatory output |
