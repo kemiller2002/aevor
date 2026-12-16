@@ -22,6 +22,10 @@ AG-004: review changes and integrate in dependency order; resolve conflicts expl
 
 AG-005: create durable handoffs, including completed/open requirements, current candidate version, exact test commands, actual results, evidence locations, blockers, next tasks, and owner questions. Maintain a single versioned packet rather than scattered contradictory documents.
 
+## Detailed execution contracts
+
+At kickoff, load [the 16 individual subagent briefs](coordination/subagent-briefs.md) and [the agent coordination and decision protocol](coordination/agent-coordination-protocol.md). They refine the assignments below with unique primary ownership for PT-001–068, mandatory artifacts, source review, dependencies, cross-review, decision boundaries, evidence and handoff requirements. The lead must apply the coordination protocol to disputes, contract revisions, integration and gate acceptance. Support assignments do not imply overlapping ownership; SA-11 owns PT-057 and packaging contributions, SA-13 owns PT-064 evidence, and the lead accepts the gate. The weekend target remains G1, not a claim of human validation or an instruction to publish externally.
+
 ## Subagent assignments
 
 | Agent | Scope | Mandatory output |
