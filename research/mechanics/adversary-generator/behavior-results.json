@@ -1,0 +1,330 @@
+{
+  "execution": "V8 pure functions executed directly; Node wrapper not independently executed",
+  "catalogBlob": "4976807004c0b25bdb0626bbf2e12ed3c37f7ba4",
+  "codeCommit": "4c04ca2152567f89cc015814fc9cbb50b5cad09e",
+  "profiles": 35,
+  "decisionProbes": 889,
+  "checks": 5703,
+  "policyCounts": {
+    "instinctive": 175,
+    "adaptive": 203,
+    "experienced": 147,
+    "strategic": 147,
+    "patient": 147,
+    "coordinated": 28,
+    "pattern": 42
+  },
+  "selected": {
+    "profile-action": 299,
+    "withdraw": 213,
+    "prepare": 46,
+    "observe": 67,
+    "wait": 121,
+    "coordinate": 121,
+    "none": 12,
+    "pattern": 10
+  },
+  "feedbackChoiceChanges": 29,
+  "summary": {
+    "routine:instinctive": {
+      "count": 25,
+      "decisions": {
+        "profile-action": 25
+      }
+    },
+    "routine:adaptive": {
+      "count": 29,
+      "decisions": {
+        "profile-action": 29
+      }
+    },
+    "routine:experienced": {
+      "count": 21,
+      "decisions": {
+        "profile-action": 21
+      }
+    },
+    "routine:strategic": {
+      "count": 21,
+      "decisions": {
+        "profile-action": 21
+      }
+    },
+    "routine:patient": {
+      "count": 21,
+      "decisions": {
+        "profile-action": 21
+      }
+    },
+    "danger:instinctive": {
+      "count": 25,
+      "decisions": {
+        "withdraw": 25
+      }
+    },
+    "danger:adaptive": {
+      "count": 29,
+      "decisions": {
+        "withdraw": 29
+      }
+    },
+    "danger:experienced": {
+      "count": 21,
+      "decisions": {
+        "withdraw": 21
+      }
+    },
+    "danger:strategic": {
+      "count": 21,
+      "decisions": {
+        "withdraw": 21
+      }
+    },
+    "danger:patient": {
+      "count": 21,
+      "decisions": {
+        "withdraw": 21
+      }
+    },
+    "future-opportunity:instinctive": {
+      "count": 25,
+      "decisions": {
+        "profile-action": 25
+      }
+    },
+    "future-opportunity:adaptive": {
+      "count": 29,
+      "decisions": {
+        "profile-action": 29
+      }
+    },
+    "future-opportunity:experienced": {
+      "count": 21,
+      "decisions": {
+        "profile-action": 21
+      }
+    },
+    "future-opportunity:strategic": {
+      "count": 21,
+      "decisions": {
+        "prepare": 21
+      }
+    },
+    "future-opportunity:patient": {
+      "count": 21,
+      "decisions": {
+        "prepare": 21
+      }
+    },
+    "incomplete-evidence:instinctive": {
+      "count": 25,
+      "decisions": {
+        "profile-action": 25
+      }
+    },
+    "incomplete-evidence:adaptive": {
+      "count": 29,
+      "decisions": {
+        "profile-action": 29
+      }
+    },
+    "incomplete-evidence:experienced": {
+      "count": 21,
+      "decisions": {
+        "observe": 21
+      }
+    },
+    "incomplete-evidence:strategic": {
+      "count": 21,
+      "decisions": {
+        "observe": 21
+      }
+    },
+    "incomplete-evidence:patient": {
+      "count": 21,
+      "decisions": {
+        "observe": 21
+      }
+    },
+    "known-block:instinctive": {
+      "count": 25,
+      "decisions": {
+        "wait": 25
+      }
+    },
+    "known-block:adaptive": {
+      "count": 29,
+      "decisions": {
+        "wait": 29
+      }
+    },
+    "known-block:experienced": {
+      "count": 21,
+      "decisions": {
+        "wait": 21
+      }
+    },
+    "known-block:strategic": {
+      "count": 21,
+      "decisions": {
+        "wait": 21
+      }
+    },
+    "known-block:patient": {
+      "count": 21,
+      "decisions": {
+        "wait": 21
+      }
+    },
+    "cooperation:instinctive": {
+      "count": 25,
+      "decisions": {
+        "coordinate": 25
+      }
+    },
+    "cooperation:adaptive": {
+      "count": 29,
+      "decisions": {
+        "coordinate": 29
+      }
+    },
+    "cooperation:experienced": {
+      "count": 21,
+      "decisions": {
+        "coordinate": 21
+      }
+    },
+    "cooperation:strategic": {
+      "count": 21,
+      "decisions": {
+        "coordinate": 21
+      }
+    },
+    "cooperation:patient": {
+      "count": 21,
+      "decisions": {
+        "coordinate": 21
+      }
+    },
+    "no-communication:instinctive": {
+      "count": 25,
+      "decisions": {
+        "withdraw": 25
+      }
+    },
+    "no-communication:adaptive": {
+      "count": 29,
+      "decisions": {
+        "profile-action": 29
+      }
+    },
+    "no-communication:experienced": {
+      "count": 21,
+      "decisions": {
+        "withdraw": 21
+      }
+    },
+    "no-communication:strategic": {
+      "count": 21,
+      "decisions": {
+        "withdraw": 21
+      }
+    },
+    "no-communication:patient": {
+      "count": 21,
+      "decisions": {
+        "withdraw": 21
+      }
+    },
+    "routine:coordinated": {
+      "count": 4,
+      "decisions": {
+        "profile-action": 4
+      }
+    },
+    "danger:coordinated": {
+      "count": 4,
+      "decisions": {
+        "withdraw": 4
+      }
+    },
+    "future-opportunity:coordinated": {
+      "count": 4,
+      "decisions": {
+        "prepare": 4
+      }
+    },
+    "incomplete-evidence:coordinated": {
+      "count": 4,
+      "decisions": {
+        "observe": 4
+      }
+    },
+    "known-block:coordinated": {
+      "count": 4,
+      "decisions": {
+        "wait": 4
+      }
+    },
+    "cooperation:coordinated": {
+      "count": 4,
+      "decisions": {
+        "coordinate": 4
+      }
+    },
+    "no-communication:coordinated": {
+      "count": 4,
+      "decisions": {
+        "withdraw": 4
+      }
+    },
+    "routine:pattern": {
+      "count": 6,
+      "decisions": {
+        "profile-action": 4,
+        "pattern": 2
+      }
+    },
+    "danger:pattern": {
+      "count": 6,
+      "decisions": {
+        "profile-action": 4,
+        "pattern": 2
+      }
+    },
+    "future-opportunity:pattern": {
+      "count": 6,
+      "decisions": {
+        "profile-action": 4,
+        "pattern": 2
+      }
+    },
+    "incomplete-evidence:pattern": {
+      "count": 6,
+      "decisions": {
+        "none": 6
+      }
+    },
+    "known-block:pattern": {
+      "count": 6,
+      "decisions": {
+        "none": 6
+      }
+    },
+    "cooperation:pattern": {
+      "count": 6,
+      "decisions": {
+        "profile-action": 4,
+        "pattern": 2
+      }
+    },
+    "no-communication:pattern": {
+      "count": 6,
+      "decisions": {
+        "profile-action": 4,
+        "pattern": 2
+      }
+    }
+  },
+  "encountersResolved": 0
+}
