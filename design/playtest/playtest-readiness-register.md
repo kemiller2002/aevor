@@ -1,0 +1,151 @@
+# Aevor playtest readiness requirements register
+
+Created 2026-12-16. Initial execution requirements for the weekend development program. This is a planning document, not approval of new mechanics. P0 = required for integrated internal candidate and facilitated human testing; P1 = independent/campaign beta; P2 = nonblocking expansion. Every requirement begins open for verification; existing design work may satisfy some after review. IDs are stable; add child requirements without renumbering. The default priority is shown in the table unless an explicit P1/P2 override appears.
+
+## Governing inputs
+
+- aevor-0.1.md: frozen 2d6 experimental baseline, preserve unchanged.
+- ../mechanics/resolve-and-d20.md: later approved d20 direction; numerical implementation remains provisional.
+- ../mechanics/playtests/integrated-01.md: candidate integrated d20, 24 World and 36 Agency cards; do not treat as final balance.
+- ../mechanics/cards/two-deck-architecture.md and section-boundary-trading.md: two deck types and section trading.
+- ../campaign-first-play.md, ../foundational-design-principle.md, ../equipment-and-possessions.md, ../injury-recovery-simplicity.md and ../development-opportunities.md: approved directions.
+- ../magic/magic-player-chapter-0.1.md, magic-chapter-gm-companion-0.1.md, magic-chapter-editorial-audit-0.1.md, starting-magical-access-0.1.md and playable-procedure catalogues: integrate and verify latest.
+- the-bell-beneath-the-city.md and integrated-01.md: existing adventure candidates. Re-stat against a separate new integrated d20 candidate, do not overwrite historical fixtures.
+- Research and owner-decision registers are supporting sources. Discover additional governing documents before changing behavior; record commit/path and decision status. Older README proposals do not override later approvals.
+
+## Requirements
+
+### Core rules and integration
+
+Owning workstream: Core Mechanics.
+
+| ID | Priority | Requirement | Acceptance evidence |
+|---|---|---|---|
+| PT-001 | P0 | Governing rules and provenance | Identify approved decisions, superseded proposals, frozen variants, dependencies and contradictory instructions. Build a source/decision register; never overwrite the frozen 2d6 0.1 or silently promote a prototype. |
+| PT-002 | P0 | Common action procedure | Specify intent, professional competence, feasibility, automatic outcomes, recognizable risk, difficulty, roll, intervention and final effect. One-page flow works for mundane and magical actions. |
+| PT-003 | P0 | D20 resolution | Specify modifiers once, natural extensions, threshold, paid minimum, stopping and caps, difficulties above 20 and disclosure. Verify exact probabilities and edge cases. |
+| PT-004 | P0 | Degrees of success | Define clean, costly, partial, strong and exceptional outcomes, failure and consequences; establish whether and how already successful rolls can be improved. |
+| PT-005 | P0 | Timing and precedence | Define cards, Resolve, rerolls, reactions, extensions, modifiers and finality; one timing reference resolves conflicts and retries. |
+| PT-006 | P0 | Resolve economy | Specify starting amount, spend windows, repeated spends, eligible adversaries, carryover and section awards. No automatic encounter replenishment. Test scarcity, hoarding and guaranteed-success cases. |
+| PT-007 | P0 | Cooperation | Define assistance, opposing actions, group tasks, interruption, protection, overlapping modifiers and when a supporting action is required. Test no repeated reward farming. |
+
+### Character development
+
+Owning workstream: Character Systems.
+
+| ID | Priority | Requirement | Acceptance evidence |
+|---|---|---|---|
+| PT-008 | P0 | Character record | Define common profile for ratings, skills, attributes, knowledge, capabilities, relationships, resources, access, possessions, injuries, cards and Resolve; create accessible sheet. |
+| PT-009 | P0 | Capability calibration | Specify provisional skill scale, natural capabilities, prerequisites, related skills, untrained actions and professional competence; verify consistent ratings. |
+| PT-010 | P0 | Pregenerated party | Prepare six historically plausible, distinct pregens with justified capabilities, complete starting state and differing approaches; ensure ordinary/nonmagical specialists contribute. |
+| PT-011 | P1 | Character creation | specify biography, guided experience and direct selection as equivalent interfaces; prevent verbosity, duplicated experience and unsupported mastery advantages. |
+| PT-012 | P1 | Starting fairness | compare mixed age, profession, wealth, access and competence; measure meaningful contribution, spotlight and agency rather than equal rating sums. |
+| PT-013 | P1 | Advancement | specify section-end Resolve awards, retain/spend choices, advancement prices, prerequisites, learning and card/hand development; test sustained play. |
+| PT-014 | P1 | Life-history change | specify downtime, teachers, transfer, career changes, practical experience, relationships, traits and lasting transformation without per-use accounting. |
+| PT-015 | P1 | Character departure | specify death, replacement, retirement, temporary absence, entry into an existing campaign and inheritance or transfer of consequential possessions. |
+
+### World and Agency cards
+
+Owning workstream: Card Systems.
+
+| ID | Priority | Requirement | Acceptance evidence |
+|---|---|---|---|
+| PT-016 | P0 | Two deck types | Reconcile World and Agency architecture; specify physical pile arrangement and shared vs curated Agency test variant; no third required deck. |
+| PT-017 | P0 | World deck | Review 24-card integrated prototype, encounter effects and optional rewards; specify Resonance/Legacy purposes, active card, extra draws, hidden information and invalid effects. |
+| PT-018 | P0 | Agency deck | Review 36-card prototype; specify each legal target, timing, effect, duration, causality, discard and limits. Ordinary competence never requires a card. |
+| PT-019 | P0 | Hand and reward economy | Define starting draw, capacity, overflow, depletion, reshuffling, meaningful qualifying actions and no reward farming; verify card conservation. |
+| PT-020 | P0 | Card and Resolve interlock | Specify intervention, combined use, other-actor assistance, conflicts and finality; run interaction tests including unavailable or impossible targets. |
+| PT-021 | P1 | Trading and evolution | trading only at section boundaries; specify voluntary transfers, gifts, eligibility, capacity, persistence, earned cards, burdens and hand advancement. |
+| PT-022 | P0 | Physical deck deliverables | Produce all printable test cards with stable IDs, readable text, consistent backs, timing and effect references; validate against machine-readable definitions. |
+
+### Encounters, combat and injury
+
+Owning workstream: Encounter Systems.
+
+| ID | Priority | Requirement | Acceptance evidence |
+|---|---|---|---|
+| PT-023 | P0 | Exchange and initiative | Reconcile fiction-based and alternating-side prototypes; specify turn order, surprise, interruptions, movement, meaningful actions and exchange ending; no additional die type. |
+| PT-024 | P0 | Combat | Specify attack, defense, reach/range, cover, restraint, disarm, nonlethal intent, withdrawal and effects; use common action procedure, no routine damage roll. |
+| PT-025 | P0 | Injury and conditions | Specify minor/serious/grievous, critical, incapacitation and death distinctions, functional restrictions, multiple wounds and intervention; avoid stacked global penalties. |
+| PT-026 | P0 | Treatment and recovery | Specify deterioration, stabilization, treatment, recovery, permanent disability, rescue and death. One meaningful resolution where uncertain; no daily recovery counters. |
+| PT-027 | P0 | Movement and pursuit | Specify travel within scene, obstacles, vehicles, chases, escape, split parties and failed movement; test beyond combat. |
+| PT-028 | P0 | Adversaries | Create basic/group/individual profiles with motive, capability, conditions, morale, limitations, Resolve/card eligibility, withdrawal and surrender. |
+| PT-029 | P1 | Hazards and survival | define fire, exposure, falls, drowning, fatigue, deprivation and equipment failure through circumstances and consequences rather than routine counters. |
+| PT-030 | P1 | Encounter calibration | compare group sizes, objectives, opposition and risk; include nonviolent victories and credible withdrawal. |
+
+### Investigation and other challenges
+
+Owning workstream: Adventure Mechanics.
+
+| ID | Priority | Requirement | Acceptance evidence |
+|---|---|---|---|
+| PT-031 | P0 | Investigation | Specify essential clue access, skill relevance, corroboration, hidden truth, inference, false leads and failure costs; no single mandatory successful roll. |
+| PT-032 | P0 | Social actions | Specify NPC goals, leverage, negotiation, persuasion, intimidation, deception, refusal and reputation consequences; no mind control from ordinary success. |
+| PT-033 | P0 | Stealth and infiltration | Specify detection, concealment, access, preparation, alarms, response and alternate approaches. |
+| PT-034 | P0 | Exploration and problem solving | Specify uncertain discovery, obstacles, engineering, preparation, environmental information and unanticipated player intent. |
+| PT-035 | P1 | Factions and independent actors | specify contacts, obligations, reputation, information diffusion, independent NPC action and lasting victories. |
+
+### Magic and cosmology
+
+Owning workstream: Magic Systems.
+
+| ID | Priority | Requirement | Acceptance evidence |
+|---|---|---|---|
+| PT-036 | P0 | Player magic procedure | Integrate existing player chapter with common d20 resolution; knowledge, practice, access, actual conditions, language and components; no universal mana. |
+| PT-037 | P0 | Starter magical procedures | Select playable procedures from existing catalogue; provide inputs, requirements, capability, accessible effects, boundaries, examples and GM-only actual conditions. |
+| PT-038 | P0 | GM adjudication | Specify automatic, uncertain, blocked and inert cases, observable evidence, substitution, execution mistakes, interruption, persistence and countermeasures; no retroactive truth changes. |
+| PT-039 | P0 | Resistance and attention | Distinguish component saturation, collective historical resistance, recovery, human and planar attention; test causally eligible Resonance without mandatory supernatural intrusion. |
+| PT-040 | P0 | Research and learning | Specify hypothesis, evidence, experiment, reproducibility, instruction vs understanding vs demonstrated practice, knowledge transfer and consequences. |
+| PT-041 | P0 | Starting magical access | Integrate no-magic and trained starting profiles; separate instruction, practice and access; ensure rare equipment is not automatic and ordinary routes remain viable. |
+| PT-042 | P0 | Supernatural ecology | Produce scenario-relevant profiles for representatives of established taxonomy with independent motivations, limits, manifestations and viable noncombat responses. |
+| PT-043 | P1 | Planar travel and temporal mechanics | specify crossing, navigation, return, incompatible local laws, temporal relationships and persistence within established canon. |
+| PT-044 | P2 | Advanced magic and cosmology | defer rare procedures, ancient beings and reality engineering beyond test scope unless selected adventure requires them. |
+
+### Equipment and historical setting
+
+Owning workstream: Setting and Equipment.
+
+| ID | Priority | Requirement | Acceptance evidence |
+|---|---|---|---|
+| PT-045 | P0 | Possessions and access | Specify assumed occupational kit, signature possessions, loss/drop/retrieval/transfer, temporary access, borrowing and plausible item establishment; no exhaustive inventory. |
+| PT-046 | P0 | Starter equipment | Create compact historically sourced 1927 references for clothing, communications, vehicles, professional/medical tools, protection, ordinary weapons, expedition and ritual supplies; use feasible effects. |
+| PT-047 | P0 | Chicago starter setting | Deliver playable 1927 locations, institutions, transport, contacts, technology and social circumstances; label fictional locations vs verified history. |
+| PT-048 | P1 | Money and obligations | means, major purchases, credit, legal standing, credentials, access and obligations; no routine small purchase ledger. |
+| PT-049 | P2 | Expanded setting catalog | defer comprehensive worldwide equipment, history, maps and locations unless required for tested scenarios. |
+
+### Adventure and campaign
+
+Owning workstream: Adventure Assembly.
+
+| ID | Priority | Requirement | Acceptance evidence |
+|---|---|---|---|
+| PT-050 | P0 | Integrated reference adventure | Reconcile Warehouse That Remembered and Bell Beneath the City candidates; select one for the new baseline, provide complete scenario with at least three plausible approaches and no compulsory fight. |
+| PT-051 | P0 | GM toolkit | Provide scene framing, difficulty/stakes examples, NPC motivations, hidden information, improvisation, consequence guidance, adjudication references and setup steps. |
+| PT-052 | P0 | Player onboarding | Explain setting, purpose, first actions, examples, cards, Resolve, group collaboration and magic; include content boundaries and pause/skip options. |
+| PT-053 | P0 | Quickstart package | Assemble one coherent versioned player guide, GM guide, scenario, pregens, printable cards, sheets and references. No conflicting rule variants in primary packet. |
+| PT-054 | P1 | Campaign continuity | create three linked sections with different encounter types, injuries, possessions, obligations, advancement, relationships, discovery and faction consequences. |
+| PT-055 | P1 | Minimal campaign records | create handoff template for enduring facts, player goals, possessions, knowledge, relationships and GM secrets; no unnecessary clocks or counters. |
+| PT-056 | P1 | Adventure design and replayability | provide scenario template, alternative solutions, variable consequences, connections and independent world developments. |
+| PT-057 | P2 | Publication polish | final illustration, extensive layouts, website and publication materials do not block readable test packet. |
+
+### Verification, release and tooling
+
+Owning workstream: Independent Validation.
+
+| ID | Priority | Requirement | Acceptance evidence |
+|---|---|---|---|
+| PT-058 | P0 | Exact math and simulations | Reproduce existing relevant results; compare exact probability, seeded runs, long tails, resource policies, finite deck behavior and exploit strategies. Record code, assumptions and limitations. |
+| PT-059 | P0 | Integration fixtures | Execute deterministic examples and scenario walkthroughs across mundane/magical, investigation, social, combat, chase, injury, card and Resolve interactions; record inputs/expected/actual. |
+| PT-060 | P0 | Adversarial review | Independent reviewers attempt ambiguous actions, contradictory card use, infinite reward loops, impossible magic, clue dead ends, spotlight monopolization and campaign resource runaway. |
+| PT-061 | P0 | Human test protocol | Lock packet version; define consent, applicable ethics requirements, anonymized observations, action time, lookups, confusion, agency, fairness, contributions and feedback; no synthetic human results. |
+| PT-062 | P0 | Physical setup and usability | Verify print, legibility, one d20 per player, two deck types, shuffle, deal, tracking and complete physical setup without app. |
+| PT-063 | P0 | Defect/decision registers | Record stable IDs, source, severity, reproduction, owning agent, dependencies, proposed fix, version and retest; no silent closure. |
+| PT-064 | P0 | Candidate release gate | All P0 deliverables present, blockers reconciled, consistent examples and reproducible internal tests; scoped experimental uncertainties explicit. Candidate-ready is not human-validated. |
+| PT-065 | P1 | Independent blind GM test | independent GM and players use packet without designer guidance; log omissions, confusion, timings and blockers. Actual human session required. |
+| PT-066 | P1 | Campaign tests | run linked sections with real groups; examine progression, spending, persistence, fairness, player engagement and GM prep; no invented results. |
+| PT-067 | P1 | Aevor Virtual parity | audit separate aevor-virtual repo against locked rules; flexible manual overrides, private/public state, offline recovery, two deck types, possessions, section carryover and export/consent. Optional for physical tests. |
+| PT-068 | P1 | External beta readiness | independent human and campaign tests completed, blocking defects fixed and retested, accessibility/privacy checks; no unsupported claim of final balance. |
+
+## Closure requirements
+
+For each ID the owning agent records current source(s), approved/provisional distinction, dependencies, deliverable paths, acceptance tests, actual results, open issues and review disposition. State transitions: open → specified → implemented → internally verified → human-tested where applicable → accepted for version. Existing drafts and simulations never automatically count as accepted. Failed or missing evidence keeps requirement open. Independent reviewers must check actual artifacts. Test variant, assumptions, code and seed are preserved. Mark owner approval needed only for changes to established decisions or high-impact unresolved design tradeoffs; reversible experimental choices may be made and logged. See autonomous-playtest-agent-program.md for execution coordination and gates.
