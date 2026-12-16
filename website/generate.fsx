@@ -150,8 +150,8 @@ let dossierRoutes =
             with Source = Markup(dossierPage c) })
 
 let routes =
-    [ page "" "Aevor | The world is stranger than you know"
-          "A tabletop roleplaying game of adventure, mystery and extraordinary realities." (Some "") (Some "Home") (Some "Home") None
+    [ page "" "Aevor | The world is older, stranger and greater than you know"
+          "A tabletop roleplaying game of discovery, ancient intelligences, adventure and extraordinary realities, beginning in 1927." (Some "") (Some "Home") (Some "Home") None
       page "world/" "Discover the world | Aevor"
           "A historically grounded 1927, treated as an age of discovery, and the places and realities that lie beyond it." (Some "world/") (Some "The World") (Some "The World") (Some "World atlas")
       |> expressed Atlas

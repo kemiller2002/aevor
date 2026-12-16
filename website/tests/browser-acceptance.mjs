@@ -299,8 +299,28 @@ const checkNotFound = (browser, origin) =>
 
 const sequence = (thunks) => thunks.reduce(async (accP, thunk) => [...(await accP), ...(await thunk())], Promise.resolve([]));
 
+// Owner-approved opening copy: verify the actual home hero, not a dormant template.
+const checkHomePromise = (browser, origin, width) =>
+  withPage(browser, { javaScriptEnabled: false, colorScheme: "dark", viewport: { width, height: 844 } }, async (page) => {
+    await page.goto(pageUrl(origin, ""), { waitUntil: "load" });
+    const s = await page.evaluate(() => {
+      const hero = document.querySelector('section[aria-labelledby="hero-title"]');
+      const title = hero?.querySelector("h1");
+      const lead = hero?.querySelector(".forma-lead");
+      const action = hero?.querySelector(".forma-actions a");
+      const rect = title?.getBoundingClientRect();
+      return { title: title?.textContent.trim(), lead: lead?.textContent.trim(),
+        copy: hero?.textContent, action: !!action && action.getBoundingClientRect().width > 0,
+        fits: !!rect && rect.left >= -1 && rect.right <= innerWidth + 1 && title.scrollWidth <= title.clientWidth + 1 };
+    });
+    return [result("home-approved-promise", "", `${width}px / no script`,
+      s.title === "The world is older, stranger and greater than you know." && s.lead === "Humanity is not alone in reality, nor is it the first to explore its secrets." &&
+      s.copy.includes("Discover forgotten knowledge, encounter ancient intelligences and venture beyond the boundaries of human understanding. What you discover may change what you believe is possible.") && s.fits && s.action, JSON.stringify(s))];
+  });
+
 const checksFor = (browser, origin, routes) => (route) => [
   ...themes.map((theme) => () => checkTheme(browser, origin, route)(theme)),
+  ...(route === "" ? [320, 390, 1440].map(width => () => checkHomePromise(browser, origin, width)) : []),
   ...widths.map((width) => () => checkWidth(browser, origin, route)(width)),
   () => checkKeyboard(browser, origin, route),
   () => checkNoScript(browser, origin, route),
