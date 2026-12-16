@@ -1,5 +1,9 @@
 # Website implementation queue
 
+## Worked examples and fiction (2026-12-15)
+
+Owner requested actual combat and magical examples and the Isaiah story. See [combat-magic-and-fiction-website-requirements.md](../combat-magic-and-fiction-website-requirements.md), WEB-EX-001–004: Game combat introduction and /play/combat/, five prototype procedures on Magic and Discovery, /stories/the-door-to-villefranche/ from the original manuscript in PR #9. Static implementation with source trace and regression checks; CI/deployment pending. No final rules or canon changes.
+
 ## Current owner priority: descriptive website for experienced gamers (2026-12-13)
 
 **Controlling immediate scope:** [experienced-gamer-descriptive-website-baseline.md](../experienced-gamer-descriptive-website-baseline.md), WEB-DESC-001–012, DS1–DS3. Deliver the actual descriptive Game overview and related character, adventure, world/magic and GM descriptions; show a character-sheet design and eligible card/system examples. Preserve the approved cinematic homepage, noindex, source/version and artwork gates. The earlier ED/TU/GCD/CCP sequences are reference/backlog for now, not dependencies to finish before the descriptive website. Full playable rules, final decks, starter package, digital tools, campaign software, rulebook publishing and comprehensive library are separate deferred workstreams. Do not teach ordinary RPG basics or create additional requirements merely to delay implementation.

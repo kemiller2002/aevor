@@ -435,3 +435,14 @@
 .aevor-sheet__row--written span { block-size: auto; min-block-size: 1.75rem; padding-block: 0.2rem; font-family: var(--forma-type-family-display); font-size: 1.25rem; line-height: 1.25; font-style: italic; color: var(--aevor-paper-ink); overflow-wrap: anywhere; }
 .aevor-sheet__line--written { block-size: auto; min-block-size: 1.5rem; font-family: var(--forma-type-family-display); font-size: 1.25rem; line-height: 1.25; font-style: italic; color: var(--aevor-paper-ink); overflow-wrap: anywhere; }
 @media print { body:has(.aevor-sheet) .aevor-sheet-frame--filled { display: none !important; } }
+
+/* Worked combat and fiction: use the existing editorial and specimen systems.
+   Let card faces grow with their actual text rather than clip in a narrow column. */
+.aevor-combat .aevor-combat-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; }
+.aevor-combat .aevor-combat-cards .aevor-specimen { min-inline-size: 0; }
+.aevor-combat .aevor-combat-cards .aevor-card { box-sizing: border-box; aspect-ratio: auto; grid-template-rows: auto auto 1fr auto; }
+.aevor-combat .aevor-combat-cards .aevor-card__art { block-size: 7rem; }
+.aevor-combat .aevor-combat-cards .aevor-card__art svg { inline-size: 100%; }
+.aevor-combat .aevor-combat-cards .aevor-card__face { overflow-wrap: anywhere; }
+.aevor-short-story__text { max-inline-size: 42rem; margin-block: clamp(1.5rem, 4vw, 3rem); }
+.aevor-short-story__text p:first-child { font-family: var(--forma-type-family-display); font-size: 1.5rem; font-weight: 500; color: var(--forma-color-text-heading); }

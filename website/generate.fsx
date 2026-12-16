@@ -161,8 +161,14 @@ let routes =
       page "world/hidden-knowledge/" "Magic and discovery | Aevor"
           "Magic in Aevor is part of reality: knowledge, practice, components and place, with no pool of power to spend." (Some "world/") None (Some "Magic and Discovery") (Some "Magic and discovery")
       |> expressed Occult
+      { page "stories/the-door-to-villefranche/" "The Door to Villefranche | Aevor"
+            "A provisional Aevor short story about Isaiah Brooks, a stolen artifact and an impossible escape from Chicago." (Some "world/") None None None
+          with Expression = Occult; Indexable = false }
       page "play/" "The game | Aevor"
           "How Aevor plays: character competence, meaningful uncertainty, Resolve, two decks of cards, conditions and campaigns that remember." (Some "play/") (Some "The Game") (Some "The Game") None
+      { page "play/combat/" "Combat in Aevor | Aevor"
+            "A worked prototype encounter showing opposed intentions, a World card, Agency, Resolve, injury and withdrawal." (Some "play/") None None None
+          with Indexable = false }
       page "play/resolve-and-cards/" "Resolve and the two decks | Aevor"
           "How Resolve weighs the present against a character's future, and what the World and Agency decks add, with two cards." (Some "play/") None None None
       page "play/running-aevor/" "Running Aevor | Aevor"
