@@ -26,6 +26,10 @@ AG-005: create durable handoffs, including completed/open requirements, current 
 
 At kickoff, load [the 16 individual subagent briefs](coordination/subagent-briefs.md) and [the agent coordination and decision protocol](coordination/agent-coordination-protocol.md). They refine the assignments below with unique primary ownership for PT-001–068, mandatory artifacts, source review, dependencies, cross-review, decision boundaries, evidence and handoff requirements. The lead must apply the coordination protocol to disputes, contract revisions, integration and gate acceptance. Support assignments do not imply overlapping ownership; SA-11 owns PT-057 and packaging contributions, SA-13 owns PT-064 evidence, and the lead accepts the gate. The weekend target remains G1, not a claim of human validation or an instruction to publish externally.
 
+## Dedicated advanced development experiment (DPX-01)
+
+The lead must load [the nonlinear development experiment assignment](coordination/nonlinear-development-experiment-assignment.md) at kickoff. SA-08 owns execution, with SA-03/05 supporting developmental and creature design, SA-12/13 independently verifying mathematics and state invariants, SA-14 challenging strategies, and SA-10 applying findings to campaign encounters. Execute bounded long-horizon histories in parallel as P1 where capacity permits, starting with graph validation and expanding to actual encounter simulations when the common candidate runner is ready. This must deliver executed results and counterexamples, not merely another specification. Protect G0/G1 critical work; report blockers or deferred execution explicitly. No agent launch, final mechanics or human validation is implied by this assignment.
+
 ## Subagent assignments
 
 | Agent | Scope | Mandatory output |
