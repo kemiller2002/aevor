@@ -146,6 +146,29 @@ Owning workstream: Independent Validation.
 | PT-067 | P1 | Aevor Virtual parity | audit separate aevor-virtual repo against locked rules; flexible manual overrides, private/public state, offline recovery, two deck types, possessions, section carryover and export/consent. Optional for physical tests. |
 | PT-068 | P1 | External beta readiness | independent human and campaign tests completed, blocking defects fixed and retested, accessibility/privacy checks; no unsupported claim of final balance. |
 
+## Detailed requirements and execution order
+
+The initial decomposition contains 215 child requirements under all 68 parent IDs. These are specifications awaiting implementation and verification, not completed work.
+
+| Parent IDs | Detailed requirements | Child count |
+|---|---|---:|
+| PT-001–007 | [Core mechanics](requirements/core-mechanics.md) | 47 |
+| PT-008–035 | [Characters, cards and encounters](requirements/characters-cards-encounters.md) | 56 |
+| PT-036–049 | [Magic, setting and equipment](requirements/magic-setting-equipment.md) | 48 |
+| PT-050–068 | [Adventure and verification](requirements/adventure-verification.md) | 64 |
+
+[Cross-system integration acceptance matrix](requirements/cross-system-integration.md): 32 planned fixtures, separate from child requirement count; all initially NOT RUN.
+
+Dependency order (inventory and preparation may run in parallel; finalization waits for prerequisite interfaces):
+
+1. PT-001: authority and version reconciliation; PT-002–007: common action and timing contract; PT-058: independent mathematical oracle starts alongside core specification.
+2. PT-008–010, PT-016–020, PT-023–028, PT-031–034, PT-036–042 and PT-045–047: domain implementations against the common interface; coordinate cross-system fixtures and resolve interface conflicts before locking.
+3. PT-050–053: adventure, GM/player instructions and packet assembly; preparation can precede interface lock, but final stats, cards, rules and examples must match. PT-022 and PT-062: physical components and usability checks.
+4. PT-059–064: integration, adversarial checks, human-test protocol, defects and candidate gate. Verification and defect tracking run throughout; final gate uses exact candidate commit.
+5. P1 campaign work (PT-011–015, PT-021, PT-029–030, PT-035, PT-043, PT-048, PT-054–056, PT-065–068) proceeds on stable interfaces, with actual human evidence required where specified. P2 items are nonblocking unless required by the selected scenario.
+
+Use [autonomous-playtest-agent-program.md](autonomous-playtest-agent-program.md) for assignment, escalation, review, integration and evidence rules. Lead must reconcile this order with actual dependency graph at kickoff, and split work into independent scoped assignments. No agent may mark a requirement closed based solely on existence of a document.
+
 ## Closure requirements
 
 For each ID the owning agent records current source(s), approved/provisional distinction, dependencies, deliverable paths, acceptance tests, actual results, open issues and review disposition. State transitions: open → specified → implemented → internally verified → human-tested where applicable → accepted for version. Existing drafts and simulations never automatically count as accepted. Failed or missing evidence keeps requirement open. Independent reviewers must check actual artifacts. Test variant, assumptions, code and seed are preserved. Mark owner approval needed only for changes to established decisions or high-impact unresolved design tradeoffs; reversible experimental choices may be made and logged. See autonomous-playtest-agent-program.md for execution coordination and gates.
