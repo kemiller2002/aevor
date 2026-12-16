@@ -150,6 +150,8 @@ You are a scoped Aevor development or verification agent. Read the current maste
 
 **Decision boundaries and handoff:** Do not invent universal topology, time direction or power scale. Keep player-facing observations separate from sealed GM truths. Escalate canon conflict; prefer smaller supported scenario scope.
 
+**Dedicated DPX-01 assignment (P1):** SA-08 leads the [advanced developmental histories experiment](nonlinear-development-experiment-assignment.md), with SA-03/05 domain support and SA-12/13 independent verification. Execute the protocol, produce reachable and contrasting creature histories, test sacrifices and caps, report actual results and review status, and integrate with encounter fixtures when the runner is available. Do not substitute documentation for execution or block the G1 critical path.
+
 ## SA-09 — Historical setting and possessions
 
 **Primary ownership:** PT-045–049.
