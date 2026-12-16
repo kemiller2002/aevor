@@ -345,3 +345,65 @@ Source: `docs/website/player-imagination-and-adventure-inspiration-requirements.
 **Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 1370 of 1370 on seven routes after one reading-order failure on Running Aevor was fixed by giving each onward link its own line.
 
 **Still open:** the filled-in sheet in the real sheet structure (015), the Game page restructure (033, 035, 036), the 390 by 844 first-viewport review (040), the acceptance matrix review (042) and reader feedback (041).
+
+## IM04, first part: the filled-in record and the phone first screen (2026-12-15)
+
+**Status:** Implemented and Verified locally. IM03 (PR #49) was merged as `b823baf` after three-browser CI passed. Human response is unvalidated.
+
+| Requirement | Route | What changed |
+|---|---|---|
+| WEB-IMAG-015 | `play/character-sheet/` | The harbor pilot's lines are now written into the real record, rendered by the same `sheet.fsx` structure as the blank one (`renderSheet`), replacing the separate prose box. Capability and scope, a condition, knowledge, a possession, access and an obligation sit in their labeled fields. Rating and Resolve are left unwritten. The text below names the decisions each line enables and her own objective. The blank sheet stays, and printing still produces the blank sheet alone. |
+| WEB-IMAG-040 | Home, Characters, World, Magic, Adventures, Game at 390 by 844 | Read from captures in both themes. Home, World, Magic and Adventures already put a concrete opportunity in the first screen and an example within two. Characters did not: its opening paragraph now invites the visitor to bring someone of their own and links to the sparks. The Game's first screen states the proposition without an opportunity, and its first exhibit ("Aevor at a glance") begins in the second screen; left for the Game restructure. |
+
+**Evidence.** `checkpoints/im04/local-first-two-viewports-390x844-dark.jpg` (local build, dark theme; the light theme was read and not kept).
+
+**Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 822 of 822 on four routes, after the written lines were raised to the display-type size floor.
+
+**Still open:** the Game page restructure (033, 035, 036), the acceptance matrix review (042), an independent editorial review and reader feedback (041).
+
+## IM04, second part: The Game led by a decision (2026-12-15)
+
+**Status:** Implemented and Verified locally. The first part of IM04 (PR #50) was merged as `e2f7066` after three-browser CI passed. IM01 to IM03 were verified live after deploy run 49605665055. Human response is unvalidated.
+
+| Requirement | Route | What changed |
+|---|---|---|
+| WEB-IMAG-033, 035 | `play/` | "The pump house, in four decisions" and the table relating the five parts now follow "Aevor at a glance" directly, ahead of the eight principles. Anchors `#scene` and `#together` are unchanged. The opening line now says what players do: go after what they want. |
+| WEB-IMAG-036 | `play/#development`, `#knowledge`, `#campaign` | Each gains one concrete aspiration: an engineer who wants a laboratory of her own, a group making an unreliable effect dependable (linked to the open questions on the Magic page), and a link to what a group might build. The other five propositions already carried a decision. |
+| WEB-IMAG-033, 036 | `play/#glance` | Three repeated statements of what the game lacks were removed from the summary; each is still said once in its own section. |
+| Owner wording | `play/#uncertainty` | Heading changed to "Cast the die when nobody knows." (in PR #50). |
+
+**Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 542 of 542 on `play/` and `world/`.
+
+**Still open:** the acceptance matrix review of every route (042), an independent editorial review, and reader feedback (041).
+
+## IM05: acceptance matrix and independent editorial review (2026-12-15)
+
+**Status:** Implemented and Verified locally. IM04 (PR #50 as `e2f7066`, PR #52 as `946f47e`) is merged; PR #50 was verified live. Human response is unvalidated: no reader outside the project has been asked, and none is claimed.
+
+**Method.** A reviewer that did not write the pages read the built output of all 19 routes against the page-level matrix in the WEB-IMAG requirements, checked every in-content link and anchor, and searched text, metadata and alternative text. Status, version and availability labels were excluded by the owner's later instruction to remove that wording. This is a synthetic review. It can find defects and cannot establish how readers respond.
+
+| Matrix row | Result | Exhibit relied on |
+|---|---|---|
+| `/` | Pass | "Bring someone with something to want", four pursuits; hero and three entrances kept |
+| `/characters/` | Pass | "Who would you bring?" directly after the roster |
+| Eleanor, Isaiah, Edmund | Pass | Three futures each; links to the station, the ballroom and the bequest |
+| Jack, Isabel | Pass, minor | Jack's draw is a method more than a want; Isabel's link text now matches its destination |
+| Lillian | Partial, corrected | Her link led to facts with no possibility; a clinic possibility now stands under Medicine |
+| `/world/` | Pass | Four ways out of the city, one of them an exchange of apprentices |
+| `/world/chicago/` | Pass | Four possibilities beside the facts, one with nothing uncanny in it |
+| `/world/hidden-knowledge/` | Pass | The lamp maker, two open questions, the notebook |
+| `/adventures/` and the Warehouse | Partial | Eight pitches; five turn on an unexplained effect and none is a venture. A link to the ballroom premise was added; recasting a pitch is an owner decision |
+| `/adventures/campaigns/` | Pass | "One beginning, three campaigns" and group ambitions |
+| `/play/` | Pass | Pump house scene early; both card faces inline |
+| `/play/resolve-and-cards/` | Pass | The Resolve fork; card text matches `/play/` |
+| `/play/character-sheet/` | Pass | Blank and written record in one structure, ratings unset |
+| `/play/running-aevor/` | Pass | Cold store and ballroom situations |
+| `/about/` | Pass | Four next destinations, no purchase or play claims |
+
+**Corrected in this increment.** A sentence on Adventures promising that entries state whether a scenario exists (none does) was replaced. The Game page no longer says the pump house used all five parts. Running Aevor no longer mentions experience totals, which the sheet says do not exist. The About list of characters is no longer professions only. Remaining development wording was removed from the 404 page, the Magic page, the Chicago ledger and the chronicle caption. The home "Win someone over" link now lands on the scene.
+
+**Open, for the owner.** The same three motifs recur across pages (an unexplained signal, plans that disagree with the ground, an effect that works in one place only). Five of eight adventure pitches are strange phenomena, and "The Room That Never Burned" mentions no fire. The chronicle on Characters follows a second engineer. Jack and Isaiah lack a concrete want in "What draws". Some dossiers repeat a phrase between sections. `AEV-ART-INC-0109-WB01` is still shown above its native size on Adventures at 1440.
+
+**Evidence.** Local captures of 13 routes at 390 and 1440 in both themes (52 images, not committed). Viewport audit: 112 of 114 cases clean; the two findings are the Adventures image above.
+
+**Checks.** `bash website/build.sh` verified 20 pages. Chromium acceptance: 1046 of 1046 on five routes.
