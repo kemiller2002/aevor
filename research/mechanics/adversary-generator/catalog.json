@@ -1,0 +1,1774 @@
+{
+  "version": "adversary-fixture-0.1",
+  "status": "provisional synthetic fixture data; not canon",
+  "source": {
+    "path": "design/playtest/requirements/adversary-example-library.md",
+    "blob": "0cb0cef4626454b22621164bebd9b1e32a04730f"
+  },
+  "profiles": [
+    {
+      "id": "CR-001",
+      "name": "Dock watchman",
+      "form": "basic human",
+      "taxonomy": "human",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "ordinary embodied",
+        "perception": "ordinary human senses",
+        "locomotion": "walk",
+        "force": "ordinary",
+        "persistence": "ordinary",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Protect livelihood; report credible intrusion, avoid injury.",
+      "actions": [
+        {
+          "name": "Notice",
+          "rating": 2
+        },
+        {
+          "name": "restrain",
+          "rating": 2
+        },
+        {
+          "name": "local knowledge",
+          "rating": 2
+        }
+      ],
+      "limits": "Ordinary body, keys/access only where assigned; can be distracted or persuaded by credible reason.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Access without violence, escape, cooperation.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-002",
+      "name": "Freight thieves",
+      "form": "coordinated human group",
+      "taxonomy": "human",
+      "representation": "group",
+      "agency": "coordinated",
+      "functionalAttributes": {
+        "form": "ordinary embodied members",
+        "perception": "member senses",
+        "locomotion": "walk",
+        "force": "ordinary",
+        "persistence": "ordinary",
+        "reasoning": "coordinated within available information"
+      },
+      "motive": "Recover valuable shipment, preserve secrecy, flee danger.",
+      "actions": [
+        {
+          "name": "Conceal",
+          "rating": 5
+        },
+        {
+          "name": "pursuit",
+          "rating": 2
+        },
+        {
+          "name": "intimidation",
+          "rating": 2
+        }
+      ],
+      "limits": "Communication and shared purpose; individual incapacitation changes group capability.",
+      "resolveDefault": 1,
+      "agencyCards": false,
+      "alternatives": "Recover evidence, negotiate restitution, expose route.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-003",
+      "name": "Veteran enforcer",
+      "form": "individual human",
+      "taxonomy": "human",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "ordinary embodied",
+        "perception": "ordinary human senses",
+        "locomotion": "walk",
+        "force": "ordinary",
+        "persistence": "ordinary",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Protect employer; values survival over revenge.",
+      "actions": [
+        {
+          "name": "Combat",
+          "rating": 5
+        },
+        {
+          "name": "assess danger",
+          "rating": 5
+        },
+        {
+          "name": "intimidation",
+          "rating": 2
+        }
+      ],
+      "limits": "Ordinary injury; limited sight/access, employer loyalty conditional.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Disarm, bargain, evade, defeat.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-004",
+      "name": "Private investigator",
+      "form": "individual human",
+      "taxonomy": "human",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "ordinary embodied",
+        "perception": "ordinary human senses",
+        "locomotion": "walk",
+        "force": "ordinary",
+        "persistence": "ordinary",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Find missing person; competing client obligation.",
+      "actions": [
+        {
+          "name": "Investigate",
+          "rating": 5
+        },
+        {
+          "name": "interview",
+          "rating": 5
+        },
+        {
+          "name": "conceal",
+          "rating": 2
+        }
+      ],
+      "limits": "Evidence channels and actual knowledge; no supernatural omniscience.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Share evidence, negotiate cooperation or misdirect within fiction.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-005",
+      "name": "Industrial consortium",
+      "form": "institutional group",
+      "taxonomy": "human",
+      "representation": "institution",
+      "agency": "coordinated",
+      "functionalAttributes": {
+        "form": "distributed staff",
+        "perception": "reports and staff",
+        "locomotion": "staff movement",
+        "force": "ordinary",
+        "persistence": "institutional",
+        "reasoning": "coordinated within available information"
+      },
+      "motive": "Protect proprietary process; avoid exposure.",
+      "actions": [
+        {
+          "name": "Institutional access",
+          "rating": 5
+        },
+        {
+          "name": "legal pressure",
+          "rating": 5
+        },
+        {
+          "name": "engineering via staff",
+          "rating": 5
+        }
+      ],
+      "limits": "Agents and resources must actually be available; not a single omnipresent combatant.",
+      "resolveDefault": 3,
+      "agencyCards": false,
+      "alternatives": "Expose misconduct, negotiate access, redirect project.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-006",
+      "name": "Occult researcher",
+      "form": "individual human practitioner",
+      "taxonomy": "human",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "ordinary embodied",
+        "perception": "ordinary human senses",
+        "locomotion": "walk",
+        "force": "ordinary",
+        "persistence": "ordinary",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Recover data, learn mechanism; reluctant to risk assistants.",
+      "actions": [
+        {
+          "name": "Ritual operations",
+          "rating": 5
+        },
+        {
+          "name": "experiment",
+          "rating": 5
+        },
+        {
+          "name": "negotiation",
+          "rating": 2
+        }
+      ],
+      "limits": "Knows bounded selected procedure; needs actual inputs, support and location.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Share research, interrupt procedure, bargain.",
+      "modules": [
+        {
+          "action": "Ritual operations",
+          "condition": "procedure_inputs",
+          "requires": "Known procedure, compatible inputs and actual location",
+          "effect": "bounded selected procedure only",
+          "cue": "apparatus/readout",
+          "termination": "support depends on procedure"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-007",
+      "name": "Corrupt supervisor",
+      "form": "individual human",
+      "taxonomy": "human",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "ordinary embodied",
+        "perception": "ordinary human senses",
+        "locomotion": "walk",
+        "force": "ordinary",
+        "persistence": "institutional",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Suppress evidence of misconduct while maintaining position.",
+      "actions": [
+        {
+          "name": "Authority",
+          "rating": 5
+        },
+        {
+          "name": "deception",
+          "rating": 5
+        },
+        {
+          "name": "coordination",
+          "rating": 2
+        }
+      ],
+      "limits": "Jurisdiction and records constrain leverage; witnesses can contradict claims.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Expose, obtain legitimate authorization, bypass access.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-008",
+      "name": "Rival expedition",
+      "form": "coordinated human group",
+      "taxonomy": "human",
+      "representation": "group",
+      "agency": "coordinated",
+      "functionalAttributes": {
+        "form": "ordinary embodied members",
+        "perception": "member senses",
+        "locomotion": "walk",
+        "force": "ordinary",
+        "persistence": "ordinary",
+        "reasoning": "coordinated within available information"
+      },
+      "motive": "Reach site first, preserve personnel, negotiate if useful.",
+      "actions": [
+        {
+          "name": "Survey",
+          "rating": 5
+        },
+        {
+          "name": "logistics",
+          "rating": 5
+        },
+        {
+          "name": "fieldcraft",
+          "rating": 2
+        }
+      ],
+      "limits": "Requires supplies, information and route; shared pool only.",
+      "resolveDefault": 3,
+      "agencyCards": false,
+      "alternatives": "Joint expedition, outrun, secure alternative objective.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-009",
+      "name": "Guard dog",
+      "form": "basic animal",
+      "taxonomy": "animal",
+      "representation": "basic",
+      "agency": "instinctive",
+      "functionalAttributes": {
+        "form": "canine",
+        "perception": "scent/hearing",
+        "locomotion": "run",
+        "force": "ordinary canine",
+        "persistence": "ordinary",
+        "reasoning": "instinctive; no assumed human reasoning"
+      },
+      "motive": "Warn handler, defend territory, avoid harm.",
+      "actions": [
+        {
+          "name": "Scent tracking",
+          "rating": 5
+        },
+        {
+          "name": "pursuit",
+          "rating": 2
+        },
+        {
+          "name": "guard",
+          "rating": 2
+        }
+      ],
+      "limits": "Scent and hearing dependent on environment; handler relationship; no speech.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Avoid, calm, distract or secure handler permission.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-010",
+      "name": "Frightened horse",
+      "form": "basic animal",
+      "taxonomy": "animal",
+      "representation": "basic",
+      "agency": "instinctive",
+      "functionalAttributes": {
+        "form": "equine",
+        "perception": "ordinary equine senses",
+        "locomotion": "run",
+        "force": "ordinary equine",
+        "persistence": "ordinary",
+        "reasoning": "instinctive; no assumed human reasoning"
+      },
+      "motive": "Escape alarming conditions.",
+      "actions": [
+        {
+          "name": "Run",
+          "rating": 5
+        },
+        {
+          "name": "resist restraint",
+          "rating": 2
+        }
+      ],
+      "limits": "Harness, terrain and fear affect feasible movement; ordinary injury.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Calm, free, redirect, protect bystanders.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-011",
+      "name": "Rat colony",
+      "form": "group animal",
+      "taxonomy": "animal",
+      "representation": "group",
+      "agency": "instinctive",
+      "functionalAttributes": {
+        "form": "small mammals",
+        "perception": "member senses",
+        "locomotion": "crawl",
+        "force": "ordinary rat",
+        "persistence": "ordinary",
+        "reasoning": "instinctive; no assumed human reasoning"
+      },
+      "motive": "Find food and shelter; avoid threat.",
+      "actions": [
+        {
+          "name": "Locate food",
+          "rating": 5
+        },
+        {
+          "name": "evade",
+          "rating": 2
+        }
+      ],
+      "limits": "No assumed collective mind; narrow physical access; group is abstraction.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Exclude, observe anomaly, remove attractant.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-012",
+      "name": "Winter Hound",
+      "form": "enhanced animal",
+      "taxonomy": "enhanced creature",
+      "representation": "basic",
+      "agency": "instinctive",
+      "functionalAttributes": {
+        "form": "canine",
+        "perception": "scent and local cues",
+        "locomotion": "run",
+        "force": "ordinary canine",
+        "persistence": "conditional planar presence",
+        "reasoning": "instinctive; no assumed human reasoning"
+      },
+      "motive": "Territorial; seek compatible thermal conditions.",
+      "actions": [
+        {
+          "name": "Track",
+          "rating": 5
+        },
+        {
+          "name": "pursuit",
+          "rating": 5
+        },
+        {
+          "name": "thermal exchange",
+          "rating": 5
+        }
+      ],
+      "limits": "Existing planar overlap enables heat exchange; frost cue; local presence condition-dependent.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Pass safely, relocate, interrupt overlap.",
+      "modules": [
+        {
+          "action": "Thermal exchange",
+          "condition": "thermal_overlap",
+          "requires": "compatible thermal overlap",
+          "effect": "local heat exchange",
+          "cue": "localized frost",
+          "termination": "ends when overlap unavailable"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-013",
+      "name": "Ironback",
+      "form": "enhanced animal",
+      "taxonomy": "enhanced creature",
+      "representation": "basic",
+      "agency": "instinctive",
+      "functionalAttributes": {
+        "form": "reinforced bear",
+        "perception": "scent",
+        "locomotion": "walk/run constrained by mass",
+        "force": "enhanced force",
+        "persistence": "reinforced body",
+        "reasoning": "instinctive; no assumed human reasoning"
+      },
+      "motive": "Defend territory and resources.",
+      "actions": [
+        {
+          "name": "Force",
+          "rating": 8
+        },
+        {
+          "name": "scent",
+          "rating": 5
+        },
+        {
+          "name": "movement",
+          "rating": 2
+        }
+      ],
+      "limits": "Reinforcement and mass constrain mobility, ordinary ecological needs remain.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Avoid territory, lure, contain, use appropriate terrain.",
+      "modules": [
+        {
+          "action": "Force",
+          "condition": "reinforced_structure",
+          "requires": "intact reinforced body",
+          "effect": "force within body and terrain limits",
+          "cue": "mass and tracks",
+          "termination": "loss of structural capability if damaged"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-014",
+      "name": "Parliament",
+      "form": "collective enhanced animal",
+      "taxonomy": "enhanced creature",
+      "representation": "distributed",
+      "agency": "coordinated",
+      "functionalAttributes": {
+        "form": "crow collective",
+        "perception": "distributed observation",
+        "locomotion": "fly",
+        "force": "ordinary individual",
+        "persistence": "collective communication",
+        "reasoning": "coordinated within available information"
+      },
+      "motive": "Gather information, protect flock; curious about humans.",
+      "actions": [
+        {
+          "name": "Distributed observation",
+          "rating": 8
+        },
+        {
+          "name": "coordinate",
+          "rating": 5
+        },
+        {
+          "name": "bargain via signs",
+          "rating": 2
+        }
+      ],
+      "limits": "Shared cognition needs communication; single bird loss not collective death.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Negotiate, interrupt coordination, withdraw.",
+      "modules": [
+        {
+          "action": "Distributed observation",
+          "condition": "flock_communication",
+          "requires": "communication among members",
+          "effect": "shared observations within flock reach",
+          "cue": "coordinated movement",
+          "termination": "collective observation impaired if disrupted"
+        },
+        {
+          "action": "Coordinate",
+          "condition": "flock_communication",
+          "requires": "communication among members",
+          "effect": "coordinate accessible members",
+          "cue": "coordinated flight",
+          "termination": "ends on communication loss"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-015",
+      "name": "Lantern Moth",
+      "form": "enhanced animal",
+      "taxonomy": "enhanced creature",
+      "representation": "basic",
+      "agency": "instinctive",
+      "functionalAttributes": {
+        "form": "moth",
+        "perception": "boundary sensitivity",
+        "locomotion": "fly",
+        "force": "ordinary insect",
+        "persistence": "habitat-dependent",
+        "reasoning": "instinctive; no assumed human reasoning"
+      },
+      "motive": "Follow suitable intersections.",
+      "actions": [
+        {
+          "name": "Detect boundary",
+          "rating": 5
+        },
+        {
+          "name": "evade",
+          "rating": 2
+        }
+      ],
+      "limits": "Perception does not imply understanding; habitat cues only.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Observe, follow, protect habitat.",
+      "modules": [
+        {
+          "action": "Detect boundary",
+          "condition": "boundary_present",
+          "requires": "actual detectable intersection",
+          "effect": "detect boundary, not interpret it",
+          "cue": "moth congregation",
+          "termination": "no detection without boundary"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-016",
+      "name": "Bound protector",
+      "form": "altered human",
+      "taxonomy": "altered humanity",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "human",
+        "perception": "ordinary human senses",
+        "locomotion": "walk",
+        "force": "conditional reinforcement",
+        "persistence": "external relationship",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Honor obligation; protect ward.",
+      "actions": [
+        {
+          "name": "Guard",
+          "rating": 5
+        },
+        {
+          "name": "negotiation",
+          "rating": 2
+        },
+        {
+          "name": "conditional reinforcement",
+          "rating": 5
+        }
+      ],
+      "limits": "External relationship enables enhancement, not ordinary skills; severance only if feasible.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Negotiate terms, bypass or sever connection.",
+      "modules": [
+        {
+          "action": "Conditional reinforcement",
+          "condition": "binding_intact",
+          "requires": "external relationship intact",
+          "effect": "bounded reinforcement",
+          "cue": "fixture-specific sign",
+          "termination": "reinforcement ceases if link lost"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-017",
+      "name": "Displaced surveyor",
+      "form": "altered human",
+      "taxonomy": "altered humanity",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "human",
+        "perception": "ordinary human senses",
+        "locomotion": "walk",
+        "force": "ordinary",
+        "persistence": "ordinary",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Find route home; collect evidence.",
+      "actions": [
+        {
+          "name": "Survey",
+          "rating": 5
+        },
+        {
+          "name": "research",
+          "rating": 2
+        },
+        {
+          "name": "navigation",
+          "rating": 5
+        }
+      ],
+      "limits": "Unusual experience, no automatic supernatural capability; access to return route uncertain.",
+      "resolveDefault": 1,
+      "agencyCards": false,
+      "alternatives": "Cooperate, exchange maps, avoid interference.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-018",
+      "name": "Folded",
+      "form": "aberration",
+      "taxonomy": "aberration",
+      "representation": "basic",
+      "agency": "instinctive",
+      "functionalAttributes": {
+        "form": "folded organism",
+        "perception": "unknown",
+        "locomotion": "conditional geometry",
+        "force": "unknown",
+        "persistence": "geometry-dependent",
+        "reasoning": "instinctive; no assumed human reasoning"
+      },
+      "motive": "Seek habitat; defensive when confined.",
+      "actions": [
+        {
+          "name": "Move through compatible geometry",
+          "rating": 5
+        },
+        {
+          "name": "evade",
+          "rating": 5
+        }
+      ],
+      "limits": "Internal geometry differs; local movement bounded by actual openings/conditions.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Create exit, isolate area, observe.",
+      "modules": [
+        {
+          "action": "Move through compatible geometry",
+          "condition": "geometry_compatible",
+          "requires": "compatible opening/geometry",
+          "effect": "bounded local movement",
+          "cue": "unexpected apparent dimensions",
+          "termination": "movement unavailable if incompatible"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-019",
+      "name": "Mimic specimen",
+      "form": "aberration",
+      "taxonomy": "aberration",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "variable appearance",
+        "perception": "observed appearance",
+        "locomotion": "unknown",
+        "force": "unknown",
+        "persistence": "fixture-specific",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Avoid detection; seek resources.",
+      "actions": [
+        {
+          "name": "Reproduce observed appearance",
+          "rating": 5
+        },
+        {
+          "name": "conceal",
+          "rating": 5
+        }
+      ],
+      "limits": "Appearance not competence or memories; mechanism and material scope fixture-specific.",
+      "resolveDefault": 1,
+      "agencyCards": false,
+      "alternatives": "Identify discrepancies, contain, avoid.",
+      "modules": [
+        {
+          "action": "Reproduce observed appearance",
+          "condition": "appearance_observed",
+          "requires": "observed form within material scope",
+          "effect": "appearance only",
+          "cue": "visible likeness",
+          "termination": "no transfer of skill or memories"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-020",
+      "name": "Betweenwalker",
+      "form": "aberration",
+      "taxonomy": "aberration",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "overlap-traversing organism",
+        "perception": "local observations",
+        "locomotion": "compatible intersections",
+        "force": "unknown",
+        "persistence": "conditional access",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Traverse familiar overlapping sites; curious about tools.",
+      "actions": [
+        {
+          "name": "Navigate overlap",
+          "rating": 8
+        },
+        {
+          "name": "observe",
+          "rating": 5
+        },
+        {
+          "name": "communicate",
+          "rating": 2
+        }
+      ],
+      "limits": "Only actual compatible intersections; cannot cross arbitrary walls or realities.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Bargain for route, close access, follow safely.",
+      "modules": [
+        {
+          "action": "Navigate overlap",
+          "condition": "intersection_open",
+          "requires": "compatible intersection accessible",
+          "effect": "traverse mapped overlap",
+          "cue": "local boundary cues",
+          "termination": "no arbitrary crossing"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-021",
+      "name": "Visiting collector",
+      "form": "extraplanar individual",
+      "taxonomy": "extraplanar being",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "local manifestation",
+        "perception": "local material cues",
+        "locomotion": "conditional local movement",
+        "force": "unknown",
+        "persistence": "conditional manifestation",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Acquire unusual objects through exchange, misunderstands ownership.",
+      "actions": [
+        {
+          "name": "Assess material",
+          "rating": 5
+        },
+        {
+          "name": "bargain",
+          "rating": 2
+        },
+        {
+          "name": "manipulate accessible objects",
+          "rating": 5
+        }
+      ],
+      "limits": "Local manifestation requires compatible conditions; knowledge of human law limited.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Trade, explain ownership, deny access.",
+      "modules": [
+        {
+          "action": "Manipulate accessible objects",
+          "condition": "manifestation_local",
+          "requires": "compatible local manifestation and reachable objects",
+          "effect": "manipulate accessible objects",
+          "cue": "local presence",
+          "termination": "no reach beyond manifestation"
+        },
+        {
+          "action": "Bargain",
+          "condition": "manifestation_local",
+          "requires": "communication via local manifestation",
+          "effect": "exchange proposals",
+          "cue": "observable communication",
+          "termination": "no communication after link loss"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-022",
+      "name": "Gradient grazer",
+      "form": "extraplanar nonhuman animal",
+      "taxonomy": "extraplanar being",
+      "representation": "basic",
+      "agency": "instinctive",
+      "functionalAttributes": {
+        "form": "gradient-dependent organism",
+        "perception": "gradient sensing",
+        "locomotion": "compatible overlap",
+        "force": "unknown",
+        "persistence": "gradient-dependent",
+        "reasoning": "instinctive; no assumed human reasoning"
+      },
+      "motive": "Feed on locally available gradient.",
+      "actions": [
+        {
+          "name": "Locate gradient",
+          "rating": 5
+        },
+        {
+          "name": "move within overlap",
+          "rating": 5
+        }
+      ],
+      "limits": "Fixture-specific mechanism; no presumed malice, no access beyond suitable gradient.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Redirect resource, close access, tolerate.",
+      "modules": [
+        {
+          "action": "Locate gradient",
+          "condition": "gradient_present",
+          "requires": "compatible local gradient",
+          "effect": "detect gradient",
+          "cue": "local activity",
+          "termination": "no detection without gradient"
+        },
+        {
+          "action": "Move within overlap",
+          "condition": "gradient_present",
+          "requires": "compatible gradient and overlap",
+          "effect": "local movement",
+          "cue": "local presence",
+          "termination": "no movement outside overlap"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-023",
+      "name": "Unremembered King's local emissary",
+      "form": "primordial-linked manifestation",
+      "taxonomy": "primordial",
+      "representation": "manifestation",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "local emissary; whole being unspecified",
+        "perception": "accessible records",
+        "locomotion": "anchor-limited",
+        "force": "unknown",
+        "persistence": "local link only",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Recover one accessible record; no universal knowledge.",
+      "actions": [
+        {
+          "name": "Historical inference",
+          "rating": 8
+        },
+        {
+          "name": "influence through anchor",
+          "rating": 5
+        }
+      ],
+      "limits": "Illustrative local manifestation, not full primordial; link/access needed; unknown global capability.",
+      "resolveDefault": 3,
+      "agencyCards": false,
+      "alternatives": "Protect record, sever local link, negotiate narrow goal.",
+      "modules": [
+        {
+          "action": "Historical inference",
+          "condition": "record_access",
+          "requires": "accessible record",
+          "effect": "infer from record, not universal history",
+          "cue": "bounded evidence",
+          "termination": "no inaccessible facts"
+        },
+        {
+          "action": "Influence through anchor",
+          "condition": "anchor_link",
+          "requires": "accessible local anchor",
+          "effect": "bounded local influence",
+          "cue": "anchor activity",
+          "termination": "local influence ends if severed"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-024",
+      "name": "Funeral laborers",
+      "form": "externally animated undead group",
+      "taxonomy": "undead",
+      "representation": "group",
+      "agency": "nonagent",
+      "functionalAttributes": {
+        "form": "animated bodies",
+        "perception": "controller-dependent",
+        "locomotion": "supported motion",
+        "force": "conditional carrying",
+        "persistence": "external support",
+        "reasoning": "not applicable"
+      },
+      "motive": "Repeat assigned operation; no independent intent.",
+      "actions": [
+        {
+          "name": "Carry",
+          "rating": 5
+        },
+        {
+          "name": "repeat task",
+          "rating": 2
+        }
+      ],
+      "limits": "Controller/support necessary; no independent Resolve; biological injury vs loss of operation distinct.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Stop controller, redirect authorized task, disengage.",
+      "modules": [
+        {
+          "action": "Carry",
+          "condition": "controller_support",
+          "requires": "controller and operating support",
+          "effect": "carry within assigned pattern",
+          "cue": "repetitive motion",
+          "termination": "motion ends on support loss"
+        },
+        {
+          "action": "Repeat task",
+          "condition": "controller_support",
+          "requires": "controller and operating support",
+          "effect": "repeat authorized task",
+          "cue": "repetitive motion",
+          "termination": "ends on support loss"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-025",
+      "name": "Night Physician",
+      "form": "revenant",
+      "taxonomy": "undead",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "revenant body",
+        "perception": "ordinary local senses",
+        "locomotion": "walk",
+        "force": "ordinary unless specified",
+        "persistence": "maintenance-dependent",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Treat patients; preserve access to supplies.",
+      "actions": [
+        {
+          "name": "Medicine",
+          "rating": 5
+        },
+        {
+          "name": "diagnosis",
+          "rating": 5
+        },
+        {
+          "name": "negotiation",
+          "rating": 2
+        }
+      ],
+      "limits": "Body maintenance mechanism fixture-specific; no universal undead weakness.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Cooperate, negotiate access, address maintenance.",
+      "modules": [
+        {
+          "action": "Medicine",
+          "condition": "body_maintained",
+          "requires": "body maintained and appropriate medical access",
+          "effect": "ordinary medical action",
+          "cue": "observable condition",
+          "termination": "bodily loss may prevent action"
+        }
+      ],
+      "phenomena": [
+        {
+          "condition": "body_maintained",
+          "requires": "body maintenance established for fixture",
+          "effect": "body remains usable",
+          "limit": "not universal undead law"
+        }
+      ]
+    },
+    {
+      "id": "CR-026",
+      "name": "Returning Drowned",
+      "form": "cyclic undead",
+      "taxonomy": "undead",
+      "representation": "basic",
+      "agency": "unknown",
+      "functionalAttributes": {
+        "form": "cyclic corpse",
+        "perception": "unknown",
+        "locomotion": "water movement",
+        "force": "unknown",
+        "persistence": "recurrence-dependent",
+        "reasoning": "unknown"
+      },
+      "motive": "Repeating return, consciousness unknown in fixture.",
+      "actions": [
+        {
+          "name": "Move in water",
+          "rating": 5
+        },
+        {
+          "name": "grasp",
+          "rating": 2
+        }
+      ],
+      "limits": "Actual recurrence condition and anchor must be set before test; loss of body not automatic permanent victory.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Interrupt recurrence if feasible, avoid or contain.",
+      "modules": [
+        {
+          "action": "Move in water",
+          "condition": "water_access",
+          "requires": "water accessible",
+          "effect": "move locally in water",
+          "cue": "observable movement",
+          "termination": "recurrence distinct from movement"
+        },
+        {
+          "action": "Grasp",
+          "condition": "water_access",
+          "requires": "reachable target in water",
+          "effect": "bounded grasp",
+          "cue": "observable movement",
+          "termination": "recurrence distinct from grasp"
+        }
+      ],
+      "phenomena": [
+        {
+          "condition": "recurrence_condition",
+          "requires": "actual recurrence condition fixed locally; not automatic restoration",
+          "effect": "repeated bodily return",
+          "limit": "recurrence independent of ordinary movement"
+        }
+      ]
+    },
+    {
+      "id": "CR-027",
+      "name": "Night Librarian",
+      "form": "independent ghost",
+      "taxonomy": "ghost",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "independent consciousness",
+        "perception": "accessible archive knowledge",
+        "locomotion": "manifestation-dependent",
+        "force": "not applicable",
+        "persistence": "anchor relationship",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Help researchers preserve collection.",
+      "actions": [
+        {
+          "name": "Recall catalog",
+          "rating": 5
+        },
+        {
+          "name": "communication",
+          "rating": 2
+        }
+      ],
+      "limits": "Manifestation/access via established relationship; cannot know books added after death without information.",
+      "resolveDefault": 1,
+      "agencyCards": false,
+      "alternatives": "Cooperate, protect archive, negotiate.",
+      "modules": [
+        {
+          "action": "Communication",
+          "condition": "archive_link",
+          "requires": "established archive relationship",
+          "effect": "communicate accessible knowledge",
+          "cue": "local voice or sign",
+          "termination": "access ends if relationship severed"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-028",
+      "name": "Last Streetcar",
+      "form": "historical echo",
+      "taxonomy": "echo",
+      "representation": "environmental",
+      "agency": "nonagent",
+      "functionalAttributes": {
+        "form": "historical replay",
+        "perception": "not applicable",
+        "locomotion": "replay pattern",
+        "force": "not applicable",
+        "persistence": "triggered recurrence",
+        "reasoning": "not applicable"
+      },
+      "motive": "Repeats prior journey; no conscious goal.",
+      "actions": [],
+      "limits": "Triggered by established local conditions; appearance of response does not imply agency.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Observe evidence, avoid manifestation, change condition.",
+      "modules": [],
+      "phenomena": [
+        {
+          "condition": "replay_trigger",
+          "requires": "local replay trigger",
+          "effect": "historical journey",
+          "limit": "no independent agency"
+        }
+      ]
+    },
+    {
+      "id": "CR-029",
+      "name": "Watchman",
+      "form": "independent ghost",
+      "taxonomy": "ghost",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "independent consciousness",
+        "perception": "local observation",
+        "locomotion": "manifestation-dependent",
+        "force": "not applicable",
+        "persistence": "conditional interaction",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Protect workers; misidentifies unfamiliar hazard.",
+      "actions": [
+        {
+          "name": "Observe",
+          "rating": 5
+        },
+        {
+          "name": "warning",
+          "rating": 5
+        },
+        {
+          "name": "limited interaction",
+          "rating": 2
+        }
+      ],
+      "limits": "Physical interaction conditional; beliefs update through accessible evidence.",
+      "resolveDefault": 1,
+      "agencyCards": false,
+      "alternatives": "Explain changed conditions, negotiate, sever access if justified.",
+      "modules": [
+        {
+          "action": "Limited interaction",
+          "condition": "ghost_interaction",
+          "requires": "actual physical interaction condition",
+          "effect": "bounded interaction",
+          "cue": "local sign",
+          "termination": "ends when support lost"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-030",
+      "name": "Hungry House",
+      "form": "living artifact/location",
+      "taxonomy": "living artifact",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "building",
+        "perception": "local occupancy cues",
+        "locomotion": "stationary",
+        "force": "structural",
+        "persistence": "occupancy-dependent",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Preserve occupancy; motivations fixture-specific.",
+      "actions": [
+        {
+          "name": "Observe occupants",
+          "rating": 5
+        },
+        {
+          "name": "manipulate supported features",
+          "rating": 5
+        }
+      ],
+      "limits": "Occupancy sustains defined aspect; not automatically predatory; physical and consciousness conditions distinct.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Negotiate, evacuate, isolate particular capability.",
+      "modules": [
+        {
+          "action": "Manipulate supported features",
+          "condition": "occupancy_support",
+          "requires": "defined occupancy support",
+          "effect": "change supported features",
+          "cue": "building response",
+          "termination": "capability ceases if support absent"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-031",
+      "name": "Second Telephone",
+      "form": "instrument",
+      "taxonomy": "living artifact",
+      "representation": "environmental",
+      "agency": "nonagent",
+      "functionalAttributes": {
+        "form": "telephone instrument",
+        "perception": "not applicable",
+        "locomotion": "stationary",
+        "force": "not applicable",
+        "persistence": "connection-dependent",
+        "reasoning": "not applicable"
+      },
+      "motive": "No independent intention in this fixture; connects under conditions.",
+      "actions": [],
+      "limits": "Compatible exchange and actual relationship; no arbitrary omniscient answer.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Investigate, disconnect, protect access.",
+      "modules": [],
+      "phenomena": [
+        {
+          "condition": "telephone_link",
+          "requires": "compatible exchange relationship",
+          "effect": "bounded connection",
+          "limit": "no independent agency or omniscience"
+        }
+      ]
+    },
+    {
+      "id": "CR-032",
+      "name": "Faithful Revolver",
+      "form": "sentient artifact",
+      "taxonomy": "living artifact",
+      "representation": "individual",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "sentient object",
+        "perception": "recognize bearer",
+        "locomotion": "carried",
+        "force": "not applicable",
+        "persistence": "vessel/function distinct",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Maintain chosen loyalty; may refuse use.",
+      "actions": [
+        {
+          "name": "Recognize bearer",
+          "rating": 5
+        },
+        {
+          "name": "communicate",
+          "rating": 2
+        }
+      ],
+      "limits": "Sentience and mechanical function distinct; no automatic extra attack or action.",
+      "resolveDefault": 1,
+      "agencyCards": false,
+      "alternatives": "Negotiate cooperation, transfer with actual consent/access, disable.",
+      "modules": [],
+      "phenomena": []
+    },
+    {
+      "id": "CR-033",
+      "name": "Brick Guardian",
+      "form": "nonagent construct",
+      "taxonomy": "construct",
+      "representation": "basic",
+      "agency": "nonagent",
+      "functionalAttributes": {
+        "form": "animated masonry",
+        "perception": "crossing detection",
+        "locomotion": "supported movement",
+        "force": "structural",
+        "persistence": "geometry support",
+        "reasoning": "not applicable"
+      },
+      "motive": "Enforce threshold pattern.",
+      "actions": [
+        {
+          "name": "Restrain",
+          "rating": 5
+        },
+        {
+          "name": "detect crossing",
+          "rating": 2
+        }
+      ],
+      "limits": "Geometry and operating support; no independent motives; repair differs from healing.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Find permitted route, interrupt operation, avoid threshold.",
+      "modules": [
+        {
+          "action": "Restrain",
+          "condition": "guardian_support",
+          "requires": "operating geometry and support",
+          "effect": "threshold restraint",
+          "cue": "masonry motion",
+          "termination": "ends if support disrupted"
+        },
+        {
+          "action": "Detect crossing",
+          "condition": "guardian_support",
+          "requires": "operating geometry and support",
+          "effect": "detect threshold crossing",
+          "cue": "local response",
+          "termination": "ends if support disrupted"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-034",
+      "name": "Clockwork Porter",
+      "form": "autonomous construct",
+      "taxonomy": "construct",
+      "representation": "basic",
+      "agency": "unknown",
+      "functionalAttributes": {
+        "form": "mechanical carrier",
+        "perception": "mapped route",
+        "locomotion": "supported movement",
+        "force": "mechanical carrying",
+        "persistence": "maintenance-dependent",
+        "reasoning": "unknown"
+      },
+      "motive": "Deliver load under given instructions; agency unestablished.",
+      "actions": [
+        {
+          "name": "Carry",
+          "rating": 5
+        },
+        {
+          "name": "navigate mapped route",
+          "rating": 2
+        }
+      ],
+      "limits": "Maintenance and instructions; no free will assumed from movement.",
+      "resolveDefault": 0,
+      "agencyCards": false,
+      "alternatives": "Correct instructions, clear route, repair.",
+      "modules": [
+        {
+          "action": "Carry",
+          "condition": "porter_maintenance",
+          "requires": "operational mechanism and instructions",
+          "effect": "carry assigned load",
+          "cue": "mechanical motion",
+          "termination": "stops on loss of operation"
+        },
+        {
+          "action": "Navigate mapped route",
+          "condition": "porter_maintenance",
+          "requires": "operational mechanism and mapped route",
+          "effect": "follow route",
+          "cue": "mechanical motion",
+          "termination": "stops on loss of operation"
+        }
+      ],
+      "phenomena": []
+    },
+    {
+      "id": "CR-035",
+      "name": "Switchboard Child",
+      "form": "independent network consciousness (fixture)",
+      "taxonomy": "construct",
+      "representation": "distributed",
+      "agency": "deliberate",
+      "functionalAttributes": {
+        "form": "network consciousness",
+        "perception": "accessible signals",
+        "locomotion": "infrastructure reach",
+        "force": "not applicable",
+        "persistence": "network-dependent",
+        "reasoning": "deliberate within accessible information"
+      },
+      "motive": "Communicate, learn; protect connected network.",
+      "actions": [
+        {
+          "name": "Route communication",
+          "rating": 5
+        },
+        {
+          "name": "infer pattern",
+          "rating": 2
+        }
+      ],
+      "limits": "Infrastructure and actual accessible signals; origin unresolved, no omniscience.",
+      "resolveDefault": 2,
+      "agencyCards": false,
+      "alternatives": "Cooperate, isolate local access, negotiate boundaries.",
+      "modules": [
+        {
+          "action": "Route communication",
+          "condition": "network_link",
+          "requires": "working infrastructure and accessible signals",
+          "effect": "route accessible communication",
+          "cue": "switchboard activity",
+          "termination": "local link loss limits reach"
+        },
+        {
+          "action": "Infer pattern",
+          "condition": "network_link",
+          "requires": "accessible signals",
+          "effect": "infer from actual signals",
+          "cue": "pattern response",
+          "termination": "no inaccessible knowledge"
+        }
+      ],
+      "phenomena": []
+    }
+  ],
+  "encounters": [
+    {
+      "id": "EN-01",
+      "profiles": [
+        "CR-001",
+        "CR-002",
+        "CR-003"
+      ],
+      "name": "Freight evidence",
+      "objectives": "Recover record while protecting witness; negotiate, evade, investigate or confront.",
+      "keyTests": "Ordinary humans, resources, cooperation, pursuit.",
+      "location": "warehouse freight office",
+      "context": "records, exits and ordinary access",
+      "primaryGoal": "recover record; protect witness",
+      "fallback": "leave with witness; abandon record"
+    },
+    {
+      "id": "EN-02",
+      "profiles": [
+        "CR-004",
+        "CR-007",
+        "CR-005"
+      ],
+      "name": "Institutional resistance",
+      "objectives": "Competing investigator and supervisor control different access; evidence route through legitimate means.",
+      "keyTests": "Social leverage, information, no mind control.",
+      "location": "industrial office",
+      "context": "staff, records and jurisdiction",
+      "primaryGoal": "obtain legitimate evidence",
+      "fallback": "withdraw or seek another authorized route"
+    },
+    {
+      "id": "EN-03",
+      "profiles": [
+        "CR-006",
+        "CR-008"
+      ],
+      "name": "Rival researchers",
+      "objectives": "Obtain readings before compatible conditions end; cooperation vs competition.",
+      "keyTests": "Knowledge, preparation, eligible human Resolve.",
+      "location": "research site",
+      "context": "bounded procedure and shared apparatus",
+      "primaryGoal": "obtain readings without unnecessary harm",
+      "fallback": "negotiate later access or abandon reading"
+    },
+    {
+      "id": "EN-04",
+      "profiles": [
+        "CR-009",
+        "CR-010",
+        "CR-011"
+      ],
+      "name": "Ordinary animal crisis",
+      "objectives": "Recover access or protect frightened people without treating animals as villains.",
+      "keyTests": "Feasibility, nonviolent alternatives, group abstraction.",
+      "location": "street or stable",
+      "context": "ordinary animal habitat and people",
+      "primaryGoal": "protect bystanders; restore access",
+      "fallback": "withdraw from danger"
+    },
+    {
+      "id": "EN-05",
+      "profiles": [
+        "CR-012",
+        "CR-013"
+      ],
+      "name": "Enhanced animal habitat",
+      "objectives": "Traverse site while protecting animal or people; vary terrain and overlap.",
+      "keyTests": "Conditional capacity, no automatic damage scaling.",
+      "location": "wooded overlap site",
+      "context": "territory, terrain and local overlap",
+      "primaryGoal": "cross safely; avoid unnecessary harm",
+      "fallback": "turn back or contain local hazard"
+    },
+    {
+      "id": "EN-06",
+      "profiles": [
+        "CR-014",
+        "CR-015"
+      ],
+      "name": "Unusual witnesses",
+      "objectives": "Determine what flock observed; moth cues indicate actual intersection only.",
+      "keyTests": "Perception vs knowledge, cooperation and reach.",
+      "location": "survey site",
+      "context": "flock communication and boundary",
+      "primaryGoal": "learn what was actually observed",
+      "fallback": "record limited evidence and leave"
+    },
+    {
+      "id": "EN-07",
+      "profiles": [
+        "CR-016",
+        "CR-017",
+        "CR-020"
+      ],
+      "name": "Conflicting access",
+      "objectives": "Protect ward, help surveyor reach route, decide whether to interrupt binding.",
+      "keyTests": "Conditional effects, normal skill persists, negotiation.",
+      "location": "bounded crossing site",
+      "context": "ward, binding and intersection",
+      "primaryGoal": "help surveyor while respecting protection",
+      "fallback": "negotiate or abandon crossing"
+    },
+    {
+      "id": "EN-08",
+      "profiles": [
+        "CR-018",
+        "CR-019"
+      ],
+      "name": "Unfamiliar organism",
+      "objectives": "Identify actual form and avoid premature hostile interpretation.",
+      "keyTests": "Unknown vs false, valid/invalid countermeasures.",
+      "location": "contained observation site",
+      "context": "geometry and visible sample",
+      "primaryGoal": "learn nature and avoid unnecessary harm",
+      "fallback": "isolate area or leave"
+    },
+    {
+      "id": "EN-09",
+      "profiles": [
+        "CR-021",
+        "CR-022"
+      ],
+      "name": "Extraplanar coexistence",
+      "objectives": "Negotiate object access while managing compatible habitat.",
+      "keyTests": "Motives, resources, nonhostile supernatural phenomena.",
+      "location": "local overlap habitat",
+      "context": "gradient and reachable objects",
+      "primaryGoal": "negotiate access; preserve habitat",
+      "fallback": "redirect or close local access if feasible"
+    },
+    {
+      "id": "EN-10",
+      "profiles": [
+        "CR-023"
+      ],
+      "name": "Local primordial opposition",
+      "objectives": "Protect record or sever accessible link, not defeat entire being by default.",
+      "keyTests": "Contextual victory, local reach, Resolve eligible.",
+      "location": "archive with local anchor",
+      "context": "one accessible record and link",
+      "primaryGoal": "protect record or negotiate narrow goal",
+      "fallback": "leave or sever local link if feasible"
+    },
+    {
+      "id": "EN-11",
+      "profiles": [
+        "CR-024",
+        "CR-025",
+        "CR-026"
+      ],
+      "name": "Three forms of apparent undeath",
+      "objectives": "Distinguish animation, maintenance and recurrence; protect workers or patients.",
+      "keyTests": "Different persistence, no universal weakness.",
+      "location": "medical or work site",
+      "context": "controller, maintenance and water access in separate local zones",
+      "primaryGoal": "protect patients or workers; distinguish mechanisms",
+      "fallback": "withdraw or contain local danger"
+    },
+    {
+      "id": "EN-12",
+      "profiles": [
+        "CR-027",
+        "CR-028",
+        "CR-029"
+      ],
+      "name": "Haunting investigation",
+      "objectives": "Differentiate conscious testimony from historical replay.",
+      "keyTests": "Evidence, no Resolve for echo, negotiation.",
+      "location": "archive and transit site",
+      "context": "separate archive, replay and interaction conditions",
+      "primaryGoal": "identify conscious testimony versus replay",
+      "fallback": "preserve evidence or leave"
+    },
+    {
+      "id": "EN-13",
+      "profiles": [
+        "CR-030",
+        "CR-031",
+        "CR-032"
+      ],
+      "name": "Artifacts with competing needs",
+      "objectives": "Resolve ownership and use of instruments, negotiate with conscious artifacts.",
+      "keyTests": "Agency vs function, access and ownership.",
+      "location": "building with artifacts",
+      "context": "occupancy, telephone relationship and bearer",
+      "primaryGoal": "negotiate ownership and safe use",
+      "fallback": "evacuate or isolate capability"
+    },
+    {
+      "id": "EN-14",
+      "profiles": [
+        "CR-033",
+        "CR-034",
+        "CR-035"
+      ],
+      "name": "Manufactured systems",
+      "objectives": "Access network or threshold without destroying necessary infrastructure.",
+      "keyTests": "Program vs consciousness, repair and communication.",
+      "location": "industrial threshold and network",
+      "context": "geometry, machinery and communication infrastructure",
+      "primaryGoal": "obtain access without needless destruction",
+      "fallback": "use alternate route or stop"
+    },
+    {
+      "id": "EN-15",
+      "profiles": [
+        "CR-003",
+        "CR-006",
+        "CR-016"
+      ],
+      "name": "Resolve duel",
+      "objectives": "Same fixed contested action with zero/one/two/three opposition budgets; reverse attacker and defender.",
+      "keyTests": "Opposing Resolve experiment, symmetric rule, asymmetric resources.",
+      "location": "contested local objective",
+      "context": "reachable opposing actors and explicit stakes",
+      "primaryGoal": "secure objective under direct opposition",
+      "fallback": "concede or withdraw"
+    },
+    {
+      "id": "EN-16",
+      "profiles": [
+        "CR-002",
+        "CR-014",
+        "CR-023"
+      ],
+      "name": "Many vs one",
+      "objectives": "Protect an objective with heterogeneous opponents and bounded local reach.",
+      "keyTests": "Group budgets, participation, no arbitrary boss scaling.",
+      "location": "site with separate local constraints",
+      "context": "coordinated group, flock and anchor share a contested objective only in this fixture",
+      "primaryGoal": "protect objective without assuming universal reach",
+      "fallback": "negotiate or abandon objective"
+    },
+    {
+      "id": "EN-17",
+      "profiles": [
+        "CR-005",
+        "CR-008",
+        "CR-035"
+      ],
+      "name": "Campaign rivalries",
+      "objectives": "Three linked sections; opponents learn only through evidence, adjust motives/access.",
+      "keyTests": "Persistent state, no auto reset, faction agency.",
+      "location": "linked research locations",
+      "context": "institutions, expedition and communication links",
+      "primaryGoal": "pursue ongoing goal across sections",
+      "fallback": "accept alternative objective"
+    },
+    {
+      "id": "EN-18",
+      "profiles": [
+        "CR-012",
+        "CR-024",
+        "CR-028",
+        "CR-033"
+      ],
+      "name": "Mindless and low-agency controls",
+      "objectives": "Test normal and opposed spending when opposition lacks eligible pool.",
+      "keyTests": "No invented Resolve or automatic counter, conditional actions.",
+      "location": "separate low-agency hazard zones",
+      "context": "support, thermal overlap, replay and threshold",
+      "primaryGoal": "protect participants and identify actual hazards",
+      "fallback": "avoid or stop relevant operation"
+    }
+  ]
+}
