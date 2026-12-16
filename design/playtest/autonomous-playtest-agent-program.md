@@ -1,0 +1,106 @@
+# Aevor autonomous playtest development program
+
+Created 2026-12-16. Planned kickoff weekend December 19–20, 2026. This file specifies the lead agent's operating contract; it does not schedule or launch any agents. Repository: kemiller2002/aevor. Companion: playtest-readiness-register.md (PT-001–068). Goal: produce a version-locked, physically playable, internally verified candidate; then prepare actual human tests and independent campaign testing. Do not claim actual human testing or approval unless it occurred.
+
+## Authority and scope
+
+- Read latest main at kickoff, inventory existing work, record source commit and applicable owner decisions. Reconcile the register with additional work since creation.
+- Preserve frozen 2d6 0.1 and historical experiments. Build a distinctly versioned integrated d20 candidate; one physical d20 per player, two deck types, Resolve as immediate resource and section-boundary advancement, no automatic encounter refill, campaign-first, ordinary competence independent of cards, no universal mana or HP. Agency trading at section boundaries only.
+- Do not modify approved foundational decisions. Reversible experimental choices are permitted, including candidate numerical values, if logged with alternatives, rationale, risk, scope and retest. Escalate changes to approved direction, unresolved major design tradeoffs, ethical/privacy concerns and irreversible actions. Continue independent work while blocked; never fabricate owner approval.
+- Reuse mature existing content before inventing replacements. No general research expansion unless needed to resolve a test blocker. No new physical deck, currency, counters, or independent casting mechanic unless owner explicitly approves a change.
+- Optimize for enjoyable choices, character competence, meaningful uncertainty, multiple legitimate objectives and low GM burden, not just mathematical balance. Do not equate balance with identical capability or combat performance.
+
+## Lead agent responsibilities
+
+AG-001: maintain authoritative dependency graph, decision register, version manifest and requirement state. Assign a single accountable owner for each requirement. Record claim, branch/worktree, scope, expected deliverables and interface versions before work starts. Never assign overlapping writes without coordination.
+
+AG-002: produce a common mechanical interface first: action feasibility, skill/rating, difficulty, result, degrees, intervention, effect, finality, exchange, section, Resolve, card events, conditions, hidden/public facts and persistent state. Publish example fixtures with the interface. Downstream teams may draft in parallel but cannot finalize against unapproved or undocumented incompatible assumptions.
+
+AG-003: use separate branches/worktrees and scoped commits for subagents where tooling supports them. If the execution environment cannot spawn independent agents, use sequential isolated work passes with explicit provenance and disclose this limitation. Do not represent simulated roles or same-model reviews as independent human review.
+
+AG-004: review changes and integrate in dependency order; resolve conflicts explicitly, preserve history, run repository checks, confirm actual merge and candidate commit. No direct concurrent edits to shared reference tables; one designated integration owner. No destructive history rewrites, unreviewed broad deletion or secrets in commits. Keep candidate isolated from public release until appropriate gate/approval.
+
+AG-005: create durable handoffs, including completed/open requirements, current candidate version, exact test commands, actual results, evidence locations, blockers, next tasks, and owner questions. Maintain a single versioned packet rather than scattered contradictory documents.
+
+## Subagent assignments
+
+| Agent | Scope | Mandatory output |
+|---|---|---|
+| SA-01 Rules reconciliation | PT-001, source and owner decisions | Source authority map, contradiction matrix, migration list |
+| SA-02 Core mechanics | PT-002–007 | Common action/Resolve specification, timing reference, exact examples, test interfaces |
+| SA-03 Character systems | PT-008–015 | Character sheet, six pregens, rating reference, creation and progression candidate |
+| SA-04 Card systems | PT-016–022 | Card definitions, interaction matrix, printable decks, finite-deck tests |
+| SA-05 Encounters and injury | PT-023–030 | Exchange rules, combat, conditions, healing, pursuit, NPC profiles |
+| SA-06 Investigation and social | PT-031–035 | Noncombat adjudication, clues, social, exploration, alternate solutions, faction persistence |
+| SA-07 Magic | PT-036–041 | Player chapter, GM reference, procedures, research, starting access and integration fixtures |
+| SA-08 Supernatural world | PT-042–044 | Scenario ecology profiles and canon review; defer unnecessary advanced cosmology |
+| SA-09 Historical setting and possessions | PT-045–049 | Compact period starter references, access rules, historically reviewed scenario details |
+| SA-10 Adventure assembly and campaign | PT-050–056 | Complete first adventure, onboarding, linked campaign outline, GM toolkit, record templates |
+| SA-11 Player materials and packaging | PT-022, 052–053, 057, 062, 064 (support; lead owns assembly) | Versioned physical packet, cards, sheets, references, print/readability check |
+| SA-12 Mathematical verification | PT-058, support PT-003, 006, 019, 030 | Independent probability oracle, reproducible simulation, sensitivity and exploit tests |
+| SA-13 Integration QA | PT-059, 063–064 | Cross-system fixtures, regression suite, defect register, gate report |
+| SA-14 Adversarial play | PT-060 | Synthetic adversarial scenario transcripts and reproducible defects; no claim of human results |
+| SA-15 Usability and human-test preparation | PT-061–062, 065–066, 068 | Blind-GM instructions, human protocol, consent and data handling checks; actual sessions only when arranged |
+| SA-16 Virtual parity | PT-067 | Separate repository gap report, optional application integration plan; physical gate independent of app |
+
+Each requirement has one primary accountable owner in the register or assignment above; lead resolves overlap, assigns child tasks and designates an independent reviewer. Packaging and testing agents must not silently redefine rules to make their materials pass.
+
+## Required development loop
+
+1. Investigate: fetch applicable canon, compare requirements and earlier experiments. Record what already exists, unresolved contradictions and why work is needed.
+2. Specify: describe behavior, boundary conditions, dependencies, examples, alternatives and measurable acceptance criteria; distinguish approved direction from candidate choices.
+3. Implement: create usable rule text, examples, card data, sheets, scenario content or executable fixtures. Keep machine-readable data and printable material aligned.
+4. Test: author unit and property tests where applicable. An independent validation agent derives expected results from requirements, not from the implementation's outputs; preserve seed, code, inputs, outputs and failed cases.
+5. Challenge: adversarial reviewer tries alternative approaches, invalid states, unusual party compositions, resource exploits, interruptions, hidden-information leakage and ambiguous wording.
+6. Revise: classify defect, fix owning source, update downstream references, run targeted and regression checks. Do not lower requirements or modify expected results merely to pass; explain any legitimate oracle correction.
+7. Integrate: merge reviewed work, rerun cross-system tests, confirm source and packet versions. Record accepted, failed or deferred evidence. Repeat until gate met or a real blocker prevents further progress.
+
+An agent must never mark its own high-impact mechanics accepted without cross-review. If independence is limited to different contexts of the same model, label that honestly. A simulated conversation, authored fixture or probability experiment is not evidence of human fun, comprehension or retention.
+
+## Test matrix
+
+- Ordinary certain, impossible, risky and opposed actions; skill transfer; failure and degree-of-success boundaries; d20 long chains, repeated Resolve spending and resource depletion.
+- Cards: empty piles, overflow, reward qualification, active World vs Resonance/Legacy, timing collisions, contradictory facts, trade boundaries, eligible assistance and conservation.
+- Combat: protection, withdrawal, surrender, injury limitations, stabilization, simultaneous intentions, group opponents, no forced battle.
+- Investigation/social: essential clue access, missing witness, alternate evidence, honest vs deceptive negotiation, player refusal of hooks, no magic required.
+- Magic: instruction without practice, practiced but missing access, correct and incorrect conditions, apparently identical observations from different causes, component saturation, collective resistance, attention, interrupted vs completed effects and nonmagical solutions.
+- Equipment: assumed kit, access loss, possessions dropped/recovered/transferred, period limitations and signature possessions.
+- Campaign: session end without section end, actual section end, carryover, advancement, injury recovery, relationships, obligations, knowledge transfer and character replacement.
+- Party and player strategies: cautious investigator, optimizer, aggressive fighter, cooperative support, improvisational roleplayer, magic specialist, mundane specialist, risk-averse hoarder, rule literalist, quiet participant. Treat synthetic archetypes as defect-finding tools only.
+- Stress test unexpected actions, skipped scenes, failure of expected solutions, retreat, split party and GM uncertainty. Do not force a predetermined story outcome.
+- Usability: physical setup, first-time reader, card legibility, references, action timing, number of lookups, intervention clarity and GM preparation; actual human timing requires actual observation.
+
+## Weekend execution phases
+
+Phase A: reconcile sources and priority, freeze provisional common rules interface. Run SA-01/02 first; other agents may inventory and prepare content in parallel.
+Phase B: develop interlocking rules and card/character/encounter/magic references. Start mathematical checks as soon as candidate mechanics are explicit.
+Phase C: assemble selected reference adventure and packet; cross-check all examples, card IDs, difficulty scales, starting state, NPCs, rewards and advancement hooks.
+Phase D: execute integration fixtures, independent math and adversarial walkthroughs. Fix defects at their governing source and regenerate affected materials. Repeat regression suite.
+Phase E: produce a candidate release report and versioned downloadable/printable packet if gate met; otherwise produce honest partial package and blockers with exact next actions. Prepare facilitator and independent GM materials for human testing, not fictitious playtest results.
+Phase F: after actual human sessions, collect authorized observations, triage, revise, and retest. Then extend to multi-section campaign and optional virtual parity. No assumption that these human sessions occur during the weekend.
+
+## Proposed output layout (adapt to existing repository conventions)
+
+- design/playtest/candidate/ : authoritative versioned rules and manifest, player and GM references, adventure, pregens, cards, printable packet sources.
+- design/playtest/verification/ : fixture index, exact math and executable tests or links to existing research tests, results, synthetic walkthroughs, limitations, release report.
+- design/playtest/coordination/ : requirements state, dependency graph, source and decision register, defect register, work assignments, handoffs.
+- Human participant records: only authorized storage under applicable ethics and privacy constraints. Do not commit identifiable responses or private information to a repository merely to satisfy a documentation requirement. Inspect current project ethics decisions before collecting or exporting any data.
+
+## Required release gates
+
+G0 (interface): source map complete for relevant mechanics; d20 candidate distinguished from old baseline; all dependent agents use same version.
+G1 (internal candidate): one playable scenario, six supplied pregens, two printable deck types, one d20 per player, sheets/references, player and GM text, no incompatible rules, P0 acceptance evidence linked or explicit scope exclusions that do not prevent a complete session; no ethical blocker or unresolved critical/high defect that prevents safe coherent play. Independent reviewers cross-check.
+G2 (facilitated human test): actual consent and session, version recorded, real observations captured per protocol, no fabricated metrics. Existing provisional targets include ordinary player action under 30 seconds, monster action under 15 seconds, card reveal under 5 seconds, injury recording under 10 seconds; measure rather than assume.
+G3 (blind GM): independent GM completes an actual session using packet without designer coaching; log deviations and blockers, revise and retest.
+G4 (campaign beta): proposed minimum three linked sections tested, advancement and carryover verified with actual play, critical/high blocking issues resolved, ongoing risks disclosed. This is a proposed operational minimum, not a statistical claim of balance.
+G5 (external release): separate owner decision; accessibility, ethics, privacy, packaging and applicable publication checks. Art/website polish does not block G1.
+
+## Defects and decisions
+
+Severity: critical = cannot complete session or invalid core state, serious ethical/privacy issue; high = major system unusable or substantial contradictory adjudication; medium = localized ambiguity or balance/usability concern; low = editorial or cosmetic. Define reproduction and affected versions. Record expected vs actual, root cause, fix, regression and independent review. Do not close on proposed fix alone.
+
+Decision record: ID, question, governing source, alternatives, evidence, selected reversible candidate, rationale, consequences, status (approved / provisional / requires owner), owner if applicable, version and revisit trigger. Keep unresolved questions distinct from implementation defects.
+
+## Completion report
+
+Provide exact commit/branch and candidate identifier; requirements by state and priority; merged deliverables; tests executed with real outcomes and commands; known limitations and owner decisions; unresolved defects and blocked dependencies; readiness gate reached; how to print/setup and run; next work order. Say what was not done. Do not claim a future run or launch has occurred. The lead must keep working through unblocked items rather than stopping after documentation or the first experiment.
