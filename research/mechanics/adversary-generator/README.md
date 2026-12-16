@@ -34,6 +34,10 @@ Every configuration includes three opposing-Resolve candidate variants A/B/C for
 
 Seed 1927: 1,296 generated cases across 35 profiles and 18 families. All 1,296 case validations passed; 2,539 check invocations completed, including matching checks, coverage checks, deterministic replay, invalid-input rejection and deliberately injected negative pool/GM leakage cases. These are aggregate check invocations, not 2,539 independent playtests. 636 cases had at least one action blocked by an encoded condition; 720 had at least one positive adversary Resolve pool, 576 had none; 432 had hidden disruption; 288 lacked an occult specialist. Results are conditional on this curated generator, not estimates of real player/monster distributions. No full encounter, human session or integrated Resolve cancellation experiment was executed.
 
+## Antagonist behavior pilot
+
+Run `node research/mechanics/adversary-generator/behavior-pilot.mjs` to reproduce the bounded decision probes. [behavior-results.json](behavior-results.json) records the actual V8 run: 35 profiles, 889 decision probes and 5,703 passed check invocations; 29 feedback-driven decision changes. Seven policy lenses compare immediate needs, adaptation, experience, strategy, coordination, patience and nonagent patterns. The policy consumes a projected actor view, proposes an intent and conditional spend request, and never resolves an action, spends a point or reads sealed truth. These are hand-authored diagnostic options and synthetic scores; not calibrated creature behavior, complete feasibility, actual action outcomes or independent playtests. Generic options must be replaced with scenario-specific authored opportunities and actual access before runner integration. The Node wrapper and independent verification remain outstanding. See design/playtest/requirements/antagonist-intelligence.md.
+
 ## Remaining work
 
 1. Independent review of catalog causal gates, including manifestation and environmental effects not fully encoded; extend per-action access, actual conditions, persistence and evidence without guessing canon. Correct any conflict against approved source.
