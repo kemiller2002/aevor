@@ -169,6 +169,10 @@ Dependency order (inventory and preparation may run in parallel; finalization wa
 
 Use [autonomous-playtest-agent-program.md](autonomous-playtest-agent-program.md) for assignment, escalation, review, integration and evidence rules. Lead must reconcile this order with actual dependency graph at kickoff, and split work into independent scoped assignments. No agent may mark a requirement closed based solely on existence of a document.
 
+## Player experience extension
+
+[Player experience and profile requirements](requirements/player-experience-profiles.md) adds 16 overlapping synthetic motivation lenses, 18 cross-cutting PX requirements (separate from the original 215 child IDs), four initial mixed-table test configurations and two P1 comparisons. [Initial source evidence review](../../research/player-experience/player-motivation-evidence-001.md) records sources, evidence limits and further research. SA-14 runs synthetic mixed tables, SA-13 tracks evidence, SA-10 maps scenario opportunities, SA-15 owns actual human protocol, and domain agents revise affected rules. P0 PX criteria supplement G1; actual enjoyment and retention evidence requires real authorized sessions. No population prevalence or market fit inferred from synthetic trials.
+
 ## Closure requirements
 
 For each ID the owning agent records current source(s), approved/provisional distinction, dependencies, deliverable paths, acceptance tests, actual results, open issues and review disposition. State transitions: open → specified → implemented → internally verified → human-tested where applicable → accepted for version. Existing drafts and simulations never automatically count as accepted. Failed or missing evidence keeps requirement open. Independent reviewers must check actual artifacts. Test variant, assumptions, code and seed are preserved. Mark owner approval needed only for changes to established decisions or high-impact unresolved design tradeoffs; reversible experimental choices may be made and logged. See autonomous-playtest-agent-program.md for execution coordination and gates.
