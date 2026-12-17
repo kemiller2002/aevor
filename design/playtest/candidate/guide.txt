@@ -1,0 +1,80 @@
+PLAYER    /    01
+The Warehouse That Remembered
+Chicago, 1927. At the river warehouse a man has been missing since the whistle blew. His sister heard him calling through the loading door. She stood there when they opened it. There was nobody on the other side.
+#Before you go in
+Choose a sheet and a name. Tell the others why the missing man's sister trusts you and which companion you owe a favor. Take one d20, three Resolve and two Agency cards. Keep your cards private. An aspiration is optional. You can walk away.
+#When the outcome matters
+Say what you want, how you do it and what you can use. A certain action happens. If something obvious is missing, find it or change your approach. The GM names the risk and target before you commit. Hidden causes stay hidden.
+Roll once. Add +5 for your specialty or +2 for another action within reach. Apply each other adjustment once. Meet the target to succeed. Use 12 for pressure, 18 for a demanding action and 25 for an exceptional one.
+While short, a raw 15 or higher lets you add another roll for free. Repeat on another 15 or higher. If you pass on a free roll it expires. Once you meet the target, stop. A margin of five in either direction intensifies the result.
+Still short? Spend one Resolve to roll again, adding at least 10. A paid 15 or higher can start another free chain. You may commit at most twice per action. An eligible opponent can spend one Resolve to cancel a commitment before you roll. Both points are gone. Only one cancellation per action. You may stop and take the risk at any time before committing.
+#A witness at the gate
+You need 18. Your 9 plus 5 makes 14. Spend one point. A paid 2 adds 10 for 24. You gain her trust and beat the target by at least five, so you also get the introduction the GM offered. You have two points left for the rest of the night.
+#At the end
+Keep unspent Resolve, cards, possessions and consequences. A break changes nothing. Only when the story section ends can you trade cards or consider advancement. This trial banks Resolve for later.
+%
+TABLE    /    02
+Who acts next?
+#One exchange
+Reveal one World card. Read its Encounter and Reward lines aloud. Describe immediate threats. Each participant may pursue one primary intention, including movement within an area or into one adjacent accessible area. Crossing contested ground can itself be the action. Longer moves take another exchange.
+Events already underway go first, then those in position to intervene, then others. If equally placed, begin at a rotating player seat and go clockwise, with the GM last. A feasible interrupt uses your unspent action unless a card grants its effect. Resolve the interruption first, then reassess. Each actor can interrupt only once per exchange. No nested interrupts.
+Help before a roll by spending your action and describing how you change the odds. Useful help or existing preparation lowers the target by 3 once. A qualifying cooperation card replaces that reduction if stronger. An active defense uses your action to intercept a threat with one roll in place of the attack. Ordinary defense is already in the target.
+#Play a card
+Each actor may play one Agency card per primary action, including help. Declare planning and narrative details before rolling. Use a card's stated window first. Untimed information and positioning happen before the roll. Use Second Chance immediately after the first die, keeping the replacement. Resolve free rolls, then paid commitments and their counters, then final adjustments while short, then protection before harm. One Last Effort needs a paid die. Against the Odds applies to a final short total. An achieved result is final once consequences land.
+Actor first, then clockwise, GM last unless acting. For a counter, start with the directly affected opponent. Resolve the first legal response and check eligibility again. Illegal attempts cost nothing. Discard a legal play immediately. Committed costs stand if interrupted. No card invents training, reverses a fact or grants a second primary action.
+#Keep the decks moving
+Apply the World bonus once per matching roll. A successful, meaningful listed action earns its lead one Agency draw after settlement. Repeating a solved task earns nothing. Draw then discard to three. Assist from your own hand. No passing cards midsection.
+%
+GM ONLY    /    03
+The river door
+#Setup and entry
+Allow 90–120 minutes. Choose three to six different sheets. Set out separate shuffled decks, pencils and one die per player. Give everyone page 1 and share page 2. Give the researcher only the upper slip on page 6. Sketch STREET to OFFICE to LOADING FLOOR to QUAY. The street also leads around the building to the quay. Mark the drive and door on the floor.
+Begin with the sister's account on page 1. Ask what the group promised her. Only the GM knows that the loading door overlays a second version of the floor. The worker, Tomas, is alive there. A hot drive belt will ignite packing waste unless stopped. The courier has come for evidence of false consignments and knows nothing about the overlap.
+#Outside • about 15 minutes
+Give each clue on a plausible inquiry. The ledger in the office lists the same shell company under three addresses. Its carbon copy is in the dispatch box on the quay. A witness heard Tomas answer a whistle twice. His sister can reproduce it. Chalk on the lintel matches a second set of marks visible in the river reflection. A scrape at the sill shows where the moving guide once sat.
+A hurried witness needs assurance that her job is safe. Trust 18 gets a personal introduction, strong success also gets the office key. On failure she leaves for work. Her account remains available from the sister. The group may go straight to the quay.
+#Access • about 20 minutes
+The caretaker lives upstairs with his family. He will open up for a credible evacuation plan. Under suspicion, persuade at 18 or he goes upstairs to warn them, leaving the quay approach open. He knows the drive stop. The courier offers the side key for the ledger. Accept, copy it, bargain, expose him, tail him or avoid him. If left alone he takes the office ledger on his next action and then heads for the street. He never knows about a copy unless he sees it or hears a report.
+On the first approach to the floor, call attention to hot rubber, smoke and voices overhead. Begin the floor sequence. Leaving now preserves any evidence already secured.
+%
+GM ONLY    /    04
+Two answers to one whistle
+#On the floor • about 40 minutes
+At entry, announce the belt is slipping and the family is upstairs. At the end of the first exchange the waste catches unless the drive has stopped. Count ignition as burning exchange one. At the end of the second burning exchange the office route fills with smoke. After the third burning exchange the floor becomes untenable. Warn before each change. Retreat by the quay remains possible. Evacuated people stay safe. Containment ends escalation.
+Stopping a working drive with clear access and know-how is certain. Getting there past the echo is 18, failure costs position and time. Anyone can ask the caretaker. Evacuation 12 moves the family outside, failure splits them between office and stairs. Contain the fire at 18 with suitable means. A call from the street before ignition brings help next exchange. On a failed containment attempt retreat or suffer the announced burn. With no fire, use the echo's movement and the courier's choices, without a new artificial deadline.
+#Rescue without magic
+Sound the whistle. A hand appears at the reflected sill for one exchange each time. With a clear approach, use the dock line on the quay or reach from a secure position. Rescue 18 pulls Tomas through. A miss leaves him alive and the line slipping. Another actor can secure it or try again from a better angle. Securing the line first earns preparation. A strong rescue also moves the rescuer clear.
+#The hidden combination
+ The researcher's tracing alone reveals a second outline. Stopping the drive alone prevents ignition. Together, while the original guide is still seated at the scrape, the stationary outline holds the opening wide. Anyone in position can then lead Tomas out without rolling. Describe the two whistles becoming one as the drive slows. If the guide shifted, two separate outlines remain. Inspection reveals the gap. Refit it with safe access and tools or use the whistle route.
+Tracing under pressure is 25. Failure leaves a broken trace and draws the echo to the sill. A successful tracing still needs the actual conditions above. Once clear, removing the guide with the drive stopped severs the local overlap. Warn that doing this early cuts off rescue here. Record Tomas as stranded if still inside. Never secretly move him back.
+%
+GM ONLY    /    05
+Opposition and aftermath
+#Who can interfere?
+Courier • +3 pursuit or seizure, 2 Resolve, no cards. Wants the ledger and an exit. He bargains before fighting and surrenders when cornered without the book. Against a PC's grab use 18 for the awkward position. If he has a distinct free hand to slam the hatch, declare that counter before rolling. Conversely, on his action to flee across the wet quay at 18, a PC holding the gate rope can counter his paid roll. A spent hand, remote observer or already counted resistance cannot counter.
+Echo • no cards, Resolve or inference. It repeats the last loading motion across the sill once each exchange. Telegraph it with rattling chains. Evade or divert at 18 or be pushed back. It cannot cross the floor's edge. Waiting for the return stroke creates preparation. Closing the overlap ends the motion.
+#Resolve the stakes once
+A fight can disarm, drive back or injure according to declared means. Withdrawal is certain on a clear route or 18 if pursued, with lost ground on failure. Before rolling agree on a plausible extra benefit for beating target by 5 and a worse risk for missing by 5. Otherwise grant the goal or apply the ordinary stake. No separate damage roll. A distraction such as smoke costs 2 once while present. In the Zone ignores it.
+Minor scrapes have no lasting effect. A serious burn prevents gripping unaided. A grievous crush may remove use of an arm. Track critical danger and incapacity separately. One feasible treatment at 18 under pressure arrests an identified danger or starts recovery. Failure leaves the danger and costs time. Certain care needs no roll. Record untreated, recovering or recovered as events warrant.
+#Private World draws
+Declare purpose before revealing. Draw Resonance once for a materially distinct exposed anchor operation, even on failure. For this trial the observer can detect a change only through a live overlap. It cannot infer identities or cross through it. Record only supported effects. Discard privately, leaving Encounter active. Replace Encounter next exchange. Refill empty decks from their own discards alone. If unavailable or incompatible, skip without redraw.
+%
+CUT APART    /    06
+Researcher's field note
+#Give only this part to the practiced researcher
+“Hang the plumb line at the old guide. Follow the two uprights in chalk, then join their upper ends. Don't correct the angle by eye. If a second outline appears, ask somebody else to watch the machinery. I could never watch both.”
+This is a practiced procedure for revealing an overlapping threshold at a matching loading frame. It requires the frame, correct marks, chalk, line and access. A copied note alone gives no training. Tell the GM what you hope to observe. You may abandon the attempt before touching the frame. Repeating the same operation may draw attention and offers no guarantee of a stronger effect.
+#CUT   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·   ·
+#GM record • one narrative section
+End when the group has dealt with the emergency, withdrawn for good or declined the case. If play pauses, keep the active World card, hands, order, positions, fire state and pending commitments intact.
+Tomas _______________________     Family ______________________
+Fire and routes _______________________________________________
+Ledger and copies ____________________________________________
+Guide and overlap ____________________________________________
+Courier and caretaker _________________________________________
+Observed change / channel / unknowns __________________________
+Injury, lost gear, obligations ___________________________________
+#Debrief • about 10 minutes
+Ask each person what changed, what it cost and what they would do next. Award one Resolve to a character who learned something consequential through risk, sacrifice or discovery, including a costly failure. Otherwise award zero. No extra award for an aspiration. Record balances in writing beyond the starting boxes. Permit voluntary one-for-one trades. Bank all Resolve. Purchases are deferred.
+If a lasting change exists, optionally draw one Legacy. Apply only a supported development, such as the family warning other workers. Preserve genuine losses and successes. Write the next lead below.
+_____________________________________________________________

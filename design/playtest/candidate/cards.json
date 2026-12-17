@@ -1,0 +1,722 @@
+[
+ {
+  "id": "W01",
+  "deck": "World",
+  "name": "They Have Noticed",
+  "fields": [
+   "Encounter",
+   "+3 detect observers",
+   "Reward",
+   "Discover, Deceive",
+   "Resonance",
+   "intelligence notices",
+   "Legacy",
+   "renewed interest"
+  ]
+ },
+ {
+  "id": "W02",
+  "deck": "World",
+  "name": "Fortune Smiles",
+  "fields": [
+   "Encounter",
+   "+3 exploit opportunity",
+   "Reward",
+   "Exploit, Support",
+   "Resonance",
+   "unexpected boon",
+   "Legacy",
+   "accomplishment bears fruit"
+  ]
+ },
+ {
+  "id": "W03",
+  "deck": "World",
+  "name": "Unfinished Business",
+  "fields": [
+   "Encounter",
+   "+3 address threat",
+   "Reward",
+   "Recover, Discover",
+   "Resonance",
+   "connection persists",
+   "Legacy",
+   "old matter returns"
+  ]
+ },
+ {
+  "id": "W04",
+  "deck": "World",
+  "name": "Common Ground",
+  "fields": [
+   "Encounter",
+   "+3 find shared interest",
+   "Reward",
+   "Support, Pressure",
+   "Resonance",
+   "shared interest recognized",
+   "Legacy",
+   "cooperation develops"
+  ]
+ },
+ {
+  "id": "W05",
+  "deck": "World",
+  "name": "A Fragile Balance",
+  "fields": [
+   "Encounter",
+   "+3 maintain protection",
+   "Reward",
+   "Protect, Manipulate",
+   "Resonance",
+   "condition unstable",
+   "Legacy",
+   "arrangement under pressure"
+  ]
+ },
+ {
+  "id": "W06",
+  "deck": "World",
+  "name": "The Missing Piece",
+  "fields": [
+   "Encounter",
+   "+3 investigate uncertainty",
+   "Reward",
+   "Discover, Exploit",
+   "Resonance",
+   "insight",
+   "Legacy",
+   "independent discovery"
+  ]
+ },
+ {
+  "id": "W07",
+  "deck": "World",
+  "name": "A Debt Remembered",
+  "fields": [
+   "Encounter",
+   "+3 invoke obligation",
+   "Reward",
+   "Pressure, Support",
+   "Resonance",
+   "entity recognizes debt",
+   "Legacy",
+   "promise honored"
+  ]
+ },
+ {
+  "id": "W08",
+  "deck": "World",
+  "name": "The Quiet Before",
+  "fields": [
+   "Encounter",
+   "+3 prepare",
+   "Reward",
+   "Recover, Discover",
+   "Resonance",
+   "no additional detection",
+   "Legacy",
+   "stability develops"
+  ]
+ },
+ {
+  "id": "W09",
+  "deck": "World",
+  "name": "Paths Cross",
+  "fields": [
+   "Encounter",
+   "+3 coordinate",
+   "Reward",
+   "Maneuver, Support",
+   "Resonance",
+   "phenomena intersect",
+   "Legacy",
+   "stories converge"
+  ]
+ },
+ {
+  "id": "W10",
+  "deck": "World",
+  "name": "Against the Current",
+  "fields": [
+   "Encounter",
+   "+3 resist pressure",
+   "Reward",
+   "Protect, Pressure",
+   "Resonance",
+   "resistance",
+   "Legacy",
+   "institution resists change"
+  ]
+ },
+ {
+  "id": "W11",
+  "deck": "World",
+  "name": "A Better World",
+  "fields": [
+   "Encounter",
+   "+3 protect others",
+   "Reward",
+   "Protect, Support",
+   "Resonance",
+   "beneficial secondary effect",
+   "Legacy",
+   "community prospers"
+  ]
+ },
+ {
+  "id": "W12",
+  "deck": "World",
+  "name": "Misunderstood",
+  "fields": [
+   "Encounter",
+   "+3 exploit mistaken belief",
+   "Reward",
+   "Deceive, Exploit",
+   "Resonance",
+   "activity misinterpreted",
+   "Legacy",
+   "inaccurate reputation spreads"
+  ]
+ },
+ {
+  "id": "W13",
+  "deck": "World",
+  "name": "The Unseen Hand",
+  "fields": [
+   "Encounter",
+   "+3 detect interference",
+   "Reward",
+   "Discover, Manipulate",
+   "Resonance",
+   "entity intervenes",
+   "Legacy",
+   "independent actor influences events"
+  ]
+ },
+ {
+  "id": "W14",
+  "deck": "World",
+  "name": "Familiar Ground",
+  "fields": [
+   "Encounter",
+   "+3 use environmental knowledge",
+   "Reward",
+   "Maneuver, Discover",
+   "Resonance",
+   "signature recognized",
+   "Legacy",
+   "relationship returns"
+  ]
+ },
+ {
+  "id": "W15",
+  "deck": "World",
+  "name": "New Horizons",
+  "fields": [
+   "Encounter",
+   "+3 alternative approach",
+   "Reward",
+   "Discover, Maneuver",
+   "Resonance",
+   "possibility appears",
+   "Legacy",
+   "research opens opportunities"
+  ]
+ },
+ {
+  "id": "W16",
+  "deck": "World",
+  "name": "Let Sleeping Things Lie",
+  "fields": [
+   "Encounter",
+   "+3 avoid confrontation",
+   "Reward",
+   "Deceive, Recover",
+   "Resonance",
+   "dormant entity undisturbed",
+   "Legacy",
+   "conflict fades"
+  ]
+ },
+ {
+  "id": "W17",
+  "deck": "World",
+  "name": "Broken Rhythm",
+  "fields": [
+   "Encounter",
+   "+3 interrupt",
+   "Reward",
+   "Pressure, Maneuver",
+   "Resonance",
+   "operation disrupted",
+   "Legacy",
+   "pattern changes"
+  ]
+ },
+ {
+  "id": "W18",
+  "deck": "World",
+  "name": "A Dangerous Gamble",
+  "fields": [
+   "Encounter",
+   "+5 accept greater consequence before roll",
+   "Reward",
+   "Exploit, Manipulate",
+   "Resonance",
+   "dependency revealed",
+   "Legacy",
+   "earlier risk significant"
+  ]
+ },
+ {
+  "id": "W19",
+  "deck": "World",
+  "name": "Stand Together",
+  "fields": [
+   "Encounter",
+   "+3 meaningful assistance",
+   "Reward",
+   "Support, Protect",
+   "Resonance",
+   "compatible effects reinforce",
+   "Legacy",
+   "alliance strengthens"
+  ]
+ },
+ {
+  "id": "W20",
+  "deck": "World",
+  "name": "The Opening",
+  "fields": [
+   "Encounter",
+   "+3 exploit vulnerability",
+   "Reward",
+   "Assault, Exploit",
+   "Resonance",
+   "barrier accessible",
+   "Legacy",
+   "new route"
+  ]
+ },
+ {
+  "id": "W21",
+  "deck": "World",
+  "name": "Word Travels",
+  "fields": [
+   "Encounter",
+   "+3 gather information",
+   "Reward",
+   "Discover, Pressure",
+   "Resonance",
+   "account reaches observer",
+   "Legacy",
+   "reputation spreads"
+  ]
+ },
+ {
+  "id": "W22",
+  "deck": "World",
+  "name": "A Moment Beyond",
+  "fields": [
+   "Encounter",
+   "+3 interpret unusual evidence",
+   "Reward",
+   "Discover, Manipulate",
+   "Resonance",
+   "extraordinary perception",
+   "Legacy",
+   "understanding develops"
+  ]
+ },
+ {
+  "id": "W23",
+  "deck": "World",
+  "name": "Tables Turn",
+  "fields": [
+   "Encounter",
+   "+3 reposition",
+   "Reward",
+   "Maneuver, Assault",
+   "Resonance",
+   "influence reverses",
+   "Legacy",
+   "balance changes"
+  ]
+ },
+ {
+  "id": "W24",
+  "deck": "World",
+  "name": "Life Goes On",
+  "fields": [
+   "Encounter",
+   "+3 disengage/recover",
+   "Reward",
+   "Recover, Maneuver",
+   "Resonance",
+   "no additional development",
+   "Legacy",
+   "independent world advances"
+  ]
+ },
+ {
+  "id": "A01",
+  "deck": "Agency",
+  "name": "Against the Odds",
+  "fields": [
+   "Performance",
+   "+5 after failed total before consequence",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A02",
+  "deck": "Agency",
+  "name": "Second Chance",
+  "fields": [
+   "Performance",
+   "reroll initial die before extension/Resolve, keep new",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A03",
+  "deck": "Agency",
+  "name": "Make It Count",
+  "fields": [
+   "Performance",
+   "+7 before roll exploiting known weakness",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A04",
+  "deck": "Agency",
+  "name": "In the Zone",
+  "fields": [
+   "Performance",
+   "ignore one distraction penalty before roll",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A05",
+  "deck": "Agency",
+  "name": "One Last Effort",
+  "fields": [
+   "Performance",
+   "+3 after paid extension before consequence",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A06",
+  "deck": "Agency",
+  "name": "Trust Your Instincts",
+  "fields": [
+   "Performance",
+   "before choosing, ask which of two feasible approaches seems less risky from character knowledge",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A07",
+  "deck": "Agency",
+  "name": "Not Today",
+  "fields": [
+   "Protection",
+   "before consequence reduce one severity, plausible means",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A08",
+  "deck": "Agency",
+  "name": "Close Call",
+  "fields": [
+   "Protection",
+   "avoid incidental injury after failed maneuver, objective still fails",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A09",
+  "deck": "Agency",
+  "name": "Take Cover",
+  "fields": [
+   "Protection",
+   "before threat resolves reach accessible nearby cover",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A10",
+  "deck": "Agency",
+  "name": "Stand Your Ground",
+  "fields": [
+   "Protection",
+   "before forced movement resolves resist if feasible",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A11",
+  "deck": "Agency",
+  "name": "I've Got You",
+  "fields": [
+   "Protection",
+   "before ally resolution intervene feasibly",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A12",
+  "deck": "Agency",
+  "name": "Take the Hit",
+  "fields": [
+   "Protection",
+   "before consequence redirect to self if feasible",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A13",
+  "deck": "Agency",
+  "name": "Perfect Timing",
+  "fields": [
+   "Opportunity",
+   "before opening closes act on it",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A14",
+  "deck": "Agency",
+  "name": "A Way Out",
+  "fields": [
+   "Opportunity",
+   "identify plausible exit",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A15",
+  "deck": "Agency",
+  "name": "Keep Moving",
+  "fields": [
+   "Opportunity",
+   "before action combine compatible movement",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A16",
+  "deck": "Agency",
+  "name": "Turn the Tables",
+  "fields": [
+   "Opportunity",
+   "before action use existing feature to reverse position disadvantage",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A17",
+  "deck": "Agency",
+  "name": "Distraction",
+  "fields": [
+   "Opportunity",
+   "before ally action exploit plausible distraction",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A18",
+  "deck": "Agency",
+  "name": "Out of Reach",
+  "fields": [
+   "Opportunity",
+   "before threat resolves disengage if feasible",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A19",
+  "deck": "Agency",
+  "name": "An Old Favor",
+  "fields": [
+   "Narrative",
+   "establish plausible minor prior relationship, no guaranteed aid",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A20",
+  "deck": "Agency",
+  "name": "Just What I Needed",
+  "fields": [
+   "Narrative",
+   "establish ordinary plausible possession",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A21",
+  "deck": "Agency",
+  "name": "Familiar Ground",
+  "fields": [
+   "Narrative",
+   "establish prior ordinary visit",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A22",
+  "deck": "Agency",
+  "name": "A Face in the Crowd",
+  "fields": [
+   "Narrative",
+   "blend into existing crowd",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A23",
+  "deck": "Agency",
+  "name": "Word Gets Around",
+  "fields": [
+   "Narrative",
+   "identify plausible rumor channel",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A24",
+  "deck": "Agency",
+  "name": "A Debt Remembered",
+  "fields": [
+   "Narrative",
+   "invoke established obligation, no forced response",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A25",
+  "deck": "Agency",
+  "name": "A Moment of Clarity",
+  "fields": [
+   "Knowledge",
+   "recognize overlooked connection",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A26",
+  "deck": "Agency",
+  "name": "Something Isn't Right",
+  "fields": [
+   "Knowledge",
+   "ask for observable inconsistency or none",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A27",
+  "deck": "Agency",
+  "name": "I've Seen This Before",
+  "fields": [
+   "Knowledge",
+   "recall relevant compatible experience",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A28",
+  "deck": "Agency",
+  "name": "Read the Room",
+  "fields": [
+   "Knowledge",
+   "identify observable tension, no mind reading",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A29",
+  "deck": "Agency",
+  "name": "The Missing Piece",
+  "fields": [
+   "Knowledge",
+   "identify needed information category",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A30",
+  "deck": "Agency",
+  "name": "Know Your Enemy",
+  "fields": [
+   "Knowledge",
+   "infer discoverable limitation from evidence",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A31",
+  "deck": "Agency",
+  "name": "Better Together",
+  "fields": [
+   "Cooperation",
+   "+5 before ally's feasible assisted roll",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A32",
+  "deck": "Agency",
+  "name": "On My Signal",
+  "fields": [
+   "Cooperation",
+   "coordinate compatible intentions before resolution",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A33",
+  "deck": "Agency",
+  "name": "Cover Me",
+  "fields": [
+   "Cooperation",
+   "protect ally from plausible interruption",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A34",
+  "deck": "Agency",
+  "name": "Keep It Together",
+  "fields": [
+   "Cooperation",
+   "reduce unresolved panic consequence",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A35",
+  "deck": "Agency",
+  "name": "Make Do",
+  "fields": [
+   "Cooperation",
+   "substitute nonessential tool before action",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ },
+ {
+  "id": "A36",
+  "deck": "Agency",
+  "name": "Buy Us Time",
+  "fields": [
+   "Cooperation",
+   "delay unresolved threat for feasible intervention",
+   "One Agency play per actor per primary action, including interventions."
+  ]
+ }
+]

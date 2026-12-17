@@ -1,0 +1,47 @@
+10 deterministic checks passed
+12 independent oracle values matched
+{
+  cap: 1,
+  start: 3,
+  success: [ 0.9475, 0.85, 0.7087500000000001 ],
+  empty: 0.3045
+}
+{
+  cap: 1,
+  start: 5,
+  success: [ 0.9475, 0.85, 0.7087500000000001 ],
+  empty: 0
+}
+{
+  cap: 2,
+  start: 3,
+  success: [ 1, 0.992125, 0.8040507812500001 ],
+  empty: 0.5040221874999999
+}
+{
+  cap: 2,
+  start: 5,
+  success: [ 1, 1, 0.9977064062500001 ],
+  empty: 0.03803812500000001
+}
+400 seeded inventory rounds passed, sizes 3 through 6, forced draw stress only
+42 party subsets have a possible roll on the common rescue route
+Reciprocal counter costs passed with supplied eligibility
+concentrated north loss {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"A1","attemptedAt":0,"connected":false,"untriedViable":[],"spent":3,"remaining":0}
+concentrated grid loss {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"A1","attemptedAt":0,"connected":false,"untriedViable":[],"spent":3,"remaining":0}
+concentrated wrong southern forecast {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"A1","attemptedAt":0,"connected":true,"untriedViable":["A2"],"spent":3,"remaining":0}
+diverse north loss {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"B1","attemptedAt":0,"connected":true,"untriedViable":[],"spent":3,"remaining":0}
+diverse grid loss {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"B1","attemptedAt":0,"connected":false,"untriedViable":[],"spent":3,"remaining":0}
+diverse wrong southern forecast {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"B1","attemptedAt":0,"connected":false,"untriedViable":["A1"],"spent":3,"remaining":0}
+no observer {"destroyed":true,"evidence":"unknown","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+late report {"destroyed":true,"evidence":"unknown","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+last timely report {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"B1","attemptedAt":1,"connected":true,"untriedViable":["A1"],"spent":3,"remaining":0}
+no backup {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":[],"spent":0,"remaining":3}
+no activation funds {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":0}
+missing aligned {"destroyed":false,"evidence":"intact","investigate":false,"chosen":null,"attemptedAt":null,"connected":true,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+missing fragment {"destroyed":false,"evidence":"intact","investigate":false,"chosen":null,"attemptedAt":null,"connected":true,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+missing technique {"destroyed":false,"evidence":"intact","investigate":false,"chosen":null,"attemptedAt":null,"connected":true,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+study witnessed anomaly {"destroyed":true,"evidence":"novel loss","investigate":true,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+loss alone {"destroyed":true,"evidence":"loss","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+hidden composition {"destroyed":true,"evidence":"unknown","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+17 cases passed plus one hidden-state evidence comparison
