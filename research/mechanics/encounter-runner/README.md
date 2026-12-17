@@ -34,6 +34,10 @@ Pilot 02: follow-up diagnostic stress fixture, 36 cells of 500 matched seed hist
 
 [Card effect contract](CARD-README.md) supplies executable operations for all 36 Agency and 72 World applications; 809 assertion checks and 240 rejected transactions passed in separate deterministic fixtures. This does not change the historical runner's five implemented Agency effects. Integrate the new sidecar with actual common action lifecycle, scenario authority, seeded deck shuffles and full trace before rerunning encounters. See CARD-README.md for known limitations and detailed assignments.
 
+## Linked encounter pilot 03
+
+[Linked encounter pilot](LINKED-README.md) integrates actual card engine operations into three sections of three scenes. 1,800 trajectories/16,200 encounter opportunities executed, with 5,400 session resumes, provisional award/investment and persistent state. Nine Agency effects observed; no player counters in bulk. See linked protocol and full results; prior pilots unchanged. Broader card/creature integration and independent review remain open.
+
 ## Agent next steps, ordered
 
 1. SA-01/02 lock common candidate and independently verify exact d20/counter probabilities; compare with these code paths. Reconcile explicit temporary cap, target disclosure, timing, difficulty, consequence and optional counter rules. Add ordinary active-defense D only once defined.
