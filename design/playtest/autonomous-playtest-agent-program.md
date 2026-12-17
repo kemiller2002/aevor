@@ -38,6 +38,10 @@ Load [antagonist intelligence](requirements/antagonist-intelligence.md) and the 
 
 At kickoff read [encounter-runner research pilot](../../research/mechanics/encounter-runner/README.md) and both protocols. Reuse rather than rewrite the executed bounded d20 scene and reciprocal stress fixtures after independently verifying candidate authority, Node reproduction and exact oracle. 12,000 scene histories and 18,000 contested action-pair histories are historical synthetic evidence, not gate acceptance. Initial scene saturated; stress exposed order/pool effects and frequent unresolved objectives in repeated-cancel variant. SA-02/12 verify resolver and ordinary active-defense comparison, SA-04 complete scoped card effects, SA-05/08/10/14 connect generated creatures and projected behavior in harder actual scenarios, SA-13 own complete event traces, state resume, negative fixtures and regression. Preserve original results; protocol changes need new versions. No claim of full card/creature integration, human validation or approval. Prioritize coherent G1 slice and physical materials over large uninformative parameter sweeps.
 
+## Card effect contract implementation handoff (2026-12-17)
+
+Load [card effect contract 0.2](../../research/mechanics/encounter-runner/CARD-README.md) and its executable tests. Reuse all 36 Agency and 72 World operation contracts after independent review; 809 checks/240 rejected transactions are actual deterministic sidecar evidence, not full scene integration. SA-04/02 coordinate common action lifecycle and typed effects; SA-05/07/10 establish actual causal eligibility; SA-13 verifies source, timing, projections, conservation, replay, finality and integration; SA-14 tests exploits; SA-11 derives physical references. Use authoritative scenario conditions and actual bounded effects, not untrusted caller claims. Replace diagnostic deck recycling with seeded shuffle. Complete narrow integrated slice first, then broader card coverage; preserve historical results. No new approval or human validation.
+
 ## Subagent assignments
 
 | Agent | Scope | Mandatory output |
