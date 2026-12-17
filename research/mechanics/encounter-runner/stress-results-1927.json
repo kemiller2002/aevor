@@ -1,0 +1,1304 @@
+{
+  "histories": 18000,
+  "nPerCell": 500,
+  "cells": [
+    {
+      "variant": "A",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 18,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 477,
+        "npcWin": 23,
+        "neither": 0,
+        "pcPaid": 315,
+        "npcPaid": 19,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 857,
+        "actions": 523,
+        "pcRemaining": 185,
+        "npcRemaining": 1481
+      },
+      "means": {
+        "pcWin": 0.954,
+        "npcWin": 0.046,
+        "neither": 0,
+        "pcPaid": 0.63,
+        "npcPaid": 0.038,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1.714,
+        "actions": 1.046,
+        "pcRemaining": 0.37,
+        "npcRemaining": 2.962
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 18,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 0,
+        "npcWin": 500,
+        "neither": 0,
+        "pcPaid": 0,
+        "npcPaid": 415,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 915,
+        "actions": 500,
+        "pcRemaining": 500,
+        "npcRemaining": 1085
+      },
+      "means": {
+        "pcWin": 0,
+        "npcWin": 1,
+        "neither": 0,
+        "pcPaid": 0,
+        "npcPaid": 0.83,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1.83,
+        "actions": 1,
+        "pcRemaining": 1,
+        "npcRemaining": 2.17
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 25,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 342,
+        "npcWin": 157,
+        "neither": 1,
+        "pcPaid": 373,
+        "npcPaid": 160,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1379,
+        "actions": 658,
+        "pcRemaining": 127,
+        "npcRemaining": 1340
+      },
+      "means": {
+        "pcWin": 0.684,
+        "npcWin": 0.314,
+        "neither": 0.002,
+        "pcPaid": 0.746,
+        "npcPaid": 0.32,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 2.758,
+        "actions": 1.316,
+        "pcRemaining": 0.254,
+        "npcRemaining": 2.68
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 25,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 10,
+        "npcWin": 489,
+        "neither": 1,
+        "pcPaid": 9,
+        "npcPaid": 556,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1257,
+        "actions": 511,
+        "pcRemaining": 491,
+        "npcRemaining": 944
+      },
+      "means": {
+        "pcWin": 0.02,
+        "npcWin": 0.978,
+        "neither": 0.002,
+        "pcPaid": 0.018,
+        "npcPaid": 1.112,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 2.514,
+        "actions": 1.022,
+        "pcRemaining": 0.982,
+        "npcRemaining": 1.888
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 18,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 500,
+        "npcWin": 0,
+        "neither": 0,
+        "pcPaid": 338,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 838,
+        "actions": 500,
+        "pcRemaining": 662,
+        "npcRemaining": 1000
+      },
+      "means": {
+        "pcWin": 1,
+        "npcWin": 0,
+        "neither": 0,
+        "pcPaid": 0.676,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1.676,
+        "actions": 1,
+        "pcRemaining": 1.324,
+        "npcRemaining": 2
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 18,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 0,
+        "npcWin": 500,
+        "neither": 0,
+        "pcPaid": 0,
+        "npcPaid": 415,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 915,
+        "actions": 500,
+        "pcRemaining": 1000,
+        "npcRemaining": 585
+      },
+      "means": {
+        "pcWin": 0,
+        "npcWin": 1,
+        "neither": 0,
+        "pcPaid": 0,
+        "npcPaid": 0.83,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1.83,
+        "actions": 1,
+        "pcRemaining": 2,
+        "npcRemaining": 1.17
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 25,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 500,
+        "npcWin": 0,
+        "neither": 0,
+        "pcPaid": 531,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1155,
+        "actions": 500,
+        "pcRemaining": 469,
+        "npcRemaining": 1000
+      },
+      "means": {
+        "pcWin": 1,
+        "npcWin": 0,
+        "neither": 0,
+        "pcPaid": 1.062,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 2.31,
+        "actions": 1,
+        "pcRemaining": 0.938,
+        "npcRemaining": 2
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 25,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 11,
+        "npcWin": 489,
+        "neither": 0,
+        "pcPaid": 10,
+        "npcPaid": 556,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1258,
+        "actions": 511,
+        "pcRemaining": 990,
+        "npcRemaining": 444
+      },
+      "means": {
+        "pcWin": 0.022,
+        "npcWin": 0.978,
+        "neither": 0,
+        "pcPaid": 0.02,
+        "npcPaid": 1.112,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 2.516,
+        "actions": 1.022,
+        "pcRemaining": 1.98,
+        "npcRemaining": 0.888
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 18,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 500,
+        "npcWin": 0,
+        "neither": 0,
+        "pcPaid": 338,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 838,
+        "actions": 500,
+        "pcRemaining": 1162,
+        "npcRemaining": 500
+      },
+      "means": {
+        "pcWin": 1,
+        "npcWin": 0,
+        "neither": 0,
+        "pcPaid": 0.676,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1.676,
+        "actions": 1,
+        "pcRemaining": 2.324,
+        "npcRemaining": 1
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 18,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 67,
+        "npcWin": 433,
+        "neither": 0,
+        "pcPaid": 41,
+        "npcPaid": 348,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 956,
+        "actions": 567,
+        "pcRemaining": 1459,
+        "npcRemaining": 152
+      },
+      "means": {
+        "pcWin": 0.134,
+        "npcWin": 0.866,
+        "neither": 0,
+        "pcPaid": 0.082,
+        "npcPaid": 0.696,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1.912,
+        "actions": 1.134,
+        "pcRemaining": 2.918,
+        "npcRemaining": 0.304
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 25,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 500,
+        "npcWin": 0,
+        "neither": 0,
+        "pcPaid": 531,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1155,
+        "actions": 500,
+        "pcRemaining": 969,
+        "npcRemaining": 500
+      },
+      "means": {
+        "pcWin": 1,
+        "npcWin": 0,
+        "neither": 0,
+        "pcPaid": 1.062,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 2.31,
+        "actions": 1,
+        "pcRemaining": 1.938,
+        "npcRemaining": 1
+      }
+    },
+    {
+      "variant": "A",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 25,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 187,
+        "npcWin": 313,
+        "neither": 0,
+        "pcPaid": 181,
+        "npcPaid": 369,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 1468,
+        "actions": 687,
+        "pcRemaining": 1319,
+        "npcRemaining": 131
+      },
+      "means": {
+        "pcWin": 0.374,
+        "npcWin": 0.626,
+        "neither": 0,
+        "pcPaid": 0.362,
+        "npcPaid": 0.738,
+        "pcCounter": 0,
+        "npcCounter": 0,
+        "rolls": 2.936,
+        "actions": 1.374,
+        "pcRemaining": 2.638,
+        "npcRemaining": 0.262
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 18,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 185,
+        "npcWin": 315,
+        "neither": 0,
+        "pcPaid": 315,
+        "npcPaid": 250,
+        "pcCounter": 0,
+        "npcCounter": 315,
+        "rolls": 1065,
+        "actions": 815,
+        "pcRemaining": 185,
+        "npcRemaining": 935
+      },
+      "means": {
+        "pcWin": 0.37,
+        "npcWin": 0.63,
+        "neither": 0,
+        "pcPaid": 0.63,
+        "npcPaid": 0.5,
+        "pcCounter": 0,
+        "npcCounter": 0.63,
+        "rolls": 2.13,
+        "actions": 1.63,
+        "pcRemaining": 0.37,
+        "npcRemaining": 1.87
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 18,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 25,
+        "npcWin": 438,
+        "neither": 37,
+        "pcPaid": 0,
+        "npcPaid": 696,
+        "pcCounter": 348,
+        "npcCounter": 0,
+        "rolls": 910,
+        "actions": 562,
+        "pcRemaining": 152,
+        "npcRemaining": 804
+      },
+      "means": {
+        "pcWin": 0.05,
+        "npcWin": 0.876,
+        "neither": 0.074,
+        "pcPaid": 0,
+        "npcPaid": 1.392,
+        "pcCounter": 0.696,
+        "npcCounter": 0,
+        "rolls": 1.82,
+        "actions": 1.124,
+        "pcRemaining": 0.304,
+        "npcRemaining": 1.608
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 25,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 127,
+        "npcWin": 364,
+        "neither": 9,
+        "pcPaid": 373,
+        "npcPaid": 398,
+        "pcCounter": 0,
+        "npcCounter": 373,
+        "rolls": 1516,
+        "actions": 873,
+        "pcRemaining": 127,
+        "npcRemaining": 729
+      },
+      "means": {
+        "pcWin": 0.254,
+        "npcWin": 0.728,
+        "neither": 0.018,
+        "pcPaid": 0.746,
+        "npcPaid": 0.796,
+        "pcCounter": 0,
+        "npcCounter": 0.746,
+        "rolls": 3.032,
+        "actions": 1.746,
+        "pcRemaining": 0.254,
+        "npcRemaining": 1.458
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 25,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 51,
+        "npcWin": 327,
+        "neither": 122,
+        "pcPaid": 0,
+        "npcPaid": 738,
+        "pcCounter": 369,
+        "npcCounter": 0,
+        "rolls": 1270,
+        "actions": 673,
+        "pcRemaining": 131,
+        "npcRemaining": 762
+      },
+      "means": {
+        "pcWin": 0.102,
+        "npcWin": 0.654,
+        "neither": 0.244,
+        "pcPaid": 0,
+        "npcPaid": 1.476,
+        "pcCounter": 0.738,
+        "npcCounter": 0,
+        "rolls": 2.54,
+        "actions": 1.346,
+        "pcRemaining": 0.262,
+        "npcRemaining": 1.524
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 18,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 476,
+        "npcWin": 19,
+        "neither": 5,
+        "pcPaid": 630,
+        "npcPaid": 19,
+        "pcCounter": 0,
+        "npcCounter": 315,
+        "rolls": 858,
+        "actions": 524,
+        "pcRemaining": 370,
+        "npcRemaining": 666
+      },
+      "means": {
+        "pcWin": 0.952,
+        "npcWin": 0.038,
+        "neither": 0.01,
+        "pcPaid": 1.26,
+        "npcPaid": 0.038,
+        "pcCounter": 0,
+        "npcCounter": 0.63,
+        "rolls": 1.716,
+        "actions": 1.048,
+        "pcRemaining": 0.74,
+        "npcRemaining": 1.332
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 18,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 60,
+        "npcWin": 438,
+        "neither": 2,
+        "pcPaid": 37,
+        "npcPaid": 696,
+        "pcCounter": 348,
+        "npcCounter": 0,
+        "rolls": 947,
+        "actions": 562,
+        "pcRemaining": 615,
+        "npcRemaining": 304
+      },
+      "means": {
+        "pcWin": 0.12,
+        "npcWin": 0.876,
+        "neither": 0.004,
+        "pcPaid": 0.074,
+        "npcPaid": 1.392,
+        "pcCounter": 0.696,
+        "npcCounter": 0,
+        "rolls": 1.894,
+        "actions": 1.124,
+        "pcRemaining": 1.23,
+        "npcRemaining": 0.608
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 25,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 345,
+        "npcWin": 96,
+        "neither": 59,
+        "pcPaid": 746,
+        "npcPaid": 109,
+        "pcCounter": 0,
+        "npcCounter": 373,
+        "rolls": 1313,
+        "actions": 655,
+        "pcRemaining": 254,
+        "npcRemaining": 518
+      },
+      "means": {
+        "pcWin": 0.69,
+        "npcWin": 0.192,
+        "neither": 0.118,
+        "pcPaid": 1.492,
+        "npcPaid": 0.218,
+        "pcCounter": 0,
+        "npcCounter": 0.746,
+        "rolls": 2.626,
+        "actions": 1.31,
+        "pcRemaining": 0.508,
+        "npcRemaining": 1.036
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 25,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 129,
+        "npcWin": 327,
+        "neither": 44,
+        "pcPaid": 122,
+        "npcPaid": 738,
+        "pcCounter": 369,
+        "npcCounter": 0,
+        "rolls": 1400,
+        "actions": 673,
+        "pcRemaining": 509,
+        "npcRemaining": 262
+      },
+      "means": {
+        "pcWin": 0.258,
+        "npcWin": 0.654,
+        "neither": 0.088,
+        "pcPaid": 0.244,
+        "npcPaid": 1.476,
+        "pcCounter": 0.738,
+        "npcCounter": 0,
+        "rolls": 2.8,
+        "actions": 1.346,
+        "pcRemaining": 1.018,
+        "npcRemaining": 0.524
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 18,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 476,
+        "npcWin": 5,
+        "neither": 19,
+        "pcPaid": 630,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 315,
+        "rolls": 839,
+        "actions": 524,
+        "pcRemaining": 870,
+        "npcRemaining": 185
+      },
+      "means": {
+        "pcWin": 0.952,
+        "npcWin": 0.01,
+        "neither": 0.038,
+        "pcPaid": 1.26,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0.63,
+        "rolls": 1.678,
+        "actions": 1.048,
+        "pcRemaining": 1.74,
+        "npcRemaining": 0.37
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 18,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 348,
+        "npcWin": 152,
+        "neither": 0,
+        "pcPaid": 228,
+        "npcPaid": 348,
+        "pcCounter": 348,
+        "npcCounter": 0,
+        "rolls": 1076,
+        "actions": 848,
+        "pcRemaining": 924,
+        "npcRemaining": 152
+      },
+      "means": {
+        "pcWin": 0.696,
+        "npcWin": 0.304,
+        "neither": 0,
+        "pcPaid": 0.456,
+        "npcPaid": 0.696,
+        "pcCounter": 0.696,
+        "npcCounter": 0,
+        "rolls": 2.152,
+        "actions": 1.696,
+        "pcRemaining": 1.848,
+        "npcRemaining": 0.304
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 25,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 345,
+        "npcWin": 46,
+        "neither": 109,
+        "pcPaid": 746,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 373,
+        "rolls": 1196,
+        "actions": 655,
+        "pcRemaining": 754,
+        "npcRemaining": 127
+      },
+      "means": {
+        "pcWin": 0.69,
+        "npcWin": 0.092,
+        "neither": 0.218,
+        "pcPaid": 1.492,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0.746,
+        "rolls": 2.392,
+        "actions": 1.31,
+        "pcRemaining": 1.508,
+        "npcRemaining": 0.254
+      }
+    },
+    {
+      "variant": "B",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 25,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 369,
+        "npcWin": 131,
+        "neither": 0,
+        "pcPaid": 377,
+        "npcPaid": 369,
+        "pcCounter": 369,
+        "npcCounter": 0,
+        "rolls": 1493,
+        "actions": 869,
+        "pcRemaining": 754,
+        "npcRemaining": 131
+      },
+      "means": {
+        "pcWin": 0.738,
+        "npcWin": 0.262,
+        "neither": 0,
+        "pcPaid": 0.754,
+        "npcPaid": 0.738,
+        "pcCounter": 0.738,
+        "npcCounter": 0,
+        "rolls": 2.986,
+        "actions": 1.738,
+        "pcRemaining": 1.508,
+        "npcRemaining": 0.262
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 18,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 185,
+        "npcWin": 315,
+        "neither": 0,
+        "pcPaid": 315,
+        "npcPaid": 250,
+        "pcCounter": 0,
+        "npcCounter": 315,
+        "rolls": 1065,
+        "actions": 815,
+        "pcRemaining": 185,
+        "npcRemaining": 935
+      },
+      "means": {
+        "pcWin": 0.37,
+        "npcWin": 0.63,
+        "neither": 0,
+        "pcPaid": 0.63,
+        "npcPaid": 0.5,
+        "pcCounter": 0,
+        "npcCounter": 0.63,
+        "rolls": 2.13,
+        "actions": 1.63,
+        "pcRemaining": 0.37,
+        "npcRemaining": 1.87
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 18,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 25,
+        "npcWin": 438,
+        "neither": 37,
+        "pcPaid": 0,
+        "npcPaid": 696,
+        "pcCounter": 348,
+        "npcCounter": 0,
+        "rolls": 910,
+        "actions": 562,
+        "pcRemaining": 152,
+        "npcRemaining": 804
+      },
+      "means": {
+        "pcWin": 0.05,
+        "npcWin": 0.876,
+        "neither": 0.074,
+        "pcPaid": 0,
+        "npcPaid": 1.392,
+        "pcCounter": 0.696,
+        "npcCounter": 0,
+        "rolls": 1.82,
+        "actions": 1.124,
+        "pcRemaining": 0.304,
+        "npcRemaining": 1.608
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 25,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 127,
+        "npcWin": 364,
+        "neither": 9,
+        "pcPaid": 373,
+        "npcPaid": 398,
+        "pcCounter": 0,
+        "npcCounter": 373,
+        "rolls": 1516,
+        "actions": 873,
+        "pcRemaining": 127,
+        "npcRemaining": 729
+      },
+      "means": {
+        "pcWin": 0.254,
+        "npcWin": 0.728,
+        "neither": 0.018,
+        "pcPaid": 0.746,
+        "npcPaid": 0.796,
+        "pcCounter": 0,
+        "npcCounter": 0.746,
+        "rolls": 3.032,
+        "actions": 1.746,
+        "pcRemaining": 0.254,
+        "npcRemaining": 1.458
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        1,
+        3
+      ],
+      "target": 25,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 51,
+        "npcWin": 327,
+        "neither": 122,
+        "pcPaid": 0,
+        "npcPaid": 738,
+        "pcCounter": 369,
+        "npcCounter": 0,
+        "rolls": 1270,
+        "actions": 673,
+        "pcRemaining": 131,
+        "npcRemaining": 762
+      },
+      "means": {
+        "pcWin": 0.102,
+        "npcWin": 0.654,
+        "neither": 0.244,
+        "pcPaid": 0,
+        "npcPaid": 1.476,
+        "pcCounter": 0.738,
+        "npcCounter": 0,
+        "rolls": 2.54,
+        "actions": 1.346,
+        "pcRemaining": 0.262,
+        "npcRemaining": 1.524
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 18,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 185,
+        "npcWin": 103,
+        "neither": 212,
+        "pcPaid": 630,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 630,
+        "rolls": 815,
+        "actions": 815,
+        "pcRemaining": 370,
+        "npcRemaining": 370
+      },
+      "means": {
+        "pcWin": 0.37,
+        "npcWin": 0.206,
+        "neither": 0.424,
+        "pcPaid": 1.26,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 1.26,
+        "rolls": 1.63,
+        "actions": 1.63,
+        "pcRemaining": 0.74,
+        "npcRemaining": 0.74
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 18,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 136,
+        "npcWin": 152,
+        "neither": 212,
+        "pcPaid": 0,
+        "npcPaid": 696,
+        "pcCounter": 696,
+        "npcCounter": 0,
+        "rolls": 848,
+        "actions": 848,
+        "pcRemaining": 304,
+        "npcRemaining": 304
+      },
+      "means": {
+        "pcWin": 0.272,
+        "npcWin": 0.304,
+        "neither": 0.424,
+        "pcPaid": 0,
+        "npcPaid": 1.392,
+        "pcCounter": 1.392,
+        "npcCounter": 0,
+        "rolls": 1.696,
+        "actions": 1.696,
+        "pcRemaining": 0.608,
+        "npcRemaining": 0.608
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 25,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 127,
+        "npcWin": 106,
+        "neither": 267,
+        "pcPaid": 746,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 746,
+        "rolls": 1100,
+        "actions": 873,
+        "pcRemaining": 254,
+        "npcRemaining": 254
+      },
+      "means": {
+        "pcWin": 0.254,
+        "npcWin": 0.212,
+        "neither": 0.534,
+        "pcPaid": 1.492,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 1.492,
+        "rolls": 2.2,
+        "actions": 1.746,
+        "pcRemaining": 0.508,
+        "npcRemaining": 0.508
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        2,
+        2
+      ],
+      "target": 25,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 102,
+        "npcWin": 131,
+        "neither": 267,
+        "pcPaid": 0,
+        "npcPaid": 738,
+        "pcCounter": 738,
+        "npcCounter": 0,
+        "rolls": 1104,
+        "actions": 869,
+        "pcRemaining": 262,
+        "npcRemaining": 262
+      },
+      "means": {
+        "pcWin": 0.204,
+        "npcWin": 0.262,
+        "neither": 0.534,
+        "pcPaid": 0,
+        "npcPaid": 1.476,
+        "pcCounter": 1.476,
+        "npcCounter": 0,
+        "rolls": 2.208,
+        "actions": 1.738,
+        "pcRemaining": 0.524,
+        "npcRemaining": 0.524
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 18,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 476,
+        "npcWin": 5,
+        "neither": 19,
+        "pcPaid": 630,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 315,
+        "rolls": 839,
+        "actions": 524,
+        "pcRemaining": 870,
+        "npcRemaining": 185
+      },
+      "means": {
+        "pcWin": 0.952,
+        "npcWin": 0.01,
+        "neither": 0.038,
+        "pcPaid": 1.26,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0.63,
+        "rolls": 1.678,
+        "actions": 1.048,
+        "pcRemaining": 1.74,
+        "npcRemaining": 0.37
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 18,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 348,
+        "npcWin": 152,
+        "neither": 0,
+        "pcPaid": 228,
+        "npcPaid": 348,
+        "pcCounter": 348,
+        "npcCounter": 0,
+        "rolls": 1076,
+        "actions": 848,
+        "pcRemaining": 924,
+        "npcRemaining": 152
+      },
+      "means": {
+        "pcWin": 0.696,
+        "npcWin": 0.304,
+        "neither": 0,
+        "pcPaid": 0.456,
+        "npcPaid": 0.696,
+        "pcCounter": 0.696,
+        "npcCounter": 0,
+        "rolls": 2.152,
+        "actions": 1.696,
+        "pcRemaining": 1.848,
+        "npcRemaining": 0.304
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 25,
+      "order": "PC-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 345,
+        "npcWin": 46,
+        "neither": 109,
+        "pcPaid": 746,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 373,
+        "rolls": 1196,
+        "actions": 655,
+        "pcRemaining": 754,
+        "npcRemaining": 127
+      },
+      "means": {
+        "pcWin": 0.69,
+        "npcWin": 0.092,
+        "neither": 0.218,
+        "pcPaid": 1.492,
+        "npcPaid": 0,
+        "pcCounter": 0,
+        "npcCounter": 0.746,
+        "rolls": 2.392,
+        "actions": 1.31,
+        "pcRemaining": 1.508,
+        "npcRemaining": 0.254
+      }
+    },
+    {
+      "variant": "C",
+      "budgets": [
+        3,
+        1
+      ],
+      "target": 25,
+      "order": "courier-first",
+      "n": 500,
+      "sums": {
+        "pcWin": 369,
+        "npcWin": 131,
+        "neither": 0,
+        "pcPaid": 377,
+        "npcPaid": 369,
+        "pcCounter": 369,
+        "npcCounter": 0,
+        "rolls": 1493,
+        "actions": 869,
+        "pcRemaining": 754,
+        "npcRemaining": 131
+      },
+      "means": {
+        "pcWin": 0.738,
+        "npcWin": 0.262,
+        "neither": 0,
+        "pcPaid": 0.754,
+        "npcPaid": 0.738,
+        "pcCounter": 0.738,
+        "npcCounter": 0,
+        "rolls": 2.986,
+        "actions": 1.738,
+        "pcRemaining": 1.508,
+        "npcRemaining": 0.262
+      }
+    }
+  ],
+  "execution": "V8 direct functions, copied unchanged resolver logic excluding comments; committed Node module imports runner resolver; Node reproduction pending",
+  "codeCommit": "c5161b3f0aade118206eb21d52625d10bc53256a"
+}
