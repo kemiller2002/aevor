@@ -1,0 +1,26 @@
+# Ancient intelligences: awareness of ignorance and adaptive preparedness
+
+2026-12-17. Owner-established characterization direction. Owner: “The ancient beings should know they don’t know everything. I think that’s what makes them powerful and dangerous. They aren’t foolish. They plan for failure and adapt.”
+
+Extends ancient-cognition-and-temporal-perspective.md, ancient-experimentation-and-patient-optionality.md, ancient-foreknowledge-and-epoch-preparation.md, ../cosmology/fundamental-epistemic-limits.md and ../cosmology/obsolescence-and-fallibility.md. This is a portrayal constraint, not a new numerical mechanic or uniform psychology.
+
+## Governing direction
+
+Formidable ancient intelligences recognize that their own knowledge is incomplete. Their sophistication includes preparing for the failure of their theories, observations, plans and supporting relationships, and adapting when evidence changes. They are not merely humans with greater attributes or longer lives; strategic patience is distinct from slowness. They can act rapidly when their actual mechanisms and access permit. Their danger derives partly from how they manage uncertainty, not simply from raw power. Awareness of ignorance is compatible with confidence in particular tested mechanisms, disagreement, mistakes, unfamiliar situations and differing nonhuman motivations. Do not portray every being as equally capable or give every one identical contingency strategies. Existing epistemic limits, finite resources, immutable laws, vulnerability and independent human agency stand.
+
+## Proposed authoring approach
+
+Separate established capabilities, current evidence and beliefs, acknowledged unknowns, commitments, alternatives, triggers, actual observation channels, capacity and cost. Plans may include deliberately diversified supporting relationships, limited experiments, reversible commitments, redundant evidence, dormant alternatives, withdrawal or cooperation. Independent alternatives may be more resilient than many copies sharing a common dependency. A failed operation may yield useful information only if the being can observe or acquire it and interpret it; no automatic learning of hidden causes. Adaptation requires actual time/conditions/resources where relevant. It may be unable to act, discover its mistake too late, choose an inappropriate response, or lose something permanently. No retrospective claim that every setback was anticipated or every player victory secretly part of a plan. Record actual losses as losses. An ancient being may be genuinely surprised by a human discovery and investigate, negotiate, avoid, or oppose it according to its own established nature. Neither curiosity nor hostility is universal.
+
+Fragmented knowledge and unexpected composition: independent human, institutional and nonhuman discoveries can complement one another under actual compatible conditions. A being may understand a mechanism but not a human technique, or possess a technique but misidentify its dependencies. Combination is not guaranteed; actual effects follow established causal relationships, not arbitrary improvisation. This is an original Aevor expression of the owner's stated interest in distributed knowledge and unexpected interactions (The Lost Room as conceptual reference, not copied mythology).
+
+## Examples (provisional, not canon)
+
+- A party destroys one locally accessible anchor. Its destruction is a real success. A separately established alternative may preserve another capability, but cannot reverse the completed event merely because the entity is ancient. If no alternative is viable, the loss stands.
+- A researcher demonstrates a combination the being has never encountered. If evidence reaches it, it may revise a hypothesis and seek information rather than immediately attack. If the channel is absent, it does not learn of the discovery.
+- Multiple prepared routes share a single overlooked condition; all fail together. The being may have knowingly accepted the risk or may learn of its error later. Preparedness does not confer immunity.
+- A dormant contingency becomes valuable when its actual trigger occurs. Its relevance must be established through prior causal facts, not invented retroactively to defeat players.
+
+## Delegated verification
+
+SA-08 owns ancient cognition and portrayal; SA-05 actor behavior, SA-07 actual magic, SA-06 information exchange, SA-10 scenario, SA-12/13 independent verification, SA-14 adversarial tests. Extend DPX-01 and antagonist intelligence BI-05/07 and IWX-01 where applicable, without introducing mandatory ratings or resources. Test matched finite-resource concentrated vs diversified strategies, correlated failure, wrong hypotheses, inaccessible observations, delayed feedback, unexpected compatible discoveries, rapid feasible response and actual irrevocable loss. Include negative controls: no observation, no alternative, impossible combination, insufficient resources, and genuine successful human intervention. Compare entity-specific objectives, retained options and costs, not a universal victory score. A strategy may legitimately fail; do not force superiority or rescue a being from a valid defeat. Preserve independent player outcomes. All new tests planned, not run; long-horizon expansion P1, narrow selected scenario only if needed for G1.
