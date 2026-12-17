@@ -42,6 +42,10 @@ At kickoff read [encounter-runner research pilot](../../research/mechanics/encou
 
 Load [card effect contract 0.2](../../research/mechanics/encounter-runner/CARD-README.md) and its executable tests. Reuse all 36 Agency and 72 World operation contracts after independent review; 809 checks/240 rejected transactions are actual deterministic sidecar evidence, not full scene integration. SA-04/02 coordinate common action lifecycle and typed effects; SA-05/07/10 establish actual causal eligibility; SA-13 verifies source, timing, projections, conservation, replay, finality and integration; SA-14 tests exploits; SA-11 derives physical references. Use authoritative scenario conditions and actual bounded effects, not untrusted caller claims. Replace diagnostic deck recycling with seeded shuffle. Complete narrow integrated slice first, then broader card coverage; preserve historical results. No new approval or human validation.
 
+## Linked encounter pilot and economy experiments (2026-12-17)
+
+At kickoff load [linked pilot 03](../../research/mechanics/encounter-runner/LINKED-README.md). Reuse actual card adapter and persistent section state; 1,800 synthetic trajectories/16,200 encounter opportunities across 18 cells are historical evidence, not accepted mechanics. SA-02/03/12 compare award criteria (including meaningful failure/learning vs successful objectives), costs, investment policies and resource scarcity using matched histories; do not confuse success feedback with good balance. SA-04/13 independently verify card engine integration, replay, actual reciprocal intervention, seeded recycling and all card windows. SA-05/08/10/14 connect curated generated adversaries and actor views, vary goals and order, preserve relationships and consequences. Run narrow coherent G1 slice before broad longitudinal research. No approved award amount, skill ceiling, complete deck coverage, independent verification or human validation implied.
+
 ## Subagent assignments
 
 | Agent | Scope | Mandatory output |
