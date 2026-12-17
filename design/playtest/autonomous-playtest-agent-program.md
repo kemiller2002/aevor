@@ -50,6 +50,10 @@ At kickoff load [linked pilot 03](../../research/mechanics/encounter-runner/LINK
 
 Load [experience and reward economy requirements](requirements/experience-reward-economy.md) and [EEX-01 execution assignment](coordination/experience-economy-experiment-assignment.md). SA-03 accountable, SA-02 co-owns Resolve lifecycle, SA-12/13 independent analysis and verification, SA-14 adversarial incentives, SA-04 cards and SA-10 linked scenarios. Establish a coherent boundary evaluation and purchase contract for G1 where applicable, then compare success-only, consequential participation, learning, hybrid and flat diagnostic awards in a versioned linked runner. Include meaningful failure, quiet support, opportunity prerequisites and anti-farming tests; no new XP currency, automatic reset or per-action bookkeeping. Preserve existing pilot results. Longitudinal comparison P1; report actual runs, decisions, uncertainty and blockers, not merely documentation. No launch or final economy approval implied.
 
+## Aspiration research and delegated monitoring (2026-12-17)
+
+Load [character aspirations](requirements/character-aspirations.md), [AEX-01 assignment](coordination/aspiration-and-opportunity-experiment-assignment.md) and [delegation and monitoring register](coordination/delegation-and-monitoring-register.md). SA-10 accountable for optional grounded opportunities; SA-03 character fields, SA-06 causal faction/social access, SA-12/13 verification, SA-14 challenge, SA-15 human protocol. Keep aspirations optional and no additional currency. Broad opportunity generation P1. The lead owns MW-01–16 monitoring during actual execution; domain owners make bounded reversible choices within established authority, review each wave/handoff and record deferrals with reactivation triggers. Batch genuine nonurgent owner decisions; escalate critical authority/safety blockers promptly. Preserve G1 critical path and existing coordination rules. No launch or outside-run monitoring implied.
+
 ## Subagent assignments
 
 | Agent | Scope | Mandatory output |
