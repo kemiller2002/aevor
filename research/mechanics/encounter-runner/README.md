@@ -30,6 +30,10 @@ Pilot 02: follow-up diagnostic stress fixture, 36 cells of 500 matched seed hist
 - Trace records primary action rolls, spend and totals, select negotiation and Resonance events and final persistent state. It is not an exhaustive event-sourced log: helper card, rewards, all injury/draw transitions and initial shuffle need richer logging for complete independent replay. Final state preserves possessions, objectives, injuries, pools and decks but no multi-encounter continuation/resume implemented. No automatic award or replenishment.
 - Hidden anchor condition is distinct from execution and manifestation, but full separately projected actor context and hidden/public evidence ledger not implemented. No measured GM workload, independent oracle, actual human evidence or production integration. Do not use results to assert G1, human fairness, final balance or complete card coverage.
 
+## Card contract 0.2 follow-up
+
+[Card effect contract](CARD-README.md) supplies executable operations for all 36 Agency and 72 World applications; 809 assertion checks and 240 rejected transactions passed in separate deterministic fixtures. This does not change the historical runner's five implemented Agency effects. Integrate the new sidecar with actual common action lifecycle, scenario authority, seeded deck shuffles and full trace before rerunning encounters. See CARD-README.md for known limitations and detailed assignments.
+
 ## Agent next steps, ordered
 
 1. SA-01/02 lock common candidate and independently verify exact d20/counter probabilities; compare with these code paths. Reconcile explicit temporary cap, target disclosure, timing, difficulty, consequence and optional counter rules. Add ordinary active-defense D only once defined.
