@@ -2,6 +2,10 @@
 
 Created 2026-12-16. Planned kickoff weekend December 19–20, 2026. This file specifies the lead agent's operating contract; it does not schedule or launch any agents. Repository: kemiller2002/aevor. Companion: playtest-readiness-register.md (PT-001–068). Goal: produce a version-locked, physically playable, internally verified candidate; then prepare actual human tests and independent campaign testing. Do not claim actual human testing or approval unless it occurred.
 
+## Execution entry point
+
+Begin actual execution at [KICKOFF.md](KICKOFF.md), which consolidates the read order, proposed Warehouse-first scope, work waves, G0 decisions, required G1 materials and verification, and copyable invocation. It does not supersede approved directions or the existing gate definitions. At actual launch reconcile latest main and record actual agent capacity; prepare a candidate branch and continue through implementation, testing, revision and packaging.
+
 ## Authority and scope
 
 - Read latest main at kickoff, inventory existing work, record source commit and applicable owner decisions. Reconcile the register with additional work since creation.
