@@ -1,0 +1,663 @@
+{
+  "version": "0.1-proposed",
+  "setting": "Chicago 1927, exact date and addresses unresolved",
+  "status": "fictional proposals; no canon approval; not G1 dependency",
+  "sources": [
+    "design/institutions-and-supernatural-knowledge.md",
+    "design/historical-worldbuilding-methodology.md",
+    "design/cosmology/public-belief-and-law.md",
+    "design/magic/four-faction-discovery-experiment-0.1.md",
+    "design/mechanics/knowledge-reputation-networks.md",
+    "research/history/chicago-1927/initial-faction-register.md",
+    "research/history/chicago-1927/knowledge-infrastructure.md",
+    "research/history/chicago-1927/communications-banking-insurance.md",
+    "research/history/chicago-1927/hawthorne-works-industrial-research.md",
+    "research/history/chicago-1927/medicine-consciousness-and-death.md"
+  ],
+  "organizations": [
+    {
+      "id": "CHI-I01",
+      "name": "Halden Institute",
+      "sector": "Independent research",
+      "origin": "Existing noncanonical four-faction experiment; expanded proposal",
+      "public": "Private laboratory investigating unusual physical measurements and disputed experimental results.",
+      "interest": "Repeatability, explanatory knowledge, research independence and publication.",
+      "resources": "Instrument room, notebooks, skilled technicians, modest benefactors, scholarly correspondence.",
+      "limits": "Small staff, dependent on outside sites and materials; theories cannot replace practical access.",
+      "members": [
+        {
+          "name": "Dr. Miriam Vale",
+          "role": "Research director",
+          "goal": "Publish a controlled demonstration even if earlier claims prove false.",
+          "knowledge": [
+            "F01: suppression documented in bounded tests; scope uncertain",
+            "F02: pairing appears dependent on common origin; no universal passage method"
+          ]
+        },
+        {
+          "name": "Arthur Bellamy",
+          "role": "Instrument technician",
+          "goal": "Protect the technicians' work and prevent another hazardous trial.",
+          "knowledge": [
+            "F01: apparatus settings and failed replication logs",
+            "F02: firsthand experience of paired fragments weakening"
+          ]
+        }
+      ],
+      "hooks": "A failed replication could expose an assumption in a respected paper; wants field access rather than artifact ownership."
+    },
+    {
+      "id": "CHI-I02",
+      "name": "Ashwell Syndicate",
+      "sector": "Commercial and criminal brokerage",
+      "origin": "Existing noncanonical four-faction experiment; expanded proposal",
+      "public": "Network of freight brokers, investors and intermediaries; not every associated business is criminal.",
+      "interest": "Control useful access and specialist contracts; some members prefer legitimate enterprises.",
+      "resources": "Leased premises, contacts, transport arrangements, capital and a small number of practical specialists.",
+      "limits": "Leases and influence do not guarantee magical access; disagreements, scrutiny and competing contracts.",
+      "members": [
+        {
+          "name": "Silas Ashwell",
+          "role": "Principal broker",
+          "goal": "Secure exclusive contracts without destabilizing profitable ordinary operations.",
+          "knowledge": [
+            "F02: a site works intermittently; actual cause unknown",
+            "F03: knows two inconsistent manifests circulate"
+          ]
+        },
+        {
+          "name": "Clara Venn",
+          "role": "Logistics manager",
+          "goal": "End dangerous crossings and retain reliable ordinary freight business.",
+          "knowledge": [
+            "F02: records of failed deliveries and replacement components",
+            "F03: can authenticate dispatch records"
+          ]
+        }
+      ],
+      "hooks": "A missing shipment may be an ordinary theft, a failed passage or a false inventory entry. Broker and manager may ask for different help."
+    },
+    {
+      "id": "CHI-I03",
+      "name": "Meridian Industrial Works",
+      "sector": "Engineering and manufacturing",
+      "origin": "Existing noncanonical four-faction experiment; expanded proposal",
+      "public": "Manufacturer developing specialized industrial apparatus and control instruments.",
+      "interest": "Reliable commercially useful effects; engineering staff disagree with management over deployment pace.",
+      "resources": "Workshop, testing bench, metalworking, skilled labor, purchasing network.",
+      "limits": "No unlimited heat or power; component provenance and operating conditions matter; replication and scaling unresolved.",
+      "members": [
+        {
+          "name": "Evelyn Hart",
+          "role": "Chief engineer",
+          "goal": "Establish safe operating tolerances before commercialization.",
+          "knowledge": [
+            "F01: small apparatus reproduces flame effect under specific conditions; cannot generalize",
+            "F02: physical duplication alone did not establish pairing"
+          ]
+        },
+        {
+          "name": "Walter Crane",
+          "role": "Commercial superintendent",
+          "goal": "Meet a delivery commitment without losing the business.",
+          "knowledge": [
+            "F01: favorable prototype results, incomplete failure data",
+            "F03: purchase order lists disputed component batch"
+          ]
+        }
+      ],
+      "hooks": "A working prototype is not a safe production system; players can inspect, negotiate, replicate or expose a genuine defect."
+    },
+    {
+      "id": "CHI-I04",
+      "name": "Lakeshore Mutual Fire Association",
+      "sector": "Insurance and loss prevention",
+      "origin": "New wholly fictional proposal",
+      "public": "Insures selected industrial properties and employs investigators to reduce recurring losses.",
+      "interest": "Understand loss patterns, distinguish ordinary hazards from unreliable claims, preserve affordable coverage.",
+      "resources": "Claim files, inspection reports, building descriptions and contractual access with permission.",
+      "limits": "No police authority, no automatic access to private sites, observational correlations do not prove causes.",
+      "members": [
+        {
+          "name": "Edwin Shaw",
+          "role": "Loss investigator",
+          "goal": "Identify repeatable fire risks and keep businesses insured.",
+          "knowledge": [
+            "F01: unusual extinguishment reports from two sites; ordinary explanations remain possible",
+            "F03: conflicting dates in a claim attachment"
+          ]
+        },
+        {
+          "name": "Nora Whitcomb",
+          "role": "Underwriting analyst",
+          "goal": "Test whether an exclusion actually reduces loss instead of shifting harm to workers.",
+          "knowledge": [
+            "F01: comparative claims and inspection recommendations, no occult technique"
+          ]
+        }
+      ],
+      "hooks": "A claim appears fraudulent, but the most important discovery may be a genuinely effective safety recommendation."
+    },
+    {
+      "id": "CHI-I05",
+      "name": "Kestrel Survey & Engineering",
+      "sector": "Surveying and construction",
+      "origin": "New wholly fictional proposal",
+      "public": "Small surveying practice measuring industrial properties and infrastructure.",
+      "interest": "Resolve inconsistent plans and establish defensible measurements.",
+      "resources": "Field instruments, site plans, survey notebooks and engineering contacts.",
+      "limits": "Access requires property permission; bad readings often mundane; no universal ability to sense portals.",
+      "members": [
+        {
+          "name": "Beatrice Kline",
+          "role": "Surveyor",
+          "goal": "Demonstrate that an apparent measurement discrepancy is not incompetence.",
+          "knowledge": [
+            "F02: dated discrepancies at one fictional property; causes unresolved"
+          ]
+        },
+        {
+          "name": "Joseph Maddox",
+          "role": "Draughtsman",
+          "goal": "Distinguish obsolete plans from current conditions before a costly repair.",
+          "knowledge": [
+            "F03: two drawings reflect different dates and may not contradict"
+          ]
+        }
+      ],
+      "hooks": "Several measurements disagree; surveyors need someone to compare actual access and recorded conditions."
+    },
+    {
+      "id": "CHI-I06",
+      "name": "Wren & March, Conservators",
+      "sector": "Conservation and provenance",
+      "origin": "New wholly fictional proposal",
+      "public": "Repairs, catalogs and appraises historical objects for private collectors and institutions.",
+      "interest": "Preserve provenance and avoid damaging rare objects; owners disagree over disclosure and sale.",
+      "resources": "Object photographs, repair records, catalogues, skilled restoration and lawful consignments.",
+      "limits": "Cannot authenticate solely by appearance; custody does not prove title; cultural provenance and restitution require investigation.",
+      "members": [
+        {
+          "name": "Agnes March",
+          "role": "Conservator",
+          "goal": "Keep a divided object intact until its ownership is established.",
+          "knowledge": [
+            "F02: repair records link two components to the same original piece; no passage skill"
+          ]
+        },
+        {
+          "name": "Leonard Wren",
+          "role": "Appraiser",
+          "goal": "Resolve ownership before a client insists on sale.",
+          "knowledge": [
+            "F03: one invoice has an unverified attribution"
+          ]
+        }
+      ],
+      "hooks": "An apparently worthless fragment may be more informative than the intact object; return, preserve, study or negotiate custody."
+    },
+    {
+      "id": "CHI-I07",
+      "name": "Canal Street Workers' Benefit Circle",
+      "sector": "Mutual aid and workplace advocacy",
+      "origin": "New wholly fictional proposal; not an overlay on a real union",
+      "public": "Members pool assistance and help injured workers and families navigate employers and services.",
+      "interest": "Safe working conditions, wages, access to care and reliable information.",
+      "resources": "Trusted members, meeting room, firsthand testimony and modest voluntary funds.",
+      "limits": "Not a unified political organization; cannot compel employers or guarantee witnesses' agreement.",
+      "members": [
+        {
+          "name": "Lillian Brooks",
+          "role": "Benefit secretary",
+          "goal": "Protect workers who report hazards without jeopardizing their livelihoods.",
+          "knowledge": [
+            "F01: workers describe an unexpected flame failure and ordinary safety hazards",
+            "F03: one worker disputes a recorded shipment date"
+          ]
+        },
+        {
+          "name": "Peter Nowak",
+          "role": "Machinist and member",
+          "goal": "Keep his job while preventing an unsafe device from being installed.",
+          "knowledge": [
+            "F01: observed apparatus behave differently after relocation, no explanation"
+          ]
+        }
+      ],
+      "hooks": "Workers possess the best evidence but may rationally refuse disclosure until protection and consent are addressed."
+    },
+    {
+      "id": "CHI-I08",
+      "name": "Bridgewell Clinical Practice",
+      "sector": "Medicine",
+      "origin": "New wholly fictional proposal",
+      "public": "Independent medical practice treating ordinary injuries and referring complex cases.",
+      "interest": "Effective patient care and protection of clinical confidentiality; interested in anomalies only when relevant to care.",
+      "resources": "Clinical skills, consent-based notes and ordinary referral relationships.",
+      "limits": "Medicine is effective without magic; diagnosis does not establish supernatural involvement; no supernatural cure guaranteed.",
+      "members": [
+        {
+          "name": "Dr. Ruth Fenwick",
+          "role": "Physician",
+          "goal": "Treat patients before entertaining speculative causal theories.",
+          "knowledge": [
+            "F01: ordinary burn injuries after a fictional workplace incident; no proof of anomaly"
+          ]
+        },
+        {
+          "name": "Daniel Price",
+          "role": "Clinical assistant",
+          "goal": "Improve the accuracy of exposure histories with patient permission.",
+          "knowledge": [
+            "F03: a patient recalls a different work shift; not proof of wrongdoing"
+          ]
+        }
+      ],
+      "hooks": "A patient's account can resolve a discrepancy if they freely consent, but the care itself is not contingent on cooperation."
+    },
+    {
+      "id": "CHI-I09",
+      "name": "The Lantern Review",
+      "sector": "Reporting and publishing",
+      "origin": "New wholly fictional proposal",
+      "public": "Small trade and civic periodical covering engineering, public services and contested claims.",
+      "interest": "Credible investigations, useful public information and readers' trust; publication timing creates internal disagreements.",
+      "resources": "Correspondence, reporters, printing contracts and public records.",
+      "limits": "Cannot publish sealed facts it has not obtained; allegations require corroboration; no automatic change in public belief.",
+      "members": [
+        {
+          "name": "Esther Reed",
+          "role": "Editor",
+          "goal": "Print a carefully corroborated account rather than sensational claims.",
+          "knowledge": [
+            "F01: unverified industrial accounts and ordinary safety reports"
+          ]
+        },
+        {
+          "name": "James Calder",
+          "role": "Reporter",
+          "goal": "Obtain independent evidence before a competing paper publishes.",
+          "knowledge": [
+            "F03: two copies of a manifest; common source may make them nonindependent"
+          ]
+        }
+      ],
+      "hooks": "Publishing a true limited observation can help others without disclosing a usable dangerous procedure."
+    },
+    {
+      "id": "CHI-I10",
+      "name": "Alder Exchange & Trust",
+      "sector": "Finance and custody",
+      "origin": "New wholly fictional proposal; legal charter/name verification pending",
+      "public": "Private commercial finance and custody firm; specific legal powers remain to be researched.",
+      "interest": "Value reliable collateral, resolve custody disputes and assess commercial promises.",
+      "resources": "Contract records, appraisers, clients and controlled access to held property.",
+      "limits": "No supernatural authentication by default, no presumed deposit insurance or unverified banking authority.",
+      "members": [
+        {
+          "name": "Marian Holt",
+          "role": "Commercial credit officer",
+          "goal": "Determine whether a prototype's value survives relocation and ownership transfer.",
+          "knowledge": [
+            "F01: borrower claims reliable operation; evidence incomplete"
+          ]
+        },
+        {
+          "name": "Hugh Dennett",
+          "role": "Custody clerk",
+          "goal": "Reconcile a disputed receipt without disclosing unrelated client records.",
+          "knowledge": [
+            "F03: one valid receipt and a later conflicting copy"
+          ]
+        }
+      ],
+      "hooks": "A machine might be valuable in its current workshop yet worthless elsewhere; a loan decision can change research access."
+    },
+    {
+      "id": "CHI-I11",
+      "name": "The Oriole Reading Rooms",
+      "sector": "Books, translation and private education",
+      "origin": "New wholly fictional proposal",
+      "public": "Subscription reading rooms and small translation service for technical and antiquarian materials.",
+      "interest": "Make rare knowledge accessible without confusing text with validated practice.",
+      "resources": "Catalogued books, correspondence, translators and reading space.",
+      "limits": "No secret universal library; copies can omit context; reading does not confer operational competence.",
+      "members": [
+        {
+          "name": "Irene Falk",
+          "role": "Translator",
+          "goal": "Resolve an ambiguous technical expression without falsely claiming certainty.",
+          "knowledge": [
+            "F02: one text may distinguish a paired object from a visually identical copy; translation tentative"
+          ]
+        },
+        {
+          "name": "Samuel Porter",
+          "role": "Reading-room manager",
+          "goal": "Protect ordinary access and avoid misleading claims about the collection.",
+          "knowledge": [
+            "F03: original catalogue dates can distinguish an early copy from a later alteration"
+          ]
+        }
+      ],
+      "hooks": "A translation can change a hypothesis, not create a working procedure or guarantee access."
+    },
+    {
+      "id": "CHI-I12",
+      "name": "Riverside Neighborhood Relief Committee",
+      "sector": "Community services",
+      "origin": "New wholly fictional proposal; not a historical settlement house",
+      "public": "Local volunteers coordinate practical assistance after industrial accidents and other disruptions.",
+      "interest": "Restore ordinary life, protect residents and prevent unnecessary displacement.",
+      "resources": "Local contacts, meeting space, volunteer labor and community knowledge.",
+      "limits": "No universal authority over residents, no automatic occult interest, modest resources.",
+      "members": [
+        {
+          "name": "Helen Ortiz",
+          "role": "Volunteer coordinator",
+          "goal": "Keep families safe without allowing investigators to monopolize their time.",
+          "knowledge": [
+            "F01: firsthand neighborhood accounts of ordinary fires and a single unusual report"
+          ]
+        },
+        {
+          "name": "Charles Bennett",
+          "role": "Building repair volunteer",
+          "goal": "Find a practical repair that remains useful even if theories are wrong.",
+          "knowledge": [
+            "F02: knows a door sticks and survey crews have visited; no awareness of pairing"
+          ]
+        }
+      ],
+      "hooks": "The best outcome may be protecting homes and restoring services, not acquiring knowledge or defeating anyone."
+    }
+  ],
+  "phenomena": [
+    {
+      "id": "F01",
+      "title": "The unreliable suppression apparatus",
+      "gmTruth": "In this fictional fixture, the M01 effect interrupts local combustion only when the correct acoustic pattern reaches the flame under the established conditions; M36 can reproduce that pattern within its demonstrated scope. Some failure reports reflect ordinary mechanical defects. No claim that the effect explains actual historic fires or real industrial research.",
+      "evidence": [
+        "Hearing a pattern near one flame is not proof of mechanism.",
+        "Matched controls and apparatus records separate ordinary faults from the bounded effect.",
+        "Successful local demonstration does not establish safe building-scale deployment."
+      ],
+      "unresolved": "Whether industrial replication is feasible at commercially useful scale; no universal scaling penalty or benefit assumed."
+    },
+    {
+      "id": "F02",
+      "title": "The pair that cannot be copied",
+      "gmTruth": "In this fixture M11 crossing requires compatible alignment and correctly paired fragments with established common origin. Repeated use weakens the pair. Ordinary physical copying does not reproduce that historical relationship. Site discrepancies alone are not proof of an aperture.",
+      "evidence": [
+        "Conservation record establishes common-origin evidence, not actual competence.",
+        "Survey observations are dated and location-specific.",
+        "A correctly executed attempt may remain inert under unavailable alignment."
+      ],
+      "unresolved": "Extent of other compatible locations, alternative pairing methods and future accessibility."
+    },
+    {
+      "id": "F03",
+      "title": "The disputed freight record",
+      "gmTruth": "A fictional clerical transposition generated one inaccurate shipment date. A later copy was deliberately altered by an unnamed independent intermediary to conceal an ordinary contractual discrepancy, not by any named historical person. No magic affected the documents. A genuine F02 fragment shipment makes the records interesting but does not explain the discrepancies.",
+      "evidence": [
+        "Two copies of one source are not corroboration.",
+        "Receipt and original dispatch dates can distinguish mistake from later alteration.",
+        "Access to personal or commercial records requires actual authority or consent."
+      ],
+      "unresolved": "Who commissioned the later alteration and whether the parties choose to pursue it; author decision deliberately open until scenario version fixes truth."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "R01",
+      "a": "CHI-I01",
+      "b": "CHI-I03",
+      "channel": "experimental correspondence",
+      "scope": "Shared bounded F01 results by agreement; not all methods or staff notebooks",
+      "tension": "repeatability vs commercial schedule",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R02",
+      "a": "CHI-I03",
+      "b": "CHI-I07",
+      "channel": "employment and voluntary witness contact",
+      "scope": "Technicians and workers may report firsthand conditions with permission",
+      "tension": "safe deployment vs job security",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R03",
+      "a": "CHI-I03",
+      "b": "CHI-I04",
+      "channel": "insurance inspection contract",
+      "scope": "Authorized inspection and loss records; no unrestricted access",
+      "tension": "risk reduction vs delivery schedule",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R04",
+      "a": "CHI-I04",
+      "b": "CHI-I05",
+      "channel": "commissioned survey",
+      "scope": "Site plan and measurements only where permission obtained",
+      "tension": "risk assessment vs uncertain readings",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R05",
+      "a": "CHI-I05",
+      "b": "CHI-I02",
+      "channel": "leaseholder site access",
+      "scope": "Negotiated survey access; not ownership of all crossings",
+      "tension": "ordinary lease obligations vs exclusivity",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R06",
+      "a": "CHI-I02",
+      "b": "CHI-I06",
+      "channel": "consignment inquiry",
+      "scope": "Custody/provenance facts subject to legitimate client permission",
+      "tension": "sale vs preservation and restitution",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R07",
+      "a": "CHI-I06",
+      "b": "CHI-I11",
+      "channel": "translation commission",
+      "scope": "Specified copied excerpt, not actual working procedure",
+      "tension": "translation confidence vs client deadline",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R08",
+      "a": "CHI-I11",
+      "b": "CHI-I01",
+      "channel": "scholarly correspondence",
+      "scope": "Send agreed interpretation with uncertainty and source",
+      "tension": "access vs premature claims",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R09",
+      "a": "CHI-I03",
+      "b": "CHI-I10",
+      "channel": "commercial finance review",
+      "scope": "Contract and authorized test documentation",
+      "tension": "prototype valuation vs relocation limits",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R10",
+      "a": "CHI-I10",
+      "b": "CHI-I02",
+      "channel": "custody and freight dispute",
+      "scope": "Authorized receipt comparison; confidential records withheld",
+      "tension": "accurate custody vs commercial secrecy",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R11",
+      "a": "CHI-I07",
+      "b": "CHI-I08",
+      "channel": "voluntary patient referral",
+      "scope": "Only consented information; care not conditioned on disclosure",
+      "tension": "health and privacy vs evidence",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R12",
+      "a": "CHI-I07",
+      "b": "CHI-I12",
+      "channel": "mutual aid coordination",
+      "scope": "Opt-in requests and local practical knowledge",
+      "tension": "worker safety and neighborhood restoration",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R13",
+      "a": "CHI-I12",
+      "b": "CHI-I09",
+      "channel": "public account and interview",
+      "scope": "Public statements or voluntary accounts; rumors remain unverified",
+      "tension": "community protection vs reporting",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R14",
+      "a": "CHI-I09",
+      "b": "CHI-I04",
+      "channel": "request for corroboration",
+      "scope": "Publishable authorized summaries only; no automatic agreement",
+      "tension": "public value vs confidentiality",
+      "status": "proposed, no transmission implied"
+    },
+    {
+      "id": "R15",
+      "a": "CHI-I09",
+      "b": "CHI-I01",
+      "channel": "request for expert comment",
+      "scope": "Bounded technical explanation if researcher agrees",
+      "tension": "credibility vs premature publication",
+      "status": "proposed, no transmission implied"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "H01",
+      "title": "The Factory That Passed Its Inspection",
+      "actors": [
+        "CHI-I03",
+        "CHI-I04",
+        "CHI-I07",
+        "CHI-I01"
+      ],
+      "phenomenon": "F01",
+      "opportunity": "Test a reportedly reliable suppression device before deployment; protect workers, verify methods, renegotiate schedule or decline involvement. Ordinary fault or genuine bounded effect can be distinguished by controlled evidence.",
+      "status": "provisional concept, not complete adventure"
+    },
+    {
+      "id": "H02",
+      "title": "A Door on the Wrong Plan",
+      "actors": [
+        "CHI-I05",
+        "CHI-I02",
+        "CHI-I06",
+        "CHI-I01"
+      ],
+      "phenomenon": "F02",
+      "opportunity": "Resolve a survey discrepancy at a leased property; compare historical records, negotiate access, test safely or leave the site alone. No mandatory crossing.",
+      "status": "provisional concept, not complete adventure"
+    },
+    {
+      "id": "H03",
+      "title": "Three Receipts for One Shipment",
+      "actors": [
+        "CHI-I02",
+        "CHI-I10",
+        "CHI-I06",
+        "CHI-I11"
+      ],
+      "phenomenon": "F03",
+      "opportunity": "Compare original documents and custody; return the object, settle the claim, expose alteration or preserve confidentiality. Entirely ordinary investigative success is possible.",
+      "status": "provisional concept, not complete adventure"
+    },
+    {
+      "id": "H04",
+      "title": "The Patient Who Will Not Testify",
+      "actors": [
+        "CHI-I07",
+        "CHI-I08",
+        "CHI-I09",
+        "CHI-I04"
+      ],
+      "phenomenon": "F01",
+      "opportunity": "Find independent evidence without pressuring a patient. Care and confidentiality remain intact regardless of testimony. Negotiate safety changes or publish a bounded observation.",
+      "status": "provisional concept, not complete adventure"
+    },
+    {
+      "id": "H05",
+      "title": "The Price of Moving a Machine",
+      "actors": [
+        "CHI-I03",
+        "CHI-I10",
+        "CHI-I05",
+        "CHI-I01"
+      ],
+      "phenomenon": "F01",
+      "opportunity": "A buyer wants a reliable movable product; distinguish reproducible conditions from one-workshop success. Engineering, finance and negotiation are legitimate paths.",
+      "status": "provisional concept, not complete adventure"
+    },
+    {
+      "id": "H06",
+      "title": "A Translation No One Agrees On",
+      "actors": [
+        "CHI-I11",
+        "CHI-I06",
+        "CHI-I01",
+        "CHI-I02"
+      ],
+      "phenomenon": "F02",
+      "opportunity": "Interpret a disputed technical term, compare alternatives, preserve artifact and ownership, establish a careful experiment only with access. Reading alone does not grant capability.",
+      "status": "provisional concept, not complete adventure"
+    },
+    {
+      "id": "H07",
+      "title": "The Neighborhood's Own Solution",
+      "actors": [
+        "CHI-I12",
+        "CHI-I07",
+        "CHI-I04",
+        "CHI-I09"
+      ],
+      "phenomenon": "F01",
+      "opportunity": "Residents want practical safety and restored services; optional research can help but is not required. Success may be durable improvement without resolving mechanism.",
+      "status": "provisional concept, not complete adventure"
+    },
+    {
+      "id": "H08",
+      "title": "An Account Before It Is Ready",
+      "actors": [
+        "CHI-I09",
+        "CHI-I01",
+        "CHI-I03",
+        "CHI-I12"
+      ],
+      "phenomenon": "F01",
+      "opportunity": "A credible limited report competes with sensational claims. Players can corroborate, publish a correction, share knowledge privately with permission or decline. No forced secrecy or compulsory publicity.",
+      "status": "provisional concept, not complete adventure"
+    }
+  ],
+  "playerCompany": {
+    "name": "Independent Company",
+    "origin": "Existing four-faction experiment",
+    "status": "Optional player-led or separate adventuring company; no predetermined player membership, actions or discoveries. Use selected campaign starting facts, not historical experiment's later outcomes."
+  },
+  "validation": {
+    "checks": 64,
+    "connected": 12,
+    "limits": "Structural authoring checks executed only; not canon, historical verification, behavior simulation, name-collision search or human review."
+  }
+}
