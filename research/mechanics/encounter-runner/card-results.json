@@ -1,0 +1,14 @@
+{
+  "status": "executed deterministic contract fixtures; not scene integration",
+  "coverage": {
+    "agency": 36,
+    "worldEncounter": 24,
+    "worldResonance": 24,
+    "worldLegacy": 24
+  },
+  "checks": 809,
+  "rejectedTransactions": 240,
+  "encountersResolved": 0,
+  "codeCommit": "3c2b6463c3c7fa9f473433619a71d73f1ac5b53a",
+  "execution": "V8 direct pure functions; Node CLI and independent review pending"
+}
