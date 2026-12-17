@@ -45,6 +45,10 @@ EXP-02-A: compare one paid extension cap vs two under identical d20 contract and
 
 See [EEX-01 agent execution assignment](../coordination/experience-economy-experiment-assignment.md) and [EE/EF requirements and fixtures](experience-reward-economy.md). Planned extension of EXP-15/17; reproduce linked pilot 03, then compare five capped award models with matched starting pools, spending policies and A/B counter variants, followed by cost and horizon sensitivity. Run deterministic section/prerequisite/anti-farming fixtures first. New comparisons NOT RUN. Preserve P0 playable scope; actual human and independent evidence separate.
 
+## Dedicated extension: AEX-01 (character aspirations)
+
+See [AEX-01 assignment](../coordination/aspiration-and-opportunity-experiment-assignment.md) and [AS/AP criteria](character-aspirations.md). Planned extension of EXP-12/13/17; compare optional aspiration presentation and grounded opportunities, including refusal, changing goals, no goal, conflicts, private information and actual consequences. All NOT RUN; broader campaign generation P1. Lead monitors delegated work through [MW register](../coordination/delegation-and-monitoring-register.md).
+
 ## Result status
 
 All twenty experiment families have no executed evidence in this queue as of creation. Existing experiments are separate historical evidence, not results for a new locked integrated candidate.
