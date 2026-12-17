@@ -58,6 +58,10 @@ Load [experience and reward economy requirements](requirements/experience-reward
 
 Load [character aspirations](requirements/character-aspirations.md), [AEX-01 assignment](coordination/aspiration-and-opportunity-experiment-assignment.md) and [delegation and monitoring register](coordination/delegation-and-monitoring-register.md). SA-10 accountable for optional grounded opportunities; SA-03 character fields, SA-06 causal faction/social access, SA-12/13 verification, SA-14 challenge, SA-15 human protocol. Keep aspirations optional and no additional currency. Broad opportunity generation P1. The lead owns MW-01–16 monitoring during actual execution; domain owners make bounded reversible choices within established authority, review each wave/handoff and record deferrals with reactivation triggers. Batch genuine nonurgent owner decisions; escalate critical authority/safety blockers promptly. Preserve G1 critical path and existing coordination rules. No launch or outside-run monitoring implied.
 
+## Parallel institutional worldbuilding (IWX-01)
+
+[Institutional worldbuilding assignment](coordination/institutional-worldbuilding-assignment.md) extends [Chicago institutional ecosystem](../setting/chicago-1927/institutional-ecosystem-001.md). SA-06 accountable, SA-09 historical context, SA-10 scenarios, SA-07/08 causal constraints and SA-13/14 review. Twelve proposed institutions and interconnected people, knowledge and opportunities exist; structural authoring checks only, no independent review or executed campaign simulation. Broader worldbuilding is nonblocking parallel/deferred work. Do not alter G1 scope, lock canon without authority, or assume prior research experiment histories occurred. Monitor through MW-06/09/10. No launch or outside-run monitoring implied.
+
 ## Subagent assignments
 
 | Agent | Scope | Mandatory output |
