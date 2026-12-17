@@ -2,6 +2,11 @@
 
 Status: Approved design direction, 2026-11-30. Knowledge scale is provisional; fictional examples are not canon. Follow [historical methodology](historical-worldbuilding-methodology.md), [human knowledge](human-knowledge-and-modernity.md), and [human resilience](human-history.md).
 
+## Proposed Chicago expansion (2026-12-17)
+
+See [institutional ecosystem 001](setting/chicago-1927/institutional-ecosystem-001.md) and its structured network register: 12 proposed institutions, 24 fictional individuals, three scenario phenomena, 15 potential communication relationships and eight adventure seeds. The existing Halden, Ashwell and Meridian names are reused from a noncanonical experiment. All are proposals, not canon or historical claims. [IWX-01 agent assignment](playtest/coordination/institutional-worldbuilding-assignment.md) provides review, continuity, and expansion work without adding to G1 scope.
+
+
 ## Principles
 
 Institutions respond to observable phenomena without necessarily understanding them. The supernatural is part of the reality within which human civilization developed, not a separate civilization or a deliberately concealed world. Prefer existing historical institutions over invented occult counterparts. Preserve genuine institutional success, public service, disagreement and human agency. Corruption is possible, not universal. Institutions are not unitary minds: departments and individuals possess different knowledge, incentives and authority.
