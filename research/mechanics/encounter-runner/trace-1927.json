@@ -1,0 +1,395 @@
+{
+  "joint": 1,
+  "rescue": 1,
+  "fire": 1,
+  "anchor": 1,
+  "evacuation": 1,
+  "ledgerLost": 0,
+  "agreement": 1,
+  "pcRemaining": 19,
+  "npcRemaining": 1,
+  "exchanges": 2,
+  "rolls": 11,
+  "paidPC": 6,
+  "paidNPC": 0,
+  "counterPC": 0,
+  "counterNPC": 1,
+  "cards": 0,
+  "rewards": 0,
+  "overflow": 0,
+  "worldApplied": 0,
+  "resonance": 1,
+  "resonanceApplied": 0,
+  "resonanceUnsupported": 1,
+  "resonanceIneligible": 0,
+  "inert": 0,
+  "minor": 0,
+  "serious": 0,
+  "withdrawal": 0,
+  "bargain": 0,
+  "seize": 0,
+  "wait": 0,
+  "actions": 6,
+  "blocked": 0,
+  "reshuffles": 0,
+  "unsupportedHeld": 9,
+  "finalState": {
+    "seed": 1927,
+    "world": {
+      "draw": [
+        "W8",
+        "W17",
+        "W3",
+        "W10",
+        "W9",
+        "W18",
+        "W11",
+        "W23",
+        "W20",
+        "W7",
+        "W21",
+        "W19",
+        "W4",
+        "W15",
+        "W12",
+        "W13",
+        "W24",
+        "W5",
+        "W22",
+        "W2",
+        "W1"
+      ],
+      "discard": [
+        "W6",
+        "W16"
+      ],
+      "active": "W14",
+      "cycle": 0
+    },
+    "agency": {
+      "draw": [
+        "A33",
+        "A21",
+        "A25",
+        "A10",
+        "A8",
+        "A30",
+        "A34",
+        "A13",
+        "A2",
+        "A14",
+        "A36",
+        "A1",
+        "A32",
+        "A11",
+        "A16",
+        "A26",
+        "A17",
+        "A5",
+        "A31",
+        "A23",
+        "A9",
+        "A18",
+        "A12",
+        "A24",
+        "A28",
+        "A4"
+      ],
+      "discard": [],
+      "cycle": 0
+    },
+    "pc": [
+      {
+        "id": "investigator",
+        "role": "investigator",
+        "pool": 4,
+        "eligible": true,
+        "hand": [
+          "A35",
+          "A7"
+        ],
+        "injury": "none",
+        "retreated": false
+      },
+      {
+        "id": "mechanic",
+        "role": "mechanic",
+        "pool": 4,
+        "eligible": true,
+        "hand": [
+          "A6",
+          "A15"
+        ],
+        "injury": "none",
+        "retreated": false
+      },
+      {
+        "id": "protector",
+        "role": "protector",
+        "pool": 4,
+        "eligible": true,
+        "hand": [
+          "A19",
+          "A20"
+        ],
+        "injury": "none",
+        "retreated": false
+      },
+      {
+        "id": "occult",
+        "role": "occult",
+        "pool": 4,
+        "eligible": true,
+        "hand": [
+          "A22",
+          "A27"
+        ],
+        "injury": "none",
+        "retreated": false
+      },
+      {
+        "id": "negotiator",
+        "role": "negotiator",
+        "pool": 3,
+        "eligible": true,
+        "hand": [
+          "A3",
+          "A29"
+        ],
+        "injury": "none",
+        "retreated": false
+      }
+    ],
+    "courier": {
+      "id": "courier",
+      "pool": 1,
+      "eligible": true,
+      "withdrawn": false,
+      "failedSeizures": 0
+    },
+    "echo": {
+      "id": "echo",
+      "pool": 0,
+      "eligible": false
+    },
+    "objectives": {
+      "rescue": true,
+      "fire": true,
+      "anchor": true,
+      "evacuation": true,
+      "ledger": true,
+      "agreement": true
+    },
+    "ledgerOwner": "investigator",
+    "exposed": [
+      "investigator"
+    ],
+    "metrics": {
+      "rolls": 11,
+      "paidPC": 6,
+      "paidNPC": 0,
+      "counterPC": 0,
+      "counterNPC": 1,
+      "cards": 0,
+      "rewards": 0,
+      "overflow": 0,
+      "worldApplied": 0,
+      "resonance": 1,
+      "resonanceApplied": 0,
+      "resonanceUnsupported": 1,
+      "resonanceIneligible": 0,
+      "inert": 0,
+      "minor": 0,
+      "serious": 0,
+      "withdrawal": 0,
+      "bargain": 0,
+      "seize": 0,
+      "wait": 0,
+      "actions": 6,
+      "blocked": 0,
+      "reshuffles": 0,
+      "unsupportedHeld": 9
+    },
+    "log": [
+      {
+        "exchange": 0,
+        "actor": "investigator",
+        "intent": "ledger",
+        "target": 18,
+        "rating": 5,
+        "bonus": 0,
+        "counter": "courier",
+        "success": true,
+        "blocked": false,
+        "total": 25,
+        "rolls": 1,
+        "paid": 0,
+        "canceled": 0,
+        "cards": [],
+        "trace": [
+          {
+            "channel": "initial",
+            "index": 0,
+            "raw": 20
+          }
+        ],
+        "actorPool": 5,
+        "counterPool": 2
+      },
+      {
+        "exchange": 0,
+        "actor": "mechanic",
+        "intent": "fire",
+        "target": 18,
+        "rating": 5,
+        "bonus": 0,
+        "counter": null,
+        "success": true,
+        "blocked": false,
+        "total": 22,
+        "rolls": 2,
+        "paid": 1,
+        "canceled": 0,
+        "cards": [],
+        "trace": [
+          {
+            "channel": "initial",
+            "index": 0,
+            "raw": 7
+          },
+          {
+            "channel": "paid",
+            "index": 0,
+            "raw": 10
+          }
+        ],
+        "actorPool": 4,
+        "counterPool": null
+      },
+      {
+        "exchange": 0,
+        "actor": "protector",
+        "intent": "evacuation",
+        "target": 12,
+        "rating": 5,
+        "bonus": 0,
+        "counter": null,
+        "success": true,
+        "blocked": false,
+        "total": 30,
+        "rolls": 2,
+        "paid": 1,
+        "canceled": 0,
+        "cards": [],
+        "trace": [
+          {
+            "channel": "initial",
+            "index": 0,
+            "raw": 6
+          },
+          {
+            "channel": "paid",
+            "index": 0,
+            "raw": 19
+          }
+        ],
+        "actorPool": 4,
+        "counterPool": null
+      },
+      {
+        "exchange": 0,
+        "actor": "occult",
+        "intent": "anchor",
+        "target": 25,
+        "rating": 5,
+        "bonus": 0,
+        "counter": null,
+        "success": true,
+        "blocked": false,
+        "total": 26,
+        "rolls": 2,
+        "paid": 1,
+        "canceled": 0,
+        "cards": [],
+        "trace": [
+          {
+            "channel": "initial",
+            "index": 0,
+            "raw": 9
+          },
+          {
+            "channel": "paid",
+            "index": 0,
+            "raw": 12
+          }
+        ],
+        "actorPool": 4,
+        "counterPool": null
+      },
+      {
+        "exchange": 0,
+        "actor": "negotiator",
+        "intent": "agreement",
+        "target": 18,
+        "rating": 5,
+        "bonus": 0,
+        "counter": "courier",
+        "success": true,
+        "blocked": false,
+        "total": 33,
+        "rolls": 2,
+        "paid": 2,
+        "canceled": 1,
+        "cards": [],
+        "trace": [
+          {
+            "channel": "initial",
+            "index": 0,
+            "raw": 12
+          },
+          {
+            "channel": "canceled",
+            "attempt": 1
+          },
+          {
+            "channel": "paid",
+            "index": 1,
+            "raw": 16
+          }
+        ],
+        "actorPool": 3,
+        "counterPool": 1
+      },
+      {
+        "exchange": 1,
+        "actor": "investigator",
+        "intent": "rescue",
+        "target": 18,
+        "rating": 2,
+        "bonus": 0,
+        "counter": null,
+        "success": true,
+        "blocked": false,
+        "total": 29,
+        "rolls": 2,
+        "paid": 1,
+        "canceled": 0,
+        "cards": [],
+        "trace": [
+          {
+            "channel": "initial",
+            "index": 0,
+            "raw": 13
+          },
+          {
+            "channel": "paid",
+            "index": 0,
+            "raw": 14
+          }
+        ],
+        "actorPool": 4,
+        "counterPool": null
+      }
+    ]
+  }
+}
