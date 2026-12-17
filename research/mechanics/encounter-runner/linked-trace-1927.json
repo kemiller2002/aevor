@@ -1,0 +1,751 @@
+{
+  "metrics": {
+    "actions": 9,
+    "blocked": 0,
+    "rolls": 12,
+    "pcSpent": 4,
+    "npcSpent": 0,
+    "pcCounters": 0,
+    "npcCounters": 2,
+    "awards": 5,
+    "invested": 3,
+    "advancements": 1,
+    "cardPlays": 1,
+    "rewards": 3,
+    "worldBonuses": 1,
+    "legacyDevelopments": 0,
+    "reshuffles": 0,
+    "seriousInjuries": 0,
+    "minorInjuries": 0,
+    "treatments": 0,
+    "sessionBreaks": 3,
+    "encounters": 9,
+    "sections": 3,
+    "primary": 3,
+    "inquiries": 2,
+    "preparations": 0,
+    "rivalRecords": 0,
+    "unclaimed": 0,
+    "zeroPoolsBeforeRecovery": 0,
+    "cards": {
+      "A2": 1
+    },
+    "primaryBySection": [
+      1,
+      1,
+      1
+    ],
+    "pcBeforeRecovery": [
+      9,
+      8,
+      10
+    ],
+    "advancementBySection": [
+      0,
+      0,
+      1
+    ],
+    "remaining": 7,
+    "npcRemaining": 0,
+    "finalSerious": 0,
+    "zeroFinal": 0,
+    "allPrimary": 1,
+    "nonePrimary": 0,
+    "unsupportedHeld": 7
+  },
+  "state": {
+    "world": {
+      "draw": [
+        "W4",
+        "W15",
+        "W12",
+        "W13",
+        "W24",
+        "W5",
+        "W22",
+        "W2",
+        "W1",
+        "W14",
+        "W6",
+        "W16"
+      ],
+      "discard": [
+        "W8",
+        "W17",
+        "W10",
+        "W3",
+        "W9",
+        "W18",
+        "W23",
+        "W11",
+        "W20",
+        "W7",
+        "W19"
+      ],
+      "active": "W21",
+      "cycle": 0
+    },
+    "agency": {
+      "draw": [
+        "A14",
+        "A36",
+        "A1",
+        "A32",
+        "A11",
+        "A16",
+        "A26",
+        "A17",
+        "A5",
+        "A31",
+        "A23",
+        "A9",
+        "A18",
+        "A12",
+        "A24",
+        "A28",
+        "A4",
+        "A29",
+        "A3",
+        "A27",
+        "A22",
+        "A20",
+        "A19",
+        "A15",
+        "A6",
+        "A7",
+        "A35"
+      ],
+      "discard": [
+        "A8",
+        "A2"
+      ],
+      "cycle": 0
+    },
+    "actors": {
+      "investigator": {
+        "hand": [
+          "A33",
+          "A21",
+          "A13"
+        ],
+        "resolve": 2,
+        "rating": 6,
+        "injury": "none",
+        "eligible": true
+      },
+      "mechanic": {
+        "hand": [
+          "A25",
+          "A10"
+        ],
+        "resolve": 3,
+        "rating": 5,
+        "injury": "none",
+        "eligible": true
+      },
+      "protector": {
+        "hand": [
+          "A30",
+          "A34"
+        ],
+        "resolve": 2,
+        "rating": 5,
+        "injury": "none",
+        "eligible": true
+      },
+      "courier": {
+        "hand": [],
+        "resolve": 0,
+        "rating": 3,
+        "injury": "none",
+        "eligible": true
+      }
+    },
+    "action": {
+      "id": "2:recover:protector",
+      "actor": "protector",
+      "window": "consequence",
+      "legal": true,
+      "final": true,
+      "modifier": 5,
+      "total": 24,
+      "target": 22,
+      "raw": 18,
+      "naturalRolls": 0,
+      "paidAttempts": 2,
+      "paidDice": 1,
+      "distraction": 0,
+      "used": [
+        "protector"
+      ],
+      "worldUsed": false,
+      "injury": null,
+      "failedManeuver": false,
+      "forcedMovement": false,
+      "panic": false,
+      "interruption": false,
+      "threatDelay": 0,
+      "positions": {
+        "p": "exposed",
+        "q": "nearby"
+      },
+      "assists": [],
+      "answers": [],
+      "opportunities": [],
+      "substitutions": []
+    },
+    "facts": {
+      "established": {
+        "statement-1": "witness statement and cooperation",
+        "statement-2": "witness statement and cooperation"
+      },
+      "developments": []
+    },
+    "rewarded": [
+      "record-0",
+      "statement-1",
+      "record-1"
+    ],
+    "boundary": false,
+    "events": [],
+    "records": {
+      "record-0": "party",
+      "record-1": "party",
+      "record-2": "party"
+    },
+    "sections": [
+      {
+        "section": 0,
+        "record": "party",
+        "statement": false,
+        "route": false,
+        "pools": [
+          3,
+          3,
+          2
+        ],
+        "ratings": [
+          5,
+          5,
+          5
+        ],
+        "injuries": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      {
+        "section": 1,
+        "record": "party",
+        "statement": true,
+        "route": false,
+        "pools": [
+          4,
+          3,
+          3
+        ],
+        "ratings": [
+          5,
+          5,
+          5
+        ],
+        "injuries": [
+          "none",
+          "none",
+          "none"
+        ]
+      },
+      {
+        "section": 2,
+        "record": "party",
+        "statement": true,
+        "route": false,
+        "pools": [
+          2,
+          3,
+          2
+        ],
+        "ratings": [
+          6,
+          5,
+          5
+        ],
+        "injuries": [
+          "none",
+          "none",
+          "none"
+        ]
+      }
+    ],
+    "actionIds": [
+      "0:inquiry:investigator",
+      "0:prepare:mechanic",
+      "0:recover:protector",
+      "1:inquiry:investigator",
+      "1:prepare:mechanic",
+      "1:recover:protector",
+      "2:inquiry:investigator",
+      "2:prepare:mechanic",
+      "2:recover:protector"
+    ]
+  },
+  "trace": [
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Encounter"
+    },
+    {
+      "type": "world-active",
+      "id": "W8"
+    },
+    {
+      "type": "roll",
+      "id": "0:inquiry:investigator",
+      "channel": "initial",
+      "i": 0,
+      "raw": 11
+    },
+    {
+      "type": "final-action",
+      "id": "0:inquiry:investigator",
+      "actor": "investigator",
+      "kind": "inquiry",
+      "target": 18,
+      "total": 16,
+      "success": false,
+      "paid": 0,
+      "cancels": 0,
+      "injury": "none",
+      "pool": 3
+    },
+    {
+      "type": "session-resume",
+      "section": 0,
+      "pools": [
+        3,
+        3,
+        3
+      ],
+      "hands": [
+        [
+          "A33",
+          "A21"
+        ],
+        [
+          "A25",
+          "A10"
+        ],
+        [
+          "A8",
+          "A30"
+        ]
+      ]
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Encounter"
+    },
+    {
+      "type": "world-active",
+      "id": "W17"
+    },
+    {
+      "type": "roll",
+      "id": "0:prepare:mechanic",
+      "channel": "initial",
+      "i": 0,
+      "raw": 6
+    },
+    {
+      "type": "final-action",
+      "id": "0:prepare:mechanic",
+      "actor": "mechanic",
+      "kind": "prepare",
+      "target": 18,
+      "total": 9,
+      "success": false,
+      "paid": 0,
+      "cancels": 0,
+      "injury": "none",
+      "pool": 3
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Encounter"
+    },
+    {
+      "type": "world-active",
+      "id": "W3"
+    },
+    {
+      "type": "roll",
+      "id": "0:recover:protector",
+      "channel": "initial",
+      "i": 0,
+      "raw": 10
+    },
+    {
+      "type": "cancel",
+      "id": "0:recover:protector",
+      "actor": "protector",
+      "opponent": "courier",
+      "attempt": 1
+    },
+    {
+      "type": "roll",
+      "id": "0:recover:protector",
+      "channel": "paid",
+      "i": 1,
+      "raw": 9
+    },
+    {
+      "type": "final-action",
+      "id": "0:recover:protector",
+      "actor": "protector",
+      "kind": "recover",
+      "target": 25,
+      "total": 25,
+      "success": true,
+      "paid": 2,
+      "cancels": 1,
+      "injury": "none",
+      "pool": 1
+    },
+    {
+      "type": "reward",
+      "holder": "protector",
+      "objectiveId": "record-0",
+      "cardId": "A34"
+    },
+    {
+      "type": "section-award",
+      "section": 0,
+      "actor": "protector",
+      "amount": 1
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Legacy"
+    },
+    {
+      "type": "world-ineligible",
+      "id": "W10",
+      "purpose": "Legacy"
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Encounter"
+    },
+    {
+      "type": "world-active",
+      "id": "W9"
+    },
+    {
+      "type": "roll",
+      "id": "1:inquiry:investigator",
+      "channel": "initial",
+      "i": 0,
+      "raw": 18
+    },
+    {
+      "type": "final-action",
+      "id": "1:inquiry:investigator",
+      "actor": "investigator",
+      "kind": "inquiry",
+      "target": 18,
+      "total": 23,
+      "success": true,
+      "paid": 0,
+      "cancels": 0,
+      "injury": "none",
+      "pool": 3
+    },
+    {
+      "type": "reward",
+      "holder": "investigator",
+      "objectiveId": "statement-1",
+      "cardId": "A13"
+    },
+    {
+      "type": "session-resume",
+      "section": 1,
+      "pools": [
+        3,
+        3,
+        2
+      ],
+      "hands": [
+        [
+          "A33",
+          "A21",
+          "A13"
+        ],
+        [
+          "A25",
+          "A10"
+        ],
+        [
+          "A8",
+          "A30",
+          "A34"
+        ]
+      ]
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Encounter"
+    },
+    {
+      "type": "world-active",
+      "id": "W18"
+    },
+    {
+      "type": "roll",
+      "id": "1:prepare:mechanic",
+      "channel": "initial",
+      "i": 0,
+      "raw": 6
+    },
+    {
+      "type": "final-action",
+      "id": "1:prepare:mechanic",
+      "actor": "mechanic",
+      "kind": "prepare",
+      "target": 18,
+      "total": 9,
+      "success": false,
+      "paid": 0,
+      "cancels": 0,
+      "injury": "none",
+      "pool": 3
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Encounter"
+    },
+    {
+      "type": "world-active",
+      "id": "W11"
+    },
+    {
+      "type": "roll",
+      "id": "1:recover:protector",
+      "channel": "initial",
+      "i": 0,
+      "raw": 14
+    },
+    {
+      "type": "final-action",
+      "id": "1:recover:protector",
+      "actor": "protector",
+      "kind": "recover",
+      "target": 22,
+      "total": 22,
+      "success": true,
+      "paid": 0,
+      "cancels": 0,
+      "injury": "none",
+      "pool": 2
+    },
+    {
+      "type": "world-modifier",
+      "id": "W11",
+      "actionId": "1:recover:protector",
+      "bonus": 3,
+      "greaterConsequenceAccepted": false
+    },
+    {
+      "type": "reward",
+      "holder": "protector",
+      "objectiveId": "record-1",
+      "cardId": "A2"
+    },
+    {
+      "type": "section-award",
+      "section": 1,
+      "actor": "investigator",
+      "amount": 1
+    },
+    {
+      "type": "section-award",
+      "section": 1,
+      "actor": "protector",
+      "amount": 1
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Legacy"
+    },
+    {
+      "type": "world-ineligible",
+      "id": "W23",
+      "purpose": "Legacy"
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Encounter"
+    },
+    {
+      "type": "world-active",
+      "id": "W20"
+    },
+    {
+      "type": "roll",
+      "id": "2:inquiry:investigator",
+      "channel": "initial",
+      "i": 0,
+      "raw": 13
+    },
+    {
+      "type": "final-action",
+      "id": "2:inquiry:investigator",
+      "actor": "investigator",
+      "kind": "inquiry",
+      "target": 18,
+      "total": 18,
+      "success": true,
+      "paid": 0,
+      "cancels": 0,
+      "injury": "none",
+      "pool": 4
+    },
+    {
+      "type": "session-resume",
+      "section": 2,
+      "pools": [
+        4,
+        3,
+        3
+      ],
+      "hands": [
+        [
+          "A33",
+          "A21",
+          "A13"
+        ],
+        [
+          "A25",
+          "A10"
+        ],
+        [
+          "A30",
+          "A34",
+          "A2"
+        ]
+      ]
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Encounter"
+    },
+    {
+      "type": "world-active",
+      "id": "W7"
+    },
+    {
+      "type": "roll",
+      "id": "2:prepare:mechanic",
+      "channel": "initial",
+      "i": 0,
+      "raw": 4
+    },
+    {
+      "type": "final-action",
+      "id": "2:prepare:mechanic",
+      "actor": "mechanic",
+      "kind": "prepare",
+      "target": 18,
+      "total": 7,
+      "success": false,
+      "paid": 0,
+      "cancels": 0,
+      "injury": "none",
+      "pool": 3
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Encounter"
+    },
+    {
+      "type": "world-active",
+      "id": "W21"
+    },
+    {
+      "type": "roll",
+      "id": "2:recover:protector",
+      "channel": "initial",
+      "i": 0,
+      "raw": 6
+    },
+    {
+      "type": "roll",
+      "id": "2:recover:protector",
+      "channel": "reroll",
+      "i": 0,
+      "raw": 1
+    },
+    {
+      "type": "cancel",
+      "id": "2:recover:protector",
+      "actor": "protector",
+      "opponent": "courier",
+      "attempt": 1
+    },
+    {
+      "type": "roll",
+      "id": "2:recover:protector",
+      "channel": "paid",
+      "i": 1,
+      "raw": 18
+    },
+    {
+      "type": "final-action",
+      "id": "2:recover:protector",
+      "actor": "protector",
+      "kind": "recover",
+      "target": 22,
+      "total": 24,
+      "success": true,
+      "paid": 2,
+      "cancels": 1,
+      "injury": "none",
+      "pool": 1
+    },
+    {
+      "type": "agency",
+      "actionId": "2:recover:protector",
+      "holder": "protector",
+      "cardId": "A2",
+      "operation": "reroll"
+    },
+    {
+      "type": "section-award",
+      "section": 2,
+      "actor": "investigator",
+      "amount": 1
+    },
+    {
+      "type": "advance",
+      "section": 2,
+      "actor": "investigator",
+      "cost": 3,
+      "rating": 6
+    },
+    {
+      "type": "section-award",
+      "section": 2,
+      "actor": "protector",
+      "amount": 1
+    },
+    {
+      "type": "declare-world-purpose",
+      "purpose": "Legacy"
+    },
+    {
+      "type": "world-ineligible",
+      "id": "W19",
+      "purpose": "Legacy"
+    }
+  ]
+}
