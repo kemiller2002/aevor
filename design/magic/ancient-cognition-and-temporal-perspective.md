@@ -2,6 +2,10 @@
 Date: 2026-12-04. Status: owner-established portrayal constraint; specific cognitive mechanisms remain proposals.
 ## Owner statement
 “Yes we do need to be careful in the idea that the old ones think long term but we apply short term human thinking to them.”
+## Owner refinement (2026-12-17)
+
+See [ancient adaptive preparedness](ancient-adaptive-preparedness.md). Ancient intelligences know their understanding is incomplete; they plan for failure and adapt. Treat epistemic humility and contingent preparation as important sources of their danger, not immunity or hindsight omniscience.
+
 ## Governing constraint
 Do not portray Great Old Ones merely as humans with greater longevity, intellect and power. In design, narrative, dialogue, faction planning and simulations, distinguish subjective time, decision horizon, response latency, duration of commitment, temporal orientation, and the persistence of identity and memory. Long-term thinking does not imply slow reaction, infallibility, indifference to immediate events, or universal patience. Avoid a single shared psychology or automatic anthropocentric motivations, including human fear, revenge, status, conquest, greed, panic, benevolence or impatience. Such motives may apply to a particular established being but are not default explanations. Nonhuman cognition is not synonymous with randomness or total incomprehensibility. Some beings may be capable of human-scale communication or rapid decisions when relevant.
 ## Candidate design method
