@@ -46,6 +46,10 @@ Load [card effect contract 0.2](../../research/mechanics/encounter-runner/CARD-R
 
 At kickoff load [linked pilot 03](../../research/mechanics/encounter-runner/LINKED-README.md). Reuse actual card adapter and persistent section state; 1,800 synthetic trajectories/16,200 encounter opportunities across 18 cells are historical evidence, not accepted mechanics. SA-02/03/12 compare award criteria (including meaningful failure/learning vs successful objectives), costs, investment policies and resource scarcity using matched histories; do not confuse success feedback with good balance. SA-04/13 independently verify card engine integration, replay, actual reciprocal intervention, seeded recycling and all card windows. SA-05/08/10/14 connect curated generated adversaries and actor views, vary goals and order, preserve relationships and consequences. Run narrow coherent G1 slice before broad longitudinal research. No approved award amount, skill ceiling, complete deck coverage, independent verification or human validation implied.
 
+## Experience and reward economy assignment (EEX-01)
+
+Load [experience and reward economy requirements](requirements/experience-reward-economy.md) and [EEX-01 execution assignment](coordination/experience-economy-experiment-assignment.md). SA-03 accountable, SA-02 co-owns Resolve lifecycle, SA-12/13 independent analysis and verification, SA-14 adversarial incentives, SA-04 cards and SA-10 linked scenarios. Establish a coherent boundary evaluation and purchase contract for G1 where applicable, then compare success-only, consequential participation, learning, hybrid and flat diagnostic awards in a versioned linked runner. Include meaningful failure, quiet support, opportunity prerequisites and anti-farming tests; no new XP currency, automatic reset or per-action bookkeeping. Preserve existing pilot results. Longitudinal comparison P1; report actual runs, decisions, uncertainty and blockers, not merely documentation. No launch or final economy approval implied.
+
 ## Subagent assignments
 
 | Agent | Scope | Mandatory output |
