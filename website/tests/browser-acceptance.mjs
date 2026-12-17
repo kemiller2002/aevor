@@ -318,12 +318,41 @@ const checkHomePromise = (browser, origin, width) =>
       s.copy.includes("Discover forgotten knowledge, encounter ancient intelligences and venture beyond the boundaries of human understanding. What you discover may change what you believe is possible.") && s.fits && s.action, JSON.stringify(s))];
   });
 
+// Combat and magical examples are actual readable static pages. Check both
+// new destinations and their source-linked examples without requiring script.
+const checkNewExamples = (browser, origin, route, width) =>
+  withPage(browser, { javaScriptEnabled: false, colorScheme: "dark", viewport: { width, height: 844 } }, async (page) => {
+    await page.goto(pageUrl(origin, route), { waitUntil: "load" });
+    const check = await page.evaluate(() => {
+      const text = document.querySelector("main").innerText;
+      const hasLink = suffix => [...document.querySelectorAll("main a[href]")].some(a => a.getAttribute("href").endsWith(suffix));
+      return { text, overflow: document.documentElement.scrollWidth - innerWidth,
+        combat: hasLink("play/combat/"), story: hasLink("stories/the-door-to-villefranche/"),
+        procedures: hasLink("world/hidden-knowledge/#procedures"),
+        cards: [...document.querySelectorAll(".aevor-combat .aevor-card__title")].map(e => e.textContent.trim()),
+        rolls: [...document.querySelectorAll("[data-combat-example]")].map(e => e.textContent.trim()),
+        exchanges: ["exchange-one","exchange-two","exchange-three"].every(id => !!document.getElementById(id)),
+        magic: ["silent-flame","thermal-displacement","material-recollection","echo-of-passage","adjacent-door"].every(id => !!document.getElementById(id)) };
+    });
+    let ok = check.overflow <= 0;
+    if (route === "play/") ok &&= check.combat && check.story && check.procedures && check.text.includes("A fight is more than a contest of damage.");
+    if (route === "play/combat/") ok &&= check.exchanges && check.cards.join("|") === "Fortune Smiles|Against the Odds" &&
+      check.rolls.join("|") === "9 + 5 = 14; 14 + 5 = 19.|10 + 5 + 3 = 18.|6 + 5 = 11; 11 + 10 = 21.|7 + 5 = 12.|16 + 5 − 2 = 19; 19 + 7 = 26." &&
+      check.text.includes("from 5 to 4") && check.text.includes("prototype");
+    if (route === "world/hidden-knowledge/") ok &&= check.magic && check.story;
+    if (route === "characters/isaiah-brooks/") ok &&= check.story;
+    if (route === "stories/the-door-to-villefranche/") ok &&= check.text.includes("Impossible geometry.") && check.text.includes("Francs.") &&
+      check.text.includes("Villefranche") && check.text.includes("not a rules example") && check.procedures;
+    return [result("combat-magic-fiction-examples", route, `${width}px / no script`, ok, JSON.stringify({...check,text:check.text.slice(0,250)}))];
+  });
+
 const checksFor = (browser, origin, routes) => (route) => [
   ...themes.map((theme) => () => checkTheme(browser, origin, route)(theme)),
   ...(route === "" ? [320, 390, 1440].map(width => () => checkHomePromise(browser, origin, width)) : []),
   ...widths.map((width) => () => checkWidth(browser, origin, route)(width)),
   () => checkKeyboard(browser, origin, route),
   () => checkNoScript(browser, origin, route),
+  ...(["play/","play/combat/","world/hidden-knowledge/","characters/isaiah-brooks/","stories/the-door-to-villefranche/"].includes(route) ? [320,390,1440].map(width => () => checkNewExamples(browser, origin, route, width)) : []),
   ...(route === "play/" ? [320, 390, 1440].flatMap((width) => themes.map((theme) => () => checkOverviewCards(browser, origin, width, theme))) : []),
   () => checkReducedMotion(browser, origin, route),
   () => checkMastheadDensity(browser, origin, route),

@@ -91,7 +91,7 @@ let roster : Character list =
         Draws = "A bandleader hears a great deal. Isaiah knows who in the room is celebrating and who is hiding, and he is the person others ask for an introduction."
         Company = "He is the one the others rely on to open a door without forcing it. He is slow to anger and impossible to rush. When he starts polishing his spectacles he has usually decided already, and is waiting for the others to catch up."
         Horizon = "His path through a campaign need not be a quieter version of anyone else's. It could run through people: a widening circle of those who owe him a hearing. It could run through sound itself, toward phenomena that a trained ear catches first. It could make him the group's ambassador somewhere no one has an introduction."
-        Opening = "Somewhere on the north side <a href=\"{{root}}play/running-aevor/#ballroom\">a ballroom is reopening without an orchestra</a>, and two leaders have each been promised the stand."
+        Opening = "Somewhere on the north side <a href=\"{{root}}play/running-aevor/#ballroom\">a ballroom is reopening without an orchestra</a>, and two leaders have each been promised the stand. In <a href=\"{{root}}stories/the-door-to-villefranche/\">The Door to Villefranche</a>, a provisional short story, a very different side of Isaiah emerges."
         Look = "Round wire spectacles and an immaculate three-piece suit."
         Note = "When he has reached a decision, he often polishes his spectacles while the others catch up."
         Pronoun = "he"
