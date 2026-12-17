@@ -8,6 +8,10 @@ Intelligence is not omniscience, higher statistics, more Resolve, or automatic h
 
 Author-facing behavioral dimensions: perception, interpretation, memory, learning, planning horizon, patience, coordination and judgment. Record meaningful differences only. No compulsory rating for each. GM profile: wants, knows/believes, can do, what changes its mind, what makes it stop. For recurring actors add only consequential evidence, changed plan, relationships, commitments and access. No individual bookkeeping for every minor actor.
 
+## Ancient intelligence portrayal constraint
+
+See [owner direction on adaptive preparedness](../../magic/ancient-adaptive-preparedness.md). For relevant ancient actors test acknowledged uncertainty, actual alternative preparations, correlated failure, observation-limited adaptation, rapid feasible response and genuine irreversible loss. Do not give hidden facts or retroactive contingencies to protect an ancient being from a valid player accomplishment. SA-08/05 lead, P1 breadth, G1 only as required by scenario.
+
 ## Behavioral policies (experimental lenses)
 
 | ID | Lens | Decision behavior | Limit |
