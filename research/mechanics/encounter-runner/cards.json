@@ -1,0 +1,451 @@
+{
+  "sourceBlob": "07a82c63375db79c9e535d4a556aaf981bcb2ab8",
+  "world": [
+    {
+      "id": "W1",
+      "name": "They Have Noticed",
+      "effect": "+3 detect observers",
+      "reward": [
+        "Discover",
+        "Deceive"
+      ],
+      "resonance": "intelligence notices",
+      "legacy": "renewed interest"
+    },
+    {
+      "id": "W2",
+      "name": "Fortune Smiles",
+      "effect": "+3 exploit opportunity",
+      "reward": [
+        "Exploit",
+        "Support"
+      ],
+      "resonance": "unexpected boon",
+      "legacy": "accomplishment bears fruit"
+    },
+    {
+      "id": "W3",
+      "name": "Unfinished Business",
+      "effect": "+3 address threat",
+      "reward": [
+        "Recover",
+        "Discover"
+      ],
+      "resonance": "connection persists",
+      "legacy": "old matter returns"
+    },
+    {
+      "id": "W4",
+      "name": "Common Ground",
+      "effect": "+3 find shared interest",
+      "reward": [
+        "Support",
+        "Pressure"
+      ],
+      "resonance": "shared interest recognized",
+      "legacy": "cooperation develops"
+    },
+    {
+      "id": "W5",
+      "name": "A Fragile Balance",
+      "effect": "+3 maintain protection",
+      "reward": [
+        "Protect",
+        "Manipulate"
+      ],
+      "resonance": "condition unstable",
+      "legacy": "arrangement under pressure"
+    },
+    {
+      "id": "W6",
+      "name": "The Missing Piece",
+      "effect": "+3 investigate uncertainty",
+      "reward": [
+        "Discover",
+        "Exploit"
+      ],
+      "resonance": "insight",
+      "legacy": "independent discovery"
+    },
+    {
+      "id": "W7",
+      "name": "A Debt Remembered",
+      "effect": "+3 invoke obligation",
+      "reward": [
+        "Pressure",
+        "Support"
+      ],
+      "resonance": "entity recognizes debt",
+      "legacy": "promise honored"
+    },
+    {
+      "id": "W8",
+      "name": "The Quiet Before",
+      "effect": "+3 prepare",
+      "reward": [
+        "Recover",
+        "Discover"
+      ],
+      "resonance": "no additional detection",
+      "legacy": "stability develops"
+    },
+    {
+      "id": "W9",
+      "name": "Paths Cross",
+      "effect": "+3 coordinate",
+      "reward": [
+        "Maneuver",
+        "Support"
+      ],
+      "resonance": "phenomena intersect",
+      "legacy": "stories converge"
+    },
+    {
+      "id": "W10",
+      "name": "Against the Current",
+      "effect": "+3 resist pressure",
+      "reward": [
+        "Protect",
+        "Pressure"
+      ],
+      "resonance": "resistance",
+      "legacy": "institution resists change"
+    },
+    {
+      "id": "W11",
+      "name": "A Better World",
+      "effect": "+3 protect others",
+      "reward": [
+        "Protect",
+        "Support"
+      ],
+      "resonance": "beneficial secondary effect",
+      "legacy": "community prospers"
+    },
+    {
+      "id": "W12",
+      "name": "Misunderstood",
+      "effect": "+3 exploit mistaken belief",
+      "reward": [
+        "Deceive",
+        "Exploit"
+      ],
+      "resonance": "activity misinterpreted",
+      "legacy": "inaccurate reputation spreads"
+    },
+    {
+      "id": "W13",
+      "name": "The Unseen Hand",
+      "effect": "+3 detect interference",
+      "reward": [
+        "Discover",
+        "Manipulate"
+      ],
+      "resonance": "entity intervenes",
+      "legacy": "independent actor influences events"
+    },
+    {
+      "id": "W14",
+      "name": "Familiar Ground",
+      "effect": "+3 use environmental knowledge",
+      "reward": [
+        "Maneuver",
+        "Discover"
+      ],
+      "resonance": "signature recognized",
+      "legacy": "relationship returns"
+    },
+    {
+      "id": "W15",
+      "name": "New Horizons",
+      "effect": "+3 alternative approach",
+      "reward": [
+        "Discover",
+        "Maneuver"
+      ],
+      "resonance": "possibility appears",
+      "legacy": "research opens opportunities"
+    },
+    {
+      "id": "W16",
+      "name": "Let Sleeping Things Lie",
+      "effect": "+3 avoid confrontation",
+      "reward": [
+        "Deceive",
+        "Recover"
+      ],
+      "resonance": "dormant entity undisturbed",
+      "legacy": "conflict fades"
+    },
+    {
+      "id": "W17",
+      "name": "Broken Rhythm",
+      "effect": "+3 interrupt",
+      "reward": [
+        "Pressure",
+        "Maneuver"
+      ],
+      "resonance": "operation disrupted",
+      "legacy": "pattern changes"
+    },
+    {
+      "id": "W18",
+      "name": "A Dangerous Gamble",
+      "effect": "+5 accept greater consequence before roll",
+      "reward": [
+        "Exploit",
+        "Manipulate"
+      ],
+      "resonance": "dependency revealed",
+      "legacy": "earlier risk significant"
+    },
+    {
+      "id": "W19",
+      "name": "Stand Together",
+      "effect": "+3 meaningful assistance",
+      "reward": [
+        "Support",
+        "Protect"
+      ],
+      "resonance": "compatible effects reinforce",
+      "legacy": "alliance strengthens"
+    },
+    {
+      "id": "W20",
+      "name": "The Opening",
+      "effect": "+3 exploit vulnerability",
+      "reward": [
+        "Assault",
+        "Exploit"
+      ],
+      "resonance": "barrier accessible",
+      "legacy": "new route"
+    },
+    {
+      "id": "W21",
+      "name": "Word Travels",
+      "effect": "+3 gather information",
+      "reward": [
+        "Discover",
+        "Pressure"
+      ],
+      "resonance": "account reaches observer",
+      "legacy": "reputation spreads"
+    },
+    {
+      "id": "W22",
+      "name": "A Moment Beyond",
+      "effect": "+3 interpret unusual evidence",
+      "reward": [
+        "Discover",
+        "Manipulate"
+      ],
+      "resonance": "extraordinary perception",
+      "legacy": "understanding develops"
+    },
+    {
+      "id": "W23",
+      "name": "Tables Turn",
+      "effect": "+3 reposition",
+      "reward": [
+        "Maneuver",
+        "Assault"
+      ],
+      "resonance": "influence reverses",
+      "legacy": "balance changes"
+    },
+    {
+      "id": "W24",
+      "name": "Life Goes On",
+      "effect": "+3 disengage/recover",
+      "reward": [
+        "Recover",
+        "Maneuver"
+      ],
+      "resonance": "no additional development",
+      "legacy": "independent world advances"
+    }
+  ],
+  "agency": [
+    {
+      "id": "A1",
+      "name": "Against the Odds",
+      "effect": "+5 after failed total before consequence"
+    },
+    {
+      "id": "A2",
+      "name": "Second Chance",
+      "effect": "reroll initial die before extension/Resolve, keep new"
+    },
+    {
+      "id": "A3",
+      "name": "Make It Count",
+      "effect": "+7 before roll exploiting known weakness"
+    },
+    {
+      "id": "A4",
+      "name": "In the Zone",
+      "effect": "ignore one distraction penalty before roll"
+    },
+    {
+      "id": "A5",
+      "name": "One Last Effort",
+      "effect": "+3 after paid extension before consequence"
+    },
+    {
+      "id": "A6",
+      "name": "Trust Your Instincts",
+      "effect": "before choosing, ask which of two feasible approaches seems less risky from character knowledge"
+    },
+    {
+      "id": "A7",
+      "name": "Not Today",
+      "effect": "before consequence reduce one severity, plausible means"
+    },
+    {
+      "id": "A8",
+      "name": "Close Call",
+      "effect": "avoid incidental injury after failed maneuver, objective still fails"
+    },
+    {
+      "id": "A9",
+      "name": "Take Cover",
+      "effect": "before threat resolves reach accessible nearby cover"
+    },
+    {
+      "id": "A10",
+      "name": "Stand Your Ground",
+      "effect": "before forced movement resolves resist if feasible"
+    },
+    {
+      "id": "A11",
+      "name": "I've Got You",
+      "effect": "before ally resolution intervene feasibly"
+    },
+    {
+      "id": "A12",
+      "name": "Take the Hit",
+      "effect": "before consequence redirect to self if feasible"
+    },
+    {
+      "id": "A13",
+      "name": "Perfect Timing",
+      "effect": "before opening closes act on it"
+    },
+    {
+      "id": "A14",
+      "name": "A Way Out",
+      "effect": "identify plausible exit"
+    },
+    {
+      "id": "A15",
+      "name": "Keep Moving",
+      "effect": "before action combine compatible movement"
+    },
+    {
+      "id": "A16",
+      "name": "Turn the Tables",
+      "effect": "before action use existing feature to reverse position disadvantage"
+    },
+    {
+      "id": "A17",
+      "name": "Distraction",
+      "effect": "before ally action exploit plausible distraction"
+    },
+    {
+      "id": "A18",
+      "name": "Out of Reach",
+      "effect": "before threat resolves disengage if feasible"
+    },
+    {
+      "id": "A19",
+      "name": "An Old Favor",
+      "effect": "establish plausible minor prior relationship, no guaranteed aid"
+    },
+    {
+      "id": "A20",
+      "name": "Just What I Needed",
+      "effect": "establish ordinary plausible possession"
+    },
+    {
+      "id": "A21",
+      "name": "Familiar Ground",
+      "effect": "establish prior ordinary visit"
+    },
+    {
+      "id": "A22",
+      "name": "A Face in the Crowd",
+      "effect": "blend into existing crowd"
+    },
+    {
+      "id": "A23",
+      "name": "Word Gets Around",
+      "effect": "identify plausible rumor channel"
+    },
+    {
+      "id": "A24",
+      "name": "A Debt Remembered",
+      "effect": "invoke established obligation, no forced response"
+    },
+    {
+      "id": "A25",
+      "name": "A Moment of Clarity",
+      "effect": "recognize overlooked connection"
+    },
+    {
+      "id": "A26",
+      "name": "Something Isn't Right",
+      "effect": "ask for observable inconsistency or none"
+    },
+    {
+      "id": "A27",
+      "name": "I've Seen This Before",
+      "effect": "recall relevant compatible experience"
+    },
+    {
+      "id": "A28",
+      "name": "Read the Room",
+      "effect": "identify observable tension, no mind reading"
+    },
+    {
+      "id": "A29",
+      "name": "The Missing Piece",
+      "effect": "identify needed information category"
+    },
+    {
+      "id": "A30",
+      "name": "Know Your Enemy",
+      "effect": "infer discoverable limitation from evidence"
+    },
+    {
+      "id": "A31",
+      "name": "Better Together",
+      "effect": "+5 before ally's feasible assisted roll"
+    },
+    {
+      "id": "A32",
+      "name": "On My Signal",
+      "effect": "coordinate compatible intentions before resolution"
+    },
+    {
+      "id": "A33",
+      "name": "Cover Me",
+      "effect": "protect ally from plausible interruption"
+    },
+    {
+      "id": "A34",
+      "name": "Keep It Together",
+      "effect": "reduce unresolved panic consequence"
+    },
+    {
+      "id": "A35",
+      "name": "Make Do",
+      "effect": "substitute nonessential tool before action"
+    },
+    {
+      "id": "A36",
+      "name": "Buy Us Time",
+      "effect": "delay unresolved threat for feasible intervention"
+    }
+  ]
+}
