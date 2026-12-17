@@ -2,6 +2,10 @@
 
 Created 2026-12-16. Initial execution requirements for the weekend development program. This is a planning document, not approval of new mechanics. P0 = required for integrated internal candidate and facilitated human testing; P1 = independent/campaign beta; P2 = nonblocking expansion. Every requirement begins open for verification; existing design work may satisfy some after review. IDs are stable; add child requirements without renumbering. The default priority is shown in the table unless an explicit P1/P2 override appears.
 
+## Lead kickoff
+
+[First integrated playable candidate kickoff](KICKOFF.md) is the execution entry point for the planned December 19–20 program. Recommended reversible scope: Warehouse That Remembered, six pregens, one d20, two deck types, one linked narrative section, complete physical materials. It records G0/G1 requirements, read order, assignment sequence, verification and completion report. No gate closure, launch or final mechanics implied.
+
 ## Governing inputs
 
 - aevor-0.1.md: frozen 2d6 experimental baseline, preserve unchanged.
