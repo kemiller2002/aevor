@@ -1,5 +1,10 @@
 # Website implementation queue
 
+## Current owner priority: player imagination and adventure inspiration (2026-12-15)
+
+Apply [player-imagination-and-adventure-inspiration-requirements.md](../player-imagination-and-adventure-inspiration-requirements.md), WEB-IMAG-001–043, IM01–05. Move beyond describing Aevor toward inspiring visitors to invent characters, pursue ambitions, explore places and devise their own adventures. Review actual current pages and preserve good content and approved hero. Reconcile direct card examples, correct class and immutable-law wording, bring original-character possibilities forward, connect historical and magical details to play, strengthen adventure/GM springboards and campaign ambitions. No new mechanics, final rules, VTT or publishing dependencies. Acceptance is the specification's controlling section 11 page-level matrix and evidence checklist, with separate functional/editorial and independent human-response evidence. IM01 requires the actual card pair directly on /play/#decks (P0); reconcile conflicting PR #42 and overlapping DQ work without overwriting current main. No human-response claim from agent review and no human-feedback gate for eligible noindex improvements.
+
+
 ## Current owner priority: descriptive website for experienced gamers (2026-12-13)
 
 **Controlling immediate scope:** [experienced-gamer-descriptive-website-baseline.md](../experienced-gamer-descriptive-website-baseline.md), WEB-DESC-001–012, DS1–DS3. Deliver the actual descriptive Game overview and related character, adventure, world/magic and GM descriptions; show a character-sheet design and eligible card/system examples. Preserve the approved cinematic homepage, noindex, source/version and artwork gates. The earlier ED/TU/GCD/CCP sequences are reference/backlog for now, not dependencies to finish before the descriptive website. Full playable rules, final decks, starter package, digital tools, campaign software, rulebook publishing and comprehensive library are separate deferred workstreams. Do not teach ordinary RPG basics or create additional requirements merely to delay implementation.
