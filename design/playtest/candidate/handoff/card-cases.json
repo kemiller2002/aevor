@@ -1,0 +1,796 @@
+{
+  "status": "PLANNED only. No operation executed. W1 test design, not canon.",
+  "sources": {
+    "cards.json": "c4d0c335165138e769e7a7ca833c4a089de4a75ab1906c6344623b6a34354fc7",
+    "guide.txt": "bb3aaac7aaba5028977f3836a9d6395adf0238118d6864225de511a7587eb16a"
+  },
+  "procedure": {
+    "All": "Run each sign independently. Reset snapshot. Record starting facts, legal window, actual deltas, hidden and public facts, expected vs observed and source revision. Extra facts are synthetic test conditions only. Ambiguous effects require review, never infer a pass.",
+    "Agency": "Holder has unused action and card, timing as printed or before roll. Positive applies printed effect once and discards. Reject illegal negative with no cost. For legal information requests yielding nothing discard and disclose only supported facts. Retry as second play by same actor on same action and reject.",
+    "Encounter": "Use uncertain action under pressure, target 18, +2, raw 13, no other bonuses. Positive total 18 (W18 20), negative 15. Independently test one meaningful successful listed reward for one draw after settlement, repeat solved task for zero, test failed eligible action for zero. Check extension never reapplies modifier.",
+    "Resonance": "Declare private draw on distinct exposed operation. Positive permits only supported effect. Negative forbids unsupported development. Preserve public Encounter, discard private card without redraw. No fabricated channels. Verify W08 and W24 preserve existing state.",
+    "Legacy": "Use actual section end with lasting history. Positive supports printed development. Negative blocks unsupported change without redraw. Also try a mere pause and expect no draw. Never reverse settled outcomes."
+  },
+  "cases": [
+    {
+      "id": "W01",
+      "operation": "Encounter",
+      "effect": "+3 detect observers",
+      "positive": "spot quay watcher",
+      "negative": "tie line",
+      "reward": "Discover, Deceive"
+    },
+    {
+      "id": "W01",
+      "operation": "Resonance",
+      "effect": "intelligence notices",
+      "positive": "live overlap carries a change",
+      "negative": "overlap severed"
+    },
+    {
+      "id": "W01",
+      "operation": "Legacy",
+      "effect": "renewed interest",
+      "positive": "surviving investigator receives new tip",
+      "negative": "no report reaches investigator"
+    },
+    {
+      "id": "W02",
+      "operation": "Encounter",
+      "effect": "+3 exploit opportunity",
+      "positive": "use briefly open gate",
+      "negative": "repeat unchanged demand",
+      "reward": "Exploit, Support"
+    },
+    {
+      "id": "W02",
+      "operation": "Resonance",
+      "effect": "unexpected boon",
+      "positive": "alignment briefly reveals accessible chalk",
+      "negative": "no useful opening"
+    },
+    {
+      "id": "W02",
+      "operation": "Legacy",
+      "effect": "accomplishment bears fruit",
+      "positive": "rescued worker gives promised testimony",
+      "negative": "no promise or witness"
+    },
+    {
+      "id": "W03",
+      "operation": "Encounter",
+      "effect": "+3 address threat",
+      "positive": "divert echo",
+      "negative": "catalog old stamps",
+      "reward": "Recover, Discover"
+    },
+    {
+      "id": "W03",
+      "operation": "Resonance",
+      "effect": "connection persists",
+      "positive": "residual connection still anchored",
+      "negative": "guide removed and overlap severed"
+    },
+    {
+      "id": "W03",
+      "operation": "Legacy",
+      "effect": "old matter returns",
+      "positive": "unpaid claim resurfaces via ledger",
+      "negative": "claim definitively settled"
+    },
+    {
+      "id": "W04",
+      "operation": "Encounter",
+      "effect": "+3 find shared interest",
+      "positive": "find shared safety goal",
+      "negative": "disarm guard",
+      "reward": "Support, Pressure"
+    },
+    {
+      "id": "W04",
+      "operation": "Resonance",
+      "effect": "shared interest recognized",
+      "positive": "negotiating entities can exchange goals",
+      "negative": "mindless echo alone"
+    },
+    {
+      "id": "W04",
+      "operation": "Legacy",
+      "effect": "cooperation develops",
+      "positive": "families coordinate shelter",
+      "negative": "no mutual contact"
+    },
+    {
+      "id": "W05",
+      "operation": "Encounter",
+      "effect": "+3 maintain protection",
+      "positive": "hold protective barrier",
+      "negative": "copy ledger",
+      "reward": "Protect, Manipulate"
+    },
+    {
+      "id": "W05",
+      "operation": "Resonance",
+      "effect": "condition unstable",
+      "positive": "trace flickers as guide slips",
+      "negative": "nothing remains active"
+    },
+    {
+      "id": "W05",
+      "operation": "Legacy",
+      "effect": "arrangement under pressure",
+      "positive": "new rent threatens shelter agreement",
+      "negative": "no agreement"
+    },
+    {
+      "id": "W06",
+      "operation": "Encounter",
+      "effect": "+3 investigate uncertainty",
+      "positive": "compare conflicting records",
+      "negative": "force gate",
+      "reward": "Discover, Exploit"
+    },
+    {
+      "id": "W06",
+      "operation": "Resonance",
+      "effect": "insight",
+      "positive": "visible double outline exposes gap",
+      "negative": "no observable signal"
+    },
+    {
+      "id": "W06",
+      "operation": "Legacy",
+      "effect": "independent discovery",
+      "positive": "clerk independently checks carbon",
+      "negative": "clerk lacks records"
+    },
+    {
+      "id": "W07",
+      "operation": "Encounter",
+      "effect": "+3 invoke obligation",
+      "positive": "call in promised escort",
+      "negative": "buy supplies",
+      "reward": "Pressure, Support"
+    },
+    {
+      "id": "W07",
+      "operation": "Resonance",
+      "effect": "entity recognizes debt",
+      "positive": "aware debtor recognizes agreed signal",
+      "negative": "observer cannot identify debtor"
+    },
+    {
+      "id": "W07",
+      "operation": "Legacy",
+      "effect": "promise honored",
+      "positive": "informed caretaker fulfills promise",
+      "negative": "no prior promise"
+    },
+    {
+      "id": "W08",
+      "operation": "Encounter",
+      "effect": "+3 prepare",
+      "positive": "rig rescue line",
+      "negative": "attack courier",
+      "reward": "Recover, Discover"
+    },
+    {
+      "id": "W08",
+      "operation": "Resonance",
+      "effect": "no additional detection",
+      "positive": "quiet trace produces no extra notice",
+      "negative": "attempt to erase prior detection"
+    },
+    {
+      "id": "W08",
+      "operation": "Legacy",
+      "effect": "stability develops",
+      "positive": "maintained guide remains seated",
+      "negative": "guide destroyed"
+    },
+    {
+      "id": "W09",
+      "operation": "Encounter",
+      "effect": "+3 coordinate",
+      "positive": "synchronize gate team",
+      "negative": "read alone",
+      "reward": "Maneuver, Support"
+    },
+    {
+      "id": "W09",
+      "operation": "Resonance",
+      "effect": "phenomena intersect",
+      "positive": "two compatible traces share frame",
+      "negative": "second effect absent"
+    },
+    {
+      "id": "W09",
+      "operation": "Legacy",
+      "effect": "stories converge",
+      "positive": "two witnesses meet at hearing",
+      "negative": "no connecting event"
+    },
+    {
+      "id": "W10",
+      "operation": "Encounter",
+      "effect": "+3 resist pressure",
+      "positive": "refuse coercion",
+      "negative": "offer gift",
+      "reward": "Protect, Pressure"
+    },
+    {
+      "id": "W10",
+      "operation": "Resonance",
+      "effect": "resistance",
+      "positive": "existing interference counters trace",
+      "negative": "no resisting influence"
+    },
+    {
+      "id": "W10",
+      "operation": "Legacy",
+      "effect": "institution resists change",
+      "positive": "board blocks proposed reform",
+      "negative": "no authority or proposal"
+    },
+    {
+      "id": "W11",
+      "operation": "Encounter",
+      "effect": "+3 protect others",
+      "positive": "shield sister",
+      "negative": "hide alone",
+      "reward": "Protect, Support"
+    },
+    {
+      "id": "W11",
+      "operation": "Resonance",
+      "effect": "beneficial secondary effect",
+      "positive": "steady opening also lights nearby marks",
+      "negative": "sealed frame without spillover"
+    },
+    {
+      "id": "W11",
+      "operation": "Legacy",
+      "effect": "community prospers",
+      "positive": "saved wages support local shops",
+      "negative": "no economic link"
+    },
+    {
+      "id": "W12",
+      "operation": "Encounter",
+      "effect": "+3 exploit mistaken belief",
+      "positive": "use false belief about original",
+      "negative": "state verified truth",
+      "reward": "Deceive, Exploit"
+    },
+    {
+      "id": "W12",
+      "operation": "Resonance",
+      "effect": "activity misinterpreted",
+      "positive": "observer hears ambiguous signal and misreads it",
+      "negative": "no signal reaches observer"
+    },
+    {
+      "id": "W12",
+      "operation": "Legacy",
+      "effect": "inaccurate reputation spreads",
+      "positive": "mistaken witness tells neighbors",
+      "negative": "no transmission"
+    },
+    {
+      "id": "W13",
+      "operation": "Encounter",
+      "effect": "+3 detect interference",
+      "positive": "spot tampered latch",
+      "negative": "swim channel",
+      "reward": "Discover, Manipulate"
+    },
+    {
+      "id": "W13",
+      "operation": "Resonance",
+      "effect": "entity intervenes",
+      "positive": "capable local agent uses existing contact",
+      "negative": "remote observer attempts to cross"
+    },
+    {
+      "id": "W13",
+      "operation": "Legacy",
+      "effect": "independent actor influences events",
+      "positive": "clerk submits separate evidence",
+      "negative": "clerk unaware"
+    },
+    {
+      "id": "W14",
+      "operation": "Encounter",
+      "effect": "+3 use environmental knowledge",
+      "positive": "use known service stairs",
+      "negative": "decipher unknown script",
+      "reward": "Maneuver, Discover"
+    },
+    {
+      "id": "W14",
+      "operation": "Resonance",
+      "effect": "signature recognized",
+      "positive": "observer recognizes previously sampled trace",
+      "negative": "first exposure with no comparison"
+    },
+    {
+      "id": "W14",
+      "operation": "Legacy",
+      "effect": "relationship returns",
+      "positive": "old contact returns by letter",
+      "negative": "contact lacks address"
+    },
+    {
+      "id": "W15",
+      "operation": "Encounter",
+      "effect": "+3 alternative approach",
+      "positive": "try quay instead of locked office",
+      "negative": "repeat failed approach unchanged",
+      "reward": "Discover, Maneuver"
+    },
+    {
+      "id": "W15",
+      "operation": "Resonance",
+      "effect": "possibility appears",
+      "positive": "shift reveals previously hidden approach",
+      "negative": "no alternate access"
+    },
+    {
+      "id": "W15",
+      "operation": "Legacy",
+      "effect": "research opens opportunities",
+      "positive": "field notes suggest new survey",
+      "negative": "notes lost before study"
+    },
+    {
+      "id": "W16",
+      "operation": "Encounter",
+      "effect": "+3 avoid confrontation",
+      "positive": "evade courier quietly",
+      "negative": "challenge courier",
+      "reward": "Deceive, Recover"
+    },
+    {
+      "id": "W16",
+      "operation": "Resonance",
+      "effect": "dormant entity undisturbed",
+      "positive": "dormant presence remains asleep",
+      "negative": "attempt to undo prior awakening"
+    },
+    {
+      "id": "W16",
+      "operation": "Legacy",
+      "effect": "conflict fades",
+      "positive": "pursuit lapses after negotiated truce",
+      "negative": "active pursuit continues"
+    },
+    {
+      "id": "W17",
+      "operation": "Encounter",
+      "effect": "+3 interrupt",
+      "positive": "interrupt ledger seizure",
+      "negative": "observe seizure",
+      "reward": "Pressure, Maneuver"
+    },
+    {
+      "id": "W17",
+      "operation": "Resonance",
+      "effect": "operation disrupted",
+      "positive": "vibration breaks unfinished chalk stroke",
+      "negative": "trace already settled"
+    },
+    {
+      "id": "W17",
+      "operation": "Legacy",
+      "effect": "pattern changes",
+      "positive": "crew changes routine after near miss",
+      "negative": "crew unaware"
+    },
+    {
+      "id": "W18",
+      "operation": "Encounter",
+      "effect": "+5 accept greater consequence before roll",
+      "positive": "accept loss of ledger before roll",
+      "negative": "offer cost after roll",
+      "reward": "Exploit, Manipulate"
+    },
+    {
+      "id": "W18",
+      "operation": "Resonance",
+      "effect": "dependency revealed",
+      "positive": "slowing belt reveals link to alignment",
+      "negative": "no observable change"
+    },
+    {
+      "id": "W18",
+      "operation": "Legacy",
+      "effect": "earlier risk significant",
+      "positive": "earlier risk saved copy now useful",
+      "negative": "copy destroyed"
+    },
+    {
+      "id": "W19",
+      "operation": "Encounter",
+      "effect": "+3 meaningful assistance",
+      "positive": "brace partner's rope",
+      "negative": "watch passively",
+      "reward": "Support, Protect"
+    },
+    {
+      "id": "W19",
+      "operation": "Resonance",
+      "effect": "compatible effects reinforce",
+      "positive": "two compatible traces strengthen outline",
+      "negative": "incompatible marks"
+    },
+    {
+      "id": "W19",
+      "operation": "Legacy",
+      "effect": "alliance strengthens",
+      "positive": "shared evacuation deepens alliance",
+      "negative": "parties never met"
+    },
+    {
+      "id": "W20",
+      "operation": "Encounter",
+      "effect": "+3 exploit vulnerability",
+      "positive": "exploit loose hinge",
+      "negative": "test intact wall",
+      "reward": "Assault, Exploit"
+    },
+    {
+      "id": "W20",
+      "operation": "Resonance",
+      "effect": "barrier accessible",
+      "positive": "alignment opens existing barrier",
+      "negative": "guide absent"
+    },
+    {
+      "id": "W20",
+      "operation": "Legacy",
+      "effect": "new route",
+      "positive": "opened side gate remains available",
+      "negative": "gate permanently sealed"
+    },
+    {
+      "id": "W21",
+      "operation": "Encounter",
+      "effect": "+3 gather information",
+      "positive": "question witness",
+      "negative": "tie rope",
+      "reward": "Discover, Pressure"
+    },
+    {
+      "id": "W21",
+      "operation": "Resonance",
+      "effect": "account reaches observer",
+      "positive": "live link carries report of changed state",
+      "negative": "overlap severed"
+    },
+    {
+      "id": "W21",
+      "operation": "Legacy",
+      "effect": "reputation spreads",
+      "positive": "witness shares accurate account",
+      "negative": "no communication"
+    },
+    {
+      "id": "W22",
+      "operation": "Encounter",
+      "effect": "+3 interpret unusual evidence",
+      "positive": "interpret doubled reflection",
+      "negative": "copy invoice",
+      "reward": "Discover, Manipulate"
+    },
+    {
+      "id": "W22",
+      "operation": "Resonance",
+      "effect": "extraordinary perception",
+      "positive": "overlap permits glimpse of second floor",
+      "negative": "opaque closed boundary"
+    },
+    {
+      "id": "W22",
+      "operation": "Legacy",
+      "effect": "understanding develops",
+      "positive": "comparison improves model",
+      "negative": "no evidence retained"
+    },
+    {
+      "id": "W23",
+      "operation": "Encounter",
+      "effect": "+3 reposition",
+      "positive": "move behind courier",
+      "negative": "stay stationary",
+      "reward": "Maneuver, Assault"
+    },
+    {
+      "id": "W23",
+      "operation": "Resonance",
+      "effect": "influence reverses",
+      "positive": "return current reverses existing influence",
+      "negative": "no reversible coupling"
+    },
+    {
+      "id": "W23",
+      "operation": "Legacy",
+      "effect": "balance changes",
+      "positive": "copy shifts bargaining power",
+      "negative": "no one knows copy exists"
+    },
+    {
+      "id": "W24",
+      "operation": "Encounter",
+      "effect": "+3 disengage/recover",
+      "positive": "withdraw under pursuit",
+      "negative": "advance in assault",
+      "reward": "Recover, Maneuver"
+    },
+    {
+      "id": "W24",
+      "operation": "Resonance",
+      "effect": "no additional development",
+      "positive": "no additional effect on exposed trace",
+      "negative": "attempt to erase existing injury"
+    },
+    {
+      "id": "W24",
+      "operation": "Legacy",
+      "effect": "independent world advances",
+      "positive": "scheduled shipment departs independently",
+      "negative": "shipment canceled"
+    },
+    {
+      "id": "A01",
+      "operation": "Agency",
+      "effect": "+5 after failed total before consequence",
+      "positive": "final 13 vs 18 becomes 18",
+      "negative": "consequence already landed"
+    },
+    {
+      "id": "A02",
+      "operation": "Agency",
+      "effect": "reroll initial die before extension/Resolve, keep new",
+      "positive": "initial 12 replaced by 4 keep 4",
+      "negative": "paid extension rolled"
+    },
+    {
+      "id": "A03",
+      "operation": "Agency",
+      "effect": "+7 before roll exploiting known weakness",
+      "positive": "known loose hinge +7 before roll",
+      "negative": "weakness merely guessed"
+    },
+    {
+      "id": "A04",
+      "operation": "Agency",
+      "effect": "ignore one distraction penalty before roll",
+      "positive": "ignore smoke minus two",
+      "negative": "restore lost grip"
+    },
+    {
+      "id": "A05",
+      "operation": "Agency",
+      "effect": "+3 after paid extension before consequence",
+      "positive": "paid die leaves 22 vs 25 add three",
+      "negative": "only canceled paid commitment"
+    },
+    {
+      "id": "A06",
+      "operation": "Agency",
+      "effect": "before choosing, ask which of two feasible approaches seems less risky from character knowledge",
+      "positive": "compare known wet quay and smoky office",
+      "negative": "ask about inaccessible third route"
+    },
+    {
+      "id": "A07",
+      "operation": "Agency",
+      "effect": "before consequence reduce one severity, plausible means",
+      "positive": "padded sleeve reduces pending serious burn to minor",
+      "negative": "burn already settled"
+    },
+    {
+      "id": "A08",
+      "operation": "Agency",
+      "effect": "avoid incidental injury after failed maneuver, objective still fails",
+      "positive": "failed vault avoids incidental scrape only",
+      "negative": "turn failure into success"
+    },
+    {
+      "id": "A09",
+      "operation": "Agency",
+      "effect": "before threat resolves reach accessible nearby cover",
+      "positive": "duck behind adjacent crate",
+      "negative": "cover across locked gate"
+    },
+    {
+      "id": "A10",
+      "operation": "Agency",
+      "effect": "before forced movement resolves resist if feasible",
+      "positive": "brace against sill before push",
+      "negative": "no footing or handhold"
+    },
+    {
+      "id": "A11",
+      "operation": "Agency",
+      "effect": "before ally resolution intervene feasibly",
+      "positive": "catch nearby ally before fall",
+      "negative": "ally across sealed door"
+    },
+    {
+      "id": "A12",
+      "operation": "Agency",
+      "effect": "before consequence redirect to self if feasible",
+      "positive": "interpose before blow redirects harm",
+      "negative": "redirect after harm settles"
+    },
+    {
+      "id": "A13",
+      "operation": "Agency",
+      "effect": "before opening closes act on it",
+      "positive": "take unspent action during whistle opening",
+      "negative": "opening already closed"
+    },
+    {
+      "id": "A14",
+      "operation": "Agency",
+      "effect": "identify plausible exit",
+      "positive": "identify visible quay exit",
+      "negative": "invent passage through established solid wall"
+    },
+    {
+      "id": "A15",
+      "operation": "Agency",
+      "effect": "before action combine compatible movement",
+      "positive": "step alongside rope while hauling",
+      "negative": "cross several contested areas"
+    },
+    {
+      "id": "A16",
+      "operation": "Agency",
+      "effect": "before action use existing feature to reverse position disadvantage",
+      "positive": "use rail to reverse exposed position",
+      "negative": "rail already removed"
+    },
+    {
+      "id": "A17",
+      "operation": "Agency",
+      "effect": "before ally action exploit plausible distraction",
+      "positive": "ring bell before ally moves past listening guard",
+      "negative": "target cannot perceive signal"
+    },
+    {
+      "id": "A18",
+      "operation": "Agency",
+      "effect": "before threat resolves disengage if feasible",
+      "positive": "step out of reach before swing",
+      "negative": "already struck"
+    },
+    {
+      "id": "A19",
+      "operation": "Agency",
+      "effect": "establish plausible minor prior relationship, no guaranteed aid",
+      "positive": "recall minor acquaintance with clerk without promised aid",
+      "negative": "clerk established stranger"
+    },
+    {
+      "id": "A20",
+      "operation": "Agency",
+      "effect": "establish ordinary plausible possession",
+      "positive": "produce plausible pocket pencil",
+      "negative": "produce unique ledger already stolen"
+    },
+    {
+      "id": "A21",
+      "operation": "Agency",
+      "effect": "establish prior ordinary visit",
+      "positive": "recall prior public dock visit",
+      "negative": "assert visit despite established first arrival"
+    },
+    {
+      "id": "A22",
+      "operation": "Agency",
+      "effect": "blend into existing crowd",
+      "positive": "blend with gathered workers",
+      "negative": "empty quay"
+    },
+    {
+      "id": "A23",
+      "operation": "Agency",
+      "effect": "identify plausible rumor channel",
+      "positive": "identify dock gossip chain",
+      "negative": "assert automatic spread to sealed observer"
+    },
+    {
+      "id": "A24",
+      "operation": "Agency",
+      "effect": "invoke established obligation, no forced response",
+      "positive": "invoke agreed escort debt without forcing answer",
+      "negative": "invent unestablished debt"
+    },
+    {
+      "id": "A25",
+      "operation": "Agency",
+      "effect": "recognize overlooked connection",
+      "positive": "link observed scrape and shifted guide",
+      "negative": "reveal unseen culprit"
+    },
+    {
+      "id": "A26",
+      "operation": "Agency",
+      "effect": "ask for observable inconsistency or none",
+      "positive": "ask about mismatched visible marks",
+      "negative": "demand hidden identity without clues"
+    },
+    {
+      "id": "A27",
+      "operation": "Agency",
+      "effect": "recall relevant compatible experience",
+      "positive": "mechanic recalls similar worn belt",
+      "negative": "grant untrained casting"
+    },
+    {
+      "id": "A28",
+      "operation": "Agency",
+      "effect": "identify observable tension, no mind reading",
+      "positive": "spot clenched hands",
+      "negative": "read private thoughts"
+    },
+    {
+      "id": "A29",
+      "operation": "Agency",
+      "effect": "identify needed information category",
+      "positive": "identify need for alignment data",
+      "negative": "supply missing hidden value"
+    },
+    {
+      "id": "A30",
+      "operation": "Agency",
+      "effect": "infer discoverable limitation from evidence",
+      "positive": "infer echo range from repeated edge stops",
+      "negative": "infer exact hidden Resolve"
+    },
+    {
+      "id": "A31",
+      "operation": "Agency",
+      "effect": "+5 before ally's feasible assisted roll",
+      "positive": "help haul before ally roll add five instead of target reduction",
+      "negative": "stack with ordinary help"
+    },
+    {
+      "id": "A32",
+      "operation": "Agency",
+      "effect": "coordinate compatible intentions before resolution",
+      "positive": "coordinate whistle and pull before either resolves",
+      "negative": "rewrite completed pull"
+    },
+    {
+      "id": "A33",
+      "operation": "Agency",
+      "effect": "protect ally from plausible interruption",
+      "positive": "screen ally from incoming courier",
+      "negative": "cancel completed interruption"
+    },
+    {
+      "id": "A34",
+      "operation": "Agency",
+      "effect": "reduce unresolved panic consequence",
+      "positive": "lessen pending panic from smoke",
+      "negative": "undo resolved flight"
+    },
+    {
+      "id": "A35",
+      "operation": "Agency",
+      "effect": "substitute nonessential tool before action",
+      "positive": "use folded paper instead of optional straightedge",
+      "negative": "replace required original guide"
+    },
+    {
+      "id": "A36",
+      "operation": "Agency",
+      "effect": "delay unresolved threat for feasible intervention",
+      "positive": "delay advancing courier for reachable gate closure",
+      "negative": "delay already completed escape"
+    }
+  ]
+}

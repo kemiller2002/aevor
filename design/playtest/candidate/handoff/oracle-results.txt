@@ -1,0 +1,15 @@
+{ cap: 1, start: 3, success: [ 0.9475, 0.85, 0.70875 ], empty: 0.3045 }
+{ cap: 1, start: 5, success: [ 0.9475, 0.85, 0.70875 ], empty: 0 }
+{
+  cap: 2,
+  start: 3,
+  success: [ 1, 0.992125, 0.80405078125 ],
+  empty: 0.5040221875
+}
+{
+  cap: 2,
+  start: 5,
+  success: [ 1, 1, 0.99770640625 ],
+  empty: 0.038038125
+}
+PASS: 16 reported W1 probabilities, 45 oracle stress gaps, degree boundaries and five negative controls. Counter invariants test the oracle, not candidate eligibility.
