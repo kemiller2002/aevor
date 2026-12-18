@@ -1,6 +1,10 @@
 # Website implementation queue
 
-## Current owner priority: descriptive website for experienced gamers (2026-12-13)
+## Current priority • First visit to first game • December 18, 2026
+
+Implement [WEB-ENG-01–20](../visitor-to-play-requirements.md) on `website/visitor-to-play`. Begin with a working, no-script encounter and a Play Aevor route. Continue through character pitches, mechanics demonstrations, GM invitation, Archives, world exploration and verification. Check existing PRs #39, #42, #46, #48 and #54 before editing. Keep the cinematic hero and experienced-gamer content. This extends the descriptive baseline to include short interactive previews. Full digital tools, public distribution and Warehouse playtest development remain separate. Record real work and unresolved tests under `visitor-to-play/` after each pass.
+
+## Earlier owner priority: descriptive website for experienced gamers (2026-12-13)
 
 **Controlling immediate scope:** [experienced-gamer-descriptive-website-baseline.md](../experienced-gamer-descriptive-website-baseline.md), WEB-DESC-001–012, DS1–DS3. Deliver the actual descriptive Game overview and related character, adventure, world/magic and GM descriptions; show a character-sheet design and eligible card/system examples. Preserve the approved cinematic homepage, noindex, source/version and artwork gates. The earlier ED/TU/GCD/CCP sequences are reference/backlog for now, not dependencies to finish before the descriptive website. Full playable rules, final decks, starter package, digital tools, campaign software, rulebook publishing and comprehensive library are separate deferred workstreams. Do not teach ordinary RPG basics or create additional requirements merely to delay implementation.
 
