@@ -1,5 +1,10 @@
 # Website implementation queue
 
+## Current descriptive website refinement (2026-12-13)
+
+PR #36 merged at d86162a; PR #37 implemented the first descriptive site at 9a9c4bf, with main deploy workflow 49192127520 successful. Follow [descriptive-site-editorial-quality-and-discovery-requirements.md](../descriptive-site-editorial-quality-and-discovery-requirements.md), 42 WEB-DQ requirements and concrete findings E01–E14. Prioritize DQ01 source/claim correction, DQ02 character/decision and specimen refinement, DQ03 adventure and group discovery, DQ04 actual visual/accessibility/deployment review. Preserve the existing descriptive implementation and approved homepage. The prior broad requirements remain future work, not release gates. Review source and deployed renders; no new rules, art approval or commercial launch.
+
+
 ## Current owner priority: descriptive website for experienced gamers (2026-12-13)
 
 **Controlling immediate scope:** [experienced-gamer-descriptive-website-baseline.md](../experienced-gamer-descriptive-website-baseline.md), WEB-DESC-001–012, DS1–DS3. Deliver the actual descriptive Game overview and related character, adventure, world/magic and GM descriptions; show a character-sheet design and eligible card/system examples. Preserve the approved cinematic homepage, noindex, source/version and artwork gates. The earlier ED/TU/GCD/CCP sequences are reference/backlog for now, not dependencies to finish before the descriptive website. Full playable rules, final decks, starter package, digital tools, campaign software, rulebook publishing and comprehensive library are separate deferred workstreams. Do not teach ordinary RPG basics or create additional requirements merely to delay implementation.

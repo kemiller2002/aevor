@@ -72,3 +72,7 @@ Development note: foundational design direction is established; exact numerical 
 ## Current evidence and limitations
 
 At review, main is 5dea999c7b7ab799f6aba0133c1c358d324b99c4; PR #36 remains open. Actual /play/ source still has “Learning guide 01”, a scene choice list and steps “Declare your intent”, “Resolve uncertainty”, and “Live with the consequences”. That is the primary corrective target. No live page capture, code change, playable artifact, rules change or deployment is claimed by this document. The 234 earlier requirements remain preserved; this narrower controlling baseline prevents their breadth from blocking the descriptive site.
+
+## Post-implementation refinement
+
+PR #37 implemented the first descriptive website. Apply [descriptive-site-editorial-quality-and-discovery-requirements.md](descriptive-site-editorial-quality-and-discovery-requirements.md) for targeted corrections and refinement of actual pages, not a restart or expanded game-development scope. DQ01–04 supersede DS1–3 as the next immediate work order; this baseline remains controlling for scope.
