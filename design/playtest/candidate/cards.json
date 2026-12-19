@@ -366,7 +366,7 @@
   "fields": [
    "Performance",
    "+5 after failed total before consequence",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. After free and paid rolls, while short. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -376,7 +376,7 @@
   "fields": [
    "Performance",
    "reroll initial die before extension/Resolve, keep new",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -386,7 +386,7 @@
   "fields": [
    "Performance",
    "+7 before roll exploiting known weakness",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -396,7 +396,7 @@
   "fields": [
    "Performance",
    "ignore one distraction penalty before roll",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -406,7 +406,7 @@
   "fields": [
    "Performance",
    "+3 after paid extension before consequence",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. Requires a paid die, while short. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -416,7 +416,7 @@
   "fields": [
    "Performance",
    "before choosing, ask which of two feasible approaches seems less risky from character knowledge",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -426,7 +426,7 @@
   "fields": [
    "Protection",
    "before consequence reduce one severity, plausible means",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -436,7 +436,7 @@
   "fields": [
    "Protection",
    "avoid incidental injury after failed maneuver, objective still fails",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -446,7 +446,7 @@
   "fields": [
    "Protection",
    "before threat resolves reach accessible nearby cover",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -456,7 +456,7 @@
   "fields": [
    "Protection",
    "before forced movement resolves resist if feasible",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -466,7 +466,7 @@
   "fields": [
    "Protection",
    "before ally resolution intervene feasibly",
-   "One Agency play per actor per primary action, including interventions."
+   "Ally. Spend your unused action. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -476,7 +476,7 @@
   "fields": [
    "Protection",
    "before consequence redirect to self if feasible",
-   "One Agency play per actor per primary action, including interventions."
+   "Ally. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -486,7 +486,7 @@
   "fields": [
    "Opportunity",
    "before opening closes act on it",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. Spend your unused action. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -496,7 +496,7 @@
   "fields": [
    "Opportunity",
    "identify plausible exit",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -506,7 +506,7 @@
   "fields": [
    "Opportunity",
    "before action combine compatible movement",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -516,7 +516,7 @@
   "fields": [
    "Opportunity",
    "before action use existing feature to reverse position disadvantage",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -526,7 +526,7 @@
   "fields": [
    "Opportunity",
    "before ally action exploit plausible distraction",
-   "One Agency play per actor per primary action, including interventions."
+   "Ally. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -536,7 +536,7 @@
   "fields": [
    "Opportunity",
    "before threat resolves disengage if feasible",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -546,7 +546,7 @@
   "fields": [
    "Narrative",
    "establish plausible minor prior relationship, no guaranteed aid",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -556,7 +556,7 @@
   "fields": [
    "Narrative",
    "establish ordinary plausible possession",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -566,7 +566,7 @@
   "fields": [
    "Narrative",
    "establish prior ordinary visit",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -576,7 +576,7 @@
   "fields": [
    "Narrative",
    "blend into existing crowd",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -586,7 +586,7 @@
   "fields": [
    "Narrative",
    "identify plausible rumor channel",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -596,7 +596,7 @@
   "fields": [
    "Narrative",
    "invoke established obligation, no forced response",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -606,7 +606,7 @@
   "fields": [
    "Knowledge",
    "recognize overlooked connection",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -616,7 +616,7 @@
   "fields": [
    "Knowledge",
    "ask for observable inconsistency or none",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -626,7 +626,7 @@
   "fields": [
    "Knowledge",
    "recall relevant compatible experience",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -636,7 +636,7 @@
   "fields": [
    "Knowledge",
    "identify observable tension, no mind reading",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -646,7 +646,7 @@
   "fields": [
    "Knowledge",
    "identify needed information category",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -656,7 +656,7 @@
   "fields": [
    "Knowledge",
    "infer discoverable limitation from evidence",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -666,7 +666,7 @@
   "fields": [
    "Cooperation",
    "+5 before ally's feasible assisted roll",
-   "One Agency play per actor per primary action, including interventions."
+   "Ally. Spend your action. Replaces the target reduction. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -676,7 +676,7 @@
   "fields": [
    "Cooperation",
    "coordinate compatible intentions before resolution",
-   "One Agency play per actor per primary action, including interventions."
+   "Ally. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -686,7 +686,7 @@
   "fields": [
    "Cooperation",
    "protect ally from plausible interruption",
-   "One Agency play per actor per primary action, including interventions."
+   "Ally. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -696,7 +696,7 @@
   "fields": [
    "Cooperation",
    "reduce unresolved panic consequence",
-   "One Agency play per actor per primary action, including interventions."
+   "Self or ally. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -706,7 +706,7 @@
   "fields": [
    "Cooperation",
    "substitute nonessential tool before action",
-   "One Agency play per actor per primary action, including interventions."
+   "Self. One Agency play per actor per action, including interventions."
   ]
  },
  {
@@ -716,7 +716,7 @@
   "fields": [
    "Cooperation",
    "delay unresolved threat for feasible intervention",
-   "One Agency play per actor per primary action, including interventions."
+   "Self or ally. Intervener spends an unused action. Holder may have acted. One Agency play per actor per action, including interventions."
   ]
  }
 ]

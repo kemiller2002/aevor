@@ -1,4 +1,4 @@
-# The Warehouse That Remembered • W1.2 TRIAL
+# The Warehouse That Remembered • W1.2a TRIAL
 
 Internal d20 candidate. G0 review incomplete and G1 open. The operative rules are pages 2–7 of Warehouse.pdf, built from guide.txt. See [lead checkpoint](handoff/runs/2026-12-19-lead-a.md), [input hashes](handoff/inputs.sha256), [source map](handoff/main.sources) and [child index](handoff/children.tsv). The 215 child links establish scope only. All numerical and scenario choices remain reversible. No participant activity or external distribution authorized.
 

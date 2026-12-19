@@ -134,6 +134,9 @@ function effect(id,s,h){
 }
 export function play(s,holder,id){
  if(s.settled||!s.hands[holder]?.includes(id)||s.used.includes(holder))return s
+ const target=cards[id]?.fields[2]?.split('.')[0]
+ if(!['Self','Ally','Self or ally'].includes(target))return s
+ if(target==='Self'&&s.lead!==holder||target==='Ally'&&s.lead===holder)return s
  const patch=effect(id,s,holder)
  if(!patch)return s
  const next=structuredClone(s)

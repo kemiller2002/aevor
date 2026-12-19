@@ -1,7 +1,7 @@
 {
-  "status": "W1.2 synthetic inputs. See effects-test.mjs for executable interpretations and the lead checkpoint for limits.",
+  "status": "W1.2a synthetic inputs. See effects-test.mjs for executable interpretations and the lead checkpoint for limits.",
   "sources": {
-    "cards.json": "c4d0c335165138e769e7a7ca833c4a089de4a75ab1906c6344623b6a34354fc7",
+    "cards.json": "ad8ead535163da6c802cfc7399cef9e01558430fc9cef99c13cc046e56a70951",
     "guide.txt": "687e831301bd418d97b47120449c47f60c7982dcb246d015681a6e7426be94a9"
   },
   "procedure": {

@@ -6,7 +6,7 @@ from reportlab.lib.colors import HexColor
 # python print.py --nocut  builds Warehouse-nocut.pdf, a separately labeled comparison variant.
 #                          The World deck becomes uncut printed draw-order lists. Nothing else changes.
 NOCUT='--nocut' in sys.argv
-VERSION='W1.2 TRIAL'
+VERSION='W1.2a TRIAL'
 MARK=VERSION+('     /     NO-CUT COMPARISON' if NOCUT else '')
 c=Canvas('Warehouse-nocut.pdf' if NOCUT else 'Warehouse.pdf',pagesize=(612,792),invariant=1)
 c.setTitle('Aevor | The Warehouse That Remembered | '+VERSION+(' | no-cut World variant' if NOCUT else ''))

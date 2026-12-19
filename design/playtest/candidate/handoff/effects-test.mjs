@@ -64,7 +64,13 @@ function agencyTrial(i,id,yes){
  if(yes){
   const retry={...observed,window:'before'}
   assert.deepEqual(play(structuredClone(retry),'H',extra),retry)
-  assert.equal(play({...retry,used:[]},'H',extra).discard.length,2)
+  assert.equal(play({...retry,lead:'H',used:[]},'H',extra).discard.length,2)
+  const target=[11,12,17,31,32,33].includes(i+1)?'Ally':[34,36].includes(i+1)?'Self or ally':'Self'
+  assert.equal(cards[id].fields[2].split('.')[0],target)
+  if(target!=='Self or ally'){
+   const invalid={...start,lead:target==='Self'?'L':'H'}
+   assert.deepEqual(play(structuredClone(invalid),'H',id),invalid)
+  }
   assert.deepEqual(attempt({window:'late'}),{...start,window:'late'})
   if(['A11','A13','A31'].includes(id))assert.deepEqual(attempt({acted:['H']}),{...start,acted:['H']})
   if(id==='A31'){

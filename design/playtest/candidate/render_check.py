@@ -3,7 +3,7 @@ from PIL import Image
 # Checks the rendered baseline Warehouse.pdf and, when present, the separately labeled
 # Warehouse-nocut.pdf comparison variant. Rendering checks only. Nothing here is a print or cut test.
 SECRET=('Tomas','overlap','courier','echo','ignit','shell company','drive belt','caretaker','untenable')
-VERSION='W1.2 TRIAL'
+VERSION='W1.2a TRIAL'
 def common(d,cards):
  for i,p in enumerate(d):
   t=p.get_text()
@@ -52,3 +52,18 @@ if os.path.exists('Warehouse-nocut.pdf'):
  for i in range(25):assert 'NO-CUT COMPARISON' in v[i].get_text(),i
  for i in range(23):assert 'NO-CUT' not in d[i].get_text(),i
  print('25 rendered variant pages passed: 6 uncut World lists matching world-orders.json, 6 Agency sheets, pages 2-13 identical to baseline')
+# Inspect each cut cell independently, including the target and timing footer.
+def check_cells(pdf, first, cards):
+ for i,card in enumerate(cards):
+  page=pdf[first+i//6]
+  x=36+180*(i%3)
+  y=90+306*((i%6)//3)
+  box=fitz.Rect(x+5,y+5,x+175,y+301)
+  actual=' '.join(page.get_text(clip=box).split())
+  expected=' '.join([card['deck'].upper(),'/',card['id'],card['name']]+[
+   t.upper() if j==0 or (card['deck']=='World' and j%2==0) else t for j,t in enumerate(card['fields'])])
+  assert actual==' '.join(expected.split()),(card['id'],actual,expected)
+manifest=json.load(open('cards.json'))
+check_cells(d,13,manifest)
+if os.path.exists('Warehouse-nocut.pdf'):check_cells(v,19,manifest[24:])
+print('All printed card cells match manifest text inside 5 pt safety margins.')

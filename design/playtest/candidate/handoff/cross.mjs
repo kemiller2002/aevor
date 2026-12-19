@@ -16,8 +16,9 @@ assert.deepEqual(hard.acted,['H'])
 assert.deepEqual(hard.discard,['A31','A02'])
 assert.deepEqual(hard.hands.M,['A20'])
 // IX-004 finality
-const burn={...hard,window:'consequence',pending:true,facts:{padding:true},severity:2}
+const burn={...hard,lead:'J',window:'consequence',pending:true,facts:{padding:true},severity:2}
 assert.equal(play(burn,'J','A07').severity,1)
+assert.equal(play({...burn,lead:'M'},'J','A07').severity,2)
 const final={...burn,settled:true}
 assert.deepEqual(play(final,'J','A07'),final)
 // IX-022: contradictory positive suggestion must not override known loss or duplicate property.
