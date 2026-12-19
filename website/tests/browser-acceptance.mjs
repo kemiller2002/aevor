@@ -204,10 +204,21 @@ const checkFooter = (browser, origin, route, width, theme) =>
       // into view never sees a stable element in Chromium or WebKit.
       await Promise.all([page.waitForURL(expected[i].href, { waitUntil: "load" }), links.nth(i).press("Enter")]);
       checks.push(result("footer-link-navigation", route, context, focused && page.url() === expected[i].href, expected[i].href));
-      // Let the destination finish its lazy image requests before leaving it.
-      // WebKit reports "internal error" for a navigation that starts while
-      // the previous page is still fetching an image near the top.
-      await page.waitForLoadState("networkidle");
+      // WebKit can abort a navigation during a lazy image fetch. Network
+      // idle may already have fired before load. Check the actual images
+      // in view and fail if one is missing. Poll outside the no-script page.
+      const deadline = Date.now() + 10000;
+      const pending = () => page.evaluate(() => [...document.images].filter(img => {
+        const box = img.getBoundingClientRect();
+        return box.width && box.height && box.top < innerHeight && box.bottom > 0 &&
+          (!img.complete || !img.naturalWidth);
+      }).map(img => img.currentSrc || img.src));
+      let images = await pending();
+      while (images.length && Date.now() < deadline) {
+        await new Promise(resolve => setTimeout(resolve, 50));
+        images = await pending();
+      }
+      checks.push(result("footer-destination-images", route, context, !images.length, images.join(", ")));
       await page.goto(initial, { waitUntil: "load" });
     }
     return checks;
