@@ -70,7 +70,7 @@ invites the reader to doubt that the bell sounded at all. Two inferences moved.
 | The bell had no current | Unchanged (restated) |
 | It sounded four notes about 9:45 Tuesday | Unchanged |
 | A freight was whistling then | Unchanged, and now placed: at the signal, calling to be let in |
-| **The freight was passing and its shake set the bell going** | **Withdrawn.** It stood 300 yards east from about 9:44 to 9:51 and passed at 9:53 |
+| **The freight was passing and its shake set the bell going** | **Withdrawn.** It stood 300 yards east for seven minutes and passed at 9:53 |
 | The cause is ordinary | Still open: slow coaches on the crossover, the sound of the whistle, a prank, mistaken witnesses |
 
 New facts that add detail without reversing a belief: the whistle was blown twice; the hold
@@ -242,8 +242,8 @@ Result: pass on both passes.
 
 ## Names
 
-**Pass 1. FAIL.** The sash mill was first called "Paxton Sash & Door Company". A real lumber firm
-of that surname operated in Chicago. *Fix:* renamed Dunmore Sash & Door Company. No invented name
+**Pass 1. FAIL.** The sash mill was first called "Paxton Sash & Door Company". The editor recalled a real
+lumber firm of that surname and did not verify it. *Fix, as a precaution:* renamed Dunmore Sash & Door Company. No invented name
 has been through a directory or trademark check; history-vs-fiction.md §4 says so.
 
 Checked against the repository: no name collides with a recurring character
