@@ -10,6 +10,8 @@
 #load "artslots.fsx"
 #load "cards.fsx"
 #load "sheet.fsx"
+#load "encounter.fsx"
+#load "start.fsx"
 open System
 open System.IO
 open System.Text.Json
@@ -17,6 +19,8 @@ open Characters
 open Artslots
 open Cards
 open Sheet
+open Encounter
+open Start
 
 // OD-WEB-008: one brand, three expressions chosen by subject.
 // Editorial (A) is the default; Atlas (B) serves discovery, places, history and
@@ -188,6 +192,25 @@ let routes =
                    "A player-facing introduction to Aevor's introductory investigation." (Some "adventures/") None None None
                  with Indexable = false } ]
        else [])
+    // Visitor to play (WEB-ENG-01..04, 09, 10, 15, 16): the Play Aevor
+    // destination, its two paths and the narrated sample scene. Cinematic
+    // builds only, like Adventures, and never indexed. Scene titles and
+    // paths name the action taken, never what came of it.
+    @ (if isCinematic then
+           [ { page "start/" "Play Aevor | Aevor"
+                   "Two ways to get Aevor to a table: as a player, or as the person who runs the game." (Some "start/") (Some "Play Aevor") (Some "Play Aevor") None
+                 with Indexable = false }
+             { page "start/play/" "I want to play | Aevor"
+                   "What a player can do with Aevor today: try a scene alone, think of a character and read the first adventure's introduction." (Some "start/") None None None
+                 with Indexable = false }
+             { page "start/run/" "I want to run a game | Aevor"
+                   "What a first evening of Aevor is planned to ask of a game master and a group, with an invitation to send to players." (Some "start/") None None None
+                 with Indexable = false } ]
+           @ (scenePages
+              |> List.map (fun p ->
+                  { page p.Path p.Title p.Description (Some "start/") None None None
+                      with Source = Markup p.Markup; Indexable = false }))
+       else [])
     @ [ page "about/" "About Aevor | Aevor"
           "What Aevor is: an original tabletop roleplaying game of human ingenuity, adventure and discovery." (Some "about/") (Some "About") (Some "About Aevor") None
         { Path = "404/"
@@ -353,7 +376,7 @@ let slotResolutions =
 
 let render route (content: string) =
     let root = rootFor route
-    let body = (content |> fillCards cardDefinitions |> fillSheet |> fill unfilled root slotResolutions).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
+    let body = (content |> fillStart |> fillCards cardDefinitions |> fillSheet |> fill unfilled root slotResolutions).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
     let expression =
         expressionName route.Expression
         |> Option.map (sprintf " data-aevor-expression=\"%s\"")
