@@ -2,7 +2,7 @@
 
 Entry point: [../MASTER-AGENT.md](../MASTER-AGENT.md) on main. This branch (coordination/aevor-master) is the master ledger. It indexes work; detailed ledgers stay with their own writers.
 
-State: RUN IN PROGRESS
+State: RUN ENDED 2026-12-19T11:40Z. Claims released. Resume from runs/2026-12-19-master-a.md and work.json
 
 ## Active claim
 
@@ -26,15 +26,17 @@ Scheduled work visible to this account: none for Aevor. The only Aevor-related s
 
 Tooling in this session: Node 22, Python 3.13 with ReportLab 4.4.10 and PyMuPDF, .NET SDK 10.0.405 (installed for this run), Chromium with Playwright. No image generation.
 
-## Lanes opened this run
+## Lanes this run (final)
 
-| Lane | Branch (isolated child) | Base | Status |
-|---|---|---|---|
-| A · Warehouse packet fixes from adoption cross-reference | playtest/g1-warehouse-adoption-fixes | 57b9958 | running |
-| C · Website WEB-ENG wave A | website/visitor-to-play-wave-a | 98ee207 | running |
-| E · Virtual audit and parity | aevor-virtual, branch to be named in run record | 1959007 | running |
-| F · Review of PRs #1, #3, #55 and publishing audit | this branch, docs/coordination/master/reviews/ | — | running |
-| Expansion 2 · Living newspaper draft | fiction/living-newspaper-01 | 51a14ea | running |
-| D · Artwork | none | — | deferred: this session cannot generate images |
+| Lane | Branch | Head | Draft PR | Status |
+|---|---|---|---|---|
+| A · Warehouse packet fixes | playtest/g1-warehouse-adoption-fixes | 68e9c82 | #57 | review; W1.1 PROPOSED |
+| C · Website wave A | website/visitor-to-play-wave-a | 0e953a2 | #58 | review |
+| E · Virtual audit and parity | aevor-virtual parity/warehouse-w1-audit | af55afd | aevor-virtual #121 | review; one CI re-run pending |
+| F · Reviews | this branch, reviews/ | — | — | review |
+| Expansion 2 · Living newspaper | fiction/living-newspaper-01 | 8fea16c | #56 | review |
+| Expansion 1 · Adoption research | research/adoption-to-table | fcc5d35 | #55 | review |
+| D · Artwork | none | — | — | deferred: no image generation |
+| B · World and history audit | none | — | — | ready, not started |
 
-Results, evidence and the continuation handoff are written to runs/ and work.json before the run ends.
+Nothing is accepted, merged or released. Details, omitted tests, owner decisions and next commands: runs/2026-12-19-master-a.md.

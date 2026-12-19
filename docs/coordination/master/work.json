@@ -1,1 +1,252 @@
-[]
+[
+ {
+  "repository": "kemiller2002/aevor",
+  "owner": "master agent (run master-20261219-a)",
+  "dependencies": [],
+  "blockers": [
+   "Second reviewer required for shared rules",
+   "No physical print/cut test (PT-062)",
+   "No human session (PT-061, PT-065)"
+  ],
+  "evidence": [
+   "rulings.mjs pass on W1.1, exit 1 on W1 guide",
+   "print.py rebuilds same sha256",
+   "render_check 23+25 pages",
+   "nocut.mjs 600 runs"
+  ],
+  "artifact_links": [
+   "https://github.com/kemiller2002/aevor/pull/57"
+  ],
+  "retest_trigger": "Any change to guide.txt, cards.json or print.py",
+  "last_checked_utc": "2026-12-19T11:40Z",
+  "id": "M-A",
+  "title": "Warehouse packet fixes from adoption cross-reference (W1.1 PROPOSED)",
+  "authority": "MASTER-AGENT.md lane A; KICKOFF.md",
+  "source_revision": "57b9958",
+  "branch": "playtest/g1-warehouse-adoption-fixes",
+  "reviewer": "Warehouse lead and owner (not yet reviewed)",
+  "priority": "P0",
+  "claimed_paths": [
+   "design/playtest/candidate/"
+  ],
+  "status": "review",
+  "next_action": "Warehouse lead reviews six rulings and the whistle-and-pull gap; SA-12 derives expected outcomes independently"
+ },
+ {
+  "repository": "kemiller2002/aevor",
+  "owner": "master agent (run master-20261219-a)",
+  "dependencies": [],
+  "blockers": [
+   "No human review of prose or pages",
+   "Firefox/WebKit not run locally",
+   "PRs #39 #42 #46 #48 #54 not reconciled"
+  ],
+  "evidence": [
+   "build.sh pass, 39 pages (master rerun)",
+   "visitor-to-play.mjs 203/203 (master rerun)",
+   "browser-acceptance 7146/7146 Chromium (worker run)",
+   "8 negative controls"
+  ],
+  "artifact_links": [
+   "https://github.com/kemiller2002/aevor/pull/58"
+  ],
+  "retest_trigger": "",
+  "last_checked_utc": "2026-12-19T11:40Z",
+  "id": "M-C",
+  "title": "Website WEB-ENG wave A (01-04, 09, 10, 15-18)",
+  "authority": "visitor-to-play-requirements.md",
+  "source_revision": "98ee207",
+  "branch": "website/visitor-to-play-wave-a",
+  "reviewer": "master agent, then owner",
+  "priority": "P0",
+  "claimed_paths": [
+   "website/",
+   "docs/website/development/visitor-to-play/"
+  ],
+  "status": "review",
+  "next_action": "Owner answers five questions in PR #58; then WEB-ENG-05/06"
+ },
+ {
+  "repository": "kemiller2002/aevor-virtual",
+  "owner": "master agent (run master-20261219-a)",
+  "dependencies": [],
+  "blockers": [
+   "Owner: removal vs consent withdrawal",
+   "Owner: GM recovery file vs participant statement",
+   "No Praxis work item for these commits",
+   "W1 not locked, so no mechanic built"
+  ],
+  "evidence": [
+   "dotnet test 867/867 (master rerun)",
+   "Browser suite incomplete locally: 115/138, 23 not run",
+   "CI: one Chromium test (server-comparisons decision 15) failed once; passes 3/3 locally; one re-run requested"
+  ],
+  "artifact_links": [
+   "https://github.com/kemiller2002/aevor-virtual/pull/121"
+  ],
+  "retest_trigger": "",
+  "last_checked_utc": "2026-12-19T11:40Z",
+  "id": "M-E",
+  "title": "Virtual audit and Warehouse W1 parity",
+  "authority": "MASTER-AGENT.md lane E; PT-067",
+  "source_revision": "1959007",
+  "branch": "parity/warehouse-w1-audit",
+  "reviewer": "master agent, then owner",
+  "priority": "P1",
+  "claimed_paths": [
+   "docs/parity/",
+   "tests/"
+  ],
+  "status": "review",
+  "next_action": "Owner rules on removal/withdrawal; implement in FamilyConsent.records"
+ },
+ {
+  "repository": "kemiller2002/aevor",
+  "owner": "master agent (run master-20261219-a)",
+  "dependencies": [],
+  "blockers": [],
+  "evidence": [],
+  "artifact_links": [
+   "reviews/open-decisions.md",
+   "reviews/pr-1-review.md",
+   "reviews/pr-3-economics-verification.md",
+   "reviews/publishing-readiness-audit.md"
+  ],
+  "retest_trigger": "",
+  "last_checked_utc": "2026-12-19T11:40Z",
+  "id": "M-F",
+  "title": "Independent review: PR #1, PR #3 economics, publishing readiness",
+  "authority": "MASTER-AGENT.md lane F",
+  "source_revision": "51a14ea",
+  "branch": "coordination/aevor-master",
+  "reviewer": "master agent spot-check (PR #1 counts confirmed via API)",
+  "priority": "P1",
+  "claimed_paths": [
+   "docs/coordination/master/reviews/"
+  ],
+  "status": "review",
+  "next_action": "Owner decides F-1 to F-11 in reviews/open-decisions.md"
+ },
+ {
+  "repository": "kemiller2002/aevor",
+  "owner": "master agent (run master-20261219-a)",
+  "dependencies": [],
+  "blockers": [
+   "Owner decisions: paper name, real institutions in fiction, hidden cause, motif overlap"
+  ],
+  "evidence": [
+   "Weekdays and city/standard time chain recomputed by master agent"
+  ],
+  "artifact_links": [
+   "https://github.com/kemiller2002/aevor/pull/56"
+  ],
+  "retest_trigger": "",
+  "last_checked_utc": "2026-12-19T11:40Z",
+  "id": "M-X2",
+  "title": "Expansion 2: living newspaper issue 01 and Archives evidence map (DRAFT)",
+  "authority": "implementation-queue.md row 2. Treated as eligible because the owner acted on the expansion-1 DECISION.md by approving Test 1 for planning; master-agent reading, reversible, flagged to owner",
+  "source_revision": "51a14ea",
+  "branch": "fiction/living-newspaper-01",
+  "reviewer": "owner (creative direction)",
+  "priority": "P1",
+  "claimed_paths": [
+   "design/fiction/living-newspaper/"
+  ],
+  "status": "review",
+  "next_action": "Owner review; then archive editor uses evidence-map.md for WEB-ENG-12"
+ },
+ {
+  "repository": "kemiller2002/aevor",
+  "owner": "master agent (run master-20261219-a)",
+  "dependencies": [],
+  "blockers": [
+   "Two blanks in participant pack (location, reply address)",
+   "Recruiting not authorized (MASTER 6)",
+   "Packet gates must be rechecked against W1.1 if adopted"
+  ],
+  "evidence": [],
+  "artifact_links": [
+   "https://github.com/kemiller2002/aevor/pull/55"
+  ],
+  "retest_trigger": "",
+  "last_checked_utc": "2026-12-19T11:40Z",
+  "id": "M-X1",
+  "title": "Expansion 1: adoption-to-table research and Test 1 materials",
+  "authority": "START.md; owner approved Test 1 for planning",
+  "source_revision": "fcc5d35",
+  "branch": "research/adoption-to-table",
+  "reviewer": "owner",
+  "priority": "P0",
+  "claimed_paths": [
+   "research/market/adoption-to-table/"
+  ],
+  "status": "review",
+  "next_action": "Owner review of DECISION.md and TEST-1-PLAN.md section 9"
+ },
+ {
+  "repository": "kemiller2002/aevor",
+  "owner": "master agent (run master-20261219-a)",
+  "dependencies": [],
+  "blockers": [
+   "This session cannot generate images"
+  ],
+  "evidence": [
+   "asset-manifest: 221 assets; 55 publication_approved, 157 candidate, 7 in_revision, 2 rejected"
+  ],
+  "artifact_links": [],
+  "retest_trigger": "A session with image generation",
+  "last_checked_utc": "2026-12-19T11:40Z",
+  "id": "M-D",
+  "title": "Artwork lane",
+  "authority": "MASTER-AGENT.md lane D",
+  "source_revision": "51a14ea",
+  "branch": "none",
+  "reviewer": "",
+  "priority": "P2",
+  "claimed_paths": [],
+  "status": "deferred",
+  "next_action": "Correct stale register fields listed in reviews/open-decisions.md rank 8 (art-lane writer only)"
+ },
+ {
+  "repository": "kemiller2002/aevor",
+  "owner": "master agent (run master-20261219-a)",
+  "dependencies": [],
+  "blockers": [],
+  "evidence": [],
+  "artifact_links": [],
+  "retest_trigger": "",
+  "last_checked_utc": "2026-12-19T11:40Z",
+  "id": "M-B",
+  "title": "World and history audit beyond the newspaper",
+  "authority": "MASTER-AGENT.md lane B",
+  "source_revision": "51a14ea",
+  "branch": "none",
+  "reviewer": "",
+  "priority": "P2",
+  "claimed_paths": [],
+  "status": "ready",
+  "next_action": "Research Chicago daylight saving vs railroad time 1927 into research/history/ (gap named by M-X2)"
+ },
+ {
+  "repository": "kemiller2002/aevor",
+  "owner": "master agent (run master-20261219-a)",
+  "dependencies": [],
+  "blockers": [
+   "Each waits on owner review of the prior expansion"
+  ],
+  "evidence": [],
+  "artifact_links": [],
+  "retest_trigger": "",
+  "last_checked_utc": "2026-12-19T11:40Z",
+  "id": "M-X3-8",
+  "title": "Expansions 3 to 8",
+  "authority": "implementation-queue.md",
+  "source_revision": "51a14ea",
+  "branch": "none",
+  "reviewer": "",
+  "priority": "P2",
+  "claimed_paths": [],
+  "status": "blocked",
+  "next_action": "Start expansion 3 after PR #56 is reviewed"
+ }
+]
