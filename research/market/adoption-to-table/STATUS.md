@@ -33,11 +33,12 @@ Second pass (same day): read `aevor-virtual` at 1959007bc440c79e847d84401440b010
 
 ## Work performed
 
-1. Read the implementation queue, website brief and motivation review on main; PR #3's README, sources, audience segments, routes to market and validation plan in full, and its comparison set in outline.
+1. Read the implementation queue, website brief and motivation review on main, and PR #3's README and sources. The first pass read PR #3's audience segments, routes to market and validation plan only in part and its comparison set in outline; an earlier version of this file wrongly said "in full". An audit pass on 2026-12-19 read all four in full and corrected one statement in SOURCES section 4.
 2. Aevor reviewer pass over the Warehouse candidate and the website source. Lead re-ran the counts.
 3. GM reviewer pass: eight starter experiences opened as a visitor, including an investigative game, a card-using game and two small independent games.
 4. Evidence reviewer and player advocate passes over public sources on adoption, switching, scheduling, return play and referral.
 5. Seven weight-bearing citations re-fetched separately and confirmed; one link corrected.
+6. Audit pass: all 36 external links requested (34 returned 200, two explained in the SOURCES verification log); eight starter landing pages loaded in phone emulation.
 
 ## Results
 
@@ -57,10 +58,13 @@ Headline findings:
 
 - Who starts adoption inside a group (player or GM). No evidence found.
 - Preparation time and actual play time for the Warehouse.
-- Phone behaviour of every page reviewed, and anything behind a cart, account or script.
+- Phone readability of the starter files, and anything behind a cart or account. Landing pages were loaded in phone emulation only; two were inconclusive.
 - Seven suggested starters were not reviewed (listed in SOURCES section 1).
 - Reddit, RPG Stack Exchange and several blogs could not be opened.
-- PR #3's comparison set (02) was read in outline only; its opportunity register, positioning and economics files were not reviewed, as instructed.
+- PR #3's opportunity register, positioning and economics files were not reviewed, as instructed.
+- The owner's wider brief asked for recommendations on gameplay, player engagement and long-term retention. This review gives one website change and one Warehouse change, as START.md specified. It makes no gameplay recommendation, because no one has played, and its only retention proposal is the closing step and Test 2.
+- Discovery (how people first hear of a game) was not researched beyond what bears on the group decision; the queue said not to repeat PR #3's channel survey.
+- "What makes a new RPG memorable" and "what makes players recommend one" produced no usable evidence.
 - Ten ledger rows were opened by one reviewer only and are marked so.
 
 ## Handoff · Website lead

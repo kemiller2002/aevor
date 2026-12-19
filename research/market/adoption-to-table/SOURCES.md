@@ -16,7 +16,7 @@ Downloads, sales, funding and enthusiasm are never counted as play.
 
 ## 1. Starter comparison (GM reviewer pass)
 
-Method: each publisher page was opened with a fetch tool, without JavaScript, login or checkout. Directly linked PDFs were downloaded and their page counts read from the file (the lead re-ran the page counts for Call of Cthulhu and Daggerheart). Nothing was timed. Phone rendering was not observed because no browser was used.
+Method: each publisher page was opened with a fetch tool, without JavaScript, login or checkout. Directly linked PDFs were downloaded and their page counts read from the file (the lead re-ran the page counts for Call of Cthulhu and Daggerheart). Nothing was timed. The first pass used no browser; a later phone-emulated load is recorded under "Phone check" below.
 
 | Starter | Type | Gate to get it | Format | Premade characters | Complete adventure | Print and materials | Stated play time and players | Stated prep time | Invitation help | After session one |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -42,6 +42,23 @@ Not reviewed: Trail of Cthulhu, Vaesen, Brindlewood Bay, Blades in the Dark, Fab
 - None includes a ready-made invitation or a player-facing link.
 - "After session one" is usually "buy the next product". Daggerheart alone pairs an in-fiction hook with free follow-on content.
 - No reviewed free starter asks a first-time GM to print and cut anything near 60 cards. Daggerheart, the closest comparison, prints each character's few cards on that character's own pages, so nothing is shuffled or cut for the deck.
+
+### Phone check (added in the audit pass, 2026-12-19)
+
+Each landing page was loaded once in headless Chromium with an iPhone 13 profile. This shows whether the page loads and roughly where the starter action sits. It does not show what a person finds easy, and it does not cover the files themselves.
+
+| Page | Loaded | Starter action found, and on which screen of scrolling | Sideways scrolling |
+|---|---|---|---|
+| Call of Cthulhu Quick-Start | Yes | "Download a PDF", about screen 2 | Yes, the page is wider than the phone |
+| Daggerheart downloads | Yes | Quickstart link, about screen 2 | No |
+| Mausritter (itch.io) | Yes | "Download Now", screen 1 | No |
+| Lasers & Feelings (itch.io) | Yes | "Download Now", screen 1 | No |
+| Shadowdark Quickstart | Yes | "Add to Cart", about screen 2 | No |
+| Alice Is Missing | Yes | Download links, about screen 7 | No |
+| Mothership | Yes | Inconclusive: matching text found but not located on the page | No |
+| D&D free rules | Yes | Inconclusive: the expected text was not found, possibly an interstitial | No |
+
+The starters themselves are fixed-layout PDFs of 39 to 68 pages, apart from D&D's web rules and the one-page Lasers & Feelings. How readable those PDFs are on a phone was not assessed. Aevor's packet is the same kind of file.
 
 ## 2. Aevor as it stands (Aevor reviewer pass, facts re-checked by the lead)
 
@@ -110,8 +127,13 @@ PR #3 (head 1c59f67, open draft) is a proposal. Its economics, conversion assump
 **Stale against the current Warehouse candidate**
 
 - The plan's dry run assumes 5 premade characters, a hand of 3 cards and rules from `integrated-01.md`. The W1 packet has six roles, two Agency cards each and three Resolve. `docs/website/starter-adventure-requirements.md` on the website branch also still says five roles.
-- The plan treats a "printable 60-card set" as given. It did not weigh the print and cutting load.
+- The plan treats a "printable 60-card set" as given. PR #3 did list the card questions a product page must answer, including "Can I print them free?" and "Can I play without the physical cards?", and noted Daggerheart's free printer-friendly cards. It did not count what the Warehouse actually asks a GM to print and cut.
 - Its revision to a three-session arc on 2026-12-03 predates the owner's 2026-12-18 instruction to compare three sessions with four parts before choosing.
+
+**Also consistent with this review**
+
+- Its Candela Obscura case found no evidence that an actual-play show sustained home play, which matches S-16.
+- Its launch cases show breakout independent games spending one to three years getting tables to play free material first. Those are accounts of what publishers did, not measurements of play.
 
 **Left open, and addressed here**
 
@@ -125,7 +147,7 @@ PR #3 (head 1c59f67, open draft) is a proposal. Its economics, conversion assump
 - Played share and second-session return for any game (S-13).
 - Whether a card deck reads to a reluctant group as more to learn or less.
 - Whether a 1927 setting helps or hurts the pitch.
-- How any of these pages behave on a phone.
+- How readable any starter file is on a phone. Landing pages were checked in emulation only.
 
 ## 5. Verification log
 
@@ -135,5 +157,7 @@ PR #3 (head 1c59f67, open draft) is a proposal. Its economics, conversion assump
 | Starter PDF page counts (Call of Cthulhu 50, Daggerheart 39, Daggerheart print-and-play cards 30) | Re-run by the lead with `pdfinfo` on the downloaded files |
 | S-1, S-3, S-6, S-9, S-11, S-12, S-13 quote | Re-fetched separately; figures and quotes matched. One link corrected (S-1) |
 | Arithmetic: 23–26 sheets for four players | Guide version: page 1 each (4), one shared page 2 (1), pages 3–6 (4), four role sheets (4), ten card sheets (10) = 23. README version: pages 1–2 each (8) + 4 + 4 + 10 = 26 |
+| Links | All 36 external links in DECISION, SOURCES and TESTS were requested on 2026-12-19. 34 returned 200. The Lasers & Feelings itch.io page returned 429 (rate limited) to the checker but loaded in the phone check. The Necropraxis link could not be reached from the checking machine, though its content was fetched and confirmed earlier the same day |
+| PR #3 reading | The first pass read parts of the audience, routes and plan files and only the outline of the comparison set. The audit pass read all four in full. One statement about PR #3 was corrected as a result (print burden, section 4) |
 | Spoiler safety | These files quote only the packet's player page and the published invitation draft. Rule ambiguities are named by label only |
 | One reviewer statement corrected | A reviewer called Aevor's starter "the heaviest print job in this set". By page count Daggerheart's printed packet is longer; Aevor's is the only one with a 60-card deck to cut. The files say the latter |
