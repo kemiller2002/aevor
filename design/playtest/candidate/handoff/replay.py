@@ -11,7 +11,7 @@ with TemporaryDirectory() as tmp:
         print('$',*args,flush=True)
         subprocess.run(args,cwd=dest,check=True)
     run('node','-v')
-    for test in ('handoff/check','verify','independent','ancient','nocut','handoff/rulings','handoff/oracle','handoff/grid','handoff/effects-test','handoff/cross','handoff/party','handoff/interaction','handoff/attack','handoff/linked'):
+    for test in ('handoff/check','verify','independent','ancient','nocut','handoff/rulings','handoff/oracle','handoff/grid','handoff/effects-test','handoff/cross','handoff/party','handoff/interaction','handoff/attack','handoff/linked','handoff/resistance'):
         run('node',test+'.mjs')
     run(sys.executable,'print.py')
     run(sys.executable,'print.py','--nocut')
