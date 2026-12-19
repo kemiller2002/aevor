@@ -7,7 +7,7 @@
     { "id": "B1", "first": "Ask what happened", "second": "Ask about the first knock", "route": "start/scene/ask/first-knock/", "kind": "evidence kept, friend leaves alone", "carried": "She says the knocking stopped when she opened the apartment door", "unique": "dated account in her own hand" },
     { "id": "B2", "first": "Ask what happened", "second": "Help her leave", "route": "start/scene/ask/help/", "kind": "trust kept, evidence left behind", "carried": "She says the knocking stopped when she opened the apartment door", "unique": "believed her without asking for proof" },
     { "id": "C1", "first": "Tear the receipt", "second": "Keep that scrap", "route": "start/scene/tear/keep/", "kind": "something carried away, trust strained", "carried": "The intact drawing is lost; one scrap knocks", "unique": "half a drawing that knocks" },
-    { "id": "C2", "first": "Tear the receipt", "second": "Leave both behind", "route": "start/scene/tear/leave-both/", "kind": "trust kept, evidence left behind", "carried": "The intact drawing is lost; one scrap knocks", "unique": "nothing in your hands" },
+    { "id": "C2", "first": "Tear the receipt", "second": "Leave both behind", "route": "start/scene/tear/leave-both/", "kind": "trust kept, evidence left behind", "carried": "The intact drawing is lost; one scrap knocks", "unique": "her bag and neither scrap" },
     { "id": "D1", "first": "Leave with her", "second": "Warn a neighbor", "route": "start/scene/leave/warn/", "kind": "a third person involved", "carried": "The evidence stays upstairs", "unique": "promised to leave the door open" },
     { "id": "D2", "first": "Leave with her", "second": "Get her into the street", "route": "start/scene/leave/street/", "kind": "trust kept, evidence left behind", "carried": "The evidence stays upstairs", "unique": "outdoors for the first time in three days" },
     { "id": "E1", "first": "Close the door", "second": "Reopen it", "route": "start/scene/close/reopen/", "kind": "first-hand observation, trust strained", "carried": "The real latch lifts while the drawn knob is still", "unique": "watched you shut her in with it" },
@@ -28,8 +28,8 @@
   },
   "asks": ["Three to six", "90 to 120 minutes", "No group has been timed yet", "Six premade roles", "One twenty-sided die for each player", "two decks", "Not yet measured", "Not available yet, and no date has been set"],
   "invitation": [
-    "Who’s up for a mystery in Chicago, 1927? A dockworker hasn’t come home. His sister heard him calling through a warehouse door. When they opened it, nobody was there. Who would you bring to look for him?",
-    "One evening, nothing to learn first, and it doesn’t replace our game."
+    "Who’s up for a mystery in Chicago, 1927? A warehouse worker hasn’t come home. His sister heard him calling through a warehouse door. When they opened it, nobody was there. Who would you bring to look for him?",
+    "Would you try one evening alongside our regular game when the kit is ready? We’d need three to six players and a GM. The target is 90 to 120 minutes."
   ],
   "invitationPlayerRoute": "adventures/the-warehouse-that-remembered/"
 }

@@ -503,3 +503,21 @@
 .aevor-invitation p { margin: 0; max-inline-size: none; color: var(--forma-color-text-primary); }
 .aevor-invitation p + p { margin-block-start: 0.75rem; }
 @media (forced-colors: active) { .aevor-choices a, .aevor-paths a, .aevor-invitation { border-color: CanvasText; } }
+
+
+/* Worked combat and fiction: use the existing editorial and specimen systems.
+   Let card faces grow with their actual text rather than clip in a narrow column. */
+.aevor-combat .aevor-combat-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem; }
+.aevor-combat .aevor-combat-cards .aevor-specimen { min-inline-size: 0; }
+.aevor-combat .aevor-combat-cards .aevor-card { box-sizing: border-box; aspect-ratio: auto; grid-template-rows: auto auto 1fr auto; }
+.aevor-combat .aevor-combat-cards .aevor-card__art { block-size: 7rem; }
+.aevor-combat .aevor-combat-cards .aevor-card__art svg { inline-size: 100%; }
+.aevor-combat .aevor-combat-cards .aevor-card__face { overflow-wrap: anywhere; }
+.aevor-short-story__text { max-inline-size: 42rem; margin-block: clamp(1.5rem, 4vw, 3rem); }
+.aevor-short-story__text p:first-child { font-family: var(--forma-type-family-display); font-size: 1.5rem; font-weight: 500; color: var(--forma-color-text-heading); }
+
+.aevor-game details > summary, .aevor-start details > summary {
+  min-block-size: 44px; padding-block: .75rem; cursor: pointer;
+  border-block-start: 1px solid var(--aevor-rule);
+}
+.aevor-start :target, .aevor-game :target { scroll-margin-block-start: 1rem; }

@@ -1,8 +1,7 @@
 // Structural and governance checks on the generated site in dist/.
 // Usage: dotnet fsi verify.fsx [buildDir]   (run from website/; default dist)
 // Fails the build on: broken or non-relative links, missing landmarks, any
-// script other than the pinned Forma theme bootstrap, a theme control not
-// shipped hidden, unresolved template tokens, duplicate titles/descriptions,
+// script, a theme selector or a non-Midnight root, unresolved template tokens, duplicate titles/descriptions,
 // missing noindex in a non-release build, and any image or media file that is
 // not a publication-approved Aevor asset (ART-ORIG-009), and any download or
 // internal trial material (WEB-ENG-09).
@@ -16,14 +15,6 @@ let root =
     match fsi.CommandLineArgs with
     | [| _; dir |] -> Path.GetFullPath dir
     | _ -> Path.GetFullPath "dist"
-// The only script a page may load, pinned by the integrity value published in
-// the digest-pinned Forma package (forma#223).
-let themeBootstrapIntegrity =
-    Path.Combine(".build", "package", "dist", "theme-bootstrap.json")
-    |> File.ReadAllText
-    |> JsonDocument.Parse
-    |> fun doc -> doc.RootElement.GetProperty("integrity").GetString()
-
 let manifestPath = Path.GetFullPath "../docs/art/asset-manifest.json"
 let sep = string Path.DirectorySeparatorChar
 
@@ -96,15 +87,10 @@ let pageFailures relative =
       if count "aria-current=\"page\"" footerNav <> expectedFooter then yield $"{relative}: expected {expectedFooter} current footer navigation link(s)"
       if not (html.Contains "href=\"#main-content\"" && html.Contains "id=\"main-content\"") then yield $"{relative}: missing skip link target"
       if not (html.Contains "<html lang=\"en\"") then yield $"{relative}: missing document language"
-      // Only Forma's pinned theme bootstrap may load (OD-WEB-003); content and
-      // navigation never depend on it, and every other script still fails.
-      let scripts = Regex.Matches(html, "<script[^>]*>") |> Seq.map (fun m -> m.Value) |> List.ofSeq
-      let isBootstrap (tag: string) =
-          Regex.IsMatch(tag, "^<script src=\"[^\"]*assets/forma/forma-theme-bootstrap\\.js\" integrity=\"" + Regex.Escape themeBootstrapIntegrity + "\">$")
-      if scripts.Length > 1 || (scripts |> List.exists (isBootstrap >> not)) then yield $"{relative}: only the pinned Forma theme bootstrap may load as script"
-      if Regex.Matches(html, "</script>").Count <> scripts.Length then yield $"{relative}: unexpected inline script"
-      if Regex.IsMatch(html, "<script[^>]*>[^<]") then yield $"{relative}: inline script content is not allowed"
-      if html.Contains "data-forma-theme-choice" && not (html.Contains "data-forma-theme-choice hidden") then yield $"{relative}: theme control must ship hidden"
+      // OD-WEB-014: fixed Midnight is declared in the document before first paint.
+      if Regex.IsMatch(html, "<script[\\s>]", RegexOptions.IgnoreCase) then yield $"{relative}: public pages must not load scripts"
+      if not (html.Contains "data-forma-theme=\"dark\"" && html.Contains "name=\"color-scheme\" content=\"dark\"") then yield $"{relative}: Midnight must be fixed in the document"
+      if html.Contains "data-forma-theme-choice" || html.Contains "id=\"site-theme\"" || html.Contains "data-forma-theme-key" then yield $"{relative}: theme switching is not permitted"
       if html.Contains "{{" then yield $"{relative}: unresolved template token"
       if html.Contains "\\n" then yield $"{relative}: literal escape sequence in output"
       if not isRelease && not (html.Contains "name=\"robots\" content=\"noindex\"") then yield $"{relative}: preview build must be noindex"
@@ -196,7 +182,13 @@ let internalFailures =
     pages
     |> List.collect (fun p ->
         let html = File.ReadAllText(Path.Combine(root, p))
-        [ for term in internalTerms do
+        [ if p = "play/index.html" then
+              for id, title in [ "the-missing-piece", "The Missing Piece"; "a-moment-of-clarity", "A Moment of Clarity" ] do
+                  if not (html.Contains $"id=\"card-{id}\">{title}</h3>") then yield $"{p}: stale card specimen {id}"
+          if p = "start/play/index.html" || p = "start/run/index.html" then
+              let body = firstGroup "(?s)<main[^>]*>(.*?)</main>" html
+              if not (body.Contains "href=\"../../start/\"") then yield $"{p}: missing Play return"
+          for term in internalTerms do
               if html.Contains term then yield $"{p}: internal trial material in output ({term})"
           for m in Regex.Matches(html, "href=\"([^\"]*\\.(?:pdf|zip|docx?|epub))\"", RegexOptions.IgnoreCase) do
               yield $"{p}: download offered ({m.Groups[1].Value})"

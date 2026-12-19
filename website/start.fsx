@@ -17,9 +17,9 @@ let asks =
     [ { Term = "Players"; Detail = "Three to six, and one person to run the game." }
       { Term = "Time at the table"; Detail = "One evening. The target is 90 to 120 minutes. No group has been timed yet." }
       { Term = "Characters"; Detail = "Six premade roles to choose from. Nobody builds a character first." }
-      { Term = "On the table"; Detail = "One twenty-sided die for each player, and two decks of cards." }
-      { Term = "To learn beforehand"; Detail = "Nothing, for players. That is the intent, and it has not been tried with a new group." }
-      { Term = "Preparation for the GM"; Detail = "Not yet measured." }
+      { Term = "On the table"; Detail = "One twenty-sided die for each player (sharing works too), pencils, sketch paper and two decks of cards." }
+      { Term = "To learn beforehand"; Detail = "Players would learn at the table with a short rules sheet. That plan still needs a trial." }
+      { Term = "Preparation for the GM"; Detail = "Not yet measured. Allow time to read the scenario, print the materials and cut out the cards." }
       { Term = "The kit"; Detail = "Not available yet, and no date has been set." } ]
 
 let private enc (text: string) = Net.WebUtility.HtmlEncode text
@@ -33,8 +33,8 @@ let asksMarkup =
 // The premise is the draft in the requirements (WEB-ENG-10); the second
 // paragraph is the bounded ask from the adoption review.
 let invitation =
-    [ "Who’s up for a mystery in Chicago, 1927? A dockworker hasn’t come home. His sister heard him calling through a warehouse door. When they opened it, nobody was there. Who would you bring to look for him?"
-      "One evening, nothing to learn first, and it doesn’t replace our game." ]
+    [ "Who’s up for a mystery in Chicago, 1927? A warehouse worker hasn’t come home. His sister heard him calling through a warehouse door. When they opened it, nobody was there. Who would you bring to look for him?"
+      "Would you try one evening alongside our regular game when the kit is ready? We’d need three to six players and a GM. The target is 90 to 120 minutes." ]
 
 let playerPagePath = "adventures/the-warehouse-that-remembered/"
 
@@ -44,5 +44,19 @@ let invitationMarkup =
 {lines}
 </div>"""
 
+
+// No release switch in the environment. A future approval must identify the
+// player edition and its exact bytes. The deployment verifier still forbids downloads.
+type KitState = Preview | Withdrawn | ApprovedPlayerEdition of version:string * digest:string
+
+let kitMarkup state version (bytes: byte[]) =
+    match state with
+    | ApprovedPlayerEdition (approved, digest)
+        when bytes.Length > 0 && approved = version && not (String.IsNullOrWhiteSpace version)
+             && Convert.ToHexString(Security.Cryptography.SHA256.HashData bytes) = digest ->
+        """<a download href="{{root}}starter/player.pdf">Player starter</a>"""
+    | _ -> """<p>The kit is unavailable. <a href="{{root}}start/scene/">Try the solo scene</a> while you explore Aevor.</p>"""
+
 let fillStart (content: string) =
     content.Replace("{{warehouse-asks}}", asksMarkup).Replace("{{invitation}}", invitationMarkup)
+        .Replace("{{player-kit}}", kitMarkup Preview "" [||])

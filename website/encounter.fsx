@@ -96,9 +96,9 @@ let steps =
                   "You both look across the room. The closet door is wide open, with a chair set against it to keep it so."
                   "“I never asked myself which door,” she says."
                   "She does not unpack. But she takes the pencil and, under the drawing, writes down the three nights in order, with the hours as near as she can give them, and hands you the receipt." ]
-              Changed = "There is now a dated account in her own hand, and a detail she had not noticed until you asked. You have the receipt. She still goes."
+              Changed = "There is now a dated account in her own hand, and a detail she had not noticed until you asked. You have the receipt. She leaves alone while you stay to check the hours."
               Unknown = "Which door the first knock came from, and whether that matters at all."
-              Otherwise = "Someone else might not have pressed a frightened woman for particulars, and had her at the station an hour sooner." }
+              Otherwise = "Someone else might not have pressed a frightened woman for particulars, and had her at the station sooner." }
             { Slug = "help"
               Action = "Help her leave"
               Heading = "You help her leave"
@@ -107,7 +107,7 @@ let steps =
                   "“South,” she says, as if you had asked that instead. “Somewhere a person can live on a porch.”"
                   "You carry the bag. She goes out first and does not touch the door, and neither do you. The receipt is still on the table where she put it. Whatever it does after you reach the stairs, you are not there to hear."
                   "On the street she takes the bag from you and holds your hand a moment longer than she needs to." ]
-              Changed = "She leaves an hour sooner than she would have alone, and she knows you believed her without asking for proof. The receipt stays on the table of an unlocked apartment."
+              Changed = "You leave together at once, and she knows you believed her without asking for proof. The receipt stays on the table of an unlocked apartment."
               Unknown = "Nearly everything. You heard her account once and did not question it."
               Otherwise = "Someone else might have slipped the receipt into a pocket on the way out, and had to decide later whether to say so." } ] }
       { Slug = "tear"
@@ -126,7 +126,7 @@ let steps =
                 [ "You put the quiet half on the table. The other you fold once, hinges inward, and slide into the back of your sketchbook. The knocking goes on under the cover, muffled and patient."
                   "“You’re taking it with you,” your friend says."
                   "“Somebody ought to know where it is.”"
-                  "She looks at you for a long moment and shoulders the bag. At the door she steps wide around you, and on the stairs she goes first, quickly, so that you are never behind her."
+                  "She looks at you for a long moment and shoulders the bag. At the door she steps wide around you, and on the stairs she hangs back so she can keep you in sight."
                   "On the landing you can feel it through the cover against your palm, like a pulse that is not yours." ]
               Changed = "You are carrying half a drawing that knocks. Your friend leaves keeping the width of the stairs between you, and nobody will see that door whole again."
               Unknown = "Whether it is knocking to come in, to get out, or for no reason a person would recognize. Whether it stops."
@@ -139,7 +139,7 @@ let steps =
                   "“Don’t take it,” she says. “Please. I don’t want it going anywhere with either of us.”"
                   "You pick up her bag instead. She takes her coat. Neither of you touches the door on the way out. The sound follows you as far as the first landing, getting smaller, and then there is only the building: a radio somewhere, a pan in a sink."
                   "On the street she says, “It’ll still be at it when the landlord lets himself in.” Neither of you has an answer to that." ]
-              Changed = "The drawing is destroyed, and its halves lie in an unlocked apartment, one of them still sounding. You and your friend leave together with nothing in your hands."
+              Changed = "The drawing is destroyed, and its halves lie in an unlocked apartment, one of them still sounding. You and your friend leave together with her bag and neither scrap."
               Unknown = "How long it goes on with nobody listening, and who finds it."
               Otherwise = "Someone else might have stopped on the way down to tell somebody in the building." } ] }
       { Slug = "leave"
@@ -147,7 +147,7 @@ let steps =
         Heading = "You leave with her"
         Body =
           [ "“Then let’s go,” you say, and pick up the bag before she can. She looks at you as though she had a speech ready and has been excused from giving it."
-            "She leaves the receipt where it lies. You go out past the open door without touching it and down to the turn of the stairs. The stairwell is open all the way to the ground floor. You can see the tiles of the hall, and the street door propped wide with a brick. Her doing, you realize."
+            "She leaves the receipt where it lies. You go out past the open door without touching it and down to the turn of the stairs. The stairwell is open all the way to the ground floor. You can see the tiles of the hall, and the street door propped wide with a brick."
             "The drawing is upstairs now, on the table, with whatever it could have told you."
             "On the second landing a kettle is starting to sing. Somebody is at home directly under your friend’s apartment." ]
         Endings =

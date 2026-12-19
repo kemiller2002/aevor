@@ -17,7 +17,7 @@ const axeSource = await readFile(require.resolve("axe-core/axe.min.js"), "utf8")
 const browserName = process.env.BROWSER ?? "chromium";
 const resultsDir = fileURLToPath(new URL("./results/", import.meta.url));
 
-// Canonical theme surfaces from the approved palette (visual-identity-requirements.md).
+// Approved palette; OD-WEB-014 fixes the actual page to Midnight regardless of OS.
 const expectedSurface = { dark: "rgb(23, 28, 34)", light: "rgb(241, 232, 214)" };
 const axeTags = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
 
@@ -33,7 +33,7 @@ const checkTheme = (browser, origin, route) => async (theme) =>
     return [
       result("http-200", route, theme, response?.status() === 200, String(response?.status())),
       result("axe-wcag22aa", route, theme, axe.length === 0, axe.join("; ")),
-      result("theme-surface", route, theme, surface === expectedSurface[theme], surface),
+      result("theme-surface", route, theme, surface === expectedSurface.dark, surface),
       result("console-clean", route, theme, consoleErrors.length === 0, consoleErrors.join("; ")),
     ];
   });
@@ -191,7 +191,7 @@ const checkFooter = (browser, origin, route, width, theme) =>
       result("footer-landmark", route, context, await footer.count() === 1 && await nav.count() === 1 && await nav.isVisible()),
       result("footer-real-destinations", route, context, state.links.length === expected.length && new Set(state.links.map((s) => s.href)).size === expected.length && state.links.every((s, i) => s.href === expected[i].href && s.label === expected[i].label), JSON.stringify(state.links)),
       result("footer-current-page", route, context, currentExpected ? current.length === 1 && current[0].href === initial : current.length === 0),
-      result("footer-adaptive-surface", route, context, state.tone === "surface" && state.background !== expectedSurface[theme === "dark" ? "light" : "dark"], state.background),
+      result("footer-adaptive-surface", route, context, state.tone === "surface" && state.background !== expectedSurface.light, state.background),
       result("footer-reflow-targets", route, context, state.width <= width && state.links.every((s) => s.width >= 24 && s.height >= 24 && s.left >= 0 && s.right <= width), JSON.stringify(state.links)),
       result("footer-no-status-note", route, context, !state.text.includes("Development preview") && !state.text.includes("not yet published")),
       result("footer-source-page", route, context, response?.status() === (route === "no-such-page/" ? 404 : 200)),
@@ -319,12 +319,41 @@ const checkHomePromise = (browser, origin, width) =>
       s.copy.includes("Discover forgotten knowledge, encounter ancient intelligences and venture beyond the boundaries of human understanding. What you discover may change what you believe is possible.") && s.fits && s.action, JSON.stringify(s))];
   });
 
+// Combat and magical examples are actual readable static pages. Check both
+// new destinations and their source-linked examples without requiring script.
+const checkNewExamples = (browser, origin, route, width) =>
+  withPage(browser, { javaScriptEnabled: false, colorScheme: "dark", viewport: { width, height: 844 } }, async (page) => {
+    await page.goto(pageUrl(origin, route), { waitUntil: "load" });
+    const check = await page.evaluate(() => {
+      const text = document.querySelector("main").innerText;
+      const hasLink = suffix => [...document.querySelectorAll("main a[href]")].some(a => a.getAttribute("href").endsWith(suffix));
+      return { text, overflow: document.documentElement.scrollWidth - innerWidth,
+        combat: hasLink("play/combat/"), story: hasLink("stories/the-door-to-villefranche/"),
+        procedures: hasLink("world/hidden-knowledge/#procedures"),
+        cards: [...document.querySelectorAll(".aevor-combat .aevor-card__title")].map(e => e.textContent.trim()),
+        rolls: [...document.querySelectorAll("[data-combat-example]")].map(e => e.textContent.trim()),
+        exchanges: ["exchange-one","exchange-two","exchange-three"].every(id => !!document.getElementById(id)),
+        magic: ["silent-flame","thermal-displacement","material-recollection","echo-of-passage","adjacent-door"].every(id => !!document.getElementById(id)) };
+    });
+    let ok = check.overflow <= 0;
+    if (route === "play/") ok &&= check.combat && check.story && check.procedures && check.text.includes("A fight is more than a contest of damage.");
+    if (route === "play/combat/") ok &&= check.exchanges && check.cards.join("|") === "Fortune Smiles|Against the Odds" &&
+      check.rolls.join("|") === "9 + 5 = 14; 14 + 5 = 19.|10 + 5 + 3 = 18.|6 + 5 = 11; 11 + 10 = 21.|7 + 5 = 12.|16 + 5 − 2 = 19; 19 + 7 = 26." &&
+      check.text.includes("from 5 to 4") && check.text.includes("prototype");
+    if (route === "world/hidden-knowledge/") ok &&= check.magic && check.story;
+    if (route === "characters/isaiah-brooks/") ok &&= check.story;
+    if (route === "stories/the-door-to-villefranche/") ok &&= check.text.includes("Impossible geometry.") && check.text.includes("Francs.") &&
+      check.text.includes("Villefranche") && check.text.includes("not a rules example") && check.procedures;
+    return [result("combat-magic-fiction-examples", route, `${width}px / no script`, ok, JSON.stringify({...check,text:check.text.slice(0,250)}))];
+  });
+
 const checksFor = (browser, origin, routes) => (route) => [
   ...themes.map((theme) => () => checkTheme(browser, origin, route)(theme)),
   ...(route === "" ? [320, 390, 1440].map(width => () => checkHomePromise(browser, origin, width)) : []),
   ...widths.map((width) => () => checkWidth(browser, origin, route)(width)),
   () => checkKeyboard(browser, origin, route),
   () => checkNoScript(browser, origin, route),
+  ...(["play/","play/combat/","world/hidden-knowledge/","characters/isaiah-brooks/","stories/the-door-to-villefranche/"].includes(route) ? [320,390,1440].map(width => () => checkNewExamples(browser, origin, route, width)) : []),
   ...(route === "play/" ? [320, 390, 1440].flatMap((width) => themes.map((theme) => () => checkOverviewCards(browser, origin, width, theme))) : []),
   () => checkReducedMotion(browser, origin, route),
   () => checkMastheadDensity(browser, origin, route),
@@ -361,3 +390,4 @@ const main = async () => {
 };
 
 await main();
+

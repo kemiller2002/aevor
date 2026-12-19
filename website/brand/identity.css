@@ -307,29 +307,6 @@
 .aevor-lessons p { margin-block-end: 0; }
 @media (forced-colors: active) { .aevor-scene { border: 1px solid CanvasText; } }
 
-/* Theme choice (V07, OD-WEB-003): Forma's control and bootstrap (1.5.0) in
-   the masthead's utility region. Aevor sets it as a quiet label-and-select
-   pair in the label face, square like the other controls, inline at every
-   width and centred when the masthead stacks. */
-.aevor-theme-choice { flex-wrap: nowrap; gap: 0.6rem; }
-.aevor-theme-choice .forma-theme-choice__label {
-  font-family: var(--aevor-label-family);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--forma-color-text-secondary);
-}
-.aevor-theme-choice .forma-theme-choice__input {
-  inline-size: auto;
-  border-radius: 0;
-  background: transparent;
-  font-size: 0.875rem;
-}
-@container forma-site-header (inline-size < 40rem) {
-  .aevor-theme-choice { justify-content: center; padding-block-end: 0.75rem; }
-}
-
 /* Masthead density (PX01, WEB-PX-LAY-002/003, WEB-FC-018) ---------------
    Home keeps the full masthead. Interior pages use a compact expression of
    the same identity: the same centred tracked wordmark at a smaller size,
@@ -340,14 +317,12 @@
 .forma-site-header[data-aevor-masthead="compact"] .forma-site-header__identity { padding-block-end: 0.5rem; }
 .forma-site-header[data-aevor-masthead="compact"] .aevor-dateline { padding-block: 0.6rem; }
 
-/* Narrow mastheads: one dateline line, navigation on one row where it fits,
-   and the theme control tucked under the identity. */
+/* Narrow mastheads: one dateline line and navigation on one row where it fits. */
 @container forma-site-header (inline-size < 40rem) {
   .aevor-dateline { padding-block: 0.6rem; gap: 0 1rem; }
   .forma-site-header[data-aevor-masthead="compact"] .aevor-dateline span + span { display: none; }
   .forma-site-header[data-forma-variant="editorial"] .forma-site-nav__list { gap: 0; }
   .forma-site-header[data-forma-variant="editorial"] .forma-site-nav__link { padding-inline: 0.35rem; letter-spacing: 0.06em; }
-  .aevor-theme-choice { padding-block-end: 0.25rem; }
 }
 
 /* Narrow local navigation (WEB-PX-LAY-005): Forma already lays it out as a
@@ -438,3 +413,4 @@
 .aevor-dossier__others li { margin: 0; }
 .aevor-dossier__others a { display: block; padding-block: 0.35rem; font-family: var(--forma-type-family-display); font-size: 1.3rem; }
 .aevor-dossier__others a[aria-current] { color: var(--forma-color-text-heading); text-decoration: none; font-style: italic; }
+

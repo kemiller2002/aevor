@@ -69,24 +69,7 @@ type NavItem = { Label: string; Path: string }
 
 let formaVersion = "1.6.0"
 
-// The theme bootstrap's subresource integrity comes from the manifest inside
-// the digest-pinned Forma package (forma#223), never from a hand-copied value.
-let themeBootstrapIntegrity =
-    Path.Combine(".build", "package", "dist", "theme-bootstrap.json")
-    |> File.ReadAllText
-    |> JsonDocument.Parse
-    |> fun doc -> doc.RootElement.GetProperty("integrity").GetString()
-
-// Brand-owned labels for Forma's light / dark / system values (WEB-LAY-THM-001).
-let themeChoices = [ "system", "System"; "light", "Archive"; "dark", "Midnight" ]
-
-// Hidden until the bootstrap enables it, so no inert control shows without script.
-let themeControl =
-    let options =
-        themeChoices
-        |> List.map (fun (value, label) -> $"""<option value="{value}">{label}</option>""")
-        |> String.concat ""
-    $"""<div class="forma-site-header__utility forma-theme-choice aevor-theme-choice" data-forma-theme-choice hidden><label class="forma-theme-choice__label" for="site-theme">Theme</label><select class="forma-theme-choice__input" id="site-theme">{options}</select></div>"""
+// OD-WEB-014: Aevor always renders in Midnight. No selector or preference bootstrap.
 
 let isRelease = Environment.GetEnvironmentVariable "AEVOR_RELEASE" = "true"
 
@@ -155,7 +138,7 @@ let dossierRoutes =
 
 let routes =
     [ page "" "Aevor | The world is older, stranger and greater than you know"
-          "A tabletop roleplaying game of discovery, ancient intelligences, adventure and extraordinary realities, beginning in 1927." (Some "") (Some "Home") (Some "Home") None
+          "A tabletop roleplaying game of discovery, ancient intelligences, adventure and extraordinary realities, beginning in 1927." None None (Some "Enter Aevor") None
       page "world/" "Discover the world | Aevor"
           "A historically grounded 1927, treated as an age of discovery, and the places and realities that lie beyond it." (Some "world/") (Some "The World") (Some "The World") (Some "World atlas")
       |> expressed Atlas
@@ -165,8 +148,14 @@ let routes =
       page "world/hidden-knowledge/" "Magic and discovery | Aevor"
           "Magic in Aevor is part of reality: knowledge, practice, components and place, with no pool of power to spend." (Some "world/") None (Some "Magic and Discovery") (Some "Magic and discovery")
       |> expressed Occult
+      { page "stories/the-door-to-villefranche/" "The Door to Villefranche | Aevor"
+            "A provisional Aevor short story about Isaiah Brooks, a stolen artifact and an impossible escape from Chicago." (Some "world/") None None None
+          with Expression = Occult; Indexable = false }
       page "play/" "The game | Aevor"
-          "How Aevor plays: character competence, meaningful uncertainty, Resolve, two decks of cards, conditions and campaigns that remember." (Some "play/") (Some "The Game") (Some "The Game") None
+          "How Aevor plays: character competence, meaningful uncertainty, Resolve, two decks of cards, conditions and campaigns that remember." (Some "play/") (Some "How to Play") (Some "How to Play") None
+      { page "play/combat/" "Combat in Aevor | Aevor"
+            "A worked prototype encounter showing opposed intentions, a World card, Agency, Resolve, injury and withdrawal." (Some "play/") None None None
+          with Indexable = false }
       page "play/resolve-and-cards/" "Resolve and the two decks | Aevor"
           "How Resolve weighs the present against a character's future, and what the World and Agency decks add, with two cards." (Some "play/") None None None
       page "play/running-aevor/" "Running Aevor | Aevor"
@@ -174,14 +163,12 @@ let routes =
       page "play/character-sheet/" "The character record | Aevor"
           "The one-page Aevor character sheet: what the game asks you to track, and what it leaves out." (Some "play/") None None None
       { page "characters/" "Meet the characters | Aevor"
-            "Meet the six central recurring adventurers of Aevor and discover how different kinds of knowledge can change a story." (Some "characters/") (Some "Characters") (Some "Characters") None
+            "Meet the six central recurring adventurers of Aevor and discover how different kinds of knowledge can change a story." (Some "characters/") (Some "Your Character") (Some "Your Character") None
           with Source = Markup rosterPage } ]
     @ dossierRoutes
-    // Adventures (WEB-COPY §7): the landing and the player-safe introduction
-    // to the proposed starter replace the OD-WEB-010 placeholder. Cinematic
-    // builds only (the deployed editorial home has no Adventures gateway yet);
-    // never indexed while the scenario is in development.
-    @ (if isCinematic then
+    // Shared fragments link to Adventures and Play in every composition.
+    // These previews stay noindex even in a future release build.
+    @ (
            [ { page "adventures/" "Adventures | Aevor"
                    "Eight spoiler-safe premises showing the range of Aevor adventures, from historical mysteries to expeditions and first contact." (Some "adventures/") (Some "Adventures") (Some "Adventures") None
                  with Indexable = false }
@@ -191,13 +178,17 @@ let routes =
              { page "adventures/the-warehouse-that-remembered/" "The Warehouse That Remembered | Aevor"
                    "A player-facing introduction to Aevor's introductory investigation." (Some "adventures/") None None None
                  with Indexable = false } ]
-       else [])
     // Visitor to play (WEB-ENG-01..04, 09, 10, 15, 16): the Play Aevor
-    // destination, its two paths and the narrated sample scene. Cinematic
-    // builds only, like Adventures, and never indexed. Scene titles and
-    // paths name the action taken, never what came of it.
-    @ (if isCinematic then
-           [ { page "start/" "Play Aevor | Aevor"
+    // destination, its two paths and the narrated sample scene.
+    // Scene titles and paths name only actions.
+           @
+           [ { page "concepts/" "Who would you be? | Aevor"
+                   "Choose a Chicago trade and a personal motive for a character pitch to bring to your table." (Some "characters/") None None None
+                 with Indexable = false }
+             { page "archives/" "The Archives | Aevor"
+                   "Compare four fictional records from Finch Street alone or with a friend. What would you check next?" (Some "archives/") (Some "The Archives") (Some "The Archives") None
+                 with Expression = Occult; Indexable = false }
+             { page "start/" "Play Aevor | Aevor"
                    "Two ways to get Aevor to a table: as a player, or as the person who runs the game." (Some "start/") (Some "Play Aevor") (Some "Play Aevor") None
                  with Indexable = false }
              { page "start/play/" "I want to play | Aevor"
@@ -209,10 +200,9 @@ let routes =
            @ (scenePages
               |> List.map (fun p ->
                   { page p.Path p.Title p.Description (Some "start/") None None None
-                      with Source = Markup p.Markup; Indexable = false }))
-       else [])
+                      with Source = Markup p.Markup; Indexable = false })))
     @ [ page "about/" "About Aevor | Aevor"
-          "What Aevor is: an original tabletop roleplaying game of human ingenuity, adventure and discovery." (Some "about/") (Some "About") (Some "About Aevor") None
+          "What Aevor is: an original tabletop roleplaying game of human ingenuity, adventure and discovery." None None (Some "About Aevor") None
         { Path = "404/"
           Source = Fragment "404.html"
           Output = "404.html"
@@ -289,18 +279,17 @@ let localNavigation root (route: Route) =
 // Forma's editorial masthead variant (forma#224) owns the anatomy; the Aevor
 // identity layer (brand/identity.css) owns the lettering and rules.
 // Cinematic (VP02): Forma's default compact header, identity left with the
-// setting as a quiet label, navigation and the theme utility on the right.
+// setting as a quiet label, navigation on the right.
 let cinematicHeader root route =
     let links = navigation |> List.map (navLink root route) |> String.concat "\n"
     // Forma 1.6.0 opt-in collapsible navigation (forma#229): below a 48rem
     // header the destinations sit in a native disclosure, so the masthead is
-    // one row (identity, theme utility, Menu); from 48rem the list is always
+    // one row (identity, Menu); from 48rem the list is always
     // shown. Native details/summary: no script, expanded state from the
     // browser, links out of the tab order while collapsed.
     $"""<header class="forma-site-header" data-aevor-masthead="compact" data-forma-nav="disclosure">
 <div class="forma-site-header__inner">
 <div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="aevor-setting">Chicago, 1927</p></div>
-{themeControl}
 <nav class="forma-site-nav" aria-label="Primary"><details class="forma-site-nav__disclosure"><summary class="forma-site-nav__toggle">Menu</summary><ul class="forma-site-nav__list">
 {links}
 </ul></details></nav>
@@ -312,7 +301,6 @@ let editorialHeader root route =
 <p class="aevor-dateline"><span>A tabletop roleplaying game</span><span>The opening setting: Chicago, 1927</span></p>
 <div class="forma-site-header__inner">
 <div class="forma-site-header__identity"><a class="forma-site-header__brand" href="{root}" aria-label="Aevor home"><span class="forma-site-header__name"><span class="aevor-wordmark">Aevor</span></span></a><p class="forma-site-header__tagline">Explore the familiar. Discover the extraordinary.</p></div>
-{themeControl}
 <nav class="forma-site-nav" aria-label="Primary"><ul class="forma-site-nav__list">
 {links}
 </ul></nav></div></header>"""
@@ -393,13 +381,12 @@ let render route (content: string) =
             " data-aevor-composition=\"cinematic\" data-aevor-site"
         | Composition.Editorial -> "", ""
     $"""<!doctype html>
-<html lang="en" data-forma-brand="aevor" data-forma-theme-key="aevor-theme">
+<html lang="en" data-forma-brand="aevor" data-forma-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="{root}assets/forma/forma-theme-bootstrap.js" integrity="{themeBootstrapIntegrity}"></script>
 <meta name="description" content="{encode route.Description}">
-<meta name="color-scheme" content="dark light">{robots route}
+<meta name="color-scheme" content="dark">{robots route}
 <title>{encode route.Title}</title>
 <link rel="preload" href="{root}assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{root}assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>

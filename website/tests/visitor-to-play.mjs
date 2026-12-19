@@ -111,7 +111,7 @@ const staticChecks = async () => {
   const fresh = pages.filter((page) => isNew(page.route));
   const info = Object.fromEntries(buildInfo.routes.map((r) => [r.path, r]));
   const noindex = fresh.filter((page) => !page.html.includes('<meta name="robots" content="noindex">') || info[page.route].indexable).map((page) => page.route);
-  const scripts = fresh.filter((page) => (page.html.match(/<script\b/g) ?? []).length !== 1 || !/<script src="[^"]*forma-theme-bootstrap\.js" integrity="[^"]+"><\/script>/.test(page.html) || /\son[a-z]+="/.test(page.html)).map((page) => page.route);
+  const scripts = fresh.filter((page) => (page.html.match(/<script\b/g) ?? []).length !== 0 || /\son[a-z]+="/.test(page.html)).map((page) => page.route);
   const internal = pages.flatMap((page) => matrix.internalTerms.filter((t) => page.html.includes(t)).map((t) => `${page.route}: ${t}`));
   const downloads = pages.flatMap((page) => [...page.html.matchAll(/href="([^"]*\.(?:pdf|zip|docx?|epub)(?:#[^"]*)?)"|<a\b[^>]*\sdownload\b/gi)].map((m) => `${page.route}: ${m[0]}`));
   const external = fresh.flatMap((page) => [...page.html.matchAll(/(?:href|src)="((?:https?:)?\/\/[^"]*)"/g)].map((m) => `${page.route}: ${m[1]}`));
@@ -169,7 +169,7 @@ const checkHero = (browser, origin, width) => () =>
 // WEB-ENG-16: keyboard order follows the choices as written, focus is
 // visible on each, Enter makes the decision; targets are 44 CSS px.
 const checkChoices = (browser, origin, route, width) => () =>
-  withPage(browser, { ...noScript(width), javaScriptEnabled: true }, async (page) => {
+  withPage(browser, noScript(width), async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "load" });
     const expected = await page.evaluate(() => [...document.querySelectorAll("main a[href]")].map((a) => a.href));
     await page.locator("#main-content").focus();
