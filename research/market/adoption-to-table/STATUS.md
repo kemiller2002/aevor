@@ -1,6 +1,8 @@
 # Adoption-to-table research · Status
 
-State: READY FOR REVIEW
+State: PARTIAL · adoption-p1-20261219-b · 2026-12-19 16:03:56 UTC
+
+Checking the changed website and Warehouse candidates against the original handoffs and reviewing public evidence on memorable play and first introductions. Scope limited to STATUS, DECISION, SOURCES and TESTS here. Next step is to distinguish completed design changes from untested outcomes. Prior report below records the original snapshots.
 
 Priority 1 only. Priorities 2–8 were not started. No one was contacted or recruited, no analytics or personal data were collected, nothing was bought, published or deployed, and no product file or scheduled task was changed. No person has play-tested anything for this review.
 
