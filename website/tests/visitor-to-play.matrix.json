@@ -1,0 +1,35 @@
+{
+  "purpose": "WEB-ENG-18 expectations for the narrated sample scene and the Play Aevor paths. Written independently of website/encounter.fsx: the acceptance suite walks the built site and compares what it observes with this file.",
+  "entry": { "from": "", "linkText": "Try a scene", "route": "start/scene/" },
+  "paths": [
+    { "id": "A1", "first": "Examine the drawing", "second": "Mark the hinge", "route": "start/scene/examine/mark/", "kind": "evidence kept, friend leaves alone", "carried": "The hinge line bends while the receipt stays flat", "unique": "measurement that repeated three times" },
+    { "id": "A2", "first": "Examine the drawing", "second": "Watch the real doorway", "route": "start/scene/examine/watch/", "kind": "shared observation, leave together", "carried": "The hinge line bends while the receipt stays flat", "unique": "no longer the only witness" },
+    { "id": "B1", "first": "Ask what happened", "second": "Ask about the first knock", "route": "start/scene/ask/first-knock/", "kind": "evidence kept, friend leaves alone", "carried": "She says the knocking stopped when she opened the apartment door", "unique": "dated account in her own hand" },
+    { "id": "B2", "first": "Ask what happened", "second": "Help her leave", "route": "start/scene/ask/help/", "kind": "trust kept, evidence left behind", "carried": "She says the knocking stopped when she opened the apartment door", "unique": "believed her without asking for proof" },
+    { "id": "C1", "first": "Tear the receipt", "second": "Keep that scrap", "route": "start/scene/tear/keep/", "kind": "something carried away, trust strained", "carried": "The intact drawing is lost; one scrap knocks", "unique": "half a drawing that knocks" },
+    { "id": "C2", "first": "Tear the receipt", "second": "Leave both behind", "route": "start/scene/tear/leave-both/", "kind": "trust kept, evidence left behind", "carried": "The intact drawing is lost; one scrap knocks", "unique": "nothing in your hands" },
+    { "id": "D1", "first": "Leave with her", "second": "Warn a neighbor", "route": "start/scene/leave/warn/", "kind": "a third person involved", "carried": "The evidence stays upstairs", "unique": "promised to leave the door open" },
+    { "id": "D2", "first": "Leave with her", "second": "Get her into the street", "route": "start/scene/leave/street/", "kind": "trust kept, evidence left behind", "carried": "The evidence stays upstairs", "unique": "outdoors for the first time in three days" },
+    { "id": "E1", "first": "Close the door", "second": "Reopen it", "route": "start/scene/close/reopen/", "kind": "first-hand observation, trust strained", "carried": "The real latch lifts while the drawn knob is still", "unique": "watched you shut her in with it" },
+    { "id": "E2", "first": "Close the door", "second": "Hold it while she takes the fire escape", "route": "start/scene/close/hold/", "kind": "first-hand contact, friend out another way", "carried": "The real latch lifts while the drawn knob is still", "unique": "felt the thing push" }
+  ],
+  "outcomeTerms": ["knocks", "knocking", "latch", "witness", "neighbor promise", "scrap that", "forgiveness", "pulse", "landlord", "streetcar", "repeated three times", "account in her"],
+  "outcomeTermsNote": "Words that describe what came of a choice. None may appear in a title, description, path or link text anywhere on the site. Action labels (the link text of a decision) are allowed to name the action only.",
+  "internalTerms": ["Tomas", "GM ONLY", "Warehouse.pdf", "design/playtest", "research/market", "playtest/", "guide.txt", "sealed pages", "researcher's note", "test log", "blind review"],
+  "playPaths": [
+    { "id": "P1", "from": "start/", "linkText": "I want to play", "route": "start/play/" },
+    { "id": "P2", "from": "start/", "linkText": "I want to run a game", "route": "start/run/" }
+  ],
+  "returnTo": {
+    "start/": "",
+    "start/play/": "start/",
+    "start/run/": "start/",
+    "start/scene/": "start/"
+  },
+  "asks": ["Three to six", "90 to 120 minutes", "No group has been timed yet", "Six premade roles", "One twenty-sided die for each player", "two decks", "Not yet measured", "Not available yet, and no date has been set"],
+  "invitation": [
+    "Who’s up for a mystery in Chicago, 1927? A dockworker hasn’t come home. His sister heard him calling through a warehouse door. When they opened it, nobody was there. Who would you bring to look for him?",
+    "One evening, nothing to learn first, and it doesn’t replace our game."
+  ],
+  "invitationPlayerRoute": "adventures/the-warehouse-that-remembered/"
+}
