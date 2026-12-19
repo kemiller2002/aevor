@@ -35,7 +35,6 @@ did not pass the platform until 9:53 by city time.
 "The only wheels turning near that bell at a quarter to ten were the suburban coaches on the
 crossover, at a walk. They cross there every night of the year, bell or no bell."
 
-Mr. Rusk offers no explanation of his own. "I heard the whistle," he writes. "I did not hear
-the bell, being inside at the levers."
+Mr. Rusk offers no explanation of his own.
 
 The bell remains without current until the platform is finished.

@@ -216,8 +216,8 @@ minutes away and picks the wrong train. Three checks defeat it, and each is on t
 ## 10. Negative control in the newspaper
 
 Issue 01 carries an unrelated report: three-note chimes heard by North Side listeners at about
-8:15 city time on the same Tuesday, traced to a studio trying a set of chimes at the microphone.
-It differs from the case in time (90 minutes earlier), place (other side of the city), count
+8:15 to 8:45 city time on the same Tuesday, traced to a studio trying a set of chimes at the microphone.
+It differs from the case in time (it ended an hour before the bell), place (other side of the city), count
 (three notes, not four), medium (an identified station's own broadcast, heard on many working
 sets) and cause (found and admitted). Nothing in any record ties it to Thane Street.
 
@@ -227,6 +227,7 @@ sets) and cause (found and admitted). Nothing in any record ties it to Thane Str
 |---|---|---|
 | Issue 01, bell item | F10, F11, the date, the place, city-clock time "about a quarter to ten", the flagman's guess that the passing freight shook it | Anything about wireless, the log, the ticket, train numbers, the conductor's hand on the gong |
 | Issue 01, rail notes | F13 | — |
+| Issue 01, classified column | That Brandt's shop exists at 2218 Thane St.; that Mrs. Oberholt was on the platform Tuesday (lost umbrella). Texture only | Any case fact. No other radio advertisement is placed on Thane Street |
 | Follow-up 01 | F07 and F08 in city time: the freight stood at the signal and did not pass until 9:53 | The reason the bell sounded. Anything about wireless |
 
 The newspaper is a third, optional entry point. It gives the bell half in public form and, in

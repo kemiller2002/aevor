@@ -84,14 +84,15 @@ The night operator at the depot could not be reached yesterday.
 ### North Side Fans Feared an Interloper; Studio Was Trying Out a Gong
 
 Listeners in Ravenswood and Lake View who heard three soft notes break in between numbers at
-about 8:15 Tuesday evening, and several times more before 9, need look no farther than the
-studio.
+about 8:15 Tuesday evening, and several times more in the half hour after, need look no
+farther than the studio.
 
 A number of them telephoned this office yesterday to ask whether some new station had been set
 down on top of the old one in the shuffle of wave lengths. It had not. Paul Dorn, studio
 director of the Aldine Piano Company's station on Lincoln avenue, said the notes came from a set
 of three dinner chimes bought to mark the station's announcements. An announcer was trying them
-at the microphone to learn how hard to strike.
+at the microphone to learn how hard to strike. He put them away at a quarter to nine, when the
+orchestra came on.
 
 "We ought to have said so," Mr. Dorn said. "After this we will."
 
@@ -134,7 +135,7 @@ department asks that the younger children be brought for it now, before summer s
 
 ## SASH MILL MEN WIN SATURDAY HALF DAY
 
-The 140 millmen of the Paxton Sash & Door Company, Ferrier Park, will quit at noon Saturdays
+The 140 millmen of the Dunmore Sash & Door Company, Ferrier Park, will quit at noon Saturdays
 beginning July 2, under an agreement reached after two days of conference. Pay by the hour is
 not changed. The men had asked the half day and 5 cents; the company offered neither, and then
 the one. Union carpenters on outside work in the city draw $66 for the full week under the
@@ -182,14 +183,13 @@ Retail, at neighborhood stores yesterday:
 
 ---
 
-## TWILIGHT BALL
+## NEIGHBORHOOD NOTES
 
-Ferrier Park Athletics 7, Paxton Sash 4, at the Thane street lot. Kubik struck out nine for the
-Athletics and hit a triple. The sash men play the Car Shops nine Friday at 6:30.
+**Twilight ball.** Ferrier Park Athletics 7, Dunmore Sash 4, at the Corbin street lot. Kubik
+struck out nine for the Athletics and hit a triple. The sash men play the Car Shops nine Friday
+at 6:30.
 
-## STRAWBERRY FESTIVAL NETS $84
-
-The Ladies' Aid of the Ferrier Park Methodist Episcopal church cleared $84.15 at its strawberry
+**Strawberry festival nets $84.** The Ladies' Aid of the Ferrier Park Methodist Episcopal church cleared $84.15 at its strawberry
 festival Tuesday evening. The money goes toward a furnace.
 
 ---
@@ -199,7 +199,7 @@ festival Tuesday evening. The money goes toward a furnace.
 **FURNISHED ROOM.** Front, for gentleman; near Harlow road depot. $6 week. 2240 Thane st.
 
 **FOR SALE.** 5-tube radio set, horn, storage battery and charger. Owner leaving city. $35
-takes all. 2109 Thane st., 2d flat, after 6.
+takes all. 1846 W. Corbin st., 2d flat, after 6.
 
 **STORAGE BATTERIES** recharged, called for and delivered, 75c. Sets repaired. Brandt Radio &
 Battery Service, 2218 Thane st.
