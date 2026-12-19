@@ -435,3 +435,71 @@
 .aevor-sheet__row--written span { block-size: auto; min-block-size: 1.75rem; padding-block: 0.2rem; font-family: var(--forma-type-family-display); font-size: 1.25rem; line-height: 1.25; font-style: italic; color: var(--aevor-paper-ink); overflow-wrap: anywhere; }
 .aevor-sheet__line--written { block-size: auto; min-block-size: 1.5rem; font-family: var(--forma-type-family-display); font-size: 1.25rem; line-height: 1.25; font-style: italic; color: var(--aevor-paper-ink); overflow-wrap: anywhere; }
 @media print { body:has(.aevor-sheet) .aevor-sheet-frame--filled { display: none !important; } }
+
+/* Visitor to play (WEB-ENG-01..04, 09, 10) ------------------------------
+   Choices, outcomes, the two Play paths, what an evening asks and the
+   invitation. Links and lists only: every choice is a real destination. */
+.aevor-scene-hero__note { color: var(--forma-color-text-secondary); }
+.aevor-encounter > h2, .aevor-start > h2 { margin-block: 2rem 0.75rem; font-size: clamp(1.7rem, 1.4rem + 1vw, 2.2rem); line-height: 1.2; }
+.aevor-start > h2:first-child { margin-block-start: 0; }
+.aevor-encounter__label {
+  max-inline-size: var(--forma-layout-measure);
+  margin-block: 0 1.5rem;
+  padding: 0.6rem 0 0.6rem 1rem;
+  border-inline-start: 2px solid var(--forma-color-accent-primary);
+  color: var(--forma-color-text-secondary);
+}
+.aevor-encounter > .aevor-encounter__label:last-child { margin-block: 2.5rem 0; }
+.aevor-encounter__share { margin-block-start: 1.75rem; }
+
+.aevor-choices, .aevor-paths { list-style: none; margin: 1rem 0 1.5rem; padding: 0; display: grid; gap: 0.75rem; max-inline-size: 34rem; }
+.aevor-choices li, .aevor-paths li { margin: 0; max-inline-size: none; }
+.aevor-choices a, .aevor-paths a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-block-size: 3.25rem;
+  padding: 0.7rem 1.1rem;
+  border: 1px solid var(--aevor-rule);
+  background: var(--forma-color-surface-secondary);
+  color: var(--forma-color-text-heading);
+  font-family: var(--forma-type-family-display);
+  font-size: 1.4rem;
+  line-height: 1.25;
+  text-decoration: none;
+}
+.aevor-choices a::after, .aevor-paths a::after { content: "\2192" / ""; margin-inline-start: auto; color: var(--forma-color-accent-primary); }
+.aevor-choices a:hover, .aevor-paths a:hover { border-color: var(--forma-color-accent-primary); }
+.aevor-choices a:focus-visible, .aevor-paths a:focus-visible { outline: 3px solid var(--forma-color-focus-ring, var(--forma-color-accent-primary)); outline-offset: 3px; }
+
+.aevor-paths { counter-reset: aevor-path; }
+.aevor-paths a { align-items: flex-start; padding-block: 1rem; }
+.aevor-paths a > span:first-child { display: grid; gap: 0.35rem; }
+.aevor-paths__title { display: block; }
+.aevor-paths__desc { display: block; font-family: var(--forma-type-family-body, inherit); font-size: 1rem; line-height: 1.5; color: var(--forma-color-text-secondary); }
+.aevor-paths a { flex-wrap: wrap; }
+.aevor-paths a::after { order: 2; }
+.aevor-paths__title { flex: 1 1 auto; order: 1; }
+.aevor-paths__desc { flex: 1 1 100%; order: 3; }
+
+.aevor-outcome, .aevor-asks { margin: 1rem 0 1.5rem; max-inline-size: 44rem; border-block-start: 1px solid var(--aevor-rule); }
+.aevor-outcome > div, .aevor-asks > div { display: grid; gap: 0.25rem 1.5rem; padding-block: 0.8rem; border-block-end: 1px solid var(--aevor-hair); }
+.aevor-outcome dt, .aevor-asks dt { color: var(--forma-color-text-heading); font-weight: 600; }
+.aevor-outcome dd, .aevor-asks dd { margin: 0; }
+@media (min-width: 40rem) {
+  .aevor-outcome > div, .aevor-asks > div { grid-template-columns: 13rem minmax(0, 1fr); }
+}
+
+.aevor-invitation {
+  max-inline-size: 36rem;
+  margin: 1rem 0 1.5rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--aevor-rule);
+  border-inline-start: 3px solid var(--forma-color-accent-primary);
+  background: var(--forma-color-surface-secondary);
+  -webkit-user-select: all;
+  user-select: all;
+}
+.aevor-invitation p { margin: 0; max-inline-size: none; color: var(--forma-color-text-primary); }
+.aevor-invitation p + p { margin-block-start: 0.75rem; }
+@media (forced-colors: active) { .aevor-choices a, .aevor-paths a, .aevor-invitation { border-color: CanvasText; } }

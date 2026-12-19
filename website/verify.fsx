@@ -4,7 +4,8 @@
 // script other than the pinned Forma theme bootstrap, a theme control not
 // shipped hidden, unresolved template tokens, duplicate titles/descriptions,
 // missing noindex in a non-release build, and any image or media file that is
-// not a publication-approved Aevor asset (ART-ORIG-009).
+// not a publication-approved Aevor asset (ART-ORIG-009), and any download or
+// internal trial material (WEB-ENG-09).
 open System
 open System.IO
 open System.Security.Cryptography
@@ -186,8 +187,24 @@ let fixtureFailures =
             html.Contains "data-aevor-fixture" || html.Contains "cinematic.css")
         |> List.map (fun p -> $"{p}: development specimen markup in a deployable build")
 
+// WEB-ENG-09/17: no page may offer a download or carry internal trial
+// material (the packet, GM pages, research, test logs). The player-facing
+// pages describe a target and link only to other pages of the site.
+let internalTerms = [ "GM ONLY"; "Warehouse.pdf"; "design/playtest"; "research/market"; "guide.txt"; "sealed pages" ]
+
+let internalFailures =
+    pages
+    |> List.collect (fun p ->
+        let html = File.ReadAllText(Path.Combine(root, p))
+        [ for term in internalTerms do
+              if html.Contains term then yield $"{p}: internal trial material in output ({term})"
+          for m in Regex.Matches(html, "href=\"([^\"]*\\.(?:pdf|zip|docx?|epub))\"", RegexOptions.IgnoreCase) do
+              yield $"{p}: download offered ({m.Groups[1].Value})"
+          if Regex.IsMatch(html, "<a\\b[^>]*\\sdownload\\b") then yield $"{p}: download offered" ])
+
 let failures =
     [ yield! pages |> List.collect pageFailures
+      yield! internalFailures
       if not isPreview && not (List.contains "404.html" pages) then yield "missing branded 404.html"
       yield! duplicateFailures "title" "<title>([^<]*)</title>"
       yield! duplicateFailures "description" "name=\"description\" content=\"([^\"]*)\""
