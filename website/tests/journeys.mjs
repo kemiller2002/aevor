@@ -11,7 +11,13 @@ const page = await browser.newPage({javaScriptEnabled:false, reducedMotion:"redu
 page.setDefaultTimeout(5000);
 const go = async path => assert.equal((await page.goto(url(path))).status(),200);
 const shot = async label => {
-  if (name === "chromium") await page.screenshot({path:"results/"+label+".png"});
+  if (name !== "chromium") return;
+  await page.evaluate(() => document.fonts.ready);
+  if (label === "entry") {
+    await page.waitForLoadState("networkidle");
+    assert.ok(await page.locator(".aevor-scene-hero img").evaluate(img => img.naturalWidth > 0));
+  }
+  await page.screenshot({path:"results/"+label+".png"});
 };
 const follow = async (selector,id) => {
   await page.locator(selector+' a[href="#'+id+'"]').first().click();
@@ -31,6 +37,13 @@ try {
     }
   }
   console.log(name,browser.version(),routes.length,"routes ×",widths.length,"widths");
+  await page.setViewportSize({width:320,height:568});
+  for (const [path,selector] of [["","main .forma-actions a"],["start/scene/","main .aevor-choices a"]]) {
+    await go(path);
+    await page.evaluate(() => document.fonts.ready);
+    const box = await page.locator(selector).first().boundingBox();
+    assert.ok(box.height >= 44 && box.y + box.height <= 568, path+JSON.stringify(box));
+  }
   await page.setViewportSize({width:390,height:844});
   await go(""); await shot("entry");
   await page.getByRole("link",{name:"Try a scene",exact:true}).first().click();

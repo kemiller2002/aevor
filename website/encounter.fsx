@@ -40,9 +40,9 @@ let sceneName = "The drawing on the table"
 let scenePath = "start/scene/"
 
 let opening =
-    [ "You are Isabel Reyes, an architectural draftswoman. It is an evening in Chicago, 1927, and you have climbed three flights to see a friend who sounded strange on the telephone. Her apartment door was standing open when you reached the landing."
-      "“Leave it open, Isabel.”"
-      "Your friend has packed a bag. She tells you she’s going somewhere without doors. When you ask what she means, she draws a door on the back of a receipt and puts it on the table."
+    [ "“Leave it open, Isabel.”"
+      "You stop in the doorway. Your friend has packed a bag. “I’m going somewhere without doors.”"
+      "She draws a door on a receipt and lays it on the table."
       "The paper lies still. The little brass knob turns." ]
 
 let steps =
@@ -235,7 +235,7 @@ let private openingPage =
       Title = $"{sceneName} | Aevor"
       Description = "A short scene to try alone, with two decisions to make. No signup, no dice and no rules to learn."
       Markup =
-        $"""{header "A narrated sample scene" sceneName (Some "For one reader, in a few minutes. Two decisions. No signup, no dice, no rules to learn.")}
+        $"""{header "A narrated sample scene" sceneName None}
 <section class="forma-section aevor-encounter" aria-label="The scene">
 <div class="forma-prose">
 {paragraphs opening}
@@ -243,6 +243,7 @@ let private openingPage =
 <h2 id="decide">What do you do?</h2>
 {choices (steps |> List.map (fun s -> stepPath s, s.Action))}
 <div class="forma-prose">
+<p>You’re Isabel Reyes, an architectural draftswoman in Chicago, 1927. Two choices, a few minutes alone. No signup, dice or rules.</p>
 <p>At a table you could try something that is not on this list, and the GM would tell you what you see.</p>
 <p><a href="{root}start/">Back to Play Aevor</a></p>
 </div>

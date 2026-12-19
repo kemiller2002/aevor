@@ -521,3 +521,14 @@
   border-block-start: 1px solid var(--aevor-rule);
 }
 .aevor-start :target, .aevor-game :target { scroll-margin-block-start: 1rem; }
+
+/* Keep the warning and first decision together on short phones. */
+@media (max-width: 30rem) {
+  .aevor-discovery:has(#scene-title) { padding-block: .75rem; }
+  .aevor-discovery #scene-title { font-size: 1.65rem; margin-block-start: .35rem; }
+  .aevor-encounter.forma-section { padding-block-start: .75rem; }
+  .aevor-encounter .forma-prose p + p { margin-block-start: .5rem; }
+  .aevor-encounter > #decide { margin-block-start: .75rem; }
+  .aevor-encounter > .aevor-choices { margin-block-start: .5rem; }
+}
+.aevor-scene-hero__copy .forma-actions + .aevor-scene-hero__body { margin-block-start: 1.25rem; }
