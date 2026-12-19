@@ -202,6 +202,22 @@ const checkPlay = (browser, origin) => () =>
       await page.goto(url(p.from), { waitUntil: "load" });
       checks.push(result("v2p-play-path", p.route, `${p.id} ${p.linkText} / no script`, await clickAndArrive(page, page.locator("main .aevor-paths a").filter({ hasText: p.linkText }), url(p.route))));
     }
+    await page.goto(url("start/play/"), { waitUntil: "load" });
+    const offer = page.locator("main .aevor-invitation");
+    const copyable = await offer.evaluate(el => {
+      const style = getComputedStyle(el);
+      return (style.userSelect || style.webkitUserSelect) === "all" &&
+        el.innerText.includes("when the kit is ready") && el.innerText.includes("regular game") &&
+        !el.querySelector("a, input, button");
+    });
+    checks.push(result("v2p-player-offer", "start/play/", "no script", copyable));
+    for (const target of ["asks-title", "invitation"]) {
+      const link = page.locator('main a[href$="start/run/#' + target + '"]');
+      const reached = await clickAndArrive(page, link, url("start/run/") + "#" + target);
+      checks.push(result("v2p-player-to-gm", "start/play/", target, reached && await page.locator("#" + target).isVisible()));
+      await page.goBack({ waitUntil: "load" });
+      checks.push(result("v2p-return-to-player", "start/play/", target, page.url() === url("start/play/") && await offer.isVisible()));
+    }
     const asksOn = async (route) => { await page.goto(url(route), { waitUntil: "load" }); const text = await mainText(page); return matrix.asks.filter((a) => !text.includes(a)); };
     const runMissing = await asksOn("start/run/");
     const invitation = await page.evaluate(() => { const el = document.querySelector("main .aevor-invitation"); const s = getComputedStyle(el); return { lines: [...el.querySelectorAll("p")].map((p) => p.textContent.trim()), select: s.userSelect || s.webkitUserSelect, links: el.querySelectorAll("a").length }; });

@@ -26,7 +26,7 @@
     "start/run/": "start/",
     "start/scene/": "start/"
   },
-  "asks": ["Three to six", "90 to 120 minutes", "No group has been timed yet", "Six premade roles", "One twenty-sided die for each player", "two decks", "Not yet measured", "Not available yet, and no date has been set"],
+  "asks": ["Three to six", "90 to 120 minutes", "No group has been timed yet", "Six premade roles", "One twenty-sided die for each player (the GM can share with a player)", "two decks", "Not yet measured", "Not available yet, and no date has been set"],
   "invitation": [
     "Who’s up for a mystery in Chicago, 1927? A warehouse worker hasn’t come home. His sister heard him calling through a warehouse door. When they opened it, nobody was there. Who would you bring to look for him?",
     "Would you try one evening alongside our regular game when the kit is ready? We’d need three to six players and a GM. The target is 90 to 120 minutes."

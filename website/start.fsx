@@ -17,7 +17,7 @@ let asks =
     [ { Term = "Players"; Detail = "Three to six, and one person to run the game." }
       { Term = "Time at the table"; Detail = "One evening. The target is 90 to 120 minutes. No group has been timed yet." }
       { Term = "Characters"; Detail = "Six premade roles to choose from. Nobody builds a character first." }
-      { Term = "On the table"; Detail = "One twenty-sided die for each player (sharing works too), pencils, sketch paper and two decks of cards." }
+      { Term = "On the table"; Detail = "One twenty-sided die for each player (the GM can share with a player), pencils, sketch paper and two decks of cards." }
       { Term = "To learn beforehand"; Detail = "Players would learn at the table with a short rules sheet. That plan still needs a trial." }
       { Term = "Preparation for the GM"; Detail = "Not yet measured. Allow time to read the scenario, print the materials and cut out the cards." }
       { Term = "The kit"; Detail = "Not available yet, and no date has been set." } ]

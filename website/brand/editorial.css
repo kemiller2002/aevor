@@ -490,6 +490,9 @@
   .aevor-outcome > div, .aevor-asks > div { grid-template-columns: 13rem minmax(0, 1fr); }
 }
 
+/* Keep long records and copyable invitations in the body face on phones. */
+.aevor-start blockquote { font-family: var(--forma-type-family-body); line-height: 1.5; }
+
 .aevor-invitation {
   max-inline-size: 36rem;
   margin: 1rem 0 1.5rem;
@@ -514,7 +517,7 @@
 .aevor-combat .aevor-combat-cards .aevor-card__art svg { inline-size: 100%; }
 .aevor-combat .aevor-combat-cards .aevor-card__face { overflow-wrap: anywhere; }
 .aevor-short-story__text { max-inline-size: 42rem; margin-block: clamp(1.5rem, 4vw, 3rem); }
-.aevor-short-story__text p:first-child { font-family: var(--forma-type-family-display); font-size: 1.5rem; font-weight: 500; color: var(--forma-color-text-heading); }
+.aevor-short-story__text p:first-child { font-family: var(--forma-type-family-body); font-size: 1.5rem; font-weight: 500; color: var(--forma-color-text-heading); }
 
 .aevor-game details > summary, .aevor-start details > summary {
   min-block-size: 44px; padding-block: .75rem; cursor: pointer;
