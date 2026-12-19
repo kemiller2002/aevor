@@ -1,26 +1,75 @@
 # Adoption-to-table research · Status
 
-State: PARTIAL (run in progress)
+State: READY FOR REVIEW
 
-## Active run
+Priority 1 only. Priorities 2–8 were not started. No one was contacted or recruited, no analytics or personal data were collected, nothing was bought, published or deployed, and no product file or scheduled task was changed. No person has play-tested anything for this review.
+
+## Run record
 
 - Run ID: adoption-p1-20261219-a
 - Started (UTC): 2026-12-19T09:17Z
-- Worker: lead research agent, one session, with read-only subagents for the four review passes
-- Scope: priority 1 only, as assigned in START.md. Priorities 2–8 are not started.
-- Files this run intends to write (all in this directory): STATUS.md, SOURCES.md, DECISION.md, TESTS.md
-- Next step: read required material on the revisions below, then run the player advocate, GM reviewer, evidence reviewer and Aevor reviewer passes
+- Finished (UTC): 2026-12-19T09:28Z
+- Worker: one lead session with four read-only review passes (player advocate, GM reviewer, evidence reviewer, Aevor reviewer) and two separate citation re-checks. The lead alone wrote these files.
+- No other worker was active on this branch during the run; the branch head moved only through this run's commits.
 
-## Revisions read by this run
+## Revisions read
 
 | Ref | Commit |
 |---|---|
-| research/adoption-to-table (start) | 005ede2bc2829ff81242a9277b6e11423ebebcde |
+| research/adoption-to-table at start | 005ede2bc2829ff81242a9277b6e11423ebebcde |
 | main | a4cc82d01d5d11d96d5e2509ad46f94e2d900754 |
 | PR #3 head, claude/aevor-sales-marketing-research-c4uifn (open, draft) | 1c59f673477c242769dc5d438aa642e73da0116d |
 | playtest/g1-warehouse-8e32c87 | 57b995897e3a3395d3c8bb843f653908f285b470 |
 | website/visitor-to-play | 98ee2073ff2b7a8f281b94369e89a26d36401873 |
 
-## For another worker arriving now
+## Work performed
 
-No results are committed yet. If this file still says "run in progress" and the branch has not moved for several hours, treat the run as ended and resume from the next step above. Do not reset or force push.
+1. Read the implementation queue, website brief and motivation review on main; PR #3's README, sources, audience segments, routes to market and validation plan in full, and its comparison set in outline.
+2. Aevor reviewer pass over the Warehouse candidate and the website source. Lead re-ran the counts.
+3. GM reviewer pass: eight starter experiences opened as a visitor, including an investigative game, a card-using game and two small independent games.
+4. Evidence reviewer and player advocate passes over public sources on adoption, switching, scheduling, return play and referral.
+5. Seven weight-bearing citations re-fetched separately and confirmed; one link corrected.
+
+## Results
+
+- [DECISION.md](DECISION.md): three barriers, a website change, a Warehouse change, what to postpone, and what could change priority 2.
+- [SOURCES.md](SOURCES.md): starter comparison, Aevor current state, 17-row claim ledger, gaps in PR #3, verification log.
+- [TESTS.md](TESTS.md): three ranked test designs. None started; all need owner approval.
+
+Headline findings:
+
+1. The GM decides whether a group plays, and neither the website nor the packet tells a GM what the evening costs. Preparation time is unmeasured.
+2. The Warehouse asks for 23–26 printed sheets and 60 hand-cut cards for four players. No free starter reviewed asks for a cut deck of that size.
+3. Groups that already play resist on time-to-learn and fear of replacing their campaign; the remedy practitioners agree on is a bounded ask.
+4. Nothing in the packet leads to a second evening.
+5. No public source measures how many people who get an RPG play it, or come back. "Scheduling kills games" is not measured either.
+
+## Unresolved gaps
+
+- Who starts adoption inside a group (player or GM). No evidence found.
+- Preparation time and actual play time for the Warehouse.
+- Phone behaviour of every page reviewed, and anything behind a cart, account or script.
+- Seven suggested starters were not reviewed (listed in SOURCES section 1).
+- Reddit, RPG Stack Exchange and several blogs could not be opened.
+- PR #3's comparison set (02) was read in outline only; its opportunity register, positioning and economics files were not reviewed, as instructed.
+- Ten ledger rows were opened by one reviewer only and are marked so.
+
+## Handoff · Website lead
+
+- Path: research/market/adoption-to-table/DECISION.md, "Website" under Recommendations.
+- Ask: when the Play route and Warehouse page are next touched, add the "what it asks" facts and a copyable invitation for the GM to forward (WEB-ENG-09 and 10), and make the play or run path the page's first action. Keep the Isabel scene where it is in the order.
+- Use only the packet's player page for premise text. Label the 90–120 minutes as an unobserved target; do not state a preparation time.
+- Open question for you and the owner: whether naming the six Warehouse roles on that page fits WEB-ENG-05.
+- Also noticed: `docs/website/starter-adventure-requirements.md` on your branch still says five roles and 5 Resolve; the candidate has six roles and 3 Resolve. Your branch's copy of the implementation queue lacks the Expansion order section that is on main.
+
+## Handoff · Warehouse lead
+
+- Path: research/market/adoption-to-table/DECISION.md, "Warehouse" under Recommendations; TESTS.md, Test 1.
+- Ask: a one-page "run this tonight" sheet in front of the packet; settle whether each player gets page 2 (README and guide disagree); replace the blank "next lead" line with a step that names the lead and agrees a next date.
+- For your judgement, not a recommendation: a way to play the first evening without cutting 60 cards. It is the comparison arm of Test 1 and needs your rules check.
+- A1, B1 and C1 need to be settled before any outside GM sees the packet.
+- You can already record the physical step counts (sheets, cuts, table items) per variant. That needs no approval.
+
+## Assigned next action
+
+Owner: review DECISION.md and decide whether to approve Test 1 for planning. Until then the website and Warehouse leads can act on their handoffs independently. The next research worker should not begin priority 2 before that review; if asked to continue priority 1, start with the seven unreviewed starters and a browser-based phone check of the eight already reviewed.

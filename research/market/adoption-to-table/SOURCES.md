@@ -61,4 +61,79 @@ Not reviewed: Trail of Cthulhu, Vaesen, Brindlewood Bay, Blades in the Dark, Fab
 | The Warehouse page's first actions are "See how the game plays" (a roughly 2,400-word overview) and "Meet the characters" | Repository | website branch `website/pages/adventures/` |
 | The three-session arc is a proposal in PR #3 with sessions 2 and 3 unwritten. The four-part arc is an outline assignment (queue row 8). Neither has behavioural evidence | Repository | PR #3 `docs/publication/90-day-validation-plan.md`; main `implementation-queue.md` |
 
-Sections 3 to 5 (claim ledger for adoption evidence, gaps in prior research, verification log) follow in the next commit.
+## 3. Claim-to-source ledger (evidence reviewer and player advocate passes)
+
+"Lead-checked" means the lead had the page re-fetched separately on 2026-12-19 and the quoted figures matched. Other rows were opened by one reviewer through a fetch tool that summarises and quotes; re-check wording before quoting any of them publicly.
+
+| ID | Claim | Class | Source and date | Sample and limits | Contrary evidence or other explanation | Check |
+|---|---|---|---|---|---|---|
+| S-1 | People who will run games spent far more: all-RPG lifetime spend "Will DM/GM: $2,048 Will not DM/GM: $401". Lapsed players' reasons, multiple choice: too busy 79%, too few people to play with 63%, not enough time 55%, found a game liked better 38%, unhappy with the game and rules 38%, cost 32%, burnt out 29% | Measured | Wizards of the Coast market research summary by Ryan S. Dancey, released 2000-02-07, read as a repost by "Mark" dated 2009-04-10 at [EN World, post 4748935](https://www.enworld.org/threads/forked-thread-ryan-dancey-d-d-in-a-death-spiral-keep-it-real.254111/post-4748935) | Postcard screener to more than 20,000 US households (more than 65,000 people), about 1,000 completed the follow-up; ages 12–35; summer 1999. Old, D&D-centred, read second-hand; original host returned 503 | Predates online play and streaming | Lead-checked. The reviewers' link pointed at a different post in the same thread; this row has the right one |
+| S-2 | DMs are about a fifth of D&D's users and make most purchases | Measured (company statement, method not disclosed) | [ComicBook.com](https://comicbook.com/gaming/news/wizards-of-the-coast-presidents-believes-dungeons-dragons-is-really-under-monetized/), 2022-12-09, paraphrasing Cynthia Williams | A paraphrase of an investor talk; D&D only | Agrees with S-1 | Reviewer only |
+| S-3 | On one matchmaking site, "90% of all player posts" sought D&D while about 60% of groups looking for players were D&D | Measured (snapshot) | [Groupfinder](https://groupfinder.gg/library/is-dnd-still-king-a-deep-dive-into-groupfinders-2026-matchmaking-data), 2026-04-06 | 1,560 active players and 688 active groups on one day, one platform; written by the vendor; strangers seeking groups, not friend groups | — | Lead-checked |
+| S-4 | D&D 5e is the most-played system for about half of Foundry users, and the typical user has one system installed | Measured | Foundry Year in Review 2026, via [EN World](https://www.enworld.org/posts/9914797/), 2026-05-21; PR #3 verified the Foundry page itself on 2026-12-03 | Licence-buying GMs on one platform; installs are not play | — | Verified in PR #3; reviewer only this run |
+| S-5 | Top reasons players reject other systems: limited time to learn new rules 51.3%, general resistance to change 38.8%, not interested in other genres 33.8%, time or money already invested 25% | Measured (weak) | [EN World poll](https://www.enworld.org/threads/what-are-the-primary-reasons-your-players-reject-other-systems-settings-games.709711/), 2025-01-20 | About 80 voters, multiple choice, GMs describing their players | [Cannibal Halfling](https://cannibalhalflinggaming.com/2024/11/13/network-effects-make-you-play-dd/) (2024-11-13) argues real switching costs are low (opinion) | Verified in PR #3; reviewer only this run |
+| S-6 | "Players are often more willing to try something when they know it isn't the new thing forever." Ask for "a couple of sessions of a new game in between campaigns". "Two sessions is about the minimum number of games required to get a feeling for a new RPG". Players agree "because they trust you" | Testimony | [Sly Flourish](https://slyflourish.com/how_to_get_players_to_play_other_rpgs.html), Mike Shea, 2025-06-09 | One experienced GM's advice, addressed to GMs | His two-session minimum cuts against a one-evening trial | Lead-checked |
+| S-7 | Pitch what characters do in a sentence, use a familiar hook, use premade characters and teach rules as needed; keep the trial outside the campaign with nothing to buy | Testimony | Robin D. Laws, [Pelgrane Press](https://pelgranepress.com/2013/05/17/see-p-xx-recruiting-the-reluctant/), 2013-05-17; [The Arcane Library](https://www.thearcanelibrary.com/blogs/shadowdark-blog/how-to-get-5e-dnd-players-to-try-a-new-rpg), 2022-08-28; [Gnome Stew](https://gnomestew.com/how-do-you-pitch-a-new-game-to-your-players/), 2012-10-17 | Publisher columns and a blog; two are selling their own games | Laws: "you can't really change someone else's tastes" | Reviewer only |
+| S-8 | A reluctant player: "I don't want to put in a bunch of effort to learn a new system that's only going to last three sessions." Posters report enjoyed one-shots still rarely led to a switch, and some advise finding new players instead of converting | Testimony | EN World threads: [2023-05-17](https://www.enworld.org/goto/post?id=9024309) and [2023-02-04](https://www.enworld.org/threads/how-do-i-escape-d-d.694399/) | Self-selected forum posts; first page of each read | Other posters in the same threads report short trials working | Reviewer only |
+| S-9 | Among engaged hobbyists, 65.05% started with D&D and 37.95% still play their first RPG | Measured | [Necropraxis gateway survey](https://necropraxis.com/2020/01/06/gateway-survey-items/), 2020-01-06 | 2,764 responses, arriving mostly from YouTube, Reddit and Twitter; an engaged, old-school-leaning audience | Individuals changing games over years is not a group switching | Lead-checked |
+| S-10 | No account was found of a player who does not run games getting their GM to run a new one. Every pitching source found addresses the person who will run it | Gap | Searches by the player advocate; Reddit and RPG Stack Exchange could not be reached | Absence of evidence in the sources reachable | Friends are how most people enter the hobby: 72.8% of 298 in a [2007 EN World poll](https://www.enworld.org/threads/how-did-you-start-playing.200391/). That is about entering the hobby, not adopting a second game | Reviewer only |
+| S-11 | How often campaigns reach a satisfying conclusion: almost never 26%, rarely 21%, sometimes 31%, often 14%, almost always 7% | Measured (weak) | [Sly Flourish](https://slyflourish.com/lack_of_satisfying_conclusions.html), 2022-10-17; YouTube poll of 2,600 on 2022-08-25 | Self-selected D&D advice audience; the author notes selection bias | An [EN World poll](https://www.enworld.org/goto/post?id=9339400) (123 voters, 2024-05-09) is much more evenly spread | Lead-checked (Sly Flourish); reviewer only (EN World) |
+| S-12 | "Scheduling was, by far, the number one reason" campaigns end | Testimony | Same Sly Flourish article | An uncounted reading of replies to a request on Twitter. The same list has new-game excitement, group changes, DM burnout, conflicting playstyles and lack of interest | In separate polls 58% of 1,305 DMs had trouble running games regularly (2018-11-25) but only 11% of 3,135 cancel when one player is absent (2019-03-31): [Sly Flourish surveys](https://slyflourish.com/facebook_surveys.html). "The average campaign lasts six sessions" has [no traceable source](https://www.enworld.org/threads/is-the-average-rpg-campaign-only-six-sessions-long.684751/); S-1's study reported characters restarted after an average of 15.4 sessions | Lead-checked |
+| S-13 | No public source gives the share of people who obtain a tabletop RPG and play it, the share of tables that play a second session, or the effect of cliffhangers, advancement or short arcs on return | Gap | Evidence reviewer's searches of publisher, platform, crowdfunding and academic sources | Roll20 and StartPlaying publish no continuation data; Paizo and Adventurers League publish event counts only | A retailer "fully expect[ed] that 90% of the customers that purchase it will not play the game using the Starter Set" ([ICv2](https://icv2.com/articles/columns/view/29079/rolling-initiative-well-done-wotc), Scott Thorne, 2014-07-14). That is one store owner's expectation about existing players sampling a new edition, not a measurement | Lead-checked (ICv2 quote) |
+| S-14 | Sessions run by the designer hide gaps in the text: "I wasn't there to make up for any holes in my text" | Testimony | [Hendrik ten Napel](https://buttondown.com/hendriktennapel/archive/the-best-playtests-probably-arent-run-by-the), 2025-06-27 | One designer | [Chris McDowall](https://bastionland.substack.com/p/you-are-the-guinea-pig) (2026-01-29) treats the designer's own table as the primary signal. No data compares designer-run with cold-run outcomes | Reviewer only |
+| S-15 | The GM is the main influence on whether D&D players' needs are met, with other players second | Measured (qualitative) | McLaren, Oades and Deery, [International Journal of Role-Playing 17](https://journals.uu.se/IJRP/article/view/676), 2026 | Online qualitative survey, N = 1,120, D&D 5e; abstract read; about satisfaction, not attendance | — | Abstract only, also in the motivation review on main |
+| S-16 | Actual-play shows teach newcomers how a session goes. "Over half" of new D&D 5e players watched online play first | Observed (qualitative) and a company statement | Wyndow, [Fandom Cultures Research 2(2)](https://journals.uni-marburg.de/fcr/article/download/8877/8651/22195), 2025; [ICv2](https://icv2.com/articles/news/view/38967/d-d-growth-driven-online-play), 2017-11-20, paraphrasing Nathan Stewart | Fan-recruited interviews; the company figure has no stated method and "watched first" is not "caused by" | No evidence found that watching converts to play of games other than D&D | Reviewer only |
+| S-17 | An open table with no fixed night ran "a little over two years" with a pool of "around 10-14 people" | Observed (single case) | Ben Robbins, [Ars Ludi](https://arsludi.lamemage.com/index.php/78/grand-experiments-west-marches/), 2007-10-17 | One GM's account; needs a large pool and a committed GM | No comparative data for any format | Reviewer only |
+
+### Popular claims that did not hold up
+
+- **"Scheduling is what kills games."** Not measured anywhere found (S-12).
+- **"Actual plays sell games."** The only figure is an undisclosed-method statement about D&D (S-16).
+- **"One-shots convert to campaigns."** No data found; testimony runs both ways (S-6, S-8).
+- **"The average campaign lasts six sessions."** No source (S-12).
+
+### Could not be opened
+
+Reddit, RPG Stack Exchange, The Alexandrian, Quantic Foundry, RPG.net and the original host of the 1999 study were blocked or unavailable. Nothing from them is relied on.
+
+## 4. What PR #3 established, what is stale, and what it left open
+
+PR #3 (head 1c59f67, open draft) is a proposal. Its economics, conversion assumptions and outreach plan were not assumed here, and its channel survey was not repeated.
+
+**Supported and reused**
+
+- A download is not play, and a founder-run table is not an independently run table. This review keeps both rules.
+- The GM is the usual buyer and the route to a group; the "evangelist player" is a weak primary segment. This review's evidence agrees (S-1, S-2, S-3, S-10).
+- Limited time to learn is the top stated reason for refusing a new system (S-5).
+- The pitch has to be a bounded trial.
+
+**Stale against the current Warehouse candidate**
+
+- The plan's dry run assumes 5 premade characters, a hand of 3 cards and rules from `integrated-01.md`. The W1 packet has six roles, two Agency cards each and three Resolve. `docs/website/starter-adventure-requirements.md` on the website branch also still says five roles.
+- The plan treats a "printable 60-card set" as given. It did not weigh the print and cutting load.
+- Its revision to a three-session arc on 2026-12-03 predates the owner's 2026-12-18 instruction to compare three sessions with four parts before choosing.
+
+**Left open, and addressed here**
+
+- It did not walk through other starters as a GM would. Section 1 does.
+- It listed scheduling as the first second-session barrier on the strength of forum polls. This review found no measurement behind that (S-12).
+- It did not ask who starts adoption inside a group. Still unanswered (S-10); Test 3 is designed to find out.
+- It had no data on preparation time. Still none; no starter reviewed states one, and Aevor's is unmeasured.
+
+**Still open after this review**
+
+- Played share and second-session return for any game (S-13).
+- Whether a card deck reads to a reluctant group as more to learn or less.
+- Whether a 1927 setting helps or hurts the pitch.
+- How any of these pages behave on a phone.
+
+## 5. Verification log
+
+| Check | Result |
+|---|---|
+| Aevor facts (card count, page count, word count, print instructions, debrief wording, absence of invitation and play facts in site source) | Re-run by the lead against the revisions in STATUS.md. All matched |
+| Starter PDF page counts (Call of Cthulhu 50, Daggerheart 39, Daggerheart print-and-play cards 30) | Re-run by the lead with `pdfinfo` on the downloaded files |
+| S-1, S-3, S-6, S-9, S-11, S-12, S-13 quote | Re-fetched separately; figures and quotes matched. One link corrected (S-1) |
+| Arithmetic: 23–26 sheets for four players | Guide version: page 1 each (4), one shared page 2 (1), pages 3–6 (4), four role sheets (4), ten card sheets (10) = 23. README version: pages 1–2 each (8) + 4 + 4 + 10 = 26 |
+| Spoiler safety | These files quote only the packet's player page and the published invitation draft. Rule ambiguities are named by label only |
+| One reviewer statement corrected | A reviewer called Aevor's starter "the heaviest print job in this set". By page count Daggerheart's printed packet is longer; Aevor's is the only one with a 60-card deck to cut. The files say the latter |
