@@ -2,17 +2,24 @@
 
 Run adoption-p1-20261219-a, 2026-12-19. Priority 1 of the expansion order. Evidence and links are in [SOURCES.md](SOURCES.md) (ledger rows are cited as S-n). Proposed tests are in [TESTS.md](TESTS.md). Nothing here was tested with people, and nothing here approves a release, a study or a change to the order of priorities.
 
-## Summary
+## Decision as of December 19 · adoption-p1-20261219-b
 
-The person who decides whether a group plays Aevor is the one who will run it. Today that person cannot find out from the website what the game asks of them, and the Warehouse packet asks for more handwork before play than any free starter reviewed. Nothing yet carries a table from the first evening to a second one. The player's invitation matters mostly as something the GM sends, so it should be built for the GM to forward.
+**Keep the one-evening invitation. Give both the player and the person preparing the game a reason to use it.** The next decision is whether a group can arrange and start the opening session independently. No return rate or optimal arc length is established. [Updated evidence S-18–21](SOURCES.md) replaces the implementation assumptions in the original analysis below.
 
-The evidence under all of this is thin. No public source measures how many people who get a tabletop RPG ever play it, or how many tables play a second session. The recommendations below are therefore cheap and reversible, and each has a test that could overturn it.
+- **Website.** The effort block and selectable pitch now exist. Keep them together, mention the printing and cutting requirement in the GM view, and make one choice worth retelling in each pitch. For example, ask which promise a character would risk breaking to help a friend. This is a hypothesis inspired by recalled ethical choices, with an important rival explanation. Gameplay was the largest memory category, so leave the hands-on Isabel scene first. The study excluded memories about first times.
+- **Warehouse.** Keep the start page and closing question that now exist. Check both printed variants on paper before drawing conclusions from sheet counts. For four players the comparison saves two printed sheets and 24 cards to cut but still requires cutting 36 cards and a slip. Inspect time spent locating and concealing the next entry. Keep the full version as reference until independent evidence supports a change. Closing with a lead cannot establish return until a second evening exists.
+- **Who organizes.** Confidence is high that someone has to prepare this version, low that this person alone decides. Buying, recommending, arranging and running can involve different people or the same friend. In Test 3 distinguish the role in this particular invitation from prior GM experience. Keep both entry points and never equate a forwarded link or a calendar date with play.
+- **Next review.** Preserve priorities 2–8 in order. For the newspaper, consider a question two readers could disagree on and a route back to Play. Whether readers pass it along is unknown. No additional expansion or human testing starts here.
+
+## Original diagnosis at W1 and the docs-only website baseline
+
+The following barriers and recommendations describe the earlier snapshot. Use the decision above for current implementation status.
 
 ## The three barriers
 
-### 1. The GM is the gate, and Aevor does not yet tell the GM what the evening costs
+### 1. GM preparation was invisible to visitors
 
-Confidence that the GM is the gate: medium to high. Confidence that Aevor's print and preparation load is what stops them: medium to low.
+Confidence that the GM controls the group decision is low. Confidence that Aevor's print and preparation load is what stops them: medium to low.
 
 - People willing to run games spent about five times as much on RPGs as those who were not in Wizards of the Coast's 1999 study, and a 2022 company statement puts DMs at about a fifth of D&D players making most purchases (S-1, S-2). On one matchmaking site, 90% of player posts sought D&D while about 60% of groups offered it, so the variety comes from GMs (S-3).
 - Every pitching article found is written by or for the person who will run the game. No account was found of a non-GM player getting a GM to run a new game (S-10).
@@ -23,7 +30,7 @@ Confidence that the GM is the gate: medium to high. Confidence that Aevor's prin
 
 Competing explanations. The spending and matchmaking data are about D&D and online play. GMs may accept a print job happily for a game they already want; print load is an observed difference from other starters, not a measured cause of anything. The binding constraint may instead be finding players and time (barrier 2).
 
-### 2. A group that already plays something will not spend time learning, and fears the new game replaces the old one
+### 2. An existing campaign can make a trial feel costly
 
 Confidence: medium.
 
