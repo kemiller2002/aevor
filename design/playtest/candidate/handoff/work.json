@@ -69,7 +69,17 @@
   "blocker": "",
   "risk": "Check Degrees of success against PT-004 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X06",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-005",
@@ -87,7 +97,33 @@
   "blocker": "",
   "risk": "Check Timing and precedence against PT-005 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X01",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X03",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X05",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-006",
@@ -123,7 +159,17 @@
   "blocker": "",
   "risk": "Check Cooperation against PT-007 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X03",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-008",
@@ -285,7 +331,17 @@
   "blocker": "",
   "risk": "Check Two deck types against PT-016 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X12",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node nocut.mjs && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-017",
@@ -303,7 +359,25 @@
   "blocker": "",
   "risk": "Check World deck against PT-017 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X04",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X12",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node nocut.mjs && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-018",
@@ -321,7 +395,17 @@
   "blocker": "",
   "risk": "Check Agency deck against PT-018 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X05",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-019",
@@ -339,7 +423,17 @@
   "blocker": "",
   "risk": "Check Hand and reward economy against PT-019 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X12",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node nocut.mjs && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-020",
@@ -357,7 +451,17 @@
   "blocker": "",
   "risk": "Check Card and Resolve interlock against PT-020 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X05",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-021",
@@ -393,7 +497,17 @@
   "blocker": "",
   "risk": "Check Physical deck deliverables against PT-022 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X12",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node nocut.mjs && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-023",
@@ -411,7 +525,17 @@
   "blocker": "",
   "risk": "Check Exchange and initiative against PT-023 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X01",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-024",
@@ -429,7 +553,17 @@
   "blocker": "",
   "risk": "Check Combat against PT-024 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X03",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-025",
@@ -483,7 +617,17 @@
   "blocker": "",
   "risk": "Check Movement and pursuit against PT-027 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X03",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-028",
@@ -573,7 +717,17 @@
   "blocker": "",
   "risk": "Check Social actions against PT-032 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X06",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-033",
@@ -681,7 +835,25 @@
   "blocker": "",
   "risk": "Check GM adjudication against PT-038 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X02",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X04",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-039",
@@ -699,7 +871,17 @@
   "blocker": "",
   "risk": "Check Resistance and attention against PT-039 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X04",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-040",
@@ -897,7 +1079,33 @@
   "blocker": "",
   "risk": "Check Integrated reference adventure against PT-050 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X01",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X02",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X09",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-051",
@@ -915,7 +1123,41 @@
   "blocker": "",
   "risk": "Check GM toolkit against PT-051 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X02",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X08",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X09",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X10",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-052",
@@ -933,7 +1175,17 @@
   "blocker": "",
   "risk": "Check Player onboarding against PT-052 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X06",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-053",
@@ -951,7 +1203,41 @@
   "blocker": "",
   "risk": "Check Quickstart package against PT-053 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X06",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X07",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X08",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X10",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-054",
@@ -1095,7 +1381,17 @@
   "blocker": "",
   "risk": "Check Human test protocol against PT-061 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X18",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-062",
@@ -1113,7 +1409,41 @@
   "blocker": "",
   "risk": "Check Physical setup and usability against PT-062 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X07",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X08",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X12",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node nocut.mjs && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X19",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-063",
@@ -1167,7 +1497,17 @@
   "blocker": "Outside first packet unless dependency identified",
   "risk": "Check Independent blind GM test against PT-065 before acceptance",
   "retest": "After P0 or if required for a P0 dependency",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X19",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "PT-066",
@@ -1301,7 +1641,17 @@
   "blocker": "",
   "risk": "Check Protection and finality against IX-004 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X05",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "IX-005",
@@ -1341,7 +1691,25 @@
   "blocker": "",
   "risk": "Check World draw purpose against IX-006 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X04",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X12",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node nocut.mjs && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "IX-007",
@@ -1381,7 +1749,17 @@
   "blocker": "",
   "risk": "Check Finite deck under pressure against IX-008 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X12",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node nocut.mjs && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "IX-009",
@@ -1421,7 +1799,17 @@
   "blocker": "",
   "risk": "Check Adversary reciprocity against IX-010 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X03",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "IX-011",
@@ -1441,7 +1829,17 @@
   "blocker": "",
   "risk": "Check Disengagement against IX-011 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X03",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "IX-012",
@@ -1561,7 +1959,17 @@
   "blocker": "",
   "risk": "Check Correct execution, incompatible reality against IX-017 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X02",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "IX-018",
@@ -1601,7 +2009,17 @@
   "blocker": "",
   "risk": "Check Attention versus reach against IX-019 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X04",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "IX-020",
@@ -1781,7 +2199,17 @@
   "blocker": "",
   "risk": "Check Version mismatch against IX-028 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X06",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "IX-029",
@@ -1821,7 +2249,33 @@
   "blocker": "",
   "risk": "Check Paper-only operation against IX-030 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X07",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X08",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   },
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X19",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "python print.py && python render_check.py",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  },
  {
   "id": "IX-031",
@@ -1861,6 +2315,16 @@
   "blocker": "",
   "risk": "Check Blind interpretation against IX-032 before acceptance",
   "retest": "Change to rules, baseline, linked fixtures or packet",
-  "review": null
+  "review": null,
+  "proposals": [
+   {
+    "date": "2026-12-19",
+    "branch": "playtest/g1-warehouse-adoption-fixes",
+    "ref": "adoption-cross-reference.md X01",
+    "status": "proposed, unreviewed, not evidence for acceptance",
+    "retest": "node handoff/rulings.mjs",
+    "record": "runs/2026-12-19-adoption-fixes.md"
+   }
+  ]
  }
 ]

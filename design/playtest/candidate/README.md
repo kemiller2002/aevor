@@ -1,14 +1,20 @@
-# Aevor • The Warehouse That Remembered • W1
+# Aevor • The Warehouse That Remembered • W1.1 PROPOSED
 
 Internal working packet based on main 8e32c8737b0cbabca3035cf72f0227f08f98cd0f. All scenario elaborations, names and numbers are trial choices. G0 proposed pending independent integration review. G1 open. No human test or publication clearance.
 
+W1.1 is a proposed revision of W1 (57b9958) on the child branch playtest/g1-warehouse-adoption-fixes. It adds a GM start sheet as page 1, so every later page number is one higher than in W1 and in handoff/blind-review.md. It applies six proposed rulings and three packet fixes. None is accepted. See handoff/adoption-cross-reference.md and handoff/runs/2026-12-19-adoption-fixes.md. Warehouse-lead review is required before any of it is treated as the packet.
+
 ## Set up
 
-Download Warehouse.pdf. Print US Letter, actual size, single sided. Print pages 1–2 for each player and 3–6 once for the facilitator. Cut the researcher's note off page 6 before sharing. Choose three to six different sheets from pages 7–12. Print pages 13–22 once on opaque stock. Cut on lines into 24 World and 36 Agency cards. Use a pencil and one d20 per player and share one die with the facilitator if needed. Keep a sheet of scratch paper for positions. Read the opening and start with the sister. Keep the sealed pages out of sight.
+Download Warehouse.pdf. Page 1 is the facilitator's start sheet and repeats these instructions. Print US Letter, actual size, single sided. Print page 1 once. Print page 2 for each player and page 3 once for the table to share. Print pages 4–7 once for the facilitator. Cut the researcher's note off page 7 before sharing. Choose three to six different sheets from pages 8–13. Print pages 14–23 once on opaque stock. Cut on lines, clear of the outer margins, into 24 World and 36 Agency cards. Use a pencil and one d20 per player and share one die with the facilitator if needed. Keep a sheet of scratch paper for positions. Read the opening and start with the sister. Keep the sealed pages out of sight.
+
+That is 2n + 16 sheets for n players with one role sheet each: 22, 24, 26 or 28 for three to six. The guide and this file now agree that page 3 is shared. W1 had this file asking for a copy per player. The guide's instruction was kept because the page is the table's timing reference, the guide is the only instruction a facilitator holding the PDF sees, and it costs n − 1 fewer sheets. No evidence from play favours either. Allow 90–120 minutes at the table. The four timed parts total 85 and the rest is for choosing roles, the opening and slack. These are targets. No play time has been observed and preparation time has not been measured.
+
+Warehouse-nocut.pdf is a separately labeled comparison variant, not the packet. It replaces the 24 World cards with uncut printed draw-order lists and changes nothing else. See the run record before using it.
 
 ## W1 decisions and checks
 
-See sources.txt for primary input blobs. Approved d20, two-deck, section trading and functional injury decisions govern over integrated-01. Keep the frozen 2d6 adventure and its different warehouse outside this packet. Page 1 defines the trial roll, page 2 its timing, pages 3–6 the scenario. Cards use the integrated prototype wording. No universal creature resource. No permanent purchases in this trial.
+See sources.txt for primary input blobs. Approved d20, two-deck, section trading and functional injury decisions govern over integrated-01. Keep the frozen 2d6 adventure and its different warehouse outside this packet. Page 2 defines the trial roll, page 3 its timing, pages 4–7 the scenario. Cards use the integrated prototype wording. No universal creature resource. No permanent purchases in this trial.
 
 - Free chains stop on success to bound time and prevent fishing for margins. A qualifying extra die is optional. Five-point margins add a declared effect without extra dice. Two commitments preserve repeat spending. A paid die always adds at least ten. A cancellation spends both points and creates no die.
 - A control allows no cancellation. W1 uses B, one cancellation per action. C allows one per commitment. At +5 vs 25 with initial 1 and paid tens, A gives 26, B gives 16, C gives 6 against two willing counter points. B preserves a second chance without allowing unlimited interference.
@@ -30,7 +36,7 @@ Negative replay: remove researcher, use whistle and quay line from a secure posi
 
 Run node verify.mjs and node ancient.mjs. See results.txt. The ancient custodian is a separate synthetic example. No custodian is imposed on this adventure. Losing the shared grid defeats both preparations, and no fallback restores the destroyed anchor. Inventory stress checks conservation, not card semantics. The subset check proves only one available numerical route per party under stated assumptions. Counter checks inject eligibility, so they do not prove actor perception.
 
-Rebuild with Python, ReportLab 4.4.10 and python print.py using guide.txt and the two HTML sources. Run python render_check.py with PyMuPDF and Pillow. PDF checked for 22 rendered pages, word bounds and card counts, with visual sampling. HTML browser print unverified. No paper cut test yet.
+Rebuild with Python, ReportLab 4.4.10 and python print.py using guide.txt and the two HTML sources. python print.py --nocut builds the variant from guide-nocut.txt and world-orders.json. Run python render_check.py with PyMuPDF and Pillow. PDF checked for 23 rendered pages, word bounds, card counts, version marks and GM-only terms kept off player pages, with visual inspection of rendered pages. Run node handoff/rulings.mjs for the six replayed findings and node nocut.mjs for the variant. node handoff/check.mjs fails on fingerprints by design until the lead reviews the changed inputs. node handoff/check.mjs proposed checks against handoff/inputs.proposed.sha256. HTML browser print unverified. No paper print or cut test and no human trial yet.
 
 queue.tsv covers all 68 parent rows. SA identifiers assign review roles, not running jobs. Common dependency for domain acceptance is G0. Evidence above is partial for PT-001–007, 010, 016–022, 050–055 and 058–059. No row closed. Recheck affected rows whenever source blobs, packet or rules change. Review the 32 IX cases against W1 and attach individual traces next.
 
