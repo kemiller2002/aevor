@@ -9,6 +9,14 @@ Common rules for all three:
 - A download, a "yes, I'd play" or a forwarded message is not a played session.
 - Group sizes are assumptions sized for a first look.
 
+## Current design amendments · December 19, W1.2a
+
+The three tests retain their order. These amendments take precedence over earlier W1 examples here and the original sheet counts in the planning materials. Reconcile all materials against a locked packet and obtain fresh gate decisions before any field use. No test has run.
+
+1. **GM preparation.** Both candidate arms now have a start page and closing question. Compare the 23-page standard to the 25-page World-list variant [as described in S-21](SOURCES.md). The latter saves 24 cards to cut but changes draw handling and available orders. Interpret any difference as a whole-version effect. A lower median among only the few GMs who finish can hide abandonment. Require at least as many starts as standard for any time-based win, report the number contributing to each median and mark missing readiness times unknown. Separate confirmed starts, confirmed nonstarts and unknowns. Recompute each arm with unknowns counted first as none and then as all starting. If plausible missing outcomes reverse the direction, call the result inconclusive. Honor withdrawals and deletion rules before calculating totals.
+2. **Repeat play.** The earlier blank-line comparator is obsolete. Keep the same lead, access to the same runnable follow-up and explicit freedom to decline in both versions. Compare asking whether to continue versus also offering to choose a date before leaving. This isolates scheduling from the story hook. Count only returning original players in the secondary ratio, excluding replacements. Compare table proportions with raw denominators, since the arms may finish with different sizes. Fewer than five independent tables per arm is inconclusive under this proposal. The current lack of a second session blocks this test.
+3. **Invitation.** Use the implemented two-paragraph invitation as the control once release and URL gates clear. Keep the premise, time commitment and player link identical. Add only a labeled GM effort link in the comparison. Omit trial role names. Use one inviter per group, distinguish who offers to run this session from who usually GMs, and compare dates agreed within 14 days per invited group shown each version. A tiny subgroup with zero dates cannot justify dropping a player route. Treat contrasts as prompts for review only. No forwarding or group identifiers are needed for design review.
+
 ## Ranking
 
 | Rank | Test | Why here |
@@ -16,6 +24,8 @@ Common rules for all three:
 | 1 | Independent GM preparation | The best-supported barrier, and the other two tests need tables that this one produces |
 | 2 | Repeat play | The commercial question, but it needs a second session to exist and tables that finished the first |
 | 3 | Player invitation | The weakest evidence that it is a binding step; cheap once a player-safe page exists |
+
+## Original test specifications · read with amendments above
 
 ## Test 1 · Independent GM preparation
 
