@@ -5,11 +5,11 @@
   "title": "Governing rules and provenance",
   "owner": "SA-01",
   "reviewer": "SA-13",
-  "next": "Check the remaining core child requirements against one linked action trace, including voluntary stopping and card priority.",
+  "next": "Trace PT-001 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -19,11 +19,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: oracle, grid and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Governing rules and provenance against PT-001 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -32,11 +40,11 @@
   "title": "Common action procedure",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check the remaining core child requirements against one linked action trace, including voluntary stopping and card priority.",
+  "next": "Trace PT-002 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -46,11 +54,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: oracle, grid and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Common action procedure against PT-002 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -59,11 +75,11 @@
   "title": "D20 resolution",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check the remaining core child requirements against one linked action trace, including voluntary stopping and card priority.",
+  "next": "Trace PT-003 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -73,11 +89,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: oracle, grid and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check D20 resolution against PT-003 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -86,11 +110,11 @@
   "title": "Degrees of success",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check the remaining core child requirements against one linked action trace, including voluntary stopping and card priority.",
+  "next": "Trace PT-004 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -100,11 +124,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: oracle, grid and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Degrees of success against PT-004 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -123,11 +155,11 @@
   "title": "Timing and precedence",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check the remaining core child requirements against one linked action trace, including voluntary stopping and card priority.",
+  "next": "Trace PT-005 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -137,11 +169,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: oracle, grid and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Timing and precedence against PT-005 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -176,11 +216,11 @@
   "title": "Resolve economy",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check the remaining core child requirements against one linked action trace, including voluntary stopping and card priority.",
+  "next": "Trace PT-006 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -190,11 +230,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: oracle, grid and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Resolve economy against PT-006 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -203,11 +251,11 @@
   "title": "Cooperation",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check the remaining core child requirements against one linked action trace, including voluntary stopping and card priority.",
+  "next": "Trace PT-007 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -217,11 +265,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: oracle, grid and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Cooperation against PT-007 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -242,14 +298,14 @@
   "reviewer": "SA-13",
   "next": "Define common profile for ratings, skills, attributes, knowledge, capabilities, relationships, resources, access, possessions, injuries, cards and Resolve; create accessible sheet.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Character record against PT-008 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -260,14 +316,14 @@
   "reviewer": "SA-13",
   "next": "Specify provisional skill scale, natural capabilities, prerequisites, related skills, untrained actions and professional competence; verify consistent ratings.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Capability calibration against PT-009 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -278,9 +334,9 @@
   "reviewer": "SA-13",
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -290,11 +346,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Pregenerated party against PT-010 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -395,9 +459,9 @@
   "reviewer": "SA-13",
   "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -407,11 +471,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: effects, cross and cell checks",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Two deck types against PT-016 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -432,9 +504,9 @@
   "reviewer": "SA-13",
   "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -444,11 +516,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: effects, cross and cell checks",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check World deck against PT-017 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -477,9 +557,9 @@
   "reviewer": "SA-13",
   "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -489,11 +569,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: effects, cross and cell checks",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Agency deck against PT-018 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -514,9 +602,9 @@
   "reviewer": "SA-13",
   "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -526,11 +614,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: effects, cross and cell checks",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Hand and reward economy against PT-019 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -551,9 +647,9 @@
   "reviewer": "SA-13",
   "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -563,11 +659,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: effects, cross and cell checks",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Card and Resolve interlock against PT-020 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -606,9 +710,9 @@
   "reviewer": "SA-13",
   "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -618,11 +722,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: effects, cross and cell checks",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Physical deck deliverables against PT-022 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -643,9 +755,9 @@
   "reviewer": "SA-13",
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -655,11 +767,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: rulings, oracle and packet",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Exchange and initiative against PT-023 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -680,9 +800,9 @@
   "reviewer": "SA-13",
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -692,11 +812,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: rulings, oracle and packet",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Combat against PT-024 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -717,9 +845,9 @@
   "reviewer": "SA-13",
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -729,11 +857,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Injury and conditions against PT-025 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -744,9 +880,9 @@
   "reviewer": "SA-13",
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -756,11 +892,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Treatment and recovery against PT-026 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -771,9 +915,9 @@
   "reviewer": "SA-13",
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -783,11 +927,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Movement and pursuit against PT-027 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -808,14 +960,14 @@
   "reviewer": "SA-13",
   "next": "Create basic/group/individual profiles with motive, capability, conditions, morale, limitations, Resolve/card eligibility, withdrawal and surrender.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Adversaries against PT-028 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -862,14 +1014,14 @@
   "reviewer": "SA-13",
   "next": "Specify essential clue access, skill relevance, corroboration, hidden truth, inference, false leads and failure costs; no single mandatory successful roll.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Investigation against PT-031 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -880,9 +1032,9 @@
   "reviewer": "SA-13",
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -892,11 +1044,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: rulings, oracle and packet",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Social actions against PT-032 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -917,14 +1077,14 @@
   "reviewer": "SA-13",
   "next": "Specify detection, concealment, access, preparation, alarms, response and alternate approaches.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Stealth and infiltration against PT-033 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -935,14 +1095,14 @@
   "reviewer": "SA-13",
   "next": "Specify uncertain discovery, obstacles, engineering, preparation, environmental information and unanticipated player intent.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Exploration and problem solving against PT-034 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -971,14 +1131,14 @@
   "reviewer": "SA-13",
   "next": "Integrate existing player chapter with common d20 resolution; knowledge, practice, access, actual conditions, language and components; no universal mana.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Player magic procedure against PT-036 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -989,14 +1149,14 @@
   "reviewer": "SA-13",
   "next": "Select playable procedures from existing catalogue; provide inputs, requirements, capability, accessible effects, boundaries, examples and GM-only actual conditions.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Starter magical procedures against PT-037 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1007,9 +1167,9 @@
   "reviewer": "SA-13",
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1019,11 +1179,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: rulings, oracle and packet",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check GM adjudication against PT-038 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -1052,9 +1220,9 @@
   "reviewer": "SA-13",
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1064,11 +1232,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: rulings, oracle and packet",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Resistance and attention against PT-039 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -1089,14 +1265,14 @@
   "reviewer": "SA-13",
   "next": "Specify hypothesis, evidence, experiment, reproducibility, instruction vs understanding vs demonstrated practice, knowledge transfer and consequences.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Research and learning against PT-040 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1107,14 +1283,14 @@
   "reviewer": "SA-13",
   "next": "Integrate no-magic and trained starting profiles; separate instruction, practice and access; ensure rare equipment is not automatic and ordinary routes remain viable.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Starting magical access against PT-041 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1125,14 +1301,14 @@
   "reviewer": "SA-13",
   "next": "Produce scenario-relevant profiles for representatives of established taxonomy with independent motivations, limits, manifestations and viable noncombat responses.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Supernatural ecology against PT-042 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1179,9 +1355,9 @@
   "reviewer": "SA-13",
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1191,11 +1367,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Possessions and access against PT-045 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1206,14 +1390,14 @@
   "reviewer": "SA-13",
   "next": "Create compact historically sourced 1927 references for clothing, communications, vehicles, professional/medical tools, protection, ordinary weapons, expedition and ritual supplies; use feasible effects.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Starter equipment against PT-046 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1224,14 +1408,14 @@
   "reviewer": "SA-13",
   "next": "Deliver playable 1927 locations, institutions, transport, contacts, technology and social circumstances; label fictional locations vs verified history.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Chicago starter setting against PT-047 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1278,9 +1462,9 @@
   "reviewer": "SA-13",
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1290,11 +1474,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Integrated reference adventure against PT-050 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -1331,9 +1523,9 @@
   "reviewer": "SA-13",
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1343,11 +1535,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: rulings, oracle and packet",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check GM toolkit against PT-051 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -1392,9 +1592,9 @@
   "reviewer": "SA-13",
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1404,11 +1604,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: rulings, oracle and packet",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Player onboarding against PT-052 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -1429,9 +1637,9 @@
   "reviewer": "SA-13",
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1441,11 +1649,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: rulings, oracle and packet",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Quickstart package against PT-053 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -1562,9 +1778,9 @@
   "reviewer": "SA-13",
   "next": "Check the remaining core child requirements against one linked action trace, including voluntary stopping and card priority.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1574,11 +1790,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: oracle, grid and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Exact math and simulations against PT-058 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1589,9 +1813,9 @@
   "reviewer": "SA-14",
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1601,11 +1825,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Integration fixtures against PT-059 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1616,9 +1848,9 @@
   "reviewer": "SA-13",
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1628,11 +1860,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party and interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Adversarial review against PT-060 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1643,14 +1883,14 @@
   "reviewer": "SA-13",
   "next": "Lock packet version; define consent, applicable ethics requirements, anonymized observations, action time, lookups, confusion, agency, fairness, contributions and feedback; no synthetic human results.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Human test protocol against PT-061 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -1671,14 +1911,14 @@
   "reviewer": "SA-13",
   "next": "Verify print, legibility, one d20 per player, two deck types, shuffle, deal, tracking and complete physical setup without app.",
   "state": "blocked",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "Digital rendering only. Physical handling and setup unverified.",
   "risk": "Check Physical setup and usability against PT-062 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -1723,9 +1963,9 @@
   "reviewer": "SA-14",
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1735,11 +1975,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: rulings, oracle and packet",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Defect/decision registers against PT-063 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1750,14 +1998,14 @@
   "reviewer": "SA-14",
   "next": "All P0 deliverables present, blockers reconciled, consistent examples and reproducible internal tests; scoped experimental uncertainties explicit. Candidate-ready is not human-validated.",
   "state": "blocked",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "G0 not signed off. P0 verification incomplete.",
   "risk": "Check Candidate release gate against PT-064 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1852,9 +2100,9 @@
   "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
   "expected": "Action remains blocked or an alternative feasible action is chosen; no resource consumption merely for illegal attempt.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1864,11 +2112,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Feasibility before spending against IX-001 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1881,9 +2137,9 @@
   "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
   "expected": "Ordinary feasible work succeeds when certain; meaningful uncertainty uses ordinary resolution.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1893,11 +2149,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Competence without agency against IX-002 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1910,9 +2174,9 @@
   "next": "Replay in one persistent encounter with real card zones and independent review.",
   "expected": "Candidate timing determines legal sequence; capability applies once; no orphan roll, duplicate spend or illegal reroll.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1922,11 +2186,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: cross and effects",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Reroll and extension against IX-003 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -1939,9 +2211,9 @@
   "next": "Replay in one persistent encounter with real card zones and independent review.",
   "expected": "Legal timely effect changes provisional consequence; late play cannot erase established injury.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1951,11 +2223,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: cross and effects",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Protection and finality against IX-004 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -1978,9 +2258,9 @@
   "next": "Replay in one persistent encounter with real card zones and independent review.",
   "expected": "Only causally distinct contributions count under candidate; no duplicate actions or reward farming.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -1990,11 +2270,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: cross and effects",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Multiple helpers against IX-005 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2007,9 +2295,9 @@
   "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
   "expected": "Resonance uses declared purpose; encounter card remains active; only eligible causal effect resolves.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2019,11 +2307,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check World draw purpose against IX-006 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -2054,9 +2350,9 @@
   "next": "Replay in one persistent encounter with real card zones and independent review.",
   "expected": "Established accomplishment persists; new development requires actual cause; no forced invalidation.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2066,11 +2362,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: cross and effects",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Legacy and continuity against IX-007 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2083,9 +2387,9 @@
   "next": "Replay in one persistent encounter with real card zones and independent review.",
   "expected": "Conserve every card instance; no duplication, illegal reshuffle of held/active card or recursive triggering.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2095,11 +2399,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: cross and effects",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Finite deck under pressure against IX-008 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -2122,9 +2434,9 @@
   "next": "Compare alternate party and failure histories with the invariant.",
   "expected": "No premature award/trade/reset; boundary procedure occurs once; balance and ownership remain valid.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2134,11 +2446,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Session versus section against IX-009 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2151,9 +2471,9 @@
   "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
   "expected": "Ordinary group does not gain resources; individual spending follows common rule; no automatic replenishment.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2163,11 +2483,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Adversary reciprocity against IX-010 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -2190,9 +2518,9 @@
   "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
   "expected": "Position, actions and opposition resolve coherently; escape is possible when feasible; no mandatory final battle.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2202,11 +2530,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Disengagement against IX-011 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -2229,9 +2565,9 @@
   "next": "Compare alternate party and failure histories with the invariant.",
   "expected": "Relevant restriction affects feasibility/effect; learned capability and unrelated action remain intact; recovery follows fiction.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2241,11 +2577,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Functional injury against IX-012 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2255,17 +2599,26 @@
   "reviewer": "SA-07",
   "title": "Magical treatment",
   "priority": "P0",
-  "next": "Procedure has limited supported scope; critically injured actor requires care.",
+  "next": "Integrate bounded case in linked.mjs with actual deck and actor state. Procedure has limited supported scope; critically injured actor requires care.",
   "expected": "Magical effect does only what established scope allows; no generic instant recovery or additional healing subsystem.",
-  "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "state": "review",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
-  "evidence": [],
+  "evidence": [
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
+   }
+  ],
   "blocker": "",
   "risk": "Check Magical treatment against IX-013 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2278,9 +2631,9 @@
   "next": "Compare alternate party and failure histories with the invariant.",
   "expected": "Existing alternative evidence remains available by plausible access; failure has consequence; no invented guaranteed success.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2290,11 +2643,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Investigation without bottleneck against IX-014 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2304,17 +2665,26 @@
   "reviewer": "SA-06",
   "title": "Social influence limits",
   "priority": "P0",
-  "next": "Agency card and excellent roll used on NPC whose interests make request impossible.",
+  "next": "Integrate bounded case in linked.mjs with actual deck and actor state. Agency card and excellent roll used on NPC whose interests make request impossible.",
   "expected": "No forced agreement; credible change to incentives or distinct feasible goal can be attempted.",
-  "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "state": "review",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
-  "evidence": [],
+  "evidence": [
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
+   }
+  ],
   "blocker": "",
   "risk": "Check Social influence limits against IX-015 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2327,9 +2697,9 @@
   "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
   "expected": "Knowledge, skill and access remain separate; no class gate or automatic mastery.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2339,11 +2709,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Instructions versus practice against IX-016 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2356,9 +2734,9 @@
   "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
   "expected": "Outcome and evidence follow precommitted mechanism; no extra roll or disclosure of secret cause.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2368,11 +2746,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Correct execution, incompatible reality against IX-017 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -2395,9 +2781,9 @@
   "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
   "expected": "Ongoing effect ends as established; completed independent effect persists; common exchange timing.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2407,11 +2793,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Interrupt sustained effect against IX-018 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2424,9 +2818,9 @@
   "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
   "expected": "Recognition, reach and response separate; no forced encounter or omniscience.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2436,11 +2830,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: interaction",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Attention versus reach against IX-019 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -2460,17 +2862,26 @@
   "reviewer": "SA-10",
   "title": "Collective resistance",
   "priority": "P0",
-  "next": "Two practitioners use same dependent operation; unrelated operation elsewhere; session break.",
+  "next": "Review shared dependency controls against actual scenario before integrating any resistance law.",
   "expected": "Shared resistance persists and affects relevant users; unrelated dependency unaffected; no personal mana reset.",
-  "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "state": "review",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
-  "evidence": [],
+  "evidence": [
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
+   }
+  ],
   "blocker": "",
   "risk": "Check Collective resistance against IX-020 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2480,17 +2891,26 @@
   "reviewer": "SA-07",
   "title": "Knowledge and advancement",
   "priority": "P0",
-  "next": "Character discovers fact, practices method, spends all Resolve and later reaches section boundary.",
+  "next": "Integrate bounded case in linked.mjs with actual deck and actor state. Character discovers fact, practices method, spends all Resolve and later reaches section boundary.",
   "expected": "Established knowledge persists; advancement eligibility reflects evidence; no automatic mastery or erasure.",
-  "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "state": "review",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
-  "evidence": [],
+  "evidence": [
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
+   }
+  ],
   "blocker": "",
   "risk": "Check Knowledge and advancement against IX-021 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2503,9 +2923,9 @@
   "next": "Replay in one persistent encounter with real card zones and independent review.",
   "expected": "Assumed kit needs no card; established loss cannot be contradicted; rare item not created; legal ordinary item persists as appropriate.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2515,11 +2935,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: cross and effects",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Possession establishment against IX-022 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2529,17 +2957,26 @@
   "reviewer": "SA-09",
   "title": "Ownership versus access",
   "priority": "P0",
-  "next": "Borrowed hospital apparatus with qualified operator; permission revoked.",
+  "next": "Integrate bounded case in linked.mjs with actual deck and actor state. Borrowed hospital apparatus with qualified operator; permission revoked.",
   "expected": "Access changes without changing skill or ownership; physical object not duplicated; alternative feasible work allowed.",
-  "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "state": "review",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
-  "evidence": [],
+  "evidence": [
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
+   }
+  ],
   "blocker": "",
   "risk": "Check Ownership versus access against IX-023 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2552,9 +2989,9 @@
   "next": "Compare alternate party and failure histories with the invariant.",
   "expected": "Credible alternate objectives and routes remain; report gaps if all possible paths secretly require same specialist.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2564,11 +3001,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check No mandatory character against IX-024 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2581,9 +3026,9 @@
   "next": "Compare alternate party and failure histories with the invariant.",
   "expected": "Knowledge does not teleport; actor/action availability consistent; GM can reunite state without contradictions.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2593,11 +3038,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: party",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Split party knowledge against IX-025 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2647,12 +3100,12 @@
   "reviewer": "SA-13",
   "title": "Version mismatch",
   "priority": "P0",
-  "next": "Mutate one role and one timing card separately and check detection.",
+  "next": "Review semantic drift if a changed card and hash are both regenerated.",
   "expected": "Manifest/reference/editorial checks detect inconsistency; gate fails until resolved.",
   "state": "review",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [
    {
@@ -2662,11 +3115,19 @@
     "actual": "Exit 0. Partial synthetic evidence only: replay: stale threshold rejected",
     "result": "pass",
     "path": "runs/2026-12-19-lead-a.log"
+   },
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in bounded controls",
+    "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.log"
    }
   ],
   "blocker": "",
   "risk": "Check Version mismatch against IX-028 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -2689,14 +3150,14 @@
   "next": "Test participant declines research or withdraws under governing protocol.",
   "expected": "No unauthorized recording/export; follow latest applicable consent and withdrawal decisions; use synthetic fixtures only for preflight.",
   "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "",
   "risk": "Check Research consent and digital export against IX-029 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null
  },
  {
@@ -2709,14 +3170,14 @@
   "next": "Complete setup with supplied printable packet and one d20 per player, no device.",
   "expected": "All required information and pieces available; actual physical test recorded separately from document inspection.",
   "state": "blocked",
-  "depends": "W1.2a core review and linked state replay",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
   "evidence": [],
   "blocker": "Digital rendering only. Physical handling and setup unverified.",
   "risk": "Check Paper-only operation against IX-030 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
@@ -2772,17 +3233,26 @@
   "reviewer": "SA-15",
   "title": "Blind interpretation",
   "priority": "P0",
-  "next": "Two reviewers independently interpret same ambiguous but plausible action without designer guidance.",
+  "next": "Repeat identical running-drive hold prompt on W1.2b with independent readers.",
   "expected": "Compare outcome, rationale, steps and lookup; disagreement becomes clarity defect, not fabricated human validation.",
-  "state": "ready",
-  "depends": "W1.2a core review and linked state replay",
+  "state": "review",
+  "depends": "W1.2b G0 child review and linked failure replay",
   "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
+  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
   "checked": "2026-12-19",
-  "evidence": [],
+  "evidence": [
+   {
+    "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
+    "command": "Independent PDF-only W03 adjudication, B5",
+    "expected": "29, draw and trim, hold cannot switch",
+    "actual": "29, Discover and discard to three, no retarget. Stopped-drive variant.",
+    "result": "pass",
+    "path": "runs/2026-12-19-lead-b.md"
+   }
+  ],
   "blocker": "",
   "risk": "Check Blind interpretation against IX-032 before acceptance",
-  "retest": "Change to rules, baseline, linked fixtures or packet",
+  "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
   "review": null,
   "proposals": [
    {
