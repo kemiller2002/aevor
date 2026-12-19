@@ -27,13 +27,17 @@ function check(rows){
 check(tasks)
 for(let bad of [{reviewer:tasks[0].owner},{state:'accepted',evidence:[]},{state:'blocked',blocker:''},{id:'PT-002'}])
  assert.throws(()=>check([{...tasks[0],...bad},...tasks.slice(1)]))
-for(let [hash,path] of read('inputs.sha256').trim().split('\n').map(s=>s.split('  '))){
+// node handoff/check.mjs            W1 fingerprints. Fails when any input changed, by design.
+// node handoff/check.mjs proposed   fingerprints of a proposed, unreviewed revision.
+const proposed=process.argv[2]==='proposed'
+const prints=read(proposed?'inputs.proposed.sha256':'inputs.sha256').trim().split('\n').map(s=>s.split('  '))
+for(let [hash,path] of prints){
  const actual=createHash('sha256').update(readFileSync(new URL('../'+path,import.meta.url))).digest('hex')
  assert.equal(actual,hash,path+' changed. Review affected evidence before updating fingerprints.')
 }
-console.log('68 parents, 32 IX rows, four invalid queue mutations rejected. Inputs match recorded fingerprints. No gate decision.')
+console.log('68 parents, 32 IX rows, four invalid queue mutations rejected. Inputs match '+(proposed?'PROPOSED, unreviewed':'recorded')+' fingerprints. No gate decision.')
 const plan=JSON.parse(read('card-cases.json'))
-for(let [p,sha] of Object.entries(plan.sources)) assert.equal(createHash('sha256').update(read('../'+p)).digest('hex'),sha)
+for(let [p,sha] of Object.entries(plan.sources)) assert.equal(createHash('sha256').update(read('../'+p)).digest('hex'),proposed?prints.find(x=>x[1]===p)[0]:sha,p+' changed since the card cases were written.')
 const cards=JSON.parse(read('../cards.json'))
 const seen=new Set()
 for(let card of cards){
