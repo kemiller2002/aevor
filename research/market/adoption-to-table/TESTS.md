@@ -19,6 +19,8 @@ Common rules for all three:
 
 ## Test 1 · Independent GM preparation
 
+Approved for planning by the owner on 2026-12-19. The plan is [TEST-1-PLAN.md](TEST-1-PLAN.md). Not started.
+
 **Proposed change.** A print-light first-night kit: the one-page "run this tonight" sheet, plus a way to play the first evening without cutting 60 cards. The Warehouse lead chooses the mechanism (for example a reduced first-night deck, or cards printed on the role sheets as Daggerheart does). The mechanism must be checked against the rules before use.
 
 | Field | Design |

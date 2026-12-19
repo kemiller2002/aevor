@@ -4,6 +4,10 @@ State: READY FOR REVIEW
 
 Priority 1 only. Priorities 2–8 were not started. No one was contacted or recruited, no analytics or personal data were collected, nothing was bought, published or deployed, and no product file or scheduled task was changed. No person has play-tested anything for this review.
 
+## Owner decision · 2026-12-19
+
+The owner approved Test 1 (independent GM preparation) for planning. The plan is [TEST-1-PLAN.md](TEST-1-PLAN.md). Planning only: recruitment, release of the packet, personal data and running sessions are still unapproved and are listed as open decisions in section 9 of the plan.
+
 ## Run record
 
 - Run ID: adoption-p1-20261219-a
@@ -72,4 +76,4 @@ Headline findings:
 
 ## Assigned next action
 
-Owner: review DECISION.md and decide whether to approve Test 1 for planning. Until then the website and Warehouse leads can act on their handoffs independently. The next research worker should not begin priority 2 before that review; if asked to continue priority 1, start with the seven unreviewed starters and a browser-based phone check of the eight already reviewed.
+Warehouse lead: gates 1 to 5 in TEST-1-PLAN.md section 3 (this is PT-065 with PT-061 and PT-062 as prerequisites). Owner: the seven decisions in section 9 of that plan. The website lead's handoff is unchanged. The next research worker should not begin priority 2 before that review; if asked to continue priority 1, start with the seven unreviewed starters and a browser-based phone check of the eight already reviewed.
