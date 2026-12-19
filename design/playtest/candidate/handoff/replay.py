@@ -11,7 +11,7 @@ with TemporaryDirectory() as tmp:
         print('$',*args,flush=True)
         subprocess.run(args,cwd=dest,check=True)
     run('node','-v')
-    for test in ('handoff/check','verify','independent','ancient','nocut','handoff/rulings','handoff/oracle','handoff/grid','handoff/effects-test','handoff/cross','handoff/party','handoff/interaction'):
+    for test in ('handoff/check','verify','independent','ancient','nocut','handoff/rulings','handoff/oracle','handoff/grid','handoff/effects-test','handoff/cross','handoff/party','handoff/interaction','handoff/attack','handoff/linked'):
         run('node',test+'.mjs')
     run(sys.executable,'print.py')
     run(sys.executable,'print.py','--nocut')
@@ -24,3 +24,12 @@ with TemporaryDirectory() as tmp:
     r=subprocess.run(['node','handoff/check.mjs'],cwd=dest,capture_output=True,text=True)
     assert r.returncode and 'guide.txt changed' in r.stderr
     print('IX-028 stale threshold rejected. Both PDFs and cards.json reproduced byte for byte.')
+    shutil.copyfile(root/'guide.txt',guide)
+    for name,old,new in [('characters.html','Mechanic','Mechanix'),('cards.json','after failed total before consequence','before initial roll')]:
+        path=dest/name
+        assert old in path.read_text()
+        path.write_text(path.read_text().replace(old,new,1))
+        r=subprocess.run(['node','handoff/check.mjs'],cwd=dest,capture_output=True,text=True)
+        assert r.returncode and name+' changed' in r.stderr
+        shutil.copyfile(root/name,path)
+        print('IX-028 rejected mutation in',name)

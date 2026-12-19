@@ -1,6 +1,6 @@
-# The Warehouse That Remembered • W1.2a TRIAL
+# The Warehouse That Remembered • W1.2b TRIAL
 
-Internal d20 candidate. G0 review incomplete and G1 open. The operative rules are pages 2–7 of Warehouse.pdf, built from guide.txt. See [lead checkpoint](handoff/runs/2026-12-19-lead-a.md), [input hashes](handoff/inputs.sha256), [source map](handoff/main.sources) and [child index](handoff/children.tsv). The 215 child links establish scope only. All numerical and scenario choices remain reversible. No participant activity or external distribution authorized.
+Internal d20 candidate. G0 review incomplete and G1 open. The operative rules are pages 2–7 of Warehouse.pdf, built from guide.txt. See [lead checkpoint](handoff/runs/2026-12-19-lead-b.md), [input hashes](handoff/inputs.sha256), [source map](handoff/main.sources) and [child index](handoff/children.tsv). The 215 child links establish scope only. All numerical and scenario choices remain reversible. No participant activity or external distribution authorized.
 
 ## Set up
 
@@ -24,8 +24,8 @@ See sources.txt for primary input blobs. Approved d20, two-deck, section trading
 Stack Agency A01–A06 in order, deal two consecutive cards each to negotiator, mechanic and researcher. World order W01, W02, W03, W04. Leave other cards in ID order. Start with three points each.
 
 1. W01. The sister repeats the whistle. Negotiator rolls 8 + 5 against 18 for trust, plays A01 for 18 and gets an introduction. No Discover or Deceive reward for straightforward persuasion. Mechanic finds the scrape, researcher compares the reflection. Treat each distinct discovery as meaningful, draw A07 and A08 respectively. Hands now 1, 3, 3.
-2. W02. Present an evacuation plan to the caretaker. He agrees. A companion takes the carbon from the quay while the courier takes the original. Nobody knows about the other's copy. No extra points. Pause here and keep the same hands, positions and W02 if the session stops.
-3. W03. Start clear of the echo's return stroke. Caretaker shows the mechanic the stop. Mechanic stops the drive before ignition. Negotiator escorts the family, rolling 10 + 5 against 12. Researcher traces at 25, rolls 14 + 5 and pays one for a raw 2, reaching 29. Draw W04 privately. No established common interest, so no effect. Original guide seated. The two outlines align. Nobody has an action left to escort Tomas. Treat the trace as preparation, not a search, and the evacuation as protection. Neither earns a W03 draw. Courier departs with the original.
+2. W02. Negotiator enters the office to persuade the caretaker with an evacuation plan. He agrees. Mechanic waits on the quay. Researcher takes the carbon there (Recover) while the courier takes the original. Nobody knows about the other's copy. No extra points. Pause here and keep the same hands, positions and W02 if the session stops.
+3. W03. Start clear of the echo's return stroke. Caretaker shows the mechanic the stop. Mechanic stops the drive before ignition. Negotiator escorts the family, rolling 10 + 5 + 3 against 12, also securing the family’s papers as agreed. Researcher traces at 25, rolls 14 + 5 and pays one for a raw 2, reaching 29. Draw W04 privately. No established common interest, so no effect. Original guide seated. The two outlines align. Nobody has an action left to escort Tomas. Trace is Discover. Draw A09 and discard A05 to keep three. Stop and evacuation are Protect, with no draw. Courier departs with the original.
    Next exchange, W05. Mechanic leads Tomas out with a clear approach, no roll. Classify this rescue as Recover, outside the listed rewards. Leave the overlap open.
 4. Decline Legacy. Record the family safe, Tomas out, fire prevented, overlap open and carbon retained. Give each one point for learning through the emergency if the players explain what changed. Example balances 4, 4, 3. No trade or reset.
 

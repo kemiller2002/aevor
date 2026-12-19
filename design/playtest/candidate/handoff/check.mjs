@@ -42,7 +42,7 @@ for(let [hash,path] of prints){
  const actual=createHash('sha256').update(readFileSync(new URL('../'+path,import.meta.url))).digest('hex')
  assert.equal(actual,hash,path+' changed. Review affected evidence before updating fingerprints.')
 }
-console.log('68 parents, 32 IX rows, four invalid queue mutations rejected. Inputs match '+'W1.2a trial'+' fingerprints. No gate decision.')
+console.log('68 parents, 32 IX rows, four invalid queue mutations rejected. Inputs match '+'W1.2b trial'+' fingerprints. No gate decision.')
 const plan=JSON.parse(read('card-cases.json'))
 for(let [p,sha] of Object.entries(plan.sources)) assert.equal(createHash('sha256').update(read('../'+p)).digest('hex'),sha,p+' changed since the card cases were written.')
 const cards=JSON.parse(read('../cards.json'))

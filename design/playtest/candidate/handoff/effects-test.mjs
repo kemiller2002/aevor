@@ -110,8 +110,9 @@ function encounterTrial(i,id,yes,c){
   const won=reward(structuredClone(settled))
   assert.deepEqual(won,{...settled,solved:['new'],agency:['A02'],hands:{L:['A01'],H:[]}})
   assert.deepEqual(reward(structuredClone(won)),won)
-  for(const bad of [{total:17},{settled:false},{meaningful:false},{kind:'unlisted'}])
+  for(const bad of [{total:17},{settled:false},{meaningful:false}])
    assert.deepEqual(reward({...structuredClone(settled),...bad}),{...settled,...bad})
+  assert.deepEqual(reward({...settled,kind:'unlisted'}),{...settled,kind:'unlisted',solved:['new']})
   const certain={...settled,certain:true,total:null,hands:{L:['A03','A04','A05'],H:[]},trim:'A04'}
   assert.deepEqual(reward(structuredClone(certain)),{...certain,solved:['new'],agency:['A02'],
     hands:{L:['A03','A05','A01'],H:[]},discard:['A04']})

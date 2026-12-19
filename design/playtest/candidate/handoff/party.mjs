@@ -11,7 +11,7 @@ const guide=read('guide.txt')
 for(const term of ['Rescue 18','Evacuation 12','Trust 18','A serious burn prevents gripping unaided','three Resolve','Permit voluntary one-for-one trades'])assert(guide.includes(term),term)
 const cards=JSON.parse(read('cards.json'))
 const ids=d=>cards.filter(c=>c.deck===d).map(c=>c.id)
-function start(group){
+export function start(group){
  const deck=ids('Agency')
  const players=group.map(role=>({role,r:3,hand:deck.splice(0,2),at:'street',used:false,injury:null}))
  const first=['W20','W12','W13','W01','W06','W07','W22','W21']
@@ -19,11 +19,11 @@ function start(group){
   tomas:'inside',family:'upstairs',drive:true,fire:0,guide:'seated',courier:'office',knowsCopy:false,
   original:'office',copy:'quay',line:'quay',open:false,closed:false,pending:null}
 }
-function inventory(s){
- const all=[...s.players.flatMap(p=>p.hand),...s.deck,...s.world,...s.out,...(s.active?[s.active]:[])]
+export function inventory(s){
+ const all=[...s.players.flatMap(p=>p.hand),...s.deck,...s.world,...s.out,...(s.discard??[]),...(s.active?[s.active]:[])]
  assert.deepEqual(all.sort(),cards.map(c=>c.id).sort())
 }
-function tick(s){
+export function tick(s){
  assert(!s.closed&&!s.pending)
  if(s.active)s.out.push(s.active)
  s.active=s.world.shift()
@@ -31,7 +31,7 @@ function tick(s){
  for(const p of s.players)p.used=false
  inventory(s)
 }
-function act(p){assert(!p.used,'spent action');p.used=true}
+export function act(p){assert(!p.used,'spent action');p.used=true}
 function move(s,p,to){
  assert(['street-office','office-floor','floor-quay','quay-street'].some(e=>e===p.at+'-'+to||e===to+'-'+p.at),'distance')
  assert(!(s.fire>=2&&[to,p.at].includes('office')),'smoke')
@@ -91,7 +91,7 @@ function settle(s,face){
  else s.line='slipping'
  return total
 }
-function close(s,learned){
+export function close(s,learned){
  assert(!s.closed&&!s.pending)
  s.closed=true
  s.players.forEach((p,i)=>{if(learned.includes(i))p.r++})

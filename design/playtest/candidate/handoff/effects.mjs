@@ -21,9 +21,10 @@ export function extend(s,raw){
 }
 export function reward(s){
  const listed=cards[s.active].fields[3].split(', ')
- if(!s.settled || !s.meaningful || !(s.certain||s.total>=s.target) || !listed.includes(s.kind)||s.solved.includes(s.task))return s
+ if(!s.settled || !s.meaningful || !(s.certain||s.total>=s.target||(s.agreedBeforeRoll&&s.costPaid&&s.achievement==="full"))||s.solved.includes(s.task))return s
  const next=structuredClone(s)
  next.solved.push(s.task)
+ if(!listed.includes(s.kind))return next
  if(next.agency.length){
   const hand=next.hands[next.lead]
   const id=next.agency[0]
@@ -93,8 +94,8 @@ function effect(id,s,h){
   case 'A04':return before&&s.distraction<0&&{mod:s.mod-s.distraction,distraction:0}
   case 'A05':return short&&s.paidDice>0&&{total:s.total+3}
   case 'A06':return before&&f.routes?.length===2&&{answer:f.routes.slice().sort((a,b)=>a.risk-b.risk)[0].name}
-  case 'A07':return harm&&f.padding&&s.severity>0&&{severity:s.severity-1}
-  case 'A08':return harm&&s.failedManeuver&&s.scrape&&!f.reverseFailure&&{scrape:false}
+  case 'A07':return harm&&(s.victim??s.lead)===h&&f.padding&&s.severity>0&&{severity:s.severity-1}
+  case 'A08':return harm&&(s.victim??s.lead)===h&&s.failedManeuver&&s.scrape&&!f.reverseFailure&&{scrape:false}
   case 'A09':return threat&&f.nearCover&&{position:f.nearCover}
   case 'A10':return threat&&s.push&&f.brace&&{push:false}
   case 'A11':return ally&&threat&&free(h)&&!s.interrupting&&!s.interrupted.includes(h)&&f.reachable&&s.falling&&
