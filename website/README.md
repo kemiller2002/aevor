@@ -42,6 +42,13 @@ node screenshots.mjs <label>                # every route × 7 widths × both th
 
 CI (`.github/workflows/website-preview.yml`) runs the build, then acceptance and screenshots in Chromium, Firefox and WebKit, and uploads `aevor-website-preview` plus `aevor-website-evidence-<browser>` artifacts. On `main` (push or manual dispatch), a `deploy` job publishes the tested `aevor-website-preview` artifact to GitHub Pages, only after every browser job passes. Pull requests never deploy. The repository's Pages source must be set to GitHub Actions.
 
+## Visitor to play (WEB-ENG, in development)
+
+- `encounter.fsx`: the narrated sample scene, "The drawing on the table": one opening, five first actions, ten endings, as static pages under `start/scene/`.
+- `start.fsx` and `pages/start/**`: Play Aevor (`start/`), the player and GM paths, what the first evening is planned to ask and the invitation text.
+- `tests/visitor-to-play.mjs` with `tests/visitor-to-play.matrix.json`: walks every path without script and compares the endings. Part of `browser-acceptance.mjs`; `node visitor-to-play.mjs` runs it alone.
+- Records: `docs/website/development/visitor-to-play/`.
+
 ## Records
 
 `docs/website/development/`: checkpoint history with screenshots, Echelon capability register, owner decision queue, known defects.
