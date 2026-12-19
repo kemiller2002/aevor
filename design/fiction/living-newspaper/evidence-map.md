@@ -216,8 +216,8 @@ minutes away and picks the wrong train. Three checks defeat it, and each is on t
 ## 10. Negative control in the newspaper
 
 Issue 01 carries an unrelated report: three-note chimes heard by North Side listeners at about
-8:15 to 8:45 city time on the same Tuesday, traced to a studio trying a set of chimes at the microphone.
-It differs from the case in time (it ended an hour before the bell), place (other side of the city), count
+7:30 to 8:00 city time on the same Tuesday, traced to a studio trying a set of chimes at the microphone.
+It differs from the case in time (it ended an hour and three quarters before the bell, and matches no ledger time on either time basis), place (other side of the city), count
 (three notes, not four), medium (an identified station's own broadcast, heard on many working
 sets) and cause (found and admitted). Nothing in any record ties it to Thane Street.
 

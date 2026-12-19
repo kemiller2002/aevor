@@ -84,15 +84,15 @@ The night operator at the depot could not be reached yesterday.
 ### North Side Fans Feared an Interloper; Studio Was Trying Out a Gong
 
 Listeners in Ravenswood and Lake View who heard three soft notes break in between numbers at
-about 8:15 Tuesday evening, and several times more in the half hour after, need look no
+about 7:30 Tuesday evening, and several times more in the half hour after, need look no
 farther than the studio.
 
 A number of them telephoned this office yesterday to ask whether some new station had been set
 down on top of the old one in the shuffle of wave lengths. It had not. Paul Dorn, studio
 director of the Aldine Piano Company's station on Lincoln avenue, said the notes came from a set
 of three dinner chimes bought to mark the station's announcements. An announcer was trying them
-at the microphone to learn how hard to strike. He put them away at a quarter to nine, when the
-orchestra came on.
+at the microphone to learn how hard to strike. He put them away at 8 o'clock, when the orchestra
+came on.
 
 "We ought to have said so," Mr. Dorn said. "After this we will."
 
