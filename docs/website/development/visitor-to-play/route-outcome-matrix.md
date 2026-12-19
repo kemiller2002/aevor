@@ -1,13 +1,31 @@
 # Visitor to play: route and outcome matrix (WEB-ENG-18)
 
-Covers what exists on `website/visitor-to-play-wave-a`: the narrated sample scene (ten paths) and both Play paths. The twelve character outcomes, the mechanics choices and the two archive orders are not built and have no rows.
+## December 19 integration
 
-- Expectations: `website/tests/visitor-to-play.matrix.json`, written apart from the generator's scene data (`website/encounter.fsx`).
-- Exercise: `website/tests/visitor-to-play.mjs` walks each row in a browser without script, starting from the home page.
-- Tested commit: `38cbb50a68c9102570e1319ffa0e91a44ed2941d` (source); fixture: the local `bash website/build.sh` output, at site base `/` and at `/aevor/preview/`.
-- Browser: Chromium 158.0.8127.88 (Playwright 1.63.0), 2026-12-19. Firefox and WebKit: not run here.
-- Evidence: `website/tests/results/visitor-to-play-chromium.json` (not committed; regenerate with the command in the checkpoint).
-- Reviewer: none. Every "observed" cell is an automated observation. **No person has compared the endings.** The reviewer column of WEB-ENG-18 is empty for every row.
+Tested website source `55638a532ec763b7edf86e56a331c82e56a799d0`. See [checkpoint](checkpoint-55638a5.md) for commands and scope. The lead ran the generated pages with scripts off. [Independent AI review](visitor-review.md) distinguishes the endings. Human interpretation remains open. The old control table at the end records the initial Wave A experiments only.
+
+## Additional route and outcome checks
+
+The lead compared each opening decision in the source. The browser walk starts from Characters, follows each motive and reloads each fragment. It requires three lines, two questions, selectable text, twelve distinct pitches and twelve distinct decisions. The browser checks structure and uniqueness. The following semantic comparisons come from reading those outcomes.
+
+| concepts/ fragment stem | -a observed | -b observed |
+|---|---|---|
+| investigation | Choose between two versions of the client | Phone the sister or reach her flat |
+| medicine | Call a doctor or follow the pulse | Disclose a missed entry or demonstrate the pulse |
+| bootlegging | Sell another case or risk the guarantee | Unload in public or risk the springs |
+| archaeology | Show the book or wait for another shadow | Confront the curator or retrieve the book |
+| magic | Ask the trunk or let the audience choose | Search backstage or open it in public |
+| railway | Halt the train or observe from shore | Compare opposite banks or retrace the rails alone |
+
+| Route and action | Expected and observed |
+|---|---|
+| play/#spend | 16 rises to 26, two Resolve remain, partner boards |
+| play/#save | Train leaves, telephone available, all three retained |
+| play/#clarity | Discard a card earlier, travel on an unconfirmed inference |
+| archives/#times then #equipment and reverse | Both reach Compare. Hint and reading closed until activated. Freight 35 at 8:12 fits the repair interval. 7:41 and 7:42 do not coincide. See [dependency map](archive-map.md). |
+| world/#reach | City → field → workshop → crossing → audience → city. Each stop links to its own adventure premise. |
+| starter/player.pdf | Unavailable path gets branded 404. Menu returns to Play without a download. |
+| play/combat/, world/hidden-knowledge/, characters/isaiah-brooks/, stories/the-door-to-villefranche/ | Static examples and cross-links passed the Chromium example checks. |
 
 ## Facts fixed before the branches
 
@@ -29,7 +47,7 @@ Each path starts at `/` → "Try a scene" → `start/scene/` (one activation to 
 | B1 | Ask what happened | She says the knocking stopped when she opened the apartment door | Ask about the first knock | `start/scene/ask/first-knock/` | Evidence kept, friend leaves alone | "dated account in her own hand" | Reached; unique; pass |
 | B2 | Ask what happened | same | Help her leave | `start/scene/ask/help/` | Trust kept, evidence left behind | "believed her without asking for proof" | Reached; unique; pass |
 | C1 | Tear the receipt | The intact drawing is lost; one scrap knocks | Keep that scrap | `start/scene/tear/keep/` | Something carried away, trust strained | "half a drawing that knocks" | Reached; unique; pass |
-| C2 | Tear the receipt | same | Leave both behind | `start/scene/tear/leave-both/` | Trust kept, evidence left behind | "nothing in your hands" | Reached; unique; pass |
+| C2 | Tear the receipt | same | Leave both behind | `start/scene/tear/leave-both/` | Trust kept, evidence left behind | "her bag and neither scrap" | Reached; unique; pass |
 | D1 | Leave with her | The evidence stays upstairs | Warn a neighbor | `start/scene/leave/warn/` | A third person involved | "promised to leave the door open" | Reached; unique; pass |
 | D2 | Leave with her | same | Get her into the street | `start/scene/leave/street/` | Trust kept, evidence left behind | "outdoors for the first time in three days" | Reached; unique; pass |
 | E1 | Close the door | The real latch lifts while the drawn knob is still | Reopen it | `start/scene/close/reopen/` | First-hand observation, trust strained | "watched you shut her in with it" | Reached; unique; pass |
@@ -47,7 +65,7 @@ Automated comparison of the endings: all ten narratives and all thirty outcome s
 | P2 | `start/` | "I want to run a game" | `start/run/` | The trial target stated as unobserved; preparation "not yet measured"; kit "not available yet"; invitation text; relative link to the player page | Reached; pass |
 | P2a | `start/run/` | "The Warehouse That Remembered, for players" | `adventures/the-warehouse-that-remembered/` | Play or run is the first action; "What it asks" precedes the overview; no trial role named | Reached; pass |
 
-## Negative controls (each applied to the built output, run, then reverted)
+## Historical Wave A negative controls (each applied to the built output, run, then reverted)
 
 | Control | `visitor-to-play.mjs` | `verify.fsx` |
 |---|---|---|
@@ -60,4 +78,4 @@ Automated comparison of the endings: all ten narratives and all thirty outcome s
 | `noindex` removed from a new route | Fails `v2p-noindex` | Fails |
 | A script added to a new route | Fails `v2p-no-added-script` | Fails |
 
-Not run as controls: stale specimen (no specimen is involved in these routes); preview, approved and withdrawn starter-package states (no package exists to switch).
+The integration reran five faults in isolated output with tests/negative-controls.sh, including a stale card. tests/kit.fsx covers preview, synthetic approval, wrong version, changed bytes and withdrawal.

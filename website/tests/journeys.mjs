@@ -12,9 +12,8 @@ page.setDefaultTimeout(5000);
 const go = async path => assert.equal((await page.goto(url(path))).status(),200);
 const shot = async label => {
   if (name !== "chromium") return;
-  await page.evaluate(() => document.fonts.ready);
+  await page.waitForLoadState("networkidle");
   if (label === "entry") {
-    await page.waitForLoadState("networkidle");
     assert.ok(await page.locator(".aevor-scene-hero img").evaluate(img => img.naturalWidth > 0));
   }
   await page.screenshot({path:"results/"+label+".png"});
@@ -40,7 +39,7 @@ try {
   await page.setViewportSize({width:320,height:568});
   for (const [path,selector] of [["","main .forma-actions a"],["start/scene/","main .aevor-choices a"]]) {
     await go(path);
-    await page.evaluate(() => document.fonts.ready);
+    await page.waitForLoadState("networkidle");
     const box = await page.locator(selector).first().boundingBox();
     assert.ok(box.height >= 44 && box.y + box.height <= 568, path+JSON.stringify(box));
   }
