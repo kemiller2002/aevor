@@ -39,4 +39,4 @@ Tooling in this session: Node 22, Python 3.13 with ReportLab 4.4.10 and PyMuPDF,
 | D · Artwork | none | — | — | deferred: no image generation |
 | B · World and history audit | none | — | — | ready, not started |
 
-Nothing is accepted, merged or released. Details, omitted tests, owner decisions and next commands: runs/2026-12-19-master-a.md.
+Merged at the owner's request on 2026-12-19: #55 and #56 into main, #57 into the playtest branch, #58 into website/visitor-to-play, aevor-virtual #121 into main. No gate is closed and nothing is released. Details, omitted tests, owner decisions and next commands: runs/2026-12-19-master-a.md.

@@ -12,13 +12,14 @@
    "rulings.mjs pass on W1.1, exit 1 on W1 guide",
    "print.py rebuilds same sha256",
    "render_check 23+25 pages",
-   "nocut.mjs 600 runs"
+   "nocut.mjs 600 runs",
+   "Merged at the owner's request 2026-12-19 into playtest/g1-warehouse-8e32c87 as f5579d5 (PR #57). Merge is not rules acceptance: open decisions in blockers still stand."
   ],
   "artifact_links": [
    "https://github.com/kemiller2002/aevor/pull/57"
   ],
   "retest_trigger": "Any change to guide.txt, cards.json or print.py",
-  "last_checked_utc": "2026-12-19T11:40Z",
+  "last_checked_utc": "2026-12-19T12:20Z",
   "id": "M-A",
   "title": "Warehouse packet fixes from adoption cross-reference (W1.1 PROPOSED)",
   "authority": "MASTER-AGENT.md lane A; KICKOFF.md",
@@ -29,7 +30,7 @@
   "claimed_paths": [
    "design/playtest/candidate/"
   ],
-  "status": "review",
+  "status": "accepted",
   "next_action": "Warehouse lead reviews six rulings and the whistle-and-pull gap; SA-12 derives expected outcomes independently"
  },
  {
@@ -45,13 +46,14 @@
    "build.sh pass, 39 pages (master rerun)",
    "visitor-to-play.mjs 203/203 (master rerun)",
    "browser-acceptance 7146/7146 Chromium (worker run)",
-   "8 negative controls"
+   "8 negative controls",
+   "Merged at the owner's request 2026-12-19 into website/visitor-to-play as 27def14 (PR #58). Merge is not rules acceptance: open decisions in blockers still stand."
   ],
   "artifact_links": [
    "https://github.com/kemiller2002/aevor/pull/58"
   ],
   "retest_trigger": "",
-  "last_checked_utc": "2026-12-19T11:40Z",
+  "last_checked_utc": "2026-12-19T12:20Z",
   "id": "M-C",
   "title": "Website WEB-ENG wave A (01-04, 09, 10, 15-18)",
   "authority": "visitor-to-play-requirements.md",
@@ -63,7 +65,7 @@
    "website/",
    "docs/website/development/visitor-to-play/"
   ],
-  "status": "review",
+  "status": "accepted",
   "next_action": "Owner answers five questions in PR #58; then WEB-ENG-05/06"
  },
  {
@@ -79,13 +81,14 @@
   "evidence": [
    "dotnet test 867/867 (master rerun)",
    "Browser suite incomplete locally: 115/138, 23 not run",
-   "CI: one Chromium test (server-comparisons decision 15) failed once; passes 3/3 locally; one re-run requested"
+   "CI: one Chromium test (server-comparisons decision 15) failed once; passes 3/3 locally; one re-run requested",
+   "Merged at the owner's request 2026-12-19 into main as 4807a28 (PR #121). Merge is not rules acceptance: open decisions in blockers still stand."
   ],
   "artifact_links": [
    "https://github.com/kemiller2002/aevor-virtual/pull/121"
   ],
   "retest_trigger": "",
-  "last_checked_utc": "2026-12-19T11:40Z",
+  "last_checked_utc": "2026-12-19T12:20Z",
   "id": "M-E",
   "title": "Virtual audit and Warehouse W1 parity",
   "authority": "MASTER-AGENT.md lane E; PT-067",
@@ -97,7 +100,7 @@
    "docs/parity/",
    "tests/"
   ],
-  "status": "review",
+  "status": "accepted",
   "next_action": "Owner rules on removal/withdrawal; implement in FamilyConsent.records"
  },
  {
@@ -135,13 +138,14 @@
    "Owner decisions: paper name, real institutions in fiction, hidden cause, motif overlap"
   ],
   "evidence": [
-   "Weekdays and city/standard time chain recomputed by master agent"
+   "Weekdays and city/standard time chain recomputed by master agent",
+   "Merged at the owner's request 2026-12-19 into main as d96a3e9 (PR #56). Merge is not rules acceptance: open decisions in blockers still stand."
   ],
   "artifact_links": [
    "https://github.com/kemiller2002/aevor/pull/56"
   ],
   "retest_trigger": "",
-  "last_checked_utc": "2026-12-19T11:40Z",
+  "last_checked_utc": "2026-12-19T12:20Z",
   "id": "M-X2",
   "title": "Expansion 2: living newspaper issue 01 and Archives evidence map (DRAFT)",
   "authority": "implementation-queue.md row 2. Treated as eligible because the owner acted on the expansion-1 DECISION.md by approving Test 1 for planning; master-agent reading, reversible, flagged to owner",
@@ -152,7 +156,7 @@
   "claimed_paths": [
    "design/fiction/living-newspaper/"
   ],
-  "status": "review",
+  "status": "accepted",
   "next_action": "Owner review; then archive editor uses evidence-map.md for WEB-ENG-12"
  },
  {
@@ -164,12 +168,14 @@
    "Recruiting not authorized (MASTER 6)",
    "Packet gates must be rechecked against W1.1 if adopted"
   ],
-  "evidence": [],
+  "evidence": [
+   "Merged at the owner's request 2026-12-19 into main as 15aaf65 (PR #55). Merge is not rules acceptance: open decisions in blockers still stand."
+  ],
   "artifact_links": [
    "https://github.com/kemiller2002/aevor/pull/55"
   ],
   "retest_trigger": "",
-  "last_checked_utc": "2026-12-19T11:40Z",
+  "last_checked_utc": "2026-12-19T12:20Z",
   "id": "M-X1",
   "title": "Expansion 1: adoption-to-table research and Test 1 materials",
   "authority": "START.md; owner approved Test 1 for planning",
@@ -180,7 +186,7 @@
   "claimed_paths": [
    "research/market/adoption-to-table/"
   ],
-  "status": "review",
+  "status": "accepted",
   "next_action": "Owner review of DECISION.md and TEST-1-PLAN.md section 9"
  },
  {
