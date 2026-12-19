@@ -2,6 +2,8 @@
 
 Status: PLAN, not started. The owner approved Test 1 for planning on 2026-12-19. That approval covers writing this plan and preparing materials inside the repository. It does not cover contacting or recruiting anyone, sending the packet outside the team, collecting any personal data, or running a session. Those need the separate decisions in section 9.
 
+Update, same day: the owner approved proceeding. How each decision in section 9 was applied, and the final participant documents, are in [test-1/](test-1/README.md). Where that folder and this plan differ on data handling, the folder is correct: it follows the existing participant procedure, which this plan had not yet read.
+
 Design source: [TESTS.md](TESTS.md), Test 1. Evidence: [DECISION.md](DECISION.md), barrier 1. Every number marked "assumption" is a choice made for this plan, not a benchmark.
 
 ## 1. The question

@@ -4,9 +4,14 @@ State: READY FOR REVIEW
 
 Priority 1 only. Priorities 2–8 were not started. No one was contacted or recruited, no analytics or personal data were collected, nothing was bought, published or deployed, and no product file or scheduled task was changed. No person has play-tested anything for this review.
 
-## Owner decision · 2026-12-19
+## Owner decisions · 2026-12-19
 
-The owner approved Test 1 (independent GM preparation) for planning. The plan is [TEST-1-PLAN.md](TEST-1-PLAN.md). Planning only: recruitment, release of the packet, personal data and running sessions are still unapproved and are listed as open decisions in section 9 of the plan.
+1. The owner approved Test 1 (independent GM preparation) for planning. The plan is [TEST-1-PLAN.md](TEST-1-PLAN.md).
+2. The owner then asked for the participant documents to be finished autonomously and said "I approve whatever you need to move forward". Ready-to-use materials are in [test-1/](test-1/README.md), which records how that approval was applied to each open decision.
+
+Nobody has been contacted or recruited and nothing has been sent. The test cannot start until the Warehouse gates are met; see "What still stops the test from starting" in test-1/README.md.
+
+Second pass (same day): read `aevor-virtual` at 1959007bc440c79e847d84401440b010fd11d for the existing participant procedure; re-checked playtest/g1-warehouse-8e32c87, still at 57b9958.
 
 ## Run record
 
@@ -76,4 +81,7 @@ Headline findings:
 
 ## Assigned next action
 
-Warehouse lead: gates 1 to 5 in TEST-1-PLAN.md section 3 (this is PT-065 with PT-061 and PT-062 as prerequisites). Owner: the seven decisions in section 9 of that plan. The website lead's handoff is unchanged. The next research worker should not begin priority 2 before that review; if asked to continue priority 1, start with the seven unreviewed starters and a browser-based phone check of the eight already reviewed.
+- Warehouse lead: gates 1 to 5 in TEST-1-PLAN.md section 3. Drafts for gates 3 and 4 are in test-1/warehouse-proposals.md for you to adopt, change or reject.
+- Owner: fill the two blanks in test-1/participant-pack.md (reply address, log storage location), and decide whether the packet being readable in the public repository matters before recruiting. Then invite GMs using test-1/messages.md once the gates are met.
+- Website lead: handoff unchanged.
+- Research: nothing further on Test 1 until logs exist. Do not begin priority 2 before the owner's review of DECISION.md.
