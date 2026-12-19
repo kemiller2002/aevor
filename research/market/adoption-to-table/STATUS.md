@@ -1,5 +1,15 @@
 # Adoption-to-table research · Status
 
+## December 19, 2026 · Priority 1 review C
+
+Ready for owner review. Resumed at 8b0cb2c33baa4ff6eb3d98e7b75a3fe50a60079d. [Decision](DECISION.md), [ledger S-22–25](SOURCES.md) and [three tests](TESTS.md) supersede earlier scheduling and equipment guidance. No participant work or product changes. Priorities 2–8 remain in queue order pending review.
+
+- Main 884536e09493fdb6da759a04a954653fcc282ce3. Rechecked the December 18 queue, visitor brief and player motivation synthesis. The distinction between attraction and continuity still matters.
+- Open [PR #3](https://github.com/kemiller2002/aevor/pull/3) unchanged at 1c59f673477c242769dc5d438aa642e73da0116d. Revisited the market README, audience, comparison set, routes, sources and 90-day plan for organizer roles and return definitions. The evangelist becoming the GM is an inference. The proposed three-session commitment would need a different invitation if approved.
+- Website 37823bda53a974f182c2666c72770c1766bd0718 and Warehouse 3e32e9fa7fcccfc1a4e5e44f0d204c8891a514eb. See S-25. Next checks are facilitator wording on Play and the physical comparison of both packets. Repeat-play testing still lacks a runnable second evening. Test 1 planning materials must be reconciled to a locked revision before any independently authorized use.
+
+## Prior review B
+
 State: READY FOR REVIEW · adoption-p1-20261219-b
 
 Checkpoint 2026-12-19 16:03:56 UTC. Review finished 2026-12-19 16:06:12 UTC. Resumed from fcc5d354147a4396b6e58fd1dc07891b21db1bd1. Scope limited to this directory. No field work, candidate changes or expansion beyond priority 1.

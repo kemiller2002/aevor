@@ -1,5 +1,13 @@
 # Adoption-to-table · Proposed tests
 
+## December 19 · Review C amendments
+
+These refinements apply to the same three tests below. [S-22–25](SOURCES.md) support the distinctions. No tests have run.
+
+1. **Preparation.** Under W1.2b hold role selection constant across versions. For four players, choosing at the table costs two extra printed sheets in either arm. Include printing spare roles consistently. A scheduled opening that never starts does not count.
+2. **Return.** In the scheduling arm ask willing groups “Would you like to pick a day and start time now?” Keep the comparator and all other conditions from review B. No calendar details are needed. Count a rescheduled game played inside 28 days once, even if the first date fell through. For five original players, three must return. Two originals plus three replacements fail the threshold. An agreed time with no game fails too. Apply the missing-outcome bounds from Test 1. More bookings alone cannot justify keeping the prompt.
+3. **Invitation.** Keep the 14-day outcome separate from Test 1. For example, an invitation seen on day zero that yields an agreed future date on day ten qualifies for scheduling even if later cancelled. Never multiply rates across these differently selected groups or treat them as a single cohort.
+
 Run adoption-p1-20261219-a, 2026-12-19. Three test designs, ranked. None has been started. Each needs the approvals listed before anyone is contacted. Every threshold is an assumption chosen for this proposal, not a benchmark; no published benchmark exists. With the group sizes suggested, results are directional and should be reported as counts, not percentages.
 
 Common rules for all three:

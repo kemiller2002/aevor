@@ -1,5 +1,16 @@
 # Adoption-to-table · Sources
 
+## December 19, 2026 · Scheduling and return
+
+Accessed December 19. Abstracts and public summaries only. No survey records accessed. These studies cannot supply an Aevor conversion rate.
+
+| ID | Evidence | Decision relevance | Limits and contrary evidence |
+|---|---|---|---|
+| S-22 | Sean Francis, [Campaign Reliability Survey](https://stygianlabyrinth.net/campaign-completion-secrets/), May 29, 2026, and [methods](https://stygianlabyrinth.net/campaign-reliability-survey/survey-results/) | In early self-reports, almost nine in ten campaigns with occasional cancellations were ongoing or had ended as intended. A missed date alone is weak evidence of abandonment. | The later sample of 110 responses through July 21 is distinct from the early report. GM-heavy volunteer sample, potential duplicate campaigns and survivor bias. Ongoing games may still fail. Cannot estimate how often a first date falls through or whether attendance policies work. |
+| S-23 | Milkman et al., [randomized workplace field trial](https://pubmed.ncbi.nlm.nih.gov/21670283/), June 28, 2011 | A date-and-time prompt increased completed vaccinations by 4.2 percentage points over control. The date-only estimate of 1.5 points was inconclusive. Gives a concrete prompt to test. | The two comparisons against control do not establish a direct difference between prompts. An individual one-time action at an available clinic differs from coordinating several friends. |
+| S-24 | Carrera et al., [randomized gym study](https://ideas.repec.org/a/eee/jhecon/v62y2018icp95-104.html), 2018 | Among 877 participants, selecting intended visit days and times for the next two weeks produced no detectable improvement over recalling prior exercise. Planning engagement can coexist with unchanged attendance. | Repeated individual behavior. A shared appointment could create accountability or add coordination costs. Neither experiment measures a group switching systems. |
+| S-25 | [Play](https://github.com/kemiller2002/aevor/blob/37823bda53a974f182c2666c72770c1766bd0718/website/start.fsx), [W1.2b setup](https://github.com/kemiller2002/aevor/blob/3e32e9fa7fcccfc1a4e5e44f0d204c8891a514eb/design/playtest/candidate/README.md) and both guide texts at that revision | Play discloses cutting and unmeasured prep. The standard calls for one d20 per player and permits sharing with the facilitator. Play leaves who shares ambiguous. S-21 counts still hold. Choosing from all six roles at the table adds 6 minus the player count to both print totals, so for four players budget 26 standard or 24 comparison printed sheets. | Source inspection only. Blank scratch and cover sheets are additional. Both require cutting. No timing observations or second session. |
+
 Run adoption-p1-20261219-a. All web pages were retrieved on 2026-12-19 unless a row says otherwise. Nobody was contacted, no account was created, nothing was added to a cart, bought or published. No person has play-tested anything for this review.
 
 ## December 19 recheck · adoption-p1-20261219-b

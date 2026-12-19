@@ -1,5 +1,12 @@
 # Adoption-to-table · Decision memo
 
+## December 19 · Scheduling and return
+
+Keep the single-evening ask. A date helps a group coordinate, but the evidence for planning prompts varies across settings. Even a cancelled date can lead to a played session. Judge the proposed closing prompt by who actually returns within 28 days. [Evidence and limits, S-22–25](SOURCES.md).
+
+- **Website.** Clarify who can share a die. A player could offer to find a night while another friend runs the game. Keep that suggestion optional and outside the invitation comparison. No scheduling service or data entry is needed.
+- **Warehouse.** Keep the opening checklist and physically compare cutting, setup and concealment before selecting a variant. Preserve a satisfying stopping point. Once a follow-up exists, offer willing groups a day and start time in the scheduling arm only. If more dates produce no additional play, keep the simpler closing question.
+
 Run adoption-p1-20261219-a, 2026-12-19. Priority 1 of the expansion order. Evidence and links are in [SOURCES.md](SOURCES.md) (ledger rows are cited as S-n). Proposed tests are in [TESTS.md](TESTS.md). Nothing here was tested with people, and nothing here approves a release, a study or a change to the order of priorities.
 
 ## Decision as of December 19 · adoption-p1-20261219-b
