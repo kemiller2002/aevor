@@ -381,6 +381,20 @@ Cut from Draft 1 for size and focus. Nothing is thrown away; each has sources.
 | A longer arc | [last-familiar-thought-campaign-concept.md](/design/magic/last-familiar-thought-campaign-concept.md) (exploratory) |
 | The technology-adoption economics behind obsolete magic | [technology-adoption.md](/research/economics/technology-adoption.md) |
 
+## Illustration, by Part
+
+The full plan is in [image-plan.md](image-plan.md). This book needs plans, forms and diagrams more than paintings, and almost none exist (A-06).
+
+| Part | What is pictured | On file now | Must be made |
+|---|---|---|---|
+| One | The truth in one view; a table laid for play | An approved image of two realities in one view | The laid table (A-02) |
+| Two | The note card; an evidence map; the fire as a clock; twenty places | Art for sixteen kinds of place, four approved | Twenty plans and four forms (A-06) |
+| Three | A handout being made; a ledger a year old | Nothing | Three facsimiles (A-05) |
+| Four, sealed | A crossing; the procedures matched to their Player's Book plates; three scales; the old ones | Two approved images; candidates for some | Most of chapter 12; three pictures for chapter 13 after D-05 |
+| Five | The roster as spot drawings; twelve uncanny entries | Candidates for five families | A-09 |
+| Six | The web of institutions; paired pictures of what people imagine and what it was | A data file for the web | The diagram; six pairs |
+| Seven | The Warehouse, its plan, six role sheets | An approved warehouse and two candidates | The area plan, which the first evening cannot run without |
+
 ## Where the opening case sits
 
 It stays in the last Part, where every comparable book puts it, because a GM returns to that Part most and it should fall open. The cost is a jump from chapter 2 to chapter 19 on the first night. "Tonight in four pages" (2.5) and the Start-here routes on the contents page and back cover pay that cost. Placing it directly after chapter 3 is the alternative; it is recorded as D-17.

@@ -465,16 +465,18 @@ Summary spreads are not reprinted in back matter. The contents page lists them, 
 
 ## Illustration, by Part
 
-One line each, so art is planned and not assumed. No art is cleared for commercial release (D-10), and none on file is large enough to print: the readiness audit found no image that reaches letter size at 300 dpi.
+The full plan, place by place with the existing artwork shown, is in [image-plan.md](image-plan.md). No art is cleared for a commercial book (D-10), and nothing on file prints wider than 5.6 inches at 300 dots per inch (A-04).
 
-| Part | What is pictured |
-|---|---|
-| One | People at a table, 1920s and now; the depot |
-| Two | Six portraits; the map; the street |
-| Three | Hands, tools, notebooks: people doing things |
-| Four | Period ephemera and photographs, sourced |
-| Five | Instruments and pages; one thing worth seeing |
-| Six | The same six, a year older |
+| Part | What is pictured | On file now | Must be made |
+|---|---|---|---|
+| One | People at a table, 1920s and now; the city at dusk; the group | The river at dusk; the group at a table; Isabel Reyes for the story | People playing (A-02); the action diagram (A-06) |
+| Two | Six portraits; the map; the street; kits by trade | All six portraits, each with a correction queued; many candidate places; six candidate kits | The maps (A-01); full figures (A-03) |
+| Three | Hands, tools, notebooks: people doing things; two cards at life size | Two approved card images; candidate scenes for a conversation, a chase, a rescue | An area diagram; a newspaper page as a facsimile (A-05) |
+| Four | Period ephemera, invented and sourced | Nothing | All of it |
+| Five | Instruments and pages; one thing worth seeing | An approved experiment and the hotel floor; candidate plates for four procedures | Plates only for procedures that pass D-06 |
+| Six | The same six, a year older; setting out | Candidate expedition scenes | The closing group picture |
+
+One rule governs this book: a picture may show a wonder and may not explain one. Three approved images that show other realities are held for the GM's Book.
 
 ## Page budget
 

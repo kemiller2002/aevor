@@ -12,6 +12,7 @@ Books: P = Player's Book, G = Game Master's Book. Chapter numbers follow Draft 2
 - **Almost nothing that carries a table to a second evening or a tenth exists.** Of about 25 places in the two outlines that serve continuing play, four have usable text. This is the gap that matters most for a campaign-first game, and it is where writing should start.
 - The Player's Book is blocked mainly by **rules that are not decided** (what Resolve buys, character creation, the skill and attribute lists, the rating scale).
 - The GM's Book is blocked mainly by **things nobody has written** (the second and third evenings, how to choose a number, adversary profiles, a statement of the cosmology in one place).
+- **Pictures: the paintings exist and the working pictures do not.** There is approved or candidate art for the six characters and most places. There are no maps, no plans, no diagrams, no forms, no facsimile documents and no picture of people playing. See section A.
 - Both are limited by one fact: **no person has played the current rules.** Every number in either book is proposed.
 
 ## R. Rules that must be decided before the chapter can be written
@@ -135,6 +136,23 @@ Books: P = Player's Book, G = Game Master's Book. Chapter numbers follow Draft 2
 | E-07 | Two card libraries are written for the superseded advantage and disadvantage model | [encounter-agency-catalog-001.md](/design/cards/encounter-agency-catalog-001.md), [profession-interdisciplinary-catalog-001.md](/design/cards/profession-interdisciplinary-catalog-001.md) |
 | E-08 | Near-collisions among invented names: Dr. Miriam Vale and Dr. Miriam Adler; The Lantern Review and The Evening Lantern; Calder University, "the Calder fragment", "the Hale orrery" and Professor Hale; Arthur Bellamy and Ruth Bellamy; Tomas (the missing worker), Thomas Keane and Thomas Reed | [institutional-ecosystem-001.md](/design/setting/chicago-1927/institutional-ecosystem-001.md), [in-world-names.md](/docs/art/in-world-names.md) |
 | E-09 | Three sources were marked usable in Draft 1 and are not reader prose: human-history.md is a direction memo; the magic chapter leads with abstraction; website copy is written for scanning | [human-history.md](/design/human-history.md), [magic-player-chapter-0.1.md](/design/magic/magic-player-chapter-0.1.md) |
+
+## A. Pictures
+
+Added 2026-12-19 with [image-plan.md](image-plan.md), which places each one.
+
+| Code | Item | State | Smallest next step |
+|---|---|---|---|
+| A-01 | Maps: the city, the districts, the region | None | Commission the city map first. It is on the endpapers and blocks both books |
+| A-02 | People playing: four to six pictures | None; one website brief planned | Decide drawn or photographed. Photographs need real people and their consent, so drawn is the safer default |
+| A-03 | The six portraits, corrected, and a full figure of each | Six approved for the website, each with a correction queued (FU-0014 to FU-0019) | Run the six queued corrections |
+| A-04 | Print size | Nothing on file prints wider than 5.6 inches at 300 dots per inch | Decide trim size (D-22) first. Then either set a column-width picture style that the existing art fits, or remake at size |
+| A-05 | Period documents as facsimiles, about twenty | Text for one newspaper issue and a follow-up; no facsimile | Design one, the opening clipping, as the pattern |
+| A-06 | Diagrams, plans and forms: about ten diagrams, twenty place plans, the Warehouse plan, twelve forms | None | The Warehouse plan and the table card first, because the starter needs them |
+| A-07 | Covers | One candidate | After trim size |
+| A-08 | Card faces | Two of sixty have art; six have typographic prototypes | Decide whether every card is illustrated. Type-only cards with a few illustrated ones is a sound answer |
+| A-09 | The uncanny: twelve pictures | Candidates for five families | After the twelve entries are chosen |
+| A-10 | Clearance for a commercial book | Website approval only | This is D-10 |
 
 ## D. Decisions for the owner
 
