@@ -1,8 +1,25 @@
 # Adoption-to-table research · Status
 
-State: PARTIAL · adoption-p1-20261219-b · 2026-12-19 16:03:56 UTC
+State: READY FOR REVIEW · adoption-p1-20261219-b
 
-Checking the changed website and Warehouse candidates against the original handoffs and reviewing public evidence on memorable play and first introductions. Scope limited to STATUS, DECISION, SOURCES and TESTS here. Next step is to distinguish completed design changes from untested outcomes. Prior report below records the original snapshots.
+Checkpoint 2026-12-19 16:03:56 UTC. Review finished 2026-12-19 16:06:12 UTC. Resumed from fcc5d354147a4396b6e58fd1dc07891b21db1bd1. Scope limited to this directory. No field work, candidate changes or expansion beyond priority 1.
+
+| Snapshot | Recheck |
+|---|---|
+| main c3c4c16459d024a8e6fc81fc7a34944f0cad34f0 | Expansion order and first assignment, motivation review and WEB-ENG requirements |
+| Open PR #3 1c59f673477c242769dc5d438aa642e73da0116d | Same head as prior audit. Rechecked market README, audience, comparisons, routes, sources and 90-day plan against the question of second-session participation. Three sessions remain a proposal. |
+| website/visitor-to-play 27def141d59b8f91ff396c0a7a23d93829a5add8 | Source and checkpoint review only. Play and the invitation now exist. |
+| playtest/g1-warehouse-8e32c87 efb6ed10f0bf19383af908cdc50058d426f3e9ef | W1.2a README, guides, blind review and latest lead log. Updated physical burden and debrief. |
+
+**Website handoff** · [DECISION.md](DECISION.md), opening decision. Retain the playable scene and both paths, show preparation needs and give a friend a concrete choice to discuss. No approved public handoff URL or deploy authority.
+
+**Warehouse handoff** · [SOURCES.md](SOURCES.md), S-21, and [TESTS.md](TESTS.md), current amendments. Keep the start page and closing prompt. Check paper handling and concealment for both variants. Gate approval, independent review, physical testing and a runnable second session remain outstanding. The planning packet and participant drafts still reflect W1. Reconcile versions and privacy rules before any separately authorized use. No recruitment or data collection.
+
+**Evidence and review** · Two new primary sources on memorable play and introductions qualify the earlier GM assumption. Neither measures recommendation motives or adoption of a new game by an existing group. No new evidence justifies choosing an arc length or reordering priorities. Owner review of the refreshed memo comes next. Priorities 2–8 remain in sequence.
+
+## Historical record · pass a only
+
+The remaining handoffs, counts and open issues are dated to the snapshots below. Current handoffs above supersede them.
 
 Priority 1 only. Priorities 2–8 were not started. No one was contacted or recruited, no analytics or personal data were collected, nothing was bought, published or deployed, and no product file or scheduled task was changed. No person has play-tested anything for this review.
 
