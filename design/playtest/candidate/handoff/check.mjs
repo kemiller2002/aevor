@@ -27,17 +27,24 @@ function check(rows){
 check(tasks)
 for(let bad of [{reviewer:tasks[0].owner},{state:'accepted',evidence:[]},{state:'blocked',blocker:''},{id:'PT-002'}])
  assert.throws(()=>check([{...tasks[0],...bad},...tasks.slice(1)]))
-// node handoff/check.mjs            W1 fingerprints. Fails when any input changed, by design.
-// node handoff/check.mjs proposed   fingerprints of a proposed, unreviewed revision.
-const proposed=process.argv[2]==='proposed'
-const prints=read(proposed?'inputs.proposed.sha256':'inputs.sha256').trim().split('\n').map(s=>s.split('  '))
+const children=read('children.tsv').trim().split('\n').slice(1).map(x=>x.split('\t'))
+assert.equal(children.length,215)
+assert.equal(new Set(children.map(x=>x[0])).size,215)
+for(const [id,parent,path,blob] of children){
+ assert(id.startsWith(parent+'.')&&pt.some(x=>x[0]===parent))
+ assert(read('main.sources').split('\n').includes(blob+'  '+path))
+}
+for(const [id] of pt)assert(children.some(x=>x[1]===id))
+const prints=read('inputs.sha256').trim().split('\n').map(s=>s.split('  '))
+assert.equal(new Set(prints.map(x=>x[1])).size,prints.length)
+assert(prints.length>=24)
 for(let [hash,path] of prints){
  const actual=createHash('sha256').update(readFileSync(new URL('../'+path,import.meta.url))).digest('hex')
  assert.equal(actual,hash,path+' changed. Review affected evidence before updating fingerprints.')
 }
-console.log('68 parents, 32 IX rows, four invalid queue mutations rejected. Inputs match '+(proposed?'PROPOSED, unreviewed':'recorded')+' fingerprints. No gate decision.')
+console.log('68 parents, 32 IX rows, four invalid queue mutations rejected. Inputs match '+'W1.2 trial'+' fingerprints. No gate decision.')
 const plan=JSON.parse(read('card-cases.json'))
-for(let [p,sha] of Object.entries(plan.sources)) assert.equal(createHash('sha256').update(read('../'+p)).digest('hex'),proposed?prints.find(x=>x[1]===p)[0]:sha,p+' changed since the card cases were written.')
+for(let [p,sha] of Object.entries(plan.sources)) assert.equal(createHash('sha256').update(read('../'+p)).digest('hex'),sha,p+' changed since the card cases were written.')
 const cards=JSON.parse(read('../cards.json'))
 const seen=new Set()
 for(let card of cards){
@@ -54,4 +61,5 @@ for(let card of cards){
 }
 assert.equal(seen.size,108)
 assert.equal(plan.cases.length,108)
-console.log('108 card operations match source, 216 signs planned only.')
+console.log('108 card operations match source, 216 signs indexed. Run effects-test.mjs separately.')
+

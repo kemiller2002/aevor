@@ -1,12 +1,12 @@
 {
-  "status": "PLANNED only. No operation executed. W1 test design, not canon.",
+  "status": "W1.2 synthetic inputs. See effects-test.mjs for executable interpretations and the lead checkpoint for limits.",
   "sources": {
     "cards.json": "c4d0c335165138e769e7a7ca833c4a089de4a75ab1906c6344623b6a34354fc7",
-    "guide.txt": "bb3aaac7aaba5028977f3836a9d6395adf0238118d6864225de511a7587eb16a"
+    "guide.txt": "687e831301bd418d97b47120449c47f60c7982dcb246d015681a6e7426be94a9"
   },
   "procedure": {
     "All": "Run each sign independently. Reset snapshot. Record starting facts, legal window, actual deltas, hidden and public facts, expected vs observed and source revision. Extra facts are synthetic test conditions only. Ambiguous effects require review, never infer a pass.",
-    "Agency": "Holder has unused action and card, timing as printed or before roll. Positive applies printed effect once and discards. Reject illegal negative with no cost. For legal information requests yielding nothing discard and disclose only supported facts. Retry as second play by same actor on same action and reject.",
+    "Agency": "Holder has card and unused play. A11, A13 and A31 require an unused action. For A36 test both spent and fresh holders with an unspent intervenor, then a spent intervenor retaining the card in its original hand, timing as printed or before roll. Positive applies printed effect once and discards. Reject illegal negative with no cost. For legal information requests yielding nothing discard and disclose only supported facts. Retry as second play by same actor on same action and reject.",
     "Encounter": "Use uncertain action under pressure, target 18, +2, raw 13, no other bonuses. Positive total 18 (W18 20), negative 15. Independently test one meaningful successful listed reward for one draw after settlement, repeat solved task for zero, test failed eligible action for zero. Check extension never reapplies modifier.",
     "Resonance": "Declare private draw on distinct exposed operation. Positive permits only supported effect. Negative forbids unsupported development. Preserve public Encounter, discard private card without redraw. No fabricated channels. Verify W08 and W24 preserve existing state.",
     "Legacy": "Use actual section end with lasting history. Positive supports printed development. Negative blocks unsupported change without redraw. Also try a mere pause and expect no draw. Never reverse settled outcomes."
@@ -789,8 +789,8 @@
       "id": "A36",
       "operation": "Agency",
       "effect": "delay unresolved threat for feasible intervention",
-      "positive": "delay advancing courier for reachable gate closure",
-      "negative": "delay already completed escape"
+      "positive": "delay advancing courier for reachable gate closure by unspent ally even if holder acted",
+      "negative": "reject completed escape or spent intervenor, retaining card and actions"
     }
   ]
 }

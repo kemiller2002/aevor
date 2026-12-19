@@ -6,7 +6,7 @@ from reportlab.lib.colors import HexColor
 # python print.py --nocut  builds Warehouse-nocut.pdf, a separately labeled comparison variant.
 #                          The World deck becomes uncut printed draw-order lists. Nothing else changes.
 NOCUT='--nocut' in sys.argv
-VERSION='W1.1 PROPOSED'
+VERSION='W1.2 TRIAL'
 MARK=VERSION+('     /     NO-CUT COMPARISON' if NOCUT else '')
 c=Canvas('Warehouse-nocut.pdf' if NOCUT else 'Warehouse.pdf',pagesize=(612,792),invariant=1)
 c.setTitle('Aevor | The Warehouse That Remembered | '+VERSION+(' | no-cut World variant' if NOCUT else ''))
@@ -30,8 +30,11 @@ if NOCUT:blocks=open('guide-nocut.txt').read().strip().split('\n%\n')+blocks[1:]
 for block in blocks:
  tag,title,*lines=block.splitlines();header(tag,title);y=657
  for t in lines:
-  if t.startswith('#'):put(55,y-3,t[1:].upper(),10);y-=21
-  else:y=para(55,y,t,s=12.6)-7
+  if t.startswith('#') and not t.startswith('#CUT'):put(55,y-3,t[1:].upper(),10);y-=21
+  elif t.startswith('#CUT'):
+   put(55,y-3,'CUT',10)
+   c.setDash(2,3);rule(86,y,471);c.setDash();y-=21
+  else:y=para(55,y,t,s=12.2 if tag.startswith(('TABLE','PLAYER','GM ONLY')) else 12.6)-7
  print(title,y);assert y>39
  c.showPage()
 def fields(t):return [html.unescape(x).strip().replace('\xa0',' ') for x in re.findall(r'>([^<>]+)<',t) if x.strip()]

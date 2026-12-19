@@ -3,7 +3,7 @@ from PIL import Image
 # Checks the rendered baseline Warehouse.pdf and, when present, the separately labeled
 # Warehouse-nocut.pdf comparison variant. Rendering checks only. Nothing here is a print or cut test.
 SECRET=('Tomas','overlap','courier','echo','ignit','shell company','drive belt','caretaker','untenable')
-VERSION='W1.1 PROPOSED'
+VERSION='W1.2 TRIAL'
 def common(d,cards):
  for i,p in enumerate(d):
   t=p.get_text()
