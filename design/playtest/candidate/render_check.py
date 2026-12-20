@@ -3,7 +3,7 @@ from PIL import Image
 # Checks the rendered baseline Warehouse.pdf and, when present, the separately labeled
 # Warehouse-nocut.pdf comparison variant. Rendering checks only. Nothing here is a print or cut test.
 SECRET=('Tomas','overlap','courier','echo','ignit','shell company','drive belt','caretaker','untenable')
-VERSION='W1.2b TRIAL'
+VERSION='W1.2c TRIAL'
 def common(d,cards):
  for i,p in enumerate(d):
   t=p.get_text()
@@ -29,6 +29,7 @@ first=d[0].get_text().replace('\n',' ')
 for n in (3,4,5,6):assert '%d players %d'%(n,2*n+16) in first,n
 assert 'not yet been measured' in first and 'meet again and when' in first
 assert 'Meet again?' in d[6].get_text() and 'Write the next lead below' not in d[6].get_text()
+assert 'Otherwise write none' in d[6].get_text().replace('\n',' ') and 'dead end can stand' in first
 out=Image.new('RGB',(800,518),'white')
 for j,i in enumerate((0,1,2,4,6,7,13,21)):
  pix=d[i].get_pixmap(matrix=fitz.Matrix(.326,.326))

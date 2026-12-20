@@ -1,7 +1,7 @@
-// W1.2b scripted inputs, synthetic only. Run from candidate. Party import runs its controls.
+// W1.2c scripted inputs, synthetic only. Run from candidate. Party import runs its controls.
 import assert from 'node:assert/strict'
 import {start,tick,act,inventory,close} from './party.mjs'
-import {encounter,play,reward,privateDraw} from './effects.mjs'
+import {encounter,play,reward,privateDraw,extend} from './effects.mjs'
 import {readFileSync} from 'node:fs'
 const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8')
 for(const phrase of ['trace is Discover','No switching','self protection applies only','even when unlisted'])
@@ -23,12 +23,12 @@ function apply(s,z){
  inventory(s)
 }
 function commit(a,actor,face,opponent){
- assert(a.total<a.target && a.n<2 && actor.r>0 && a.raw<15)
+ assert(a.total<a.target && a.n<2 && actor.r>0 && (a.raw<15||a.declined)&&!a.settled)
  if(opponent)assert(!a.cancelled && opponent.r>0 && opponent.free && opponent.sees && face===null)
  else assert(Number.isInteger(face)&&face>=1&&face<=20)
  actor.r--;a.n++
  if(opponent){opponent.r--;a.cancelled=true}
- else {a.raw=face;a.total+=Math.max(10,face)}
+ else {a.declined=false;a.raw=face;a.total+=Math.max(10,face)}
 }
 function task(s,lead,task,kind,to,roll,trim){
  const p=s.players[lead]
@@ -153,3 +153,138 @@ for(const first of [0,1]){
  assert.equal(s.copy,'quay')
 }
 console.log('Bounded checks PASS: no-resource competence, trace limits, family refusal, permission, zero-pool learning and reversed ledger priority.')
+
+// C. Precommitted packet predictions in runs/2026-12-20-oracle.md.
+// All interveners here have a separate, announced means unless marked otherwise.
+const restore=x=>JSON.parse(JSON.stringify(x))
+const seats=[0,1,2]
+function order(first){
+ const i=seats.indexOf(first)
+ assert(i>=0)
+ return [...seats.slice(i),...seats.slice(0,i),'GM']
+}
+assert.deepEqual(order(1),[1,2,0,'GM'])
+assert.deepEqual(order(0),[0,1,2,'GM'])
+for(const helpers of [[0,1],[1,0]])for(const card of [false,true])for(const prep of [false,true]){
+ let a={hands:{0:[],1:['A31'],2:[]},used:[],acted:[],lead:2,mod:2,window:'before',facts:{canHelp:true},
+  baseTarget:25,target:prep?22:25,active:'W19',intent:'assist',discard:[]}
+ for(const h of helpers){
+  if(card&&h===1)a=play(a,h,'A31')
+  else {
+   a.acted.push(h)
+   // Ordinary help may grant access. Only a committed special substitution occupies cooperation.
+   if(a.cooperation==null)a.target=a.baseTarget-3
+  }
+ }
+ a=encounter(a,14)
+ assert.deepEqual([a.total,a.target,a.discard,a.acted],[card?24:19,card?25:22,card?['A31']:[],helpers])
+ assert.equal(extend(a,20),a)
+}
+function opening(raw){
+ return encounter({active:'W01',intent:'grab',mod:2,target:25,n:0},raw)
+}
+for(const can of [true,false]){
+ const opp=[null,{r:1,sees:true,free:true},{r:1,sees:true,free:can}]
+ const pick=order(2).map(i=>opp[i]).find(o=>o?.r&&o.free&&o.sees)
+ const gm={r:1},a=opening(15)
+ a.declined=true
+ commit(a,gm,null,pick)
+ assert.deepEqual([opp[1].r,opp[2].r,gm.r,a.total,a.n],[+can,+!can,0,17,1])
+ const paused=restore(a)
+ assert.equal(extend(paused,10),paused)
+ assert.throws(()=>commit(paused,gm,2))
+}
+for(const counter of [true,false]){
+ const p={r:counter?2:1},a=opening(15)
+ assert.throws(()=>commit(a,p,2))
+ a.declined=true
+ if(counter)commit(a,p,null,{r:1,free:true,sees:true})
+ commit(a,p,2)
+ assert.deepEqual([p.r,a.total,a.n],[0,27,counter?2:1])
+}
+for(const face of [1,15]){
+ const a=extend(opening(15),face)
+ assert.equal(a.total,17+face)
+ assert.equal(extend(a,10),a)
+}
+const last=opening(1),pool={r:1}
+commit(last,pool,15)
+assert.deepEqual([last.total,pool.r,extend(last,7).total],[18,0,25])
+console.log('H1–3 D1–4 PASS: eight help orders and preparations, seat/card/counter priority, expired and fresh free rolls.')
+
+// T1–3. A late-exchange stress snapshot: piles exhausted, all other cards in
+// their own discards. Fixed permutation for replay, no distribution claim.
+function late(pauses,blocked,spent=false){
+ let s=Object.assign(start(['Mechanic','Protector','River rescue hand']),{discard:[],solved:[],log:[]})
+ const pause=()=>{if(pauses)s=restore(s)}
+ s.world.sort();tick(s)
+ s.out=s.world.splice(0)
+ s.discard=s.deck.splice(0)
+ const h=s.players[0].hand
+ s.discard[s.discard.indexOf('A36')]=h[0];h[0]='A36'
+ s.players.forEach(p=>{p.at='floor';p.r=0})
+ check(s,'depleted')
+ act(s.players[0])
+ if(spent)s.players.slice(1).forEach(act)
+ let z={...zones(s),lead:0,used:[],acted:seats.filter(i=>s.players[i].used),interrupted:[],
+  window:'threat',pending:true,intervener:1,facts:{gateReachable:true,closureWorks:true}}
+ const nested={...z,interrupting:true}
+ assert.equal(play(nested,0,'A36'),nested)
+ const v=play(z,0,'A36')
+ if(spent){
+  assert.equal(v,z);s.fire=1;check(s,'unopposed ignition');return s
+ }
+ assert.deepEqual([v.acted,v.interrupted,v.pending,v.gateClosed],[[0,1],[1],false,true])
+ apply(s,v);act(s.players[1]);s.drive=!v.gateClosed
+ check(s,'guard closed');pause()
+ assert(!s.drive&&s.fire===0)
+ // Refill only on demand, excluding active World and all held cards.
+ s.world=s.out.splice(0).sort((a,b)=>Number(b==='W06')-Number(a==='W06')||a.localeCompare(b))
+ s.world.unshift(...s.world.splice(1,2)) // W02, W03, W06
+ tick(s)
+ assert.equal(s.active,'W02')
+ s.holds=order(1).filter(i=>i===1||i===2)
+ s.pulls=[]
+ pause()
+ if(blocked){
+  // An external intervening actor cuts off the signal. No completed trigger.
+  s.intervener={used:false};act(s.intervener)
+
+ }else act(s.players[0])
+ const whistle=()=>{
+  s.open=true
+  for(const i of s.holds){
+   if(s.tomas!=='inside')continue
+   act(s.players[i]);s.pulls.push(i)
+   const a=encounter({...zones(s),lead:i,mod:2,target:18,intent:'pull'},16)
+   if(a.total>=18)s.tomas='out'
+   assert.equal(a.total,18)
+  }
+  s.holds=[]
+ }
+ if(!blocked)whistle()
+ pause()
+ s.holds=[] // end exchange, any unmet trigger expires
+ if(blocked){
+  tick(s);act(s.players[0]);whistle()
+  assert.deepEqual([s.pulls,s.tomas],[[],'inside'])
+ }else assert.deepEqual([s.pulls,s.tomas],[[1],'out'])
+ check(s,'trigger resolved')
+ // Subsequent W03 or W06 discovery under depletion, a different objective.
+ tick(s)
+ assert.equal(s.active,blocked?'W06':'W03')
+ act(s.players[2])
+ if(!s.deck.length)s.deck=s.discard.splice(0).reverse()
+ const draw={...zones(s),lead:2,kind:'Discover',task:'inspect latch',settled:true,certain:true,meaningful:true}
+ apply(s,reward(draw))
+ assert.equal(s.players[2].hand.at(-1),'A36')
+ check(s,'new owner');pause()
+ assert(s.players.every(p=>p.r===0))
+ return s
+}
+for(const [blocked,spent] of [[false,false],[true,false],[false,true]]){
+ const ref=late(false,blocked,spent)
+ assert.deepEqual(late(true,blocked,spent),ref)
+ if(process.argv.includes('--trace'))console.log(JSON.stringify(ref))
+}
+console.log('T1–3 PASS: tied pull, prevented whistle, A36 and all-spent contrast. Three histories matched across restores.')

@@ -32,3 +32,23 @@ test('W03 costly achievement versus partial, unpaid or retroactive success',()=>
  for(const change of [{costPaid:false},{agreedBeforeRoll:false},{achievement:'partial'}])
   assert.deepEqual(reward({...s,...change}).hands.L,[])
 })
+import {extend} from './effects.mjs'
+for(const flag of ['settled','declined'])test('free die expires: '+flag,()=>{
+ const a={total:17,raw:15,target:18,[flag]:true}
+ assert.deepEqual(extend(a,10),a)
+})
+test('helper zero is already committed',()=>{
+ const s={lead:2,hands:{1:['A31']},used:[],acted:[0],discard:[],facts:{canHelp:true},cooperation:0,window:'before',mod:2,baseTarget:25,target:22}
+ assert.deepEqual(play(s,1,'A31'),s)
+})
+test('no harm left to transfer',()=>{
+ const s={lead:'L',victim:'L',hands:{L:['A07'],H:['A12']},used:[],discard:[],window:'consequence',facts:{reachable:true,padding:true},pending:true,severity:1}
+ const safe=play(s,'L','A07')
+ assert.equal(safe.severity,0)
+ assert.deepEqual(play(safe,'H','A12'),safe)
+})
+for(const [severity,scrape] of [[1,true],[2,false]])test('remaining harm redirects '+severity,()=>{
+ const s={lead:'L',victim:'L',hands:{L:['A07'],H:['A12']},used:[],discard:[],window:'consequence',facts:{reachable:true,padding:true},pending:true,severity,scrape}
+ const r=play(play(s,'L','A07'),'H','A12')
+ assert.deepEqual([r.victim,r.severity,r.scrape,r.discard],['H',severity-1,scrape,['A07','A12']])
+})

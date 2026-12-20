@@ -22,7 +22,7 @@ const agency=[
  [{window:'threat',nearCover:'crate'},{nearCover:null},{position:'crate'}],
  [{window:'threat',push:true,brace:true},{brace:false},{push:false}],
  [{window:'threat',reachable:true,falling:true},{reachable:false},{falling:false,acted:['H'],interrupted:['H']}],
- [{window:'consequence',victim:'L',reachable:true},{pending:false},{victim:'H'}],
+ [{window:'consequence',victim:'L',severity:1,reachable:true},{pending:false},{victim:'H'}],
  [{opening:true},{opening:false},{acted:['H'],action:'pull'}],
  [{exit:'quay'},{exit:null},{answer:'quay'}],
  [{compatibleStep:'rope'},{compatibleStep:null},{position:'rope'}],

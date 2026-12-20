@@ -16,7 +16,7 @@ export function encounter(s,raw){
   risk:qualifies&&s.active==='W18'?s.stake:s.risk}
 }
 export function extend(s,raw){
- if(s.total>=s.target || s.raw<15)return s
+ if(s.settled || s.declined || s.total>=s.target || s.raw<15)return s
  return {...s,total:s.total+raw,raw}
 }
 export function reward(s){
@@ -100,7 +100,7 @@ function effect(id,s,h){
   case 'A10':return threat&&s.push&&f.brace&&{push:false}
   case 'A11':return ally&&threat&&free(h)&&!s.interrupting&&!s.interrupted.includes(h)&&f.reachable&&s.falling&&
    {falling:false,acted:[...s.acted,h],interrupted:[...s.interrupted,h]}
-  case 'A12':return ally&&harm&&f.reachable&&s.victim===s.lead&&{victim:h}
+  case 'A12':return ally&&harm&&(s.severity>0||s.scrape)&&f.reachable&&s.victim===s.lead&&{victim:h}
   case 'A13':return before&&s.opening&&free(h)&&{acted:[...s.acted,h],action:'pull'}
   case 'A14':return before&&f.exit&&{answer:f.exit}
   case 'A15':return before&&f.compatibleStep&&{position:f.compatibleStep}
@@ -119,7 +119,7 @@ function effect(id,s,h){
   case 'A28':return before&&f.visibleTension&&{answer:f.visibleTension}
   case 'A29':return before&&f.categoryRequested&&{answer:'alignment data'}
   case 'A30':return before&&f.edgeStops>=2&&{answer:'echo seems confined to floor'}
-  case 'A31':return before&&ally&&free(h)&&f.canHelp&&!s.cooperation&&!f.stack&&
+  case 'A31':return before&&ally&&free(h)&&f.canHelp&&s.cooperation==null&&!f.stack&&
     {mod:s.mod+5,target:s.baseTarget,cooperation:h,acted:[...s.acted,h]}
   case 'A32':return before&&ally&&f.compatible&&{sequence:['whistle','pull']}
   case 'A33':return threat&&ally&&f.reachable&&s.interruption&&{interruption:false}
