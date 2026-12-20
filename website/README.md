@@ -15,7 +15,7 @@ bash website/build.sh          # downloads Forma 1.6.0, verifies hashes, compile
 - `cards.fsx`: card specimens rendered from `assets/cards/definitions/prototypes.json` (`{{card:<id>}}` in a fragment).
 - `sheet.fsx`: the character record design specimen, a typed field model rendered as HTML (`{{sheet}}`).
 - `brand/editorial.css`: interior editorial compositions (chapters, diagrams, specimens, chronicles).
-- `brand/aevor.brand.json`: Aevor's Forma brand manifest (Midnight = dark, Archive = light). Forma's BrandCompiler enforces contrast.
+- `brand/aevor.brand.json`: Aevor's Forma brand manifest (Midnight = dark; Archive is retained as historical palette data only). Forma's BrandCompiler enforces contrast.
 - `fonts/`: self-hosted candidate brand fonts with OFL licences and provenance.
 - `verify.fsx`: links, landmarks, metadata, no-script structure, and the artwork gate (only `publication_approved` assets may appear in output).
 
@@ -37,11 +37,27 @@ The former preview addresses under `/preview/cinematic/` forward to the same pag
 ```sh
 cd website/tests && npm ci
 node browser-acceptance.mjs                 # BROWSER=chromium|firefox|webkit
-node screenshots.mjs <label>                # every route × 7 widths × both themes
+node screenshots.mjs <label>                # every route × 7 widths × both OS preferences (always Midnight)
 ```
 
 CI (`.github/workflows/website-preview.yml`) runs the build, then acceptance and screenshots in Chromium, Firefox and WebKit, and uploads `aevor-website-preview` plus `aevor-website-evidence-<browser>` artifacts. On `main` (push or manual dispatch), a `deploy` job publishes the tested `aevor-website-preview` artifact to GitHub Pages, only after every browser job passes. Pull requests never deploy. The repository's Pages source must be set to GitHub Actions.
 
+## Visitor to play (WEB-ENG, in development)
+
+- `encounter.fsx`: the narrated sample scene, "The drawing on the table": one opening, five first actions, ten endings, as static pages under `start/scene/`.
+- `start.fsx` and `pages/start/**`: Play Aevor (`start/`), the player and GM paths, what the first evening is planned to ask and the invitation text.
+- `tests/visitor-to-play.mjs` with `tests/visitor-to-play.matrix.json`: walks every path without script and compares the endings. Part of `browser-acceptance.mjs`; `node visitor-to-play.mjs` runs it alone.
+- Records: `docs/website/development/visitor-to-play/`.
+
 ## Records
 
 `docs/website/development/`: checkpoint history with screenshots, Echelon capability register, owner decision queue, known defects.
+
+## Fixed appearance (OD-WEB-014)
+
+The website always uses Midnight (dark), including the first paint, all routes, mobile, and no-script use. The masthead has no theme control and loads no preference bootstrap. Previous Archive/System choices and OS preferences are ignored. The light palette stays in the shared Forma brand manifest for compiler compatibility and historical design reference, not as an accessible website appearance. Browser tests deliberately vary OS preferences and legacy storage to prove that the site does not switch. Paper-like character sheets, cards, documents and their print styles are unchanged.
+
+## Journey regression checks
+
+Run `bash website/tests/negative-controls.sh` after the build. It mutates only a temporary copy.
+From website/tests run `npm ci`, then `BROWSER=chromium node journeys.mjs` and `BROWSER=chromium node visitor-to-play.mjs`. Repeat with firefox and webkit. The former walks the concepts, mechanics, Archives and world paths and captures Chromium screenshots in results/. The latter compares the Isabel endings and Play paths to the independent matrix. Rerun on a nested build with AEVOR_SITE_BASE set during generation. The historical editorial layout shares the routes to keep links valid. The kit renderer stays in Preview and the five synthetic checks run outside dist.
