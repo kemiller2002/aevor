@@ -5,12 +5,12 @@
   "title": "Governing rules and provenance",
   "owner": "SA-01",
   "reviewer": "SA-13",
-  "next": "Trace PT-001 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-001 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -27,6 +27,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -40,12 +48,12 @@
   "title": "Common action procedure",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Trace PT-002 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-002 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -62,6 +70,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -75,12 +91,12 @@
   "title": "D20 resolution",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Trace PT-003 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-003 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -97,6 +113,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -110,12 +134,12 @@
   "title": "Degrees of success",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Trace PT-004 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-004 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -132,6 +156,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -155,12 +187,12 @@
   "title": "Timing and precedence",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Trace PT-005 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-005 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -177,6 +209,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -216,12 +256,12 @@
   "title": "Resolve economy",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Trace PT-006 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-006 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -238,6 +278,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -251,12 +299,12 @@
   "title": "Cooperation",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Trace PT-007 children against runs/2026-12-19-core-b.md and W1.2b. Check declined free chains, shared priority and eligibility before G0.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-007 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -273,6 +321,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -502,12 +558,12 @@
   "title": "World deck",
   "owner": "SA-04",
   "reviewer": "SA-13",
-  "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-017 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -524,6 +580,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -555,12 +619,12 @@
   "title": "Agency deck",
   "owner": "SA-04",
   "reviewer": "SA-13",
-  "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-018 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -577,6 +641,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -600,12 +672,12 @@
   "title": "Hand and reward economy",
   "owner": "SA-04",
   "reviewer": "SA-13",
-  "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-019 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -622,6 +694,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -645,12 +725,12 @@
   "title": "Card and Resolve interlock",
   "owner": "SA-04",
   "reviewer": "SA-13",
-  "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-020 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -667,6 +747,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -1460,12 +1548,12 @@
   "title": "Integrated reference adventure",
   "owner": "SA-10",
   "reviewer": "SA-13",
-  "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-050 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1482,6 +1570,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -1521,12 +1617,12 @@
   "title": "GM toolkit",
   "owner": "SA-10",
   "reviewer": "SA-13",
-  "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-051 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1543,6 +1639,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -1590,12 +1694,12 @@
   "title": "Player onboarding",
   "owner": "SA-11",
   "reviewer": "SA-13",
-  "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-052 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1612,6 +1716,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -1635,12 +1747,12 @@
   "title": "Quickstart package",
   "owner": "SA-11",
   "reviewer": "SA-13",
-  "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-053 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1657,6 +1769,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -1776,12 +1896,12 @@
   "title": "Exact math and simulations",
   "owner": "SA-12",
   "reviewer": "SA-13",
-  "next": "Check the remaining core child requirements against one linked action trace, including voluntary stopping and card priority.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-058 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1798,6 +1918,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -1811,12 +1939,12 @@
   "title": "Integration fixtures",
   "owner": "SA-13",
   "reviewer": "SA-14",
-  "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-059 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1833,6 +1961,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -1846,12 +1982,12 @@
   "title": "Adversarial review",
   "owner": "SA-14",
   "reviewer": "SA-13",
-  "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-060 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1868,6 +2004,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -1881,13 +2025,22 @@
   "title": "Human test protocol",
   "owner": "SA-15",
   "reviewer": "SA-13",
-  "next": "Lock packet version; define consent, applicable ethics requirements, anonymized observations, action time, lookups, confusion, agency, fairness, contributions and feedback; no synthetic human results.",
-  "state": "ready",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
-  "evidence": [],
+  "next": "Review affected W1.2c cases against the source and packet. PT-061 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "state": "review",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
+  "evidence": [
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
+   }
+  ],
   "blocker": "",
   "risk": "Check Human test protocol against PT-061 before acceptance",
   "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
@@ -1911,10 +2064,10 @@
   "reviewer": "SA-13",
   "next": "Verify print, legibility, one d20 per player, two deck types, shuffle, deal, tracking and complete physical setup without app.",
   "state": "blocked",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Digital rendering only. Physical handling and setup unverified.",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "Digital rendering only. Physical handling and setup unverified.",
   "risk": "Check Physical setup and usability against PT-062 before acceptance",
@@ -1961,12 +2114,12 @@
   "title": "Defect/decision registers",
   "owner": "SA-13",
   "reviewer": "SA-14",
-  "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
+  "next": "Review affected W1.2c cases against the source and packet. PT-063 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1983,6 +2136,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -1998,10 +2159,10 @@
   "reviewer": "SA-14",
   "next": "All P0 deliverables present, blockers reconciled, consistent examples and reproducible internal tests; scoped experimental uncertainties explicit. Candidate-ready is not human-validated.",
   "state": "blocked",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "G0 not signed off. P0 verification incomplete.",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "G0 not signed off. P0 verification incomplete.",
   "risk": "Check Candidate release gate against PT-064 before acceptance",
@@ -2171,13 +2332,13 @@
   "reviewer": "SA-04",
   "title": "Reroll and extension",
   "priority": "P0",
-  "next": "Replay in one persistent encounter with real card zones and independent review.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-003 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "Candidate timing determines legal sequence; capability applies once; no orphan roll, duplicate spend or illegal reroll.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2194,6 +2355,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -2208,13 +2377,13 @@
   "reviewer": "SA-05",
   "title": "Protection and finality",
   "priority": "P0",
-  "next": "Replay in one persistent encounter with real card zones and independent review.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-004 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "Legal timely effect changes provisional consequence; late play cannot erase established injury.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2231,6 +2400,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -2255,13 +2432,13 @@
   "reviewer": "SA-05",
   "title": "Multiple helpers",
   "priority": "P0",
-  "next": "Replay in one persistent encounter with real card zones and independent review.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-005 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "Only causally distinct contributions count under candidate; no duplicate actions or reward farming.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2278,6 +2455,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -2384,13 +2569,13 @@
   "reviewer": "SA-13",
   "title": "Finite deck under pressure",
   "priority": "P0",
-  "next": "Replay in one persistent encounter with real card zones and independent review.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-008 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "Conserve every card instance; no duplication, illegal reshuffle of held/active card or recursive triggering.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2407,6 +2592,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -2468,13 +2661,13 @@
   "reviewer": "SA-12",
   "title": "Adversary reciprocity",
   "priority": "P0",
-  "next": "Independently reconstruct the recorded inputs and verify projected state after each event.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-010 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "Ordinary group does not gain resources; individual spending follows common rule; no automatic replenishment.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2491,6 +2684,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -2628,13 +2829,13 @@
   "reviewer": "SA-10",
   "title": "Investigation without bottleneck",
   "priority": "P0",
-  "next": "Compare alternate party and failure histories with the invariant.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-014 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "Existing alternative evidence remains available by plausible access; failure has consequence; no invented guaranteed success.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2651,6 +2852,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -2665,13 +2874,13 @@
   "reviewer": "SA-06",
   "title": "Social influence limits",
   "priority": "P0",
-  "next": "Integrate bounded case in linked.mjs with actual deck and actor state. Agency card and excellent roll used on NPC whose interests make request impossible.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-015 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "No forced agreement; credible change to incentives or distinct feasible goal can be attempted.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
@@ -2680,6 +2889,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -3023,13 +3240,13 @@
   "reviewer": "SA-13",
   "title": "Split party knowledge",
   "priority": "P0",
-  "next": "Compare alternate party and failure histories with the invariant.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-025 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "Knowledge does not teleport; actor/action availability consistent; GM can reunite state without contradictions.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -3046,6 +3263,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -3100,13 +3325,13 @@
   "reviewer": "SA-13",
   "title": "Version mismatch",
   "priority": "P0",
-  "next": "Review semantic drift if a changed card and hash are both regenerated.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-028 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "Manifest/reference/editorial checks detect inconsistency; gate fails until resolved.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -3123,6 +3348,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
@@ -3147,14 +3380,23 @@
   "reviewer": "SA-16",
   "title": "Research consent and digital export",
   "priority": "P0",
-  "next": "Test participant declines research or withdraws under governing protocol.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-029 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "No unauthorized recording/export; follow latest applicable consent and withdrawal decisions; use synthetic fixtures only for preflight.",
-  "state": "ready",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
-  "evidence": [],
+  "state": "review",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
+  "evidence": [
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
+   }
+  ],
   "blocker": "",
   "risk": "Check Research consent and digital export against IX-029 before acceptance",
   "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
@@ -3170,10 +3412,10 @@
   "next": "Complete setup with supplied printable packet and one d20 per player, no device.",
   "expected": "All required information and pieces available; actual physical test recorded separately from document inspection.",
   "state": "blocked",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Digital rendering only. Physical handling and setup unverified.",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "Digital rendering only. Physical handling and setup unverified.",
   "risk": "Check Paper-only operation against IX-030 before acceptance",
@@ -3233,13 +3475,13 @@
   "reviewer": "SA-15",
   "title": "Blind interpretation",
   "priority": "P0",
-  "next": "Repeat identical running-drive hold prompt on W1.2b with independent readers.",
+  "next": "Review affected W1.2c cases against the source and packet. IX-032 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
   "expected": "Compare outcome, rationale, steps and lookup; disagreement becomes clarity defect, not fabricated human validation.",
   "state": "review",
-  "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
@@ -3248,6 +3490,14 @@
     "actual": "29, Discover and discard to three, no retarget. Stopped-drive variant.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.md"
+   },
+   {
+    "tested": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+    "command": "python handoff/replay.py",
+    "expected": "No regression in candidate replay and matching print bytes",
+    "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-c.log"
    }
   ],
   "blocker": "",
