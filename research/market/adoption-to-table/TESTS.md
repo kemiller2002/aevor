@@ -1,5 +1,14 @@
 # Adoption-to-table · Proposed tests
 
+## December 20 · Define play before interpreting starts
+
+Apply these clarifications to the existing three designs, pending review. [S-26 and S-27](SOURCES.md) explain the distinction.
+
+1. **Preparation.** Count an opening once the group makes its first in-fiction choice and the GM describes the consequence. A choice resolved without a roll qualifies. Reading aloud, assigning roles or setting up alone does not. An ambiguous report stays unknown. Keep early starts distinct from finished sessions. See the [revised setup comparison](TEST-1-PLAN.md).
+2. **Return.** Allocate the closing prompt separately within each preparation version at completion. Reusing the same alternating order could put all standard tables in one closing condition. Compare within version first. If one version has no comparison or directions disagree, withhold a pooled recommendation. Resuming an unfinished opening on a later date does not count as a second scenario.
+3. **Invitation.** An accepted date still measures scheduling alone. A stable number of campaigns can mask complete turnover. Keep the return criterion tied to the original table.
+
+
 ## December 19 · Review C amendments
 
 These refinements apply to the same three tests below. [S-22–25](SOURCES.md) support the distinctions. No tests have run.

@@ -14,31 +14,26 @@ This is the same event the playtest queue already calls for as PT-065, "Independ
 
 Aevor is a campaign game (`design/campaign-first-play.md`), so the evening is presented to GMs as the opening session of a campaign, never as a one-off. The plan records whether each table wants to continue, which is the entry point to Test 2.
 
-## 2. The two arms
+## 2. The two arms · revised December 20, 2026
 
-| | Current kit | Print-light kit |
+Planning only. [W1.2c source check and limits](SOURCES.md#december-20-2026) supersede the W1 quantities. The candidate remains unlocked. Recheck both PDFs and all dependent drafts before use. Earlier approval assumptions in test-1/ do not clear current gates.
+
+| Setup | Standard | World-list comparison |
 |---|---|---|
-| Packet | W1 as it stands once gates 1 and 2 below are met | Same rules, same scenario, same six roles |
-| Front page | The "run this tonight" sheet | The same sheet, with its own print list |
-| Cards | 60 cards on ten sheets, cut by hand | The Warehouse lead's chosen way to play the first evening without cutting 60 cards |
-| Everything else | Identical | Identical |
+| Single-sided Letter PDF | 23 pages | 25 pages |
+| Opaque sheets | 10 | 6 |
+| Cut pieces | 60 cards and one slip | 36 cards and one slip |
+| World handling | Shuffle 24 cards | Choose and print two of six lists, cover future entries and copy the current result |
+| One chosen role each, n players | 2n + 16 | 2n + 14 |
+| All six roles, n players | n + 22 | n + 20 |
 
-Both arms get the run sheet. The test then isolates the card handling, which is the open design question, and no GM is sent a packet known to be harder to start than it needs to be.
+Both arms print page 2 once per player and share page 3. Exclude blank scratch and cover sheets. Hold the choice of roles in advance versus at the table constant. Compare complete packets. The list changes available orders, concealment and table work as well as cutting.
 
-Printed sheets for the current kit, from the packet's own instructions (n players):
-
-| Players | Guide's instruction (page 1 each, share page 2): 2n + 15 | README's instruction (pages 1–2 each): 3n + 14 |
-|---|---|---|
-| 3 | 21 | 23 |
-| 4 | 23 | 26 |
-| 5 | 25 | 29 |
-| 6 | 27 | 32 |
-
-Each count includes four GM pages, one role sheet per player and ten card sheets. The two instructions disagree and one must be chosen before the packet is locked. Counts for the print-light kit depend on the mechanism and are to be filled in by the Warehouse lead.
+**Physical check before any external use.** For four players with all roles available, expect 26 and 24 printed sheets. Check a phone print preview with a dummy numbered document of each length. Printing all pages once gives too few copies of page 2 in both. Adding three copies fixes standard but takes the comparison to 28 sheets if all six lists were printed. That reverses the intended saving. Check whether a GM can select the two lists and separate opaque stock without exposing sealed pages. Never upload a private packet to a print service.
 
 ## 3. Gates before anyone is contacted
 
-| # | Gate | Owner | State on 2026-12-19 |
+| # | Gate | Owner | Historical state on 2026-12-19 |
 |---|---|---|---|
 | 1 | Rule ambiguities A1, B1 and C1 from the blind review are settled in the text | Warehouse lead | Open |
 | 2 | Packet version locked, with a version mark on every page (PT-061) | Warehouse lead | Open |
@@ -107,6 +102,8 @@ Filled in by the GM. One page.
 Items 4 and 7 are self-estimates and are reported as such.
 
 ## 8. Reading the result
+
+Apply the [current test definitions](TESTS.md) first. The original decision rule below is subordinate to missing-outcome bounds, readiness denominators and the requirement for at least as many starts in the comparison before accepting a time saving.
 
 Primary count, per arm: GMs whose table played the opening scene within 21 days, out of all GMs sent that packet, including those who never reply.
 

@@ -1,5 +1,12 @@
 # Adoption-to-table · Decision memo
 
+## December 20 · Can the GM print the right pages?
+
+Keep the one-evening ask. The website already clarifies die sharing. On the GM path give one provisional example of the work a friend would take on. With four players and all six roles available, the standard trial requires 26 printed sheets including ten opaque sheets for 60 cards. A phone can carry the invitation. Running the trial still requires paper.
+
+Warehouse should check selective printing before calling the comparison lighter. Printing every list can turn a two-sheet saving into two extra sheets, though it still saves cutting 24 cards. [Setup comparison](TEST-1-PLAN.md) and [sources](SOURCES.md). Judge repeat play by original players returning to a new session. Aggregate campaign share can remain stable while every group changes.
+
+
 ## December 19 · Scheduling and return
 
 Keep the single-evening ask. A date helps a group coordinate, but the evidence for planning prompts varies across settings. Even a cancelled date can lead to a played session. Judge the proposed closing prompt by who actually returns within 28 days. [Evidence and limits, S-22–25](SOURCES.md).

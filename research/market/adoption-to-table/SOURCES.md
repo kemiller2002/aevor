@@ -1,5 +1,13 @@
 # Adoption-to-table · Sources
 
+## December 20, 2026
+
+| ID | Evidence reviewed December 20 | What it supports | Limits |
+|---|---|---|---|
+| S-26 | Roll20, [Q2 2021 Orr Report](https://blog.roll20.net/posts/the-orr-report-q2-2021/), September 23, 2021. Public publisher report, web article only. | Blades in the Dark held around 0.4% of campaigns on this platform. This is evidence of a smaller game's presence outside a convention channel. | The unit is campaigns in the platform, not repeat groups. Replacement groups could yield the same share. Nearly one in five campaigns lacked a system classification. No acquisition route, offline sample, kit denominator or linked second-session outcome. |
+| S-27 | W1.2c [standard](https://github.com/kemiller2002/aevor/blob/1c84eea9725d846286b4e7730a0b2c65eaef7862/design/playtest/candidate/guide.txt), [comparison](https://github.com/kemiller2002/aevor/blob/1c84eea9725d846286b4e7730a0b2c65eaef7862/design/playtest/candidate/guide-nocut.txt) and [website](https://github.com/kemiller2002/aevor/blob/e9ddc2d91fc471d0fc44a49ff578ffed20131578/website/start.fsx). Internal source inspection. | The facilitator sharing clarification is already implemented. S-21 quantities hold. With all roles and duplicate references, printing all six lists adds four unnecessary pages. [Arithmetic and proposed check](TEST-1-PLAN.md). | No physical or phone printing observed. The comparison still reduces opaque sheets and cutting even if the total print count rises. Neither variant supports phone-only table setup. |
+
+
 ## December 19, 2026 · Scheduling and return
 
 Accessed December 19. Abstracts and public summaries only. No survey records accessed. These studies cannot supply an Aevor conversion rate.

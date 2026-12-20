@@ -1,5 +1,12 @@
 # Adoption-to-table research · Status
 
+## December 20, 2026 · Priority 1 review D
+
+Resumed a4e8b028dc582c5443e0161525e41994d74c21fe. Rechecked main b3e4a4b7417215c753fcfe6adfec739036b3a57a queue, brief and motivation review, open PR #3 1c59f673477c242769dc5d438aa642e73da0116d audience, routes, sources, memo and validation plan. Its third-session proposal remains separate from our return question. [S-26–27](SOURCES.md) record the website and Warehouse snapshots.
+
+[Planning handoff](TEST-1-PLAN.md) now reflects W1.2c. The [three designs](TESTS.md) distinguish a start, a resumed session and a return. Website handoff in [decision](DECISION.md). No field work. Before use reconcile the historical participant drafts and approval assumptions to a locked version, physical evidence, privacy review and fresh authorization. Session two is unwritten. Priorities 2–8 await review in order.
+
+
 ## December 19, 2026 · Priority 1 review C
 
 Ready for owner review. Resumed at 8b0cb2c33baa4ff6eb3d98e7b75a3fe50a60079d. [Decision](DECISION.md), [ledger S-22–25](SOURCES.md) and [three tests](TESTS.md) supersede earlier scheduling and equipment guidance. No participant work or product changes. Priorities 2–8 remain in queue order pending review.
