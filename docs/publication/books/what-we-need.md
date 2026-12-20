@@ -185,6 +185,7 @@ Ordered by how much writing waits on each. Recommendations marked "changed" move
 | D-17 | Where the opening case sits in the GM's Book | Last Part, with a four-page "tonight" insert in chapter 2 and routes on the contents page and back cover. The alternative is directly after chapter 3 | G2, G19 |
 | D-18 | A word to replace "section" as a rules term | It collides with sections of a book. Choose before the glossary is written | P4, P23, G9, glossary |
 | D-24 | Keep the roll as the candidate has it: free roll on a raw 15 or higher, paid roll adding at least 10, at most two paid rolls per action | Decided by the owner on 2026-12-20: keep it. The owner judged the odds acceptable and the resemblance to Torg not a concern, since rerolling is not protected and the systems differ. Worked odds at the time: a specialist meets 18 on 40% of bare rolls, 95% with one Resolve, 100% with two. Still to be confirmed by play | P3, P14, G4 |
+| D-25 | Targets above 25 | Tentative, set by the owner on 2026-12-20 and open to adjustment: five steps, 12 pressure, 18 demanding, 25 exceptional, 32 beyond the experts, 40 should not be possible. Worked odds for a specialist spending two Resolve: 25 is certain, about 90% at 32, 68% at 40. The candidate packet still prints three targets and has not been changed. Names are placeholders | P3, G4, G6 |
 
 ## A workable order
 
