@@ -1,13 +1,14 @@
 # Image plan for the two books
 
-2026-12-19. Where pictures go in the Player's Book and the Game Master's Book, which existing artwork fits each place, and what has to be made. A planning document. It approves no artwork and commissions none.
+2026-12-19, revised 2026-12-20. Where pictures go in the Player's Book and the Game Master's Book, which existing artwork fits each place, and what has to be made. A planning document. It commissions no artwork.
 
 ## Read this first
 
-- **Nothing here is cleared for a book.** Fifty-five image records are marked `publication_approved` in the [asset manifest](/docs/art/asset-manifest.json). That approval was given for the website. A commercial book is a separate decision (D-10 in [what-we-need.md](what-we-need.md)).
-- **Most approved images carry an open correction.** The manifest marks them "not eligible until owner review", and corrections are queued for the six portraits, the hotel floor and both card images (tasks FU-0014 to FU-0023 in the [production queue](/docs/art/production-queue.json)).
+- **The approved pictures in the repository are placed in the outlines.** On 2026-12-20 the owner confirmed that the pictures in the repository marked `publication_approved` in the [asset manifest](/docs/art/asset-manifest.json) are approved for use here. Each now sits under its chapter heading in the two outlines, and all of them are shown in the gallery at the end of this file.
+- **The art records have not caught up.** The manifest still marks most of these "not eligible until owner review", and corrections are queued for the six portraits, the hotel floor and both card images (FU-0014 to FU-0023 in the [production queue](/docs/art/production-queue.json)). Those records belong to the art lane and are not changed here; they should be brought into line with the owner's statement. Licence and trademark questions for a sold book (D-11) are separate from approval of the pictures.
+- **Six approved records have no file in the repository** (street by day, river, warehouse, three of the laboratory), so they cannot be shown.
 - **Size.** The largest image on file is 1,672 pixels wide. At 300 dots per inch that prints 5.6 inches wide: enough for a column or a half page in a letter-size book, not for a full page, a spread or a cover. On screen any of them can run full width.
-- **The thumbnails below are the approved website versions only.** Candidates are linked, not shown.
+- **Only approved pictures are shown.** Candidates are linked, not shown.
 - **Three approved images show other realities.** They are among the best on file and they cannot go in the Player's Book while it keeps the secret (D-07). They are placed in the GM's Book, with one possible exception under D-20.
 - **House rule from the art policy:** original work only, no stock or external imagery, provenance recorded ([production-workflow.md](/docs/art/production-workflow.md)).
 
@@ -131,8 +132,40 @@ Added to [what-we-need.md](what-we-need.md) as section A.
 | A-07 | Covers | One candidate | After trim size |
 | A-08 | Card faces | Two of sixty have art; six have typographic prototypes | Decide whether every card is illustrated. Type-only cards with a few illustrated ones is a sound answer |
 | A-09 | The uncanny: twelve pictures | Candidates for five families | After the twelve entries are chosen |
-| A-10 | Clearance for a commercial book | Website approval only | This is D-10 |
+| A-10 | Bring the art records into line with the owner's approval of 2026-12-20 | Manifest still says "not eligible until owner review" on most approved pictures | Art lane updates the approval register and manifest |
 
 ## If only ten pictures could be made
 
 In order: the city map; the Warehouse area plan; the table card; two pictures of people playing; the six portrait corrections counted as one job; the opening clipping as a facsimile; the action diagram for chapter 3; the evidence map; one full-figure sheet of the six; the cover. That set serves the starter as well as the books.
+
+## Every approved picture in the repository
+
+Twenty-six pictures. Identifiers follow each group.
+
+**The six** (INC-0145, INC-0147, INC-0131, INC-0141, INC-0124, INC-0136)
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0145-WB01.webp" width="150" alt="Eleanor Voss: a woman with copper curls in a burgundy cloche"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0147-WB01.webp" width="150" alt="Jack Mercer: a young man in a brown fedora"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0131-WB01.webp" width="150" alt="Isaiah Brooks: a pianist in round spectacles and a green suit"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0141-WB01.webp" width="150" alt="Isabel Reyes: a young woman with dark curls and gold hoop earrings"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0124-WB01.webp" width="150" alt="Dr. Lillian Chen: a physician in round gold spectacles"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0136-WB01.webp" width="150" alt="Professor Edmund Hale: an older bearded scholar in tweed">
+
+**Alternate sheets** (INC-0127, INC-0148, INC-0149)
+
+<img src="../../../artwork/originals/AEV-ART-INC-0127.webp" width="240" alt="Jack Mercer character sheet with text panels"> <img src="../../../artwork/originals/AEV-ART-INC-0148.webp" width="240" alt="Isaiah Brooks collage character sheet"> <img src="../../../artwork/originals/AEV-ART-INC-0149.webp" width="240" alt="Dr. Lillian Chen character sheet with text panels">
+
+**Rory Fenwick** (INC-0125, INC-0128, INC-0129)
+
+<img src="../../../artwork/originals/AEV-ART-INC-0125.webp" width="240" alt="Rory Fenwick reference sheet"> <img src="../../../artwork/originals/AEV-ART-INC-0128.webp" width="240" alt="Rory Fenwick, a showman in a mustard waistcoat, shown three times: portrait, full length, and exposing a wire under a table"> <img src="../../../artwork/originals/AEV-ART-INC-0129.webp" width="240" alt="Rory Fenwick reference sheet, variant">
+
+**The group** (INC-0123, INC-0133, INC-0140, INC-0138, INC-0142)
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0123-WB01.webp" width="360" alt="Seven people gathered behind a library table strewn with maps, at night"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0133-WB01.webp" width="360" alt="Seven people walking abreast along a wet night street under an elevated railway"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0140-WB01.webp" width="360" alt="Seven people standing on a city street under elevated tracks at dusk"> <img src="../../../artwork/originals/AEV-ART-INC-0138.webp" width="360" alt="Seven people around a map-covered table in a workroom, all looking upward"> <img src="../../../artwork/originals/AEV-ART-INC-0142.webp" width="360" alt="Seven people posed around a library table at night">
+
+**The city** (INC-0049)
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0049-WB01.webp" width="360" alt="Two people on a river wharf at sunset watching a tug push a freight barge">
+
+**The strange, safe for players** (INC-0144, INC-0146, INC-0130, INC-0132, INC-0137, INC-0143)
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0144-WB01.webp" width="300" alt="A woman measuring a polished hotel floor whose reflection shows an upside-down city under a full moon"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0146-WB01.webp" width="300" alt="A lit crystal on a brass stand casting the shadow of a standing man on a cloth screen"> <img src="../../../artwork/originals/AEV-ART-INC-0130.webp" width="300" alt="A quartz crystal on a brass stand casting the shadow of a standing figure on a white screen"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0132-WB01.webp" width="300" alt="Three people fitting the last fragment into a segmented bronze disc on a workroom table"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0137-WB01.webp" width="300" alt="A physician shines a torch at a seated man's raised hand; its shadow on the wall has six fingers"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0143-WB01.webp" width="300" alt="A man in round spectacles holds up his hand; its shadow on the wall has six fingers">
+
+**Other realities, GM's Book only** (INC-0018, INC-0109)
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0018-WB01.webp" width="360" alt="A party on a lake shore watching an impossible landscape with a giant planet and a colossal stone arch"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0109-WB01.webp" width="360" alt="Six travellers climbing a natural rock bridge among floating islands and waterfalls">

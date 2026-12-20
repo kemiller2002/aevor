@@ -51,6 +51,10 @@ About 30 pages.
 
 ### 1. Your job
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0018-WB01.webp" width="520" alt="A party on a lake shore watching an impossible landscape with a giant planet and a colossal stone arch">
+
+*Picture: two realities in one view, for 1.3 (INC-0018). Sealed: this book only.*
+
 **Question:** What is expected of me, and what am I keeping from them?
 **Opens with:** "People built this." ([world page](/website/pages/world/content.html))
 
@@ -83,6 +87,10 @@ About 30 pages.
 | 2.9 What usually goes wrong the first time | | candidate [blind-review.md](https://github.com/kemiller2002/aevor/blob/playtest/g1-warehouse-8e32c87/design/playtest/candidate/handoff/blind-review.md) | REWRITE. The source is synthetic walkthroughs, not people; rewrite from real tables or cut |
 
 ### 3. The same evening, from your chair
+
+<img src="../../../artwork/originals/AEV-ART-INC-0138.webp" width="520" alt="Seven people around a map-covered table in a workroom, all looking upward">
+
+*Picture: the table again, from the other side (INC-0138).*
 
 **Question:** What does running it look like?
 
@@ -195,6 +203,10 @@ About 26 pages. **Opens with a document:** an insurer's loss report with one box
 
 ## Part Four. What is true
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0109-WB01.webp" width="520" alt="Six travellers climbing a natural rock bridge among floating islands and waterfalls">
+
+*Picture: the Part opener (INC-0109). Sealed: this book only.*
+
 About 36 pages. How much of it may be printed at all is D-21: the repository's own four knowledge layers keep the fourth (author-facing rules and deliberately unresolved mysteries) from GMs, and chapters 12 and 13 draw on it. Sealed from players. **Opens with a document:** two accounts of the same morning, one by a person and one not. Then a page saying this Part is for the GM.
 
 ### 10. How to hold a secret
@@ -208,6 +220,10 @@ About 36 pages. How much of it may be printed at all is D-21: the repository's o
 | 10.3 What even you are not told | Life, death, and whether the returned are the same. | [nature-of-life.md](/design/cosmology/nature-of-life.md), [mystery-and-origins-of-life.md](/design/cosmology/mystery-and-origins-of-life.md) | REWRITE |
 
 ### 11. How magic actually works
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0146-WB01.webp" width="360" alt="A lit crystal on a brass stand casting the shadow of a standing man on a cloth screen">
+
+*Picture: the same experiment the players see, here with its explanation (INC-0146).*
 
 **Opens with a document:** the sealed half of the Ashmere fragment: which instructions matter and which the author only believed did.
 
@@ -271,6 +287,10 @@ A one-spread roster first, alphabetical, of every adversary in chapters 15 and 1
 | Eight people and institutions, four animals | [adversary-example-library.md](/design/playtest/requirements/adversary-example-library.md) (35 provisional profiles: 8 ordinary people and institutions, 7 animals and enhanced creatures, 20 uncanny; none validated), [humanity.md](/design/cosmology/humanity.md), [remaining-creature-families.md](/design/cosmology/remaining-creature-families.md) | REWRITE; RULES-OPEN (R-26) |
 
 ### 16. The uncanny
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0137-WB01.webp" width="360" alt="A physician shines a torch at a seated man's raised hand; its shadow on the wall has six fingers">
+
+*Picture: a changed person, examined kindly (INC-0137).*
 
 A table first: "What the players would see first", pointing to entries. Then twelve entries on spreads, by family: what people say, what practitioners know, what is true, the profile, how it has been beaten. At least one entry in each family is not a threat.
 
@@ -383,7 +403,7 @@ Cut from Draft 1 for size and focus. Nothing is thrown away; each has sources.
 
 ## Illustration, by Part
 
-The full plan is in [image-plan.md](image-plan.md). This book needs plans, forms and diagrams more than paintings, and almost none exist (A-06).
+The approved pictures in the repository are placed under their chapter headings above; the owner confirmed on 2026-12-20 that they are approved for this use. The full plan is in [image-plan.md](image-plan.md). This book needs plans, forms and diagrams more than paintings, and almost none exist (A-06).
 
 | Part | What is pictured | On file now | Must be made |
 |---|---|---|---|

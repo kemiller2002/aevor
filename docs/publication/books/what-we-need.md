@@ -152,7 +152,7 @@ Added 2026-12-19 with [image-plan.md](image-plan.md), which places each one.
 | A-07 | Covers | One candidate | After trim size |
 | A-08 | Card faces | Two of sixty have art; six have typographic prototypes | Decide whether every card is illustrated. Type-only cards with a few illustrated ones is a sound answer |
 | A-09 | The uncanny: twelve pictures | Candidates for five families | After the twelve entries are chosen |
-| A-10 | Clearance for a commercial book | Website approval only | This is D-10 |
+| A-10 | Bring the art records into line with the owner's approval of 2026-12-20 | Manifest still says "not eligible until owner review" on most approved pictures | Art lane updates the approval register and manifest |
 
 ## D. Decisions for the owner
 
@@ -178,7 +178,7 @@ Ordered by how much writing waits on each. Recommendations marked "changed" move
 | D-04 | Real and invented names on one page | Already decided by the owner: real names may appear in historical prose where accurate; plot-bearing businesses and lodges are invented ([equipment-and-possessions.md](/design/equipment-and-possessions.md) section 9). Draft 1 listed this as open and proposed a narrower rule; withdrawn. What remains is a layout convention for a page that carries both | P back matter, G8 |
 | D-08 | How much the player magic chapter says about earlier peoples wearing out properties on purpose | Keep the general fact; move every specific to the GM's Book | P21 |
 | D-09 | Card size: 2.5 by 4.25 inches or poker | Test both on paper before layout | P14 |
-| D-10 | Art path for a commercial book | Decide separately from website approvals; no art is cleared for commercial release | every chapter |
+| D-10 | Art path for a commercial book | Owner confirmed 2026-12-20 that the approved pictures in the repository may be used in the books; they are placed in the outlines. Still open: print size (A-04) and the art records (A-10) | every chapter |
 | D-11 | Licence, publishing entity and trademark search | Needs a lawyer | publication |
 | D-13 | May a player character be a changed person (sensitive, bound, returned)? | An approved direction already says a physician "may be Sensitive". So: Sensitive is allowed by direction and needs a rule; bound and returned are not in the first book | G16, P8 |
 | D-17 | Where the opening case sits in the GM's Book | Last Part, with a four-page "tonight" insert in chapter 2 and routes on the contents page and back cover. The alternative is directly after chapter 3 | G2, G19 |
