@@ -235,6 +235,25 @@ const checkPlay = (browser, origin) => () =>
     await page.keyboard.press("Space");
     checks.push(result("v2p-gm-close", "start/run/", "no script / Space",
       !(await estimate.isVisible()) && await summary.evaluate(el => document.activeElement === el)));
+    const organize = page.locator('main section[aria-labelledby=invitation] a[href$="start/play/#group-title"]');
+    const timing = await page.locator("main section[aria-labelledby=invitation]").innerText();
+    await organize.evaluate(link => link.scrollIntoView({ block: "center", behavior: "instant" }));
+    const organized = await clickAndArrive(page, organize, url("start/play/") + "#group-title");
+    // Let WebKit finish fragment scrolling before saving and restoring the viewport.
+    const atOffer = async () => {
+      await page.waitForLoadState("networkidle");
+      const box = await page.locator("#group-title").boundingBox();
+      return box !== null && box.y >= 0 && box.y < page.viewportSize().height;
+    };
+    const landed = await atOffer();
+    await page.reload({ waitUntil: "load" });
+    checks.push(result("v2p-gm-to-organizer", "start/run/", "no script / reload",
+      organized && landed && await atOffer() &&
+      await offer.isVisible() && timing.includes("leave the date open") &&
+      timing.includes("Once the kit is available"), page.url()));
+    await page.goBack({ waitUntil: "load" });
+    checks.push(result("v2p-organizer-return", "start/run/", "no script / Back",
+      page.url() === url("start/run/") && await organize.isVisible(), page.url()));
     const invitation = await page.evaluate(() => { const el = document.querySelector("main .aevor-invitation"); const s = getComputedStyle(el); return { lines: [...el.querySelectorAll("p")].map((p) => p.textContent.trim()), select: s.userSelect || s.webkitUserSelect, links: el.querySelectorAll("a").length }; });
     const playerLink = page.locator("main a").filter({ hasText: "for players" });
     await playerLink.evaluate(link => link.scrollIntoView({ block: "center", behavior: "instant" }));
