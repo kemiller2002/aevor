@@ -171,13 +171,13 @@ const checkHero = (browser, origin, width) => () =>
 const checkChoices = (browser, origin, route, width) => () =>
   withPage(browser, noScript(width), async (page) => {
     await page.goto(pageUrl(origin, route), { waitUntil: "load" });
-    const expected = await page.evaluate(() => [...document.querySelectorAll("main a[href]")].map((a) => a.href));
+    const expected = await page.evaluate(() => [...document.querySelectorAll("main a[href], main details > summary")].map(el => el.href ?? "summary:" + el.parentElement.id));
     await page.locator("#main-content").focus();
     const seen = [];
     for (let i = 0; i < expected.length; i++) {
       await page.keyboard.press("Tab");
       seen.push(await page.evaluate(() => { const el = document.activeElement; const s = getComputedStyle(el); const r = el.getBoundingClientRect();
-        return { href: el.href ?? null, choice: !!el.closest(".aevor-choices, .aevor-paths, .forma-actions"), ring: (s.outlineStyle !== "none" && parseFloat(s.outlineWidth) >= 2) || s.boxShadow !== "none", w: r.width, h: r.height, left: r.left, right: r.right }; }));
+        return { href: el.href ?? (el.matches("details > summary") ? "summary:" + el.parentElement.id : null), choice: !!el.closest(".aevor-choices, .aevor-paths, .forma-actions"), ring: (s.outlineStyle !== "none" && parseFloat(s.outlineWidth) >= 2) || s.boxShadow !== "none", w: r.width, h: r.height, left: r.left, right: r.right }; }));
     }
     const primary = seen.filter((s) => s.choice);
     const firstChoice = seen.findIndex((s) => s.choice);
@@ -220,8 +220,24 @@ const checkPlay = (browser, origin) => () =>
     }
     const asksOn = async (route) => { await page.goto(url(route), { waitUntil: "load" }); const text = await mainText(page); return matrix.asks.filter((a) => !text.includes(a)); };
     const runMissing = await asksOn("start/run/");
+    const prep = page.locator("main #preparation");
+    const summary = prep.locator("summary");
+    const estimate = prep.locator(".forma-prose");
+    const hidden = !(await estimate.isVisible());
+    await summary.scrollIntoViewIfNeeded();
+    await summary.focus();
+    await page.keyboard.press("Enter");
+    const details = await estimate.innerText();
+    const accurate = ["four players and a GM", "24 single-sided US Letter sheets", "26 sheets",
+      "ten sheets of opaque paper for 60 cards", "cover play only"].every(term => details.includes(term));
+    checks.push(result("v2p-gm-preparation", "start/run/", "no script / Enter",
+      hidden && await estimate.isVisible() && accurate && (await summary.boundingBox()).height >= 44, details));
+    await page.keyboard.press("Space");
+    checks.push(result("v2p-gm-close", "start/run/", "no script / Space",
+      !(await estimate.isVisible()) && await summary.evaluate(el => document.activeElement === el)));
     const invitation = await page.evaluate(() => { const el = document.querySelector("main .aevor-invitation"); const s = getComputedStyle(el); return { lines: [...el.querySelectorAll("p")].map((p) => p.textContent.trim()), select: s.userSelect || s.webkitUserSelect, links: el.querySelectorAll("a").length }; });
     const playerLink = page.locator("main a").filter({ hasText: "for players" });
+    await playerLink.evaluate(link => link.scrollIntoView({ block: "center", behavior: "instant" }));
     const relative = await playerLink.getAttribute("href");
     const arrived = await clickAndArrive(page, playerLink, url(matrix.invitationPlayerRoute));
     const warehouseMissing = await asksOn("adventures/the-warehouse-that-remembered/");
