@@ -1,5 +1,20 @@
 # Adoption-to-table · Decision memo
 
+## December 20 · Decision for review
+
+**Ask for interest now. Leave dates until the kit exists.** The GM page already shows the printing cost. It suggests two evenings and then says to wait. Change the surrounding guidance while keeping the invitation itself stable. A player could say “When the kit is ready, I can find a night if someone else wants to run it.” Keep that offer optional. A GM who already has a regular slot can simply propose it.
+
+| Step | What could stop the group | Decision |
+|---|---|---|
+| Share a choice | The setting catches attention but nobody can describe what they would do | Let the player retell an Isabel decision. Keep the witnessed consequence with it. Memorable play can also be mechanical, so retain the playable example. |
+| Assess effort and switch | A friend likes the idea but has no printer, no prep time or an ongoing campaign | Keep the phone invitation and four-player print example. Offer one evening alongside the regular game. A separate organizer cannot remove the GM’s preparation burden. |
+| Agree and start | Several suggestions, no facilitator or too few available players | Once playable, distinguish interest, a proposed slot, an agreed group date and a resolved first choice. Preserve a valid path for declining. |
+| Return | A later gathering may only finish the opener | Look for original players starting a new session. A regular slot can explain return without a special prompt. |
+
+**Warehouse.** Before choosing a variant, compare the complete setup from a phone to a physical table, including selecting pages, cutting and hiding draws. Count failed attempts too. Keeping a scheduled group waiting could erase any saving in cutting time. Leave story length open until there is a playable follow-up.
+
+[Evidence S-28–29](SOURCES.md) supports the feasibility of divided responsibilities in an existing campaign. It leaves adoption of an unfamiliar system unresolved. [Three proposed tests](TESTS.md) remain in order. No study or release is authorized. Earlier analysis below records previous versions.
+
 ## December 20 · Can the GM print the right pages?
 
 Keep the one-evening ask. The website already clarifies die sharing. On the GM path give one provisional example of the work a friend would take on. With four players and all six roles available, the standard trial requires 26 printed sheets including ten opaque sheets for 60 cards. A phone can carry the invitation. Running the trial still requires paper.

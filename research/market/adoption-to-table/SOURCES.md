@@ -1,5 +1,12 @@
 # Adoption-to-table · Sources
 
+## December 20, 2026 · Who organizes the evening?
+
+| ID | Source and access | Observation | Limits |
+|---|---|---|---|
+| S-28 | Justin Alexander, [Organizing Your Open Table](https://thealexandrian.net/wordpress/38669/roleplaying-games/open-table-manifesto-part-3-organizing-your-open-table), August 22, 2016. Public article opened December 20, 2026. | The GM reports running games requested by players with specific in-world goals or social occasions. He asks them to propose possible dates. He also describes a GM offering a fixed time. | Practitioner testimony from an established pool. A willing GM and a campaign already existed. No evidence about which players normally GM, how often requests failed, recommendation of a new system, or comparative retention. S-10 remains unresolved. |
+| S-29 | December 20 source inspection of [GM page](https://github.com/kemiller2002/aevor/blob/33287fafde591fd0e66a1ce38662e5b7947b6bab/website/pages/start/run/content.html), [shared invitation](https://github.com/kemiller2002/aevor/blob/33287fafde591fd0e66a1ce38662e5b7947b6bab/website/start.fsx), [W1.2d setup](https://github.com/kemiller2002/aevor/blob/6ed626551e72df80bb1fb085ee0ae9255513f895/design/playtest/candidate/README.md) and [comparison](https://github.com/kemiller2002/aevor/blob/6ed626551e72df80bb1fb085ee0ae9255513f895/design/playtest/candidate/guide-nocut.txt). | The GM page now covers both four-player print totals in S-27. It suggests evenings before a kit is available. The invitation has no such instruction. W1.2d retains the comparison totals. | The print example matches source instructions. No physical test, user observation or inference that visitors actually arranged games. |
+
 ## December 20, 2026
 
 | ID | Evidence reviewed December 20 | What it supports | Limits |

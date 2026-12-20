@@ -1,5 +1,11 @@
 # Adoption-to-table research · Status
 
+## December 20, 2026 · Priority 1 review E
+
+Resumed c8836192e090617401e8cd9b7167e54c20b5b389. Rechecked the December 18 queue, website brief and motivation review at main b3e4a4b7417215c753fcfe6adfec739036b3a57a. Open draft PR #3 remains at 1c59f673477c242769dc5d438aa642e73da0116d. Revisited the audience, routes, sources, decision memo and 90-day plan. Its GM commitment and completed opener use different units from a group's accepted date and first choice.
+
+[Decision](DECISION.md), [S-28–29](SOURCES.md) and [Test 3](TESTS.md) cover the new evidence, verified GM print guidance, W1.2d comparison and recurring-slot confounder. Review the timing of the website prompt and retain the physical setup check. No participant work. Tests remain unrun, session two unwritten and priorities 2–8 in order awaiting review.
+
 ## December 20, 2026 · Priority 1 review D
 
 Resumed a4e8b028dc582c5443e0161525e41994d74c21fe. Rechecked main b3e4a4b7417215c753fcfe6adfec739036b3a57a queue, brief and motivation review, open PR #3 1c59f673477c242769dc5d438aa642e73da0116d audience, routes, sources, memo and validation plan. Its third-session proposal remains separate from our return question. [S-26–27](SOURCES.md) record the website and Warehouse snapshots.

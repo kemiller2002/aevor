@@ -1,5 +1,13 @@
 # Adoption-to-table · Proposed tests
 
+## December 20 · Scheduling check for Test 3
+
+Keep the two existing invitation versions differentiated only by the GM effort link. Use identical surrounding guidance in both. The kit and an approved shareable address must exist before this comparison. [S-28–29](SOURCES.md) motivate the following distinctions.
+
+- A proposed day, an offer to organize or a GM’s unaccepted open call is insufficient. Count a group once when a willing GM and at least three players agree on a particular date to play Aevor within the 14-day decision window. The game may be later. Keep all exposed groups in the denominator subject to withdrawal rules. Apply the same missing-outcome bounds as Test 1.
+- A recurring slot qualifies only when that group newly agrees to use it for Aevor. Exclude groups already booked for Aevor before assignment. Compare groups with and without an existing regular slot separately before attributing an apparent advantage to the link. If the advantage vanishes within comparable groups or there is no overlap, retain the simpler invitation pending stronger evidence.
+- A player coordinating for another GM and an inviter volunteering to run are different routes. Either may yield a date. Do not infer who organized from who normally runs. No names, chats, screenshots or actual calendar dates are needed.
+
 ## December 20 · Define play before interpreting starts
 
 Apply these clarifications to the existing three designs, pending review. [S-26 and S-27](SOURCES.md) explain the distinction.
