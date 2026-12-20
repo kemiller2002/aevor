@@ -427,8 +427,8 @@ Twelve pages, rebuilt from the existing chapter with examples first. Each idea g
 | 21.2 Knowledge, components, a place | What every procedure needs. | same | REWRITE |
 | 21.3 Routine, uncertain, blocked | The three answers. The uncertain route in numbers. | same | REWRITE; RULES-OPEN (R-18) |
 | 21.4 Four kinds of knowing | | same | REWRITE |
-| 21.5 Components and substitutes | With the sidebar: why squid ink does not work any more. | same; [component-saturation.md](/design/cosmology/component-saturation.md) | REWRITE. DECIDE how much to tell players (D-08). The sidebar states shared resistance as fact, which the GM's Book treats as sealed, and the source says the ink's original function is not established: tell it as a practitioner's complaint or move it |
-| 21.6 Reality pushes back; attention | | same | REWRITE |
+| 21.5 Components and substitutes | What a component does and what can stand in for one. A practitioner may complain that something which worked for her teacher no longer works for her; the book does not say why. | same | REWRITE. Decided 2026-12-20 (D-08): players are not told about resistance; it is part of the mystery. The squid ink sidebar and any explanation move to the GM's Book, 11.5. The draft chapter explains resistance in its section 5 and must lose that passage (E-10) |
+| 21.6 Attention | Practising magic gets you noticed. Nothing here about reality pushing back with use (D-08). | same | REWRITE |
 | 21.7 Magic in a hurry | What fits in one action; what interruption does. | [magic-player-chapter-0.1.md](/design/magic/magic-player-chapter-0.1.md) section 8; [magic-chapter-gm-companion-0.1.md](/design/magic/magic-chapter-gm-companion-0.1.md) ("Timing, conflict and interruption") | REWRITE; RULES-OPEN (R-19: direction exists, no numbers) |
 | 21.8 Working it out | Research and experiment. | same; [research-and-experimentation-prototype-0.1.md](/design/magic/research-and-experimentation-prototype-0.1.md) | REWRITE |
 | 21.9 Things worth seeing | Wonder. Strange things that are not a threat. | [tone-and-human-agency.md](/design/setting/tone-and-human-agency.md) | WRITE |
@@ -569,7 +569,7 @@ Codes are defined in [what-we-need.md](what-we-need.md). "Draft now" means prose
 | 18 Law and the dry years | 8 | partly | | H-06, H-07, H-10 | |
 | 19 Experts and archives | 6 | yes | | | |
 | 20 What people believe | 10 | partly | | M-01, H-12 | D-07 |
-| 21 Magic | 12 | yes | R-18, R-19 | | D-06, D-07, D-08 |
+| 21 Magic | 12 | yes | R-18, R-19 | E-10 | D-06, D-07 |
 | 22 Procedures and teachers | 8 | no | R-20 | spoiler check | D-06 |
 | 23 How your character grows | 6 | no | R-21, R-22, R-24 | | |
 | 24 Further than the city | 6 | no | R-35 | | D-20, D-07 |

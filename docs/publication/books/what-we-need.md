@@ -153,6 +153,7 @@ Added 2026-12-19 with [image-plan.md](image-plan.md), which places each one.
 | A-08 | Card faces | Two of sixty have art; six have typographic prototypes | Decide whether every card is illustrated. Type-only cards with a few illustrated ones is a sound answer |
 | A-09 | The uncanny: twelve pictures | Candidates for five families | After the twelve entries are chosen |
 | A-10 | Bring the art records into line with the owner's approval of 2026-12-20 | Manifest still says "not eligible until owner review" on most approved pictures | Art lane updates the approval register and manifest |
+| E-10 | The player magic chapter draft explains resistance (its section 5, and a line in the section on failed attempts), and the cosmology inventory marks several resistance notes as safe for players. The owner decided on 2026-12-20 that players are not told (D-08). The live website was checked and does not mention it | [magic-player-chapter-0.1.md](/design/magic/magic-player-chapter-0.1.md), [inv-magic.md](sources/inv-magic.md) |
 
 ## D. Decisions for the owner
 
@@ -176,7 +177,7 @@ Ordered by how much writing waits on each. Recommendations marked "changed" move
 | D-02 | Are the invented institutions canon? | Approve six after a name-collision pass (E-08) | G17 |
 | D-03 | Which in-world newspaper: the Semaphore, the Clarion or the Lantern? | Use an approved name for the book and keep the Semaphore only if a third paper is wanted | front matter, documents |
 | D-04 | Real and invented names on one page | Already decided by the owner: real names may appear in historical prose where accurate; plot-bearing businesses and lodges are invented ([equipment-and-possessions.md](/design/equipment-and-possessions.md) section 9). Draft 1 listed this as open and proposed a narrower rule; withdrawn. What remains is a layout convention for a page that carries both | P back matter, G8 |
-| D-08 | How much the player magic chapter says about earlier peoples wearing out properties on purpose | Keep the general fact; move every specific to the GM's Book | P21 |
+| D-08 | What players are told about resistance | Decided by the owner on 2026-12-20: nothing. Resistance is part of the mystery. Players may meet its effects (a working that used to succeed and no longer does) but no player-facing text names or explains it. All of it, including earlier peoples wearing out properties on purpose, is in the GM's Book, 11.5 | P21, G11 |
 | D-09 | Card size: 2.5 by 4.25 inches or poker | Test both on paper before layout | P14 |
 | D-10 | Art path for a commercial book | Owner confirmed 2026-12-20 that the approved pictures in the repository may be used in the books; they are placed in the outlines. Still open: print size (A-04) and the art records (A-10) | every chapter |
 | D-11 | Licence, publishing entity and trademark search | Needs a lawyer | publication |
