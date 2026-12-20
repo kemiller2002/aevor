@@ -3,7 +3,7 @@ from PIL import Image
 # Checks the rendered baseline Warehouse.pdf and, when present, the separately labeled
 # Warehouse-nocut.pdf comparison variant. Rendering checks only. Nothing here is a print or cut test.
 SECRET=('Tomas','overlap','courier','echo','ignit','shell company','drive belt','caretaker','untenable')
-VERSION='W1.2c TRIAL'
+VERSION='W1.2d TRIAL'
 def common(d,cards):
  for i,p in enumerate(d):
   t=p.get_text()
@@ -68,3 +68,9 @@ manifest=json.load(open('cards.json'))
 check_cells(d,13,manifest)
 if os.path.exists('Warehouse-nocut.pdf'):check_cells(v,19,manifest[24:])
 print('All printed card cells match manifest text inside 5 pt safety margins.')
+for doc in ([d,v] if os.path.exists('Warehouse-nocut.pdf') else [d]):
+ table=' '.join(doc[2].get_text().split())
+ for clause in ('Active defense is an interrupt','A paid 15+ reopens free rolls','Resume where paused','without another die, refund or reward'):
+  assert clause in table,clause
+ gm=' '.join(doc[5].get_text().split())
+ assert 'A33 cannot stop it' in gm and 'A12 transfers only remaining injury or scrapes' in gm

@@ -2,7 +2,7 @@
   "status": "W1.2b synthetic inputs. See effects-test.mjs for executable interpretations and the lead checkpoint for limits.",
   "sources": {
     "cards.json": "ad8ead535163da6c802cfc7399cef9e01558430fc9cef99c13cc046e56a70951",
-    "guide.txt": "50c7b56c380dea7138c2460ba5a7fda13c872b38aca9570f9af2c46b6c867760"
+    "guide.txt": "90d04256feefdd96b86302246d3825ccbd624643d9aea8148bdcccf5325b15e6"
   },
   "procedure": {
     "All": "Run each sign independently. Reset snapshot. Record starting facts, legal window, actual deltas, hidden and public facts, expected vs observed and source revision. Extra facts are synthetic test conditions only. Ambiguous effects require review, never infer a pass.",

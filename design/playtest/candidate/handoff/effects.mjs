@@ -106,7 +106,7 @@ function effect(id,s,h){
   case 'A15':return before&&f.compatibleStep&&{position:f.compatibleStep}
   case 'A16':return before&&f.rail&&s.disadvantage&&{disadvantage:false,advantage:true}
   case 'A17':return before&&ally&&f.audible&&{guardDistracted:true}
-  case 'A18':return threat&&f.clearStep&&{engaged:false}
+  case 'A18':return threat&&s.engaged&&f.clearStep&&{engaged:false}
   case 'A19':return before&&f.priorPossible&&{clerk:'acquaintance'}
   case 'A20':return before&&f.ordinaryAvailable&&!s.lost?.includes(f.ordinaryAvailable)&&!s.gear.includes(f.ordinaryAvailable)&&{gear:[...s.gear,f.ordinaryAvailable]}
   case 'A21':return before&&f.visitPossible&&{visitedDock:true}
@@ -129,7 +129,7 @@ function effect(id,s,h){
    const actor=s.intervener
    if(!threat||!s.hands[actor]||!free(actor)||!f.gateReachable||s.interrupting||s.interrupted.includes(actor))return
    return {acted:[...s.acted,actor],interrupted:[...s.interrupted,actor],
-    gateClosed:f.closureWorks,escaped:!f.closureWorks,pending:false}
+    gateClosed:f.closureWorks,escaped:false,pending:!f.closureWorks}
   }
  }
 }

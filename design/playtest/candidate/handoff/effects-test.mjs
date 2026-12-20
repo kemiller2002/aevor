@@ -87,7 +87,8 @@ function agencyTrial(i,id,yes){
    for(const patch of [{acted:['I']},{interrupting:true},{interrupted:['I']},{facts:{gateReachable:false}}])
     assert.deepEqual(attempt(patch),{...start,...patch})
    assert.deepEqual(attempt({acted:['H']}),{...expected,acted:['H','I']})
-   assert.equal(attempt({facts:{...start.facts,closureWorks:false}}).escaped,true)
+   const open=attempt({facts:{...start.facts,closureWorks:false}})
+   assert.deepEqual([open.escaped,open.pending,open.gateClosed],[false,true,false])
   }
  }
  return {start,expected,observed}
