@@ -5,11 +5,11 @@
   "title": "Governing rules and provenance",
   "owner": "SA-01",
   "reviewer": "SA-13",
-  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-001 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Verify PT-001.01 and .03–05 after D4. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -35,6 +35,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -48,11 +56,11 @@
   "title": "Common action procedure",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-002 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-002 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -78,6 +86,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -91,11 +107,11 @@
   "title": "D20 resolution",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-003 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-003 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -121,6 +137,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -134,11 +158,11 @@
   "title": "Degrees of success",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-004 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-004 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -164,6 +188,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -187,11 +219,11 @@
   "title": "Timing and precedence",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-005 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Independently replay D1–3, including gate failure with possible counter. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -217,6 +249,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -256,11 +296,11 @@
   "title": "Resolve economy",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-006 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-006 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -286,6 +326,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -299,11 +347,11 @@
   "title": "Cooperation",
   "owner": "SA-02",
   "reviewer": "SA-13",
-  "next": "Check child deltas against runs/2026-12-20-core.md and contract.md. PT-007 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Independently replay D1–3, including gate failure with possible counter. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -329,6 +377,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -355,9 +411,9 @@
   "next": "Define common profile for ratings, skills, attributes, knowledge, capabilities, relationships, resources, access, possessions, injuries, cards and Resolve; create accessible sheet.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Character record against PT-008 before acceptance",
@@ -373,9 +429,9 @@
   "next": "Specify provisional skill scale, natural capabilities, prerequisites, related skills, untrained actions and professional competence; verify consistent ratings.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Capability calibration against PT-009 before acceptance",
@@ -391,9 +447,9 @@
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -410,6 +466,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -516,9 +580,9 @@
   "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -535,6 +599,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -558,11 +630,11 @@
   "title": "World deck",
   "owner": "SA-04",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-017 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-017 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -588,6 +660,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -619,11 +699,11 @@
   "title": "Agency deck",
   "owner": "SA-04",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-018 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-018 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -649,6 +729,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -672,11 +760,11 @@
   "title": "Hand and reward economy",
   "owner": "SA-04",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-019 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-019 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -702,6 +790,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -725,11 +821,11 @@
   "title": "Card and Resolve interlock",
   "owner": "SA-04",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-020 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-020 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -755,6 +851,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -799,9 +903,9 @@
   "next": "Independently adjudicate both signs against scenario facts, then connect draw, discard and priority to the linked action.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -818,6 +922,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -844,9 +956,9 @@
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -863,6 +975,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -889,9 +1009,9 @@
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -908,6 +1028,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -934,9 +1062,9 @@
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -953,6 +1081,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -969,9 +1105,9 @@
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -988,6 +1124,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1004,9 +1148,9 @@
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1023,6 +1167,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1049,9 +1201,9 @@
   "next": "Create basic/group/individual profiles with motive, capability, conditions, morale, limitations, Resolve/card eligibility, withdrawal and surrender.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Adversaries against PT-028 before acceptance",
@@ -1103,10 +1255,19 @@
   "next": "Specify essential clue access, skill relevance, corroboration, hidden truth, inference, false leads and failure costs; no single mandatory successful roll.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
-  "evidence": [],
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
+  "evidence": [
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
+   }
+  ],
   "blocker": "",
   "risk": "Check Investigation against PT-031 before acceptance",
   "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
@@ -1121,9 +1282,9 @@
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1140,6 +1301,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1166,9 +1335,9 @@
   "next": "Specify detection, concealment, access, preparation, alarms, response and alternate approaches.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Stealth and infiltration against PT-033 before acceptance",
@@ -1184,9 +1353,9 @@
   "next": "Specify uncertain discovery, obstacles, engineering, preparation, environmental information and unanticipated player intent.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Exploration and problem solving against PT-034 before acceptance",
@@ -1220,9 +1389,9 @@
   "next": "Integrate existing player chapter with common d20 resolution; knowledge, practice, access, actual conditions, language and components; no universal mana.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Player magic procedure against PT-036 before acceptance",
@@ -1238,9 +1407,9 @@
   "next": "Select playable procedures from existing catalogue; provide inputs, requirements, capability, accessible effects, boundaries, examples and GM-only actual conditions.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Starter magical procedures against PT-037 before acceptance",
@@ -1256,9 +1425,9 @@
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1275,6 +1444,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1309,9 +1486,9 @@
   "next": "Compare the revised packet to the blind findings and independent replay, then review remaining children.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1328,6 +1505,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1354,10 +1539,19 @@
   "next": "Specify hypothesis, evidence, experiment, reproducibility, instruction vs understanding vs demonstrated practice, knowledge transfer and consequences.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
-  "evidence": [],
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
+  "evidence": [
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
+   }
+  ],
   "blocker": "",
   "risk": "Check Research and learning against PT-040 before acceptance",
   "retest": "Rerun handoff/replay.py after rule, fixture, source or print changes and review affected child deltas",
@@ -1372,9 +1566,9 @@
   "next": "Integrate no-magic and trained starting profiles; separate instruction, practice and access; ensure rare equipment is not automatic and ordinary routes remain viable.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Starting magical access against PT-041 before acceptance",
@@ -1390,9 +1584,9 @@
   "next": "Produce scenario-relevant profiles for representatives of established taxonomy with independent motivations, limits, manifestations and viable noncombat responses.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Supernatural ecology against PT-042 before acceptance",
@@ -1444,9 +1638,9 @@
   "next": "Replay party and failure traces through the same card state and inspect reward verbs.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -1463,6 +1657,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1479,9 +1681,9 @@
   "next": "Create compact historically sourced 1927 references for clothing, communications, vehicles, professional/medical tools, protection, ordinary weapons, expedition and ritual supplies; use feasible effects.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Starter equipment against PT-046 before acceptance",
@@ -1497,9 +1699,9 @@
   "next": "Deliver playable 1927 locations, institutions, transport, contacts, technology and social circumstances; label fictional locations vs verified history.",
   "state": "ready",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [],
   "blocker": "",
   "risk": "Check Chicago starter setting against PT-047 before acceptance",
@@ -1548,11 +1750,11 @@
   "title": "Integrated reference adventure",
   "owner": "SA-10",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-050 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-050 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -1578,6 +1780,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1617,11 +1827,11 @@
   "title": "GM toolkit",
   "owner": "SA-10",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-051 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-051 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -1647,6 +1857,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1694,11 +1912,11 @@
   "title": "Player onboarding",
   "owner": "SA-11",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-052 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-052 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -1724,6 +1942,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1747,11 +1973,11 @@
   "title": "Quickstart package",
   "owner": "SA-11",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-053 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-053 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -1777,6 +2003,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1896,11 +2130,11 @@
   "title": "Exact math and simulations",
   "owner": "SA-12",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-058 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-058 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -1926,6 +2160,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1939,11 +2181,11 @@
   "title": "Integration fixtures",
   "owner": "SA-13",
   "reviewer": "SA-14",
-  "next": "Review affected W1.2c cases against the source and packet. PT-059 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-059 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -1969,6 +2211,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -1982,11 +2232,11 @@
   "title": "Adversarial review",
   "owner": "SA-14",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-060 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-060 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2012,6 +2262,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2025,11 +2283,11 @@
   "title": "Human test protocol",
   "owner": "SA-15",
   "reviewer": "SA-13",
-  "next": "Review affected W1.2c cases against the source and packet. PT-061 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-061 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2039,6 +2297,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2066,7 +2332,7 @@
   "state": "blocked",
   "depends": "Digital rendering only. Physical handling and setup unverified.",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [],
   "blocker": "Digital rendering only. Physical handling and setup unverified.",
@@ -2114,11 +2380,11 @@
   "title": "Defect/decision registers",
   "owner": "SA-13",
   "reviewer": "SA-14",
-  "next": "Review affected W1.2c cases against the source and packet. PT-063 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. PT-063 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2144,6 +2410,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2161,7 +2435,7 @@
   "state": "blocked",
   "depends": "G0 not signed off. P0 verification incomplete.",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [],
   "blocker": "G0 not signed off. P0 verification incomplete.",
@@ -2262,9 +2536,9 @@
   "expected": "Action remains blocked or an alternative feasible action is chosen; no resource consumption merely for illegal attempt.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2281,6 +2555,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2299,9 +2581,9 @@
   "expected": "Ordinary feasible work succeeds when certain; meaningful uncertainty uses ordinary resolution.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2318,6 +2600,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2332,12 +2622,12 @@
   "reviewer": "SA-04",
   "title": "Reroll and extension",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-003 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. IX-003 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "expected": "Candidate timing determines legal sequence; capability applies once; no orphan roll, duplicate spend or illegal reroll.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2363,6 +2653,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2377,12 +2675,12 @@
   "reviewer": "SA-05",
   "title": "Protection and finality",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-004 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Independently replay D1–3, including gate failure with possible counter. See runs/2026-12-20-lead-d.md.",
   "expected": "Legal timely effect changes provisional consequence; late play cannot erase established injury.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2408,6 +2706,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2432,12 +2738,12 @@
   "reviewer": "SA-05",
   "title": "Multiple helpers",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-005 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Independently replay D1–3, including gate failure with possible counter. See runs/2026-12-20-lead-d.md.",
   "expected": "Only causally distinct contributions count under candidate; no duplicate actions or reward farming.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2463,6 +2769,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2481,9 +2795,9 @@
   "expected": "Resonance uses declared purpose; encounter card remains active; only eligible causal effect resolves.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2500,6 +2814,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2536,9 +2858,9 @@
   "expected": "Established accomplishment persists; new development requires actual cause; no forced invalidation.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2555,6 +2877,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2569,12 +2899,12 @@
   "reviewer": "SA-13",
   "title": "Finite deck under pressure",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-008 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. IX-008 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "expected": "Conserve every card instance; no duplication, illegal reshuffle of held/active card or recursive triggering.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2600,6 +2930,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2628,9 +2966,9 @@
   "expected": "No premature award/trade/reset; boundary procedure occurs once; balance and ownership remain valid.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2647,6 +2985,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2661,12 +3007,12 @@
   "reviewer": "SA-12",
   "title": "Adversary reciprocity",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-010 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. IX-010 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "expected": "Ordinary group does not gain resources; individual spending follows common rule; no automatic replenishment.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2692,6 +3038,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2720,9 +3074,9 @@
   "expected": "Position, actions and opposition resolve coherently; escape is possible when feasible; no mandatory final battle.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2739,6 +3093,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2767,9 +3129,9 @@
   "expected": "Relevant restriction affects feasibility/effect; learned capability and unrelated action remain intact; recovery follows fiction.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2786,6 +3148,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2804,9 +3174,9 @@
   "expected": "Magical effect does only what established scope allows; no generic instant recovery or additional healing subsystem.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
@@ -2815,6 +3185,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2829,12 +3207,12 @@
   "reviewer": "SA-10",
   "title": "Investigation without bottleneck",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-014 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. IX-014 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "expected": "Existing alternative evidence remains available by plausible access; failure has consequence; no invented guaranteed success.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2860,6 +3238,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2874,12 +3260,12 @@
   "reviewer": "SA-06",
   "title": "Social influence limits",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-015 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. IX-015 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "expected": "No forced agreement; credible change to incentives or distinct feasible goal can be attempted.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -2897,6 +3283,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2915,9 +3309,9 @@
   "expected": "Knowledge, skill and access remain separate; no class gate or automatic mastery.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2934,6 +3328,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2952,9 +3354,9 @@
   "expected": "Outcome and evidence follow precommitted mechanism; no extra roll or disclosure of secret cause.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -2971,6 +3373,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -2999,9 +3409,9 @@
   "expected": "Ongoing effect ends as established; completed independent effect persists; common exchange timing.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -3018,6 +3428,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3036,9 +3454,9 @@
   "expected": "Recognition, reach and response separate; no forced encounter or omniscience.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -3055,6 +3473,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3083,9 +3509,9 @@
   "expected": "Shared resistance persists and affects relevant users; unrelated dependency unaffected; no personal mana reset.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
@@ -3094,6 +3520,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3112,9 +3546,9 @@
   "expected": "Established knowledge persists; advancement eligibility reflects evidence; no automatic mastery or erasure.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
@@ -3123,6 +3557,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3141,9 +3583,9 @@
   "expected": "Assumed kit needs no card; established loss cannot be contradicted; rare item not created; legal ordinary item persists as appropriate.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -3160,6 +3602,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3178,9 +3628,9 @@
   "expected": "Access changes without changing skill or ownership; physical object not duplicated; alternative feasible work allowed.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "69a97024464ff2885fd0b5091899f9edbf678558",
@@ -3189,6 +3639,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3207,9 +3665,9 @@
   "expected": "Credible alternate objectives and routes remain; report gaps if all possible paths secretly require same specialist.",
   "state": "review",
   "depends": "W1.2b G0 child review and linked failure replay",
-  "source": "c3c4c16459d024a8e6fc81fc7a34944f0cad34f0",
-  "candidate": "69a97024464ff2885fd0b5091899f9edbf678558",
-  "checked": "2026-12-19",
+  "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+  "checked": "2026-12-20",
   "evidence": [
    {
     "tested": "6b3c5d5ba6f2fcc227da78037d7762520387205b",
@@ -3226,6 +3684,14 @@
     "actual": "Exit 0. Partial suite evidence only. See lead-b limits.",
     "result": "pass",
     "path": "runs/2026-12-19-lead-b.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3240,12 +3706,12 @@
   "reviewer": "SA-13",
   "title": "Split party knowledge",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-025 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. IX-025 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "expected": "Knowledge does not teleport; actor/action availability consistent; GM can reunite state without contradictions.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -3271,6 +3737,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3325,12 +3799,12 @@
   "reviewer": "SA-13",
   "title": "Version mismatch",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-028 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. IX-028 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "expected": "Manifest/reference/editorial checks detect inconsistency; gate fails until resolved.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -3356,6 +3830,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3380,12 +3862,12 @@
   "reviewer": "SA-16",
   "title": "Research consent and digital export",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-029 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. IX-029 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "expected": "No unauthorized recording/export; follow latest applicable consent and withdrawal decisions; use synthetic fixtures only for preflight.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -3395,6 +3877,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",
@@ -3414,7 +3904,7 @@
   "state": "blocked",
   "depends": "Digital rendering only. Physical handling and setup unverified.",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [],
   "blocker": "Digital rendering only. Physical handling and setup unverified.",
@@ -3475,12 +3965,12 @@
   "reviewer": "SA-15",
   "title": "Blind interpretation",
   "priority": "P0",
-  "next": "Review affected W1.2c cases against the source and packet. IX-032 needs separate acceptance. See runs/2026-12-20-lead-c.md.",
+  "next": "Review affected W1.2d cases against the source and packet. IX-032 needs separate acceptance. See runs/2026-12-20-lead-d.md.",
   "expected": "Compare outcome, rationale, steps and lookup; disagreement becomes clarity defect, not fabricated human validation.",
   "state": "review",
-  "depends": "Independent review of contract.md and affected W1.2c fixtures before gate acceptance",
+  "depends": "Independent review of contract.md and affected W1.2d fixtures before gate acceptance",
   "source": "b3e4a4b7417215c753fcfe6adfec739036b3a57a",
-  "candidate": "6551bdbf6eb248538b2e8b5b524d7f0b63675ed3",
+  "candidate": "3b39039bc7656916b310592b2fe7d412ef0b2725",
   "checked": "2026-12-20",
   "evidence": [
    {
@@ -3498,6 +3988,14 @@
     "actual": "Exit 0. Suite-level evidence only. Independent row review pending.",
     "result": "pass",
     "path": "runs/2026-12-20-lead-c.log"
+   },
+   {
+    "tested": "3b39039bc7656916b310592b2fe7d412ef0b2725",
+    "command": "python handoff/replay.py",
+    "expected": "Suite and print reproduction pass",
+    "actual": "Exit 0. Suite regression only, no individual acceptance.",
+    "result": "pass",
+    "path": "runs/2026-12-20-lead-d.log"
    }
   ],
   "blocker": "",

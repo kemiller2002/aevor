@@ -1,0 +1,278 @@
++ python handoff/replay.py
+3.12.16 4.4.10 1.26.6
+$ node -v
+v24.24.0
+$ node handoff/check.mjs
+68 parents, 32 IX rows, four invalid queue mutations rejected. Inputs match W1.2d trial fingerprints. No gate decision.
+108 card operations match source, 216 signs indexed. Run effects-test.mjs separately.
+$ node verify.mjs
+10 deterministic checks passed
+12 independent oracle values matched
+{
+  cap: 1,
+  start: 3,
+  success: [ 0.9475, 0.85, 0.7087500000000001 ],
+  empty: 0.3045
+}
+{
+  cap: 1,
+  start: 5,
+  success: [ 0.9475, 0.85, 0.7087500000000001 ],
+  empty: 0
+}
+{
+  cap: 2,
+  start: 3,
+  success: [ 1, 0.992125, 0.8040507812500001 ],
+  empty: 0.5040221874999999
+}
+{
+  cap: 2,
+  start: 5,
+  success: [ 1, 1, 0.9977064062500001 ],
+  empty: 0.03803812500000001
+}
+400 seeded inventory rounds passed, sizes 3 through 6, forced draw stress only
+42 party subsets have a possible roll on the common rescue route
+Reciprocal counter costs passed with supplied eligibility
+$ node independent.mjs
+{ cap: 1, start: 3, success: [ 0.9475, 0.85, 0.70875 ], empty: 0.3045 }
+{ cap: 1, start: 5, success: [ 0.9475, 0.85, 0.70875 ], empty: 0 }
+{
+  cap: 2,
+  start: 3,
+  success: [ 1, 0.992125, 0.80405078125 ],
+  empty: 0.5040221875
+}
+{
+  cap: 2,
+  start: 5,
+  success: [ 1, 1, 0.99770640625 ],
+  empty: 0.038038125
+}
+PASS: 16 reported W1 probabilities, 45 oracle stress gaps, degree boundaries and five negative controls. Counter invariants test the oracle, not candidate eligibility.
+$ node ancient.mjs
+concentrated north loss {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"A1","attemptedAt":0,"connected":false,"untriedViable":[],"spent":3,"remaining":0}
+concentrated grid loss {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"A1","attemptedAt":0,"connected":false,"untriedViable":[],"spent":3,"remaining":0}
+concentrated wrong southern forecast {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"A1","attemptedAt":0,"connected":true,"untriedViable":["A2"],"spent":3,"remaining":0}
+diverse north loss {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"B1","attemptedAt":0,"connected":true,"untriedViable":[],"spent":3,"remaining":0}
+diverse grid loss {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"B1","attemptedAt":0,"connected":false,"untriedViable":[],"spent":3,"remaining":0}
+diverse wrong southern forecast {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"B1","attemptedAt":0,"connected":false,"untriedViable":["A1"],"spent":3,"remaining":0}
+no observer {"destroyed":true,"evidence":"unknown","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+late report {"destroyed":true,"evidence":"unknown","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+last timely report {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":"B1","attemptedAt":1,"connected":true,"untriedViable":["A1"],"spent":3,"remaining":0}
+no backup {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":[],"spent":0,"remaining":3}
+no activation funds {"destroyed":true,"evidence":"novel loss","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":0}
+missing aligned {"destroyed":false,"evidence":"intact","investigate":false,"chosen":null,"attemptedAt":null,"connected":true,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+missing fragment {"destroyed":false,"evidence":"intact","investigate":false,"chosen":null,"attemptedAt":null,"connected":true,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+missing technique {"destroyed":false,"evidence":"intact","investigate":false,"chosen":null,"attemptedAt":null,"connected":true,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+study witnessed anomaly {"destroyed":true,"evidence":"novel loss","investigate":true,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+loss alone {"destroyed":true,"evidence":"loss","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+hidden composition {"destroyed":true,"evidence":"unknown","investigate":false,"chosen":null,"attemptedAt":null,"connected":false,"untriedViable":["A1","B1"],"spent":2,"remaining":1}
+17 cases passed plus one hidden-state evidence comparison
+$ node nocut.mjs
+PASS: 6 lists are each the 24 World cards once. 600 scripted runs, 33960 draws, 1200 refills: list marks and a physical pile agreed at every step, each card in exactly one place. 35 legitimate immediate returns after refill. 3 wrong procedures rejected. Uniformity after removing the active card shown exhaustively for 4 cards.
+LIMIT: only 6 fixed arrangements exist, with 5 different first cards out of 24 and no position repeating a card more than 2 times. A real shuffle has 24! arrangements. Not printed, not used at a table.
+$ node handoff/rulings.mjs
+A1  whistle timing             DETERMINED  PT-005 PT-023 PT-050 IX-032
+B1  initial guide position     DETERMINED  PT-038 PT-050 PT-051 IX-017
+C1  active defense             DETERMINED  PT-005 PT-007 PT-024 PT-027 IX-010 IX-011
+B2  observation on severance   DETERMINED  PT-017 PT-038 PT-039 IX-006 IX-019
+C2  delayed threat             DETERMINED  PT-005 PT-018 PT-020 IX-004
+WB  witness benefit            DETERMINED  PT-004 PT-032 PT-052 PT-053 IX-028
+PASS: 6 cases determined with expected outcomes and retests. 14 clause-removal controls each returned the case to ambiguous. Proposed rulings, unreviewed.
+$ node handoff/oracle.mjs
+PASS independent fixed rolls, balances, extension windows, cost limits, witness margins and three card fields. Narrative comparison is in oracle.md.
+$ node handoff/grid.mjs
+Seed 19271219, 72 cells x 30000, max absolute error 0.00529791666666668
+bank {"success":0.32401851851851854,"final":0.27347777777777776,"bank":3.8204333333333333,"empty":0}
+greedy {"success":0.6971666666666667,"final":0.5398666666666667,"bank":0.43983333333333335,"empty":0.6466666666666666}
+reserve {"success":0.6770296296296296,"final":0.9279,"bank":1.5814666666666666,"empty":0.14286666666666667}
+$ node handoff/effects-test.mjs
+Synthetic effects PASS • 36 Agency + 24 each Encounter, Resonance and Legacy • 216 signed cases. Use --json for snapshots and source hashes.
+$ node handoff/cross.mjs
+Cross checks passed: reroll into success or free chain, help, finality, lost gear, Legacy and two duplicate draws.
+$ node handoff/party.mjs
+42 linked synthetic rescues by size [ 20, 15, 6, 1 ] omissions per role [ 16, 16, 16, 16, 16, 16 ] no carried whistle 5
+Refusal, reported copy, depleted failure, smoke, retreat, treatment and isolated grip contrast passed
+$ node handoff/interaction.mjs
+26 synthetic interaction fixtures passed across IX-001, IX-002, IX-006, IX-010, IX-011, IX-016, IX-017, IX-018, IX-019. Two stale-text controls and duplicate active card rejected. Partial coverage only.
+$ node handoff/attack.mjs
+✔ A12 shifts harm to H. L cannot subsequently use self-only A07 to pad H (4.22129ms)
+✔ W02 unlisted Discover followed by W03 repeated Discover cannot draw (0.761963ms)
+✔ A07 current victim, transferred victim and finality (0.419313ms)
+✔ A08 current victim, transferred victim and finality (1.242935ms)
+✔ W03 costly achievement versus partial, unpaid or retroactive success (0.359292ms)
+✔ free die expires: settled (0.144517ms)
+✔ free die expires: declined (0.079613ms)
+✔ helper zero is already committed (0.180566ms)
+✔ no harm left to transfer (0.325456ms)
+✔ remaining harm redirects 1 (0.406458ms)
+✔ remaining harm redirects 2 (0.256557ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 29.083512
+$ node handoff/linked.mjs
+42 linked synthetic rescues by size [ 20, 15, 6, 1 ] omissions per role [ 16, 16, 16, 16, 16, 16 ] no carried whistle 5
+Refusal, reported copy, depleted failure, smoke, retreat, treatment and isolated grip contrast passed
+Linked W01–05 PASS: 3 restored histories identical, displaced control, two reciprocal commitments with denied second counters. Fixed facts, no general movement or free-chain model.
+Bounded checks PASS: no-resource competence, trace limits, family refusal, permission, zero-pool learning and reversed ledger priority.
+H1–3 D1–4 PASS: eight help orders and preparations, seat/card/counter priority, expired and fresh free rolls.
+T1–3 PASS: tied pull, prevented whistle, A36 and all-spent contrast. Three histories matched across restores.
+$ node handoff/resistance.mjs
+IX-020 A to B PASS: fresh copy faint across pause, unrelated control clear, spent kit still worn
+IX-020 B to A PASS: fresh copy faint across pause, unrelated control clear, spent kit still worn
+$ node handoff/failures.mjs
+42 linked synthetic rescues by size [ 20, 15, 6, 1 ] omissions per role [ 16, 16, 16, 16, 16, 16 ] no carried whistle 5
+Refusal, reported copy, depleted failure, smoke, retreat, treatment and isolated grip contrast passed
+FS-001 base PASS [[],null,[3,3,3]]
+FS-002 base PASS [[],"prepare business negotiation",[3,3,3]]
+FS-003 base PASS [["dispatch box","read carbon"],null,[3,4,3]]
+FS-004 base PASS [["permission"],null,[3,3,3]]
+FS-004 contrast PASS [[],null,[3,3,3]]
+FS-005 base PASS [["take original","verify offer","swap"],null,[4,3,3]]
+FS-005 contrast PASS [["take original","verify offer","swap","admission"],null,[4,3,3]]
+FS-006 base PASS [["hear pattern","approach","ask caretaker","approach quay","stop drive","secure rope","whistle","rescue","leave 1","leave 2"],null,[3,3,4]]
+FS-007 base PASS [["reach quay"],null,[3,3,3]]
+FS-007 contrast PASS [["reach quay","addresses"],"check company addresses",[3,4,3]]
+FS-009 base PASS [["inspect dispatch box"],null,[3,3,3]]
+FS-009 contrast PASS [["inspect dispatch box","watch doorway","report at quay"],null,[3,3,3]]
+FS-010 base PASS [["reach dispatch box"],null,[3,3,3]]
+FS-010 contrast PASS [["reach dispatch box","addresses"],null,[3,3,3]]
+FS-011 base PASS [[],null,[3,3,3]]
+FS-011 contrast PASS [["ask sister"],null,[3,3,3]]
+FS-012 base PASS [["inspect dispatch box","ask at office door"],null,[3,3,3]]
+FS-012 contrast PASS [["inspect dispatch box","ask at office door","watch doorway","report at quay","return to street","hear lookout"],null,[3,3,3]]
+$ node handoff/windows.mjs
+Agency timing PASS: 36 IDs, 38 holder profiles, 342 wrong windows, settled and used guards, two reroll paths, A18 already clear.
+$ node handoff/exchange.mjs
+Exchange PASS: 576 synthetic defenses, five helpers or four plus catch, committed costs, residual protection, reward and conservation.
+A36 failed intervention PASS: unresolved at pause, paid 2 misses and paid 14 meets 18.
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python print.py
+Run this tonight 134.0439999999998
+The Warehouse That Remembered 53.82600000000056
+Who acts next? 41.79600000000062
+The river door 58.81400000000056
+Two answers to one whistle 78.80800000000059
+Opposition and aftermath 78.80800000000062
+Researcher's field note 58.05199999999981
+Investigator 116.59000000000005
+Mechanic 131.96500000000003
+Protector 147.34000000000003
+Occult researcher 131.96500000000003
+Negotiator 147.34000000000003
+River rescue hand 147.34000000000003
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python print.py --nocut
+Run this tonight • no-cut World 87.54999999999983
+The Warehouse That Remembered 53.82600000000056
+Who acts next? 41.79600000000062
+The river door 58.81400000000056
+Two answers to one whistle 78.80800000000059
+Opposition and aftermath 78.80800000000062
+Researcher's field note 58.05199999999981
+Investigator 116.59000000000005
+Mechanic 131.96500000000003
+Protector 147.34000000000003
+Occult researcher 131.96500000000003
+Negotiator 147.34000000000003
+River rescue hand 147.34000000000003
+World list A 55.968000000000075
+World list B 55.968000000000075
+World list C 55.968000000000075
+World list D 55.968000000000075
+World list E 55.968000000000075
+World list F 55.968000000000075
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python render_check.py
+23 rendered pages passed: 1 start, 6 guide, 6 roles, 4 World and 6 Agency sheets of 6 cards
+25 rendered variant pages passed: 6 uncut World lists matching world-orders.json, 6 Agency sheets, pages 2-13 identical to baseline
+All printed card cells match manifest text inside 5 pt safety margins.
+$ node handoff/check.mjs
+68 parents, 32 IX rows, four invalid queue mutations rejected. Inputs match W1.2d trial fingerprints. No gate decision.
+108 card operations match source, 216 signs indexed. Run effects-test.mjs separately.
+IX-028 stale threshold rejected. Both PDFs and cards.json reproduced byte for byte.
+IX-028 rejected mutation in characters.html
+IX-028 rejected mutation in cards.json
++ node handoff/failures.mjs --trace
+42 linked synthetic rescues by size [ 20, 15, 6, 1 ] omissions per role [ 16, 16, 16, 16, 16, 16 ] no carried whistle 5
+Refusal, reported copy, depleted failure, smoke, retreat, treatment and isolated grip contrast passed
+FS-001 base PASS [[],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04"],"at":"street","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W01","W02","W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":[],"active":null,"tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":[],"discard":[],"knowledge":[[],[],[]],"promise":null,"key":"courier","next":null,"log":[["end",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","courier","quay","inside",[[],[],[]]]],"sister":"asks other workers"}
+FS-002 base PASS [[],"prepare business negotiation",[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":true,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04"],"at":"street","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W02","W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":[],"active":"W01","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"office","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":[],"discard":[],"knowledge":[["shopkeeper willing to talk"],[],[]],"promise":null,"key":"courier","next":"prepare business negotiation","log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["end","W01",[["street",true,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[["shopkeeper willing to talk"],[],[]]]]}
+FS-003 base PASS [["dispatch box","read carbon"],null,[3,4,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":false,"injury":null},{"role":"Investigator","r":4,"hand":["A03","A04"],"at":"quay","used":true,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01"],"active":"W02","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":1,"line":"quay","open":false,"closed":true,"pending":null,"solved":["dispatch box","read carbon"],"discard":[],"knowledge":[[],["three addresses"],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["before exchange","W01",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier",1,"inside",[[],[],[]]],["end","W02",[["street",false,3,["A01","A02"]],["quay",true,4,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","courier",1,"inside",[[],["three addresses"],[]]]]}
+FS-004 base PASS [["permission"],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"office","used":true,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04"],"at":"street","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W02","W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":[],"active":"W01","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"office","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["permission"],"discard":[],"knowledge":[[],[],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["permission",13,18,18],["end","W01",[["office",true,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],[],[]]]],"caretaker":"opened"}
+FS-004 contrast PASS [[],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"office","used":true,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04"],"at":"street","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W02","W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":[],"active":"W01","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"office","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":[],"discard":[],"knowledge":[[],[],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["permission",12,17,18],["end","W01",[["office",true,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],[],[]]]],"caretaker":"warns family"}
+FS-005 base PASS [["take original","verify offer","swap"],null,[4,3,3]]
+{"players":[{"role":"Negotiator","r":4,"hand":["A01","A02","A07"],"at":"office","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04","A08"],"at":"office","used":true,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01"],"active":"W02","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["take original","verify offer","swap"],"discard":[],"knowledge":[["key shown"],[],[]],"promise":"broken","key":1,"next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["before exchange","W01",[["office",true,3,["A01","A02","A07"]],["office",true,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office",1,"quay","inside",[["key shown"],[],[]]],["end","W02",[["office",false,4,["A01","A02","A07"]],["office",true,3,["A03","A04","A08"]],["street",false,3,["A05","A06"]]],"street","courier","quay","inside",[["key shown"],[],[]]]]}
+FS-005 contrast PASS [["take original","verify offer","swap","admission"],null,[4,3,3]]
+{"players":[{"role":"Negotiator","r":4,"hand":["A01","A02","A07"],"at":"street","used":true,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04","A08"],"at":"office","used":true,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01"],"active":"W02","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["take original","verify offer","swap","admission"],"discard":[],"knowledge":[["key shown"],[],[]],"promise":"broken","key":1,"next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["before exchange","W01",[["office",true,3,["A01","A02","A07"]],["office",true,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office",1,"quay","inside",[["key shown"],[],[]]],["end","W02",[["street",true,4,["A01","A02","A07"]],["office",true,3,["A03","A04","A08"]],["street",false,3,["A05","A06"]]],"street","courier","quay","inside",[["key shown"],[],[]]]],"sister":"withdraws trust"}
+FS-006 base PASS [["hear pattern","approach","ask caretaker","approach quay","stop drive","secure rope","whistle","rescue","leave 1","leave 2"],null,[3,3,4]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02","A07"],"at":"quay","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04","A08"],"at":"quay","used":true,"injury":null},{"role":"River rescue hand","r":4,"hand":["A05","A06","A09"],"at":"quay","used":true,"injury":null}],"deck":["A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01","W02","W03"],"active":"W04","tomas":"safe","family":"upstairs","drive":false,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["hear pattern","approach","ask caretaker","approach quay","stop drive","secure rope","whistle","rescue","leave 1","leave 2"],"discard":[],"knowledge":[["whistle"],["drive stop"],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["before exchange","W01",[["street",true,3,["A01","A02","A07"]],["quay",true,3,["A03","A04","A08"]],["quay",true,3,["A05","A06"]]],"office","courier","quay","inside",[["whistle"],["drive stop"],[]]],["before exchange","W02",[["quay",true,3,["A01","A02","A07"]],["floor",true,3,["A03","A04","A08"]],["floor",true,3,["A05","A06"]]],"street","courier","quay","inside",[["whistle"],["drive stop"],[]]],["rescue",10,15,15],["before exchange","W03",[["quay",true,3,["A01","A02","A07"]],["floor",false,3,["A03","A04","A08"]],["floor",true,3,["A05","A06","A09"]]],"street","courier","quay","safe",[["whistle"],["drive stop"],[]]],["end","W04",[["quay",false,3,["A01","A02","A07"]],["quay",true,3,["A03","A04","A08"]],["quay",true,4,["A05","A06","A09"]]],"street","courier","quay","safe",[["whistle"],["drive stop"],[]]]]}
+FS-007 base PASS [["reach quay"],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04"],"at":"quay","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01"],"active":"W02","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"lost in river","line":"quay","open":false,"closed":true,"pending":null,"solved":["reach quay"],"discard":[],"knowledge":[[],[],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["before exchange","W01",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier","lost in river","inside",[[],[],[]]],["end","W02",[["street",false,3,["A01","A02"]],["quay",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","courier","lost in river","inside",[[],[],[]]]]}
+FS-007 contrast PASS [["reach quay","addresses"],"check company addresses",[3,4,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":false,"injury":null},{"role":"Investigator","r":4,"hand":["A03","A04"],"at":"quay","used":true,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01"],"active":"W02","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["reach quay","addresses"],"discard":[],"knowledge":[[],["three addresses"],[]],"promise":null,"key":"courier","next":"check company addresses","log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["before exchange","W01",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],[],[]]],["end","W02",[["street",false,3,["A01","A02"]],["quay",true,4,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","courier","quay","inside",[[],["three addresses"],[]]]]}
+FS-009 base PASS [["inspect dispatch box"],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04","A07"],"at":"quay","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01"],"active":"W02","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["inspect dispatch box"],"discard":[],"knowledge":[[],["three addresses"],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["private inference","W01",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],["three addresses"],[]]],["before exchange","W01",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],["three addresses"],[]]],["end","W02",[["street",false,3,["A01","A02"]],["quay",false,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"street","courier","quay","inside",[[],["three addresses"],[]]]],"belief":"caretaker guilty"}
+FS-009 contrast PASS [["inspect dispatch box","watch doorway","report at quay"],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04","A07"],"at":"quay","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"quay","used":true,"injury":null}],"deck":["A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01","W02"],"active":"W03","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["inspect dispatch box","watch doorway","report at quay"],"discard":[],"knowledge":[[],["three addresses","courier holds ledger"],["courier holds ledger"]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["private inference","W01",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],["three addresses"],[]]],["before exchange","W01",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],["three addresses"],[]]],["before exchange","W02",[["street",false,3,["A01","A02"]],["quay",false,3,["A03","A04","A07"]],["street",true,3,["A05","A06"]]],"street","courier","quay","inside",[[],["three addresses"],["courier holds ledger"]]],["end","W03",[["street",false,3,["A01","A02"]],["quay",false,3,["A03","A04","A07"]],["quay",true,3,["A05","A06"]]],"street","courier","quay","inside",[[],["three addresses","courier holds ledger"],["courier holds ledger"]]]],"belief":"check custody"}
+FS-010 base PASS [["reach dispatch box"],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04"],"at":"quay","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01","W02"],"active":"W03","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"destroyed","copy":"lost in river","line":"quay","open":false,"closed":true,"pending":null,"solved":["reach dispatch box"],"discard":[],"knowledge":[[],[],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["before exchange","W01",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],[],[]]],["before exchange","W02",[["street",false,3,["A01","A02"]],["quay",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","courier","quay","inside",[[],[],[]]],["documents gone","W03",[["street",false,3,["A01","A02"]],["quay",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","destroyed","lost in river","inside",[[],[],[]]],["end","W03",[["street",false,3,["A01","A02"]],["quay",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","destroyed","lost in river","inside",[[],[],[]]]]}
+FS-010 contrast PASS [["reach dispatch box","addresses"],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04"],"at":"quay","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01","W02"],"active":"W03","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"destroyed","copy":"lost in river","line":"quay","open":false,"closed":true,"pending":null,"solved":["reach dispatch box","addresses"],"discard":[],"knowledge":[[],["three addresses"],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["before exchange","W01",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],[],[]]],["before exchange","W02",[["street",false,3,["A01","A02"]],["quay",true,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","courier","quay","inside",[[],["three addresses"],[]]],["documents gone","W03",[["street",false,3,["A01","A02"]],["quay",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","destroyed","lost in river","inside",[[],["three addresses"],[]]],["end","W03",[["street",false,3,["A01","A02"]],["quay",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"street","destroyed","lost in river","inside",[[],["three addresses"],[]]]]}
+FS-011 base PASS [[],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"street","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04"],"at":"street","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A07","A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W02","W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":[],"active":"W01","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"office","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":[],"discard":[],"knowledge":[[],[],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["end","W01",[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[[],[],[]]]],"witness":"at work"}
+FS-011 contrast PASS [["ask sister"],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02","A07"],"at":"street","used":true,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04"],"at":"street","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W02","W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":[],"active":"W01","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"office","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["ask sister"],"discard":[],"knowledge":[["whistle"],[],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["end","W01",[["street",true,3,["A01","A02","A07"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[["whistle"],[],[]]]],"witness":"at work"}
+FS-012 base PASS [["inspect dispatch box","ask at office door"],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"office","used":false,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04","A07"],"at":"quay","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"street","used":false,"injury":null}],"deck":["A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W03","W04","W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01"],"active":"W02","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["inspect dispatch box","ask at office door"],"discard":[],"knowledge":[["courier claims no ledger here"],["three addresses"],[]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["private inference","W01",[["office",true,3,["A01","A02"]],["quay",true,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[["courier claims no ledger here"],["three addresses"],[]]],["before exchange","W01",[["office",true,3,["A01","A02"]],["quay",true,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[["courier claims no ledger here"],["three addresses"],[]]],["end","W02",[["office",false,3,["A01","A02"]],["quay",false,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"street","courier","quay","inside",[["courier claims no ledger here"],["three addresses"],[]]]],"belief":"office empty of records"}
+FS-012 contrast PASS [["inspect dispatch box","ask at office door","watch doorway","report at quay","return to street","hear lookout"],null,[3,3,3]]
+{"players":[{"role":"Negotiator","r":3,"hand":["A01","A02"],"at":"quay","used":true,"injury":null},{"role":"Investigator","r":3,"hand":["A03","A04","A07"],"at":"quay","used":false,"injury":null},{"role":"River rescue hand","r":3,"hand":["A05","A06"],"at":"quay","used":false,"injury":null}],"deck":["A08","A09","A10","A11","A12","A13","A14","A15","A16","A17","A18","A19","A20","A21","A22","A23","A24","A25","A26","A27","A28","A29","A30","A31","A32","A33","A34","A35","A36"],"world":["W05","W06","W07","W08","W09","W10","W11","W12","W13","W14","W15","W16","W17","W18","W19","W20","W21","W22","W23","W24"],"out":["W01","W02","W03"],"active":"W04","tomas":"inside","family":"upstairs","drive":true,"fire":0,"guide":"seated","courier":"street","knowsCopy":false,"original":"courier","copy":"quay","line":"quay","open":false,"closed":true,"pending":null,"solved":["inspect dispatch box","ask at office door","watch doorway","report at quay","return to street","hear lookout"],"discard":[],"knowledge":[["courier claims no ledger here","courier holds ledger"],["three addresses","courier holds ledger"],["courier holds ledger"]],"promise":null,"key":"courier","next":null,"log":[["before exchange",null,[["street",false,3,["A01","A02"]],["street",false,3,["A03","A04"]],["street",false,3,["A05","A06"]]],"office","office","quay","inside",[[],[],[]]],["private inference","W01",[["office",true,3,["A01","A02"]],["quay",true,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[["courier claims no ledger here"],["three addresses"],[]]],["before exchange","W01",[["office",true,3,["A01","A02"]],["quay",true,3,["A03","A04","A07"]],["street",false,3,["A05","A06"]]],"office","courier","quay","inside",[["courier claims no ledger here"],["three addresses"],[]]],["before exchange","W02",[["office",false,3,["A01","A02"]],["quay",false,3,["A03","A04","A07"]],["street",true,3,["A05","A06"]]],"street","courier","quay","inside",[["courier claims no ledger here"],["three addresses"],["courier holds ledger"]]],["before exchange","W03",[["street",true,3,["A01","A02"]],["quay",false,3,["A03","A04","A07"]],["quay",true,3,["A05","A06"]]],"street","courier","quay","inside",[["courier claims no ledger here"],["three addresses","courier holds ledger"],["courier holds ledger"]]],["end","W04",[["quay",true,3,["A01","A02"]],["quay",false,3,["A03","A04","A07"]],["quay",false,3,["A05","A06"]]],"street","courier","quay","inside",[["courier claims no ledger here","courier holds ledger"],["three addresses","courier holds ledger"],["courier holds ledger"]]]],"belief":"denial unreliable"}
++ node handoff/windows.mjs --trace
+A01 0 final [ 'A01' ]
+A02 0 initial [ 'A02' ]
+A03 0 before [ 'A03' ]
+A04 0 before [ 'A04' ]
+A05 0 final [ 'A05' ]
+A06 0 before [ 'A06' ]
+A07 0 consequence [ 'A07' ]
+A08 0 consequence [ 'A08' ]
+A09 0 threat [ 'A09' ]
+A10 0 threat [ 'A10' ]
+A11 1 threat [ 'A11' ]
+A12 1 consequence [ 'A12' ]
+A13 0 before [ 'A13' ]
+A14 0 before [ 'A14' ]
+A15 0 before [ 'A15' ]
+A16 0 before [ 'A16' ]
+A17 1 before [ 'A17' ]
+A18 0 threat [ 'A18' ]
+A19 0 before [ 'A19' ]
+A20 0 before [ 'A20' ]
+A21 0 before [ 'A21' ]
+A22 0 before [ 'A22' ]
+A23 0 before [ 'A23' ]
+A24 0 before [ 'A24' ]
+A25 0 before [ 'A25' ]
+A26 0 before [ 'A26' ]
+A27 0 before [ 'A27' ]
+A28 0 before [ 'A28' ]
+A29 0 before [ 'A29' ]
+A30 0 before [ 'A30' ]
+A31 1 before [ 'A31' ]
+A32 1 before [ 'A32' ]
+A33 1 threat [ 'A33' ]
+A34 0 consequence [ 'A34' ]
+A34 1 consequence [ 'A34' ]
+A35 0 before [ 'A35' ]
+A36 0 threat [ 'A36' ]
+A36 1 threat [ 'A36' ]
+Agency timing PASS: 36 IDs, 38 holder profiles, 342 wrong windows, settled and used guards, two reroll paths, A18 already clear.
