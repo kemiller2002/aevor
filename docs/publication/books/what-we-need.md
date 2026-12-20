@@ -183,6 +183,7 @@ Ordered by how much writing waits on each. Recommendations marked "changed" move
 | D-13 | May a player character be a changed person (sensitive, bound, returned)? | An approved direction already says a physician "may be Sensitive". So: Sensitive is allowed by direction and needs a rule; bound and returned are not in the first book | G16, P8 |
 | D-17 | Where the opening case sits in the GM's Book | Last Part, with a four-page "tonight" insert in chapter 2 and routes on the contents page and back cover. The alternative is directly after chapter 3 | G2, G19 |
 | D-18 | A word to replace "section" as a rules term | It collides with sections of a book. Choose before the glossary is written | P4, P23, G9, glossary |
+| D-24 | Keep the roll as the candidate has it: free roll on a raw 15 or higher, paid roll adding at least 10, at most two paid rolls per action | Decided by the owner on 2026-12-20: keep it. The owner judged the odds acceptable and the resemblance to Torg not a concern, since rerolling is not protected and the systems differ. Worked odds at the time: a specialist meets 18 on 40% of bare rolls, 95% with one Resolve, 100% with two. Still to be confirmed by play | P3, P14, G4 |
 
 ## A workable order
 
