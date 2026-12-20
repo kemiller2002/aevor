@@ -63,3 +63,6 @@ assert.equal(seen.size,108)
 assert.equal(plan.cases.length,108)
 console.log('108 card operations match source, 216 signs indexed. Run effects-test.mjs separately.')
 
+const version='W1.2d'
+for(const path of ['../README.md','contract.md','linked.mjs','card-cases.json','../print.py','../render_check.py'])
+ assert(read(path).split('\n').slice(0,12).join('\n').includes(version),path+' version mismatch')

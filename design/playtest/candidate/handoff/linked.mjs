@@ -1,4 +1,4 @@
-// W1.2c scripted inputs, synthetic only. Run from candidate. Party import runs its controls.
+// W1.2d compatible, inherited W1.2c scripted inputs, synthetic only. Run from candidate. Party import runs its controls.
 import assert from 'node:assert/strict'
 import {start,tick,act,inventory,close} from './party.mjs'
 import {encounter,play,reward,privateDraw,extend} from './effects.mjs'

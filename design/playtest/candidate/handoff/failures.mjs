@@ -154,15 +154,81 @@ function run(id,restore,control=false){
   close(s,control?[1]:[])
   equal([s.original,s.courier,s.next,s.knowledge[1]],['courier','street',control?'check company addresses':null,control?['three addresses']:[]])
   break
+ case 9: // A signature is absent. Recognizing a company does not identify a culprit.
+ case 12: // Inject a courier's self-serving denial before he leaves with the original.
+  round()
+  doTask(1,'inspect dispatch box','quay','Discover')
+  s.knowledge[1].push('three addresses')
+  courier()
+  if(id===12){
+   doTask(0,'ask at office door','office','Influence')
+   s.knowledge[0].push('courier claims no ledger here')
+  }
+  s.belief=id===9?'caretaker guilty':'office empty of records'
+  save('private inference')
+  round()
+  // Only a street lookout can see the ledger under the courier's arm.
+  courier()
+  if(control){
+   doTask(2,'watch doorway','street','Discover')
+   s.knowledge[2].push('courier holds ledger')
+   round()
+   doTask(2,'report at quay','quay','Report')
+   s.knowledge[1].push(...s.knowledge[2])
+   if(id===12)doTask(0,'return to street','street','Move')
+   s.belief=id===9?'check custody':'office empty of records'
+   if(id===12){
+    round()
+    doTask(0,'hear lookout','quay','Report')
+    s.knowledge[0].push(...s.knowledge[2])
+    s.belief='denial unreliable'
+   }
+  }
+  equal([s.original,s.courier,s.knowsCopy,s.copy],['courier','street',false,'quay'])
+  equal(s.knowledge[1],control?['three addresses','courier holds ledger']:['three addresses'])
+  equal(s.knowledge[0].length,id===9?0:control?2:1)
+  equal(s.belief,id===9?(control?'check custody':'caretaker guilty'):(control?'denial unreliable':'office empty of records'))
+  close(s,[])
+  break
+ case 10: // Courier deliberately pulps original after escape. Lost carbon contrast as in FS-007.
+  round()
+  doTask(1,'reach dispatch box','quay','Move')
+  if(control)assert(observe(2)===false) // street has no channel
+  courier()
+  round()
+  if(control)assert(observe(1))
+  courier()
+  assert.equal(s.original,'courier')
+  round()
+  s.original='destroyed'
+  s.copy='lost in river'
+  save('documents gone')
+  for(const i of [0,1,2])assert(!observe(i))
+  equal(s.knowledge,[[],control?['three addresses']:[],[]])
+  equal(s.solved.includes('addresses'),control)
+  close(s,[])
+  break
+ case 11: // Witness leaves before inquiry. Only the established sister can repeat the whistle here.
+  s.witness='at work'
+  round()
+  courier()
+  if(control){
+   doTask(0,'ask sister','street','Discover')
+   s.knowledge[0].push('whistle')
+  }
+  equal([s.players[0].used,s.knowledge[0],s.solved.includes('introduction'),balances()],
+   [control,control?['whistle']:[],false,[3,3,3]])
+  close(s,[])
+  break
  }
  assert(s.closed)
  assert.throws(()=>close(s,[]))
  save('end')
  return s
 }
-for(let i=1;i<=7;i++)for(const variant of [4,5,7].includes(i)?[false,true]:[false]){
+for(const i of [1,2,3,4,5,6,7,9,10,11,12])for(const variant of [4,5,7,9,10,11,12].includes(i)?[false,true]:[false]){
  const expected=run(i,false,variant)
  equal(run(i,true,variant),expected)
- console.log('FS-00'+i,variant?'contrast':'base','PASS',JSON.stringify([expected.solved,expected.next,expected.players.map(p=>p.r)]))
+ console.log('FS-'+String(i).padStart(3,'0'),variant?'contrast':'base','PASS',JSON.stringify([expected.solved,expected.next,expected.players.map(p=>p.r)]))
  if(process.argv.includes('--trace'))console.log(JSON.stringify(expected))
 }
