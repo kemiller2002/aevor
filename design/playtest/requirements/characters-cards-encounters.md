@@ -91,6 +91,7 @@ Created 2026-12-16. All open. P0/P1 inherited from master register. For each par
 
 - **PT-025.01:** Minor, serious, grievous and critical/incapacitated distinct; record consequential functional effect in one line; no global stacked penalties.
 - **PT-025.02:** Arm injury limits relevant action not unrelated reasoning; several minor injuries do not automatically convert to fatal harm; protection applies only before finality.
+- **PT-025.03:** Replay matched combat actions with the same position, gear, training, cards and dice, first uninjured and then with only the right arm unusable. Running, a left-handed punch and a left-handed defense retain their ordinary eligibility, target, modifier and costs. A right-handed strike or unaided two-hand lift is unavailable before spending. Offer an alternate method and check an assisted lift. Mirror left and right. Repeat with grip loss alone and allow a forearm block when movement is intact. Carry the restriction through a group exchange and back. Confirm stabilization alone does not restore function. See [functional limitations](../../injury-recovery-simplicity.md#combat-and-functional-limitations).
 
 ## PT-026 — Treatment/recovery
 
