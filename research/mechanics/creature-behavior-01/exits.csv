@@ -1,0 +1,241 @@
+setting,name,policy,win,saved,spent,late,recovery,lesson,cut
+normal,Ironback,wait,0,3.9653,2.6452,0,0,0,0
+normal,Ironback,push,0.9205,5.9156,6.2091,0.34,0,0,0
+normal,Ironback,bypass,0.979,5.9784,4.6409,0.23975,0,0,0
+normal,Ironback,lure,0.9764,5.97575,5.24145,0.2149,0,0,0
+normal,Ironback,show,0,3.9653,2.6452,0,0,0,0
+normal,Ironback,wedge,0,3.9653,2.6452,0,0,0,0
+normal,Ironback,cut,0,3.9653,2.6452,0,0,0,0
+normal,Ironback,observe,0.82805,5.81065,5.05215,0.82805,0.82805,0,0
+normal,Ironback,respond,0.9764,5.97575,5.24145,0.2149,0,0,0
+normal,Ironback,sequence,0.9205,5.9156,6.2091,0.34,0,0,0
+normal,Watchman,wait,0,3.9595,1.7509,0,0,0,0
+normal,Watchman,push,0.9516,5.9504,6.15925,0.3711,0,0,0
+normal,Watchman,bypass,0.9784,5.978,3.7641,0.21165,0,0,0
+normal,Watchman,lure,0,3.9595,1.7509,0,0,0,0
+normal,Watchman,show,0.9766,5.97595,4.2482,0.2151,0,1,0
+normal,Watchman,wedge,0.9516,5.9504,6.15925,0.3711,0,0,0
+normal,Watchman,cut,0,3.9595,1.7509,0,0,0,0
+normal,Watchman,observe,0.9668,5.9661,3.97525,0.9668,0.9668,1,0
+normal,Watchman,respond,0.9766,5.97595,4.2482,0.2151,0,1,0
+normal,Watchman,sequence,0.9516,5.9504,6.15925,0.3711,0,0,0
+normal,Hungry House,wait,0,3.9414,2.62955,0,0,0,0
+normal,Hungry House,push,0.8921,5.87965,6.1677,0.3116,0,0,0
+normal,Hungry House,bypass,0.97195,5.96745,4.63355,0.2327,0,0,0
+normal,Hungry House,lure,0,3.9414,2.62955,0,0,0,0
+normal,Hungry House,show,0,3.9414,2.62955,0,0,0,0
+normal,Hungry House,wedge,0.94775,5.9413,5.6522,0.21195,0,0,0
+normal,Hungry House,cut,0,3.9414,2.62955,0,0,0,0
+normal,Hungry House,observe,0.8248,5.80285,4.79415,0.8248,0.8248,0,0
+normal,Hungry House,respond,0.94775,5.9413,5.6522,0.21195,0,0,0
+normal,Hungry House,sequence,0.9766,5.97595,4.6522,0.2151,0,0,0
+normal,Emissary,wait,0,3.29935,2.70575,0,0,0,0
+normal,Emissary,push,0.8373,5.79515,6.16765,0.2568,0,0,0
+normal,Emissary,bypass,0.84105,5.79925,4.8588,0.26055,0,0,0
+normal,Emissary,lure,0,4.29935,3.5998,0,0,0,0
+normal,Emissary,show,0,3.29935,2.70575,0,0,0,0
+normal,Emissary,wedge,0.8373,5.79515,6.16765,0.2568,0,0,0
+normal,Emissary,cut,0.9603,5.9592,5.5081,0.2245,0,0,0.98385
+normal,Emissary,observe,0.80715,5.7895,5.4285,0.80715,0.80715,0,0.97655
+normal,Emissary,respond,0.9603,5.9592,5.5081,0.2245,0,0,0.98385
+normal,Emissary,sequence,0.8373,5.79515,6.16765,0.2568,0,0,0
+cycle,Ironback,wait,0,3.9653,2.6452,0,0,0,0
+cycle,Ironback,push,0.9205,5.9156,6.2091,0.34,0,0,0
+cycle,Ironback,bypass,0.93415,5.93305,4.3759,0.93415,0,0,0
+cycle,Ironback,lure,0.9764,5.97575,5.24145,0.2149,0,0,0
+cycle,Ironback,show,0,3.9653,2.6452,0,0,0,0
+cycle,Ironback,wedge,0,3.9653,2.6452,0,0,0,0
+cycle,Ironback,cut,0,3.9653,2.6452,0,0,0,0
+cycle,Ironback,observe,0.82805,5.81065,5.05215,0.82805,0.82805,0,0
+cycle,Ironback,respond,0.9764,5.97575,5.24145,0.2149,0,0,0
+cycle,Ironback,sequence,0.9205,5.9156,6.2091,0.34,0,0,0
+cycle,Watchman,wait,0,3.9595,1.7509,0,0,0,0
+cycle,Watchman,push,0.9516,5.9504,6.15925,0.3711,0,0,0
+cycle,Watchman,bypass,0.92865,5.92725,3.4816,0.92865,0,0,0
+cycle,Watchman,lure,0,3.9595,1.7509,0,0,0,0
+cycle,Watchman,show,0.9766,5.97595,4.2482,0.2151,0,1,0
+cycle,Watchman,wedge,0.9516,5.9504,6.15925,0.3711,0,0,0
+cycle,Watchman,cut,0,3.9595,1.7509,0,0,0,0
+cycle,Watchman,observe,0.9668,5.9661,3.97525,0.9668,0.9668,1,0
+cycle,Watchman,respond,0.9766,5.97595,4.2482,0.2151,0,1,0
+cycle,Watchman,sequence,0.9516,5.9504,6.15925,0.3711,0,0,0
+cycle,Hungry House,wait,0,3.9414,2.62955,0,0,0,0
+cycle,Hungry House,push,0.8921,5.87965,6.1677,0.3116,0,0,0
+cycle,Hungry House,bypass,0.93415,5.90915,4.36025,0.93415,0,0,0
+cycle,Hungry House,lure,0,3.9414,2.62955,0,0,0,0
+cycle,Hungry House,show,0,3.9414,2.62955,0,0,0,0
+cycle,Hungry House,wedge,0.94775,5.9413,5.6522,0.21195,0,0,0
+cycle,Hungry House,cut,0,3.9414,2.62955,0,0,0,0
+cycle,Hungry House,observe,0.8248,5.80285,4.79415,0.8248,0.8248,0,0
+cycle,Hungry House,respond,0.94775,5.9413,5.6522,0.21195,0,0,0
+cycle,Hungry House,sequence,0.9766,5.97595,4.6522,0.2151,0,0,0
+cycle,Emissary,wait,0,3.29935,2.70575,0,0,0,0
+cycle,Emissary,push,0.8373,5.79515,6.16765,0.2568,0,0,0
+cycle,Emissary,bypass,0.4722,5.2671,4.43645,0.4722,0,0,0
+cycle,Emissary,lure,0,4.29935,3.5998,0,0,0,0
+cycle,Emissary,show,0,3.29935,2.70575,0,0,0,0
+cycle,Emissary,wedge,0.8373,5.79515,6.16765,0.2568,0,0,0
+cycle,Emissary,cut,0.9603,5.9592,5.5081,0.2245,0,0,0.98385
+cycle,Emissary,observe,0.80715,5.7895,5.4285,0.80715,0.80715,0,0.97655
+cycle,Emissary,respond,0.9603,5.9592,5.5081,0.2245,0,0,0.98385
+cycle,Emissary,sequence,0.8373,5.79515,6.16765,0.2568,0,0,0
+low,Ironback,wait,0,3.05895,1.60715,0,0,0,0
+low,Ironback,push,0.11145,4.0798,2.77635,0.0961,0.0061,0,0
+low,Ironback,bypass,0.34275,4.8583,2.5614,0.2789,0.03275,0,0
+low,Ironback,lure,0.25445,4.57585,2.74665,0.20005,0.00875,0,0
+low,Ironback,show,0,3.05895,1.60715,0,0,0,0
+low,Ironback,wedge,0,3.05895,1.60715,0,0,0,0
+low,Ironback,cut,0,3.05895,1.60715,0,0,0,0
+low,Ironback,observe,0.13185,4.15245,2.6161,0.13185,0.13185,0,0
+low,Ironback,respond,0.25445,4.57585,2.74665,0.20005,0.00875,0,0
+low,Ironback,sequence,0.11145,4.0798,2.77635,0.0961,0.0061,0,0
+low,Watchman,wait,0,3.11315,0.90455,0,0,0,0
+low,Watchman,push,0.1374,4.26365,2.7084,0.12205,0.0094,0,0
+low,Watchman,bypass,0.36955,4.89445,1.86895,0.27545,0.01775,0,0
+low,Watchman,lure,0,3.11315,0.90455,0,0,0,0
+low,Watchman,show,0.3663,4.8776,2.31485,0.27245,0.01705,1,0
+low,Watchman,wedge,0.1374,4.26365,2.7084,0.12205,0.0094,0,0
+low,Watchman,cut,0,3.11315,0.90455,0,0,0,0
+low,Watchman,observe,0.27215,4.65715,2.30455,0.27215,0.27215,1,0
+low,Watchman,respond,0.3663,4.8776,2.31485,0.27245,0.01705,1,0
+low,Watchman,sequence,0.1374,4.26365,2.7084,0.12205,0.0094,0,0
+low,Hungry House,wait,0,2.6929,1.4131,0,0,0,0
+low,Hungry House,push,0.1118,3.94055,2.7057,0.09645,0.0069,0,0
+low,Hungry House,bypass,0.2876,4.5065,2.3744,0.22375,0.02215,0,0
+low,Hungry House,lure,0,2.6929,1.4131,0,0,0,0
+low,Hungry House,show,0,2.6929,1.4131,0,0,0,0
+low,Hungry House,wedge,0.215,4.3861,2.7119,0.17895,0.01705,0,0
+low,Hungry House,cut,0,2.6929,1.4131,0,0,0,0
+low,Hungry House,observe,0.11715,3.8822,2.5596,0.11715,0.11715,0,0
+low,Hungry House,respond,0.215,4.3861,2.7119,0.17895,0.01705,0,0
+low,Hungry House,sequence,0.3009,4.5937,2.54865,0.22295,0.02465,0,0
+low,Emissary,wait,0,1.92225,0.99235,0,0,0,0
+low,Emissary,push,0.0779,3.5931,2.6021,0.06255,0.00455,0,0
+low,Emissary,bypass,0.1221,3.82025,1.97765,0.09585,0.00685,0,0
+low,Emissary,lure,0,2.92225,1.8864,0,0,0,0
+low,Emissary,show,0,1.92225,0.99235,0,0,0,0
+low,Emissary,wedge,0.0779,3.5931,2.6021,0.06255,0.00455,0,0
+low,Emissary,cut,0.1954,4.2806,2.64275,0.15935,0.0119,0,0.6532
+low,Emissary,observe,0.08515,3.83745,2.6069,0.08515,0.08515,0,0.53985
+low,Emissary,respond,0.1954,4.2806,2.64275,0.15935,0.0119,0,0.6532
+low,Emissary,sequence,0.0779,3.5931,2.6021,0.06255,0.00455,0,0
+rotate,Ironback,wait,0,3.9653,2.6452,0,0,0,0
+rotate,Ironback,push,0.99965,5.99965,6.72495,0.1953,0,0,0
+rotate,Ironback,bypass,0.99995,5.99995,4.89855,0.1358,0,0,0
+rotate,Ironback,lure,1,6,5.3722,0.10155,0,0,0
+rotate,Ironback,show,0,3.9653,2.6452,0,0,0,0
+rotate,Ironback,wedge,0,3.9653,2.6452,0,0,0,0
+rotate,Ironback,cut,0,3.9653,2.6452,0,0,0,0
+rotate,Ironback,observe,0.9971,5.9971,5.3841,0.9971,0.9971,0,0
+rotate,Ironback,respond,1,6,5.3722,0.10155,0,0,0
+rotate,Ironback,sequence,0.99965,5.99965,6.72495,0.1953,0,0,0
+rotate,Watchman,wait,0,4,1.8104,0,0,0,0
+rotate,Watchman,push,0.99995,5.99995,6.6931,0.1956,0,0,0
+rotate,Watchman,bypass,1,6,4.015,0.1043,0,0,0
+rotate,Watchman,lure,0,4,1.8104,0,0,0,0
+rotate,Watchman,show,1,6,4.4279,0.10155,0,1,0
+rotate,Watchman,wedge,0.99995,5.99995,6.6931,0.1956,0,0,0
+rotate,Watchman,cut,0,4,1.8104,0,0,0,0
+rotate,Watchman,observe,1,6,4.04345,1,1,1,0
+rotate,Watchman,respond,1,6,4.4279,0.10155,0,1,0
+rotate,Watchman,sequence,0.99995,5.99995,6.6931,0.1956,0,0,0
+rotate,Hungry House,wait,0,3.9653,2.6644,0,0,0,0
+rotate,Hungry House,push,0.99965,5.99965,6.6967,0.1953,0,0,0
+rotate,Hungry House,bypass,0.99995,5.99995,4.90185,0.1358,0,0,0
+rotate,Hungry House,lure,0,3.9653,2.6644,0,0,0,0
+rotate,Hungry House,show,0,3.9653,2.6644,0,0,0,0
+rotate,Hungry House,wedge,0.9997,5.9997,5.8399,0.1306,0,0,0
+rotate,Hungry House,cut,0,3.9653,2.6644,0,0,0,0
+rotate,Hungry House,observe,0.99225,5.99225,5.0285,0.99225,0.99225,0,0
+rotate,Hungry House,respond,0.9997,5.9997,5.8399,0.1306,0,0,0
+rotate,Hungry House,sequence,1,6,4.9136,0.10155,0,0,0
+rotate,Emissary,wait,0,3.8295,3.47795,0,0,0,0
+rotate,Emissary,push,0.99905,5.99905,6.7424,0.1947,0,0,0
+rotate,Emissary,bypass,0.99905,5.99905,5.36335,0.1947,0,0,0
+rotate,Emissary,lure,0,4.8295,4.372,0,0,0,0
+rotate,Emissary,show,0,3.8295,3.47795,0,0,0,0
+rotate,Emissary,wedge,0.99905,5.99905,6.7424,0.1947,0,0,0
+rotate,Emissary,cut,1,6,5.7303,0.1309,0,0,1
+rotate,Emissary,observe,0.99485,5.99485,5.8067,0.99485,0.99485,0,1
+rotate,Emissary,respond,1,6,5.7303,0.1309,0,0,1
+rotate,Emissary,sequence,0.99905,5.99905,6.7424,0.1947,0,0,0
+short,Ironback,wait,0,2.9653,2.1956,0,0,0,0
+short,Ironback,push,0.5805,5.489,5.93725,0.5805,0,0,0
+short,Ironback,bypass,0.73925,5.7094,4.54745,0.73925,0,0,0
+short,Ironback,lure,0.7615,5.73835,5.0466,0.7615,0,0,0
+short,Ironback,show,0,2.9653,2.1956,0,0,0,0
+short,Ironback,wedge,0,2.9653,2.1956,0,0,0,0
+short,Ironback,cut,0,2.9653,2.1956,0,0,0,0
+short,Ironback,observe,0,4.73835,4.15255,0,0,0,0
+short,Ironback,respond,0.7615,5.73835,5.0466,0.7615,0,0,0
+short,Ironback,sequence,0.5805,5.489,5.93725,0.5805,0,0,0
+short,Watchman,wait,0,3,1.3418,0,0,0,0
+short,Watchman,push,0.5805,5.5332,5.89215,0.5805,0,0,0
+short,Watchman,bypass,0.76675,5.7441,3.69365,0.76675,0,0,0
+short,Watchman,lure,0,3,1.3418,0,0,0,0
+short,Watchman,show,0.7615,5.73835,4.1492,0.7615,0,1,0
+short,Watchman,wedge,0.5805,5.5332,5.89215,0.5805,0,0,0
+short,Watchman,cut,0,3,1.3418,0,0,0,0
+short,Watchman,observe,0,4.96605,3.54,0,0,1,0
+short,Watchman,respond,0.7615,5.73835,4.1492,0.7615,0,1,0
+short,Watchman,sequence,0.5805,5.5332,5.89215,0.5805,0,0,0
+short,Hungry House,wait,0,2.9653,2.1956,0,0,0,0
+short,Hungry House,push,0.5805,5.5283,5.89875,0.5805,0,0,0
+short,Hungry House,bypass,0.73925,5.7094,4.54745,0.73925,0,0,0
+short,Hungry House,lure,0,2.9653,2.1956,0,0,0,0
+short,Hungry House,show,0,2.9653,2.1956,0,0,0,0
+short,Hungry House,wedge,0.7358,5.70625,5.42785,0.7358,0,0,0
+short,Hungry House,cut,0,2.9653,2.1956,0,0,0,0
+short,Hungry House,observe,0,4.73755,4.16565,0,0,0,0
+short,Hungry House,respond,0.7358,5.70625,5.42785,0.7358,0,0,0
+short,Hungry House,sequence,0.7615,5.73835,4.58,0.7615,0,0,0
+short,Emissary,wait,0,2.73835,2.3628,0,0,0,0
+short,Emissary,push,0.5805,5.48245,5.9425,0.5805,0,0,0
+short,Emissary,bypass,0.5805,5.48245,4.71465,0.5805,0,0,0
+short,Emissary,lure,0,3.73835,3.25685,0,0,0,0
+short,Emissary,show,0,2.73835,2.3628,0,0,0,0
+short,Emissary,wedge,0.5805,5.48245,5.9425,0.5805,0,0,0
+short,Emissary,cut,0.7358,5.69045,5.39235,0.7358,0,0,0.97735
+short,Emissary,observe,0,4.7118,4.9722,0,0,0,0.96655
+short,Emissary,respond,0.7358,5.69045,5.39235,0.7358,0,0,0.97735
+short,Emissary,sequence,0.5805,5.48245,5.9425,0.5805,0,0,0
+nohelp,Ironback,wait,0,3.9138,3.2485,0,0,0,0
+nohelp,Ironback,push,0.7599,5.7159,7.1345,0.3853,0,0,0
+nohelp,Ironback,bypass,0.93715,5.93395,5.34135,0.35605,0,0,0
+nohelp,Ironback,lure,0.87155,5.8482,6.6593,0.3092,0,0,0
+nohelp,Ironback,show,0,3.9138,3.2485,0,0,0,0
+nohelp,Ironback,wedge,0,3.9138,3.2485,0,0,0,0
+nohelp,Ironback,cut,0,3.9138,3.2485,0,0,0,0
+nohelp,Ironback,observe,0.68925,5.62475,6.3282,0.68925,0.68925,0,0
+nohelp,Ironback,respond,0.87155,5.8482,6.6593,0.3092,0,0,0
+nohelp,Ironback,sequence,0.7599,5.7159,7.1345,0.3853,0,0,0
+nohelp,Watchman,wait,0,3.7485,2.3362,0,0,0,0
+nohelp,Watchman,push,0.79995,5.7615,7.0884,0.42535,0,0,0
+nohelp,Watchman,bypass,0.89645,5.8788,4.55285,0.2977,0,0,0
+nohelp,Watchman,lure,0,3.7485,2.3362,0,0,0,0
+nohelp,Watchman,show,0.891,5.87045,5.24085,0.2962,0,1,0
+nohelp,Watchman,wedge,0.79995,5.7615,7.0884,0.42535,0,0,0
+nohelp,Watchman,cut,0,3.7485,2.3362,0,0,0,0
+nohelp,Watchman,observe,0.84855,5.82125,5.06785,0.84855,0.84855,1,0
+nohelp,Watchman,respond,0.891,5.87045,5.24085,0.2962,0,1,0
+nohelp,Watchman,sequence,0.79995,5.7615,7.0884,0.42535,0,0,0
+nohelp,Hungry House,wait,0,3.8535,3.1944,0,0,0,0
+nohelp,Hungry House,push,0.72915,5.6624,7.0732,0.35455,0,0,0
+nohelp,Hungry House,bypass,0.9154,5.8952,5.30695,0.3343,0,0,0
+nohelp,Hungry House,lure,0,3.8535,3.1944,0,0,0,0
+nohelp,Hungry House,show,0,3.8535,3.1944,0,0,0,0
+nohelp,Hungry House,wedge,0.82855,5.78535,6.66995,0.284,0,0,0
+nohelp,Hungry House,cut,0,3.8535,3.1944,0,0,0,0
+nohelp,Hungry House,observe,0.6874,5.6005,5.781,0.6874,0.6874,0,0
+nohelp,Hungry House,respond,0.82855,5.78535,6.66995,0.284,0,0,0
+nohelp,Hungry House,sequence,0.89005,5.86925,5.5978,0.29525,0,0,0
+nohelp,Emissary,wait,0,3.0237,2.8011,0,0,0,0
+nohelp,Emissary,push,0.65425,5.50935,7.00575,0.27965,0,0,0
+nohelp,Emissary,bypass,0.6851,5.55415,5.22485,0.28775,0,0,0
+nohelp,Emissary,lure,0,4.0237,4.1006,0,0,0,0
+nohelp,Emissary,show,0,3.0237,2.8011,0,0,0,0
+nohelp,Emissary,wedge,0.65425,5.50935,7.00575,0.27965,0,0,0
+nohelp,Emissary,cut,0.8496,5.81975,6.4745,0.30505,0,0,0.958
+nohelp,Emissary,observe,0.64935,5.58235,6.3372,0.64935,0.64935,0,0.94
+nohelp,Emissary,respond,0.8496,5.81975,6.4745,0.30505,0,0,0.958
+nohelp,Emissary,sequence,0.65425,5.50935,7.00575,0.27965,0,0,0
