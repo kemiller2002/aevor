@@ -1,0 +1,642 @@
+[
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "press",
+  "roster": "balanced",
+  "full": 13.42,
+  "out": 3.7366,
+  "anyEarly": 0,
+  "saved": 1.5254
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "press",
+  "roster": "all",
+  "full": 18.22,
+  "out": 3.4808,
+  "anyEarly": 0,
+  "saved": 1.7354
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "press",
+  "roster": 0,
+  "full": 13.22,
+  "out": 3.752,
+  "anyEarly": 0,
+  "saved": 1.5172
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "press",
+  "roster": 1,
+  "full": 12.92,
+  "out": 3.7584,
+  "anyEarly": 0,
+  "saved": 1.5118
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "press",
+  "roster": 2,
+  "full": 17.8,
+  "out": 3.4958,
+  "anyEarly": 0,
+  "saved": 1.6994
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "press",
+  "roster": 3,
+  "full": 14.06,
+  "out": 3.7154,
+  "anyEarly": 0,
+  "saved": 1.5488
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "press",
+  "roster": 4,
+  "full": 13.86,
+  "out": 3.712,
+  "anyEarly": 0,
+  "saved": 1.55
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "press",
+  "roster": 5,
+  "full": 13.64,
+  "out": 3.7158,
+  "anyEarly": 0,
+  "saved": 1.5406
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "help",
+  "roster": "balanced",
+  "full": 12.72,
+  "out": 3.7924,
+  "anyEarly": 0,
+  "saved": 1.493
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "help",
+  "roster": "all",
+  "full": 16.4,
+  "out": 3.5774,
+  "anyEarly": 0,
+  "saved": 1.6824
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "help",
+  "roster": 0,
+  "full": 12.04,
+  "out": 3.8422,
+  "anyEarly": 0,
+  "saved": 1.4692
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "help",
+  "roster": 1,
+  "full": 11.84,
+  "out": 3.8502,
+  "anyEarly": 0,
+  "saved": 1.4634
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "help",
+  "roster": 2,
+  "full": 16.72,
+  "out": 3.5562,
+  "anyEarly": 0,
+  "saved": 1.6602
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "help",
+  "roster": 3,
+  "full": 13.42,
+  "out": 3.7636,
+  "anyEarly": 0,
+  "saved": 1.518
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "help",
+  "roster": 4,
+  "full": 13.1,
+  "out": 3.7654,
+  "anyEarly": 0,
+  "saved": 1.5166
+ },
+ {
+  "budget": 0,
+  "swapped": false,
+  "policy": "help",
+  "roster": 5,
+  "full": 13.1,
+  "out": 3.7604,
+  "anyEarly": 0,
+  "saved": 1.5178
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "press",
+  "roster": "balanced",
+  "full": 12.6,
+  "out": 3.7888,
+  "anyEarly": 0,
+  "saved": 1.4918
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "press",
+  "roster": "all",
+  "full": 12.74,
+  "out": 3.7674,
+  "anyEarly": 0,
+  "saved": 1.5434
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "press",
+  "roster": 0,
+  "full": 11.7,
+  "out": 3.8502,
+  "anyEarly": 0,
+  "saved": 1.4606
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "press",
+  "roster": 1,
+  "full": 11.64,
+  "out": 3.8512,
+  "anyEarly": 0,
+  "saved": 1.4564
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "press",
+  "roster": 2,
+  "full": 16.64,
+  "out": 3.5054,
+  "anyEarly": 0,
+  "saved": 1.66
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "press",
+  "roster": 3,
+  "full": 12.28,
+  "out": 3.8348,
+  "anyEarly": 0,
+  "saved": 1.4758
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "press",
+  "roster": 4,
+  "full": 12,
+  "out": 3.8326,
+  "anyEarly": 0,
+  "saved": 1.473
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "press",
+  "roster": 5,
+  "full": 11.84,
+  "out": 3.8394,
+  "anyEarly": 0,
+  "saved": 1.4672
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "help",
+  "roster": "balanced",
+  "full": 11.72,
+  "out": 3.867,
+  "anyEarly": 0,
+  "saved": 1.451
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "help",
+  "roster": "all",
+  "full": 11.82,
+  "out": 3.8702,
+  "anyEarly": 0,
+  "saved": 1.499
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "help",
+  "roster": 0,
+  "full": 10.58,
+  "out": 3.9406,
+  "anyEarly": 0,
+  "saved": 1.4128
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "help",
+  "roster": 1,
+  "full": 10.76,
+  "out": 3.9412,
+  "anyEarly": 0,
+  "saved": 1.4096
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "help",
+  "roster": 2,
+  "full": 15.48,
+  "out": 3.6038,
+  "anyEarly": 0,
+  "saved": 1.6172
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "help",
+  "roster": 3,
+  "full": 11.44,
+  "out": 3.9062,
+  "anyEarly": 0,
+  "saved": 1.4384
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "help",
+  "roster": 4,
+  "full": 11.3,
+  "out": 3.906,
+  "anyEarly": 0,
+  "saved": 1.4364
+ },
+ {
+  "budget": 0,
+  "swapped": true,
+  "policy": "help",
+  "roster": 5,
+  "full": 11.22,
+  "out": 3.9132,
+  "anyEarly": 0,
+  "saved": 1.431
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "press",
+  "roster": "balanced",
+  "full": 88.58,
+  "out": 0.6186,
+  "anyEarly": 0,
+  "saved": 2.8824
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "press",
+  "roster": "all",
+  "full": 89.4,
+  "out": 0.5794,
+  "anyEarly": 0,
+  "saved": 2.8922
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "press",
+  "roster": 0,
+  "full": 88.26,
+  "out": 0.6284,
+  "anyEarly": 0,
+  "saved": 2.879
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "press",
+  "roster": 1,
+  "full": 88.42,
+  "out": 0.6256,
+  "anyEarly": 0,
+  "saved": 2.8804
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "press",
+  "roster": 2,
+  "full": 90.28,
+  "out": 0.5756,
+  "anyEarly": 0,
+  "saved": 2.9006
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "press",
+  "roster": 3,
+  "full": 88.64,
+  "out": 0.6122,
+  "anyEarly": 0,
+  "saved": 2.8828
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "press",
+  "roster": 4,
+  "full": 88.42,
+  "out": 0.614,
+  "anyEarly": 0,
+  "saved": 2.881
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "press",
+  "roster": 5,
+  "full": 88.38,
+  "out": 0.6174,
+  "anyEarly": 0,
+  "saved": 2.881
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "help",
+  "roster": "balanced",
+  "full": 88.3,
+  "out": 0.6004,
+  "anyEarly": 0,
+  "saved": 2.8798
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "help",
+  "roster": "all",
+  "full": 88.32,
+  "out": 0.6072,
+  "anyEarly": 0,
+  "saved": 2.881
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "help",
+  "roster": 0,
+  "full": 87.9,
+  "out": 0.616,
+  "anyEarly": 0,
+  "saved": 2.8756
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "help",
+  "roster": 1,
+  "full": 87.9,
+  "out": 0.6126,
+  "anyEarly": 0,
+  "saved": 2.8754
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "help",
+  "roster": 2,
+  "full": 89.88,
+  "out": 0.5584,
+  "anyEarly": 0,
+  "saved": 2.8966
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "help",
+  "roster": 3,
+  "full": 88.18,
+  "out": 0.6046,
+  "anyEarly": 0,
+  "saved": 2.8784
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "help",
+  "roster": 4,
+  "full": 88.08,
+  "out": 0.6058,
+  "anyEarly": 0,
+  "saved": 2.8776
+ },
+ {
+  "budget": 3,
+  "swapped": false,
+  "policy": "help",
+  "roster": 5,
+  "full": 87.92,
+  "out": 0.6114,
+  "anyEarly": 0,
+  "saved": 2.8762
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "press",
+  "roster": "balanced",
+  "full": 88.38,
+  "out": 0.6364,
+  "anyEarly": 0,
+  "saved": 2.88
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "press",
+  "roster": "all",
+  "full": 87.4,
+  "out": 0.6818,
+  "anyEarly": 0,
+  "saved": 2.8696
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "press",
+  "roster": 0,
+  "full": 88.02,
+  "out": 0.661,
+  "anyEarly": 0,
+  "saved": 2.8764
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "press",
+  "roster": 1,
+  "full": 87.82,
+  "out": 0.668,
+  "anyEarly": 0,
+  "saved": 2.8742
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "press",
+  "roster": 2,
+  "full": 89.5,
+  "out": 0.5848,
+  "anyEarly": 0,
+  "saved": 2.8916
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "press",
+  "roster": 3,
+  "full": 88.08,
+  "out": 0.6498,
+  "anyEarly": 0,
+  "saved": 2.8766
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "press",
+  "roster": 4,
+  "full": 87.96,
+  "out": 0.6514,
+  "anyEarly": 0,
+  "saved": 2.8754
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "press",
+  "roster": 5,
+  "full": 88.02,
+  "out": 0.6486,
+  "anyEarly": 0,
+  "saved": 2.8762
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "help",
+  "roster": "balanced",
+  "full": 87.9,
+  "out": 0.6228,
+  "anyEarly": 0,
+  "saved": 2.8746
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "help",
+  "roster": "all",
+  "full": 87.08,
+  "out": 0.6644,
+  "anyEarly": 0,
+  "saved": 2.8664
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "help",
+  "roster": 0,
+  "full": 87.5,
+  "out": 0.6456,
+  "anyEarly": 0,
+  "saved": 2.8706
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "help",
+  "roster": 1,
+  "full": 87.3,
+  "out": 0.6516,
+  "anyEarly": 0,
+  "saved": 2.8682
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "help",
+  "roster": 2,
+  "full": 89.22,
+  "out": 0.5726,
+  "anyEarly": 0,
+  "saved": 2.8886
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "help",
+  "roster": 3,
+  "full": 87.6,
+  "out": 0.6358,
+  "anyEarly": 0,
+  "saved": 2.8716
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "help",
+  "roster": 4,
+  "full": 87.48,
+  "out": 0.638,
+  "anyEarly": 0,
+  "saved": 2.8702
+ },
+ {
+  "budget": 3,
+  "swapped": true,
+  "policy": "help",
+  "roster": 5,
+  "full": 87.5,
+  "out": 0.6348,
+  "anyEarly": 0,
+  "saved": 2.8702
+ }
+]

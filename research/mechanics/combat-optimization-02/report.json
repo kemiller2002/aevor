@@ -1,0 +1,1816 @@
+{
+ "N": 2000,
+ "seed": 12212026,
+ "rows": [
+  {
+   "build": "balanced",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 95.25,
+   "byScene": [
+    100,
+    99.16,
+    97.11,
+    84.73
+   ],
+   "first": 99.73,
+   "last": 93.55,
+   "perfect": 55.47,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    17.3,
+    15.95,
+    17.28,
+    19.47,
+    15.47,
+    14.55
+   ],
+   "zero": 0,
+   "empty": 21.19,
+   "spent": 5.814,
+   "blocked": 0,
+   "trace": [
+    [
+     "Locate witness",
+     "Manipulator",
+     "Gunslinger",
+     true,
+     0
+    ],
+    [
+     "Read seal",
+     "Occultist",
+     "Gunslinger",
+     true,
+     0
+    ],
+    [
+     "Win testimony",
+     "Protector",
+     "Gunslinger",
+     true,
+     1
+    ],
+    [
+     "Keep opponent back",
+     "Gunslinger",
+     "Brawler",
+     true,
+     0
+    ],
+    [
+     "Secure case",
+     "Strategist",
+     "Gunslinger",
+     true,
+     1
+    ],
+    [
+     "Shield witness",
+     "Protector",
+     "Gunslinger",
+     true,
+     0
+    ],
+    [
+     "Free stalled cart",
+     "Brawler",
+     "Occultist",
+     true,
+     0
+    ],
+    [
+     "Hold walkway",
+     "Gunslinger",
+     "none",
+     true,
+     0
+    ],
+    [
+     "Get crowd moving",
+     "Manipulator",
+     "none",
+     true,
+     0
+    ],
+    [
+     "Identify cycle",
+     "Occultist",
+     "Gunslinger",
+     true,
+     1
+    ],
+    [
+     "Cross breach",
+     "Brawler",
+     "Gunslinger",
+     true,
+     1
+    ],
+    [
+     "Seal breach",
+     "Occultist",
+     "Gunslinger",
+     true,
+     1
+    ]
+   ]
+  },
+  {
+   "build": "all",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 99.64,
+   "byScene": [
+    100,
+    100,
+    100,
+    98.57
+   ],
+   "first": 99.99,
+   "last": 99.5,
+   "perfect": 95.97,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    16.73,
+    15.33,
+    16.73,
+    21.94,
+    15.33,
+    13.94
+   ],
+   "zero": 0,
+   "empty": 2.73,
+   "spent": 3.341,
+   "blocked": 0,
+   "trace": [
+    [
+     "Locate witness",
+     "Manipulator",
+     "Gunslinger",
+     true,
+     0
+    ],
+    [
+     "Read seal",
+     "Occultist",
+     "Gunslinger",
+     true,
+     0
+    ],
+    [
+     "Win testimony",
+     "Protector",
+     "Gunslinger",
+     true,
+     1
+    ],
+    [
+     "Keep opponent back",
+     "Gunslinger",
+     "Brawler",
+     true,
+     0
+    ],
+    [
+     "Secure case",
+     "Strategist",
+     "Gunslinger",
+     true,
+     1
+    ],
+    [
+     "Shield witness",
+     "Protector",
+     "Gunslinger",
+     true,
+     0
+    ],
+    [
+     "Free stalled cart",
+     "Brawler",
+     "Occultist",
+     true,
+     0
+    ],
+    [
+     "Hold walkway",
+     "Gunslinger",
+     "none",
+     true,
+     0
+    ],
+    [
+     "Get crowd moving",
+     "Manipulator",
+     "none",
+     true,
+     0
+    ],
+    [
+     "Identify cycle",
+     "Occultist",
+     "Gunslinger",
+     true,
+     0
+    ],
+    [
+     "Cross breach",
+     "Brawler",
+     "Gunslinger",
+     true,
+     0
+    ],
+    [
+     "Seal breach",
+     "Occultist",
+     "Gunslinger",
+     true,
+     0
+    ]
+   ]
+  },
+  {
+   "build": "balanced",
+   "expert": "-",
+   "policy": "best",
+   "start": 0,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 85.82,
+   "byScene": [
+    95.29,
+    91.4,
+    84.83,
+    71.77
+   ],
+   "first": 48.2,
+   "last": 92.14,
+   "perfect": 23.61,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    17.4,
+    16.17,
+    17.39,
+    19.09,
+    15.08,
+    14.88
+   ],
+   "zero": 0,
+   "empty": 55.66,
+   "spent": 4.617,
+   "blocked": 2.31,
+   "trace": []
+  },
+  {
+   "build": "all",
+   "expert": "-",
+   "policy": "best",
+   "start": 0,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 95.72,
+   "byScene": [
+    97.75,
+    97.37,
+    96.2,
+    91.56
+   ],
+   "first": 72.42,
+   "last": 99.19,
+   "perfect": 74.14,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    16.91,
+    15.52,
+    16.9,
+    21.2,
+    15.33,
+    14.14
+   ],
+   "zero": 0,
+   "empty": 24.53,
+   "spent": 2.848,
+   "blocked": 0.56,
+   "trace": []
+  },
+  {
+   "build": "balanced",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 0,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 62.7,
+   "byScene": [
+    65.48,
+    68.01,
+    62.04,
+    55.28
+   ],
+   "first": 99.73,
+   "last": 48.39,
+   "perfect": 14.3,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    17.66,
+    16.58,
+    17.76,
+    18.54,
+    14.06,
+    15.4
+   ],
+   "zero": 0,
+   "empty": 78.1,
+   "spent": 1.8,
+   "blocked": 16.84,
+   "trace": []
+  },
+  {
+   "build": "all",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 0,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 86.65,
+   "byScene": [
+    88.98,
+    91.39,
+    87.77,
+    78.47
+   ],
+   "first": 99.99,
+   "last": 75.65,
+   "perfect": 32.98,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    17.47,
+    16.12,
+    17.39,
+    19.2,
+    14.94,
+    14.88
+   ],
+   "zero": 0,
+   "empty": 51.81,
+   "spent": 1.72,
+   "blocked": 2.98,
+   "trace": []
+  },
+  {
+   "build": "balanced",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 1,
+   "cards": true,
+   "bonus": 9,
+   "success": 94.81,
+   "byScene": [
+    100,
+    99.16,
+    95.84,
+    84.23
+   ],
+   "first": 97.81,
+   "last": 93.5,
+   "perfect": 50.98,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    17.38,
+    16.02,
+    17.36,
+    19.43,
+    15.2,
+    14.62
+   ],
+   "zero": 0,
+   "empty": 18.47,
+   "spent": 5.766,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "all",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 1,
+   "cards": true,
+   "bonus": 9,
+   "success": 99.41,
+   "byScene": [
+    100,
+    100,
+    100,
+    97.63
+   ],
+   "first": 99.62,
+   "last": 99.3,
+   "perfect": 93.05,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    16.77,
+    15.37,
+    16.77,
+    21.76,
+    15.37,
+    13.97
+   ],
+   "zero": 0,
+   "empty": 2.16,
+   "spent": 3.312,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "balanced",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": false,
+   "bonus": 9,
+   "success": 94.67,
+   "byScene": [
+    100,
+    99.04,
+    96.43,
+    83.19
+   ],
+   "first": 99.67,
+   "last": 92.77,
+   "perfect": 51.24,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    17.33,
+    16.03,
+    17.35,
+    19.21,
+    15.45,
+    14.63
+   ],
+   "zero": 0,
+   "empty": 22.79,
+   "spent": 5.897,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "all",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": false,
+   "bonus": 9,
+   "success": 99.5,
+   "byScene": [
+    100,
+    100,
+    99.99,
+    98
+   ],
+   "first": 99.99,
+   "last": 99.28,
+   "perfect": 94.43,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    16.75,
+    15.35,
+    16.75,
+    21.83,
+    15.35,
+    13.96
+   ],
+   "zero": 0,
+   "empty": 3.4,
+   "spent": 3.477,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "balanced",
+   "expert": "-",
+   "policy": "rotate",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 93.46,
+   "byScene": [
+    98.78,
+    99.37,
+    91.74,
+    83.94
+   ],
+   "first": 99.77,
+   "last": 90.8,
+   "perfect": 46.87,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    20.83,
+    15.28,
+    15.28
+   ],
+   "wins": [
+    16.54,
+    15.88,
+    17.2,
+    18.8,
+    15.75,
+    15.82
+   ],
+   "zero": 0,
+   "empty": 32.07,
+   "spent": 6.392,
+   "blocked": 0.17,
+   "trace": []
+  },
+  {
+   "build": "all",
+   "expert": "-",
+   "policy": "rotate",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 97.4,
+   "byScene": [
+    99.47,
+    99.25,
+    94.92,
+    95.98
+   ],
+   "first": 99.9,
+   "last": 96.37,
+   "perfect": 74.53,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    20.83,
+    15.28,
+    15.28
+   ],
+   "wins": [
+    15.99,
+    15.39,
+    16.87,
+    20.96,
+    15.32,
+    15.46
+   ],
+   "zero": 0,
+   "empty": 17.67,
+   "spent": 5.851,
+   "blocked": 0.03,
+   "trace": []
+  },
+  {
+   "build": "balanced",
+   "expert": "-",
+   "policy": "isolated",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 87.1,
+   "byScene": [
+    95.95,
+    91.49,
+    91.58,
+    69.4
+   ],
+   "first": 98.9,
+   "last": 82.76,
+   "perfect": 24.59,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    18.76,
+    15.96,
+    16.56,
+    18.09,
+    15.76,
+    14.87
+   ],
+   "zero": 0,
+   "empty": 45.03,
+   "spent": 6.675,
+   "blocked": 2.65,
+   "trace": []
+  },
+  {
+   "build": "all",
+   "expert": "-",
+   "policy": "isolated",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 98.5,
+   "byScene": [
+    100,
+    99.81,
+    99.93,
+    94.27
+   ],
+   "first": 99.97,
+   "last": 97.87,
+   "perfect": 84.59,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    16.92,
+    15.49,
+    16.87,
+    21.12,
+    15.5,
+    14.09
+   ],
+   "zero": 0,
+   "empty": 7.92,
+   "spent": 4.495,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "balanced",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 5,
+   "success": 95.25,
+   "byScene": [
+    100,
+    99.16,
+    97.11,
+    84.73
+   ],
+   "first": 99.73,
+   "last": 93.55,
+   "perfect": 55.47,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    17.3,
+    15.95,
+    17.28,
+    19.47,
+    15.47,
+    14.55
+   ],
+   "zero": 0,
+   "empty": 21.19,
+   "spent": 5.814,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "all",
+   "expert": "-",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 5,
+   "success": 96.6,
+   "byScene": [
+    100,
+    99.6,
+    98.7,
+    88.11
+   ],
+   "first": 99.83,
+   "last": 95.28,
+   "perfect": 65.97,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    17.17,
+    15.77,
+    17.15,
+    19.99,
+    15.56,
+    14.36
+   ],
+   "zero": 0,
+   "empty": 15.71,
+   "spent": 5.386,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Gunslinger",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 95.52,
+   "byScene": [
+    100,
+    99.16,
+    97.76,
+    85.15
+   ],
+   "first": 99.73,
+   "last": 93.98,
+   "perfect": 57.01,
+   "lead": [
+    25,
+    8.33,
+    16.67,
+    22.22,
+    15.28,
+    12.5
+   ],
+   "wins": [
+    26.13,
+    8.72,
+    17.23,
+    19.41,
+    15.42,
+    13.08
+   ],
+   "zero": 0,
+   "empty": 18.17,
+   "spent": 5.106,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Gunslinger",
+   "policy": "captain",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 71.1,
+   "byScene": [
+    83.57,
+    56.74,
+    79.73,
+    64.37
+   ],
+   "first": 86.14,
+   "last": 68.71,
+   "perfect": 3.32,
+   "lead": [
+    66.67,
+    0,
+    8.33,
+    16.67,
+    6.94,
+    1.39
+   ],
+   "wins": [
+    55.49,
+    0,
+    11.72,
+    21.08,
+    9.76,
+    1.95
+   ],
+   "zero": 2,
+   "empty": 24.58,
+   "spent": 3.521,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Gunslinger",
+   "policy": "rotate",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 93.57,
+   "byScene": [
+    98.72,
+    99.2,
+    92.24,
+    84.13
+   ],
+   "first": 99.74,
+   "last": 91.07,
+   "perfect": 47.48,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    20.83,
+    15.28,
+    15.28
+   ],
+   "wins": [
+    16.65,
+    15.86,
+    17.18,
+    18.78,
+    15.73,
+    15.8
+   ],
+   "zero": 0,
+   "empty": 31.63,
+   "spent": 6.385,
+   "blocked": 0.17,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Gunslinger",
+   "policy": "handoff",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 95.52,
+   "byScene": [
+    100,
+    99.16,
+    97.76,
+    85.15
+   ],
+   "first": 99.73,
+   "last": 93.98,
+   "perfect": 57.01,
+   "lead": [
+    25,
+    8.33,
+    16.67,
+    22.22,
+    15.28,
+    12.5
+   ],
+   "wins": [
+    26.13,
+    8.72,
+    17.23,
+    19.41,
+    15.42,
+    13.08
+   ],
+   "zero": 0,
+   "empty": 18.17,
+   "spent": 5.106,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Brawler",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 95.76,
+   "byScene": [
+    100,
+    98.93,
+    99.56,
+    84.54
+   ],
+   "first": 99.7,
+   "last": 94.58,
+   "perfect": 58.83,
+   "lead": [
+    8.33,
+    33.33,
+    16.67,
+    22.22,
+    8.33,
+    11.11
+   ],
+   "wins": [
+    8.7,
+    34.44,
+    17.19,
+    19.36,
+    8.7,
+    11.6
+   ],
+   "zero": 0,
+   "empty": 15.67,
+   "spent": 4.7,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Brawler",
+   "policy": "captain",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 78.26,
+   "byScene": [
+    85.22,
+    69.69,
+    92.77,
+    65.38
+   ],
+   "first": 91.97,
+   "last": 75.98,
+   "perfect": 8.43,
+   "lead": [
+    5.56,
+    66.67,
+    2.78,
+    16.67,
+    6.94,
+    1.39
+   ],
+   "wins": [
+    7.1,
+    59.56,
+    3.55,
+    19.15,
+    8.87,
+    1.77
+   ],
+   "zero": 2,
+   "empty": 24.31,
+   "spent": 3.571,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Brawler",
+   "policy": "rotate",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 93.61,
+   "byScene": [
+    98.78,
+    99.36,
+    91.83,
+    84.46
+   ],
+   "first": 99.76,
+   "last": 91.03,
+   "perfect": 47.58,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    20.83,
+    15.28,
+    15.28
+   ],
+   "wins": [
+    16.51,
+    16.02,
+    17.17,
+    18.77,
+    15.72,
+    15.8
+   ],
+   "zero": 0,
+   "empty": 31.11,
+   "spent": 6.337,
+   "blocked": 0.1,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Brawler",
+   "policy": "handoff",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 95.53,
+   "byScene": [
+    100,
+    99.11,
+    97.92,
+    85.09
+   ],
+   "first": 99.73,
+   "last": 94.02,
+   "perfect": 57.1,
+   "lead": [
+    8.33,
+    25,
+    16.67,
+    22.22,
+    15.28,
+    12.5
+   ],
+   "wins": [
+    8.72,
+    26.12,
+    17.23,
+    19.41,
+    15.46,
+    13.07
+   ],
+   "zero": 0,
+   "empty": 18.15,
+   "spent": 5.152,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Protector",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 95.35,
+   "byScene": [
+    100,
+    99.73,
+    97.23,
+    84.42
+   ],
+   "first": 99.71,
+   "last": 93.73,
+   "perfect": 56.26,
+   "lead": [
+    6.94,
+    8.33,
+    33.33,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    7.28,
+    8.74,
+    34.54,
+    19.45,
+    15.45,
+    14.53
+   ],
+   "zero": 0.167,
+   "empty": 18.37,
+   "spent": 4.839,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Protector",
+   "policy": "captain",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 74.55,
+   "byScene": [
+    92.1,
+    61.02,
+    80.32,
+    64.76
+   ],
+   "first": 89.03,
+   "last": 72.16,
+   "perfect": 5,
+   "lead": [
+    8.33,
+    0,
+    66.67,
+    16.67,
+    6.94,
+    1.39
+   ],
+   "wins": [
+    11.18,
+    0,
+    57.54,
+    20.11,
+    9.31,
+    1.86
+   ],
+   "zero": 2,
+   "empty": 24.46,
+   "spent": 3.52,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Protector",
+   "policy": "rotate",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 93.81,
+   "byScene": [
+    98.8,
+    99.41,
+    92.62,
+    84.43
+   ],
+   "first": 99.77,
+   "last": 91.38,
+   "perfect": 48.41,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    20.83,
+    15.28,
+    15.28
+   ],
+   "wins": [
+    16.48,
+    15.82,
+    17.52,
+    18.73,
+    15.69,
+    15.76
+   ],
+   "zero": 0,
+   "empty": 29.82,
+   "spent": 6.269,
+   "blocked": 0.17,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Protector",
+   "policy": "handoff",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 95.54,
+   "byScene": [
+    100,
+    99.81,
+    97.64,
+    84.7
+   ],
+   "first": 99.71,
+   "last": 94.03,
+   "perfect": 57.27,
+   "lead": [
+    9.72,
+    8.33,
+    30.56,
+    22.22,
+    15.28,
+    13.89
+   ],
+   "wins": [
+    10.17,
+    8.72,
+    31.73,
+    19.41,
+    15.46,
+    14.51
+   ],
+   "zero": 0,
+   "empty": 17.46,
+   "spent": 4.989,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Occultist",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 98.38,
+   "byScene": [
+    100,
+    99.16,
+    97.18,
+    97.18
+   ],
+   "first": 99.99,
+   "last": 97.58,
+   "perfect": 82.72,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    25,
+    15.28,
+    11.11
+   ],
+   "wins": [
+    16.75,
+    15.44,
+    16.73,
+    24.82,
+    14.97,
+    11.29
+   ],
+   "zero": 0,
+   "empty": 12.98,
+   "spent": 5.489,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Occultist",
+   "policy": "captain",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 62.11,
+   "byScene": [
+    77.52,
+    42.53,
+    77.17,
+    51.22
+   ],
+   "first": 75.75,
+   "last": 60.66,
+   "perfect": 0.82,
+   "lead": [
+    5.56,
+    0,
+    2.78,
+    83.33,
+    6.94,
+    1.39
+   ],
+   "wins": [
+    8.94,
+    0,
+    4.47,
+    73.17,
+    11.17,
+    2.24
+   ],
+   "zero": 3,
+   "empty": 16.82,
+   "spent": 2.384,
+   "blocked": 3.14,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Occultist",
+   "policy": "rotate",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 96.3,
+   "byScene": [
+    99.49,
+    99.37,
+    91.74,
+    94.59
+   ],
+   "first": 99.95,
+   "last": 94.43,
+   "perfect": 65.72,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    20.83,
+    15.28,
+    15.28
+   ],
+   "wins": [
+    16.05,
+    15.42,
+    16.69,
+    21.2,
+    15.29,
+    15.36
+   ],
+   "zero": 0,
+   "empty": 24.3,
+   "spent": 6.206,
+   "blocked": 0.03,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Occultist",
+   "policy": "handoff",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 98.38,
+   "byScene": [
+    100,
+    99.16,
+    97.18,
+    97.18
+   ],
+   "first": 99.99,
+   "last": 97.58,
+   "perfect": 82.72,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    25,
+    15.28,
+    11.11
+   ],
+   "wins": [
+    16.75,
+    15.44,
+    16.73,
+    24.82,
+    14.97,
+    11.29
+   ],
+   "zero": 0,
+   "empty": 12.98,
+   "spent": 5.489,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Manipulator",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 96.09,
+   "byScene": [
+    99.91,
+    100,
+    99.32,
+    85.11
+   ],
+   "first": 99.73,
+   "last": 94.92,
+   "perfect": 60.52,
+   "lead": [
+    15.28,
+    12.5,
+    12.5,
+    22.22,
+    25,
+    12.5
+   ],
+   "wins": [
+    15.8,
+    13,
+    13,
+    19.3,
+    25.89,
+    13
+   ],
+   "zero": 0,
+   "empty": 14.24,
+   "spent": 5.096,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Manipulator",
+   "policy": "captain",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 71.7,
+   "byScene": [
+    98.03,
+    56.57,
+    80.37,
+    51.83
+   ],
+   "first": 86.16,
+   "last": 69.33,
+   "perfect": 3.21,
+   "lead": [
+    5.56,
+    0,
+    2.78,
+    16.67,
+    66.67,
+    8.33
+   ],
+   "wins": [
+    7.75,
+    0,
+    3.87,
+    20.9,
+    55.86,
+    11.62
+   ],
+   "zero": 2,
+   "empty": 24.6,
+   "spent": 3.559,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Manipulator",
+   "policy": "rotate",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 93.66,
+   "byScene": [
+    98.78,
+    99.34,
+    92.55,
+    83.97
+   ],
+   "first": 99.76,
+   "last": 91.18,
+   "perfect": 48.07,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    20.83,
+    15.28,
+    15.28
+   ],
+   "wins": [
+    16.5,
+    15.85,
+    17.16,
+    18.76,
+    15.93,
+    15.79
+   ],
+   "zero": 0,
+   "empty": 30.84,
+   "spent": 6.336,
+   "blocked": 0.17,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Manipulator",
+   "policy": "handoff",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 96.09,
+   "byScene": [
+    99.91,
+    100,
+    99.32,
+    85.11
+   ],
+   "first": 99.73,
+   "last": 94.92,
+   "perfect": 60.52,
+   "lead": [
+    15.28,
+    12.5,
+    12.5,
+    22.22,
+    25,
+    12.5
+   ],
+   "wins": [
+    15.8,
+    13,
+    13,
+    19.3,
+    25.89,
+    13
+   ],
+   "zero": 0,
+   "empty": 14.24,
+   "spent": 5.096,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Strategist",
+   "policy": "best",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 97.74,
+   "byScene": [
+    100,
+    99.57,
+    98.87,
+    92.53
+   ],
+   "first": 99.97,
+   "last": 96.8,
+   "perfect": 75.14,
+   "lead": [
+    15.28,
+    8.33,
+    15.28,
+    16.67,
+    11.11,
+    33.33
+   ],
+   "wins": [
+    15.54,
+    8.53,
+    15.53,
+    15.34,
+    11.28,
+    33.78
+   ],
+   "zero": 0,
+   "empty": 13.48,
+   "spent": 5.168,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Strategist",
+   "policy": "captain",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 78.5,
+   "byScene": [
+    93.84,
+    61.73,
+    92.79,
+    65.67
+   ],
+   "first": 91.97,
+   "last": 76.17,
+   "perfect": 8.57,
+   "lead": [
+    5.56,
+    0,
+    2.78,
+    16.67,
+    8.33,
+    66.67
+   ],
+   "wins": [
+    7.08,
+    0,
+    3.54,
+    19.09,
+    10.61,
+    59.68
+   ],
+   "zero": 2,
+   "empty": 24.26,
+   "spent": 3.558,
+   "blocked": 0,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Strategist",
+   "policy": "rotate",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 93.73,
+   "byScene": [
+    98.79,
+    99.42,
+    92.64,
+    84.07
+   ],
+   "first": 99.77,
+   "last": 91.26,
+   "perfect": 48.07,
+   "lead": [
+    16.67,
+    15.28,
+    16.67,
+    20.83,
+    15.28,
+    15.28
+   ],
+   "wins": [
+    16.49,
+    15.84,
+    17.15,
+    18.75,
+    15.7,
+    16.07
+   ],
+   "zero": 0,
+   "empty": 30.32,
+   "spent": 6.278,
+   "blocked": 0.17,
+   "trace": []
+  },
+  {
+   "build": "mixed",
+   "expert": "Strategist",
+   "policy": "handoff",
+   "start": 3,
+   "award": 1,
+   "cap": 2,
+   "cards": true,
+   "bonus": 9,
+   "success": 97.77,
+   "byScene": [
+    100,
+    99.63,
+    99.07,
+    92.39
+   ],
+   "first": 99.97,
+   "last": 96.86,
+   "perfect": 75.23,
+   "lead": [
+    16.67,
+    13.89,
+    15.28,
+    16.67,
+    8.33,
+    29.17
+   ],
+   "wins": [
+    16.78,
+    14.18,
+    15.53,
+    15.33,
+    8.52,
+    29.66
+   ],
+   "zero": 0,
+   "empty": 13.4,
+   "spent": 5.264,
+   "blocked": 0,
+   "trace": []
+  }
+ ]
+}

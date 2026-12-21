@@ -1,0 +1,23 @@
+[
+ {
+  "loadout": "matched",
+  "balancedWin": 55.608,
+  "balancedLoss": 43.876,
+  "optimizedWin": 78.66,
+  "optimizedLoss": 21.228
+ },
+ {
+  "loadout": "forced",
+  "balancedWin": 44.268,
+  "balancedLoss": 55.156,
+  "optimizedWin": 38.616,
+  "optimizedLoss": 60.928
+ },
+ {
+  "loadout": "switch",
+  "balancedWin": 50.73,
+  "balancedLoss": 48.758,
+  "optimizedWin": 64.374,
+  "optimizedLoss": 35.386
+ }
+]
