@@ -1,0 +1,587 @@
+{
+  "checks": {
+    "attack": {
+      "success": 0.3,
+      "spend": 0,
+      "cancel": 0
+    },
+    "intercept": {
+      "success": 0.4,
+      "spend": 0,
+      "cancel": 0
+    },
+    "one": {
+      "success": 0.9475,
+      "spend": 0.6,
+      "cancel": 0
+    },
+    "two": {
+      "success": 1,
+      "spend": 0.6525,
+      "cancel": 0
+    },
+    "help": {
+      "success": 1,
+      "spend": 0.45,
+      "cancel": 0
+    },
+    "otherHelp": {
+      "success": 0.9475,
+      "spend": 0.6,
+      "cancel": 0
+    },
+    "otherTwo": {
+      "success": 1,
+      "spend": 0.85,
+      "cancel": 0
+    },
+    "counterHelp": {
+      "success": 0.55,
+      "spend": 0.45,
+      "cancel": 0.45
+    },
+    "counterHelpTwo": {
+      "success": 1,
+      "spend": 0.9,
+      "cancel": 0.45
+    },
+    "exceptional": {
+      "success": 1,
+      "spend": 1.01625,
+      "cancel": 0
+    },
+    "weaknessAndAlly": {
+      "success": 0.65,
+      "spend": 0,
+      "cancel": 0
+    },
+    "plusWorld": {
+      "success": 0.8,
+      "spend": 0,
+      "cancel": 0
+    },
+    "plusWorldPaid": {
+      "success": 1,
+      "spend": 0.2,
+      "cancel": 0
+    },
+    "ordinaryTrace": {
+      "success": 0.275,
+      "spend": 0,
+      "cancel": 0
+    },
+    "preparedTrace": {
+      "success": 0.815,
+      "spend": 0.7025,
+      "cancel": 0
+    },
+    "preparedTraceTwo": {
+      "success": 1,
+      "spend": 0.8875,
+      "cancel": 0
+    },
+    "untrainedDomain": {
+      "success": 0.85,
+      "spend": 0.7,
+      "cancel": 0
+    },
+    "specialistFree": {
+      "success": 0.4,
+      "spend": 0,
+      "cancel": 0
+    },
+    "otherFree": {
+      "success": 0.3,
+      "spend": 0,
+      "cancel": 0
+    }
+  },
+  "allocations": [
+    {
+      "skill": 2,
+      "bank": 0,
+      "prior": false,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 0.027,
+      "meanSpend": 0
+    },
+    {
+      "skill": 2,
+      "bank": 0,
+      "prior": false,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 0.036,
+      "meanSpend": 0
+    },
+    {
+      "skill": 2,
+      "bank": 0,
+      "prior": false,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 0.048,
+      "meanSpend": 0
+    },
+    {
+      "skill": 2,
+      "bank": 0,
+      "prior": false,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 0.064,
+      "meanSpend": 0
+    },
+    {
+      "skill": 2,
+      "bank": 0,
+      "prior": true,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 0.064,
+      "meanSpend": 0
+    },
+    {
+      "skill": 2,
+      "bank": 0,
+      "prior": true,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 0.064,
+      "meanSpend": 0
+    },
+    {
+      "skill": 2,
+      "bank": 0,
+      "prior": true,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 0.064,
+      "meanSpend": 0
+    },
+    {
+      "skill": 2,
+      "bank": 0,
+      "prior": true,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 0.064,
+      "meanSpend": 0
+    },
+    {
+      "skill": 2,
+      "bank": 1,
+      "prior": false,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 0.614125,
+      "meanSpend": 2.1
+    },
+    {
+      "skill": 2,
+      "bank": 1,
+      "prior": false,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 0.68456875,
+      "meanSpend": 2
+    },
+    {
+      "skill": 2,
+      "bank": 1,
+      "prior": false,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 0.763092812,
+      "meanSpend": 1.9
+    },
+    {
+      "skill": 2,
+      "bank": 1,
+      "prior": false,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 0.850624047,
+      "meanSpend": 1.8
+    },
+    {
+      "skill": 2,
+      "bank": 1,
+      "prior": true,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 0.850624047,
+      "meanSpend": 1.8
+    },
+    {
+      "skill": 2,
+      "bank": 1,
+      "prior": true,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 0.850624047,
+      "meanSpend": 1.8
+    },
+    {
+      "skill": 2,
+      "bank": 1,
+      "prior": true,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 0.850624047,
+      "meanSpend": 1.8
+    },
+    {
+      "skill": 2,
+      "bank": 1,
+      "prior": true,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 0.850624047,
+      "meanSpend": 1.8
+    },
+    {
+      "skill": 2,
+      "bank": 2,
+      "prior": false,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 1,
+      "meanSpend": 2.55
+    },
+    {
+      "skill": 2,
+      "bank": 2,
+      "prior": false,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 1,
+      "meanSpend": 2.3525
+    },
+    {
+      "skill": 2,
+      "bank": 2,
+      "prior": false,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 1,
+      "meanSpend": 2.155
+    },
+    {
+      "skill": 2,
+      "bank": 2,
+      "prior": false,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 1,
+      "meanSpend": 1.9575
+    },
+    {
+      "skill": 2,
+      "bank": 2,
+      "prior": true,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 1,
+      "meanSpend": 1.9575
+    },
+    {
+      "skill": 2,
+      "bank": 2,
+      "prior": true,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 1,
+      "meanSpend": 1.9575
+    },
+    {
+      "skill": 2,
+      "bank": 2,
+      "prior": true,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 1,
+      "meanSpend": 1.9575
+    },
+    {
+      "skill": 2,
+      "bank": 2,
+      "prior": true,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 1,
+      "meanSpend": 1.9575
+    },
+    {
+      "skill": 5,
+      "bank": 0,
+      "prior": false,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 0.064,
+      "meanSpend": 0
+    },
+    {
+      "skill": 5,
+      "bank": 0,
+      "prior": false,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 0.088,
+      "meanSpend": 0
+    },
+    {
+      "skill": 5,
+      "bank": 0,
+      "prior": false,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 0.121,
+      "meanSpend": 0
+    },
+    {
+      "skill": 5,
+      "bank": 0,
+      "prior": false,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 0.166375,
+      "meanSpend": 0
+    },
+    {
+      "skill": 5,
+      "bank": 0,
+      "prior": true,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 0.166375,
+      "meanSpend": 0
+    },
+    {
+      "skill": 5,
+      "bank": 0,
+      "prior": true,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 0.166375,
+      "meanSpend": 0
+    },
+    {
+      "skill": 5,
+      "bank": 0,
+      "prior": true,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 0.166375,
+      "meanSpend": 0
+    },
+    {
+      "skill": 5,
+      "bank": 0,
+      "prior": true,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 0.166375,
+      "meanSpend": 0
+    },
+    {
+      "skill": 5,
+      "bank": 1,
+      "prior": false,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 0.850624047,
+      "meanSpend": 1.8
+    },
+    {
+      "skill": 5,
+      "bank": 1,
+      "prior": false,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 0.89775625,
+      "meanSpend": 1.65
+    },
+    {
+      "skill": 5,
+      "bank": 1,
+      "prior": false,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 0.9475,
+      "meanSpend": 1.5
+    },
+    {
+      "skill": 5,
+      "bank": 1,
+      "prior": false,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    },
+    {
+      "skill": 5,
+      "bank": 1,
+      "prior": true,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    },
+    {
+      "skill": 5,
+      "bank": 1,
+      "prior": true,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    },
+    {
+      "skill": 5,
+      "bank": 1,
+      "prior": true,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    },
+    {
+      "skill": 5,
+      "bank": 1,
+      "prior": true,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    },
+    {
+      "skill": 5,
+      "bank": 2,
+      "prior": false,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 1,
+      "meanSpend": 1.9575
+    },
+    {
+      "skill": 5,
+      "bank": 2,
+      "prior": false,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 1,
+      "meanSpend": 1.755
+    },
+    {
+      "skill": 5,
+      "bank": 2,
+      "prior": false,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 1,
+      "meanSpend": 1.5525
+    },
+    {
+      "skill": 5,
+      "bank": 2,
+      "prior": false,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    },
+    {
+      "skill": 5,
+      "bank": 2,
+      "prior": true,
+      "helpers": 0,
+      "otherJobs": 3,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    },
+    {
+      "skill": 5,
+      "bank": 2,
+      "prior": true,
+      "helpers": 1,
+      "otherJobs": 2,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    },
+    {
+      "skill": 5,
+      "bank": 2,
+      "prior": true,
+      "helpers": 2,
+      "otherJobs": 1,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    },
+    {
+      "skill": 5,
+      "bank": 2,
+      "prior": true,
+      "helpers": 3,
+      "otherJobs": 0,
+      "allStopped": 1,
+      "meanSpend": 1.35
+    }
+  ],
+  "odds": {
+    "eitherEligibleLead": 0.003968254,
+    "fixedLead": 0.000661376
+  },
+  "magic": [
+    {
+      "trace": false,
+      "stopped": false,
+      "seated": false,
+      "wide": false
+    },
+    {
+      "trace": true,
+      "stopped": false,
+      "seated": false,
+      "wide": false
+    },
+    {
+      "trace": false,
+      "stopped": true,
+      "seated": false,
+      "wide": false
+    },
+    {
+      "trace": true,
+      "stopped": true,
+      "seated": false,
+      "wide": false
+    },
+    {
+      "trace": false,
+      "stopped": false,
+      "seated": true,
+      "wide": false
+    },
+    {
+      "trace": true,
+      "stopped": false,
+      "seated": true,
+      "wide": false
+    },
+    {
+      "trace": false,
+      "stopped": true,
+      "seated": true,
+      "wide": false
+    },
+    {
+      "trace": true,
+      "stopped": true,
+      "seated": true,
+      "wide": true
+    }
+  ]
+}
