@@ -1,0 +1,93 @@
+{
+  "ambiguous": {
+    "forgetActions": 252,
+    "onlyCount": 24,
+    "noGuide": 624,
+    "noGrip": 496,
+    "onlyWide": 352
+  },
+  "total": 65536,
+  "states": 65536,
+  "checks": 131072,
+  "distinct": 1568,
+  "worst": 6,
+  "conflict": 16384,
+  "aidBlocked": 18432,
+  "examples": {
+    "cost": {
+      "x": {
+        "late": false,
+        "seated": false,
+        "chalk": false,
+        "motorOff": false,
+        "ghostConvinced": true,
+        "arm": true,
+        "bookFirst": true,
+        "defend": false,
+        "defenseOK": false,
+        "hit": false,
+        "proofOK": false,
+        "divertOK": false,
+        "traceOK": false,
+        "liftOK": false,
+        "caseOK": true,
+        "aid": false
+      },
+      "events": [
+        "cross sweep and stop",
+        "trace",
+        "fetch"
+      ],
+      "s": {
+        "water": 3,
+        "seated": false,
+        "chalk": false,
+        "motorOff": false,
+        "ghostConvinced": true,
+        "workers": 0,
+        "book": true,
+        "severed": false,
+        "arm": true,
+        "spent": 44
+      }
+    },
+    "full": {
+      "x": {
+        "late": false,
+        "seated": true,
+        "chalk": true,
+        "motorOff": true,
+        "ghostConvinced": true,
+        "arm": false,
+        "bookFirst": false,
+        "defend": false,
+        "defenseOK": false,
+        "hit": false,
+        "proofOK": false,
+        "divertOK": false,
+        "traceOK": false,
+        "liftOK": true,
+        "caseOK": true,
+        "aid": false
+      },
+      "events": [
+        "lift",
+        "fetch",
+        "escort",
+        "sever after escort"
+      ],
+      "s": {
+        "water": 3,
+        "seated": false,
+        "chalk": true,
+        "motorOff": true,
+        "ghostConvinced": true,
+        "workers": 3,
+        "book": true,
+        "severed": true,
+        "arm": false,
+        "spent": 60
+      }
+    }
+  }
+}
