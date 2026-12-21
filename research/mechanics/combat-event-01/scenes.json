@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Barroom",
+    "direct": {
+      "history": [
+        "Jack is pinned"
+      ],
+      "removed": true,
+      "paid": false
+    },
+    "stand": {
+      "history": [
+        "Jack loses his footing at the rail",
+        "Next available action: Call to Isabel to take the street exit vs 18 or face the courier keeps the lead"
+      ],
+      "removed": false,
+      "paid": false
+    },
+    "leave": {
+      "history": [
+        "Jack loses his footing at the rail",
+        "let the courier go through the kitchen",
+        "the rail blocks pursuit of Jack",
+        "Next available action: Call to Isabel to take the street exit vs 18 or face the courier keeps the lead"
+      ],
+      "removed": false,
+      "paid": true
+    },
+    "follow": [
+      {
+        "ok": true,
+        "total": 18,
+        "spent": 0
+      },
+      {
+        "ok": true,
+        "total": 18,
+        "spent": 0
+      }
+    ]
+  },
+  {
+    "name": "Knife hallway",
+    "direct": {
+      "history": [
+        "a serious injury takes her hand out of use"
+      ],
+      "removed": true,
+      "paid": false
+    },
+    "stand": {
+      "history": [
+        "Isabel is backed against the flat door",
+        "a serious injury takes her hand out of use"
+      ],
+      "removed": true,
+      "paid": false
+    },
+    "leave": {
+      "history": [
+        "Isabel is backed against the flat door",
+        "step through and bolt the door, leaving the evidence outside",
+        "closed door",
+        "Next available action: Convince the neighbor to open the connecting room vs 18 or face the neighbor demands a promise"
+      ],
+      "removed": false,
+      "paid": true
+    },
+    "follow": [
+      {
+        "ok": false,
+        "total": 13,
+        "spent": 0
+      },
+      {
+        "ok": true,
+        "total": 23,
+        "spent": 1
+      }
+    ]
+  },
+  {
+    "name": "Gunfight",
+    "direct": {
+      "history": [
+        "Jack suffers a critical injury"
+      ],
+      "removed": true,
+      "paid": false
+    },
+    "stand": {
+      "history": [
+        "Jack is forced away from the loading desk",
+        "Jack suffers a critical injury"
+      ],
+      "removed": true,
+      "paid": false
+    },
+    "leave": {
+      "history": [
+        "Jack is forced away from the loading desk",
+        "take shelter in the freight lift, leaving the ledger",
+        "solid partition, both threats on same side",
+        "Next available action: Get the witness out by the upper landing vs 18 or face the lift stalls and the witness stays put"
+      ],
+      "removed": false,
+      "paid": true
+    },
+    "follow": [
+      {
+        "ok": false,
+        "total": 15,
+        "spent": 0
+      },
+      {
+        "ok": true,
+        "total": 25,
+        "spent": 1
+      }
+    ]
+  },
+  {
+    "name": "Superior creature",
+    "direct": {
+      "history": [
+        "the creature carries the guard away"
+      ],
+      "removed": true,
+      "paid": false
+    },
+    "stand": {
+      "history": [
+        "the creature sweeps the gate off its hinges",
+        "the creature carries the guard away"
+      ],
+      "removed": true,
+      "paid": false
+    },
+    "leave": {
+      "history": [
+        "the creature sweeps the gate off its hinges",
+        "drop the specimen to pull the guard into the refuge",
+        "creature too large to enter",
+        "Next available action: Signal the caretaker to isolate the wing vs 25 or face the specimen leaves the wing"
+      ],
+      "removed": false,
+      "paid": true
+    },
+    "follow": [
+      {
+        "ok": false,
+        "total": 23,
+        "spent": 0
+      },
+      {
+        "ok": true,
+        "total": 33,
+        "spent": 1
+      }
+    ]
+  },
+  {
+    "name": "Unbeatable presence",
+    "direct": {
+      "history": [
+        "the last traveler is cut off"
+      ],
+      "removed": true,
+      "paid": false
+    },
+    "stand": {
+      "history": [
+        "the last refuge starts to disappear",
+        "the last traveler is cut off"
+      ],
+      "removed": true,
+      "paid": false
+    },
+    "leave": {
+      "history": [
+        "the last refuge starts to disappear",
+        "abandon the return key to cross now",
+        "the presence reaches across the threshold",
+        "the last traveler is cut off"
+      ],
+      "removed": true,
+      "paid": true
+    },
+    "follow": null
+  }
+]
