@@ -20,3 +20,28 @@ Example record: “Right arm, grievous, cannot use it, untreated.” Jack can ru
 
 ## Prototype acceptance targets (not measured)
 Resolve injury under 10 seconds; record one short line; no routine table lookup; ordinary treatment at most one roll; recovery one condition update; no routine recovery checks. Test human table speed, meaningful participation during recovery, mortality, capability-specific effects, accumulation without arbitrary conversion of minor wounds into fatal injuries, and nonhuman portability. Exact severity mapping, recovery timing, Resolve costs and endurance remain open. Prior numerical pilots require verification and do not establish final balance.
+
+## Creature injuries and GM workload
+
+Owner direction, December 21, 2026. Keep creature complexity manageable for the GM. Apply the existing simplicity targets to nonhuman encounters. The following format and checks are proposed for testing.
+
+At the table ask “Does this action depend on what was damaged?” If no, continue normally. If yes, use the established limitation and check for another way to act. Write one short line per lasting change. Reuse the ordinary action result. No extra injury roll, anatomy lookup, limb totals or automatic penalty. Keep simultaneous independent limitations until resolved. Include only unusual dependencies the GM cannot readily infer on the creature reference.
+
+### Six desk checks
+
+Each row assumes the listed dependency was established in advance. The examples are illustrative. They imply no universal rule about anatomy or supernatural creatures.
+
+| Established dependency | Short update | Still possible | Ruling that would be too broad |
+|---|---|---|---|
+| Front pair braces a pounce | Front left unusable, cannot pounce | Walk on five legs | All movement stops |
+| Only one head speaks | Speaking head silenced | Other head sees and directs movement | Entire creature is stunned |
+| Separated drones need a relay for new orders | West cluster cut off, follows last order | Other clusters coordinate | Track each drone |
+| Predator tracks heat through a facial pit | Heat sense lost | Follow sound | All perception fails |
+| Ghost uses the bell to move the gate | Bell link broken, cannot move gate | Warn through an independent voice | Ghost destroyed |
+| Distant being reaches this room through a mirror | Mirror broken, local reach lost | Act through an established separate link elsewhere | Restore access here without a cause |
+
+### Workload check for the facilitator
+
+Run an unfamiliar GM through the examples without the answer columns. Then combine lost heat sense with an impaired pounce, switch to a group scene and restore only the pounce. Check that sound tracking still works and heat tracking stays unavailable. Record elapsed ruling time, lookups, extra rolls, corrections and missed limitations outside the live play record. Compare against the human arm example. Ask which detail the GM had to remember without a cue. Simplify any reference that requires repeated explanation. If an encounter needs individual condition lists for ordinary group members, revise how the group is represented.
+
+Desk review only. The six single cases fit the proposed one-line format. Two independent losses still require two facts. Human timing, recall, fun and performance under several simultaneous threats remain unmeasured.
