@@ -1,0 +1,200 @@
+{
+  "N": 20000,
+  "cases": {
+    "rig": {
+      "react": true,
+      "sluice": true,
+      "rig": true
+    },
+    "attack": {
+      "direct": true
+    },
+    "tight": {
+      "react": true
+    },
+    "room": {
+      "react": true,
+      "turns": 5
+    },
+    "choice": {
+      "react": true,
+      "sluice": true
+    },
+    "switch": {
+      "react": true,
+      "rotate": true,
+      "sluice": true
+    },
+    "clue": {},
+    "clueChoice": {
+      "sluice": true
+    },
+    "clueSwitch": {
+      "rotate": true,
+      "sluice": true
+    },
+    "low": {
+      "react": true,
+      "bank": 1
+    },
+    "lowChoice": {
+      "react": true,
+      "bank": 1,
+      "sluice": true
+    }
+  },
+  "rows": {
+    "rig": {
+      "both": 17258,
+      "all": 19743,
+      "local": 17477,
+      "last": 17258,
+      "failedWork": 4958,
+      "recovered": 2399,
+      "opened": 4816,
+      "changed": 2582,
+      "saved": 234,
+      "hurt": 1868
+    },
+    "attack": {
+      "both": 0,
+      "all": 19567,
+      "local": 0,
+      "last": 0,
+      "failedWork": 0,
+      "recovered": 0,
+      "opened": 0,
+      "changed": 0,
+      "saved": 0,
+      "hurt": 1718
+    },
+    "tight": {
+      "both": 14676,
+      "all": 19509,
+      "local": 15042,
+      "last": 14676,
+      "failedWork": 4958,
+      "recovered": 0,
+      "opened": 0,
+      "changed": 0,
+      "saved": 0,
+      "hurt": 1857
+    },
+    "room": {
+      "both": 16162,
+      "all": 19749,
+      "local": 16368,
+      "last": 1486,
+      "failedWork": 4958,
+      "recovered": 1303,
+      "opened": 0,
+      "changed": 0,
+      "saved": 0,
+      "hurt": 1877
+    },
+    "choice": {
+      "both": 16162,
+      "all": 19743,
+      "local": 16368,
+      "last": 16162,
+      "failedWork": 4958,
+      "recovered": 1303,
+      "opened": 4816,
+      "changed": 1486,
+      "saved": 234,
+      "hurt": 1868
+    },
+    "switch": {
+      "both": 19615,
+      "all": 19838,
+      "local": 19756,
+      "last": 19615,
+      "failedWork": 2139,
+      "recovered": 1895,
+      "opened": 1957,
+      "changed": 1895,
+      "saved": 0,
+      "hurt": 1718
+    },
+    "clue": {
+      "both": 17727,
+      "all": 19379,
+      "local": 18282,
+      "last": 4002,
+      "failedWork": 2431,
+      "recovered": 685,
+      "opened": 0,
+      "changed": 0,
+      "saved": 0,
+      "hurt": 5160
+    },
+    "clueChoice": {
+      "both": 18479,
+      "all": 19687,
+      "local": 18767,
+      "last": 4754,
+      "failedWork": 2431,
+      "recovered": 1166,
+      "opened": 2273,
+      "changed": 752,
+      "saved": 308,
+      "hurt": 5169
+    },
+    "clueSwitch": {
+      "both": 19807,
+      "all": 19807,
+      "local": 20000,
+      "last": 4682,
+      "failedWork": 1269,
+      "recovered": 1225,
+      "opened": 322,
+      "changed": 173,
+      "saved": 173,
+      "hurt": 3851
+    },
+    "low": {
+      "both": 1451,
+      "all": 8627,
+      "local": 3290,
+      "last": 1451,
+      "failedWork": 16710,
+      "recovered": 0,
+      "opened": 0,
+      "changed": 0,
+      "saved": 0,
+      "hurt": 11804
+    },
+    "lowChoice": {
+      "both": 3104,
+      "all": 10014,
+      "local": 4889,
+      "last": 3104,
+      "failedWork": 16710,
+      "recovered": 1222,
+      "opened": 6452,
+      "changed": 1653,
+      "saved": 1387,
+      "hurt": 11998
+    }
+  },
+  "examples": [
+    {
+      "k": 12,
+      "trace": [
+        "1 front 37 vs 25 spent 0 counter 0",
+        "1 rescue 22 vs 15 spent 1 counter 0",
+        "1 objective 23 vs 15 spent 1 counter 0",
+        "1 body down, wake runs back to bell",
+        "2 rescue 31 vs 22 spent 0 counter 0",
+        "2 objective 22 vs 15 spent 1 counter 0",
+        "3 front 40 vs 25 spent 2 counter 0",
+        "3 rescue 18 vs 15 spent 1 counter 0",
+        "3 objective 26 vs 22 spent 1 counter 0",
+        "4 objective 7 vs 22 spent 0 counter 0",
+        "4 divert water through records room",
+        "5 objective 23 vs 22 spent 0 counter 0",
+        "5 local danger ended"
+      ]
+    }
+  ]
+}
