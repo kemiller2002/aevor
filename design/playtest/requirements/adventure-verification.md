@@ -30,6 +30,22 @@ Created 2026-12-16. All open for evidence; inherit parent priorities. SA-10/11/1
 | PT-052.03 | Provide character selection guidance, accessible sheets and content boundaries, pause/skip options and participation expectations. | Facilitator can explain setup and safety procedures without additional source documents; no coerced research participation. |
 | PT-052.04 | Keep hidden facts, GM-only dependencies and adventure solutions out of player materials. | Review player packet for secret leakage and contradictions. |
 
+### Combat onboarding and lasting tactical depth
+
+Owner-endorsed design targets, December 21, 2026. Apply alongside PT-052, PT-062, PT-065 and PT-066 and the [player](player-experience-profiles.md) and [GM](gm-experience-profiles.md) profiles. These targets remain unmeasured. Keep the current mechanics and gate definitions intact.
+
+**Five minutes to participate.** With a chosen character, die and starting hand ready, begin timing at the first rules explanation. Record setup separately. After at most five minutes of instruction, present a threat and ask what the player wants to do. A first-time RPG player should be able to describe an approach in ordinary language, recognize a risk, choose how to respond and explain what changed. A deliberate retreat or failed attempt counts. The player owns the choice. Give timing, cost and consequence information when relevant. Record subsequent coaching separately so a long guided turn cannot masquerade as a short introduction. Never rush safety, access needs or player decisions.
+
+**First scene.** “A man with a broken bottle is closing on Isabel. You’re standing beside her. The kitchen door is open behind you. What do you do?” Accept any plausible approach. If the Protector intervenes before the attack, explain the action cost first. For a target of 18, an 8 plus 5 leaves 13. With Against the Odds in hand, offer the choice to spend Resolve, finish rolling and use the card while short, or accept the announced consequence. A successful interception protects Isabel. Award a continuing restraint only if the declared action and agreed stakes established it.
+
+**Tracking and restart.** Introduce a right hand unable to grip. Ask the player what they can still do. Running and a left-handed punch remain available. Pause once after a settled action and once mid-action. From the sheet, cards and table notes recover position, limitation, remaining resources, action availability, next actor and any pending roll, cost or response window. Check that no resource is charged twice and no choice disappears. Record missing information, lookups, corrections and time to resume for both player and GM.
+
+**Four table profiles.** Compare a first-time player with an experienced GM, experienced players with a first-time GM, a wholly new group and an experienced group. Use the same starting situation and version. Distinguish neutral rules help from someone choosing for the player. Track GM explanations, invented rulings and bookkeeping alongside player confusion. An expert GM quietly repairing a gap is evidence to revise the packet.
+
+**Depth through session 50.** At sessions 1, 5, 10, 25 and 50 revisit a familiar objective with changed circumstances. Ask what plan the player considered, which established fact enabled it and why they chose it over an alternative. Look for newly discovered uses of familiar capabilities, terrain, teamwork or timing. Record repetitive dominant tactics and counterexamples. Separate new options arising from play from newly introduced rules or equipment. A scripted replay can check possibilities. Only actual long-term play can establish what players discover.
+
+Use synthetic checks for internal preparation. Apply the authorized human protocol before collecting participant evidence. Report unobserved milestones as untested.
+
 ## PT-053 — Quickstart package
 
 | Child ID | Required behavior or deliverable | Acceptance evidence |
