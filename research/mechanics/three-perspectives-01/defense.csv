@@ -1,0 +1,10 @@
+attackerPoints,defenderPoints,ordinaryThreatLands,interceptThreatLands
+0,0,0.3,0.6
+0,1,0.3,0.0525
+0,2,0.3,0
+1,0,0.885,0.6
+1,1,0.885,0.0525
+1,2,0.885,0
+2,0,1,0.6
+2,1,1,0.0525
+2,2,1,0

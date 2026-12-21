@@ -1,0 +1,9 @@
+# Three perspectives on one mechanic
+
+December 21, 2026. Apply within PT-052, PT-058–061 and PT-065. Use existing consent, accessibility, records and release procedures. No extra in-game tracking. For each significant mechanic record the rule version, same opening facts, expected legal choices, protected facts, three observations, evidence level and next change or remaining question. Recheck all three perspectives after a fix.
+
+1. First-time player. After no more than five minutes of instruction with materials ready, ask “What do you want to do? What could go wrong?” After resolution ask “What changed? What can you still do?” Accept plain speech, failure and voluntary withdrawal. Record coaching separately. Never impose a decision timer.
+2. Optimizer. Use the same situation. Try repeated use, resource extremes, alternative order, combined effects and fresh allies. Identify exactly what was spent and what other goal was left open. Preserve legitimate ingenuity. Flag guaranteed results only when they erase a meaningful choice or break an established constraint.
+3. GM. Have an unfamiliar facilitator use the short reference without the answer key. Observe lookups, extra rolls, reversals, forgotten costs and simultaneous facts. For injury rulings test the existing under-ten-second target from clear intent to ruling, excluding player deliberation. Record each lasting change once. No target imposed on unrelated rulings. Retest after interruption, group transition and partial recovery.
+
+Use the same scene with separate fresh participants where prompting would contaminate the result. Keep the observer's notes off the GM sheet. Report unobserved outcomes as open. If a rule is precise but players cannot predict its effect, revise the explanation first. If the explanation accurately predicts a harmful incentive, test a rules alternative against the unchanged case.

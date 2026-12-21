@@ -36,6 +36,8 @@ At each handoff, failure, changed interface and completed wave, inspect the actu
 
 ### A. Tabletop rules, mathematics and playable package
 
+For each significant new or revised mechanic, apply design/playtest/requirements/three-perspectives.md alongside the existing protocol. Use one shared scene for first-time player, optimizer and GM checks. Separate mathematical or scripted findings from observed human evidence. Carry unresolved findings into the relevant work item. See research/mechanics/three-perspectives-01/ for an initial worked review.
+
 Read design/playtest/KICKOFF.md in full from latest main. Follow its read order, autonomous program, readiness register, coordination protocol, subagent briefs, monitoring assignments, authority map, experiment queue, failure library and gates. Inspect playtest/g1-warehouse-8e32c87 under design/playtest/candidate/ including README.md, queue.tsv, handoff/START.md, work.json, blind-review.md and latest runs. Resolve any moved files from history. Respect the Warehouse lead's existing branch ownership.
 
 - Recalculate actual parent and child coverage. Verify G0 before dependent finalization. Keep the frozen 2d6 control intact. Reconcile one d20, capability, prerequisites, free and paid extensions, Resolve, counter eligibility, degree, timing, interruption and finality. Compare contested and uncontested variants using an independent oracle, deterministic boundaries, repeatable simulations and negative controls.
