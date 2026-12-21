@@ -32,6 +32,8 @@ Created 2026-12-16. All open for evidence; inherit parent priorities. SA-10/11/1
 
 ### Combat onboarding and lasting tactical depth
 
+Use the four perspectives and simplification safeguard in [the shared review protocol](three-perspectives.md). The veteran check below also applies when revising an established mechanic.
+
 Owner-endorsed design targets, December 21, 2026. Apply alongside PT-052, PT-062, PT-065 and PT-066 and the [player](player-experience-profiles.md) and [GM](gm-experience-profiles.md) profiles. These targets remain unmeasured. Keep the current mechanics and gate definitions intact.
 
 **Five minutes to participate.** With a chosen character, die and starting hand ready, begin timing at the first rules explanation. Record setup separately. After at most five minutes of instruction, present a threat and ask what the player wants to do. A first-time RPG player should be able to describe an approach in ordinary language, recognize a risk, choose how to respond and explain what changed. A deliberate retreat or failed attempt counts. The player owns the choice. Give timing, cost and consequence information when relevant. Record subsequent coaching separately so a long guided turn cannot masquerade as a short introduction. Never rush safety, access needs or player decisions.
