@@ -12,6 +12,7 @@ Books: P = Player's Book, G = Game Master's Book. Chapter numbers follow Draft 2
 - **Almost nothing that carries a table to a second evening or a tenth exists.** Of about 25 places in the two outlines that serve continuing play, four have usable text. This is the gap that matters most for a campaign-first game, and it is where writing should start.
 - The Player's Book is blocked mainly by **rules that are not decided** (what Resolve buys, character creation, the skill and attribute lists, the rating scale).
 - The GM's Book is blocked mainly by **things nobody has written** (the second and third evenings, how to choose a number, adversary profiles, a statement of the cosmology in one place).
+- **Pictures: the paintings exist and the working pictures do not.** There is approved or candidate art for the six characters and most places. There are no maps, no plans, no diagrams, no forms, no facsimile documents and no picture of people playing. See section A.
 - Both are limited by one fact: **no person has played the current rules.** Every number in either book is proposed.
 
 ## R. Rules that must be decided before the chapter can be written
@@ -136,6 +137,24 @@ Books: P = Player's Book, G = Game Master's Book. Chapter numbers follow Draft 2
 | E-08 | Near-collisions among invented names: Dr. Miriam Vale and Dr. Miriam Adler; The Lantern Review and The Evening Lantern; Calder University, "the Calder fragment", "the Hale orrery" and Professor Hale; Arthur Bellamy and Ruth Bellamy; Tomas (the missing worker), Thomas Keane and Thomas Reed | [institutional-ecosystem-001.md](/design/setting/chicago-1927/institutional-ecosystem-001.md), [in-world-names.md](/docs/art/in-world-names.md) |
 | E-09 | Three sources were marked usable in Draft 1 and are not reader prose: human-history.md is a direction memo; the magic chapter leads with abstraction; website copy is written for scanning | [human-history.md](/design/human-history.md), [magic-player-chapter-0.1.md](/design/magic/magic-player-chapter-0.1.md) |
 
+## A. Pictures
+
+Added 2026-12-19 with [image-plan.md](image-plan.md), which places each one.
+
+| Code | Item | State | Smallest next step |
+|---|---|---|---|
+| A-01 | Maps: the city, the districts, the region | None | Commission the city map first. It is on the endpapers and blocks both books |
+| A-02 | People playing: four to six pictures | None; one website brief planned | Decide drawn or photographed. Photographs need real people and their consent, so drawn is the safer default |
+| A-03 | The six portraits, corrected, and a full figure of each | Six approved for the website, each with a correction queued (FU-0014 to FU-0019) | Run the six queued corrections |
+| A-04 | Print size | Nothing on file prints wider than 5.6 inches at 300 dots per inch | Decide trim size (D-22) first. Then either set a column-width picture style that the existing art fits, or remake at size |
+| A-05 | Period documents as facsimiles, about twenty | Text for one newspaper issue and a follow-up; no facsimile | Design one, the opening clipping, as the pattern |
+| A-06 | Diagrams, plans and forms: about ten diagrams, twenty place plans, the Warehouse plan, twelve forms | None | The Warehouse plan and the table card first, because the starter needs them |
+| A-07 | Covers | One candidate | After trim size |
+| A-08 | Card faces | Two of sixty have art; six have typographic prototypes | Decide whether every card is illustrated. Type-only cards with a few illustrated ones is a sound answer |
+| A-09 | The uncanny: twelve pictures | Candidates for five families | After the twelve entries are chosen |
+| A-10 | Bring the art records into line with the owner's approval of 2026-12-20 | Manifest still says "not eligible until owner review" on most approved pictures | Art lane updates the approval register and manifest |
+| E-10 | The player magic chapter draft explains resistance (its section 5, and a line in the section on failed attempts), and the cosmology inventory marks several resistance notes as safe for players. The owner decided on 2026-12-20 that players are not told (D-08). The live website was checked and does not mention it | [magic-player-chapter-0.1.md](/design/magic/magic-player-chapter-0.1.md), [inv-magic.md](sources/inv-magic.md) |
+
 ## D. Decisions for the owner
 
 Ordered by how much writing waits on each. Recommendations marked "changed" moved after the challenge. The repository already keeps an owner-decision list, [open-decisions.md](/docs/coordination/master/reviews/open-decisions.md) (F-1 to F-11): D-09 is its F-4, D-10 its F-3, D-11 its F-7 to F-9, and the number of evenings in the opening arc is its F-5. They are repeated here only so this file stands alone.
@@ -158,13 +177,15 @@ Ordered by how much writing waits on each. Recommendations marked "changed" move
 | D-02 | Are the invented institutions canon? | Approve six after a name-collision pass (E-08) | G17 |
 | D-03 | Which in-world newspaper: the Semaphore, the Clarion or the Lantern? | Use an approved name for the book and keep the Semaphore only if a third paper is wanted | front matter, documents |
 | D-04 | Real and invented names on one page | Already decided by the owner: real names may appear in historical prose where accurate; plot-bearing businesses and lodges are invented ([equipment-and-possessions.md](/design/equipment-and-possessions.md) section 9). Draft 1 listed this as open and proposed a narrower rule; withdrawn. What remains is a layout convention for a page that carries both | P back matter, G8 |
-| D-08 | How much the player magic chapter says about earlier peoples wearing out properties on purpose | Keep the general fact; move every specific to the GM's Book | P21 |
+| D-08 | What players are told about resistance | Decided by the owner on 2026-12-20: it is not named or explained, because it is part of the mystery, but players get a hint so they do not think the GM is making things up. They meet its effects (a working that used to succeed and no longer does) and are promised that such a failure has a cause in the world which the GM fixed beforehand and which can be discovered. All of it, including earlier peoples wearing out properties on purpose, is in the GM's Book, 11.5 | P21, G11 |
 | D-09 | Card size: 2.5 by 4.25 inches or poker | Test both on paper before layout | P14 |
-| D-10 | Art path for a commercial book | Decide separately from website approvals; no art is cleared for commercial release | every chapter |
+| D-10 | Art path for a commercial book | Owner confirmed 2026-12-20 that the approved pictures in the repository may be used in the books; they are placed in the outlines. Still open: print size (A-04) and the art records (A-10) | every chapter |
 | D-11 | Licence, publishing entity and trademark search | Needs a lawyer | publication |
 | D-13 | May a player character be a changed person (sensitive, bound, returned)? | An approved direction already says a physician "may be Sensitive". So: Sensitive is allowed by direction and needs a rule; bound and returned are not in the first book | G16, P8 |
 | D-17 | Where the opening case sits in the GM's Book | Last Part, with a four-page "tonight" insert in chapter 2 and routes on the contents page and back cover. The alternative is directly after chapter 3 | G2, G19 |
 | D-18 | A word to replace "section" as a rules term | It collides with sections of a book. Choose before the glossary is written | P4, P23, G9, glossary |
+| D-24 | Keep the roll as the candidate has it: free roll on a raw 15 or higher, paid roll adding at least 10, at most two paid rolls per action | Decided by the owner on 2026-12-20: keep it. The owner judged the odds acceptable and the resemblance to Torg not a concern, since rerolling is not protected and the systems differ. Worked odds at the time: a specialist meets 18 on 40% of bare rolls, 95% with one Resolve, 100% with two. Still to be confirmed by play | P3, P14, G4 |
+| D-25 | Targets above 25 | Tentative, set by the owner on 2026-12-20 and open to adjustment: five steps, 12 pressure, 18 demanding, 25 exceptional, 32 beyond the experts, 40 should not be possible. Worked odds for a specialist spending two Resolve: 25 is certain, about 90% at 32, 68% at 40. The candidate packet still prints three targets and has not been changed. Names are placeholders | P3, G4, G6 |
 
 ## A workable order
 

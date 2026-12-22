@@ -51,6 +51,10 @@ About 30 pages.
 
 ### 1. Your job
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0018-WB01.webp" width="520" alt="A party on a lake shore watching an impossible landscape with a giant planet and a colossal stone arch">
+
+*Picture: two realities in one view, for 1.3 (INC-0018). Sealed: this book only.*
+
 **Question:** What is expected of me, and what am I keeping from them?
 **Opens with:** "People built this." ([world page](/website/pages/world/content.html))
 
@@ -83,6 +87,10 @@ About 30 pages.
 | 2.9 What usually goes wrong the first time | | candidate [blind-review.md](https://github.com/kemiller2002/aevor/blob/playtest/g1-warehouse-8e32c87/design/playtest/candidate/handoff/blind-review.md) | REWRITE. The source is synthetic walkthroughs, not people; rewrite from real tables or cut |
 
 ### 3. The same evening, from your chair
+
+<img src="../../../artwork/originals/AEV-ART-INC-0138.webp" width="520" alt="Seven people around a map-covered table in a workroom, all looking upward">
+
+*Picture: the table again, from the other side (INC-0138).*
 
 **Question:** What does running it look like?
 
@@ -195,6 +203,10 @@ About 26 pages. **Opens with a document:** an insurer's loss report with one box
 
 ## Part Four. What is true
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0109-WB01.webp" width="520" alt="Six travellers climbing a natural rock bridge among floating islands and waterfalls">
+
+*Picture: the Part opener (INC-0109). Sealed: this book only.*
+
 About 36 pages. How much of it may be printed at all is D-21: the repository's own four knowledge layers keep the fourth (author-facing rules and deliberately unresolved mysteries) from GMs, and chapters 12 and 13 draw on it. Sealed from players. **Opens with a document:** two accounts of the same morning, one by a person and one not. Then a page saying this Part is for the GM.
 
 ### 10. How to hold a secret
@@ -209,6 +221,10 @@ About 36 pages. How much of it may be printed at all is D-21: the repository's o
 
 ### 11. How magic actually works
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0146-WB01.webp" width="360" alt="A lit crystal on a brass stand casting the shadow of a standing man on a cloth screen">
+
+*Picture: the same experiment the players see, here with its explanation (INC-0146).*
+
 **Opens with a document:** the sealed half of the Ashmere fragment: which instructions matter and which the author only believed did.
 
 | Section | Content | Sources | Status |
@@ -217,7 +233,7 @@ About 36 pages. How much of it may be printed at all is D-21: the repository's o
 | 11.2 What a procedure needs and what it costs | Requirement, source, expenditure, consequence. Not every procedure has all four. | [magic-operational-requirements.md](/design/magic-operational-requirements.md), [magic-operational-model-expanded.md](/design/magic-operational-model-expanded.md) | REWRITE |
 | 11.3 Running a procedure | Routine, uncertain, blocked; the sparse record. | [magic-chapter-gm-companion-0.1.md](/design/magic/magic-chapter-gm-companion-0.1.md) | REWRITE (telegraphic notes; provisional) |
 | 11.4 What each procedure really depends on | Ten sealed entries, each facing the player entry it explains. The standout device of the pair. | [playable-procedure-catalogue-gm-0.1.md](/design/magic/playable-procedure-catalogue-gm-0.1.md), [gm-reference](/design/magic/magical-procedure-representations-gm-reference-0.1.md) | REWRITE. The source is a dependency matrix and four encounter fixtures, not ten written entries |
-| 11.5 Resistance | Shared, by property; recovers by condition; tracked only where it matters. Sidebar: the sacrifice that was a lock. | [collective-resistance-and-defensive-saturation.md](/design/magic/collective-resistance-and-defensive-saturation.md), [distributed-resistance.md](/design/cosmology/distributed-resistance.md), [conditional-resistance-recovery.md](/design/cosmology/conditional-resistance-recovery.md), [resistance-recovery-and-entity-denial.md](/design/cosmology/resistance-recovery-and-entity-denial.md) | REWRITE; RULES-OPEN (R-25 no table procedure) |
+| 11.5 Resistance | Shared, by property; recovers by condition; tracked only where it matters. Sidebar: the sacrifice that was a lock. Players are never told this (D-08); they are promised only that a failure has a cause they can find. So: write the cause down before the working is attempted, and leave evidence of it where characters can reach it. | [collective-resistance-and-defensive-saturation.md](/design/magic/collective-resistance-and-defensive-saturation.md), [distributed-resistance.md](/design/cosmology/distributed-resistance.md), [conditional-resistance-recovery.md](/design/cosmology/conditional-resistance-recovery.md), [resistance-recovery-and-entity-denial.md](/design/cosmology/resistance-recovery-and-entity-denial.md) | REWRITE; RULES-OPEN (R-25 no table procedure) |
 | 11.6 Who noticed | Observers: what they perceived, recognised, can reach and want. | [dangerous-knowledge-and-capability.md](/design/magic/dangerous-knowledge-and-capability.md) (governing clarification), gm-companion | REWRITE |
 | 11.7 They tried something that should not work (one spread) | Commit to a mechanism before you resolve it; the three answers; whether Resonance triggers; who noticed. Everything needed while the table waits. | [phenomenon-generation-prototype-0.1.md](/design/magic/phenomenon-generation-prototype-0.1.md), [adjudication-engine-prototype-0.1.md](/design/magic/adjudication-engine-prototype-0.1.md) | REWRITE (experimental) |
 | 11.8 Twelve phenomena | A bank to build from, chosen from forty. | [experimental-phenomenon-library-0.1.md](/design/magic/experimental-phenomenon-library-0.1.md) | REWRITE |
@@ -271,6 +287,10 @@ A one-spread roster first, alphabetical, of every adversary in chapters 15 and 1
 | Eight people and institutions, four animals | [adversary-example-library.md](/design/playtest/requirements/adversary-example-library.md) (35 provisional profiles: 8 ordinary people and institutions, 7 animals and enhanced creatures, 20 uncanny; none validated), [humanity.md](/design/cosmology/humanity.md), [remaining-creature-families.md](/design/cosmology/remaining-creature-families.md) | REWRITE; RULES-OPEN (R-26) |
 
 ### 16. The uncanny
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0137-WB01.webp" width="360" alt="A physician shines a torch at a seated man's raised hand; its shadow on the wall has six fingers">
+
+*Picture: a changed person, examined kindly (INC-0137).*
 
 A table first: "What the players would see first", pointing to entries. Then twelve entries on spreads, by family: what people say, what practitioners know, what is true, the profile, how it has been beaten. At least one entry in each family is not a threat.
 
@@ -380,6 +400,20 @@ Cut from Draft 1 for size and focus. Nothing is thrown away; each has sources.
 | Three more cases (unplayed; two need conversion from an older dice system; one shares the bell motif, E-05) | [the-bell-beneath-the-city.md](/design/playtest/the-bell-beneath-the-city.md), [The Unsuccessful Experiment](/design/magic/playtest-the-unsuccessful-experiment-0.1.md) and its [handout](/design/magic/playtest-the-unsuccessful-experiment-player-handout.md), [The Room That Never Burned](/design/magic/playtest-the-room-that-never-burned-0.1.md) |
 | A longer arc | [last-familiar-thought-campaign-concept.md](/design/magic/last-familiar-thought-campaign-concept.md) (exploratory) |
 | The technology-adoption economics behind obsolete magic | [technology-adoption.md](/research/economics/technology-adoption.md) |
+
+## Illustration, by Part
+
+The approved pictures in the repository are placed under their chapter headings above; the owner confirmed on 2026-12-20 that they are approved for this use. The full plan is in [image-plan.md](image-plan.md). This book needs plans, forms and diagrams more than paintings, and almost none exist (A-06).
+
+| Part | What is pictured | On file now | Must be made |
+|---|---|---|---|
+| One | The truth in one view; a table laid for play | An approved image of two realities in one view | The laid table (A-02) |
+| Two | The note card; an evidence map; the fire as a clock; twenty places | Art for sixteen kinds of place, four approved | Twenty plans and four forms (A-06) |
+| Three | A handout being made; a ledger a year old | Nothing | Three facsimiles (A-05) |
+| Four, sealed | A crossing; the procedures matched to their Player's Book plates; three scales; the old ones | Two approved images; candidates for some | Most of chapter 12; three pictures for chapter 13 after D-05 |
+| Five | The roster as spot drawings; twelve uncanny entries | Candidates for five families | A-09 |
+| Six | The web of institutions; paired pictures of what people imagine and what it was | A data file for the web | The diagram; six pairs |
+| Seven | The Warehouse, its plan, six role sheets | An approved warehouse and two candidates | The area plan, which the first evening cannot run without |
 
 ## Where the opening case sits
 

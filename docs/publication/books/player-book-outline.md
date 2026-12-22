@@ -40,6 +40,10 @@ Printed on the "Read this first" spread and repeated on the contents page.
 
 ## Front matter
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0133-WB01.webp" width="520" alt="Seven people walking abreast along a wet night street under an elevated railway">
+
+*Picture: the group, for the opening spread (INC-0133).*
+
 About 6 pages.
 
 | Element | Content | Sources | Status |
@@ -54,6 +58,10 @@ About 6 pages.
 About 28 pages. The reader finishes Part One knowing what the game is, what an evening sounds like, how one action is resolved, and what a year of it is like.
 
 ### 1. The world is larger than you were told
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0049-WB01.webp" width="520" alt="Two people on a river wharf at sunset watching a tug push a freight barge">
+
+*Picture: the ordinary city, beautifully (INC-0049).*
 
 **Question:** What is this game, and why would I give it my evenings?
 **Opens with:** twenty lines of table talk from the Thane Street evening, unannotated. Then the line: "There are monsters, and that is why people are strong."
@@ -70,6 +78,10 @@ About 28 pages. The reader finishes Part One knowing what the game is, what an e
 
 ### An open door
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0141-WB01.webp" width="200" alt="Isabel Reyes: a young woman with dark curls and gold hoop earrings">
+
+*Picture: Isabel Reyes, who carries the story (INC-0141).*
+
 The story, complete, about 750 words, on one spread directly after chapter 1. It shows what section 1.2 can only assert: something strange, nobody dies, the door is drawn in pencil, and the cost is moving to Florida. It stars Isabel Reyes, one of the six.
 
 | Content | Sources | Status |
@@ -79,6 +91,10 @@ The story, complete, about 750 words, on one spread directly after chapter 1. It
 The research warns against long fiction before the reader knows the game. Two pages after a six-page introduction is not that case.
 
 ### 2. An evening at the table
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0123-WB01.webp" width="520" alt="Seven people gathered behind a library table strewn with maps, at night">
+
+*Picture: the group at the table (INC-0123).*
 
 **Question:** What does a session sound like?
 **The Thane Street file, 1 and 2 of 10.**
@@ -130,6 +146,10 @@ About 40 pages. **Opens with a document:** a one-page employment application, ha
 
 ### 5. Six people you could be
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0145-WB01.webp" width="150" alt="Eleanor Voss: a woman with copper curls in a burgundy cloche"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0147-WB01.webp" width="150" alt="Jack Mercer: a young man in a brown fedora"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0131-WB01.webp" width="150" alt="Isaiah Brooks: a pianist in round spectacles and a green suit"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0141-WB01.webp" width="150" alt="Isabel Reyes: a young woman with dark curls and gold hoop earrings"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0124-WB01.webp" width="150" alt="Dr. Lillian Chen: a physician in round gold spectacles"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0136-WB01.webp" width="150" alt="Professor Edmund Hale: an older bearded scholar in tweed">
+
+*Picture: one portrait beside each sheet (INC-0145, 0147, 0131, 0141, 0124, 0136).*
+
 **Question:** Who plays in this world?
 
 Six ready characters, one spread each: a portrait, who they are, what they notice, what they are good at, what they carry, what they want, what 1927 puts in their way and what it does not, and a filled sheet.
@@ -139,13 +159,17 @@ Six ready characters, one spread each: a portrait, who they are, what they notic
 | 5.1 Reading a character sheet | A two-page tour of one filled sheet: every heading explained, and what is deliberately absent. It must also explain the headings on the first-case role sheets ("Practiced skills", "On hand", "What you need", "One way in"). | [character sheet page](/website/pages/play/character-sheet/content.html), [character-sheet-design-requirements.md](/docs/website/character-sheet-design-requirements.md), candidate [characters.html](https://github.com/kemiller2002/aevor/blob/playtest/g1-warehouse-8e32c87/design/playtest/candidate/characters.html) | HAVE (prose). A design specimen of a blank sheet exists ([sheet.fsx](/website/sheet.fsx)); a playable sheet does not (P-04) |
 | 5.2 to 5.7 Six dossiers | Eleanor Voss, Jack Mercer, Isaiah Brooks, Isabel Reyes, Dr. Lillian Chen, Professor Edmund Hale. | [characters.fsx](/website/characters.fsx) (public dossiers), [recurring-character-bible.md](/docs/art/recurring-character-bible.md) | HAVE (prose). Isaiah Brooks's age conflicts between two documents (E-02) |
 | Six filled sheets | none for these six. The candidate packet has six unnamed first-case roles | | WRITE (P-03). DECIDE (D-01) |
-| Portraits | [asset-manifest.json](/docs/art/asset-manifest.json) | | DECIDE. No art is cleared for commercial release (D-10) |
+| Portraits | [asset-manifest.json](/docs/art/asset-manifest.json) | | HAVE. Six approved portraits, shown above; corrections queued (A-03) |
 
 **D-01, restated after challenge.** On the first evening a player holds a first-case role sheet, and that sheet is not in this book. An existing requirement says to keep recurring protagonists and first-case roles distinct ([visitor-to-play requirements](/docs/website/visitor-to-play-requirements.md), WEB-ENG-05). So this outline keeps them distinct and repairs the gap three ways: "Read this first" says the role sheet comes with the first case; 5.1 explains every heading on it; and the GM's Book prints the sheets as pages to copy. The other options are in [what-we-need.md](what-we-need.md) under D-01.
 
 Jack Mercer's public dossier currently points at the Warehouse ("one such absence is waiting"). That line is cut here.
 
 ### 6. The city you live in
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0140-WB01.webp" width="520" alt="Seven people standing on a city street under elevated tracks at dusk">
+
+*Picture: under the elevated at dusk (INC-0140).*
 
 **Question:** What does someone who lives here know without thinking?
 **Opens with a document:** the front page, the full invented issue as a spread (file 0, complete).
@@ -212,6 +236,10 @@ About 46 pages. Every rule a player touches is here, in full and once. The GM's 
 
 ### 10. Finding out
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0132-WB01.webp" width="360" alt="Three people fitting the last fragment into a segmented bronze disc on a workroom table">
+
+*Picture: working one clue together (INC-0132, made as the art for The Missing Piece).*
+
 **Question:** How do we learn what is going on?
 **The Thane Street file, 3 of 10:** one investigation beat.
 
@@ -268,6 +296,10 @@ The first and longest chapter of the rules, because this is an investigative gam
 | 13.5 Dying, retiring, and who comes next | Death is rare and possible. What happens to the character's Resolve, cards, favours and entries in the record. What people believe about the dead (pointer to chapter 20). Then chapter 8.8. | [campaign-continuity requirements](/docs/website/campaign-continuity-exploration-and-publishing-requirements.md) WEB-CCP-001 to 007 (stakes, retirement, succession, what transfers, a closure record) | WRITE (P-05); RULES-OPEN (R-31) |
 
 ### 14. When it has to work: Resolve and the cards
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0137-WB01.webp" width="300" alt="A physician shines a torch at a seated man's raised hand; its shadow on the wall has six fingers"> <img src="../../../artwork/derivatives/web/AEV-ART-INC-0143-WB01.webp" width="300" alt="A man in round spectacles holds up his hand; its shadow on the wall has six fingers">
+
+*Picture: art for the card They Have Noticed, two versions (INC-0137, INC-0143).*
 
 **Question:** What can I spend, and when?
 **The Thane Street file, 7 of 10:** one decision to spend or keep.
@@ -356,6 +388,10 @@ About 36 pages. Browsed, not read in order. Everything in it is true to the reco
 
 ### 20. What people believe
 
+<img src="../../../artwork/originals/AEV-ART-INC-0128.webp" width="520" alt="Rory Fenwick, a showman in a mustard waistcoat, shown three times: portrait, full length, and exposing a wire under a table">
+
+*Picture: Rory Fenwick, showman and exposer of frauds (INC-0128).*
+
 **Opens with a document:** a classified advertisement for a medium.
 **Leads with:** "Twenty things they say magic lost to". The telephone beat the paired tablets. The funniest material in the repository opens the chapter, told as what practitioners claim, not in the book's own voice: a chapter called "What people believe" must not certify that the tablets worked.
 
@@ -372,6 +408,14 @@ About 20 pages. **Opens with a document:** the Ashmere fragment, "do not mistake
 
 ### 21. Magic: the things we learn to do
 
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0146-WB01.webp" width="300" alt="A lit crystal on a brass stand casting the shadow of a standing man on a cloth screen"> <img src="../../../artwork/originals/AEV-ART-INC-0130.webp" width="300" alt="A quartz crystal on a brass stand casting the shadow of a standing figure on a white screen">
+
+*Picture: a controlled experiment, two versions (INC-0146, INC-0130). Further down, under "things worth seeing":*
+
+<img src="../../../artwork/derivatives/web/AEV-ART-INC-0144-WB01.webp" width="520" alt="A woman measuring a polished hotel floor whose reflection shows an upside-down city under a full moon">
+
+*Picture: a floor that reflects a different city (INC-0144). It shows a wonder and explains nothing.*
+
 **Question:** How does it work, as far as anyone can tell?
 **The Thane Street file, 9 of 10:** one procedure attempted.
 
@@ -383,8 +427,8 @@ Twelve pages, rebuilt from the existing chapter with examples first. Each idea g
 | 21.2 Knowledge, components, a place | What every procedure needs. | same | REWRITE |
 | 21.3 Routine, uncertain, blocked | The three answers. The uncertain route in numbers. | same | REWRITE; RULES-OPEN (R-18) |
 | 21.4 Four kinds of knowing | | same | REWRITE |
-| 21.5 Components and substitutes | With the sidebar: why squid ink does not work any more. | same; [component-saturation.md](/design/cosmology/component-saturation.md) | REWRITE. DECIDE how much to tell players (D-08). The sidebar states shared resistance as fact, which the GM's Book treats as sealed, and the source says the ink's original function is not established: tell it as a practitioner's complaint or move it |
-| 21.6 Reality pushes back; attention | | same | REWRITE |
+| 21.5 Components and substitutes | What a component does and what can stand in for one. The hint: a practitioner complains that something which worked for her teacher no longer works for her, and the text promises that when a sound working fails there is a reason in the world, that the GM knows it before the dice are rolled, and that characters can find it out. The book does not say what the reason is. | same | REWRITE. Decided 2026-12-20 (D-08): players are not told about resistance, which is part of the mystery, but they are given a hint so that a failure reads as the world and not as the GM making things up. The squid ink sidebar and any explanation move to the GM's Book, 11.5. The draft chapter explains resistance in its section 5 and must lose that passage (E-10) |
+| 21.6 Attention | Practising magic gets you noticed. Nothing here about reality pushing back with use (D-08). | same | REWRITE |
 | 21.7 Magic in a hurry | What fits in one action; what interruption does. | [magic-player-chapter-0.1.md](/design/magic/magic-player-chapter-0.1.md) section 8; [magic-chapter-gm-companion-0.1.md](/design/magic/magic-chapter-gm-companion-0.1.md) ("Timing, conflict and interruption") | REWRITE; RULES-OPEN (R-19: direction exists, no numbers) |
 | 21.8 Working it out | Research and experiment. | same; [research-and-experimentation-prototype-0.1.md](/design/magic/research-and-experimentation-prototype-0.1.md) | REWRITE |
 | 21.9 Things worth seeing | Wonder. Strange things that are not a threat. | [tone-and-human-agency.md](/design/setting/tone-and-human-agency.md) | WRITE |
@@ -433,6 +477,10 @@ Six pages. The owner asked for a player-facing chapter on exploring unfamiliar e
 
 ### Coda (the Thane Street file, 10 of 10)
 
+<img src="../../../artwork/originals/AEV-ART-INC-0142.webp" width="520" alt="Seven people posed around a library table at night">
+
+*Picture: the group, to close the file (INC-0142).*
+
 Two pages closing the file: what the six carried out of that first Thursday, a year on. Ends with "not an infinitely escalating game, but an indefinitely interesting world" ([integrated-character-and-adventure-development.md](/design/integrated-character-and-adventure-development.md)). WRITE (P-01).
 
 ## Back matter
@@ -465,16 +513,18 @@ Summary spreads are not reprinted in back matter. The contents page lists them, 
 
 ## Illustration, by Part
 
-One line each, so art is planned and not assumed. No art is cleared for commercial release (D-10), and none on file is large enough to print: the readiness audit found no image that reaches letter size at 300 dpi.
+The approved pictures in the repository are placed under their chapter headings above; the owner confirmed on 2026-12-20 that they are approved for this use. The full plan, with candidates and what must be made, is in [image-plan.md](image-plan.md). Nothing on file prints wider than 5.6 inches at 300 dots per inch (A-04).
 
-| Part | What is pictured |
-|---|---|
-| One | People at a table, 1920s and now; the depot |
-| Two | Six portraits; the map; the street |
-| Three | Hands, tools, notebooks: people doing things |
-| Four | Period ephemera and photographs, sourced |
-| Five | Instruments and pages; one thing worth seeing |
-| Six | The same six, a year older |
+| Part | What is pictured | On file now | Must be made |
+|---|---|---|---|
+| One | People at a table, 1920s and now; the city at dusk; the group | The river at dusk; the group at a table; Isabel Reyes for the story | People playing (A-02); the action diagram (A-06) |
+| Two | Six portraits; the map; the street; kits by trade | All six portraits, each with a correction queued; many candidate places; six candidate kits | The maps (A-01); full figures (A-03) |
+| Three | Hands, tools, notebooks: people doing things; two cards at life size | Two approved card images; candidate scenes for a conversation, a chase, a rescue | An area diagram; a newspaper page as a facsimile (A-05) |
+| Four | Period ephemera, invented and sourced | Nothing | All of it |
+| Five | Instruments and pages; one thing worth seeing | An approved experiment and the hotel floor; candidate plates for four procedures | Plates only for procedures that pass D-06 |
+| Six | The same six, a year older; setting out | Candidate expedition scenes | The closing group picture |
+
+One rule governs this book: a picture may show a wonder and may not explain one. Three approved images that show other realities are held for the GM's Book.
 
 ## Page budget
 
@@ -519,7 +569,7 @@ Codes are defined in [what-we-need.md](what-we-need.md). "Draft now" means prose
 | 18 Law and the dry years | 8 | partly | | H-06, H-07, H-10 | |
 | 19 Experts and archives | 6 | yes | | | |
 | 20 What people believe | 10 | partly | | M-01, H-12 | D-07 |
-| 21 Magic | 12 | yes | R-18, R-19 | | D-06, D-07, D-08 |
+| 21 Magic | 12 | yes | R-18, R-19 | E-10 | D-06, D-07 |
 | 22 Procedures and teachers | 8 | no | R-20 | spoiler check | D-06 |
 | 23 How your character grows | 6 | no | R-21, R-22, R-24 | | |
 | 24 Further than the city | 6 | no | R-35 | | D-20, D-07 |

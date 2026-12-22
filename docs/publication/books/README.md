@@ -9,6 +9,7 @@ Draft 2. 2026-12-19. Planning documents for two books: a Player's Book and a Gam
 | [player-book-outline.md](player-book-outline.md) | Chapter-by-chapter outline of the Player's Book, with sources and status for every section |
 | [gm-book-outline.md](gm-book-outline.md) | The same for the Game Master's Book |
 | [what-we-need.md](what-we-need.md) | Every gap, conflict and owner decision named in the outlines, with a code and a next step |
+| [image-plan.md](image-plan.md) | Where pictures go in both books, the existing artwork that fits each place, and what must be made |
 | [challenge-and-revision.md](challenge-and-revision.md) | What independent review found wrong with the first draft and what changed |
 | [sources/](sources/) | The four inventories the outlines were built from: rules, magic and cosmology, setting and history, and how comparable published games are organised |
 
