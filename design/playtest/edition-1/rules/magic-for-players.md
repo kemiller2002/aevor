@@ -74,7 +74,7 @@ Write three short lines after anything strange:
 
 Keep what you saw apart from what you think it means. You'll be glad of it when you find out you were wrong.
 
-## Six workings, as you might find them
+## Seven workings, as you might find them
 
 These are the sort of notes your character could come across. Everything here is what somebody claims. Some of it is mistaken.
 
@@ -95,6 +95,15 @@ These are the sort of notes your character could come across. Everything here is
 - **Needs:** a prepared strap, and two surfaces that it touches firmly.
 - **Where:** wherever both surfaces are within reach of the strap.
 - **For a starting character?** Yes, if you work with machines and can say where you got the strap.
+
+### The quiet room
+
+> *Pencil, on the back of a concert program.* "Shut the door. Put a full glass of water in the middle of the floor. Strike the fork, hum its note and touch the stem to the glass. While the water shivers, nobody in the hall can hear a thing. When it's still, stop talking."
+
+- **People say:** nobody outside can hear what happens in the room.
+- **Needs:** a tuning fork, a glass of water, somebody who can hum the fork's note and a door that closes.
+- **Where:** inside a closed room, no bigger than a parlor.
+- **For a starting character?** Yes. It suits a musician, or anyone who has worked for one.
 
 ### The echo of passage
 

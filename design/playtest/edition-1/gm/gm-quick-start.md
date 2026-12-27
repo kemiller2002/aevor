@@ -8,14 +8,14 @@ Do these in order. The times are worked out from the number of words, at 200 a m
 
 | | Do this | About |
 |---|---|---|
-| 1 | Read [the rules of play](../rules/rules.md). Read sections 1 to 5 carefully, and skim the rest. | 15 minutes |
-| 2 | Read the [GM rules](gm-rules.md). | 8 minutes |
-| 3 | Read [the adventure](../adventure/warehouse-gm.md) once, from start to end. The first page tells you all its secrets. | 35 minutes |
+| 1 | Read [the rules of play](../rules/rules.md). Read sections 1 to 5 carefully, and skim the rest. | 17 minutes |
+| 2 | Read the [GM rules](gm-rules.md). | 9 minutes |
+| 3 | Read [the adventure](../adventure/warehouse-gm.md) once, from start to end. The first page tells you all its secrets. | 39 minutes |
 | 4 | Read the [reference page](../adventure/warehouse-reference.md). This is what you'll look at during play. | 4 minutes |
 | 5 | Read the [handouts](../adventure/warehouse-handouts.md) and decide who gets the field note. | 4 minutes |
-| 6 | Print the reference page, the handouts, the [player introduction](../adventure/warehouse-player.md), the [characters](../characters/README.md), the [blank sheets](../sheets/README.md) and the cards. Cut up the cards and the handouts. | Allow an hour |
+| 6 | Print the reference page, the handouts, the [player introduction](../adventure/warehouse-player.md), the [characters](../characters/README.md), the [blank sheets](../sheets/README.md) and the cards. The PDFs are in [print/out](../print/out/). Cut up the cards and the handouts. | Allow an hour |
 
-That is a little over an hour of reading. If you have more time, read the first two [walkthroughs](../adventure/walkthroughs.md) to see how an evening might go, or [the short examples](../examples/README.md). Read [Magic for GMs](../rules/magic-for-gms.md) if a player has chosen a working. You don't have to memorize any of it. You can look things up, and so can the players.
+That is about an hour and a quarter of reading. If you have more time, read the first two [walkthroughs](../adventure/walkthroughs.md) to see how an evening might go, or [the short examples](../examples/README.md). Read [Magic for GMs](../rules/magic-for-gms.md) if a player has chosen a working. You don't have to memorize any of it. You can look things up, and so can the players.
 
 Send your players the [player quick start](../player-quick-start.md) and the player introduction. Don't send them anything else from the adventure folder.
 
@@ -24,11 +24,11 @@ Send your players the [player quick start](../player-quick-start.md) and the pla
 1. **Say hello, and tell them what this is.** "I'm new at this, and so are these rules. If something confuses us, we'll pick an answer and write it down." Say that anyone can stop or skip a scene without explaining. (2 minutes)
 2. **Hand out the characters.** Each player picks one and reads the sentence at the top aloud. (4 minutes)
 3. **Teach one roll.** Set a target of 18. Someone rolls and adds a rating of 5. If they're short, let them pretend to spend a Resolve. Show them that 15 or higher rolls again. That's most of the game. (3 minutes)
-4. **Give everyone 3 Resolve and two Agency cards.** Let them read their cards. Tell them they can play one on each action and that you'll help them find the right moment. (2 minutes)
+4. **Give everyone 3 Resolve and two Agency cards.** Let them read their cards. Tell them they can play one on each action, that each card says when, and that you'll help them find the right moment. (2 minutes)
 5. **Ask each player why Marta trusts them** and what they promised her. (2 minutes)
 6. **Read the opening aloud**, turn over the first World card and ask, "What do you do?" (2 minutes)
 
-Leave the rules for danger until there is some. When it starts, say: "I'll tell you what's about to happen. Then you each do one thing. Then whatever you haven't stopped happens."
+Leave the rules for danger until there is some. The top of the reference page tells you what starts it. When it does, say: "I'll tell you what's about to happen. Then you each do one thing. Then whatever you haven't stopped happens."
 
 ## Five habits
 

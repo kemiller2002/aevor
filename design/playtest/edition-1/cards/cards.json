@@ -367,7 +367,7 @@
    "family": "Protection",
    "when": "Threat",
    "for": "someone near you",
-   "text": "Pull them clear. The threat doesn’t reach them. If you have already acted, this uses your action in the next exchange."
+   "text": "Pull them clear. The threat doesn’t reach them. This is your action for this exchange, or for the next one if you have already acted."
   },
   {
    "id": "A12",

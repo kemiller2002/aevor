@@ -40,7 +40,7 @@ const agency = [
   ['Close Call', 'Protection', 'After', 'you', 'You missed. You still fail, but you aren’t hurt by it.'],
   ['Take Cover', 'Protection', 'Threat', 'you', 'There is cover within reach and you get to it. The threat becomes one step harder.'],
   ['Stand Your Ground', 'Protection', 'Threat', 'you', 'Something is about to push, drag or drive you back. It doesn’t.'],
-  ['I’ve Got You', 'Protection', 'Threat', 'someone near you', 'Pull them clear. The threat doesn’t reach them. If you have already acted, this uses your action in the next exchange.'],
+  ['I’ve Got You', 'Protection', 'Threat', 'someone near you', 'Pull them clear. The threat doesn’t reach them. This is your action for this exchange, or for the next one if you have already acted.'],
   ['Take the Hit', 'Protection', 'Harm', 'someone near you', 'You get in the way. The harm happens to you instead. You can soften it if nobody has yet.'],
   ['Perfect Timing', 'Opportunity', 'Any time', 'you', 'Act right now, before whatever is about to happen, even something already under way. If you have already acted, this uses your action in the next exchange.'],
   ['A Way Out', 'Opportunity', 'Any time', 'you', 'The GM shows you a way out you hadn’t noticed. If there really is none, take this card back.'],

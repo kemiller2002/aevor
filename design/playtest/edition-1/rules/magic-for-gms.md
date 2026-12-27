@@ -10,7 +10,7 @@ Go through these in order. It takes a few seconds once you're used to it.
 2. **If something is missing, there is no roll.** Describe what the characters see and hear. Don't say "it fails because".
 3. **If nothing is missing, ask who is doing it.** Someone who has practiced, in calm conditions, simply does it. Someone who has practiced rolls at 18 under pressure or when improvising. Someone who has only read about it rolls at 18, or 25 under pressure.
 4. **Before any roll,** say the target, what success gives, what an extra gives and what a miss costs. You don't have to mention hidden facts. If someone's *character* would know the risk, tell them.
-5. **The first time they try a new working, or use one in a new place,** turn over a World card privately and read its **Notice** line. Apply it if it makes sense.
+5. **The first time they try a new working, or try one in a new place,** turn over a World card privately and read its **Notice** line. Apply it if it makes sense. Do this whether or not the working succeeds.
 
 **Say what is missing if the character could see it.** If the notes ask for chalk and there's no chalk, tell them. Keep quiet only about what the character can't know.
 
@@ -38,9 +38,9 @@ One possible cause is for you alone. Magic wears out when a great many people le
 
 Never use this to stop a player who has found something fun. One group of friends can't wear anything out.
 
-## The six workings in full
+## The seven workings in full
 
-Players have the [notes](magic-for-players.md#six-workings-as-you-might-find-them). These are the facts. They are trial answers for this edition. Change any line before it appears in your game, but keep it the same afterwards.
+Players have the [notes](magic-for-players.md#seven-workings-as-you-might-find-them). These are the facts. They are trial answers for this edition. Change any line before it appears in your game, but keep it the same afterwards.
 
 ### The silent flame
 
@@ -69,6 +69,21 @@ Players have the [notes](magic-for-players.md#six-workings-as-you-might-find-the
 **Rolled:** fitting it under pressure, or judging how hot the far end will get. **Unknown:** whether another metal would work, and whether it can be made to run from cold to hot.
 
 If a character would know that heat has to go somewhere, tell them before they begin.
+
+### The quiet room
+
+| | |
+|---|---|
+| **Does** | Stops sound crossing the walls, door and windows of one closed room, for about as long as a short conversation. |
+| **Needs** | A tuning fork, a full glass of water, its exact note hummed by somebody in the room, and the room closed. |
+| **Where and when** | A room no bigger than a parlor. It ends when the water is still or the room is opened. |
+| **Leaves behind** | An ordinary glass of water. |
+| **Who can notice** | Anyone listening at the door, who hears a sudden silence. Anyone looking in at a window. |
+| **What people get wrong** | They think it only keeps their own voices in. It works both ways, so nobody inside hears a knock, a shout or a fire bell. |
+
+**Rolled:** matching the note for the first time, or in a hurry. **Unknown:** whether striking the fork again can make it last, and what would happen in a room with no walls to speak of, such as a tent.
+
+If the players start it, tell them that the street noise has stopped. That is a fair clue about the last line.
 
 ### The echo of passage
 

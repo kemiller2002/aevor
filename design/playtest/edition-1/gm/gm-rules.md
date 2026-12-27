@@ -78,7 +78,7 @@ Split threats evenly among the players unless an opponent has a reason not to. I
 
 Name what a threat would hurt when you announce it. When it lands, that's what gets hurt. This isn't an aimed attack and doesn't change the target. It's a warning, so the players can decide what to do about it. Vary it: hands, legs, eyes, breath, nerve.
 
-When a character is dying, say it plainly and say who can reach them. When an injury will get worse, warn the player before it does.
+When a character is dying, say it plainly and say who can reach them. Most injuries don't get worse during a scene. If one will, such as a wound that won't stop bleeding, say so when it happens and say how long they have: "At the end of the next exchange, you'll be dying unless somebody ties that off."
 
 ## Finding things out
 
