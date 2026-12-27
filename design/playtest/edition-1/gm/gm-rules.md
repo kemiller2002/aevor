@@ -15,7 +15,7 @@ After the roll, apply what you said. Don't soften it, sharpen it or bargain. If 
 
 If there's a hidden reason something can't work, don't ask for a roll. Describe what they see.
 
-**Which target?** Start at 18. Use 12 if a capable person would usually manage and only the pressure makes it doubtful. Use 25 if a specialist would be proud of it. Use 32 only when you would be amazed. If you would accept no result at all, it's impossible, and you should say so.
+**Which target?** Start at 18. Use 12 if a capable person would usually manage and only the pressure makes it doubtful. Use 25 if a specialist would be proud of it. Use 32 only when you would be amazed. If you would accept no result at all, it's impossible, and you should say so. Sometimes a roll goes far past what the scene can hold. Give everything that makes sense, and tell the player the rest was more than anyone needed.
 
 | Chance of success | 12 | 18 | 25 | 32 |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Write each one on a single line. You need their rating, what they hit with, what
 
 **A great opponent's body is its list of threats.** Write down what it does: *bite, tail, scream*. Each serious harm takes one away for good. The attacker chooses which one if they aimed for it, and you choose if they didn't. Minor harm doesn't slow it down, and never adds up to something serious.
 
-**Opponents use the same rules as players.** They roll, take free rolls, spend Resolve, soften harm and counter. They have no cards. Only one of them can counter each action.
+**Opponents use the same rules as players.** They roll, take free rolls, spend Resolve, soften harm and counter. Great opponents soften grievous harm first and usually let serious harm through. Otherwise a fight can stall. They have no cards. Only one of them can counter each action.
 
 **How many?** Two ordinary opponents for each player is a hard fight. One for each player is a quick one. One important opponent with two or three ordinary ones is a good scene. A great opponent alone is a major event. Expect somebody to be badly hurt.
 
@@ -76,7 +76,7 @@ Split threats evenly among the players unless an opponent has a reason not to. I
 
 ## Injuries to the players
 
-Name what a threat would hurt when you announce it. When it lands, that's what gets hurt. Vary it: hands, legs, eyes, breath, nerve.
+Name what a threat would hurt when you announce it. When it lands, that's what gets hurt. This isn't an aimed attack and doesn't change the target. It's a warning, so the players can decide what to do about it. Vary it: hands, legs, eyes, breath, nerve.
 
 When a character is dying, say it plainly and say who can reach them. When an injury will get worse, warn the player before it does.
 
@@ -103,7 +103,7 @@ Before a working appears in play, write six lines and don't change them:
 - **They missed:** the cost you named. The needs may still be met, so they can try again once something changes.
 - **They mix two workings, or leave a step out:** check it against the six lines. If the needs are met, it works. If you can't tell, choose an answer now, write it down and keep to it.
 
-**Attention.** Each time the characters do a *new* working, or use one in a new place, turn over a World card privately, read its **Notice** line and apply it if it makes sense. "Nothing notices" is a perfectly good answer. Don't draw for repeats or for looking.
+**Attention.** Each time the characters try a *new* working, or try one in a new place, whether or not it succeeds, turn over a World card privately, read its **Notice** line and apply it if it makes sense. "Nothing notices" is a perfectly good answer. Don't draw for repeats or for looking.
 
 **When a working stops working.** Magic wears out when a great many people lean on the same thing. Nobody knows this for sure, so don't explain it. If a working stops, decide the true cause first, then make sure the characters could find it: it works elsewhere, a different material works or someone else has the same trouble. You are never punishing a player for using something twice.
 

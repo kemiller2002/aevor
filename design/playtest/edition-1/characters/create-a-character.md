@@ -20,7 +20,7 @@ Choose **one thing at +5**. This is what the others call you for.
 
 Choose **four different things at +2**.
 
-You have +0 in everything else an ordinary adult might try. You can use this list or make up your own. If you make one up, keep it about as broad as these.
+You have +0 in everything else an ordinary adult might try. You can use this list or make up your own. If you make one up, keep it about as broad as these. If two of them could cover something you do, choose the one that sounds more like your character.
 
 | | |
 |---|---|
@@ -64,7 +64,7 @@ Write one thing you want that isn't about the adventure. Write one thing you'd f
 
 ## 6. Do you know any magic?
 
-Probably not. Most people don't. If you'd like to, use one of your +2 choices for **one working** you have practiced. Choose one from [the magic pages](../rules/magic-for-players.md) or make one up with the GM. Decide who taught you.
+Probably not. Most people don't. If you'd like to, use one of your +2 choices for **one working** you have practiced. Choose one marked for starting characters in [the magic pages](../rules/magic-for-players.md). Leave inventing your own until you've played a few times. Decide who taught you.
 
 ## 7. Start
 

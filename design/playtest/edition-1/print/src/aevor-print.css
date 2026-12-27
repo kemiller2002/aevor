@@ -1,0 +1,255 @@
+/* Aevor's printed voice on top of Folio. Black on white; every mark that matters is text or a border,
+   so nothing is lost in grayscale or when a browser leaves out backgrounds. */
+:root {
+  --ef-print-font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --ef-print-font-size: 10.5pt;
+  --ef-print-line-height: 1.32;
+  --ef-print-text: #111;
+  --ef-print-muted: #333;
+  --ef-print-rule: #777;
+  --ef-print-accent: #111;
+  --ef-print-callout-rule-width: 1.5pt;
+  --display: "Cormorant Garamond", Georgia, serif;
+  --hair: .75pt solid #777;
+  --ink: 1pt solid #111;
+}
+body { background: #fff; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+h1, h2, h3, h4 { font-variant-numeric: lining-nums; font-family: var(--display); font-weight: 700; line-height: 1.1; margin: 0; }
+p, ul, ol, dl, dd { margin: 0; }
+.small { font-size: 9pt; line-height: 1.25; }
+.hint { font: 400 9pt/1.2 var(--ef-print-font-family); }
+
+/* ---------- a sheet of paper ---------- */
+ef-print-bounded-sheet { --ef-print-sheet-padding: .4in .5in; position: relative; }
+ef-print-bounded-sheet.landscape { --ef-print-sheet-width: 11in; --ef-print-sheet-height: 8.5in; --ef-print-sheet-padding: .4in .5in; page: aevor-landscape; }
+ef-print-bounded-sheet.landscape[size="a4"] { --ef-print-sheet-width: 297mm; --ef-print-sheet-height: 210mm; page: aevor-landscape-a4; }
+@page aevor-landscape { size: 11in 8.5in; margin: 0; }
+@page aevor-landscape-a4 { size: 297mm 210mm; margin: 0; }
+[data-sheet-body] { display: flex; flex-direction: column; gap: 9pt; }
+.masthead { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 10pt; border-bottom: 2pt solid #111; padding-bottom: 3pt; margin-bottom: 8pt; }
+.wordmark { font: 700 17pt/1 var(--display); letter-spacing: .04em; }
+.kind { font-weight: 600; font-size: 11pt; }
+.where { font-size: 9pt; }
+.foot { font-size: 8.5pt; border-top: var(--hair); padding-top: 3pt; margin-top: 7pt; }
+ef-print-footer.foot { grid-template-columns: 3fr 0 2fr; }
+
+.region > h2 { font-size: 14pt; border-bottom: var(--ink); padding-bottom: 1.5pt; margin-bottom: 4pt; }
+.region > h2 .hint { margin-left: 4pt; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 16pt; }
+.columns > div { display: flex; flex-direction: column; gap: 9pt; min-width: 0; }
+.three { display: grid; grid-template-columns: 1.6fr 1fr 1.9fr; gap: 16pt; }
+.region ul, .region ol { padding-left: 14pt; }
+.region li + li { margin-top: 1.5pt; }
+.region dl > div { margin-top: 3pt; }
+.region dt { font-weight: 700; display: inline; }
+.region dt::after { content: ". "; }
+.region dd { display: inline; }
+
+/* ---------- writing ---------- */
+input, textarea { font: 11pt/1.25 var(--ef-print-font-family); color: #111; background: transparent; border: 0; border-radius: 0; margin: 0; padding: 0 2pt; width: 100%; display: block; }
+input[type=text] { height: 21pt; border-bottom: var(--hair); }
+textarea { border: var(--hair); padding: 3pt; resize: none; }
+:is(input, textarea):focus-visible { outline: 2pt solid #1a4f8a; outline-offset: 1pt; }
+input[type=checkbox] { appearance: none; display: inline-block; flex: none; width: 11pt; height: 11pt; border: 1pt solid #111; padding: 0; vertical-align: -1.5pt; position: relative; }
+input[type=checkbox]:checked::after { content: ""; position: absolute; inset: 1pt; border: 4.5pt solid #111; }
+.ticks { display: inline-flex; gap: 4pt; }
+.ticks.large { gap: 9pt; margin: 3pt 0 5pt; }
+.ticks.large input { width: 24pt; height: 24pt; border-width: 1.5pt; border-radius: 50%; }
+.ticks.large input:checked::after { border: 0; inset: 0; background: none; border-top: 1.5pt solid #111; top: 50%; transform: rotate(-45deg); }
+.label { display: block; font-size: 9pt; font-weight: 600; line-height: 1.2; }
+.field + .field { margin-top: 4pt; }
+.identity .field + .field, .harm .field + .field, .cards .field + .field { margin-top: 0; }
+.field.area { display: flex; flex-direction: column; }
+.written { font-weight: 600; }
+input.big { font: 700 18pt/1.1 var(--display); height: 27pt; }
+.note { display: block; font-size: 9pt; line-height: 1.2; }
+.check { display: inline-flex; align-items: center; gap: 4pt; }
+.stack { display: flex; flex-direction: column; gap: 5pt; }
+
+/* ---------- top band ---------- */
+.top { display: grid; grid-template-columns: 1fr 1.9in; gap: 18pt; align-items: stretch; }
+.identity { display: flex; flex-direction: column; gap: 5pt; }
+.region.resolve { border: 1.5pt solid #111; padding: 6pt 9pt; }
+.region.resolve > h2 { border: 0; font-size: 17pt; margin-bottom: 2pt; }
+.hugebox { height: 46pt !important; border: 1pt solid #111 !important; text-align: center; font-size: 26pt; margin: 2pt 0 4pt; }
+
+/* ---------- ratings ---------- */
+.rating { display: grid; grid-template-columns: auto 1fr; gap: 9pt; align-items: center; }
+.number { font-family: var(--ef-print-font-family); font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
+.rating.best .number { font-size: 32pt; }
+.rating.two .number { font-size: 21pt; }
+.rating .written { display: block; line-height: 1.15; }
+.rating.best .written { font-size: 15pt; }
+.rating.two .written { font-size: 11.5pt; }
+.rating.best .note { font-size: 10pt; }
+.four { display: grid; grid-template-columns: 1fr 1fr; gap: 7pt 18pt; margin-top: 7pt; }
+
+/* ---------- harm ---------- */
+.harmline { display: flex; align-items: baseline; gap: 7pt; margin-top: 5pt; }
+.harmline .level { font-weight: 700; flex: none; }
+.harmline .ticks { flex: none; }
+.hurt { display: grid; grid-template-columns: 1fr auto; gap: 8pt; align-items: end; }
+.hurt .check { font-size: 9pt; padding-bottom: 2pt; }
+.field.short { display: grid; grid-template-columns: auto 60pt; gap: 8pt; align-items: end; margin-top: 3pt; }
+
+.grow { flex: 1; }
+.notes { display: flex; flex-direction: column; flex: 1; min-height: 52pt; }
+.notes .field, .notes textarea { flex: 1; }
+.starter .life input { height: 19pt; }
+.strip { border: var(--ink); padding: 6pt 8pt; }
+.strip > h2 { border: 0; margin-bottom: 1pt; }
+.strip ol { font-size: 9.5pt; line-height: 1.25; }
+
+/* ---------- ready-made characters ---------- */
+.filled [data-sheet-body] { gap: 7pt; }
+.filled .columns { grid-template-columns: 1fr 1.12fr; }
+.filled .columns > div { gap: 7pt; }
+.filled h1 { font-size: 27pt; }
+.filled .identity { gap: 3pt; }
+.filled .sentence { font: italic 600 13.5pt/1.15 var(--display); }
+.filled .about { font-size: 10pt; line-height: 1.27; }
+.filled .life, .filled .try, .filled .working { font-size: 10pt; line-height: 1.25; }
+.filled .working { border: var(--ink); padding: 5pt 8pt; }
+.filled .working > h2 { border: 0; margin-bottom: 1pt; }
+
+/* ---------- tables you write in ---------- */
+ef-print-table { margin-block: 0; }
+ef-print-table th { font-size: 9pt; line-height: 1.15; }
+.write { --ef-print-table-cell-padding: 0 5pt; }
+.write thead th { padding-bottom: 2pt; vertical-align: bottom; }
+.write :is(td, tbody th) { vertical-align: middle; border-left: var(--hair); }
+.write :is(td, th):first-child { border-left: 0; padding-left: 0; }
+.write input[type=text] { border: 0; height: 21pt; }
+.write textarea { border: 0; font-size: 10pt; }
+.campaign .write td:has(input[type=checkbox]) { width: 28pt; text-align: center; }
+.campaign .write th:first-child { width: 2.3in; }
+.campaign .harmtable th:first-child { width: .95in; }
+.campaign .harmtable th:nth-child(3) { width: 48pt; }
+.campaign .harmtable th:nth-child(4) { width: 1.1in; }
+.campaign .ledger th:first-child { width: 42pt; }
+.campaign .ledger th:is(:nth-child(2), :nth-child(3), :nth-child(4), :nth-child(5)) { width: 55pt; }
+.campaign.second .write:not(.ledger) th:nth-child(n+2) { width: 62pt; text-align: center; }
+.spend ul { font-size: 10pt; }
+.notebook .region.resolve > h2 { font-size: 14pt; margin-bottom: 5pt; }
+.notebook .tries th:first-child { width: 1.25in; }
+.notebook .tries th:last-child { width: 1.35in; }
+.notebook [data-aevor-region=n-think] { flex: 1; display: flex; flex-direction: column; }
+.notebook [data-aevor-region=n-think] .field, .notebook [data-aevor-region=n-think] textarea { flex: 1; }
+
+/* ---------- reference ---------- */
+.reference .columns { font-size: 10pt; line-height: 1.25; }
+.reference .region p + p, .reference ef-print-table + ul { margin-top: 4pt; }
+.reference ef-print-table { --ef-print-table-cell-padding: 1.3pt 5pt; margin-top: 4pt; }
+.reference ef-print-table :is(td, th) { font-size: 10pt; line-height: 1.2; }
+.reference .formula { font-weight: 700; font-size: 12.5pt; text-align: center; border: var(--ink); padding: 4pt; }
+.reference .region .small { margin-top: 4pt; }
+
+/* ---------- GM ---------- */
+.gm [data-sheet-body] { gap: 8pt; }
+.gm [data-aevor-region=g-players] th:nth-child(1) { width: 1.6in; }
+.gm [data-aevor-region=g-players] th:nth-child(2) { width: 1.5in; }
+.gm [data-aevor-region=g-players] th:nth-child(3) { width: .7in; }
+.gm .write :is(td, tbody th) { padding-inline: 4pt; }
+.gm .foes th:nth-child(1) { width: 1.9in; }
+.gm .foes th:nth-child(2) { width: 38pt; }
+.gm .foes th:nth-child(4) { width: 52pt; }
+.gm .foes th:nth-child(5) { width: 88pt; }
+.gm .foes th:is(:nth-child(6), :nth-child(7)) { width: 48pt; }
+.gm .foes th:nth-child(8) { width: 46pt; }
+.gm .foes th:nth-child(9) { width: 1.35in; }
+.gm .foes .ticks, .gm .foes td { white-space: nowrap; }
+.gm .foes input[type=checkbox] { width: 9.5pt; height: 9.5pt; margin-right: 2.5pt; }
+.gm .write input[type=text] { height: 21.5pt; }
+.gm .three { font-size: 9.5pt; line-height: 1.25; }
+.gm .three .region > h2 { font-size: 13pt; }
+
+/* ---------- cards ---------- */
+/* A sliver of padding: Chromium adds an empty last page to a full-height grid with none. */
+ef-print-bounded-sheet.deckpage { --ef-print-sheet-padding: .1in; }
+.deckpage [data-sheet-body] { display: grid; place-content: center; }
+.cardgrid { display: grid; grid-template-columns: repeat(3, 2.5in); grid-auto-rows: 3.5in; outline: .5pt dashed #666; outline-offset: -.25pt; }
+.card { width: 2.5in; height: 3.5in; padding: .16in .17in; display: flex; flex-direction: column; border-right: .5pt dashed #666; border-bottom: .5pt dashed #666; line-height: 1.2; font-size: 10pt; }
+.card h2 { font-size: 16pt; line-height: 1; }
+.deck { font-weight: 700; font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; line-height: 1; }
+.world .deck { border-top: 9pt solid #111; padding-top: 4pt; margin-bottom: 4pt; }
+.agency .deck { border-top: 4pt double #111; padding-top: 5pt; margin-bottom: 5pt; }
+.world h3 { font: 700 9pt/1.1 var(--ef-print-font-family); text-transform: uppercase; letter-spacing: .06em; }
+.world .everyone { margin-top: 6pt; }
+.world .everyone p { font-size: 11pt; font-weight: 600; line-height: 1.15; }
+.world .draw { margin-top: 6pt; font-size: 9pt; line-height: 1.17; }
+.world .draw ul { list-style: none; padding: 0; margin-top: 2pt; }
+.world .gmonly { margin-top: auto; border: 1pt solid #111; display: grid; grid-template-columns: auto 1fr; font-size: 8.8pt; line-height: 1.15; }
+.world .gmtag { font-weight: 700; font-size: 9.5pt; padding: 3pt 4pt; border-right: 1pt solid #111; display: grid; place-items: center; }
+.world .gmonly > div { padding: 3pt 5pt; }
+.world .gmonly p + p { margin-top: 2pt; }
+.agency .window { margin-top: 9pt; font-weight: 700; font-size: 12pt; border: 1pt solid #111; padding: 2pt 7pt; align-self: start; }
+.agency .when { font-size: 9pt; margin-top: 3pt; }
+.agency .for { font-size: 9.5pt; margin-top: 9pt; }
+.agency .text { font-size: 11.5pt; line-height: 1.25; margin-top: 9pt; }
+
+/* ---------- documents made from Markdown ---------- */
+.document { max-width: 7in; margin: 0 auto; }
+.document ef-print-document { font-size: 10.5pt; line-height: 1.42; }
+.document h1 { font-size: 27pt; margin: 0 0 8pt; }
+.document h2 { font-size: 18pt; margin: 17pt 0 5pt; border-bottom: var(--ink); padding-bottom: 2pt; }
+.document h3 { font-size: 14pt; margin: 12pt 0 3pt; }
+.document h4 { font-size: 12pt; margin: 10pt 0 2pt; }
+.document :is(h1, h2, h3, h4) { break-after: avoid; }
+.document p { margin: 0 0 7pt; orphans: 3; widows: 3; }
+.document :is(ul, ol) { margin: 0 0 8pt; padding-left: 18pt; }
+.document li { margin-bottom: 2.5pt; }
+.document li > :is(ul, ol) { margin: 2.5pt 0 0; }
+.document li.task { list-style: none; margin-left: -14pt; }
+.document .tick { display: inline-block; width: 9pt; height: 9pt; border: 1pt solid #111; margin-right: 6pt; vertical-align: -1pt; }
+
+.document ef-print-table > table { width: auto; min-width: 55%; }
+.document ef-print-table { margin: 3pt 0 10pt; }
+.document ef-print-table :is(td, th) { font-size: 10pt; line-height: 1.3; --ef-print-table-cell-padding: 3pt 6pt; }
+.document td { overflow-wrap: break-word; }
+.document td:first-child { min-width: 58pt; }
+.document blockquote { margin: 0; }
+.document blockquote > :last-child { margin-bottom: 0; }
+.document ef-print-callout { margin: 4pt 0 10pt; }
+.document table.short { break-inside: avoid; }
+.document hr { border: 0; border-top: var(--ink); margin: 12pt 0; }
+.document a { color: inherit; text-decoration: underline; text-underline-offset: 1.5pt; }
+.document code { font-size: .92em; }
+.document pre { white-space: pre-wrap; margin: 0; }
+
+/* a compact page for the table */
+.dense.document { max-width: none; }
+.dense ef-print-document { font-size: 9.5pt; line-height: 1.26; }
+.dense h1 { font-size: 19pt; margin-bottom: 3pt; }
+.dense h2 { font-size: 13.5pt; margin: 8pt 0 2pt; padding-bottom: 1pt; }
+.dense p { margin-bottom: 3.5pt; }
+.dense ef-print-table { margin: 1pt 0 4pt; }
+.dense ef-print-table :is(td, th) { font-size: 9.2pt; line-height: 1.2; --ef-print-table-cell-padding: 1.4pt 5pt; }
+/* handouts to cut out */
+.handout { border: .5pt dashed #666; padding: 12pt 16pt 8pt; margin-bottom: 14pt; }
+.handout h2 { margin-top: 0; }
+.handout ef-print-callout { border: 0; padding-left: 0; margin-bottom: 0; }
+
+/* ---------- on a screen ---------- */
+@media screen {
+  body { padding: 16px; }
+  ef-print-bounded-sheet + ef-print-bounded-sheet { margin-top: 20px; }
+}
+@media screen and (max-width: 48rem) {
+  body { padding: 8px; }
+  ef-print-bounded-sheet, ef-print-bounded-sheet.landscape { height: auto; width: 100%; --ef-print-sheet-padding: 12px; }
+  .top, .columns, .four, .three, .filled .columns { grid-template-columns: 1fr !important; }
+  ef-print-bounded-sheet { grid-template-columns: minmax(0, 1fr); }
+  [data-sheet-body] > * { min-width: 0; }
+  .grow, .notes, .notes .field { flex: none; }
+  .harmline { flex-wrap: wrap; }
+  .notes textarea { min-height: 120px; }
+  .masthead { grid-template-columns: auto 1fr; }
+  .masthead .where { grid-column: 1 / -1; }
+  input[type=text] { min-height: 40px; font-size: 16px; }
+  input[type=checkbox] { width: 24px; height: 24px; }
+  .region { overflow-x: auto; }
+  .deckpage [data-sheet-body], .cardgrid { display: block; outline: 0; }
+  .card { margin: 0 auto 12px; border: .5pt dashed #666; }
+}
+@media (forced-colors: active) { input { border: 1px solid; } }

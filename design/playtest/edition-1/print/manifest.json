@@ -1,0 +1,23 @@
+{
+  "about": "Every Markdown file listed here is printed to print/out/<out>.html and <out>.pdf. Paths are relative to edition-1. Set \"audience\" to \"gm\" to mark every page For the GM. Set \"title\" to override the first heading. Set \"layout\" to \"dense\" for a compact page to keep at the table, or to \"cut\" for handouts: each part between rules stays in one piece.",
+  "documents": [
+    { "source": "player-quick-start.md", "out": "player-quick-start" },
+    { "source": "rules/rules.md", "out": "rules" },
+    { "source": "rules/magic-for-players.md", "out": "magic-for-players" },
+    { "source": "characters/create-a-character.md", "out": "create-a-character" },
+    { "source": "characters/README.md", "out": "choose-a-character" },
+    { "source": "adventure/warehouse-player.md", "out": "warehouse-player" },
+    { "source": "gm/gm-quick-start.md", "out": "gm-quick-start", "audience": "gm" },
+    { "source": "gm/gm-rules.md", "out": "gm-rules", "audience": "gm" },
+    { "source": "rules/magic-for-gms.md", "out": "magic-for-gms", "audience": "gm" },
+    { "source": "adventure/warehouse-gm.md", "out": "warehouse-gm", "audience": "gm" },
+    { "source": "adventure/warehouse-reference.md", "out": "warehouse-reference", "audience": "gm", "layout": "dense" },
+    { "source": "adventure/warehouse-handouts.md", "out": "warehouse-handouts", "layout": "cut" },
+    { "source": "adventure/walkthroughs.md", "out": "warehouse-walkthroughs", "audience": "gm" },
+    { "source": "faq.md", "out": "faq" },
+    { "source": "glossary.md", "out": "glossary" },
+    { "source": "feedback/how-to-run-the-test.md", "out": "how-to-run-the-test" },
+    { "source": "feedback/questionnaire.md", "out": "questionnaire" },
+    { "source": "feedback/observation-guide.md", "out": "observation-guide" }
+  ]
+}

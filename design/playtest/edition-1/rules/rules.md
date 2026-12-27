@@ -57,7 +57,7 @@ Everyone starts with **3 Resolve**. It is your character's determination, and it
 
 You can also spend Resolve to:
 
-- **Soften harm.** When you are hurt, spend 1 to lower that harm by one level. Each harm can be softened this way only once. Softening a minor harm means you weren't hurt.
+- **Soften harm.** When you are hurt, spend 1 to lower that harm by one level. Each harm can be softened this way only once. **Your last point can be what stops a deadly hit from being a deadly hit, so think before you spend it on something else.** Softening a minor harm means you weren't hurt.
 - **Counter.** When someone who is directly opposing you spends Resolve on a roll, you may spend 1 of yours before they roll that die. They lose the point and get no die. One counter is allowed per action. You must be able to do something about it: no countering from across town.
 
 Important opponents have Resolve too, and use it in the same ways. The GM tells you when an opponent has some.
@@ -95,7 +95,7 @@ Then a new exchange starts, until the danger ends.
 Take one action each exchange. You can also move within the area you are in, or to one next to it if nothing stops you. You might:
 
 - **Attack.** See below.
-- **Block.** Choose a threat against you or someone close to you and roll to stop it, usually at 18. If you succeed, it doesn't happen. If you miss, the threat is rolled as normal, so blocking never makes things worse.
+- **Block.** Choose a threat against you or someone close to you and roll to stop it, usually at 18. Use whichever rating fits what you do: Fighting to knock the arm aside, Athletics to dive or drag someone clear. If you succeed, it doesn't happen. If you miss, the threat is rolled as normal, so blocking never makes things worse.
 - **Help** someone. They get +3.
 - **Do something else**: pull the lever, talk him down, carry someone out, finish the working.
 - **Leave.** If the way is clear, you get away. If someone is trying to stop you, roll at 18. A miss means you lose time or ground, and you can try again next exchange.
@@ -114,6 +114,8 @@ Say who you attack. The target is normally **18**.
 If you want something *instead of* hurting them, such as tripping, shoving or disarming, the target is a plain 18 and success simply does it. If that makes their threat impossible, the threat doesn't happen.
 
 **Holding someone** is also 18. It stops their threat this exchange. To keep holding, use your action every exchange. While you hold them they can't move or make threats, and other people attack them at the usual target. On their turn to act they may roll at 18 to break free. The GM will tell you first if something is too big or too strong to hold.
+
+If you miss, you've used your action and nothing worse happens, unless the GM said otherwise first.
 
 There is no separate damage roll. If you hit, look up what you used:
 
@@ -212,7 +214,7 @@ A **section** is one meaningful part of the story, often one to three evenings. 
 
 | Improvement | Cost |
 |---|---|
-| Something new at +2 | 2 Resolve (your first improvement in the campaign costs only 1) |
+| Something new at +2 | 2 Resolve, or only 1 if it is the first improvement you have ever made |
 | +2 to +5 | 4 Resolve |
 | +5 to +8 | 8 Resolve |
 
@@ -230,7 +232,7 @@ To do one, you need all three of these:
 - **What it needs.** Particular things, words, sounds or people.
 - **The right conditions.** Often a place. Sometimes a time or a connection.
 
-If you have **practiced** the working, everything is in place and nobody is interfering, it simply works. If you are under pressure or improvising, roll at 18. If you have only **read** about it, you always roll: 18 in calm conditions, 25 under pressure. Add your rating for that working or your Occult rating, whichever is higher.
+A working you have **practiced** is one written on your sheet with a rating. If you have practiced it, everything is in place and nobody is interfering, it simply works. If you are under pressure or improvising, roll at 18. If you have only **read** about it, you always roll: 18 in calm conditions, 25 under pressure. Add your rating for that working or your Occult rating, whichever is higher.
 
 If something is missing, no roll will help. The GM tells you what you see happen, which may be nothing. You might not know why.
 
