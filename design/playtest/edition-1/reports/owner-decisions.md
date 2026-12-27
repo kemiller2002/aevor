@@ -78,7 +78,17 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 ### PE1-09. Starting ratings
 - **Options:** (a) One +5 and four +2. (b) Two +5. (c) Points to divide.
 - **Problem to watch:** at target 18 without help or Resolve, +2 and +0 are almost the same (30% and 29%). A +2 only matters at 12, with help or with Resolve.
-- **Recommendation:** (a), and tell GMs to use 12 when ordinary competence should count. **Confidence:** moderate. **Temporary ruling:** in use.
+- **Why it happens:** without Resolve, a character at +0 to +3 needs a 15 or better on the die to reach 18, and a 15 always rolls again. The small ratings all wait for the same dice.
+- **Another way to fix it, (d):** make 15 the usual target in danger and keep 18 for harder things. Chance of success with no Resolve at +0, +2, +5 and +8:
+
+| Usual target | +0 | +2 | +5 | +8 |
+|---|---|---|---|---|
+| 18 (now) | 29% | 30% | 40% | 55% |
+| 16 | 30% | 35% | 50% | 65% |
+| 15 | 30% | 40% | 55% | 70% |
+
+- **For and against (d):** every step in rating is worth something, help is worth something to everyone, and fewer turns are wasted. It changes your tentative ladder, opponents hit more often too, and all the fight results would need to be run again.
+- **Recommendation:** keep (a) for the starting ratings. **I also recommend trying 15 as the usual target** in one of the first two groups, because both the red team and the simulated new players picked this out as the weakest part of the numbers. **Confidence:** moderate. **Temporary ruling:** 18 in use, with GMs told to use 12 when ordinary competence should count.
 
 ### PE1-10. Death
 - **Options:** (a) PE1: dying, one full exchange for friends to act, 1 Resolve to hold on, then death. (b) The player always chooses whether the character dies. (c) A dying character dies unless saved at once.

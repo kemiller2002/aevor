@@ -174,7 +174,8 @@ region({ id: 'r-order', title: 'Order of play for one roll' }, `<ol>
 <li>If you are short, you may spend Resolve.</li>
 <li>Play <b>After</b> cards.</li>
 <li>Work out extras and harm. Play <b>Harm</b> cards. Soften harm.</li></ol>
-<p class="small">You can play one Agency card on each action, yours or somebody else's. A threat counts as an action. Play <b>Threat</b> cards after a threat is announced and before the GM rolls for it.</p>`),
+<p class="small">You can play one Agency card on each action, yours or somebody else's. A threat counts as an action. Play <b>Threat</b> cards after a threat is announced and before the GM rolls for it.</p>
+<p class="small"><b>Drawing cards.</b> The World card names two kinds of result. The first time you succeed on a roll that does either one, take an Agency card. You can hold three.</p>`),
 region({ id: 'r-resolve', title: 'Spending 1 Resolve' }, `<ul>
 <li><b>Roll another die</b> when you are short. It counts as at least 10. You can do this twice on one action.</li>
 <li><b>Soften harm</b> to you by one level. Each harm can be softened this way once.</li>
@@ -183,25 +184,25 @@ region({ id: 'r-resolve', title: 'Spending 1 Resolve' }, `<ul>
 <p class="small">Resolve doesn't come back after a fight. You gain 2 or 3 when a section ends.</p>`),
 '</div><div>',
 region({ id: 'r-exchange', title: 'In danger: one exchange' }, `<ol>
-<li>The GM turns over a World card and reads the first two lines.</li>
+<li>The GM reads out the top of a World card.</li>
 <li>The GM says who is about to do what, to whom.</li>
 <li>Each player moves a little and takes one action.</li>
-<li>The threats that are left happen.</li></ol>
-<dl><div><dt>Attack</dt><dd>Usually 18. It is 12 if they don't know you are there or can't defend themselves. It is one step harder if they have good cover, and one step harder if you also want something specific.</dd></div>
+<li>The GM rolls for each threat that is left. Fire and falling things hit without a roll.</li></ol>
+<dl><div><dt>Attack</dt><dd>Usually 18. It is 12 if they don't know you are there or can't defend themselves. One step harder for good cover, and for wanting something specific too. Taking someone out stops their threat. Most ordinary people are out after one serious harm or two minor.</dd></div>
 <div><dt>Block</dt><dd>Stop one threat against you or someone close, usually at 18. If you miss, it is rolled as normal.</dd></div>
 <div><dt>Trip, shove or disarm</dt><dd>18, and it simply works. No harm.</dd></div>
-<div><dt>Hold someone</dt><dd>18. It stops their threat. Use your action each exchange to keep holding. They can roll at 18 to break free.</dd></div>
+<div><dt>Hold someone</dt><dd>18. It stops their threat. Holding on takes your action each exchange, but no roll. They break free at 18.</dd></div>
 <div><dt>Help</dt><dd>Someone gets +3.</dd></div>
-<div><dt>Do something</dt><dd>Pull the lever, talk him down, carry someone out.</dd></div>
+<div><dt>Anything else</dt><dd>Pull a lever, talk him down.</dd></div>
 <div><dt>Leave</dt><dd>If the way is clear, you get away. If someone is stopping you, roll at 18.</dd></div>
-<div><dt>Wait</dt><dd>Name what you are waiting for and act when it happens. If it doesn't happen this exchange, the action is gone.</dd></div></dl>`),
+<div><dt>Wait</dt><dd>Act when the thing you named happens. If it doesn't this exchange, the action is gone.</dd></div></dl>`),
 region({ id: 'r-hit', title: 'What a hit does' }, table({ head: ['Using', 'A hit does'], rows: [['Fists, feet, a chair leg', 'Minor harm, never more than serious'], ['A club, knife or other real weapon', 'Minor harm'], ['A gun, or something as dangerous', 'Serious harm. Reloading takes an action.']] }),
-  '<p class="small">Each extra raises the harm by one level, unless you named a different extra before you rolled.</p>'),
+  '<p class="small">Each extra raises the harm one level, unless you named another.</p>'),
 region({ id: 'r-harm', title: 'Harm' }, table({ head: ['Harm', 'What it means'], rows: [
   ['Minor', 'No effect. The third in one fight counts as serious. Then start counting again.'],
-  ['Serious', 'Actions that depend on it are one step harder. A second serious harm to the same thing is grievous.'],
+  ['Serious', 'What depends on it is one step harder. A second to the same thing is grievous.'],
   ['Grievous', "You can't do things that depend on it. A second one puts you out of the scene."],
-  ['Dying', 'Someone must save you before the end of the next exchange. Medicine at 18, and anyone may try. No roll with Medicine +2, supplies and nobody attacking them. You are then out for the scene, with a treated grievous harm.']] })),
+  ['Dying', 'Someone must save you by the end of the next exchange. Medicine at 18, and anyone may try. No roll with Medicine +2, supplies and no attackers. You are then out for the scene, with a treated grievous harm.']] })),
 '</div></div>')
 
 // ---------- (e) the GM summary ----------

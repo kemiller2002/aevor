@@ -20,7 +20,7 @@ Lena has written six lines about each working and won't change them.
 
 > **No roll.** She has the method, the note and an open flame within reach of the sound. It simply works.
 
-Ruth hasn't done this in Clara's kitchen before, so Lena turns over a World card, keeps it to herself and reads its Notice line. It is **The Quiet Before**: "Nothing notices." She says nothing about it.
+Ruth hasn't done this in Clara's kitchen before, so Lena turns over an extra World card, keeps it to herself and reads its Notice line. She'll put it on the discard pile afterward. This isn't the card everyone is using. It is **The Quiet Before**: "Nothing notices." She says nothing about it.
 
 ---
 

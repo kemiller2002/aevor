@@ -29,7 +29,7 @@
       "trust": "Which of the others once gave you the truth when a lie would have been easier?",
       "want": "To run the claims department herself.",
       "hard_to_leave": "An innocent person being blamed for something the papers could settle.",
-      "tonight": "A dockworker is missing, and his employer has already filed papers saying he quit. The date on them is wrong.",
+      "tonight": "A warehouse worker is missing, and his employer says he quit. You have caught that employer lying before.",
       "try": {
         "danger": "Look for the way out or the weak point, or help a stronger friend and give them +3.",
         "talk": "Offer a frightened witness your word that the facts will be written down correctly. Persuasion +2.",
@@ -139,7 +139,7 @@
         "known": "practiced",
         "rating": 2,
         "taught_by": "She worked it out herself from old freight-house plans, over eleven years.",
-        "does": "Shows the outline of another doorway that shares this frame.",
+        "does": "Brings out in chalk whatever is unusual about a doorway.",
         "needs": ["a loading frame that matches the other one", "the correct marks", "chalk", "a plumb line", "room to work"],
         "where_when": "At the frame itself. She carries the chalk, the plumb line and her own notes on marks."
       }

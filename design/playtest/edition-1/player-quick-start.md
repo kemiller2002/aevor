@@ -4,7 +4,7 @@
 
 ## What this is
 
-Aevor is a game you play by talking. It's set in Chicago in 1927. Most people there live ordinary lives. A few have found out that magic is real, and that hardly anyone understands it. Your characters get mixed up in something strange and decide what to do about it. One adventure takes an evening. The story can carry on for many more.
+Aevor is a game you play by talking. It's set in Chicago in 1927. Most people there live ordinary lives. A few have found out that magic is real, and that hardly anyone understands it. Your characters are the ones who go through the door anyway, and then have to decide what to do about what they find. One adventure takes an evening. The story can carry on for many more.
 
 One person is the **game master**, or GM. They describe the world and play everyone you meet. Everybody else plays one character.
 
@@ -25,7 +25,7 @@ Say you want to talk a night clerk into showing you the hotel register. The GM s
 3. **Good dice keep going.** Whenever a die shows 15 or higher, you may roll again and add that too.
 4. **Every full 10 over the target earns something extra,** such as being quieter or learning one more thing.
 
-Resolve doesn't come back after a fight. You get more at the end of a section of the story, and you can also use it then to make your character better. So think before you spend it.
+Resolve doesn't come back after a fight. You get more at the end of a section of the story, and you can also use it then to make your character better. It can save you too: when you're hurt, 1 Resolve makes that injury one level less bad. Try to keep your last one.
 
 ## When there's danger
 
@@ -33,10 +33,10 @@ Play goes in short turns called **exchanges**.
 
 1. The GM turns over a card that affects everyone.
 2. The GM tells you who is about to do what, and to whom.
-3. Each of you takes one action, in any order you like. You can attack, block, help a friend, run or try something else.
-4. Whatever you didn't stop happens.
+3. Each of you takes one action, in any order you like. You can attack, roll to block, help a friend, run or try something else.
+4. The GM rolls for each threat you didn't stop. Some will miss.
 
-If you take someone out, they can't do what they were about to do. If you help a friend, they get +3.
+If you take someone out, they can't do what they were about to do. Most ordinary people are out after one serious injury or two minor ones. If you help a friend, they get +3.
 
 Injuries come in four levels: minor, serious, grievous and dying. Nobody dies from one roll. If you're dying, your friends get time to save you. You can also stay down or surrender, and the GM won't kill you for it.
 
@@ -66,7 +66,7 @@ Anyone can stop or skip a scene at any time, without explaining. If there's a su
 |---|---|
 | **Before your first game** | This page. The [player page for the first adventure](adventure/warehouse-player.md), if that's what you're playing. |
 | **If you have another 15 minutes** | [The rules of play](rules/rules.md), sections 1 to 4. |
-| **During play** | Your character sheet. [The rules of play](rules/rules.md) if a question comes up. The [glossary](glossary.md) for a word you don't know. |
+| **During play** | Your character sheet and the one-page [player reference](print/out/player-reference.pdf). [The rules of play](rules/rules.md) if a question comes up. The [glossary](glossary.md) for a word you don't know. |
 | **Only if you want to** | [The first ten minutes](examples/first-ten-minutes.md) of a game, the other [examples](examples/README.md), and [questions and answers](faq.md). [Magic for players](rules/magic-for-players.md), if your character knows a working. |
 | **For GMs only** | The adventure's GM pages, handouts and reference sheet, and Magic for GMs. They give away secrets, so please don't look. |
 

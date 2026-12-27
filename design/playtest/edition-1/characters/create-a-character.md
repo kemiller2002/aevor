@@ -12,6 +12,8 @@ Finish this sentence: *I'm a ______ who ______.*
 - I'm a boxer who sends every dollar home to my sister.
 - I'm a chemist who saw something I couldn't explain.
 
+**Stuck?** Start with a job: nurse, cab driver, piano player, cook. Then ask what that person does when the lights go out. Or take a [ready-made character](README.md) and change the name.
+
 Choose a name.
 
 ## 2. What are you best at?
@@ -34,6 +36,7 @@ You have +0 in everything else an ordinary adult might try. You can use this lis
 | **Machinery** | engines, electrics, clocks, anything with moving parts |
 | **Medicine** | treat injuries, recognize poison, examine a body |
 | **Occult** | old books, symbols, workings, what people claim to have seen |
+| **Performance** | play, sing, act, hold a room's attention |
 | **Persuasion** | bargain, reassure, charm, ask the right question |
 | **Scholarship** | history, languages, law, science. Name your field. |
 | **Shooting** | pistols, rifles, shotguns |
@@ -65,6 +68,8 @@ Write one thing you want that isn't about the adventure. Write one thing you'd f
 ## 6. Do you know any magic?
 
 Probably not. Most people don't. If you'd like to, use one of your +2 choices for **one working** you have practiced. Choose one marked for starting characters in [the magic pages](../rules/magic-for-players.md). Leave inventing your own until you've played a few times. Decide who taught you.
+
+If you want to be the one who knows about magic, take Occult at +5 and one working at +2. You'll start with one small thing that really works. You find the rest by playing.
 
 ## 7. Start
 

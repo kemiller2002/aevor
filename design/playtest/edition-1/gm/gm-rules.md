@@ -103,7 +103,7 @@ Before a working appears in play, write six lines and don't change them:
 - **They missed:** the cost you named. The needs may still be met, so they can try again once something changes.
 - **They mix two workings, or leave a step out:** check it against the six lines. If the needs are met, it works. If you can't tell, choose an answer now, write it down and keep to it.
 
-**Attention.** Each time the characters try a *new* working, or try one in a new place, whether or not it succeeds, turn over a World card privately, read its **Notice** line and apply it if it makes sense. "Nothing notices" is a perfectly good answer. Don't draw for repeats or for looking.
+**Attention.** Each time the characters try a *new* working, or try one in a new place, whether or not it succeeds, turn over a World card privately, read its **Notice** line and apply it if it makes sense. Put it on the discard pile. It doesn't replace the World card everyone is using. "Nothing notices" is a perfectly good answer. Don't draw for repeats or for looking.
 
 **When a working stops working.** Magic wears out when a great many people lean on the same thing. Nobody knows this for sure, so don't explain it. If a working stops, decide the true cause first, then make sure the characters could find it: it works elsewhere, a different material works or someone else has the same trouble. You are never punishing a player for using something twice.
 

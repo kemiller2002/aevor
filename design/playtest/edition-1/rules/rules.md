@@ -17,7 +17,7 @@ Ask the GM anything your character could see, hear or know. If your character is
 First the GM decides which of these it is:
 
 - **It works.** You have the skill, the tools and the time. No roll.
-- **It can't work.** Something necessary is missing. No roll and no Resolve can supply it. The GM tells you what your character can see is missing, and you try something else.
+- **It can't work.** Something necessary is missing. No roll and no Resolve can supply it. The GM tells you what your character can see, and you try something else.
 - **It could go either way, and it matters.** Roll.
 
 Before you roll, the GM tells you four things: the **target**, what you get if you succeed, what an extra would add and what happens if you miss. These don't change once dice are rolled. You can still change your mind at this point.
@@ -84,9 +84,9 @@ When people are in real danger, play moves in **exchanges**. An exchange is a fe
 
 **2. The GM announces the threats.** You learn who is about to do what, to whom, and what it would hurt: "The man with the crowbar is swinging at Tom's arm." You always hear it before it happens.
 
-**3. Each player takes one action**, in whatever order you agree. If you can't agree, start with the player who has gone first least recently and go clockwise.
+**3. Each player takes one action**, in whatever order you agree. You decide for your own character, and friends can suggest. If somebody has been quiet, ask what they'd like to do before you settle the order. If you can't agree, start with the player who has gone first least recently and go clockwise.
 
-**4. The threats that are left happen.** The GM rolls for them.
+**4. The GM rolls for each threat that is left.** Some will miss.
 
 Then a new exchange starts, until the danger ends.
 
@@ -95,7 +95,7 @@ Then a new exchange starts, until the danger ends.
 Take one action each exchange. You can also move within the area you are in, or to one next to it if nothing stops you. You might:
 
 - **Attack.** See below.
-- **Block.** Choose a threat against you or someone close to you and roll to stop it, usually at 18. Use whichever rating fits what you do: Fighting to knock the arm aside, Athletics to dive or drag someone clear. If you succeed, it doesn't happen. If you miss, the threat is rolled as normal, so blocking never makes things worse.
+- **Block.** Choose a threat against you or someone close to you and roll to stop it, usually at 18. Use whichever rating fits what you do: Fighting to knock the arm aside, Athletics to dive or drag someone clear. If you succeed, it doesn't happen. If you miss, the threat is rolled as normal, so blocking never makes things worse. Things without a rating, such as fire or a falling beam, aren't rolled. If you don't get clear, they hit.
 - **Help** someone. They get +3.
 - **Do something else**: pull the lever, talk him down, carry someone out, finish the working.
 - **Leave.** If the way is clear, you get away. If someone is trying to stop you, roll at 18. A miss means you lose time or ground, and you can try again next exchange.
@@ -113,7 +113,7 @@ Say who you attack. The target is normally **18**.
 
 If you want something *instead of* hurting them, such as tripping, shoving or disarming, the target is a plain 18 and success simply does it. If that makes their threat impossible, the threat doesn't happen.
 
-**Holding someone** is also 18. It stops their threat this exchange. To keep holding, use your action every exchange. While you hold them they can't move or make threats, and other people attack them at the usual target. On their turn to act they may roll at 18 to break free. The GM will tell you first if something is too big or too strong to hold.
+**Holding someone** is also 18. It stops their threat this exchange. To keep holding, use your action every exchange. You don't roll again. While you hold them they can't move or make threats, and other people attack them at the usual target. On their turn to act they may roll at 18 to break free. The GM will tell you first if something is too big or too strong to hold.
 
 If you miss, you've used your action and nothing worse happens, unless the GM said otherwise first.
 
@@ -133,7 +133,7 @@ Heavy protection made for the job lowers the harm by one level: a steel breastpl
 
 | Harm | What it means |
 |---|---|
-| **Minor** | Bruised, winded, scratched. No effect. A third minor harm in the same fight counts as serious instead, and then you start counting again. |
+| **Minor** | Bruised, winded, scratched. No effect. A third minor harm in the same fight counts as serious instead, and then you start counting again. If you soften a minor harm, it doesn't count. |
 | **Serious** | Something doesn't work properly. Actions that depend on it are one step harder. |
 | **Grievous** | Something doesn't work at all. You can't do things that depend on it. |
 | **Dying** | You are out of action and will die without help. |
@@ -197,7 +197,7 @@ When several things affect one roll, use this order:
 1. The GM states the target, the result and the cost of a miss.
 2. Add your rating, any help and any World bonus. Play **Before** cards.
 3. Roll. Play a **First die** card if you want to. Take any free rolls you've earned.
-4. If you are short, spend Resolve if you like. Take any free rolls that earns.
+4. If you are short, spend Resolve if you like. Take any free rolls that earns. If an **After** card would be enough, you can skip this and play the card.
 5. Play **After** cards.
 6. Work out extras and harm. Play **Harm** cards, then soften what is left.
 

@@ -76,6 +76,10 @@ There are two dangers here. The first is a truck chase that ends sooner than any
 
 > **Roll 4. Joe, Machinery.** Rolls 10 + 5 = 15 against 12. Success.
 
+**Owen:** That stops people getting hurt. The World card says Protect. Do I draw?
+
+**Lena:** You do. *(Joe takes an Agency card.)*
+
 **Priya:** I go up to Mrs. Kowalski and get her arm over my shoulder.
 
 **Lena:** The stairs are clear. No roll. You're next to her.

@@ -121,6 +121,8 @@ Some weeks after [the fight they lost](great-foe.md), the characters hear that a
 
 > **Roll 10. Gus, Fighting.** Rolls 2 + 5 = 7 against 18. Miss by 11.
 
+**Lena:** You're doing this one-handed, but the pole is braced on the rail, so the bad arm doesn't matter for this.
+
 > **Roll 11. Thing, bite.** Rolls 1 + 5 = 6 against 18. Miss by 12.
 
 **Lena:** It bites at Joe and gets a mouthful of coat.
